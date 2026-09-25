@@ -5,7 +5,7 @@ export type Side = 'right' | 'left';
 export type IntervalMode = 'fixed' | 'random' | 'mixed';
 
 /** Examiner question categories asked aloud while walking the dots. */
-export type QCategory = 'addsub' | 'multiply' | 'time' | 'wordrecall' | 'spellback';
+export type QCategory = 'addsub' | 'multiply' | 'time' | 'wordrecall' | 'spellback' | 'numreadback';
 
 /** Per-category config: whether it's asked, and seconds to answer before the reveal. */
 export type QuestionConfig = { enabled: boolean; answerSec: number };
@@ -45,6 +45,10 @@ export type Settings = {
   recallWords: string[];
   /** Editable word pool for the "spell backward" category. */
   spellWords: string[];
+  /** Number of digits to read back (3–8) for the numreadback category. */
+  numReadbackDigits: number;
+  /** Direction for numreadback: forward, backward, or random each round. */
+  numReadbackDirection: 'forward' | 'backward' | 'random';
 };
 
 export type Circle = {

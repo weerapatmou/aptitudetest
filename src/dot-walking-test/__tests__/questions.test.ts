@@ -4,7 +4,7 @@ import { pickQuestion } from '../questions/generate';
 
 const N = 300;
 
-function only(cat: QCategory, mathLang: 'th' | 'en' = 'en'): Settings {
+function only(cat: QCategory, mathLang: 'th' | 'en' = 'en', numDigits = 4, numDir: 'forward' | 'backward' | 'random' = 'random'): Settings {
   const q = (enabled: boolean) => ({ enabled, answerSec: 6 });
   return {
     circlesPerSide: 15,
@@ -26,9 +26,12 @@ function only(cat: QCategory, mathLang: 'th' | 'en' = 'en'): Settings {
       time: q(cat === 'time'),
       wordrecall: q(cat === 'wordrecall'),
       spellback: q(cat === 'spellback'),
+      numreadback: q(cat === 'numreadback'),
     },
     recallWords: [],
     spellWords: [],
+    numReadbackDigits: numDigits,
+    numReadbackDirection: numDir,
   };
 }
 
@@ -117,6 +120,43 @@ describe('spellback', () => {
       const reversed = word.toUpperCase().split('').reverse();
       expect(q.answer[0]!.text).toBe(reversed.join(', '));
       expect(q.answerText).toBe(reversed.join(' '));
+    }
+  });
+});
+
+describe('numreadback', () => {
+  it('gives the correct digit count and all digits are 0–9', () => {
+    for (const digits of [3, 5, 8]) {
+      const s = only('numreadback', 'en', digits, 'random');
+      for (let i = 0; i < N; i++) {
+        const q = pickQuestion(s)!;
+        const nums = q.prompt[0]!.text.split(' ').map(Number);
+        expect(nums.length).toBe(digits);
+        for (const n of nums) {
+          expect(n).toBeGreaterThanOrEqual(0);
+          expect(n).toBeLessThanOrEqual(9);
+        }
+      }
+    }
+  });
+
+  it('forward direction: answer equals the prompt digits in order', () => {
+    const s = only('numreadback', 'en', 4, 'forward');
+    for (let i = 0; i < N; i++) {
+      const q = pickQuestion(s)!;
+      expect(q.answer[0]!.text).toBe(q.prompt[0]!.text);
+      expect(q.answerText).toBe(q.prompt[0]!.text);
+    }
+  });
+
+  it('backward direction: answer is the exact reverse of the prompt digits', () => {
+    const s = only('numreadback', 'en', 4, 'backward');
+    for (let i = 0; i < N; i++) {
+      const q = pickQuestion(s)!;
+      const nums = q.prompt[0]!.text.split(' ');
+      const expected = [...nums].reverse().join(' ');
+      expect(q.answer[0]!.text).toBe(expected);
+      expect(q.answerText).toBe(expected);
     }
   });
 });

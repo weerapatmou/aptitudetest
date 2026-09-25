@@ -25,6 +25,7 @@ const DEFAULT_QUESTIONS: Record<QCategory, QuestionConfig> = {
   time: { enabled: true, answerSec: 8 },
   wordrecall: { enabled: true, answerSec: 8 },
   spellback: { enabled: true, answerSec: 8 },
+  numreadback: { enabled: true, answerSec: 8 },
 };
 
 const DEFAULT_SETTINGS: Settings = {
@@ -44,6 +45,8 @@ const DEFAULT_SETTINGS: Settings = {
   questions: DEFAULT_QUESTIONS,
   recallWords: RECALL_WORDS,
   spellWords: SPELL_WORDS,
+  numReadbackDigits: 4,
+  numReadbackDirection: 'random',
 };
 
 // Deep-merge the per-category question config so older/partial saved settings stay valid.
@@ -816,29 +819,68 @@ function SetupPanel({
                   หมวดคำถาม + เวลาให้ตอบ (วินาที)
                 </div>
                 {ALL_CATEGORIES.map((c) => (
-                  <div key={c} className="flex items-center justify-between gap-3">
-                    <Toggle
-                      label={CATEGORY_LABELS[c]}
-                      checked={settings.questions[c].enabled}
-                      onChange={(v) => setCat(c, { enabled: v })}
-                    />
-                    <label className="flex shrink-0 items-center gap-1 font-mono text-[11px] text-text-dim/70">
-                      ตอบใน
-                      <input
-                        type="number"
-                        min={2}
-                        max={30}
-                        value={settings.questions[c].answerSec}
-                        onChange={(e) =>
-                          setCat(c, {
-                            answerSec: Math.max(2, Math.min(30, parseInt(e.target.value, 10) || settings.questions[c].answerSec)),
-                          })
-                        }
-                        className="w-[3.5ch] rounded bg-bg border border-border px-1 py-0.5 text-center text-text outline-none focus:border-accent [appearance:textfield] [&::-webkit-outer-spin-button]:appearance-none [&::-webkit-inner-spin-button]:appearance-none"
-                        aria-label={`เวลาให้ตอบ ${CATEGORY_LABELS[c]}`}
+                  <div key={c}>
+                    <div className="flex items-center justify-between gap-3">
+                      <Toggle
+                        label={CATEGORY_LABELS[c]}
+                        checked={settings.questions[c].enabled}
+                        onChange={(v) => setCat(c, { enabled: v })}
                       />
-                      วิ
-                    </label>
+                      <label className="flex shrink-0 items-center gap-1 font-mono text-[11px] text-text-dim/70">
+                        ตอบใน
+                        <input
+                          type="number"
+                          min={2}
+                          max={30}
+                          value={settings.questions[c].answerSec}
+                          onChange={(e) =>
+                            setCat(c, {
+                              answerSec: Math.max(2, Math.min(30, parseInt(e.target.value, 10) || settings.questions[c].answerSec)),
+                            })
+                          }
+                          className="w-[3.5ch] rounded bg-bg border border-border px-1 py-0.5 text-center text-text outline-none focus:border-accent [appearance:textfield] [&::-webkit-outer-spin-button]:appearance-none [&::-webkit-inner-spin-button]:appearance-none"
+                          aria-label={`เวลาให้ตอบ ${CATEGORY_LABELS[c]}`}
+                        />
+                        วิ
+                      </label>
+                    </div>
+                    {c === 'numreadback' && settings.questions[c].enabled && (
+                      <div className="mt-2 ml-6 flex flex-wrap items-center gap-3">
+                        <label className="flex items-center gap-1.5 font-mono text-[11px] text-text-dim/70">
+                          หลัก
+                          <input
+                            type="number"
+                            min={3}
+                            max={8}
+                            value={settings.numReadbackDigits}
+                            onChange={(e) =>
+                              setSettings((s) => ({
+                                ...s,
+                                numReadbackDigits: Math.max(3, Math.min(8, parseInt(e.target.value, 10) || s.numReadbackDigits)),
+                              }))
+                            }
+                            className="w-[3.5ch] rounded bg-bg border border-border px-1 py-0.5 text-center text-text outline-none focus:border-accent [appearance:textfield] [&::-webkit-outer-spin-button]:appearance-none [&::-webkit-inner-spin-button]:appearance-none"
+                            aria-label="จำนวนหลัก"
+                          />
+                        </label>
+                        <div className="inline-flex items-center gap-1 rounded-lg border border-border bg-bg p-0.5">
+                          {(['forward', 'backward', 'random'] as const).map((d) => (
+                            <button
+                              key={d}
+                              onClick={() => setSettings((s) => ({ ...s, numReadbackDirection: d }))}
+                              className={clsx(
+                                'rounded px-2 py-0.5 font-mono text-[11px] transition',
+                                settings.numReadbackDirection === d
+                                  ? 'bg-accent text-bg shadow-[0_0_8px_-2px_var(--accent)]'
+                                  : 'text-text-dim hover:text-text hover:bg-bg-card-hover',
+                              )}
+                            >
+                              {d === 'forward' ? 'ตาม' : d === 'backward' ? 'ย้อน' : 'สุ่ม'}
+                            </button>
+                          ))}
+                        </div>
+                      </div>
+                    )}
                   </div>
                 ))}
               </div>

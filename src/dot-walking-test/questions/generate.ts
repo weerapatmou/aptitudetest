@@ -22,9 +22,10 @@ export const CATEGORY_LABELS: Record<QCategory, string> = {
   time: 'บวกลบเวลา',
   wordrecall: 'ทวนชุดคำอังกฤษ',
   spellback: 'สะกดคำย้อนหลัง',
+  numreadback: 'ทวนตัวเลข',
 };
 
-export const ALL_CATEGORIES: QCategory[] = ['addsub', 'multiply', 'time', 'wordrecall', 'spellback'];
+export const ALL_CATEGORIES: QCategory[] = ['addsub', 'multiply', 'time', 'wordrecall', 'spellback', 'numreadback'];
 
 // ── small random helpers (live drill → plain Math.random) ──────────────────────
 const randInt = (min: number, maxIncl: number) => min + Math.floor(Math.random() * (maxIncl - min + 1));
@@ -128,6 +129,32 @@ function genWordRecall(instructionLang: Lang, source: string[]): Pick<Question, 
   };
 }
 
+function genNumReadback(
+  lang: Lang,
+  digits: number,
+  direction: 'forward' | 'backward' | 'random',
+): Pick<Question, 'prompt' | 'answer' | 'answerText'> {
+  const nums = Array.from({ length: Math.max(3, Math.min(8, digits)) }, () => randInt(0, 9));
+  const backward = direction === 'random' ? coin() : direction === 'backward';
+  const answered = backward ? [...nums].reverse() : nums;
+  const instruction =
+    lang === 'th'
+      ? backward
+        ? ' พูดย้อนกลับ'
+        : ' พูดทวนตามลำดับ'
+      : backward
+        ? ' now say them backward'
+        : ' now repeat them in order';
+  return {
+    prompt: [
+      { text: nums.join(' '), lang: 'en' },
+      { text: instruction, lang },
+    ],
+    answer: [{ text: answered.join(' '), lang: 'en' }],
+    answerText: answered.join(' '),
+  };
+}
+
 function genSpellBack(instructionLang: Lang, source: string[]): Pick<Question, 'prompt' | 'answer' | 'answerText'> {
   const word = pick(source.length ? source : SPELL_WORDS);
   const reversed = word.toUpperCase().split('').reverse();
@@ -147,6 +174,8 @@ function generate(
   lang: Lang,
   recall: string[],
   spell: string[],
+  numDigits: number,
+  numDir: 'forward' | 'backward' | 'random',
 ): Pick<Question, 'prompt' | 'answer' | 'answerText'> {
   switch (category) {
     case 'addsub':
@@ -159,6 +188,8 @@ function generate(
       return genWordRecall(lang, recall);
     case 'spellback':
       return genSpellBack(lang, spell);
+    case 'numreadback':
+      return genNumReadback(lang, numDigits, numDir);
   }
 }
 
@@ -167,7 +198,14 @@ export function pickQuestion(settings: Settings): Question | null {
   const enabled = ALL_CATEGORIES.filter((c) => settings.questions[c]?.enabled);
   if (enabled.length === 0) return null;
   const category = pick(enabled);
-  const body = generate(category, settings.mathLang, settings.recallWords ?? [], settings.spellWords ?? []);
+  const body = generate(
+    category,
+    settings.mathLang,
+    settings.recallWords ?? [],
+    settings.spellWords ?? [],
+    settings.numReadbackDigits ?? 4,
+    settings.numReadbackDirection ?? 'random',
+  );
   return {
     category,
     label: CATEGORY_LABELS[category],
