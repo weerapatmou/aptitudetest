@@ -15,6 +15,7 @@ import { FindingRotatedShapesPuzzle } from '@/finding-rotated-shapes-puzzle';
 import { JigsawPuzzle } from '@/jigsaw-puzzle';
 import { HiddenFiguresPuzzle } from '@/hidden-figures-puzzle';
 import { DotWalkingTest } from '@/dot-walking-test';
+import { ReadBackDrill } from '@/read-back-drill';
 
 type Mode =
   | 'home'
@@ -31,7 +32,8 @@ type Mode =
   | 'finding-rotated-shapes'
   | 'jigsaw-puzzle'
   | 'hidden-figures'
-  | 'dot-walking';
+  | 'dot-walking'
+  | 'read-back';
 
 const STORAGE_KEY = 'puzzle:active';
 
@@ -53,6 +55,7 @@ function readMode(): Mode {
     raw === 'jigsaw-puzzle' ||
     raw === 'hidden-figures' ||
     raw === 'dot-walking' ||
+    raw === 'read-back' ||
     raw === 'home'
   )
     return raw;
@@ -114,6 +117,9 @@ export function App() {
       {mode === 'dot-walking' && (
         <DotWalkingTest onHome={() => setMode('home')} />
       )}
+      {mode === 'read-back' && (
+        <ReadBackDrill onHome={() => setMode('home')} />
+      )}
     </div>
   );
 }
@@ -139,7 +145,7 @@ type CategoryDef = {
 
 // ─── Score keys that persist across sessions ──────────────────────────────────
 
-const SCORE_KEYS = ['rotation:score', 'matching:score', 'assembly:score', 'jigsaw:score', 'hiddenFigures:score', 'dotWalk:score'] as const;
+const SCORE_KEYS = ['rotation:score', 'matching:score', 'assembly:score', 'jigsaw:score', 'hiddenFigures:score', 'dotWalk:score', 'readBack:score'] as const;
 
 // ─── HomePage ─────────────────────────────────────────────────────────────────
 
@@ -426,7 +432,7 @@ function HomePage({ onSelect }: { onSelect: (m: Mode) => void }) {
     {
       id: 'multitask',
       label: 'Multitask',
-      description: 'Timed dual-hand coordination and reaction',
+      description: 'Timed dual-hand coordination, reaction, and read-back memory',
       accentVar: '--accent-warm',
       headerIcon: (
         <svg width={20} height={20} viewBox="-12 -12 24 24" aria-hidden="true">
@@ -455,6 +461,25 @@ function HomePage({ onSelect }: { onSelect: (m: Mode) => void }) {
                 <circle cx={8} cy={8} r={2.4} fill="var(--accent)" stroke="none" />
                 <circle cx={3} cy={0} r={2.4} fill="var(--accent)" stroke="none" />
                 <circle cx={8} cy={-8} r={2.4} fill="var(--accent)" stroke="none" opacity={0.6} />
+              </g>
+            </svg>
+          ),
+        },
+        {
+          id: 'read-back',
+          title: 'Read Back · ทวนคำ/ตัวเลข',
+          tagline: 'Working Memory · Listening',
+          description:
+            'Hear or see 3–6 words or 4–10 digits, then repeat them forward, backward, or sorted high→low / low→high. Answer by typing or speaking; tracks accuracy per length and order.',
+          icon: (
+            <svg width={36} height={36} viewBox="-12 -12 24 24" aria-hidden="true">
+              <g stroke="var(--accent)" strokeWidth={1.6} fill="none" strokeLinecap="round" strokeLinejoin="round">
+                <path d="M -9 -4 L 9 -4 L 6 -7" />
+                <path d="M 9 4 L -9 4 L -6 7" opacity={0.55} />
+                <circle cx={-5} cy={-4} r={1.6} fill="var(--accent)" stroke="none" />
+                <circle cx={0} cy={-4} r={1.6} fill="var(--accent)" stroke="none" />
+                <circle cx={0} cy={4} r={1.6} fill="var(--accent)" stroke="none" opacity={0.55} />
+                <circle cx={5} cy={4} r={1.6} fill="var(--accent)" stroke="none" opacity={0.55} />
               </g>
             </svg>
           ),
