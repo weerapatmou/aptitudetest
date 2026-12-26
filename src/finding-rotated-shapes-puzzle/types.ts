@@ -1,4 +1,5 @@
 import type { Difficulty, OuterShape, Pt, Polygon } from '@/rotation-puzzle/types';
+import type { PracticeMode } from '@/shared/exam';
 
 export type { Difficulty, OuterShape, Pt, Polygon };
 
@@ -60,7 +61,8 @@ export type Puzzle = {
   difficulty: Difficulty;
 };
 
-export type Settings = { count: number; difficulty?: Difficulty };
+/** `mode` is optional: settings saved before exam mode existed load as practice. */
+export type Settings = { count: number; difficulty?: Difficulty; mode?: PracticeMode };
 
 export type SheetResult = {
   puzzle: Puzzle;

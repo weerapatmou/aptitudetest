@@ -1,4 +1,4 @@
-import { useCallback, useMemo, useState } from 'react';
+import { useCallback, useMemo, useRef, useState } from 'react';
 import { useReducedMotion } from 'framer-motion';
 import clsx from 'clsx';
 import type { Puzzle, Settings, SheetResult } from './types';
@@ -18,6 +18,8 @@ import { exportFindingRotatedPdf } from './exportPdf';
 
 import { ResultHeader } from '@/shared/ResultMascot';
 import { reportResult } from '@/shared/progress';
+import { ExamModeToggle, ExamResult, tallyAnswers, type ExamTally, type PracticeMode } from '@/shared/exam';
+import { EXAM_K, ExamClockChip, ExamNotice, ExamTimeHint, confirmBlanks, examLimitSec } from './exam';
 const LETTERS = ['A', 'B', 'C', 'D', 'E'] as const;
 const COUNT_PRESETS = [10, 15, 20, 30] as const;
 
@@ -34,7 +36,7 @@ export function FindingRotatedShapesPuzzle({ onHome }: Props = {}) {
   });
   // Older saved settings have no difficulty.
   const settings = useMemo<Settings>(
-    () => ({ ...storedSettings, difficulty: storedSettings.difficulty ?? 'medium' }),
+    () => ({ ...storedSettings, difficulty: storedSettings.difficulty ?? 'medium', mode: storedSettings.mode ?? 'practice' }),
     [storedSettings],
   );
   const history = useSignatureHistory('findingRotatedShapes:sigHistory', { max: 40 });
@@ -56,6 +58,12 @@ export function FindingRotatedShapesPuzzle({ onHome }: Props = {}) {
   const [submitted, setSubmitted] = useState(false);
   const [showHelp, setShowHelp] = useState(false);
   const reduced = useReducedMotion();
+  // Exam mode is fixed per run; the clock chip is keyed by runId so it restarts at 0.
+  const [sheetMode, setSheetMode] = useState<PracticeMode>('practice');
+  const [runId, setRunId] = useState(0);
+  const examStartRef = useRef(0);
+  const [examElapsed, setExamElapsed] = useState(0);
+  const isExam = sheetMode === 'exam';
 
   const { elapsed, reset: resetTimer } = useTimer(phase === 'sheet' && !submitted);
 
@@ -68,6 +76,10 @@ export function FindingRotatedShapesPuzzle({ onHome }: Props = {}) {
       setAnswers({});
       setSubmitted(false);
       resetTimer();
+      setSheetMode(settings.mode ?? 'practice');
+      setRunId((n) => n + 1);
+      examStartRef.current = performance.now();
+      setExamElapsed(0);
       setPhase('sheet');
     },
     [settings, resetTimer, seedState, history],
@@ -112,13 +124,26 @@ export function FindingRotatedShapesPuzzle({ onHome }: Props = {}) {
 
   const score = results.filter((r) => r.correct).length;
   const total = puzzles.length;
+  const examLimit = useMemo(() => examLimitSec(puzzles), [puzzles]);
+  const examTally = useMemo<ExamTally | null>(
+    () =>
+      isExam
+        ? tallyAnswers(
+            puzzles.map((_, i) => answers[i] ?? null),
+            (a, i) => a === puzzles[i]!.correctIndex,
+            EXAM_K,
+          )
+        : null,
+    [isExam, puzzles, answers],
+  );
 
-  // One report per submitted sheet, for the home page's progress.
+  // One report per submitted sheet, for the home page's progress (both modes).
   const submit = useCallback(() => {
     if (submitted) return;
     setSubmitted(true);
+    if (isExam) setExamElapsed(Math.min(examLimit, Math.ceil((performance.now() - examStartRef.current) / 1000)));
     reportResult('finding-rotated-shapes', score, total);
-  }, [submitted, score, total]);
+  }, [submitted, score, total, isExam, examLimit]);
 
   const answeredCount = useMemo(
     () => Object.values(answers).filter((a) => a !== null && a !== undefined).length,
@@ -163,7 +188,16 @@ export function FindingRotatedShapesPuzzle({ onHome }: Props = {}) {
                 </span>
               </div>
             )}
-            {showTimer && (
+            {showTimer && isExam && (
+              <ExamClockChip
+                key={runId}
+                limitSec={examLimit}
+                running={!submitted}
+                onExpire={submit}
+                finalSec={examElapsed}
+              />
+            )}
+            {showTimer && !isExam && (
               <div className="hidden sm:flex items-center gap-1.5 px-2.5 py-1.5 rounded-md border border-border bg-bg-card">
                 <span className="text-text-dim/70">T</span>
                 <span className="text-text tabular-nums">{formatDuration(elapsed)}</span>
@@ -202,6 +236,7 @@ export function FindingRotatedShapesPuzzle({ onHome }: Props = {}) {
             total={total}
             seed={seed}
             reduced={!!reduced}
+            exam={isExam ? { limitSec: examLimit, tally: examTally!, elapsedSec: examElapsed } : null}
             onSelect={selectChoice}
             onSubmit={submit}
             onEndSession={backToSetup}
@@ -212,8 +247,9 @@ export function FindingRotatedShapesPuzzle({ onHome }: Props = {}) {
         {phase === 'summary' && (
           <SummaryScreen
             results={results}
-            elapsedMs={elapsed}
+            elapsedMs={isExam ? examElapsed * 1000 : elapsed}
             seed={seed}
+            exam={isExam ? { tally: examTally!, elapsedSec: examElapsed } : null}
             onBack={() => setPhase('sheet')}
             onReplay={replaySet}
             onAgain={() => setPhase('setup')}
@@ -302,6 +338,16 @@ function SetupScreen({
             </div>
           </div>
         </div>
+        <div>
+          <label className="block font-mono text-[11px] text-text-dim mb-2">โหมด · Mode</label>
+          <ExamModeToggle
+            value={settings.mode ?? 'practice'}
+            onChange={(m) => onChange({ ...settings, mode: m })}
+          />
+          {settings.mode === 'exam' && (
+            <ExamTimeHint difficulty={settings.difficulty ?? 'medium'} count={settings.count} />
+          )}
+        </div>
       </div>
 
       <div className="mt-6">
@@ -340,6 +386,7 @@ function SheetScreen({
   total,
   seed,
   reduced,
+  exam,
   onSelect,
   onSubmit,
   onEndSession,
@@ -353,6 +400,8 @@ function SheetScreen({
   total: number;
   seed: number;
   reduced: boolean;
+  /** Exam mode: time limit and, after submit, the tally. null = practice. */
+  exam: { limitSec: number; tally: ExamTally; elapsedSec: number } | null;
   onSelect: (qIdx: number, choiceIdx: number) => void;
   onSubmit: () => void;
   onEndSession: () => void;
@@ -366,6 +415,12 @@ function SheetScreen({
       <div className="mb-6 font-mono text-[11px] first-letter:uppercase text-text-dim/70">
         Seed <span className="text-text-dim">#{seed}</span>
       </div>
+      {exam && !submitted && <ExamNotice limitSec={exam.limitSec} />}
+      {exam && submitted && (
+        <div className="mb-8">
+          <ExamResult tally={exam.tally} elapsedSec={exam.elapsedSec} />
+        </div>
+      )}
       <div className="flex flex-col gap-12 pb-28">
         {results.map((r, i) => {
           const selected = answers[i] ?? null;
@@ -489,10 +544,13 @@ function SheetScreen({
                 <span className="text-text-dim/60">/{total}</span>
               </div>
               <button
-                onClick={onSubmit}
+                onClick={() => {
+                  if (exam && !confirmBlanks(total - answeredCount)) return;
+                  onSubmit();
+                }}
                 className="px-4 py-2 rounded-lg font-mono first-letter:uppercase text-xs bg-accent text-bg transition shrink-0"
               >
-                Submit
+                {exam ? 'ส่งคำตอบ' : 'Submit'}
               </button>
             </>
           )}
@@ -615,6 +673,7 @@ function SummaryScreen({
   results,
   elapsedMs,
   seed,
+  exam,
   onBack,
   onReplay,
   onAgain,
@@ -622,6 +681,7 @@ function SummaryScreen({
   results: SheetResult[];
   elapsedMs: number;
   seed: number;
+  exam: { tally: ExamTally; elapsedSec: number } | null;
   onBack: () => void;
   onReplay: () => void;
   onAgain: () => void;
@@ -638,6 +698,12 @@ function SummaryScreen({
       <p className="text-text-dim text-sm mb-6">
         You solved {correct} of {total} correctly in {formatDuration(elapsedMs)}.
       </p>
+
+      {exam && (
+        <div className="mb-5">
+          <ExamResult tally={exam.tally} elapsedSec={exam.elapsedSec} />
+        </div>
+      )}
 
       <div className="rounded-xl border border-accent/30 bg-accent/5 p-4 mb-5">
         <div className="font-mono text-[11px] first-letter:uppercase text-accent mb-2">Overall</div>
