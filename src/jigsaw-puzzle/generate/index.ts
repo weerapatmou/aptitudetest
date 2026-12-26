@@ -165,6 +165,9 @@ function tryBuild(difficulty: Difficulty, kind: TargetKind, rng: Rng, id: string
       explanation: DISTRACTOR_EXPLANATIONS[c.kind],
     };
   });
+  // The review must be able to point at the fault: a wrong option whose every region
+  // happens to match some piece (only the combination is wrong) teaches nothing — retry.
+  if (options.some((o) => !o.isCorrect && !o.pieces.some((p) => p.defective))) return null;
   const correctOption = options[0]!;
   const shuffled = rng.shuffle(options);
   return {

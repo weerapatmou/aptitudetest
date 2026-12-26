@@ -1,10 +1,12 @@
 import type { Defect, Mode, Polygon, Pt, ScatteredPiece } from '../types';
 import type { Rng } from '../../rotation-puzzle/generate/rng';
+import { assembledPolygon } from './scatter';
 import { MIN_SHAPE_DIFF } from '../difficulty';
 import {
   area,
   areaCentroid,
   diameter,
+  hausdorff,
   isSimplePolygon,
   minInteriorAngle,
   shapeDistance,
@@ -190,6 +192,11 @@ export function alterPiece(
     case 'mirror-trap': ok = alterMirror(piece, ctx); break;
   }
   if (!ok) return null;
+  // Final gate for in-place changes: the altered piece, laid where the original sits,
+  // must differ by the full visible minimum (rounding in the edit can leave it a hair short).
+  if (defect !== 'scale' && defect !== 'mirror-trap') {
+    if (hausdorff(assembledPolygon(original), assembledPolygon(piece)) < ctx.minUnits) return null;
+  }
   piece.defective = true;
   piece.alteration = defect;
   return piece;
