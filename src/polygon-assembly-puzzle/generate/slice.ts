@@ -6,15 +6,48 @@ import {
   signedArea,
   splitPolygonByChord,
 } from '../../matching-parts-puzzle/generate/cuts';
+import type { BoundaryPoint } from '../../matching-parts-puzzle/types';
+import {
+  diameter,
+  isSimplePolygon,
+  minInteriorAngle,
+  pointSegDist,
+  segmentsIntersect,
+  simplifyPolygon,
+} from './shapeMetrics';
 
-/** Returns false if any sampled point along the chord p1→p2 lies outside poly. */
-function isChordInsidePoly(poly: Polygon, p1: Pt, p2: Pt, samples = 5): boolean {
+/** Cut endpoints closer than this to a vertex snap onto it (no invisible stub edges). */
+const SNAP = 3;
+/** Pieces with a sharper corner than this read as slivers. */
+const MIN_ANGLE = 14;
+
+/**
+ * True when the straight chord p1→p2 runs through the inside of `poly`: it
+ * crosses no edge (other than the ones its endpoints sit on), 20 evenly spaced
+ * samples are inside, and it doesn't run along the boundary.
+ */
+export function isChordInsidePoly(poly: Polygon, p1: Pt, p2: Pt, samples = 20): boolean {
+  const n = poly.length;
+  const len = Math.hypot(p2.x - p1.x, p2.y - p1.y);
+  if (len < 1e-6) return false;
+  // Shrink the chord a hair so touching at its own endpoints doesn't count.
+  const ux = (p2.x - p1.x) / len, uy = (p2.y - p1.y) / len;
+  const a = { x: p1.x + ux * 0.01, y: p1.y + uy * 0.01 };
+  const b = { x: p2.x - ux * 0.01, y: p2.y - uy * 0.01 };
+  for (let i = 0; i < n; i++) {
+    const c = poly[i]!, d = poly[(i + 1) % n]!;
+    if (segmentsIntersect(a, b, c, d, 1e-7)) return false;
+  }
   for (let i = 1; i <= samples; i++) {
     const t = i / (samples + 1);
     const pt = { x: p1.x + t * (p2.x - p1.x), y: p1.y + t * (p2.y - p1.y) };
     if (!pointInPolygon(pt, poly)) return false;
   }
-  return true;
+  // A chord lying along an edge has its midpoint on the boundary.
+  const mid = { x: (p1.x + p2.x) / 2, y: (p1.y + p2.y) / 2 };
+  let near = Infinity;
+  for (let i = 0; i < n; i++) near = Math.min(near, pointSegDist(mid, poly[i]!, poly[(i + 1) % n]!));
+  return near > 1;
 }
 
 export function polygonArea(poly: Polygon): number {
@@ -25,111 +58,144 @@ function translatePoly(poly: Polygon, dx: number, dy: number): Polygon {
   return poly.map((p) => ({ x: p.x + dx, y: p.y + dy }));
 }
 
-/** Single cut attempt that tries to split `poly` roughly in half (30–70% area split). */
-function attemptCut(poly: Polygon, rng: Rng): [Polygon, Polygon] | null {
-  for (let i = 0; i < 24; i++) {
+/** Snap a boundary point onto a polygon vertex when it lands within SNAP of one. */
+function snapBoundary(poly: Polygon, bp: BoundaryPoint): BoundaryPoint {
+  const n = poly.length;
+  const a = poly[bp.edgeIdx]!;
+  const b = poly[(bp.edgeIdx + 1) % n]!;
+  const len = Math.hypot(b.x - a.x, b.y - a.y);
+  if (bp.edgeT * len < SNAP) return { pt: { ...a }, edgeIdx: bp.edgeIdx, edgeT: 0 };
+  if ((1 - bp.edgeT) * len < SNAP) {
+    return { pt: { ...b }, edgeIdx: (bp.edgeIdx + 1) % n, edgeT: 0 };
+  }
+  return bp;
+}
+
+/** Shape checks every final piece must pass (both modules rely on them). */
+export function pieceIsUsable(piece: Polygon): boolean {
+  if (piece.length < 3) return false;
+  if (!isSimplePolygon(piece)) return false;
+  const a = polygonArea(piece);
+  if (a < 80) return false;
+  const bb = polygonBounds(piece);
+  const w = bb.maxX - bb.minX, h = bb.maxY - bb.minY;
+  const thin = Math.min(w, h), fat = Math.max(w, h);
+  if (thin < 28) return false;
+  if (fat > 0 && thin / fat < 0.12) return false;
+  // Diagonal slivers have a big bbox but little area per unit length.
+  if (a / diameter(piece) < 10) return false;
+  if (minInteriorAngle(piece) < MIN_ANGLE) return false;
+  return true;
+}
+
+/** Split `poly` along a chord if the chord is inside and both halves are usable. */
+export function cutWithChord(
+  poly: Polygon,
+  b1: BoundaryPoint,
+  b2: BoundaryPoint,
+  minFrac = 0.2,
+): [Polygon, Polygon] | null {
+  const s1 = snapBoundary(poly, b1);
+  const s2 = snapBoundary(poly, b2);
+  if (s1.edgeIdx === s2.edgeIdx && Math.abs(s1.edgeT - s2.edgeT) < 1e-6) return null;
+  if (!isChordInsidePoly(poly, s1.pt, s2.pt)) return null;
+  const raw = splitPolygonByChord(poly, s1, s2);
+  const pieces = raw.map((p) => simplifyPolygon(p)) as [Polygon, Polygon];
+  if (pieces[0].length < 3 || pieces[1].length < 3) return null;
+  const a1 = polygonArea(pieces[0]);
+  const a2 = polygonArea(pieces[1]);
+  if (Math.min(a1, a2) / (a1 + a2) < minFrac) return null;
+  if (!pieceIsUsable(pieces[0]) || !pieceIsUsable(pieces[1])) return null;
+  return pieces;
+}
+
+/** Single cut attempt that tries to split `poly` roughly in half (≥20% each side). */
+function attemptCut(poly: Polygon, rng: Rng): { pieces: [Polygon, Polygon]; chord: [Pt, Pt] } | null {
+  for (let i = 0; i < 32; i++) {
     const t1 = rng.next();
     const sep = 0.30 + rng.next() * 0.40;
     const t2 = (t1 + sep) % 1;
     const b1 = pickBoundaryPointAt(poly, t1);
     const b2 = pickBoundaryPointAt(poly, t2);
     if (b1.edgeIdx === b2.edgeIdx) continue;
-    if (!isChordInsidePoly(poly, b1.pt, b2.pt)) continue;
-    const pieces = splitPolygonByChord(poly, b1, b2);
-    if (pieces[0].length < 3 || pieces[1].length < 3) continue;
-    const a1 = polygonArea(pieces[0]);
-    const a2 = polygonArea(pieces[1]);
-    const minA = Math.min(a1, a2);
-    const total = a1 + a2;
-    if (minA < 80) continue; // avoid slivers (absolute floor)
-    const frac = minA / total;
-    if (frac < 0.20) continue; // both halves must be substantial
-    // Reject slivers: both pieces must have adequate minimum width AND aspect ratio
-    const bb0 = polygonBounds(pieces[0]);
-    const bb1 = polygonBounds(pieces[1]);
-    const thin0 = Math.min(bb0.maxX - bb0.minX, bb0.maxY - bb0.minY);
-    const thin1 = Math.min(bb1.maxX - bb1.minX, bb1.maxY - bb1.minY);
-    const fat0 = Math.max(bb0.maxX - bb0.minX, bb0.maxY - bb0.minY);
-    const fat1 = Math.max(bb1.maxX - bb1.minX, bb1.maxY - bb1.minY);
-    if (thin0 < 28 || thin1 < 28) continue;
-    if (fat0 > 0 && thin0 / fat0 < 0.12) continue; // reject very elongated pieces
-    if (fat1 > 0 && thin1 / fat1 < 0.12) continue;
-    return pieces;
+    const pieces = cutWithChord(poly, b1, b2);
+    if (pieces) return { pieces, chord: [snapBoundary(poly, b1).pt, snapBoundary(poly, b2).pt] };
   }
   return null;
 }
 
 /**
- * Recursively slice `target` into exactly N pieces.
- * Each iteration picks the largest-area current piece and cuts it.
- * Returns null if it fails after attempts.
+ * A slicing that remembers its cut tree. `leafCuts` are the cuts whose two
+ * halves are both final pieces: moving one of those chords changes exactly two
+ * pieces and leaves the rest untouched (jigsaw distractors rely on this).
  */
-export function slicePolygon(target: Polygon, n: number, rng: Rng): Polygon[] | null {
-  if (n <= 1) return [target.slice()];
-  let pieces: Polygon[] = [target.slice()];
+export type Slicing = {
+  pieces: Polygon[];
+  leafCuts: Array<{ parent: Polygon; chord: [Pt, Pt]; pieceA: number; pieceB: number }>;
+};
+
+/** Recursively slice `target` into exactly N pieces, or null when it can't. */
+export function sliceWithTree(target: Polygon, n: number, rng: Rng): Slicing | null {
+  const clean = simplifyPolygon(target);
+  if (n <= 1) return { pieces: [clean], leafCuts: [] };
+  type Node = { poly: Polygon; parentCut: number | null };
+  type CutRec = { parent: Polygon; chord: [Pt, Pt]; children: [Node, Node] };
+  let live: Node[] = [{ poly: clean, parentCut: null }];
+  const cuts: CutRec[] = [];
   let stuck = 0;
-  while (pieces.length < n) {
-    pieces.sort((a, b) => polygonArea(b) - polygonArea(a));
-    const head = pieces[0]!;
-    const cut = attemptCut(head, rng);
-    if (!cut) {
-      stuck++;
-      if (stuck > 6) return null;
-      // Try the next-largest instead.
-      if (pieces.length > 1) {
-        pieces = [pieces[1]!, pieces[0]!, ...pieces.slice(2)];
-        const cut2 = attemptCut(pieces[0]!, rng);
-        if (!cut2) return null;
-        pieces = [...cut2, ...pieces.slice(1)];
-        stuck = 0;
-        continue;
-      }
-      return null;
+  while (live.length < n) {
+    live.sort((a, b) => polygonArea(b.poly) - polygonArea(a.poly));
+    // Try the largest piece first, then the next ones.
+    let done = false;
+    for (let k = 0; k < Math.min(live.length, 2) && !done; k++) {
+      const head = live[k]!;
+      const res = attemptCut(head.poly, rng);
+      if (!res) continue;
+      const idx = cuts.length;
+      const c0: Node = { poly: res.pieces[0], parentCut: idx };
+      const c1: Node = { poly: res.pieces[1], parentCut: idx };
+      cuts.push({ parent: head.poly, chord: res.chord, children: [c0, c1] });
+      live = [...live.slice(0, k), c0, c1, ...live.slice(k + 1)];
+      done = true;
     }
-    pieces = [...cut, ...pieces.slice(1)];
-    stuck = 0;
+    if (!done) {
+      stuck++;
+      if (stuck > 2) return null;
+    }
   }
-  return pieces;
+  const pieces = live.map((l) => l.poly);
+  const leafCuts: Slicing['leafCuts'] = [];
+  for (const c of cuts) {
+    const ia = live.indexOf(c.children[0]);
+    const ib = live.indexOf(c.children[1]);
+    if (ia >= 0 && ib >= 0) leafCuts.push({ parent: c.parent, chord: c.chord, pieceA: ia, pieceB: ib });
+  }
+  return { pieces, leafCuts };
 }
 
-export function sliceTargetWithRetry(target: Polygon, n: number, rng: Rng): Polygon[] {
-  for (let attempt = 0; attempt < 20; attempt++) {
+/** Recursively slice `target` into exactly N pieces; null if it fails. */
+export function slicePolygon(target: Polygon, n: number, rng: Rng): Polygon[] | null {
+  return sliceWithTree(target, n, rng)?.pieces ?? null;
+}
+
+/** Try a few times to slice `target` into N usable pieces; null when the shape won't split. */
+export function trySliceTarget(target: Polygon, n: number, rng: Rng, attempts = 12): Polygon[] | null {
+  for (let attempt = 0; attempt < attempts; attempt++) {
     const result = slicePolygon(target, n, rng);
     if (result && result.length === n) return result;
   }
-  // Final fallback: simple radial wedge split (still produces N polygons covering the target).
-  return radialWedgeSplit(target, n);
+  return null;
 }
 
-function radialWedgeSplit(target: Polygon, n: number): Polygon[] {
-  // Defensive fallback only used if recursive cutting can't find a valid split.
-  // Cut from the centroid outwards along N evenly spaced rays.
-  const c = centroid(target);
-  const b = polygonBounds(target);
-  const R = Math.hypot(b.maxX - b.minX, b.maxY - b.minY);
-  let pieces: Polygon[] = [target.slice()];
-  for (let i = 1; i < n; i++) {
-    const angle = (i * Math.PI * 2) / n;
-    const dir: Pt = { x: Math.cos(angle), y: Math.sin(angle) };
-    // approximate cut: project two boundary intersection points along the line through `c`
-    // For robustness here, just split the largest piece using attemptCut-equivalent chord
-    // between two arbitrary opposite-side boundary samples.
-    pieces.sort((a, b2) => polygonArea(b2) - polygonArea(a));
-    const head = pieces[0]!;
-    const b1 = pickBoundaryPointAt(head, ((i / n) + 0.01) % 1);
-    const b2 = pickBoundaryPointAt(head, ((i / n) + 0.51) % 1);
-    if (b1.edgeIdx !== b2.edgeIdx) {
-      const cut = splitPolygonByChord(head, b1, b2);
-      if (cut[0].length >= 3 && cut[1].length >= 3) {
-        pieces = [...cut, ...pieces.slice(1)];
-        continue;
-      }
-    }
-    void dir; void R; void c;
-    break;
-  }
-  while (pieces.length < n) pieces.push([{ x: 0, y: 0 }, { x: 1, y: 0 }, { x: 0, y: 1 }]); // degenerate filler
-  return pieces.slice(0, n);
+/**
+ * Slice `target` into exactly N usable pieces. There is no filler fallback any
+ * more: if the shape really can't be split it throws, and callers that can pick
+ * another target should use `trySliceTarget` instead.
+ */
+export function sliceTargetWithRetry(target: Polygon, n: number, rng: Rng): Polygon[] {
+  const result = trySliceTarget(target, n, rng, 60);
+  if (!result) throw new Error(`Could not slice target into ${n} usable pieces`);
+  return result;
 }
 
 /**

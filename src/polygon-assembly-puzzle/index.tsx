@@ -2,7 +2,7 @@ import { useCallback, useEffect, useState } from 'react';
 import { useReducedMotion } from 'framer-motion';
 import clsx from 'clsx';
 import type { AssemblyPuzzle, Difficulty, Mode } from './types';
-import { generateAssemblyPuzzle, signatureOf } from './generate';
+import { generateAssemblyPuzzle, previewSignature, signatureOf } from './generate';
 import { PromptCard } from './PromptCard';
 import { OptionCard } from './OptionCard';
 import { HowToPlay } from './HowToPlay';
@@ -49,9 +49,7 @@ export function PolygonAssemblyPuzzle({ difficulty: difficultyProp, onHome }: Pr
       pickFreshSeed({
         recent: history.recent,
         previewSignatures: (s) =>
-          Array.from({ length: 5 }, (_, i) =>
-            signatureOf(generateAssemblyPuzzle(difficulty, mode, s + i)),
-          ),
+          Array.from({ length: 5 }, (_, i) => previewSignature(difficulty, mode, s + i)),
       }).seed,
     [history.recent, difficulty, mode],
   );
@@ -191,7 +189,14 @@ export function PolygonAssemblyPuzzle({ difficulty: difficultyProp, onHome }: Pr
         </div>
       </header>
 
-      <main className="max-w-7xl mx-auto px-4 md:px-8 py-6 md:py-10">
+      <main
+        className="max-w-7xl mx-auto px-4 md:px-8 py-6 md:py-10"
+        style={{
+          // One drawing size for the target and all four options: as large as fits four
+          // cards in a row, never below the phone slot (then the row scrolls).
+          ['--pa-slot' as string]: 'clamp(13rem, calc((min(100vw, 80rem) - 7rem) / 4 - 2.2rem), var(--svg-slot))',
+        }}
+      >
         <div className="mb-6 flex flex-wrap items-center gap-3">
           <DifficultyChips value={difficulty} onChange={setDifficulty} />
           <ModeChips value={mode} onChange={setMode} />
@@ -216,7 +221,7 @@ export function PolygonAssemblyPuzzle({ difficulty: difficultyProp, onHome }: Pr
           </section>
 
           <section aria-label="Candidate options" className="w-full">
-            <div className="overflow-x-auto pb-3 -mx-4 px-4 md:-mx-8 md:px-8 max-w-full">
+            <div className="overflow-x-auto pb-3 -mx-4 px-4 md:-mx-8 md:px-8">
               <div
                 className="flex flex-row flex-nowrap gap-3 md:gap-4"
                 style={{ justifyContent: 'safe center' }}
@@ -232,6 +237,7 @@ export function PolygonAssemblyPuzzle({ difficulty: difficultyProp, onHome }: Pr
                     isCorrect={puzzle.correctIndex === i}
                     phase={phase}
                     target={puzzle.target.polygon}
+                    stage={puzzle.stage}
                     reduced={!!reduced}
                     onPick={() => handlePick(i)}
                     onFocus={() => setFocused(i)}

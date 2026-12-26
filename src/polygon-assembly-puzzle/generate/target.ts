@@ -289,8 +289,30 @@ function targetIsValid(poly: Polygon): boolean {
   return false;
 }
 
-export function pickTarget(rng: Rng): { kind: TargetKind; polygon: Polygon } {
-  const kind = rng.pick(KINDS);
+/** Convex silhouettes (simplest to assemble). */
+export const CONVEX_KINDS: readonly TargetKind[] = [
+  'rect', 'pentagon', 'hexagon', 'parallelogram', 'octagon', 'heptagon', 'rightTrap',
+];
+/** Convex, but with a pitched roof / slanted sides that invite mis-matching. */
+export const HOUSE_TRAP_KINDS: readonly TargetKind[] = ['house', 'trapezoid'];
+/** Concave right-angle shapes. */
+export const LT_KINDS: readonly TargetKind[] = ['lShape', 'tShape'];
+/** Concave shapes with notches / reflex corners at odd angles. */
+export const CONCAVE_KINDS: readonly TargetKind[] = ['arrow', 'plus', 'chevron'];
+export const ALL_KINDS: readonly TargetKind[] = KINDS;
+
+/**
+ * Pick a target silhouette. `kinds` restricts the pool (defaults to every kind,
+ * which keeps the original behaviour for existing callers).
+ */
+export function pickTarget(
+  rng: Rng,
+  kinds: readonly TargetKind[] = KINDS,
+): { kind: TargetKind; polygon: Polygon } {
+  return pickTargetOfKind(rng.pick(kinds), rng);
+}
+
+export function pickTargetOfKind(kind: TargetKind, rng: Rng): { kind: TargetKind; polygon: Polygon } {
   // Re-sample parameters a few times in case a concave kind comes out degenerate.
   let polygon = buildKind(kind, rng);
   for (let attempt = 0; attempt < 6 && !targetIsValid(polygon); attempt++) {

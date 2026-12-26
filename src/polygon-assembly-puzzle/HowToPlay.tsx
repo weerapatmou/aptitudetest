@@ -49,19 +49,28 @@ export function HowToPlay({ open, onClose }: Props) {
             <div className="space-y-3 text-sm text-text-dim leading-relaxed">
               <p>
                 A <span className="text-accent">target silhouette</span> is shown at the top.
-                Five candidate sets (A–E) of <span className="text-text">scattered pieces</span> sit
-                below — pick the one set whose pieces actually assemble into the target.
+                Four candidate sets (A–D) of <span className="text-text">scattered pieces</span> sit
+                below — pick the one set whose pieces assemble into the target exactly.
               </p>
               <p>
-                Use <span className="text-text">Mirror OK</span> to allow flipping pieces during
-                assembly. Switch to <span className="text-text">Strict 2D</span> for rotation-only
-                — at least one distractor will then secretly require a mirror (you must reject it).
+                Everything is drawn at the <span className="text-text">same scale</span> as the
+                target, so size matters. Wrong sets have a piece that is the wrong size, has a wrong
+                edge length or corner angle, or comes from a different cut. Turning pieces is always
+                allowed.
+              </p>
+              <p>
+                <span className="text-text">Mirror OK</span>: flipping is allowed too, and some pieces
+                are shown flipped in every set — un-flip them in your head.{' '}
+                <span className="text-text">Strict 2D</span>: turning only — one wrong piece fits
+                only if it is flipped, so you must reject it.
               </p>
               <p className="text-text-dim/85">
-                When you click any option, all five cards animate piece-by-piece toward the target.
+                Harder levels add pieces, concave targets, pieces at any angle and smaller faults.
+                After you answer, all four cards assemble.
                 <span className="text-wrong"> Red squares</span> mark gaps,{' '}
-                <span style={{ color: '#ff8a3a' }}>orange squares</span> mark overlaps, and
-                mirrored pieces in Strict mode <span className="text-wrong">shake</span>.
+                <span style={{ color: '#ff8a3a' }}>orange squares</span> mark overlaps, the changed
+                edge is drawn in <span className="text-wrong">red</span>, and a piece that needs a
+                flip in Strict mode <span className="text-wrong">shakes</span>.
               </p>
               <div className="rounded-lg border border-border bg-bg p-3 font-mono text-xs space-y-1">
                 <div><kbd className="px-1.5 py-0.5 rounded bg-bg-card-hover">←/→</kbd> move focus</div>

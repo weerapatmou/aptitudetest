@@ -1,10 +1,18 @@
-import { useEffect, useMemo, useRef } from 'react';
-import { motion } from 'framer-motion';
+import { useEffect, useLayoutEffect, useMemo, useRef } from 'react';
+import { animate, motion } from 'framer-motion';
 import clsx from 'clsx';
-import type { AssemblyOption, Polygon, ScatteredPiece } from './types';
-import { polygonBounds, rotatePolygon, pointInPolygon } from '../rotation-puzzle/generate/geometry';
-import { pathFromPolygon, viewBoxFromBounds } from './svgHelpers';
-import { assembledBounds, scatterBounds } from './generate/scatter';
+import type { AssemblyOption, Polygon, ScatteredPiece, Stage } from './types';
+import { polygonBounds, pointInPolygon } from '../rotation-puzzle/generate/geometry';
+import {
+  assembledPose,
+  lerpPose,
+  pathFromPolygon,
+  poseTransform,
+  scatterPose,
+  stageViewBox,
+  type PiecePose,
+} from './svgHelpers';
+import { assembledPolygon } from './generate/scatter';
 
 type Phase = 'answering' | 'revealing' | 'revealed';
 
@@ -17,17 +25,18 @@ type Props = {
   isCorrect: boolean;
   phase: Phase;
   target: Polygon;
+  stage: Stage;
   reduced: boolean;
   onPick: () => void;
   onFocus: () => void;
 };
 
+/** Where a piece lands on reveal. A mirror-trap piece stays flipped (Strict 2D can't un-flip it). */
 function transformedAssembled(p: ScatteredPiece): Polygon {
-  const flipped: Polygon = p.assembledFlipped
-    ? p.polygon.map((pt) => ({ x: -pt.x, y: pt.y }))
-    : p.polygon;
-  const rotated = rotatePolygon(flipped, p.assembledRotation);
-  return rotated.map((pt) => ({ x: pt.x + p.assembledCenter.x, y: pt.y + p.assembledCenter.y }));
+  if (p.alteration === 'mirror-trap') {
+    return assembledPolygon({ ...p, assembledFlipped: !p.assembledFlipped });
+  }
+  return assembledPolygon(p);
 }
 
 /** Coarse grid sampler that classifies each cell as: outside, gap, single-piece, overlap. */
@@ -69,6 +78,7 @@ export function OptionCard({
   isCorrect,
   phase,
   target,
+  stage,
   reduced,
   onPick,
   onFocus,
@@ -82,23 +92,9 @@ export function OptionCard({
     if (focused && ref.current) ref.current.focus({ preventScroll: true });
   }, [focused]);
 
-  // Compute the viewBox to comfortably contain BOTH scatter and assembled bounds,
-  // so the animation doesn't get clipped during the in-between frames.
-  const { viewBox, errors } = useMemo(() => {
-    const sb = scatterBounds(option.pieces);
-    const ab = assembledBounds(option.pieces);
-    const tb = polygonBounds(target);
-    const combined = {
-      minX: Math.min(sb.minX, ab.minX, tb.minX),
-      minY: Math.min(sb.minY, ab.minY, tb.minY),
-      maxX: Math.max(sb.maxX, ab.maxX, tb.maxX),
-      maxY: Math.max(sb.maxY, ab.maxY, tb.maxY),
-    };
-    return {
-      viewBox: viewBoxFromBounds(combined, 0.12),
-      errors: detectGapsOverlaps(target, option.pieces),
-    };
-  }, [option, target]);
+  // Every card of the item shares the target's stage → one px-per-unit for all of them.
+  const viewBox = useMemo(() => stageViewBox(stage), [stage]);
+  const errors = useMemo(() => detectGapsOverlaps(target, option.pieces), [option, target]);
 
   return (
     <motion.button
@@ -118,20 +114,22 @@ export function OptionCard({
         showWrongRing && 'border-wrong',
         !showCorrectRing && !showWrongRing && 'border-border',
       )}
-      style={
-        showCorrectRing
+      style={{
+        // Fixed width so the review line wraps instead of widening the card.
+        width: 'calc(var(--pa-slot, var(--svg-slot)) + 2rem + 2px)',
+        ...(showCorrectRing
           ? { boxShadow: '0 0 0 2px var(--correct)' }
           : showWrongRing
           ? { boxShadow: '0 0 0 2px var(--wrong)' }
-          : undefined
-      }
+          : {}),
+      }}
     >
       <div className="absolute top-2 left-2 z-10 font-mono text-[11px] text-text-dim group-hover:text-accent">
         {letter}
       </div>
       <div
         className="flex items-center justify-center mt-5"
-        style={{ width: 'var(--svg-slot)', height: 'var(--svg-slot)' }}
+        style={{ width: 'var(--pa-slot, var(--svg-slot))', height: 'var(--pa-slot, var(--svg-slot))' }}
       >
         <svg
           viewBox={viewBox}
@@ -217,45 +215,57 @@ function AnimatedPiece({
   phase: Phase;
   reduced: boolean;
 }) {
+  const gRef = useRef<SVGGElement>(null);
+  const shown = useRef<PiecePose | null>(null);
   const isAnswering = phase === 'answering';
-  const isMirrorDefect = piece.defective && piece.scatterFlipped;
+  const isMirrorDefect = piece.alteration === 'mirror-trap';
   const useDefectColor = !isAnswering && piece.defective;
   const d = pathFromPolygon(piece.polygon);
-  const target = isAnswering
-    ? {
-        x: piece.scatterCenter.x,
-        y: piece.scatterCenter.y,
-        rotate: piece.scatterRotation,
-        scaleX: (piece.scatterFlipped ? -1 : 1) * piece.scatterScale,
-        scaleY: piece.scatterScale,
-      }
-    : {
-        x: piece.assembledCenter.x,
-        y: piece.assembledCenter.y,
-        rotate: piece.assembledRotation,
-        // For mirror-trap: piece is still scatterFlipped at assembled stage to show the error visually
-        scaleX: isMirrorDefect ? -1 : piece.assembledFlipped ? -1 : 1,
-        scaleY: 1,
-      };
-  const shake =
-    phase === 'revealed' && isMirrorDefect && !reduced
-      ? { x: [target.x - 0.6, target.x + 0.6, target.x - 0.6] }
-      : null;
-  const animate = shake ? { ...target, ...shake } : target;
+  const pose = isAnswering ? scatterPose(piece) : assembledPose(piece);
+  const poseKey = poseTransform(pose);
+
+  // The pose is written straight to the SVG `transform` attribute, which turns
+  // and flips about the piece's own origin, the same maths the generator used
+  // for its overlap check. (framer-motion's x/rotate/scaleX on a <g> pivot
+  // about the element's bounding-box centre instead, so the drawn pieces
+  // drifted away from the checked layout and could overlap.)
+  useLayoutEffect(() => {
+    const g = gRef.current;
+    if (!g) return;
+    const write = (p: PiecePose) => {
+      shown.current = p;
+      g.setAttribute('transform', poseTransform(p));
+    };
+    const stops: Array<() => void> = [];
+    const from = shown.current;
+    const duration = phase === 'answering' ? 0.3 : phase === 'revealing' ? 1.2 : 0;
+    if (!from || reduced || duration === 0 || poseTransform(from) === poseKey) {
+      write(pose);
+    } else {
+      const c = animate(0, 1, {
+        duration,
+        ease: 'easeInOut',
+        onUpdate: (t) => write(lerpPose(from, pose, t)),
+      });
+      stops.push(() => c.stop());
+    }
+    if (phase === 'revealed' && isMirrorDefect && !reduced) {
+      // A small side-to-side shake on the mirrored piece.
+      const c = animate(-0.6, 0.6, {
+        duration: 0.45,
+        repeat: Infinity,
+        repeatType: 'reverse',
+        onUpdate: (dx) => g.setAttribute('transform', poseTransform({ ...pose, x: pose.x + dx })),
+      });
+      stops.push(() => c.stop());
+    }
+    return () => stops.forEach((s) => s());
+    // poseKey captures every pose field.
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [poseKey, phase, reduced, isMirrorDefect]);
+
   return (
-    <motion.g
-      initial={false}
-      animate={animate}
-      transition={
-        reduced
-          ? { duration: 0 }
-          : phase === 'answering'
-          ? { duration: 0.3 }
-          : phase === 'revealing'
-          ? { duration: 1.2, ease: 'easeInOut' }
-          : { x: { duration: 0.45, repeat: Infinity, repeatType: 'reverse' as const } }
-      }
-    >
+    <g ref={gRef} data-piece="">
       <path
         d={d}
         fill={useDefectColor ? 'var(--accent-warm)' : 'var(--accent)'}
@@ -264,6 +274,18 @@ function AnimatedPiece({
         strokeWidth={1.4}
         strokeLinejoin="round"
       />
-    </motion.g>
+      {/* The changed edge of a wrong piece, ringed once the answer is shown. */}
+      {phase === 'revealed' && piece.highlightEdge && (
+        <line
+          x1={piece.highlightEdge[0].x}
+          y1={piece.highlightEdge[0].y}
+          x2={piece.highlightEdge[1].x}
+          y2={piece.highlightEdge[1].y}
+          stroke="var(--wrong)"
+          strokeWidth={3.2}
+          strokeLinecap="round"
+        />
+      )}
+    </g>
   );
 }
