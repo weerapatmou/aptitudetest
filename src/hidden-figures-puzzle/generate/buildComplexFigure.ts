@@ -1,262 +1,451 @@
 import type { Rng } from '../../rotation-puzzle/generate/rng';
-import type { ComplexFigure, Segment, ShapeDef } from '../types';
+import type { ComplexFigure, Pt, Segment, ShapeDef } from '../types';
+import type { LevelSpec } from './difficulty';
+import {
+  add,
+  bbox,
+  clipLineToConvex,
+  collinear,
+  crossV,
+  dist,
+  insideConvex,
+  mul,
+  polyEdges,
+  seg,
+  segA,
+  segB,
+  segIntersection,
+  sub,
+  translate,
+  unit,
+} from './geometry';
+import {
+  EXACT,
+  NEAR,
+  QUALITY,
+  SHOWN,
+  arrangementIssue,
+  arrangementPoints,
+  edgeCoverage,
+  findPlacements,
+  hasSliver,
+  outlineCoverage,
+  outlineFits,
+  pairIssue,
+} from './verify';
 
-type Pt = [number, number];
+// ── One shared unit system ───────────────────────────────────────────────────
+// Figures live in a fixed 160×160 viewBox; legend cells in a fixed 72×72 one.
+// The UI draws both at the same px per unit, so the hidden shape appears at
+// exactly the legend's size.
+export const FIGURE_SIZE = 160;
+export const FIGURE_VIEWBOX = `${-FIGURE_SIZE / 2} ${-FIGURE_SIZE / 2} ${FIGURE_SIZE} ${FIGURE_SIZE}`;
+export const LEGEND_SIZE = 72;
+export const LEGEND_VIEWBOX = `${-LEGEND_SIZE / 2} ${-LEGEND_SIZE / 2} ${LEGEND_SIZE} ${LEGEND_SIZE}`;
+/** Largest frame extent (rect side / diamond diagonal) in figure units. */
+const FRAME_MAX = 148;
 
-// ── Geometry helpers ─────────────────────────────────────────────────────────
+type Ctx = {
+  frame: Pt[];
+  segs: Segment[];
+  points: Pt[];
+};
 
-function rotPt([x, y]: Pt, angle: number): Pt {
-  const c = Math.cos(angle);
-  const s = Math.sin(angle);
-  return [x * c - y * s, x * s + y * c];
+// ── Drawing helpers ──────────────────────────────────────────────────────────
+
+function chord(a: Pt, b: Pt, frame: Pt[]): Segment | null {
+  const hit = clipLineToConvex(a, unit(sub(b, a)), frame);
+  return hit ? seg(hit[0], hit[1]) : null;
 }
 
-function addPt([ax, ay]: Pt, [bx, by]: Pt): Pt { return [ax + bx, ay + by]; }
-function scalePt([x, y]: Pt, f: number): Pt { return [x * f, y * f]; }
-function subPt([ax, ay]: Pt, [bx, by]: Pt): Pt { return [ax - bx, ay - by]; }
-function lenPt([x, y]: Pt): number { return Math.sqrt(x * x + y * y); }
-function normPt(p: Pt): Pt { const l = lenPt(p) || 1; return [p[0] / l, p[1] / l]; }
-function lerpPt(a: Pt, b: Pt, t: number): Pt {
-  return [a[0] + (b[0] - a[0]) * t, a[1] + (b[1] - a[1]) * t];
-}
-
-function seg(a: Pt, b: Pt): Segment {
-  return { x1: a[0], y1: a[1], x2: b[0], y2: b[1] };
-}
-
-function polySegs(pts: Pt[]): Segment[] {
-  return pts.map((p, i) => seg(p, pts[(i + 1) % pts.length]!));
-}
-
-function computeViewBox(segs: Segment[], pad = 15): string {
-  let minX = Infinity, minY = Infinity, maxX = -Infinity, maxY = -Infinity;
-  for (const { x1, y1, x2, y2 } of segs) {
-    minX = Math.min(minX, x1, x2);
-    minY = Math.min(minY, y1, y2);
-    maxX = Math.max(maxX, x1, x2);
-    maxY = Math.max(maxY, y1, y2);
+/** Hits of the ray p + t·d (t > minT) on drawn segments, nearest first. */
+function rayHits(p: Pt, d: Pt, segs: Segment[], minT = 0.75): number[] {
+  const out: number[] = [];
+  for (const s of segs) {
+    const q = segA(s);
+    const v = sub(segB(s), q);
+    const den = crossV(d, v);
+    if (Math.abs(den) < 1e-9) continue;
+    const qp = sub(q, p);
+    const t = crossV(qp, v) / den;
+    const u = crossV(qp, d) / den;
+    if (t > minT && u >= -1e-6 && u <= 1 + 1e-6) out.push(t);
   }
-  return `${minX - pad} ${minY - pad} ${maxX - minX + pad * 2} ${maxY - minY + pad * 2}`;
+  return out.sort((x, y) => x - y);
 }
 
-export function normalizeShape(pts: [number, number][], targetSize: number, rotAngle: number): Pt[] {
-  const xs = pts.map((p) => p[0]), ys = pts.map((p) => p[1]);
-  const minX = Math.min(...xs), maxX = Math.max(...xs);
-  const minY = Math.min(...ys), maxY = Math.max(...ys);
-  const scale = targetSize / Math.max(maxX - minX, maxY - minY, 1);
-  const cx = (minX + maxX) / 2;
-  const cy = (minY + maxY) / 2;
-  return pts.map(([x, y]) => rotPt([(x - cx) * scale, (y - cy) * scale], rotAngle));
+/** Is `p` either an existing meeting point or clearly apart from all of them? */
+function cleanPoint(p: Pt, points: Pt[]): boolean {
+  for (const q of points) {
+    const d = dist(p, q);
+    if (d >= QUALITY.samePoint && d < QUALITY.minVertexGap) return false;
+  }
+  return true;
 }
 
-// ── linePolyIntersect ─────────────────────────────────────────────────────────
-// Extends the infinite line through p1→p2 and returns the two points where it
-// crosses the convex polygon boundary (or null if the line is parallel to all edges).
+/** How far to carry a ray on: the first line it meets at a clean point. */
+function stopAt(p: Pt, d: Pt, ctx: Ctx): number | null {
+  const hits = rayHits(p, d, ctx.segs);
+  for (const t of hits) if (cleanPoint(add(p, mul(d, t)), ctx.points)) return t;
+  // A vertex already on a line (e.g. on the frame) may stop right there.
+  return hits.length === 0 && rayHits(p, d, ctx.segs, -1e-6).length > 0 ? 0 : null;
+}
 
-function linePolyIntersect(p1: Pt, p2: Pt, poly: Pt[]): [Pt, Pt] | null {
-  const dx = p2[0] - p1[0];
-  const dy = p2[1] - p1[1];
-  const eps = 1e-9;
-  const hits: Pt[] = [];
-  const n = poly.length;
+/** Edge a→b carried on, at both ends, to a line already drawn. */
+function extendToNext(a: Pt, b: Pt, ctx: Ctx): Segment | null {
+  const d = unit(sub(b, a));
+  const fwd = stopAt(b, d, ctx);
+  const back = stopAt(a, mul(d, -1), ctx);
+  if (fwd === null || back === null) return null;
+  return seg(add(a, mul(d, -back)), add(b, mul(d, fwd)));
+}
 
-  for (let i = 0; i < n; i++) {
-    const a = poly[i]!;
-    const b = poly[(i + 1) % n]!;
-    const ex = b[0] - a[0];
-    const ey = b[1] - a[1];
-    const rx = a[0] - p1[0];
-    const ry = a[1] - p1[1];
+/** Would adding `s` keep the drawing clean (no slivers, double lines, glancing crossings)? */
+function acceptable(ctx: Ctx, s: Segment, allowCollinear = false): boolean {
+  return rejectReason(ctx, s, allowCollinear) === null;
+}
 
-    // Solve: p1 + t*(p2-p1) = a + s*(b-a)
-    // denom = ex*dy - dx*ey
-    // s = (dx*ry - dy*rx) / denom   ← must be in [0,1] to be on the edge
-    const denom = ex * dy - dx * ey;
-    if (Math.abs(denom) < eps) continue; // parallel
-
-    const s = (dx * ry - dy * rx) / denom;
-    if (s < -eps || s > 1 + eps) continue; // outside edge
-
-    const x = a[0] + s * ex;
-    const y = a[1] + s * ey;
-
-    // Deduplicate corner hits (within tolerance)
-    if (!hits.some((h) => Math.abs(h[0] - x) < 0.1 && Math.abs(h[1] - y) < 0.1)) {
-      hits.push([x, y]);
+function rejectReason(ctx: Ctx, s: Segment, allowCollinear = false): string | null {
+  for (const t of ctx.segs) {
+    if (!allowCollinear && collinear(s, t)) return 'collinear';
+    const pi = pairIssue(s, t);
+    if (pi) return pi;
+  }
+  const fresh: Pt[] = [segA(s), segB(s)];
+  for (const t of ctx.segs) {
+    const p = segIntersection(s, t, 1e-6);
+    if (p) fresh.push(p);
+  }
+  for (let i = 0; i < fresh.length; i++) {
+    const p = fresh[i]!;
+    for (const q of ctx.points) {
+      const d = dist(p, q);
+      if (d >= QUALITY.samePoint && d < QUALITY.minVertexGap) return i < 2 ? 'gap-end' : 'gap-cross';
+    }
+    for (let j = i + 1; j < fresh.length; j++) {
+      const d = dist(p, fresh[j]!);
+      if (d >= QUALITY.samePoint && d < QUALITY.minVertexGap) return 'gap-self';
     }
   }
-
-  if (hits.length >= 2) return [hits[0]!, hits[1]!];
   return null;
 }
 
-// ── PDF-style: Subdivided Container Frame ─────────────────────────────────────
-//
-// Core idea matching both PDF test styles:
-//   1. A container polygon (rect or diamond) is drawn around the hidden shape.
-//   2. Each edge of the hidden shape is extended all the way to the container
-//      boundary, becoming a full interior dividing line.
-//   3. 0–2 extra random interior lines may be added for additional complexity.
-//
-// Result: a clean geometric composition where the hidden shape is exactly ONE
-// of the resulting sub-regions — identical to the look of both PDF tests.
-//
-// containerType = 'rect'    → axis-aligned bounding rectangle
-// containerType = 'diamond' → rotated square (diamond) sized to the shape
-
-function strategySubdividedFrame(pts: Pt[], rng: Rng, containerType: 'rect' | 'diamond'): Segment[] {
-  const extraSegs: Segment[] = [];
-  const xs = pts.map((p) => p[0]);
-  const ys = pts.map((p) => p[1]);
-  const pad = rng.range(18, 32);
-
-  // Build container polygon
-  let container: Pt[];
-  if (containerType === 'rect') {
-    const x1 = Math.min(...xs) - pad, y1 = Math.min(...ys) - pad;
-    const x2 = Math.max(...xs) + pad, y2 = Math.max(...ys) + pad;
-    container = [[x1, y1], [x2, y1], [x2, y2], [x1, y2]];
-  } else {
-    const cx = (Math.min(...xs) + Math.max(...xs)) / 2;
-    const cy = (Math.min(...ys) + Math.max(...ys)) / 2;
-    const halfW = (Math.max(...xs) - Math.min(...xs)) / 2 + pad;
-    const halfH = (Math.max(...ys) - Math.min(...ys)) / 2 + pad;
-    const R = Math.sqrt(halfW * halfW + halfH * halfH);
-    container = [[cx, cy - R], [cx + R, cy], [cx, cy + R], [cx - R, cy]];
+function push(ctx: Ctx, s: Segment): void {
+  const fresh: Pt[] = [segA(s), segB(s)];
+  for (const t of ctx.segs) {
+    const p = segIntersection(s, t, 1e-6);
+    if (p) fresh.push(p);
   }
-
-  // Draw container boundary
-  extraSegs.push(...polySegs(container));
-
-  // Extend each hidden shape edge all the way to the container boundary
-  const n = pts.length;
-  for (let i = 0; i < n; i++) {
-    const hit = linePolyIntersect(pts[i]!, pts[(i + 1) % n]!, container);
-    if (hit) extraSegs.push(seg(hit[0], hit[1]));
+  ctx.segs.push(s);
+  for (const p of fresh) {
+    if (!ctx.points.some((q) => dist(p, q) < QUALITY.samePoint)) ctx.points.push(p);
   }
-
-  // Add 0–2 extra random interior lines connecting points on different container edges
-  const extraCount = rng.int(0, 3);
-  const nc = container.length;
-  const usedEdgePairs = new Set<string>();
-  for (let k = 0; k < extraCount; k++) {
-    const e1 = rng.int(0, nc);
-    const offset = rng.int(1, Math.ceil(nc / 2) + 1);
-    const e2 = (e1 + offset) % nc;
-    const pairKey = `${Math.min(e1, e2)}-${Math.max(e1, e2)}`;
-    if (usedEdgePairs.has(pairKey)) continue;
-    usedEdgePairs.add(pairKey);
-    const pA = lerpPt(container[e1]!, container[(e1 + 1) % nc]!, rng.range(0.2, 0.8));
-    const pB = lerpPt(container[e2]!, container[(e2 + 1) % nc]!, rng.range(0.2, 0.8));
-    extraSegs.push(seg(pA, pB));
-  }
-
-  return extraSegs;
 }
 
-// ── Fallback A: through-lines ─────────────────────────────────────────────────
+// ── Frame and placement ──────────────────────────────────────────────────────
 
-function strategyThroughLines(pts: Pt[], rng: Rng): Segment[] {
-  const segs: Segment[] = [];
-  const n = pts.length;
-  const lineCount = rng.int(2, 4);
-  const usedPairs = new Set<string>();
+type Side = 'top' | 'bottom' | 'left' | 'right';
 
-  for (let attempt = 0; attempt < lineCount * 3 && segs.length < lineCount; attempt++) {
-    const e1 = rng.int(0, n);
-    const minSep = n <= 3 ? 1 : 2;
-    const sep = rng.int(minSep, Math.max(minSep + 1, Math.floor(n / 2) + 1));
-    const e2 = (e1 + sep) % n;
-
-    const pairKey = `${Math.min(e1, e2)}-${Math.max(e1, e2)}`;
-    if (usedPairs.has(pairKey)) continue;
-    usedPairs.add(pairKey);
-
-    const t1 = rng.range(0.2, 0.8);
-    const t2 = rng.range(0.2, 0.8);
-    const p1 = lerpPt(pts[e1]!, pts[(e1 + 1) % n]!, t1);
-    const p2 = lerpPt(pts[e2]!, pts[(e2 + 1) % n]!, t2);
-
-    const dir = normPt(subPt(p2, p1));
-    const ext = rng.range(15, 30);
-    segs.push(seg(
-      subPt(p1, scalePt(dir, ext)),
-      addPt(p2, scalePt(dir, ext)),
-    ));
+/** Bounding-box sides of the shape that carry a whole edge (can merge into a rect frame). */
+function flushSides(pts: Pt[]): Side[] {
+  const b = bbox(pts);
+  const out: Side[] = [];
+  const e = 1e-6;
+  for (let i = 0; i < pts.length; i++) {
+    const p = pts[i]!;
+    const q = pts[(i + 1) % pts.length]!;
+    if (Math.abs(p[1] - q[1]) < e && Math.abs(p[1] - b.minY) < e) out.push('top');
+    if (Math.abs(p[1] - q[1]) < e && Math.abs(p[1] - b.maxY) < e) out.push('bottom');
+    if (Math.abs(p[0] - q[0]) < e && Math.abs(p[0] - b.minX) < e) out.push('left');
+    if (Math.abs(p[0] - q[0]) < e && Math.abs(p[0] - b.maxX) < e) out.push('right');
   }
-  return segs;
+  return [...new Set(out)];
 }
 
-// ── Fallback B: outer frame extension ────────────────────────────────────────
-
-function strategyOuterFrame(pts: Pt[], rng: Rng): Segment[] {
-  const segs: Segment[] = [];
-  const n = pts.length;
-  for (let i = 0; i < n; i++) {
-    const a = pts[i]!;
-    const b = pts[(i + 1) % n]!;
-    const unit = normPt(subPt(b, a));
-    const ext = rng.range(12, 25);
-    segs.push(seg(subPt(a, scalePt(unit, ext)), addPt(b, scalePt(unit, ext))));
+function placeInRect(
+  shape: Pt[],
+  spec: LevelSpec,
+  rng: Rng,
+  flush: Side | null,
+): { frame: Pt[]; placed: Pt[] } | null {
+  const b = bbox(shape);
+  const W = b.maxX - b.minX;
+  const H = b.maxY - b.minY;
+  const m = () => rng.range(spec.margin[0], spec.margin[1]);
+  let mL = flush === 'left' ? 0 : m();
+  let mR = flush === 'right' ? 0 : m();
+  let mT = flush === 'top' ? 0 : m();
+  let mB = flush === 'bottom' ? 0 : m();
+  if (W + mL + mR > FRAME_MAX) {
+    const f = (FRAME_MAX - W) / (mL + mR);
+    mL *= f;
+    mR *= f;
   }
-  return segs;
+  if (H + mT + mB > FRAME_MAX) {
+    const f = (FRAME_MAX - H) / (mT + mB);
+    mT *= f;
+    mB *= f;
+  }
+  const minM = spec.margin[0] * 0.8;
+  if ((flush !== 'left' && mL < minM) || (flush !== 'right' && mR < minM)) return null;
+  if ((flush !== 'top' && mT < minM) || (flush !== 'bottom' && mB < minM)) return null;
+  const w = W + mL + mR;
+  const h = H + mT + mB;
+  const x0 = -w / 2;
+  const y0 = -h / 2;
+  const frame: Pt[] = [[x0, y0], [x0 + w, y0], [x0 + w, y0 + h], [x0, y0 + h]];
+  const placed = translate(shape, [x0 + mL - b.minX, y0 + mT - b.minY]);
+  return { frame, placed };
 }
 
-// ── Interior chords (supplement) ─────────────────────────────────────────────
-
-function addInteriorChords(pts: Pt[], rng: Rng, maxChords: number): Segment[] {
-  const segs: Segment[] = [];
-  const n = pts.length;
-  if (n < 4) return segs;
-  const count = rng.int(0, maxChords + 1);
-  for (let c = 0; c < count; c++) {
-    const vi = rng.int(0, n);
-    const skip = rng.int(2, n - 1);
-    segs.push(seg(pts[vi]!, pts[(vi + skip) % n]!));
+function placeInDiamond(shape: Pt[], spec: LevelSpec, rng: Rng): { frame: Pt[]; placed: Pt[] } | null {
+  const Rmax = FRAME_MAX / 2;
+  for (let k = 0; k < 6; k++) {
+    const off: Pt = k < 5 ? [rng.range(-14, 14), rng.range(-14, 14)] : [0, 0];
+    const placed = translate(shape, off);
+    const l1 = Math.max(...placed.map(([x, y]) => Math.abs(x) + Math.abs(y)));
+    // Perpendicular clearance m to a diamond side costs m·√2 in |x|+|y|.
+    const margin = rng.range(spec.margin[0], spec.margin[1]);
+    let R = l1 + margin * Math.SQRT2;
+    if (R > Rmax) {
+      if ((Rmax - l1) / Math.SQRT2 < spec.margin[0] * 0.8) continue;
+      R = Rmax;
+    }
+    const frame: Pt[] = [[0, -R], [R, 0], [0, R], [-R, 0]];
+    return { frame, placed };
   }
-  return segs;
+  return null;
+}
+
+// ── Noise lines ──────────────────────────────────────────────────────────────
+
+function randomInside(frame: Pt[], rng: Rng, margin: number): Pt | null {
+  const b = bbox(frame);
+  for (let k = 0; k < 20; k++) {
+    const p: Pt = [rng.range(b.minX, b.maxX), rng.range(b.minY, b.maxY)];
+    if (insideConvex(p, frame, margin)) return p;
+  }
+  return null;
+}
+
+function tryAdd(ctx: Ctx, make: () => Segment | null, tries = 16): boolean {
+  for (let k = 0; k < tries; k++) {
+    const s = make();
+    if (s && acceptable(ctx, s)) {
+      push(ctx, s);
+      return true;
+    }
+  }
+  return false;
+}
+
+type Mode = 'chord' | 'extend' | 'plain';
+type HiddenDrawing = { frame: Pt[]; placed: Pt[]; ctx: Ctx };
+
+/**
+ * Frame + the hidden shape's edges. Chords are drawn first so "extend" edges
+ * can stop on them; each edge falls back to another mode (chord ↔ extend; on
+ * easy chord → corner-to-corner) when its first mode would leave a sliver.
+ */
+function drawHidden(
+  shape: Pt[],
+  frameKind: 'rect' | 'diamond',
+  flush: Side | null,
+  modes: Mode[],
+  spec: LevelSpec,
+  rng: Rng,
+): HiddenDrawing | null {
+  const placement =
+    frameKind === 'rect' ? placeInRect(shape, spec, rng, flush) : placeInDiamond(shape, spec, rng);
+  if (!placement) return null;
+  const { frame, placed } = placement;
+  const ctx: Ctx = { frame, segs: [], points: [] };
+  for (const s of polyEdges(frame)) push(ctx, s);
+  const fallbacks: Record<Mode, Mode[]> = {
+    chord: spec.hiddenMode.plain > 0 ? ['chord', 'plain'] : ['chord', 'extend'],
+    extend: ['extend', 'chord'],
+    plain: ['plain'],
+  };
+  for (const mode of ['chord', 'extend', 'plain'] as const) {
+    for (let i = 0; i < placed.length; i++) {
+      if (modes[i] !== mode) continue;
+      const a = placed[i]!;
+      const b = placed[(i + 1) % placed.length]!;
+      if (edgeCoverage(a, b, ctx.segs, EXACT) >= EXACT.minCov) continue; // already on a line
+      const s = fallbacks[mode]
+        .map((m) => (m === 'chord' ? chord(a, b, frame) : m === 'extend' ? extendToNext(a, b, ctx) : seg(a, b)))
+        .find((x) => x && acceptable(ctx, x, true));
+      if (!s) return null;
+      push(ctx, s);
+    }
+  }
+  return { frame, placed, ctx };
 }
 
 // ── Main builder ─────────────────────────────────────────────────────────────
 
-export function buildComplexFigure(shape: ShapeDef, rng: Rng): ComplexFigure {
-  // Nearly no rotation — shape appears at the same orientation as in the legend,
-  // matching the PDF test format where the hidden shape is not rotated.
-  const rotAngle = rng.range(-8, 8) * (Math.PI / 180);
-  const targetSize = rng.range(58, 78);
-  const pts = normalizeShape(shape.points, targetSize, rotAngle);
+/**
+ * Build one complex figure hiding `legend[answerIndex]` at its legend size and
+ * orientation. Returns null when this attempt can't satisfy the rules (the
+ * caller retries with a derived seed): the drawing must be clean, the answer
+ * must be fully drawn, and no other legend shape may (nearly) fit anywhere.
+ */
+export function buildComplexFigure(
+  legend: ShapeDef[],
+  answerIndex: number,
+  spec: LevelSpec,
+  rng: Rng,
+): ComplexFigure | null {
+  const answer = legend[answerIndex]!;
 
-  // Hidden shape edges are always first — highlighted on submit
-  const hiddenSegs = polySegs(pts);
-  const hiddenSegmentCount = hiddenSegs.length;
-  const allSegs: Segment[] = [...hiddenSegs];
+  // 1. Frame + placement.
+  const flushOptions = flushSides(answer.points);
+  const flush =
+    spec.frameCollinearP > 0 && flushOptions.length > 0 && rng.bool(spec.frameCollinearP)
+      ? rng.pick(flushOptions)
+      : null;
+  const frameKind: 'rect' | 'diamond' = flush ? 'rect' : rng.pick(spec.frames);
+  const modes = answer.points.map((): Mode => {
+    const r = rng.next();
+    const { chord: pc, extend: pe } = spec.hiddenMode;
+    return r < pc ? 'chord' : r < pc + pe ? 'extend' : 'plain';
+  });
+  // Easy draws some edges corner to corner, but never all of them: a shape
+  // floating free of every other line would simply pop out.
+  if (!modes.includes('chord')) modes[rng.int(0, modes.length)] = 'chord';
 
-  const dice = rng.next();
+  // 2. Hidden edges. Where its lines meet the frame depends on the frame's
+  //    size, so try a few frames before giving up on this attempt.
+  let drawn: HiddenDrawing | null = null;
+  for (let k = 0; k < 20 && !drawn; k++) {
+    drawn = drawHidden(answer.points, frameKind, flush, modes, spec, rng);
+  }
+  if (!drawn) return null;
+  const { frame, placed, ctx } = drawn;
+  const edges = placed.map((p, i) => [p, placed[(i + 1) % placed.length]!] as [Pt, Pt]);
 
-  if (dice < 0.50) {
-    // Primary (50%): rectangular subdivided frame — matches PDF 1 style
-    allSegs.push(...strategySubdividedFrame(pts, rng, 'rect'));
+  // 3. Noise. Hard: a decoy — another legend shape, same size/angle, with only
+  //    60–80 % of its edges drawn (it must fail by a whole edge). Decoy edges
+  //    count as noise lines.
+  let total = rng.int(spec.noise[0], spec.noise[1] + 1);
+  let used = 0;
+  let decoy: ComplexFigure['decoy'] = null;
+  const others = legend.map((_, i) => i).filter((i) => i !== answerIndex);
+  if (spec.decoyEdges) {
+    const [f0, f1] = spec.decoyEdges;
+    const need = (i: number) => Math.ceil(legend[i]!.points.length * f0);
+    const room = total - spec.parallelNoise - 1;
+    const fitting = others.filter((i) => need(i) <= room);
+    const di = rng.pick(fitting.length > 0 ? fitting : others);
+    if (need(di) > room) total = Math.min(spec.noise[1], need(di) + spec.parallelNoise + 1);
+    const shape = legend[di]!.points;
+    const n = shape.length;
+    const kMax = Math.min(n - 1, Math.floor(n * f1), total - spec.parallelNoise - 1);
+    const k = rng.int(need(di), Math.max(need(di), kMax) + 1);
+    for (let t = 0; t < 20 && !decoy; t++) {
+      // Sample a translation that keeps the decoy's bbox inside the frame's.
+      const fb = bbox(frame);
+      const sb = bbox(shape);
+      const lo: Pt = [fb.minX + 4 - sb.minX, fb.minY + 4 - sb.minY];
+      const hi: Pt = [fb.maxX - 4 - sb.maxX, fb.maxY - 4 - sb.maxY];
+      if (hi[0] < lo[0] || hi[1] < lo[1]) break;
+      const pts = translate(shape, [rng.range(lo[0], hi[0]), rng.range(lo[1], hi[1])]);
+      if (!pts.every((p) => insideConvex(p, frame, 4))) continue;
+      const trial: Ctx = { frame, segs: [...ctx.segs], points: [...ctx.points] };
+      // Draw edges in random order, skipping any that would leave a sliver,
+      // until k are present; the rest stay missing.
+      let present = 0;
+      let drawn = 0;
+      for (const i of rng.shuffle(pts.map((_, j) => j))) {
+        if (present === k) break;
+        const a = pts[i]!;
+        const b = pts[(i + 1) % n]!;
+        if (edgeCoverage(a, b, trial.segs, SHOWN) >= SHOWN.minCov) {
+          present++;
+          continue;
+        }
+        const first = rng.bool(0.5) ? 'chord' : 'extend';
+        for (const m of [first, first === 'chord' ? 'extend' : 'chord']) {
+          const s = m === 'chord' ? chord(a, b, frame) : extendToNext(a, b, trial);
+          if (s && acceptable(trial, s)) {
+            push(trial, s);
+            present++;
+            drawn++;
+            break;
+          }
+        }
+      }
+      if (present < need(di)) continue;
+      ctx.segs = trial.segs;
+      ctx.points = trial.points;
+      used += drawn;
+      decoy = { shapeIndex: di, points: pts, drawnEdges: 0 };
+    }
+    if (!decoy) return null;
+  }
 
-  } else if (dice < 0.80) {
-    // Secondary (30%): diamond subdivided frame — matches PDF 2 diamond figures
-    allSegs.push(...strategySubdividedFrame(pts, rng, 'diamond'));
+  //    Lines parallel to a hidden edge (a near-copy that is NOT the edge).
+  for (let p = 0; p < spec.parallelNoise && used < total; p++) {
+    const ok = tryAdd(ctx, () => {
+      const [a, b] = rng.pick(edges);
+      const d = unit(sub(b, a));
+      const n: Pt = [-d[1], d[0]];
+      const o = mul(n, rng.range(9, 18) * (rng.bool() ? 1 : -1));
+      return chord(add(a, o), add(b, o), frame);
+    });
+    if (!ok) return null;
+    used++;
+  }
 
-  } else if (dice < 0.90) {
-    // Fallback (10%): through-lines + interior chords
-    allSegs.push(...strategyThroughLines(pts, rng));
-    allSegs.push(...addInteriorChords(pts, rng, 2));
+  //    Free lines; some borrow the direction of another legend shape's edge so
+  //    the set of angles in the figure doesn't single out the answer.
+  const borrowed: Pt[] = others.flatMap((i) => {
+    const pts = legend[i]!.points;
+    return pts.map((p, j) => unit(sub(pts[(j + 1) % pts.length]!, p)));
+  });
+  while (used < total) {
+    const ok = tryAdd(ctx, () => {
+      const p = randomInside(frame, rng, 10);
+      if (!p) return null;
+      const d: Pt =
+        borrowed.length > 0 && rng.bool(spec.borrowAngleP)
+          ? rng.pick(borrowed)
+          : (() => {
+              const a = rng.range(0, Math.PI);
+              return [Math.cos(a), Math.sin(a)] as Pt;
+            })();
+      const q = add(p, d);
+      // Normal/Hard: some lines stop on the next line, like a hidden edge would.
+      if (spec.hiddenMode.extend > 0 && rng.bool(0.3)) {
+        const l = rng.range(6, 16);
+        return extendToNext(add(p, mul(d, -l)), add(p, mul(d, l)), ctx);
+      }
+      return chord(p, q, frame);
+    });
+    if (!ok) return null;
+    used++;
+  }
 
-  } else {
-    // Fallback (10%): outer frame extension + chords
-    allSegs.push(...strategyOuterFrame(pts, rng));
-    allSegs.push(...addInteriorChords(pts, rng, 3));
+  // 4. Verify the item.
+  const segments = ctx.segs;
+  if (arrangementIssue(segments) || hasSliver(segments)) return null;
+  if (!outlineFits(placed, segments, EXACT)) return null;
+  const anchors = arrangementPoints(segments);
+  for (const i of others) {
+    if (findPlacements(legend[i]!.points, segments, NEAR, anchors).length > 0) return null;
+  }
+  if (decoy) {
+    const present = outlineCoverage(decoy.points, segments, SHOWN).filter((c) => c >= SHOWN.minCov).length;
+    const n = decoy.points.length;
+    if (present < Math.ceil(n * 0.6) || present >= n) return null;
+    decoy = { ...decoy, drawnEdges: present };
   }
 
   return {
-    segments: allSegs,
-    hiddenSegmentCount,
-    viewBox: computeViewBox(allSegs),
-    shapeRotAngle: rotAngle,
-    shapeTargetSize: targetSize,
+    segments,
+    answerPoints: placed,
+    frameKind,
+    decoy,
+    noiseLines: used,
   };
 }

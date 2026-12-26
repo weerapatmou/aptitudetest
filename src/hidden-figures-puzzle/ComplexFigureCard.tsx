@@ -1,106 +1,110 @@
+import { useMemo } from 'react';
 import clsx from 'clsx';
-import type { HiddenQuestion, ShapeDef } from './types';
-import { normalizeShape } from './generate/buildComplexFigure';
-
-const LABELS = ['A', 'B', 'C', 'D', 'E'] as const;
+import type { HiddenQuestion, SimpleShape } from './types';
+import { FIGURE_SIZE, FIGURE_VIEWBOX } from './generate/buildComplexFigure';
+import { bestPartialPlacement } from './generate/verify';
+import { LABELS } from './generate';
+import { STROKE, shapeToPath } from './ShapeLegend';
 
 type Props = {
   question: HiddenQuestion;
   qIdx: number;
+  shapes: SimpleShape[];
   answer: number;
   submitted: boolean;
   onPick: (labelIdx: number) => void;
-  wrongShape?: ShapeDef | null;
 };
 
-export function ComplexFigureCard({ question, qIdx, answer, submitted, onPick, wrongShape }: Props) {
-  const { complexFigure, correctIndex } = question;
+export function ComplexFigureCard({ question, qIdx, shapes, answer, submitted, onPick }: Props) {
+  const { complexFigure: fig, correctIndex } = question;
   const isAnswered = answer !== -1;
+  const isWrong = submitted && isAnswered && answer !== correctIndex;
+  const nCorrect = fig.answerPoints.length;
+
+  // Review: where the wrongly picked shape comes closest to fitting.
+  const nearMiss = useMemo(
+    () => (isWrong ? bestPartialPlacement(shapes[answer]!.def.points, fig.segments) : null),
+    [isWrong, shapes, answer, fig.segments],
+  );
+  const showDecoy = submitted && fig.decoy && fig.decoy.shapeIndex !== answer;
 
   return (
-    <div className="flex flex-col gap-2 rounded-xl border border-border bg-bg-card p-3">
-      {/* Question number */}
-      <div className="font-mono text-[11px] text-text-dim/60">
-        {qIdx + 1}.
+    <div className="flex flex-col gap-2 rounded-xl border border-border bg-bg-card p-2 md:p-3">
+      <div className="flex items-center justify-between font-mono text-[11px] text-text-dim/60">
+        <span>{qIdx + 1}.</span>
       </div>
 
-      {/* Complex figure SVG */}
-      <div className="flex items-center justify-center bg-bg rounded-lg border border-border/50 p-2">
+      <div className="flex items-center justify-center bg-bg rounded-lg border border-border/50 p-1 md:p-2">
         <svg
-          viewBox={complexFigure.viewBox}
-          className="w-32 h-32 md:w-40 md:h-40"
+          viewBox={FIGURE_VIEWBOX}
+          className="block"
+          style={{ width: `calc(var(--hf-u) * ${FIGURE_SIZE})`, height: `calc(var(--hf-u) * ${FIGURE_SIZE})` }}
           aria-label={`Complex figure ${qIdx + 1}`}
         >
-          {/* When submitted, render non-hidden segments first then hidden on top
-              so the orange highlight is never overdrawn by a collinear white line. */}
-          {(submitted
-            ? [
-                ...complexFigure.segments
-                  .map((s, i) => ({ s, i }))
-                  .filter(({ i }) => i >= complexFigure.hiddenSegmentCount),
-                ...complexFigure.segments
-                  .map((s, i) => ({ s, i }))
-                  .filter(({ i }) => i < complexFigure.hiddenSegmentCount),
-              ]
-            : complexFigure.segments.map((s, i) => ({ s, i }))
-          ).map(({ s, i }) => {
-            const isHidden = submitted && i < complexFigure.hiddenSegmentCount;
-            return (
-              <line
-                key={i}
-                x1={s.x1}
-                y1={s.y1}
-                x2={s.x2}
-                y2={s.y2}
-                stroke={isHidden ? 'var(--color-accent-warm)' : 'currentColor'}
-                strokeWidth={isHidden ? 3.5 : 2}
-                strokeLinecap="round"
-                className={isHidden ? '' : 'text-text'}
-              />
-            );
-          })}
-          {wrongShape && submitted && (() => {
-            const pts = normalizeShape(
-              wrongShape.points,
-              complexFigure.shapeTargetSize,
-              complexFigure.shapeRotAngle,
-            );
-            return pts.map((p, i) => {
-              const next = pts[(i + 1) % pts.length]!;
-              return (
-                <line
-                  key={`w${i}`}
-                  x1={p[0]} y1={p[1]} x2={next[0]} y2={next[1]}
-                  stroke="var(--color-wrong)"
-                  strokeWidth={2}
-                  strokeDasharray="5 3"
-                  strokeLinecap="round"
-                  opacity={0.7}
-                />
-              );
-            });
-          })()}
+          {submitted && (
+            <path
+              data-review
+              d={shapeToPath(fig.answerPoints)}
+              fill="var(--color-accent-warm)"
+              fillOpacity={0.18}
+              stroke="none"
+            />
+          )}
+          <g className="text-text" stroke="currentColor" strokeWidth={STROKE} strokeLinecap="round">
+            {fig.segments.map((s, i) => (
+              <line key={i} x1={s.x1} y1={s.y1} x2={s.x2} y2={s.y2} />
+            ))}
+          </g>
+          {submitted && (
+            <path
+              data-review
+              d={shapeToPath(fig.answerPoints)}
+              fill="none"
+              stroke="var(--color-accent-warm)"
+              strokeWidth={STROKE * 1.7}
+              strokeLinejoin="round"
+              strokeLinecap="round"
+            />
+          )}
+          {nearMiss && (
+            <g data-review stroke="var(--color-wrong)" strokeWidth={STROKE * 1.3} strokeLinecap="round" fill="none">
+              {nearMiss.points.map((p, i) => {
+                const q = nearMiss.points[(i + 1) % nearMiss.points.length]!;
+                const present = nearMiss.present[i];
+                return (
+                  <line
+                    key={i}
+                    x1={p[0]}
+                    y1={p[1]}
+                    x2={q[0]}
+                    y2={q[1]}
+                    strokeDasharray={present ? undefined : '4 3'}
+                    opacity={present ? 0.75 : 1}
+                  />
+                );
+              })}
+            </g>
+          )}
         </svg>
       </div>
 
-      {/* Answer buttons A–E */}
-      <div className="flex items-center justify-center gap-1.5 flex-wrap">
+      <div className="flex items-center justify-center gap-0.5 sm:gap-1 md:gap-1.5 flex-wrap">
         {LABELS.map((label, i) => {
           const isSelected = answer === i;
           const isCorrect = submitted && i === correctIndex;
-          const isWrong = submitted && isSelected && i !== correctIndex;
-
+          const wrongPick = submitted && isSelected && i !== correctIndex;
           return (
             <button
               key={label}
               onClick={() => !submitted && onPick(i)}
               disabled={submitted}
               aria-label={`Answer ${label}`}
+              aria-pressed={isSelected}
               className={clsx(
-                'w-8 h-8 rounded-lg font-mono text-xs font-semibold transition border',
+                'w-7 h-7 md:w-8 md:h-8 rounded-lg font-mono text-xs font-semibold transition border',
                 isCorrect
                   ? 'bg-correct/20 border-correct text-correct'
-                  : isWrong
+                  : wrongPick
                     ? 'bg-wrong/20 border-wrong text-wrong'
                     : isSelected
                       ? 'bg-accent text-bg border-accent'
@@ -115,10 +119,34 @@ export function ComplexFigureCard({ question, qIdx, answer, submitted, onPick, w
         })}
       </div>
 
-      {/* Post-submit: show correct answer label if user was wrong or unanswered */}
-      {submitted && (!isAnswered || answer !== correctIndex) && (
-        <div className="font-mono text-[11px] text-text-dim/50 text-center">
-          answer: <span className="text-correct">{LABELS[correctIndex]}</span>
+      {submitted && (
+        <div className="text-[11px] leading-snug text-text-dim space-y-0.5" role="note">
+          {!isAnswered && (
+            <p>
+              Answer <span className="font-semibold text-correct">{LABELS[correctIndex]}</span>: all {nCorrect} edges
+              are drawn here (orange), same size and angle.
+            </p>
+          )}
+          {isAnswered && !isWrong && (
+            <p>
+              <span className="font-semibold text-correct">{LABELS[correctIndex]}</span> — all {nCorrect} edges are
+              drawn here (orange).
+            </p>
+          )}
+          {isWrong && nearMiss && (
+            <p>
+              <span className="font-semibold text-wrong">{LABELS[answer]}</span>:{' '}
+              {nearMiss.presentCount === 0
+                ? 'none of its edges line up anywhere.'
+                : `at best ${nearMiss.presentCount} of ${nearMiss.points.length} edges line up (red); dashed = missing.`}{' '}
+              Answer <span className="font-semibold text-correct">{LABELS[correctIndex]}</span> (orange).
+            </p>
+          )}
+          {showDecoy && (
+            <p className="text-text-dim/70">
+              Decoy: {LABELS[fig.decoy!.shapeIndex]} has {fig.decoy!.drawnEdges} of {fig.decoy!.points.length} edges.
+            </p>
+          )}
         </div>
       )}
     </div>

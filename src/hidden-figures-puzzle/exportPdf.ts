@@ -7,15 +7,29 @@ import {
   serializeSvg,
   svgPromptBox,
 } from '../shared/exportPdf';
+import { FIGURE_SIZE, LEGEND_SIZE } from './generate/buildComplexFigure';
 
 const C = PRINT_C;
+
+// Figures print in a 110 px box; legend cells use the same px per unit so the
+// printed legend shape is exactly the size it is hidden at.
+const FIGURE_PX = 110;
+const LEGEND_PX = (FIGURE_PX * LEGEND_SIZE) / FIGURE_SIZE;
+
+/** Serialize without review overlays or on-screen sizing (print CSS sizes it). */
+function cleanSvg(el: SVGSVGElement): string {
+  const clone = el.cloneNode(true) as SVGSVGElement;
+  clone.removeAttribute('style');
+  clone.querySelectorAll('[data-review]').forEach((n) => n.remove());
+  return serializeSvg(clone);
+}
 
 function renderPreamble(svgs: string[]): string {
   const labels = ['A', 'B', 'C', 'D', 'E'];
   const cells = svgs
     .map((s, i) =>
       `<div style="display:flex;flex-direction:column;align-items:center;gap:3px;">` +
-      `<div style="width:50px;height:50px;">${s}</div>` +
+      `<div style="width:${LEGEND_PX}px;height:${LEGEND_PX}px;">${s}</div>` +
       `<span style="font-size:10px;font-weight:700;color:${C.fill};">${labels[i] ?? ''}</span>` +
       `</div>`,
     )
@@ -35,7 +49,7 @@ function renderQuestion(_question: HiddenQuestion, svgs: string[], qIdx: number)
   return (
     `<div class="question" style="display:inline-flex;flex-direction:column;align-items:center;gap:6px;width:140px;vertical-align:top;margin:4px;">` +
     `<div class="q-label" style="text-align:center;">Q${qIdx + 1}</div>` +
-    svgPromptBox(figureSvg, 110) +
+    svgPromptBox(figureSvg, FIGURE_PX) +
     `</div>`
   );
 }
@@ -61,12 +75,12 @@ export function exportHiddenFiguresPdf(session: HiddenFiguresSession | null): vo
   if (containers.length === 0 && !preambleEl) return;
 
   const preambleSvgs = preambleEl
-    ? Array.from(preambleEl.querySelectorAll<SVGSVGElement>('svg')).map(serializeSvg)
+    ? Array.from(preambleEl.querySelectorAll<SVGSVGElement>('svg')).map(cleanSvg)
     : [];
 
   const questionsHtml = containers
     .map((container, i) => {
-      const svgs = Array.from(container.querySelectorAll<SVGSVGElement>('svg')).map(serializeSvg);
+      const svgs = Array.from(container.querySelectorAll<SVGSVGElement>('svg')).map(cleanSvg);
       return renderQuestion(session.questions[i]!, svgs, i);
     })
     .join('');

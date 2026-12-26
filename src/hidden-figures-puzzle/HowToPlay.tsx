@@ -28,31 +28,49 @@ export function HowToPlay({ onClose }: Props) {
           <li className="flex gap-3">
             <span className="font-mono text-accent font-semibold shrink-0">1.</span>
             <span>
-              Five simple shapes are shown at the top, labeled <strong className="text-text">(A)</strong> through <strong className="text-text">(E)</strong>. Study them carefully.
+              Five simple shapes are shown at the top, labeled <strong className="text-text">(A)</strong> to{' '}
+              <strong className="text-text">(E)</strong>. Study them carefully.
             </span>
           </li>
           <li className="flex gap-3">
             <span className="font-mono text-accent font-semibold shrink-0">2.</span>
             <span>
-              Each numbered figure below is more complex — but one of the five simple shapes is <strong className="text-text">hidden inside it</strong>. The shape's edges are present in the complex figure, but obscured by extra lines.
+              Each numbered figure hides <strong className="text-text">exactly one</strong> of them. Its whole outline
+              is drawn, at the <strong className="text-text">same size and the same angle</strong> as in the legend —
+              never turned, flipped or resized — but its edges run on into other lines.
             </span>
           </li>
           <li className="flex gap-3">
             <span className="font-mono text-accent font-semibold shrink-0">3.</span>
             <span>
-              For each question, click <strong className="text-text">A, B, C, D, or E</strong> to select the simple shape you find hidden in the complex figure.
-            </span>
-          </li>
-          <li className="flex gap-3">
-            <span className="font-mono text-accent font-semibold shrink-0">4.</span>
-            <span>
-              When done, click <strong className="text-text">Submit</strong> to check all your answers at once.
+              Pick <strong className="text-text">A–E</strong> for every figure, then{' '}
+              <strong className="text-text">Submit</strong>. The review fills the hidden shape in orange; a wrong pick is
+              drawn in red where it comes closest, with its missing edges dashed.
             </span>
           </li>
         </ol>
 
-        <div className="mt-5 rounded-lg border border-border/50 bg-bg p-3 font-mono text-[11px] text-text-dim/70">
-          <strong className="text-accent">Tip:</strong> The hidden shape may be rotated up to ±45° on harder difficulties, but its outline is always fully present in the complex figure.
+        <div className="mt-5 rounded-lg border border-border/50 bg-bg p-3 text-[11px] text-text-dim/80">
+          <table className="w-full font-mono">
+            <tbody>
+              <tr>
+                <td className="pr-2 py-0.5 text-text align-top">Easy</td>
+                <td className="py-0.5">3–4 sides, plain frame, 1–2 extra lines.</td>
+              </tr>
+              <tr>
+                <td className="pr-2 py-0.5 text-text align-top">Normal</td>
+                <td className="py-0.5">4–6 sides, rect or diamond frame, 3–4 extra lines; an edge may lie on the frame.</td>
+              </tr>
+              <tr>
+                <td className="pr-2 py-0.5 text-text align-top">Hard</td>
+                <td className="py-0.5">5–8 sides incl. concave, 5–7 extra lines and a decoy: another legend shape with one or two edges missing.</td>
+              </tr>
+            </tbody>
+          </table>
+          <p className="mt-2">
+            <strong className="text-accent">Tip:</strong> pick a distinctive corner or angle of each legend shape, look
+            for it in the figure, then check that every edge is really there.
+          </p>
         </div>
 
         <button
