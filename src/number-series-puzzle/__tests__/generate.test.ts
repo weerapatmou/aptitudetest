@@ -6,9 +6,10 @@ import { completesSimpleFamily, rivalAnswers } from '../generate/ambiguity';
 import { matchesSignature, signatureFor, uniqueMidpoint } from '../generate/distractors';
 import { maxTermFor } from '../generate/tractability';
 import type { Difficulty, SeriesQuestion } from '../types';
+import { scaledTolerance, seedCount } from '@/shared/testing/seeds';
 
 const LEVELS: Difficulty[] = ['easy', 'medium', 'hard', 'expert'];
-const SEEDS = 1500;
+const SEEDS = seedCount(600); // per level (SEEDS_SCALE=10 → 6000)
 
 const cache = new Map<Difficulty, SeriesQuestion[]>();
 function sample(d: Difficulty): SeriesQuestion[] {
@@ -124,9 +125,11 @@ describe.each(LEVELS)('%s level invariants over many seeds', (d) => {
       const wrong = q.options.filter((o) => !o.isCorrect).map((o) => o.value);
       if (uniqueMidpoint(q.correctValue, wrong)) midpointGiveaways++;
     }
+    // 0.25 ± 0.08 at 1500 items, rescaled to the sweep size.
+    const tol = scaledTolerance(0.08, 1500, SEEDS);
     for (const r of rank) {
-      expect(r / SEEDS).toBeGreaterThan(0.17);
-      expect(r / SEEDS).toBeLessThan(0.33);
+      expect(r / SEEDS).toBeGreaterThan(0.25 - tol);
+      expect(r / SEEDS).toBeLessThan(0.25 + tol);
     }
     expect(midpointGiveaways).toBe(0);
   });
@@ -134,9 +137,11 @@ describe.each(LEVELS)('%s level invariants over many seeds', (d) => {
   it('correct position A–D is ~25% each', () => {
     const pos = [0, 0, 0, 0];
     for (const q of sample(d)) pos[q.options.findIndex((o) => o.isCorrect)]!++;
+    // 0.25 ± 0.05 at 1500 items, rescaled to the sweep size.
+    const tol = scaledTolerance(0.05, 1500, SEEDS);
     for (const p of pos) {
-      expect(p / SEEDS).toBeGreaterThan(0.2);
-      expect(p / SEEDS).toBeLessThan(0.3);
+      expect(p / SEEDS).toBeGreaterThan(0.25 - tol);
+      expect(p / SEEDS).toBeLessThan(0.25 + tol);
     }
   });
 

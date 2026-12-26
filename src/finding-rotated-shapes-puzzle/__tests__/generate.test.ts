@@ -21,11 +21,13 @@ import {
 } from '../../rotation-puzzle/generate/geometry';
 import { makeRng } from '../../rotation-puzzle/generate/rng';
 import type { Choice, Difficulty, OuterShape, Pt, Puzzle, Transform } from '../types';
+import { seedCount } from '@/shared/testing/seeds';
 
 const IDENTITY: Transform = { rotate: 0, flipX: false };
 const DIFFS: Difficulty[] = ['easy', 'medium', 'hard', 'expert'];
-const CHUNKS = 4;
-const PER_CHUNK = 25;
+/** 30 items per level by default (SEEDS_SCALE=10 → 300). */
+const CHUNKS = seedCount(2);
+const PER_CHUNK = 15;
 
 function center(cloud: Pt[]): Pt[] {
   const c = centroid(cloud);

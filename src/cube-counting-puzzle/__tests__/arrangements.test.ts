@@ -5,6 +5,7 @@ import { occupancySet, cellKey } from '../generate/iso';
 import { allColumnTopsVisible, drawingSignature } from '../generate/visibility';
 import { makeRng } from '../generate/rng';
 import type { Difficulty } from '../types';
+import { seedCount } from '@/shared/testing/seeds';
 
 const DIFFS: Difficulty[] = ['easy', 'normal', 'hard'];
 
@@ -20,7 +21,7 @@ function footprintCols(a: HMap): number {
 describe('arrangements — support validity', () => {
   for (const diff of DIFFS) {
     it(`${diff}: every cube above the floor rests on a cube below it`, () => {
-      for (let i = 0; i < 400; i++) {
+      for (let i = 0; i < seedCount(100); i++) {
         const a = buildArrangement(diff, makeRng(0x5eed + i));
         const occ = occupancySet(a.cells);
         for (const c of a.cells) {
@@ -37,7 +38,7 @@ describe('arrangements — per-level spec (hidden-cube ladder, no exemptions)', 
   for (const diff of DIFFS) {
     const cfg = DIFFICULTY_CONFIG[diff];
     it(`${diff}: total, max height and hidden count stay in the tier's band`, () => {
-      for (let i = 0; i < 600; i++) {
+      for (let i = 0; i < seedCount(150); i++) {
         const a = buildArrangement(diff, makeRng(0xc0de + i));
         expect(a.total).toBeGreaterThanOrEqual(cfg.totalMin);
         expect(a.total).toBeLessThanOrEqual(cfg.totalMax);
@@ -76,14 +77,14 @@ describe('arrangements — per-level spec (hidden-cube ladder, no exemptions)', 
 describe('arrangements — what you see determines the answer', () => {
   for (const diff of DIFFS) {
     it(`${diff}: every column top (or bare floor) shows in the drawing`, () => {
-      for (let i = 0; i < 1500; i++) {
+      for (let i = 0; i < seedCount(300); i++) {
         const a = buildArrangement(diff, makeRng(0x70b + i));
         expect(allColumnTopsVisible(a)).toBe(true);
       }
     });
 
     it(`${diff}: raising or lowering any single column changes the drawing`, () => {
-      for (let i = 0; i < 250; i++) {
+      for (let i = 0; i < seedCount(60); i++) {
         const a = buildArrangement(diff, makeRng(0xd1a + i));
         const base = drawingSignature(a);
         for (let x = 0; x < a.cols; x++) {
@@ -121,7 +122,7 @@ describe('arrangements — what you see determines the answer', () => {
 describe('arrangements — readability (no ambiguous figures)', () => {
   for (const diff of DIFFS) {
     it(`${diff}: every generated stack is connected and readable`, () => {
-      for (let i = 0; i < 400; i++) {
+      for (let i = 0; i < seedCount(100); i++) {
         const a = buildArrangement(diff, makeRng(0xf00d + i));
         expect(isConnected(a.cols, a.rows, a.height)).toBe(true);
         expect(isReadable(a.cols, a.rows, a.height)).toBe(true);

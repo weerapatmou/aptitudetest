@@ -4,13 +4,14 @@ import { makeRng } from '../generate/rng';
 import { ALL_INTERNAL_KINDS, type Difficulty } from '../types';
 import { isPureRotationOf } from '../validation';
 import { LEVEL_SPEC } from '../generate/difficulty';
+import { seedCount } from '@/shared/testing/seeds';
 
 const DIFFS: Difficulty[] = ['easy', 'medium', 'hard', 'expert'];
 
 describe('exact correctness contract', () => {
   for (const diff of DIFFS) {
     it(`${diff}: exactly the canonical correct candidate passes isPureRotationOf`, () => {
-      for (let i = 0; i < 40; i++) {
+      for (let i = 0; i < seedCount(15); i++) {
         const p = generatePuzzle(diff, { rng: makeRng(0xbe11 + i) });
         const passing = p.candidates
           .map((c, j) => ({ c, j, ok: isPureRotationOf(p.original, c) }))

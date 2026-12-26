@@ -3,9 +3,10 @@ import { generateApproxQuestion, generateSession, makeRng } from '../generate';
 import { GENERATORS_BY_LEVEL, makeCtx, timeToFinish } from '../generate/archetypes/problems';
 import { APPROX_LEVEL_SPEC, SHORTCUT_MARGIN, TRAP_MIN_STEPS } from '../generate/difficulty';
 import type { ApproxQuestion, Difficulty } from '../types';
+import { seedCount } from '@/shared/testing/seeds';
 
 const LEVELS: Difficulty[] = ['easy', 'medium', 'hard', 'expert'];
-const SEEDS = 1200;
+const SEEDS = seedCount(500); // per level (SEEDS_SCALE=10 → 5000)
 
 const cache = new Map<Difficulty, ApproxQuestion[]>();
 function sample(d: Difficulty): ApproxQuestion[] {

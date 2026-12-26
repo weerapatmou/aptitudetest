@@ -1,5 +1,19 @@
-import { defineConfig } from 'vitest/config';
+import { configDefaults, defineConfig } from 'vitest/config';
 import { fileURLToPath, URL } from 'node:url';
+
+// Tests that need a DOM (React rendering, window, localStorage, speech).
+// Everything else is pure generator/geometry logic and runs in the much
+// cheaper `node` environment — booting jsdom per file used to cost more than
+// the tests. A new DOM test: name it *.test.tsx or *.dom.test.ts, list it
+// here, or start the file with `// @vitest-environment jsdom`.
+const DOM_TESTS = [
+  'src/**/*.test.tsx',
+  'src/**/*.dom.test.ts',
+  'src/demo/**/*.test.ts',
+  'src/shared/progress/**/*.test.ts',
+  'src/jigsaw-puzzle/__tests__/exportPdf.test.ts',
+  'src/dot-walking-test/__tests__/speech.test.ts',
+];
 
 export default defineConfig({
   resolve: {
@@ -8,14 +22,27 @@ export default defineConfig({
     },
   },
   test: {
-    environment: 'jsdom',
     globals: true,
-    setupFiles: ['./vitest.setup.ts'],
     css: false,
     pool: 'forks',
-    // Global timeout: most tests complete in < 1 s; slow acceptance tests
-    // (symmetry sweeps, block-puzzle visibility checks) run 120–300 iterations
-    // each and can take 5–15 s depending on system load.
-    testTimeout: 60_000,
+    // Seed sweeps are sized (src/shared/testing/seeds.ts) so each file takes a
+    // few seconds by default. Deep sweeps: `SEEDS_SCALE=10 npm test` — the
+    // generous timeout leaves room for those.
+    testTimeout: 120_000,
+    projects: [
+      {
+        extends: true,
+        test: { name: 'dom', environment: 'jsdom', include: DOM_TESTS, setupFiles: ['./vitest.setup.ts'] },
+      },
+      {
+        extends: true,
+        test: {
+          name: 'unit',
+          environment: 'node',
+          include: ['src/**/*.test.{ts,tsx}'],
+          exclude: [...configDefaults.exclude, ...DOM_TESTS],
+        },
+      },
+    ],
   },
 });

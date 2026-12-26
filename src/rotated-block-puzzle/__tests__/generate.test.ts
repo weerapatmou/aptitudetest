@@ -6,6 +6,10 @@ import { ROTATIONS, SYMMETRIES } from '../generate/polycube';
 import { hiddenCellCount, renderSignature } from '../generate/iso';
 import { makeRng } from '../../rotation-puzzle/generate/rng';
 import type { Difficulty, DifficultyOrMixed } from '../types';
+import { seedCount } from '@/shared/testing/seeds';
+
+/** Puzzles per sweep (SEEDS_SCALE=4 → the old 80). */
+const SWEEP = seedCount(20);
 
 const DIFFS: DifficultyOrMixed[] = ['easy', 'normal', 'hard', 'mixed'];
 const ALL: Difficulty[] = ['easy', 'normal', 'hard'];
@@ -34,7 +38,7 @@ describe('base solids are chiral', () => {
 describe('puzzle structure', () => {
   for (const diff of DIFFS) {
     it(`${diff}: 5 choices, exactly one correct, correctIndex points at it`, () => {
-      for (let i = 0; i < 80; i++) {
+      for (let i = 0; i < SWEEP; i++) {
         const p = generatePuzzle(diff, makeRng(0xb10c + i), `t-${i}`);
         expect(p.choices.length).toBe(5);
         const correct = p.choices.filter((c) => c.isCorrect);
@@ -54,7 +58,7 @@ describe('puzzle structure', () => {
 describe('fairness: correct is a rotation, distractors are not', () => {
   for (const diff of DIFFS) {
     it(`${diff}: correct ≅ reference, every distractor ≇ reference`, () => {
-      for (let i = 0; i < 80; i++) {
+      for (let i = 0; i < SWEEP; i++) {
         const p = generatePuzzle(diff, makeRng(0xfa12 + i), `t-${i}`);
         const ref = p.reference;
         for (const c of p.choices) {
@@ -72,7 +76,7 @@ describe('fairness: correct is a rotation, distractors are not', () => {
 describe('all five choices are visually distinct (no two are rotations of each other)', () => {
   for (const diff of DIFFS) {
     it(`${diff}: choices pairwise rotation-distinct`, () => {
-      for (let i = 0; i < 60; i++) {
+      for (let i = 0; i < SWEEP; i++) {
         const p = generatePuzzle(diff, makeRng(0xd157 + i), `t-${i}`);
         for (let a = 0; a < p.choices.length; a++) {
           for (let b = a + 1; b < p.choices.length; b++) {
@@ -87,7 +91,7 @@ describe('all five choices are visually distinct (no two are rotations of each o
 describe('correct choice is re-oriented (not a pixel copy of the reference)', () => {
   it('correct solid normalizes to a different cell layout than the reference', () => {
     let differing = 0;
-    const N = 120;
+    const N = seedCount(40);
     for (let i = 0; i < N; i++) {
       const p = generatePuzzle('mixed', makeRng(0xc0de + i), `t-${i}`);
       const correct = p.choices[p.correctIndex]!.solid;
@@ -103,7 +107,7 @@ describe('correct choice is re-oriented (not a pixel copy of the reference)', ()
 describe('fairness: every solid fully visible, every image distinct', () => {
   for (const diff of DIFFS) {
     it(`${diff}: every solid has no hidden cube, all 6 images distinct`, () => {
-      for (let i = 0; i < 80; i++) {
+      for (let i = 0; i < SWEEP; i++) {
         const p = generatePuzzle(diff, makeRng(0x713a + i), `t-${i}`);
         // The reference and every choice must show all of their cubes.
         expect(hiddenCellCount(p.reference)).toBe(0);

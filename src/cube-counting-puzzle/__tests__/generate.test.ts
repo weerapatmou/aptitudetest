@@ -4,14 +4,16 @@ import { distractorRadius } from '../generate/distractors';
 import { hiddenCubes } from '../generate/counting';
 import { makeRng } from '../generate/rng';
 import type { Difficulty, DifficultyOrMixed } from '../types';
+import { scaledTolerance, seedCount, sweepYield } from '@/shared/testing/seeds';
 
 const DIFFS: DifficultyOrMixed[] = ['easy', 'normal', 'hard', 'mixed'];
 const LEVELS: Difficulty[] = ['easy', 'normal', 'hard'];
 
 describe('cube-counting puzzle — structure', () => {
   for (const diff of DIFFS) {
-    it(`${diff}: 4 unique choices, exactly one correct = total`, () => {
-      for (let i = 0; i < 300; i++) {
+    it(`${diff}: 4 unique choices, exactly one correct = total`, async () => {
+      for (let i = 0; i < seedCount(75); i++) {
+        await sweepYield(i);
         const p = generatePuzzle(diff, makeRng(0xaa + i), `t-${i}`);
         expect(p.choices.length).toBe(4);
 
@@ -43,8 +45,9 @@ describe('cube-counting puzzle — structure', () => {
 
 describe('cube-counting distractors — no shortcuts', () => {
   for (const diff of LEVELS) {
-    it(`${diff}: every wrong answer is within ±35% (min ±3) of the answer`, () => {
-      for (let i = 0; i < 1000; i++) {
+    it(`${diff}: every wrong answer is within ±35% (min ±3) of the answer`, async () => {
+      for (let i = 0; i < seedCount(250); i++) {
+        await sweepYield(i);
         const p = generatePuzzle(diff, makeRng(0x5a1 + i));
         const t = p.arrangement.total;
         const r = distractorRadius(t);
@@ -53,26 +56,30 @@ describe('cube-counting distractors — no shortcuts', () => {
       }
     });
 
-    it(`${diff}: the answer's rank among the 4 values and its letter are uniform`, () => {
-      const N = 1200;
+    it(`${diff}: the answer's rank among the 4 values and its letter are uniform`, async () => {
+      const N = seedCount(600);
       const rank = [0, 0, 0, 0];
       const pos = [0, 0, 0, 0];
       for (let i = 0; i < N; i++) {
+        await sweepYield(i);
         const p = generatePuzzle(diff, makeRng(0xbeef + i * 31));
         const t = p.arrangement.total;
         rank[p.choices.filter((c) => c.value < t).length]! += 1;
         pos[p.correctIndex]! += 1;
       }
+      // 0.25 ± 0.05 at 1200 items (4σ), rescaled to the sweep size.
+      const tol = scaledTolerance(0.05, 1200, N);
       for (const n of [...rank, ...pos]) {
-        expect(n / N).toBeGreaterThan(0.2);
-        expect(n / N).toBeLessThan(0.3);
+        expect(n / N).toBeGreaterThan(0.25 - tol);
+        expect(n / N).toBeLessThan(0.25 + tol);
       }
     });
 
-    it(`${diff}: parity never singles out the answer`, () => {
+    it(`${diff}: parity never singles out the answer`, async () => {
       let withOddOneOut = 0;
       let correctIsOddOneOut = 0;
-      for (let i = 0; i < 1000; i++) {
+      for (let i = 0; i < seedCount(400); i++) {
+        await sweepYield(i);
         const p = generatePuzzle(diff, makeRng(0x9a7 + i));
         const par = p.choices.map((c) => c.value % 2);
         const ones = par.filter((x) => x === 1).length;
@@ -85,14 +92,16 @@ describe('cube-counting distractors — no shortcuts', () => {
       expect(correctIsOddOneOut / withOddOneOut).toBeLessThan(0.35);
     });
 
-    it(`${diff}: the "forgot the hidden cubes" trap appears often`, () => {
+    it(`${diff}: the "forgot the hidden cubes" trap appears often`, async () => {
       let trap = 0;
-      for (let i = 0; i < 600; i++) {
+      const N = seedCount(200);
+      for (let i = 0; i < N; i++) {
+        await sweepYield(i);
         const p = generatePuzzle(diff, makeRng(0x7a + i));
         const v = p.arrangement.total - hiddenCubes(p.arrangement);
         if (p.choices.some((c) => c.kind === 'visible-only' && c.value === v)) trap++;
       }
-      expect(trap / 600).toBeGreaterThan(0.35);
+      expect(trap / N).toBeGreaterThan(0.35);
     });
   }
 });

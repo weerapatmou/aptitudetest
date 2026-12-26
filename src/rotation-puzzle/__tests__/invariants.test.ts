@@ -1,6 +1,6 @@
 /**
  * Psychometric invariants of the Rotation Test, checked over many seeds per
- * level. Each chunk generates 30 items and checks every invariant on them, so
+ * level. Each chunk generates 10 items and checks every invariant on them, so
  * no single test blocks the worker for long; per-level aggregates (answer
  * position, angle bands) are checked once all chunks have run.
  */
@@ -24,10 +24,12 @@ import {
 import { ROOMY_OUTER_KINDS, MEDIUM_OUTER_KINDS } from '../generate/outerPool';
 import { hausdorff } from '../generate/symmetry';
 import type { Difficulty, Puzzle } from '../types';
+import { seedCount } from '@/shared/testing/seeds';
 
 const DIFFS: Difficulty[] = ['easy', 'medium', 'hard', 'expert'];
-const CHUNKS = 5;
-const PER_CHUNK = 30;
+/** 30 items per level by default; SEEDS_SCALE=10 → 300. */
+const CHUNKS = seedCount(3);
+const PER_CHUNK = 10;
 /** Expensive rotation sweeps are re-measured on every 2nd item. */
 const DEEP_EVERY = 2;
 

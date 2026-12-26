@@ -8,6 +8,7 @@ import { isRotationCongruent } from '../generate/congruence';
 import { makeRng } from '../../rotation-puzzle/generate/rng';
 import { polygonBounds } from '../../rotation-puzzle/generate/geometry';
 import type { Difficulty, DifficultyOrMixed, ShapeScope } from '../types';
+import { seedCount } from '@/shared/testing/seeds';
 
 const DIFFS: DifficultyOrMixed[] = ['easy', 'normal', 'hard', 'mixed'];
 const SCOPES: ShapeScope[] = ['square', 'square-rect', 'varied'];
@@ -22,7 +23,7 @@ describe('2D puzzle generation — structure', () => {
   for (const diff of DIFFS) {
     for (const scope of SCOPES) {
       it(`${diff}/${scope}: 4–5 choices, ≥ 2 wrong, correct count obeys the difficulty rule`, () => {
-        for (let i = 0; i < 60; i++) {
+        for (let i = 0; i < seedCount(20); i++) {
           const p = generatePuzzle(diff, scope, makeRng(0xb0a + i), `t-${i}`);
           expect(p.choices.length).toBe(choiceCount(p.correctIndices.length));
           expect(p.choices.length - p.correctIndices.length).toBeGreaterThanOrEqual(2);
@@ -45,7 +46,7 @@ describe('2D puzzle generation — no distractor can actually fit (mirror-bug re
   for (const diff of DIFFS) {
     for (const scope of SCOPES) {
       it(`${diff}/${scope}: every wrong choice is non-fitting and never a near-twin`, () => {
-        for (let i = 0; i < 80; i++) {
+        for (let i = 0; i < seedCount(25); i++) {
           const p = generatePuzzle(diff, scope, makeRng(0x5e3d + i), `t-${i}`);
           const correct = p.choices.filter((c) => c.isCorrect).map((c) => c.piece.polygon);
           for (const c of p.choices) {
@@ -71,7 +72,7 @@ describe('2D puzzle generation — no distractor can actually fit (mirror-bug re
 describe('2D puzzle generation — the correct pieces tile the gap exactly', () => {
   for (const diff of DIFFS) {
     it(`${diff}: Σ(correct piece areas) ≈ area(completed) − area(main)`, () => {
-      for (let i = 0; i < 60; i++) {
+      for (let i = 0; i < seedCount(20); i++) {
         const p = generatePuzzle(diff, 'square', makeRng(0xc0ffee + i), `t-${i}`);
         const gap = area(p.completed) - area(p.main);
         const sum = p.choices
@@ -86,7 +87,7 @@ describe('2D puzzle generation — the correct pieces tile the gap exactly', () 
 
 describe('2D puzzle generation — main + correct pieces reconstruct the completed shape', () => {
   it('combined area and bounds match the completed square', () => {
-    for (let i = 0; i < 60; i++) {
+    for (let i = 0; i < seedCount(20); i++) {
       const p = generatePuzzle('hard', 'square', makeRng(0xabc + i), `t-${i}`);
       const combined =
         area(p.main) +
@@ -111,8 +112,8 @@ describe('Fix A regression — correct pieces tile the gap without bleeding into
   // polygons); the guard in partition rejects those before they can reach here.
   // Use a wider seed range and tighter tolerance than the default tiling test.
   for (const diff of DIFFS) {
-    it(`${diff}: Σ piece areas matches gap to < 1 px² across 100 seeds`, () => {
-      for (let i = 0; i < 100; i++) {
+    it(`${diff}: Σ piece areas matches gap to < 1 px² across ${seedCount(30)} seeds`, () => {
+      for (let i = 0; i < seedCount(30); i++) {
         const p = generatePuzzle(diff, 'varied', makeRng(0xf00d + i), `t-${i}`);
         const gap = area(p.completed) - area(p.main);
         const sum = p.choices
@@ -128,7 +129,7 @@ describe('Fix A regression — correct pieces tile the gap without bleeding into
 describe('2D puzzle generation — varied scope produces varied base shapes', () => {
   it('pentagons (5) and hexagons (6) appear alongside quadrilaterals (4)', () => {
     const counts = new Set<number>();
-    for (let i = 0; i < 400; i++) {
+    for (let i = 0; i < seedCount(100); i++) {
       const p = generatePuzzle('mixed', 'varied', makeRng(0x7a1e + i), `t-${i}`);
       counts.add(p.completed.length);
     }
@@ -172,7 +173,7 @@ describe('2D puzzle generation — piece-count helper', () => {
 
 describe('2D puzzle — level invariants over many seeds', () => {
   const LEVEL_DIFFS: Difficulty[] = ['easy', 'normal', 'hard'];
-  const N = 300;
+  const N = seedCount(150);
   const cache = new Map<Difficulty, ReturnType<typeof generatePuzzle>[]>();
   const sample = (d: Difficulty) => {
     let list = cache.get(d);

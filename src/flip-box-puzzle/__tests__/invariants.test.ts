@@ -6,9 +6,10 @@ import { makeRng } from '@/rotation-puzzle/generate/rng';
 import { COMMANDS, type Difficulty, type Puzzle } from '../types';
 import { IDENTITY, INVERSE } from '../generate/cube';
 import { DEMO_START } from '../legendData';
+import { seedCount } from '@/shared/testing/seeds';
 
 const LEVELS: Difficulty[] = ['easy', 'normal', 'hard'];
-const N = 1500;
+const N = seedCount(600); // per level (SEEDS_SCALE=2.5 → the old 1500)
 
 const cache = new Map<Difficulty, Puzzle[]>();
 /**

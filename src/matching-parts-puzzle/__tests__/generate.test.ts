@@ -7,9 +7,12 @@ import { posePolygon } from '../generate/layout';
 import { couldTile, SAME_TOL } from '../generate/distractors';
 import { bounds, polyArea, shapeDistanceAtLeast } from '../generate/congruence';
 import { LEVELS, MIN_FAULT_PX, PIECE_GAP } from '../difficulty';
+import { seedCount } from '@/shared/testing/seeds';
 
 const DIFFS: Difficulty[] = ['easy', 'medium', 'hard', 'expert'];
 const CHI_THRESHOLD_3DF = 7.815;
+/** Puzzles per level, shared by every sweep (SEEDS_SCALE=10 → 1500). */
+const N = seedCount(150);
 
 function chiSquare(observed: number[], expectedEach: number): number {
   let chi = 0;
@@ -37,7 +40,7 @@ function byRole(p: MatchingPuzzle, role: PieceRole): Polygon {
 describe('matching — structure and the balanced 2×2 design', () => {
   for (const diff of DIFFS) {
     it(`${diff}: 4 options, 2 pieces each; every piece appears in exactly two options`, () => {
-      for (const p of sample(diff, 400)) {
+      for (const p of sample(diff, N)) {
         expect(p.options.length).toBe(4);
         const counts: Record<string, number> = {};
         for (const o of p.options) {
@@ -62,7 +65,7 @@ describe('matching — structure and the balanced 2×2 design', () => {
 describe('matching — exactly one correct answer', () => {
   for (const diff of DIFFS) {
     it(`${diff}: the correct pair rebuilds the reference; no wrong pair can`, () => {
-      for (const p of sample(diff, 400)) {
+      for (const p of sample(diff, N)) {
         const refArea = Math.abs(signedArea(p.reference.polygon));
         const A = byRole(p, 'A');
         const B = byRole(p, 'B');
@@ -87,7 +90,7 @@ describe('matching — exactly one correct answer', () => {
 describe('matching — every fault is visible at the rendered scale', () => {
   for (const diff of DIFFS) {
     it(`${diff}: each faulty piece differs from its original by ≥ ${MIN_FAULT_PX}px`, () => {
-      for (const p of sample(diff, 250)) {
+      for (const p of sample(diff, N)) {
         const k = designPxPerUnit(p.viewBox);
         for (const [orig, alt] of [['A', 'A2'], ['B', 'B2']] as const) {
           const X = byRole(p, orig);
@@ -115,7 +118,7 @@ describe('matching — every fault is visible at the rendered scale', () => {
 describe('matching — scrambled pieces never overlap and stay inside the shared viewBox', () => {
   for (const diff of DIFFS) {
     it(`${diff}: bbox gap ≥ ${PIECE_GAP} units; both poses inside the viewBox`, () => {
-      for (const p of sample(diff, 400)) {
+      for (const p of sample(diff, N)) {
         const { vbX, vbY, vbW, vbH } = p.viewBox;
         const inside = (poly: Polygon) => {
           const b = bounds(poly);
@@ -137,10 +140,10 @@ describe('matching — scrambled pieces never overlap and stay inside the shared
 
 describe('matching — correct-answer slot is uniform', () => {
   for (const diff of DIFFS) {
-    it(`${diff}: chi² < ${CHI_THRESHOLD_3DF} over 400 seeds`, () => {
+    it(`${diff}: chi² < ${CHI_THRESHOLD_3DF} over ${N} seeds`, () => {
       const buckets = [0, 0, 0, 0];
-      for (const p of sample(diff, 400)) buckets[p.correctIndex]!++;
-      expect(chiSquare(buckets, 100)).toBeLessThan(CHI_THRESHOLD_3DF);
+      for (const p of sample(diff, N)) buckets[p.correctIndex]!++;
+      expect(chiSquare(buckets, N / 4)).toBeLessThan(CHI_THRESHOLD_3DF);
     });
   }
 });
@@ -150,7 +153,7 @@ describe('matching — levels really differ', () => {
   for (const diff of DIFFS) {
     it(`${diff}: cut bends, rotation band and fault sizes follow the spec`, () => {
       const spec = LEVELS[diff];
-      for (const p of sample(diff, 400)) {
+      for (const p of sample(diff, N)) {
         expect(spec.bends).toContain(p.cutSegments - 2);
         for (const o of p.options) {
           for (const pc of o.pieces) {
@@ -170,7 +173,7 @@ describe('matching — levels really differ', () => {
 
   it('mirror options appear on hard and expert (more on expert)', () => {
     const share = (d: Difficulty) =>
-      sample(d, 400).filter((p) => p.options.some((o) => o.kind === 'mirror' || o.explanation.includes('mirror'))).length / 400;
+      sample(d, N).filter((p) => p.options.some((o) => o.kind === 'mirror' || o.explanation.includes('mirror'))).length / N;
     expect(share('easy')).toBe(0);
     expect(share('medium')).toBe(0);
     expect(share('hard')).toBeGreaterThan(0.15);
@@ -180,7 +183,7 @@ describe('matching — levels really differ', () => {
   it('notch depth shrinks with level', () => {
     const depth = (d: Difficulty) => {
       const ds: number[] = [];
-      for (const p of sample(d, 400)) {
+      for (const p of sample(d, N)) {
         const m = /dent|bump/;
         if (!p.options.some((o) => m.test(o.explanation))) continue;
         const b = bounds(p.reference.polygon);
@@ -201,7 +204,7 @@ describe('matching — levels really differ', () => {
 describe('matching — every fault kind is used', () => {
   it('each kind shows up somewhere across levels', () => {
     const seen = new Set<string>();
-    for (const d of DIFFS) for (const p of sample(d, 400)) for (const o of p.options) seen.add(o.kind);
+    for (const d of DIFFS) for (const p of sample(d, N)) for (const o of p.options) seen.add(o.kind);
     for (const k of ['correct', 'incompatible-cut', 'overlaps-gaps', 'scale-error', 'proportion-mismatch', 'mirror', 'double']) {
       expect(seen.has(k)).toBe(true);
     }

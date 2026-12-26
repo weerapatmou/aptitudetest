@@ -17,9 +17,11 @@ import { blockTiles, blockViews, tilePoints } from '../generate/tiles';
 import { MIN_LABEL_GAP, hasDepthAmbiguity } from '../generate/fairness';
 import { U } from '../generate/projection';
 import { makeRng } from '../../rotation-puzzle/generate/rng';
+import { seedCount } from '@/shared/testing/seeds';
 
 const DIFFICULTIES: Difficulty[] = ['easy', 'normal', 'hard'];
-const SEEDS = Array.from({ length: 300 }, (_, i) => i + 1);
+/** Seeds per level (SEEDS_SCALE=3 → the old 300). */
+const SEEDS = Array.from({ length: seedCount(100) }, (_, i) => i + 1);
 
 function totalCells(blocks: Block[]): number {
   return blocks.reduce((n, b) => n + b.size.x * b.size.y * b.size.z, 0);
@@ -198,7 +200,7 @@ describe('generated puzzle invariants', () => {
   });
 
   it('no block can slide along the view ray to a resting place with the same picture', () => {
-    eachPuzzle((p) => expect(hasDepthAmbiguity(p.blocks)).toBe(false), SEEDS.slice(0, 150));
+    eachPuzzle((p) => expect(hasDepthAmbiguity(p.blocks)).toBe(false), SEEDS.slice(0, seedCount(50)));
   });
 
   it('the depth check fires on raw clusters (a buried back cube that looks one layer up)', () => {
@@ -260,7 +262,7 @@ describe('rendering: per-tile ownership matches a brute-force depth check', () =
           expect(cellKey(t.cell)).toBeTruthy();
         }
       },
-      SEEDS.slice(0, 80),
+      SEEDS.slice(0, seedCount(27)),
     );
   });
 });

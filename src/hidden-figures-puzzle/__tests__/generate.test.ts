@@ -17,9 +17,10 @@ import {
 } from '../generate/verify';
 import { FIGURE_SIZE, LEGEND_SIZE } from '../generate/buildComplexFigure';
 import type { Difficulty, HiddenFiguresSession, Segment } from '../types';
+import { seedCount } from '@/shared/testing/seeds';
 
 const LEVEL_NAMES: Difficulty[] = ['easy', 'normal', 'hard'];
-const SEEDS = 120;
+const SEEDS = seedCount(60); // sessions per level (SEEDS_SCALE=2 → the old 120)
 const PER_SESSION = 5;
 
 const sessions: Record<Difficulty, HiddenFiguresSession[]> = { easy: [], normal: [], hard: [] };

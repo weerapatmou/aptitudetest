@@ -4,8 +4,9 @@ import { generatePuzzle } from '../generate';
 import { makeRng } from '../generate/rng';
 import { applyTransform, outerEdgePoly, rotatePolygon } from '../generate/geometry';
 import { hausdorff } from '../generate/symmetry';
+import { seedCount } from '@/shared/testing/seeds';
 
-const N = 100;
+const N = seedCount(30);
 
 describe('acceptance #1 — geometric identity of correct candidate', () => {
   it('correct candidate transform of original outer == original outer rotated by θ', () => {

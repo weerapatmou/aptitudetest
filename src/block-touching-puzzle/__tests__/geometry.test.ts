@@ -13,6 +13,7 @@ import {
   orientationsOf,
 } from '../generate/geometry';
 import { makeRng } from '../../rotation-puzzle/generate/rng';
+import { seedCount } from '@/shared/testing/seeds';
 
 function block(id: number, origin: Block['origin'], size: Block['size']): Block {
   return { id, label: '', target: false, labelAt: { x: 0, y: 0 }, origin, size, touchingFaces: 0 };
@@ -106,7 +107,7 @@ describe('answer-key correctness (independent oracle)', () => {
       { x: 4, y: 1, z: 1 },
     ];
     let checked = 0;
-    for (let seed = 0; seed < 4000; seed++) {
+    for (let seed = 0; seed < seedCount(1000); seed++) {
       const rng = makeRng(seed);
       const blocks = growCluster(rng, rng.pick(sizes), rng.int(1, 10), rng.int(1, 4));
       if (!blocks) continue;
@@ -116,7 +117,7 @@ describe('answer-key correctness (independent oracle)', () => {
         checked++;
       }
     }
-    expect(checked).toBeGreaterThan(1000);
+    expect(checked).toBeGreaterThan(seedCount(250));
   });
 
   it('matches the hand fixtures too (documents the contract both ways)', () => {
