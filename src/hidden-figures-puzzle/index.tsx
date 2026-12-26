@@ -12,6 +12,7 @@ import { pickFreshSeed, useSignatureHistory } from '@/shared/coverage';
 import { LogoMark } from '@/shared/LogoMark';
 import { exportHiddenFiguresPdf } from './exportPdf';
 
+import { ResultBadge } from '@/shared/ResultMascot';
 const QUESTION_COUNTS = [7, 14, 21, 28];
 
 const DEFAULT_SETTINGS: Settings = {
@@ -145,7 +146,7 @@ export function HiddenFiguresPuzzle({ onHome }: Props = {}) {
           )}
 
           <div className="hidden md:flex items-center gap-2 ml-4 font-mono text-xs text-text-dim">
-            <span className="text-text-dim/70">SHEET</span>
+            <span className="text-text-dim/70">Sheet</span>
             <span className="text-text font-medium">#{String(sheetNum).padStart(3, '0')}</span>
           </div>
 
@@ -280,7 +281,9 @@ export function HiddenFiguresPuzzle({ onHome }: Props = {}) {
       <div className="fixed bottom-0 left-0 right-0 z-30 border-t border-border bg-bg">
         <div className="max-w-7xl mx-auto px-4 md:px-8 py-3 flex items-center justify-between gap-4">
           {submitted ? (
-            <div className="font-mono text-sm">
+            <div className="font-mono text-sm flex items-center gap-3 min-w-0">
+              <ResultBadge correct={sheetCorrect ?? 0} total={totalCount} />
+              <span className="shrink-0">
               <span className="text-text-dim">Sheet result: </span>
               <span
                 className={clsx(
@@ -296,6 +299,7 @@ export function HiddenFiguresPuzzle({ onHome }: Props = {}) {
               </span>
               <span className="text-text-dim/60 text-xs ml-2">
                 ({Math.round((sheetCorrect! / totalCount) * 100)}%)
+              </span>
               </span>
             </div>
           ) : (
@@ -364,7 +368,7 @@ function ScoreReadout({
 }) {
   return (
     <div className="flex items-center gap-2 px-2.5 py-1.5 rounded-md border border-border bg-bg-card">
-      <span className="text-text-dim/70">SCORE</span>
+      <span className="text-text-dim/70">Score</span>
       <span className="text-text tabular-nums">
         {score}
         <span className="text-text-dim/60">/{total}</span>

@@ -14,6 +14,7 @@ import { formatDuration, useTimer } from '../rotation-puzzle/hooks/useTimer';
 import { LogoMark } from '@/shared/LogoMark';
 
 import { Icon } from '@/shared/Icon';
+import { ResultHeader } from '@/shared/ResultMascot';
 const CIRCLE_COUNTS = [10, 15, 20];
 const LEAD_IN_MS = 700; // pause before the first knock
 const FLASH_CORRECT_MS = 320; // brief green flash on a correct tap
@@ -1064,7 +1065,7 @@ function SummaryPanel({
   return (
     <div className="flex-1 min-h-0 overflow-auto">
       <div className="max-w-md mx-auto px-4 py-12 space-y-6">
-        <h1 className="font-display text-2xl font-medium text-text text-center">สรุปผล</h1>
+        <ResultHeader correct={session.green} total={total} title="สรุปผล" as="h1" center />
         <div className="rounded-2xl border border-border bg-bg-card p-6 grid grid-cols-2 gap-4">
           <Stat label="ถูก (เขียว)" value={session.green} tone="text-correct" />
           <Stat label="ผิด (แดง)" value={session.red} tone="text-wrong" />

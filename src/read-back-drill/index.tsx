@@ -33,6 +33,7 @@ import type {
   StatsMap,
 } from './types';
 
+import { ResultHeader } from '@/shared/ResultMascot';
 type Phase = 'setup' | 'presenting' | 'answering' | 'revealed' | 'summary';
 
 type Props = { onHome?: () => void };
@@ -1383,7 +1384,7 @@ function SummaryPanel({
   return (
     <div className="flex-1 min-h-0 overflow-auto">
       <div className="max-w-xl mx-auto px-4 py-8 md:py-10 space-y-6">
-        <h1 className="font-display text-2xl font-medium text-text text-center">สรุปผล</h1>
+        <ResultHeader correct={correct} total={results.length} title="สรุปผล" as="h1" center />
         <div className="rounded-2xl border border-border bg-bg-card p-6 grid grid-cols-3 gap-4">
           <Stat label="ถูก" value={correct} tone="text-correct" />
           <Stat label="ผิด" value={results.length - correct} tone="text-wrong" />

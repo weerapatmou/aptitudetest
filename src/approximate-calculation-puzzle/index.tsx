@@ -17,6 +17,7 @@ import { pickFreshSeed, useSignatureHistory } from '@/shared/coverage';
 import { LogoMark } from '@/shared/LogoMark';
 import { exportApproxPdf } from './exportPdf';
 
+import { ResultHeader } from '@/shared/ResultMascot';
 const LETTERS = ['A', 'B', 'C', 'D', 'E'] as const;
 const COUNT_PRESETS = [5, 10, 20, 50] as const;
 
@@ -240,7 +241,7 @@ export function ApproximateCalculationPuzzle({ onHome }: Props = {}) {
           <div className="ml-auto flex items-center gap-3 md:gap-5 font-mono text-xs">
             {showScore && (
               <div className="flex items-center gap-2 px-2.5 py-1.5 rounded-md border border-border bg-bg-card">
-                <span className="text-text-dim/70">SCORE</span>
+                <span className="text-text-dim/70">Score</span>
                 <span className="text-text tabular-nums">
                   {score}<span className="text-text-dim/60">/{results.length}</span>
                 </span>
@@ -817,7 +818,7 @@ function SummaryScreen({
 
   return (
     <div className="max-w-2xl mx-auto rounded-2xl border border-border bg-bg-card p-6 md:p-8">
-      <h2 className="font-display text-2xl font-medium text-text mb-2">Session complete</h2>
+      <ResultHeader correct={correct} total={total} className="mb-4" />
       <p className="text-text-dim text-sm mb-6">
         You answered {correct} of {total} correctly in {formatDuration(elapsedMs)}.
       </p>

@@ -52,13 +52,13 @@ export function PiecePanel({ pieces, pieceCount, targetPolygon, compact = false 
         'absolute top-2 left-2 z-10 font-mono first-letter:uppercase text-accent',
         compact ? 'text-[11px]' : 'text-[11px]',
       )}>
-        PIECES
+        Pieces
       </div>
       <div className={clsx(
         'absolute top-2 right-2 z-10 font-mono first-letter:uppercase text-text-dim',
         compact ? 'text-[11px]' : 'text-[11px]',
       )}>
-        {pieceCount} PCS
+        {pieceCount} pieces
       </div>
       <div
         className="flex items-center justify-center text-text"

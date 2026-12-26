@@ -15,6 +15,7 @@ import { pickFreshSeed, useSignatureHistory } from '@/shared/coverage';
 import { LogoMark } from '@/shared/LogoMark';
 import { exportPolygonAssemblyPdf } from './exportPdf';
 
+import { ResultBadge } from '@/shared/ResultMascot';
 const LETTERS = ['A', 'B', 'C', 'D'] as const;
 
 type Phase = 'answering' | 'revealing' | 'revealed';
@@ -161,7 +162,7 @@ export function PolygonAssemblyPuzzle({ difficulty: difficultyProp, onHome }: Pr
             </div>
           )}
           <div className="hidden md:flex items-center gap-2 ml-4 font-mono text-xs text-text-dim">
-            <span className="text-text-dim/70">QUESTION</span>
+            <span className="text-text-dim/70">Question</span>
             <span className="text-text font-medium">#{String(puzzleNumber).padStart(3, '0')}</span>
           </div>
           <div className="ml-auto flex items-center gap-3 md:gap-5 font-mono text-xs">
@@ -244,12 +245,15 @@ export function PolygonAssemblyPuzzle({ difficulty: difficultyProp, onHome }: Pr
                 <div
                   role="status"
                   aria-live="polite"
-                  className="font-mono text-xs text-text-dim min-h-5"
+                  className="font-mono text-xs text-text-dim min-h-10 flex items-center gap-2"
                 >
                   {phase === 'revealed' && puzzle && pick !== null && (
-                    pick === puzzle.correctIndex
-                      ? 'Correct — these pieces assemble into the target.'
-                      : `Incorrect — the correct answer was ${LETTERS[puzzle.correctIndex]}.`
+                    <>
+                      <ResultBadge correct={pick === puzzle.correctIndex ? 1 : 0} total={1} size={40} showLine={false} />
+                      {pick === puzzle.correctIndex
+                        ? 'Correct — these pieces assemble into the target.'
+                        : `Incorrect — the correct answer was ${LETTERS[puzzle.correctIndex]}.`}
+                    </>
                   )}
                 </div>
                 <div className="flex items-center gap-2">
@@ -295,7 +299,7 @@ function ScoreReadout({
 }) {
   return (
     <div className="flex items-center gap-2 px-2.5 py-1.5 rounded-md border border-border bg-bg-card">
-      <span className="text-text-dim/70">SCORE</span>
+      <span className="text-text-dim/70">Score</span>
       <span className="text-text tabular-nums">
         {score}<span className="text-text-dim/60">/{total}</span>
       </span>
