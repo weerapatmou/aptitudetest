@@ -34,6 +34,8 @@ export type TestDef = {
   tagline: string;
   description: string;
   icon: ReactNode;
+  /** Where the format comes from: SIAP's published battery or the TG recruitment guide. */
+  source?: 'SIAP' | 'TG';
 };
 
 export type CategoryDef = {
@@ -247,6 +249,7 @@ export const CATEGORIES: CategoryDef[] = [
       },
       {
         id: 'net-folding',
+        source: 'SIAP',
         title: 'Net Folding',
         thai: 'พับแบบคลี่',
         tagline: 'Spatial Visualization · SIAP',
@@ -307,6 +310,7 @@ export const CATEGORIES: CategoryDef[] = [
       },
       {
         id: 'abstract-matrices',
+        source: 'SIAP',
         title: 'Abstract Matrices',
         thai: 'เมทริกซ์ภาพ',
         tagline: 'Abstract Reasoning · SIAP',
@@ -339,6 +343,7 @@ export const CATEGORIES: CategoryDef[] = [
     tests: [
       {
         id: 'perceptual-speed',
+        source: 'SIAP',
         title: 'Perceptual Speed',
         thai: 'ความเร็วการรับรู้',
         tagline: 'Perceptual Speed · SIAP',
@@ -354,6 +359,7 @@ export const CATEGORIES: CategoryDef[] = [
       },
       {
         id: 'flight-memory',
+        source: 'SIAP',
         title: 'Flight Story Memory',
         thai: 'ความจำเรื่องเที่ยวบิน',
         tagline: 'Memory Retention · SIAP',
@@ -367,6 +373,7 @@ export const CATEGORIES: CategoryDef[] = [
       },
       {
         id: 'instrument-reading',
+        source: 'TG',
         title: 'Instrument Reading',
         thai: 'อ่านเครื่องวัด',
         tagline: 'Instrument Comprehension',
@@ -434,6 +441,7 @@ export const CATEGORIES: CategoryDef[] = [
       },
       {
         id: 'siap-multitask',
+        source: 'SIAP',
         title: 'SIAP Multitask',
         thai: 'ทำ 5 งานพร้อมกัน',
         tagline: 'Multitasking · SIAP',
@@ -449,6 +457,7 @@ export const CATEGORIES: CategoryDef[] = [
       },
       {
         id: 'target-tracking',
+        source: 'SIAP',
         title: 'Target Tracking',
         thai: 'บังคับเป้า',
         tagline: 'Manual Spatial · SIAP',

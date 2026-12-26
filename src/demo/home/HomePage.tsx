@@ -99,6 +99,9 @@ export function HomePage({ onSelect }: { onSelect: (id: TestId) => void }) {
               <p className="text-text-dim mt-2 max-w-md leading-relaxed">
                 {TEST_IDS.length} แบบทดสอบ ทั้งมิติสัมพันธ์ ตัวเลข และ multitask สุ่มโจทย์ใหม่ทุกครั้ง จับเวลา และตรวจทันที
               </p>
+              <p className="text-sm text-text-dim mt-2 max-w-md leading-relaxed">
+                คู่มือรับสมัครนักบินของการบินไทยระบุว่าข้อสอบจริงไม่ออกซ้ำแบบเดิม ฝึกให้คุ้นกับรูปแบบ ไม่ใช่จำโจทย์
+              </p>
 
               <div className="mt-8 max-w-md">
                 <div className="flex items-baseline justify-between text-sm">
@@ -363,7 +366,17 @@ function TestCard({
       </div>
 
       <div>
-        <div className="text-xs text-text-dim">{test.thai}</div>
+        <div className="flex items-center gap-2 text-xs text-text-dim">
+          <span>{test.thai}</span>
+          {test.source && (
+            <span
+              className="rounded-full border border-border px-2 py-px text-[11px] leading-4 text-text-dim"
+              title={test.source === 'SIAP' ? 'รูปแบบตามแบบทดสอบของ SIAP (สถาบันจิตวิทยาการบินสแกนดิเนเวีย)' : 'อยู่ในรายการข้อสอบของคู่มือรับสมัครนักบินการบินไทย'}
+            >
+              {test.source === 'SIAP' ? 'รูปแบบ SIAP' : 'ตามคู่มือ TG'}
+            </span>
+          )}
+        </div>
         <div className="font-display text-lg font-medium text-text leading-snug">{test.title}</div>
         <p className="mt-1 text-sm text-text-dim leading-relaxed line-clamp-2">{test.description}</p>
       </div>
