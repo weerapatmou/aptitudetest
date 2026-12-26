@@ -16,6 +16,7 @@ import { LogoMark } from '@/shared/LogoMark';
 import { exportBlockTouchingPdf } from './exportPdf';
 
 import { ResultHeader } from '@/shared/ResultMascot';
+import { reportResult } from '@/shared/progress';
 const COUNT_PRESETS = [10, 20, 30, 40] as const;
 
 type Phase = 'setup' | 'sheet' | 'summary';
@@ -101,8 +102,6 @@ export function BlockTouchingPuzzle({ onHome }: Props = {}) {
     [submitted],
   );
 
-  const submit = useCallback(() => setSubmitted(true), []);
-
   const backToSetup = useCallback(() => {
     setPhase('setup');
     setPuzzles([]);
@@ -118,6 +117,14 @@ export function BlockTouchingPuzzle({ onHome }: Props = {}) {
   // Scored per target block, not per figure.
   const score = results.reduce((n, r) => n + r.correctBlocks, 0);
   const total = results.reduce((n, r) => n + r.totalBlocks, 0);
+
+  // One report per submitted sheet, for the home page's progress.
+  const submit = useCallback(() => {
+    if (submitted) return;
+    setSubmitted(true);
+    reportResult('block-touching', score, total);
+  }, [submitted, score, total]);
+
   const answeredCount = useMemo(
     () =>
       Object.values(answers).reduce(

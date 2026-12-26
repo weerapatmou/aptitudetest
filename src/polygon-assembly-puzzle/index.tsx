@@ -16,6 +16,7 @@ import { LogoMark } from '@/shared/LogoMark';
 import { exportPolygonAssemblyPdf } from './exportPdf';
 
 import { ResultBadge } from '@/shared/ResultMascot';
+import { useTestScore } from '@/shared/progress';
 const LETTERS = ['A', 'B', 'C', 'D'] as const;
 
 type Phase = 'answering' | 'revealing' | 'revealed';
@@ -31,7 +32,8 @@ export function PolygonAssemblyPuzzle({ difficulty: difficultyProp, onHome }: Pr
     difficultyProp ?? 'medium',
   );
   const [mode, setMode] = useLocalStorage<Mode>('assembly:mode', 'mirror');
-  const [score, setScore] = useLocalStorage('assembly:score', { correct: 0, total: 0 });
+  // Cumulative score, shared with the home page (key 'assembly:score').
+  const [score, reportScore, resetScore] = useTestScore('polygon-assembly');
   const [showHelp, setShowHelp] = useState(false);
   const [puzzleNumber, setPuzzleNumber] = useState(1);
   const [puzzle, setPuzzle] = useState<AssemblyPuzzle | null>(null);
@@ -89,14 +91,11 @@ export function PolygonAssemblyPuzzle({ difficulty: difficultyProp, onHome }: Pr
       const correct = idx === puzzle.correctIndex;
       setPick(idx);
       setPhase('revealing');
-      setScore((s) => ({
-        correct: s.correct + (correct ? 1 : 0),
-        total: s.total + 1,
-      }));
+      reportScore(correct ? 1 : 0, 1);
       const dur = reduced ? 50 : 1250;
       window.setTimeout(() => setPhase('revealed'), dur);
     },
-    [puzzle, phase, setScore, reduced],
+    [puzzle, phase, reportScore, reduced],
   );
 
   useEffect(() => {
@@ -171,7 +170,7 @@ export function PolygonAssemblyPuzzle({ difficulty: difficultyProp, onHome }: Pr
               onReset={() => {
                 if (score.total === 0) return;
                 if (typeof window !== 'undefined' && !window.confirm('Reset score to 0/0?')) return;
-                setScore({ correct: 0, total: 0 });
+                resetScore();
               }}
             />
             <div className="hidden sm:flex items-center gap-1.5 px-2.5 py-1.5 rounded-md border border-border bg-bg-card">

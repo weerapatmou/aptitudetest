@@ -14,6 +14,7 @@ import { SeedBar, useSeed, type UseSeed } from '@/shared/seed';
 import { pickFreshSeed, useSignatureHistory } from '@/shared/coverage';
 import { LogoMark } from '@/shared/LogoMark';
 import { ResultBadge, ResultHeader } from '@/shared/ResultMascot';
+import { useTestScore } from '@/shared/progress';
 
 const LETTERS = ['A', 'B', 'C', 'D'] as const;
 const COUNT_PRESETS = [5, 10, 20] as const;
@@ -29,7 +30,8 @@ export function JigsawPuzzle({ onHome }: Props = {}) {
     count: 5,
     difficulty: 'normal',
   });
-  const [score, setScore] = useLocalStorage('jigsaw:score', { correct: 0, total: 0 });
+  // Cumulative score, shared with the home page (key 'jigsaw:score').
+  const [score, reportScore] = useTestScore('jigsaw-puzzle');
   const history = useSignatureHistory('jigsaw:sigHistory', { max: 60 });
   const pickSeed = useCallback(
     () =>
@@ -97,10 +99,9 @@ export function JigsawPuzzle({ onHome }: Props = {}) {
 
   const submit = useCallback(() => {
     if (submitted) return;
-    // Keeps writing the cumulative `jigsaw:score` key the home page reads.
-    setScore((s) => ({ correct: s.correct + sheetCorrect, total: s.total + total }));
+    reportScore(sheetCorrect, total);
     setSubmitted(true);
-  }, [submitted, setScore, sheetCorrect, total]);
+  }, [submitted, reportScore, sheetCorrect, total]);
 
   const accuracy = score.total > 0 ? Math.round((score.correct / score.total) * 100) : 0;
 

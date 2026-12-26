@@ -17,6 +17,7 @@ import { LogoMark } from '@/shared/LogoMark';
 import { exportRotationPdf } from './exportPdf';
 
 import { ResultHeader } from '@/shared/ResultMascot';
+import { reportResult } from '@/shared/progress';
 const LETTERS = ['A', 'B', 'C', 'D'] as const;
 
 type Phase = 'setup' | 'answering' | 'revealed' | 'sheet' | 'summary';
@@ -118,6 +119,7 @@ export function RotationPuzzle({ difficulty: difficultyProp, onHome }: Props = {
     });
     setResults(computed);
     setSheetSubmitted(true);
+    reportResult('rotation', computed.filter((r) => r.correct).length, computed.length);
   }, [questions, answers, sheetSubmitted]);
 
   const handlePick = useCallback(
@@ -126,6 +128,7 @@ export function RotationPuzzle({ difficulty: difficultyProp, onHome }: Props = {
       const pickIsCorrect = isPureRotationOf(current.original, current.candidates[idx]!);
       setPick(idx);
       setPhase('revealed');
+      reportResult('rotation', pickIsCorrect ? 1 : 0, 1);
       setResults((prev) => [...prev, { puzzle: current, pickedIndex: idx, correct: pickIsCorrect }]);
     },
     [current, phase],

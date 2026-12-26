@@ -17,6 +17,7 @@ import { LogoMark } from '@/shared/LogoMark';
 import { exportTwoDPdf } from './exportPdf';
 
 import { ResultHeader } from '@/shared/ResultMascot';
+import { reportResult } from '@/shared/progress';
 const LETTERS = ['a', 'b', 'c', 'd', 'e'] as const;
 const COUNT_PRESETS = [10, 20, 30, 40] as const;
 
@@ -98,8 +99,6 @@ export function TwoDPuzzle({ onHome }: Props = {}) {
     [submitted],
   );
 
-  const submit = useCallback(() => setSubmitted(true), []);
-
   const backToSetup = useCallback(() => {
     setPhase('setup');
     setPuzzles([]);
@@ -118,6 +117,14 @@ export function TwoDPuzzle({ onHome }: Props = {}) {
 
   const score = results.filter((r) => r.correct).length;
   const total = puzzles.length;
+
+  // One report per submitted sheet, for the home page's progress.
+  const submit = useCallback(() => {
+    if (submitted) return;
+    setSubmitted(true);
+    reportResult('two-d-puzzle', score, total);
+  }, [submitted, score, total]);
+
   const answeredCount = useMemo(
     () => Object.values(answers).filter((a) => a.length > 0).length,
     [answers],

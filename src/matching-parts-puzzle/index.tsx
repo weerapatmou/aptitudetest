@@ -17,6 +17,7 @@ import { LogoMark } from '@/shared/LogoMark';
 import { exportMatchingPartsPdf } from './exportPdf';
 
 import { ResultHeader } from '@/shared/ResultMascot';
+import { reportResult } from '@/shared/progress';
 const LETTERS = ['A', 'B', 'C', 'D'] as const;
 
 type Phase = 'setup' | 'answering' | 'revealed' | 'sheet' | 'summary';
@@ -117,6 +118,7 @@ export function MatchingPartsPuzzle({ difficulty: difficultyProp, onHome }: Prop
     });
     setResults(computed);
     setSheetSubmitted(true);
+    reportResult('matching', computed.filter((r) => r.correct).length, computed.length);
   }, [questions, answers, sheetSubmitted]);
 
   const handlePick = useCallback(
@@ -125,6 +127,7 @@ export function MatchingPartsPuzzle({ difficulty: difficultyProp, onHome }: Prop
       const correct = idx === current.correctIndex;
       setPick(idx);
       setPhase('revealed');
+      reportResult('matching', correct ? 1 : 0, 1);
       setResults((prev) => [...prev, { puzzle: current, pickedIndex: idx, correct }]);
     },
     [current, phase],

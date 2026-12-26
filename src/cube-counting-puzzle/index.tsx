@@ -17,6 +17,7 @@ import { LogoMark } from '@/shared/LogoMark';
 import { exportCubeCountingPdf } from './exportPdf';
 
 import { ResultHeader } from '@/shared/ResultMascot';
+import { reportResult } from '@/shared/progress';
 const LETTERS = ['a', 'b', 'c', 'd'] as const;
 const COUNT_PRESETS = [10, 20, 30, 40] as const;
 
@@ -85,8 +86,6 @@ export function CubeCountingPuzzle({ onHome }: Props = {}) {
     [submitted],
   );
 
-  const submit = useCallback(() => setSubmitted(true), []);
-
   const backToSetup = useCallback(() => {
     setPhase('setup');
     setPuzzles([]);
@@ -105,6 +104,14 @@ export function CubeCountingPuzzle({ onHome }: Props = {}) {
 
   const score = results.filter((r) => r.correct).length;
   const total = puzzles.length;
+
+  // One report per submitted sheet, for the home page's progress.
+  const submit = useCallback(() => {
+    if (submitted) return;
+    setSubmitted(true);
+    reportResult('cube-counting', score, total);
+  }, [submitted, score, total]);
+
   const answeredCount = useMemo(() => Object.keys(answers).length, [answers]);
   const showScore = phase === 'sheet' && submitted;
   const showTimer = phase === 'sheet';

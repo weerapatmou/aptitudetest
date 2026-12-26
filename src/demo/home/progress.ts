@@ -1,27 +1,21 @@
 // Local, pure progress helpers for the home dashboard: streaks, today's
 // question count, and badges. All state lives in localStorage; the helpers
 // here take plain values so they're easy to unit-test.
+//
+// Modules write progress through `reportResult` (src/shared/progress); the
+// keys and the daily log live there and are re-exported here.
 
-/** localStorage keys that hold `{ correct, total }` running scores. */
-export const SCORE_KEYS = {
-  rotation: 'rotation:score',
-  matching: 'matching:score',
-  'polygon-assembly': 'assembly:score',
-  'jigsaw-puzzle': 'jigsaw:score',
-  'hidden-figures': 'hiddenFigures:score',
-  'dot-walking': 'dotWalk:score',
-  'read-back': 'readBack:score',
-} as const;
+import { dayKey, type Score } from '@/shared/progress/keys';
 
-export type Score = { correct: number; total: number };
-
-/** Local calendar date as YYYY-MM-DD. */
-export function dayKey(d: Date = new Date()): string {
-  const y = d.getFullYear();
-  const m = String(d.getMonth() + 1).padStart(2, '0');
-  const day = String(d.getDate()).padStart(2, '0');
-  return `${y}-${m}-${day}`;
-}
+export {
+  SCORE_KEYS,
+  DAILY_KEY,
+  dayKey,
+  dailyCount,
+  bumpDaily,
+  type Score,
+  type DailyLog,
+} from '@/shared/progress/keys';
 
 export function addDays(key: string, delta: number): string {
   const [y, m, d] = key.split('-').map(Number) as [number, number, number];
@@ -58,24 +52,6 @@ export function lastDays(days: string[], today: string, n = 7): { key: string; d
     const key = addDays(today, i - (n - 1));
     return { key, done: set.has(key) };
   });
-}
-
-export type DaySnapshot = { date: string; baseTotal: number };
-
-/**
- * Roll the daily snapshot: on a new day, the base becomes the current total.
- * Returns the (possibly new) snapshot and questions answered today.
- */
-export function rollDay(
-  snap: DaySnapshot | null,
-  today: string,
-  currentTotal: number,
-): { snap: DaySnapshot; todayCount: number } {
-  if (!snap || snap.date !== today || snap.baseTotal > currentTotal) {
-    const fresh = { date: today, baseTotal: currentTotal };
-    return { snap: fresh, todayCount: 0 };
-  }
-  return { snap, todayCount: currentTotal - snap.baseTotal };
 }
 
 export function sumScores(scores: Score[]): Score {

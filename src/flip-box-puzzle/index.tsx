@@ -17,6 +17,7 @@ import { LogoMark } from '@/shared/LogoMark';
 import { exportFlipBoxPdf } from './exportPdf';
 
 import { ResultHeader } from '@/shared/ResultMascot';
+import { reportResult } from '@/shared/progress';
 const LETTERS = ['A', 'B', 'C', 'D', 'E', 'F'] as const;
 const COUNT_PRESETS = [10, 15, 20, 30] as const;
 
@@ -83,8 +84,6 @@ export function FlipBoxPuzzle({ onHome }: Props = {}) {
     [submitted],
   );
 
-  const submit = useCallback(() => setSubmitted(true), []);
-
   const backToSetup = useCallback(() => {
     setPhase('setup');
     setPuzzles([]);
@@ -103,6 +102,14 @@ export function FlipBoxPuzzle({ onHome }: Props = {}) {
 
   const score = results.filter((r) => r.correct).length;
   const total = puzzles.length;
+
+  // One report per submitted sheet, for the home page's progress.
+  const submit = useCallback(() => {
+    if (submitted) return;
+    setSubmitted(true);
+    reportResult('flip-box', score, total);
+  }, [submitted, score, total]);
+
   const answeredCount = useMemo(
     () => Object.values(answers).filter((a) => a !== null && a !== undefined).length,
     [answers],

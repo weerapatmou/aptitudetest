@@ -13,6 +13,7 @@ import { SeedBar, useSeed, type UseSeed } from '@/shared/seed';
 import { pickFreshSeed, useSignatureHistory } from '@/shared/coverage';
 import { LogoMark } from '@/shared/LogoMark';
 import { ResultBadge, ResultHeader } from '@/shared/ResultMascot';
+import { useTestScore } from '@/shared/progress';
 import { exportHiddenFiguresPdf } from './exportPdf';
 
 const QUESTION_COUNTS = [7, 14, 21, 28];
@@ -30,7 +31,8 @@ type Props = {
 };
 
 export function HiddenFiguresPuzzle({ onHome }: Props = {}) {
-  const [score, setScore] = useLocalStorage('hiddenFigures:score', { correct: 0, total: 0 });
+  // Cumulative score, shared with the home page (key 'hiddenFigures:score').
+  const [score, reportScore, resetScore] = useTestScore('hidden-figures');
   const [storedSettings, setSettings] = useLocalStorage<Settings>('hiddenFigures:settings', DEFAULT_SETTINGS);
   // Older saved settings have no difficulty.
   const settings: Settings = { ...DEFAULT_SETTINGS, ...storedSettings };
@@ -91,9 +93,9 @@ export function HiddenFiguresPuzzle({ onHome }: Props = {}) {
     session.questions.forEach((q, i) => {
       if (answers[i] === q.correctIndex) correct++;
     });
-    setScore((s) => ({ correct: s.correct + correct, total: s.total + session.questions.length }));
+    reportScore(correct, session.questions.length);
     setSubmitted(true);
-  }, [submitted, session, answers, setScore]);
+  }, [submitted, session, answers, reportScore]);
 
   const backToSetup = useCallback(() => {
     setPhase('setup');
@@ -153,7 +155,7 @@ export function HiddenFiguresPuzzle({ onHome }: Props = {}) {
               onReset={() => {
                 if (score.total === 0) return;
                 if (typeof window !== 'undefined' && !window.confirm('Reset score to 0/0?')) return;
-                setScore({ correct: 0, total: 0 });
+                resetScore();
               }}
             />
             {phase === 'sheet' && (

@@ -1,5 +1,19 @@
 import { describe, expect, it } from 'vitest';
-import { addDays, badges, bestStreak, dayKey, greeting, lastDays, recordDay, rollDay, streak, sumScores } from '../progress';
+import {
+  SCORE_KEYS,
+  addDays,
+  badges,
+  bestStreak,
+  bumpDaily,
+  dailyCount,
+  dayKey,
+  greeting,
+  lastDays,
+  recordDay,
+  streak,
+  sumScores,
+} from '../progress';
+import { TEST_IDS } from '../catalog';
 
 describe('dates', () => {
   it('dayKey formats local dates', () => {
@@ -47,23 +61,38 @@ describe('lastDays', () => {
   });
 });
 
-describe('rollDay', () => {
-  it('starts a fresh snapshot on a new day', () => {
-    const r = rollDay({ date: '2026-12-25', baseTotal: 10 }, '2026-12-26', 40);
-    expect(r).toEqual({ snap: { date: '2026-12-26', baseTotal: 40 }, todayCount: 0 });
+describe('daily log', () => {
+  it('starts a fresh count on a new day', () => {
+    expect(bumpDaily({ date: '2026-12-25', count: 40 }, '2026-12-26', 3)).toEqual({ date: '2026-12-26', count: 3 });
   });
-  it('counts questions answered since the snapshot', () => {
-    const snap = { date: '2026-12-26', baseTotal: 40 };
-    expect(rollDay(snap, '2026-12-26', 52).todayCount).toBe(12);
+  it('adds to today', () => {
+    expect(bumpDaily({ date: '2026-12-26', count: 12 }, '2026-12-26', 10)).toEqual({ date: '2026-12-26', count: 22 });
+    expect(bumpDaily(null, '2026-12-26', 1)).toEqual({ date: '2026-12-26', count: 1 });
   });
-  it('re-bases when a score was reset below the snapshot', () => {
-    expect(rollDay({ date: '2026-12-26', baseTotal: 40 }, '2026-12-26', 5)).toEqual({
-      snap: { date: '2026-12-26', baseTotal: 5 },
-      todayCount: 0,
-    });
+  it('reads 0 for a log from another day or no log', () => {
+    expect(dailyCount({ date: '2026-12-25', count: 40 }, '2026-12-26')).toBe(0);
+    expect(dailyCount(null, '2026-12-26')).toBe(0);
+    expect(dailyCount({ date: '2026-12-26', count: 9 }, '2026-12-26')).toBe(9);
   });
-  it('handles no snapshot', () => {
-    expect(rollDay(null, '2026-12-26', 7).todayCount).toBe(0);
+});
+
+describe('SCORE_KEYS', () => {
+  it('has a key for every test in the catalog, and only those', () => {
+    expect(Object.keys(SCORE_KEYS).sort()).toEqual([...TEST_IDS].sort());
+    for (const id of TEST_IDS) expect(SCORE_KEYS[id]).toMatch(/\S+:\S+/);
+  });
+  it('keys are unique', () => {
+    const keys = Object.values(SCORE_KEYS);
+    expect(new Set(keys).size).toBe(keys.length);
+  });
+  it('keeps the key strings older builds wrote, so history survives', () => {
+    expect(SCORE_KEYS['polygon-assembly']).toBe('assembly:score');
+    expect(SCORE_KEYS['jigsaw-puzzle']).toBe('jigsaw:score');
+    expect(SCORE_KEYS['hidden-figures']).toBe('hiddenFigures:score');
+    expect(SCORE_KEYS['read-back']).toBe('readBack:score');
+  });
+  it('dot walking no longer shares the per-tap key', () => {
+    expect(SCORE_KEYS['dot-walking']).not.toBe('dotWalk:score');
   });
 });
 

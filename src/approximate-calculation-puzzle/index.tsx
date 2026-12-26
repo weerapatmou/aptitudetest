@@ -22,6 +22,7 @@ import { LogoMark } from '@/shared/LogoMark';
 import { exportApproxPdf } from './exportPdf';
 
 import { ResultHeader } from '@/shared/ResultMascot';
+import { reportResult } from '@/shared/progress';
 const LETTERS = ['A', 'B', 'C', 'D', 'E'] as const;
 const COUNT_PRESETS = [5, 10, 20, 50] as const;
 
@@ -147,6 +148,7 @@ export function ApproximateCalculationPuzzle({ onHome }: Props = {}) {
     });
     setResults(computed);
     setSheetSubmitted(true);
+    reportResult('approximate-calculation', computed.filter((r) => r.correct).length, computed.length);
   }, [questions, answers, sheetSubmitted]);
 
   const handlePick = useCallback(
@@ -155,6 +157,7 @@ export function ApproximateCalculationPuzzle({ onHome }: Props = {}) {
       const opt = current.options[idx]!;
       setPick(idx);
       setPhase('revealed');
+      reportResult('approximate-calculation', opt.isCorrect ? 1 : 0, 1);
       setResults((prev) => [
         ...prev,
         { question: current, pickedIndex: idx, correct: opt.isCorrect },

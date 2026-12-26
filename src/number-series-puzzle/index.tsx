@@ -23,6 +23,7 @@ import { LogoMark } from '@/shared/LogoMark';
 import { exportSeriesPdf } from './exportPdf';
 
 import { ResultHeader } from '@/shared/ResultMascot';
+import { reportResult } from '@/shared/progress';
 const LETTERS = ['A', 'B', 'C', 'D'] as const;
 const COUNT_PRESETS = [5, 10, 20, 50] as const;
 
@@ -126,6 +127,7 @@ export function NumberSeriesPuzzle({ difficulty: difficultyProp, onHome }: Props
     });
     setResults(computed);
     setSheetSubmitted(true);
+    reportResult('number-series', computed.filter((r) => r.correct).length, computed.length);
   }, [questions, answers, sheetSubmitted]);
 
   const handlePick = useCallback(
@@ -134,6 +136,7 @@ export function NumberSeriesPuzzle({ difficulty: difficultyProp, onHome }: Props
       const opt = current.options[idx]!;
       setPick(idx);
       setPhase('revealed');
+      reportResult('number-series', opt.isCorrect ? 1 : 0, 1);
       setResults((prev) => [
         ...prev,
         { question: current, pickedIndex: idx, correct: opt.isCorrect },

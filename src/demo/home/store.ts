@@ -1,21 +1,12 @@
 // localStorage-backed wrapper around the pure progress helpers.
 
 import type { TestId } from './catalog';
-import {
-  SCORE_KEYS,
-  bestStreak,
-  dayKey,
-  recordDay,
-  rollDay,
-  streak,
-  sumScores,
-  type DaySnapshot,
-  type Score,
-} from './progress';
+import { bestStreak, recordDay, streak, sumScores, type Score } from './progress';
+import { dailyCount, dayKey } from '@/shared/progress/keys';
+import { readDailyLog, readTestScore } from '@/shared/progress/reportResult';
 
 const K = {
   days: 'home:days',
-  day: 'home:day',
   goal: 'home:goal',
   visited: 'home:visited',
   last: 'home:last',
@@ -39,12 +30,9 @@ function write(key: string, value: unknown) {
   }
 }
 
-export function readScore(id: TestId): Score | null {
-  const key = (SCORE_KEYS as Record<string, string>)[id];
-  if (!key) return null;
-  const s = read<Partial<Score> | null>(key, null);
-  if (!s) return { correct: 0, total: 0 };
-  return { correct: Math.max(0, s.correct ?? 0), total: Math.max(0, s.total ?? 0) };
+/** Cumulative score for one test (every test in the catalog has a key). */
+export function readScore(id: TestId): Score {
+  return readTestScore(id);
 }
 
 /** Called whenever a module is opened. */
@@ -75,14 +63,11 @@ export type HomeSnapshot = {
 
 export function loadHome(ids: TestId[]): HomeSnapshot {
   const scores: Partial<Record<TestId, Score>> = {};
-  for (const id of ids) {
-    const s = readScore(id);
-    if (s) scores[id] = s;
-  }
+  for (const id of ids) scores[id] = readScore(id);
   const totals = sumScores(Object.values(scores) as Score[]);
   const today = dayKey();
-  const { snap, todayCount } = rollDay(read<DaySnapshot | null>(K.day, null), today, totals.total);
-  write(K.day, snap);
+  // Kept by reportResult, so resetting a module's score doesn't wipe today's count.
+  const todayCount = dailyCount(readDailyLog(), today);
   const days = read<string[]>(K.days, []);
   const last = read<string | null>(K.last, null);
   return {
