@@ -54,13 +54,18 @@ export function HowToPlay({ open, onClose }: Props) {
                 and estimate in your head.
               </p>
               <p>
-                The five options are an evenly-spaced ladder. The correct answer is the one{' '}
-                <span className="text-text">closest to the true value</span>, so a quick rounded
-                estimate is enough to land on it.
+                Three of the five options are rungs of an evenly spaced ladder; the correct
+                answer is the one <span className="text-text">closest to the true value</span>.
+                The other two are traps — what you get from a typical slip, like forgetting the
+                ×60 for minutes, the ×2 for a round trip, or a misplaced zero.
               </p>
               <p>
-                After you answer, the reveal panel shows the formula and the quick mental shortcut
-                that gets you there.
+                Difficulty sets how close the options are: 20–25% apart on Easy, 10–15% on
+                Medium, 6–10% on Hard and 4–6% on Expert — so harder levels need finer rounding.
+              </p>
+              <p>
+                After you answer, the review shows the exact value, the rounding shortcut, and the
+                mistake behind each wrong option.
               </p>
               <div className="rounded-lg border border-border bg-bg p-3 font-mono text-xs space-y-1">
                 <div><kbd className="px-1.5 py-0.5 rounded bg-bg-card-hover">←/→</kbd> move focus</div>

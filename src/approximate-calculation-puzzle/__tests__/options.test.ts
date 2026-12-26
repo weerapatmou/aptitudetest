@@ -1,68 +1,60 @@
 import { describe, expect, it } from 'vitest';
-import { buildLadderOptions } from '../generate/options';
+import { buildLadderOptions, chooseStep } from '../generate/options';
 import { makeRng } from '../generate/rng';
 import type { ApproxProblem } from '../types';
 
 function problem(overrides: Partial<ApproxProblem> = {}): ApproxProblem {
   return {
     kind: 'speed',
+    difficulty: 'medium',
     prompt: 'test',
-    unit: 'km/hr',
-    exactValue: 170,
-    estimateValue: 170,
+    unit: 'km/h',
+    exactValue: 597,
+    estimateValue: 600,
     mentalLogic: 'logic',
     formula: 'speed = distance ÷ time',
     precision: 0,
+    traps: [{ value: 6000, kind: 'order-of-magnitude', rationale: 'x10' }],
     ...overrides,
   };
 }
 
-describe('buildLadderOptions', () => {
-  it('always returns 5 distinct, positive, ascending options with one correct', () => {
-    const rng = makeRng(3);
-    const samples: Array<Partial<ApproxProblem>> = [
-      { exactValue: 170, estimateValue: 170 },
-      { exactValue: 572.9, estimateValue: 600 },
-      { exactValue: 2261, estimateValue: 2250 },
-      { exactValue: 24.7, estimateValue: 24 },
-      { exactValue: 49.5, estimateValue: 50 },
-      { exactValue: 36000, estimateValue: 36000 },
-      { exactValue: 0.5, estimateValue: 1 },
-    ];
-    for (const s of samples) {
-      for (let i = 0; i < 50; i++) {
-        const { options, correctValue } = buildLadderOptions(problem(s), rng);
-        expect(options.length).toBe(5);
-        expect(new Set(options.map((o) => o.value)).size).toBe(5);
-        expect(options.every((o) => o.value > 0)).toBe(true);
-        const vals = options.map((o) => o.value);
-        expect(vals).toEqual([...vals].sort((a, b) => a - b));
-        expect(options.filter((o) => o.isCorrect).length).toBe(1);
-        const correct = options.find((o) => o.isCorrect)!;
-        expect(correct.value).toBe(correctValue);
-      }
+describe('chooseStep', () => {
+  it('picks a nice step inside the band, preferring one that divides the answer', () => {
+    const rng = makeRng(1);
+    for (let i = 0; i < 50; i++) {
+      const s = chooseStep(1000, [0.04, 0.06], 0, rng)!;
+      expect(s / 1000).toBeGreaterThanOrEqual(0.04);
+      expect(s / 1000).toBeLessThanOrEqual(0.06);
+      expect(1000 % s).toBe(0);
     }
   });
 
-  it('places the correct value closest to the exact value', () => {
-    const rng = makeRng(11);
-    const { options } = buildLadderOptions(
-      problem({ exactValue: 572.9, estimateValue: 600 }),
-      rng,
-    );
-    const correct = options.find((o) => o.isCorrect)!;
-    const closest = options.reduce((best, o) =>
-      Math.abs(o.value - 572.9) < Math.abs(best.value - 572.9) ? o : best,
-    );
-    expect(correct.value).toBe(closest.value);
+  it('returns null when no value on the display grid fits the band', () => {
+    expect(chooseStep(3, [0.04, 0.06], 0, makeRng(1))).toBeNull();
+  });
+});
+
+describe('buildLadderOptions', () => {
+  it('builds 5 ascending options with the estimate correct and closest to exact', () => {
+    const rng = makeRng(3);
+    for (let i = 0; i < 100; i++) {
+      const built = buildLadderOptions(problem(), rng);
+      expect(built).not.toBeNull();
+      const { options, correctValue } = built!;
+      expect(options.length).toBe(5);
+      const vals = options.map((o) => o.value);
+      expect(vals).toEqual([...vals].sort((a, b) => a - b));
+      expect(new Set(vals).size).toBe(5);
+      expect(correctValue).toBe(600);
+      const closest = options.reduce((b, o) => (Math.abs(o.value - 597) < Math.abs(b.value - 597) ? o : b));
+      expect(closest.isCorrect).toBe(true);
+    }
   });
 
-  it('respects display precision (money with 2 decimals stays distinct)', () => {
-    const rng = makeRng(21);
-    const { options } = buildLadderOptions(
-      problem({ exactValue: 12.5, estimateValue: 12.5, unit: '$', precision: 2 }),
-      rng,
-    );
-    expect(new Set(options.map((o) => o.value)).size).toBe(5);
+  it('rejects a problem whose shortcut error is too large for the level’s spacing', () => {
+    // 6% off with Expert spacing (4–6%) → the exact value could be nearer a neighbour.
+    const p = problem({ difficulty: 'expert', exactValue: 636, estimateValue: 600 });
+    expect(buildLadderOptions(p, makeRng(5))).toBeNull();
   });
 });

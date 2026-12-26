@@ -4,12 +4,16 @@ import clsx from 'clsx';
 import type {
   ApproxQuestion,
   ApproxSettings,
+  Difficulty,
+  DistractorKind,
   PracticeMode,
   SessionResult,
 } from './types';
 import { QuestionCard } from './QuestionCard';
 import { HowToPlay } from './HowToPlay';
-import { generateSession, signatureOf } from './generate';
+import { DEFAULT_DIFFICULTY, generateSession, signatureOf } from './generate';
+import { DifficultyChips } from '@/rotation-puzzle/DifficultyChips';
+import { APPROX_LEVEL_SPEC } from './generate/difficulty';
 import { useLocalStorage } from '@/rotation-puzzle/hooks/useLocalStorage';
 import { formatDuration, useTimer } from '@/rotation-puzzle/hooks/useTimer';
 import { SeedBar, useSeed, type UseSeed } from '@/shared/seed';
@@ -27,20 +31,34 @@ type Props = {
   onHome?: () => void;
 };
 
-/** Format an option value with its unit ("$" prefixes, everything else suffixes). */
-function formatValue(value: number, unit: string, precision: number): string {
-  const num = value.toLocaleString('en-US', {
+/** Format an option value. The unit is shown once in the stem, not on each option. */
+function formatValue(value: number, precision: number): string {
+  return value.toLocaleString('en-US', {
     minimumFractionDigits: precision,
     maximumFractionDigits: precision,
   });
-  if (unit === '$') return `$${num}`;
-  return `${num} ${unit}`;
 }
+
+/** A value with its unit, for the review ("$1,200", "1,200 kg"). */
+function withUnit(value: string, unit: string): string {
+  return unit === '$' ? `$${value}` : `${value} ${unit}`;
+}
+
+/** Short tag for the mistake each wrong option models. */
+const DISTRACTOR_LABEL: Record<DistractorKind, string> = {
+  'order-of-magnitude': 'decimal slip',
+  'wrong-operation': 'wrong operation',
+  'partial-step': 'stopped a step early',
+  'forgot-conversion': 'missed a conversion',
+  'factor-of-two': 'factor-of-two slip',
+  'ladder-neighbor': 'neighbouring rung',
+};
 
 export function ApproximateCalculationPuzzle({ onHome }: Props = {}) {
   const [settings, setSettings] = useLocalStorage<ApproxSettings>('approxCalc:settings', {
     count: 10,
     mode: 'sequential',
+    difficulty: DEFAULT_DIFFICULTY,
   });
 
   const mode: PracticeMode = settings.mode ?? 'sequential';
@@ -391,6 +409,14 @@ function SetupScreen({
     },
   ];
   const activeMode: PracticeMode = settings.mode ?? 'sequential';
+  const level: Difficulty = settings.difficulty ?? DEFAULT_DIFFICULTY;
+  const [lo, hi] = APPROX_LEVEL_SPEC[level].spacing;
+  const levelHint: Record<Difficulty, string> = {
+    easy: 'One operation. A rough one-digit rounding is enough.',
+    medium: 'Two operations or a percentage complement. Round to two digits.',
+    hard: 'Two or three operations with a unit conversion (×60, L → kg, round trips).',
+    expert: 'Three operations; options sit close together, so round carefully.',
+  };
 
   return (
     <div className="max-w-xl mx-auto rounded-2xl border border-border bg-bg-card p-6 md:p-8">
@@ -426,6 +452,16 @@ function SetupScreen({
           </div>
           <p className="mt-2 text-[11px] text-text-dim/80">
             {modes.find((m) => m.value === activeMode)?.hint}
+          </p>
+        </div>
+
+        <div>
+          <label className="block font-mono text-[11px] first-letter:uppercase text-text-dim mb-2">
+            Difficulty
+          </label>
+          <DifficultyChips value={level} onChange={(d) => onChange({ ...settings, difficulty: d })} />
+          <p className="mt-2 text-[11px] text-text-dim/80">
+            {levelHint[level]} Options are {Math.round(lo * 100)}–{Math.round(hi * 100)}% apart.
           </p>
         </div>
 
@@ -511,14 +547,14 @@ function OptionsGrid({
   onFocus: (i: number) => void;
   reduced: boolean;
 }) {
-  const { unit, precision } = question.problem;
+  const { precision } = question.problem;
   return (
     <section aria-label="Answer choices">
       <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-5 gap-3 md:gap-4">
         {question.options.map((opt, i) => (
           <OptionCard
             key={`${question.id}-${i}`}
-            label={formatValue(opt.value, unit, precision)}
+            label={formatValue(opt.value, precision)}
             letter={LETTERS[i]!}
             isCorrect={opt.isCorrect}
             selected={pick === i}
@@ -619,12 +655,13 @@ function RevealPanel({
   question: ApproxQuestion;
   pickedIndex: number;
 }) {
-  const { unit, precision } = question.problem;
+  const { unit, precision, exactValue } = question.problem;
   const pickedOption = pickedIndex >= 0 ? question.options[pickedIndex] : undefined;
   const correct = pickedOption?.isCorrect ?? false;
   const unanswered = pickedIndex < 0;
   const correctLetter =
     LETTERS[question.options.findIndex((o) => o.isCorrect)] ?? LETTERS[0];
+  const exactPrecision = precision + (exactValue < 100 ? 1 : 0);
   return (
     <div>
       <div className="flex items-center justify-between gap-3 flex-wrap">
@@ -636,12 +673,21 @@ function RevealPanel({
         <div className="font-mono text-xs text-text-dim">
           Correct answer: <span className="text-text">{correctLetter}</span>{' '}
           <span className="text-accent tabular-nums">
-            ({formatValue(question.correctValue, unit, precision)})
+            ({withUnit(formatValue(question.correctValue, precision), unit)})
           </span>
         </div>
       </div>
 
-      <div className="mt-4 rounded-lg border border-accent/30 bg-accent/5 p-3 md:p-4">
+      <div className="mt-3 rounded-lg border border-border bg-bg/40 px-3 py-2 font-mono text-xs text-text-dim tabular-nums">
+        Exact ≈ <span className="text-text">{withUnit(formatValue(exactValue, exactPrecision), unit)}</span>
+        <span className="text-text-dim/50"> · </span>
+        nearest option <span className="text-correct">{formatValue(question.correctValue, precision)}</span>
+        <span className="text-text-dim/50"> · </span>
+        options {formatValue(question.step, precision)} apart (
+        {Math.round((question.step / question.correctValue) * 100)}%)
+      </div>
+
+      <div className="mt-3 rounded-lg border border-accent/30 bg-accent/5 p-3 md:p-4">
         <div className="font-mono text-[11px] first-letter:uppercase text-accent mb-1">
           Quick mental logic
         </div>
@@ -656,15 +702,22 @@ function RevealPanel({
           <div
             key={i}
             className={clsx(
-              'rounded-md p-2 border font-mono',
+              'rounded-md p-2 border',
               opt.isCorrect
                 ? 'border-correct/30 bg-correct/5 text-correct'
-                : 'border-border bg-bg/30 text-text-dim',
+                : i === pickedIndex
+                  ? 'border-wrong/40 bg-wrong/5 text-text-dim'
+                  : 'border-border bg-bg/30 text-text-dim',
             )}
           >
-            <span className="font-semibold mr-1">{LETTERS[i]}</span>
-            <span className="tabular-nums mr-2">{formatValue(opt.value, unit, precision)}</span>
-            <span className="opacity-90">— {opt.rationale}</span>
+            <div className="font-mono">
+              <span className="font-semibold mr-1">{LETTERS[i]}</span>
+              <span className="tabular-nums mr-2 text-text">{formatValue(opt.value, precision)}</span>
+              <span className="text-[11px] opacity-80">
+                {opt.isCorrect ? 'closest to exact' : DISTRACTOR_LABEL[opt.distractorKind ?? 'ladder-neighbor']}
+              </span>
+            </div>
+            {!opt.isCorrect && <div className="mt-0.5 leading-snug opacity-90">{opt.rationale}</div>}
           </div>
         ))}
       </div>

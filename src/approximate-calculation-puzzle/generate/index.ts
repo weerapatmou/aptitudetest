@@ -1,54 +1,43 @@
-import type { ApproxProblem, ApproxQuestion, ApproxSettings } from '../types';
+import type { ApproxProblem, ApproxQuestion, ApproxSettings, Difficulty } from '../types';
 import { defaultRng, makeRng } from './rng';
 import type { Rng } from './rng';
 import { buildLadderOptions } from './options';
-import { ALL_GENERATORS, speed } from './archetypes';
+import { GENERATORS_BY_LEVEL, makeCtx } from './archetypes';
 import { generateDistinctSession } from '@/shared/coverage';
 
-const MAX_VIABILITY_ATTEMPTS = 12;
+// Retries use a derived seeded rng, so a seed always replays the same item.
+const MAX_ATTEMPTS = 300;
 
-/**
- * A problem is usable if it has a finite, positive exact value and a clean
- * estimate the ladder can centre on, with the two within a few percent of each
- * other (so the "closest rung" really is the rounded estimate).
- */
-function isLadderViable(problem: ApproxProblem): boolean {
-  const { exactValue, estimateValue } = problem;
-  if (!Number.isFinite(exactValue) || !Number.isFinite(estimateValue)) return false;
-  if (exactValue <= 0 || estimateValue < 1) return false;
-  const rel = Math.abs(exactValue - estimateValue) / Math.max(1, Math.abs(estimateValue));
-  return rel <= 0.25;
-}
+export const DEFAULT_DIFFICULTY: Difficulty = 'medium';
 
-/** Generate a single approximation question. */
-export function generateApproxQuestion(rng: Rng = defaultRng): ApproxQuestion {
-  let problem = rng.pick(ALL_GENERATORS)(rng);
-  for (
-    let attempts = 0;
-    attempts < MAX_VIABILITY_ATTEMPTS && !isLadderViable(problem);
-    attempts++
-  ) {
-    problem = rng.pick(ALL_GENERATORS)(rng);
+/** Generate one approximation question at the given level. */
+export function generateApproxQuestion(
+  difficulty: Difficulty = DEFAULT_DIFFICULTY,
+  rng: Rng = defaultRng,
+): ApproxQuestion {
+  // The archetype is fixed by the outer rng so the level's mix stays even;
+  // retries only redraw the numbers.
+  const gen = rng.pick(GENERATORS_BY_LEVEL[difficulty]);
+  const base = Math.floor(rng.next() * 0x100000000) >>> 0;
+  for (let attempt = 0; attempt < MAX_ATTEMPTS; attempt++) {
+    const r = makeRng((base ^ Math.imul(attempt + 1, 0x9e3779b1)) >>> 0);
+    const problem = gen(makeCtx(r, difficulty));
+    if (!Number.isFinite(problem.exactValue) || problem.exactValue <= 0) continue;
+    const built = buildLadderOptions(problem, r);
+    if (!built) continue;
+    return {
+      id: `${problem.kind}-${Math.floor(r.next() * 1e9).toString(36)}`,
+      difficulty,
+      problem,
+      ...built,
+    };
   }
-  if (!isLadderViable(problem)) {
-    problem = speed(rng); // safe, single-op fallback
-  }
-
-  const { options, correctValue } = buildLadderOptions(problem, rng);
-
-  return {
-    id: `${problem.kind}-${Math.floor(rng.next() * 1e9).toString(36)}`,
-    problem,
-    options,
-    correctValue,
-  };
+  throw new Error(`approx-calc: no valid ${difficulty} item for ${gen.name}`);
 }
 
 /**
  * The structural essence a solver memorizes: the archetype KIND plus the
- * order-of-magnitude bucket of the estimate (so "≈ 500" and "≈ 5000" of the
- * same kind read as different). The continuous messy jitter is excluded — it's
- * what the eye is meant to round through. Used to keep a session free of
+ * order-of-magnitude bucket of the estimate. Used to keep a session free of
  * repeated problem shapes and to steer fresh sessions away from recent ones.
  */
 export function signatureOf(problem: ApproxProblem): string {
@@ -62,9 +51,10 @@ export function signatureOf(problem: ApproxProblem): string {
 /** Pre-generate a full session up-front for determinism. */
 export function generateSession(settings: ApproxSettings, seed?: number): ApproxQuestion[] {
   const rng = seed !== undefined ? makeRng(seed) : defaultRng;
+  const level = settings.difficulty ?? DEFAULT_DIFFICULTY;
   return generateDistinctSession(
     settings.count,
-    () => generateApproxQuestion(rng),
+    () => generateApproxQuestion(level, rng),
     (q) => signatureOf(q.problem),
   );
 }

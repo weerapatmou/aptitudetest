@@ -3,14 +3,11 @@ import { PRINT_C, PRINT_LETTERS, buildPageHtml, openPrintWindow, renderAnswerKey
 
 const C = PRINT_C;
 
-function fmtValue(value: number, unit: string, precision: number): string {
-  const num = value.toLocaleString('en-US', {
+function fmtValue(value: number, precision: number): string {
+  return value.toLocaleString('en-US', {
     minimumFractionDigits: precision,
     maximumFractionDigits: precision,
   });
-  if (unit === '$') return `$${num}`;
-  if (unit === '%') return `${num}%`;
-  return `${num}${unit ? ' ' + unit : ''}`;
 }
 
 function renderQuestion(q: ApproxQuestion, qIdx: number): string {
@@ -19,7 +16,7 @@ function renderQuestion(q: ApproxQuestion, qIdx: number): string {
   const opts = q.options
     .map((opt, i) => {
       const letter = PRINT_LETTERS[i] ?? '?';
-      const val = fmtValue(opt.value, problem.unit, problem.precision);
+      const val = fmtValue(opt.value, problem.precision);
       return (
         `<span style="display:inline-block;margin-right:16px;font-family:monospace;">` +
         `<span style="font-weight:700;">${letter})</span>&nbsp;${val}` +
@@ -31,7 +28,7 @@ function renderQuestion(q: ApproxQuestion, qIdx: number): string {
   return (
     `<div class="question">` +
     `<div class="q-label">Q${qIdx + 1}</div>` +
-    `<div style="font-size:12px;margin-bottom:10px;line-height:1.6;">${problem.prompt}</div>` +
+    `<div style="font-size:12px;margin-bottom:10px;line-height:1.6;">${problem.prompt} <span style="color:${C.textDim};">(answer in ${problem.unit})</span></div>` +
     `<div style="font-size:11px;color:${C.textDim};margin-top:4px;">${opts}</div>` +
     `</div>`
   );

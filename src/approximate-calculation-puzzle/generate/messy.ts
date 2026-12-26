@@ -10,21 +10,23 @@ export function round1(n: number): number {
 }
 
 /**
- * Pick a value near `round` by nudging it off by a small fraction so the solver
- * has to round it back to estimate. e.g. messyNear(rng, 15) -> 14.8 / 15.1;
- * messyNear(rng, 500) -> 495 / 510. Never lands exactly on `round`.
+ * Pick a value near `round`, nudged off it by a relative amount in
+ * [minFrac, maxFrac] (either direction) so the solver has to round it back.
+ * e.g. messyNear(rng, 15) → 14.8 / 15.3; messyNear(rng, 500) → 492 / 511.
+ * Never lands exactly on `round`.
  */
 export function messyNear(
   rng: Rng,
   round: number,
-  opts?: { decimals?: 0 | 1 | 2 },
+  opts?: { decimals?: 0 | 1 | 2; minFrac?: number; maxFrac?: number },
 ): number {
   const decimals = opts?.decimals ?? (round < 100 ? 1 : 0);
-  // Small jitter so the messy value still visibly rounds back to `round`.
-  const frac = rng.range(-0.025, 0.025);
+  const lo = opts?.minFrac ?? 0.004;
+  const hi = opts?.maxFrac ?? 0.025;
+  const frac = rng.range(lo, hi) * (rng.bool() ? 1 : -1);
   const f = Math.pow(10, decimals);
   let v = Math.round(round * (1 + frac) * f) / f;
-  if (v === round) v = round + (rng.bool() ? 1 / f : -1 / f);
+  if (v === round) v = round + (frac >= 0 ? 1 / f : -1 / f);
   return v;
 }
 
@@ -34,4 +36,9 @@ export function fmt(n: number, precision = 0): string {
     minimumFractionDigits: precision,
     maximumFractionDigits: precision,
   });
+}
+
+/** Format with up to `max` decimals, dropping trailing zeros (4.5, 4.75, 12). */
+export function fmtLoose(n: number, max = 2): string {
+  return n.toLocaleString('en-US', { maximumFractionDigits: max });
 }
