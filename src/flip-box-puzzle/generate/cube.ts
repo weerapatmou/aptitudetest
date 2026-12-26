@@ -1,4 +1,5 @@
-import type { Angle, Command, Face, Placement } from '../types';
+import type { Angle, Command, Face, HiddenFace, Placement, Vec3 } from '../types';
+import { COMMANDS } from '../types';
 
 // ---------------------------------------------------------------------------
 // Cube orientation algebra.
@@ -9,7 +10,7 @@ import type { Angle, Command, Face, Placement } from '../types';
 // visible exactly when its world normal is one of +x, +y, +z.
 // ---------------------------------------------------------------------------
 
-export type Vec3 = { x: number; y: number; z: number };
+export type { Vec3 };
 /** Row-major 3×3 matrix. */
 export type Mat3 = [number, number, number, number, number, number, number, number, number];
 
@@ -45,10 +46,16 @@ const ROT_Yn90 = transpose(ROT_Y90);
 const ROT_Zn90 = transpose(ROT_Z90);
 
 /**
- * Each command is a single ±90° rotation about a world axis, matched to the
- * worksheet's directions: "forwards" tips the top toward the viewer (onto a
- * visible front face), "backwards" tips it away (to the hidden back); "flip
- * right" tips the top onto the right face, "flip left" onto the hidden left.
+ * Each command is a single ±90° rotation about a world axis. In the commands'
+ * frame the lower-left visible face (+y) is the cube's FRONT and the
+ * lower-right one (+x) its RIGHT side, so all six read consistently:
+ *  - turn forwards: top tips onto the front; turn backwards: onto the back.
+ *  - flip right: top tips onto the right side; flip left: onto the left side.
+ *  - turn left / right: spin about the vertical axis; the front swings to the
+ *    left side / right side.
+ * (World → screen in iso.ts is a reflection — x lower-right, y lower-left seen
+ * from (1,1,1) — so the "right-handed" names below are about the matrices, not
+ * the screen; the glyph frame in iso.ts accounts for this, see iso.test.ts.)
  */
 export const COMMAND_ROT: Record<Command, Mat3> = {
   'turn-left': ROT_Z90,
@@ -57,6 +64,27 @@ export const COMMAND_ROT: Record<Command, Mat3> = {
   'turn-backwards': ROT_X90,
   'flip-left': ROT_Yn90,
   'flip-right': ROT_Y90,
+};
+
+/** The command that undoes each command. */
+export const INVERSE: Record<Command, Command> = {
+  'turn-left': 'turn-right',
+  'turn-right': 'turn-left',
+  'turn-forwards': 'turn-backwards',
+  'turn-backwards': 'turn-forwards',
+  'flip-left': 'flip-right',
+  'flip-right': 'flip-left',
+};
+
+/** Which world axis each command turns about (vertical, x or y). */
+export type Axis = 'vertical' | 'forward' | 'side';
+export const AXIS: Record<Command, Axis> = {
+  'turn-left': 'vertical',
+  'turn-right': 'vertical',
+  'turn-forwards': 'forward',
+  'turn-backwards': 'forward',
+  'flip-left': 'side',
+  'flip-right': 'side',
 };
 
 /**
@@ -132,18 +160,76 @@ export function glyphUpFor(face: Face, angle: Angle): Vec3 {
   };
 }
 
+/** The faces turned away from the viewer, with the world normal of each. */
+export const HIDDEN_FACES: ReadonlyArray<{ face: HiddenFace; normal: Vec3 }> = [
+  { face: 'bottom', normal: { x: 0, y: 0, z: -1 } },
+  { face: 'back', normal: { x: 0, y: -1, z: 0 } },
+  { face: 'left-side', normal: { x: -1, y: 0, z: 0 } },
+];
+
+/** Lattice-space center of each hidden face on the unit cube [0,1]³. */
+export const HIDDEN_FACE_CENTER: Record<HiddenFace, Vec3> = {
+  bottom: { x: 0.5, y: 0.5, z: 0 },
+  back: { x: 0.5, y: 0, z: 0.5 },
+  'left-side': { x: 0, y: 0.5, z: 0.5 },
+};
+
 /** Resolve an orientation to the mark's placement (visible face + angle, or hidden). */
 export function resolvePlacement(m: Mat3): Placement {
   const normal = round(apply(m, MARK_NORMAL0));
   const up = round(apply(m, MARK_UP0));
   const f = FACES.find((d) => eq(d.normal, normal));
-  if (!f) return { face: null, angle: 0 };
+  if (!f) {
+    const h = HIDDEN_FACES.find((d) => eq(d.normal, normal))!;
+    return { face: null, angle: 0, hidden: h.face, hiddenUp: up };
+  }
   for (const angle of ANGLES) {
     if (eq(glyphUpFor(f.face, angle), up)) return { face: f.face, angle };
   }
   return { face: f.face, angle: 0 };
 }
 
+/** Apply commands from `m0`, returning the placement after each one. */
+export function simulate(m0: Mat3, commands: readonly Command[]): { steps: Placement[]; final: Mat3 } {
+  let m = m0;
+  const steps: Placement[] = [];
+  for (const cmd of commands) {
+    m = applyCommand(m, cmd);
+    steps.push(resolvePlacement(m));
+  }
+  return { steps, final: m };
+}
+
+/** All 24 cube orientations (reached from the identity by the six commands). */
+export const ALL_ORIENTATIONS: readonly Mat3[] = (() => {
+  const seen = new Map<string, Mat3>([[IDENTITY.join(','), IDENTITY]]);
+  const frontier: Mat3[] = [IDENTITY];
+  while (frontier.length) {
+    const m = frontier.pop()!;
+    for (const cmd of COMMANDS) {
+      const n = applyCommand(m, cmd);
+      const k = n.join(',');
+      if (!seen.has(k)) {
+        seen.set(k, n);
+        frontier.push(n);
+      }
+    }
+  }
+  return [...seen.values()];
+})();
+
+/** The 12 orientations that put the mark on a visible face (one per face × angle). */
+export const VISIBLE_STARTS: readonly Mat3[] = ALL_ORIENTATIONS.filter(
+  (m) => resolvePlacement(m).face !== null,
+);
+
+/** An orientation whose mark sits at `p` (visible). */
+export function orientationFor(p: Placement): Mat3 {
+  const m = VISIBLE_STARTS.find((o) => placementKey(resolvePlacement(o)) === placementKey(p));
+  if (!m) throw new Error(`no orientation for ${placementKey(p)}`);
+  return m;
+}
+
 export function placementKey(p: Placement): string {
-  return `${p.face ?? 'hidden'}:${p.angle}`;
+  return p.face ? `${p.face}:${p.angle}` : `hidden:${p.hidden ?? '?'}`;
 }

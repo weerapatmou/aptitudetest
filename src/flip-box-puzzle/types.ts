@@ -37,20 +37,48 @@ export const COMMAND_LABEL: Record<Command, string> = {
 /** The mark glyph variants the generator can choose from (cosmetic only). */
 export type Glyph = 'arrow-cross' | 'arrow' | 'flag' | 'tee' | 'el';
 
-/** One of the three camera-facing faces of the isometric cube (or hidden). */
+/**
+ * One of the three camera-facing faces of the isometric cube. Internal names
+ * follow the screen: 'left' is the lower-left face, 'right' the lower-right.
+ * In the commands' frame the lower-left face is the cube's FRONT ("turn
+ * forwards" tips the top onto it) and the lower-right face is its RIGHT side
+ * ("flip right" tips the top onto it) — see FACE_NAME.
+ */
 export type Face = 'top' | 'right' | 'left';
+/** The three faces turned away from the viewer. */
+export type HiddenFace = 'bottom' | 'back' | 'left-side';
 /** In-plane rotation of the mark on its face, in degrees. */
 export type Angle = 0 | 90 | 180 | 270;
 
-/** Where the mark sits after some rotation: a visible face + its in-plane angle, or hidden. */
-export type Placement = { face: Face | null; angle: Angle };
+export type Vec3 = { x: number; y: number; z: number };
 
-export type DistractorKind = 'correct' | 'same-face-rotated' | 'other-face' | 'off-by-one';
+/**
+ * Where the mark sits after some rotation: a visible face + its in-plane angle,
+ * or hidden (face null). For a hidden mark, `hidden` names the face and
+ * `hiddenUp` is the glyph's world-space up, so the replay can ghost it.
+ */
+export type Placement = { face: Face | null; angle: Angle; hidden?: HiddenFace; hiddenUp?: Vec3 };
+
+/** Face names in the commands' frame (front = lower-left, right = lower-right). */
+export const FACE_NAME: Record<Face, string> = {
+  top: 'top',
+  left: 'front',
+  right: 'right side',
+};
+
+export const HIDDEN_FACE_NAME: Record<HiddenFace, string> = {
+  bottom: 'bottom',
+  back: 'back',
+  'left-side': 'left side',
+};
+
+export type DistractorKind = 'correct' | 'same-face-rotated' | 'other-face' | 'off-by-one' | 'reversed-step';
 
 export const DISTRACTOR_EXPLANATION: Record<Exclude<DistractorKind, 'correct'>, string> = {
-  'same-face-rotated': 'right face, but the mark is rotated the wrong way.',
+  'same-face-rotated': 'right face, but the mark is turned the wrong way.',
   'other-face': 'the mark ends up on a different face.',
-  'off-by-one': 'where you land if you do one turn too many or too few.',
+  'off-by-one': 'where you land with one turn too many, too few, or one step skipped.',
+  'reversed-step': 'where you land if one command is turned the wrong way.',
 };
 
 export type Choice = {

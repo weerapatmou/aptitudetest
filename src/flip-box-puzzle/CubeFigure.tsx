@@ -1,8 +1,11 @@
-import type { Glyph, Placement } from './types';
+import type { Command, Glyph, Placement } from './types';
+import { FACE_FILL } from './palette';
 import {
+  commandArrow,
   CUBE_FACES,
   GLYPH_STROKES,
   HIDDEN_EDGES,
+  hiddenMarkMapper,
   markMapper,
   polygonPath,
   project,
@@ -19,12 +22,10 @@ type Props = {
   ariaLabel?: string;
   /** Mark colour — accent by default; a muted tone for legend/replay frames. */
   markColor?: string;
-};
-
-const FACE_FILL: Record<'top' | 'right' | 'left', string> = {
-  top: 'var(--bg-card-hover, #232733)',
-  right: 'var(--bg-card, #1a1d26)',
-  left: 'var(--bg, #14161d)',
+  /** Draw the tip/turn direction of this command above the cube (legend). */
+  arrow?: Command;
+  /** When the mark is on a hidden face, draw it faintly as if seen through the cube. */
+  showHidden?: boolean;
 };
 
 /** A single isometric cube with an optional oriented mark on a visible face. */
@@ -35,8 +36,18 @@ export function CubeFigure({
   className,
   ariaLabel,
   markColor = 'var(--accent)',
+  arrow,
+  showHidden = false,
 }: Props) {
   const mark = placement.face ? buildMark(glyph, placement.face, placement.angle) : null;
+  const ghost =
+    showHidden && !placement.face && placement.hidden && placement.hiddenUp
+      ? GLYPH_STROKES[glyph].map((stroke) => {
+          const map = hiddenMarkMapper(placement.hidden!, placement.hiddenUp!);
+          return stroke.map(([gx, gy]) => map(gx, gy));
+        })
+      : null;
+  const arrowPath = arrow ? commandArrow(arrow) : null;
   // Vertical axis tick, like the worksheet's dashed centre line.
   const axisTop = project(0.5, 0.5, 1);
 
@@ -63,7 +74,7 @@ export function CubeFigure({
       ))}
 
       {/* dashed vertical axis */}
-      <line
+      {!arrowPath && <line
         x1={axisTop.x}
         y1={axisTop.y}
         x2={axisTop.x}
@@ -72,7 +83,7 @@ export function CubeFigure({
         strokeWidth={1}
         strokeDasharray="3 3"
         opacity={0.7}
-      />
+      />}
 
       {/* three visible faces */}
       {(['left', 'right', 'top'] as const).map((face) => (
@@ -80,11 +91,21 @@ export function CubeFigure({
           key={face}
           d={polygonPath(CUBE_FACES[face])}
           fill={FACE_FILL[face]}
-          stroke="var(--text, #e8eaf0)"
+          fillOpacity={ghost ? 0.55 : 1}
+          stroke="var(--text, #0b1b3f)"
           strokeWidth={1.4}
           strokeLinejoin="round"
         />
       ))}
+
+      {/* mark on a hidden face, drawn dashed over the (then translucent) faces, as if seen through the cube — replay only */}
+      {ghost && (
+        <g stroke={markColor} strokeWidth={1.9} strokeLinecap="round" strokeLinejoin="round" fill="none" strokeDasharray="2.6 1.8" opacity={0.85}>
+          {ghost.map((stroke, i) => (
+            <polyline key={i} points={stroke.map((p) => `${p.x.toFixed(2)},${p.y.toFixed(2)}`).join(' ')} />
+          ))}
+        </g>
+      )}
 
       {/* the mark */}
       {mark && (
@@ -92,6 +113,13 @@ export function CubeFigure({
           {mark.map((stroke, i) => (
             <polyline key={i} points={stroke.map((p) => `${p.x.toFixed(2)},${p.y.toFixed(2)}`).join(' ')} />
           ))}
+        </g>
+      )}
+      {/* command direction */}
+      {arrowPath && (
+        <g stroke="var(--accent-warm, #ea580c)" strokeWidth={1.8} strokeLinecap="round" strokeLinejoin="round" fill="none">
+          <polyline points={arrowPath.line.map((p) => `${p.x.toFixed(2)},${p.y.toFixed(2)}`).join(' ')} />
+          <polyline points={arrowPath.head.map((p) => `${p.x.toFixed(2)},${p.y.toFixed(2)}`).join(' ')} />
         </g>
       )}
     </svg>

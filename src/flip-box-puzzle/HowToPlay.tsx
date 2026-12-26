@@ -55,11 +55,21 @@ export function HowToPlay({ open, onClose }: Props) {
               </p>
               <p>
                 The other five are wrong: the mark sits on the wrong face, or on the right face turned
-                the wrong way — including the spot you'd land on if you do one turn too many or too few.
+                the wrong way — including where you&apos;d land with one turn too many or too few, or
+                one command turned the wrong way. Each face appears on exactly two choices.
               </p>
               <p>
-                Each command is a quarter turn. Use the reference below; on submit you can replay every
-                step to see exactly how the cube moves.
+                Each command is a quarter turn, named from the cube&apos;s point of view: the
+                lower-left face is its <span className="text-text">front</span> and the lower-right
+                face its <span className="text-text">right side</span>. So{' '}
+                <span className="text-text">turn forwards</span> tips the top onto the front,{' '}
+                <span className="text-text">flip right</span> onto the right side, and{' '}
+                <span className="text-text">turn backwards</span> /{' '}
+                <span className="text-text">flip left</span> roll it to the hidden back / left side.
+              </p>
+              <p>
+                On harder questions the mark passes over hidden faces — keep tracking it in your head.
+                On submit you can replay every step, with hidden steps shown through the cube.
               </p>
             </div>
             <div className="mt-5">

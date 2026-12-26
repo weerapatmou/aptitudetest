@@ -1,5 +1,5 @@
-import type { Angle, Face, Glyph } from '../types';
-import { cross, FACE_CENTER, FACES, glyphUpFor, type Vec3 } from './cube';
+import type { Angle, Command, Face, Glyph, HiddenFace } from '../types';
+import { cross, FACE_CENTER, FACES, glyphUpFor, HIDDEN_FACE_CENTER, HIDDEN_FACES, type Vec3 } from './cube';
 
 // 2:1 dimetric isometric projection, matching cube-counting-puzzle/iso.ts.
 export const TW = 24; // tile half-width  (per x or y)
@@ -37,21 +37,86 @@ export const VIEWBOX = '-36 -38 72 74';
 const MARK_SCALE = 0.34;
 
 /**
- * Build a mapper from glyph-local coords (gx → right, gy → up, both in [-1,1])
- * to screen space, oriented for the given face + in-plane angle. Linear in the
+ * Map glyph-local coords (gx → right, gy → up, both in [-1,1]) to screen space
+ * for a face with world `normal`, glyph `up` and lattice `center`. Linear in the
  * lattice, so the parallelogram's foreshortening is handled automatically.
+ *
+ * The glyph's right is normal × up. The world → screen projection here is a
+ * reflection (x → lower-right, y → lower-left viewed from (1,1,1)), and that
+ * flip cancels the left-handed in-plane frame, so on screen every glyph reads
+ * un-mirrored (an "el" reads as L, never J). iso.test.ts checks this on every
+ * face and angle.
  */
-export function markMapper(face: Face, angle: Angle): (gx: number, gy: number) => Pt {
-  const f = FACES.find((d) => d.face === face)!;
-  const up = glyphUpFor(face, angle);
-  const right = cross(f.normal, up); // in-plane, perpendicular to up
-  const C = projVec(FACE_CENTER[face]);
+function mapperFor(center: Vec3, normal: Vec3, up: Vec3): (gx: number, gy: number) => Pt {
+  const right = cross(normal, up);
+  const C = projVec(center);
   const PU = projVec(up);
   const PV = projVec(right);
   return (gx, gy) => ({
     x: C.x + MARK_SCALE * (gx * PV.x + gy * PU.x),
     y: C.y + MARK_SCALE * (gx * PV.y + gy * PU.y),
   });
+}
+
+/** Glyph mapper for a visible face + in-plane angle. */
+export function markMapper(face: Face, angle: Angle): (gx: number, gy: number) => Pt {
+  const f = FACES.find((d) => d.face === face)!;
+  return mapperFor(FACE_CENTER[face], f.normal, glyphUpFor(face, angle));
+}
+
+/**
+ * Glyph mapper for a hidden face, as seen *through* a translucent cube (so it
+ * appears mirrored — exactly how a decal on the far side would look).
+ */
+export function hiddenMarkMapper(face: HiddenFace, up: Vec3): (gx: number, gy: number) => Pt {
+  const f = HIDDEN_FACES.find((d) => d.face === face)!;
+  return mapperFor(HIDDEN_FACE_CENTER[face], f.normal, up);
+}
+
+/**
+ * The tip-direction arrow for a command, drawn just above the top face in
+ * lattice space: tips (forwards/backwards/flips) arc from above the centre
+ * toward the edge the top rolls over; turns sweep around the vertical axis.
+ * Returns the polyline and the two arrowhead barbs.
+ */
+export function commandArrow(cmd: Command): { line: Pt[]; head: Pt[] } {
+  const c = { x: 0.5, y: 0.5, z: 1 };
+  const pts: Vec3[] = [];
+  if (cmd === 'turn-left' || cmd === 'turn-right') {
+    // World +θ runs x → y, which is what turn-left does (right side → front →
+    // left side). Both arcs sweep across the half of the top nearest the viewer
+    // (centred on θ = 45°, the front corner) so their motion reads directly.
+    const dir = cmd === 'turn-left' ? 1 : -1;
+    const start = (cmd === 'turn-left' ? -35 : 125) * (Math.PI / 180);
+    for (let i = 0; i <= 16; i++) {
+      const t = start + dir * (i / 16) * ((160 * Math.PI) / 180);
+      pts.push({ x: c.x + 0.42 * Math.cos(t), y: c.y + 0.42 * Math.sin(t), z: 1.12 });
+    }
+  } else {
+    const d: Record<string, Vec3> = {
+      'turn-forwards': { x: 0, y: 1, z: 0 },
+      'turn-backwards': { x: 0, y: -1, z: 0 },
+      'flip-right': { x: 1, y: 0, z: 0 },
+      'flip-left': { x: -1, y: 0, z: 0 },
+    };
+    const v = d[cmd]!;
+    for (let i = 0; i <= 12; i++) {
+      const t = (i / 12) * (Math.PI / 2);
+      const r = 0.62 * Math.sin(t);
+      pts.push({ x: c.x + v.x * r, y: c.y + v.y * r, z: 1 + 0.55 * Math.cos(t) });
+    }
+  }
+  const line = pts.map(projVec);
+  const tip = line[line.length - 1]!;
+  const prev = line[line.length - 3]!;
+  const ang = Math.atan2(tip.y - prev.y, tip.x - prev.x);
+  const len = 5;
+  const head = [
+    { x: tip.x - len * Math.cos(ang - 0.5), y: tip.y - len * Math.sin(ang - 0.5) },
+    tip,
+    { x: tip.x - len * Math.cos(ang + 0.5), y: tip.y - len * Math.sin(ang + 0.5) },
+  ];
+  return { line, head };
 }
 
 /** The available glyphs the generator can pick from. */

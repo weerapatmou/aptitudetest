@@ -2,7 +2,7 @@ import { useCallback, useMemo, useState } from 'react';
 import { useReducedMotion } from 'framer-motion';
 import clsx from 'clsx';
 import type { Difficulty, DifficultyOrMixed, Puzzle, Settings, SheetResult } from './types';
-import { COMMAND_LABEL, DIFFICULTY_LABEL, DISTRACTOR_EXPLANATION } from './types';
+import { COMMAND_LABEL, DIFFICULTY_LABEL, DISTRACTOR_EXPLANATION, HIDDEN_FACE_NAME } from './types';
 import { DifficultyBadge } from './DifficultyBadge';
 import { CubeFigure } from './CubeFigure';
 import { ChoiceCard } from './ChoiceCard';
@@ -230,9 +230,9 @@ function SetupScreen({
   ];
 
   const difficultyHint: Record<DifficultyOrMixed, string> = {
-    easy: 'Short 3-4 command sequences.',
-    normal: '4-5 command sequences.',
-    hard: '5-7 command sequences — easy to lose track.',
+    easy: '2–3 commands · the mark stays in view the whole way.',
+    normal: '4–5 commands · 2+ axes · the mark passes a hidden face.',
+    hard: '6–7 commands · all 3 axes · the mark is hidden for 2+ steps.',
     mixed: 'Each question independently rolls easy, normal, or hard.',
   };
 
@@ -539,7 +539,9 @@ function RevealPanel({ result }: { result: SheetResult }) {
       </div>
 
       {/* Step-by-step replay */}
-      <div className="font-mono text-[11px] first-letter:uppercase text-text-dim mb-2">Replay</div>
+      <div className="font-mono text-[11px] first-letter:uppercase text-text-dim mb-2">
+        Replay <span className="normal-case text-text-dim/70">· dashed mark = on a hidden face, seen through the cube</span>
+      </div>
       <div className="flex flex-wrap items-center gap-2 mb-4">
         <ReplayCube label="Start" placement={puzzle.initial} glyph={puzzle.glyph} />
         {puzzle.steps.map((step, i) => (
@@ -549,7 +551,13 @@ function RevealPanel({ result }: { result: SheetResult }) {
             </span>
             <span className="text-text-dim/50">→</span>
             <ReplayCube
-              label={i === puzzle.steps.length - 1 ? 'Answer' : `${i + 1}`}
+              label={
+                i === puzzle.steps.length - 1
+                  ? 'Answer'
+                  : step.hidden
+                    ? `${i + 1} · ${HIDDEN_FACE_NAME[step.hidden]}`
+                    : `${i + 1}`
+              }
               placement={step}
               glyph={puzzle.glyph}
               highlight={i === puzzle.steps.length - 1}
@@ -608,9 +616,24 @@ function ReplayCube({
           highlight ? 'border-accent/60' : 'border-border',
         )}
       >
-        <CubeFigure placement={placement} glyph={glyph} className="h-14 w-14" ariaLabel={`Step ${label}`} />
+        <CubeFigure
+          placement={placement}
+          glyph={glyph}
+          className="h-14 w-14"
+          ariaLabel={
+            placement.hidden ? `Step ${label}: mark hidden on the ${HIDDEN_FACE_NAME[placement.hidden]}` : `Step ${label}`
+          }
+          showHidden
+        />
       </div>
-      <span className="font-mono text-[11px] first-letter:uppercase text-text-dim">{label}</span>
+      <span
+        className={clsx(
+          'font-mono text-[11px] first-letter:uppercase',
+          placement.hidden ? 'text-accent-warm' : 'text-text-dim',
+        )}
+      >
+        {label}
+      </span>
     </div>
   );
 }

@@ -39,3 +39,31 @@ describe('mark placement', () => {
     expect(keys.size).toBe(4);
   });
 });
+
+describe('glyph handedness', () => {
+  it('every glyph reads un-mirrored on screen on every visible face and angle', () => {
+    // Screen y grows downward, so an un-mirrored frame (right = +x, up = −y)
+    // has a negative 2D cross product right × up.
+    for (const face of FACES) {
+      for (const angle of ANGLES) {
+        const map = markMapper(face, angle);
+        const o = map(0, 0);
+        const r = map(1, 0);
+        const u = map(0, 1);
+        const cross = (r.x - o.x) * (u.y - o.y) - (r.y - o.y) * (u.x - o.x);
+        expect(cross).toBeLessThan(0);
+      }
+    }
+  });
+
+  it('the "el" foot points to the right of its upright on the top face at angle 0', () => {
+    const map = markMapper('top', 0);
+    // glyph up on top/0 runs toward screen up-right; its right must be clockwise from it on screen.
+    const up = { x: map(0, 1).x - map(0, 0).x, y: map(0, 1).y - map(0, 0).y };
+    const right = { x: map(1, 0).x - map(0, 0).x, y: map(1, 0).y - map(0, 0).y };
+    // Rotating `up` 90° clockwise on screen (y down): (x, y) → (−y, x).
+    const cw = { x: -up.y, y: up.x };
+    expect(Math.sign(cw.x)).toBe(Math.sign(right.x));
+    expect(Math.sign(cw.y)).toBe(Math.sign(right.y));
+  });
+});
