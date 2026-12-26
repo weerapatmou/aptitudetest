@@ -98,8 +98,13 @@ export type SeriesQuestion = {
 
 export type PracticeMode = 'sequential' | 'sheet';
 
+/** Practice (per-item feedback) vs exam (timer, no feedback until submit, formula score). */
+export type ExamMode = 'practice' | 'exam';
+
 export type SeriesSettings = {
   count: number;
+  /** Optional: settings saved before exam mode existed load as practice. (`mode` is the layout.) */
+  examMode?: ExamMode;
   difficulty: Difficulty | 'mixed';
   mode?: PracticeMode; // optional: stored settings predating this field default to 'sequential'
 };

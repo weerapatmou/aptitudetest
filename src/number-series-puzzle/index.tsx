@@ -3,6 +3,7 @@ import { AnimatePresence, motion, useReducedMotion } from 'framer-motion';
 import clsx from 'clsx';
 import type {
   Difficulty,
+  ExamMode,
   PracticeMode,
   SeriesQuestion,
   SeriesSettings,
@@ -24,6 +25,8 @@ import { exportSeriesPdf } from './exportPdf';
 
 import { ResultHeader } from '@/shared/ResultMascot';
 import { reportResult } from '@/shared/progress';
+import { ExamModeToggle, ExamResult, tallyAnswers, type ExamTally } from '@/shared/exam';
+import { EXAM_K, ExamClockChip, ExamNotice, ExamTimeHint, confirmBlanks, examLimitSec } from './exam';
 const LETTERS = ['A', 'B', 'C', 'D'] as const;
 const COUNT_PRESETS = [5, 10, 20, 50] as const;
 
@@ -39,10 +42,12 @@ export function NumberSeriesPuzzle({ difficulty: difficultyProp, onHome }: Props
     count: 10,
     difficulty: difficultyProp ?? 'mixed',
     mode: 'sequential',
+    examMode: 'practice',
   });
 
   // Stored settings predating the `mode` field would be `undefined`; normalize.
   const mode: PracticeMode = settings.mode ?? 'sequential';
+  const examMode: ExamMode = settings.examMode ?? 'practice';
 
   const history = useSignatureHistory('numberSeries:sigHistory', { max: 150 });
   const pickSeed = useCallback(
@@ -67,6 +72,13 @@ export function NumberSeriesPuzzle({ difficulty: difficultyProp, onHome }: Props
   const [sheetSubmitted, setSheetSubmitted] = useState(false);
   const [showHelp, setShowHelp] = useState(false);
   const reduced = useReducedMotion();
+  // Exam mode is fixed per run (always the sheet layout); the clock chip is
+  // keyed by runId so it restarts at 0.
+  const [sheetExamMode, setSheetExamMode] = useState<ExamMode>('practice');
+  const [runId, setRunId] = useState(0);
+  const examStartRef = useRef(0);
+  const [examElapsed, setExamElapsed] = useState(0);
+  const isExam = sheetExamMode === 'exam';
 
   const timerRunning =
     phase === 'answering' ||
@@ -84,7 +96,11 @@ export function NumberSeriesPuzzle({ difficulty: difficultyProp, onHome }: Props
       history.add(generated.map(signatureOf));
       setResults([]);
       resetTimer();
-      if (mode === 'sheet') {
+      setSheetExamMode(examMode);
+      setRunId((n) => n + 1);
+      examStartRef.current = performance.now();
+      setExamElapsed(0);
+      if (mode === 'sheet' || examMode === 'exam') {
         setAnswers({});
         setSheetSubmitted(false);
         setPhase('sheet');
@@ -95,7 +111,7 @@ export function NumberSeriesPuzzle({ difficulty: difficultyProp, onHome }: Props
         setPhase('answering');
       }
     },
-    [settings, mode, resetTimer, seedState, history],
+    [settings, mode, examMode, resetTimer, seedState, history],
   );
 
   // A fresh set of brand-new questions (new random seed each time).
@@ -111,9 +127,32 @@ export function NumberSeriesPuzzle({ difficulty: difficultyProp, onHome }: Props
   const handleSheetPick = useCallback(
     (qIdx: number, optIdx: number) => {
       if (sheetSubmitted) return;
+      if (isExam) {
+        // Exam: tap the same option again to clear it (leave the item blank).
+        setAnswers((prev) => {
+          const next = { ...prev };
+          if (next[qIdx] === optIdx) delete next[qIdx];
+          else next[qIdx] = optIdx;
+          return next;
+        });
+        return;
+      }
       setAnswers((prev) => ({ ...prev, [qIdx]: optIdx }));
     },
-    [sheetSubmitted],
+    [sheetSubmitted, isExam],
+  );
+
+  const examLimit = useMemo(() => examLimitSec(questions), [questions]);
+  const examTally = useMemo<ExamTally | null>(
+    () =>
+      isExam
+        ? tallyAnswers(
+            questions.map((_, i) => answers[i] ?? null),
+            (a, i) => questions[i]!.options[a]!.isCorrect,
+            EXAM_K,
+          )
+        : null,
+    [isExam, questions, answers],
   );
 
   const submitSheet = useCallback(() => {
@@ -127,8 +166,9 @@ export function NumberSeriesPuzzle({ difficulty: difficultyProp, onHome }: Props
     });
     setResults(computed);
     setSheetSubmitted(true);
+    if (isExam) setExamElapsed(Math.min(examLimit, Math.ceil((performance.now() - examStartRef.current) / 1000)));
     reportResult('number-series', computed.filter((r) => r.correct).length, computed.length);
-  }, [questions, answers, sheetSubmitted]);
+  }, [questions, answers, sheetSubmitted, isExam, examLimit]);
 
   const handlePick = useCallback(
     (idx: number) => {
@@ -261,7 +301,16 @@ export function NumberSeriesPuzzle({ difficulty: difficultyProp, onHome }: Props
                 )}
               </div>
             )}
-            {showTimer && (
+            {phase === 'sheet' && isExam && (
+              <ExamClockChip
+                key={runId}
+                limitSec={examLimit}
+                running={!sheetSubmitted}
+                onExpire={submitSheet}
+                finalSec={examElapsed}
+              />
+            )}
+            {showTimer && !(phase === 'sheet' && isExam) && (
               <div className="hidden sm:flex items-center gap-1.5 px-2.5 py-1.5 rounded-md border border-border bg-bg-card">
                 <span className="text-text-dim/70">T</span>
                 <span className="text-text tabular-nums">{formatDuration(elapsed)}</span>
@@ -350,6 +399,7 @@ export function NumberSeriesPuzzle({ difficulty: difficultyProp, onHome }: Props
             submitted={sheetSubmitted}
             seed={seed}
             reduced={!!reduced}
+            exam={isExam ? { limitSec: examLimit, tally: examTally!, elapsedSec: examElapsed } : null}
             onPick={handleSheetPick}
             onSubmit={submitSheet}
             onEndSession={backToSetup}
@@ -360,8 +410,9 @@ export function NumberSeriesPuzzle({ difficulty: difficultyProp, onHome }: Props
         {phase === 'summary' && (
           <SummaryScreen
             results={results}
-            elapsedMs={elapsed}
+            elapsedMs={isExam ? examElapsed * 1000 : elapsed}
             seed={seed}
+            exam={isExam ? { tally: examTally!, elapsedSec: examElapsed } : null}
             onReplay={replaySet}
             onAgain={() => {
               setPhase('setup');
@@ -407,6 +458,7 @@ function SetupScreen({
     },
   ];
   const activeMode: PracticeMode = settings.mode ?? 'sequential';
+  const activeExam: ExamMode = settings.examMode ?? 'practice';
 
   return (
     <div className="max-w-xl mx-auto rounded-2xl border border-border bg-bg-card p-6 md:p-8">
@@ -419,8 +471,20 @@ function SetupScreen({
 
       <div className="space-y-5">
         <div>
+          <label className="block font-mono text-[11px] text-text-dim mb-2">โหมด · Mode</label>
+          <ExamModeToggle value={activeExam} onChange={(m) => onChange({ ...settings, examMode: m })} />
+          {activeExam === 'exam' && (
+            <>
+              <ExamTimeHint difficulty={settings.difficulty} count={settings.count} />
+              <p className="mt-1 text-[11px] text-text-dim/80">ทุกข้ออยู่ในหน้าเดียว ตอบข้อไหนก่อนก็ได้ (all questions on one sheet)</p>
+            </>
+          )}
+        </div>
+
+        {activeExam === 'practice' && (
+        <div>
           <label className="block font-mono text-[11px] first-letter:uppercase text-text-dim mb-2">
-            Mode
+            Layout
           </label>
           <div className="flex flex-wrap gap-1.5 rounded-xl border border-border bg-bg p-1.5">
             {modes.map((m) => {
@@ -445,6 +509,7 @@ function SetupScreen({
             {modes.find((m) => m.value === activeMode)?.hint}
           </p>
         </div>
+        )}
 
         <div>
           <label className="block font-mono text-[11px] first-letter:uppercase text-text-dim mb-2">
@@ -753,6 +818,7 @@ function SheetScreen({
   submitted,
   seed,
   reduced,
+  exam,
   onPick,
   onSubmit,
   onEndSession,
@@ -763,6 +829,8 @@ function SheetScreen({
   submitted: boolean;
   seed: number;
   reduced: boolean;
+  /** Exam mode: time limit and, after submit, the tally. null = practice. */
+  exam: { limitSec: number; tally: ExamTally; elapsedSec: number } | null;
   onPick: (qIdx: number, optIdx: number) => void;
   onSubmit: () => void;
   onEndSession: () => void;
@@ -783,6 +851,12 @@ function SheetScreen({
       <div className="mb-6 font-mono text-[11px] first-letter:uppercase text-text-dim/70">
         Seed <span className="text-text-dim">#{seed}</span>
       </div>
+      {exam && !submitted && <ExamNotice limitSec={exam.limitSec} />}
+      {exam && submitted && (
+        <div className="mb-8">
+          <ExamResult tally={exam.tally} elapsedSec={exam.elapsedSec} />
+        </div>
+      )}
       <div className="flex flex-col gap-10 pb-28">
         {questions.map((q, i) => {
           const picked = answers[i];
@@ -865,10 +939,13 @@ function SheetScreen({
                 <span className="text-text-dim/60">/{total}</span>
               </div>
               <button
-                onClick={onSubmit}
+                onClick={() => {
+                  if (exam && !confirmBlanks(total - answeredCount)) return;
+                  onSubmit();
+                }}
                 className="px-4 py-2 rounded-lg font-mono first-letter:uppercase text-xs bg-accent text-bg transition shrink-0"
               >
-                Submit
+                {exam ? 'ส่งคำตอบ' : 'Submit'}
               </button>
             </>
           )}
@@ -882,12 +959,14 @@ function SummaryScreen({
   results,
   elapsedMs,
   seed,
+  exam,
   onReplay,
   onAgain,
 }: {
   results: SessionResult[];
   elapsedMs: number;
   seed: number;
+  exam: { tally: ExamTally; elapsedSec: number } | null;
   onReplay: () => void;
   onAgain: () => void;
 }) {
@@ -916,6 +995,12 @@ function SummaryScreen({
       <p className="text-text-dim text-sm mb-6">
         You answered {correct} of {total} correctly in {formatDuration(elapsedMs)}.
       </p>
+
+      {exam && (
+        <div className="mb-5">
+          <ExamResult tally={exam.tally} elapsedSec={exam.elapsedSec} />
+        </div>
+      )}
 
       <div className="rounded-xl border border-accent/30 bg-accent/5 p-4 mb-5">
         <div className="font-mono text-[11px] first-letter:uppercase text-accent mb-2">
