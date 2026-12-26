@@ -1,11 +1,12 @@
 import type { SeriesQuestion } from './types';
+import { fmtNum } from './types';
 import { PRINT_C, PRINT_LETTERS, buildPageHtml, openPrintWindow, renderAnswerKey } from '../shared/exportPdf';
 
 const C = PRINT_C;
 
 function renderQuestion(q: SeriesQuestion, qIdx: number): string {
   const terms = q.visibleTerms
-    .map((t) => (t === null ? '<span style="color:#0891b2;font-weight:700">___</span>' : String(t)))
+    .map((t) => (t === null ? '<span style="color:#0891b2;font-weight:700">___</span>' : fmtNum(t)))
     .join('&nbsp;&nbsp;,&nbsp;&nbsp;');
 
   const opts = q.options
@@ -13,7 +14,7 @@ function renderQuestion(q: SeriesQuestion, qIdx: number): string {
       const letter = PRINT_LETTERS[i] ?? '?';
       return (
         `<span style="display:inline-block;margin-right:16px;font-family:monospace;">` +
-        `<span style="font-weight:700;">${letter})</span>&nbsp;${opt.value}` +
+        `<span style="font-weight:700;">${letter})</span>&nbsp;${fmtNum(opt.value)}` +
         `</span>`
       );
     })

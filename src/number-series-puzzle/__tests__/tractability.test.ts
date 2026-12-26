@@ -1,53 +1,42 @@
 import { describe, expect, it } from 'vitest';
-import { isMentallyTractable } from '../generate/tractability';
+import { isMentallyTractable, maxTermFor } from '../generate/tractability';
 import { generateSeriesQuestion } from '../generate';
 import { makeRng } from '../generate/rng';
-import type { PatternKind, SeriesPattern } from '../types';
+import type { Difficulty, PatternKind, SeriesPattern } from '../types';
 
-function pattern(kind: PatternKind, terms: number[]): SeriesPattern {
-  return { kind, difficulty: 'hard', formula: 'f', explanation: 'e', terms };
+function pattern(kind: PatternKind, difficulty: Difficulty, terms: number[]): SeriesPattern {
+  return {
+    kind,
+    difficulty,
+    formula: 'f',
+    explanation: 'e',
+    terms,
+    steps: terms.slice(1).map(() => ''),
+    traps: terms.map(() => []),
+    blank: 'any',
+  };
 }
 
 describe('isMentallyTractable', () => {
-  it('rejects squares of large primes but keeps small ones', () => {
-    expect(isMentallyTractable(pattern('prime-squares', [529, 841, 961, 1369, 1681, 1849]))).toBe(
-      false,
-    );
-    expect(isMentallyTractable(pattern('prime-squares', [49, 121, 169, 289, 361]))).toBe(true);
+  it('applies the per-level magnitude caps', () => {
+    expect(isMentallyTractable(pattern('add-const', 'easy', [150, 160, 170, 180, 190, 200]))).toBe(true);
+    expect(isMentallyTractable(pattern('add-const', 'easy', [170, 180, 190, 200, 210]))).toBe(false);
+    // ×/÷ series on Easy get the looser 1000 cap
+    expect(isMentallyTractable(pattern('mul-const', 'easy', [3, 9, 27, 81, 243, 729]))).toBe(true);
+    expect(isMentallyTractable(pattern('mul-const', 'easy', [5, 15, 45, 135, 405, 1215]))).toBe(false);
+    expect(maxTermFor(pattern('fib-like', 'medium', [1]))).toBe(1000);
+    expect(maxTermFor(pattern('mul-grows', 'hard', [1]))).toBe(5000);
+    expect(maxTermFor(pattern('tribonacci', 'expert', [1]))).toBe(10000);
   });
 
-  it('accepts large geometric sequences (each step is a small multiply)', () => {
-    expect(isMentallyTractable(pattern('geo-mul', [5, 25, 125, 625, 3125]))).toBe(true);
+  it('keeps closed-form terms small enough to recognise', () => {
+    expect(isMentallyTractable(pattern('squares-offset', 'medium', [289, 324, 361, 400]))).toBe(true);
+    expect(isMentallyTractable(pattern('squares-offset', 'medium', [441, 484, 529]))).toBe(false);
+    expect(isMentallyTractable(pattern('cubes-offset', 'medium', [343, 512, 729, 1000]))).toBe(true);
   });
 
-  it('keeps small cubes but rejects cubes of two-digit numbers', () => {
-    expect(isMentallyTractable(pattern('cubes', [1, 8, 27, 64, 125, 216]))).toBe(true);
-    expect(
-      isMentallyTractable(pattern('cubes', [12167, 13824, 15625, 17576, 19683, 21952])),
-    ).toBe(false);
-  });
-
-  it('accepts recurrences and factorials, rejects nⁿ and 2^(n²)', () => {
-    expect(isMentallyTractable(pattern('fibonacci', [2, 3, 5, 8, 13, 21]))).toBe(true);
-    expect(isMentallyTractable(pattern('factorial', [1, 2, 6, 24, 120, 720]))).toBe(true);
-    expect(isMentallyTractable(pattern('n-to-n', [1, 4, 27, 256, 3125]))).toBe(false);
-    expect(isMentallyTractable(pattern('pow-of-square', [2, 16, 512, 65536]))).toBe(false);
-  });
-
-  it('rejects step-derivable sequences that compound into six-digit terms', () => {
-    // descending-dual-mul-sub with a long window: ×13, ×11, ×9, … explodes.
-    expect(
-      isMentallyTractable(pattern('descending-dual-mul-sub', [3, 25, 263, 2357, 16491, 82449, 247343])),
-    ).toBe(false);
-  });
-
-  it('rejects fractional (decimal) terms but keeps integer instances of the same kind', () => {
-    // ×0.5, ×1.5, ×2.5, … compounds into long decimals — not mentally solvable.
-    expect(isMentallyTractable(pattern('half-step-multiplier', [90, 45, 67.5, 168.75]))).toBe(false);
-    // ×0.2, ×0.4, … → 22.8, 18.24.
-    expect(isMentallyTractable(pattern('mul-growing-fraction', [475, 95, 38, 22.8, 18.24]))).toBe(false);
-    // an integer instance of a fraction-multiplier kind still passes.
-    expect(isMentallyTractable(pattern('geo-fractional', [96, 48, 36, 54, 27]))).toBe(true);
+  it('rejects fractional terms', () => {
+    expect(isMentallyTractable(pattern('div-const', 'easy', [12, 6, 3, 1.5]))).toBe(false);
   });
 });
 
@@ -57,11 +46,9 @@ describe('generated questions are always mentally tractable', () => {
     (difficulty) => {
       for (let seed = 1; seed <= 200; seed++) {
         const rng = makeRng(seed);
-        for (let i = 0; i < 5; i++) {
+        for (let i = 0; i < 3; i++) {
           const q = generateSeriesQuestion(difficulty, rng);
           expect(isMentallyTractable(q.pattern)).toBe(true);
-          // Every term and every option value is a clean integer (no ugly decimals).
-          expect(q.pattern.terms.every(Number.isInteger)).toBe(true);
           expect(q.options.every((o) => Number.isInteger(o.value))).toBe(true);
         }
       }

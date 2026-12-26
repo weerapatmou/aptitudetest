@@ -1,5 +1,6 @@
 import clsx from 'clsx';
 import type { SeriesQuestion } from './types';
+import { fmtNum } from './types';
 import { DifficultyBadge } from './DifficultyBadge';
 
 type Props = {
@@ -31,7 +32,7 @@ export function QuestionCard({ question, questionNumber, totalQuestions, hideDif
             <div key={i} className="flex items-center gap-2 md:gap-3">
               <div
                 role="listitem"
-                aria-label={isBlank ? 'missing term' : `term ${i + 1}: ${term}`}
+                aria-label={isBlank ? 'missing term' : `term ${i + 1}: ${fmtNum(term)}`}
                 className={clsx(
                   'min-w-[3rem] md:min-w-[3.5rem] h-12 md:h-14 rounded-lg border px-3 flex items-center justify-center font-mono tabular-nums text-lg md:text-xl',
                   isBlank
@@ -39,7 +40,7 @@ export function QuestionCard({ question, questionNumber, totalQuestions, hideDif
                     : 'border-border bg-bg/40 text-text',
                 )}
               >
-                {isBlank ? '?' : term}
+                {isBlank ? '?' : fmtNum(term)}
               </div>
               {!isLast && <span className="text-text-dim/50 font-mono">,</span>}
             </div>

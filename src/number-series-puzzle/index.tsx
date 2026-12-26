@@ -8,7 +8,9 @@ import type {
   SeriesSettings,
   SessionResult,
 } from './types';
-import { DIFFICULTY_LABEL } from './types';
+import { DIFFICULTY_LABEL, fmtNum } from './types';
+import type { DistractorKind } from './types';
+import { WorkedSteps } from './WorkedSteps';
 import { DifficultyBadge } from './DifficultyBadge';
 import { QuestionCard } from './QuestionCard';
 import { HowToPlay } from './HowToPlay';
@@ -619,7 +621,7 @@ function OptionCard({
       animate={{ opacity: 1, y: 0 }}
       transition={reduced ? { duration: 0 } : { delay: index * 0.05, duration: 0.2 }}
       whileTap={revealed || reduced ? undefined : { scale: 0.98 }}
-      aria-label={`Option ${letter}: ${value}`}
+      aria-label={`Option ${letter}: ${fmtNum(value)}`}
       className={clsx(
         'relative rounded-2xl border bg-bg-card p-5 md:p-6 transition-colors text-text card-focus-ring',
         !revealed && 'hover:bg-bg-card-hover hover:border-border-strong',
@@ -647,7 +649,7 @@ function OptionCard({
         </div>
       )}
       <div className="flex items-center justify-center mt-3 font-mono tabular-nums text-2xl md:text-3xl">
-        {value}
+        {fmtNum(value)}
       </div>
     </motion.button>
   );
@@ -681,7 +683,7 @@ function RevealPanel({
         </div>
         <div className="font-mono text-xs text-text-dim">
           Correct answer: <span className="text-text">{correctLetter}</span>{' '}
-          <span className="text-accent tabular-nums">({question.correctValue})</span>
+          <span className="text-accent tabular-nums">({fmtNum(question.correctValue)})</span>
         </div>
       </div>
 
@@ -690,9 +692,13 @@ function RevealPanel({
           Rule
         </div>
         <div className="font-mono text-sm text-text mb-2">{question.pattern.formula}</div>
-        <div className="text-sm text-text-dim leading-relaxed">
+        <div className="text-sm text-text-dim leading-relaxed mb-3">
           {question.pattern.explanation}
         </div>
+        <div className="font-mono text-[11px] first-letter:uppercase text-text-dim mb-1.5">
+          Worked on this series
+        </div>
+        <WorkedSteps question={question} />
       </div>
 
       <div className="mt-4 grid grid-cols-1 sm:grid-cols-2 gap-2 text-xs">
@@ -700,21 +706,43 @@ function RevealPanel({
           <div
             key={i}
             className={clsx(
-              'rounded-md p-2 border font-mono',
+              'rounded-md p-2 border',
               opt.isCorrect
                 ? 'border-correct/30 bg-correct/5 text-correct'
-                : 'border-border bg-bg/30 text-text-dim',
+                : i === pickedIndex
+                  ? 'border-wrong/40 bg-wrong/5 text-text-dim'
+                  : 'border-border bg-bg/30 text-text-dim',
             )}
           >
-            <span className="font-semibold mr-1">{LETTERS[i]}</span>
-            <span className="tabular-nums mr-2">{opt.value}</span>
-            <span className="opacity-90">— {opt.rationale}</span>
+            <div className="font-mono">
+              <span className="font-semibold mr-1">{LETTERS[i]}</span>
+              <span className="tabular-nums mr-2 text-text">{fmtNum(opt.value)}</span>
+              <span className="text-[11px] opacity-80">
+                {opt.isCorrect ? 'correct' : DISTRACTOR_LABEL[opt.distractorKind ?? 'arithmetic-slip']}
+              </span>
+            </div>
+            <div className="mt-0.5 leading-snug opacity-90">
+              {opt.isCorrect ? 'Follows the rule above.' : opt.rationale}
+            </div>
           </div>
         ))}
       </div>
     </div>
   );
 }
+
+/** Short tag for the mistake each wrong option models. */
+const DISTRACTOR_LABEL: Record<DistractorKind, string> = {
+  'kept-step': 'repeated the last step',
+  'step-ahead': 'jumped a step ahead',
+  'wrong-op': 'wrong operation',
+  'missed-layer': 'missed a layer',
+  'wrong-lane': 'wrong lane',
+  'plausible-ap': 'constant-gap guess',
+  'plausible-gp': 'constant-ratio guess',
+  'wrong-offset': 'wrong offset',
+  'arithmetic-slip': 'arithmetic slip',
+};
 
 function SheetScreen({
   questions,

@@ -1,548 +1,296 @@
-import type { SeriesPattern } from '../../types';
-import type { PatternGenerator } from './easy';
-import { roundDec } from './easy';
+// Medium — one extra layer on top of a single operation.
+import {
+  type Op,
+  type PatternGenerator,
+  diffs,
+  emptyTraps,
+  laneInfo,
+  mergeTraps,
+  n,
+  opLabel,
+  pattern,
+  runOps,
+  signed,
+  stepTraps,
+  surfaceTraps,
+} from './helpers';
 
-// M1: Δ increases by 1 each step (a(n+1) = a(n) + n)
-const arithGapGrows: PatternGenerator = (rng, length) => {
-  const start = rng.int(1, 15);
-  const startGap = rng.int(1, 4);
-  const terms: number[] = [start];
-  let gap = startGap;
+const surface = (terms: number[]) => {
+  const out = emptyTraps(terms.length);
+  for (let i = 1; i < terms.length; i++) out[i]!.push(...surfaceTraps(terms, i));
+  return out;
+};
+
+// M1: the gap grows by a constant (constant 2nd difference)
+export const gapGrows: PatternGenerator = (rng, length) => {
+  const g0 = rng.int(1, 9);
+  const d = rng.int(1, 5);
+  const start = rng.int(1, 31);
+  const ops: Op[] = Array.from({ length }, (_, i) => ({ mul: 1, add: g0 + i * d }));
+  const terms = runOps(start, ops.slice(0, length - 1));
+  const gaps = diffs(terms);
+  const custom = emptyTraps(length);
   for (let i = 1; i < length; i++) {
-    terms.push(terms[i - 1]! + gap);
-    gap += 1;
+    custom[i]!.push({
+      value: terms[i - 1]! + ops[i - 1]!.add + 1,
+      kind: 'arithmetic-slip',
+      label: `Grew the gap by ${d + 1} instead of ${d}.`,
+    });
   }
-  return {
-    kind: 'arith-gap-grows',
-    difficulty: 'medium',
-    formula: `gap grows by 1 each step (starting at +${startGap})`,
-    explanation: `The gap between consecutive terms grows by 1 each step: +${startGap}, +${startGap + 1}, +${startGap + 2}, …`,
+  return pattern('gap-grows', 'medium', {
+    formula: `gap grows by ${d}: ${signed(g0)}, ${signed(g0 + d)}, ${signed(g0 + 2 * d)}, …`,
+    explanation: `The difference between terms grows by ${d} each step.`,
     terms,
-  };
-};
-
-// M3: ratio grows by 1 (×2, ×3, ×4, …) — produces factorial-like
-const geoFactorGrows: PatternGenerator = (_rng, length) => {
-  const terms: number[] = [1];
-  let f = 2;
-  for (let i = 1; i < length; i++) {
-    terms.push(terms[i - 1]! * f);
-    f += 1;
-  }
-  return {
-    kind: 'geo-factor-grows',
-    difficulty: 'medium',
-    formula: `aₙ₊₁ = aₙ · n`,
-    explanation: `Each factor grows by 1: ×2, ×3, ×4, ×5, … (these are factorials).`,
-    terms,
-  };
-};
-
-// M4: add successive odd numbers (1, 3, 5, 7, 9, …)
-export const oddStepAdd: PatternGenerator = (rng, length) => {
-  const start = rng.int(1, 20);
-  const terms: number[] = [start];
-  let odd = 1;
-  for (let i = 1; i < length; i++) {
-    terms.push(terms[i - 1]! + odd);
-    odd += 2;
-  }
-  return {
-    kind: 'odd-step-add',
-    difficulty: 'medium',
-    formula: `aₙ₊₁ = aₙ + (2n − 1)`,
-    explanation: `Add successive odd numbers: +1, +3, +5, +7, +9, …`,
-    terms,
-  };
-};
-
-// M5: second difference is a constant (quadratic with step 2k)
-const secondDiffConst: PatternGenerator = (rng, length) => {
-  const start = rng.int(1, 8);
-  const startGap = rng.int(2, 5);
-  const secondDiff = rng.pick([2, 3, 4] as const);
-  const terms: number[] = [start];
-  let gap = startGap;
-  for (let i = 1; i < length; i++) {
-    terms.push(terms[i - 1]! + gap);
-    gap += secondDiff;
-  }
-  return {
-    kind: 'second-diff-const',
-    difficulty: 'medium',
-    formula: `Δ² = ${secondDiff}`,
-    explanation: `The differences between terms themselves grow by ${secondDiff} each step.`,
-    terms,
-  };
-};
-
-// M6: squares
-const squares: PatternGenerator = (rng, length) => {
-  const startN = rng.int(1, 4);
-  const terms = Array.from({ length }, (_, i) => (startN + i) ** 2);
-  return {
-    kind: 'squares',
-    difficulty: 'medium',
-    formula: `aₙ = (n + ${startN - 1})²`,
-    explanation: `Square numbers starting from ${startN}²: ${terms.slice(0, 3).join(', ')}, …`,
-    terms,
-  };
-};
-
-// M7: cubes
-const cubes: PatternGenerator = (rng, length) => {
-  const startN = rng.int(1, 3);
-  const maxLen = Math.min(length, 6);
-  const terms = Array.from({ length: maxLen }, (_, i) => (startN + i) ** 3);
-  while (terms.length < length) terms.push((startN + terms.length) ** 3);
-  return {
-    kind: 'cubes',
-    difficulty: 'medium',
-    formula: `aₙ = n³`,
-    explanation: `Cube numbers starting from ${startN}³: ${terms.slice(0, 3).join(', ')}, …`,
-    terms,
-  };
-};
-
-// M8: squares ± constant offset
-const squaresOffset: PatternGenerator = (rng, length) => {
-  const c = rng.int(1, 5) * (rng.bool() ? 1 : -1);
-  const startN = rng.int(1, 4);
-  const terms = Array.from({ length }, (_, i) => (startN + i) ** 2 + c);
-  return {
-    kind: 'squares-offset',
-    difficulty: 'medium',
-    formula: `aₙ = n² ${c >= 0 ? '+' : '−'} ${Math.abs(c)}`,
-    explanation: `Each term is n squared ${c >= 0 ? 'plus' : 'minus'} ${Math.abs(c)} (starting at n = ${startN}).`,
-    terms,
-  };
-};
-
-// M9: Fibonacci-like
-export const fibonacci: PatternGenerator = (rng, length) => {
-  const a = rng.int(1, 4);
-  const b = rng.int(1, 5);
-  const terms: number[] = [a, b];
-  for (let i = 2; i < length; i++) terms.push(terms[i - 1]! + terms[i - 2]!);
-  return {
-    kind: 'fibonacci',
-    difficulty: 'medium',
-    formula: `aₙ = aₙ₋₁ + aₙ₋₂`,
-    explanation: `Each term is the sum of the previous two (Fibonacci-style, seeded with ${a} and ${b}).`,
-    terms,
-  };
-};
-
-// M10: triangular numbers
-export const triangular: PatternGenerator = (rng, length) => {
-  const startN = rng.int(1, 4);
-  const terms = Array.from({ length }, (_, i) => {
-    const n = startN + i;
-    return (n * (n + 1)) / 2;
+    steps: gaps.map(signed),
+    layer2: { label: 'gap change', steps: gaps.slice(1).map(() => `+${d}`) },
+    traps: mergeTraps(stepTraps(terms, ops), surface(terms), custom),
   });
-  return {
-    kind: 'triangular',
-    difficulty: 'medium',
-    formula: `aₙ = n(n+1)/2`,
-    explanation: `Triangular numbers: 1, 1+2, 1+2+3, 1+2+3+4, … (starting at n = ${startN}).`,
-    terms,
-  };
 };
 
-// M11: aₙ₊₁ = c·aₙ + d
-const linearRecurrence: PatternGenerator = (rng, length) => {
-  const c = rng.pick([2, 3] as const);
-  const d = rng.int(1, 4);
-  const a0 = rng.int(1, 3);
-  const terms: number[] = [a0];
-  for (let i = 1; i < length; i++) terms.push(c * terms[i - 1]! + d);
-  return {
-    kind: 'linear-recurrence',
-    difficulty: 'medium',
-    formula: `aₙ₊₁ = ${c}·aₙ + ${d}`,
-    explanation: `Each term is ${c === 2 ? 'double' : 'triple'} the previous term plus ${d}.`,
-    terms,
-  };
-};
-
-// M12: alternating two operations (+k, ×m, +k, ×m, …)
-const alternatingOps: PatternGenerator = (rng, length) => {
-  const k = rng.int(2, 6);
-  const m = rng.pick([2, 3] as const);
-  const start = rng.int(1, 5);
-  const terms: number[] = [start];
+// M2: the gap doubles
+export const gapDoubles: PatternGenerator = (rng, length) => {
+  const g0 = rng.int(1, 6);
+  const start = rng.int(1, 31);
+  const ops: Op[] = Array.from({ length }, (_, i) => ({ mul: 1, add: g0 * 2 ** i }));
+  const terms = runOps(start, ops.slice(0, length - 1));
+  const gaps = diffs(terms);
+  const custom = emptyTraps(length);
   for (let i = 1; i < length; i++) {
-    if (i % 2 === 1) terms.push(terms[i - 1]! + k);
-    else terms.push(terms[i - 1]! * m);
+    custom[i]!.push({
+      value: terms[i - 1]! + ops[i - 1]!.add * 1.5,
+      kind: 'wrong-op',
+      label: `Grew the gap by half again (×1.5) instead of doubling it.`,
+    });
   }
-  return {
-    kind: 'alternating-ops',
-    difficulty: 'medium',
-    formula: `alternate: +${k}, ×${m}, +${k}, ×${m}, …`,
-    explanation: `The operation alternates: add ${k}, then multiply by ${m}, then add ${k}, then multiply by ${m}…`,
+  return pattern('gap-doubles', 'medium', {
+    formula: `gap doubles: ${signed(g0)}, ${signed(2 * g0)}, ${signed(4 * g0)}, …`,
+    explanation: 'The difference between terms doubles each step.',
     terms,
-  };
+    steps: gaps.map(signed),
+    layer2: { label: 'gap change', steps: gaps.slice(1).map(() => '×2') },
+    traps: mergeTraps(stepTraps(terms, ops), surface(terms), custom),
+  });
 };
 
-// M13: two interleaved sequences (odd positions one rule, even positions another)
-const interleaved2: PatternGenerator = (rng, length) => {
-  const a0 = rng.int(1, 6);
-  const aStep = rng.int(2, 5);
-  const b0 = rng.int(5, 15);
-  const bStep = rng.int(3, 8);
-  const terms: number[] = [];
-  let aVal = a0;
-  let bVal = b0;
-  for (let i = 0; i < length; i++) {
-    if (i % 2 === 0) {
-      terms.push(aVal);
-      aVal += aStep;
-    } else {
-      terms.push(bVal);
-      bVal += bStep;
+// M3: squares ± c
+export const squaresOffset: PatternGenerator = (rng, length) => {
+  const k0 = rng.int(1, 22 - length);
+  const c = rng.pick([-4, -3, -2, -1, 0, 1, 2, 3, 4, 5, 6] as const);
+  const ks = Array.from({ length }, (_, i) => k0 + i);
+  const terms = ks.map((k) => k * k + c);
+  const gaps = diffs(terms);
+  const cTxt = c === 0 ? '' : ` ${c > 0 ? '+' : '−'} ${Math.abs(c)}`;
+  const custom = emptyTraps(length);
+  for (let i = 1; i < length; i++) {
+    const k = ks[i]!;
+    const t = custom[i]!;
+    if (c !== 0) {
+      t.push({ value: k * k, kind: 'wrong-offset', label: `Used ${k}² = ${k * k} but forgot the ${signed(c)}.` });
+      t.push({ value: k * k - c, kind: 'wrong-offset', label: `Used ${k}² but flipped the offset (${signed(-c)}).` });
+    }
+    t.push({
+      value: k * (k + 1) + c,
+      kind: 'wrong-op',
+      label: `Used ${k}×${k + 1} instead of ${k}².`,
+    });
+    t.push({
+      value: (k - 1) * (k + 1) + c,
+      kind: 'wrong-op',
+      label: `Used ${k - 1}×${k + 1} instead of ${k}².`,
+    });
+  }
+  return pattern('squares-offset', 'medium', {
+    formula: `k²${cTxt}, k = ${k0}, ${k0 + 1}, ${k0 + 2}, …`,
+    explanation:
+      c === 0
+        ? `Square numbers: ${k0}², ${k0 + 1}², ${k0 + 2}², … (the gaps grow by 2).`
+        : `Square numbers ${c > 0 ? 'plus' : 'minus'} ${Math.abs(c)}: ${k0}²${cTxt}, ${k0 + 1}²${cTxt}, … (the gaps grow by 2).`,
+    terms,
+    steps: gaps.map(signed),
+    stepNotes: ks.slice(1).map((k) => `→ ${k}²${cTxt}`),
+    layer2: { label: 'gap change', steps: gaps.slice(1).map(() => '+2') },
+    traps: mergeTraps(surface(terms), custom),
+  });
+};
+
+// M4: cubes ± c
+export const cubesOffset: PatternGenerator = (rng, length) => {
+  const k0 = rng.int(1, 12 - length);
+  const c = rng.pick([-2, -1, 0, 1, 2, 3] as const);
+  const ks = Array.from({ length }, (_, i) => k0 + i);
+  const terms = ks.map((k) => k ** 3 + c);
+  const gaps = diffs(terms);
+  const cTxt = c === 0 ? '' : ` ${c > 0 ? '+' : '−'} ${Math.abs(c)}`;
+  const custom = emptyTraps(length);
+  for (let i = 1; i < length; i++) {
+    const k = ks[i]!;
+    const t = custom[i]!;
+    if (c !== 0) {
+      t.push({ value: k ** 3, kind: 'wrong-offset', label: `Used ${k}³ = ${k ** 3} but forgot the ${signed(c)}.` });
+      t.push({ value: k ** 3 - c, kind: 'wrong-offset', label: `Used ${k}³ but flipped the offset (${signed(-c)}).` });
+    }
+    t.push({ value: k * k * (k - 1) + c, kind: 'wrong-op', label: `Used ${k}²×${k - 1} instead of ${k}³.` });
+  }
+  return pattern('cubes-offset', 'medium', {
+    formula: `k³${cTxt}, k = ${k0}, ${k0 + 1}, ${k0 + 2}, …`,
+    explanation:
+      c === 0
+        ? `Cube numbers: ${k0}³, ${k0 + 1}³, ${k0 + 2}³, …`
+        : `Cube numbers ${c > 0 ? 'plus' : 'minus'} ${Math.abs(c)}: ${k0}³${cTxt}, ${k0 + 1}³${cTxt}, …`,
+    terms,
+    steps: gaps.map(signed),
+    stepNotes: ks.slice(1).map((k) => `→ ${k}³${cTxt}`),
+    traps: mergeTraps(surface(terms), custom),
+  });
+};
+
+/** Traps for any "sum of previous terms" recurrence. */
+function recurrenceTraps(terms: number[], extra: number, order: 2 | 3) {
+  const out = surface(terms);
+  for (let i = 2; i < terms.length; i++) {
+    const p1 = terms[i - 1]!;
+    const p2 = terms[i - 2]!;
+    const t = out[i]!;
+    t.push({ value: 2 * p1, kind: 'wrong-op', label: `Doubled the last term instead of adding the earlier ones.` });
+    if (order === 2 && i >= 3) {
+      t.push({
+        value: p1 + p2 + terms[i - 3]! + extra,
+        kind: 'wrong-op',
+        label: 'Added the previous three terms instead of two.',
+      });
+    }
+    if (order === 3) {
+      t.push({ value: p1 + p2, kind: 'missed-layer', label: 'Added only the previous two terms — it is the previous three.' });
     }
   }
-  return {
-    kind: 'interleaved-2',
-    difficulty: 'medium',
-    formula: `two interleaved arithmetic sequences`,
-    explanation: `Two sequences interleaved: odd positions are ${a0}, ${a0 + aStep}, ${a0 + 2 * aStep}, … (step +${aStep}); even positions are ${b0}, ${b0 + bStep}, ${b0 + 2 * bStep}, … (step +${bStep}).`,
-    terms,
-  };
-};
+  return out;
+}
 
-// M14: prime numbers (first n primes from some offset)
-const PRIMES = [2, 3, 5, 7, 11, 13, 17, 19, 23, 29, 31, 37, 41, 43, 47, 53, 59, 61, 67, 71];
-const primes: PatternGenerator = (rng, length) => {
-  const maxOffset = Math.max(0, PRIMES.length - length);
-  const offset = rng.int(0, maxOffset + 1);
-  const terms = PRIMES.slice(offset, offset + length);
-  return {
-    kind: 'primes',
-    difficulty: 'medium',
-    formula: `consecutive prime numbers`,
-    explanation: `Consecutive prime numbers starting from ${terms[0]}.`,
+// M5: Fibonacci-like (sum of the previous two)
+export const fibLike: PatternGenerator = (rng, length) => {
+  const a = rng.int(1, 10);
+  const b = rng.int(1, 13);
+  const terms = [a, b];
+  while (terms.length < length) terms.push(terms[terms.length - 1]! + terms[terms.length - 2]!);
+  return pattern('fib-like', 'medium', {
+    formula: 'aₙ = aₙ₋₁ + aₙ₋₂',
+    explanation: `Each term is the sum of the two before it (${n(terms[2]!)} = ${n(a)} + ${n(b)}, ${n(terms[3]!)} = ${n(b)} + ${n(terms[2]!)}, …).`,
     terms,
-  };
-};
-
-// M15: gap doubles each step
-const gapDoubles: PatternGenerator = (rng, length) => {
-  const start = rng.int(1, 6);
-  const startGap = rng.pick([1, 2] as const);
-  const terms: number[] = [start];
-  let gap = startGap;
-  for (let i = 1; i < length; i++) {
-    terms.push(terms[i - 1]! + gap);
-    gap *= 2;
-  }
-  return {
-    kind: 'gap-doubles',
-    difficulty: 'medium',
-    formula: `gap doubles each step`,
-    explanation: `The gap between consecutive terms doubles each step: +${startGap}, +${startGap * 2}, +${startGap * 4}, +${startGap * 8}, …`,
-    terms,
-  };
-};
-
-// M16: pair-skip — pairs of (k, 2k) at each position
-const pairSkip: PatternGenerator = (rng, length) => {
-  const start = rng.int(1, 5);
-  const factor = rng.pick([2, 3] as const);
-  const terms: number[] = [];
-  for (let i = 0; i < length; i++) {
-    const pairIdx = Math.floor(i / 2);
-    const k = start + pairIdx;
-    terms.push(i % 2 === 0 ? k : k * factor);
-  }
-  return {
-    kind: 'pair-skip',
-    difficulty: 'medium',
-    formula: `pairs (k, ${factor}k) with k incrementing`,
-    explanation: `The sequence is in pairs: each pair is (k, ${factor}·k), with k incrementing by 1 each pair.`,
-    terms,
-  };
-};
-
-// M-factorial-by-position: same as M2 — n!, but viewed as aₙ₊₁ = aₙ · (n+1)
-const factorialByPosition: PatternGenerator = (_rng, length) => {
-  const maxLen = Math.min(length, 7);
-  const terms: number[] = [];
-  let v = 1;
-  for (let i = 1; i <= maxLen; i++) {
-    v *= i;
-    terms.push(v);
-  }
-  while (terms.length < length) {
-    const n = terms.length + 1;
-    terms.push(terms[terms.length - 1]! * n);
-  }
-  return {
-    kind: 'factorial-by-position',
-    difficulty: 'medium',
-    formula: `aₙ = n!`,
-    explanation: `Each term is the factorial of its position: 1!, 2!, 3!, 4!, …`,
-    terms,
-  };
-};
-
-// M17: n² with alternating ±k sign offset (n²+1, n²−1, n²+1, …)
-const squaresAltSign: PatternGenerator = (rng, length) => {
-  const k = rng.int(1, 4);
-  const startN = rng.int(3, 6);
-  const startSign = rng.bool() ? 1 : -1;
-  const terms = Array.from({ length }, (_, i) => {
-    const n = startN + i;
-    const sign = i % 2 === 0 ? startSign : -startSign;
-    return n * n + sign * k;
+    steps: diffs(terms).map(signed),
+    stepNotes: terms.slice(1).map((_, i) => (i === 0 ? '' : `${n(terms[i - 1]!)} + ${n(terms[i]!)}`)),
+    traps: recurrenceTraps(terms, 0, 2),
   });
-  const firstWord = startSign > 0 ? '+' : '−';
-  const secondWord = startSign > 0 ? '−' : '+';
-  return {
-    kind: 'squares-alt-sign',
-    difficulty: 'medium',
-    formula: `aₙ = n² ± ${k}`,
-    explanation: `Square numbers with alternating offset: n² ${firstWord} ${k}, n² ${secondWord} ${k}, repeating (starting at n = ${startN}).`,
-    terms,
-  };
 };
 
-// M18: add a value that halves each step
-const addHalving: PatternGenerator = (rng, length) => {
-  const factor = Math.pow(2, length - 2);
-  const baseGap = rng.int(8, 30);
-  const startGap = baseGap * factor;
-  const start = rng.int(10, 40);
-  let gap = startGap;
-  const terms: number[] = [start];
-  for (let i = 1; i < length; i++) {
-    terms.push(terms[i - 1]! + gap);
-    gap = gap / 2;
-  }
-  return {
-    kind: 'add-halving',
-    difficulty: 'medium',
-    formula: 'gap halves each step',
-    explanation: `Add a value that halves each step: +${startGap}, +${startGap / 2}, +${startGap / 4}, +${startGap / 8}, …`,
-    terms,
-  };
-};
-
-// M19: gaps are perfect squares (+1², +2², +3², +4², …)
-const gapsAreSquares: PatternGenerator = (rng, length) => {
-  const start = rng.int(3, 12);
-  const terms: number[] = [start];
-  for (let i = 1; i < length; i++) {
-    terms.push(terms[i - 1]! + i * i);
-  }
-  return {
-    kind: 'gaps-are-squares',
-    difficulty: 'medium',
-    formula: 'gaps are 1², 2², 3², …',
-    explanation: 'The differences between consecutive terms are perfect squares: +1, +4, +9, +16, +25, +36, …',
-    terms,
-  };
-};
-
-// M20: gaps are descending squares (+k², +(k−1)², +(k−2)², …)
-const gapsAreDescSquares: PatternGenerator = (rng, length) => {
-  const startGapN = Math.max(length + 2, rng.int(8, 12));
-  const start = rng.int(10, 30);
-  let gapN = startGapN;
-  const terms: number[] = [start];
-  for (let i = 1; i < length; i++) {
-    terms.push(terms[i - 1]! + gapN * gapN);
-    gapN -= 1;
-  }
-  return {
-    kind: 'gaps-are-desc-squares',
-    difficulty: 'medium',
-    formula: 'gaps are k², (k−1)², (k−2)², …',
-    explanation: `The gaps between terms are descending squares: +${startGapN}², +${startGapN - 1}², +${startGapN - 2}², +${startGapN - 3}², …`,
-    terms,
-  };
-};
-
-// M22: gaps are clean multiples of a constant K (+K, +2K, +3K, +4K, …)
-const gapsAreMultiplesOfK: PatternGenerator = (rng, length) => {
-  const K = rng.pick([7, 11, 13, 17, 19, 23, 50, 100, 250, 713] as const);
-  const start = rng.int(50, 800);
-  const terms: number[] = [start];
-  for (let i = 1; i < length; i++) {
-    terms.push(terms[i - 1]! + K * i);
-  }
-  return {
-    kind: 'gaps-are-multiples-of-k',
-    difficulty: 'medium',
-    formula: `gaps are ${K}·1, ${K}·2, ${K}·3, …`,
-    explanation: `Each gap is a clean multiple of ${K}: +${K}, +${2 * K}, +${3 * K}, +${4 * K}, +${5 * K}, …`,
-    terms,
-  };
-};
-
-// M23: aₙ₊₁ = aₙ · (n+1) + (n+1) — multiply by position, then add position
-const mulByNAddN: PatternGenerator = (rng, length) => {
-  const start = rng.int(5, 20);
-  let v = start;
-  const terms: number[] = [v];
-  for (let i = 1; i < length; i++) {
-    const n = i + 1;
-    v = v * n + n;
-    terms.push(v);
-  }
-  return {
-    kind: 'mul-by-n-add-n',
-    difficulty: 'medium',
-    formula: 'aₙ₊₁ = aₙ·(n+1) + (n+1)',
-    explanation: 'Each step: multiply the previous term by the next position number, then add that same position number.',
-    terms,
-  };
-};
-
-// M24: aₙ₊₁ = aₙ · n − k (multiplier grows, fixed subtractor)
-const mulByNSubK: PatternGenerator = (rng, length) => {
-  const k = rng.int(2, 8);
-  const start = rng.int(8, 25);
-  let v = start;
-  const terms: number[] = [v];
-  for (let i = 1; i < length; i++) {
-    v = v * i - k;
-    terms.push(v);
-  }
-  return {
-    kind: 'mul-by-n-sub-k',
-    difficulty: 'medium',
-    formula: `aₙ₊₁ = aₙ·n − ${k}`,
-    explanation: `Each step: multiply by the next position number, then subtract ${k}.`,
-    terms,
-  };
-};
-
-// M25: aₙ = n³ + n
-const nCubedPlusN: PatternGenerator = (rng, length) => {
-  const startN = rng.int(1, 3);
-  const maxLen = Math.min(length, 7);
-  const terms: number[] = [];
-  for (let i = 0; i < maxLen; i++) {
-    const n = startN + i;
-    terms.push(n * n * n + n);
-  }
-  while (terms.length < length) {
-    const n = startN + terms.length;
-    terms.push(n * n * n + n);
-  }
-  return {
-    kind: 'n-cubed-plus-n',
-    difficulty: 'medium',
-    formula: 'aₙ = n³ + n',
-    explanation: `Each term is n cubed plus n (starting at n = ${startN}).`,
-    terms,
-  };
-};
-
-// M26: aₙ = n² − (n − 1) — quadratic minus previous-position offset
-const n2MinusPrevPos: PatternGenerator = (rng, length) => {
-  const startN = rng.int(1, 4);
-  const terms = Array.from({ length }, (_, i) => {
-    const n = startN + i;
-    return n * n - (n - 1);
-  });
-  return {
-    kind: 'n2-minus-prev-pos',
-    difficulty: 'medium',
-    formula: 'aₙ = n² − (n−1)',
-    explanation: `Each term is n² minus (n−1), where n is the position (starting at ${startN}).`,
-    terms,
-  };
-};
-
-// M27: add consecutive primes as the running gap
-const PRIMES_GAP = [2, 3, 5, 7, 11, 13, 17, 19, 23, 29, 31];
-const addPrimes: PatternGenerator = (rng, length) => {
+// M6: +k then ×m, alternating
+export const addThenMul: PatternGenerator = (rng, length) => {
+  const k = rng.int(1, 7);
+  const m = rng.pick([2, 2, 3] as const);
   const start = rng.int(1, 10);
-  const offset = rng.int(0, Math.max(1, PRIMES_GAP.length - length));
-  const terms: number[] = [start];
+  const addFirst = rng.bool();
+  const ops: Op[] = Array.from({ length }, (_, i) =>
+    (i % 2 === 0) === addFirst ? { mul: 1, add: k } : { mul: m, add: 0 },
+  );
+  const terms = runOps(start, ops.slice(0, length - 1));
+  const custom = emptyTraps(length);
   for (let i = 1; i < length; i++) {
-    const p = PRIMES_GAP[offset + i - 1] ?? PRIMES_GAP[PRIMES_GAP.length - 1]!;
-    terms.push(terms[i - 1]! + p);
+    const prev = terms[i - 1]!;
+    const op = ops[i - 1]!;
+    if (op.mul !== 1) custom[i]!.push({ value: prev * (m + 1), kind: 'wrong-op', label: `Multiplied by ${m + 1} instead of ${m}.` });
+    else custom[i]!.push({ value: prev + k + 1, kind: 'arithmetic-slip', label: `Added ${k + 1} instead of ${k}.` });
   }
-  const head = PRIMES_GAP.slice(offset, offset + Math.min(5, length - 1)).map((p) => `+${p}`).join(', ');
-  return {
-    kind: 'add-primes',
-    difficulty: 'medium',
-    formula: 'aₙ₊₁ = aₙ + p(n)',
-    explanation: `Each step adds the next consecutive prime number (${head}, …).`,
+  const [o1, o2] = addFirst ? [`+${k}`, `×${m}`] : [`×${m}`, `+${k}`];
+  return pattern('add-then-mul', 'medium', {
+    formula: `${o1}, ${o2}, ${o1}, ${o2}, …`,
+    explanation: `Two operations take turns: ${o1}, then ${o2}.`,
     terms,
-  };
+    steps: ops.slice(0, length - 1).map(opLabel),
+    traps: mergeTraps(stepTraps(terms, ops), surface(terms), custom),
+  });
 };
 
-// M28: multiply by a growing fraction n/k (×1/k, ×2/k, ×3/k, …)
-const mulGrowingFraction: PatternGenerator = (rng, length) => {
-  const k = rng.pick([3, 4, 5] as const);
-  const start = Math.pow(k, 2) * rng.int(8, 25);
-  let v = start;
-  const terms: number[] = [v];
+// M7: ×m then ±k every step
+export const mulAddConst: PatternGenerator = (rng, length) => {
+  const m = rng.pick([2, 2, 3] as const);
+  const k = rng.pick([-3, -2, -1, 1, 2, 3, 4, 5] as const);
+  const start = rng.int(k < 0 ? -k + 1 : 1, m === 3 ? 5 : 11);
+  const op: Op = { mul: m, add: k };
+  const ops = Array.from({ length }, () => op);
+  const terms = runOps(start, ops.slice(0, length - 1));
+  const custom = emptyTraps(length);
   for (let i = 1; i < length; i++) {
-    v = (v * i) / k;
-    terms.push(roundDec(v, 6));
+    custom[i]!.push({
+      value: terms[i - 1]! * m - k,
+      kind: 'wrong-offset',
+      label: `Multiplied by ${m} but ${k > 0 ? 'subtracted' : 'added'} ${Math.abs(k)} — the sign is ${signed(k)}.`,
+    });
   }
-  return {
-    kind: 'mul-growing-fraction',
-    difficulty: 'medium',
-    formula: `aₙ₊₁ = aₙ × (n/${k})`,
-    explanation: `Multiply by a growing fraction with denominator ${k}: ×1/${k}, ×2/${k}, ×3/${k}, ×4/${k}, …`,
+  return pattern('mul-add-const', 'medium', {
+    formula: `aₙ₊₁ = ${m}·aₙ ${k > 0 ? '+' : '−'} ${Math.abs(k)}`,
+    explanation: `Each term is the one before ×${m}, then ${signed(k)}.`,
     terms,
-  };
+    steps: terms.slice(1).map(() => opLabel(op)),
+    traps: mergeTraps(stepTraps(terms, ops), surface(terms), custom),
+  });
 };
 
-// M29: add (constant K × consecutive odd numbers) — +K×1, +K×3, +K×5, …
-const addKTimesOdd: PatternGenerator = (rng, length) => {
-  const K = rng.pick([3, 5, 7, 9, 11] as const);
-  const start = rng.int(10, 50);
-  const terms: number[] = [start];
-  for (let i = 1; i < length; i++) {
-    const odd = 2 * i - 1;
-    terms.push(terms[i - 1]! + K * odd);
+/** Traps shared by interleaved patterns: wrong lane, skipped lane step, adjacent-gap misread. */
+export function laneTraps(
+  terms: number[],
+  laneCount: number,
+  laneNext: (lane: number, prevInLane: number) => number,
+  laneStepLabel: (lane: number) => string,
+) {
+  const out = surface(terms);
+  for (let i = laneCount; i < terms.length; i++) {
+    const lane = i % laneCount;
+    const prevInLane = terms[i - laneCount]!;
+    for (let other = 0; other < laneCount; other++) {
+      if (other === lane) continue;
+      out[i]!.push({
+        value: laneNext(other, prevInLane),
+        kind: 'wrong-lane',
+        label: `Applied the other lane's rule (${laneStepLabel(other)}) — this position follows ${laneStepLabel(lane)}.`,
+      });
+    }
+    out[i]!.push({
+      value: laneNext(lane, laneNext(lane, prevInLane)),
+      kind: 'step-ahead',
+      label: `Applied the lane's rule twice (${laneStepLabel(lane)} twice).`,
+    });
   }
-  return {
-    kind: 'add-k-times-odd',
-    difficulty: 'medium',
-    formula: `aₙ₊₁ = aₙ + ${K}·(2n−1)`,
-    explanation: `Each step adds ${K} times the next odd number: +${K}·1, +${K}·3, +${K}·5, +${K}·7, +${K}·9, …`,
+  return out;
+}
+
+// M8: two interleaved arithmetic lanes
+export const interleavedArith: PatternGenerator = (rng, length) => {
+  const sa = rng.pick([2, 3, 4, 5, 6, 7, 8, 9] as const) * (rng.bool(0.25) ? -1 : 1);
+  let sb = rng.pick([2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12] as const) * (rng.bool(0.4) ? -1 : 1);
+  if (sb === sa) sb = sa + 3;
+  const laneLen = Math.ceil(length / 2);
+  const a0 = sa < 0 ? rng.int(-sa * laneLen + 2, 90) : rng.int(1, 41);
+  const b0 = sb < 0 ? rng.int(-sb * laneLen + 2, 120) : rng.int(5, 81);
+  const step = [sa, sb];
+  const starts = [a0, b0];
+  const terms = Array.from({ length }, (_, i) => starts[i % 2]! + step[i % 2]! * Math.floor(i / 2));
+  const lbl = (l: number) => signed(step[l]!);
+  return pattern('interleaved-arith', 'medium', {
+    formula: `two lanes: odd positions ${lbl(0)}, even positions ${lbl(1)}`,
+    explanation: `Two series are woven together. Positions 1, 3, 5, … go ${lbl(0)} each time; positions 2, 4, 6, … go ${lbl(1)}.`,
     terms,
-  };
+    steps: terms.slice(1).map(() => ''),
+    lanes: laneInfo(terms, 2, ['Positions 1, 3, 5, …', 'Positions 2, 4, 6, …'], (l) => lbl(l)),
+    traps: laneTraps(terms, 2, (l, p) => p + step[l]!, lbl),
+  });
 };
 
 export const MEDIUM_GENERATORS: PatternGenerator[] = [
-  arithGapGrows,
-  geoFactorGrows,
-  oddStepAdd,
-  secondDiffConst,
-  squares,
-  cubes,
-  squaresOffset,
-  fibonacci,
-  triangular,
-  linearRecurrence,
-  alternatingOps,
-  interleaved2,
-  primes,
+  gapGrows,
   gapDoubles,
-  pairSkip,
-  factorialByPosition,
-  squaresAltSign,
-  addHalving,
-  gapsAreSquares,
-  gapsAreDescSquares,
-  gapsAreMultiplesOfK,
-  mulByNAddN,
-  mulByNSubK,
-  nCubedPlusN,
-  n2MinusPrevPos,
-  addPrimes,
-  mulGrowingFraction,
-  addKTimesOdd,
+  squaresOffset,
+  cubesOffset,
+  fibLike,
+  addThenMul,
+  mulAddConst,
+  interleavedArith,
 ];
-
-// Re-export the SeriesPattern type for downstream tests
-export type { SeriesPattern };

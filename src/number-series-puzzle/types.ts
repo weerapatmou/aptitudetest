@@ -1,121 +1,48 @@
 export type Difficulty = 'easy' | 'medium' | 'hard' | 'expert';
 
+// Pattern families, grouped by the level whose spec they implement
+// (see generate/difficulty.ts for the per-level spec table).
 export type PatternKind =
-  // Easy
-  | 'arith-add'
-  | 'arith-sub'
-  | 'arith-add-round'
-  | 'geo-mul'
-  | 'geo-div'
-  | 'multiples'
-  | 'counting'
-  | 'alternating-pair'
-  | 'powers-small'
-  | 'count-down'
-  | 'geo-fractional'
-  | 'const-plus-pow2'
-  | 'add-sub-alt'
-  | 'double-add-1'
-  | 'skip-count-offset'
-  | 'ones-place-cycle'
-  | 'add-then-double'
-  | 'add-pair-repeat'
-  | 'sub-then-add'
-  | 'tens-plus-ones'
-  // Medium
-  | 'arith-gap-grows'
-  | 'geo-factor-grows'
-  | 'odd-step-add'
-  | 'second-diff-const'
-  | 'squares'
-  | 'cubes'
-  | 'squares-offset'
-  | 'fibonacci'
-  | 'triangular'
-  | 'linear-recurrence'
-  | 'alternating-ops'
-  | 'interleaved-2'
-  | 'primes'
+  // Easy — one constant operation, or a fixed ±a / ±b alternation
+  | 'add-const'
+  | 'sub-const'
+  | 'mul-const'
+  | 'div-const'
+  | 'alt-two-steps'
+  // Medium — one extra layer
+  | 'gap-grows'
   | 'gap-doubles'
-  | 'pair-skip'
-  | 'factorial-by-position'
-  | 'squares-alt-sign'
-  | 'add-halving'
-  | 'gaps-are-squares'
-  | 'gaps-are-desc-squares'
-  | 'gaps-are-multiples-of-k'
-  | 'mul-by-n-add-n'
-  | 'mul-by-n-sub-k'
-  | 'n-cubed-plus-n'
-  | 'n2-minus-prev-pos'
-  | 'add-primes'
-  | 'mul-growing-fraction'
-  | 'add-k-times-odd'
-  // Hard
-  | 'second-diff-arith'
-  | 'n-squared-minus-k'
-  | 'n-cubed-minus-k'
-  | 'quadratic-n2-plus-n'
-  | 'quadratic-general'
-  | 'lucas'
-  | 'pell'
-  | 'recurrence-with-position'
-  | 'pow2-minus-n'
-  | 'pow2-plus-n'
-  | 'alt-sign-squares'
-  | 'digit-sum-add'
-  | 'triangular-offset'
-  | 'deceptive-start'
-  | 'chained-two-op'
-  | 'factorial'
-  | 'half-step-multiplier'
-  | 'add-cube-minus-1'
-  | 'mul-by-n-sub-n'
-  | 'mul-desc-sub-1'
-  | 'alt-mul-op'
-  | 'alt-sign-shrinking'
-  | 'gaps-are-square-plus-cube'
-  | 'mul-by-n-add-n-squared'
-  | 'descending-dual-mul-sub'
-  | 'second-diff-arith-desc'
-  | 'mul2-add-decreasing'
-  | 'gaps-desc-n2-minus-1'
-  | 'prime-squares'
-  | 'div-then-sub-decreasing'
-  // Expert
-  | 'n4-minus-k'
-  | 'factorial-offset'
-  | 'catalan'
-  | 'cubic-general'
-  | 'mul-by-position-plus-1'
+  | 'squares-offset'
+  | 'cubes-offset'
+  | 'fib-like'
+  | 'add-then-mul'
+  | 'mul-add-const'
+  | 'interleaved-arith'
+  // Hard — two layers, blank at the end
+  | 'interleaved-mixed'
+  | 'mul-grows'
+  | 'mul-grow-add'
+  | 'gaps-special'
+  | 'add-mul-chain'
+  // Expert — three layers / three lanes / higher-order recurrences
   | 'interleaved-3'
-  | 'pow-of-square'
-  | 'sum-quad-exp'
-  | 'alt-sign-factorial'
-  | 'n-to-n'
-  | 'fib-times-n'
-  | 'padovan'
-  | 'third-diff-pattern'
-  | 'div2-add-pow2-growing'
-  | 'half-step-both'
-  | 'mul-by-n-add-n-x-n-plus-1'
-  | 'mul-growing-alt-add'
-  | 'add-dec-mul-inc'
-  | 'mul-n-add-next-square'
-  | 'mul-by-2n-sub-2n'
-  | 'sum-of-all-previous'
-  | 'mul3-sub-growing';
+  | 'third-diff'
+  | 'fib-plus-k'
+  | 'tribonacci'
+  | 'mixed-lanes'
+  | 'second-diff-doubles';
 
+/** The mistake a wrong option models. Shown as a label in the review. */
 export type DistractorKind =
-  | 'shifted'             // applied the rule at the wrong index (off-by-one in n)
-  | 'first-layer-only'    // caught outer rule, missed second-order layer
-  | 'wrong-base'          // used the wrong constant (e.g. ×3 instead of ×2)
-  | 'plausible-ap'        // completed as a linear arithmetic progression
-  | 'plausible-gp'        // completed as a geometric progression
-  | 'sign-flip'           // magnitude correct, sign wrong
-  | 'off-by-one-step'     // one step short or long
-  | 'wrong-formula'       // applied a related but incorrect formula
-  | 'close-miss';         // numerically near, but logically wrong
+  | 'kept-step' // repeated the previous step — missed that the step changes
+  | 'step-ahead' // used the step that comes one term later
+  | 'wrong-op' // right numbers, wrong operation or order (e.g. ×2+3 vs (x+3)×2)
+  | 'missed-layer' // caught the first layer, missed the second
+  | 'wrong-lane' // continued the other interleaved lane
+  | 'plausible-ap' // treated it as a constant-difference series
+  | 'plausible-gp' // treated it as a constant-ratio series
+  | 'wrong-offset' // forgot / flipped the constant offset
+  | 'arithmetic-slip'; // right rule, miscalculated
 
 export type SeriesOption = {
   value: number;
@@ -124,20 +51,47 @@ export type SeriesOption = {
   rationale: string;
 };
 
+/** A plausible wrong value for one slot of the series, with the mistake behind it. */
+export type Trap = {
+  value: number;
+  kind: DistractorKind;
+  label: string;
+};
+
+/** One interleaved lane: which positions belong to it and how it steps. */
+export type SeriesLane = {
+  label: string; // e.g. "Odd positions"
+  indices: number[]; // 0-based positions in `terms`
+  steps: string[]; // length indices.length - 1, e.g. ["+4", "+4", "+4"]
+};
+
 export type SeriesPattern = {
   kind: PatternKind;
   difficulty: Difficulty;
-  formula: string;       // e.g. "aₙ = n² + n"
-  explanation: string;   // natural-language rule
-  terms: number[];       // materialized terms (1-indexed math, 0-indexed array)
+  formula: string; // compact rule, e.g. "aₙ₊₁ = 2·aₙ + 3"
+  explanation: string; // natural-language rule
+  terms: number[]; // materialized terms (0-indexed)
+  /** Label of each step terms[i] → terms[i+1] (length terms.length − 1). '' when the
+   *  step is not meaningful on its own (e.g. interleaved lanes). */
+  steps: string[];
+  /** Optional note under each step (same length as steps), e.g. "3²" or "prime". */
+  stepNotes?: string[];
+  /** Optional second-layer row: how the steps themselves change (length steps.length − 1). */
+  layer2?: { label: string; steps: string[] };
+  /** Interleaved patterns: the per-lane breakdown shown in the review. */
+  lanes?: SeriesLane[];
+  /** Plausible wrong values per slot (index i → traps for a blank at i). */
+  traps: Trap[][];
+  /** Where the blank may go: 'last' for rules that need the full run as context. */
+  blank: 'last' | 'any';
 };
 
 export type SeriesQuestion = {
   id: string;
   difficulty: Difficulty;
   visibleTerms: (number | null)[]; // null marks the blank
-  missingIndex: number;            // 0-based position of the blank
-  options: SeriesOption[];         // shuffled, length 4
+  missingIndex: number; // 0-based position of the blank
+  options: SeriesOption[]; // shuffled, length 4
   correctValue: number;
   pattern: SeriesPattern;
 };
@@ -162,3 +116,9 @@ export const DIFFICULTY_LABEL: Record<Difficulty, string> = {
   hard: 'Hard',
   expert: 'Expert',
 };
+
+/** Numbers in the UI use thousands separators (12,345) and a true minus sign. */
+export function fmtNum(n: number): string {
+  const s = Math.abs(n).toLocaleString('en-US');
+  return n < 0 ? `−${s}` : s;
+}

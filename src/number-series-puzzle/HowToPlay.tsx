@@ -52,14 +52,16 @@ export function HowToPlay({ open, onClose }: Props) {
                 somewhere. Identify the rule and pick the value that belongs in the blank.
               </p>
               <p>
-                Patterns range from simple arithmetic and geometric progressions all the way
-                up to layered formulas, recurrence relations, and interleaved sequences. The
-                difficulty badge on each question tells you roughly what to expect.
+                Easy uses one constant step (+, −, ×, ÷). Medium adds one layer — a gap that
+                grows, squares, a sum of the previous two, or two series woven together. Hard
+                stacks two layers; Expert three (three lanes, third differences, sums of the
+                previous terms). Every wrong option shares the series' sign and odd/even
+                pattern, so you have to find the rule.
               </p>
               <p>
-                After you answer, the reveal panel shows the formula, the rule in plain
-                language, and why each wrong option might have looked tempting — so you can
-                learn the pattern family for next time.
+                After you answer, the review works the rule through this series' own numbers
+                (the steps between terms, and how the steps change) and names the mistake each
+                wrong option comes from.
               </p>
               <div className="rounded-lg border border-border bg-bg p-3 font-mono text-xs space-y-1">
                 <div><kbd className="px-1.5 py-0.5 rounded bg-bg-card-hover">←/→/↑/↓</kbd> move focus</div>

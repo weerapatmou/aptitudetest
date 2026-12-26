@@ -1,360 +1,192 @@
-import type { SeriesPattern } from '../../types';
-import type { Rng } from '../rng';
+// Easy — one constant operation (+, −, ×2/3/5, ÷2) or a fixed ±a / ±b alternation.
+import type { Trap } from '../../types';
+import {
+  type Op,
+  type PatternGenerator,
+  emptyTraps,
+  mergeTraps,
+  n,
+  opLabel,
+  pattern,
+  runOps,
+  signed,
+  stepTraps,
+  surfaceTraps,
+} from './helpers';
 
-export type PatternGenerator = (rng: Rng, length: number) => SeriesPattern;
+export type { PatternGenerator } from './helpers';
 
-const sub = (n: number): string => n.toString();
+// Steps that are multiples of 5 (or 2) are left out: with them every option
+// would have to share the last digit, and only values above the run would be
+// left — the answer would always be the smallest option.
+const ADD_STEPS = [3, 4, 6, 7, 8, 9, 11, 12, 13, 14, 16, 17, 18] as const;
 
-export function roundDec(n: number, places = 4): number {
-  const f = Math.pow(10, places);
-  return Math.round(n * f) / f;
+function constOps(op: Op, length: number): Op[] {
+  return Array.from({ length }, () => op);
 }
 
-// E1: constant addition, small step
-export const arithAddSmall: PatternGenerator = (rng, length) => {
-  const k = rng.int(1, 6); // 1..5
-  const start = rng.int(1, 40);
-  const terms = Array.from({ length }, (_, i) => start + k * i);
-  return {
-    kind: 'arith-add',
-    difficulty: 'easy',
-    formula: `aₙ = a₁ + ${k}·(n−1)`,
-    explanation: `Each term increases by ${k}.`,
-    terms,
-  };
-};
-
-// E2: constant addition, round step
-const arithAddRound: PatternGenerator = (rng, length) => {
-  const k = rng.pick([10, 25, 50, 100] as const);
-  const start = rng.int(1, 6) * k;
-  const terms = Array.from({ length }, (_, i) => start + k * i);
-  return {
-    kind: 'arith-add-round',
-    difficulty: 'easy',
-    formula: `aₙ = a₁ + ${k}·(n−1)`,
-    explanation: `Each term increases by ${k}.`,
-    terms,
-  };
-};
-
-// E3: constant subtraction
-const arithSub: PatternGenerator = (rng, length) => {
-  const k = rng.int(2, 8);
-  const start = rng.int(40, 100);
-  const terms = Array.from({ length }, (_, i) => start - k * i);
-  return {
-    kind: 'arith-sub',
-    difficulty: 'easy',
-    formula: `aₙ = a₁ − ${k}·(n−1)`,
-    explanation: `Each term decreases by ${k}.`,
-    terms,
-  };
-};
-
-// E4: multiply by small constant
-const geoMul: PatternGenerator = (rng, length) => {
-  const k = rng.pick([2, 3, 5] as const);
-  const start = rng.int(1, 5);
-  const terms: number[] = [];
-  let v = start;
-  for (let i = 0; i < length; i++) {
-    terms.push(v);
-    v *= k;
+/** Traps for a constant-add series (k may be negative). */
+function constAddTraps(terms: number[], k: number): Trap[][] {
+  const out = emptyTraps(terms.length);
+  for (let i = 1; i < terms.length; i++) {
+    const prev = terms[i - 1]!;
+    const traps = out[i]!;
+    traps.push({
+      value: prev + 2 * k,
+      kind: 'step-ahead',
+      label: `Applied the step twice (${signed(2 * k)}).`,
+    });
+    const abs = Math.abs(k);
+    const slips = abs % 2 === 0 ? [2] : abs >= 3 ? [1, 2] : [];
+    for (const d of slips) {
+      for (const s of [-1, 1]) {
+        const step = k + s * d;
+        if (step === 0) continue;
+        traps.push({
+          value: prev + step,
+          kind: 'arithmetic-slip',
+          label: `Read the step as ${signed(step)} instead of ${signed(k)}.`,
+        });
+      }
+    }
+    if (k > 0) {
+      traps.push({ value: prev * 2, kind: 'wrong-op', label: 'Doubled instead of adding a constant.' });
+    }
+    traps.push(...surfaceTraps(terms, i));
   }
-  return {
-    kind: 'geo-mul',
-    difficulty: 'easy',
-    formula: `aₙ = a₁ · ${k}^(n−1)`,
-    explanation: `Each term is multiplied by ${k}.`,
+  return out;
+}
+
+// E1: constant addition
+export const addConst: PatternGenerator = (rng, length) => {
+  const k = rng.pick(ADD_STEPS);
+  const start = rng.int(1, 41);
+  const terms = runOps(start, constOps({ mul: 1, add: k }, length - 1));
+  return pattern('add-const', 'easy', {
+    formula: `aₙ₊₁ = aₙ + ${k}`,
+    explanation: `Each term is ${k} more than the one before.`,
     terms,
-  };
+    steps: terms.slice(1).map(() => `+${k}`),
+    traps: constAddTraps(terms, k),
+  });
 };
 
-// E5: divide by constant
-const geoDiv: PatternGenerator = (rng, length) => {
-  const k = rng.pick([2, 3] as const);
-  // Build backwards from final small term so the sequence is clean integers.
-  const tail = rng.int(1, 5);
-  const reversed: number[] = [tail];
-  for (let i = 1; i < length; i++) reversed.push(reversed[i - 1]! * k);
-  const terms = reversed.reverse();
-  return {
-    kind: 'geo-div',
-    difficulty: 'easy',
-    formula: `aₙ₊₁ = aₙ ÷ ${k}`,
-    explanation: `Each term is divided by ${k}.`,
+// E2: constant subtraction
+export const subConst: PatternGenerator = (rng, length) => {
+  const k = rng.pick(ADD_STEPS);
+  const minStart = (length - 1) * k + 3;
+  const start = rng.int(Math.min(minStart, 199), 201);
+  const terms = runOps(start, constOps({ mul: 1, add: -k }, length - 1));
+  return pattern('sub-const', 'easy', {
+    formula: `aₙ₊₁ = aₙ − ${k}`,
+    explanation: `Each term is ${k} less than the one before.`,
     terms,
-  };
+    steps: terms.slice(1).map(() => `−${k}`),
+    traps: constAddTraps(terms, -k),
+  });
 };
 
-// E6: multiples of k
-export const multiples: PatternGenerator = (rng, length) => {
-  const k = rng.int(2, 13);
-  const startIdx = rng.int(1, 4);
-  const terms = Array.from({ length }, (_, i) => k * (startIdx + i));
-  return {
-    kind: 'multiples',
-    difficulty: 'easy',
-    formula: `aₙ = ${k}·n`,
-    explanation: `Multiples of ${k}: ${k}, ${2 * k}, ${3 * k}, …`,
-    terms,
-  };
-};
-
-// E7: counting up by 1
-export const counting: PatternGenerator = (rng, length) => {
-  const start = rng.int(1, 80);
-  const terms = Array.from({ length }, (_, i) => start + i);
-  return {
-    kind: 'counting',
-    difficulty: 'easy',
-    formula: `aₙ = ${sub(start)} + (n−1)`,
-    explanation: `Counting up by 1 from ${start}.`,
-    terms,
-  };
-};
-
-// E8: alternating pair (a, b, a, b, ...)
-const alternatingPair: PatternGenerator = (rng, length) => {
-  const a = rng.int(1, 50);
-  let b = rng.int(1, 50);
-  if (a === b) b = (b + 3) % 51 || 1;
-  const terms = Array.from({ length }, (_, i) => (i % 2 === 0 ? a : b));
-  return {
-    kind: 'alternating-pair',
-    difficulty: 'easy',
-    formula: `aₙ = ${a} if n odd, ${b} if n even`,
-    explanation: `The sequence alternates between ${a} and ${b}.`,
-    terms,
-  };
-};
-
-// E9: powers of a small base
-const powersSmall: PatternGenerator = (rng, length) => {
-  const base = rng.pick([2, 3, 4, 10] as const);
-  const maxLen = base === 10 ? Math.min(length, 5) : base === 4 ? Math.min(length, 5) : length;
-  const terms: number[] = [];
-  let v = 1;
-  for (let i = 0; i < maxLen; i++) {
-    terms.push(v);
-    v *= base;
+// E3: constant multiplication (×2, ×3, ×5)
+export const mulConst: PatternGenerator = (rng, length) => {
+  const m = rng.pick([2, 2, 3, 3, 5] as const);
+  const start = m === 2 ? rng.int(1, 16) : m === 3 ? rng.int(1, 5) : 1;
+  const len = m === 5 ? Math.min(length, 5) : length;
+  const ops = constOps({ mul: m, add: 0 }, len);
+  const terms = runOps(start, ops.slice(0, len - 1));
+  const custom = emptyTraps(terms.length);
+  for (let i = 1; i < terms.length; i++) {
+    const prev = terms[i - 1]!;
+    const t = custom[i]!;
+    t.push({ value: prev * (m + 1), kind: 'wrong-op', label: `Multiplied by ${m + 1} instead of ${m}.` });
+    if (m > 2) t.push({ value: prev * (m - 1), kind: 'wrong-op', label: `Multiplied by ${m - 1} instead of ${m}.` });
+    if (prev * m >= 40) {
+      for (const s of [-10, 10]) {
+        t.push({
+          value: prev * m + s,
+          kind: 'arithmetic-slip',
+          label: `Right rule (×${m}) but a carry slip of ${signed(s)}.`,
+        });
+      }
+    }
+    t.push(...surfaceTraps(terms, i));
   }
-  // Pad if needed (rarely triggered)
-  while (terms.length < length) terms.push(terms[terms.length - 1]! * base);
-  return {
-    kind: 'powers-small',
-    difficulty: 'easy',
-    formula: `aₙ = ${base}^(n−1)`,
-    explanation: `Powers of ${base}: 1, ${base}, ${base * base}, ${base ** 3}, …`,
+  return pattern('mul-const', 'easy', {
+    formula: `aₙ₊₁ = aₙ × ${m}`,
+    explanation: `Each term is the one before multiplied by ${m}.`,
     terms,
-  };
+    steps: terms.slice(1).map(() => `×${m}`),
+    traps: custom,
+  });
 };
 
-// E10: count down by 1 or 2
-const countDown: PatternGenerator = (rng, length) => {
-  const step = rng.pick([1, 2] as const);
-  const start = rng.int(length * step + 5, 80);
-  const terms = Array.from({ length }, (_, i) => start - step * i);
-  return {
-    kind: 'count-down',
-    difficulty: 'easy',
-    formula: `aₙ = ${start} − ${step}·(n−1)`,
-    explanation: `Counting down by ${step} from ${start}.`,
-    terms,
-  };
-};
-
-// E11: geometric multiplication by a fractional ratio (×0.5, ×0.75, ×1.5)
-const geoFractional: PatternGenerator = (rng, length) => {
-  const choice = rng.pick([
-    { p: 1, q: 2, label: '0.5' },
-    { p: 3, q: 4, label: '0.75' },
-    { p: 3, q: 2, label: '1.5' },
-  ] as const);
-  const k = rng.int(1, 6);
-  let v = k * Math.pow(choice.q, length - 1);
-  const terms: number[] = [];
-  for (let i = 0; i < length; i++) {
-    terms.push(roundDec(v, 4));
-    v = (v * choice.p) / choice.q;
+// E4: halving
+export const divConst: PatternGenerator = (rng, length) => {
+  // Odd, not a multiple of 5: keeps the last digit varied so it can't be a cue.
+  const last = rng.pick([3, 7, 9, 11, 13, 17, 19, 21, 23, 27, 29, 31] as const);
+  const start = last * 2 ** (length - 1);
+  const terms = Array.from({ length }, (_, i) => start / 2 ** i);
+  const custom = emptyTraps(terms.length);
+  for (let i = 1; i < terms.length; i++) {
+    const prev = terms[i - 1]!;
+    const t = custom[i]!;
+    if (prev % 4 === 0) t.push({ value: prev / 4, kind: 'step-ahead', label: 'Halved twice (÷4).' });
+    if (prev % 3 === 0) t.push({ value: prev / 3, kind: 'wrong-op', label: 'Divided by 3 instead of 2.' });
+    t.push({
+      value: prev - Math.round(prev / 4),
+      kind: 'wrong-op',
+      label: `Subtracted ${n(Math.round(prev / 4))} instead of halving.`,
+    });
+    t.push(...surfaceTraps(terms, i));
   }
-  return {
-    kind: 'geo-fractional',
-    difficulty: 'easy',
-    formula: `aₙ₊₁ = aₙ × ${choice.label}`,
-    explanation: `Each term is multiplied by ${choice.label}.`,
+  return pattern('div-const', 'easy', {
+    formula: 'aₙ₊₁ = aₙ ÷ 2',
+    explanation: 'Each term is half of the one before.',
     terms,
-  };
+    steps: terms.slice(1).map(() => '÷2'),
+    traps: custom,
+  });
 };
 
-// E12: constant plus a power of 2 (aₙ = c + 2^(n−1))
-const constPlusPow2: PatternGenerator = (rng, length) => {
-  const c = rng.int(1, 12);
-  const terms = Array.from({ length }, (_, i) => c + Math.pow(2, i));
-  return {
-    kind: 'const-plus-pow2',
-    difficulty: 'easy',
-    formula: `aₙ = ${c} + 2^(n−1)`,
-    explanation: `Each term equals ${c} plus a power of 2: ${c}+1, ${c}+2, ${c}+4, ${c}+8, ${c}+16, …`,
-    terms,
-  };
-};
-
-// E13: alternating add / subtract with small steps (+a, −b, +a, −b, …).
-// Net drift stays positive (a > b) so the run climbs gently; every adjacent
-// step is a small add the solver does in their head.
-const addSubAlt: PatternGenerator = (rng, length) => {
-  const a = rng.int(4, 10); // 4..9 (add step)
-  const b = rng.int(1, a - 1); // 1..a-1 (subtract step), smaller so the run rises
-  const start = rng.int(5, 30);
-  const terms: number[] = [start];
-  for (let i = 1; i < length; i++) {
-    terms.push(terms[i - 1]! + (i % 2 === 1 ? a : -b));
+// E5: two alternating steps (+a, −b) / (−a, +b) / (+a, +b)
+export const altTwoSteps: PatternGenerator = (rng, length) => {
+  const variant = rng.pick(['up-down', 'down-up', 'up-up'] as const);
+  const a = rng.int(4, 13);
+  let b = rng.int(1, 10);
+  if (variant !== 'up-up' && b >= a) b = a - rng.int(1, Math.min(3, a - 1) + 1);
+  if (variant === 'up-up' && b === a) b = a + 2;
+  const s1 = variant === 'down-up' ? -a : a;
+  const s2 = variant === 'up-down' ? -b : b;
+  const start = variant === 'down-up' ? rng.int(80, 160) : rng.int(5, 50);
+  const ops: Op[] = Array.from({ length }, (_, i) => ({ mul: 1, add: i % 2 === 0 ? s1 : s2 }));
+  const terms = runOps(start, ops.slice(0, length - 1));
+  const net = s1 + s2;
+  const custom = emptyTraps(terms.length);
+  for (let i = 1; i < terms.length; i++) {
+    const prev = terms[i - 1]!;
+    custom[i]!.push({
+      value: prev + net,
+      kind: 'missed-layer',
+      label: `Used the net change over two steps (${signed(net)}) as a single step.`,
+    });
+    custom[i]!.push(...surfaceTraps(terms, i));
   }
-  return {
-    kind: 'add-sub-alt',
-    difficulty: 'easy',
-    formula: `+${a}, −${b}, +${a}, −${b}, …`,
-    explanation: `Alternately add ${a}, then subtract ${b}.`,
+  return pattern('alt-two-steps', 'easy', {
+    formula: `${signed(s1)}, ${signed(s2)}, ${signed(s1)}, ${signed(s2)}, …`,
+    explanation: `The steps alternate: ${signed(s1)}, then ${signed(s2)}, repeating.`,
     terms,
-  };
+    steps: ops.slice(0, length - 1).map(opLabel),
+    traps: mergeTraps(stepTraps(terms, ops), custom),
+  });
 };
 
-// E14: double then add 1 (aₙ₊₁ = 2·aₙ + 1).
-const doubleAdd1: PatternGenerator = (rng, length) => {
-  const start = rng.int(1, 5);
-  const terms: number[] = [start];
-  for (let i = 1; i < length; i++) terms.push(terms[i - 1]! * 2 + 1);
-  return {
-    kind: 'double-add-1',
-    difficulty: 'easy',
-    formula: 'aₙ₊₁ = 2·aₙ + 1',
-    explanation: 'Each term is the previous one doubled, plus 1.',
-    terms,
-  };
-};
-
-// E15: skip-count (multiples of k) starting from a non-zero offset.
-const skipCountOffset: PatternGenerator = (rng, length) => {
-  const k = rng.int(3, 10); // 3..9
-  const offset = rng.int(1, k - 1); // 1..k-1 — a constant tacked onto each multiple
-  const startIdx = rng.int(1, 5);
-  const terms = Array.from({ length }, (_, i) => k * (startIdx + i) + offset);
-  return {
-    kind: 'skip-count-offset',
-    difficulty: 'easy',
-    formula: `aₙ = ${k}·n + ${offset}`,
-    explanation: `Count up by ${k}, each term offset by ${offset}.`,
-    terms,
-  };
-};
-
-// E16: ones-place cycle — add a fixed step whose ones digit cycles (e.g. +7 →
-// 3, 10, 17, 24, …, the ones digit walks 3,0,7,4,1,…). Still a constant add, so
-// it reads as simple arithmetic with an eye-catching repeating last digit.
-const onesPlaceCycle: PatternGenerator = (rng, length) => {
-  const k = rng.pick([3, 7, 9, 11, 13] as const);
-  const start = rng.int(1, 9);
-  const terms = Array.from({ length }, (_, i) => start + k * i);
-  return {
-    kind: 'ones-place-cycle',
-    difficulty: 'easy',
-    formula: `aₙ = ${start} + ${k}·(n−1)`,
-    explanation: `Add ${k} each time — watch the ones digit cycle.`,
-    terms,
-  };
-};
-
-// E17: add a small constant, then double — alternating (+k, ×2, +k, ×2, …).
-const addThenDouble: PatternGenerator = (rng, length) => {
-  const k = rng.int(1, 5); // 1..4
-  const start = rng.int(1, 4);
-  const terms: number[] = [start];
-  for (let i = 1; i < length; i++) {
-    terms.push(i % 2 === 1 ? terms[i - 1]! + k : terms[i - 1]! * 2);
-  }
-  return {
-    kind: 'add-then-double',
-    difficulty: 'easy',
-    formula: `+${k}, ×2, +${k}, ×2, …`,
-    explanation: `Alternately add ${k}, then double.`,
-    terms,
-  };
-};
-
-// E18: two alternating add-steps that repeat (+a, +b, +a, +b, …).
-const addPairRepeat: PatternGenerator = (rng, length) => {
-  const a = rng.int(2, 9); // 2..8
-  let b = rng.int(2, 9);
-  if (b === a) b = (b % 8) + 2; // keep the two steps distinct
-  const start = rng.int(1, 20);
-  const terms: number[] = [start];
-  for (let i = 1; i < length; i++) {
-    terms.push(terms[i - 1]! + (i % 2 === 1 ? a : b));
-  }
-  return {
-    kind: 'add-pair-repeat',
-    difficulty: 'easy',
-    formula: `+${a}, +${b}, +${a}, +${b}, …`,
-    explanation: `The gap alternates between +${a} and +${b}.`,
-    terms,
-  };
-};
-
-// E19: subtract then add — descending overall (−a, +b, …) with a > b so the
-// run drifts down. Started high enough to stay positive across the window.
-const subThenAdd: PatternGenerator = (rng, length) => {
-  const a = rng.int(4, 11); // 4..10 (subtract step)
-  const b = rng.int(1, a - 1); // 1..a-1 (add step), smaller so the run falls
-  const start = rng.int(60, 100);
-  const terms: number[] = [start];
-  for (let i = 1; i < length; i++) {
-    terms.push(terms[i - 1]! + (i % 2 === 1 ? -a : b));
-  }
-  return {
-    kind: 'sub-then-add',
-    difficulty: 'easy',
-    formula: `−${a}, +${b}, −${a}, +${b}, …`,
-    explanation: `Alternately subtract ${a}, then add ${b}.`,
-    terms,
-  };
-};
-
-// E20: add a two-digit constant whose tens and ones both step (e.g. +11, +12,
-// +21, +22). A plain constant add, but the digits make the rule pop visually.
-const tensPlusOnes: PatternGenerator = (rng, length) => {
-  const k = rng.pick([11, 12, 21, 22, 33] as const);
-  const start = rng.int(1, 20);
-  const terms = Array.from({ length }, (_, i) => start + k * i);
-  return {
-    kind: 'tens-plus-ones',
-    difficulty: 'easy',
-    formula: `aₙ = ${start} + ${k}·(n−1)`,
-    explanation: `Add ${k} each step.`,
-    terms,
-  };
-};
-
+// Weighted pool: constant add ×2, alternation ×2.
 export const EASY_GENERATORS: PatternGenerator[] = [
-  arithAddSmall,
-  arithAddRound,
-  arithSub,
-  geoMul,
-  geoDiv,
-  multiples,
-  counting,
-  alternatingPair,
-  powersSmall,
-  countDown,
-  geoFractional,
-  constPlusPow2,
-  addSubAlt,
-  doubleAdd1,
-  skipCountOffset,
-  onesPlaceCycle,
-  addThenDouble,
-  addPairRepeat,
-  subThenAdd,
-  tensPlusOnes,
+  addConst,
+  addConst,
+  subConst,
+  mulConst,
+  mulConst,
+  divConst,
+  altTwoSteps,
+  altTwoSteps,
 ];

@@ -1,170 +1,236 @@
 import { describe, expect, it } from 'vitest';
-import { generateSeriesQuestion, generateSession } from '../generate';
+import { generateSeriesQuestion, generateSession, GENERATORS_BY_DIFFICULTY } from '../generate';
 import { makeRng } from '../generate/rng';
-import { EASY_GENERATORS } from '../generate/patterns/easy';
-import { MEDIUM_GENERATORS } from '../generate/patterns/medium';
-import { HARD_GENERATORS } from '../generate/patterns/hard';
-import { EXPERT_GENERATORS } from '../generate/patterns/expert';
-import type { Difficulty } from '../types';
+import { LENGTH_OVERRIDE, LEVEL_SPEC } from '../generate/difficulty';
+import { completesSimpleFamily, rivalAnswers } from '../generate/ambiguity';
+import { matchesSignature, signatureFor, uniqueMidpoint } from '../generate/distractors';
+import { maxTermFor } from '../generate/tractability';
+import type { Difficulty, SeriesQuestion } from '../types';
 
-const TIERS: Array<{ difficulty: Difficulty; generators: typeof EASY_GENERATORS }> = [
-  { difficulty: 'easy', generators: EASY_GENERATORS },
-  { difficulty: 'medium', generators: MEDIUM_GENERATORS },
-  { difficulty: 'hard', generators: HARD_GENERATORS },
-  { difficulty: 'expert', generators: EXPERT_GENERATORS },
-];
+const LEVELS: Difficulty[] = ['easy', 'medium', 'hard', 'expert'];
+const SEEDS = 1500;
 
-describe('pattern generators produce valid sequences', () => {
-  for (const { difficulty, generators } of TIERS) {
-    for (const gen of generators) {
-      it(`[${difficulty}] ${gen.name || 'anonymous'} returns the requested number of finite terms`, () => {
-        const rng = makeRng(1234);
-        const pattern = gen(rng, 6);
-        expect(pattern.difficulty).toBe(difficulty);
-        expect(pattern.terms.length).toBe(6);
-        for (const t of pattern.terms) {
-          expect(Number.isFinite(t)).toBe(true);
+const cache = new Map<Difficulty, SeriesQuestion[]>();
+function sample(d: Difficulty): SeriesQuestion[] {
+  if (!cache.has(d)) {
+    cache.set(
+      d,
+      Array.from({ length: SEEDS }, (_, s) => generateSeriesQuestion(d, makeRng(s + 1))),
+    );
+  }
+  return cache.get(d)!;
+}
+
+describe('pattern generators', () => {
+  for (const d of LEVELS) {
+    for (const gen of new Set(GENERATORS_BY_DIFFICULTY[d])) {
+      it(`[${d}] ${gen.name} builds a consistent pattern`, () => {
+        for (let s = 1; s <= 40; s++) {
+          const len = LEVEL_SPEC[d].length[1];
+          const p = gen(makeRng(s), len);
+          expect(p.difficulty).toBe(d);
+          const n = p.terms.length;
+          expect(n === len || n === LENGTH_OVERRIDE[p.kind] || p.kind === 'mul-const').toBe(true);
+          expect(p.terms.every(Number.isFinite)).toBe(true);
+          expect(p.steps.length).toBe(n - 1);
+          expect(p.traps.length).toBe(n);
+          if (p.stepNotes) expect(p.stepNotes.length).toBe(n - 1);
+          if (p.layer2) expect(p.layer2.steps.length).toBe(n - 2);
+          if (p.lanes) {
+            const covered = p.lanes.flatMap((l) => l.indices).sort((a, b) => a - b);
+            expect(covered).toEqual(p.terms.map((_, i) => i));
+            for (const l of p.lanes) expect(l.steps.length).toBe(l.indices.length - 1);
+          }
+          expect(p.formula.length).toBeGreaterThan(0);
+          expect(p.explanation.length).toBeGreaterThan(0);
         }
-        expect(pattern.formula.length).toBeGreaterThan(0);
-        expect(pattern.explanation.length).toBeGreaterThan(0);
       });
     }
   }
 });
 
-describe('generateSeriesQuestion', () => {
-  it.each(['easy', 'medium', 'hard', 'expert'] as const)(
-    'produces a well-formed question for difficulty %s',
-    (difficulty) => {
-      const rng = makeRng(42);
-      const q = generateSeriesQuestion(difficulty, rng);
-      expect(q.difficulty).toBe(difficulty);
+describe.each(LEVELS)('%s level invariants over many seeds', (d) => {
+  const spec = LEVEL_SPEC[d];
+
+  it('every item is well-formed with exactly one correct option', () => {
+    for (const q of sample(d)) {
+      expect(q.difficulty).toBe(d);
       expect(q.options.length).toBe(4);
-      // exactly one correct
       expect(q.options.filter((o) => o.isCorrect).length).toBe(1);
-      // values are unique
       const values = q.options.map((o) => o.value);
       expect(new Set(values).size).toBe(4);
-      // correct option's value matches correctValue and matches terms[missingIndex]
-      const correctOpt = q.options.find((o) => o.isCorrect)!;
-      expect(correctOpt.value).toBe(q.correctValue);
+      const correct = q.options.find((o) => o.isCorrect)!;
+      expect(correct.value).toBe(q.correctValue);
       expect(q.pattern.terms[q.missingIndex]).toBe(q.correctValue);
-      // visibleTerms has exactly one null at missingIndex; the rest match terms.
       expect(q.visibleTerms[q.missingIndex]).toBeNull();
-      for (let i = 0; i < q.visibleTerms.length; i++) {
-        if (i !== q.missingIndex) {
-          expect(q.visibleTerms[i]).toBe(q.pattern.terms[i]);
+      q.visibleTerms.forEach((t, i) => {
+        if (i !== q.missingIndex) expect(t).toBe(q.pattern.terms[i]);
+      });
+      for (const o of q.options) {
+        expect(Number.isInteger(o.value)).toBe(true);
+        expect(o.rationale.length).toBeGreaterThan(0);
+        if (!o.isCorrect) expect(o.distractorKind).toBeDefined();
+      }
+    }
+  });
+
+  it('terms are positive whole numbers within the level cap and length spec', () => {
+    for (const q of sample(d)) {
+      const { terms, kind } = q.pattern;
+      const cap = maxTermFor(q.pattern);
+      expect(cap).toBeLessThanOrEqual(spec.maxTermMul ?? spec.maxTerm);
+      for (const t of terms) {
+        expect(Number.isInteger(t)).toBe(true);
+        expect(t).toBeGreaterThan(0);
+        expect(t).toBeLessThanOrEqual(cap);
+      }
+      const want = LENGTH_OVERRIDE[kind];
+      if (want !== undefined) expect(terms.length).toBe(want);
+      else if (kind !== 'mul-const') {
+        expect(terms.length).toBeGreaterThanOrEqual(spec.length[0]);
+        expect(terms.length).toBeLessThanOrEqual(spec.length[1]);
+      }
+    }
+  });
+
+  it('has one answer: no simple rule family fits the visible terms with another value', () => {
+    for (const q of sample(d)) {
+      expect(rivalAnswers(q.pattern.terms, q.missingIndex)).toEqual([]);
+      for (const o of q.options) {
+        if (!o.isCorrect) {
+          expect(completesSimpleFamily(q.pattern.terms, q.missingIndex, o.value)).toBe(false);
         }
       }
-      // every option has a non-empty rationale.
-      for (const opt of q.options) {
-        expect(opt.rationale.length).toBeGreaterThan(0);
-      }
-    },
-  );
+    }
+  });
 
-  it('mixed difficulty produces a mix when generating many', () => {
+  it('no option can be ruled out by sign, parity/last digit, range, or being a visible term', () => {
+    for (const q of sample(d)) {
+      const sig = signatureFor(q.pattern.terms, q.missingIndex);
+      const visible = new Set(q.visibleTerms.filter((t): t is number => t !== null));
+      for (const o of q.options) {
+        expect(matchesSignature(o.value, sig)).toBe(true);
+        if (!o.isCorrect) expect(visible.has(o.value)).toBe(false);
+      }
+    }
+  });
+
+  it("the answer's rank among the option values is ~uniform (no 'pick the middle')", () => {
+    const rank = [0, 0, 0, 0];
+    let midpointGiveaways = 0;
+    for (const q of sample(d)) {
+      const sorted = q.options.map((o) => o.value).sort((a, b) => a - b);
+      rank[sorted.indexOf(q.correctValue)]!++;
+      const wrong = q.options.filter((o) => !o.isCorrect).map((o) => o.value);
+      if (uniqueMidpoint(q.correctValue, wrong)) midpointGiveaways++;
+    }
+    for (const r of rank) {
+      expect(r / SEEDS).toBeGreaterThan(0.17);
+      expect(r / SEEDS).toBeLessThan(0.33);
+    }
+    expect(midpointGiveaways).toBe(0);
+  });
+
+  it('correct position A–D is ~25% each', () => {
+    const pos = [0, 0, 0, 0];
+    for (const q of sample(d)) pos[q.options.findIndex((o) => o.isCorrect)]!++;
+    for (const p of pos) {
+      expect(p / SEEDS).toBeGreaterThan(0.2);
+      expect(p / SEEDS).toBeLessThan(0.3);
+    }
+  });
+
+  it('closeness heuristics (medoid / nearest the mean) do no better than chance', () => {
+    let medoid = 0;
+    let nearMean = 0;
+    for (const q of sample(d)) {
+      const vals = q.options.map((o) => o.value);
+      const cost = (v: number) => vals.reduce((a, b) => a + Math.abs(b - v), 0);
+      if ([...vals].sort((a, b) => cost(a) - cost(b))[0] === q.correctValue) medoid++;
+      const mean = vals.reduce((a, b) => a + b, 0) / 4;
+      if ([...vals].sort((a, b) => Math.abs(a - mean) - Math.abs(b - mean))[0] === q.correctValue)
+        nearMean++;
+    }
+    expect(medoid / SEEDS).toBeLessThan(0.35);
+    expect(nearMean / SEEDS).toBeLessThan(0.35);
+  });
+
+  it('uses every rule family of the level', () => {
+    const kinds = new Set(sample(d).map((q) => q.pattern.kind));
+    const expected = new Set(GENERATORS_BY_DIFFICULTY[d].map((g) => g(makeRng(1), spec.length[1]).kind));
+    expect(kinds).toEqual(expected);
+  });
+});
+
+describe('levels differ along the skill', () => {
+  it('rule families do not overlap between levels', () => {
+    const byLevel = LEVELS.map((d) => new Set(sample(d).map((q) => q.pattern.kind)));
+    for (let i = 0; i < byLevel.length; i++) {
+      for (let j = i + 1; j < byLevel.length; j++) {
+        for (const k of byLevel[i]!) expect(byLevel[j]!.has(k)).toBe(false);
+      }
+    }
+  });
+
+  it('hard and expert always blank the last term; easy and medium sometimes blank mid-series', () => {
+    for (const d of ['hard', 'expert'] as const) {
+      for (const q of sample(d)) expect(q.missingIndex).toBe(q.visibleTerms.length - 1);
+    }
+    for (const d of ['easy', 'medium'] as const) {
+      const mid = sample(d).filter((q) => q.missingIndex !== q.visibleTerms.length - 1).length;
+      expect(mid / SEEDS).toBeGreaterThan(0.15);
+      expect(mid / SEEDS).toBeLessThan(0.45);
+    }
+  });
+
+  it('series get longer and more layered as the level rises', () => {
+    const meanLen = LEVELS.map(
+      (d) => sample(d).reduce((a, q) => a + q.pattern.terms.length, 0) / SEEDS,
+    );
+    for (let i = 1; i < meanLen.length; i++) expect(meanLen[i]!).toBeGreaterThan(meanLen[i - 1]!);
+    // Easy items are single-operation: every step label is identical or alternates with period 2.
+    for (const q of sample('easy')) {
+      const s = q.pattern.steps;
+      expect(s.every((x, i) => i < 2 || x === s[i - 2])).toBe(true);
+    }
+  });
+});
+
+describe('generateSeriesQuestion / generateSession', () => {
+  it('mixed difficulty produces every level', () => {
     const rng = makeRng(7);
     const seen = new Set<string>();
-    for (let i = 0; i < 80; i++) {
-      seen.add(generateSeriesQuestion('mixed', rng).difficulty);
-    }
-    // With 80 draws across 4 tiers, the chance of missing any tier is negligible.
+    for (let i = 0; i < 80; i++) seen.add(generateSeriesQuestion('mixed', rng).difficulty);
     expect(seen.size).toBe(4);
   });
 
   it('seeded generation is deterministic', () => {
     const a = generateSession({ count: 10, difficulty: 'mixed' }, 12345);
     const b = generateSession({ count: 10, difficulty: 'mixed' }, 12345);
-    expect(a.map((q) => q.correctValue)).toEqual(b.map((q) => q.correctValue));
-    expect(a.map((q) => q.pattern.kind)).toEqual(b.map((q) => q.pattern.kind));
+    expect(a.map((q) => q.options.map((o) => o.value))).toEqual(b.map((q) => q.options.map((o) => o.value)));
+    expect(a.map((q) => q.pattern.terms)).toEqual(b.map((q) => q.pattern.terms));
   });
 
-  it('blank position can land at the last term and sometimes in the middle', () => {
-    const rng = makeRng(999);
-    let lastBlankCount = 0;
-    let middleBlankCount = 0;
-    const N = 200;
-    for (let i = 0; i < N; i++) {
-      const q = generateSeriesQuestion('medium', rng);
-      if (q.missingIndex === q.visibleTerms.length - 1) lastBlankCount++;
-      else middleBlankCount++;
-    }
-    // Both should occur over 200 trials.
-    expect(lastBlankCount).toBeGreaterThan(0);
-    expect(middleBlankCount).toBeGreaterThan(0);
-    // Last-position should dominate (target 70%).
-    expect(lastBlankCount).toBeGreaterThan(middleBlankCount);
-  });
-});
-
-describe('interleaved / mod-cycle patterns get enough visible terms', () => {
-  const REQUIRED: Array<{ kind: string; difficulty: Difficulty; minLen: number }> = [
-    { kind: 'interleaved-2', difficulty: 'medium', minLen: 7 },
-    { kind: 'pair-skip', difficulty: 'medium', minLen: 7 },
-    { kind: 'interleaved-3', difficulty: 'expert', minLen: 10 },
-  ];
-
-  for (const { kind, difficulty, minLen } of REQUIRED) {
-    it(`${kind}: every generated question has at least ${minLen} terms`, () => {
-      const rng = makeRng(20260529);
-      let sawKind = 0;
-      // Generate generously to surface the kind several times; each tier has many
-      // generators so we need a healthy budget.
-      for (let i = 0; i < 800 && sawKind < 8; i++) {
-        const q = generateSeriesQuestion(difficulty, rng);
-        if (q.pattern.kind !== kind) continue;
-        sawKind++;
-        expect(q.visibleTerms.length).toBeGreaterThanOrEqual(minLen);
-        expect(q.pattern.terms.length).toBeGreaterThanOrEqual(minLen);
-      }
-      expect(sawKind).toBeGreaterThan(0);
-    });
-  }
-});
-
-describe('recurrence patterns get a long readable run with a trailing blank', () => {
-  const REQUIRED: Array<{ kind: string; difficulty: Difficulty; minLen: number }> = [
-    { kind: 'padovan', difficulty: 'expert', minLen: 9 },
-    { kind: 'third-diff-pattern', difficulty: 'expert', minLen: 9 },
-    { kind: 'fib-times-n', difficulty: 'expert', minLen: 8 },
-    { kind: 'pell', difficulty: 'hard', minLen: 8 },
-    { kind: 'deceptive-start', difficulty: 'hard', minLen: 8 },
-    // Position-varying multiplicative patterns (mul-by-2n-sub-2n omitted: it
-    // exceeds the magnitude backstop at length 7 and so appears only rarely).
-    { kind: 'mul3-sub-growing', difficulty: 'expert', minLen: 7 },
-    { kind: 'mul-n-add-next-square', difficulty: 'expert', minLen: 7 },
-    { kind: 'mul-by-n-add-n-squared', difficulty: 'hard', minLen: 7 },
-    { kind: 'mul-by-position-plus-1', difficulty: 'expert', minLen: 7 },
-  ];
-
-  for (const { kind, difficulty, minLen } of REQUIRED) {
-    it(`${kind}: has ≥ ${minLen} terms and blanks the last one`, () => {
-      const rng = makeRng(20260601);
-      let sawKind = 0;
-      for (let i = 0; i < 1200 && sawKind < 8; i++) {
-        const q = generateSeriesQuestion(difficulty, rng);
-        if (q.pattern.kind !== kind) continue;
-        sawKind++;
-        expect(q.pattern.terms.length).toBeGreaterThanOrEqual(minLen);
-        expect(q.missingIndex).toBe(q.visibleTerms.length - 1);
-      }
-      expect(sawKind).toBeGreaterThan(0);
-    });
-  }
-});
-
-describe('generateSession', () => {
-  it('produces the requested number of questions', () => {
-    const session = generateSession({ count: 12, difficulty: 'medium' }, 1);
-    expect(session.length).toBe(12);
-    for (const q of session) expect(q.difficulty).toBe('medium');
-  });
-
-  it('respects difficulty filter for single-tier mode', () => {
-    for (const d of ['easy', 'medium', 'hard', 'expert'] as const) {
+  it('produces the requested number of questions at the chosen level', () => {
+    for (const d of LEVELS) {
       const session = generateSession({ count: 8, difficulty: d }, 5);
+      expect(session.length).toBe(8);
       for (const q of session) expect(q.difficulty).toBe(d);
     }
+  });
+});
+
+describe('ambiguity guard', () => {
+  it('flags a run that a constant-ratio rule completes differently', () => {
+    // 1, 2, 4, 8, 16 → 32 by ×2; a "31" answer would be ambiguous.
+    expect(rivalAnswers([1, 2, 4, 8, 16, 31], 5).map((r) => r.value)).toContain(32);
+    expect(rivalAnswers([1, 2, 4, 8, 16, 32], 5)).toEqual([]);
+  });
+
+  it('rejects a wrong option that turns the run into a simple family', () => {
+    // gap-grows 3, 4, 6, 9, 13 → 18; 17 is just "+4 again" (not a family), 18 is the answer.
+    expect(completesSimpleFamily([3, 4, 6, 9, 13, 18], 5, 17)).toBe(false);
+    // 5, 10, 15, 20 → 25 fits a constant difference.
+    expect(completesSimpleFamily([5, 10, 15, 20, 26], 4, 25)).toBe(true);
   });
 });

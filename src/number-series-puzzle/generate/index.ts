@@ -1,119 +1,66 @@
-import type { Difficulty, PatternKind, SeriesPattern, SeriesQuestion, SeriesSettings } from '../types';
+import type { Difficulty, SeriesPattern, SeriesQuestion, SeriesSettings } from '../types';
 import { defaultRng, makeRng } from './rng';
 import type { Rng } from './rng';
 import { generateDistinctSession } from '@/shared/coverage';
 import { buildOptions } from './distractors';
-import { EASY_GENERATORS, arithAddSmall, multiples, counting } from './patterns/easy';
-import { MEDIUM_GENERATORS, fibonacci, oddStepAdd, triangular } from './patterns/medium';
-import { HARD_GENERATORS, lucas, pell, recurrenceWithPosition } from './patterns/hard';
-import { EXPERT_GENERATORS, padovan, sumOfAllPrevious } from './patterns/expert';
-import type { PatternGenerator } from './patterns/easy';
+import { EASY_GENERATORS } from './patterns/easy';
+import { MEDIUM_GENERATORS } from './patterns/medium';
+import { HARD_GENERATORS } from './patterns/hard';
+import { EXPERT_GENERATORS } from './patterns/expert';
+import type { PatternGenerator } from './patterns/helpers';
 import { isMentallyTractable } from './tractability';
+import { rivalAnswers } from './ambiguity';
+import { LENGTH_OVERRIDE, LEVEL_SPEC } from './difficulty';
 
-const GENERATORS_BY_DIFFICULTY: Record<Difficulty, PatternGenerator[]> = {
+export const GENERATORS_BY_DIFFICULTY: Record<Difficulty, PatternGenerator[]> = {
   easy: EASY_GENERATORS,
   medium: MEDIUM_GENERATORS,
   hard: HARD_GENERATORS,
   expert: EXPERT_GENERATORS,
 };
 
-// If many draws in a row are too hard to solve mentally, fall back to a
-// guaranteed step-derivable generator for the tier so a question is always
-// produced. Each generator tags itself with the matching difficulty. A few
-// alternates per tier (all known-tractable) are kept so the rare fallback isn't
-// always the identical sequence; one is picked via the rng to stay deterministic.
-const SAFE_FALLBACK_BY_DIFFICULTY: Record<Difficulty, PatternGenerator[]> = {
-  easy: [arithAddSmall, multiples, counting],
-  medium: [fibonacci, oddStepAdd, triangular],
-  hard: [lucas, pell, recurrenceWithPosition],
-  expert: [padovan, sumOfAllPrevious],
-};
-
-const MAX_TRACTABILITY_ATTEMPTS = 16;
-
 const ALL_DIFFICULTIES: Difficulty[] = ['easy', 'medium', 'hard', 'expert'];
 
-const SEQUENCE_LENGTH_BY_DIFFICULTY: Record<Difficulty, [number, number]> = {
-  // [min, max] inclusive
-  easy: [6, 6],
-  medium: [6, 7],
-  hard: [6, 7],
-  expert: [5, 6],
-};
+// Retries draw from a derived seeded rng so a seed always replays the same item.
+const MAX_ATTEMPTS = 400;
 
-// Patterns that need more visible terms before the rule is readable. Two cases:
-//   - interleaved / mod-cycle patterns: enough terms to show the lane structure.
-//   - recurrences (Padovan, Pell, …) and high-order patterns: with only 5–6 terms
-//     the rule is impossible to spot, so give them a longer run.
-// Total sequence length (the blank counts as one term).
-const MIN_LENGTH_BY_KIND: Partial<Record<PatternKind, number>> = {
-  'interleaved-2': 7,
-  'pair-skip': 7,
-  'interleaved-3': 10,
-  padovan: 9,
-  'third-diff-pattern': 9,
-  pell: 8,
-  'deceptive-start': 8,
-  'fib-times-n': 8,
-  // Position-varying multiplicative patterns: the multiplier/offset changes with
-  // n, so 5 terms can't reveal the rule. Give them a 7-term run. The fastest
-  // grower (mul-by-2n-sub-2n) blows past MAX_ABS_TERM at length 7 and is dropped
-  // by the gate — acceptable, it can't show enough terms to be solvable anyway.
-  'mul3-sub-growing': 7,
-  'mul-by-2n-sub-2n': 7,
-  'mul-by-n-add-n-x-n-plus-1': 7,
-  'mul-n-add-next-square': 7,
-  'mul-growing-alt-add': 7,
-  'add-dec-mul-inc': 7,
-  'mul-by-n-add-n-squared': 7,
-  'mul-by-position-plus-1': 7,
-};
+function drawPattern(difficulty: Difficulty, gen: PatternGenerator, rng: Rng): SeriesPattern {
+  const [minLen, maxLen] = LEVEL_SPEC[difficulty].length;
+  const length = rng.int(minLen, maxLen + 1);
+  const pattern = gen(rng, length);
+  const override = LENGTH_OVERRIDE[pattern.kind];
+  return override !== undefined && override !== pattern.terms.length ? gen(rng, override) : pattern;
+}
 
-// Recurrence / high-order / position-varying patterns where the solver must see a
-// long run to infer the rule. Pin the blank to the last position so every
-// preceding term is shown as context (predict the next term rather than fill a gap).
-const LAST_BLANK_KINDS: ReadonlySet<PatternKind> = new Set<PatternKind>([
-  'padovan',
-  'third-diff-pattern',
-  'pell',
-  'deceptive-start',
-  'fib-times-n',
-  'mul3-sub-growing',
-  'mul-by-2n-sub-2n',
-  'mul-by-n-add-n-x-n-plus-1',
-  'mul-n-add-next-square',
-  'mul-growing-alt-add',
-  'add-dec-mul-inc',
-  'mul-by-n-add-n-squared',
-  'mul-by-position-plus-1',
-]);
+function pickBlank(pattern: SeriesPattern, rng: Rng): number {
+  const len = pattern.terms.length;
+  const p = LEVEL_SPEC[pattern.difficulty].middleBlankP;
+  if (pattern.blank === 'last' || len < 5 || !rng.bool(p)) return len - 1;
+  return rng.int(2, len - 1); // 2..len-2: at least two terms before, one after
+}
 
-const MIDDLE_BLANK_PROBABILITY = 0.3;
-
-/**
- * One draw: pick a length, pick a generator, materialize it, and re-roll once
- * with a longer window if the kind needs more visible cycles. Kept as a single
- * unit so the tractability re-roll loop can repeat it identically (preserving
- * the rng draw sequence per attempt, hence determinism).
- */
-function drawPattern(
-  generators: PatternGenerator[],
-  rng: Rng,
-  minLen: number,
-  maxLen: number,
-): SeriesPattern {
-  const initialLength = rng.int(minLen, maxLen + 1);
-  const gen = rng.pick(generators);
-  let pattern = gen(rng, initialLength);
-
-  // Interleaved / mod-cycle patterns need a longer window so the user can
-  // see at least 2–3 full cycles before the blank. If the initial draw was
-  // too short, re-roll the same generator with the required length.
-  const required = MIN_LENGTH_BY_KIND[pattern.kind];
-  if (required !== undefined && pattern.terms.length < required) {
-    pattern = gen(rng, required);
-  }
-  return pattern;
+/** One attempt; null when the draw fails a validity check. */
+function tryBuild(difficulty: Difficulty, gen: PatternGenerator, rng: Rng): SeriesQuestion | null {
+  const pattern = drawPattern(difficulty, gen, rng);
+  if (!isMentallyTractable(pattern)) return null;
+  // Every run stays positive and keeps moving (no stalled 3, 3, 3, … runs).
+  if (pattern.terms.some((t) => t <= 0)) return null;
+  if (pattern.terms.some((t, i) => i > 0 && t === pattern.terms[i - 1])) return null;
+  const missingIndex = pickBlank(pattern, rng);
+  // One correct answer: no simple rule family may fit the visible terms and
+  // predict something else.
+  if (rivalAnswers(pattern.terms, missingIndex).length > 0) return null;
+  const options = buildOptions(pattern, missingIndex, rng);
+  if (!options) return null;
+  return {
+    id: `${difficulty}-${pattern.kind}-${Math.floor(rng.next() * 1e9).toString(36)}`,
+    difficulty,
+    visibleTerms: pattern.terms.map((t, i) => (i === missingIndex ? null : t)),
+    missingIndex,
+    options,
+    correctValue: pattern.terms[missingIndex]!,
+    pattern,
+  };
 }
 
 /**
@@ -124,88 +71,31 @@ export function generateSeriesQuestion(
   difficulty: Difficulty | 'mixed',
   rng: Rng = defaultRng,
 ): SeriesQuestion {
-  const effective: Difficulty =
-    difficulty === 'mixed' ? rng.pick(ALL_DIFFICULTIES) : difficulty;
-
-  const generators = GENERATORS_BY_DIFFICULTY[effective];
-  const [minLen, maxLen] = SEQUENCE_LENGTH_BY_DIFFICULTY[effective];
-
-  // Draw a pattern, then re-roll while it isn't solvable by mental arithmetic
-  // (e.g. squares of large primes, nⁿ, 2^(n²)). The gate is pure, so the happy
-  // path consumes no extra rng draws and stays deterministic per seed.
-  let pattern = drawPattern(generators, rng, minLen, maxLen);
-  for (
-    let attempts = 0;
-    attempts < MAX_TRACTABILITY_ATTEMPTS && !isMentallyTractable(pattern);
-    attempts++
-  ) {
-    pattern = drawPattern(generators, rng, minLen, maxLen);
+  const effective: Difficulty = difficulty === 'mixed' ? rng.pick(ALL_DIFFICULTIES) : difficulty;
+  // The rule family is fixed by the outer rng, so retries vary only the numbers
+  // and the level's mix of families matches its generator list.
+  const gen = rng.pick(GENERATORS_BY_DIFFICULTY[effective]);
+  const base = Math.floor(rng.next() * 0x100000000) >>> 0;
+  for (let attempt = 0; attempt < MAX_ATTEMPTS; attempt++) {
+    const q = tryBuild(effective, gen, makeRng((base ^ Math.imul(attempt + 1, 0x9e3779b1)) >>> 0));
+    if (q) return q;
   }
-  if (!isMentallyTractable(pattern)) {
-    const fallbacks = SAFE_FALLBACK_BY_DIFFICULTY[effective];
-    const fallbackLen = rng.int(minLen, maxLen + 1);
-    const chosen = rng.pick(fallbacks);
-    const candidate = chosen(rng, fallbackLen);
-    // All alternates are known-tractable, but guard defensively: if a chosen
-    // alternate ever fails the gate, drop to the tier's primary (first) generator.
-    pattern = isMentallyTractable(candidate)
-      ? candidate
-      : fallbacks[0]!(rng, fallbackLen);
-  }
-  const effectiveLength = pattern.terms.length;
-
-  // Pick blank position. 70% last, 30% middle (positions 2..length-2 so the
-  // user sees at least the first two terms and at least one term after the blank).
-  // Recurrence / high-order kinds always blank the last term so the full run is visible.
-  let missingIndex = effectiveLength - 1;
-  if (
-    !LAST_BLANK_KINDS.has(pattern.kind) &&
-    rng.next() < MIDDLE_BLANK_PROBABILITY &&
-    effectiveLength >= 5
-  ) {
-    const lo = 2;
-    const hi = effectiveLength - 2; // inclusive
-    if (hi >= lo) missingIndex = rng.int(lo, hi + 1);
-  }
-
-  const visibleTerms: (number | null)[] = pattern.terms.map((t, i) =>
-    i === missingIndex ? null : t,
-  );
-  const options = buildOptions(pattern, missingIndex, rng);
-
-  return {
-    id: `${effective}-${pattern.kind}-${Math.floor(rng.next() * 1e9).toString(36)}`,
-    difficulty: effective,
-    visibleTerms,
-    missingIndex,
-    options,
-    correctValue: pattern.terms[missingIndex]!,
-    pattern,
-  };
+  throw new Error(`number-series: no valid ${effective} item after ${MAX_ATTEMPTS} attempts`);
 }
 
 /**
  * The structural essence a solver memorizes: the pattern rule plus whether the
- * blank is the last term (predict-next, "L") or an interior gap ("M"). The
- * concrete numbers and blank offset vary per instance — they're what the eye is
- * meant to work through — so they're excluded. Used to keep a session free of
- * repeated rule/blank types and to steer fresh sessions away from recent ones.
+ * blank is the last term ("L") or an interior gap ("M"). Used to keep a session
+ * free of repeated rule/blank types and to steer fresh sessions away from
+ * recent ones.
  */
 export function signatureOf(q: SeriesQuestion): string {
   const lastIndex = q.visibleTerms.length - 1;
   return `${q.pattern.kind}:${q.missingIndex === lastIndex ? 'L' : 'M'}`;
 }
 
-/**
- * Pre-generate a full session of questions up-front for determinism. Wrapped in
- * generateDistinctSession so consecutive questions don't repeat the same
- * rule/blank signature (anti-memorization). Retries draw from the same seeded
- * rng, so the session stays reproducible per seed.
- */
-export function generateSession(
-  settings: SeriesSettings,
-  seed?: number,
-): SeriesQuestion[] {
+/** Pre-generate a full session up-front, deterministic per seed. */
+export function generateSession(settings: SeriesSettings, seed?: number): SeriesQuestion[] {
   const rng = seed !== undefined ? makeRng(seed) : defaultRng;
   return generateDistinctSession(
     settings.count,
