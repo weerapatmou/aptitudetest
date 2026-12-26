@@ -18,6 +18,18 @@ import { exportTwoDPdf } from './exportPdf';
 
 import { ResultHeader } from '@/shared/ResultMascot';
 import { reportResult } from '@/shared/progress';
+import { ExamModeToggle, ExamResult, tallyAnswers, type ExamTally } from '@/shared/exam';
+import { EXAM_K, EXAM_SEC_PER_ITEM, examLimitEstimate, examLimitSec } from './exam';
+import {
+  CLOCK_ZERO,
+  ExamAnswerTag,
+  ExamClock,
+  ExamClockChip,
+  ExamSetupTime,
+  ExamSheetNotice,
+  scrollTop,
+  type ExamClockState,
+} from '../rotation-puzzle/examKit';
 const LETTERS = ['a', 'b', 'c', 'd', 'e'] as const;
 const COUNT_PRESETS = [10, 20, 30, 40] as const;
 
@@ -57,6 +69,11 @@ export function TwoDPuzzle({ onHome }: Props = {}) {
   const [answers, setAnswers] = useState<Record<number, number[]>>({});
   const [submitted, setSubmitted] = useState(false);
   const [showHelp, setShowHelp] = useState(false);
+  /** Exam run: fixed at launch, so changing the setting mid-run changes nothing. */
+  const [isExam, setIsExam] = useState(false);
+  const [examLimit, setExamLimit] = useState(0);
+  const [runId, setRunId] = useState(0);
+  const [examClock, setExamClock] = useState<ExamClockState>(CLOCK_ZERO);
   const reduced = useReducedMotion();
 
   const { elapsed, reset: resetTimer } = useTimer(phase === 'sheet' && !submitted);
@@ -69,6 +86,13 @@ export function TwoDPuzzle({ onHome }: Props = {}) {
       history.add(pz.map(signatureOf));
       setAnswers({});
       setSubmitted(false);
+      const exam = settings.mode === 'exam';
+      setIsExam(exam);
+      if (exam) {
+        setExamLimit(examLimitSec(pz));
+        setRunId((n) => n + 1);
+        setExamClock(CLOCK_ZERO);
+      }
       resetTimer();
       setPhase('sheet');
     },
@@ -99,6 +123,14 @@ export function TwoDPuzzle({ onHome }: Props = {}) {
     [submitted],
   );
 
+  const clearChoices = useCallback(
+    (qIdx: number) => {
+      if (submitted) return;
+      setAnswers((prev) => ({ ...prev, [qIdx]: [] }));
+    },
+    [submitted],
+  );
+
   const backToSetup = useCallback(() => {
     setPhase('setup');
     setPuzzles([]);
@@ -123,7 +155,17 @@ export function TwoDPuzzle({ onHome }: Props = {}) {
     if (submitted) return;
     setSubmitted(true);
     reportResult('two-d-puzzle', score, total);
-  }, [submitted, score, total]);
+    if (isExam) scrollTop();
+  }, [submitted, score, total, isExam]);
+
+  // Exam: an item with no piece selected is a blank.
+  const examTally: ExamTally | null = isExam
+    ? tallyAnswers(
+        results.map((r) => (r.selected.length > 0 ? r : null)),
+        (r) => r.correct,
+        EXAM_K,
+      )
+    : null;
 
   const answeredCount = useMemo(
     () => Object.values(answers).filter((a) => a.length > 0).length,
@@ -135,6 +177,15 @@ export function TwoDPuzzle({ onHome }: Props = {}) {
   return (
     <div className="min-h-full bg-instrument">
       <HowToPlay open={showHelp} onClose={() => setShowHelp(false)} />
+      {isExam && puzzles.length > 0 && (
+        <ExamClock
+          key={runId}
+          limitSec={examLimit}
+          running={phase === 'sheet' && !submitted}
+          onExpire={submit}
+          onTick={setExamClock}
+        />
+      )}
 
       <header className="sticky top-0 z-30 border-b border-border bg-bg">
         <div className="max-w-5xl mx-auto px-4 md:px-8 py-3 flex items-center gap-4">
@@ -168,7 +219,9 @@ export function TwoDPuzzle({ onHome }: Props = {}) {
                 </span>
               </div>
             )}
-            {showTimer && (
+            {showTimer && isExam ? (
+              <ExamClockChip clock={examClock} limitSec={examLimit} submitted={submitted} />
+            ) : showTimer && (
               <div className="hidden sm:flex items-center gap-1.5 px-2.5 py-1.5 rounded-md border border-border bg-bg-card">
                 <span className="text-text-dim/70">T</span>
                 <span className="text-text tabular-nums">{formatDuration(elapsed)}</span>
@@ -211,13 +264,19 @@ export function TwoDPuzzle({ onHome }: Props = {}) {
             onSubmit={submit}
             onEndSession={backToSetup}
             onViewSummary={() => setPhase('summary')}
+            exam={
+              isExam && examTally
+                ? { tally: examTally, limitSec: examLimit, elapsedSec: examClock.elapsed, onClear: clearChoices }
+                : undefined
+            }
           />
         )}
 
         {phase === 'summary' && (
           <SummaryScreen
             results={results}
-            elapsedMs={elapsed}
+            elapsedMs={isExam ? examClock.elapsed * 1000 : elapsed}
+            examTally={examTally}
             seed={seed}
             onBack={() => setPhase('sheet')}
             onReplay={replaySet}
@@ -272,6 +331,8 @@ function SetupScreen({
     hard: 'Two or three pieces combine; wrong pieces have the same area.',
     mixed: 'Each question independently rolls easy, normal, or hard.',
   };
+  const testMode = settings.mode ?? 'practice';
+  const sec = EXAM_SEC_PER_ITEM;
 
   return (
     <div className="max-w-xl mx-auto rounded-2xl border border-border bg-bg-card p-6 md:p-8">
@@ -283,6 +344,21 @@ function SetupScreen({
       </p>
 
       <div className="space-y-5">
+        <div>
+          <label className="block font-mono text-[11px] text-text-dim mb-2">โหมด · Practice / Exam</label>
+          <ExamModeToggle value={testMode} onChange={(m) => onChange({ ...settings, mode: m })} />
+          {testMode === 'exam' && (
+            <ExamSetupTime
+              totalSec={examLimitEstimate(settings.difficulty, settings.count)}
+              perItem={
+                settings.difficulty === 'mixed'
+                  ? `ต่อข้อตามระดับของข้อ: ง่าย ${sec.easy} · ปกติ ${sec.normal} · ยาก ${sec.hard} วินาที`
+                  : `${sec[settings.difficulty]} วินาที/ข้อ × ${settings.count} ข้อ`
+              }
+            />
+          )}
+        </div>
+
         <div>
           <label className="block font-mono text-[11px] first-letter:uppercase text-text-dim mb-2">
             Shape mode
@@ -417,6 +493,7 @@ function SheetScreen({
   onSubmit,
   onEndSession,
   onViewSummary,
+  exam,
 }: {
   results: SheetResult[];
   answers: Record<number, number[]>;
@@ -430,6 +507,8 @@ function SheetScreen({
   onSubmit: () => void;
   onEndSession: () => void;
   onViewSummary: () => void;
+  /** Exam run: no feedback until submit, blanks allowed, formula score. */
+  exam?: { tally: ExamTally; limitSec: number; elapsedSec: number; onClear: (qIdx: number) => void };
 }) {
   const scorePct = total > 0 ? Math.round((score / total) * 100) : 0;
   const accuracyPct = answeredCount > 0 ? Math.round((score / answeredCount) * 100) : 0;
@@ -439,6 +518,19 @@ function SheetScreen({
       <div className="mb-6 font-mono text-[11px] first-letter:uppercase text-text-dim/70">
         Seed <span className="text-text-dim">#{seed}</span>
       </div>
+      {exam && (
+        <div className="mb-8">
+          {submitted ? (
+            <ExamResult tally={exam.tally} elapsedSec={exam.elapsedSec} />
+          ) : (
+            <ExamSheetNotice
+              limitSec={exam.limitSec}
+              k={EXAM_K}
+              clearHint='แตะชิ้นเดิมซ้ำเพื่อเอาออก หรือกด "ล้าง" เพื่อเว้นว่าง'
+            />
+          )}
+        </div>
+      )}
       <div className="flex flex-col gap-12 pb-28">
         {results.map((r, i) => {
           const selected = answers[i] ?? [];
@@ -451,6 +543,20 @@ function SheetScreen({
                   Question <span className="text-text">{i + 1}</span> / {total}
                 </div>
                 {submitted && <DifficultyBadge difficulty={r.puzzle.difficulty} />}
+                {exam && !submitted && (
+                  <ExamAnswerTag
+                    label={
+                      selected.length > 0
+                        ? selected
+                            .slice()
+                            .sort((a, b) => a - b)
+                            .map((c) => LETTERS[c])
+                            .join(', ')
+                        : null
+                    }
+                    onClear={() => exam.onClear(i)}
+                  />
+                )}
               </div>
 
               <div
@@ -537,6 +643,20 @@ function SheetScreen({
                 className="px-4 py-2 rounded-lg font-mono first-letter:uppercase text-xs bg-accent text-bg transition shrink-0"
               >
                 View summary →
+              </button>
+            </>
+          ) : exam ? (
+            <>
+              <div className="font-mono text-xs text-text-dim text-center">
+                ตอบแล้ว <span className="text-text tabular-nums">{answeredCount}</span>
+                <span className="text-text-dim/60">/{total}</span>
+                <span className="hidden sm:inline"> · เว้นว่าง {total - answeredCount}</span>
+              </div>
+              <button
+                onClick={onSubmit}
+                className="px-4 py-2 rounded-lg font-mono text-xs bg-accent text-bg transition shrink-0"
+              >
+                ส่งคำตอบ
               </button>
             </>
           ) : (
@@ -633,6 +753,7 @@ function RevealPanel({ result }: { result: SheetResult }) {
 function SummaryScreen({
   results,
   elapsedMs,
+  examTally,
   seed,
   onBack,
   onReplay,
@@ -640,6 +761,8 @@ function SummaryScreen({
 }: {
   results: SheetResult[];
   elapsedMs: number;
+  /** Exam run: shown with the formula score. */
+  examTally?: ExamTally | null;
   seed: number;
   onBack: () => void;
   onReplay: () => void;
@@ -668,6 +791,12 @@ function SummaryScreen({
       <p className="text-text-dim text-sm mb-6">
         You solved {correct} of {total} correctly in {formatDuration(elapsedMs)}.
       </p>
+
+      {examTally && (
+        <div className="mb-5">
+          <ExamResult tally={examTally} elapsedSec={elapsedMs / 1000} />
+        </div>
+      )}
 
       <div className="rounded-xl border border-accent/30 bg-accent/5 p-4 mb-5">
         <div className="font-mono text-[11px] first-letter:uppercase text-accent mb-2">

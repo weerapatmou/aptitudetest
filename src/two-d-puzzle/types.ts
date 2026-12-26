@@ -80,6 +80,8 @@ export type Settings = {
   count: number;
   difficulty: DifficultyOrMixed;
   shapeScope: ShapeScope;
+  /** Practice (as before) or exam (timed, formula-scored). Absent in old saves = practice. */
+  mode?: 'practice' | 'exam';
 };
 
 export type SheetResult = {
