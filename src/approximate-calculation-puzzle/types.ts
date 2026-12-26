@@ -98,8 +98,13 @@ export type ApproxQuestion = {
 
 export type PracticeMode = 'sequential' | 'sheet';
 
+/** Practice (per-item feedback) vs exam (timer, no feedback until submit, formula score). */
+export type ExamMode = 'practice' | 'exam';
+
 export type ApproxSettings = {
   count: number;
+  /** Optional: settings saved before exam mode existed load as practice. (`mode` is the layout.) */
+  examMode?: ExamMode;
   mode?: PracticeMode; // settings predating this field default to 'sequential'
   difficulty?: Difficulty; // settings predating this field default to 'medium'
 };
