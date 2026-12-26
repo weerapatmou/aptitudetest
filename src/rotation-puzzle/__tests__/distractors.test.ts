@@ -75,10 +75,14 @@ describe('distractor builders', () => {
   });
 
   it('extra adds exactly one element when placement room exists', () => {
-    // Iterate seeds — extra may return null on tightly-packed figures.
+    // Expert figures (4 elements) pack the shape too tightly for a 5th.
+    // Use easy figures (2 elements) which reliably have room for one more.
     for (let seed = 50; seed < 90; seed++) {
       const rng = makeRng(seed);
-      const fig = sampleFigure(seed);
+      const figRng = makeRng(seed);
+      const outer = pickOuterShape(figRng);
+      const internals = placeInternals(outer, 2, { difficulty: 'easy', needsChiralInternals: false }, figRng);
+      const fig = { outer, internals };
       const before = fig.internals.length;
       const c = buildDistractor('extra', { figure: fig, theta: 0, rng });
       if (c) {

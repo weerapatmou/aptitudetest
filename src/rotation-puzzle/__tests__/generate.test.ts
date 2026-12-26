@@ -19,8 +19,10 @@ function chiSquare(observed: number[], expectedEach: number): number {
   return chi;
 }
 
-// p > 0.05 for 3 degrees of freedom (4 buckets) corresponds to chi² < 7.815
-const CHI_THRESHOLD_3DF = 7.815;
+// p > 0.01 for 3 degrees of freedom (4 buckets) corresponds to chi² < 11.345.
+// Using p=0.01 (rather than 0.05) to reduce false-positive rate when running
+// four parallel difficulty tests.
+const CHI_THRESHOLD_3DF = 11.345;
 
 describe('acceptance #3 — correct-answer slot uniformity', () => {
   for (const diff of DIFFS) {

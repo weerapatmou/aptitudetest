@@ -1,166 +1,216 @@
-# Spatial-Reasoning Aptitude Puzzles
+# TG Aptitude Practice
 
-Two self-contained, embeddable spatial-reasoning puzzles for pilot-aptitude / cognitive practice. React + TypeScript + SVG, Tailwind v4, Motion (`framer-motion`). Inspired by the dark cockpit-instrument aesthetic of flying-geeks.com.
+A self-contained, browser-based practice app for **pilot aptitude and cognitive tests** — targeting the spatial, perceptual, and numerical reasoning skills assessed in TG-series aviation selection programmes. No backend; all state persists in `localStorage`.
 
-**Rotation Puzzle** — the user is shown an **Original** figure and four candidates **A · B · C · D**. One candidate is the original rotated by a non-trivial angle; the others are distractors — typically a mirror image, a swap, a shift, or a wrong angle.
+Inspired by the dark cockpit-instrument aesthetic of flying-geeks.com. Built with React + TypeScript + SVG, Tailwind v4, framer-motion.
 
-**Matching Parts and Figures Puzzle** — the user is shown a solid **Reference** shape and four options, each containing **two disjoint pieces**. The pieces of exactly one option, when rotated and joined without overlap, reproduce the reference shape exactly. Distractors are: shape/proportion mismatch, incompatible cut lines, scale error, or gap/overlap between pieces. Modeled after Peterson's *Master the Mechanical Aptitude and Spatial Relations Test*, Part I Test 3.
+---
 
-Clicking an option triggers a snap-together animation and reveals a side-by-side comparison panel (reference vs. your snapped answer at the same scale), making each distractor's flaw visually obvious.
+## Puzzle Modules (12)
 
-The demo app at `/` mounts both puzzles behind a bottom-right toggle (persisted in `localStorage`).
+### Spatial / 2D
+
+| Module | Description |
+|---|---|
+| **Rotation** | Identify which of four candidates is the original figure rotated by a non-trivial angle. Distractors are mirror images, element swaps, shifts, or wrong angles. |
+| **Matching Parts** | Given a solid reference shape and four two-piece options, pick the option whose pieces reassemble the reference exactly. Includes snap-together animation and full comparison view. |
+| **Polygon Assembly** | Identify which multi-piece option silhouettes together into the reference shape. |
+| **2D Puzzle** | Square-completion style reasoning — identify the missing piece to complete a pattern. |
+| **Jigsaw** | Jigsaw-style shape reconstruction from puzzle pieces. |
+| **Finding Rotated Shapes** | Identify which outline in a set is a rotation (not a mirror) of the reference. |
+| **Hidden Figures** | Given five labeled shapes (A–E), find which one is embedded (hidden) inside a complex figure. |
+
+### Spatial / 3D
+
+| Module | Description |
+|---|---|
+| **Block Counting** | Count cubes in a 3D stack viewed from an isometric angle. |
+| **Block Touching (Face Contact)** | Count how many faces of a target block are touching other blocks. |
+| **Rotated Block** | Identify which of four candidates shows the same 3D block arrangement after a rotation. |
+| **Flip Box** | Track a marked face on a cube through a sequence of rotation/flip commands; pick the final orientation. |
+
+### Numerical
+
+| Module | Description |
+|---|---|
+| **Number Series** | Identify the rule governing a number sequence and find the next term. |
+| **Approximate Calculation** | Mental-estimation word problems; pick the closest answer without exact arithmetic. |
+
+---
 
 ## Running
 
 ```bash
 npm install
-npm run dev       # http://localhost:5173 — mounts <RotationPuzzle difficulty="medium" />
-npm run test     # vitest run, full acceptance suite
-npm run build    # type-check + production bundle
+
+npm run dev        # Dev server at http://localhost:5173
+npm run build      # Type-check (tsc -b) + production bundle → dist/
+npm run preview    # Serve the production build locally
+npm run test       # Vitest suite (deterministic, seedable PRNG)
+npm run test:watch # Vitest in interactive watch mode
 ```
+
+---
 
 ## Architecture
 
 ```
 src/
-  matching-parts-puzzle/   # NEW — matching parts and figures
-    index.tsx              # <MatchingPartsPuzzle /> — state machine, header, scoring, keyboard nav
-    ReferenceFigure.tsx    # SVG renderer for the solid reference shape
-    OptionFigure.tsx       # SVG renderer for an option (two pieces)
-    Piece.tsx              # single filled polygon (transform = slot + rotate + flipX + recenter)
-    HowToPlay.tsx          # info modal (matching-specific copy)
-    types.ts
-    generate/
-      index.ts             # generateMatchingPuzzle(difficulty) — orchestrator
-      shapes.ts            # 6 reference shapes + 6 near-twins (for proportion-mismatch)
-      cuts.ts              # splitPolygonByChord + splitPolygonByPolyline + cutPolygon
-      layout.ts            # piece placement in the 320×140 option viewBox
-      distractors.ts       # 4 distractor builders + pickDistractorKinds
-    __tests__/             # shapes, cuts, distractors, generate (61 tests)
+  demo/
+    App.tsx                      # Home page + puzzle router; score aggregation; localStorage
+    LogoMark.tsx                 # Shared brand SVG logo
 
-  rotation-puzzle/
-    index.tsx              # <RotationPuzzle /> — state machine, header, scoring, keyboard nav
-    Figure.tsx             # SVG renderer for {Figure, Transform}
-    Reveal.tsx             # animated rotation overlay (original → correct orientation)
-    OuterShape.tsx         # renders the 8 outer-shape kinds
-    ShapePrimitive.tsx     # renders the 16 internal-element kinds
-    DifficultyChips.tsx    # difficulty selector
-    HowToPlay.tsx          # info modal
-    hooks/                 # useLocalStorage, useTimer
-    generate/
-      index.ts             # generatePuzzle(difficulty) — orchestrates everything
-      outerShapes.ts       # 8 outer-shape generators with asymmetry guarantees
-      internals.ts         # internal-element placement (margin + overlap + chirality rules)
-      angles.ts            # continuous random angle sampler with rejection
-      symmetry.ts          # Hausdorff distance + mirror & rotational symmetry detection
-      distractors.ts       # 8 distractor mutators + selector
-      geometry.ts          # rotate/reflect/sample/bounds
-      rng.ts               # seedable mulberry32 PRNG
-    types.ts
-    __tests__/
-      symmetry.test.ts     # acceptance test #4 + unit tests for Hausdorff, symmetry detection
-      transforms.test.ts   # acceptance tests #1, #2
-      generate.test.ts     # acceptance tests #3, #5, #6, #7, #8 + smoke
-      distractors.test.ts  # each distractor produces the expected mutation
-  demo/App.tsx             # mounts <RotationPuzzle />
-  main.tsx                 # Vite entry
-  index.css                # Tailwind v4 import + @theme tokens + fonts
+  shared/
+    seed/                        # Seedable mulberry32 PRNG (shared across all modules)
+    exportPdf.ts                 # Shared PDF export helper
+    coverage/                    # Coverage utilities
+
+  rotation-puzzle/               # 2D rotation identification
+  matching-parts-puzzle/         # 2D shape cut-and-reassemble
+  polygon-assembly-puzzle/       # 2D multi-piece silhouette assembly
+  two-d-puzzle/                  # 2D square-completion pattern
+  jigsaw-puzzle/                 # 2D jigsaw reconstruction
+  finding-rotated-shapes-puzzle/ # 2D outline rotation identification
+  hidden-figures-puzzle/         # 2D hidden shape search
+  block-touching-puzzle/         # 3D face-contact counting
+  cube-counting-puzzle/          # 3D cube stack counting
+  rotated-block-puzzle/          # 3D block rotation recognition
+  flip-box-puzzle/               # 3D cube face tracking through flips
+  number-series-puzzle/          # Numerical sequence rules
+  approximate-calculation-puzzle/# Mental estimation word problems
+
+  main.tsx                       # Vite entry — mounts <App />
+  index.css                      # Tailwind v4 import + @theme tokens + fonts
 ```
 
-## Validation
+Every puzzle module follows the same internal structure:
 
-Correctness is **structural-identity-up-to-rotation**, not angle equality. A user's pick is marked correct iff `isPureRotationOf(original, candidate)` returns true — meaning the candidate's figure is an exact unmirrored clone of the original (same outer shape, same multiset of internal elements with matching kind/size/filled/fillStyle/center/local-rotation), regardless of `transform.rotate`. The angle the generator chose for the canonical correct candidate is shown after reveal as a learning aid ("Rotation: 73°"), not as the success criterion.
+```
+<puzzle>/
+  index.tsx          # Main component: state machine, scoring, keyboard nav
+  types.ts           # TypeScript types for this module
+  HowToPlay.tsx      # In-game help modal
+  generate/
+    index.ts         # Top-level generator (calls sub-modules)
+    ...              # geometry, distractors, angles, etc.
+  __tests__/         # Vitest acceptance + unit tests
+  exportPdf.ts       # PDF export for this module
+```
 
-The eight rejection conditions enforced by the predicate cover all six spec fail modes: mirror (`flipX`), swapped elements (centers differ after sort), missing or extra elements (length differs), altered geometry or local orientation (kind / rotation differs), distorted proportions (size differs, or outer-shape vertices differ), and shifted elements (center differs). See `src/rotation-puzzle/validation.ts`.
+---
 
-## Generation pipeline (1-minute summary)
+## Rotation Puzzle — deep dive
 
-1. **Outer shape** — one of 8 kinds (irregular polygon, notched rectangle, arrowhead, L-shape, asymmetric ellipse, irregular hexagon, kite, chevron). Each generator is built to be measurably asymmetric; the generator post-checks `minMirrorDistance > 8px` and retries otherwise.
-2. **Angle θ** — sampled continuously inside the difficulty's range. Rejected if too small (difficulty floor), or within ±8° of any rotational-symmetry angle of the outer shape (a square rotated 90° looks like itself — bad). 180° gets a flag that demands ≥ 2 chiral internals.
-3. **Internals** — count by difficulty (2/3/3-4/4). Chiral kinds (arrow, crescent, L-shape, parallelogram, right triangle) are biased into harder puzzles so the mirror distractor is visually obvious. Centers placed with margin + pairwise-distance constraints.
-4. **Distractors** — three kinds chosen from a catalog of 10 (`mirror`, `swap`, `attribute`, `shift`, `inner-rotated`, `kind-changed`, `fillstyle-changed`, `missing`, `extra`, `resized`). `mirror` is forced into ≥ ~78% of puzzles (the spec required ≥ 60%). Each distractor is post-checked against `isPureRotationOf(original, distractor)` — if it accidentally passes, the puzzle is regenerated.
-5. **Shuffle & emit** — Fisher-Yates shuffle; record `correctIndex`. Slot distribution is asserted uniform by chi-square test in the suite.
+### Validation
 
-The generator is seedable (`generatePuzzle('medium', { seed: 1234 })`) so tests are reproducible.
+Correctness is **structural identity up to rotation**, not angle equality. A pick is correct iff `isPureRotationOf(original, candidate)` returns `true` — the candidate has the same outer shape, the same multiset of internal elements (matching kind, size, fill, center, local rotation), and no mirror flip. The generator's angle is shown after reveal as a learning aid ("Rotation: 73°"), not as the criterion.
 
-## Adding a new shape kind
+The eight rejection conditions cover all six spec fail modes: mirror (`flipX`), swapped elements, missing/extra elements, altered geometry, distorted proportions, and shifted elements. See [src/rotation-puzzle/validation.ts](src/rotation-puzzle/validation.ts).
 
-### A new outer-shape kind
+### Generation pipeline
 
-1. Add the new kind to the `OuterShape` discriminated union in `src/rotation-puzzle/types.ts`.
-2. Add a generator in `src/rotation-puzzle/generate/outerShapes.ts`:
-   - Produce vertices roughly inside ±80 of origin so the figure fits the 200×200 viewBox.
-   - Verify `minMirrorDistance(shape) > 8` — if your shape is too symmetric, perturb a vertex.
-3. Register it in `OUTER_KINDS` and the `generateOuter` switch in the same file.
-4. Add a rendering branch in `src/rotation-puzzle/OuterShape.tsx`.
-5. Re-run `npm run test`. The asymmetry suite (`symmetry.test.ts`) will catch any shape that fails the guarantee.
+1. **Outer shape** — one of 8 kinds (irregular polygon, notched rectangle, arrowhead, L-shape, asymmetric ellipse, irregular hexagon, kite, chevron). Each generator is measurably asymmetric; post-checks `minMirrorDistance > 8 px` and retries otherwise.
+2. **Angle θ** — sampled continuously inside the difficulty's range. Rejected if below the difficulty floor, or within ±8° of any rotational-symmetry angle of the outer shape. 180° requires ≥ 2 chiral internals.
+3. **Internals** — count by difficulty (2 / 3 / 3–4 / 4). Chiral kinds (arrow, crescent, L-shape, parallelogram, right triangle) are biased into harder puzzles so the mirror distractor is visually obvious. Centers placed with margin + pairwise-distance constraints.
+4. **Distractors** — 3 kinds chosen from a catalog of 10 (`mirror`, `swap`, `attribute`, `shift`, `inner-rotated`, `kind-changed`, `fillstyle-changed`, `missing`, `extra`, `resized`). `mirror` is forced into ≥ ~78% of puzzles (spec requires ≥ 60%). Each distractor is post-checked against `isPureRotationOf` — accidental passes trigger regeneration.
+5. **Shuffle & emit** — Fisher-Yates shuffle; record `correctIndex`. Slot distribution is chi-square tested for uniformity.
 
-### A new internal-element kind
+Generator is seedable: `generatePuzzle('medium', { seed: 1234 })`.
 
-1. Add the kind to `InternalElementKind` and `ALL_INTERNAL_KINDS` in `types.ts`.
-2. If it's chiral, add it to `CHIRAL_KINDS`.
-3. Add a rendering branch to the `switch (kind)` in `ShapePrimitive.tsx`. Center it at (0,0) sized to `size`. If it's chiral, encode the asymmetry along a known axis (e.g. always have the "open" side on +x at rotation 0) so flips read clearly.
-4. If it's chiral, also tweak `sampleInternal` in `generate/symmetry.ts` to encode the chirality in the point cloud (so Hausdorff sees the mirror differ).
-5. Add a similar-kinds entry to `SIMILAR_KIND_MAP` in `generate/distractors.ts` if you want `kind-changed` distractors to pick your new kind as a substitute.
+### Adding a new outer-shape kind
 
-## Adding a new distractor kind
+1. Add to `OuterShape` union in [src/rotation-puzzle/types.ts](src/rotation-puzzle/types.ts).
+2. Add a generator in [src/rotation-puzzle/generate/outerShapes.ts](src/rotation-puzzle/generate/outerShapes.ts) — vertices within ±80 of origin; verify `minMirrorDistance > 8`.
+3. Register in `OUTER_KINDS` and the `generateOuter` switch.
+4. Add a rendering branch in [src/rotation-puzzle/OuterShape.tsx](src/rotation-puzzle/OuterShape.tsx).
+5. Run `npm run test` — the asymmetry suite will catch shapes that fail the guarantee.
 
-1. Add the kind to `DistractorKind` in `types.ts`.
-2. Implement the mutation in `src/rotation-puzzle/generate/distractors.ts`:
-   - Pure function: takes `(figure, theta, rng)`, returns a `Candidate` or `null` if not viable for this figure.
-   - Add a `case` in `buildDistractor`.
-3. Add it to the `pool` in `pickDistractorKinds`, and an `isViable` branch if it has prerequisites (e.g. needs at least 2 internals, or a chiral element).
+### Adding a new internal-element kind
+
+1. Add to `InternalElementKind` and `ALL_INTERNAL_KINDS` in `types.ts`.
+2. If chiral, add to `CHIRAL_KINDS`.
+3. Add a rendering branch in `ShapePrimitive.tsx`. Center at (0,0), sized to `size`.
+4. If chiral, encode chirality in `sampleInternal` in `generate/symmetry.ts` so Hausdorff sees the mirror differ.
+5. Add a `SIMILAR_KIND_MAP` entry in `generate/distractors.ts` for `kind-changed` distractors.
+
+### Adding a new distractor kind
+
+1. Add to `DistractorKind` in `types.ts`.
+2. Implement `(figure, theta, rng) → Candidate | null` in `generate/distractors.ts`. Add a `case` in `buildDistractor`.
+3. Add to the `pool` in `pickDistractorKinds`; add `isViable` branch if it has prerequisites.
 4. Add a label in `labelForKind` in `index.tsx`.
-5. Write a test in `__tests__/distractors.test.ts` asserting that exactly the intended thing is mutated.
+5. Write a test in `__tests__/distractors.test.ts` asserting the expected mutation.
 
-## Accessibility
+---
 
-- Each candidate is a real `<button>` with `aria-label="Option A: figure"`.
-- Arrow keys move focus between candidates; Enter selects; **N** advances. ESC closes the help modal.
-- `role="status" aria-live="polite"` announces correctness.
-- `prefers-reduced-motion: reduce` disables stagger, scale, and rotation animations.
-- Color is never the sole signal — ✓ / ✗ icons accompany the green/red rings.
+## Matching Parts — module details
+
+**Reference shapes (6):** hexagon, square, circle, oval, kite, triangle. Curves sampled at 64 verts; all shapes are centroid-centered on origin.
+
+**Cut strategies:**
+- `straight-chord` (easy/medium) — two boundary points ≥ 28% of perimeter apart, split along the chord.
+- `polyline` (hard/expert) — same boundary endpoints but the cut passes through an interior bend point.
+
+Both strategies produce two closed polygons whose areas sum to the reference area within 0.5 px² (asserted in `cuts.test.ts`).
+
+**Distractor kinds (4):**
+- `proportion-mismatch` — pieces cut from a near-twin shape (circle ↔ oval, square ↔ rectangle, etc.).
+- `incompatible-cut` — piece A from the original cut, piece B from a second cut; retries until cut-edge lengths differ by ≥ 4 px and areas differ by ≥ 30 px².
+- `scale-error` — both pieces uniformly scaled by `s ∈ [0.78, 0.88] ∪ [1.14, 1.26]`.
+- `overlaps-gaps` — a vertex inserted at the cut-chord midpoint, offset perpendicular by ±4–7 px.
+
+**Strictness guarantee.** Every distractor's combined area differs from the reference by ≥ 30 px² (assertion-checked; failures regenerate). Since area is invariant under rigid motion, no rearrangement can make a distractor tile the reference.
+
+**Snap animation.** On selection, pieces animate from scrambled poses to identity (500 ms, 50 ms stagger). A `ComparisonView` panel fades in 550 ms later showing all four options snapped at the same 220×220 scale — correct option ringed green, wrong pick ringed red, others neutral. `prefers-reduced-motion` collapses all timing to 0 ms.
+
+---
 
 ## Tests
 
-Run `npm run test`. The suite uses a seedable PRNG so every test is deterministic, and asserts every guarantee from the spec — geometric identity of the correct candidate (#1), distinctness of all 4 (#2), uniform slot distribution by chi-square (#3), asymmetry of the outer shape and full figure (#4), min-angle floor (#5), mirror ratio ≥ 60% (#6), no false-positive correctness (#7), full coverage of all 16 internal kinds on Hard ∪ Expert (#8).
+```bash
+npm run test
+```
 
-The acceptance N is set to 250–300 per difficulty (the spec calls for 1000) to keep the suite under a minute. Bump `N` in any test file to run the full 1000 — all guarantees hold.
+The suite uses a seedable PRNG so every run is deterministic. Acceptance tests assert:
 
-## Tech
+1. Correct candidate is a geometric identity of the original
+2. All 4 candidates are distinct
+3. Uniform slot distribution (chi-square)
+4. Outer shape and full figure are measurably asymmetric
+5. Angle meets difficulty floor
+6. Mirror distractor ratio ≥ 60%
+7. No distractor accidentally passes `isPureRotationOf`
+8. All 16 internal kinds appear on Hard ∪ Expert
 
-- **Vite 6** + **React 18** + **TypeScript 5.7** (strict mode)
-- **Tailwind CSS v4** via `@tailwindcss/vite` (CSS-first `@theme` config)
-- **framer-motion** for staggered card entrances and the reveal rotation animation
-- **Vitest 2** with **jsdom** + **@testing-library/react**
-- Fonts: **Space Grotesk** (display) + **JetBrains Mono** (numbers/labels) — explicitly not Inter or Roboto, per spec.
+N is set to 250–300 per difficulty to keep the suite under a minute. Bump `N` in any test file to run the spec's full 1000 — all guarantees hold.
 
-## Matching Parts and Figures — module details
+---
 
-**Reference shapes (6):** `hexagon`, `square`, `circle`, `oval`, `kite`, `triangle`. Curves are sampled at 64 verts; polygons use their exact vertex set. All shapes are vertex-centroid-centered on origin.
+## Accessibility
 
-**Cut strategies (2):**
-- `straight-chord` — pick two boundary points ≥ 28% of the perimeter apart, split the polygon along the chord. Used on easy/medium.
-- `polyline` — same boundary endpoints, but the cut path passes through one interior bend point (perpendicular offset from the chord midpoint, validated to lie inside the polygon). Used on hard/expert.
+- Every candidate is a real `<button>` with `aria-label="Option A: figure"`.
+- Arrow keys move focus; Enter selects; **N** advances; Esc closes the help modal.
+- `role="status" aria-live="polite"` announces correctness.
+- `prefers-reduced-motion: reduce` disables stagger, scale, and rotation animations.
+- Correct/incorrect state is conveyed by ✓ / ✗ icons in addition to colour rings.
 
-`splitPolygonByChord` and `splitPolygonByPolyline` walk the polygon's vertices, splitting at the two boundary points and emitting two closed polygons that share the cut path in reverse. Piece areas sum to the reference area within 0.5 px² across all 6 shapes × both strategies (asserted in `cuts.test.ts`).
+---
 
-**Distractor kinds (4):**
-- `proportion-mismatch` — the pieces are cut from a near-twin shape (e.g., circle ↔ oval, square ↔ rectangle, hexagon ↔ irregular hexagon, kite ↔ skewed kite, triangle ↔ scalene). Pieces interlock with each other but the combined figure has wrong proportions.
-- `incompatible-cut` — piece A from the original cut, piece B from a second cut of the same reference. The generator retries until cut-edge lengths differ by ≥ 4 px and piece-A areas across the two cuts differ by ≥ 30 px², so the swapped pieces can never tile back into the reference.
-- `scale-error` — both pieces uniformly scaled about their centroids by `s ∈ [0.78, 0.88] ∪ [1.14, 1.26]` (tighter range on hard/expert).
-- `overlaps-gaps` — one of the two cut pieces has its cut edge notched: a new vertex is inserted at the midpoint of the cut chord, offset perpendicular by ±4–7 px (inward = visible gap, outward = visible bump/overlap). This breaks cut-edge congruence with the other piece and shifts the piece's area by ~60–200 px².
+## Tech stack
 
-**Strictness guarantee.** Every distractor's combined piece area differs from the reference area by **≥ 30 px²** (assertion-checked at the end of each builder; failures regenerate via the existing retry loop). Since area is invariant under rigid motion (rotation + translation), no amount of mental rearrangement can make a distractor reproduce the reference shape. Mirror-image distractors are intentionally excluded, since they're ambiguous on perfectly symmetric reference shapes.
+| | |
+|---|---|
+| Framework | React 18.3 |
+| Language | TypeScript 5.7 (strict) |
+| Build | Vite 6 |
+| CSS | Tailwind CSS v4 (`@tailwindcss/vite`, CSS-first `@theme`) |
+| Animation | framer-motion 11 |
+| Tests | Vitest 2 + jsdom + @testing-library/react |
+| Fonts | Space Grotesk (display), JetBrains Mono (numbers/labels) |
+| Persistence | `localStorage` only — no backend |
 
-`pickDistractorKinds` picks 3 of the 4 viable kinds uniformly per puzzle, so each kind appears in roughly 75% of puzzles (observed 67–82% across difficulties).
-
-**Layout.** Each option's SVG viewBox is computed dynamically (`computeOptionBounds` in [src/matching-parts-puzzle/generate/layout.ts](src/matching-parts-puzzle/generate/layout.ts)) by enveloping both pieces' bounding circles in their scrambled poses *and* their snapped poses, with 10 px padding. This guarantees no clipping at any rotation, for any shape, and accommodates the snap-together animation without overflow.
-
-**Snap-together animation & comprehensive review.** Each `<Piece>` is wrapped in `<motion.g>` (framer-motion). When the user clicks an option, that option's two pieces animate from their scrambled poses to identity (rotation 0, center (0,0)) over 500 ms with a 50 ms stagger. 550 ms later a `<ComparisonView>` panel fades in: reference shape at top, and **all four options** snapped at the same 220×220 scale in a row below — correct option ringed green with a check, the user's wrong pick ringed red with a cross, the other two with neutral borders. Each panel carries a short label ("Wrong proportions", "Cuts don't match", "Wrong size", "Gap or overlap", "✓ Fits") plus the full per-option explanation. `prefers-reduced-motion: reduce` collapses all timing to 0 ms.
-
-**Validation:** correctness is `idx === puzzle.correctIndex` — by construction, the correct option's pieces come from a valid cut of the reference; tests assert that the correct option's piece-areas sum to the reference area within 1 px² across all difficulties, and that every distractor option violates the strict area-delta invariant across a 200-puzzle sample.
+---
 
 ## Out of scope (v1)
 
-No backend, no leaderboards, no timer-pressure mode, no multi-figure odd-one-out variant. The score and difficulty are persisted only in `localStorage`.
+No backend, no leaderboards, no timer-pressure mode, no multi-figure odd-one-out variant. Score and difficulty persist in `localStorage` only.

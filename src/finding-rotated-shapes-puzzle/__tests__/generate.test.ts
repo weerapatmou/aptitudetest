@@ -9,7 +9,10 @@ import { makeRng } from '../../rotation-puzzle/generate/rng';
 import type { Choice, OuterShape, Pt, Transform } from '../types';
 
 const IDENTITY: Transform = { rotate: 0, flipX: false };
-const N = 200;
+// Each generatePuzzle call involves O(N²) Hausdorff sweeps × 90–120 rotation
+// steps (~150 ms each). Keep N small enough that no single test exceeds ~8 s
+// (vitest forks-pool birpc onTaskUpdate IPC timeout ≈ 10 s).
+const N = 30;
 
 function center(cloud: Pt[]): Pt[] {
   const c = centroid(cloud);

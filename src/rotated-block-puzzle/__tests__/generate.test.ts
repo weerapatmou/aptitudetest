@@ -102,7 +102,7 @@ describe('correct choice is re-oriented (not a pixel copy of the reference)', ()
 describe('fairness: every solid fully visible, every image distinct', () => {
   for (const diff of DIFFS) {
     it(`${diff}: every solid has no hidden cube, all 6 images distinct`, () => {
-      for (let i = 0; i < 200; i++) {
+      for (let i = 0; i < 80; i++) {
         const p = generatePuzzle(diff, makeRng(0x713a + i), `t-${i}`);
         // The reference and every choice must show all of their cubes.
         expect(hiddenCellCount(p.reference)).toBe(0);

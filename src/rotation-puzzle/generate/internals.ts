@@ -91,7 +91,7 @@ export function placeInternals(
       const cy = (bb.minY + bb.maxY) / 2;
       placed.push({
         kind,
-        center: { x: cx + (i - count / 2) * 6, y: cy + (i % 2 ? 6 : -6) },
+        center: { x: cx + (i - count / 2) * 25, y: cy + (i % 2 ? 20 : -20) },
         size: 12,
         filled: false,
         fillStyle: fills[i]!,
