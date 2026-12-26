@@ -120,13 +120,13 @@ export function OptionCard({
       )}
       style={
         showCorrectRing
-          ? { boxShadow: '0 0 0 2px var(--correct), 0 0 28px -6px var(--correct)' }
+          ? { boxShadow: '0 0 0 2px var(--correct)' }
           : showWrongRing
-          ? { boxShadow: '0 0 0 2px var(--wrong), 0 0 24px -6px var(--wrong)' }
+          ? { boxShadow: '0 0 0 2px var(--wrong)' }
           : undefined
       }
     >
-      <div className="absolute top-2 left-2 z-10 font-mono text-[11px] tracking-widest text-text-dim group-hover:text-accent">
+      <div className="absolute top-2 left-2 z-10 font-mono text-[11px] text-text-dim group-hover:text-accent">
         {letter}
       </div>
       <div
@@ -194,7 +194,7 @@ export function OptionCard({
       </div>
       <div
         className={clsx(
-          'mt-2 min-h-[1.25rem] text-center font-mono text-[10px] tracking-wide leading-tight px-1',
+          'mt-2 min-h-[1.25rem] text-center font-mono text-[11px] leading-tight px-1',
           phase === 'revealed'
             ? isCorrect
               ? 'text-correct'

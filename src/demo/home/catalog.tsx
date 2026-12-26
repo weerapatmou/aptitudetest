@@ -34,7 +34,7 @@ export type CategoryDef = {
   label: string;
   thai: string;
   description: string;
-  /** Category colour (solid) and its soft tint. */
+  /** Category colour, used only as a small status dot, and its soft tint. */
   color: string;
   tint: string;
   icon: ReactNode;
@@ -44,7 +44,7 @@ export type CategoryDef = {
 // Icons draw in currentColor so the card's colour controls them.
 const Svg = ({ children, size = 30 }: { children: ReactNode; size?: number }) => (
   <svg width={size} height={size} viewBox="-12 -12 24 24" aria-hidden="true">
-    <g stroke="currentColor" strokeWidth={1.7} fill="none" strokeLinecap="round" strokeLinejoin="round">
+    <g stroke="currentColor" strokeWidth={1.5} fill="none" strokeLinecap="round" strokeLinejoin="round">
       {children}
     </g>
   </svg>
@@ -57,8 +57,8 @@ export const CATEGORIES: CategoryDef[] = [
     label: '2D Spatial',
     thai: 'มิติสัมพันธ์ 2 มิติ',
     description: 'หมุนภาพ ประกอบชิ้นส่วน และหาภาพซ่อน',
-    color: '#4F46E5',
-    tint: '#EEF0FF',
+    color: '#1667D9',
+    tint: '#EAF2FE',
     icon: (
       <Svg size={22}>
         <circle cx={0} cy={0} r={9} opacity={0.4} />
@@ -292,8 +292,8 @@ export const CATEGORIES: CategoryDef[] = [
     label: 'Multitask & Memory',
     thai: 'ทำหลายอย่าง & ความจำ',
     description: 'ประสานสองมือ ปฏิกิริยา และการทวนจำ',
-    color: '#DB2777',
-    tint: '#FDECF4',
+    color: '#F59E0B',
+    tint: '#FEF6E4',
     icon: (
       <Svg size={22}>
         <line x1="-7" y1="5" x2="7" y2="-5" opacity={0.5} />

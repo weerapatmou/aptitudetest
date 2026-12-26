@@ -110,7 +110,7 @@ export function CompareFigure({ option, reference, caption, tone }: Props) {
           <circle key={`d${i}`} cx={p.x} cy={p.y} r={2.4} fill="var(--wrong)" />
         ))}
       </svg>
-      <figcaption className="font-mono text-[10px] uppercase tracking-wider text-text-dim text-center">
+      <figcaption className="font-mono text-[11px] first-letter:uppercase text-text-dim text-center">
         {caption}
       </figcaption>
     </figure>

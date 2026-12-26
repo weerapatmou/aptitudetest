@@ -48,15 +48,15 @@ export function ChoiceCard({
       )}
       style={
         correctPick
-          ? { boxShadow: '0 0 0 2px var(--correct), 0 0 22px -8px var(--correct)' }
+          ? { boxShadow: '0 0 0 2px var(--correct)' }
           : wrongPick
-            ? { boxShadow: '0 0 0 2px var(--wrong), 0 0 20px -8px var(--wrong)' }
+            ? { boxShadow: '0 0 0 2px var(--wrong)' }
             : pending
-              ? { boxShadow: '0 0 0 2px var(--accent), 0 0 18px -10px var(--accent)' }
+              ? { boxShadow: '0 0 0 2px var(--accent)' }
               : undefined
       }
     >
-      <span className="font-mono text-[11px] lowercase tracking-widest text-text-dim group-hover:text-accent">
+      <span className="font-mono text-[11px] lowercase text-text-dim group-hover:text-accent">
         {letter}
       </span>
       <span className="font-display text-2xl tabular-nums">{choice.value}</span>
@@ -65,7 +65,7 @@ export function ChoiceCard({
           {correctPick && <CheckIcon />}
           {wrongPick && <XIcon />}
           {missed && (
-            <span className="font-mono text-[9px] uppercase tracking-wider text-correct">
+            <span className="font-mono text-[11px] first-letter:uppercase text-correct">
               answer
             </span>
           )}

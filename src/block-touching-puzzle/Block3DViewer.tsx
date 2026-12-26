@@ -100,7 +100,7 @@ export function Block3DViewer({ open, blocks, onClose }: Props) {
           initial={{ opacity: 0 }}
           animate={{ opacity: 1 }}
           exit={{ opacity: 0 }}
-          className="fixed inset-0 z-50 flex items-center justify-center p-4 bg-black/70 backdrop-blur-sm"
+          className="fixed inset-0 z-50 flex items-center justify-center p-4 bg-text/40"
           onClick={onClose}
           role="dialog"
           aria-modal="true"
@@ -115,7 +115,7 @@ export function Block3DViewer({ open, blocks, onClose }: Props) {
             onClick={(e) => e.stopPropagation()}
           >
             <div className="flex items-center justify-between mb-4">
-              <h2 id="block-3d-title" className="text-lg font-semibold tracking-tight">
+              <h2 id="block-3d-title" className="text-lg font-medium">
                 Inspect in 3D
               </h2>
               <button
@@ -155,7 +155,7 @@ export function Block3DViewer({ open, blocks, onClose }: Props) {
 
               <div className="flex flex-col gap-3">
                 <div className="rounded-xl border border-border bg-bg/40 p-3">
-                  <div className="font-mono text-[10px] uppercase tracking-[0.18em] text-text-dim mb-2">
+                  <div className="font-mono text-[11px] first-letter:uppercase text-text-dim mb-2">
                     Blocks
                   </div>
                   <ul className="space-y-1.5">
@@ -188,9 +188,9 @@ export function Block3DViewer({ open, blocks, onClose }: Props) {
                 {!reduced && (
                   <button
                     onClick={() => setSpin((s) => !s)}
-                    className="px-3 py-2 rounded-lg font-mono uppercase tracking-wider text-[11px] border border-border bg-bg-card hover:bg-bg-card-hover text-text-dim hover:text-text transition"
+                    className="px-3 py-2 rounded-lg font-mono first-letter:uppercase text-[11px] border border-border bg-bg-card hover:bg-bg-card-hover text-text-dim hover:text-text transition"
                   >
-                    {spin ? '❚❚ Stop spin' : '▶ Auto-spin'}
+                    {spin ? 'Stop spin' : 'Auto-spin'}
                   </button>
                 )}
                 <p className="text-[11px] text-text-dim/70 leading-snug">

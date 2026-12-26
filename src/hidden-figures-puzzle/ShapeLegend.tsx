@@ -43,7 +43,7 @@ export function ShapeLegend({ shapes }: Props) {
               />
             </svg>
           </div>
-          <span className="font-mono text-xs font-bold text-accent tracking-wider">
+          <span className="font-mono text-xs font-semibold text-accent">
             ({shape.label})
           </span>
         </div>

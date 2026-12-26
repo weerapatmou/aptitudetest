@@ -45,18 +45,18 @@ export function PiecePanel({ pieces, pieceCount, targetPolygon, compact = false 
 
   return (
     <div className={clsx(
-      'relative rounded-xl border-2 border-accent/40 bg-bg-card shadow-[0_0_40px_-12px_var(--accent)]',
+      'relative rounded-xl border-2 border-accent/40 bg-bg-card',
       compact ? 'p-2 pt-6' : 'p-4',
     )}>
       <div className={clsx(
-        'absolute top-2 left-2 z-10 font-mono uppercase text-accent tracking-[0.14em]',
-        compact ? 'text-[9px]' : 'text-[10px] tracking-[0.18em]',
+        'absolute top-2 left-2 z-10 font-mono first-letter:uppercase text-accent',
+        compact ? 'text-[11px]' : 'text-[11px]',
       )}>
         PIECES
       </div>
       <div className={clsx(
-        'absolute top-2 right-2 z-10 font-mono uppercase text-text-dim tracking-[0.14em]',
-        compact ? 'text-[9px]' : 'text-[10px] tracking-[0.18em]',
+        'absolute top-2 right-2 z-10 font-mono first-letter:uppercase text-text-dim',
+        compact ? 'text-[11px]' : 'text-[11px]',
       )}>
         {pieceCount} PCS
       </div>

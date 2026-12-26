@@ -5,7 +5,7 @@ type Props = {
 export function HowToPlay({ onClose }: Props) {
   return (
     <div
-      className="fixed inset-0 z-50 flex items-center justify-center p-4 bg-bg/80 backdrop-blur-sm"
+      className="fixed inset-0 z-50 flex items-center justify-center p-4 bg-text/40"
       onClick={onClose}
     >
       <div
@@ -20,31 +20,31 @@ export function HowToPlay({ onClose }: Props) {
           ✕
         </button>
 
-        <h2 className="font-display text-lg font-semibold text-text mb-4">
+        <h2 className="font-display text-lg font-medium text-text mb-4">
           How to Play — Hidden Figures
         </h2>
 
         <ol className="space-y-3 text-sm text-text-dim leading-relaxed">
           <li className="flex gap-3">
-            <span className="font-mono text-accent font-bold shrink-0">1.</span>
+            <span className="font-mono text-accent font-semibold shrink-0">1.</span>
             <span>
               Five simple shapes are shown at the top, labeled <strong className="text-text">(A)</strong> through <strong className="text-text">(E)</strong>. Study them carefully.
             </span>
           </li>
           <li className="flex gap-3">
-            <span className="font-mono text-accent font-bold shrink-0">2.</span>
+            <span className="font-mono text-accent font-semibold shrink-0">2.</span>
             <span>
               Each numbered figure below is more complex — but one of the five simple shapes is <strong className="text-text">hidden inside it</strong>. The shape's edges are present in the complex figure, but obscured by extra lines.
             </span>
           </li>
           <li className="flex gap-3">
-            <span className="font-mono text-accent font-bold shrink-0">3.</span>
+            <span className="font-mono text-accent font-semibold shrink-0">3.</span>
             <span>
               For each question, click <strong className="text-text">A, B, C, D, or E</strong> to select the simple shape you find hidden in the complex figure.
             </span>
           </li>
           <li className="flex gap-3">
-            <span className="font-mono text-accent font-bold shrink-0">4.</span>
+            <span className="font-mono text-accent font-semibold shrink-0">4.</span>
             <span>
               When done, click <strong className="text-text">Submit</strong> to check all your answers at once.
             </span>
@@ -57,7 +57,7 @@ export function HowToPlay({ onClose }: Props) {
 
         <button
           onClick={onClose}
-          className="mt-5 w-full py-2 rounded-lg bg-accent text-bg font-mono text-xs uppercase tracking-wider hover:shadow-[0_0_20px_-4px_var(--accent)] transition"
+          className="mt-5 w-full py-2 rounded-lg bg-accent text-bg font-mono text-xs first-letter:uppercase transition"
         >
           Got it →
         </button>

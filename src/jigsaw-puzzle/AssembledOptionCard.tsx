@@ -77,18 +77,18 @@ export function AssembledOptionCard({
       )}
       style={
         showCorrectRing
-          ? { boxShadow: '0 0 0 2px var(--correct), 0 0 28px -6px var(--correct)' }
+          ? { boxShadow: '0 0 0 2px var(--correct)' }
           : showWrongRing
-          ? { boxShadow: '0 0 0 2px var(--wrong), 0 0 24px -6px var(--wrong)' }
+          ? { boxShadow: '0 0 0 2px var(--wrong)' }
           : showSelectedRing
-          ? { boxShadow: '0 0 0 2px var(--accent), 0 0 24px -6px var(--accent)' }
+          ? { boxShadow: '0 0 0 2px var(--accent)' }
           : undefined
       }
     >
       <div className={clsx(
-        'absolute top-2 left-2 z-10 font-mono tracking-widest',
+        'absolute top-2 left-2 z-10 font-mono',
         showSelectedRing ? 'text-accent' : 'text-text-dim group-hover:text-accent',
-        compact ? 'text-[9px]' : 'text-[11px]',
+        compact ? 'text-[11px]' : 'text-[11px]',
       )}>
         {letter}
       </div>
@@ -154,7 +154,7 @@ export function AssembledOptionCard({
       {!compact && (
         <div
           className={clsx(
-            'mt-2 min-h-[1.25rem] text-center font-mono text-[10px] tracking-wide leading-tight px-1',
+            'mt-2 min-h-[1.25rem] text-center font-mono text-[11px] leading-tight px-1',
             revealed
               ? isCorrect
                 ? 'text-correct'

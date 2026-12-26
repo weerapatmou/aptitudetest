@@ -137,7 +137,7 @@ export function PolygonAssemblyPuzzle({ difficulty: difficultyProp, onHome }: Pr
     <div className="min-h-full bg-instrument">
       <HowToPlay open={showHelp} onClose={() => setShowHelp(false)} />
 
-      <header className="sticky top-0 z-30 border-b border-border bg-bg/85 backdrop-blur-md">
+      <header className="sticky top-0 z-30 border-b border-border bg-bg">
         <div className="max-w-7xl mx-auto px-4 md:px-8 py-3 flex items-center gap-4">
           {onHome ? (
             <button
@@ -146,17 +146,17 @@ export function PolygonAssemblyPuzzle({ difficulty: difficultyProp, onHome }: Pr
               className="group flex items-center gap-3 rounded-md px-1 -mx-1 hover:bg-bg-card-hover transition"
             >
               <LogoMark />
-              <div className="font-mono text-xs uppercase tracking-[0.2em] text-text-dim leading-tight text-left">
+              <div className="font-mono text-xs first-letter:uppercase text-text-dim leading-tight text-left">
                 <div className="group-hover:text-text">Polygon Assembly</div>
-                <div className="text-[10px] text-text-dim/70 group-hover:text-accent">← Aptitude Practice</div>
+                <div className="text-[11px] text-text-dim/70 group-hover:text-accent">← Aptitude Practice</div>
               </div>
             </button>
           ) : (
             <div className="flex items-center gap-3">
               <LogoMark />
-              <div className="font-mono text-xs uppercase tracking-[0.2em] text-text-dim leading-tight">
+              <div className="font-mono text-xs first-letter:uppercase text-text-dim leading-tight">
                 <div>Polygon Assembly</div>
-                <div className="text-[10px] text-text-dim/70">Aptitude Practice</div>
+                <div className="text-[11px] text-text-dim/70">Aptitude Practice</div>
               </div>
             </div>
           )}
@@ -256,7 +256,7 @@ export function PolygonAssemblyPuzzle({ difficulty: difficultyProp, onHome }: Pr
                   <button
                     onClick={() => exportPolygonAssemblyPdf(puzzle ?? null)}
                     disabled={!puzzle}
-                    className="px-4 py-2 rounded-lg font-mono uppercase tracking-wider text-xs border border-accent/40 text-accent hover:bg-accent/10 disabled:opacity-30 disabled:cursor-not-allowed transition"
+                    className="px-4 py-2 rounded-lg font-mono first-letter:uppercase text-xs border border-accent/40 text-accent hover:bg-accent/10 disabled:opacity-30 disabled:cursor-not-allowed transition"
                   >
                     Export PDF
                   </button>
@@ -264,9 +264,9 @@ export function PolygonAssemblyPuzzle({ difficulty: difficultyProp, onHome }: Pr
                     onClick={newPuzzle}
                     disabled={phase !== 'revealed'}
                     className={clsx(
-                      'px-4 py-2 rounded-lg font-mono uppercase tracking-wider text-xs transition shrink-0',
+                      'px-4 py-2 rounded-lg font-mono first-letter:uppercase text-xs transition shrink-0',
                       phase === 'revealed'
-                        ? 'bg-accent text-bg hover:shadow-[0_0_24px_-4px_var(--accent)]'
+                        ? 'bg-accent text-bg'
                         : 'bg-bg-card text-text-dim/60 cursor-not-allowed border border-border',
                     )}
                   >

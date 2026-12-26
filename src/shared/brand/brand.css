@@ -1,0 +1,23 @@
+/* Captain Hoot motion. Self-contained so src/index.css needs no changes.
+   The global prefers-reduced-motion rule in index.css also clamps these. */
+@keyframes mascot-bob {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-5px); }
+}
+@keyframes mascot-wave {
+  0%, 60%, 100% { transform: rotate(0deg); }
+  15% { transform: rotate(-14deg); }
+  30% { transform: rotate(6deg); }
+  45% { transform: rotate(-10deg); }
+}
+.mascot-bob {
+  animation: mascot-bob 3.2s ease-in-out infinite;
+}
+.mascot-bob .mascot-wing-wave {
+  transform-box: fill-box;
+  transform-origin: 10% 90%;
+  animation: mascot-wave 2.6s ease-in-out infinite;
+}
+@media (prefers-reduced-motion: reduce) {
+  .mascot-bob, .mascot-bob .mascot-wing-wave { animation: none; }
+}

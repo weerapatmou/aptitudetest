@@ -27,7 +27,7 @@ function CommandDemo({ command }: { command: Command }) {
         <span className="text-text-dim text-sm">→</span>
         <CubeFigure placement={after} className="h-12 w-12" ariaLabel={`after ${command}`} />
       </div>
-      <div className="font-mono text-[10px] uppercase tracking-wider text-text-dim">
+      <div className="font-mono text-[11px] first-letter:uppercase text-text-dim">
         {COMMAND_LABEL[command]}
       </div>
     </div>

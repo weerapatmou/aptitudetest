@@ -20,7 +20,7 @@ export function ComplexFigureCard({ question, qIdx, answer, submitted, onPick, w
   return (
     <div className="flex flex-col gap-2 rounded-xl border border-border bg-bg-card p-3">
       {/* Question number */}
-      <div className="font-mono text-[10px] tracking-widest text-text-dim/60">
+      <div className="font-mono text-[11px] text-text-dim/60">
         {qIdx + 1}.
       </div>
 
@@ -97,13 +97,13 @@ export function ComplexFigureCard({ question, qIdx, answer, submitted, onPick, w
               disabled={submitted}
               aria-label={`Answer ${label}`}
               className={clsx(
-                'w-8 h-8 rounded-lg font-mono text-xs font-bold transition border',
+                'w-8 h-8 rounded-lg font-mono text-xs font-semibold transition border',
                 isCorrect
                   ? 'bg-correct/20 border-correct text-correct'
                   : isWrong
                     ? 'bg-wrong/20 border-wrong text-wrong'
                     : isSelected
-                      ? 'bg-accent text-bg border-accent shadow-[0_0_10px_-2px_var(--accent)]'
+                      ? 'bg-accent text-bg border-accent'
                       : submitted
                         ? 'border-border text-text-dim/40 bg-bg cursor-not-allowed'
                         : 'border-border text-text-dim hover:bg-bg-card-hover hover:text-text hover:border-accent/50',
@@ -117,7 +117,7 @@ export function ComplexFigureCard({ question, qIdx, answer, submitted, onPick, w
 
       {/* Post-submit: show correct answer label if user was wrong or unanswered */}
       {submitted && (!isAnswered || answer !== correctIndex) && (
-        <div className="font-mono text-[10px] text-text-dim/50 text-center">
+        <div className="font-mono text-[11px] text-text-dim/50 text-center">
           answer: <span className="text-correct">{LABELS[correctIndex]}</span>
         </div>
       )}

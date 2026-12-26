@@ -25,7 +25,7 @@ export function ComparisonView({ puzzle, pick, reduced }: Props) {
       <div className="flex flex-col items-center gap-4">
         <ReferencePanel polygon={puzzle.reference.polygon} />
 
-        <div className="font-mono text-[10px] uppercase tracking-[0.2em] text-text-dim/70">
+        <div className="font-mono text-[11px] first-letter:uppercase text-text-dim/70">
           All four options, snapped together
         </div>
 
@@ -53,7 +53,7 @@ export function ComparisonView({ puzzle, pick, reduced }: Props) {
 function ReferencePanel({ polygon }: { polygon: { x: number; y: number }[] }) {
   return (
     <div className="flex flex-col items-center gap-2">
-      <div className="font-mono text-[10px] uppercase tracking-[0.18em] text-accent">
+      <div className="font-mono text-[11px] first-letter:uppercase text-accent">
         Reference
       </div>
       <div
@@ -96,7 +96,7 @@ function SnappedOptionPanel({
     <div className="flex flex-col items-center gap-1.5 shrink-0" style={{ width: 'calc(var(--svg-slot) * 0.82)' }}>
       <div
         className={clsx(
-          'flex items-center gap-1.5 font-mono text-[10px] uppercase tracking-[0.18em]',
+          'flex items-center gap-1.5 font-mono text-[11px] first-letter:uppercase',
           tone === 'correct' && 'text-correct',
           tone === 'wrong' && 'text-wrong',
           tone === 'neutral' && 'text-text-dim',
@@ -119,9 +119,9 @@ function SnappedOptionPanel({
           height: 'calc(var(--svg-slot) * 0.82)',
           boxShadow:
             tone === 'correct'
-              ? '0 0 0 1px var(--correct), 0 0 18px -6px var(--correct)'
+              ? '0 0 0 1px var(--correct)'
               : tone === 'wrong'
-              ? '0 0 0 1px var(--wrong), 0 0 18px -6px var(--wrong)'
+              ? '0 0 0 1px var(--wrong)'
               : undefined,
         }}
       >
@@ -156,7 +156,7 @@ function SnappedOptionPanel({
 
       <div
         className={clsx(
-          'mt-0.5 text-center font-mono text-[10px]',
+          'mt-0.5 text-center font-mono text-[11px]',
           tone === 'correct' && 'text-correct',
           tone === 'wrong' && 'text-wrong',
           tone === 'neutral' && 'text-text-dim/85',

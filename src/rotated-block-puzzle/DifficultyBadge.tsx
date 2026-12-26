@@ -3,9 +3,9 @@ import type { Difficulty } from './types';
 import { DIFFICULTY_LABEL } from './types';
 
 const STYLE: Record<Difficulty, string> = {
-  easy: 'border-emerald-400/40 bg-emerald-400/10 text-emerald-300',
-  normal: 'border-sky-400/40 bg-sky-400/10 text-sky-300',
-  hard: 'border-amber-400/40 bg-amber-400/10 text-amber-300',
+  easy: 'border-border bg-bg text-text-dim',
+  normal: 'border-border bg-bg text-text-dim',
+  hard: 'border-border-strong bg-bg text-text',
 };
 
 type Props = {
@@ -17,7 +17,7 @@ export function DifficultyBadge({ difficulty, className }: Props) {
   return (
     <span
       className={clsx(
-        'inline-flex items-center rounded-md border px-2 py-0.5 font-mono text-[10px] uppercase tracking-[0.18em]',
+        'inline-block rounded-md border px-2 py-0.5 font-mono text-[11px] first-letter:uppercase',
         STYLE[difficulty],
         className,
       )}

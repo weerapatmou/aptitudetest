@@ -19,9 +19,9 @@ export type SeedBarProps = {
 };
 
 const pill =
-  'px-3 py-2 rounded-lg font-mono uppercase tracking-wider text-[11px] font-semibold bg-accent text-bg hover:shadow-[0_0_20px_-4px_var(--accent)] transition disabled:opacity-40 disabled:cursor-not-allowed disabled:hover:shadow-none';
+  'px-3 py-2 rounded-lg font-mono first-letter:uppercase text-[11px] font-semibold bg-accent text-bg transition disabled:opacity-40 disabled:cursor-not-allowed disabled:hover:shadow-none';
 const outline =
-  'px-3 py-2 rounded-lg font-mono uppercase tracking-wider text-[11px] border border-accent/40 text-accent hover:bg-accent/10 transition';
+  'px-3 py-2 rounded-lg font-mono first-letter:uppercase text-[11px] border border-accent/40 text-accent hover:bg-accent/10 transition';
 
 /**
  * Shared seed control: shows the seed that produced the current set and lets the
@@ -49,7 +49,7 @@ export function SeedBar({
         className,
       )}
     >
-      <span className="text-text-dim/70 uppercase tracking-wider pl-1">Seed</span>
+      <span className="text-text-dim/70 first-letter:uppercase pl-1">Seed</span>
 
       {variant === 'full' ? (
         <div className="flex items-center gap-1.5">
@@ -78,7 +78,7 @@ export function SeedBar({
 
       <div className="ml-auto flex items-center gap-2">
         <button onClick={onReplay} className={outline}>
-          ⟳ Replay
+          Replay
         </button>
         <button onClick={onNew} className={pill}>
           {newLabel}

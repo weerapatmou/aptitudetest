@@ -118,7 +118,7 @@ export function HiddenFiguresPuzzle({ onHome }: Props = {}) {
       {showHelp && <HowToPlay onClose={() => setShowHelp(false)} />}
 
       {/* Header */}
-      <header className="sticky top-0 z-30 border-b border-border bg-bg/85 backdrop-blur-md">
+      <header className="sticky top-0 z-30 border-b border-border bg-bg">
         <div className="max-w-7xl mx-auto px-4 md:px-8 py-3 flex items-center gap-4">
           {onHome ? (
             <button
@@ -127,9 +127,9 @@ export function HiddenFiguresPuzzle({ onHome }: Props = {}) {
               className="group flex items-center gap-3 rounded-md px-1 -mx-1 hover:bg-bg-card-hover transition"
             >
               <LogoMark />
-              <div className="font-mono text-xs uppercase tracking-[0.2em] text-text-dim leading-tight text-left">
+              <div className="font-mono text-xs first-letter:uppercase text-text-dim leading-tight text-left">
                 <div className="group-hover:text-text">Hidden Figures</div>
-                <div className="text-[10px] text-text-dim/70 group-hover:text-accent">
+                <div className="text-[11px] text-text-dim/70 group-hover:text-accent">
                   ← Aptitude Practice
                 </div>
               </div>
@@ -137,9 +137,9 @@ export function HiddenFiguresPuzzle({ onHome }: Props = {}) {
           ) : (
             <div className="flex items-center gap-3">
               <LogoMark />
-              <div className="font-mono text-xs uppercase tracking-[0.2em] text-text-dim leading-tight">
+              <div className="font-mono text-xs first-letter:uppercase text-text-dim leading-tight">
                 <div>Hidden Figures</div>
-                <div className="text-[10px] text-text-dim/70">Aptitude Practice</div>
+                <div className="text-[11px] text-text-dim/70">Aptitude Practice</div>
               </div>
             </div>
           )}
@@ -167,7 +167,7 @@ export function HiddenFiguresPuzzle({ onHome }: Props = {}) {
             <button
               onClick={() => setShowHelp(true)}
               aria-label="How to play"
-              className="px-2.5 py-1.5 rounded-md border border-border bg-bg-card text-text-dim hover:text-text transition text-[11px] uppercase tracking-wider"
+              className="px-2.5 py-1.5 rounded-md border border-border bg-bg-card text-text-dim hover:text-text transition text-[11px] first-letter:uppercase"
             >
               ?
             </button>
@@ -180,7 +180,7 @@ export function HiddenFiguresPuzzle({ onHome }: Props = {}) {
         <div className="mb-5 flex flex-wrap items-center gap-3">
           {/* Question count */}
           <div className="inline-flex items-center gap-1 rounded-xl border border-border bg-bg-card p-1">
-            <span className="px-2 font-mono text-[10px] uppercase tracking-wider text-text-dim/60">
+            <span className="px-2 font-mono text-[11px] first-letter:uppercase text-text-dim/60">
               Q
             </span>
             {QUESTION_COUNTS.map((n) => (
@@ -193,9 +193,9 @@ export function HiddenFiguresPuzzle({ onHome }: Props = {}) {
                   resetTimer();
                 }}
                 className={clsx(
-                  'rounded-lg px-2.5 py-1 font-mono text-xs uppercase tracking-wider transition',
+                  'rounded-lg px-2.5 py-1 font-mono text-xs first-letter:uppercase transition',
                   n === settings.questionCount
-                    ? 'bg-accent text-bg shadow-[0_0_12px_-2px_var(--accent)]'
+                    ? 'bg-accent text-bg'
                     : 'text-text-dim hover:text-text hover:bg-bg-card-hover',
                 )}
               >
@@ -241,8 +241,8 @@ export function HiddenFiguresPuzzle({ onHome }: Props = {}) {
 
         {/* Shape legend — sticky below header */}
         {session && (
-          <div className="sticky top-[57px] z-20 mb-5 rounded-xl border border-border bg-bg-card/90 backdrop-blur-md px-4 py-3 shadow-sm">
-            <div className="font-mono text-[10px] uppercase tracking-wider text-text-dim/60 mb-2 text-center">
+          <div className="sticky top-[57px] z-20 mb-5 rounded-xl border border-border bg-bg-card px-4 py-3 shadow-sm">
+            <div className="font-mono text-[11px] first-letter:uppercase text-text-dim/60 mb-2 text-center">
               Simple Shapes
             </div>
             <div data-pdf-preamble>
@@ -277,14 +277,14 @@ export function HiddenFiguresPuzzle({ onHome }: Props = {}) {
       </main>
 
       {/* Sticky footer */}
-      <div className="fixed bottom-0 left-0 right-0 z-30 border-t border-border bg-bg/90 backdrop-blur-md">
+      <div className="fixed bottom-0 left-0 right-0 z-30 border-t border-border bg-bg">
         <div className="max-w-7xl mx-auto px-4 md:px-8 py-3 flex items-center justify-between gap-4">
           {submitted ? (
             <div className="font-mono text-sm">
               <span className="text-text-dim">Sheet result: </span>
               <span
                 className={clsx(
-                  'font-bold',
+                  'font-semibold',
                   sheetCorrect === totalCount
                     ? 'text-correct'
                     : sheetCorrect! >= totalCount * 0.6
@@ -316,14 +316,14 @@ export function HiddenFiguresPuzzle({ onHome }: Props = {}) {
             <button
               onClick={() => exportHiddenFiguresPdf(session)}
               disabled={!session}
-              className="px-4 py-2 rounded-lg font-mono uppercase tracking-wider text-xs border border-accent/40 text-accent hover:bg-accent/10 disabled:opacity-30 disabled:cursor-not-allowed transition"
+              className="px-4 py-2 rounded-lg font-mono first-letter:uppercase text-xs border border-accent/40 text-accent hover:bg-accent/10 disabled:opacity-30 disabled:cursor-not-allowed transition"
             >
               Export PDF
             </button>
             {submitted && (
               <button
                 onClick={newSheet}
-                className="px-5 py-2 rounded-lg font-mono uppercase tracking-wider text-xs bg-accent text-bg hover:shadow-[0_0_24px_-4px_var(--accent)] transition"
+                className="px-5 py-2 rounded-lg font-mono first-letter:uppercase text-xs bg-accent text-bg transition"
               >
                 New Set →
               </button>
@@ -333,9 +333,9 @@ export function HiddenFiguresPuzzle({ onHome }: Props = {}) {
                 onClick={handleSubmit}
                 disabled={answeredCount === 0}
                 className={clsx(
-                  'px-5 py-2 rounded-lg font-mono uppercase tracking-wider text-xs transition',
+                  'px-5 py-2 rounded-lg font-mono first-letter:uppercase text-xs transition',
                   answeredCount > 0
-                    ? 'bg-accent text-bg hover:shadow-[0_0_24px_-4px_var(--accent)]'
+                    ? 'bg-accent text-bg'
                     : 'bg-bg-card text-text-dim/50 border border-border cursor-not-allowed',
                 )}
               >

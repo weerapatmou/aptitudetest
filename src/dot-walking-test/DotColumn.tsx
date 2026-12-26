@@ -25,7 +25,7 @@ export function DotColumn({ side, label, dashed, circles, flash, onTap, onTapEmp
 
   return (
     <div className="flex-1 min-w-0 flex flex-col rounded-2xl border border-border bg-bg-card/40">
-      <div className="shrink-0 text-center font-mono text-[11px] uppercase tracking-[0.25em] py-2 border-b border-border text-text-dim/70">
+      <div className="shrink-0 text-center font-mono text-[11px] first-letter:uppercase py-2 border-b border-border text-text-dim/70">
         {label}
       </div>
       <svg

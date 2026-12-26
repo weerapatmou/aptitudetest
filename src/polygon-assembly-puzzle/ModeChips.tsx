@@ -27,9 +27,9 @@ export function ModeChips({ value, onChange }: Props) {
             aria-label={m.aria}
             onClick={() => onChange(m.id)}
             className={[
-              'px-3 py-1.5 rounded-lg text-xs uppercase tracking-wider font-mono transition',
+              'px-3 py-1.5 rounded-lg text-xs first-letter:uppercase font-mono transition',
               active
-                ? 'bg-accent text-bg shadow-[0_0_18px_-4px_var(--accent)]'
+                ? 'bg-accent text-bg'
                 : 'text-text-dim hover:text-text hover:bg-bg-card-hover',
             ].join(' ')}
           >

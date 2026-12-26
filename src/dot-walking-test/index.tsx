@@ -13,6 +13,7 @@ import { useLocalStorage } from '../rotation-puzzle/hooks/useLocalStorage';
 import { formatDuration, useTimer } from '../rotation-puzzle/hooks/useTimer';
 import { LogoMark } from '@/shared/LogoMark';
 
+import { Icon } from '@/shared/Icon';
 const CIRCLE_COUNTS = [10, 15, 20];
 const LEAD_IN_MS = 700; // pause before the first knock
 const FLASH_CORRECT_MS = 320; // brief green flash on a correct tap
@@ -428,7 +429,7 @@ export function DotWalkingTest({ onHome }: Props = {}) {
       {showHelp && <HowToPlay onClose={() => setShowHelp(false)} />}
 
       {/* Header */}
-      <header className="shrink-0 border-b border-border bg-bg/85 backdrop-blur-md">
+      <header className="shrink-0 border-b border-border bg-bg">
         <div className="max-w-7xl mx-auto px-4 md:px-8 py-3 flex items-center gap-4">
           <button
             onClick={handleHome}
@@ -436,9 +437,9 @@ export function DotWalkingTest({ onHome }: Props = {}) {
             className="group flex items-center gap-3 rounded-md px-1 -mx-1 hover:bg-bg-card-hover transition"
           >
             <LogoMark />
-            <div className="font-mono text-xs uppercase tracking-[0.2em] text-text-dim leading-tight text-left">
+            <div className="font-mono text-xs first-letter:uppercase text-text-dim leading-tight text-left">
               <div className="group-hover:text-text">เดินจุด · Dot Walking</div>
-              <div className="text-[10px] text-text-dim/70 group-hover:text-accent">← Aptitude Practice</div>
+              <div className="text-[11px] text-text-dim/70 group-hover:text-accent">← Aptitude Practice</div>
             </div>
           </button>
 
@@ -479,7 +480,7 @@ export function DotWalkingTest({ onHome }: Props = {}) {
             <button
               onClick={() => setShowHelp(true)}
               aria-label="How to play"
-              className="px-2.5 py-1.5 rounded-md border border-border bg-bg-card text-text-dim hover:text-text transition text-[11px] uppercase tracking-wider"
+              className="px-2.5 py-1.5 rounded-md border border-border bg-bg-card text-text-dim hover:text-text transition text-[11px] first-letter:uppercase"
             >
               ?
             </button>
@@ -505,22 +506,23 @@ export function DotWalkingTest({ onHome }: Props = {}) {
           {/* Turn / control strip */}
           <div className="shrink-0 border-b border-border bg-bg/60">
             <div className="max-w-7xl mx-auto px-4 md:px-8 py-2 flex items-center gap-3">
-              <div className="font-mono text-[11px] uppercase tracking-wider text-text-dim">
+              <div className="font-mono text-[11px] first-letter:uppercase text-text-dim">
                 Page <span className="text-text">#{game.pageCount}</span>
               </div>
               {swapFlash && (
-                <span className="font-mono text-[11px] uppercase tracking-wider px-2 py-1 rounded-md bg-accent-warm/20 text-accent-warm">
-                  🔀 สลับฝั่ง
+                <span className="font-mono text-[11px] first-letter:uppercase px-2 py-1 rounded-md bg-accent-warm/20 text-accent-warm">
+                  <Icon name="swap" className="mr-1.5" />
+                  สลับฝั่ง
                 </span>
               )}
               <div
                 className={clsx(
-                  'font-mono text-xs uppercase tracking-[0.2em] px-3 py-1 rounded-md transition-colors',
+                  'font-mono text-xs first-letter:uppercase px-3 py-1 rounded-md transition-colors',
                   armed ? 'bg-accent/15 text-accent' : 'bg-bg-card text-text-dim',
                 )}
                 aria-live="polite"
               >
-                {!armed ? 'รอเสียงเคาะ…' : 'แตะ!'}
+                {!armed ? 'รอเสียงเคาะ…' : 'แตะ'}
               </div>
 
               {settings.questionsEnabled && qStatus !== 'idle' && (
@@ -528,7 +530,7 @@ export function DotWalkingTest({ onHome }: Props = {}) {
                   className="hidden md:flex items-center gap-2 font-mono text-xs px-3 py-1 rounded-md bg-accent-warm/10 text-accent-warm"
                   aria-live="polite"
                 >
-                  <span aria-hidden>🎧</span>
+                  <Icon name="headphones" />
                   {qStatus === 'asking' && <span>ฟังคำถาม…</span>}
                   {qStatus === 'answering' && <span>ตอบใน {answerLeft}s</span>}
                   {qStatus === 'revealing' && (
@@ -552,11 +554,11 @@ export function DotWalkingTest({ onHome }: Props = {}) {
                   aria-label={settings.muted ? 'Unmute' : 'Mute'}
                   className="px-2 py-1 rounded-md border border-border bg-bg-card text-text-dim hover:text-text transition"
                 >
-                  {settings.muted ? '🔇' : '🔊'}
+                  {settings.muted ? <Icon name="volume-off" /> : <Icon name="volume-on" />}
                 </button>
                 <button
                   onClick={stop}
-                  className="px-3 py-1 rounded-md border border-wrong/40 text-wrong hover:bg-wrong/10 transition uppercase tracking-wider"
+                  className="px-3 py-1 rounded-md border border-wrong/40 text-wrong hover:bg-wrong/10 transition first-letter:uppercase"
                 >
                   Stop
                 </button>
@@ -625,7 +627,7 @@ function SetupPanel({
     <div className="flex-1 min-h-0 overflow-auto">
       <div className="max-w-lg mx-auto px-4 py-8 md:py-12 space-y-6">
         <div className="text-center">
-          <h1 className="font-display text-2xl md:text-3xl font-semibold text-text mb-2">เดินจุด</h1>
+          <h1 className="font-display text-2xl md:text-3xl font-medium text-text mb-2">เดินจุด</h1>
           <p className="text-text-dim text-sm">
             ฝึก multitask สองมือ — รอเสียงเคาะแล้วแตะจุดตามลำดับให้ทัน เริ่มขวาก่อนแล้วสลับซ้าย
           </p>
@@ -634,7 +636,7 @@ function SetupPanel({
         <div className="rounded-2xl border border-border bg-bg-card p-5 space-y-5">
           {/* Circles per side */}
           <div>
-            <div className="font-mono text-[10px] uppercase tracking-wider text-text-dim/70 mb-2">วงกลมต่อฝั่ง</div>
+            <div className="font-mono text-[11px] first-letter:uppercase text-text-dim/70 mb-2">วงกลมต่อฝั่ง</div>
             <div className="inline-flex items-center gap-1 rounded-xl border border-border bg-bg p-1">
               {CIRCLE_COUNTS.map((n) => (
                 <button
@@ -646,7 +648,7 @@ function SetupPanel({
                   className={clsx(
                     'rounded-lg px-3 py-1 font-mono text-xs transition',
                     n === settings.circlesPerSide
-                      ? 'bg-accent text-bg shadow-[0_0_12px_-2px_var(--accent)]'
+                      ? 'bg-accent text-bg'
                       : 'text-text-dim hover:text-text hover:bg-bg-card-hover',
                   )}
                 >
@@ -671,7 +673,7 @@ function SetupPanel({
 
           {/* Tempo mode */}
           <div>
-            <div className="font-mono text-[10px] uppercase tracking-wider text-text-dim/70 mb-2">จังหวะเสียงเคาะ</div>
+            <div className="font-mono text-[11px] first-letter:uppercase text-text-dim/70 mb-2">จังหวะเสียงเคาะ</div>
             <div className="inline-flex items-center gap-1 rounded-xl border border-border bg-bg p-1">
               {modes.map((m) => (
                 <button
@@ -680,7 +682,7 @@ function SetupPanel({
                   className={clsx(
                     'rounded-lg px-3 py-1 font-mono text-xs transition',
                     m.id === settings.intervalMode
-                      ? 'bg-accent text-bg shadow-[0_0_12px_-2px_var(--accent)]'
+                      ? 'bg-accent text-bg'
                       : 'text-text-dim hover:text-text hover:bg-bg-card-hover',
                   )}
                 >
@@ -764,7 +766,7 @@ function SetupPanel({
           {settings.questionsEnabled && (
             <div className="space-y-4">
               <div>
-                <div className="font-mono text-[10px] uppercase tracking-wider text-text-dim/70 mb-2">
+                <div className="font-mono text-[11px] first-letter:uppercase text-text-dim/70 mb-2">
                   ภาษา (คำถามเลข/เวลา)
                 </div>
                 <div className="inline-flex items-center gap-1 rounded-xl border border-border bg-bg p-1">
@@ -775,7 +777,7 @@ function SetupPanel({
                       className={clsx(
                         'rounded-lg px-3 py-1 font-mono text-xs transition',
                         settings.mathLang === l
-                          ? 'bg-accent text-bg shadow-[0_0_12px_-2px_var(--accent)]'
+                          ? 'bg-accent text-bg'
                           : 'text-text-dim hover:text-text hover:bg-bg-card-hover',
                       )}
                     >
@@ -783,11 +785,11 @@ function SetupPanel({
                     </button>
                   ))}
                 </div>
-                <p className="mt-1 font-mono text-[10px] text-text-dim/50">คำอังกฤษ (ทวนคำ/สะกด) เป็นภาษาอังกฤษเสมอ</p>
+                <p className="mt-1 font-mono text-[11px] text-text-dim/50">คำอังกฤษ (ทวนคำ/สะกด) เป็นภาษาอังกฤษเสมอ</p>
               </div>
 
               <div>
-                <div className="mb-1 flex items-center justify-between font-mono text-[10px] uppercase tracking-wider text-text-dim/70">
+                <div className="mb-1 flex items-center justify-between font-mono text-[11px] first-letter:uppercase text-text-dim/70">
                   <span>ความเร็วเสียงพูด</span>
                   <span className="text-accent tabular-nums">{settings.speechRate.toFixed(1)}x</span>
                 </div>
@@ -801,7 +803,7 @@ function SetupPanel({
                   className="w-full accent-[var(--accent)]"
                   aria-label="ความเร็วเสียงพูด"
                 />
-                <div className="flex justify-between font-mono text-[9px] text-text-dim/50">
+                <div className="flex justify-between font-mono text-[11px] text-text-dim/50">
                   <span>ช้า</span>
                   <span>ปกติ</span>
                   <span>เร็ว</span>
@@ -815,7 +817,7 @@ function SetupPanel({
               />
 
               <div className="space-y-2.5">
-                <div className="font-mono text-[10px] uppercase tracking-wider text-text-dim/70">
+                <div className="font-mono text-[11px] first-letter:uppercase text-text-dim/70">
                   หมวดคำถาม + เวลาให้ตอบ (วินาที)
                 </div>
                 {ALL_CATEGORIES.map((c) => (
@@ -871,7 +873,7 @@ function SetupPanel({
                               className={clsx(
                                 'rounded px-2 py-0.5 font-mono text-[11px] transition',
                                 settings.numReadbackDirection === d
-                                  ? 'bg-accent text-bg shadow-[0_0_8px_-2px_var(--accent)]'
+                                  ? 'bg-accent text-bg'
                                   : 'text-text-dim hover:text-text hover:bg-bg-card-hover',
                               )}
                             >
@@ -903,9 +905,9 @@ function SetupPanel({
 
         <button
           onClick={onStart}
-          className="w-full py-3 rounded-xl bg-accent text-bg font-mono text-sm uppercase tracking-[0.2em] hover:shadow-[0_0_28px_-4px_var(--accent)] transition"
+          className="w-full py-3 rounded-xl bg-accent text-bg font-mono text-sm first-letter:uppercase transition"
         >
-          เริ่ม ▶
+          เริ่ม
         </button>
       </div>
     </div>
@@ -931,7 +933,7 @@ function SecondsField({
   };
   return (
     <label className="flex-1 block">
-      <span className="font-mono text-[10px] uppercase tracking-wider text-text-dim/70">{label}</span>
+      <span className="font-mono text-[11px] first-letter:uppercase text-text-dim/70">{label}</span>
       <input
         type="number"
         min={0}
@@ -1017,7 +1019,7 @@ function WordListEditor({
           className="w-full rounded-lg border border-border bg-bg px-3 py-2 font-mono text-xs text-text outline-none focus:border-accent resize-y"
           aria-label={title}
         />
-        <div className="flex items-center justify-between gap-2 font-mono text-[10px] text-text-dim/60">
+        <div className="flex items-center justify-between gap-2 font-mono text-[11px] text-text-dim/60">
           <span>คั่นด้วยลูกน้ำ ( , ) หรือขึ้นบรรทัดใหม่</span>
           <span className="flex shrink-0 gap-2">
             <button
@@ -1062,7 +1064,7 @@ function SummaryPanel({
   return (
     <div className="flex-1 min-h-0 overflow-auto">
       <div className="max-w-md mx-auto px-4 py-12 space-y-6">
-        <h1 className="font-display text-2xl font-semibold text-text text-center">สรุปผล</h1>
+        <h1 className="font-display text-2xl font-medium text-text text-center">สรุปผล</h1>
         <div className="rounded-2xl border border-border bg-bg-card p-6 grid grid-cols-2 gap-4">
           <Stat label="ถูก (เขียว)" value={session.green} tone="text-correct" />
           <Stat label="ผิด (แดง)" value={session.red} tone="text-wrong" />
@@ -1073,15 +1075,15 @@ function SummaryPanel({
         <div className="flex gap-3">
           <button
             onClick={onHome}
-            className="flex-1 py-2.5 rounded-xl border border-border text-text-dim hover:text-text hover:bg-bg-card-hover font-mono text-xs uppercase tracking-wider transition"
+            className="flex-1 py-2.5 rounded-xl border border-border text-text-dim hover:text-text hover:bg-bg-card-hover font-mono text-xs first-letter:uppercase transition"
           >
             หน้าแรก
           </button>
           <button
             onClick={onStart}
-            className="flex-1 py-2.5 rounded-xl bg-accent text-bg font-mono text-xs uppercase tracking-wider hover:shadow-[0_0_24px_-4px_var(--accent)] transition"
+            className="flex-1 py-2.5 rounded-xl bg-accent text-bg font-mono text-xs first-letter:uppercase transition"
           >
-            เริ่มใหม่ ▶
+            เริ่มใหม่
           </button>
         </div>
       </div>
@@ -1093,7 +1095,7 @@ function Stat({ label, value, tone }: { label: string; value: string | number; t
   return (
     <div className="flex flex-col items-center gap-1 py-2">
       <span className={clsx('font-display text-2xl font-semibold tabular-nums', tone)}>{value}</span>
-      <span className="font-mono text-[9px] uppercase tracking-[0.15em] text-text-dim">{label}</span>
+      <span className="font-mono text-[11px] first-letter:uppercase text-text-dim">{label}</span>
     </div>
   );
 }

@@ -20,7 +20,7 @@ export function HowToPlay({ open, onClose }: Props) {
           initial={{ opacity: 0 }}
           animate={{ opacity: 1 }}
           exit={{ opacity: 0 }}
-          className="fixed inset-0 z-50 flex items-center justify-center p-4 bg-black/70 backdrop-blur-sm"
+          className="fixed inset-0 z-50 flex items-center justify-center p-4 bg-text/40"
           onClick={onClose}
           role="dialog"
           aria-modal="true"
@@ -35,7 +35,7 @@ export function HowToPlay({ open, onClose }: Props) {
             onClick={(e) => e.stopPropagation()}
           >
             <div className="flex items-center justify-between mb-4">
-              <h2 id="frs-howto-title" className="text-lg font-semibold tracking-tight">
+              <h2 id="frs-howto-title" className="text-lg font-medium">
                 How to play
               </h2>
               <button

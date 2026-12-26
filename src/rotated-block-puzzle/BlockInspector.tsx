@@ -114,7 +114,7 @@ export function BlockInspector({ puzzle, onClose }: Props) {
         initial={{ opacity: 0 }}
         animate={{ opacity: 1 }}
         exit={{ opacity: 0 }}
-        className="fixed inset-0 z-50 flex items-center justify-center p-4 bg-black/75 backdrop-blur-sm"
+        className="fixed inset-0 z-50 flex items-center justify-center p-4 bg-text/40"
         onClick={onClose}
         role="dialog"
         aria-modal="true"
@@ -129,7 +129,7 @@ export function BlockInspector({ puzzle, onClose }: Props) {
           onClick={(e) => e.stopPropagation()}
         >
           <div className="flex items-center justify-between mb-1">
-            <h2 id="rb-inspect-title" className="text-base font-semibold tracking-tight">
+            <h2 id="rb-inspect-title" className="text-base font-medium">
               Inspect in 3D
             </h2>
             <button
@@ -176,7 +176,7 @@ export function BlockInspector({ puzzle, onClose }: Props) {
                   onClick={() => setRightIndex(i)}
                   aria-label={`Compare choice ${LETTERS[i]}`}
                   className={clsx(
-                    'w-9 h-9 rounded-lg border font-mono text-xs uppercase transition',
+                    'w-9 h-9 rounded-lg border font-mono text-xs first-letter:uppercase transition',
                     active
                       ? 'border-accent text-accent bg-accent/10'
                       : 'border-border text-text-dim hover:text-text hover:bg-bg-card-hover',
@@ -190,7 +190,7 @@ export function BlockInspector({ puzzle, onClose }: Props) {
           </div>
 
           {/* Controls */}
-          <div className="mt-4 flex flex-wrap items-center justify-center gap-2 font-mono text-[11px] uppercase tracking-wider">
+          <div className="mt-4 flex flex-wrap items-center justify-center gap-2 font-mono text-[11px] first-letter:uppercase">
             <NudgeButton label="◀" onClick={() => setYaw((y) => y - 90)} title="Rotate left 90°" />
             <NudgeButton label="▶" onClick={() => setYaw((y) => y + 90)} title="Rotate right 90°" />
             <NudgeButton label="▲" onClick={() => setPitch((p) => Math.min(85, p + 45))} title="Tilt up" />
@@ -241,7 +241,7 @@ function ViewerPane({
     >
       <div
         className={clsx(
-          'font-mono text-[10px] uppercase tracking-[0.18em] mb-1 text-center',
+          'font-mono text-[11px] first-letter:uppercase mb-1 text-center',
           tone === 'accent' && 'text-accent',
           tone === 'correct' && 'text-correct',
           tone === 'wrong' && 'text-wrong',

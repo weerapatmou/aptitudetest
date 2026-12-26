@@ -11,9 +11,9 @@ type Props = {
 
 export function QuestionCard({ question, questionNumber, totalQuestions, hideDifficulty }: Props) {
   return (
-    <div className="rounded-2xl border-2 border-accent/40 bg-bg-card p-5 md:p-7 shadow-[0_0_40px_-12px_var(--accent)]">
+    <div className="rounded-2xl border-2 border-accent/40 bg-bg-card p-5 md:p-7">
       <div className="flex items-center justify-between gap-3 mb-5">
-        <div className="font-mono text-[11px] uppercase tracking-[0.2em] text-text-dim">
+        <div className="font-mono text-[11px] first-letter:uppercase text-text-dim">
           Question {questionNumber} <span className="text-text-dim/50">/ {totalQuestions}</span>
         </div>
         {!hideDifficulty && <DifficultyBadge difficulty={question.difficulty} />}
@@ -35,7 +35,7 @@ export function QuestionCard({ question, questionNumber, totalQuestions, hideDif
                 className={clsx(
                   'min-w-[3rem] md:min-w-[3.5rem] h-12 md:h-14 rounded-lg border px-3 flex items-center justify-center font-mono tabular-nums text-lg md:text-xl',
                   isBlank
-                    ? 'border-accent border-dashed text-accent bg-accent/5 animate-pulse-slow'
+                    ? 'border-accent border-dashed text-accent bg-accent/5'
                     : 'border-border bg-bg/40 text-text',
                 )}
               >

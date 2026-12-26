@@ -217,7 +217,7 @@ export function NumberSeriesPuzzle({ difficulty: difficultyProp, onHome }: Props
     <div className="min-h-full bg-instrument">
       <HowToPlay open={showHelp} onClose={() => setShowHelp(false)} />
 
-      <header className="sticky top-0 z-30 border-b border-border bg-bg/85 backdrop-blur-md">
+      <header className="sticky top-0 z-30 border-b border-border bg-bg">
         <div className="max-w-5xl mx-auto px-4 md:px-8 py-3 flex items-center gap-4">
           {onHome ? (
             <button
@@ -226,17 +226,17 @@ export function NumberSeriesPuzzle({ difficulty: difficultyProp, onHome }: Props
               className="group flex items-center gap-3 rounded-md px-1 -mx-1 hover:bg-bg-card-hover transition"
             >
               <LogoMark />
-              <div className="font-mono text-xs uppercase tracking-[0.2em] text-text-dim leading-tight text-left">
+              <div className="font-mono text-xs first-letter:uppercase text-text-dim leading-tight text-left">
                 <div className="group-hover:text-text">Number Series</div>
-                <div className="text-[10px] text-text-dim/70 group-hover:text-accent">← Aptitude Practice</div>
+                <div className="text-[11px] text-text-dim/70 group-hover:text-accent">← Aptitude Practice</div>
               </div>
             </button>
           ) : (
             <div className="flex items-center gap-3">
               <LogoMark />
-              <div className="font-mono text-xs uppercase tracking-[0.2em] text-text-dim leading-tight">
+              <div className="font-mono text-xs first-letter:uppercase text-text-dim leading-tight">
                 <div>Number Series</div>
-                <div className="text-[10px] text-text-dim/70">Aptitude Practice</div>
+                <div className="text-[11px] text-text-dim/70">Aptitude Practice</div>
               </div>
             </div>
           )}
@@ -317,7 +317,7 @@ export function NumberSeriesPuzzle({ difficulty: difficultyProp, onHome }: Props
             <div className="flex items-center justify-between gap-3">
               <button
                 onClick={backToSetup}
-                className="px-3 py-2 rounded-lg font-mono uppercase tracking-wider text-[11px] text-text-dim hover:text-text hover:bg-bg-card-hover border border-border"
+                className="px-3 py-2 rounded-lg font-mono first-letter:uppercase text-[11px] text-text-dim hover:text-text hover:bg-bg-card-hover border border-border"
               >
                 ← End session
               </button>
@@ -325,9 +325,9 @@ export function NumberSeriesPuzzle({ difficulty: difficultyProp, onHome }: Props
                 onClick={nextQuestion}
                 disabled={phase !== 'revealed'}
                 className={clsx(
-                  'px-4 py-2 rounded-lg font-mono uppercase tracking-wider text-xs transition shrink-0',
+                  'px-4 py-2 rounded-lg font-mono first-letter:uppercase text-xs transition shrink-0',
                   phase === 'revealed'
-                    ? 'bg-accent text-bg hover:shadow-[0_0_24px_-4px_var(--accent)]'
+                    ? 'bg-accent text-bg'
                     : 'bg-bg-card text-text-dim/60 cursor-not-allowed border border-border',
                 )}
               >
@@ -404,7 +404,7 @@ function SetupScreen({
 
   return (
     <div className="max-w-xl mx-auto rounded-2xl border border-border bg-bg-card p-6 md:p-8">
-      <h2 className="font-display text-2xl font-semibold text-text mb-2">Number Series</h2>
+      <h2 className="font-display text-2xl font-medium text-text mb-2">Number Series</h2>
       <p className="text-text-dim text-sm mb-6 leading-relaxed">
         Identify the rule and fill in the missing number. Difficulty controls the kind of
         patterns you'll see — from simple arithmetic to layered recurrences and interleaved
@@ -413,7 +413,7 @@ function SetupScreen({
 
       <div className="space-y-5">
         <div>
-          <label className="block font-mono text-[11px] uppercase tracking-wider text-text-dim mb-2">
+          <label className="block font-mono text-[11px] first-letter:uppercase text-text-dim mb-2">
             Mode
           </label>
           <div className="flex flex-wrap gap-1.5 rounded-xl border border-border bg-bg p-1.5">
@@ -424,9 +424,9 @@ function SetupScreen({
                   key={m.value}
                   onClick={() => onChange({ ...settings, mode: m.value })}
                   className={clsx(
-                    'px-3 py-1.5 rounded-lg text-xs uppercase tracking-wider font-mono transition',
+                    'px-3 py-1.5 rounded-lg text-xs first-letter:uppercase font-mono transition',
                     active
-                      ? 'bg-accent text-bg shadow-[0_0_18px_-4px_var(--accent)]'
+                      ? 'bg-accent text-bg'
                       : 'text-text-dim hover:text-text hover:bg-bg-card-hover',
                   )}
                 >
@@ -441,7 +441,7 @@ function SetupScreen({
         </div>
 
         <div>
-          <label className="block font-mono text-[11px] uppercase tracking-wider text-text-dim mb-2">
+          <label className="block font-mono text-[11px] first-letter:uppercase text-text-dim mb-2">
             Difficulty
           </label>
           <div className="flex flex-wrap gap-1.5 rounded-xl border border-border bg-bg p-1.5">
@@ -452,9 +452,9 @@ function SetupScreen({
                   key={d.value}
                   onClick={() => onChange({ ...settings, difficulty: d.value })}
                   className={clsx(
-                    'px-3 py-1.5 rounded-lg text-xs uppercase tracking-wider font-mono transition',
+                    'px-3 py-1.5 rounded-lg text-xs first-letter:uppercase font-mono transition',
                     active
-                      ? 'bg-accent text-bg shadow-[0_0_18px_-4px_var(--accent)]'
+                      ? 'bg-accent text-bg'
                       : 'text-text-dim hover:text-text hover:bg-bg-card-hover',
                   )}
                 >
@@ -471,7 +471,7 @@ function SetupScreen({
         </div>
 
         <div>
-          <label className="block font-mono text-[11px] uppercase tracking-wider text-text-dim mb-2">
+          <label className="block font-mono text-[11px] first-letter:uppercase text-text-dim mb-2">
             Questions
           </label>
           <div className="flex flex-wrap items-center gap-1.5 rounded-xl border border-border bg-bg p-1.5">
@@ -482,9 +482,9 @@ function SetupScreen({
                   key={c}
                   onClick={() => onChange({ ...settings, count: c })}
                   className={clsx(
-                    'px-3 py-1.5 rounded-lg text-xs uppercase tracking-wider font-mono transition',
+                    'px-3 py-1.5 rounded-lg text-xs first-letter:uppercase font-mono transition',
                     active
-                      ? 'bg-accent text-bg shadow-[0_0_18px_-4px_var(--accent)]'
+                      ? 'bg-accent text-bg'
                       : 'text-text-dim hover:text-text hover:bg-bg-card-hover',
                   )}
                 >
@@ -511,7 +511,7 @@ function SetupScreen({
       </div>
 
       <div className="mt-6">
-        <label className="block font-mono text-[11px] uppercase tracking-wider text-text-dim mb-2">
+        <label className="block font-mono text-[11px] first-letter:uppercase text-text-dim mb-2">
           Seed <span className="text-text-dim/50 normal-case tracking-normal">— paste one to replay an exact set</span>
         </label>
         <SeedBar
@@ -527,7 +527,7 @@ function SetupScreen({
 
       <button
         onClick={onStart}
-        className="mt-7 w-full px-4 py-3 rounded-xl bg-accent text-bg font-mono uppercase tracking-wider text-sm font-semibold hover:shadow-[0_0_24px_-4px_var(--accent)] transition"
+        className="mt-7 w-full px-4 py-3 rounded-xl bg-accent text-bg font-mono first-letter:uppercase text-sm font-semibold transition"
       >
         Start session →
       </button>
@@ -629,15 +629,15 @@ function OptionCard({
       )}
       style={
         showCorrectRing
-          ? { boxShadow: '0 0 0 2px var(--correct), 0 0 28px -6px var(--correct)' }
+          ? { boxShadow: '0 0 0 2px var(--correct)' }
           : showWrongRing
-          ? { boxShadow: '0 0 0 2px var(--wrong), 0 0 24px -6px var(--wrong)' }
+          ? { boxShadow: '0 0 0 2px var(--wrong)' }
           : showPendingRing
-          ? { boxShadow: '0 0 0 2px var(--accent), 0 0 20px -8px var(--accent)' }
+          ? { boxShadow: '0 0 0 2px var(--accent)' }
           : undefined
       }
     >
-      <div className="absolute top-2 left-2 font-mono text-[10px] tracking-widest text-text-dim">
+      <div className="absolute top-2 left-2 font-mono text-[11px] text-text-dim">
         {letter}
       </div>
       {revealed && (
@@ -685,7 +685,7 @@ function RevealPanel({
       </div>
 
       <div className="mt-4 rounded-lg border border-accent/30 bg-accent/5 p-3 md:p-4">
-        <div className="font-mono text-[10px] uppercase tracking-[0.18em] text-accent mb-1">
+        <div className="font-mono text-[11px] first-letter:uppercase text-accent mb-1">
           Rule
         </div>
         <div className="font-mono text-sm text-text mb-2">{question.pattern.formula}</div>
@@ -748,7 +748,7 @@ function SheetScreen({
 
   return (
     <>
-      <div className="mb-6 font-mono text-[11px] uppercase tracking-wider text-text-dim/70">
+      <div className="mb-6 font-mono text-[11px] first-letter:uppercase text-text-dim/70">
         Seed <span className="text-text-dim">#{seed}</span>
       </div>
       <div className="flex flex-col gap-10 pb-28">
@@ -782,19 +782,19 @@ function SheetScreen({
         })}
       </div>
 
-      <div className="fixed bottom-0 inset-x-0 z-20 border-t border-border bg-bg/90 backdrop-blur-md">
+      <div className="fixed bottom-0 inset-x-0 z-20 border-t border-border bg-bg">
         <div className="max-w-5xl mx-auto px-4 md:px-8 py-3 flex items-center justify-between gap-3">
           <div className="flex items-center gap-2">
             <button
               onClick={onEndSession}
-              className="px-3 py-2 rounded-lg font-mono uppercase tracking-wider text-[11px] text-text-dim hover:text-text hover:bg-bg-card-hover border border-border"
+              className="px-3 py-2 rounded-lg font-mono first-letter:uppercase text-[11px] text-text-dim hover:text-text hover:bg-bg-card-hover border border-border"
             >
               {submitted ? '← New session' : '← End session'}
             </button>
             <button
               onClick={() => exportSeriesPdf(questions)}
               disabled={questions.length === 0}
-              className="px-4 py-2 rounded-lg font-mono uppercase tracking-wider text-xs border border-accent/40 text-accent hover:bg-accent/10 disabled:opacity-30 disabled:cursor-not-allowed transition"
+              className="px-4 py-2 rounded-lg font-mono first-letter:uppercase text-xs border border-accent/40 text-accent hover:bg-accent/10 disabled:opacity-30 disabled:cursor-not-allowed transition"
             >
               Export PDF
             </button>
@@ -820,7 +820,7 @@ function SheetScreen({
               </div>
               <button
                 onClick={onViewSummary}
-                className="px-4 py-2 rounded-lg font-mono uppercase tracking-wider text-xs bg-accent text-bg hover:shadow-[0_0_24px_-4px_var(--accent)] transition shrink-0"
+                className="px-4 py-2 rounded-lg font-mono first-letter:uppercase text-xs bg-accent text-bg transition shrink-0"
               >
                 View summary →
               </button>
@@ -834,7 +834,7 @@ function SheetScreen({
               </div>
               <button
                 onClick={onSubmit}
-                className="px-4 py-2 rounded-lg font-mono uppercase tracking-wider text-xs bg-accent text-bg hover:shadow-[0_0_24px_-4px_var(--accent)] transition shrink-0"
+                className="px-4 py-2 rounded-lg font-mono first-letter:uppercase text-xs bg-accent text-bg transition shrink-0"
               >
                 Submit
               </button>
@@ -880,18 +880,18 @@ function SummaryScreen({
 
   return (
     <div className="max-w-2xl mx-auto rounded-2xl border border-border bg-bg-card p-6 md:p-8">
-      <h2 className="font-display text-2xl font-semibold text-text mb-2">Session complete</h2>
+      <h2 className="font-display text-2xl font-medium text-text mb-2">Session complete</h2>
       <p className="text-text-dim text-sm mb-6">
         You answered {correct} of {total} correctly in {formatDuration(elapsedMs)}.
       </p>
 
       <div className="rounded-xl border border-accent/30 bg-accent/5 p-4 mb-5">
-        <div className="font-mono text-[11px] uppercase tracking-[0.2em] text-accent mb-2">
+        <div className="font-mono text-[11px] first-letter:uppercase text-accent mb-2">
           Overall
         </div>
         <div className="grid grid-cols-2 gap-4">
           <div>
-            <div className="font-mono text-[10px] uppercase tracking-[0.18em] text-text-dim mb-1">
+            <div className="font-mono text-[11px] first-letter:uppercase text-text-dim mb-1">
               Accuracy
             </div>
             <div className="flex items-baseline gap-2">
@@ -902,7 +902,7 @@ function SummaryScreen({
             </div>
           </div>
           <div>
-            <div className="font-mono text-[10px] uppercase tracking-[0.18em] text-text-dim mb-1">
+            <div className="font-mono text-[11px] first-letter:uppercase text-text-dim mb-1">
               Score
             </div>
             <div className="flex items-baseline gap-2">
@@ -916,7 +916,7 @@ function SummaryScreen({
       </div>
 
       <div className="space-y-2 mb-6">
-        <div className="font-mono text-[11px] uppercase tracking-[0.2em] text-text-dim mb-1">
+        <div className="font-mono text-[11px] first-letter:uppercase text-text-dim mb-1">
           Breakdown by difficulty
         </div>
         {(Object.entries(byDifficulty) as Array<[Difficulty, { correct: number; total: number }]>).map(
@@ -941,7 +941,7 @@ function SummaryScreen({
         )}
       </div>
 
-      <div className="mb-5 font-mono text-[11px] uppercase tracking-wider text-text-dim/70">
+      <div className="mb-5 font-mono text-[11px] first-letter:uppercase text-text-dim/70">
         Seed <span className="text-text-dim">#{seed}</span>{' '}
         <span className="text-text-dim/50">— replay to retry this exact set</span>
       </div>
@@ -949,20 +949,20 @@ function SummaryScreen({
       <div className="flex flex-col sm:flex-row gap-3">
         <button
           onClick={onReplay}
-          className="sm:w-auto px-4 py-3 rounded-xl border border-accent/40 text-accent hover:bg-accent/10 font-mono uppercase tracking-wider text-sm transition"
+          className="sm:w-auto px-4 py-3 rounded-xl border border-accent/40 text-accent hover:bg-accent/10 font-mono first-letter:uppercase text-sm transition"
         >
-          ⟳ Replay this set
+          Replay this set
         </button>
         <button
           onClick={onAgain}
-          className="flex-1 px-4 py-3 rounded-xl bg-accent text-bg font-mono uppercase tracking-wider text-sm font-semibold hover:shadow-[0_0_24px_-4px_var(--accent)] transition"
+          className="flex-1 px-4 py-3 rounded-xl bg-accent text-bg font-mono first-letter:uppercase text-sm font-semibold transition"
         >
           New session
         </button>
       </div>
 
       <div className="mt-6">
-        <div className="font-mono text-[11px] uppercase tracking-[0.2em] text-text-dim mb-2">
+        <div className="font-mono text-[11px] first-letter:uppercase text-text-dim mb-2">
           Question log
         </div>
         <div className="space-y-1 max-h-64 overflow-y-auto pr-1">
