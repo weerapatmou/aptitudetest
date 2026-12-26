@@ -1,4 +1,4 @@
-import { useCallback, useMemo, useState, type ReactNode } from 'react';
+import { useCallback, useMemo, useRef, useState, type ReactNode } from 'react';
 import clsx from 'clsx';
 import type { Difficulty, HiddenFiguresSession, Settings } from './types';
 import { DIFFICULTY_LABEL } from './types';
@@ -15,6 +15,8 @@ import { LogoMark } from '@/shared/LogoMark';
 import { ResultBadge, ResultHeader } from '@/shared/ResultMascot';
 import { useTestScore } from '@/shared/progress';
 import { exportHiddenFiguresPdf } from './exportPdf';
+import { ExamModeToggle, ExamResult, tallyAnswers, type ExamTally, type PracticeMode } from '@/shared/exam';
+import { EXAM_K, EXAM_SEC_PER_ITEM, ExamClockChip, ExamNotice, ExamTimeHint, confirmBlanks } from './exam';
 
 const QUESTION_COUNTS = [7, 14, 21, 28];
 const DIFFICULTIES: Difficulty[] = ['easy', 'normal', 'hard'];
@@ -22,6 +24,7 @@ const DIFFICULTIES: Difficulty[] = ['easy', 'normal', 'hard'];
 const DEFAULT_SETTINGS: Settings = {
   questionCount: 7,
   difficulty: 'normal',
+  mode: 'practice',
 };
 
 type Phase = 'setup' | 'sheet' | 'summary';
@@ -54,6 +57,12 @@ export function HiddenFiguresPuzzle({ onHome }: Props = {}) {
   const [answers, setAnswers] = useState<Record<number, number>>({});
   const [submitted, setSubmitted] = useState(false);
   const [showHelp, setShowHelp] = useState(false);
+  // Exam mode is fixed per run; the clock chip is keyed by runId so it restarts at 0.
+  const [sheetMode, setSheetMode] = useState<PracticeMode>('practice');
+  const [runId, setRunId] = useState(0);
+  const examStartRef = useRef(0);
+  const [examElapsed, setExamElapsed] = useState(0);
+  const isExam = sheetMode === 'exam';
 
   const { elapsed, reset: resetTimer } = useTimer(phase === 'sheet' && !submitted);
 
@@ -66,10 +75,14 @@ export function HiddenFiguresPuzzle({ onHome }: Props = {}) {
       setAnswers({});
       setSubmitted(false);
       resetTimer();
+      setSheetMode(settings.mode ?? 'practice');
+      setRunId((n) => n + 1);
+      examStartRef.current = performance.now();
+      setExamElapsed(0);
       setPhase('sheet');
       if (typeof window !== 'undefined') window.scrollTo({ top: 0 });
     },
-    [settings.questionCount, settings.difficulty, seedState, history, resetTimer],
+    [settings.questionCount, settings.difficulty, settings.mode, seedState, history, resetTimer],
   );
 
   const startSession = useCallback(() => launch(seedState.fresh()), [launch, seedState]);
@@ -82,11 +95,24 @@ export function HiddenFiguresPuzzle({ onHome }: Props = {}) {
   const handlePick = useCallback(
     (qIdx: number, labelIdx: number) => {
       if (submitted) return;
+      if (isExam) {
+        // Exam: tap the same letter again to clear it (leave the item blank).
+        setAnswers((prev) => {
+          const next = { ...prev };
+          if (next[qIdx] === labelIdx) delete next[qIdx];
+          else next[qIdx] = labelIdx;
+          return next;
+        });
+        return;
+      }
       setAnswers((prev) => ({ ...prev, [qIdx]: labelIdx }));
     },
-    [submitted],
+    [submitted, isExam],
   );
 
+  const examLimit = session ? session.questions.length * EXAM_SEC_PER_ITEM[session.difficulty] : 0;
+
+  // One report per submitted sheet (both modes).
   const handleSubmit = useCallback(() => {
     if (submitted || !session) return;
     let correct = 0;
@@ -94,8 +120,9 @@ export function HiddenFiguresPuzzle({ onHome }: Props = {}) {
       if (answers[i] === q.correctIndex) correct++;
     });
     reportScore(correct, session.questions.length);
+    if (isExam) setExamElapsed(Math.min(examLimit, Math.ceil((performance.now() - examStartRef.current) / 1000)));
     setSubmitted(true);
-  }, [submitted, session, answers, reportScore]);
+  }, [submitted, session, answers, reportScore, isExam, examLimit]);
 
   const backToSetup = useCallback(() => {
     setPhase('setup');
@@ -108,6 +135,17 @@ export function HiddenFiguresPuzzle({ onHome }: Props = {}) {
   const totalCount = session?.questions.length ?? 0;
   const sheetCorrect = session ? session.questions.filter((q, i) => answers[i] === q.correctIndex).length : 0;
   const accuracy = score.total > 0 ? Math.round((score.correct / score.total) * 100) : 0;
+  const examTally = useMemo<ExamTally | null>(
+    () =>
+      isExam && session
+        ? tallyAnswers(
+            session.questions.map((_, i) => answers[i] ?? null),
+            (a, i) => a === session.questions[i]!.correctIndex,
+            EXAM_K,
+          )
+        : null,
+    [isExam, session, answers],
+  );
 
   return (
     // --hf-u: px per figure unit, shared by the legend and every figure.
@@ -148,17 +186,29 @@ export function HiddenFiguresPuzzle({ onHome }: Props = {}) {
           )}
 
           <div className="ml-auto flex items-center gap-3 md:gap-5 font-mono text-xs">
-            <ScoreReadout
-              score={score.correct}
-              total={score.total}
-              accuracy={accuracy}
-              onReset={() => {
-                if (score.total === 0) return;
-                if (typeof window !== 'undefined' && !window.confirm('Reset score to 0/0?')) return;
-                resetScore();
-              }}
-            />
-            {phase === 'sheet' && (
+            {/* Exam on a phone: the countdown takes this slot until submit, so the running score steps aside. */}
+            <div className={clsx(phase === 'sheet' && isExam && !submitted && 'hidden sm:block')}>
+              <ScoreReadout
+                score={score.correct}
+                total={score.total}
+                accuracy={accuracy}
+                onReset={() => {
+                  if (score.total === 0) return;
+                  if (typeof window !== 'undefined' && !window.confirm('Reset score to 0/0?')) return;
+                  resetScore();
+                }}
+              />
+            </div>
+            {phase === 'sheet' && isExam && (
+              <ExamClockChip
+                key={runId}
+                limitSec={examLimit}
+                running={!submitted}
+                onExpire={handleSubmit}
+                finalSec={examElapsed}
+              />
+            )}
+            {phase === 'sheet' && !isExam && (
               <div className="hidden sm:flex items-center gap-1.5 px-2.5 py-1.5 rounded-md border border-border bg-bg-card">
                 <span className="text-text-dim/70">T</span>
                 <span className="text-text tabular-nums">{formatDuration(elapsed)}</span>
@@ -189,6 +239,12 @@ export function HiddenFiguresPuzzle({ onHome }: Props = {}) {
 
         {phase === 'sheet' && session && (
           <div className="pb-28">
+            {isExam && !submitted && <ExamNotice limitSec={examLimit} />}
+            {examTally && submitted && (
+              <div className="mb-5">
+                <ExamResult tally={examTally} elapsedSec={examElapsed} />
+              </div>
+            )}
             <div className="sticky top-[57px] z-20 mb-5 rounded-xl border border-border bg-bg-card px-3 md:px-4 py-3 shadow-sm">
               <div className="font-mono text-[11px] first-letter:uppercase text-text-dim/60 mb-2 text-center">
                 Simple shapes — hidden at exactly this size and angle
@@ -219,7 +275,8 @@ export function HiddenFiguresPuzzle({ onHome }: Props = {}) {
           <SummaryScreen
             session={session}
             answers={answers}
-            elapsedMs={elapsed}
+            elapsedMs={isExam ? examElapsed * 1000 : elapsed}
+            exam={examTally ? { tally: examTally, elapsedSec: examElapsed } : null}
             onBack={() => setPhase('sheet')}
             onReplay={replaySet}
             onAgain={backToSetup}
@@ -283,16 +340,19 @@ export function HiddenFiguresPuzzle({ onHome }: Props = {}) {
                   </span>
                 </div>
                 <button
-                  onClick={handleSubmit}
-                  disabled={answeredCount === 0}
+                  onClick={() => {
+                    if (isExam && !confirmBlanks(totalCount - answeredCount)) return;
+                    handleSubmit();
+                  }}
+                  disabled={answeredCount === 0 && !isExam}
                   className={clsx(
                     'px-5 py-2 rounded-lg font-mono first-letter:uppercase text-xs transition shrink-0',
-                    answeredCount > 0
+                    answeredCount > 0 || isExam
                       ? 'bg-accent text-bg'
                       : 'bg-bg-card text-text-dim/50 border border-border cursor-not-allowed',
                   )}
                 >
-                  Submit
+                  {isExam ? 'ส่งคำตอบ' : 'Submit'}
                 </button>
               </>
             )}
@@ -383,6 +443,12 @@ function SetupScreen({
             </div>
           </div>
         </div>
+
+        <div>
+          <label className="block font-mono text-[11px] text-text-dim mb-2">โหมด · Mode</label>
+          <ExamModeToggle value={settings.mode ?? 'practice'} onChange={(m) => onChange({ ...settings, mode: m })} />
+          {settings.mode === 'exam' && <ExamTimeHint difficulty={settings.difficulty} count={settings.questionCount} />}
+        </div>
       </div>
 
       <div className="mt-6">
@@ -416,6 +482,7 @@ function SummaryScreen({
   session,
   answers,
   elapsedMs,
+  exam,
   onBack,
   onReplay,
   onAgain,
@@ -423,6 +490,7 @@ function SummaryScreen({
   session: HiddenFiguresSession;
   answers: Record<number, number>;
   elapsedMs: number;
+  exam: { tally: ExamTally; elapsedSec: number } | null;
   onBack: () => void;
   onReplay: () => void;
   onAgain: () => void;
@@ -450,6 +518,12 @@ function SummaryScreen({
         {DIFFICULTY_LABEL[session.difficulty]} · you found {correct} of {total} hidden shapes in{' '}
         {formatDuration(elapsedMs)}.
       </p>
+
+      {exam && (
+        <div className="mb-5">
+          <ExamResult tally={exam.tally} elapsedSec={exam.elapsedSec} />
+        </div>
+      )}
 
       <div className="rounded-xl border border-accent/30 bg-accent/5 p-4 mb-5 grid grid-cols-2 gap-4">
         <div>

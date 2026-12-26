@@ -1,3 +1,5 @@
+import type { PracticeMode } from '@/shared/exam';
+
 export type Pt = [number, number];
 
 export type Difficulty = 'easy' | 'normal' | 'hard';
@@ -60,4 +62,6 @@ export type HiddenFiguresSession = {
 export type Settings = {
   questionCount: number;
   difficulty: Difficulty;
+  /** Optional: settings saved before exam mode existed load as practice. */
+  mode?: PracticeMode;
 };
