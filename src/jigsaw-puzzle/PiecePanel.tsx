@@ -1,101 +1,113 @@
-import { useMemo } from 'react';
-import clsx from 'clsx';
-import type { JigsawPiece, Polygon, Pt } from './types';
+import { useEffect, useMemo, useState } from 'react';
+import type { JigsawPiece, Polygon } from './types';
 import { polygonBounds, rotatePolygon } from '../rotation-puzzle/generate/geometry';
 import { pathFromPolygon } from '../polygon-assembly-puzzle/svgHelpers';
+import { PIECE_GAP } from './generate/layout';
 
 type Props = {
   pieces: JigsawPiece[];
   pieceCount: number;
-  targetPolygon: Polygon;
-  compact?: boolean;
+  /** px per target unit used by the option cards — the pieces are drawn at exactly this scale. */
+  pxPerUnit: number;
 };
 
-// Option cards are ~230px wide at max-w-7xl md+ layout: (1184 - 32) / 5 ≈ 230
-const OPTION_CARD_PX = 230;
+/** Width of an element, kept current with a ResizeObserver. */
+export function useElementWidth<T extends HTMLElement>(): [(el: T | null) => void, number] {
+  const [el, setEl] = useState<T | null>(null);
+  const [width, setWidth] = useState(0);
+  useEffect(() => {
+    if (!el) return;
+    setWidth(el.getBoundingClientRect().width);
+    if (typeof ResizeObserver === 'undefined') return;
+    const ro = new ResizeObserver((entries) => {
+      const w = entries[0]?.contentRect.width;
+      if (w !== undefined) setWidth(w);
+    });
+    ro.observe(el);
+    return () => ro.disconnect();
+  }, [el]);
+  return [setEl, width];
+}
 
-export function PiecePanel({ pieces, pieceCount, targetPolygon, compact = false }: Props) {
-  const { viewBox, panelHeight } = useMemo(() => {
-    const allPts: Pt[] = [];
-    for (const p of pieces) {
-      const rotated = rotatePolygon(p.polygon, p.displayRotation);
-      for (const pt of rotated)
-        allPts.push({ x: pt.x * p.displayScale + p.displayCenter.x,
-                      y: pt.y * p.displayScale + p.displayCenter.y } as Pt);
+type Placed = { piece: JigsawPiece; x: number; y: number };
+
+/**
+ * Flow the turned pieces into rows that fit `availUnits`, keeping their
+ * turn. Returns positions (piece centre, in units) and the overall box.
+ */
+function flow(pieces: JigsawPiece[], availUnits: number) {
+  const boxes = pieces.map((p) => polygonBounds(rotatePolygon(p.polygon as Polygon, p.displayRotation)));
+  const rows: Array<{ items: number[]; w: number; h: number }> = [];
+  let cur = { items: [] as number[], w: 0, h: 0 };
+  boxes.forEach((b, i) => {
+    const w = b.maxX - b.minX;
+    const h = b.maxY - b.minY;
+    const add = (cur.items.length ? PIECE_GAP : 0) + w;
+    if (cur.items.length && cur.w + add > availUnits) {
+      rows.push(cur);
+      cur = { items: [], w: 0, h: 0 };
     }
-    if (allPts.length === 0) return { viewBox: '-60 -60 120 120', panelHeight: 220 };
-    const b = polygonBounds(allPts);
-    // Rectangular viewBox — NOT squared. viewBoxFromBounds squares to max(w,h) which wastes
-    // vertical space for a wide scatter and shrinks pieces to ~28% of assembled-option scale.
-    const pad = 0.15;
-    const w = (b.maxX - b.minX) * (1 + pad);
-    const h = (b.maxY - b.minY) * (1 + pad);
-    const cx = (b.minX + b.maxX) / 2;
-    const cy = (b.minY + b.maxY) / 2;
-    const vb = `${(cx - w / 2).toFixed(2)} ${(cy - h / 2).toFixed(2)} ${w.toFixed(2)} ${h.toFixed(2)}`;
-    // Dynamic height: match the px/unit scale of assembled option cards exactly.
-    // option scale = OPTION_CARD_PX / optionSqVbSide; setting piece scale equal:
-    // panelHeight / scatterVh = OPTION_CARD_PX / optionSqVbSide
-    const tb = polygonBounds(targetPolygon);
-    const optionSqVbSide = Math.max(tb.maxX - tb.minX, tb.maxY - tb.minY) * 1.14;
-    const scatterVh = (b.maxY - b.minY) * 1.15;
-    const ph = Math.round(OPTION_CARD_PX * scatterVh / optionSqVbSide);
-    return { viewBox: vb, panelHeight: Math.max(80, ph) };
-  }, [pieces, targetPolygon]);
+    cur.w += (cur.items.length ? PIECE_GAP : 0) + w;
+    cur.h = Math.max(cur.h, h);
+    cur.items.push(i);
+  });
+  if (cur.items.length) rows.push(cur);
+
+  const totalW = Math.max(...rows.map((r) => r.w));
+  const placed: Placed[] = [];
+  let y = 0;
+  for (const r of rows) {
+    let x = (totalW - r.w) / 2;
+    for (const i of r.items) {
+      const b = boxes[i]!;
+      placed.push({ piece: pieces[i]!, x: x - b.minX, y: y + r.h / 2 - (b.minY + b.maxY) / 2 });
+      x += b.maxX - b.minX + PIECE_GAP;
+    }
+    y += r.h + PIECE_GAP;
+  }
+  return { placed, w: totalW, h: y - PIECE_GAP };
+}
+
+export function PiecePanel({ pieces, pieceCount, pxPerUnit }: Props) {
+  const [ref, width] = useElementWidth<HTMLDivElement>();
+  const scale = pxPerUnit > 0 ? pxPerUnit : 1.6;
+  const avail = width > 0 ? width / scale : 400;
+  const layout = useMemo(() => flow(pieces, avail), [pieces, avail]);
+  const pad = 4;
+  const vbW = layout.w + pad * 2;
+  const vbH = layout.h + pad * 2;
+  // Same px-per-unit as the option cards; only shrink if one piece alone is wider than the panel.
+  const fit = width > 0 ? Math.min(1, width / (vbW * scale)) : 1;
 
   return (
-    <div className={clsx(
-      'relative rounded-xl border-2 border-accent/40 bg-bg-card',
-      compact ? 'p-2 pt-6' : 'p-4',
-    )}>
-      <div className={clsx(
-        'absolute top-2 left-2 z-10 font-mono first-letter:uppercase text-accent',
-        compact ? 'text-[11px]' : 'text-[11px]',
-      )}>
+    <div className="relative rounded-xl border-2 border-accent/40 bg-bg-card p-2 pt-6">
+      <div className="absolute top-2 left-2 z-10 font-mono first-letter:uppercase text-accent text-[11px]">
         Pieces
       </div>
-      <div className={clsx(
-        'absolute top-2 right-2 z-10 font-mono first-letter:uppercase text-text-dim',
-        compact ? 'text-[11px]' : 'text-[11px]',
-      )}>
-        {pieceCount} pieces
+      <div className="absolute top-2 right-2 z-10 font-mono first-letter:uppercase text-text-dim text-[11px]">
+        {pieceCount} pieces · turn, don't flip
       </div>
-      <div
-        className="flex items-center justify-center text-text"
-        style={compact
-          ? { width: '100%', height: panelHeight }
-          : { width: 'var(--svg-slot)', height: 'var(--svg-slot)', marginTop: '1.5rem' }
-        }
-      >
+      <div ref={ref} className="w-full flex justify-center text-text">
         <svg
-          viewBox={viewBox}
-          preserveAspectRatio="xMidYMid meet"
-          className="w-full h-full overflow-visible"
+          viewBox={`${-pad} ${-pad} ${vbW.toFixed(2)} ${vbH.toFixed(2)}`}
+          width={vbW * scale * fit}
+          height={vbH * scale * fit}
           aria-label={`${pieceCount} pieces to assemble`}
         >
-          {pieces.map((piece, i) => (
-            <PieceShape key={i} piece={piece} />
+          {layout.placed.map(({ piece, x, y }, i) => (
+            <g key={i} transform={`translate(${x.toFixed(2)},${y.toFixed(2)}) rotate(${piece.displayRotation.toFixed(2)})`}>
+              <path
+                d={pathFromPolygon(piece.polygon as Polygon)}
+                fill="var(--accent)"
+                fillOpacity={0.18}
+                stroke="var(--accent)"
+                strokeWidth={1.4}
+                strokeLinejoin="round"
+              />
+            </g>
           ))}
         </svg>
       </div>
     </div>
-  );
-}
-
-function PieceShape({ piece }: { piece: JigsawPiece }) {
-  const d = pathFromPolygon(piece.polygon as Polygon);
-  return (
-    <g
-      transform={`translate(${piece.displayCenter.x.toFixed(2)},${piece.displayCenter.y.toFixed(2)}) rotate(${piece.displayRotation.toFixed(2)}) scale(${piece.displayScale.toFixed(4)})`}
-    >
-      <path
-        d={d}
-        fill="var(--accent)"
-        fillOpacity={0.18}
-        stroke="var(--accent)"
-        strokeWidth={1.4}
-        strokeLinejoin="round"
-      />
-    </g>
   );
 }

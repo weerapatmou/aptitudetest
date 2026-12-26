@@ -1,110 +1,115 @@
-import { useCallback, useEffect, useRef, useState } from 'react';
+import { useCallback, useMemo, useState } from 'react';
 import { useReducedMotion } from 'framer-motion';
 import clsx from 'clsx';
-import type { JigsawPuzzle } from './types';
-import { generateJigsawPuzzle, signatureOf } from './generate';
-import { PiecePanel } from './PiecePanel';
+import type { Difficulty, DifficultyOrMixed, JigsawPuzzle as Puzzle, Settings, SheetResult } from './types';
+import { generateJigsawSheet, previewSheetSignatures, signatureOf } from './generate';
+import { PiecePanel, useElementWidth } from './PiecePanel';
 import { AssembledOptionCard } from './AssembledOptionCard';
+import { DifficultyBadge } from './DifficultyBadge';
+import { HowToPlay } from './HowToPlay';
 import { exportJigsawPdf } from './exportPdf';
 import { useLocalStorage } from '../rotation-puzzle/hooks/useLocalStorage';
 import { formatDuration, useTimer } from '../rotation-puzzle/hooks/useTimer';
-import { SeedBar, useSeedSequence } from '@/shared/seed';
+import { SeedBar, useSeed, type UseSeed } from '@/shared/seed';
 import { pickFreshSeed, useSignatureHistory } from '@/shared/coverage';
 import { LogoMark } from '@/shared/LogoMark';
+import { ResultBadge, ResultHeader } from '@/shared/ResultMascot';
 
-import { ResultBadge } from '@/shared/ResultMascot';
-const LETTERS = ['A', 'B', 'C', 'D', 'E'] as const;
+const LETTERS = ['A', 'B', 'C', 'D'] as const;
+const COUNT_PRESETS = [5, 10, 20] as const;
 
-type PieceMode = '3' | '4' | '5' | 'mix';
+type Phase = 'setup' | 'sheet' | 'summary';
 
 type Props = {
   onHome?: () => void;
 };
 
 export function JigsawPuzzle({ onHome }: Props = {}) {
+  const [settings, setSettings] = useLocalStorage<Settings>('jigsaw:settings', {
+    count: 5,
+    difficulty: 'normal',
+  });
   const [score, setScore] = useLocalStorage('jigsaw:score', { correct: 0, total: 0 });
-  const [sheetSize, setSheetSize] = useLocalStorage<number>('jigsaw:sheetSize', 5);
-  const [pieceMode, setPieceMode] = useLocalStorage<PieceMode>('jigsaw:pieceMode', '3');
-  const [sheetNum, setSheetNum] = useState(1);
-
-  const [questions, setQuestions] = useState<JigsawPuzzle[]>([]);
-  const [answers, setAnswers] = useState<Record<number, number>>({});
-  const [submitted, setSubmitted] = useState(false);
-
-  const reduced = useReducedMotion();
-  const { elapsed, reset: resetTimer } = useTimer(true);
-
   const history = useSignatureHistory('jigsaw:sigHistory', { max: 60 });
-
   const pickSeed = useCallback(
     () =>
       pickFreshSeed({
         recent: history.recent,
-        previewSignatures: (s) => {
-          const pc: number | 'mix' = pieceMode === 'mix' ? 'mix' : parseInt(pieceMode);
-          return Array.from({ length: sheetSize }, (_, i) =>
-            signatureOf(generateJigsawPuzzle(s + i, pc)),
-          );
-        },
+        previewSignatures: (s) =>
+          previewSheetSignatures({ ...settings, count: Math.min(settings.count, 8) }, s),
       }).seed,
-    [history.recent, sheetSize, pieceMode],
+    [history.recent, settings],
   );
+  const seedState = useSeed('jigsaw:sessionSeed', undefined, { pickSeed });
+  const seed = seedState.seed;
 
-  const seedSeq = useSeedSequence('jigsaw:sessionSeed', undefined, { pickSeed });
+  const [phase, setPhase] = useState<Phase>('setup');
+  const [puzzles, setPuzzles] = useState<Puzzle[]>([]);
+  const [answers, setAnswers] = useState<Record<number, number>>({});
+  const [submitted, setSubmitted] = useState(false);
+  const [showHelp, setShowHelp] = useState(false);
+  const reduced = useReducedMotion();
 
-  const generateSheet = useCallback(
-    (baseSeed: number, count: number = sheetSize, pMode: PieceMode = pieceMode) => {
-      const pc: number | 'mix' = pMode === 'mix' ? 'mix' : parseInt(pMode);
-      const qs = Array.from({ length: count }, (_, i) =>
-        generateJigsawPuzzle(baseSeed + i, pc),
-      );
-      history.add(qs.map(signatureOf));
-      setQuestions(qs);
+  const { elapsed, reset: resetTimer } = useTimer(phase === 'sheet' && !submitted);
+
+  const launch = useCallback(
+    (useSeed: number) => {
+      seedState.commit(useSeed);
+      // One RNG per sheet, seeded by the sheet seed: a new set never repeats the last one.
+      const pz = generateJigsawSheet(settings, useSeed);
+      setPuzzles(pz);
+      history.add(pz.map(signatureOf));
       setAnswers({});
       setSubmitted(false);
+      resetTimer();
+      setPhase('sheet');
+      window.scrollTo?.({ top: 0 });
     },
-    // eslint-disable-next-line react-hooks/exhaustive-deps
-    [sheetSize, pieceMode],
+    [settings, resetTimer, seedState, history],
   );
 
-  useEffect(() => {
-    generateSheet(seedSeq.restart());
-    // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [sheetSize, pieceMode]);
+  const startSession = useCallback(() => launch(seedState.fresh()), [launch, seedState]);
+  const replaySet = useCallback(() => launch(seed), [launch, seed]);
+  const applyTypedSeed = useCallback(() => {
+    const n = seedState.applyDraft();
+    if (n !== null) launch(n);
+  }, [seedState, launch]);
 
-  const newSheet = useCallback(() => {
-    generateSheet(seedSeq.advance());
-    setSheetNum((n) => n + 1);
-    resetTimer();
-  }, [generateSheet, seedSeq, resetTimer]);
+  const pick = useCallback(
+    (qIdx: number, optIdx: number) => {
+      if (submitted) return;
+      setAnswers((prev) => ({ ...prev, [qIdx]: optIdx }));
+    },
+    [submitted],
+  );
 
-  const handlePick = useCallback((qIdx: number, optIdx: number) => {
-    if (submitted) return;
-    setAnswers((prev) => ({ ...prev, [qIdx]: optIdx }));
-  }, [submitted]);
-
-  const handleSubmit = useCallback(() => {
-    if (submitted) return;
-    let correct = 0;
-    for (let i = 0; i < questions.length; i++) {
-      if (answers[i] === questions[i]!.correctIndex) correct++;
-    }
-    setScore((s) => ({ correct: s.correct + correct, total: s.total + questions.length }));
-    setSubmitted(true);
-  }, [submitted, questions, answers, setScore]);
-
+  const results = useMemo<SheetResult[]>(
+    () =>
+      puzzles.map((p, i) => {
+        const selected = answers[i] ?? -1;
+        return { puzzle: p, selected, correct: selected === p.correctIndex };
+      }),
+    [puzzles, answers],
+  );
+  const sheetCorrect = results.filter((r) => r.correct).length;
   const answeredCount = Object.keys(answers).length;
-  const totalCount = questions.length;
-  const accuracy = score.total > 0 ? Math.round((score.correct / score.total) * 100) : 0;
+  const total = puzzles.length;
 
-  const sheetCorrect = submitted
-    ? questions.filter((q, i) => answers[i] === q.correctIndex).length
-    : null;
+  const submit = useCallback(() => {
+    if (submitted) return;
+    // Keeps writing the cumulative `jigsaw:score` key the home page reads.
+    setScore((s) => ({ correct: s.correct + sheetCorrect, total: s.total + total }));
+    setSubmitted(true);
+  }, [submitted, setScore, sheetCorrect, total]);
+
+  const accuracy = score.total > 0 ? Math.round((score.correct / score.total) * 100) : 0;
 
   return (
     <div className="min-h-full bg-instrument">
+      <HowToPlay open={showHelp} onClose={() => setShowHelp(false)} />
+
       <header className="sticky top-0 z-30 border-b border-border bg-bg">
-        <div className="max-w-7xl mx-auto px-4 md:px-8 py-3 flex items-center gap-4">
+        <div className="max-w-5xl mx-auto px-4 md:px-8 py-3 flex items-center gap-4">
           {onHome ? (
             <button
               onClick={onHome}
@@ -126,250 +131,430 @@ export function JigsawPuzzle({ onHome }: Props = {}) {
               </div>
             </div>
           )}
-          <div className="hidden md:flex items-center gap-2 ml-4 font-mono text-xs text-text-dim">
-            <span className="text-text-dim/70">Sheet</span>
-            <span className="text-text font-medium">#{String(sheetNum).padStart(3, '0')}</span>
-          </div>
           <div className="ml-auto flex items-center gap-3 md:gap-5 font-mono text-xs">
-            <ScoreReadout
-              score={score.correct}
-              total={score.total}
-              accuracy={accuracy}
-              onReset={() => {
-                if (score.total === 0) return;
-                if (typeof window !== 'undefined' && !window.confirm('Reset score to 0/0?')) return;
-                setScore({ correct: 0, total: 0 });
-              }}
-            />
-            <div className="hidden sm:flex items-center gap-1.5 px-2.5 py-1.5 rounded-md border border-border bg-bg-card">
-              <span className="text-text-dim/70">T</span>
-              <span className="text-text tabular-nums">{formatDuration(elapsed)}</span>
+            <div className="hidden sm:flex items-center gap-2 px-2.5 py-1.5 rounded-md border border-border bg-bg-card">
+              <span className="text-text-dim/70">Score</span>
+              <span className="text-text tabular-nums">
+                {score.correct}<span className="text-text-dim/60">/{score.total}</span>
+              </span>
+              <span className="text-text-dim/40">·</span>
+              <span className="text-accent tabular-nums">{accuracy}%</span>
             </div>
+            {phase === 'sheet' && (
+              <div className="hidden sm:flex items-center gap-1.5 px-2.5 py-1.5 rounded-md border border-border bg-bg-card">
+                <span className="text-text-dim/70">T</span>
+                <span className="text-text tabular-nums">{formatDuration(elapsed)}</span>
+              </div>
+            )}
+            <button
+              onClick={() => setShowHelp(true)}
+              aria-label="How to play"
+              className="px-2.5 py-1.5 rounded-md border border-border bg-bg-card hover:bg-bg-card-hover text-text-dim hover:text-text"
+            >
+              ?
+            </button>
           </div>
         </div>
       </header>
 
-      <main className="max-w-7xl mx-auto px-4 md:px-8 py-6 pb-32">
-        <div className="mb-6 flex flex-wrap items-center gap-3">
-          {/* Sheet size input */}
-          <div className="inline-flex items-center gap-2 rounded-xl border border-border bg-bg-card px-3 py-1.5">
-            <span className="font-mono text-[11px] first-letter:uppercase text-text-dim/60">Q</span>
-            <input
-              type="number"
-              min={1}
-              max={50}
-              value={sheetSize}
-              onChange={(e) => {
-                const n = Math.max(1, Math.min(50, parseInt(e.target.value) || 1));
-                setSheetSize(n);
-                generateSheet(seedSeq.restart(), n);
-                resetTimer();
-              }}
-              aria-label="Questions per sheet"
-              className="w-12 bg-transparent font-mono text-sm text-text text-center outline-none tabular-nums [appearance:textfield] [&::-webkit-outer-spin-button]:appearance-none [&::-webkit-inner-spin-button]:appearance-none"
-            />
-          </div>
-          {/* Piece count mode selector */}
-          <div className="inline-flex items-center gap-1 rounded-xl border border-border bg-bg-card p-1">
-            <span className="px-2 font-mono text-[11px] first-letter:uppercase text-text-dim/60">Pieces</span>
-            {(['3', '4', '5', 'mix'] as PieceMode[]).map((m) => (
-              <button
-                key={m}
-                onClick={() => { setPieceMode(m); generateSheet(seedSeq.restart(), sheetSize, m); resetTimer(); }}
-                className={clsx(
-                  'rounded-lg px-2.5 py-1 font-mono text-xs first-letter:uppercase transition',
-                  m === pieceMode
-                    ? 'bg-accent text-bg'
-                    : 'text-text-dim hover:text-text hover:bg-bg-card-hover',
-                )}
-              >
-                {m === 'mix' ? 'Mix' : m}
-              </button>
-            ))}
-          </div>
-          <SeedBar
-            variant="full"
-            seed={seedSeq.current}
-            draft={seedSeq.draft}
-            draftValid={seedSeq.draftValid}
-            onDraftChange={seedSeq.setDraft}
-            onNew={() => { generateSheet(seedSeq.fresh()); resetTimer(); }}
-            onReplay={() => { generateSheet(seedSeq.restart()); resetTimer(); }}
-            onApply={() => {
-              const n = seedSeq.applyDraft();
-              if (n !== null) { generateSheet(n); resetTimer(); }
-            }}
+      <main className="max-w-5xl mx-auto px-4 md:px-8 py-6 md:py-10">
+        {phase === 'setup' && (
+          <SetupScreen
+            settings={settings}
+            onChange={setSettings}
+            onStart={startSession}
+            seedState={seedState}
+            onApplySeed={applyTypedSeed}
+            onReplay={replaySet}
           />
-        </div>
+        )}
 
-        <div className="flex flex-col gap-4">
-          {questions.map((question, qIdx) => (
-            <SheetRow
-              key={`${sheetNum}-${qIdx}`}
-              question={question}
-              qIdx={qIdx}
-              answer={answers[qIdx] ?? -1}
+        {phase === 'sheet' && (
+          <>
+            <div className="mb-6 font-mono text-[11px] first-letter:uppercase text-text-dim/70">
+              Seed <span className="text-text-dim">#{seed}</span>
+            </div>
+            <div className="flex flex-col gap-10 pb-28">
+              {results.map((r, i) => (
+                <SheetRow
+                  key={r.puzzle.id}
+                  result={r}
+                  qIdx={i}
+                  total={total}
+                  submitted={submitted}
+                  reduced={!!reduced}
+                  onPick={(optIdx) => pick(i, optIdx)}
+                />
+              ))}
+            </div>
+            <SheetFooter
               submitted={submitted}
-              reduced={!!reduced}
-              onPick={(optIdx) => handlePick(qIdx, optIdx)}
+              answeredCount={answeredCount}
+              total={total}
+              sheetCorrect={sheetCorrect}
+              onExport={() => exportJigsawPdf(puzzles)}
+              onSubmit={submit}
+              onEnd={() => setPhase('setup')}
+              onSummary={() => setPhase('summary')}
             />
-          ))}
-        </div>
+          </>
+        )}
+
+        {phase === 'summary' && (
+          <SummaryScreen
+            results={results}
+            elapsedMs={elapsed}
+            seed={seed}
+            onBack={() => setPhase('sheet')}
+            onReplay={replaySet}
+            onAgain={() => setPhase('setup')}
+          />
+        )}
       </main>
-
-      {/* Sticky footer */}
-      <div className="fixed bottom-0 left-0 right-0 z-30 border-t border-border bg-bg">
-        <div className="max-w-7xl mx-auto px-4 md:px-8 py-3 flex items-center justify-between gap-4">
-          {submitted ? (
-            <div className="font-mono text-sm flex items-center gap-3 min-w-0">
-              <ResultBadge correct={sheetCorrect ?? 0} total={totalCount} />
-              <span className="shrink-0">
-              <span className="text-text-dim">Sheet result: </span>
-              <span className={clsx(
-                'font-semibold',
-                sheetCorrect === totalCount ? 'text-correct' : sheetCorrect! >= totalCount * 0.6 ? 'text-accent' : 'text-wrong',
-              )}>
-                {sheetCorrect}/{totalCount}
-              </span>
-              <span className="text-text-dim/60 text-xs ml-2">({Math.round((sheetCorrect! / totalCount) * 100)}%)</span>
-              </span>
-            </div>
-          ) : (
-            <div className="font-mono text-xs text-text-dim">
-              Answered{' '}
-              <span className={clsx('font-medium', answeredCount === totalCount ? 'text-accent' : 'text-text')}>
-                {answeredCount}/{totalCount}
-              </span>
-            </div>
-          )}
-
-          <div className="flex items-center gap-3">
-            <button
-              onClick={() => exportJigsawPdf(questions)}
-              disabled={questions.length === 0}
-              className="px-4 py-2 rounded-lg font-mono first-letter:uppercase text-xs border border-accent/40 text-accent hover:bg-accent/10 disabled:opacity-30 disabled:cursor-not-allowed transition"
-            >
-              Export PDF
-            </button>
-            {submitted && (
-              <button
-                onClick={newSheet}
-                className="px-5 py-2 rounded-lg font-mono first-letter:uppercase text-xs bg-accent text-bg transition"
-              >
-                New Set →
-              </button>
-            )}
-            {!submitted && (
-              <button
-                onClick={handleSubmit}
-                disabled={answeredCount === 0}
-                className={clsx(
-                  'px-5 py-2 rounded-lg font-mono first-letter:uppercase text-xs transition',
-                  answeredCount > 0
-                    ? 'bg-accent text-bg'
-                    : 'bg-bg-card text-text-dim/50 border border-border cursor-not-allowed',
-                )}
-              >
-                Submit ({answeredCount}/{totalCount})
-              </button>
-            )}
-          </div>
-        </div>
-      </div>
     </div>
   );
 }
 
-type SheetRowProps = {
-  question: JigsawPuzzle;
+// ---- Setup ----
+
+function ChipRow<T extends string | number>({
+  items,
+  value,
+  onChange,
+}: {
+  items: Array<{ value: T; label: string }>;
+  value: T;
+  onChange: (v: T) => void;
+}) {
+  return (
+    <div className="flex flex-wrap gap-1.5 rounded-xl border border-border bg-bg p-1.5">
+      {items.map((it) => (
+        <button
+          key={String(it.value)}
+          onClick={() => onChange(it.value)}
+          className={clsx(
+            'px-3 py-1.5 rounded-lg text-xs first-letter:uppercase font-mono transition',
+            it.value === value ? 'bg-accent text-bg' : 'text-text-dim hover:text-text hover:bg-bg-card-hover',
+          )}
+        >
+          {it.label}
+        </button>
+      ))}
+    </div>
+  );
+}
+
+function SetupScreen({
+  settings,
+  onChange,
+  onStart,
+  seedState,
+  onApplySeed,
+  onReplay,
+}: {
+  settings: Settings;
+  onChange: (s: Settings) => void;
+  onStart: () => void;
+  seedState: UseSeed;
+  onApplySeed: () => void;
+  onReplay: () => void;
+}) {
+  const difficulties: Array<{ value: DifficultyOrMixed; label: string }> = [
+    { value: 'easy', label: 'Easy' },
+    { value: 'normal', label: 'Normal' },
+    { value: 'hard', label: 'Hard' },
+    { value: 'mixed', label: 'Mixed' },
+  ];
+  const hint: Record<DifficultyOrMixed, string> = {
+    easy: '3 pieces. The wrong outlines are cut completely differently.',
+    normal: '4 pieces. In wrong outlines one or two cut lines are shifted by 20–30% of the width.',
+    hard: '5 pieces, concave outlines too. Cut lines shifted by only 12–18%.',
+    mixed: 'Each question rolls easy, normal or hard.',
+  };
+  return (
+    <div className="max-w-xl mx-auto rounded-2xl border border-border bg-bg-card p-6 md:p-8">
+      <h2 className="font-display text-2xl font-medium text-text mb-2">Jigsaw Puzzle</h2>
+      <p className="text-text-dim text-sm mb-6 leading-relaxed">
+        Loose pieces are shown turned at random angles. Pick the outline whose cut lines make exactly
+        those pieces — turning is allowed, flipping is not. Answer the whole sheet, then submit to
+        see the review.
+      </p>
+      <div className="space-y-5">
+        <div>
+          <label className="block font-mono text-[11px] first-letter:uppercase text-text-dim mb-2">Difficulty</label>
+          <ChipRow
+            items={difficulties}
+            value={settings.difficulty}
+            onChange={(v) => onChange({ ...settings, difficulty: v })}
+          />
+          <p className="mt-2 text-[11px] text-text-dim/80">{hint[settings.difficulty]}</p>
+        </div>
+        <div>
+          <label className="block font-mono text-[11px] first-letter:uppercase text-text-dim mb-2">Questions</label>
+          <ChipRow
+            items={COUNT_PRESETS.map((c) => ({ value: c as number, label: String(c) }))}
+            value={settings.count}
+            onChange={(v) => onChange({ ...settings, count: v })}
+          />
+        </div>
+      </div>
+      <div className="mt-6">
+        <label className="block font-mono text-[11px] first-letter:uppercase text-text-dim mb-2">
+          Seed <span className="text-text-dim/50 normal-case tracking-normal">— paste one to replay an exact set</span>
+        </label>
+        <SeedBar
+          seed={seedState.seed}
+          draft={seedState.draft}
+          draftValid={seedState.draftValid}
+          onDraftChange={seedState.setDraft}
+          onApply={onApplySeed}
+          onNew={onStart}
+          onReplay={onReplay}
+        />
+      </div>
+      <button
+        onClick={onStart}
+        className="mt-7 w-full px-4 py-3 rounded-xl bg-accent text-bg font-mono first-letter:uppercase text-sm font-semibold transition"
+      >
+        Start session →
+      </button>
+    </div>
+  );
+}
+
+// ---- Sheet ----
+
+function SheetRow({
+  result,
+  qIdx,
+  total,
+  submitted,
+  reduced,
+  onPick,
+}: {
+  result: SheetResult;
   qIdx: number;
-  answer: number;
+  total: number;
   submitted: boolean;
   reduced: boolean;
   onPick: (optIdx: number) => void;
-};
-
-function SheetRow({ question, qIdx, answer, submitted, reduced, onPick }: SheetRowProps) {
-  const rowRef = useRef<HTMLDivElement>(null);
+}) {
+  const { puzzle, selected } = result;
+  // Measure one option's drawing box: the piece panel uses the same px per unit.
+  const [boxRef, boxWidth] = useElementWidth<HTMLDivElement>();
+  const pxPerUnit = boxWidth > 0 ? boxWidth / puzzle.viewSide : 0;
+  const correctPieces = puzzle.options[puzzle.correctIndex]!.pieces;
 
   return (
-    <div
-      ref={rowRef}
-      className="flex flex-col gap-3 rounded-2xl border border-border bg-bg-card p-3 md:p-4"
-    >
-      <div className="flex items-center gap-2">
-        <div className="shrink-0 font-mono text-[11px] text-text-dim/60 w-6 text-right">
-          {qIdx + 1}.
+    <section data-pdf-q={qIdx} className="flex flex-col gap-3 scroll-mt-24">
+      <div className="flex items-center justify-between gap-3">
+        <div className="font-mono text-xs text-text-dim">
+          Question <span className="text-text">{qIdx + 1}</span> / {total}
         </div>
-        <div className="flex-1 min-w-0">
-          <PiecePanel
-            pieces={question.questionPieces}
-            pieceCount={question.pieceCount}
-            targetPolygon={question.targetPolygon}
-            compact
-          />
+        <div className="flex items-center gap-2">
+          {submitted && (
+            <span className={clsx('font-mono text-[11px]', result.correct ? 'text-correct' : 'text-wrong')}>
+              {selected < 0 ? 'Not answered' : result.correct ? 'Correct' : 'Incorrect'} · answer {LETTERS[puzzle.correctIndex]}
+            </span>
+          )}
+          <DifficultyBadge difficulty={puzzle.difficulty} />
         </div>
       </div>
-
-      <div className="grid grid-cols-5 gap-2">
-        {question.options.map((option, i) => (
+      <PiecePanel pieces={puzzle.questionPieces} pieceCount={puzzle.pieceCount} pxPerUnit={pxPerUnit} />
+      <div className="grid grid-cols-2 md:grid-cols-4 gap-2 md:gap-3 items-start">
+        {puzzle.options.map((option, i) => (
           <AssembledOptionCard
             key={i}
             option={option}
+            correctPieces={correctPieces}
             letter={LETTERS[i]!}
             index={i}
-            focused={false}
-            selected={answer === i}
-            isCorrect={question.correctIndex === i}
+            selected={selected === i}
+            isCorrect={puzzle.correctIndex === i}
             phase={submitted ? 'revealed' : 'answering'}
-            targetPolygon={question.targetPolygon}
+            targetPolygon={puzzle.targetPolygon}
+            viewSide={puzzle.viewSide}
             reduced={reduced}
-            compact
+            boxRef={i === 0 ? boxRef : undefined}
             onPick={() => onPick(i)}
-            onFocus={() => {}}
           />
         ))}
+      </div>
+    </section>
+  );
+}
+
+function SheetFooter({
+  submitted,
+  answeredCount,
+  total,
+  sheetCorrect,
+  onExport,
+  onSubmit,
+  onEnd,
+  onSummary,
+}: {
+  submitted: boolean;
+  answeredCount: number;
+  total: number;
+  sheetCorrect: number;
+  onExport: () => void;
+  onSubmit: () => void;
+  onEnd: () => void;
+  onSummary: () => void;
+}) {
+  return (
+    <div className="fixed bottom-0 inset-x-0 z-20 border-t border-border bg-bg">
+      <div className="max-w-5xl mx-auto px-4 md:px-8 py-3 flex items-center justify-between gap-3">
+        <div className="flex items-center gap-2">
+          <button
+            onClick={onEnd}
+            className="px-3 py-2 rounded-lg font-mono first-letter:uppercase text-[11px] text-text-dim hover:text-text hover:bg-bg-card-hover border border-border"
+          >
+            {submitted ? '← New session' : '← End session'}
+          </button>
+          <button
+            onClick={onExport}
+            disabled={total === 0}
+            className="hidden sm:block px-4 py-2 rounded-lg font-mono first-letter:uppercase text-xs border border-accent/40 text-accent hover:bg-accent/10 disabled:opacity-30 disabled:cursor-not-allowed transition"
+          >
+            Export PDF
+          </button>
+        </div>
+        {submitted ? (
+          <>
+            <div className="font-mono text-xs flex items-center gap-2 min-w-0">
+              <ResultBadge correct={sheetCorrect} total={total} size={32} showLine={false} />
+              <span className="text-text tabular-nums">
+                {sheetCorrect}<span className="text-text-dim/60">/{total}</span>
+              </span>
+            </div>
+            <button
+              onClick={onSummary}
+              className="px-4 py-2 rounded-lg font-mono first-letter:uppercase text-xs bg-accent text-bg transition shrink-0"
+            >
+              View summary →
+            </button>
+          </>
+        ) : (
+          <>
+            <div className="font-mono text-xs text-text-dim">
+              Answered <span className="text-text tabular-nums">{answeredCount}</span>
+              <span className="text-text-dim/60">/{total}</span>
+            </div>
+            <button
+              onClick={onSubmit}
+              disabled={answeredCount === 0}
+              className={clsx(
+                'px-4 py-2 rounded-lg font-mono first-letter:uppercase text-xs transition shrink-0',
+                answeredCount > 0 ? 'bg-accent text-bg' : 'bg-bg-card text-text-dim/50 border border-border cursor-not-allowed',
+              )}
+            >
+              Submit
+            </button>
+          </>
+        )}
       </div>
     </div>
   );
 }
 
-function ScoreReadout({
-  score,
-  total,
-  accuracy,
-  onReset,
+// ---- Summary ----
+
+function SummaryScreen({
+  results,
+  elapsedMs,
+  seed,
+  onBack,
+  onReplay,
+  onAgain,
 }: {
-  score: number;
-  total: number;
-  accuracy: number;
-  onReset?: () => void;
+  results: SheetResult[];
+  elapsedMs: number;
+  seed: number;
+  onBack: () => void;
+  onReplay: () => void;
+  onAgain: () => void;
 }) {
+  const total = results.length;
+  const correct = results.filter((r) => r.correct).length;
+  const attempted = results.filter((r) => r.selected >= 0).length;
+  const accuracyPct = attempted > 0 ? Math.round((correct / attempted) * 100) : 0;
+  const scorePct = total > 0 ? Math.round((correct / total) * 100) : 0;
+  const byDifficulty: Record<Difficulty, { correct: number; total: number }> = {
+    easy: { correct: 0, total: 0 },
+    normal: { correct: 0, total: 0 },
+    hard: { correct: 0, total: 0 },
+  };
+  for (const r of results) {
+    byDifficulty[r.puzzle.difficulty].total += 1;
+    if (r.correct) byDifficulty[r.puzzle.difficulty].correct += 1;
+  }
+
   return (
-    <div className="flex items-center gap-2 px-2.5 py-1.5 rounded-md border border-border bg-bg-card">
-      <span className="text-text-dim/70">Score</span>
-      <span className="text-text tabular-nums">
-        {score}<span className="text-text-dim/60">/{total}</span>
-      </span>
-      <span className="text-text-dim/40">·</span>
-      <span className="text-accent tabular-nums">{accuracy}%</span>
-      {onReset && (
+    <div className="max-w-2xl mx-auto rounded-2xl border border-border bg-bg-card p-6 md:p-8">
+      <ResultHeader correct={correct} total={total} className="mb-4" />
+      <p className="text-text-dim text-sm mb-6">
+        You solved {correct} of {total} correctly in {formatDuration(elapsedMs)}.
+      </p>
+      <div className="rounded-xl border border-accent/30 bg-accent/5 p-4 mb-5 grid grid-cols-2 gap-4">
+        <div>
+          <div className="font-mono text-[11px] first-letter:uppercase text-text-dim mb-1">Accuracy</div>
+          <div className="flex items-baseline gap-2">
+            <div className="font-display text-4xl text-text tabular-nums">{accuracyPct}%</div>
+            <div className="text-text-dim text-sm tabular-nums">{correct}/{attempted}</div>
+          </div>
+        </div>
+        <div>
+          <div className="font-mono text-[11px] first-letter:uppercase text-text-dim mb-1">Score</div>
+          <div className="flex items-baseline gap-2">
+            <div className="font-display text-4xl text-text tabular-nums">{scorePct}%</div>
+            <div className="text-text-dim text-sm tabular-nums">{correct}/{total}</div>
+          </div>
+        </div>
+      </div>
+      <div className="space-y-2 mb-6">
+        <div className="font-mono text-[11px] first-letter:uppercase text-text-dim mb-1">Breakdown by difficulty</div>
+        {(Object.entries(byDifficulty) as Array<[Difficulty, { correct: number; total: number }]>).map(([d, s]) =>
+          s.total === 0 ? null : (
+            <div key={d} className="flex items-center justify-between gap-3 rounded-md border border-border bg-bg/30 px-3 py-2">
+              <DifficultyBadge difficulty={d} />
+              <div className="flex items-center gap-3 font-mono text-xs">
+                <span className="text-text tabular-nums">
+                  {s.correct}<span className="text-text-dim/60">/{s.total}</span>
+                </span>
+                <span className="text-accent tabular-nums w-10 text-right">{Math.round((s.correct / s.total) * 100)}%</span>
+              </div>
+            </div>
+          ),
+        )}
+      </div>
+      <div className="mb-6 font-mono text-[11px] first-letter:uppercase text-text-dim/70">
+        Seed <span className="text-text-dim">#{seed}</span>{' '}
+        <span className="text-text-dim/50">— replay to retry this exact set</span>
+      </div>
+      <div className="flex flex-col sm:flex-row gap-3">
         <button
-          onClick={onReset}
-          disabled={total === 0}
-          aria-label="Reset score"
-          title="Reset score"
-          className="ml-1 -mr-0.5 inline-flex items-center justify-center w-5 h-5 rounded text-text-dim/70 hover:text-wrong hover:bg-wrong/10 disabled:opacity-30 disabled:cursor-not-allowed disabled:hover:bg-transparent disabled:hover:text-text-dim/70 transition"
+          onClick={onBack}
+          className="sm:w-auto px-4 py-3 rounded-xl border border-border text-text-dim hover:text-text hover:bg-bg-card-hover font-mono first-letter:uppercase text-sm transition"
         >
-          <svg width={12} height={12} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth={2.4} strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
-            <path d="M3 12a9 9 0 1 0 3-6.7" />
-            <path d="M3 4v5h5" />
-          </svg>
+          ← Review answers
         </button>
-      )}
+        <button
+          onClick={onReplay}
+          className="sm:w-auto px-4 py-3 rounded-xl border border-accent/40 text-accent hover:bg-accent/10 font-mono first-letter:uppercase text-sm transition"
+        >
+          Replay this set
+        </button>
+        <button
+          onClick={onAgain}
+          className="flex-1 px-4 py-3 rounded-xl bg-accent text-bg font-mono first-letter:uppercase text-sm font-semibold transition"
+        >
+          New session
+        </button>
+      </div>
     </div>
   );
 }
-
 
 export default JigsawPuzzle;

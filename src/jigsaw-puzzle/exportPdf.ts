@@ -1,11 +1,16 @@
 import type { JigsawPuzzle, JigsawPiece, AssembledOption, Polygon } from './types';
-import { pathFromPolygon, viewBoxFromBounds } from '../polygon-assembly-puzzle/svgHelpers';
+import { pathFromPolygon } from '../polygon-assembly-puzzle/svgHelpers';
 import { polygonBounds, rotatePolygon } from '../rotation-puzzle/generate/geometry';
+import { optionViewBox } from './AssembledOptionCard';
 import { PRINT_C, PRINT_LETTERS, openPrintWindow, renderAnswerKey } from '../shared/exportPdf';
 
 const C = { ...PRINT_C, targetOutline: '#94a3b8' };
+/** Approximate printed width of one option cell (4 per row on A4). */
+const OPTION_PX = 160;
+const PANEL_MAX_PX = 700;
 
-function piecePanelSvg(pieces: JigsawPiece[]): string {
+/** Pieces at the same px-per-unit as the printed options (`pxPerUnit`), shrunk only if too wide. */
+function piecePanelSvg(pieces: JigsawPiece[], pxPerUnit: number): string {
   const allPts: Array<{ x: number; y: number }> = [];
   for (const p of pieces) {
     const rotated = rotatePolygon(p.polygon, p.displayRotation);
@@ -28,6 +33,7 @@ function piecePanelSvg(pieces: JigsawPiece[]): string {
   const cx = (b.minX + b.maxX) / 2;
   const cy = (b.minY + b.maxY) / 2;
   const vb = `${(cx - w / 2).toFixed(2)} ${(cy - h / 2).toFixed(2)} ${w.toFixed(2)} ${h.toFixed(2)}`;
+  const k = Math.min(pxPerUnit, PANEL_MAX_PX / w);
 
   const paths = pieces
     .map((p) => {
@@ -44,12 +50,11 @@ function piecePanelSvg(pieces: JigsawPiece[]): string {
     })
     .join('');
 
-  return `<svg viewBox="${vb}" preserveAspectRatio="xMidYMid meet" style="width:100%;height:100%">${paths}</svg>`;
+  return `<svg viewBox="${vb}" preserveAspectRatio="xMidYMid meet" style="width:${(w * k).toFixed(0)}px;height:${(h * k).toFixed(0)}px">${paths}</svg>`;
 }
 
-function assembledOptionSvg(option: AssembledOption, targetPolygon: Polygon, uid: string): string {
-  const b = polygonBounds(targetPolygon);
-  const vb = viewBoxFromBounds(b, 0.14);
+function assembledOptionSvg(option: AssembledOption, targetPolygon: Polygon, viewSide: number, uid: string): string {
+  const vb = optionViewBox(targetPolygon, viewSide);
   const targetPath = pathFromPolygon(targetPolygon);
   const clipId = `clip-${uid}`;
 
@@ -84,7 +89,7 @@ function renderQuestion(q: JigsawPuzzle, qIdx: number): string {
       return (
         `<div class="option">` +
         `<span class="opt-letter">${letter}</span>` +
-        assembledOptionSvg(opt, q.targetPolygon, `q${qIdx}o${i}`) +
+        assembledOptionSvg(opt, q.targetPolygon, q.viewSide, `q${qIdx}o${i}`) +
         `</div>`
       );
     })
@@ -93,8 +98,8 @@ function renderQuestion(q: JigsawPuzzle, qIdx: number): string {
   return (
     `<div class="question">` +
     `<div class="q-header">` +
-    `<div class="q-label"><span class="q-num">Q${qIdx + 1}</span><span class="q-meta">${q.pieceCount} PCS</span></div>` +
-    `<div class="pieces-wrap">${piecePanelSvg(q.questionPieces)}</div>` +
+    `<div class="q-label"><span class="q-num">Q${qIdx + 1}</span><span class="q-meta">${q.pieceCount} PCS · ${q.difficulty.toUpperCase()}</span></div>` +
+    `<div class="pieces-wrap">${piecePanelSvg(q.questionPieces, (OPTION_PX - 11) / q.viewSide)}</div>` +
     `</div>` +
     `<div class="options-grid">${optionCells}</div>` +
     `</div>`
@@ -116,12 +121,12 @@ export function exportJigsawPdf(questions: JigsawPuzzle[]): void {
     `.page-title{font-size:13px;font-weight:700;letter-spacing:0.14em;text-transform:uppercase;}` +
     `.page-meta{font-size:10px;color:${C.textDim};}` +
     `.question{margin-bottom:14px;padding:10px 12px;border:1.5px solid ${C.border};border-radius:10px;background:${C.cardBg};page-break-inside:avoid;}` +
-    `.q-header{display:flex;align-items:center;gap:8px;margin-bottom:8px;height:80px;}` +
+    `.q-header{display:flex;align-items:center;gap:8px;margin-bottom:8px;}` +
     `.q-label{display:flex;flex-direction:column;gap:2px;min-width:28px;}` +
     `.q-num{font-size:11px;font-weight:700;color:${C.textDim};}` +
     `.q-meta{font-size:9px;color:${C.textDim};opacity:0.7;}` +
-    `.pieces-wrap{flex:1;height:100%;}` +
-    `.options-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:6px;}` +
+    `.pieces-wrap{flex:1;display:flex;justify-content:center;}` +
+    `.options-grid{display:grid;grid-template-columns:repeat(4,${OPTION_PX}px);gap:6px;justify-content:center;}` +
     `.option{border:1.5px solid ${C.border};border-radius:7px;padding:4px;position:relative;aspect-ratio:1;background:${C.cardBg};}` +
     `.opt-letter{position:absolute;top:3px;left:5px;font-size:9px;color:${C.textDim};font-family:monospace;}` +
     `.answer-key{margin-top:24px;padding:14px 16px;border:2px solid ${C.border};border-radius:10px;background:${C.cardBg};page-break-inside:avoid;}` +

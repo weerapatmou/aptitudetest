@@ -1,65 +1,69 @@
-import { useEffect, useId, useMemo, useRef } from 'react';
+import { useId, useMemo } from 'react';
 import { motion } from 'framer-motion';
 import clsx from 'clsx';
 import type { AssembledOption, JigsawPiece, Polygon } from './types';
 import { polygonBounds, rotatePolygon } from '../rotation-puzzle/generate/geometry';
-import { pathFromPolygon, viewBoxFromBounds } from '../polygon-assembly-puzzle/svgHelpers';
+import { pathFromPolygon } from '../polygon-assembly-puzzle/svgHelpers';
 
 type Phase = 'answering' | 'revealed';
 
 type Props = {
   option: AssembledOption;
+  /** The correct option's regions: drawn dashed over a wrong option in the review. */
+  correctPieces: JigsawPiece[];
   letter: string;
   index: number;
-  focused: boolean;
   selected: boolean;
   isCorrect: boolean;
   phase: Phase;
   targetPolygon: Polygon;
+  viewSide: number;
   reduced: boolean;
-  compact?: boolean;
+  /** Attach to the square drawing box (used to measure px per unit). */
+  boxRef?: (el: HTMLDivElement | null) => void;
   onPick: () => void;
-  onFocus: () => void;
 };
+
+/** Square viewBox of side `side` centred on the target. */
+export function optionViewBox(target: Polygon, side: number): string {
+  const b = polygonBounds(target);
+  const cx = (b.minX + b.maxX) / 2;
+  const cy = (b.minY + b.maxY) / 2;
+  return `${(cx - side / 2).toFixed(2)} ${(cy - side / 2).toFixed(2)} ${side.toFixed(2)} ${side.toFixed(2)}`;
+}
+
+const placed = (p: JigsawPiece): Polygon =>
+  p.polygon.map((pt) => ({ x: pt.x + p.assembledCenter.x, y: pt.y + p.assembledCenter.y }));
 
 export function AssembledOptionCard({
   option,
+  correctPieces,
   letter,
   index,
-  focused,
   selected,
   isCorrect,
   phase,
   targetPolygon,
+  viewSide,
   reduced,
-  compact = false,
+  boxRef,
   onPick,
-  onFocus,
 }: Props) {
-  const ref = useRef<HTMLButtonElement>(null);
   const revealed = phase === 'revealed';
   const showCorrectRing = revealed && isCorrect;
   const showWrongRing = revealed && selected && !isCorrect;
   const showSelectedRing = !revealed && selected;
 
-  useEffect(() => {
-    if (focused && ref.current) ref.current.focus({ preventScroll: true });
-  }, [focused]);
-
-  const viewBox = useMemo(() => {
-    const bounds = polygonBounds(targetPolygon);
-    return viewBoxFromBounds(bounds, 0.14);
-  }, [targetPolygon]);
-
+  const viewBox = useMemo(() => optionViewBox(targetPolygon, viewSide), [targetPolygon, viewSide]);
   const targetPath = useMemo(() => pathFromPolygon(targetPolygon), [targetPolygon]);
+  const correctPaths = useMemo(() => correctPieces.map((p) => pathFromPolygon(placed(p))), [correctPieces]);
   const uid = useId();
   const clipId = `jigsaw-clip-${uid}`;
+  const dashId = `jigsaw-dash-${uid}`;
 
   return (
     <motion.button
-      ref={ref}
       onClick={onPick}
-      onFocus={onFocus}
       disabled={revealed}
       initial={reduced ? false : { opacity: 0, y: 8 }}
       animate={{ opacity: 1, y: 0 }}
@@ -67,8 +71,7 @@ export function AssembledOptionCard({
       whileTap={revealed || reduced ? undefined : { scale: 0.98 }}
       aria-label={`Option ${letter}`}
       className={clsx(
-        'group relative rounded-xl border bg-bg-card transition-colors text-text card-focus-ring',
-        compact ? 'p-2 w-full' : 'p-4 shrink-0',
+        'group relative rounded-xl border bg-bg-card transition-colors text-text card-focus-ring p-1.5 w-full flex flex-col',
         !revealed && !showSelectedRing && 'hover:bg-bg-card-hover hover:border-border-strong',
         showCorrectRing && 'border-correct',
         showWrongRing && 'border-wrong',
@@ -85,24 +88,15 @@ export function AssembledOptionCard({
           : undefined
       }
     >
-      <div className={clsx(
-        'absolute top-2 left-2 z-10 font-mono',
-        showSelectedRing ? 'text-accent' : 'text-text-dim group-hover:text-accent',
-        compact ? 'text-[11px]' : 'text-[11px]',
-      )}>
-        {letter}
-      </div>
       <div
         className={clsx(
-          'flex items-center justify-center',
-          compact ? 'w-full aspect-square mt-4' : '',
+          'absolute top-1.5 left-2 z-10 font-mono text-[11px]',
+          showSelectedRing ? 'text-accent' : 'text-text-dim group-hover:text-accent',
         )}
-        style={compact ? undefined : {
-          width: 'var(--svg-slot)',
-          height: 'var(--svg-slot)',
-          marginTop: '1.25rem',
-        }}
       >
+        {letter}
+      </div>
+      <div ref={boxRef} className="w-full aspect-square mt-3">
         <svg
           viewBox={viewBox}
           preserveAspectRatio="xMidYMid meet"
@@ -113,80 +107,73 @@ export function AssembledOptionCard({
             <clipPath id={clipId}>
               <path d={targetPath} />
             </clipPath>
+            {/* Checker mask: makes the correct cut lines read as dashed even where two
+                pieces' outlines lie on top of each other (plain dasharrays would interleave). */}
+            <pattern id={`${dashId}-p`} width={8} height={8} patternUnits="userSpaceOnUse" patternTransform="rotate(30)">
+              <rect width={4} height={4} fill="white" />
+              <rect x={4} y={4} width={4} height={4} fill="white" />
+            </pattern>
+            <mask id={dashId} maskUnits="userSpaceOnUse" x={-1000} y={-1000} width={2000} height={2000}>
+              <rect x={-1000} y={-1000} width={2000} height={2000} fill={`url(#${dashId}-p)`} />
+            </mask>
           </defs>
 
-          {/* Target outline (shown on reveal) */}
-          {revealed && (
-            <path
-              d={targetPath}
-              fill="none"
-              stroke="#d97706"
-              strokeOpacity={0.9}
-              strokeWidth={2.2}
-              strokeDasharray="5 4"
-              strokeLinejoin="round"
-              strokeLinecap="round"
-            />
-          )}
-
-          {/* Assembled pieces clipped to target shape */}
           <g clipPath={`url(#${clipId})`}>
-            {option.pieces.map((piece, i) => (
-              <AssembledPiece
-                key={i}
-                piece={piece}
-                revealed={revealed}
-              />
-            ))}
+            {option.pieces.map((piece, i) => {
+              const bad = revealed && !isCorrect && piece.defective;
+              return (
+                <path
+                  key={i}
+                  d={pathFromPolygon(placed(piece))}
+                  fill={bad ? 'var(--wrong)' : 'var(--accent)'}
+                  fillOpacity={bad ? 0.22 : 0.16}
+                  stroke="var(--accent)"
+                  strokeWidth={1.6}
+                  strokeLinejoin="round"
+                />
+              );
+            })}
           </g>
 
-          {/* Boundary overlay — drawn outside clip group to cover stroke-clipping artifacts */}
+          {/* Review: the correct cut lines, dashed, over a wrong outline. */}
+          {revealed && !isCorrect && (
+            <g clipPath={`url(#${clipId})`}>
+              <g mask={`url(#${dashId})`}>
+                {correctPaths.map((d, i) => (
+                  <path
+                    key={i}
+                    d={d}
+                    fill="none"
+                    stroke="var(--correct)"
+                    strokeWidth={2}
+                    strokeLinejoin="round"
+                  />
+                ))}
+              </g>
+            </g>
+          )}
+
           <path
             d={targetPath}
             fill="none"
             stroke="var(--accent)"
-            strokeOpacity={0.35}
+            strokeOpacity={0.55}
             strokeWidth={1.8}
             strokeLinejoin="round"
           />
         </svg>
       </div>
-      {!compact && (
+      {revealed && (
         <div
           className={clsx(
-            'mt-2 min-h-[1.25rem] text-center font-mono text-[11px] leading-tight px-1',
-            revealed
-              ? isCorrect
-                ? 'text-correct'
-                : 'text-wrong'
-              : 'text-text-dim/0',
+            'mt-1 text-left font-mono text-[10px] leading-snug px-0.5',
+            isCorrect ? 'text-correct' : 'text-wrong',
           )}
         >
-          {revealed ? option.explanation : ' '}
+          {option.explanation}
         </div>
       )}
     </motion.button>
-  );
-}
-
-function AssembledPiece({ piece, revealed }: { piece: JigsawPiece; revealed: boolean }) {
-  const useDefectColor = revealed && piece.defective;
-  const d = pathFromPolygon(piece.polygon as Polygon);
-  const flipScale = piece.assembledFlipped ? -1 : 1;
-
-  return (
-    <g
-      transform={`translate(${piece.assembledCenter.x.toFixed(2)},${piece.assembledCenter.y.toFixed(2)}) scale(${flipScale},1) rotate(${piece.assembledRotation.toFixed(2)})`}
-    >
-      <path
-        d={d}
-        fill={useDefectColor ? 'var(--accent-warm)' : 'var(--accent)'}
-        fillOpacity={useDefectColor ? 0.30 : 0.22}
-        stroke={useDefectColor ? 'var(--accent-warm)' : 'var(--accent)'}
-        strokeWidth={1.6}
-        strokeLinejoin="round"
-      />
-    </g>
   );
 }
 

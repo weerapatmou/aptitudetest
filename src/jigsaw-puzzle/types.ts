@@ -2,6 +2,15 @@ import type { Pt, Polygon } from '../rotation-puzzle/types';
 
 export type { Pt, Polygon };
 
+export type Difficulty = 'easy' | 'normal' | 'hard';
+export type DifficultyOrMixed = Difficulty | 'mixed';
+
+export const DIFFICULTY_LABEL: Record<Difficulty, string> = {
+  easy: 'Easy',
+  normal: 'Normal',
+  hard: 'Hard',
+};
+
 export type JigsawPiece = {
   polygon: Polygon;
   displayCenter: Pt;
@@ -10,10 +19,11 @@ export type JigsawPiece = {
   assembledCenter: Pt;
   assembledRotation: number;
   assembledFlipped: boolean;
+  /** In an option: this region matches none of the question pieces (highlighted in review). */
   defective: boolean;
 };
 
-export type DistractorKind = 'wrong-cut';
+export type DistractorKind = 'different-cut' | 'cut-moved' | 'two-cuts-moved';
 
 export type AssembledOption = {
   pieces: JigsawPiece[];
@@ -23,15 +33,33 @@ export type AssembledOption = {
 };
 
 export type JigsawPuzzle = {
+  id: string;
+  difficulty: Difficulty;
   questionPieces: JigsawPiece[];
   options: AssembledOption[];
   correctIndex: number;
   pieceCount: number;
   targetKind: string;
   targetPolygon: Polygon;
+  /** Side of the square viewBox every option is drawn in (target units). */
+  viewSide: number;
+};
+
+export type Settings = {
+  count: number;
+  difficulty: DifficultyOrMixed;
+};
+
+export type SheetResult = {
+  puzzle: JigsawPuzzle;
+  /** Picked option, or -1. */
+  selected: number;
+  correct: boolean;
 };
 
 export const DISTRACTOR_EXPLANATIONS: Record<DistractorKind | 'correct', string> = {
-  correct: '✓ Correct: All pieces fit together perfectly with no gaps',
-  'wrong-cut': '✗ Wrong cut — the join lines do not match the pieces',
+  correct: '✓ These cut lines make exactly the pieces shown.',
+  'different-cut': '✗ A different cut — its regions are not the pieces shown.',
+  'cut-moved': '✗ One cut line is shifted — the two regions beside it are the wrong shape.',
+  'two-cuts-moved': '✗ Two cut lines are shifted — four regions are the wrong shape.',
 };
