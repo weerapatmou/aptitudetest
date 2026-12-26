@@ -1,3 +1,5 @@
+import type { PracticeMode } from '@/shared/exam';
+
 export type Difficulty = 'easy' | 'normal' | 'hard';
 export type DifficultyOrMixed = Difficulty | 'mixed';
 
@@ -108,6 +110,8 @@ export type Puzzle = {
 export type Settings = {
   count: number;
   difficulty: DifficultyOrMixed;
+  /** Optional: settings saved before exam mode existed load as practice. */
+  mode?: PracticeMode;
 };
 
 export type SheetResult = {
