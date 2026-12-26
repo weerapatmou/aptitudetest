@@ -1,158 +1,123 @@
 import { describe, expect, it } from 'vitest';
-import type { Block } from '../types';
+import type { Axis, Brick, Difficulty, Puzzle } from '../types';
+import { generatePuzzle, targetsOf, answerOf } from '../generate';
 import {
-  boxCells,
+  allFullySupported,
   buildOccupancy,
-  computeAllTouching,
-  countTouchingFaces,
-  countTouchingFacesGeometric,
-  drawOrder,
-  growCluster,
-  hasOcclusionCycle,
+  brickCells,
+  cellKey,
+  computeTouching,
   isConnected,
-  orientationsOf,
+  layerAxis,
+  placementBox,
 } from '../generate/geometry';
+import { newBrick } from '../generate/pile';
 import { makeRng } from '../../rotation-puzzle/generate/rng';
 import { seedCount } from '@/shared/testing/seeds';
 
-function block(id: number, origin: Block['origin'], size: Block['size']): Block {
-  return { id, label: '', target: false, labelAt: { x: 0, y: 0 }, origin, size, touchingFaces: 0 };
+const LEVELS: Difficulty[] = ['easy', 'normal', 'hard'];
+const SEEDS = Array.from({ length: seedCount(24) }, (_, i) => i + 1);
+const chunks = <T,>(xs: T[], n: number): T[][] =>
+  Array.from({ length: Math.ceil(xs.length / n) }, (_, i) => xs.slice(i * n, i * n + n));
+
+const cache = new Map<string, Puzzle>();
+function puzzleFor(d: Difficulty, seed: number): Puzzle {
+  const k = `${d}:${seed}`;
+  if (!cache.has(k)) cache.set(k, generatePuzzle(d, makeRng(seed), `g-${k}`));
+  return cache.get(k)!;
 }
 
-const cube = { x: 1, y: 1, z: 1 };
+function brick(id: number, x: number, y: number, z: number, axis: Axis): Brick {
+  return newBrick(id, { origin: { x, y, z }, axis });
+}
 
-describe('touch counting', () => {
-  it('two face-adjacent cubes touch on one face each', () => {
-    const blocks = [block(0, { x: 0, y: 0, z: 0 }, cube), block(1, { x: 1, y: 0, z: 0 }, cube)];
-    computeAllTouching(blocks);
-    expect(blocks[0]!.touchingFaces).toBe(1);
-    expect(blocks[1]!.touchingFaces).toBe(1);
-  });
-
-  it('cubes meeting only at an edge do not touch', () => {
-    const blocks = [block(0, { x: 0, y: 0, z: 0 }, cube), block(1, { x: 1, y: 1, z: 0 }, cube)];
-    computeAllTouching(blocks);
-    expect(blocks[0]!.touchingFaces).toBe(0);
-    expect(blocks[1]!.touchingFaces).toBe(0);
-  });
-
-  it('cubes meeting only at a corner do not touch', () => {
-    const blocks = [block(0, { x: 0, y: 0, z: 0 }, cube), block(1, { x: 1, y: 1, z: 1 }, cube)];
-    computeAllTouching(blocks);
-    expect(blocks[0]!.touchingFaces).toBe(0);
-    expect(blocks[1]!.touchingFaces).toBe(0);
-  });
-
-  it('a beam touched on its long side counts that side once', () => {
-    const beam = block(0, { x: 0, y: 0, z: 0 }, { x: 3, y: 1, z: 1 });
-    // Two separate cubes resting on the same long (top) face of the beam.
-    const a = block(1, { x: 0, y: 0, z: 1 }, cube);
-    const b = block(2, { x: 2, y: 0, z: 1 }, cube);
-    const blocks = [beam, a, b];
-    computeAllTouching(blocks);
-    expect(beam.touchingFaces).toBe(1); // one face (the top), touched twice
-    expect(a.touchingFaces).toBe(1);
-    expect(b.touchingFaces).toBe(1);
-  });
-
-  it('counts at most six faces and is symmetric', () => {
-    // A center cube surrounded on all six faces.
-    const center = block(0, { x: 1, y: 1, z: 1 }, cube);
-    const neighbors = [
-      block(1, { x: 0, y: 1, z: 1 }, cube),
-      block(2, { x: 2, y: 1, z: 1 }, cube),
-      block(3, { x: 1, y: 0, z: 1 }, cube),
-      block(4, { x: 1, y: 2, z: 1 }, cube),
-      block(5, { x: 1, y: 1, z: 0 }, cube),
-      block(6, { x: 1, y: 1, z: 2 }, cube),
-    ];
-    const blocks = [center, ...neighbors];
-    computeAllTouching(blocks);
-    expect(center.touchingFaces).toBe(6);
-    for (const n of neighbors) expect(n.touchingFaces).toBe(1);
-  });
-});
-
-describe('helpers', () => {
-  it('boxCells expands a beam to its unit cells', () => {
-    const cells = boxCells(block(0, { x: 0, y: 0, z: 0 }, { x: 3, y: 1, z: 1 }));
-    expect(cells).toHaveLength(3);
-  });
-
-  it('occupancy size equals total cell volume when no overlap', () => {
-    const blocks = [block(0, { x: 0, y: 0, z: 0 }, { x: 2, y: 1, z: 1 }), block(1, { x: 0, y: 1, z: 0 }, { x: 2, y: 1, z: 1 })];
-    const occ = buildOccupancy(blocks);
-    expect(occ.size).toBe(4);
-  });
-
-  it('isConnected detects a gap', () => {
-    const joined = [block(0, { x: 0, y: 0, z: 0 }, cube), block(1, { x: 1, y: 0, z: 0 }, cube)];
-    const split = [block(0, { x: 0, y: 0, z: 0 }, cube), block(1, { x: 3, y: 0, z: 0 }, cube)];
-    expect(isConnected(joined)).toBe(true);
-    expect(isConnected(split)).toBe(false);
-  });
-
-  it('orientationsOf gives one pose for a cube and three for a beam', () => {
-    expect(orientationsOf({ x: 1, y: 1, z: 1 })).toHaveLength(1);
-    expect(orientationsOf({ x: 3, y: 1, z: 1 })).toHaveLength(3);
-  });
-});
-
-describe('answer-key correctness (independent oracle)', () => {
-  it('the geometric interval-overlap count equals the cell-neighbourhood count', () => {
-    const sizes = [
-      { x: 1, y: 1, z: 1 },
-      { x: 2, y: 1, z: 1 },
-      { x: 3, y: 1, z: 1 },
-      { x: 4, y: 1, z: 1 },
-    ];
-    let checked = 0;
-    for (let seed = 0; seed < seedCount(1000); seed++) {
-      const rng = makeRng(seed);
-      const blocks = growCluster(rng, rng.pick(sizes), rng.int(1, 10), rng.int(1, 4));
-      if (!blocks) continue;
-      const occ = buildOccupancy(blocks);
-      for (const b of blocks) {
-        expect(countTouchingFacesGeometric(b, blocks)).toBe(countTouchingFaces(b, occ));
-        checked++;
-      }
+/**
+ * Independent recount from the box intervals alone: two boxes touch when they
+ * meet on one axis (one's max = the other's min) and overlap with positive
+ * length on both other axes. Edge contact (overlap 0 on a second axis) and
+ * corner contact (0 on both) fail that test.
+ */
+function bruteForceTouching(bricks: Brick[], id: number): number {
+  const a = placementBox(bricks.find((b) => b.id === id)!);
+  let n = 0;
+  for (const other of bricks) {
+    if (other.id === id) continue;
+    const b = placementBox(other);
+    const lo = [a.lo.x, a.lo.y, a.lo.z];
+    const hi = [a.hi.x, a.hi.y, a.hi.z];
+    const LO = [b.lo.x, b.lo.y, b.lo.z];
+    const HI = [b.hi.x, b.hi.y, b.hi.z];
+    const overlap = (k: number) => Math.min(hi[k]!, HI[k]!) - Math.max(lo[k]!, LO[k]!);
+    let touches = false;
+    for (let k = 0; k < 3; k++) {
+      const meet = hi[k] === LO[k] || HI[k] === lo[k];
+      const others = [0, 1, 2].filter((m) => m !== k);
+      if (meet && others.every((m) => overlap(m) > 0)) touches = true;
     }
-    expect(checked).toBeGreaterThan(seedCount(250));
+    if (touches) n++;
+  }
+  return n;
+}
+
+describe('contact rules (hand-made)', () => {
+  it('end-to-end bricks in a row touch', () => {
+    const bs = [brick(0, 0, 0, 0, 'x'), brick(1, 3, 0, 0, 'x')];
+    computeTouching(bs);
+    expect(bs[0]!.touching).toEqual([1]);
   });
 
-  it('matches the hand fixtures too (documents the contract both ways)', () => {
-    const adj = [block(0, { x: 0, y: 0, z: 0 }, cube), block(1, { x: 1, y: 0, z: 0 }, cube)];
-    expect(countTouchingFacesGeometric(adj[0]!, adj)).toBe(1);
+  it('side by side with a 1-cell overlap touches; a diagonal (edge-only) neighbour does not', () => {
+    const bs = [brick(0, 0, 0, 0, 'x'), brick(1, 2, 1, 0, 'x'), brick(2, 3, -1, 0, 'x')];
+    computeTouching(bs);
+    expect(bs[0]!.touching).toEqual([1]); // brick 2 meets brick 0 only along a vertical edge
+    expect(bruteForceTouching(bs, 0)).toBe(1);
+  });
 
-    const edge = [block(0, { x: 0, y: 0, z: 0 }, cube), block(1, { x: 1, y: 1, z: 0 }, cube)];
-    expect(countTouchingFacesGeometric(edge[0]!, edge)).toBe(0);
+  it('corner-only contact does not count', () => {
+    const bs = [brick(0, 0, 0, 0, 'x'), brick(1, 3, 1, 1, 'y')];
+    computeTouching(bs);
+    expect(bs[0]!.touching).toEqual([]);
+    expect(bruteForceTouching(bs, 0)).toBe(0);
+  });
 
-    const beam = block(0, { x: 0, y: 0, z: 0 }, { x: 3, y: 1, z: 1 });
-    const twoOnTop = [beam, block(1, { x: 0, y: 0, z: 1 }, cube), block(2, { x: 2, y: 0, z: 1 }, cube)];
-    expect(countTouchingFacesGeometric(beam, twoOnTop)).toBe(1);
+  it('a crossing brick on three below touches all three, and counts once each', () => {
+    const bs = [brick(0, 0, 0, 0, 'x'), brick(1, 0, 1, 0, 'x'), brick(2, 0, 2, 0, 'x'), brick(3, 1, 0, 1, 'y')];
+    computeTouching(bs);
+    expect(bs[3]!.touching).toEqual([0, 1, 2]);
+    // The middle floor brick touches both side neighbours and the one above.
+    expect(bs[1]!.touching).toEqual([0, 2, 3]);
+  });
+
+  it('woodpile direction alternates by layer', () => {
+    expect([0, 1, 2, 3].map((z) => layerAxis(z, 'x'))).toEqual(['x', 'y', 'x', 'y']);
   });
 });
 
-describe('draw order (occlusion)', () => {
-  it('draws the upper, nearer beam after the one it occludes', () => {
-    // Lower beam along x at z=0; upper beam along y at z=1 crossing in front of it.
-    const lower = block(0, { x: 0, y: 0, z: 0 }, { x: 3, y: 1, z: 1 });
-    const upper = block(1, { x: 2, y: 0, z: 1 }, { x: 1, y: 3, z: 1 });
-    const order = drawOrder([lower, upper]);
-    expect(order.map((b) => b.id)).toEqual([0, 1]); // lower first, upper painted on top
-    expect(hasOcclusionCycle([lower, upper])).toBe(false);
-  });
+describe.each(LEVELS)('%s piles', (d) => {
+  for (const chunk of chunks(SEEDS, 8)) {
+    it(`contact counts equal an independent brute-force recount (seeds ${chunk[0]}–${chunk.at(-1)})`, () => {
+      for (const s of chunk) {
+        const p = puzzleFor(d, s);
+        for (const b of p.bricks) expect(b.touching.length).toBe(bruteForceTouching(p.bricks, b.id));
+        for (const t of targetsOf(p)) expect(answerOf(t)).toBe(bruteForceTouching(p.bricks, t.id));
+      }
+    });
 
-  it('order is stable regardless of input order', () => {
-    const lower = block(0, { x: 0, y: 0, z: 0 }, { x: 3, y: 1, z: 1 });
-    const upper = block(1, { x: 2, y: 0, z: 1 }, { x: 1, y: 3, z: 1 });
-    expect(drawOrder([upper, lower]).map((b) => b.id)).toEqual([0, 1]);
-  });
-});
-
-// Sanity: recomputing a single block matches computeAllTouching.
-it('countTouchingFaces matches computeAllTouching', () => {
-  const blocks = [block(0, { x: 0, y: 0, z: 0 }, cube), block(1, { x: 1, y: 0, z: 0 }, cube)];
-  const occ = buildOccupancy(blocks);
-  expect(countTouchingFaces(blocks[0]!, occ)).toBe(1);
+    it(`is a valid woodpile: no overlap, fully supported, alternating, connected (seeds ${chunk[0]}–${chunk.at(-1)})`, () => {
+      for (const s of chunk) {
+        const p = puzzleFor(d, s);
+        const occ = buildOccupancy(p.bricks);
+        const cells = p.bricks.flatMap((b) => brickCells(b));
+        expect(occ.size).toBe(cells.length); // no two bricks share a cell
+        expect(cells.length).toBe(p.bricks.length * 3);
+        expect(allFullySupported(p.bricks)).toBe(true);
+        for (const b of p.bricks) {
+          for (const c of brickCells(b)) if (c.z > 0) expect(occ.has(cellKey(c.x, c.y, c.z - 1))).toBe(true);
+        }
+        const base = p.bricks.find((b) => b.origin.z === 0)!.axis;
+        for (const b of p.bricks) expect(b.axis).toBe(layerAxis(b.origin.z, base));
+        expect(isConnected(p.bricks)).toBe(true);
+      }
+    });
+  }
 });

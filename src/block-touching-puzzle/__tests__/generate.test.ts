@@ -1,289 +1,203 @@
 import { describe, expect, it } from 'vitest';
-import type { Block, Difficulty, Puzzle, Pt, Vec3 } from '../types';
-import { generatePuzzle, generateSession, targetsOf } from '../generate';
+import type { Brick, Difficulty, Puzzle } from '../types';
 import {
-  boxCells,
-  buildOccupancy,
-  cellKey,
-  contactsOf,
-  countTouchingFaces,
-  growCluster,
-  isConnected,
-  isGrounded,
-  isHiddenFace,
-} from '../generate/geometry';
-import { TIER_SPEC } from '../generate/difficulty';
-import { blockTiles, blockViews, tilePoints } from '../generate/tiles';
-import { MIN_LABEL_GAP, hasDepthAmbiguity } from '../generate/fairness';
-import { U } from '../generate/projection';
+  answerOf,
+  examSeconds,
+  generatePuzzle,
+  generateSession,
+  hasHiddenContact,
+  hasSteps,
+  sessionItems,
+  TARGET_MIN_CELLS,
+  targetCellsSeen,
+  targetsOf,
+} from '../generate';
+import { LEVEL_SPEC, MAX_ANSWER } from '../generate/difficulty';
+import {
+  LETTER_R,
+  LETTER_ROOM,
+  brickViews,
+  findLookalike,
+  passesVisibility,
+  samePicture,
+  uniquenessBuffer,
+} from '../generate/fairness';
+import { cameraBasis, deg } from '../generate/projection';
+import { layerCount } from '../generate/geometry';
+import { newBrick } from '../generate/pile';
 import { makeRng } from '../../rotation-puzzle/generate/rng';
-import { seedCount } from '@/shared/testing/seeds';
+import { scaledTolerance, seedCount } from '@/shared/testing/seeds';
 
-const DIFFICULTIES: Difficulty[] = ['easy', 'normal', 'hard'];
-/** Seeds per level (SEEDS_SCALE=3 → the old 300). */
-const SEEDS = Array.from({ length: seedCount(100) }, (_, i) => i + 1);
-
-function totalCells(blocks: Block[]): number {
-  return blocks.reduce((n, b) => n + b.size.x * b.size.y * b.size.z, 0);
-}
-
-function sortedDims(b: Block): string {
-  return [b.size.x, b.size.y, b.size.z].sort((p, q) => p - q).join('x');
-}
+const LEVELS: Difficulty[] = ['easy', 'normal', 'hard'];
+const SEEDS = Array.from({ length: seedCount(30) }, (_, i) => i + 1);
+const UNIQUE_SEEDS = SEEDS.slice(0, seedCount(10));
+const chunks = <T,>(xs: T[], n: number): T[][] =>
+  Array.from({ length: Math.ceil(xs.length / n) }, (_, i) => xs.slice(i * n, i * n + n));
 
 const cache = new Map<string, Puzzle>();
 function puzzleFor(d: Difficulty, seed: number): Puzzle {
   const k = `${d}:${seed}`;
-  let p = cache.get(k);
-  if (!p) {
-    p = generatePuzzle(d, makeRng(seed), `t-${d}-${seed}`);
-    cache.set(k, p);
-  }
-  return p;
+  if (!cache.has(k)) cache.set(k, generatePuzzle(d, makeRng(seed), `g-${k}`));
+  return cache.get(k)!;
 }
 
-function eachPuzzle(fn: (p: Puzzle, d: Difficulty) => void, seeds = SEEDS) {
-  for (const d of DIFFICULTIES) for (const seed of seeds) fn(puzzleFor(d, seed), d);
-}
-
-/**
- * Brute-force visibility: cast the view ray through a screen point and return
- * the block and face of the nearest unit cell it passes through.
- */
-function bruteForceOwner(blocks: Block[], u: number, v: number) {
-  const X = (u + v) / 2;
-  const Y = (v - u) / 2;
-  let best: { owner: number; face: string; t: number } | null = null;
-  for (const b of blocks) {
-    for (const c of boxCells(b)) {
-      const lo = Math.max(c.x - X, c.y - Y, c.z);
-      const exits = [c.x + 1 - X, c.y + 1 - Y, c.z + 1];
-      const hi = Math.min(...exits);
-      if (hi - lo <= 1e-9) continue;
-      if (!best || hi > best.t + 1e-9) {
-        const face = ['right', 'left', 'top'][exits.indexOf(hi)]!;
-        best = { owner: b.id, face, t: hi };
-      }
+describe('determinism', () => {
+  it('the same seed rebuilds the same puzzle', () => {
+    for (const d of LEVELS) {
+      const a = generatePuzzle(d, makeRng(77), 'x');
+      const b = generatePuzzle(d, makeRng(77), 'x');
+      expect(JSON.stringify(a)).toBe(JSON.stringify(b));
     }
-  }
-  return best;
-}
-
-function inTriangle(p: Pt, [a, b, c]: [Pt, Pt, Pt]): boolean {
-  const s = (p1: Pt, p2: Pt, p3: Pt) => (p1.x - p3.x) * (p2.y - p3.y) - (p2.x - p3.x) * (p1.y - p3.y);
-  const d1 = s(p, a, b);
-  const d2 = s(p, b, c);
-  const d3 = s(p, c, a);
-  const neg = d1 < -1e-6 || d2 < -1e-6 || d3 < -1e-6;
-  const pos = d1 > 1e-6 || d2 > 1e-6 || d3 > 1e-6;
-  return !(neg && pos);
-}
-
-describe('generated puzzle invariants', () => {
-  it('touchingFaces is in [0,6] and matches a fresh recount', () => {
-    eachPuzzle((p) => {
-      const occ = buildOccupancy(p.blocks);
-      for (const b of p.blocks) {
-        expect(b.touchingFaces).toBeGreaterThanOrEqual(0);
-        expect(b.touchingFaces).toBeLessThanOrEqual(6);
-        expect(b.touchingFaces).toBe(countTouchingFaces(b, occ));
-      }
-    });
   });
 
-  it('touching is symmetric (A touches B ⇒ B touches A)', () => {
-    eachPuzzle((p) => {
-      const occ = buildOccupancy(p.blocks);
-      const touches = new Set<string>();
-      for (const b of p.blocks) {
-        for (const c of contactsOf(b, occ)) for (const o of c.partners) touches.add(`${b.id}->${o}`);
-      }
-      for (const pair of touches) {
-        const [a, b] = pair.split('->');
-        expect(touches.has(`${b}->${a}`)).toBe(true);
-      }
-    });
-  });
-
-  it('blocks form one connected, non-overlapping, congruent, grounded cluster', () => {
-    eachPuzzle((p) => {
-      expect(isConnected(p.blocks)).toBe(true);
-      expect(buildOccupancy(p.blocks).size).toBe(totalCells(p.blocks));
-      expect(new Set(p.blocks.map(sortedDims)).size).toBe(1);
-      expect(isGrounded(p.blocks)).toBe(true);
-    });
-  });
-
-  it('targets are lettered A… (spec count); the other blocks are numbered 1…', () => {
-    eachPuzzle((p, d) => {
-      const targets = targetsOf(p);
-      expect(targets.map((b) => b.label)).toEqual(
-        Array.from({ length: TIER_SPEC[d].targets }, (_, i) => String.fromCharCode(65 + i)),
-      );
-      const others = p.blocks.filter((b) => !b.target).map((b) => Number(b.label));
-      expect(others.sort((a, b) => a - b)).toEqual(others.map((_, i) => i + 1));
-    });
-  });
-
-  it('target answers vary, include contacts you cannot see, and reach the tier floor', () => {
-    eachPuzzle((p, d) => {
-      const spec = TIER_SPEC[d];
-      const targets = targetsOf(p);
-      expect(new Set(targets.map((b) => b.touchingFaces)).size).toBeGreaterThanOrEqual(2);
-      expect(Math.max(...targets.map((b) => b.touchingFaces))).toBeGreaterThanOrEqual(spec.minTopAnswer);
-      const occ = buildOccupancy(p.blocks);
-      const hidden = targets.filter((b) => contactsOf(b, occ).some((c) => isHiddenFace(c.face)));
-      expect(hidden.length).toBeGreaterThanOrEqual(spec.hiddenContactTargets);
-      const vertical = targets.some((b) => contactsOf(b, occ).some((c) => c.face.axis === 'z'));
-      expect(vertical).toBe(true);
-    });
-  });
-
-  it('honours the per-level spec (blocks, beam length, layers, 6×6×4 box)', () => {
-    eachPuzzle((p, d) => {
-      const spec = TIER_SPEC[d];
-      expect(p.blocks.length).toBeGreaterThanOrEqual(spec.blocks[0]);
-      expect(p.blocks.length).toBeLessThanOrEqual(spec.blocks[1]);
-      const L = Math.max(p.blocks[0]!.size.x, p.blocks[0]!.size.y, p.blocks[0]!.size.z);
-      expect(L).toBeGreaterThanOrEqual(spec.length[0]);
-      expect(L).toBeLessThanOrEqual(spec.length[1]);
-      const ext = (axis: keyof Vec3) =>
-        Math.max(...p.blocks.map((b) => b.origin[axis] + b.size[axis])) -
-        Math.min(...p.blocks.map((b) => b.origin[axis]));
-      expect(ext('z')).toBeGreaterThanOrEqual(spec.layers[0]);
-      expect(ext('z')).toBeLessThanOrEqual(spec.layers[1]);
-      expect(ext('x')).toBeLessThanOrEqual(spec.box.x);
-      expect(ext('y')).toBeLessThanOrEqual(spec.box.y);
-    });
-  });
-
-  it('levels really differ: more blocks, longer beams and more layers as difficulty rises', () => {
-    const mean = (d: Difficulty, f: (p: Puzzle) => number) =>
-      SEEDS.reduce((s, seed) => s + f(puzzleFor(d, seed)), 0) / SEEDS.length;
-    const cells = DIFFICULTIES.map((d) => mean(d, (p) => totalCells(p.blocks)));
-    const layers = DIFFICULTIES.map((d) =>
-      mean(d, (p) => Math.max(...p.blocks.map((b) => b.origin.z + b.size.z))),
-    );
-    expect(cells[0]!).toBeLessThan(cells[1]!);
-    expect(cells[1]!).toBeLessThan(cells[2]!);
-    expect(layers[0]!).toBeLessThan(layers[1]!);
-    expect(layers[1]!).toBeLessThan(layers[2]!);
-  });
-
-  it('every block is readable on the exact drawing', () => {
-    eachPuzzle((p) => {
-      const views = blockViews(p.blocks, blockTiles(p.blocks));
-      for (const b of p.blocks) {
-        const v = views.get(b.id)!;
-        expect(v.triangles).toBeGreaterThanOrEqual(2);
-        const isBeam = b.size.x > 1 || b.size.y > 1 || b.size.z > 1;
-        if (isBeam) expect(v.seenCells.size).toBeGreaterThanOrEqual(2);
-      }
-    });
-  });
-
-  it("every label sits on its own block's visible surface, and labels keep apart", () => {
-    eachPuzzle((p) => {
-      const tiles = [...blockTiles(p.blocks).values()];
-      for (const b of p.blocks) {
-        const own = tiles.filter((t) => t.owner === b.id).map((t) => tilePoints(t.corners));
-        expect(own.some((tri) => inTriangle(b.labelAt, tri))).toBe(true);
-      }
-      for (let i = 0; i < p.blocks.length; i++) {
-        for (let j = i + 1; j < p.blocks.length; j++) {
-          const a = p.blocks[i]!.labelAt;
-          const c = p.blocks[j]!.labelAt;
-          expect(Math.hypot(a.x - c.x, a.y - c.y)).toBeGreaterThanOrEqual(MIN_LABEL_GAP * U - 1e-6);
-        }
-      }
-    });
-  });
-
-  it('no block can slide along the view ray to a resting place with the same picture', () => {
-    eachPuzzle((p) => expect(hasDepthAmbiguity(p.blocks)).toBe(false), SEEDS.slice(0, seedCount(50)));
-  });
-
-  it('the depth check fires on raw clusters (a buried back cube that looks one layer up)', () => {
-    let fired = 0;
-    for (let seed = 1; seed <= 400 && fired === 0; seed++) {
-      const blocks = growCluster(makeRng(seed), { x: 1, y: 1, z: 1 }, 6, 2);
-      if (blocks && hasDepthAmbiguity(blocks)) fired++;
-    }
-    expect(fired).toBeGreaterThan(0);
-  });
-
-  it('viewBox is a well-formed "x y w h" with positive size', () => {
-    eachPuzzle((p) => {
-      const parts = p.viewBox.split(' ').map(Number);
-      expect(parts).toHaveLength(4);
-      expect(parts.every((n) => Number.isFinite(n))).toBe(true);
-      expect(parts[2]!).toBeGreaterThan(0);
-      expect(parts[3]!).toBeGreaterThan(0);
-    });
-  });
-});
-
-describe('rendering: per-tile ownership matches a brute-force depth check', () => {
-  it('the audit case: a long x-beam never paints over the z-beam in front of it', () => {
-    const mk = (id: number, origin: Vec3, size: Vec3): Block => ({
-      id,
-      label: '',
-      target: false,
-      labelAt: { x: 0, y: 0 },
-      origin,
-      size,
-      touchingFaces: 0,
-    });
-    const blocks = [mk(0, { x: 0, y: 0, z: 1 }, { x: 5, y: 1, z: 1 }), mk(1, { x: 0, y: 1, z: 0 }, { x: 1, y: 1, z: 2 })];
-    const tiles = blockTiles(blocks);
-    let zShown = 0;
-    for (const [key, t] of tiles) {
-      const [su, sv] = key.split(',').map(Number) as [number, number];
-      const bf = bruteForceOwner(blocks, su / 3, sv / 3)!;
-      expect(t.owner).toBe(bf.owner);
-      expect(t.face).toBe(bf.face);
-      if (t.owner === 1) zShown++;
-    }
-    // The z-beam's front-left face (+y) is in front of the x-beam and fully shows.
-    const leftTris = [...tiles.values()].filter((t) => t.owner === 1 && t.face === 'left').length;
-    expect(leftTris).toBe(4);
-    expect(zShown).toBeGreaterThan(4);
-  });
-
-  it('every triangle of every generated figure shows the nearest face', () => {
-    eachPuzzle(
-      (p) => {
-        for (const [key, t] of blockTiles(p.blocks)) {
-          const [su, sv] = key.split(',').map(Number) as [number, number];
-          const bf = bruteForceOwner(p.blocks, su / 3, sv / 3);
-          expect(bf).not.toBeNull();
-          expect(t.owner).toBe(bf!.owner);
-          expect(t.face).toBe(bf!.face);
-          expect(cellKey(t.cell)).toBeTruthy();
-        }
-      },
-      SEEDS.slice(0, seedCount(27)),
-    );
-  });
-});
-
-describe('determinism and sessions', () => {
-  it('same seed produces an identical session', () => {
-    const settings = { count: 8, difficulty: 'mixed' as const };
+  it('sessionItems (used by the UI) yields exactly generateSession', () => {
+    const settings = { count: 6, difficulty: 'mixed' as const };
     const a = generateSession(settings, 4242);
-    const b = generateSession(settings, 4242);
-    expect(JSON.stringify(a)).toBe(JSON.stringify(b));
+    const b = [...sessionItems(settings, 4242)];
+    expect(JSON.stringify(b)).toBe(JSON.stringify(a));
   });
 
-  it('generateSession honours the requested count', () => {
-    for (const count of [1, 5, 12]) {
-      expect(generateSession({ count, difficulty: 'normal' }, 7).length).toBe(count);
+  it('exam time is a sum of per-target practice estimates', () => {
+    const ps = generateSession({ count: 3, difficulty: 'normal' }, 9);
+    expect(examSeconds(ps)).toBe(3 * LEVEL_SPEC.normal.targets * LEVEL_SPEC.normal.examSecPerTarget);
+  });
+});
+
+describe.each(LEVELS)('%s level', (d) => {
+  const spec = LEVEL_SPEC[d];
+
+  for (const chunk of chunks(SEEDS, 10)) {
+    const tag = `seeds ${chunk[0]}–${chunk.at(-1)}`;
+
+    it(`stays inside the level band (${tag})`, () => {
+      for (const s of chunk) {
+        const p = puzzleFor(d, s);
+        expect(p.bricks.length).toBeGreaterThanOrEqual(spec.bricks[0]);
+        expect(p.bricks.length).toBeLessThanOrEqual(spec.bricks[1]);
+        expect(layerCount(p.bricks)).toBe(p.layers);
+        expect(p.layers).toBeGreaterThanOrEqual(spec.layers[0]);
+        expect(p.layers).toBeLessThanOrEqual(spec.layers[1]);
+        expect(targetsOf(p)).toHaveLength(spec.targets);
+      }
+    });
+
+    it(`passes the visibility gate: a whole unit face and an end of every brick in view, two cells of every target (${tag})`, () => {
+      for (const s of chunk) {
+        const p = puzzleFor(d, s);
+        const views = brickViews(p.bricks, cameraBasis(p.camera));
+        expect(passesVisibility(views)).toBe(true);
+        for (const v of views.values()) expect(v.fullFaces).toBeGreaterThanOrEqual(1);
+        // Asked bricks show two of their three cells: which way they run is in the picture.
+        for (const t of targetsOf(p)) expect(targetCellsSeen(views.get(t.id)!)).toBeGreaterThanOrEqual(TARGET_MIN_CELLS);
+        if (spec.steps) expect(hasSteps(p.bricks, views)).toBe(true);
+      }
+    });
+
+    it(`labels targets unambiguously and spreads their answers (${tag})`, () => {
+      for (const s of chunk) {
+        const p = puzzleFor(d, s);
+        const basis = cameraBasis(p.camera);
+        const ts = targetsOf(p);
+        expect(ts.map((t) => t.label)).toEqual(['A', 'B', 'C', 'D', 'E'].slice(0, spec.targets));
+        for (const t of ts) {
+          // The letter's circle fits inside the face it sits on.
+          expect(t.labelRoom).toBeGreaterThanOrEqual(LETTER_ROOM);
+          expect(answerOf(t)).toBeGreaterThanOrEqual(1);
+          expect(answerOf(t)).toBeLessThanOrEqual(MAX_ANSWER);
+        }
+        for (let i = 0; i < ts.length; i++)
+          for (let j = i + 1; j < ts.length; j++) {
+            const a = ts[i]!.labelAt;
+            const b = ts[j]!.labelAt;
+            expect(Math.hypot(a.x - b.x, a.y - b.y)).toBeGreaterThan(2 * LETTER_R);
+          }
+        expect(new Set(ts.map(answerOf)).size).toBeGreaterThanOrEqual(spec.minDistinctAnswers);
+        const hidden = ts.filter((t) => hasHiddenContact(t, p.bricks, basis)).length;
+        expect(hidden).toBeGreaterThanOrEqual(spec.hiddenContactTargets);
+        // Other bricks are numbered 1…n for the review.
+        const nums = p.bricks.filter((b) => !b.target).map((b) => Number(b.label)).sort((x, y) => x - y);
+        expect(nums).toEqual(nums.map((_, i) => i + 1));
+      }
+    });
+  }
+
+  for (const chunk of chunks(UNIQUE_SEEDS, 5)) {
+    it(`no single-brick move redraws the same picture (seeds ${chunk[0]}–${chunk.at(-1)})`, () => {
+      for (const s of chunk) {
+        const p = puzzleFor(d, s);
+        expect(findLookalike(p.bricks, cameraBasis(p.camera))).toBeNull();
+      }
+    });
+  }
+
+  it('spreads answers across the level: no single value dominates', () => {
+    const hist = new Map<number, number>();
+    let n = 0;
+    for (const s of SEEDS) {
+      for (const t of targetsOf(puzzleFor(d, s))) {
+        hist.set(answerOf(t), (hist.get(answerOf(t)) ?? 0) + 1);
+        n++;
+      }
     }
+    const top = Math.max(...hist.values()) / n;
+    expect(top).toBeLessThan(0.5 + scaledTolerance(0.05, 90, n));
+    expect(hist.size).toBeGreaterThanOrEqual(d === 'easy' ? 3 : 5);
+  });
+});
+
+describe('levels really differ', () => {
+  const stats = (d: Difficulty) => {
+    let bricks = 0;
+    let answer = 0;
+    let hidden = 0;
+    let targets = 0;
+    for (const s of SEEDS) {
+      const p = puzzleFor(d, s);
+      bricks += p.bricks.length;
+      const basis = cameraBasis(p.camera);
+      for (const t of targetsOf(p)) {
+        answer += answerOf(t);
+        if (hasHiddenContact(t, p.bricks, basis)) hidden++;
+        targets++;
+      }
+    }
+    return { bricks: bricks / SEEDS.length, answer: answer / targets, hidden: hidden / targets };
+  };
+  it('more bricks, more contacts per target and more of them hidden from easy to hard', () => {
+    const [e, n, h] = LEVELS.map(stats);
+    expect(e!.bricks).toBeLessThan(n!.bricks);
+    expect(n!.bricks).toBeLessThan(h!.bricks);
+    expect(e!.answer).toBeLessThan(n!.answer);
+    expect(n!.answer).toBeLessThan(h!.answer + 0.25);
+    expect(e!.hidden).toBeLessThan(h!.hidden);
+  });
+});
+
+describe('uniqueness detector', () => {
+  const one = (): Brick[] => [newBrick(0, { origin: { x: 0, y: 0, z: 0 }, axis: 'x' })];
+
+  it('reports the same picture when nothing moves', () => {
+    const bricks = one();
+    const basis = cameraBasis({ az: deg(28), el: deg(30) });
+    const buf = uniquenessBuffer(bricks, basis);
+    expect(samePicture(bricks, buf, basis, { brickId: 0, placement: { origin: { x: 0, y: 0, z: 0 }, axis: 'x' } })).toBe(true);
   });
 
-  it('every difficulty fills a full session', () => {
-    for (const d of DIFFICULTIES) {
-      expect(generateSession({ count: 30, difficulty: d }, 99)).toHaveLength(30);
-    }
+  it('catches the isometric depth trap and clears it under the generic camera', () => {
+    const bricks = one();
+    const moved = { brickId: 0, placement: { origin: { x: 1, y: -1, z: 1 }, axis: 'x' as const } };
+    const iso = cameraBasis({ az: deg(45), el: Math.atan(1 / Math.SQRT2) });
+    // Isometric: the brick one step along (1, −1, 1) draws identically.
+    expect(samePicture(bricks, uniquenessBuffer(bricks, iso), iso, moved)).toBe(true);
+    const generic = cameraBasis({ az: deg(28), el: deg(30) });
+    expect(samePicture(bricks, uniquenessBuffer(bricks, generic), generic, moved)).toBe(false);
+  });
+
+  it('tells a one-cell shift apart', () => {
+    const bricks = one();
+    const basis = cameraBasis({ az: deg(-34), el: deg(29) });
+    const buf = uniquenessBuffer(bricks, basis);
+    expect(samePicture(bricks, buf, basis, { brickId: 0, placement: { origin: { x: 1, y: 0, z: 0 }, axis: 'x' } })).toBe(false);
+    expect(samePicture(bricks, buf, basis, { brickId: 0, placement: { origin: { x: 0, y: 0, z: 0 }, axis: 'y' } })).toBe(false);
   });
 });

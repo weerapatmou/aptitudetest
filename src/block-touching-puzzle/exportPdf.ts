@@ -1,5 +1,5 @@
 import type { Puzzle } from './types';
-import { targetsOf } from './generate';
+import { answerOf, targetsOf } from './generate';
 import {
   PRINT_C,
   buildPageHtml,
@@ -18,7 +18,7 @@ function renderAnswerTable(puzzle: Puzzle): string {
         `<div style="display:flex;flex-direction:column;align-items:center;gap:2px;` +
         `min-width:28px;padding:4px 6px;border:1px solid ${C.border};border-radius:6px;background:${C.cardBg};">` +
         `<span style="font-size:10px;font-weight:700;color:${C.fill};">${b.label}</span>` +
-        `<span style="font-size:11px;font-weight:700;color:${C.correct};">${b.touchingFaces}</span>` +
+        `<span style="font-size:11px;font-weight:700;color:${C.correct};">${answerOf(b)}</span>` +
         `</div>`,
     )
     .join('');
@@ -26,7 +26,7 @@ function renderAnswerTable(puzzle: Puzzle): string {
   return (
     `<div style="margin-top:6px;">` +
     `<div style="font-size:9px;color:${C.textDim};margin-bottom:4px;font-weight:600;letter-spacing:0.05em;">` +
-    `Answer — touching faces per block</div>` +
+    `Answer — blocks touching each lettered block</div>` +
     `<div style="display:flex;gap:4px;flex-wrap:wrap;">${cells}</div>` +
     `</div>`
   );
@@ -37,7 +37,7 @@ function renderQuestion(puzzle: Puzzle, svgs: string[], qIdx: number): string {
 
   return (
     `<div class="question">` +
-    `<div class="q-label">Q${qIdx + 1} — How many faces does each block touch?</div>` +
+    `<div class="q-label">Q${qIdx + 1} — How many blocks touch each lettered block?</div>` +
     `<div style="display:flex;gap:12px;align-items:flex-start;">` +
     svgPromptBox(cubeSvg, 110) +
     renderAnswerTable(puzzle) +

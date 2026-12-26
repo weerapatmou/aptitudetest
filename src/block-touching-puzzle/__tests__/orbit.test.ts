@@ -1,43 +1,39 @@
 import { describe, expect, it } from 'vitest';
-import type { Block } from '../types';
-import { buildOrbitView, projectRotated, rotate } from '../generate/orbit';
+import type { Difficulty } from '../types';
+import { answerOf, generatePuzzle, targetsOf } from '../generate';
+import { ORBIT_EL_MAX, ORBIT_EL_MIN, clampOrbit, contactRows, initialOrbit } from '../generate/orbit';
+import { makeRng } from '../../rotation-puzzle/generate/rng';
+import { seedCount } from '@/shared/testing/seeds';
 
-function block(id: number, origin: Block['origin'], size: Block['size']): Block {
-  return { id, label: String.fromCharCode(65 + id), target: false, labelAt: { x: 0, y: 0 }, origin, size, touchingFaces: 0 };
-}
+const LEVELS: Difficulty[] = ['easy', 'normal', 'hard'];
+const SEEDS = Array.from({ length: seedCount(8) }, (_, i) => 500 + i);
 
-describe('orbit projection sign conventions', () => {
-  it('+z projects above -z on screen (SVG y is down)', () => {
-    const top = projectRotated(rotate({ x: 0, y: 0, z: 1 }, 0, 0));
-    const bottom = projectRotated(rotate({ x: 0, y: 0, z: -1 }, 0, 0));
-    expect(top.screen.y).toBeLessThan(bottom.screen.y);
-  });
-
-  it('points nearer the camera have greater depth (sorted last)', () => {
-    const near = projectRotated(rotate({ x: 0, y: 1, z: 0 }, 0, 0));
-    const far = projectRotated(rotate({ x: 0, y: -1, z: 0 }, 0, 0));
-    expect(near.depth).toBeGreaterThan(far.depth);
+describe.each(LEVELS)('%s review contact list', (d) => {
+  it('lists exactly the touching bricks, once each, and marks every bottom contact hidden', () => {
+    for (const s of SEEDS) {
+      const p = generatePuzzle(d, makeRng(s), 'r');
+      for (const t of targetsOf(p)) {
+        const rows = contactRows(p, t);
+        expect(rows).toHaveLength(answerOf(t));
+        expect(rows.map((r) => r.other.id).sort((a, b) => a - b)).toEqual(t.touching);
+        for (const r of rows) {
+          if (r.kind === 'below') {
+            expect(r.hidden).toBe(true);
+            expect(r.other.origin.z).toBe(t.origin.z - 1);
+          }
+          if (r.kind === 'above') expect(r.other.origin.z).toBe(t.origin.z + 1);
+          if (r.kind === 'side') expect(r.other.origin.z).toBe(t.origin.z);
+        }
+      }
+    }
   });
 });
 
-describe('orbit view culling', () => {
-  it('a single cube shows exactly three faces at a 3/4 view', () => {
-    const view = buildOrbitView([block(0, { x: 0, y: 0, z: 0 }, { x: 1, y: 1, z: 1 })], -Math.PI / 5, Math.PI / 6);
-    expect(view.quads).toHaveLength(3);
-  });
-
-  it('faces are ordered far → near', () => {
-    const view = buildOrbitView(
-      [
-        block(0, { x: 0, y: 0, z: 0 }, { x: 1, y: 1, z: 1 }),
-        block(1, { x: 1, y: 0, z: 0 }, { x: 1, y: 1, z: 1 }),
-      ],
-      -Math.PI / 5,
-      Math.PI / 6,
-    );
-    for (let i = 1; i < view.quads.length; i++) {
-      expect(view.quads[i]!.depth).toBeGreaterThanOrEqual(view.quads[i - 1]!.depth);
-    }
-    expect(view.viewBox.split(' ')).toHaveLength(4);
+describe('orbit camera', () => {
+  it('starts at the question camera and keeps the floor below', () => {
+    const p = generatePuzzle('easy', makeRng(3), 'o');
+    expect(initialOrbit(p)).toEqual(p.camera);
+    expect(clampOrbit({ az: 1, el: -1 }).el).toBe(ORBIT_EL_MIN);
+    expect(clampOrbit({ az: 1, el: 3 }).el).toBe(ORBIT_EL_MAX);
   });
 });

@@ -36,7 +36,7 @@ export function HowToPlay({ open, onClose }: Props) {
           >
             <div className="flex items-center justify-between mb-4">
               <h2 id="block-howto-title" className="text-lg font-medium">
-                How to play
+                วิธีเล่น · How to play
               </h2>
               <button
                 onClick={onClose}
@@ -48,25 +48,35 @@ export function HowToPlay({ open, onClose }: Props) {
             </div>
             <div className="space-y-3 text-sm text-text-dim leading-relaxed">
               <p>
-                Each question shows blocks stacked in 3D. All blocks are the same size, and every
-                block has <span className="text-text">six faces</span> (the ends count too).
+                แต่ละรูปเป็น<span className="text-text">กองบล็อกขนาดเท่ากันทุกก้อน</span> (ยาว 3 กว้าง 1 สูง 1)
+                วางแบบกองฟืน: ก้อนในชั้นเดียวกันวางขนานกัน และแต่ละชั้นวางขวางกับชั้นล่าง
               </p>
               <p>
-                For every lettered block (<span className="text-accent">A, B, C…</span>), type in how
-                many of its faces are pressed <span className="text-text">flat against another
-                block</span> — lettered or not. A face only counts when two flat faces meet —{' '}
-                <span className="text-text">contact at an edge or a corner does not count</span>.
+                คำถาม: <span className="text-text">บล็อกที่มีตัวอักษร (A, B, C…) สัมผัสบล็อกอื่นกี่ก้อน?</span>{' '}
+                นับเป็น<span className="text-text">จำนวนก้อน</span> ไม่ใช่จำนวนหน้า ก้อนที่แนบกันแบบ
+                <span className="text-text">หน้าชนหน้า</span> (มีพื้นที่แนบกัน แม้เพียงบางส่วน) นับ 1 ก้อน —
+                แตะกันแค่ขอบหรือมุมไม่นับ
+              </p>
+              <div>
+                <div className="text-text mb-1">กติกาของรูป</div>
+                <ul className="list-disc pl-5 space-y-0.5">
+                  <li>ทุกก้อนขนาดเท่ากัน</li>
+                  <li>ทุกก้อนมองเห็นได้อย่างน้อยบางส่วน (ไม่มีก้อนซ่อนอยู่ทั้งก้อน)</li>
+                  <li>ทุกก้อนวางบนพื้นหรือบนก้อนอื่นเต็มทั้งก้อน ไม่ลอย ไม่ยื่น</li>
+                  <li>ก้อนในชั้นเดียวกันวางขนานกัน และแต่ละชั้นวางขวางกับชั้นล่าง — เห็นปลายก้อนเดียวก็รู้ว่าก้อนนั้นวางไปทางไหน</li>
+                </ul>
+              </div>
+              <p>
+                เคล็ดลับ: ไล่ทีละด้าน — ข้างล่าง (ก้อนที่รองอยู่) ข้างบน ด้านข้าง และ
+                <span className="text-text">ด้านหลังที่มองไม่เห็น</span> ก้อนที่วางอยู่บนชั้นล่างที่ขวางกันมักรองด้วย 3 ก้อน
               </p>
               <p>
-                The answer for a block is therefore a number from{' '}
-                <span className="text-text">0 to 6</span>. Picture the hidden sides too: a block at
-                the back of a stack can touch neighbours you cannot fully see.
+                <span className="text-text">ฝึก</span>: กด “ตรวจรูปนี้” เพื่อดูเฉลยทีละรูป แล้วกด “ดูก้อนที่แตะ” หรือ “ดู 3 มิติ”
+                เพื่อหมุนดูก้อนที่ซ่อนอยู่ · <span className="text-text">จำลองสอบ</span>: จับเวลา ไม่เฉลยจนกว่าจะส่ง
+                แก้คำตอบได้จนกว่าจะส่ง เว้นว่างได้
               </p>
-              <p>
-                Each lettered block scores on its own. Answer in any order, then press{' '}
-                <span className="text-text">Submit</span> to reveal the correct counts, which face
-                touches which block, and a 3D view you can turn. Difficulty labels stay hidden until
-                you submit.
+              <p className="text-text-dim/80">
+                ข้อสอบจริงไม่ซ้ำกัน — ฝึกให้คุ้นกับรูปแบบและวิธีคิด ไม่ใช่จำข้อ
               </p>
             </div>
           </motion.div>
