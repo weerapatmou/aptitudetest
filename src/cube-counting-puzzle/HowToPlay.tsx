@@ -53,10 +53,15 @@ export function HowToPlay({ open, onClose }: Props) {
                 matching number from <span className="text-accent">a, b, c, d</span>.
               </p>
               <p>
-                <span className="text-text">Don't forget the hidden cubes.</span> Every cube you can
-                see rests on the cubes beneath it — there are exactly enough hidden cubes to support
-                what's visible, and no extras. Counting only the cubes you can see is the most common
+                <span className="text-text">Don't forget the hidden cubes.</span> Every column stands
+                on the floor with no gaps, and the top of every column is visible in the picture. So
+                each hidden cube is a support cube under a top you can see — count each column from
+                its top down to the floor. Counting only the cubes you can see is the most common
                 mistake.
+              </p>
+              <p>
+                The picture stays still while you answer, just like the printed test. After you
+                submit, you can turn the stack, lift off layers and see every column's height.
               </p>
               <p>
                 Answer every question in any order, then press{' '}

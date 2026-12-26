@@ -2,19 +2,13 @@ import { describe, it, expect } from 'vitest';
 import { buildArrangement, DIFFICULTY_CONFIG, isReadable, isConnected } from '../generate/arrangements';
 import { hiddenCubes } from '../generate/counting';
 import { occupancySet, cellKey } from '../generate/iso';
+import { allColumnTopsVisible, drawingSignature } from '../generate/visibility';
 import { makeRng } from '../generate/rng';
 import type { Difficulty } from '../types';
 
 const DIFFS: Difficulty[] = ['easy', 'normal', 'hard'];
 
 type HMap = { cols: number; rows: number; height: number[][]; archetype?: string };
-
-// Archetypes that are challenging through height patterns rather than hidden cube count.
-const HEIGHT_PATTERN_ARCHETYPES = new Set([
-  'checkerboard', 'chevron', 'double-stair', 'wall-pair',
-  'spine', 'crown', 'ridge-valley', 'corner-step', 'two-ridges',
-  'battlement', 'tri-tower', 'diamond-mound', 'wave', 'diagonal-split',
-]);
 
 function footprintCols(a: HMap): number {
   let n = 0;
@@ -23,27 +17,10 @@ function footprintCols(a: HMap): number {
   return n;
 }
 
-/** Structural shapes (rings/cross/L with footprint gaps, recessed wells, or height-pattern archetypes). */
-function isStructural(a: HMap): boolean {
-  if (a.archetype && HEIGHT_PATTERN_ARCHETYPES.has(a.archetype)) return true;
-  if (footprintCols(a) < a.cols * a.rows) return true; // frame / plus / l-prism
-  let minBoundary = Infinity;
-  for (let x = 0; x < a.cols; x++) {
-    for (let y = 0; y < a.rows; y++) {
-      if (x === 0 || x === a.cols - 1 || y === 0 || y === a.rows - 1) {
-        minBoundary = Math.min(minBoundary, a.height[x]![y]!);
-      }
-    }
-  }
-  for (let x = 1; x < a.cols - 1; x++)
-    for (let y = 1; y < a.rows - 1; y++) if (a.height[x]![y]! < minBoundary) return true; // well
-  return false;
-}
-
 describe('arrangements — support validity', () => {
   for (const diff of DIFFS) {
     it(`${diff}: every cube above the floor rests on a cube below it`, () => {
-      for (let i = 0; i < 80; i++) {
+      for (let i = 0; i < 400; i++) {
         const a = buildArrangement(diff, makeRng(0x5eed + i));
         const occ = occupancySet(a.cells);
         for (const c of a.cells) {
@@ -56,27 +33,95 @@ describe('arrangements — support validity', () => {
   }
 });
 
-describe('arrangements — difficulty constraints', () => {
+describe('arrangements — per-level spec (hidden-cube ladder, no exemptions)', () => {
   for (const diff of DIFFS) {
     const cfg = DIFFICULTY_CONFIG[diff];
-    it(`${diff}: solid shapes meet the hidden floor; structural shapes are exempt`, () => {
-      for (let i = 0; i < 80; i++) {
+    it(`${diff}: total, max height and hidden count stay in the tier's band`, () => {
+      for (let i = 0; i < 600; i++) {
         const a = buildArrangement(diff, makeRng(0xc0de + i));
-        expect(a.total).toBeGreaterThanOrEqual(1);
-        // Solid convex shapes earn difficulty from hidden cubes; rings/wells/cross/L
-        // are challenging through geometry and don't need the hidden floor.
-        if (!isStructural(a)) {
-          expect(hiddenCubes(a)).toBeGreaterThanOrEqual(cfg.hiddenMin);
+        expect(a.total).toBeGreaterThanOrEqual(cfg.totalMin);
+        expect(a.total).toBeLessThanOrEqual(cfg.totalMax);
+        expect(Math.max(...a.height.flat())).toBeLessThanOrEqual(cfg.hMax);
+        expect(new Set(a.height.flat()).size).toBeGreaterThanOrEqual(cfg.minLevels);
+        const hidden = hiddenCubes(a);
+        expect(hidden).toBeGreaterThanOrEqual(cfg.hiddenMin);
+        expect(hidden).toBeLessThanOrEqual(cfg.hiddenMax);
+      }
+    });
+  }
+
+  it('levels really differ: hidden cubes and totals climb easy → normal → hard', () => {
+    const mean = (d: Difficulty, f: (a: ReturnType<typeof buildArrangement>) => number) => {
+      let s = 0;
+      for (let i = 0; i < 200; i++) s += f(buildArrangement(d, makeRng(0xabc + i)));
+      return s / 200;
+    };
+    const hid = DIFFS.map((d) => mean(d, hiddenCubes));
+    const tot = DIFFS.map((d) => mean(d, (a) => a.total));
+    expect(hid[0]!).toBeLessThan(hid[1]!);
+    expect(hid[1]!).toBeLessThan(hid[2]!);
+    expect(tot[0]!).toBeLessThan(tot[1]!);
+    expect(tot[1]!).toBeLessThan(tot[2]!);
+  });
+
+  it('each tier draws on several archetypes (variety)', () => {
+    for (const diff of DIFFS) {
+      const kinds = new Set<string>();
+      for (let i = 0; i < 300; i++) kinds.add(buildArrangement(diff, makeRng(0x77 + i)).archetype);
+      expect(kinds.size).toBeGreaterThanOrEqual(8);
+    }
+  });
+});
+
+describe('arrangements — what you see determines the answer', () => {
+  for (const diff of DIFFS) {
+    it(`${diff}: every column top (or bare floor) shows in the drawing`, () => {
+      for (let i = 0; i < 1500; i++) {
+        const a = buildArrangement(diff, makeRng(0x70b + i));
+        expect(allColumnTopsVisible(a)).toBe(true);
+      }
+    });
+
+    it(`${diff}: raising or lowering any single column changes the drawing`, () => {
+      for (let i = 0; i < 250; i++) {
+        const a = buildArrangement(diff, makeRng(0xd1a + i));
+        const base = drawingSignature(a);
+        for (let x = 0; x < a.cols; x++) {
+          for (let y = 0; y < a.rows; y++) {
+            for (const d of [-1, 1]) {
+              const h = a.height[x]![y]! + d;
+              if (h < 0) continue;
+              const height = a.height.map((col) => col.slice());
+              height[x]![y] = h;
+              expect(drawingSignature({ cols: a.cols, rows: a.rows, height })).not.toBe(base);
+            }
+          }
         }
       }
     });
   }
+
+  it('rejects the 3×3 step pyramid whose back corner column is invisible', () => {
+    // Back corner (0,0) height 1 sits behind (1,1) height 2: its top projects
+    // onto (1,1)'s cube one level up, so the cube there can never be seen.
+    const height = [
+      [1, 1, 1],
+      [1, 2, 1],
+      [1, 1, 1],
+    ];
+    expect(allColumnTopsVisible({ cols: 3, rows: 3, height })).toBe(false);
+    const lowered = height.map((c) => c.slice());
+    lowered[0]![0] = 0;
+    expect(drawingSignature({ cols: 3, rows: 3, height: lowered })).toBe(
+      drawingSignature({ cols: 3, rows: 3, height }),
+    );
+  });
 });
 
 describe('arrangements — readability (no ambiguous figures)', () => {
   for (const diff of DIFFS) {
     it(`${diff}: every generated stack is connected and readable`, () => {
-      for (let i = 0; i < 120; i++) {
+      for (let i = 0; i < 400; i++) {
         const a = buildArrangement(diff, makeRng(0xf00d + i));
         expect(isConnected(a.cols, a.rows, a.height)).toBe(true);
         expect(isReadable(a.cols, a.rows, a.height)).toBe(true);
@@ -144,22 +189,13 @@ describe('arrangements — readability (no ambiguous figures)', () => {
 });
 
 describe('arrangements — complex archetypes appear on hard', () => {
-  function hasInteriorEmpty(a: HMap): boolean {
-    for (let x = 1; x < a.cols - 1; x++)
-      for (let y = 1; y < a.rows - 1; y++) if (a.height[x]![y]! === 0) return true;
-    return false;
-  }
-
-  it('hard yields some structural figures (rings/cross/L with footprint gaps)', () => {
+  it('hard yields some figures with footprint gaps (L / U / trench / cross)', () => {
     let structural = 0;
-    let hollow = 0;
     for (let i = 0; i < 200; i++) {
       const a = buildArrangement('hard', makeRng(0x900d + i));
       if (footprintCols(a) < a.cols * a.rows) structural++;
-      if (hasInteriorEmpty(a)) hollow++;
     }
-    expect(structural).toBeGreaterThan(0);
-    expect(hollow).toBeGreaterThan(0); // at least one true ring/frame
+    expect(structural).toBeGreaterThan(10);
   });
 });
 

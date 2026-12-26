@@ -1,14 +1,17 @@
 import { describe, it, expect } from 'vitest';
 import { generatePuzzle, generateSession } from '../generate';
+import { distractorRadius } from '../generate/distractors';
+import { hiddenCubes } from '../generate/counting';
 import { makeRng } from '../generate/rng';
-import type { DifficultyOrMixed } from '../types';
+import type { Difficulty, DifficultyOrMixed } from '../types';
 
 const DIFFS: DifficultyOrMixed[] = ['easy', 'normal', 'hard', 'mixed'];
+const LEVELS: Difficulty[] = ['easy', 'normal', 'hard'];
 
 describe('cube-counting puzzle — structure', () => {
   for (const diff of DIFFS) {
     it(`${diff}: 4 unique choices, exactly one correct = total`, () => {
-      for (let i = 0; i < 80; i++) {
+      for (let i = 0; i < 300; i++) {
         const p = generatePuzzle(diff, makeRng(0xaa + i), `t-${i}`);
         expect(p.choices.length).toBe(4);
 
@@ -38,6 +41,62 @@ describe('cube-counting puzzle — structure', () => {
   }
 });
 
+describe('cube-counting distractors — no shortcuts', () => {
+  for (const diff of LEVELS) {
+    it(`${diff}: every wrong answer is within ±35% (min ±3) of the answer`, () => {
+      for (let i = 0; i < 1000; i++) {
+        const p = generatePuzzle(diff, makeRng(0x5a1 + i));
+        const t = p.arrangement.total;
+        const r = distractorRadius(t);
+        expect(r).toBe(Math.max(3, Math.round(t * 0.35)));
+        for (const c of p.choices) expect(Math.abs(c.value - t)).toBeLessThanOrEqual(r);
+      }
+    });
+
+    it(`${diff}: the answer's rank among the 4 values and its letter are uniform`, () => {
+      const N = 1200;
+      const rank = [0, 0, 0, 0];
+      const pos = [0, 0, 0, 0];
+      for (let i = 0; i < N; i++) {
+        const p = generatePuzzle(diff, makeRng(0xbeef + i * 31));
+        const t = p.arrangement.total;
+        rank[p.choices.filter((c) => c.value < t).length]! += 1;
+        pos[p.correctIndex]! += 1;
+      }
+      for (const n of [...rank, ...pos]) {
+        expect(n / N).toBeGreaterThan(0.2);
+        expect(n / N).toBeLessThan(0.3);
+      }
+    });
+
+    it(`${diff}: parity never singles out the answer`, () => {
+      let withOddOneOut = 0;
+      let correctIsOddOneOut = 0;
+      for (let i = 0; i < 1000; i++) {
+        const p = generatePuzzle(diff, makeRng(0x9a7 + i));
+        const par = p.choices.map((c) => c.value % 2);
+        const ones = par.filter((x) => x === 1).length;
+        if (ones === 1 || ones === 3) {
+          withOddOneOut++;
+          const odd = ones === 1 ? 1 : 0;
+          if (par[p.correctIndex] === odd) correctIsOddOneOut++;
+        }
+      }
+      expect(correctIsOddOneOut / withOddOneOut).toBeLessThan(0.35);
+    });
+
+    it(`${diff}: the "forgot the hidden cubes" trap appears often`, () => {
+      let trap = 0;
+      for (let i = 0; i < 600; i++) {
+        const p = generatePuzzle(diff, makeRng(0x7a + i));
+        const v = p.arrangement.total - hiddenCubes(p.arrangement);
+        if (p.choices.some((c) => c.kind === 'visible-only' && c.value === v)) trap++;
+      }
+      expect(trap / 600).toBeGreaterThan(0.35);
+    });
+  }
+});
+
 describe('cube-counting session — determinism', () => {
   it('same seed reproduces the same session', () => {
     const settings = { count: 12, difficulty: 'mixed' as const };
@@ -51,5 +110,6 @@ describe('cube-counting session — determinism', () => {
 
   it('produces the requested number of puzzles', () => {
     expect(generateSession({ count: 20, difficulty: 'easy' }, 1).length).toBe(20);
+    expect(generateSession({ count: 40, difficulty: 'hard' }, 2).length).toBe(40);
   });
 });

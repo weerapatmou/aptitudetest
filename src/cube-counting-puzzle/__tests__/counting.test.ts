@@ -1,6 +1,6 @@
 import { describe, it, expect } from 'vitest';
 import type { Arrangement, Cell } from '../types';
-import { totalCubes, visibleCubes, hiddenCubes, footprintCubes, faceTiles } from '../generate/counting';
+import { totalCubes, visibleCubes, hiddenCubes } from '../generate/counting';
 
 /** Build an Arrangement directly from a heightmap for testing. */
 function fromHeights(height: number[][]): Arrangement {
@@ -63,16 +63,28 @@ describe('cube counting — visibility', () => {
   });
 });
 
-describe('cube counting — surrogate metrics for distractors', () => {
-  it('footprint counts occupied columns', () => {
+describe('cube counting — exact (tile-ownership) visibility', () => {
+  it('a cube whose open side is covered by a nearer column is hidden', () => {
+    // (0,0) height 2 with (1,0) height 2, (0,1) height 2 and (1,1) height 3:
+    // the cube (0,0,1) has an empty +z neighbour, but its top projects onto
+    // (1,1,2), which is nearer — so nothing of it can be seen.
     const a = fromHeights([
-      [2, 0],
-      [1, 3],
+      [2, 2],
+      [2, 3],
     ]);
-    expect(footprintCubes(a)).toBe(3);
+    // Old rule ("any empty camera-facing neighbour") would call (0,0,1) visible.
+    expect(hiddenCubes(a)).toBe(2); // (0,0,0) and (0,0,1)
+    expect(visibleCubes(a)).toBe(7);
   });
 
-  it('a single cube exposes 3 faces', () => {
-    expect(faceTiles(fromHeights([[1]]))).toBe(3);
+  it('a staircase stepping down toward the viewer hides only support cubes', () => {
+    const a = fromHeights([
+      [3, 2],
+      [2, 1],
+    ]);
+    // Only the top cube of the back column shows; the two under it are boxed
+    // in by the two side columns (height 2) and the cube above.
+    expect(hiddenCubes(a)).toBe(2);
+    expect(visibleCubes(a)).toBe(6);
   });
 });

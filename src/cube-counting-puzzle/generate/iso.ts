@@ -53,16 +53,6 @@ export function faceVisibility(
 }
 
 /**
- * A cube is visible when at least one camera-facing neighbor (+x, +y, +z) is
- * empty. Cubes with all three filled are fully enclosed behind other cubes —
- * the hidden support cubes a solver tends to forget. Exact for convex stacks.
- */
-export function isVisible(cell: Cell, occ: Set<string>): boolean {
-  const v = faceVisibility(cell, occ);
-  return v.top || v.right || v.left;
-}
-
-/**
  * Painter's-algorithm order: back-to-front so nearer cubes overpaint farther
  * ones. Nearer = larger (x + y + z); tie-break by (x + y) then z ascending.
  */

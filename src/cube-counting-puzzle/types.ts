@@ -50,7 +50,9 @@ export type Archetype =
   | 'x-cross'
   | 's-shape'
   | 'arrow'
-  | 'diamond-prism';
+  | 'diamond-prism'
+  // a stack that steps down toward the viewer (random monotone terraces)
+  | 'terrace';
 
 export const DIFFICULTY_LABEL: Record<Difficulty, string> = {
   easy: 'Easy',
@@ -81,11 +83,11 @@ export type Arrangement = {
 export type DistractorKind =
   | 'correct'
   | 'visible-only' // forgot the hidden support cubes (the classic trap)
-  | 'footprint-only' // counted only the columns / top surface
+  | 'missed-back-column' // skipped the tall column at the back corner
+  | 'double-counted-corner' // counted the front corner column on both faces
+  | 'top-layer-twice' // counted the top layer again
   | 'off-by-one'
-  | 'off-by-two'
-  | 'face-tiles' // counted visible square faces instead of cubes
-  | 'visible-plus-footprint'; // double-counted: visible cubes plus the column count
+  | 'near-miss'; // a nearby miscount
 
 export type Choice = {
   value: number;

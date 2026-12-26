@@ -1,10 +1,10 @@
-import { useCallback, useMemo, useState } from 'react';
+import { useCallback, useEffect, useMemo, useState } from 'react';
 import { useReducedMotion } from 'framer-motion';
 import clsx from 'clsx';
 import type { Difficulty, DifficultyOrMixed, Puzzle, Settings, SheetResult } from './types';
 import { DIFFICULTY_LABEL } from './types';
 import { DifficultyBadge } from './DifficultyBadge';
-import { CubeFigure } from './CubeFigure';
+import { ColumnHeightMap, CubeFigure } from './CubeFigure';
 import { ChoiceCard } from './ChoiceCard';
 import { HowToPlay } from './HowToPlay';
 import { generateSession, signatureOf } from './generate';
@@ -231,9 +231,9 @@ function SetupScreen({
   ];
 
   const difficultyHint: Record<DifficultyOrMixed, string> = {
-    easy: 'Small stacks, just a few hidden cubes.',
-    normal: 'Taller stacks with more cubes tucked out of sight.',
-    hard: 'Large, carved stacks with many hidden support cubes.',
+    easy: '6–14 cubes, up to 3 high, 2–4 hidden.',
+    normal: '12–25 cubes, up to 4 high, 4–8 hidden.',
+    hard: '20–40 cubes, up to 5 high, 8–15 hidden.',
     mixed: 'Each question independently rolls easy, normal, or hard.',
   };
 
@@ -471,9 +471,21 @@ function QuestionCard({
   reduced: boolean;
   onSelect: (choiceIdx: number) => void;
 }) {
-  const [viewAngle, setViewAngle] = useState<0 | 1 | 2 | 3>(0);
+  const [viewAngleState, setViewAngle] = useState<0 | 1 | 2 | 3>(0);
+  const [layer, setLayer] = useState<number | null>(null);
+  // The exam shows one static picture: no turning the stack until the answer
+  // is in. Rotation and the layer stepper are review tools only.
+  const viewAngle = submitted ? viewAngleState : 0;
+  useEffect(() => {
+    if (!submitted) {
+      setViewAngle(0);
+      setLayer(null);
+    }
+  }, [submitted]);
   const rotateLeft = () => setViewAngle((a) => ((a + 3) % 4) as 0 | 1 | 2 | 3);
   const rotateRight = () => setViewAngle((a) => ((a + 1) % 4) as 0 | 1 | 2 | 3);
+  const a = result.puzzle.arrangement;
+  const maxLayer = Math.max(...a.height.flat());
 
   return (
     <section id={`q-${index}`} data-pdf-q={index} className="flex flex-col gap-4 scroll-mt-24">
@@ -487,35 +499,75 @@ function QuestionCard({
       <div className="grid grid-cols-1 md:grid-cols-2 gap-4 md:gap-6 items-center">
         <div className="relative rounded-2xl border-2 border-accent/40 bg-bg-card p-4">
           <div className="absolute top-2 left-3 z-10 font-mono text-[11px] text-accent">
-            How many cubes?
+            {submitted
+              ? layer
+                ? `${layer === 1 ? 'Layer 1' : `Layers 1–${layer}`} · tinted = hidden in the picture`
+                : 'Pick a layer or turn the stack to see the hidden cubes'
+              : 'How many cubes?'}
           </div>
           <div className="w-full aspect-[4/3] flex items-center justify-center">
             <CubeFigure
-              arrangement={result.puzzle.arrangement}
+              arrangement={a}
               viewBox={result.puzzle.viewBox}
               viewAngle={viewAngle}
+              layer={submitted ? layer : null}
+              markHidden={submitted}
               className="w-full h-full max-h-64"
             />
           </div>
-          <div className="absolute bottom-2 right-3 flex items-center gap-1">
-            <button
-              onClick={rotateLeft}
-              aria-label="Rotate left"
-              className="px-2 py-1 rounded font-mono text-[11px] text-text-dim hover:text-accent hover:bg-bg-card-hover border border-border/60 transition"
-            >
-              ◁
-            </button>
-            <span className="font-mono text-[11px] text-text-dim/50 tabular-nums w-5 text-center">
-              {viewAngle * 90}°
-            </span>
-            <button
-              onClick={rotateRight}
-              aria-label="Rotate right"
-              className="px-2 py-1 rounded font-mono text-[11px] text-text-dim hover:text-accent hover:bg-bg-card-hover border border-border/60 transition"
-            >
-              ▷
-            </button>
-          </div>
+          {submitted && (
+            <div className="absolute bottom-2 right-3 flex items-center gap-1">
+              <button
+                onClick={rotateLeft}
+                aria-label="Rotate left"
+                className="px-2 py-1 rounded font-mono text-[11px] text-text-dim hover:text-accent hover:bg-bg-card-hover border border-border/60 transition"
+              >
+                ◁
+              </button>
+              <span className="font-mono text-[11px] text-text-dim/50 tabular-nums w-7 text-center">
+                {viewAngle * 90}°
+              </span>
+              <button
+                onClick={rotateRight}
+                aria-label="Rotate right"
+                className="px-2 py-1 rounded font-mono text-[11px] text-text-dim hover:text-accent hover:bg-bg-card-hover border border-border/60 transition"
+              >
+                ▷
+              </button>
+            </div>
+          )}
+          {submitted && (
+            <div className="absolute bottom-2 left-3 flex items-center gap-1" role="group" aria-label="Show layers">
+              <button
+                onClick={() => setLayer(null)}
+                aria-pressed={layer === null}
+                className={clsx(
+                  'px-2 py-1 rounded font-mono text-[11px] border transition',
+                  layer === null
+                    ? 'border-accent text-accent'
+                    : 'border-border/60 text-text-dim hover:text-accent',
+                )}
+              >
+                All
+              </button>
+              {Array.from({ length: maxLayer }, (_, i) => i + 1).map((l) => (
+                <button
+                  key={l}
+                  onClick={() => setLayer(l)}
+                  aria-pressed={layer === l}
+                  aria-label={`Show layers 1 to ${l}`}
+                  className={clsx(
+                    'w-6 py-1 rounded font-mono text-[11px] border tabular-nums transition',
+                    layer === l
+                      ? 'border-accent text-accent'
+                      : 'border-border/60 text-text-dim hover:text-accent',
+                  )}
+                >
+                  {l}
+                </button>
+              ))}
+            </div>
+          )}
         </div>
 
         <div className="grid grid-cols-2 gap-2.5">
@@ -544,6 +596,11 @@ function RevealPanel({ result }: { result: SheetResult }) {
   const a = puzzle.arrangement;
   const visible = visibleCubes(a);
   const hidden = hiddenCubes(a);
+  const maxLayer = Math.max(...a.height.flat());
+  const perLayer = Array.from(
+    { length: maxLayer },
+    (_, z) => a.height.flat().filter((h) => h > z).length,
+  );
   const correctLetter = LETTERS[puzzle.correctIndex];
   const unanswered = selected === null;
 
@@ -558,12 +615,35 @@ function RevealPanel({ result }: { result: SheetResult }) {
           <span className="text-text">= {a.total} cubes</span>
         </div>
       </div>
-      <div className="font-mono text-[11px] text-text-dim mb-3">
-        <span className="text-text tabular-nums">{visible}</span> visible
-        {' + '}
-        <span className="text-text tabular-nums">{hidden}</span> hidden
-        {' = '}
-        <span className="text-accent tabular-nums">{a.total}</span> total
+      <div className="flex flex-col sm:flex-row gap-4 mb-3">
+        <div className="flex-1 font-mono text-[11px] text-text-dim space-y-1.5">
+          <div>
+            <span className="text-text tabular-nums">{visible}</span> visible
+            {' + '}
+            <span className="text-text tabular-nums">{hidden}</span> hidden
+            {' = '}
+            <span className="text-accent tabular-nums">{a.total}</span> total
+          </div>
+          <div>
+            By layer:{' '}
+            {perLayer.map((n, i) => (
+              <span key={i}>
+                {i > 0 && ' + '}
+                <span className="text-text tabular-nums">{n}</span>
+              </span>
+            ))}
+            {' = '}
+            <span className="text-accent tabular-nums">{a.total}</span>
+          </div>
+          <div className="text-text-dim/80 leading-snug">
+            Every hidden cube sits under a column top you can see. Count each column from the
+            top down to the floor (heights on the map), or use the layer buttons on the figure.
+          </div>
+        </div>
+        <div className="shrink-0 sm:w-44">
+          <div className="font-mono text-[10px] text-text-dim mb-1">Column heights (from above)</div>
+          <ColumnHeightMap arrangement={a} className="w-full h-24" />
+        </div>
       </div>
       <div className="grid grid-cols-1 sm:grid-cols-2 gap-2 text-xs">
         {puzzle.choices.map((c, i) => {

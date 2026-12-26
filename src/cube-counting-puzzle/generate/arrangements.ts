@@ -1,8 +1,9 @@
 import type { Archetype, Arrangement, Cell, Difficulty } from '../types';
 import type { Rng } from './rng';
 import { hiddenCubes } from './counting';
+import { allColumnTopsVisible } from './visibility';
 
-type Cfg = {
+export type Cfg = {
   cols: [number, number]; // inclusive footprint width range
   rows: [number, number]; // inclusive footprint depth range
   hMin: number;
@@ -10,11 +11,26 @@ type Cfg = {
   archetypes: Archetype[];
   totalMin: number;
   totalMax: number;
-  hiddenMin: number; // require at least this many enclosed cubes
+  /** Inclusive range of cubes the solver cannot see at all (exact tile visibility). */
+  hiddenMin: number;
+  hiddenMax: number;
+  /**
+   * Minimum number of distinct column heights (an empty column counts as 0),
+   * so higher tiers can't be solved as "width × depth × height".
+   */
+  minLevels: number;
 };
 
-// Only readable, unambiguous archetypes per tier — no random per-column noise,
-// no carving. Difficulty scales size/height, not messiness.
+/**
+ * Per-level spec. Difficulty climbs along the skill being tested — inferring
+ * cubes you cannot see — so each tier has its own band of hidden cubes, not
+ * just more cubes. At every tier every column top (or bare floor) is visible,
+ * so every hidden cube is a support cube under something you can see.
+ *
+ *   Easy    6–14 cubes, max height 3,  2–4 hidden (plain boxes allowed)
+ *   Normal 12–25 cubes, max height 4,  4–8 hidden, ≥2 column heights
+ *   Hard   20–40 cubes, max height 5, 8–15 hidden, ≥3 column heights
+ */
 export const DIFFICULTY_CONFIG: Record<Difficulty, Cfg> = {
   easy: {
     cols: [2, 4],
@@ -22,12 +38,15 @@ export const DIFFICULTY_CONFIG: Record<Difficulty, Cfg> = {
     hMin: 1,
     hMax: 3,
     archetypes: [
-      'box', 'staircase', 'pyramid', 't-prism', 'step-pyramid', 'zigzag-ridge',
-      'checkerboard', 'chevron', 'double-stair', 'wall-pair',
+      'box', 'staircase', 'pyramid', 'terrace', 't-prism', 'zigzag-ridge',
+      'chevron', 'wall-pair', 'l-prism', 'stepped-l', 'corner-step', 's-shape',
+      'tower-on-box', 'wave', 'diagonal-split', 'u-shape',
     ],
-    totalMin: 4,
-    totalMax: 16,
-    hiddenMin: 1,
+    totalMin: 6,
+    totalMax: 14,
+    hiddenMin: 2,
+    hiddenMax: 4,
+    minLevels: 1,
   },
   normal: {
     cols: [3, 4],
@@ -35,14 +54,15 @@ export const DIFFICULTY_CONFIG: Record<Difficulty, Cfg> = {
     hMin: 1,
     hMax: 4,
     archetypes: [
-      'box', 'staircase', 'pyramid', 'tower-on-box', 'l-prism', 'plus',
-      't-prism', 'two-towers', 'step-pyramid', 'stepped-l', 'zigzag-ridge', 'pinwheel',
-      'spine', 'h-prism', 'crown', 'trench', 'ridge-valley', 'corner-step', 'two-ridges',
-      's-shape',
+      'box', 'staircase', 'pyramid', 'terrace', 'tower-on-box', 'l-prism',
+      'stepped-l', 'trench', 'corner-step', 'two-ridges', 's-shape', 'u-shape',
+      'diagonal-split', 'tri-tower', 'two-towers', 'x-cross', 'wave',
     ],
-    totalMin: 10,
-    totalMax: 30,
-    hiddenMin: 3,
+    totalMin: 12,
+    totalMax: 25,
+    hiddenMin: 4,
+    hiddenMax: 8,
+    minLevels: 2,
   },
   hard: {
     cols: [4, 5],
@@ -50,19 +70,19 @@ export const DIFFICULTY_CONFIG: Record<Difficulty, Cfg> = {
     hMin: 1,
     hMax: 5,
     archetypes: [
-      'box', 'staircase', 'pyramid', 'tower-on-box', 'l-prism', 'plus',
-      'frame', 'well', 'u-shape', 'two-towers', 't-prism', 'step-pyramid',
-      'stepped-l', 'tunnel', 'zigzag-ridge', 'double-well', 'pinwheel',
-      'battlement', 'tri-tower', 'diamond-mound', 'wave', 'diagonal-split',
-      'x-cross', 's-shape', 'arrow', 'diamond-prism',
+      'box', 'pyramid', 'terrace', 'tower-on-box', 'l-prism', 'u-shape',
+      'stepped-l', 'trench', 'corner-step', 'tri-tower', 'diagonal-split', 'x-cross',
     ],
-    totalMin: 18,
-    totalMax: 60,
-    hiddenMin: 6,
+    totalMin: 20,
+    totalMax: 40,
+    hiddenMin: 8,
+    hiddenMax: 15,
+    minLevels: 3,
   },
 };
 
-const MAX_ATTEMPTS = 120;
+/** Plenty for every tier (the invariant tests sweep thousands of seeds); never hit in practice. */
+const MAX_ATTEMPTS = 4000;
 
 function zeros(cols: number, rows: number): number[][] {
   return Array.from({ length: cols }, () => new Array<number>(rows).fill(0));
@@ -72,7 +92,7 @@ function clampH(h: number, cfg: Cfg): number {
   return Math.max(0, Math.min(cfg.hMax, h));
 }
 
-function materialize(
+export function materialize(
   archetype: Archetype,
   cols: number,
   rows: number,
@@ -117,17 +137,35 @@ function buildStaircase(cols: number, rows: number, rng: Rng, cfg: Cfg): number[
 }
 
 function buildPyramid(cols: number, rows: number, rng: Rng, cfg: Cfg): number[][] {
-  // Apex at a corner or (for big enough footprints) the centre. Height falls off
-  // by 1 per Chebyshev ring — a clean stepped pyramid.
-  const useCenter = cols >= 3 && rows >= 3 && rng.bool();
-  const ax = useCenter ? (cols - 1) / 2 : rng.pick([0, cols - 1]);
-  const ay = useCenter ? (rows - 1) / 2 : rng.pick([0, rows - 1]);
+  // Apex at a corner; height falls off by 1 per Chebyshev ring — a clean
+  // stepped corner pyramid. (A centred apex is never fair in this view: the
+  // back slopes sit behind taller front-diagonal columns and vanish.)
+  const apex = rng.int(2, cfg.hMax + 1);
+  const ax = rng.pick([0, cols - 1]);
+  const ay = rng.pick([0, rows - 1]);
   const height = zeros(cols, rows);
   for (let x = 0; x < cols; x++) {
     for (let y = 0; y < rows; y++) {
       const dist = Math.max(Math.abs(x - ax), Math.abs(y - ay));
-      height[x]![y] = clampH(cfg.hMax - Math.floor(dist), cfg);
-      if (height[x]![y]! < 1) height[x]![y] = 1; // keep footprint solid
+      height[x]![y] = Math.max(1, clampH(apex - dist, cfg)); // keep footprint solid
+    }
+  }
+  return height;
+}
+
+/**
+ * Random terraces that step down toward one corner: every column is no taller
+ * than its neighbours on the high side, so (once oriented to face the viewer)
+ * every top is in plain sight while the support cubes underneath are not.
+ */
+function buildTerrace(cols: number, rows: number, rng: Rng, cfg: Cfg): number[][] {
+  const top = rng.int(2, cfg.hMax + 1);
+  const height = zeros(cols, rows);
+  for (let x = 0; x < cols; x++) {
+    for (let y = 0; y < rows; y++) {
+      const bound = Math.min(x > 0 ? height[x - 1]![y]! : top, y > 0 ? height[x]![y - 1]! : top);
+      const drop = x === 0 && y === 0 ? 0 : rng.pick([0, 0, 1, 1, 2]);
+      height[x]![y] = Math.max(1, bound - drop);
     }
   }
   return height;
@@ -742,7 +780,7 @@ function buildDiamondPrism(cols: number, rows: number, rng: Rng, cfg: Cfg): numb
   return height;
 }
 
-function buildArchetype(kind: Archetype, cols: number, rows: number, rng: Rng, cfg: Cfg): number[][] {
+export function buildArchetype(kind: Archetype, cols: number, rows: number, rng: Rng, cfg: Cfg): number[][] {
   switch (kind) {
     case 'box': return buildBox(cols, rows, rng, cfg);
     case 'staircase': return buildStaircase(cols, rows, rng, cfg);
@@ -781,6 +819,7 @@ function buildArchetype(kind: Archetype, cols: number, rows: number, rng: Rng, c
     case 's-shape': return buildSShape(cols, rows, rng, cfg);
     case 'arrow': return buildArrow(cols, rows, rng, cfg);
     case 'diamond-prism': return buildDiamondPrism(cols, rows, rng, cfg);
+    case 'terrace': return buildTerrace(cols, rows, rng, cfg);
   }
 }
 
@@ -858,17 +897,65 @@ export function isReadable(cols: number, rows: number, height: number[][]): bool
   return true;
 }
 
-function solidFallback(cfg: Cfg): Arrangement {
-  // A small solid box at the minimum footprint, height 2 — guaranteed connected,
-  // readable, support-valid, within the total range and with enough hidden cubes.
-  const cols = cfg.cols[0];
-  const rows = cfg.rows[0];
-  const h = 2;
-  const height = Array.from({ length: cols }, () => new Array<number>(rows).fill(h));
-  return materialize('box', cols, rows, height);
+/** Why a candidate stack is rejected, or null when it is a fair item for the tier. */
+export function rejectReason(a: Arrangement, cfg: Cfg): string | null {
+  if (!isConnected(a.cols, a.rows, a.height)) return 'disconnected';
+  if (!isReadable(a.cols, a.rows, a.height)) return 'unreadable';
+  if (a.total < cfg.totalMin || a.total > cfg.totalMax) return 'total';
+  let maxH = 0;
+  for (const col of a.height) for (const h of col) maxH = Math.max(maxH, h);
+  if (maxH > cfg.hMax) return 'height';
+  if (new Set(a.height.flat()).size < cfg.minLevels) return 'levels';
+  // Every column top must show, or the answer key would count cubes the
+  // picture cannot reveal (e.g. the back corner of a step pyramid).
+  if (!allColumnTopsVisible(a)) return 'hidden-top';
+  const hidden = hiddenCubes(a);
+  if (hidden < cfg.hiddenMin || hidden > cfg.hiddenMax) return 'hidden-count';
+  return null;
 }
 
-/** Generate a readable, support-valid cube stack meeting the difficulty constraints. */
+/** The 8 orientations (4 turns × mirror) of a heightmap, as `height[x][y]` grids. */
+export function orientations(height: number[][]): number[][][] {
+  const turn = (g: number[][]): number[][] => {
+    const cols = g.length;
+    const rows = g[0]!.length;
+    return Array.from({ length: rows }, (_, nx) =>
+      Array.from({ length: cols }, (_, ny) => g[ny]![rows - 1 - nx]!),
+    );
+  };
+  const mirror = (g: number[][]): number[][] => g.slice().reverse().map((c) => c.slice());
+  const out: number[][][] = [];
+  for (const start of [height, mirror(height)]) {
+    let g = start;
+    for (let i = 0; i < 4; i++) {
+      out.push(g);
+      g = turn(g);
+    }
+  }
+  return out;
+}
+
+/** +1 on every occupied column of a random rectangle anchored at the back corner (0,0). */
+function raiseBackCorner(g: number[][], rng: Rng, cfg: Cfg): number[][] {
+  const cols = g.length;
+  const rows = g[0]!.length;
+  const w = rng.int(1, Math.max(2, cols));
+  const h = rng.int(1, Math.max(2, rows));
+  const out = g.map((c) => c.slice());
+  for (let x = 0; x < w; x++) {
+    for (let y = 0; y < h; y++) {
+      if (out[x]![y]! > 0) out[x]![y] = Math.min(cfg.hMax, out[x]![y]! + 1);
+    }
+  }
+  return out;
+}
+
+/**
+ * Generate a readable, support-valid cube stack meeting the difficulty
+ * constraints. Each archetype is tried in all 8 orientations (seeded order):
+ * many shapes are only fair when they step down toward the viewer, because a
+ * column behind a taller front-diagonal neighbour is invisible in this view.
+ */
 export function buildArrangement(difficulty: Difficulty, rng: Rng): Arrangement {
   const cfg = DIFFICULTY_CONFIG[difficulty];
   for (let attempt = 0; attempt < MAX_ATTEMPTS; attempt++) {
@@ -876,43 +963,18 @@ export function buildArrangement(difficulty: Difficulty, rng: Rng): Arrangement 
     const rows = rng.int(cfg.rows[0], cfg.rows[1] + 1);
     const kind = rng.pick(cfg.archetypes);
     const height = buildArchetype(kind, cols, rows, rng, cfg);
-
-    if (!isConnected(cols, rows, height)) continue;
-    if (!isReadable(cols, rows, height)) continue;
-    const a = materialize(kind, cols, rows, height);
-    if (a.total < cfg.totalMin || a.total > cfg.totalMax) continue;
-    // Solid convex shapes earn their difficulty from hidden support cubes, so
-    // require a minimum. Structural shapes (rings/wells/cross/L) are challenging
-    // through their geometry instead — exempt them from the hidden floor.
-    const structural =
-      kind === 'frame' ||
-      kind === 'well' ||
-      kind === 'plus' ||
-      kind === 'l-prism' ||
-      kind === 'u-shape' ||
-      kind === 't-prism' ||
-      kind === 'stepped-l' || // L footprint gap
-      kind === 'tunnel' || // channel cut to the floor
-      kind === 'double-well' || // sunken interior cells
-      kind === 'h-prism' || // open H footprint
-      kind === 'trench' || // channels cut to floor
-      // new archetypes — challenging through height pattern, not hidden count
-      kind === 'checkerboard' ||
-      kind === 'chevron' ||
-      kind === 'double-stair' ||
-      kind === 'wall-pair' ||
-      kind === 'spine' ||
-      kind === 'crown' ||
-      kind === 'ridge-valley' ||
-      kind === 'corner-step' ||
-      kind === 'two-ridges' ||
-      kind === 'battlement' ||
-      kind === 'tri-tower' ||
-      kind === 'diamond-mound' ||
-      kind === 'wave' ||
-      kind === 'diagonal-split';
-    if (!structural && hiddenCubes(a) < cfg.hiddenMin) continue;
-    return a;
+    for (const g of rng.shuffle(orientations(height))) {
+      const a = materialize(kind, g.length, g[0]!.length, g);
+      if (rejectReason(a, cfg) === null) return a;
+      // Higher tiers need more distinct column heights than some archetypes
+      // have: add a raised block at the back corner. Raising only a
+      // back-corner rectangle never hides a column top.
+      if (new Set(g.flat()).size < cfg.minLevels) {
+        const raised = raiseBackCorner(g, rng, cfg);
+        const b = materialize(kind, raised.length, raised[0]!.length, raised);
+        if (rejectReason(b, cfg) === null) return b;
+      }
+    }
   }
-  return solidFallback(cfg);
+  throw new Error(`cube-counting: no ${difficulty} arrangement found in ${MAX_ATTEMPTS} attempts`);
 }
