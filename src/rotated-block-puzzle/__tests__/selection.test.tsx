@@ -1,83 +1,77 @@
 import { describe, it, expect, beforeEach } from 'vitest';
 import { render, fireEvent, within } from '@testing-library/react';
 import { RotatedBlockPuzzle } from '..';
+import { generateSession } from '../generate';
 
-const LETTERS = ['A', 'B', 'C', 'D', 'E'] as const;
+const LETTERS = ['A', 'B', 'C', 'D'] as const;
 
-function start(container: HTMLElement) {
-  const startBtn = within(container).getByText(/Start session/i);
-  fireEvent.click(startBtn);
+function setup(settings: object, seed = 4321) {
+  window.localStorage.setItem('rotatedBlock:settings', JSON.stringify(settings));
+  window.localStorage.setItem('rotatedBlock:lastSeed', JSON.stringify(seed));
+  const view = render(<RotatedBlockPuzzle />);
+  // Replay the stored seed so the test knows the answer key.
+  fireEvent.click(within(view.container).getByText('Replay'));
+  return view;
 }
 
-function section(container: HTMLElement, q: number): HTMLElement {
-  const el = container.querySelector(`#q-${q}`);
-  if (!el) throw new Error(`question ${q} not rendered`);
-  return el as HTMLElement;
-}
+const section = (c: HTMLElement, q: number) => c.querySelector(`#q-${q}`) as HTMLElement;
+const option = (c: HTMLElement, q: number, l: string) => within(section(c, q)).getByLabelText(`Choice ${l}`);
+const pressed = (c: HTMLElement, q: number) =>
+  LETTERS.filter((l) => option(c, q, l).getAttribute('aria-pressed') === 'true');
 
-function choice(container: HTMLElement, q: number, letter: string): HTMLElement {
-  return within(section(container, q)).getByLabelText(`Choice ${letter}`);
-}
-
-function pressedLetters(container: HTMLElement, q: number): string[] {
-  return LETTERS.filter(
-    (l) => choice(container, q, l).getAttribute('aria-pressed') === 'true',
-  );
-}
-
-describe('Rotated Blocks — answer selection integrity', () => {
+describe('Rotated Blocks — practice mode', () => {
   beforeEach(() => window.localStorage.clear());
 
-  it('records exactly the clicked choice, scoped to its own question', () => {
-    const { container } = render(<RotatedBlockPuzzle />);
-    start(container);
+  it('a pick is checked at once, only for its own item, and cannot be changed', () => {
+    const { container } = setup({ count: 3, difficulty: 'easy', mode: 'practice' });
+    const key = generateSession({ count: 3, difficulty: 'easy' }, 4321).map((p) => p.correctIndex);
+    expect(container.querySelectorAll('section[id^="q-"]')).toHaveLength(3);
+    expect(section(container, 0).textContent).not.toMatch(/เฉลย/);
 
-    // Click C on question 0.
-    fireEvent.click(choice(container, 0, 'C'));
-    expect(pressedLetters(container, 0)).toEqual(['C']);
+    const wrong = LETTERS[(key[0]! + 1) % 4]!;
+    fireEvent.click(option(container, 0, wrong));
+    expect(pressed(container, 0)).toEqual([wrong]);
+    expect(section(container, 0).textContent).toMatch(new RegExp(`เฉลย\\s*${LETTERS[key[0]!]}`));
+    expect(section(container, 0).textContent).toMatch(/ยังไม่ถูก/);
+    expect(section(container, 1).textContent).not.toMatch(/เฉลย/);
 
-    // Other questions are untouched — the reported bug was a cross/other pick.
-    expect(pressedLetters(container, 1)).toEqual([]);
-    expect(pressedLetters(container, 2)).toEqual([]);
+    // Locked after checking.
+    fireEvent.click(option(container, 0, LETTERS[key[0]!]!));
+    expect(pressed(container, 0)).toEqual([wrong]);
 
-    // A second question keeps its own independent selection.
-    fireEvent.click(choice(container, 1, 'E'));
-    expect(pressedLetters(container, 0)).toEqual(['C']); // unchanged
-    expect(pressedLetters(container, 1)).toEqual(['E']);
+    fireEvent.click(option(container, 1, LETTERS[key[1]!]!));
+    expect(section(container, 1).textContent).toMatch(/ถูกต้อง/);
+
+    // One report per checked item.
+    expect(JSON.parse(window.localStorage.getItem('rotatedBlock:score')!)).toEqual({ correct: 1, total: 2 });
   });
+});
 
-  it('switching picks a different choice; re-clicking the same clears it', () => {
-    const { container } = render(<RotatedBlockPuzzle />);
-    start(container);
+describe('Rotated Blocks — exam mode', () => {
+  beforeEach(() => window.localStorage.clear());
 
-    fireEvent.click(choice(container, 0, 'A'));
-    expect(pressedLetters(container, 0)).toEqual(['A']);
+  it('no feedback until submit; answers can change or be left blank; formula score on submit', () => {
+    const { container } = setup({ count: 3, difficulty: 'normal', mode: 'exam' });
+    const key = generateSession({ count: 3, difficulty: 'normal' }, 4321).map((p) => p.correctIndex);
 
-    fireEvent.click(choice(container, 0, 'D')); // switch
-    expect(pressedLetters(container, 0)).toEqual(['D']);
+    fireEvent.click(option(container, 0, LETTERS[(key[0]! + 1) % 4]!));
+    fireEvent.click(option(container, 0, LETTERS[key[0]!]!)); // change of mind → the right one
+    expect(pressed(container, 0)).toEqual([LETTERS[key[0]!]]);
+    const wrong = LETTERS[(key[1]! + 2) % 4]!;
+    fireEvent.click(option(container, 1, wrong));
+    // q2 left blank. Nothing revealed yet.
+    expect(container.textContent).not.toMatch(/เฉลย/);
+    expect(container.textContent).not.toMatch(/ถูกต้อง/);
 
-    fireEvent.click(choice(container, 0, 'D')); // toggle off
-    expect(pressedLetters(container, 0)).toEqual([]);
-  });
+    fireEvent.click(within(container).getByText('ส่งคำตอบ'));
+    const text = container.textContent ?? '';
+    expect(text).toMatch(/ผลจำลองสอบ/);
+    // 1 right, 1 wrong, 1 blank → 1 − 1/3 = 0.67
+    expect(text).toMatch(/0\.67/);
+    expect(JSON.parse(window.localStorage.getItem('rotatedBlock:score')!)).toEqual({ correct: 1, total: 3 });
 
-  it('after submit, the revealed pick matches what was selected', () => {
-    const { container } = render(<RotatedBlockPuzzle />);
-    start(container);
-
-    fireEvent.click(choice(container, 0, 'B'));
-    expect(pressedLetters(container, 0)).toEqual(['B']);
-
-    fireEvent.click(within(container).getByText('Submit'));
-
-    // The reveal panel for q0 names the correct answer; the result must agree
-    // with whether our pick (B) equals it — no phantom/other selection.
-    const txt = section(container, 0).textContent ?? '';
-    const m = txt.match(/Answer:\s*([A-E])/);
-    expect(m).toBeTruthy();
-    const pickedCorrect = m![1] === 'B';
-    // "Incorrect" has a lowercase c; case-sensitive /Correct/ matches only the
-    // "Correct" status word, so this cleanly distinguishes the two.
-    const shownCorrect = /Incorrect/.test(txt) ? false : /Correct/.test(txt);
-    expect(shownCorrect).toBe(pickedCorrect);
+    // The review shows every item revealed.
+    fireEvent.click(within(container).getByText('← ดูเฉลย'));
+    for (let q = 0; q < 3; q++) expect(section(container, q).textContent).toMatch(new RegExp(`เฉลย\\s*${LETTERS[key[q]!]}`));
   });
 });

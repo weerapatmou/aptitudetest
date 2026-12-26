@@ -1,149 +1,143 @@
 import { describe, it, expect } from 'vitest';
-import { generatePuzzle, imageSet } from '../generate';
+import { generatePuzzle, mirrorPlaneFair, reflectionNormal } from '../generate';
+import { gatePose, angleFromView } from '../generate/pose';
+import { centroid } from '../generate/render';
+import { GATE, LEVELS } from '../difficulty';
 import {
-  easiestRotationBetween,
-  isRotationCongruent,
-  reflect,
-  ROTATION_TURNS,
-} from '../generate/polycube';
-import { DIFFICULTY_SPEC } from '../generate/difficulty';
-import { hiddenCellCount, renderSignature } from '../generate/iso';
-import { makeRng } from '../../rotation-puzzle/generate/rng';
+  DEG,
+  matApply,
+  quatAngle,
+  quatConj,
+  quatMul,
+  quatAxisAngle,
+  quatToMat,
+  reflectionMat,
+  matMul,
+  matDet,
+  type Mat3,
+  type Quat,
+  type Vec3,
+} from '../generate/vec';
 import type { Difficulty, Puzzle } from '../types';
-import { scaledTolerance, seedCount, sweepYield } from '@/shared/testing/seeds';
+import { scaledTolerance, seedCount } from '@/shared/testing/seeds';
 
-const LEVELS: Difficulty[] = ['easy', 'normal', 'hard'];
-const N = seedCount(100); // seeds per level (SEEDS_SCALE=4 → the old 400)
+const LEVEL_IDS: Difficulty[] = ['easy', 'normal', 'hard'];
+const N = seedCount(16);
+const CHUNK = 8;
+const items = new Map<string, Puzzle>();
+const item = (level: Difficulty, s: number) => {
+  const k = `${level}:${s}`;
+  if (!items.has(k)) items.set(k, generatePuzzle(level, 900 + s * 104729));
+  return items.get(k)!;
+};
 
-const cache = new Map<Difficulty, Puzzle[]>();
-/**
- * Generated in batches with event-loop yields so a long synchronous run never
- * starves vitest's worker RPC ("Timeout calling onTaskUpdate").
- */
-async function items(level: Difficulty): Promise<Puzzle[]> {
-  let out = cache.get(level);
-  if (!out) {
-    out = [];
-    for (let i = 0; i < N; i++) {
-      if (i % 20 === 0) await new Promise((r) => setTimeout(r, 0));
-      const seed = (0x6b10c ^ (i * 0x9e3779b1)) >>> 0;
-      out.push(generatePuzzle(level, makeRng(seed), `${level}-${i}`));
-    }
-    cache.set(level, out);
-  }
-  return out;
+function sweep(name: string, check: (p: Puzzle, level: Difficulty) => void) {
+  describe.each(LEVEL_IDS)(`${name} — %s`, (level) => {
+    for (let start = 0; start < N; start += CHUNK)
+      it(`seeds ${start}–${Math.min(N, start + CHUNK) - 1}`, () => {
+        for (let s = start; s < Math.min(N, start + CHUNK); s++) check(item(level, s), level);
+      });
+  });
 }
 
-describe.each(LEVELS)('rotated-block invariants — %s', (level) => {
-  const spec = DIFFICULTY_SPEC[level];
+const centred = (cells: readonly [number, number, number][]) => {
+  const c = centroid(cells);
+  return cells.map((x) => [x[0] + 0.5 - c[0], x[1] + 0.5 - c[1], x[2] + 0.5 - c[2]] as Vec3);
+};
+const close = (a: Vec3, b: Vec3, eps = 1e-6) => Math.hypot(a[0] - b[0], a[1] - b[1], a[2] - b[2]) < eps;
+const sameRotation = (a: Quat, b: Quat) => {
+  const d = Math.abs(a[0] * b[0] + a[1] * b[1] + a[2] * b[2] + a[3] * b[3]);
+  return Math.abs(d - 1) < 1e-6;
+};
 
-  it('exactly one card is a rotation of the reference; the others are not', async () => {
-    for (const [i, p] of (await items(level)).entries()) {
-      await sweepYield(i);
-      expect(p.choices).toHaveLength(5);
-      const rotations = p.choices.filter((c) => isRotationCongruent(c.solid, p.reference));
-      expect(rotations).toHaveLength(1);
-      expect(rotations[0]).toBe(p.choices[p.correctIndex]);
-      expect(p.choices[p.correctIndex]!.isCorrect).toBe(true);
+sweep('visibility gate', (p) => {
+  for (const f of [p.reference, ...p.options]) {
+    const g = gatePose(f.arms, f.cells, f.pose);
+    expect(g.ok, g.failure).toBe(true);
+    expect(g.minFace).toBeGreaterThanOrEqual(GATE.minFaceVisible);
+    // No arm points within 25° of the view axis.
+    const m = quatToMat(f.pose);
+    for (const a of f.arms) {
+      const d: Vec3 = [0, 0, 0];
+      d[a.axis] = a.sign;
+      expect(angleFromView(matApply(m, d))).toBeGreaterThanOrEqual(GATE.armFromViewDeg);
     }
-  });
-
-  it('no picture is ambiguous: no distractor could be a view of the original, and the reference/correct card could not be a view of any distractor', async () => {
-    for (const [i, p] of (await items(level)).entries()) {
-      await sweepYield(i);
-      const original = imageSet(p.reference);
-      const refSig = renderSignature(p.reference);
-      const corSig = renderSignature(p.choices[p.correctIndex]!.solid);
-      for (const c of p.choices) {
-        if (c.isCorrect) continue;
-        expect(original.has(renderSignature(c.solid))).toBe(false);
-        const theirs = imageSet(c.solid);
-        expect(theirs.has(refSig)).toBe(false);
-        expect(theirs.has(corSig)).toBe(false);
-      }
-    }
-  });
-
-  it('every card shows all its cubes and all six images differ', async () => {
-    for (const [i, p] of (await items(level)).entries()) {
-      await sweepYield(i);
-      expect(hiddenCellCount(p.reference)).toBe(0);
-      for (const c of p.choices) expect(hiddenCellCount(c.solid)).toBe(0);
-      const sigs = [p.reference, ...p.choices.map((c) => c.solid)].map(renderSignature);
-      expect(new Set(sigs).size).toBe(6);
-    }
-  });
-
-  it(`uses ${spec.cells} cubes and always includes exactly one mirror`, async () => {
-    for (const [i, p] of (await items(level)).entries()) {
-      await sweepYield(i);
-      expect(p.reference).toHaveLength(spec.cells);
-      const mirrors = p.choices.filter((c) => c.kind === 'mirror');
-      expect(mirrors).toHaveLength(1);
-      expect(isRotationCongruent(mirrors[0]!.solid, reflect(p.reference))).toBe(true);
-    }
-  });
-
-  it('the reference→correct rotation is in the level band (easiest way)', async () => {
-    const allowed = new Set(spec.rotations);
-    for (const [i, p] of (await items(level)).entries()) {
-      await sweepYield(i);
-      const cls = easiestRotationBetween(p.reference, p.choices[p.correctIndex]!.solid);
-      expect(cls).not.toBeNull();
-      expect(allowed.has(cls!)).toBe(true);
-      expect(p.rotation).toBe(cls);
-    }
-  });
-
-  if (spec.sameCount) {
-    it('no counting shortcut: every card has the same number of cubes', async () => {
-      for (const [i, p] of (await items(level)).entries()) {
-        await sweepYield(i);
-        for (const c of p.choices) expect(c.solid).toHaveLength(p.reference.length);
-      }
-    });
-  } else {
-    it('counting rules out at most one card', async () => {
-      for (const [i, p] of (await items(level)).entries()) {
-        await sweepYield(i);
-        const off = p.choices.filter((c) => c.solid.length !== p.reference.length);
-        expect(off.length).toBeLessThanOrEqual(1);
-      }
-    });
   }
-
-  it('moved / added blocks are highlighted for the review', async () => {
-    for (const [i, p] of (await items(level)).entries()) {
-      await sweepYield(i);
-      for (const c of p.choices) {
-        if (c.kind === 'moved-block' || c.kind === 'added-block') expect(c.changed.length).toBe(1);
-        if (c.kind === 'two-moves') expect(c.changed.length).toBe(2);
-        if (c.kind === 'correct' || c.kind === 'mirror') expect(c.changed).toHaveLength(0);
-      }
-    }
-  });
-
-  it('the correct answer is spread evenly over A–E', async () => {
-    const counts = [0, 0, 0, 0, 0];
-    for (const p of await items(level)) counts[p.correctIndex]!++;
-    // 0.2 ± 0.07 at 400 items, rescaled to the sweep size.
-    const tol = scaledTolerance(0.07, 400, N);
-    for (const n of counts) {
-      expect(n / N).toBeGreaterThan(0.2 - tol);
-      expect(n / N).toBeLessThan(0.2 + tol);
-    }
-  });
 });
 
-describe('levels really differ', () => {
-  it('mean rotation effort and cube count rise with level', async () => {
-    const all = [];
-    for (const l of LEVELS) all.push(await items(l));
-    const effort = all.map((ps) => ps.reduce((s, p) => s + ROTATION_TURNS[p.rotation], 0) / ps.length);
-    expect(effort[0]).toBe(1);
-    expect(effort[1]).toBe(2);
-    expect(effort[2]).toBeGreaterThan(2.3);
-    const cubes = all.map((ps) => ps[0]!.reference.length);
-    expect(cubes).toEqual([5, 6, 7]);
+sweep('angle bands', (p, level) => {
+  const spec = LEVELS[level];
+  for (const o of p.options) {
+    expect(o.turn.angleDeg).toBeGreaterThanOrEqual(spec.angle[0]);
+    expect(o.turn.angleDeg).toBeLessThanOrEqual(spec.angle[1]);
+    expect(spec.axes).toContain(o.turn.axisKind);
+    const ax = o.turn.axis;
+    if (o.turn.axisKind === 'vertical') expect(Math.abs(ax[1])).toBeCloseTo(1, 9);
+    if (o.turn.axisKind === 'horizontal') expect(Math.abs(ax[0])).toBeCloseTo(1, 9);
+    if (o.turn.axisKind === 'oblique') {
+      for (const k of [0, 1, 2]) expect(Math.abs(ax[k]!)).toBeLessThanOrEqual(Math.cos(25 * DEG) + 1e-9);
+      expect(Math.abs(ax[2])).toBeGreaterThanOrEqual(Math.sin(25 * DEG) - 1e-9);
+    }
+  }
+  // The answer is exactly the reference turned by its turn, and (no symmetry) that turn is the only one.
+  const ans = p.options[p.correctIndex]!;
+  const tq = quatAxisAngle(ans.turn.axis, ans.turn.angleDeg * DEG);
+  expect(sameRotation(ans.pose, quatMul(tq, p.reference.pose))).toBe(true);
+  const rel = quatMul(ans.pose, quatConj(p.reference.pose));
+  expect(quatAngle(rel) / DEG).toBeCloseTo(Math.min(ans.turn.angleDeg, 360 - ans.turn.angleDeg), 6);
+});
+
+sweep('mirror plane reflects the option into the turned reference', (p) => {
+  const ref = centred(p.reference.cells);
+  for (const o of p.options) {
+    if (o.kind !== 'mirror') continue;
+    expect(o.mirrorNormal).not.toBeNull();
+    // The plane drawn in the review is visibly tilted.
+    expect(Math.abs(o.mirrorNormal![2])).toBeGreaterThanOrEqual(0.3 - 1e-9);
+    expect(Math.abs(o.mirrorNormal![2])).toBeLessThanOrEqual(0.85 + 1e-9);
+    const S = reflectionMat(o.mirrorNormal!);
+    const shown = centred(o.cells).map((v) => matApply(S, matApply(quatToMat(o.pose), v)));
+    const target = ref.map((v) => matApply(quatToMat(quatMul(quatAxisAngle(o.turn.axis, o.turn.angleDeg * DEG), p.reference.pose)), v));
+    // Same point set (the plane maps the option onto the reference turned by the option's own turn).
+    for (const v of shown) expect(target.some((t) => close(t, v, 1e-6))).toBe(true);
+  }
+});
+
+sweep('mirror-family pictures are neither a plain flip nor a depth flip of the reference', (p) => {
+  const Rx: Mat3 = [-1, 0, 0, 0, 1, 0, 0, 0, 1];
+  const ref = quatToMat(p.reference.pose);
+  const refT: Mat3 = [ref[0], ref[3], ref[6], ref[1], ref[4], ref[7], ref[2], ref[5], ref[8]];
+  for (const o of p.options) {
+    if (o.family !== 'M') continue;
+    // Option picture = C · reference picture, C a reflection.
+    const C = matMul(quatToMat(o.pose), matMul(Rx, refT));
+    expect(matDet(C)).toBeCloseTo(-1, 9);
+    expect(mirrorPlaneFair(reflectionNormal(C))).toBe(true);
+  }
+});
+
+describe('no position or "least turned" shortcut', () => {
+  it('the answer slot is uniform over A–D', () => {
+    const n = seedCount(80);
+    const counts = [0, 0, 0, 0];
+    for (let s = 0; s < n; s++) counts[generatePuzzle(LEVEL_IDS[s % 3]!, 31337 + s * 7).correctIndex]!++;
+    const tol = scaledTolerance(0.12, 80, n);
+    for (const c of counts) expect(Math.abs(c / n - 0.25)).toBeLessThanOrEqual(tol);
+  });
+
+  it('the answer is not the least- or most-turned option more than chance', () => {
+    const n = seedCount(60);
+    let least = 0;
+    let most = 0;
+    for (let s = 0; s < n; s++) {
+      const p = generatePuzzle(LEVEL_IDS[s % 3]!, 777 + s * 13);
+      const a = p.options.map((o) => o.turn.angleDeg);
+      const c = a[p.correctIndex]!;
+      if (a.every((x) => x >= c)) least++;
+      if (a.every((x) => x <= c)) most++;
+    }
+    const tol = scaledTolerance(0.15, 60, n);
+    expect(Math.abs(least / n - 0.25)).toBeLessThanOrEqual(tol);
+    expect(Math.abs(most / n - 0.25)).toBeLessThanOrEqual(tol);
   });
 });

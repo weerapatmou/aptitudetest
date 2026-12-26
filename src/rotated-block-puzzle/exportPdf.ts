@@ -12,14 +12,14 @@ import {
 
 function renderQuestion(puzzle: Puzzle, svgs: string[], qIdx: number): string {
   const promptSvg = svgs[0] ?? '';
-  const optSvgs = svgs.slice(1, 6); // 5 choices A–E
+  const optSvgs = svgs.slice(1, 5); // 4 options A–D
 
   const opts = optSvgs.map((s, i) => svgOptionBox(s, PRINT_LETTERS[i]!)).join('');
   void puzzle;
 
   return (
     `<div class="question">` +
-    `<div class="q-label">Q${qIdx + 1} — Which is a rotation of the reference solid?</div>` +
+    `<div class="q-label">Q${qIdx + 1} — Which option is the reference figure, only rotated?</div>` +
     `<div style="display:flex;gap:10px;align-items:flex-start;flex-wrap:wrap;">` +
     `<div>` +
     `<div style="font-size:9px;color:#64748b;margin-bottom:3px;">Reference</div>` +
@@ -51,6 +51,6 @@ export function exportRotatedBlockPdf(puzzles: Puzzle[]): void {
     })),
   );
 
-  const html = buildPageHtml('Rotated Block — Practice Sheet', containers.length, body + answerKey);
+  const html = buildPageHtml('Rotated Blocks — Practice Sheet', containers.length, body + answerKey);
   openPrintWindow(html);
 }

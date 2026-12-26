@@ -36,7 +36,7 @@ export function HowToPlay({ open, onClose }: Props) {
           >
             <div className="flex items-center justify-between mb-4">
               <h2 id="rb-howto-title" className="text-lg font-medium">
-                How to play
+                วิธีทำ <span className="text-text-dim text-sm font-normal">(How to play)</span>
               </h2>
               <button
                 onClick={onClose}
@@ -48,21 +48,22 @@ export function HowToPlay({ open, onClose }: Props) {
             </div>
             <div className="space-y-3 text-sm text-text-dim leading-relaxed">
               <p>
-                Each question shows a 3D block, the <span className="text-text">Reference</span>. Exactly one of the five choices
-                (<span className="text-accent">A, B, C, D, E</span>) is the{' '}
-                <span className="text-text">same block turned to a different angle</span>. Pick it.
+                แต่ละข้อมี <span className="text-text">รูปต้นแบบ</span> เป็นลูกบาศก์ต่อกันเป็นแขนตรงหักมุมฉาก (แบบ
+                Shepard–Metzler) ตัวเลือก <span className="text-accent">A–D</span> มีเพียงข้อเดียวที่เป็น{' '}
+                <span className="text-text">รูปเดิมที่แค่หมุนไปอีกมุม</span>
               </p>
               <p>
-                The other four can never be made to match by turning. One is always a{' '}
-                <span className="text-text">mirror image</span>; the others have one or two blocks
-                moved (on Easy, one may have a block added or removed). On Normal and Hard every
-                choice has the same number of cubes, so counting won&apos;t help — rotate the block
-                in your head and compare.
+                ตัวเลือกทุกข้อมีจำนวนลูกบาศก์และความยาวแขนชุดเดียวกัน และทุกข้อถูกหมุนไปคนละมุม นับลูกหรือเลือกรูปที่ “หมุนน้อยสุด”
+                จึงช่วยไม่ได้ ตัวหลอกมีอย่างน้อยหนึ่งข้อเป็น <span className="text-text">ภาพสะท้อนในกระจก</span>{' '}
+                ซึ่งหมุนอย่างไรก็ไม่ทับต้นแบบ ที่เหลือมีแขนหักต่างทาง ความยาวแขนสลับกัน หรือแขนปลายย้ายที่
               </p>
               <p>
-                Answer every question in any order, then press{' '}
-                <span className="text-text">Submit</span> to reveal the correct letters and why each
-                wrong block is different. Difficulty labels stay hidden until you submit.
+                เคล็ดลับ: เลือกแขนหนึ่งเป็นหลัก หมุนรูปในใจให้แขนนั้นชี้ทางเดียวกับของต้นแบบ แล้วไล่ดูว่าแขนถัดไปหักไปทางเดียวกันไหม
+              </p>
+              <p>
+                <span className="text-text">โหมดฝึก</span> เฉลยทันทีที่เลือก พร้อมภาพเคลื่อนไหวการหมุนจากต้นแบบไปคำตอบ ·{' '}
+                <span className="text-text">โหมดจำลองสอบ</span> เปลี่ยนคำตอบหรือเว้นว่างได้จนกว่าจะส่ง ตอบผิดหัก 1/3 คะแนน
+                เวลาที่ตั้งไว้เป็นค่าประมาณเพื่อการฝึก ไม่ใช่เวลาทางการ
               </p>
             </div>
           </motion.div>
