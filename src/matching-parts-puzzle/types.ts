@@ -101,7 +101,10 @@ export type PracticeMode = 'sequential' | 'sheet';
 export type MatchingSettings = {
   count: number;
   difficulty: Difficulty;
+  /** Layout: one at a time, or the whole sheet. */
   mode: PracticeMode;
+  /** Practice (feedback as before) or exam (timed, formula-scored). Absent in old saves = practice. */
+  testMode?: 'practice' | 'exam';
 };
 
 export type MatchingPuzzle = {

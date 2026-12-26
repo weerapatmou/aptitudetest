@@ -18,6 +18,18 @@ import { exportMatchingPartsPdf } from './exportPdf';
 
 import { ResultHeader } from '@/shared/ResultMascot';
 import { reportResult } from '@/shared/progress';
+import { ExamModeToggle, ExamResult, tallyAnswers, type ExamTally } from '@/shared/exam';
+import { EXAM_K, EXAM_SEC_PER_ITEM } from './exam';
+import {
+  CLOCK_ZERO,
+  ExamAnswerTag,
+  ExamClock,
+  ExamClockChip,
+  ExamSetupTime,
+  ExamSheetNotice,
+  scrollTop,
+  type ExamClockState,
+} from '../rotation-puzzle/examKit';
 const LETTERS = ['A', 'B', 'C', 'D'] as const;
 
 type Phase = 'setup' | 'answering' | 'revealed' | 'sheet' | 'summary';
@@ -36,6 +48,7 @@ export function MatchingPartsPuzzle({ difficulty: difficultyProp, onHome }: Prop
 
   // Normalize mode for old entries that lack the field
   const mode = settings.mode ?? 'sheet';
+  const testMode = settings.testMode ?? 'practice';
 
   const [showHelp, setShowHelp] = useState(false);
 
@@ -62,6 +75,11 @@ export function MatchingPartsPuzzle({ difficulty: difficultyProp, onHome }: Prop
   const [results, setResults] = useState<SessionResult[]>([]);
   const [answers, setAnswers] = useState<Record<number, number>>({});
   const [sheetSubmitted, setSheetSubmitted] = useState(false);
+  /** Exam run: fixed at launch, so changing the setting mid-run changes nothing. */
+  const [isExam, setIsExam] = useState(false);
+  const [examLimit, setExamLimit] = useState(0);
+  const [runId, setRunId] = useState(0);
+  const [examClock, setExamClock] = useState<ExamClockState>(CLOCK_ZERO);
   const reduced = useReducedMotion();
 
   const timerRunning =
@@ -80,7 +98,15 @@ export function MatchingPartsPuzzle({ difficulty: difficultyProp, onHome }: Prop
       history.add(generated.map(signatureOf));
       setResults([]);
       resetTimer();
-      if (mode === 'sheet') {
+      const exam = testMode === 'exam';
+      setIsExam(exam);
+      if (exam) {
+        setExamLimit(generated.length * EXAM_SEC_PER_ITEM[settings.difficulty]);
+        setRunId((n) => n + 1);
+        setExamClock(CLOCK_ZERO);
+      }
+      // Exam is always the whole sheet at once.
+      if (exam || mode === 'sheet') {
         setAnswers({});
         setSheetSubmitted(false);
         setPhase('sheet');
@@ -91,7 +117,7 @@ export function MatchingPartsPuzzle({ difficulty: difficultyProp, onHome }: Prop
         setPhase('answering');
       }
     },
-    [settings, mode, resetTimer, seedState, history],
+    [settings, mode, testMode, resetTimer, seedState, history],
   );
 
   const startSession = useCallback(() => launch(seedState.fresh()), [launch, seedState]);
@@ -104,7 +130,29 @@ export function MatchingPartsPuzzle({ difficulty: difficultyProp, onHome }: Prop
   const handleSheetPick = useCallback(
     (qIdx: number, optIdx: number) => {
       if (sheetSubmitted) return;
+      if (isExam) {
+        // Exam: change freely; tap the same option again to leave it blank.
+        setAnswers((prev) => {
+          const next = { ...prev };
+          if (next[qIdx] === optIdx) delete next[qIdx];
+          else next[qIdx] = optIdx;
+          return next;
+        });
+        return;
+      }
       setAnswers((prev) => ({ ...prev, [qIdx]: optIdx }));
+    },
+    [sheetSubmitted, isExam],
+  );
+
+  const clearSheetAnswer = useCallback(
+    (qIdx: number) => {
+      if (sheetSubmitted) return;
+      setAnswers((prev) => {
+        const next = { ...prev };
+        delete next[qIdx];
+        return next;
+      });
     },
     [sheetSubmitted],
   );
@@ -119,7 +167,16 @@ export function MatchingPartsPuzzle({ difficulty: difficultyProp, onHome }: Prop
     setResults(computed);
     setSheetSubmitted(true);
     reportResult('matching', computed.filter((r) => r.correct).length, computed.length);
-  }, [questions, answers, sheetSubmitted]);
+    if (isExam) scrollTop();
+  }, [questions, answers, sheetSubmitted, isExam]);
+
+  const examTally: ExamTally | null = isExam
+    ? tallyAnswers(
+        questions.map((_, i) => answers[i] ?? null),
+        (a, i) => a === questions[i]!.correctIndex,
+        EXAM_K,
+      )
+    : null;
 
   const handlePick = useCallback(
     (idx: number) => {
@@ -153,6 +210,7 @@ export function MatchingPartsPuzzle({ difficulty: difficultyProp, onHome }: Prop
     setResults([]);
     setAnswers({});
     setSheetSubmitted(false);
+    setIsExam(false);
   }, []);
 
   // Keyboard nav for sequential mode
@@ -204,6 +262,15 @@ export function MatchingPartsPuzzle({ difficulty: difficultyProp, onHome }: Prop
   return (
     <div className="min-h-full bg-instrument">
       <HowToPlay open={showHelp} onClose={() => setShowHelp(false)} />
+      {isExam && questions.length > 0 && (
+        <ExamClock
+          key={runId}
+          limitSec={examLimit}
+          running={phase === 'sheet' && !sheetSubmitted}
+          onExpire={submitSheet}
+          onTick={setExamClock}
+        />
+      )}
 
       {/* Header */}
       <header className="sticky top-0 z-30 border-b border-border bg-bg">
@@ -254,7 +321,9 @@ export function MatchingPartsPuzzle({ difficulty: difficultyProp, onHome }: Prop
                 )}
               </div>
             )}
-            {showTimer && (
+            {showTimer && isExam && phase === 'sheet' ? (
+              <ExamClockChip clock={examClock} limitSec={examLimit} submitted={sheetSubmitted} />
+            ) : showTimer && (
               <div className="hidden sm:flex items-center gap-1.5 px-2.5 py-1.5 rounded-md border border-border bg-bg-card">
                 <span className="text-text-dim/70">T</span>
                 <span className="text-text tabular-nums">{formatDuration(elapsed)}</span>
@@ -384,13 +453,19 @@ export function MatchingPartsPuzzle({ difficulty: difficultyProp, onHome }: Prop
             onSubmit={submitSheet}
             onEndSession={backToSetup}
             onViewSummary={() => setPhase('summary')}
+            exam={
+              isExam && examTally
+                ? { tally: examTally, limitSec: examLimit, elapsedSec: examClock.elapsed, onClear: clearSheetAnswer }
+                : undefined
+            }
           />
         )}
 
         {phase === 'summary' && (
           <SummaryScreen
             results={results}
-            elapsedMs={elapsed}
+            elapsedMs={isExam ? examClock.elapsed * 1000 : elapsed}
+            examTally={examTally}
             seed={seed}
             onReplay={replaySet}
             onAgain={backToSetup}
@@ -427,6 +502,7 @@ function SetupScreen({
     },
   ];
   const activeMode = settings.mode ?? 'sheet';
+  const testMode = settings.testMode ?? 'practice';
 
   return (
     <div className="max-w-xl mx-auto rounded-2xl border border-border bg-bg-card p-6 md:p-8">
@@ -437,6 +513,20 @@ function SetupScreen({
       </p>
 
       <div className="space-y-5">
+        <div>
+          <label className="block font-mono text-[11px] text-text-dim mb-2">
+            โหมด · Practice / Exam
+          </label>
+          <ExamModeToggle value={testMode} onChange={(m) => onChange({ ...settings, testMode: m })} />
+          {testMode === 'exam' && (
+            <ExamSetupTime
+              totalSec={settings.count * EXAM_SEC_PER_ITEM[settings.difficulty]}
+              perItem={`${EXAM_SEC_PER_ITEM[settings.difficulty]} วินาที/ข้อ × ${settings.count} ข้อ · ทำทั้งชุดในหน้าเดียว`}
+            />
+          )}
+        </div>
+
+        {testMode === 'practice' && (
         <div>
           <label className="block font-mono text-[11px] first-letter:uppercase text-text-dim mb-2">
             Mode
@@ -464,6 +554,7 @@ function SetupScreen({
             {modes.find((m) => m.value === activeMode)?.hint}
           </p>
         </div>
+        )}
 
         <div>
           <label className="block font-mono text-[11px] first-letter:uppercase text-text-dim mb-2">
@@ -552,6 +643,7 @@ function SheetScreen({
   onSubmit,
   onEndSession,
   onViewSummary,
+  exam,
 }: {
   questions: MatchingPuzzle[];
   answers: Record<number, number>;
@@ -562,6 +654,8 @@ function SheetScreen({
   onSubmit: () => void;
   onEndSession: () => void;
   onViewSummary: () => void;
+  /** Exam run: no feedback until submit, blanks allowed, formula score. */
+  exam?: { tally: ExamTally; limitSec: number; elapsedSec: number; onClear: (qIdx: number) => void };
 }) {
   const answeredCount = Object.keys(answers).length;
   const total = questions.length;
@@ -576,6 +670,15 @@ function SheetScreen({
       <div className="mb-6 font-mono text-[11px] first-letter:uppercase text-text-dim/70">
         Seed <span className="text-text-dim">#{seed}</span>
       </div>
+      {exam && (
+        <div className="mb-8 max-w-4xl mx-auto">
+          {submitted ? (
+            <ExamResult tally={exam.tally} elapsedSec={exam.elapsedSec} />
+          ) : (
+            <ExamSheetNotice limitSec={exam.limitSec} k={EXAM_K} />
+          )}
+        </div>
+      )}
       <div className="flex flex-col gap-12 pb-28">
         {questions.map((q, i) => {
           const picked = answers[i];
@@ -587,8 +690,16 @@ function SheetScreen({
               data-pdf-q={i}
               className="flex flex-col items-center gap-6 scroll-mt-24"
             >
-              <div className="w-full font-mono text-[11px] first-letter:uppercase text-text-dim/70">
-                Q{i + 1} <span className="text-text-dim/40">of {total}</span>
+              <div className="w-full flex items-center justify-between gap-3">
+                <div className="font-mono text-[11px] first-letter:uppercase text-text-dim/70">
+                  Q{i + 1} <span className="text-text-dim/40">of {total}</span>
+                </div>
+                {exam && !submitted && (
+                  <ExamAnswerTag
+                    label={picked !== undefined ? LETTERS[picked]! : null}
+                    onClear={() => exam.onClear(i)}
+                  />
+                )}
               </div>
               <SheetQuestionBody
                 q={q}
@@ -616,14 +727,14 @@ function SheetScreen({
             <button
               onClick={() => exportMatchingPartsPdf(questions)}
               disabled={questions.length === 0}
-              className="px-4 py-2 rounded-lg font-mono first-letter:uppercase text-xs border border-accent/40 text-accent hover:bg-accent/10 disabled:opacity-30 disabled:cursor-not-allowed transition"
+              className="hidden sm:block px-4 py-2 rounded-lg font-mono first-letter:uppercase text-xs border border-accent/40 text-accent hover:bg-accent/10 disabled:opacity-30 disabled:cursor-not-allowed transition"
             >
               Export PDF
             </button>
           </div>
           {submitted ? (
             <>
-              <div className="font-mono text-xs text-text-dim flex items-center gap-2">
+              <div className="hidden sm:flex font-mono text-xs text-text-dim items-center gap-2">
                 Score{' '}
                 <span className="text-text tabular-nums">
                   {score}
@@ -637,6 +748,20 @@ function SheetScreen({
                 className="px-4 py-2 rounded-lg font-mono first-letter:uppercase text-xs bg-accent text-bg transition shrink-0"
               >
                 View summary →
+              </button>
+            </>
+          ) : exam ? (
+            <>
+              <div className="font-mono text-xs text-text-dim text-center">
+                ตอบแล้ว <span className="text-text tabular-nums">{answeredCount}</span>
+                <span className="text-text-dim/60">/{total}</span>
+                <span className="hidden sm:inline"> · เว้นว่าง {total - answeredCount}</span>
+              </div>
+              <button
+                onClick={onSubmit}
+                className="px-4 py-2 rounded-lg font-mono text-xs bg-accent text-bg transition shrink-0"
+              >
+                ส่งคำตอบ
               </button>
             </>
           ) : (
@@ -741,12 +866,15 @@ function SheetRevealPanel({
 function SummaryScreen({
   results,
   elapsedMs,
+  examTally,
   seed,
   onReplay,
   onAgain,
 }: {
   results: SessionResult[];
   elapsedMs: number;
+  /** Exam run: shown with the formula score under the summary. */
+  examTally?: ExamTally | null;
   seed: number;
   onReplay: () => void;
   onAgain: () => void;
@@ -793,6 +921,11 @@ function SummaryScreen({
           New session →
         </button>
       </div>
+      {examTally && (
+        <div className="mt-6">
+          <ExamResult tally={examTally} elapsedSec={elapsedMs / 1000} />
+        </div>
+      )}
     </div>
   );
 }
