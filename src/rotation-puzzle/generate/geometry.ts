@@ -198,3 +198,51 @@ export function angleDistance(a: number, b: number): number {
   const d = Math.abs(normalizeAngle(a - b));
   return d;
 }
+
+/** Signed area (shoelace). Positive for CCW in a y-up frame. */
+export function polygonSignedArea(poly: Polygon): number {
+  let a = 0;
+  for (let i = 0; i < poly.length; i++) {
+    const p = poly[i]!;
+    const q = poly[(i + 1) % poly.length]!;
+    a += p.x * q.y - q.x * p.y;
+  }
+  return a / 2;
+}
+
+/** Unsigned polygon area. */
+export function polygonArea(poly: Polygon): number {
+  return Math.abs(polygonSignedArea(poly));
+}
+
+/** True if no two non-adjacent edges of the closed polygon cross or touch. */
+export function isSimplePolygon(verts: Polygon): boolean {
+  const n = verts.length;
+  if (n < 3) return false;
+  for (let i = 0; i < n; i++) {
+    const a1 = verts[i]!;
+    const a2 = verts[(i + 1) % n]!;
+    for (let j = i + 1; j < n; j++) {
+      if ((i + 1) % n === j || (j + 1) % n === i) continue;
+      const b1 = verts[j]!;
+      const b2 = verts[(j + 1) % n]!;
+      if (segmentsCross(a1, a2, b1, b2)) return false;
+    }
+  }
+  return true;
+}
+
+function orient(a: Pt, b: Pt, c: Pt): number {
+  return (b.x - a.x) * (c.y - a.y) - (b.y - a.y) * (c.x - a.x);
+}
+
+function segmentsCross(p1: Pt, p2: Pt, p3: Pt, p4: Pt): boolean {
+  const d1 = orient(p3, p4, p1);
+  const d2 = orient(p3, p4, p2);
+  const d3 = orient(p1, p2, p3);
+  const d4 = orient(p1, p2, p4);
+  return (
+    ((d1 > 0 && d2 < 0) || (d1 < 0 && d2 > 0)) &&
+    ((d3 > 0 && d4 < 0) || (d3 < 0 && d4 > 0))
+  );
+}

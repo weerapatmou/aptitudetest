@@ -1,69 +1,62 @@
 import type { Difficulty } from '../types';
 import type { Rng } from './rng';
-import { normalizeAngle } from './geometry';
-
-type AngleSpec = { min: number; max: number; floor: number };
-
-const SPEC: Record<Difficulty, AngleSpec> = {
-  easy:   { min:  30, max: 180, floor: 30 },
-  medium: { min:  20, max: 340, floor: 20 },
-  hard:   { min:  15, max: 345, floor: 15 },
-  expert: { min:  10, max: 350, floor: 10 },
-};
+import { angleDistance, normalizeAngle } from './geometry';
+import { LEVEL_SPEC } from './difficulty';
 
 export type AngleSample = {
+  /** Angle in (−180, 180]. */
   theta: number;
+  /** Kept for API compatibility; chirality is now checked on the whole figure. */
   needsChiralInternals: boolean;
 };
 
+/** Signed angle with |θ| uniform in [lo, hi], normalised to (−180, 180]. */
+function signedInBand([lo, hi]: [number, number], rng: Rng): number {
+  const mag = rng.range(lo, hi);
+  return normalizeAngle(rng.bool() ? mag : -mag);
+}
+
+function nearSymmetry(theta: number, outerSymmetries: number[]): boolean {
+  for (const s of outerSymmetries) {
+    if (angleDistance(theta, s) < 8 || angleDistance(theta, -s) < 8) return true;
+  }
+  return false;
+}
+
 /**
- * Continuous random angle sampler with rejection:
- *  - reject |θ mod 360| < difficulty floor
- *  - reject within ±8° of any rotational-symmetry angle of the outer
- *  - flag near-180° rotations so the caller ensures chiral internals
- *
- * For easy, we sample either positive or negative range (the spec gives the union).
- * For others we sample [floor, 360-floor) and randomly negate sign on harder difficulties.
+ * The correct option's angle: |θ| inside the level band, normalised to
+ * (−180, 180], and not within 8° of a rotational symmetry of the outline.
  */
-export function sampleAngle(
+export function sampleAngle(difficulty: Difficulty, outerSymmetries: number[], rng: Rng): AngleSample {
+  const band = LEVEL_SPEC[difficulty].theta;
+  let theta = signedInBand(band, rng);
+  for (let i = 0; i < 100 && nearSymmetry(theta, outerSymmetries); i++) theta = signedInBand(band, rng);
+  return { theta, needsChiralInternals: false };
+}
+
+/**
+ * Angles for all four options: [correct, d1, d2, d3]. The correct one is in
+ * the level band; wrong options are in the (wider) distractor band; every two
+ * options are at least `minSeparation`° apart, so no two options share an
+ * orientation and the answer can't be found by spotting the odd angle out or
+ * the majority layout. Returns null if the constraints could not be met.
+ */
+export function sampleOptionAngles(
   difficulty: Difficulty,
   outerSymmetries: number[],
   rng: Rng,
-): AngleSample {
-  const spec = SPEC[difficulty];
-  for (let i = 0; i < 100; i++) {
-    let theta: number;
-    if (difficulty === 'easy') {
-      // ±[30, 180]
-      const magnitude = rng.range(spec.min, spec.max);
-      theta = rng.bool() ? magnitude : -magnitude;
-    } else {
-      const raw = rng.range(spec.min, spec.max);
-      theta = rng.bool() ? raw : -raw;
+  count = 4,
+): number[] | null {
+  const spec = LEVEL_SPEC[difficulty];
+  for (let attempt = 0; attempt < 50; attempt++) {
+    const out = [sampleAngle(difficulty, outerSymmetries, rng).theta];
+    for (let tries = 0; tries < 200 && out.length < count; tries++) {
+      const t = signedInBand(spec.distractorTheta, rng);
+      if (out.every((o) => angleDistance(o, t) >= spec.minSeparation)) out.push(t);
     }
-    const norm = ((theta % 360) + 360) % 360;
-    const distFromZero = Math.min(norm, 360 - norm);
-    if (distFromZero < spec.floor) continue;
-
-    // Reject near outer rotational symmetries.
-    let rejected = false;
-    for (const s of outerSymmetries) {
-      // s is positive 60..180. The figure looks identical if rotated by ±s.
-      const candidates = [s, -s, 360 - s, -(360 - s)];
-      for (const c of candidates) {
-        const d = Math.abs(normalizeAngle(theta - c));
-        if (d < 8) { rejected = true; break; }
-      }
-      if (rejected) break;
-    }
-    if (rejected) continue;
-
-    const isNear180 = Math.abs(Math.abs(normalizeAngle(theta)) - 180) < 5;
-    return { theta, needsChiralInternals: isNear180 };
+    if (out.length === count) return out;
   }
-  // Fallback: pick a comfortable angle that won't fight constraints.
-  const fallback = difficulty === 'easy' ? (rng.bool() ? 90 : -90) : (rng.bool() ? 73 : -73);
-  return { theta: fallback, needsChiralInternals: false };
+  return null;
 }
 
 export function formatAngle(theta: number): string {
@@ -74,4 +67,10 @@ export function formatAngle(theta: number): string {
   return `${mag}° ${dir}`;
 }
 
-export const ANGLE_SPEC = SPEC;
+/** Correct-option angle band per level (|θ| in degrees). */
+export const ANGLE_SPEC: Record<Difficulty, { min: number; max: number; floor: number }> = {
+  easy: { min: LEVEL_SPEC.easy.theta[0], max: LEVEL_SPEC.easy.theta[1], floor: LEVEL_SPEC.easy.theta[0] },
+  medium: { min: LEVEL_SPEC.medium.theta[0], max: LEVEL_SPEC.medium.theta[1], floor: LEVEL_SPEC.medium.theta[0] },
+  hard: { min: LEVEL_SPEC.hard.theta[0], max: LEVEL_SPEC.hard.theta[1], floor: LEVEL_SPEC.hard.theta[0] },
+  expert: { min: LEVEL_SPEC.expert.theta[0], max: LEVEL_SPEC.expert.theta[1], floor: LEVEL_SPEC.expert.theta[0] },
+};

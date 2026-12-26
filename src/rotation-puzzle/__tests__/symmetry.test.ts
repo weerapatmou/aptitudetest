@@ -1,17 +1,15 @@
 import { describe, it, expect } from 'vitest';
 import {
+  centreCloud,
   hausdorff,
   mirrorSymmetryDistances,
-  minMirrorDistance,
+  partsDistanceAtLeast,
   rotationalSymmetryAngles,
-  figureMirrorDistance,
+  rotationInvariantDistance,
+  rotationInvariantMirrorDistance,
+  rotationInvariantPartsDistance,
 } from '../generate/symmetry';
-import { generatePuzzle } from '../generate';
-import { makeRng } from '../generate/rng';
-import type { Difficulty } from '../types';
-import { rotatePolygon } from '../generate/geometry';
-
-const DIFFS: Difficulty[] = ['easy', 'medium', 'hard', 'expert'];
+import { resamplePolygon, rotatePolygon } from '../generate/geometry';
 
 describe('hausdorff', () => {
   it('is symmetric', () => {
@@ -94,25 +92,35 @@ describe('rotationalSymmetryAngles', () => {
   });
 });
 
-describe('acceptance #4 — asymmetry guarantee', () => {
-  // Trim the run count from 1000 so the suite stays under a minute. 250 per
-  // difficulty is still a strong statistical sample.
-  const N = 250;
-  for (const diff of DIFFS) {
-    it(`${diff}: all outer shapes have min mirror distance > 8px (${N} puzzles)`, () => {
-      let minSeen = Infinity;
-      let failing = 0;
-      for (let i = 0; i < N; i++) {
-        const p = generatePuzzle(diff, { rng: makeRng(0xa11ce + i) });
-        const m = minMirrorDistance(p.original.outer);
-        if (m <= 8) failing++;
-        if (m < minSeen) minSeen = m;
-        // Also the full figure should have mirror distance > 10
-        const f = figureMirrorDistance(p.original);
-        expect(f).toBeGreaterThan(10);
-      }
-      expect(failing).toBe(0);
-      expect(minSeen).toBeGreaterThan(8);
-    });
-  }
+describe('rotation-invariant chirality', () => {
+  const L = [
+    { x: 0, y: 0 }, { x: 20, y: 0 }, { x: 20, y: 60 }, { x: 50, y: 60 }, { x: 50, y: 80 }, { x: 0, y: 80 },
+  ];
+  const isoTrapezoid = [{ x: -30, y: -20 }, { x: 30, y: -20 }, { x: 15, y: 20 }, { x: -15, y: 20 }];
+  const dense = (poly: { x: number; y: number }[]) =>
+    centreCloud(resamplePolygon(poly, 160));
+
+  it('is ~0 for a mirror-symmetric shape at ANY orientation (the old 4-axis check missed tilted axes)', () => {
+    for (const ang of [0, 17, 33, 61, 108]) {
+      const tilted = rotatePolygon(dense(isoTrapezoid), ang);
+      expect(rotationInvariantMirrorDistance(tilted)).toBeLessThan(2);
+    }
+  });
+
+  it('is large for a handed shape (an L vs its mirror)', () => {
+    expect(rotationInvariantMirrorDistance(dense(L))).toBeGreaterThan(8);
+  });
+
+  it('the decision gate agrees with the measured value', () => {
+    const c = dense(L);
+    const m = c.map((p) => ({ x: -p.x, y: p.y }));
+    const d = rotationInvariantPartsDistance([c], [m]).distance;
+    expect(partsDistanceAtLeast([c], [m], d - 3)).toBe(true);
+    expect(partsDistanceAtLeast([c], [m], d + 1)).toBe(false);
+  });
+
+  it('a rotated copy is at distance ~0', () => {
+    const c = dense(L);
+    expect(rotationInvariantDistance(c, rotatePolygon(c, 77)).distance).toBeLessThan(1.5);
+  });
 });

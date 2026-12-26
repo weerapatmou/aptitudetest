@@ -1,8 +1,9 @@
 import type { OuterShape, Pt } from '../types';
 import type { Rng } from './rng';
 import { minMirrorDistance } from './symmetry';
+import { isSimplePolygon } from './geometry';
 
-const OUTER_KINDS = [
+export const OUTER_KINDS = [
   'irregularPolygon',
   'notchedRectangle',
   'arrowhead',
@@ -96,7 +97,8 @@ export type OuterKind = (typeof OUTER_KINDS)[number];
 const R = 70; // base outer radius
 
 /**
- * Generator dispatch. Each generator MUST produce a shape whose minMirrorDistance > 8px.
+ * Generator dispatch. Each generator MUST produce a shape whose minMirrorDistance > 8px,
+ * and the shape must be a simple (non-self-intersecting) polygon.
  * We retry per-kind a few times; if a particular kind keeps failing we fall back to another.
  */
 export function pickOuterShape(rng: Rng): OuterShape {
@@ -104,6 +106,8 @@ export function pickOuterShape(rng: Rng): OuterShape {
   for (const kind of order) {
     for (let attempt = 0; attempt < 8; attempt++) {
       const shape = generateOuter(kind, rng);
+      // Self-intersecting outlines (a few generators can emit them) are never used.
+      if (shape.kind !== 'asymmetricEllipse' && !isSimplePolygon(shape.vertices)) continue;
       if (minMirrorDistance(shape) > 8.5) return shape;
     }
   }
@@ -357,9 +361,9 @@ function generateChevron(rng: Rng): OuterShape {
   const pts: Pt[] = [
     { x: reach, y: tipY },                                  // tip
     { x: -reach * 0.4, y: halfHeight },                     // upper-back outer
-    { x: -reach * 0.4 + upperThickness, y: halfHeight },    // upper-back inner offset (asym)
+    { x: -reach * 0.4 - upperThickness, y: halfHeight },    // upper-back inner (arm end cap)
     { x: reach - innerInset, y: tipY },                     // notch
-    { x: -reach * 0.4 + lowerThickness, y: -halfHeight },   // lower-back inner offset
+    { x: -reach * 0.4 - lowerThickness, y: -halfHeight },   // lower-back inner (arm end cap)
     { x: -reach * 0.4, y: -halfHeight },                    // lower-back outer
   ];
   // Random rotation
@@ -717,24 +721,29 @@ function generateTShape(rng: Rng): OuterShape {
 }
 
 function generateZShape(rng: Rng): OuterShape {
-  const topW    = 65 + rng.range(-5, 5);
-  const botW    = 50 + rng.range(-5, 5);
-  const h       = 50 + rng.range(-4, 4);
-  const thickT  = 18 + rng.range(-2, 4);
-  const thickB  = 22 + rng.range(-2, 4);
+  // A real "Z": top bar, a diagonal stroke from top-right to bottom-left, and
+  // a bottom bar. Unlike the old symmetric trapezoid this is handed — its
+  // mirror image is an "S"-like shape — with unequal bars for extra asymmetry.
+  const w     = 58 + rng.range(-4, 4);   // half-width of the top bar
+  const wb    = 50 + rng.range(-4, 4);   // half-width of the bottom bar
+  const h     = 52 + rng.range(-4, 4);   // half-height
+  const t     = 26 + rng.range(-2, 3);   // bar thickness
+  const s     = 44 + rng.range(-3, 3);   // horizontal width of the diagonal stroke
   const pts: Pt[] = [
-    { x: -topW,  y: -h },
-    { x:  topW,  y: -h },
-    { x:  topW,  y: -h + thickT },
-    { x:  botW,  y:  h - thickB },
-    { x:  botW,  y:  h },
-    { x: -botW,  y:  h },
-    { x: -botW,  y:  h - thickB },
-    { x: -topW,  y: -h + thickT },
+    { x: -w,          y: -h },
+    { x:  w,          y: -h },
+    { x:  w,          y: -h + t },
+    { x: -wb + s,     y:  h - t },
+    { x:  wb,         y:  h - t },
+    { x:  wb,         y:  h },
+    { x: -wb,         y:  h },
+    { x: -wb,         y:  h - t },
+    { x:  w - s,      y: -h + t },
+    { x: -w,          y: -h + t },
   ];
   const ang = rng.range(0, Math.PI * 2);
-  const c = Math.cos(ang), s = Math.sin(ang);
-  const vertices = pts.map((p) => ({ x: p.x * c - p.y * s, y: p.x * s + p.y * c }));
+  const c = Math.cos(ang), sn = Math.sin(ang);
+  const vertices = pts.map((p) => ({ x: p.x * c - p.y * sn, y: p.x * sn + p.y * c }));
   return { kind: 'zShape', vertices };
 }
 
@@ -1641,21 +1650,21 @@ function generateMushroomShape(rng: Rng): OuterShape {
 }
 
 function generateWaveRibbon(rng: Rng): OuterShape {
-  // Horizontal ribbon with offset sinusoidal top and bottom edges.
-  const nPeaks = rng.pick([4, 6]);   // 10 or 14 total
-  const ribbonW = 70 + rng.range(-5, 5);
-  const ribbonH = 22 + rng.range(-3, 3);
-  const phase   = rng.range(0.3, 0.7); // phase offset between top and bottom
-  const amp     = 14 + rng.range(-3, 4);
-  const asym    = rng.range(3, 8);
+  // Horizontal ribbon with gently phase-shifted sinusoidal top and bottom
+  // edges. Amplitude ≤ 0.3·thickness and a small phase shift keep the two
+  // edges from ever crossing (the old version self-intersected).
+  const nPeaks  = rng.pick([6, 8]);
+  const ribbonW = 72 + rng.range(-5, 5);
+  const ribbonH = 40 + rng.range(-3, 4);
+  const phase   = rng.range(0.08, 0.2);
+  const amp     = ribbonH * rng.range(0.22, 0.3);
+  const asym    = rng.range(2, 5);
   const pts: Pt[] = [];
-  // Top edge: left to right
   for (let i = 0; i <= nPeaks; i++) {
     const t = i / nPeaks;
     const x = -ribbonW + t * 2 * ribbonW;
     pts.push({ x, y: -ribbonH / 2 + amp * Math.sin(t * Math.PI * 2) + asym });
   }
-  // Bottom edge: right to left (offset phase)
   for (let i = nPeaks; i >= 0; i--) {
     const t = i / nPeaks;
     const x = -ribbonW + t * 2 * ribbonW;

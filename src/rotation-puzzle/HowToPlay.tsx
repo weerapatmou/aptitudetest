@@ -49,13 +49,20 @@ export function HowToPlay({ open, onClose }: Props) {
             <div className="space-y-3 text-sm text-text-dim leading-relaxed">
               <p>
                 <span className="text-text font-medium">Find the option</span> that is the
-                original figure rotated by <span className="text-accent">any</span> angle. The
-                specific rotation doesn't matter — only the structural identity.
+                original figure <span className="text-accent">turned</span> — nothing else changed.
+                Every option is drawn at its own angle, so turn each one in your head and compare.
               </p>
               <p>
-                <span className="text-accent">Reject any option</span> with: a mirror flip,
-                swapped elements, missing or extra elements, altered shapes (e.g. circle becomes
-                an oval), distorted proportions, or shifted positions.
+                <span className="text-accent">Reject</span> an option that is a{' '}
+                <span className="text-text">mirror image</span> (it would need flipping over), or
+                where two elements have <span className="text-text">swapped places</span>, one
+                element has <span className="text-text">moved</span>, one element is{' '}
+                <span className="text-text">turned on its own</span>, or one element has become a{' '}
+                <span className="text-text">different shape</span>.
+              </p>
+              <p>
+                Higher levels use bigger angles, more elements and more mirror traps. After you
+                answer, the changed element is ringed and mirrors flip across a dashed axis.
               </p>
               <div className="rounded-lg border border-border bg-bg p-3 font-mono text-xs space-y-1">
                 <div><kbd className="px-1.5 py-0.5 rounded bg-bg-card-hover">←/→/↑/↓</kbd> move focus</div>

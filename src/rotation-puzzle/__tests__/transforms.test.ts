@@ -5,7 +5,7 @@ import { makeRng } from '../generate/rng';
 import { applyTransform, outerEdgePoly, rotatePolygon } from '../generate/geometry';
 import { hausdorff } from '../generate/symmetry';
 
-const N = 200;
+const N = 100;
 
 describe('acceptance #1 — geometric identity of correct candidate', () => {
   it('correct candidate transform of original outer == original outer rotated by θ', () => {

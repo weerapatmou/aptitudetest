@@ -1,196 +1,113 @@
 import { describe, it, expect } from 'vitest';
-import {
-  buildDistractor,
-  pickDistractorKinds,
-} from '../generate/distractors';
-import { CHIRAL_KINDS, type Figure } from '../types';
+import { buildDistractor, kindAlternatives, pickSwapPair, unitShapeDistance } from '../generate/distractors';
+import type { Figure } from '../types';
+import { ALL_INTERNAL_KINDS } from '../types';
 import { makeRng } from '../generate/rng';
-import { placeInternals } from '../generate/internals';
-import { pickOuterShape } from '../generate/outerShapes';
+import { placeInternals, placeOptsFor } from '../generate/internals';
+import { pickRotationOuter } from '../generate/outerPool';
+import { KIND_FAMILY, elementOutline } from '../generate/primitives';
+import { layoutValid } from '../generate/figureGeometry';
+import { hausdorff } from '../generate/symmetry';
 
+/** A valid expert-style figure (4 elements, ≥ 2 handed) from a seed. */
 function sampleFigure(seed: number): Figure {
   const rng = makeRng(seed);
-  const outer = pickOuterShape(rng);
-  const internals = placeInternals(
-    outer,
-    4,
-    { difficulty: 'expert', needsChiralInternals: true },
-    rng,
-  );
-  return { outer, internals };
+  for (;;) {
+    const outer = pickRotationOuter(4, rng);
+    if (!outer) continue;
+    const internals = placeInternals(outer, placeOptsFor('expert'), rng);
+    if (internals) return { outer, internals };
+  }
 }
 
 describe('distractor builders', () => {
-  it('mirror sets flipX = true and uses rotate ≈ θ ± 15', () => {
-    const rng = makeRng(1);
+  it('mirror sets flipX and uses exactly the given (normalised) angle', () => {
     const fig = sampleFigure(1);
-    const c = buildDistractor('mirror', { figure: fig, theta: 73, rng })!;
+    const c = buildDistractor('mirror', { figure: fig, theta: 200, rng: makeRng(1) })!;
     expect(c.transform.flipX).toBe(true);
-    expect([58, 73, 88]).toContain(c.transform.rotate);
+    expect(c.transform.rotate).toBeCloseTo(-160);
+    expect(c.figure.internals).toEqual(fig.internals);
   });
 
-  it('swap exchanges two centers', () => {
-    const rng = makeRng(2);
+  it('swap exchanges the centres of two different-looking elements and records them', () => {
     const fig = sampleFigure(2);
-    const before = fig.internals.map((e) => ({ ...e.center }));
-    const c = buildDistractor('swap', { figure: fig, theta: 45, rng })!;
+    const c = buildDistractor('swap', { figure: fig, theta: 45, rng: makeRng(2) })!;
     expect(c).not.toBeNull();
-    // Find two indices whose centers swapped.
-    const after = c.figure.internals.map((e) => e.center);
-    const moved = before.filter((b, i) => b.x !== after[i]!.x || b.y !== after[i]!.y).length;
-    expect(moved).toBe(2);
+    const [i, j] = c.changed!;
+    expect(fig.internals[i!]!.kind).not.toBe(fig.internals[j!]!.kind);
+    expect(c.figure.internals[i!]!.center).toEqual(fig.internals[j!]!.center);
+    expect(c.figure.internals[j!]!.center).toEqual(fig.internals[i!]!.center);
+    expect(layoutValid(c.figure)).toBe(true);
   });
 
-  it('attribute flips exactly one filled boolean', () => {
-    const rng = makeRng(3);
+  it('mirror-swap is the mirror of the same swap (balanced 2×2 design)', () => {
     const fig = sampleFigure(3);
-    const c = buildDistractor('attribute', { figure: fig, theta: 30, rng })!;
-    let diffs = 0;
-    for (let i = 0; i < fig.internals.length; i++) {
-      if (fig.internals[i]!.filled !== c.figure.internals[i]!.filled) diffs++;
-    }
-    expect(diffs).toBe(1);
+    const pair = pickSwapPair(fig, makeRng(3))!;
+    const s = buildDistractor('swap', { figure: fig, theta: 40, rng: makeRng(3), swapPair: pair })!;
+    const ms = buildDistractor('mirror-swap', { figure: fig, theta: 120, rng: makeRng(3), swapPair: pair })!;
+    expect(ms.transform.flipX).toBe(true);
+    expect(ms.figure.internals).toEqual(s.figure.internals);
+    expect(ms.changed).toEqual(s.changed);
   });
 
-  it('shift moves exactly one element', () => {
-    const rng = makeRng(4);
-    const fig = sampleFigure(4);
-    const c = buildDistractor('shift', { figure: fig, theta: 100, rng })!;
-    let moved = 0;
-    for (let i = 0; i < fig.internals.length; i++) {
-      const b = fig.internals[i]!.center;
-      const a = c.figure.internals[i]!.center;
-      if (Math.hypot(a.x - b.x, a.y - b.y) > 1) moved++;
-    }
-    expect(moved).toBe(1);
-  });
-
-  it('missing removes exactly one element', () => {
-    const rng = makeRng(5);
-    const fig = sampleFigure(5);
-    const before = fig.internals.length;
-    const c = buildDistractor('missing', { figure: fig, theta: 0, rng })!;
-    expect(c).not.toBeNull();
-    expect(c.figure.internals.length).toBe(before - 1);
-  });
-
-  it('extra adds exactly one element when placement room exists', () => {
-    // Expert figures (4 elements) pack the shape too tightly for a 5th.
-    // Use easy figures (2 elements) which reliably have room for one more.
-    for (let seed = 50; seed < 90; seed++) {
-      const rng = makeRng(seed);
-      const figRng = makeRng(seed);
-      const outer = pickOuterShape(figRng);
-      const internals = placeInternals(outer, 2, { difficulty: 'easy', needsChiralInternals: false }, figRng);
-      const fig = { outer, internals };
-      const before = fig.internals.length;
-      const c = buildDistractor('extra', { figure: fig, theta: 0, rng });
-      if (c) {
-        expect(c.figure.internals.length).toBe(before + 1);
-        return;
-      }
-    }
-    throw new Error('extra distractor never produced a candidate across 40 seeds');
-  });
-
-  it('resized changes exactly one element\'s size by a non-1 factor', () => {
-    const rng = makeRng(51);
-    const fig = sampleFigure(51);
-    const c = buildDistractor('resized', { figure: fig, theta: 0, rng })!;
-    let changed = 0;
-    for (let i = 0; i < fig.internals.length; i++) {
-      const a = fig.internals[i]!.size;
-      const b = c.figure.internals[i]!.size;
-      if (Math.abs(a - b) > 0.001) changed++;
-    }
-    expect(changed).toBe(1);
-  });
-
-  it('inner-rotated changes exactly one element rotation', () => {
-    const rng = makeRng(6);
-    const fig = sampleFigure(6);
-    const c = buildDistractor('inner-rotated', { figure: fig, theta: 0, rng })!;
-    let changed = 0;
-    for (let i = 0; i < fig.internals.length; i++) {
-      if (fig.internals[i]!.rotation !== c.figure.internals[i]!.rotation) changed++;
-    }
-    expect(changed).toBe(1);
-  });
-
-  it('kind-changed swaps exactly one element kind', () => {
-    const rng = makeRng(7);
-    const fig = sampleFigure(7);
-    const c = buildDistractor('kind-changed', { figure: fig, theta: 0, rng })!;
-    let changed = 0;
-    for (let i = 0; i < fig.internals.length; i++) {
-      if (fig.internals[i]!.kind !== c.figure.internals[i]!.kind) changed++;
-    }
-    expect(changed).toBe(1);
-  });
-
-  it('fillstyle-changed alters one filled element\'s fill style', () => {
-    // fillstyle-changed only mutates elements where filled=true (visibility
-    // constraint). Iterate seeds until we find a figure with at least one
-    // filled element so the builder produces a candidate.
-    for (let seed = 8; seed < 60; seed++) {
-      const rng = makeRng(seed);
+  it('shift moves exactly one element, keeps the layout valid, and records it', () => {
+    for (let seed = 4; seed < 14; seed++) {
       const fig = sampleFigure(seed);
-      if (!fig.internals.some((e) => e.filled)) continue;
-      const c = buildDistractor('fillstyle-changed', { figure: fig, theta: 0, rng });
+      const c = buildDistractor('shift', { figure: fig, theta: 100, rng: makeRng(seed) });
       if (!c) continue;
-      let changed = 0;
-      let changedIdx = -1;
-      for (let i = 0; i < fig.internals.length; i++) {
-        if (fig.internals[i]!.fillStyle !== c.figure.internals[i]!.fillStyle) {
-          changed++;
-          changedIdx = i;
-        }
-      }
-      expect(changed).toBe(1);
-      // The mutated element must have been filled (otherwise the change is
-      // invisible to the renderer).
-      expect(fig.internals[changedIdx]!.filled).toBe(true);
-      return;
+      const moved = fig.internals.filter(
+        (e, i) => Math.hypot(e.center.x - c.figure.internals[i]!.center.x, e.center.y - c.figure.internals[i]!.center.y) > 1,
+      ).length;
+      expect(moved).toBe(1);
+      expect(layoutValid(c.figure)).toBe(true);
+      expect(c.changed).toHaveLength(1);
     }
-    throw new Error('No seed produced a viable fillstyle-changed candidate in 52 tries');
+  });
+
+  it('inner-rotated turns one element enough to see (≥ 12 units of outline change)', () => {
+    for (let seed = 20; seed < 30; seed++) {
+      const fig = sampleFigure(seed);
+      const c = buildDistractor('inner-rotated', { figure: fig, theta: 0, rng: makeRng(seed), innerTurn: [90, 150] });
+      if (!c) continue;
+      const [i] = c.changed!;
+      const before = elementOutline(fig.internals[i!]!, 32);
+      const after = elementOutline(c.figure.internals[i!]!, 32);
+      expect(hausdorff(before, after)).toBeGreaterThanOrEqual(11.5);
+      const changed = fig.internals.filter((e, k) => e.rotation !== c.figure.internals[k]!.rotation).length;
+      expect(changed).toBe(1);
+    }
+  });
+
+  it('kind-changed swaps one element for a different family, clearly different in outline', () => {
+    for (let seed = 40; seed < 50; seed++) {
+      const fig = sampleFigure(seed);
+      const c = buildDistractor('kind-changed', { figure: fig, theta: 0, rng: makeRng(seed) });
+      if (!c) continue;
+      const [i] = c.changed!;
+      const a = fig.internals[i!]!;
+      const b = c.figure.internals[i!]!;
+      expect(KIND_FAMILY[a.kind]).not.toBe(KIND_FAMILY[b.kind]);
+      expect(unitShapeDistance(a.kind, b.kind) * a.size).toBeGreaterThanOrEqual(11.5);
+      expect(layoutValid(c.figure)).toBe(true);
+    }
   });
 });
 
-describe('pickDistractorKinds selector', () => {
-  it('returns exactly 3 distinct kinds, never including wrong-angle', () => {
-    const rng = makeRng(42);
-    for (let i = 0; i < 30; i++) {
-      const fig = sampleFigure(i + 100);
-      const kinds = pickDistractorKinds(fig, rng);
-      expect(kinds.length).toBe(3);
-      const set = new Set(kinds);
-      expect(set.size).toBeGreaterThanOrEqual(2);
-      expect(kinds as string[]).not.toContain('wrong-angle');
+describe('kind alternatives', () => {
+  it('never offer a same-family kind (no circle ↔ hexagon, square ↔ diamond)', () => {
+    for (const k of ALL_INTERNAL_KINDS) {
+      for (const alt of kindAlternatives(k, [])) expect(KIND_FAMILY[alt]).not.toBe(KIND_FAMILY[k]);
     }
   });
 
-  it('includes mirror in a majority of selections', () => {
-    const rng = makeRng(99);
-    let withMirror = 0;
-    const trials = 200;
-    for (let i = 0; i < trials; i++) {
-      const fig = sampleFigure(i + 500);
-      const kinds = pickDistractorKinds(fig, rng);
-      if (kinds.includes('mirror')) withMirror++;
+  it('every offered alternative changes the outline by ≥ 12 units at element size 26', () => {
+    let kindsWithAlternatives = 0;
+    for (const k of ALL_INTERNAL_KINDS) {
+      const alts = kindAlternatives(k, [], 26);
+      if (alts.length) kindsWithAlternatives++;
+      for (const alt of alts) expect(unitShapeDistance(k, alt) * 26).toBeGreaterThanOrEqual(12);
     }
-    expect(withMirror / trials).toBeGreaterThan(0.6);
-  });
-
-  it('inner-rotated is only chosen when a chiral element exists', () => {
-    // Build a figure with no chiral internals
-    const rng = makeRng(7);
-    const fig = sampleFigure(7);
-    fig.internals.forEach((e) => {
-      if (CHIRAL_KINDS.includes(e.kind)) e.kind = 'circle';
-    });
-    for (let i = 0; i < 50; i++) {
-      const kinds = pickDistractorKinds(fig, rng);
-      expect(kinds).not.toContain('inner-rotated');
-    }
+    // Most kinds can be swapped; for the rest the builder picks another element.
+    expect(kindsWithAlternatives).toBeGreaterThanOrEqual(10);
   });
 });

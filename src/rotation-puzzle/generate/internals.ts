@@ -1,135 +1,140 @@
 import {
   ALL_INTERNAL_KINDS,
-  CHIRAL_KINDS,
   type Difficulty,
   type FillStyle,
   type InternalElement,
   type InternalElementKind,
   type OuterShape,
+  type Pt,
 } from '../types';
-import {
-  dist,
-  distanceToPolygonEdge,
-  outerEdgePoly,
-  pointInPolygon,
-  polygonBounds,
-} from './geometry';
+import { pointInPolygon, distanceToPolygonEdge, polygonBounds } from './geometry';
 import type { Rng } from './rng';
+import { HANDED_KINDS, KIND_FAMILY, footprintRadius, type KindFamily } from './primitives';
+import { LEVEL_SPEC, EDGE_GAP } from './difficulty';
+import { elementsApart, outerPoly } from './figureGeometry';
 
-// Generator pool intentionally excludes 'none' — when filled=true, fillStyle
-// 'none' renders identically to filled=false (see fillFor() in
-// ShapePrimitive.tsx), so the `attribute` distractor's filled-flip would be
-// invisible for such elements. Keeping the type member for renderer
-// compatibility, but never producing it from the generator.
-const FILL_STYLES: FillStyle[] = ['solid', 'hatched', 'dotted'];
-
-export function elementCountFor(d: Difficulty, rng: Rng): number {
-  switch (d) {
-    case 'easy': return 2;
-    case 'medium': return 3;
-    case 'hard': return rng.bool() ? 3 : 4;
-    case 'expert': return 4;
-  }
+/** Element count for a level (kept for callers; the level spec is the source). */
+export function elementCountFor(d: Difficulty, _rng?: Rng): number {
+  return LEVEL_SPEC[d].elements;
 }
 
-type PlaceOpts = {
-  difficulty: Difficulty;
-  needsChiralInternals: boolean;
+export type PlaceOpts = {
+  count: number;
+  /** Element size range in viewBox units. */
+  sizeRange: [number, number];
+  /** Minimum number of handed (chiral) elements. */
+  minHanded: number;
 };
 
-export function placeInternals(
-  outer: OuterShape,
-  count: number,
-  opts: PlaceOpts,
-  rng: Rng,
-): InternalElement[] {
-  const polyBoundary = outerEdgePoly(outer, 160);
-  const bb = polygonBounds(polyBoundary);
-
-  // Choose kinds with chirality preference for hard/expert.
-  const kinds = chooseKinds(count, opts, rng);
-
-  // Choose fillStyles ensuring variety (not all same).
-  const fills = chooseFills(count, rng);
-
-  const placed: InternalElement[] = [];
-  for (let i = 0; i < count; i++) {
-    const kind = kinds[i]!;
-    let placedOk = false;
-    for (let attempt = 0; attempt < 200; attempt++) {
-      const size = rng.range(15, 24);
-      const margin = size * 0.6;
-      // Sample uniformly in bounding box, reject outside polygon or too close to edge.
-      const x = rng.range(bb.minX + margin, bb.maxX - margin);
-      const y = rng.range(bb.minY + margin, bb.maxY - margin);
-      const center = { x, y };
-      if (!pointInPolygon(center, polyBoundary)) continue;
-      if (distanceToPolygonEdge(center, polyBoundary) < margin) continue;
-
-      // Pairwise distance check.
-      let conflict = false;
-      for (const other of placed) {
-        const minD = 1.2 * (size + other.size);
-        if (dist(center, other.center) < minD) { conflict = true; break; }
-      }
-      if (conflict) continue;
-
-      placed.push({
-        kind,
-        center,
-        size,
-        filled: rng.bool(0.55),
-        fillStyle: fills[i]!,
-        rotation: rng.range(0, 360),
-      });
-      placedOk = true;
-      break;
-    }
-    if (!placedOk) {
-      // Place at outer centroid with reduced size as last resort (rare).
-      const cx = (bb.minX + bb.maxX) / 2;
-      const cy = (bb.minY + bb.maxY) / 2;
-      placed.push({
-        kind,
-        center: { x: cx + (i - count / 2) * 25, y: cy + (i % 2 ? 20 : -20) },
-        size: 12,
-        filled: false,
-        fillStyle: fills[i]!,
-        rotation: rng.range(0, 360),
-      });
-    }
-  }
-  return placed;
+export function placeOptsFor(d: Difficulty): PlaceOpts {
+  const s = LEVEL_SPEC[d];
+  return { count: s.elements, sizeRange: s.elementSize, minHanded: s.minHanded };
 }
 
-function chooseKinds(
-  count: number,
-  opts: PlaceOpts,
-  rng: Rng,
-): InternalElementKind[] {
-  const wantChiral = opts.needsChiralInternals ? 2 : (opts.difficulty === 'hard' || opts.difficulty === 'expert' ? 1 : (opts.difficulty === 'medium' ? (rng.bool() ? 1 : 0) : 0));
+/** Candidate centres on a 4-unit grid, with their clearance to the outline. */
+type Spot = { p: Pt; clearance: number };
 
-  const chosen: InternalElementKind[] = [];
-  const chiralPool = rng.shuffle([...CHIRAL_KINDS]);
-  for (let i = 0; i < Math.min(wantChiral, count); i++) {
-    chosen.push(chiralPool[i % chiralPool.length]!);
+const spotCache = new WeakMap<OuterShape, Spot[]>();
+
+function spotsFor(outer: OuterShape): Spot[] {
+  let spots = spotCache.get(outer);
+  if (spots) return spots;
+  const poly = outerPoly(outer);
+  const bb = polygonBounds(poly);
+  spots = [];
+  const step = 4;
+  for (let y = bb.minY + step / 2; y < bb.maxY; y += step) {
+    for (let x = bb.minX + step / 2; x < bb.maxX; x += step) {
+      const p = { x, y };
+      if (!pointInPolygon(p, poly)) continue;
+      const clearance = distanceToPolygonEdge(p, poly);
+      if (clearance >= 10 + EDGE_GAP) spots.push({ p, clearance });
+    }
   }
-  // Fill remaining with random distinct kinds biased to variety.
-  const restPool = rng.shuffle(ALL_INTERNAL_KINDS.filter((k) => !chosen.includes(k)));
-  let idx = 0;
-  while (chosen.length < count) {
-    if (idx < restPool.length) chosen.push(restPool[idx++]!);
-    else chosen.push(rng.pick(ALL_INTERNAL_KINDS));
+  spotCache.set(outer, spots);
+  return spots;
+}
+
+/** Largest clearance any centre can have inside the outline (≈ inscribed radius). */
+export function inscribedRadius(outer: OuterShape): number {
+  let best = 0;
+  for (const s of spotsFor(outer)) best = Math.max(best, s.clearance);
+  return best;
+}
+
+const FILLS: Array<{ filled: boolean; fillStyle: FillStyle }> = [
+  { filled: false, fillStyle: 'solid' },
+  { filled: true, fillStyle: 'solid' },
+  { filled: true, fillStyle: 'hatched' },
+  { filled: true, fillStyle: 'dotted' },
+];
+
+/**
+ * Place `count` elements fully inside the outline, each with clearance to the
+ * edge and to every other element. Returns `null` when the outline cannot
+ * host them — the caller then rejects the outline and tries another (there is
+ * deliberately no "pile them in the middle" fallback).
+ */
+export function placeInternals(outer: OuterShape, opts: PlaceOpts, rng: Rng): InternalElement[] | null {
+  const spots = spotsFor(outer);
+  if (spots.length === 0) return null;
+  const kinds = chooseKinds(opts.count, opts.minHanded, rng);
+  const fills = rng.shuffle([...FILLS]);
+
+  for (let restart = 0; restart < 6; restart++) {
+    const placed: InternalElement[] = [];
+    let ok = true;
+    for (let i = 0; i < kinds.length; i++) {
+      const kind = kinds[i]!;
+      const size = rng.range(opts.sizeRange[0], opts.sizeRange[1]);
+      const need = footprintRadius(kind, size) + EDGE_GAP;
+      const usable = spots.filter((s) => s.clearance >= need + 1.5);
+      let done = false;
+      for (let attempt = 0; attempt < 60 && usable.length; attempt++) {
+        const s = rng.pick(usable);
+        const center = { x: s.p.x + rng.range(-1.5, 1.5), y: s.p.y + rng.range(-1.5, 1.5) };
+        const fill = fills[i % fills.length]!;
+        const el: InternalElement = {
+          kind,
+          center,
+          size,
+          filled: fill.filled,
+          fillStyle: fill.fillStyle,
+          rotation: rng.range(0, 360),
+        };
+        if (placed.some((o) => !elementsApart(el, o))) continue;
+        placed.push(el);
+        done = true;
+        break;
+      }
+      if (!done) { ok = false; break; }
+    }
+    if (ok) return placed;
+  }
+  return null;
+}
+
+/**
+ * Distinct kinds, at least `minHanded` of them handed, and no two from the
+ * same non-handed family — so every pair of elements is clearly different
+ * (a swap is always visible; circle vs hexagon never sit side by side).
+ */
+function chooseKinds(count: number, minHanded: number, rng: Rng): InternalElementKind[] {
+  const chosen: InternalElementKind[] = [];
+  // The first handed element is one whose own turn is unmistakable (used by
+  // the "turned on its own" distractor); arrows/parallelograms turn subtly.
+  const strong = rng.shuffle(['rightTriangle', 'lShape'] as InternalElementKind[]);
+  const handed = [strong[0]!, ...rng.shuffle(HANDED_KINDS.filter((k) => k !== strong[0]))];
+  for (let i = 0; i < Math.min(minHanded, count); i++) chosen.push(handed[i]!);
+  const usedFamilies = new Set<KindFamily>();
+  const pool = rng.shuffle(ALL_INTERNAL_KINDS.filter((k) => !chosen.includes(k)));
+  for (const k of pool) {
+    if (chosen.length >= count) break;
+    const fam = KIND_FAMILY[k];
+    if (fam !== 'handed' && usedFamilies.has(fam)) continue;
+    if (fam === 'handed' && chosen.filter((c) => KIND_FAMILY[c] === 'handed').length >= 2) continue;
+    usedFamilies.add(fam);
+    chosen.push(k);
   }
   return rng.shuffle(chosen);
-}
-
-function chooseFills(count: number, rng: Rng): FillStyle[] {
-  // Ensure at least 2 distinct styles when count >= 2.
-  const out: FillStyle[] = [];
-  const shuffled = rng.shuffle([...FILL_STYLES]);
-  for (let i = 0; i < count; i++) {
-    out.push(shuffled[i % shuffled.length]!);
-  }
-  return rng.shuffle(out);
 }

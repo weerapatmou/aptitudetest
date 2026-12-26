@@ -29,8 +29,12 @@ export const ALL_INTERNAL_KINDS: InternalElementKind[] = [
   'parallelogram', 'plus', 'teardrop', 'semicircle',
 ];
 
+/**
+ * Handed kinds: no mirror line, so the mirror image is a different shape.
+ * (The crescent is NOT here — it is mirror-symmetric about its own axis.)
+ */
 export const CHIRAL_KINDS: InternalElementKind[] = [
-  'arrow', 'crescent', 'lShape', 'parallelogram', 'rightTriangle',
+  'arrow', 'lShape', 'parallelogram', 'rightTriangle',
 ];
 
 export type FillStyle = 'solid' | 'hatched' | 'dotted' | 'none';
@@ -145,21 +149,22 @@ export type Transform = {
 export type DistractorKind =
   | 'correct'
   | 'mirror'
+  | 'mirror-swap'
   | 'swap'
-  | 'attribute'
   | 'shift'
   | 'inner-rotated'
-  | 'kind-changed'
-  | 'fillstyle-changed'
-  | 'missing'
-  | 'extra'
-  | 'resized';
+  | 'kind-changed';
 
 export type Candidate = {
   figure: Figure;
   transform: Transform;
   kind: DistractorKind;
   explanation: string;
+  /**
+   * Indices (into `figure.internals`) of the element(s) this distractor
+   * changed — ringed in the review. Absent for the correct option and mirrors.
+   */
+  changed?: number[];
 };
 
 export type Difficulty = 'easy' | 'medium' | 'hard' | 'expert';
@@ -176,8 +181,11 @@ export type Puzzle = {
   original: Figure;
   candidates: Candidate[];
   correctIndex: number;
+  /** The correct option's rotation, normalised to (−180, 180]. */
   rotation: number;
   difficulty: Difficulty;
+  /** Half-size of the shared square viewBox (original + all options). */
+  viewHalf?: number;
 };
 
 export type SessionResult = {

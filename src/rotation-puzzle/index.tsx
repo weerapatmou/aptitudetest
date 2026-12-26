@@ -3,10 +3,11 @@ import { AnimatePresence, motion, useReducedMotion } from 'framer-motion';
 import clsx from 'clsx';
 import type { Candidate, Difficulty, Puzzle, RotationSettings, SessionResult } from './types';
 import { Figure, FigurePatternsDefs } from './Figure';
-import { Reveal } from './Reveal';
+import { MirrorReveal, Reveal } from './Reveal';
 import { DifficultyChips } from './DifficultyChips';
 import { HowToPlay } from './HowToPlay';
-import { generateSession, signatureOf } from './generate';
+import { formatAngle, generateSession, signatureOf } from './generate';
+import { levelBlurb } from './generate/difficulty';
 import { isPureRotationOf } from './validation';
 import { useLocalStorage } from './hooks/useLocalStorage';
 import { formatDuration, useTimer } from './hooks/useTimer';
@@ -303,6 +304,8 @@ export function RotationPuzzle({ difficulty: difficultyProp, onHome }: Props = {
                     onPick={() => handlePick(i)}
                     onFocus={() => setFocused(i)}
                     reduced={!!reduced}
+                    viewHalf={current.viewHalf}
+                    animateMirror={showReveal}
                   />
                 ))}
               </div>
@@ -429,8 +432,9 @@ function SetupScreen({
     <div className="max-w-xl mx-auto rounded-2xl border border-border bg-bg-card p-6 md:p-8">
       <h2 className="font-display text-2xl font-medium text-text mb-2">Rotation Test</h2>
       <p className="text-text-dim text-sm mb-6 leading-relaxed">
-        Pick the option that shows the original figure rotated — not mirrored, not altered.
-        Difficulty controls the rotation angle and distractor types.
+        Pick the option that shows the original figure turned — not mirrored, not altered.
+        Every option is shown at its own angle, so each one has to be turned in your head.
+        Difficulty sets the angle, the number of elements and the kind of traps.
       </p>
 
       <div className="space-y-5">
@@ -470,6 +474,7 @@ function SetupScreen({
             value={settings.difficulty}
             onChange={(d) => onChange({ ...settings, difficulty: d })}
           />
+          <p className="mt-2 text-[11px] text-text-dim/80 font-mono">{levelBlurb(settings.difficulty)}</p>
         </div>
 
         <div>
@@ -612,6 +617,8 @@ function SheetScreen({
                       onPick={() => onPick(i, j)}
                       onFocus={() => {}}
                       reduced={reduced}
+                      viewHalf={q.viewHalf}
+                      animateMirror={submitted && showReveal}
                     />
                   ))}
                 </div>
@@ -780,15 +787,21 @@ function OriginalCard({
             figure={puzzle.original}
             transform={correctTransform}
             active={revealActive}
+            viewBoxHalf={puzzle.viewHalf}
             className="w-full h-full"
           />
         ) : (
-          <Figure figure={puzzle.original} className="w-full h-full" ariaLabel="Original figure" />
+          <Figure
+            figure={puzzle.original}
+            viewBoxHalf={puzzle.viewHalf}
+            className="w-full h-full"
+            ariaLabel="Original figure"
+          />
         )}
       </div>
       {phase === 'revealed' && (
         <div className="mt-3 text-center font-mono text-xs text-accent">
-          Rotation: {Math.round(puzzle.rotation)}°
+          Answer turned {formatAngle(puzzle.rotation)}
         </div>
       )}
     </div>
@@ -806,6 +819,8 @@ function CandidateCard({
   onPick,
   onFocus,
   reduced,
+  viewHalf,
+  animateMirror,
 }: {
   candidate: Candidate;
   letter: string;
@@ -817,12 +832,16 @@ function CandidateCard({
   onPick: () => void;
   onFocus: () => void;
   reduced: boolean;
+  viewHalf?: number;
+  /** Review: play the flip-across-axis animation on mirror options. */
+  animateMirror?: boolean;
 }) {
   const ref = useRef<HTMLButtonElement>(null);
   const revealed = phase === 'revealed';
   const showCorrectRing = revealed && isCorrect;
   const showWrongRing = revealed && selected && !isCorrect;
   const showPendingRing = !revealed && selected;
+  const isMirror = candidate.kind === 'mirror' || candidate.kind === 'mirror-swap';
 
   useEffect(() => {
     if (focused && ref.current) ref.current.focus({ preventScroll: true });
@@ -869,18 +888,30 @@ function CandidateCard({
         className="flex items-center justify-center mt-5 mx-auto"
         style={{ width: '100%', maxWidth: 'var(--svg-slot)', aspectRatio: '1' }}
       >
-        <Figure
-          figure={candidate.figure}
-          transform={candidate.transform}
-          className="w-full h-full"
-          ariaLabel={`Option ${letter}`}
-        />
+        {revealed && isMirror && animateMirror ? (
+          <MirrorReveal
+            figure={candidate.figure}
+            transform={candidate.transform}
+            viewBoxHalf={viewHalf}
+            className="w-full h-full"
+            highlight={candidate.changed}
+          />
+        ) : (
+          <Figure
+            figure={candidate.figure}
+            transform={candidate.transform}
+            viewBoxHalf={viewHalf}
+            className="w-full h-full"
+            ariaLabel={`Option ${letter}`}
+            highlight={revealed && !isCorrect ? candidate.changed : undefined}
+          />
+        )}
       </div>
-      {revealed && (selected || isCorrect) && (
+      {revealed && (
         <div
           className={clsx(
             'absolute font-mono text-[11px]',
-            isCorrect ? 'text-correct' : 'text-wrong',
+            isCorrect ? 'text-correct' : selected ? 'text-wrong' : 'text-text-dim',
           )}
           style={{ bottom: 6, left: 6 }}
         >
@@ -894,16 +925,12 @@ function CandidateCard({
 function labelForKind(kind: string, isCorrect: boolean): string {
   if (isCorrect) return '✓ rotation';
   switch (kind) {
-    case 'mirror': return 'mirror';
-    case 'swap': return 'swapped';
-    case 'attribute': return 'fill flipped';
-    case 'shift': return 'shifted';
-    case 'inner-rotated': return 'inner rotated';
-    case 'kind-changed': return 'altered shape';
-    case 'fillstyle-changed': return 'fill pattern';
-    case 'missing': return 'missing element';
-    case 'extra': return 'extra element';
-    case 'resized': return 'resized';
+    case 'mirror': return 'mirror ↔';
+    case 'mirror-swap': return 'mirror ↔ + swap';
+    case 'swap': return 'swapped pair';
+    case 'shift': return 'moved element';
+    case 'inner-rotated': return 'element turned';
+    case 'kind-changed': return 'changed shape';
     default: return '';
   }
 }
@@ -933,6 +960,7 @@ function RevealSummary({
       <div className="mt-3 grid grid-cols-1 sm:grid-cols-2 gap-2 text-xs">
         {puzzle.candidates.map((c, i) => {
           const isC = correctness[i] === true;
+          const pickedWrong = i === pick && !isC;
           return (
             <div
               key={i}
@@ -940,7 +968,9 @@ function RevealSummary({
                 'rounded-md p-2 border font-mono',
                 isC
                   ? 'border-correct/30 bg-correct/5 text-correct'
-                  : 'border-border bg-bg/30 text-text-dim',
+                  : pickedWrong
+                    ? 'border-wrong/40 bg-wrong/5 text-wrong'
+                    : 'border-border bg-bg/30 text-text-dim',
               )}
             >
               <span className="font-semibold mr-1">{LETTERS[i]}</span>
@@ -949,6 +979,10 @@ function RevealSummary({
           );
         })}
       </div>
+      <p className="mt-3 text-[11px] text-text-dim/80 font-mono">
+        Dashed red rings mark the element that changed; mirror options flip across a dashed axis
+        (tick “Show rotation” to animate).
+      </p>
     </div>
   );
 }
