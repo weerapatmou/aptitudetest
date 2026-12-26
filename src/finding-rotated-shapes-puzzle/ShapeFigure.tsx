@@ -28,6 +28,7 @@ export function ShapeFigure({ shape, transform = IDENTITY, viewBox, className, a
       role="img"
       aria-label={ariaLabel}
       preserveAspectRatio="xMidYMid meet"
+      data-frs-fig=""
     >
       <g transform={innerTransform}>
         <OuterShapeView shape={shape} />

@@ -4,7 +4,9 @@ import clsx from 'clsx';
 import type { Puzzle, Settings, SheetResult } from './types';
 import { ChoiceCard } from './ChoiceCard';
 import { ShapeFigure } from './ShapeFigure';
-import { CompareFigure } from './CompareFigure';
+import { CompareFigure, MirrorCompare } from './CompareFigure';
+import { DifficultyChips } from '@/rotation-puzzle/DifficultyChips';
+import { levelBlurb } from './generate/difficulty';
 import { HowToPlay } from './HowToPlay';
 import { generateSession, signatureOf } from './generate';
 import { useLocalStorage } from '@/rotation-puzzle/hooks/useLocalStorage';
@@ -25,9 +27,15 @@ type Props = {
 };
 
 export function FindingRotatedShapesPuzzle({ onHome }: Props = {}) {
-  const [settings, setSettings] = useLocalStorage<Settings>('findingRotatedShapes:settings', {
+  const [storedSettings, setSettings] = useLocalStorage<Settings>('findingRotatedShapes:settings', {
     count: 10,
+    difficulty: 'medium',
   });
+  // Older saved settings have no difficulty.
+  const settings = useMemo<Settings>(
+    () => ({ ...storedSettings, difficulty: storedSettings.difficulty ?? 'medium' }),
+    [storedSettings],
+  );
   const history = useSignatureHistory('findingRotatedShapes:sigHistory', { max: 40 });
   const pickSeed = useCallback(
     () =>
@@ -230,13 +238,25 @@ function SetupScreen({
     <div className="max-w-xl mx-auto rounded-2xl border border-border bg-bg-card p-6 md:p-8">
       <h2 className="font-display text-2xl font-medium text-text mb-2">Finding Rotated Shapes</h2>
       <p className="text-text-dim text-sm mb-6 leading-relaxed">
-        A single outline shape is shown on the left. Pick the one choice (A–E) that is the same
-        outline simply turned to a different angle. The rest are mirror images or have a corner
-        changed, or are stretched or slanted. Answer the whole sheet, then submit to reveal
-        everything at once. Every set is freshly generated.
+        One outline is shown as the question. Pick the one choice (A–E) that is the same outline
+        simply turned. Every choice is drawn at its own angle. The others are mirror images or
+        have a changed outline (a corner moved, added or removed, or the proportions changed).
+        Answer the whole sheet, then submit to reveal everything at once.
       </p>
 
       <div className="space-y-5">
+        <div>
+          <label className="block font-mono text-[11px] first-letter:uppercase text-text-dim mb-2">
+            Difficulty
+          </label>
+          <DifficultyChips
+            value={settings.difficulty ?? 'medium'}
+            onChange={(d) => onChange({ ...settings, difficulty: d })}
+          />
+          <p className="mt-2 text-[11px] text-text-dim/80 font-mono">
+            {levelBlurb(settings.difficulty ?? 'medium')}
+          </p>
+        </div>
         <div>
           <label className="block font-mono text-[11px] first-letter:uppercase text-text-dim mb-2">
             Questions
@@ -367,34 +387,42 @@ function SheetScreen({
                 )}
               </div>
 
-              <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-6 gap-3 items-start">
-                <div className="relative rounded-2xl border-2 border-accent/40 bg-bg-card p-3 text-text">
-                  <div className="absolute top-2 left-2 z-10 font-mono text-[11px] text-accent">
-                    ?
-                  </div>
-                  <div className="w-full aspect-square flex items-center justify-center">
-                    <ShapeFigure
-                      shape={r.puzzle.reference}
-                      viewBox={vb}
-                      className="w-full h-full"
-                      ariaLabel="Reference outline"
-                    />
+              <div className="flex flex-col md:flex-row gap-3 md:items-start">
+                {/* The question stays in view on phones while the choices scroll under it. */}
+                <div
+                  className="sticky top-[57px] z-10 -mx-1 px-1 pt-1 pb-2 bg-bg md:static md:m-0 md:p-0 md:bg-transparent md:w-[calc((100%-3.75rem)/6)] md:shrink-0"
+                  data-frs-reference
+                >
+                  <div className="relative mx-auto w-36 sm:w-40 md:w-full rounded-2xl border-2 border-accent/40 bg-bg-card p-3 text-text">
+                    <div className="absolute top-2 left-2 z-10 font-mono text-[11px] text-accent">
+                      Question
+                    </div>
+                    <div className="w-full aspect-square flex items-center justify-center">
+                      <ShapeFigure
+                        shape={r.puzzle.reference}
+                        viewBox={vb}
+                        className="w-full h-full"
+                        ariaLabel="Question outline"
+                      />
+                    </div>
                   </div>
                 </div>
 
-                {r.puzzle.choices.map((choice, ci) => (
-                  <ChoiceCard
-                    key={`${r.puzzle.id}-${ci}`}
-                    choice={choice}
-                    letter={LETTERS[ci]!}
-                    index={ci}
-                    selected={selected === ci}
-                    revealed={submitted}
-                    viewBox={vb}
-                    onSelect={() => onSelect(i, ci)}
-                    reduced={reduced}
-                  />
-                ))}
+                <div className="grid grid-cols-3 md:grid-cols-5 gap-3 items-start flex-1">
+                  {r.puzzle.choices.map((choice, ci) => (
+                    <ChoiceCard
+                      key={`${r.puzzle.id}-${ci}`}
+                      choice={choice}
+                      letter={LETTERS[ci]!}
+                      index={ci}
+                      selected={selected === ci}
+                      revealed={submitted}
+                      viewBox={vb}
+                      onSelect={() => onSelect(i, ci)}
+                      reduced={reduced}
+                    />
+                  ))}
+                </div>
               </div>
 
               {submitted && <RevealPanel result={r} />}
@@ -467,10 +495,15 @@ function SheetScreen({
   );
 }
 
+function isMirrorChoice(c: { kind: string }): boolean {
+  return c.kind === 'mirror' || c.kind === 'mirror-moved';
+}
+
 function RevealPanel({ result }: { result: SheetResult }) {
   const { puzzle, selected, correct } = result;
   const correctLetter = LETTERS[puzzle.correctIndex];
   const unanswered = selected === null;
+  const firstMirror = puzzle.choices.findIndex((c) => c.kind === 'mirror');
 
   return (
     <div className="rounded-xl border border-border bg-bg-card p-4 md:p-5">
@@ -522,6 +555,9 @@ function RevealPanel({ result }: { result: SheetResult }) {
             <span className="flex items-center gap-1.5">
               <span className="inline-block w-4 border-t-2 border-wrong" /> differs
             </span>
+            <span className="flex items-center gap-1.5">
+              <span className="inline-block w-4 border-t-2 border-dashed border-wrong" /> mirror axis
+            </span>
           </div>
         </div>
         <div className="flex flex-wrap gap-4">
@@ -535,11 +571,28 @@ function RevealPanel({ result }: { result: SheetResult }) {
           </div>
           {selected !== null && !correct && (
             <div className="w-32 md:w-36">
-              <CompareFigure
-                option={puzzle.choices[selected]!}
+              {isMirrorChoice(puzzle.choices[selected]!) ? (
+                <MirrorCompare
+                  option={puzzle.choices[selected]!}
+                  reference={puzzle.reference}
+                  caption="Your answer: flip needed"
+                />
+              ) : (
+                <CompareFigure
+                  option={puzzle.choices[selected]!}
+                  reference={puzzle.reference}
+                  caption="Your answer vs question"
+                  tone="wrong"
+                />
+              )}
+            </div>
+          )}
+          {firstMirror >= 0 && firstMirror !== selected && (
+            <div className="w-32 md:w-36">
+              <MirrorCompare
+                option={puzzle.choices[firstMirror]!}
                 reference={puzzle.reference}
-                caption="Your answer vs question"
-                tone="wrong"
+                caption={`${LETTERS[firstMirror]}: mirror — flip needed`}
               />
             </div>
           )}

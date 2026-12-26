@@ -1,6 +1,6 @@
-import type { OuterShape, Pt, Polygon } from '@/rotation-puzzle/types';
+import type { Difficulty, OuterShape, Pt, Polygon } from '@/rotation-puzzle/types';
 
-export type { OuterShape, Pt, Polygon };
+export type { Difficulty, OuterShape, Pt, Polygon };
 
 /** How an option is rendered relative to the reference outline. */
 export type Transform = {
@@ -13,6 +13,7 @@ export type Transform = {
 export type DistractorKind =
   | 'correct'
   | 'mirror'
+  | 'mirror-moved'
   | 'vertex-moved'
   | 'vertex-added'
   | 'vertex-removed'
@@ -20,11 +21,12 @@ export type DistractorKind =
   | 'skewed';
 
 export const DISTRACTOR_EXPLANATION: Record<Exclude<DistractorKind, 'correct'>, string> = {
-  mirror: 'a mirror image — it would only match if flipped over, not just turned.',
+  mirror: 'a mirror image — it only matches after flipping it over the dashed line; turning alone never works.',
+  'mirror-moved': 'a mirror image with one corner moved as well — flipping is needed, and even then one corner is off.',
   'vertex-moved': 'one corner has been moved — a different outline, not a rotation.',
   'vertex-added': 'it has an extra corner — a different outline, not a rotation.',
   'vertex-removed': 'it is missing a corner — a different outline, not a rotation.',
-  stretched: 'it has been stretched out of proportion — no turn can ever match it.',
+  stretched: 'it has been stretched out of proportion (same area) — no turn can ever match it.',
   skewed: 'it has been slanted (sheared) — no turn can ever match it.',
 };
 
@@ -37,6 +39,11 @@ export type Choice = {
   isCorrect: boolean;
   kind: DistractorKind;
   explanation: string;
+  /**
+   * For corner edits: the edited corner in the option's own (untransformed)
+   * outline coordinates, so the review can mark it.
+   */
+  marker?: Pt;
 };
 
 export type Puzzle = {
@@ -50,9 +57,10 @@ export type Puzzle = {
   rotation: number;
   /** Shared SVG viewBox so reference + all choices share one scale. */
   viewBox: string;
+  difficulty: Difficulty;
 };
 
-export type Settings = { count: number };
+export type Settings = { count: number; difficulty?: Difficulty };
 
 export type SheetResult = {
   puzzle: Puzzle;

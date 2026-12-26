@@ -48,16 +48,20 @@ export function HowToPlay({ open, onClose }: Props) {
             </div>
             <div className="space-y-3 text-sm text-text-dim leading-relaxed">
               <p>
-                Each question shows one outline shape on the left. Exactly one of the five choices
-                (<span className="text-accent">A, B, C, D, E</span>) is the{' '}
-                <span className="text-text">same outline simply turned to a different angle</span>.
-                Pick it.
+                Each question shows one outline (<span className="text-accent">Question</span>).
+                Exactly one of the five choices (<span className="text-accent">A, B, C, D, E</span>)
+                is the <span className="text-text">same outline simply turned</span>. Every choice
+                is drawn at its own angle. Pick the turned one.
               </p>
               <p>
                 The other four can never be made to match by turning. They are{' '}
-                <span className="text-text">mirror images</span>, or have a corner moved, added or
-                removed, or have been stretched or slanted out of shape. Turn the outline in your
-                head and compare.
+                <span className="text-text">mirror images</span> (they would need flipping over), or
+                the outline itself has changed: a corner moved, added or removed, or the proportions
+                stretched or slanted (always at the same size, so size is never the clue).
+              </p>
+              <p>
+                Difficulty sets the angle and how many mirror traps there are — from Medium up,
+                several choices are mirrors, so turn each one in your head before deciding.
               </p>
               <p>
                 Answer every question in any order, then press{' '}

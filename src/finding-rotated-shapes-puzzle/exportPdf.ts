@@ -39,7 +39,8 @@ export function exportFindingRotatedPdf(puzzles: Puzzle[]): void {
 
   const body = containers
     .map((container, i) => {
-      const svgs = Array.from(container.querySelectorAll<SVGSVGElement>('svg')).map(serializeSvg);
+      // Only the outline figures (question first, then A–E) — not icons or review overlays.
+      const svgs = Array.from(container.querySelectorAll<SVGSVGElement>('svg[data-frs-fig]')).map(serializeSvg);
       return renderQuestion(puzzles[i]!, svgs, i);
     })
     .join('');

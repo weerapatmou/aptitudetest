@@ -1,19 +1,31 @@
 import { makeRng, defaultRng, type Rng } from '@/rotation-puzzle/generate/rng';
 import { generateDistinctSession } from '@/shared/coverage';
-import { pickOuterShape, generateOuter } from '@/rotation-puzzle/generate/outerShapes';
-import { minMirrorDistance, outerRotationalSymmetries } from '@/rotation-puzzle/generate/symmetry';
-import { sampleAngle } from '@/rotation-puzzle/generate/angles';
-import { buildDistractor, pickDistractorKinds, isSimplePolygon, type Ctx } from './distractors';
-import { isPureRotationOf, rotationResidualOf, polyRenderSignature } from './equivalence';
+import { pickOuterShape } from '@/rotation-puzzle/generate/outerShapes';
+import { outerRotationalSymmetries, partsDistanceAtLeast } from '@/rotation-puzzle/generate/symmetry';
+import {
+  angleDistance,
+  bboxDiagonal,
+  normalizeAngle,
+  polygonBounds,
+  samplePolygon,
+} from '@/rotation-puzzle/generate/geometry';
+import { buildDistractor, isSimplePolygon } from './distractors';
+import { polyRenderSignature } from './equivalence';
 import { displayedCloud, sharedViewBox } from './viewBox';
-import type { Choice, OuterShape, Pt, Puzzle, Settings, Transform } from '../types';
+import { areaCentroid, areaMismatch } from './overlap';
+import {
+  DISTORTION_KINDS,
+  FRS_LEVEL_SPEC,
+  MIN_VISIBLE_UNITS,
+  MIRROR_MIN_AREA_MISMATCH,
+  MIRROR_MIN_HAUSDORFF,
+  type FrsLevelSpec,
+} from './difficulty';
+import type { Choice, Difficulty, DistractorKind, OuterShape, Pt, Puzzle, Settings, Transform } from '../types';
 
 const IDENTITY: Transform = { rotate: 0, flipX: false };
-
-// A distractor must leave at least this much gap after best-fit rotation. Above
-// the equivalence tolerance (5) with headroom, so distractors are unmistakably
-// different and the reveal overlay always paints red where they diverge.
-const DISTRACTOR_MARGIN = 8;
+/** Every reference is scaled so its farthest point sits at this radius. */
+const REFERENCE_RADIUS = 80;
 
 /** Any outline kind that carries explicit vertices (everything except the ellipse). */
 type PolygonShape = Extract<OuterShape, { vertices: Pt[] }>;
@@ -22,86 +34,184 @@ function isPolygonShape(s: OuterShape): s is PolygonShape {
   return s.kind !== 'asymmetricEllipse';
 }
 
-/** A random asymmetric polygon outline — the ellipse is excluded (no vertices to distort). */
-function pickPolygonOuterShape(rng: Rng): PolygonShape {
-  for (let i = 0; i < 40; i++) {
-    const s = pickOuterShape(rng);
-    if (isPolygonShape(s)) return s;
-  }
-  const fallback = generateOuter('irregularPolygon', rng);
-  return fallback as PolygonShape;
+/** A random simple polygon outline at the standard size, or null. */
+function pickReference(rng: Rng): PolygonShape | null {
+  const s = pickOuterShape(rng);
+  if (!isPolygonShape(s) || !isSimplePolygon(s.vertices)) return null;
+  let r = 0;
+  for (const p of s.vertices) r = Math.max(r, Math.hypot(p.x, p.y));
+  if (r <= 0) return null;
+  const k = REFERENCE_RADIUS / r;
+  return { ...s, vertices: s.vertices.map((p) => ({ x: p.x * k, y: p.y * k })) };
 }
 
-function buildFourDistractors(reference: PolygonShape, rng: Rng): Choice[] | null {
-  const ctx: Ctx = { reference, rng };
-  for (let attempt = 0; attempt < 12; attempt++) {
-    const kinds = pickDistractorKinds(rng);
-    const built = kinds
-      .map((k) => buildDistractor(k, ctx))
-      .filter((c): c is Choice => c !== null);
-    if (built.length === 4) return built;
+/** Outline samples centred on the area centroid, optionally mirrored (x → −x). */
+function centredOutline(shape: PolygonShape, flipX = false): Pt[] {
+  const c = areaCentroid(shape.vertices);
+  return samplePolygon(shape, 120).map((p) => ({ x: flipX ? -(p.x - c.x) : p.x - c.x, y: p.y - c.y }));
+}
+
+/** Rotation-invariant: do two outlines differ by at least `units` at every relative angle? */
+function differBy(a: Pt[], b: Pt[], units: number): boolean {
+  return partsDistanceAtLeast([a], [b], units);
+}
+
+function diagOf(shape: PolygonShape): number {
+  return bboxDiagonal(polygonBounds(shape.vertices));
+}
+
+/**
+ * The mirror image must be clearly different from every rotation: enough of
+ * its area on the "wrong side" and some part of the outline visibly off.
+ */
+export function mirrorIsVisible(reference: PolygonShape): boolean {
+  const a = centredOutline(reference);
+  const m = centredOutline(reference, true);
+  const units = Math.max(MIN_VISIBLE_UNITS, MIRROR_MIN_HAUSDORFF * diagOf(reference));
+  if (!differBy(a, m, units)) return false;
+  const mirroredVerts = reference.vertices.map((p) => ({ x: -p.x, y: p.y }));
+  return areaMismatch(reference.vertices, mirroredVerts) >= MIRROR_MIN_AREA_MISMATCH;
+}
+
+/** Signed angle with |θ| uniform in the band, normalised to (−180, 180]. */
+function signedInBand([lo, hi]: [number, number], rng: Rng): number {
+  const mag = rng.range(lo, hi);
+  return normalizeAngle(rng.bool() ? mag : -mag);
+}
+
+/** [correct, d1..d4]: correct in its band, all five ≥ minSeparation apart. */
+function sampleAngles(spec: FrsLevelSpec, syms: number[], rng: Rng): number[] | null {
+  const nearSym = (t: number) => syms.some((s) => angleDistance(t, s) < 8 || angleDistance(t, -s) < 8);
+  for (let attempt = 0; attempt < 40; attempt++) {
+    let theta = signedInBand(spec.theta, rng);
+    for (let i = 0; i < 50 && nearSym(theta); i++) theta = signedInBand(spec.theta, rng);
+    if (nearSym(theta)) continue;
+    const out = [theta];
+    for (let tries = 0; tries < 300 && out.length < 5; tries++) {
+      const t = signedInBand(spec.distractorTheta, rng);
+      if (out.every((o) => angleDistance(o, t) >= spec.minSeparation)) out.push(t);
+    }
+    if (out.length === 5) return out;
   }
   return null;
 }
 
-export function generatePuzzle(rng: Rng, id: string): Puzzle {
-  for (let attempt = 0; attempt < 40; attempt++) {
-    const reference = pickPolygonOuterShape(rng);
-    if (minMirrorDistance(reference) < 8.5) continue;
-    // The reference must be a simple (non-self-intersecting) outline: distractors
-    // are validated against this, the reveal overlay assumes it, and a few outer
-    // generators (e.g. gear) can occasionally emit a self-crossing instance.
-    if (!isSimplePolygon(reference.vertices)) continue;
+type WrongKind = Exclude<DistractorKind, 'correct'>;
 
-    const syms = outerRotationalSymmetries(reference);
-    const { theta } = sampleAngle('medium', syms, rng);
 
-    const correct: Choice = {
-      shape: reference,
-      transform: { rotate: theta, flipX: false },
-      isCorrect: true,
-      kind: 'correct',
-      explanation: 'the same outline, just turned.',
-    };
+/** Diagnostics only: how often each gate rejected an attempt. */
+export const rejectionCounts: Record<string, number> = {};
+function reject(why: string): null {
+  rejectionCounts[why] = (rejectionCounts[why] ?? 0) + 1;
+  return null;
+}
 
-    const distractors = buildFourDistractors(reference, rng);
-    if (!distractors) continue;
+function tryBuild(rng: Rng, id: string, difficulty: Difficulty): Puzzle | null {
+  const spec = FRS_LEVEL_SPEC[difficulty];
+  const reference = pickReference(rng);
+  if (!reference) return reject('reference');
+  if (!mirrorIsVisible(reference)) return reject('mirror visibility');
 
-    const all = [correct, ...distractors];
+  const angles = sampleAngles(spec, outerRotationalSymmetries(reference), rng);
+  if (!angles) return reject('angles');
+  const [theta, ...dAngles] = angles as [number, number, number, number, number];
 
-    // Fairness: the correct option must be a pure rotation. Every distractor must
-    // diverge by a clear margin (well past a pure rotation), so it both reads as
-    // wrong and shows visibly in the reveal comparison overlay.
-    if (!isPureRotationOf(reference, correct.shape, correct.transform)) continue;
-    if (distractors.some((d) => rotationResidualOf(reference, d.shape, d.transform) < DISTRACTOR_MARGIN))
-      continue;
+  const correct: Choice = {
+    shape: reference,
+    transform: { rotate: theta, flipX: false },
+    isCorrect: true,
+    kind: 'correct',
+    explanation: 'the same outline, just turned.',
+  };
 
-    // Distinctness: all five images differ from each other AND from the reference
-    // (so the correct option reads as genuinely re-oriented, not a copy).
-    const refSig = polyRenderSignature(reference, IDENTITY);
-    const sigs = all.map((c) => polyRenderSignature(c.shape, c.transform));
-    if (new Set(sigs).size !== 5) continue;
-    if (sigs.some((s) => s === refSig)) continue;
+  const diag = diagOf(reference);
+  const refOutline = centredOutline(reference);
+  const refMirror = centredOutline(reference, true);
+  const distortionUnits = Math.max(MIN_VISIBLE_UNITS, spec.distortionVisible * diag);
 
-    const shuffled = rng.shuffle(all);
-    const correctIndex = shuffled.indexOf(correct);
-    const clouds = [
-      displayedCloud(reference, IDENTITY),
-      ...shuffled.map((c) => displayedCloud(c.shape, c.transform)),
-    ];
+  // 'distortion' slots draw different distortion kinds; if one cannot be made
+  // visible on this outline (e.g. no corner sticks out enough to remove), the
+  // slot falls through to the next kind instead of discarding the item.
+  const distortionPool: WrongKind[] = rng.shuffle([...DISTORTION_KINDS]);
+  const distractors: Choice[] = [];
+  const outlines: Pt[][] = [];
 
-    return {
-      id,
-      reference,
-      choices: shuffled,
-      correctIndex,
-      rotation: theta,
-      viewBox: sharedViewBox(clouds),
-    };
+  /** Build one wrong option of `kind` for slot `k` and run its visibility gates. */
+  const attempt = (kind: WrongKind, k: number): { choice: Choice; outline: Pt[] } | null => {
+    const c = buildDistractor(kind, { reference, rng, theta: dAngles[k]!, vertexShift: spec.vertexShift });
+    if (!c) return reject(`build ${kind}`);
+    const outline = centredOutline(c.shape as PolygonShape, c.transform.flipX);
+    if (kind !== 'mirror') {
+      // Clearly not a rotation of the reference …
+      if (!differBy(refOutline, outline, distortionUnits)) return reject(`visible ${kind}`);
+      // … and not a look-alike of the plain mirror (a flipped edit must show
+      // its edit as clearly as an unflipped one).
+      const vsMirror = kind === 'mirror-moved' ? distortionUnits : MIN_VISIBLE_UNITS;
+      if (!differBy(refMirror, outline, vsMirror)) return reject(`vs-mirror ${kind}`);
+    }
+    // Wrong options must not look alike — except plain mirrors, which are
+    // deliberately the same shape at different angles.
+    const clash = distractors.some(
+      (d, i) => !(d.kind === 'mirror' && kind === 'mirror') && !differBy(outlines[i]!, outline, MIN_VISIBLE_UNITS),
+    );
+    if (clash) return reject(`clash ${kind}`);
+    return { choice: c, outline };
+  };
+
+  for (let k = 0; k < 4; k++) {
+    const slot = spec.distractors[k]!;
+    const kinds: WrongKind[] =
+      slot === 'distortion' ? distortionPool.filter((kd) => !distractors.some((d) => d.kind === kd)) : [slot];
+    let got: { choice: Choice; outline: Pt[] } | null = null;
+    for (const kind of kinds) {
+      // Deterministic builders get one try; randomised ones a few.
+      const tries = kind === 'mirror' || kind === 'vertex-removed' ? 1 : 8;
+      for (let t = 0; t < tries && !got; t++) got = attempt(kind, k);
+      if (got) break;
+    }
+    if (!got) return null;
+    distractors.push(got.choice);
+    outlines.push(got.outline);
   }
 
-  // Defensive fallback: re-seed and try again (matches the existing modules).
-  return generatePuzzle(makeRng((Math.random() * 1e9) | 0), id);
+  const all = [correct, ...distractors];
+  // Distinctness on screen: all five images differ from each other AND from the
+  // reference (so the correct option reads as genuinely re-oriented).
+  const refSig = polyRenderSignature(reference, IDENTITY);
+  const sigs = all.map((c) => polyRenderSignature(c.shape, c.transform));
+  if (new Set(sigs).size !== 5 || sigs.some((s) => s === refSig)) return reject('signature');
+
+  const shuffled = rng.shuffle(all);
+  const clouds = [
+    displayedCloud(reference, IDENTITY),
+    ...shuffled.map((c) => displayedCloud(c.shape, c.transform)),
+  ];
+  return {
+    id,
+    reference,
+    choices: shuffled,
+    correctIndex: shuffled.indexOf(correct),
+    rotation: theta,
+    viewBox: sharedViewBox(clouds),
+    difficulty,
+  };
+}
+
+/**
+ * Build one item. Every gate is a hard reject-and-retry on the same seeded
+ * stream; after a full round fails, a derived seed is used. No Math.random,
+ * so a seed always replays the same item.
+ */
+export function generatePuzzle(rng: Rng, id: string, difficulty: Difficulty = 'medium'): Puzzle {
+  let stream = rng;
+  for (let round = 0; round < 6; round++) {
+    for (let attempt = 0; attempt < 80; attempt++) {
+      const p = tryBuild(stream, id, difficulty);
+      if (p) return p;
+    }
+    stream = makeRng((rng.int(1, 0x7fffffff) ^ Math.imul(round + 1, 0x9e3779b1)) >>> 0);
+  }
+  throw new Error(`finding-rotated: could not build a valid ${difficulty} item (${id})`);
 }
 
 /**
@@ -118,6 +228,11 @@ export function signatureOf(puzzle: Puzzle): string {
 
 export function generateSession(settings: Settings, seed?: number): Puzzle[] {
   const rng = seed !== undefined ? makeRng(seed) : defaultRng;
+  const difficulty = settings.difficulty ?? 'medium';
   let i = 0;
-  return generateDistinctSession(settings.count, () => generatePuzzle(rng, `frs-${i++}`), signatureOf);
+  return generateDistinctSession(
+    settings.count,
+    () => generatePuzzle(rng, `frs-${i++}`, difficulty),
+    signatureOf,
+  );
 }
