@@ -2,6 +2,7 @@ import type { ReactNode } from 'react';
 
 export type Mode =
   | 'home'
+  | 'about-siap'
   | 'rotation'
   | 'matching'
   | 'polygon-assembly'
@@ -25,7 +26,9 @@ export type Mode =
   | 'siap-multitask'
   | 'target-tracking';
 
-export type TestId = Exclude<Mode, 'home'>;
+/** Content pages that are not tests. */
+export type PageId = 'home' | 'about-siap';
+export type TestId = Exclude<Mode, PageId>;
 
 export type TestDef = {
   id: TestId;
@@ -481,5 +484,9 @@ export const ALL_TESTS: (TestDef & { category: CategoryDef })[] = CATEGORIES.fla
 export const TEST_IDS: TestId[] = ALL_TESTS.map((t) => t.id);
 
 export function isMode(v: unknown): v is Mode {
-  return v === 'home' || (typeof v === 'string' && (TEST_IDS as string[]).includes(v));
+  return v === 'home' || v === 'about-siap' || (typeof v === 'string' && (TEST_IDS as string[]).includes(v));
+}
+
+export function isTestId(v: unknown): v is TestId {
+  return typeof v === 'string' && (TEST_IDS as string[]).includes(v);
 }

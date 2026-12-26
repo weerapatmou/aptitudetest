@@ -22,7 +22,8 @@ import { InstrumentReadingTest } from '@/instrument-reading';
 import { SiapMultitaskTest } from '@/siap-multitask';
 import { TargetTrackingTest } from '@/target-tracking';
 import { HomePage } from './home/HomePage';
-import { isMode, type Mode } from './home/catalog';
+import { SiapPage } from './about/SiapPage';
+import { isMode, isTestId, type Mode } from './home/catalog';
 import { recordVisit } from './home/store';
 
 const STORAGE_KEY = 'puzzle:active';
@@ -54,7 +55,7 @@ export function App() {
   // Keep localStorage + URL in step with the active mode.
   useEffect(() => {
     window.localStorage.setItem(STORAGE_KEY, mode);
-    if (mode !== 'home') recordVisit(mode);
+    if (isTestId(mode)) recordVisit(mode);
   }, [mode]);
 
   // On first load, reflect a restored module in the URL without a new entry.
@@ -90,7 +91,8 @@ export function App() {
 
   const home = useCallback(() => navigate('home'), [navigate]);
 
-  if (mode === 'home') return <HomePage onSelect={navigate} />;
+  if (mode === 'home') return <HomePage onSelect={navigate} onOpenSiap={() => navigate('about-siap')} />;
+  if (mode === 'about-siap') return <SiapPage onHome={home} onSelect={navigate} />;
 
   return (
     <div className="relative">

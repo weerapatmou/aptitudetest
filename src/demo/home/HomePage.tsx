@@ -13,7 +13,7 @@ const EASE = [0.22, 1, 0.36, 1] as const;
 
 const pct = (s: Score | undefined) => (s && s.total > 0 ? Math.round((s.correct / s.total) * 100) : null);
 
-export function HomePage({ onSelect }: { onSelect: (id: TestId) => void }) {
+export function HomePage({ onSelect, onOpenSiap }: { onSelect: (id: TestId) => void; onOpenSiap?: () => void }) {
   const [snap] = useState(() => loadHome(TEST_IDS));
   const [goal, setGoalState] = useState(snap.goal);
   const [filter, setFilter] = useState<string>('all');
@@ -102,6 +102,14 @@ export function HomePage({ onSelect }: { onSelect: (id: TestId) => void }) {
               <p className="text-sm text-text-dim mt-2 max-w-md leading-relaxed">
                 คู่มือรับสมัครนักบินของการบินไทยระบุว่าข้อสอบจริงไม่ออกซ้ำแบบเดิม ฝึกให้คุ้นกับรูปแบบ ไม่ใช่จำโจทย์
               </p>
+              {onOpenSiap && (
+                <button
+                  onClick={onOpenSiap}
+                  className="mt-2 self-start inline-flex items-center gap-1 text-sm font-medium text-accent hover:underline underline-offset-4"
+                >
+                  SIAP คือใคร สอบอะไรบ้าง และขั้นตอนคัดเลือก <ArrowIcon className="w-4 h-4" />
+                </button>
+              )}
 
               <div className="mt-8 max-w-md">
                 <div className="flex items-baseline justify-between text-sm">
