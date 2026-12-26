@@ -49,7 +49,7 @@ export function HowToPlay({ open, onClose }: Props) {
             <div className="space-y-3 text-sm text-text-dim leading-relaxed">
               <p>
                 Each question shows a main shape on the left — a shape with a chunk missing.
-                Select the combination of pieces (<span className="text-accent">a, b, c, d</span>)
+                Select the combination of pieces (<span className="text-accent">a–d</span>, or a–e when the gap takes three pieces)
                 that can be <span className="text-text">rotated and combined</span> to fit
                 perfectly into the gap and complete the shape.
               </p>
@@ -57,6 +57,14 @@ export function HowToPlay({ open, onClose }: Props) {
                 <span className="text-text">More than one piece can be correct.</span> A question
                 may need one piece, or several together. Pieces are never flipped — a mirror image
                 is always a wrong choice.
+              </p>
+              <p>
+                <span className="text-text">Easy</span>: one piece; wrong pieces differ in size or
+                proportion. <span className="text-text">Normal</span>: one or two pieces; wrong pieces
+                have the same area but a turned corner, a wrong edge, a bump/notch or a mirror image.{' '}
+                <span className="text-text">Hard</span>: two or three pieces; smaller corner and edge
+                errors and mirror images. A faint dashed line shows the completed outline on Easy and
+                with varied shapes.
               </p>
               <p>
                 Answer every question in any order, then press{' '}

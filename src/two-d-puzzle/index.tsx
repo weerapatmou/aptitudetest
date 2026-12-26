@@ -17,7 +17,7 @@ import { LogoMark } from '@/shared/LogoMark';
 import { exportTwoDPdf } from './exportPdf';
 
 import { ResultHeader } from '@/shared/ResultMascot';
-const LETTERS = ['a', 'b', 'c', 'd'] as const;
+const LETTERS = ['a', 'b', 'c', 'd', 'e'] as const;
 const COUNT_PRESETS = [10, 20, 30, 40] as const;
 
 type Phase = 'setup' | 'sheet' | 'summary';
@@ -262,7 +262,7 @@ function SetupScreen({
   const difficultyHint: Record<DifficultyOrMixed, string> = {
     easy: 'Exactly one piece fills the gap.',
     normal: 'One or two pieces combine to fill the gap.',
-    hard: 'One to four pieces combine — sometimes every choice is needed.',
+    hard: 'Two or three pieces combine; wrong pieces have the same area.',
     mixed: 'Each question independently rolls easy, normal, or hard.',
   };
 
@@ -446,13 +446,23 @@ function SheetScreen({
                 {submitted && <DifficultyBadge difficulty={r.puzzle.difficulty} />}
               </div>
 
-              <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-5 gap-3 items-start">
+              <div
+                className={clsx(
+                  'grid grid-cols-2 sm:grid-cols-3 gap-3 items-start',
+                  r.puzzle.choices.length > 4 ? 'md:grid-cols-6' : 'md:grid-cols-5',
+                )}
+              >
                 <div className="relative rounded-2xl border-2 border-accent/40 bg-bg-card p-3 text-text">
                   <div className="absolute top-2 left-2 z-10 font-mono text-[11px] text-accent">
                     ?
                   </div>
                   <div className="w-full aspect-square flex items-center justify-center">
-                    <PromptFigure main={r.puzzle.main} viewBox={vb} className="w-full h-full" />
+                    <PromptFigure
+                      main={r.puzzle.main}
+                      completed={r.puzzle.showOutline ? r.puzzle.completed : undefined}
+                      viewBox={vb}
+                      className="w-full h-full"
+                    />
                   </div>
                 </div>
 
@@ -560,7 +570,11 @@ function RevealPanel({ result }: { result: SheetResult }) {
             className="flex items-center justify-center"
             style={{ width: 'calc(var(--svg-slot) * 0.9)', height: 'calc(var(--svg-slot) * 0.9)' }}
           >
-            <SolutionFigure puzzle={puzzle} className="w-full h-full" />
+            <SolutionFigure
+              puzzle={puzzle}
+              wrongPicks={selected.map((i) => puzzle.choices[i]!).filter((c) => !c.isCorrect)}
+              className="w-full h-full"
+            />
           </div>
         </div>
         <div className="flex-1 min-w-0">

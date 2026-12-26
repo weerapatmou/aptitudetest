@@ -36,6 +36,11 @@ export type Choice = {
   kind: DistractorKind;
   /** Short reason shown on reveal. */
   explanation: string;
+  /**
+   * Wrong pieces only: the piece laid over its source's true place in the gap
+   * (completed-shape coords), so the review can show the mismatch.
+   */
+  overlay?: Polygon;
 };
 
 export type Difficulty = 'easy' | 'normal' | 'hard';
@@ -56,7 +61,7 @@ export type Puzzle = {
   completed: Polygon;
   /** The notched main shape shown on the left. */
   main: Polygon;
-  /** Always exactly 4 choices (a, b, c, d). */
+  /** 4 choices (a–d), or 5 (a–e) when the gap takes 3 pieces — always ≥ 2 wrong ones. */
   choices: Choice[];
   /** Indices into `choices` that together fill the gap. */
   correctIndices: number[];
@@ -67,6 +72,8 @@ export type Puzzle = {
   baseKind: string;
   /** Shared origin-centered viewBox so the main shape and all pieces share one scale. */
   viewBox: string;
+  /** Draw the completed outline faintly dashed on the prompt (easy, and the varied shape scope). */
+  showOutline: boolean;
 };
 
 export type Settings = {

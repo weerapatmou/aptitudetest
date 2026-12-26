@@ -432,7 +432,7 @@ export function buildBase(scope: ShapeScope, rng: Rng): Base | null {
 }
 
 /** Smallest piece area we allow when partitioning the gap — avoids slivers. */
-const MIN_PIECE_AREA = 320;
+export const MIN_PIECE_AREA = 320;
 
 /**
  * Split the missing region into exactly `k` pieces by repeatedly cutting the

@@ -3,20 +3,14 @@ import { buildBase, partition } from './notch';
 import { buildDistractors } from './distractors';
 import { frameHalfExtent, layoutPiece, viewBoxFromHalf } from './layout';
 import { defaultRng, makeRng, type Rng } from '../../rotation-puzzle/generate/rng';
+import { LEVELS, choiceCount } from '../difficulty';
 import { generateDistinctSession } from '@/shared/coverage';
 
 const ALL_DIFFICULTIES: Difficulty[] = ['easy', 'normal', 'hard'];
 
 /** How many pieces the gap is split into (= number of correct choices). */
 export function piecesForDifficulty(d: Difficulty, rng: Rng): number {
-  switch (d) {
-    case 'easy':
-      return 1;
-    case 'normal':
-      return rng.pick([1, 2]);
-    case 'hard':
-      return rng.pick([1, 2, 3, 4]);
-  }
+  return rng.pick(LEVELS[d].pieces);
 }
 
 export function generatePuzzle(
@@ -28,7 +22,7 @@ export function generatePuzzle(
   const effective: Difficulty =
     difficulty === 'mixed' ? rng.pick(ALL_DIFFICULTIES) : difficulty;
 
-  for (let attempt = 0; attempt < 40; attempt++) {
+  for (let attempt = 0; attempt < 60; attempt++) {
     const base = buildBase(shapeScope, rng);
     if (!base) continue;
     const k = piecesForDifficulty(effective, rng);
@@ -47,11 +41,14 @@ export function generatePuzzle(
       explanation: 'Rotates into the gap — part of the completed square.',
     }));
 
-    const distractors: Choice[] = buildDistractors(pieces, 4 - k, rng, budget).map((d) => ({
+    const raw = buildDistractors(pieces, choiceCount(k) - k, rng, budget, effective);
+    if (!raw) continue;
+    const distractors: Choice[] = raw.map((d) => ({
       piece: layoutPiece(d.polygon, rng),
       isCorrect: false,
       kind: d.kind,
       explanation: d.explanation,
+      overlay: d.overlay,
     }));
 
     const choices = rng.shuffle<Choice>([...correct, ...distractors]);
@@ -69,11 +66,14 @@ export function generatePuzzle(
       notchTemplate: base.notchTemplate,
       baseKind: base.baseKind,
       viewBox,
+      showOutline: LEVELS[effective].outlineAlways || shapeScope === 'varied',
     };
   }
 
-  // Couldn't satisfy the constraints with this rng stream — retry with a fresh seed.
-  return generatePuzzle(difficulty, shapeScope, makeRng((Math.random() * 1e9) | 0), id);
+  // Couldn't satisfy the constraints with this rng stream — retry with a stream
+  // derived from it (still seeded, so a seed always replays the same set).
+  const derived = ((rng.next() * 0x100000000) ^ 0x9e3779b1) >>> 0;
+  return generatePuzzle(difficulty, shapeScope, makeRng(derived), id);
 }
 
 /**

@@ -1,41 +1,28 @@
-import type { DistractorKind, Polygon, Pt } from '../types';
-import { recenter } from './notch';
-import { isRotationCongruent } from './congruence';
+import type { Difficulty, DistractorKind, Polygon, Pt } from '../types';
+import { MIN_PIECE_AREA, recenter } from './notch';
 import { maxRadius, scalePolygonAboutCentroid } from '../../matching-parts-puzzle/generate/layout';
-import { centroid, reflectPolygon } from '../../rotation-puzzle/generate/geometry';
+import { isSimplePolygon, polyArea, shapeDistanceAtLeast } from '../../matching-parts-puzzle/generate/congruence';
+import { centroid, reflectPolygon, rotatePoint } from '../../rotation-puzzle/generate/geometry';
 import type { Rng } from '../../rotation-puzzle/generate/rng';
+import { LEVELS, minDistinct, type LevelSpec } from '../difficulty';
 
 export type RawDistractor = {
-  /** Recentered on the origin — distractors have no true position. */
+  /** Centred on its source piece's vertex centroid (the origin). */
   polygon: Polygon;
   kind: DistractorKind;
   explanation: string;
+  /** Which correct piece it was derived from (−1 for an unrelated piece). */
+  sourceIndex: number;
+  /** The wrong piece laid over its source's true position in the gap (completed-shape coords). */
+  overlay: Polygon;
 };
 
 const REDUNDANT_EXPL = 'A valid-looking piece that is not part of this gap at all.';
 
-/**
- * Distractor kinds with relative weights. Globally-perceptible differences
- * (size, proportion, whole different shape, mirror) are favoured so a wrong
- * piece can always be told apart by eye. `near-twin` is intentionally gone —
- * a piece that differs only by tiny per-edge jitter is impossible to judge
- * once it is also rotated.
- */
-const KIND_WEIGHTS: Array<[DistractorKind, number]> = [
-  ['scale-error', 3],
-  ['proportion', 3],
-  ['redundant', 2],
-  ['mirror-only', 2],
-  ['incompatible-cut', 2],
-  ['angle-mismatch', 2],
-  ['overlap', 1],
-  ['gap-short', 1],
-];
-
-function pickKind(rng: Rng, used: Set<DistractorKind>): DistractorKind {
+function pickKind(kinds: LevelSpec['kinds'], rng: Rng, used: Set<DistractorKind>): DistractorKind {
   // Prefer kinds not used yet in this question for variety.
-  const pool = KIND_WEIGHTS.filter(([k]) => !used.has(k));
-  const list = pool.length > 0 ? pool : KIND_WEIGHTS;
+  const pool = kinds.filter(([k]) => !used.has(k));
+  const list = pool.length > 0 ? pool : kinds;
   const total = list.reduce((s, [, w]) => s + w, 0);
   let r = rng.next() * total;
   for (const [k, w] of list) {
@@ -46,62 +33,71 @@ function pickKind(rng: Rng, used: Set<DistractorKind>): DistractorKind {
 }
 
 /**
- * Build `n` wrong choices from the correct pieces. Each is mutated so it is both
- * (a) genuinely non-fitting — rejected if it is a pure rotation of any correct
- * piece (this also kills a mirror of a symmetric piece, which would actually
- * fit) — and (b) clamped to `budget` so it never overflows its card. Always
- * returns `n`.
+ * Build `n` wrong choices for the level, or null if the constraints can't be
+ * met (the caller then retries the whole puzzle). Every wrong piece is
+ *  - a simple polygon with area ≥ MIN_PIECE_AREA,
+ *  - area-matched to its source piece (±5%) on normal / hard,
+ *  - ≥ max(10, 0.18 · maxRadius) from every correct piece after the best
+ *    rotation (so it cannot fit, and the difference is visible),
+ *  - inside the card budget, and not a near-duplicate of another wrong piece.
  */
 export function buildDistractors(
   correctPieces: Polygon[],
   n: number,
   rng: Rng,
   budget: number,
-): RawDistractor[] {
+  difficulty: Difficulty = 'normal',
+): RawDistractor[] | null {
+  const spec = LEVELS[difficulty];
   const out: RawDistractor[] = [];
   const used = new Set<DistractorKind>();
   let guard = 0;
-  while (out.length < n && guard++ < 240) {
-    const kind = pickKind(rng, used);
-    const src = recenter(rng.pick(correctPieces));
-    const raw = buildOne(kind, src, rng, budget);
+  while (out.length < n && guard++ < 120) {
+    const kind = pickKind(spec.kinds, rng, used);
+    const sourceIndex = rng.int(0, correctPieces.length);
+    const truePiece = correctPieces[sourceIndex]!;
+    const src = recenter(truePiece);
+    const raw = buildOne(kind, src, rng, spec);
     if (!raw) continue;
-    raw.polygon = clampToBudget(raw.polygon, budget);
-    if (raw.polygon.length < 3) continue;
-    // Must not actually fit: reject anything that is a pure rotation of a correct piece.
-    if (correctPieces.some((cp) => isRotationCongruent(raw.polygon, cp))) continue;
-    out.push(raw);
-    used.add(kind);
-  }
-  // Fallback: fresh unrelated pieces are guaranteed non-fitting.
-  while (out.length < n) {
-    let poly = clampToBudget(freshPiece(recenter(rng.pick(correctPieces)), rng), budget);
-    if (correctPieces.some((cp) => isRotationCongruent(poly, cp))) {
-      poly = clampToBudget(freshPiece(recenter(rng.pick(correctPieces)), rng), budget);
+    let poly = raw.polygon;
+    if (spec.areaMatch !== null) {
+      const target = polyArea(src) * (1 + (rng.next() * 2 - 1) * spec.areaMatch);
+      poly = scalePolygonAboutCentroid(poly, Math.sqrt(target / polyArea(poly)));
     }
-    out.push({ polygon: poly, kind: 'redundant', explanation: REDUNDANT_EXPL });
+    poly = clampToBudget(poly, budget);
+    if (!isSimplePolygon(poly)) continue;
+    if (polyArea(poly) < MIN_PIECE_AREA) continue;
+    if (spec.areaMatch !== null && Math.abs(polyArea(poly) / polyArea(src) - 1) > spec.areaMatch + 0.005) continue;
+    // Must not fit and must look different from every correct piece.
+    if (!correctPieces.every((cp) => shapeDistanceAtLeast(poly, cp, minDistinct(maxRadius(cp))))) continue;
+    // …and must not duplicate another wrong piece.
+    if (!out.every((d) => shapeDistanceAtLeast(poly, d.polygon, 8))) continue;
+    const c = centroid(truePiece);
+    out.push({
+      polygon: poly,
+      kind: raw.kind,
+      explanation: raw.explanation,
+      sourceIndex: raw.kind === 'redundant' ? -1 : sourceIndex,
+      overlay: poly.map((p) => ({ x: p.x + c.x, y: p.y + c.y })),
+    });
+    used.add(raw.kind);
   }
-  return out;
+  return out.length === n ? out : null;
 }
 
-function buildOne(kind: DistractorKind, src: Polygon, rng: Rng, budget: number): RawDistractor | null {
+type Built = { polygon: Polygon; kind: DistractorKind; explanation: string };
+
+function buildOne(kind: DistractorKind, src: Polygon, rng: Rng, spec: LevelSpec): Built | null {
   switch (kind) {
     case 'scale-error': {
-      const srcR = maxRadius(src) || 1;
-      const headroom = budget / srcR;
-      if (headroom >= 1.4) {
-        const s = Math.max(1.3, Math.min(1.5, headroom * 0.95));
-        return {
-          polygon: scalePolygonAboutCentroid(src, s),
-          kind,
-          explanation: 'Right shape, but clearly too big — it would overflow the gap.',
-        };
-      }
-      const s = 0.55 + rng.next() * 0.13; // 0.55–0.68
+      const big = rng.bool();
+      const s = big ? 1.3 + rng.next() * 0.15 : 0.58 + rng.next() * 0.1;
       return {
         polygon: scalePolygonAboutCentroid(src, s),
         kind,
-        explanation: 'Right shape, but clearly too small — it would leave a gap.',
+        explanation: big
+          ? 'Right shape, but clearly too big — it would overflow the gap.'
+          : 'Right shape, but clearly too small — it would leave a gap.',
       };
     }
     case 'proportion': {
@@ -114,53 +110,69 @@ function buildOne(kind: DistractorKind, src: Polygon, rng: Rng, budget: number):
         explanation: 'Stretched out of proportion — its sides no longer match the gap.',
       };
     }
-    case 'mirror-only': {
+    case 'mirror-only':
       return {
-        polygon: recenter(reflectPolygon(src, rng.bool() ? 'y' : 'diag')),
+        polygon: reflectPolygon(src, 'y').reverse(),
         kind,
         explanation: 'A mirror image — it would only fit if flipped, but pieces may only be rotated.',
       };
-    }
-    case 'overlap': {
+    case 'overlap':
       return {
         polygon: bumpEdge(src, rng, +1),
         kind,
-        explanation: 'A bump juts out of one edge — it would overlap a neighbour or the boundary.',
+        explanation: 'A bump juts out of one edge — it would overlap the main shape.',
       };
-    }
-    case 'gap-short': {
+    case 'gap-short':
       return {
         polygon: bumpEdge(src, rng, -1),
         kind,
         explanation: 'A notch is cut into one edge — it would leave a gap when placed.',
       };
-    }
     case 'angle-mismatch': {
+      const deg = spec.angle[0] + rng.next() * (spec.angle[1] - spec.angle[0]);
+      const poly = turnCorner(src, rng, deg);
+      if (!poly) return null;
       return {
-        polygon: perturbVertex(src, rng, 26 + rng.next() * 14), // 26–40
+        polygon: poly,
         kind,
-        explanation: 'A corner angle is clearly off — it cannot seat against the boundary.',
+        explanation: `One corner is about ${Math.round(deg)}° off — it cannot seat against the gap's edges.`,
       };
     }
     case 'incompatible-cut': {
+      const f = spec.edge[0] + rng.next() * (spec.edge[1] - spec.edge[0]);
+      const longer = rng.bool();
+      const poly = stretchOneEdge(src, rng, longer ? 1 + f : 1 - f);
+      if (!poly) return null;
       return {
-        polygon: stretchOneEdge(src, rng),
+        polygon: poly,
         kind,
-        explanation: 'Looks similar, but a joining edge is the wrong length — the cuts do not match.',
+        explanation: `One edge is ${Math.round(f * 100)}% ${longer ? 'longer' : 'shorter'} — it won't line up with the gap.`,
       };
     }
     case 'redundant':
-    default: {
-      return {
-        polygon: freshPiece(src, rng),
-        kind: 'redundant',
-        explanation: REDUNDANT_EXPL,
-      };
-    }
+    default:
+      return { polygon: freshPiece(src, rng), kind: 'redundant', explanation: REDUNDANT_EXPL };
   }
 }
 
 // ---- geometry mutations ----
+
+/**
+ * Edge indices, longest first (the top two shuffled): a corner turned or an
+ * edge stretched on a long edge gives a difference that is big enough to see.
+ */
+function longEdgesFirst(poly: Polygon, rng: Rng): number[] {
+  const n = poly.length;
+  const idx = Array.from({ length: n }, (_, i) => i);
+  const len = (i: number) => {
+    const a = poly[i]!;
+    const b = poly[(i + 1) % n]!;
+    return Math.hypot(b.x - a.x, b.y - a.y);
+  };
+  idx.sort((p, q) => len(q) - len(p));
+  if (n >= 2 && rng.bool()) [idx[0], idx[1]] = [idx[1]!, idx[0]!];
+  return idx;
+}
 
 /** Uniformly scale a polygon down about its centroid if it exceeds the budget radius. */
 function clampToBudget(poly: Polygon, budget: number): Polygon {
@@ -183,35 +195,50 @@ function bumpEdge(poly: Polygon, rng: Rng, sign: number): Polygon {
   const dx = b.x - a.x;
   const dy = b.y - a.y;
   const len = Math.hypot(dx, dy) || 1;
-  const nx = -dy / len;
-  const ny = dx / len;
+  let nx = -dy / len;
+  let ny = dx / len;
+  const mid: Pt = { x: (a.x + b.x) / 2, y: (a.y + b.y) / 2 };
+  // Orient the normal outward, so sign +1 = bump and −1 = notch whatever the winding.
+  const c = centroid(poly);
+  if (nx * (mid.x - c.x) + ny * (mid.y - c.y) < 0) {
+    nx = -nx;
+    ny = -ny;
+  }
   const off = sign * Math.max(16, (0.28 + rng.next() * 0.14) * maxRadius(poly));
-  const v: Pt = { x: (a.x + b.x) / 2 + nx * off, y: (a.y + b.y) / 2 + ny * off };
+  const v: Pt = { x: mid.x + nx * off, y: mid.y + ny * off };
   const out = poly.slice();
   out.splice(i + 1, 0, v);
   return out;
 }
 
-/** Move a single vertex by a vector of roughly `amount`. */
-function perturbVertex(poly: Polygon, rng: Rng, amount: number): Polygon {
-  const i = rng.int(0, poly.length);
-  const ang = rng.next() * Math.PI * 2;
-  return poly.map((p, j) =>
-    j === i ? { x: p.x + Math.cos(ang) * amount, y: p.y + Math.sin(ang) * amount } : p,
-  );
+/** Rotate vertex i+1 about vertex i by ±deg — the corner at i opens or closes by `deg`. */
+function turnCorner(poly: Polygon, rng: Rng, deg: number): Polygon | null {
+  const n = poly.length;
+  for (const i of longEdgesFirst(poly, rng)) {
+    const a = poly[i]!;
+    const b = poly[(i + 1) % n]!;
+    if (Math.hypot(b.x - a.x, b.y - a.y) < 24) continue;
+    const signed = rng.bool() ? deg : -deg;
+    const r = rotatePoint({ x: b.x - a.x, y: b.y - a.y }, signed);
+    const nb = { x: a.x + r.x, y: a.y + r.y };
+    const out = poly.map((p, j) => (j === (i + 1) % n ? nb : p));
+    if (isSimplePolygon(out)) return out;
+  }
+  return null;
 }
 
-/** Lengthen or shorten one edge by pushing its endpoint along the edge direction. */
-function stretchOneEdge(poly: Polygon, rng: Rng): Polygon {
+/** Lengthen or shorten one edge by `f` by pushing its endpoint along the edge direction. */
+function stretchOneEdge(poly: Polygon, rng: Rng, f: number): Polygon | null {
   const n = poly.length;
-  const i = rng.int(0, n);
-  const a = poly[i]!;
-  const b = poly[(i + 1) % n]!;
-  const dx = b.x - a.x;
-  const dy = b.y - a.y;
-  const f = rng.bool() ? 1.45 : 0.55;
-  const nb: Pt = { x: a.x + dx * f, y: a.y + dy * f };
-  return poly.map((p, j) => (j === (i + 1) % n ? nb : p));
+  for (const i of longEdgesFirst(poly, rng)) {
+    const a = poly[i]!;
+    const b = poly[(i + 1) % n]!;
+    if (Math.hypot(b.x - a.x, b.y - a.y) < 24) continue;
+    const nb: Pt = { x: a.x + (b.x - a.x) * f, y: a.y + (b.y - a.y) * f };
+    const out = poly.map((p, j) => (j === (i + 1) % n ? nb : p));
+    if (isSimplePolygon(out)) return out;
+  }
+  return null;
 }
 
 /** A fresh, unrelated triangle sized comparably to `ref`. */

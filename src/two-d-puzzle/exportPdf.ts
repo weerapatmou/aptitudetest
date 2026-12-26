@@ -14,9 +14,9 @@ function correctLetters(puzzle: Puzzle): string {
   return puzzle.correctIndices.map((i) => PRINT_LETTERS[i] ?? '?').join(', ');
 }
 
-function renderQuestion(_puzzle: Puzzle, svgs: string[], qIdx: number): string {
+function renderQuestion(puzzle: Puzzle, svgs: string[], qIdx: number): string {
   const promptSvg = svgs[0] ?? '';
-  const optSvgs = svgs.slice(1, 5); // 4 choices A–D
+  const optSvgs = svgs.slice(1, 1 + puzzle.choices.length); // 4 or 5 choices
 
   const opts = optSvgs.map((s, i) => svgOptionBox(s, PRINT_LETTERS[i]!)).join('');
 
