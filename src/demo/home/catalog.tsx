@@ -1,0 +1,353 @@
+import type { ReactNode } from 'react';
+
+export type Mode =
+  | 'home'
+  | 'rotation'
+  | 'matching'
+  | 'polygon-assembly'
+  | 'number-series'
+  | 'two-d-puzzle'
+  | 'approximate-calculation'
+  | 'block-touching'
+  | 'cube-counting'
+  | 'rotated-block'
+  | 'flip-box'
+  | 'finding-rotated-shapes'
+  | 'jigsaw-puzzle'
+  | 'hidden-figures'
+  | 'dot-walking'
+  | 'read-back';
+
+export type TestId = Exclude<Mode, 'home'>;
+
+export type TestDef = {
+  id: TestId;
+  title: string;
+  thai: string;
+  tagline: string;
+  description: string;
+  icon: ReactNode;
+};
+
+export type CategoryDef = {
+  id: string;
+  label: string;
+  thai: string;
+  description: string;
+  /** Category colour (solid) and its soft tint. */
+  color: string;
+  tint: string;
+  icon: ReactNode;
+  tests: TestDef[];
+};
+
+// Icons draw in currentColor so the card's colour controls them.
+const Svg = ({ children, size = 30 }: { children: ReactNode; size?: number }) => (
+  <svg width={size} height={size} viewBox="-12 -12 24 24" aria-hidden="true">
+    <g stroke="currentColor" strokeWidth={1.7} fill="none" strokeLinecap="round" strokeLinejoin="round">
+      {children}
+    </g>
+  </svg>
+);
+
+
+export const CATEGORIES: CategoryDef[] = [
+  {
+    id: '2d-spatial',
+    label: '2D Spatial',
+    thai: 'มิติสัมพันธ์ 2 มิติ',
+    description: 'หมุนภาพ ประกอบชิ้นส่วน และหาภาพซ่อน',
+    color: '#4F46E5',
+    tint: '#EEF0FF',
+    icon: (
+      <Svg size={22}>
+        <circle cx={0} cy={0} r={9} opacity={0.4} />
+        <path d="M -6 -2 L 6 -2 L 3 -5 M 6 -2 L 3 1" />
+      </Svg>
+    ),
+    tests: [
+      {
+        id: 'rotation',
+        title: 'Rotation Test',
+        thai: 'หมุนภาพ',
+        tagline: 'Spatial Reasoning',
+        description: 'หาตัวเลือกที่เป็นภาพเดิมแค่หมุน — ระวังภาพกลับด้าน สลับ หรือรูปทรงที่ถูกแก้',
+        icon: (
+          <Svg>
+            <circle cx={0} cy={0} r={10} />
+            <path d="M -7 -2 L 7 -2 L 4 -5 M 7 -2 L 4 1" />
+            <path d="M 7 4 L -7 4 L -4 7 M -7 4 L -4 1" opacity={0.55} />
+          </Svg>
+        ),
+      },
+      {
+        id: 'matching',
+        title: 'Matching Parts',
+        thai: 'จับคู่ชิ้นส่วน',
+        tagline: 'Visual Assembly',
+        description: 'เลือกคู่ชิ้นส่วนที่ต่อกันแล้วได้รูปต้นแบบ ระวังสัดส่วนและขนาดที่ผิด',
+        icon: (
+          <Svg>
+            <polygon points="-9,-2 -1,-2 -5,7" />
+            <polygon points="1,-2 9,-2 5,7" opacity={0.55} />
+          </Svg>
+        ),
+      },
+      {
+        id: 'polygon-assembly',
+        title: 'Polygon Assembly',
+        thai: 'ประกอบรูปหลายเหลี่ยม',
+        tagline: 'Spatial Construction',
+        description: 'เลือกชุดชิ้นส่วน 3–6 ชิ้นที่ประกอบเป็นเงารูปเป้าหมายได้จริง ดูแอนิเมชันประกอบเทียบกันได้',
+        icon: (
+          <Svg>
+            <polygon points="-9,-9 9,-9 9,9 -9,9" opacity={0.35} />
+            <polygon points="-7,-7 1,-7 -3,3" />
+            <polygon points="3,-5 7,2 -1,5" opacity={0.7} />
+          </Svg>
+        ),
+      },
+      {
+        id: 'two-d-puzzle',
+        title: '2D Puzzle',
+        thai: 'เติมชิ้นที่หายไป',
+        tagline: 'Spatial Assembly',
+        description: 'สี่เหลี่ยมขาดไปบางส่วน เลือกชิ้นส่วนที่หมุนและรวมกันแล้วเติมเต็มได้พอดี',
+        icon: (
+          <Svg>
+            <path d="M -9 -9 H 2 V -2 H 9 V 9 H -9 Z" />
+            <path d="M 4 -9 L 10 -9 L 10 -3 Z" opacity={0.6} />
+          </Svg>
+        ),
+      },
+      {
+        id: 'jigsaw-puzzle',
+        title: 'Jigsaw Puzzle',
+        thai: 'จิ๊กซอว์',
+        tagline: 'Spatial Reconstruction',
+        description: 'รูปถูกตัดเป็น 2–5 ชิ้น เลือกตัวเลือกที่ประกอบทุกชิ้นได้พอดี ไม่มีช่องว่างหรือซ้อนกัน',
+        icon: (
+          <Svg>
+            <polygon points="-9,-9 9,-9 9,9 -9,9" opacity={0.3} />
+            <polygon points="-7,-7 1,-7 -4,2" />
+            <polygon points="2,-5 7,1 1,7 -3,3" opacity={0.7} />
+          </Svg>
+        ),
+      },
+      {
+        id: 'finding-rotated-shapes',
+        title: 'Finding Rotated Shapes',
+        thai: 'หารูปที่หมุน',
+        tagline: 'Spatial Reasoning',
+        description: 'หารูปเส้นขอบที่เหมือนต้นแบบแค่หมุนมุม ตัวหลอกคือภาพกลับด้าน หรือมุมถูกย้าย/เพิ่ม/ลด/ยืด',
+        icon: (
+          <Svg>
+            <polygon points="-9,-6 -2,-9 1,-2 -4,3 -8,1" />
+            <path d="M 3 7 q 6 -2 6 -8 M 9 -1 l 0 -4 l -4 1" opacity={0.7} />
+          </Svg>
+        ),
+      },
+      {
+        id: 'hidden-figures',
+        title: 'Hidden Figures',
+        thai: 'ภาพซ่อน',
+        tagline: 'Perceptual Reasoning',
+        description: 'มีรูปง่าย ๆ (A)–(E) ซ่อนอยู่ในภาพซับซ้อนที่มีเส้นรบกวน หาว่ารูปไหนถูกซ่อนไว้',
+        icon: (
+          <Svg>
+            <polygon points="-7,-7 7,-7 7,7 -7,7" opacity={0.3} />
+            <polygon points="-5,-9 9,-1 3,9" />
+            <line x1="-9" y1="3" x2="8" y2="-5" opacity={0.5} />
+            <line x1="-3" y1="-9" x2="5" y2="9" opacity={0.5} />
+          </Svg>
+        ),
+      },
+    ],
+  },
+  {
+    id: '3d-spatial',
+    label: '3D Spatial',
+    thai: 'มิติสัมพันธ์ 3 มิติ',
+    description: 'นับบล็อก หน้าที่สัมผัส และพลิกกล่อง',
+    color: '#0D9488',
+    tint: '#E6F7F5',
+    icon: (
+      <Svg size={22}>
+        <path d="M 0 -9 L 9 -4 L 0 1 L -9 -4 Z" />
+        <path d="M -9 -4 L -9 4 L 0 9 L 0 1" />
+        <path d="M 9 -4 L 9 4 L 0 9" opacity={0.5} />
+      </Svg>
+    ),
+    tests: [
+      {
+        id: 'block-touching',
+        title: 'Block Touching',
+        thai: 'บล็อกสัมผัส',
+        tagline: '3D Spatial Reasoning',
+        description: 'บล็อกขนาดเท่ากันซ้อนเป็น 3 มิติ นับว่าบล็อกที่กำหนดมีกี่หน้าที่แนบสนิทกับบล็อกอื่น',
+        icon: (
+          <Svg>
+            <path d="M 0 -9 L 9 -4 L 0 1 L -9 -4 Z" />
+            <path d="M -9 -4 L -9 5 L 0 10 L 0 1 Z" />
+            <path d="M 9 -4 L 9 5 L 0 10 L 0 1 Z" opacity={0.55} />
+          </Svg>
+        ),
+      },
+      {
+        id: 'cube-counting',
+        title: 'Block Counting',
+        thai: 'นับบล็อก',
+        tagline: '3D Spatial Reasoning',
+        description: 'นับลูกบาศก์ทั้งหมด รวมถึงก้อนที่ซ่อนอยู่ด้านล่างซึ่งรองรับก้อนที่มองเห็น',
+        icon: (
+          <Svg>
+            <path d="M 0 -9 L 9 -4 L 0 1 L -9 -4 Z" />
+            <path d="M -9 -4 L -9 5 L 0 10 L 0 1 Z" />
+            <path d="M 9 -4 L 9 5 L 0 10 L 0 1 Z" opacity={0.4} />
+            <text x={0} y={-2} fontSize={7} fill="currentColor" stroke="none" textAnchor="middle" fontWeight={700}>
+              ?
+            </text>
+          </Svg>
+        ),
+      },
+      {
+        id: 'rotated-block',
+        title: 'Rotated Blocks',
+        thai: 'บล็อกหมุน',
+        tagline: '3D Spatial Visualization',
+        description: 'หาบล็อก 3 มิติที่เหมือนต้นแบบแค่หมุนมุมมอง ตัวหลอกคือภาพกลับด้านหรือบล็อกถูกย้าย/เพิ่ม/ลด',
+        icon: (
+          <Svg>
+            <path d="M 0 -9 L 9 -4 L 9 5 L 0 10 L -9 5 L -9 -4 Z" />
+            <path d="M 0 -9 L 0 1 M 0 1 L 9 -4 M 0 1 L -9 -4" opacity={0.55} />
+            <path d="M -7 8 q 4 3 8 0" opacity={0.7} />
+          </Svg>
+        ),
+      },
+      {
+        id: 'flip-box',
+        title: 'Flip Box',
+        thai: 'พลิกกล่อง',
+        tagline: '3D Spatial Reasoning',
+        description: 'ลูกบาศก์มีเครื่องหมายถูกพลิกตามคำสั่งทีละขั้น ติดตามในหัวแล้วเลือกตำแหน่งสุดท้าย',
+        icon: (
+          <Svg>
+            <path d="M 0 -9 L 9 -4 L 9 5 L 0 10 L -9 5 L -9 -4 Z" />
+            <path d="M 0 -9 L 0 1 M 0 1 L 9 -4 M 0 1 L -9 -4" opacity={0.5} />
+            <path d="M -4 -4 L 4 -4 M 0 -8 L 0 0" />
+          </Svg>
+        ),
+      },
+    ],
+  },
+  {
+    id: 'numerical',
+    label: 'Numerical',
+    thai: 'ตัวเลข',
+    description: 'อนุกรมตัวเลขและการประมาณค่าในใจ',
+    color: '#EA580C',
+    tint: '#FFF1E8',
+    icon: (
+      <Svg size={22}>
+        <rect x={-9} y={-9} width={18} height={18} rx={4} opacity={0.35} />
+        <path d="M -5 -3 h 4 M -3 -5 v 4 M 2 -3 h 4 M -5 4 h 4 M 2 2.5 h 4 M 2 5.5 h 4" />
+      </Svg>
+    ),
+    tests: [
+      {
+        id: 'number-series',
+        title: 'Number Series',
+        thai: 'อนุกรมตัวเลข',
+        tagline: 'Numerical Reasoning',
+        description: 'หากฎของลำดับแล้วเลือกตัวเลขที่หายไป ความยากไล่จากบวกลบง่าย ๆ ถึงลำดับซ้อนกัน',
+        icon: (
+          <Svg>
+            <text x={-11} y={4} fontSize={9.5} fill="currentColor" stroke="none" fontWeight={800} opacity={0.8}>
+              2 4
+            </text>
+            <rect x={4} y={-6} width={8} height={12} rx={2} />
+            <text x={8} y={3.5} fontSize={8} fill="currentColor" stroke="none" fontWeight={800} textAnchor="middle">
+              ?
+            </text>
+          </Svg>
+        ),
+      },
+      {
+        id: 'approximate-calculation',
+        title: 'Approximate Calculation',
+        thai: 'ประมาณค่า',
+        tagline: 'Numerical Estimation',
+        description: 'โจทย์ปัญหาที่ตัวเลขไม่กลม ปัดเศษ คิดในใจ แล้วเลือกคำตอบที่ใกล้ที่สุดจาก 5 ตัวเลือก',
+        icon: (
+          <Svg>
+            <path d="M -8 -4 q 4 -5 8 0 t 8 0" />
+            <path d="M -8 4 q 4 -5 8 0 t 8 0" opacity={0.55} />
+          </Svg>
+        ),
+      },
+    ],
+  },
+  {
+    id: 'multitask',
+    label: 'Multitask & Memory',
+    thai: 'ทำหลายอย่าง & ความจำ',
+    description: 'ประสานสองมือ ปฏิกิริยา และการทวนจำ',
+    color: '#DB2777',
+    tint: '#FDECF4',
+    icon: (
+      <Svg size={22}>
+        <line x1="-7" y1="5" x2="7" y2="-5" opacity={0.5} />
+        <circle cx={-7} cy={5} r={3} fill="currentColor" stroke="none" />
+        <circle cx={7} cy={-5} r={3} fill="currentColor" stroke="none" opacity={0.5} />
+      </Svg>
+    ),
+    tests: [
+      {
+        id: 'dot-walking',
+        title: 'Dot Walking',
+        thai: 'เดินจุด',
+        tagline: 'Multitask · Reaction',
+        description: 'จุดสองแถวสำหรับสองมือ ได้ยินเสียงเคาะให้แตะจุดถัดไปให้ทัน สลับขวา-ซ้าย พร้อมคำถามจากผู้คุมสอบ',
+        icon: (
+          <Svg>
+            <path d="M -8 8 L -3 0 L -8 -8" opacity={0.5} />
+            <path d="M 8 8 L 3 0 L 8 -8" opacity={0.5} />
+            <circle cx={-8} cy={8} r={2.4} fill="currentColor" stroke="none" />
+            <circle cx={-3} cy={0} r={2.4} fill="currentColor" stroke="none" />
+            <circle cx={-8} cy={-8} r={2.4} fill="currentColor" stroke="none" opacity={0.6} />
+            <circle cx={8} cy={8} r={2.4} fill="currentColor" stroke="none" />
+            <circle cx={3} cy={0} r={2.4} fill="currentColor" stroke="none" />
+            <circle cx={8} cy={-8} r={2.4} fill="currentColor" stroke="none" opacity={0.6} />
+          </Svg>
+        ),
+      },
+      {
+        id: 'read-back',
+        title: 'Read Back',
+        thai: 'ทวนคำ/ตัวเลข',
+        tagline: 'Working Memory · Listening',
+        description: 'ฟังหรือดูคำ 3–6 คำ หรือตัวเลข 4–10 ตัว แล้วทวนตาม ย้อนกลับ หรือเรียงมาก→น้อย ตอบด้วยพิมพ์หรือพูด',
+        icon: (
+          <Svg>
+            <path d="M -9 -4 L 9 -4 L 6 -7" />
+            <path d="M 9 4 L -9 4 L -6 7" opacity={0.55} />
+            <circle cx={-5} cy={-4} r={1.6} fill="currentColor" stroke="none" />
+            <circle cx={0} cy={-4} r={1.6} fill="currentColor" stroke="none" />
+            <circle cx={0} cy={4} r={1.6} fill="currentColor" stroke="none" opacity={0.55} />
+            <circle cx={5} cy={4} r={1.6} fill="currentColor" stroke="none" opacity={0.55} />
+          </Svg>
+        ),
+      },
+    ],
+  },
+];
+
+export const ALL_TESTS: (TestDef & { category: CategoryDef })[] = CATEGORIES.flatMap((c) =>
+  c.tests.map((t) => ({ ...t, category: c })),
+);
+
+export const TEST_IDS: TestId[] = ALL_TESTS.map((t) => t.id);
+
+export function isMode(v: unknown): v is Mode {
+  return v === 'home' || (typeof v === 'string' && (TEST_IDS as string[]).includes(v));
+}

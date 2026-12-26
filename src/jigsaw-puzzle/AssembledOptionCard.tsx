@@ -120,7 +120,7 @@ export function AssembledOptionCard({
             <path
               d={targetPath}
               fill="none"
-              stroke="#fbe26a"
+              stroke="#d97706"
               strokeOpacity={0.9}
               strokeWidth={2.2}
               strokeDasharray="5 4"
@@ -180,9 +180,9 @@ function AssembledPiece({ piece, revealed }: { piece: JigsawPiece; revealed: boo
     >
       <path
         d={d}
-        fill={useDefectColor ? 'var(--warm, #ffb547)' : 'var(--accent)'}
+        fill={useDefectColor ? 'var(--accent-warm)' : 'var(--accent)'}
         fillOpacity={useDefectColor ? 0.30 : 0.22}
-        stroke={useDefectColor ? 'var(--warm, #ffb547)' : 'var(--accent)'}
+        stroke={useDefectColor ? 'var(--accent-warm)' : 'var(--accent)'}
         strokeWidth={1.6}
         strokeLinejoin="round"
       />
