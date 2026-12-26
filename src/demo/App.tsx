@@ -14,6 +14,13 @@ import { JigsawPuzzle } from '@/jigsaw-puzzle';
 import { HiddenFiguresPuzzle } from '@/hidden-figures-puzzle';
 import { DotWalkingTest } from '@/dot-walking-test';
 import { ReadBackDrill } from '@/read-back-drill';
+import { PerceptualSpeedTest } from '@/perceptual-speed';
+import { FlightMemoryTest } from '@/flight-memory';
+import { NetFoldingPuzzle } from '@/net-folding';
+import { AbstractMatricesPuzzle } from '@/abstract-matrices';
+import { InstrumentReadingTest } from '@/instrument-reading';
+import { SiapMultitaskTest } from '@/siap-multitask';
+import { TargetTrackingTest } from '@/target-tracking';
 import { HomePage } from './home/HomePage';
 import { isMode, type Mode } from './home/catalog';
 import { recordVisit } from './home/store';
@@ -102,6 +109,13 @@ export function App() {
       {mode === 'hidden-figures' && <HiddenFiguresPuzzle onHome={home} />}
       {mode === 'dot-walking' && <DotWalkingTest onHome={home} />}
       {mode === 'read-back' && <ReadBackDrill onHome={home} />}
+      {mode === 'perceptual-speed' && <PerceptualSpeedTest onHome={home} />}
+      {mode === 'flight-memory' && <FlightMemoryTest onHome={home} />}
+      {mode === 'net-folding' && <NetFoldingPuzzle onHome={home} />}
+      {mode === 'abstract-matrices' && <AbstractMatricesPuzzle onHome={home} />}
+      {mode === 'instrument-reading' && <InstrumentReadingTest onHome={home} />}
+      {mode === 'siap-multitask' && <SiapMultitaskTest onHome={home} />}
+      {mode === 'target-tracking' && <TargetTrackingTest onHome={home} />}
     </div>
   );
 }

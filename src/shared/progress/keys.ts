@@ -29,6 +29,13 @@ export const SCORE_KEYS: Record<TestId, string> = {
   'rotated-block': 'rotatedBlock:score',
   'flip-box': 'flipBox:score',
   'finding-rotated-shapes': 'findingRotated:score',
+  'perceptual-speed': 'perceptualSpeed:score',
+  'flight-memory': 'flightMemory:score',
+  'net-folding': 'netFolding:score',
+  'abstract-matrices': 'abstractMatrices:score',
+  'instrument-reading': 'instrumentReading:score',
+  'siap-multitask': 'siapMultitask:score',
+  'target-tracking': 'targetTracking:score',
 };
 
 /** Items answered today: `{ date: 'YYYY-MM-DD', count }`. Independent of score resets. */
