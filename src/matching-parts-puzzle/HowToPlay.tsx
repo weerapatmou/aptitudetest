@@ -53,13 +53,38 @@ export function HowToPlay({ open, onClose }: Props) {
                 <span className="text-accent">reference shape</span> exactly.
               </p>
               <p>
-                <span className="text-accent">Reject any option</span> where: the combined shape has
-                the wrong proportions, the joining edges don't interlock, the combined shape is too
-                large or too small, or the pieces leave a gap (or overlap) where they should meet.
+                Pieces may be <span className="text-text">turned</span> but never{' '}
+                <span className="text-text">flipped</span>. Everything is drawn at the same scale as
+                the reference, so size counts.
+              </p>
+              <p>
+                <span className="text-accent">Reject any option</span> where a piece comes from a
+                different cut, has a dent or bump on its joining edge, is the wrong size, belongs to a
+                shape with other proportions, or (Hard / Expert) is a mirror image.
               </p>
               <p className="text-text-dim/85">
-                Click any choice — the pieces will snap together so you can compare your answer to
-                the reference side-by-side.
+                Each piece shows up in two options, so counting pieces won't help — check every
+                joining edge against its partner.
+              </p>
+              <table className="w-full text-[11px] font-mono border-collapse">
+                <thead>
+                  <tr className="text-text-dim/80 text-left">
+                    <th className="py-0.5 font-normal">Level</th>
+                    <th className="py-0.5 font-normal">Cut</th>
+                    <th className="py-0.5 font-normal">Turn</th>
+                    <th className="py-0.5 font-normal">Faults</th>
+                  </tr>
+                </thead>
+                <tbody className="text-text">
+                  <tr><td>Easy</td><td>straight</td><td>30–90°</td><td>large</td></tr>
+                  <tr><td>Medium</td><td>1 bend</td><td>30–150°</td><td>medium</td></tr>
+                  <tr><td>Hard</td><td>1–2 bends</td><td>any</td><td>small + mirror</td></tr>
+                  <tr><td>Expert</td><td>2 bends</td><td>any</td><td>smallest + mirror</td></tr>
+                </tbody>
+              </table>
+              <p className="text-text-dim/85">
+                After you answer, every option snaps into the reference outline: grey shows a gap,
+                red hatching an overlap, and the faulty piece is outlined in red.
               </p>
               <div className="rounded-lg border border-border bg-bg p-3 font-mono text-xs space-y-1">
                 <div><kbd className="px-1.5 py-0.5 rounded bg-bg-card-hover">←/→/↑/↓</kbd> move focus</div>

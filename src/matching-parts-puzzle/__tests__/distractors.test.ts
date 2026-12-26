@@ -1,124 +1,123 @@
 import { describe, it, expect } from 'vitest';
 import { generateReferenceShape } from '../generate/shapes';
-import { cutPolygon, signedArea } from '../generate/cuts';
 import {
-  ALL_DISTRACTOR_KINDS,
-  buildCorrect,
-  buildDistractor,
-  pickDistractorKinds,
-  type DistractorCtx,
+  buildAltCut,
+  buildMirror,
+  buildNotch,
+  buildOptions,
+  notchDepth,
+  sampleMainCut,
+  type BuildCtx,
 } from '../generate/distractors';
+import { bboxDiag, chiralityDistance, isSimplePolygon, polyArea, scaleAbout } from '../generate/congruence';
 import { makeRng } from '../../rotation-puzzle/generate/rng';
-import type { MatchDistractorKind, ReferenceShapeKind } from '../types';
+import { LEVELS } from '../difficulty';
+import { REFERENCE_KINDS, type Difficulty } from '../types';
 
-function makeCtx(seed: number, kind: ReferenceShapeKind = 'hexagon'): DistractorCtx {
-  const reference = generateReferenceShape(kind);
+function makeCtx(seed: number, difficulty: Difficulty): BuildCtx | null {
   const rng = makeRng(seed);
-  const cut = cutPolygon(reference.polygon, 'straight-chord', rng)!;
-  return {
-    reference,
-    pieces: cut.pieces,
-    cut: cut.cut,
-    strategy: 'straight-chord',
-    difficulty: 'medium',
-    rng,
-  };
+  const spec = LEVELS[difficulty];
+  const reference = generateReferenceShape(rng.pick(REFERENCE_KINDS), rng);
+  const main = sampleMainCut(reference.polygon, rng.pick(spec.bends), rng);
+  if (!main) return null;
+  return { reference, params: main.params, cut: main.cut, pieces: main.pieces, difficulty, spec, rng };
 }
 
-const STRICT_AREA_DELTA = 30;
-
-describe('distractors — correct option preserves area', () => {
-  it('sum of piece areas equals reference area', () => {
-    const ctx = makeCtx(0x1111);
-    const option = buildCorrect(ctx);
-    const total = Math.abs(signedArea(ctx.reference.polygon));
-    const sum =
-      Math.abs(signedArea(option.pieces[0].polygon)) +
-      Math.abs(signedArea(option.pieces[1].polygon));
-    expect(Math.abs(sum - total)).toBeLessThan(1);
-  });
-});
-
-describe('distractors — every distractor satisfies the strict area-delta invariant', () => {
-  const NON_CORRECT: MatchDistractorKind[] = [
-    'proportion-mismatch',
-    'incompatible-cut',
-    'scale-error',
-    'overlaps-gaps',
-  ];
-  for (const kind of NON_CORRECT) {
-    it(`${kind}: |sum(piece_area) - reference_area| ≥ ${STRICT_AREA_DELTA} px²`, () => {
+describe('distractors — notch', () => {
+  for (const diff of ['easy', 'medium', 'hard', 'expert'] as const) {
+    it(`${diff}: the notch is ${LEVELS[diff].notchFrac * 100}% of the reference size (≥ 9 units) and keeps the piece simple`, () => {
       let built = 0;
-      for (let i = 0; i < 40 && built < 12; i++) {
-        const ctx = makeCtx(0x9000 + i + kind.length * 100);
-        const option = buildDistractor(kind, ctx);
-        if (!option) continue;
+      for (let i = 0; i < 80; i++) {
+        const ctx = makeCtx(0x3300 + i, diff);
+        if (!ctx) continue;
+        const v = buildNotch(ctx, (i % 2) as 0 | 1, i % 3 === 0);
+        if (!v) continue;
         built++;
-        const refArea = Math.abs(signedArea(ctx.reference.polygon));
-        const sum =
-          Math.abs(signedArea(option.pieces[0].polygon)) +
-          Math.abs(signedArea(option.pieces[1].polygon));
-        const delta = Math.abs(sum - refArea);
-        expect(delta).toBeGreaterThanOrEqual(STRICT_AREA_DELTA);
+        expect(isSimplePolygon(v.poly)).toBe(true);
+        expect(v.fault.kind).toBe('overlaps-gaps');
+        if (v.fault.kind === 'overlaps-gaps') {
+          expect(v.fault.depth).toBeCloseTo(notchDepth(ctx.reference.polygon, ctx.spec), 6);
+          expect(v.fault.depth).toBeGreaterThanOrEqual(9);
+        }
+        // A dent removes area, a bump adds it — by a visible amount.
+        const d = polyArea(v.poly) - polyArea(ctx.pieces[i % 2]!);
+        expect(Math.abs(d)).toBeGreaterThan(50);
       }
-      expect(built).toBeGreaterThanOrEqual(6);
+      expect(built).toBeGreaterThan(60);
     });
   }
 });
 
-describe('distractors — overlaps-gaps notches exactly one piece (adds one vertex)', () => {
-  it('exactly one piece has +1 vertex versus the original cut piece', () => {
-    let checked = 0;
-    for (let i = 0; i < 20 && checked < 8; i++) {
-      const ctx = makeCtx(0x3300 + i);
-      const origCounts = [ctx.pieces[0]!.length, ctx.pieces[1]!.length];
-      const option = buildDistractor('overlaps-gaps', ctx);
-      if (!option) continue;
-      checked++;
-      const newCounts = [option.pieces[0].polygon.length, option.pieces[1].polygon.length];
-      const diffs = [newCounts[0]! - origCounts[0]!, newCounts[1]! - origCounts[1]!];
-      // Exactly one piece grew by exactly 1 vertex.
-      expect(diffs.sort()).toEqual([0, 1]);
+describe('distractors — alternative cut', () => {
+  it('builds a visibly different piece whose partner is not the original partner', () => {
+    let built = 0;
+    for (let i = 0; i < 60; i++) {
+      const ctx = makeCtx(0x9000 + i, 'expert');
+      if (!ctx) continue;
+      const v = buildAltCut(ctx, 0);
+      if (!v) continue;
+      built++;
+      expect(isSimplePolygon(v.poly)).toBe(true);
+      expect(v.complements.length).toBe(1);
     }
-    expect(checked).toBeGreaterThanOrEqual(4);
+    expect(built).toBeGreaterThan(45);
   });
 });
 
-describe('distractors — incompatible-cut shifts piece areas measurably', () => {
-  it('produces an option with two pieces', () => {
-    const ctx = makeCtx(0x5555);
-    const option = buildDistractor('incompatible-cut', ctx)!;
-    expect(option).not.toBeNull();
-    expect(option.pieces.length).toBe(2);
-    expect(option.pieces[0].polygon.length).toBeGreaterThanOrEqual(3);
-    expect(option.pieces[1].polygon.length).toBeGreaterThanOrEqual(3);
-  });
-});
-
-describe('distractors — pickDistractorKinds returns 3 distinct kinds from the pool of four', () => {
-  it('returns 3 entries, all from the allowed set', () => {
-    const rng = makeRng(0xcafe);
-    const reference = generateReferenceShape('hexagon');
-    for (let i = 0; i < 30; i++) {
-      const kinds = pickDistractorKinds(reference, rng);
-      expect(kinds.length).toBe(3);
-      const set = new Set(kinds);
-      expect(set.size).toBe(3);
-      for (const k of kinds) {
-        expect(ALL_DISTRACTOR_KINDS).toContain(k);
+describe('distractors — mirror (hard / expert)', () => {
+  it('only mirrors clearly chiral pieces (≥ 0.12 · diag from every rotation)', () => {
+    let built = 0;
+    let refused = 0;
+    for (let i = 0; i < 120; i++) {
+      const ctx = makeCtx(0x7100 + i, 'hard');
+      if (!ctx) continue;
+      const v = buildMirror(ctx, 0);
+      const chi = chiralityDistance(ctx.pieces[0]) / bboxDiag(ctx.pieces[0]);
+      if (v) {
+        built++;
+        expect(chi).toBeGreaterThan(0.11);
+      } else {
+        refused++;
+        expect(chi).toBeLessThan(0.13);
       }
     }
+    expect(built).toBeGreaterThan(10);
+    expect(refused).toBeGreaterThan(10);
   });
+});
 
-  it('over N samples, every kind appears at least once', () => {
-    const rng = makeRng(0xbeef);
-    const reference = generateReferenceShape('hexagon');
-    const seen = new Set<string>();
-    for (let i = 0; i < 60; i++) {
-      for (const k of pickDistractorKinds(reference, rng)) seen.add(k);
+describe('distractors — pair-scale scales about the shared origin', () => {
+  it('the two scaled pieces still meet edge to edge (union = scaled reference)', () => {
+    let checked = 0;
+    for (let i = 0; i < 40; i++) {
+      const ctx = makeCtx(0x5500 + i, 'medium');
+      if (!ctx) continue;
+      const built = buildOptions(ctx, 'pair-scale');
+      if (!built) continue;
+      checked++;
+      const both = built.wrong.find((o) => o.faultyPieces?.length === 2)!;
+      const s = (built.faults[0] as { scale: number }).scale;
+      const sum = polyArea(both.pieces[0].polygon) + polyArea(both.pieces[1].polygon);
+      expect(sum).toBeCloseTo(polyArea(scaleAbout(ctx.reference.polygon, s)), 3);
+      expect(both.kind).toBe('scale-error');
+      expect(both.explanation).toMatch(/whole shape/);
     }
-    for (const k of ALL_DISTRACTOR_KINDS) {
-      expect(seen.has(k)).toBe(true);
+    expect(checked).toBeGreaterThan(30);
+  });
+});
+
+describe('distractors — independent design never pairs two notches or two mirrors', () => {
+  it('A2 and B2 faults', () => {
+    let checked = 0;
+    for (let i = 0; i < 80; i++) {
+      const ctx = makeCtx(0x6600 + i, 'expert');
+      if (!ctx) continue;
+      const built = buildOptions(ctx, 'independent');
+      if (!built) continue;
+      checked++;
+      const [a, b] = built.faults;
+      if (a.kind === b.kind) expect(a.kind).toBe('incompatible-cut');
     }
+    expect(checked).toBeGreaterThan(40);
   });
 });

@@ -1,33 +1,71 @@
-import type { Piece, Polygon } from '../types';
-import { centroid, rotatePoint } from '../../rotation-puzzle/generate/geometry';
+import type { Piece, Polygon, Pt } from '../types';
+import { centroid, normalizeAngle, rotatePoint } from '../../rotation-puzzle/generate/geometry';
 import type { Rng } from '../../rotation-puzzle/generate/rng';
 
-const SLOT_X = 78;          // horizontal offset of each slot from option center
-const ROT_MIN = 25;          // degrees — exclude near-zero rotations so pieces look "scrambled"
-const ROT_MAX = 335;
+export type LayoutOptions = {
+  /** |rotation| drawn from [min, max] degrees with a random sign. */
+  rotation?: readonly [number, number];
+  /** Clear gap between the two pieces' bounding boxes, in units. */
+  gap?: number;
+};
+
+const DEFAULT_ROTATION: readonly [number, number] = [25, 180];
+const DEFAULT_GAP = 16;
+
+function drawRotation(rng: Rng, range: readonly [number, number]): number {
+  const mag = range[0] + (range[1] - range[0]) * rng.next();
+  const sign = rng.bool() ? 1 : -1;
+  return normalizeAngle(sign * mag);
+}
+
+/**
+ * Screen-space polygon of a piece in its scrambled pose — exactly what
+ * `<Piece>` draws: the polygon is shifted so its vertex centroid is at the
+ * origin, rotated by −displayRotation (SVG coordinates), then moved to
+ * displayCenter.
+ */
+export function posePolygon(piece: Piece): Polygon {
+  const c = centroid(piece.polygon);
+  return piece.polygon.map((p) => {
+    const r = rotatePoint({ x: p.x - c.x, y: p.y - c.y }, -piece.displayRotation);
+    return { x: r.x + piece.displayCenter.x, y: r.y + piece.displayCenter.y };
+  });
+}
+
+function boxOf(poly: Polygon) {
+  let minX = Infinity, minY = Infinity, maxX = -Infinity, maxY = -Infinity;
+  for (const p of poly) {
+    if (p.x < minX) minX = p.x;
+    if (p.y < minY) minY = p.y;
+    if (p.x > maxX) maxX = p.x;
+    if (p.y > maxY) maxY = p.y;
+  }
+  return { minX, minY, maxX, maxY };
+}
 
 /**
  * Take two raw piece polygons (in reference-shape local coords) and produce
- * display-ready `Piece` records: each piece gets a random rotation and a slot
- * inside the option viewBox.
+ * display-ready `Piece` records: each piece gets a random rotation, then the
+ * two rotated pieces are placed side by side so their bounding boxes are
+ * separated by `gap` units — they can never overlap.
  */
 export function layoutPieces(
   pieceA: Polygon,
   pieceB: Polygon,
   rng: Rng,
+  opts: LayoutOptions = {},
 ): [Piece, Piece] {
-  return [
-    {
-      polygon: pieceA,
-      displayRotation: rng.int(ROT_MIN, ROT_MAX),
-      displayCenter: { x: -SLOT_X, y: 0 },
-    },
-    {
-      polygon: pieceB,
-      displayRotation: rng.int(ROT_MIN, ROT_MAX),
-      displayCenter: { x: SLOT_X, y: 0 },
-    },
-  ];
+  const range = opts.rotation ?? DEFAULT_ROTATION;
+  const gap = opts.gap ?? DEFAULT_GAP;
+  const rotA = drawRotation(rng, range);
+  const rotB = drawRotation(rng, range);
+  const a: Piece = { polygon: pieceA, displayRotation: rotA, displayCenter: { x: 0, y: 0 } };
+  const b: Piece = { polygon: pieceB, displayRotation: rotB, displayCenter: { x: 0, y: 0 } };
+  const ba = boxOf(posePolygon(a));
+  const bb = boxOf(posePolygon(b));
+  a.displayCenter = { x: -gap / 2 - ba.maxX, y: -(ba.minY + ba.maxY) / 2 };
+  b.displayCenter = { x: gap / 2 - bb.minX, y: -(bb.minY + bb.maxY) / 2 };
+  return [a, b];
 }
 
 /**
@@ -46,7 +84,7 @@ export function maxRadius(poly: Polygon): number {
   return r;
 }
 
-/** Scale a polygon uniformly about its centroid by factor `s`. Used by the scale-error distractor. */
+/** Scale a polygon uniformly about its centroid by factor `s`. */
 export function scalePolygonAboutCentroid(poly: Polygon, s: number): Polygon {
   const c = centroid(poly);
   return poly.map((p) => ({
@@ -55,66 +93,50 @@ export function scalePolygonAboutCentroid(poly: Polygon, s: number): Polygon {
   }));
 }
 
-/**
- * Compute a viewBox that fits both pieces in both their scrambled (displayCenter +
- * displayRotation) and snapped (origin, zero rotation) poses, plus padding.
- *
- * The bounding circle of a piece (radius = maxRadius around its centroid) is used
- * as a conservative envelope — any rotation around displayCenter keeps the piece
- * inside this circle, and the framer-motion tween from scrambled → snapped passes
- * through positions on the segment between the two centers, all of which are also
- * inside the union of the two bounding circles.
- */
-export function computeOptionBounds(
-  pieces: [Piece, Piece],
-  padding = 10,
-): { vbX: number; vbY: number; vbW: number; vbH: number } {
-  let minX = Infinity;
-  let minY = Infinity;
-  let maxX = -Infinity;
-  let maxY = -Infinity;
-  for (const piece of pieces) {
-    const r = maxRadius(piece.polygon);
-    // Scrambled-pose bounds: circle of radius r around (displayCenter.x, displayCenter.y)
-    expand(piece.displayCenter.x - r, piece.displayCenter.y - r);
-    expand(piece.displayCenter.x + r, piece.displayCenter.y + r);
-    // Snapped-pose bounds: circle of radius r around (0, 0) — but use the actual
-    // polygon bbox there (tighter, since orientation is fixed at snap pose).
-    const pieceMinX = Math.min(...piece.polygon.map((p) => p.x));
-    const pieceMinY = Math.min(...piece.polygon.map((p) => p.y));
-    const pieceMaxX = Math.max(...piece.polygon.map((p) => p.x));
-    const pieceMaxY = Math.max(...piece.polygon.map((p) => p.y));
-    expand(pieceMinX, pieceMinY);
-    expand(pieceMaxX, pieceMaxY);
-  }
-  return {
-    vbX: minX - padding,
-    vbY: minY - padding,
-    vbW: (maxX - minX) + 2 * padding,
-    vbH: (maxY - minY) + 2 * padding,
-  };
+export type ViewBox = { vbX: number; vbY: number; vbW: number; vbH: number };
 
-  function expand(x: number, y: number) {
-    if (x < minX) minX = x;
-    if (y < minY) minY = y;
-    if (x > maxX) maxX = x;
-    if (y > maxY) maxY = y;
-  }
+/**
+ * ViewBox that fits both pieces of one option in their scrambled pose and in
+ * their snapped pose (the polygon itself, in reference coords), plus padding.
+ */
+export function computeOptionBounds(pieces: readonly Piece[], padding = 10): ViewBox {
+  return computeSharedBounds([pieces], padding);
 }
 
-/** Used by tests: returns the screen-space bbox of a piece in its scrambled pose. */
-export function piecePoseBounds(piece: Piece): { minX: number; minY: number; maxX: number; maxY: number } {
-  const c = centroid(piece.polygon);
+/**
+ * One viewBox for a whole question: the union over every option of the
+ * scrambled and snapped poses. Using it for all four options gives them the
+ * same px-per-unit.
+ */
+export function computeSharedBounds(optionPieces: ReadonlyArray<readonly Piece[]>, padding = 10): ViewBox {
   let minX = Infinity, minY = Infinity, maxX = -Infinity, maxY = -Infinity;
-  for (const p of piece.polygon) {
-    const local = { x: p.x - c.x, y: p.y - c.y };
-    const rotated = rotatePoint(local, piece.displayRotation);
-    const x = rotated.x + piece.displayCenter.x;
-    const y = rotated.y + piece.displayCenter.y;
-    if (x < minX) minX = x;
-    if (y < minY) minY = y;
-    if (x > maxX) maxX = x;
-    if (y > maxY) maxY = y;
+  const take = (poly: Polygon) => {
+    const b = boxOf(poly);
+    if (b.minX < minX) minX = b.minX;
+    if (b.minY < minY) minY = b.minY;
+    if (b.maxX > maxX) maxX = b.maxX;
+    if (b.maxY > maxY) maxY = b.maxY;
+  };
+  for (const pieces of optionPieces) {
+    for (const piece of pieces) {
+      take(posePolygon(piece));
+      take(piece.polygon);
+    }
   }
-  return { minX, minY, maxX, maxY };
+  // Keep it centred on the origin so the snap animation never drifts sideways.
+  const hx = Math.max(Math.abs(minX), Math.abs(maxX)) + padding;
+  const hy = Math.max(Math.abs(minY), Math.abs(maxY)) + padding;
+  return { vbX: -hx, vbY: -hy, vbW: 2 * hx, vbH: 2 * hy };
+}
+
+/** Screen-space bbox of a piece in its scrambled pose. */
+export function piecePoseBounds(piece: Piece): { minX: number; minY: number; maxX: number; maxY: number } {
+  return boxOf(posePolygon(piece));
+}
+
+/** Point helper kept for callers that need the pose of a single vertex. */
+export function posePoint(piece: Piece, p: Pt): Pt {
+  const c = centroid(piece.polygon);
+  const r = rotatePoint({ x: p.x - c.x, y: p.y - c.y }, -piece.displayRotation);
+  return { x: r.x + piece.displayCenter.x, y: r.y + piece.displayCenter.y };
 }

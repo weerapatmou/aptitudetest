@@ -238,6 +238,48 @@ export function cutPolygon(
   return null;
 }
 
+/**
+ * A cut described by plain numbers, so the same cut can be replayed on another
+ * shape (e.g. a near-twin) or nudged to build an alternative cut.
+ *  - t1, t2: perimeter parameters of the two end points, in [0, 1).
+ *  - bends: interior bend points, each at fraction `u` along the chord b1→b2,
+ *    pushed perpendicular to the chord by `off` units (signed).
+ */
+export type BendSpec = { u: number; off: number };
+export type CutParams = { t1: number; t2: number; bends: BendSpec[] };
+
+/**
+ * Deterministically cut `poly` with `params`. Returns null when the bend points
+ * fall outside the polygon or a piece degenerates. Additive helper: the
+ * random `cutPolygon` above is unchanged.
+ */
+export function cutPolygonAt(
+  poly: Polygon,
+  params: CutParams,
+): { pieces: [Polygon, Polygon]; cut: Cut } | null {
+  const b1 = pickBoundaryPointAt(poly, params.t1);
+  const b2 = pickBoundaryPointAt(poly, params.t2);
+  if (b1.edgeIdx === b2.edgeIdx) return null;
+  const dx = b2.pt.x - b1.pt.x;
+  const dy = b2.pt.y - b1.pt.y;
+  const len = Math.sqrt(dx * dx + dy * dy);
+  if (len < 1e-6) return null;
+  const nx = -dy / len;
+  const ny = dx / len;
+  const bends: Pt[] = params.bends.map((b) => ({
+    x: b1.pt.x + dx * b.u + nx * b.off,
+    y: b1.pt.y + dy * b.u + ny * b.off,
+  }));
+  for (const p of bends) if (!pointInPolygon(p, poly)) return null;
+  const strategy: CutStrategy = bends.length === 0 ? 'straight-chord' : 'polyline';
+  const pieces =
+    bends.length === 0
+      ? splitPolygonByChord(poly, b1, b2)
+      : splitPolygonByPolyline(poly, b1, b2, bends);
+  if (!piecesAreValid(pieces)) return null;
+  return { pieces, cut: { strategy, bp1: b1, bp2: b2, cutPath: [b1.pt, ...bends, b2.pt] } };
+}
+
 function piecesAreValid(pieces: [Polygon, Polygon]): boolean {
   for (const p of pieces) {
     if (p.length < 3) return false;

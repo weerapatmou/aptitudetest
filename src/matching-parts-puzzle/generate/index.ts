@@ -1,17 +1,10 @@
-import type {
-  CutStrategy,
-  Difficulty,
-  MatchDistractorKind,
-  MatchingPuzzle,
-  Option,
-  ReferenceShape,
-  ReferenceShapeKind,
-} from '../types';
+import type { Difficulty, MatchingPuzzle, Option, ReferenceShape, ReferenceShapeKind } from '../types';
 import { REFERENCE_KINDS } from '../types';
-import { cutPolygon } from './cuts';
-import { buildCorrect, buildDistractor, pickDistractorKinds, type DistractorCtx } from './distractors';
+import { buildOptions, pickDesign, sampleMainCut, type BuildCtx, type BuiltOptions, type Design } from './distractors';
 import { generateReferenceShape } from './shapes';
+import { computeSharedBounds } from './layout';
 import { defaultRng, makeRng, type Rng } from '../../rotation-puzzle/generate/rng';
+import { DESIGN_FIGURE_PX, LEVELS, MIN_FAULT_PX, MIN_PX_PER_UNIT } from '../difficulty';
 
 export type GenerateOptions = {
   rng?: Rng;
@@ -37,76 +30,85 @@ function pickReferenceKind(difficulty: Difficulty, rng: Rng): ReferenceShapeKind
   return entries[entries.length - 1]![0];
 }
 
-function strategyFor(difficulty: Difficulty, rng: Rng): CutStrategy {
-  if (difficulty === 'easy') return 'straight-chord';
-  if (difficulty === 'medium') return rng.next() < 0.85 ? 'straight-chord' : 'polyline';
-  if (difficulty === 'hard') return rng.next() < 0.4 ? 'straight-chord' : 'polyline';
-  return 'polyline';
+/** Share of independent-design items that must include a mirror-image piece. */
+const MIRROR_SHARE: Record<Difficulty, number> = { easy: 0, medium: 0, hard: 0.4, expert: 0.7 };
+
+/** Rendered px per unit for the narrowest option figure we design for. */
+export function designPxPerUnit(viewBox: { vbW: number }): number {
+  return DESIGN_FIGURE_PX / viewBox.vbW;
 }
 
-export function generateMatchingPuzzle(
-  difficulty: Difficulty,
-  opts: GenerateOptions = {},
-): MatchingPuzzle {
-  const rng: Rng = opts.rng ?? (opts.seed !== undefined ? makeRng(opts.seed) : defaultRng);
+type Plan = { correctSlot: number; design: Design; wantMirror: boolean };
 
-  for (let attempt = 0; attempt < 30; attempt++) {
-    // Draw the correct-answer slot up front, before any shape/cut generation.
-    // Anchoring it to an early, stable point in the stream keeps the slot
-    // distribution uniform and independent of how many RNG draws the chosen
-    // reference kind happens to consume downstream (which varies by pool size).
-    const correctSlot = rng.int(0, 4);
+/** The item's plan is drawn once, before any retry, so retries never skew the slot or design mix. */
+function drawPlan(difficulty: Difficulty, rng: Rng): Plan {
+  const spec = LEVELS[difficulty];
+  const correctSlot = rng.int(0, 4);
+  const design = pickDesign(spec, difficulty, rng);
+  const wantMirror = design === 'independent' && spec.mirror && rng.bool(MIRROR_SHARE[difficulty]);
+  return { correctSlot, design, wantMirror };
+}
+
+/** One attempt; null when any constraint fails (the caller retries with a derived seed). */
+function tryGenerate(difficulty: Difficulty, rng: Rng, plan: Plan): MatchingPuzzle | null {
+  const { correctSlot, design, wantMirror } = plan;
+  const spec = LEVELS[difficulty];
+  let built: BuiltOptions | null = null;
+  let reference: ReferenceShape | null = null;
+  let main: NonNullable<ReturnType<typeof sampleMainCut>> | null = null;
+  for (let i = 0; i < 12 && !built; i++) {
     const kind = pickReferenceKind(difficulty, rng);
-    const reference: ReferenceShape = generateReferenceShape(kind, rng);
-    const strategy = strategyFor(difficulty, rng);
-
-    const cut = cutPolygon(reference.polygon, strategy, rng);
-    if (!cut) continue;
-
-    const ctx: DistractorCtx = {
+    reference = generateReferenceShape(kind, rng);
+    main = sampleMainCut(reference.polygon, rng.pick(spec.bends), rng);
+    if (!main) continue;
+    const ctx: BuildCtx = {
       reference,
-      pieces: cut.pieces,
-      cut: cut.cut,
-      strategy,
+      params: main.params,
+      cut: main.cut,
+      pieces: main.pieces,
       difficulty,
+      spec,
       rng,
+      wantMirror,
     };
-
-    const correct: Option = buildCorrect(ctx);
-
-    let distractors: Option[] = [];
-    let pickAttempts = 0;
-    while (pickAttempts < 10) {
-      const kinds: MatchDistractorKind[] = pickDistractorKinds(reference, rng);
-      const built = kinds
-        .map((k) => buildDistractor(k, ctx))
-        .filter((o): o is Option => o !== null);
-      if (built.length === 3) {
-        distractors = built;
-        break;
-      }
-      pickAttempts++;
-    }
-    if (distractors.length !== 3) continue;
-
-    // Assemble the four options with `correct` in its pre-drawn slot and the
-    // three distractors filling the remaining slots in order.
-    const all: Option[] = [];
-    let d = 0;
-    for (let slot = 0; slot < 4; slot++) {
-      all.push(slot === correctSlot ? correct : distractors[d++]!);
-    }
-    return {
-      reference,
-      options: all,
-      correctIndex: correctSlot,
-      difficulty,
-      cutStrategy: cut.cut.strategy,
-      cutSegments: cut.cut.cutPath.length,
-    };
+    built = buildOptions(ctx, design);
   }
+  if (!built || !reference || !main) return null;
 
-  return generateMatchingPuzzle(difficulty, { rng: makeRng((Math.random() * 1e9) | 0) });
+  const wrong = rng.shuffle(built.wrong.slice());
+  const options: Option[] = [];
+  let d = 0;
+  for (let slot = 0; slot < 4; slot++) options.push(slot === correctSlot ? built.correct : wrong[d++]!);
+
+  const viewBox = computeSharedBounds(options.map((o) => o.pieces));
+  // Every fault must stay visible at the design width.
+  const k = designPxPerUnit(viewBox);
+  if (built.minFaultUnits * k < MIN_FAULT_PX) return null;
+  // Keep a very wide figure from shrinking everything.
+  if (k < MIN_PX_PER_UNIT) return null;
+
+  return {
+    reference,
+    options,
+    correctIndex: correctSlot,
+    difficulty,
+    cutStrategy: main.cut.strategy,
+    cutSegments: main.cut.cutPath.length,
+    viewBox,
+    design: built.design,
+    faults: { A2: built.faults[0], B2: built.faults[1] },
+  };
+}
+
+export function generateMatchingPuzzle(difficulty: Difficulty, opts: GenerateOptions = {}): MatchingPuzzle {
+  const baseSeed = opts.seed ?? ((defaultRng.next() * 0xffffffff) >>> 0);
+  const plan = drawPlan(difficulty, opts.rng ?? makeRng(baseSeed));
+  for (let attempt = 1; attempt <= 400; attempt++) {
+    const rng = opts.rng ?? makeRng((baseSeed ^ Math.imul(attempt, 0x9e3779b1)) >>> 0);
+    const p = tryGenerate(difficulty, rng, plan);
+    if (p) return p;
+  }
+  throw new Error(`matching-parts: could not build a ${difficulty} item`);
 }
 
 /**

@@ -1,4 +1,5 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
+import { useElementWidth } from './useElementWidth';
 import { AnimatePresence, motion, useReducedMotion } from 'framer-motion';
 import clsx from 'clsx';
 import type { Difficulty, MatchingPuzzle, MatchingSettings, Option, SessionResult } from './types';
@@ -195,6 +196,7 @@ export function MatchingPartsPuzzle({ difficulty: difficultyProp, onHome }: Prop
   const showTimer = phase === 'answering' || phase === 'revealed' || phase === 'sheet';
 
   const options = current?.options ?? [];
+  const [seqFigRef, seqFigWidth] = useElementWidth();
 
   return (
     <div className="min-h-full bg-instrument">
@@ -281,7 +283,7 @@ export function MatchingPartsPuzzle({ difficulty: difficultyProp, onHome }: Prop
         {(phase === 'answering' || phase === 'revealed') && current && (
           <div data-pdf-q="0" className="flex flex-col items-center gap-6">
             <section aria-label="Reference shape" className="flex justify-center">
-              <ReferenceCard puzzle={current} />
+              <ReferenceCard puzzle={current} pxPerUnit={seqFigWidth / current.viewBox.vbW} />
             </section>
 
             <AnimatePresence>
@@ -296,10 +298,12 @@ export function MatchingPartsPuzzle({ difficulty: difficultyProp, onHome }: Prop
             </AnimatePresence>
 
             <section aria-label="Candidate options" className="w-full">
-              <div className="grid grid-cols-2 xl:grid-cols-4 gap-3 md:gap-4">
+              <div className="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-4 gap-3 md:gap-4">
                 {options.map((option, i) => (
                   <OptionCard
                     key={`${currentIdx}-${i}`}
+                    figureRef={i === 0 ? seqFigRef : undefined}
+                    viewBox={current.viewBox}
                     option={option}
                     letter={LETTERS[i]!}
                     index={i}
@@ -583,32 +587,15 @@ function SheetScreen({
               <div className="w-full font-mono text-[11px] first-letter:uppercase text-text-dim/70">
                 Q{i + 1} <span className="text-text-dim/40">of {total}</span>
               </div>
-              <ReferenceCard puzzle={q} />
-              <div className="w-full">
-                <div className="grid grid-cols-2 xl:grid-cols-4 gap-3 md:gap-4">
-                  {q.options.map((option, j) => (
-                    <OptionCard
-                      key={`sheet-${i}-${j}`}
-                      option={option}
-                      letter={LETTERS[j]!}
-                      index={j}
-                      focused={false}
-                      selected={picked === j}
-                      isCorrect={q.correctIndex === j}
-                      phase={cardPhase}
-                      snap={false}
-                      onPick={() => onPick(i, j)}
-                      onFocus={() => {}}
-                      reduced={reduced}
-                    />
-                  ))}
-                </div>
-                {submitted && (
-                  <div className="mt-4 mx-auto max-w-4xl rounded-xl border border-border bg-bg-card p-4 md:p-5">
-                    <SheetRevealPanel puzzle={q} pickedIndex={picked ?? -1} />
-                  </div>
-                )}
-              </div>
+              <SheetQuestionBody
+                q={q}
+                i={i}
+                picked={picked}
+                submitted={submitted}
+                cardPhase={cardPhase}
+                reduced={reduced}
+                onPick={onPick}
+              />
             </section>
           );
         })}
@@ -670,18 +657,72 @@ function SheetScreen({
   );
 }
 
+function SheetQuestionBody({
+  q,
+  i,
+  picked,
+  submitted,
+  cardPhase,
+  reduced,
+  onPick,
+}: {
+  q: MatchingPuzzle;
+  i: number;
+  picked: number | undefined;
+  submitted: boolean;
+  cardPhase: 'answering' | 'revealed';
+  reduced: boolean;
+  onPick: (qIdx: number, optIdx: number) => void;
+}) {
+  const [figRef, figWidth] = useElementWidth();
+  return (
+    <>
+      <ReferenceCard puzzle={q} pxPerUnit={figWidth / q.viewBox.vbW} />
+      <div className="w-full">
+        <div className="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-4 gap-3 md:gap-4">
+          {q.options.map((option, j) => (
+            <OptionCard
+              key={`sheet-${i}-${j}`}
+              figureRef={j === 0 ? figRef : undefined}
+              viewBox={q.viewBox}
+              option={option}
+              letter={LETTERS[j]!}
+              index={j}
+              focused={false}
+              selected={picked === j}
+              isCorrect={q.correctIndex === j}
+              phase={cardPhase}
+              snap={false}
+              onPick={() => onPick(i, j)}
+              onFocus={() => {}}
+              reduced={reduced}
+            />
+          ))}
+        </div>
+        {submitted && (
+          <div className="mt-4">
+            <SheetRevealPanel puzzle={q} pickedIndex={picked ?? -1} reduced={reduced} />
+          </div>
+        )}
+      </div>
+    </>
+  );
+}
+
 function SheetRevealPanel({
   puzzle,
   pickedIndex,
+  reduced,
 }: {
   puzzle: MatchingPuzzle;
   pickedIndex: number;
+  reduced: boolean;
 }) {
   const correct = pickedIndex === puzzle.correctIndex;
   const unanswered = pickedIndex < 0;
   return (
-    <div>
-      <div className="flex items-center justify-between gap-3 flex-wrap">
+    <div className="flex flex-col gap-3">
+      <div className="mx-auto w-full max-w-5xl flex items-center justify-between gap-3 flex-wrap">
         <div className={clsx('text-sm font-medium', correct ? 'text-correct' : 'text-wrong')}>
           {unanswered ? 'Not answered' : correct ? 'Correct' : 'Incorrect'}
         </div>
@@ -689,25 +730,7 @@ function SheetRevealPanel({
           Correct answer: <span className="text-text">{LETTERS[puzzle.correctIndex]}</span>
         </div>
       </div>
-      <div className="mt-3 grid grid-cols-1 sm:grid-cols-2 gap-2 text-xs">
-        {puzzle.options.map((opt, i) => {
-          const isC = i === puzzle.correctIndex;
-          return (
-            <div
-              key={i}
-              className={clsx(
-                'rounded-md p-2 border font-mono',
-                isC
-                  ? 'border-correct/30 bg-correct/5 text-correct'
-                  : 'border-border bg-bg/30 text-text-dim',
-              )}
-            >
-              <span className="font-semibold mr-1">{LETTERS[i]}</span>
-              <span className="opacity-90">{opt.explanation}</span>
-            </div>
-          );
-        })}
-      </div>
+      <ComparisonView puzzle={puzzle} pick={pickedIndex} reduced={reduced} />
     </div>
   );
 }
@@ -771,7 +794,12 @@ function SummaryScreen({
   );
 }
 
-function ReferenceCard({ puzzle }: { puzzle: MatchingPuzzle }) {
+/**
+ * The reference, drawn at the options' px-per-unit (measured from the first
+ * option figure), so its size can be compared with the pieces directly.
+ */
+function ReferenceCard({ puzzle, pxPerUnit }: { puzzle: MatchingPuzzle; pxPerUnit: number }) {
+  const ok = Number.isFinite(pxPerUnit) && pxPerUnit > 0;
   return (
     <div className="relative rounded-2xl border-2 border-accent/40 bg-bg-card p-4">
       <div className="absolute top-3 left-3 z-10 font-mono text-[11px] first-letter:uppercase text-accent">
@@ -782,19 +810,21 @@ function ReferenceCard({ puzzle }: { puzzle: MatchingPuzzle }) {
       </div>
       <div
         className="flex items-center justify-center text-text mt-5"
-        style={{ width: 'var(--svg-slot)', height: 'var(--svg-slot)' }}
+        style={{ minWidth: 168, minHeight: 120 }}
       >
-        <ReferenceFigure
-          reference={puzzle.reference}
-          className="w-full h-full"
-          ariaLabel="Reference shape"
-        />
+        {ok ? (
+          <ReferenceFigure reference={puzzle.reference} pxPerUnit={pxPerUnit} ariaLabel="Reference shape" />
+        ) : (
+          <div style={{ width: 168, height: 168 }} />
+        )}
       </div>
     </div>
   );
 }
 
 function OptionCard({
+  figureRef,
+  viewBox,
   option,
   letter,
   index,
@@ -807,6 +837,8 @@ function OptionCard({
   onFocus,
   reduced,
 }: {
+  figureRef?: (el: HTMLElement | null) => void;
+  viewBox: MatchingPuzzle['viewBox'];
   option: Option;
   letter: string;
   index: number;
@@ -867,23 +899,24 @@ function OptionCard({
         </div>
       )}
       <div
-        className="flex items-center justify-center mt-5 mx-auto"
-        style={{ width: '100%', maxWidth: 'calc(var(--svg-slot) * 1.4)', aspectRatio: '2 / 1' }}
+        ref={figureRef}
+        className="mt-5 w-full"
+        style={{ aspectRatio: `${viewBox.vbW.toFixed(2)} / ${viewBox.vbH.toFixed(2)}` }}
       >
         <OptionFigure
           option={option}
+          viewBox={viewBox}
           snap={snap}
-          className="w-full h-full"
+          className="block w-full h-full"
           ariaLabel={`Option ${letter}`}
         />
       </div>
       {revealed && (selected || isCorrect) && (
         <div
           className={clsx(
-            'absolute font-mono text-[11px]',
+            'mt-1 text-left font-mono text-[11px]',
             isCorrect ? 'text-correct' : 'text-wrong',
           )}
-          style={{ bottom: 6, left: 6 }}
         >
           {labelForKind(option.kind)}
         </div>
@@ -899,6 +932,8 @@ function labelForKind(kind: string): string {
     case 'incompatible-cut': return "cuts don't match";
     case 'scale-error': return 'wrong size';
     case 'overlaps-gaps': return 'gap or overlap';
+    case 'mirror': return 'mirror image';
+    case 'double': return 'two faults';
     default: return '';
   }
 }

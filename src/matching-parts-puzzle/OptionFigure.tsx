@@ -1,17 +1,18 @@
-import type { Option } from './types';
+import type { MatchingPuzzle, Option } from './types';
 import { Piece } from './Piece';
-import { computeOptionBounds } from './generate/layout';
 
 type Props = {
   option: Option;
-  /** When true, both pieces animate from their scrambled poses to (0, 0, 0). */
+  /** The question's shared viewBox, so all four options use one scale. */
+  viewBox: MatchingPuzzle['viewBox'];
+  /** When true, both pieces animate from their scrambled poses into place. */
   snap?: boolean;
   className?: string;
   ariaLabel?: string;
 };
 
-export function OptionFigure({ option, snap = false, className, ariaLabel }: Props) {
-  const { vbX, vbY, vbW, vbH } = computeOptionBounds(option.pieces);
+export function OptionFigure({ option, viewBox, snap = false, className, ariaLabel }: Props) {
+  const { vbX, vbY, vbW, vbH } = viewBox;
   return (
     <svg
       viewBox={`${vbX.toFixed(2)} ${vbY.toFixed(2)} ${vbW.toFixed(2)} ${vbH.toFixed(2)}`}
