@@ -3,7 +3,7 @@ import type { Block } from '../types';
 import { buildOrbitView, projectRotated, rotate } from '../generate/orbit';
 
 function block(id: number, origin: Block['origin'], size: Block['size']): Block {
-  return { id, label: String.fromCharCode(65 + id), origin, size, touchingFaces: 0 };
+  return { id, label: String.fromCharCode(65 + id), target: false, labelAt: { x: 0, y: 0 }, origin, size, touchingFaces: 0 };
 }
 
 describe('orbit projection sign conventions', () => {

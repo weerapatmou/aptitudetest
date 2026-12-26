@@ -52,9 +52,9 @@ export function HowToPlay({ open, onClose }: Props) {
                 block has <span className="text-text">six faces</span> (the ends count too).
               </p>
               <p>
-                For every labelled block (<span className="text-accent">A, B, C…</span>), type in how
+                For every lettered block (<span className="text-accent">A, B, C…</span>), type in how
                 many of its faces are pressed <span className="text-text">flat against another
-                block</span>. A face only counts when two flat faces meet —{' '}
+                block</span> — lettered or not. A face only counts when two flat faces meet —{' '}
                 <span className="text-text">contact at an edge or a corner does not count</span>.
               </p>
               <p>
@@ -63,9 +63,10 @@ export function HowToPlay({ open, onClose }: Props) {
                 the back of a stack can touch neighbours you cannot fully see.
               </p>
               <p>
-                Answer every block in any order, then press{' '}
-                <span className="text-text">Submit</span> to reveal the correct counts. Difficulty
-                labels stay hidden until you submit.
+                Each lettered block scores on its own. Answer in any order, then press{' '}
+                <span className="text-text">Submit</span> to reveal the correct counts, which face
+                touches which block, and a 3D view you can turn. Difficulty labels stay hidden until
+                you submit.
               </p>
             </div>
           </motion.div>

@@ -1,4 +1,5 @@
 import type { Puzzle } from './types';
+import { targetsOf } from './generate';
 import {
   PRINT_C,
   buildPageHtml,
@@ -11,7 +12,7 @@ import {
 const C = PRINT_C;
 
 function renderAnswerTable(puzzle: Puzzle): string {
-  const cells = puzzle.blocks
+  const cells = targetsOf(puzzle)
     .map(
       (b) =>
         `<div style="display:flex;flex-direction:column;align-items:center;gap:2px;` +

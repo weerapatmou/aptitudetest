@@ -26,7 +26,7 @@ describe('convexHull', () => {
   });
 
   it("a cube's projected silhouette is a hexagon", () => {
-    const cube: Block = { id: 0, label: 'A', origin: { x: 0, y: 0, z: 0 }, size: { x: 1, y: 1, z: 1 }, touchingFaces: 0 };
+    const cube: Block = { id: 0, label: 'A', target: true, labelAt: { x: 0, y: 0 }, origin: { x: 0, y: 0, z: 0 }, size: { x: 1, y: 1, z: 1 }, touchingFaces: 0 };
     const hull = convexHull(boxCorners(cube));
     expect(hull).toHaveLength(6);
     expect(area(hull)).toBeGreaterThan(0);
@@ -34,8 +34,8 @@ describe('convexHull', () => {
 });
 
 describe('faceGridLines', () => {
-  const cube: Block = { id: 0, label: 'A', origin: { x: 0, y: 0, z: 0 }, size: { x: 1, y: 1, z: 1 }, touchingFaces: 0 };
-  const beam: Block = { id: 1, label: 'B', origin: { x: 0, y: 0, z: 0 }, size: { x: 3, y: 1, z: 1 }, touchingFaces: 0 };
+  const cube: Block = { id: 0, label: 'A', target: true, labelAt: { x: 0, y: 0 }, origin: { x: 0, y: 0, z: 0 }, size: { x: 1, y: 1, z: 1 }, touchingFaces: 0 };
+  const beam: Block = { id: 1, label: 'B', target: true, labelAt: { x: 0, y: 0 }, origin: { x: 0, y: 0, z: 0 }, size: { x: 3, y: 1, z: 1 }, touchingFaces: 0 };
 
   it('a unit cube face has no internal grid lines', () => {
     expect(faceGridLines(cube, 'top')).toHaveLength(0);

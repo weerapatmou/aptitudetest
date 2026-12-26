@@ -2,10 +2,18 @@ import type { Block, Pt, Vec3 } from '../types';
 import { FACES, boxCells, buildOccupancy, cellKey, step, type Face } from './geometry';
 
 /** A drawable, depth-sorted face for the rotatable 3D inspector. */
-export type OrbitQuad = { points: Pt[]; fill: string; depth: number; key: string };
+export type OrbitQuad = {
+  points: Pt[];
+  fill: string;
+  depth: number;
+  key: string;
+  blockId: number;
+  /** A face where the selected block presses against another block. */
+  contact?: boolean;
+};
 export type OrbitView = { quads: OrbitQuad[]; viewBox: string };
 
-/** Distinct per-block hues (clusters are ≤ ~9 blocks), indexed by sorted label. */
+/** Distinct per-block hues (clusters have ≤ 12 blocks), indexed by sorted label. */
 export const BLOCK_PALETTE: readonly [number, number, number][] = [
   [56, 224, 255], // cyan / accent
   [251, 191, 36], // amber
@@ -16,7 +24,13 @@ export const BLOCK_PALETTE: readonly [number, number, number][] = [
   [163, 230, 53], // lime
   [251, 146, 60], // orange
   [232, 121, 249], // fuchsia
+  [45, 212, 191], // teal
+  [129, 140, 248], // indigo
+  [214, 211, 209], // stone
 ];
+
+/** Fill for the selected block's contact faces in the 3D inspector. */
+export const CONTACT_FILL = '#fde047';
 
 export function blockColorIndex(blocks: Block[]): Map<number, number> {
   const order = blocks.slice().sort((a, b) => a.label.localeCompare(b.label));
@@ -66,17 +80,23 @@ function faceNormal(f: Face): Vec3 {
   };
 }
 
-type RawFace = { corners: Vec3[]; normal: Vec3; blockId: number };
+type RawFace = { corners: Vec3[]; normal: Vec3; blockId: number; contact: boolean };
 
-/** Exterior cell faces only — a face whose outward neighbour is occupied is never seen. */
-function buildFaces(blocks: Block[]): RawFace[] {
+/**
+ * Exterior cell faces — a face whose outward neighbour is occupied is never
+ * seen — plus, when a block is selected, its contact faces (cell faces pressed
+ * against a different block), so the inspector can show exactly what counts.
+ */
+function buildFaces(blocks: Block[], selectedId: number | null): RawFace[] {
   const occ = buildOccupancy(blocks);
   const faces: RawFace[] = [];
   for (const b of blocks) {
     for (const c of boxCells(b)) {
       for (const f of FACES) {
-        if (occ.has(cellKey(step(c, f)))) continue; // interior / contact face — hidden
-        faces.push({ corners: cellFaceCorners(c, f), normal: faceNormal(f), blockId: b.id });
+        const owner = occ.get(cellKey(step(c, f)));
+        const contact = b.id === selectedId && owner !== undefined && owner !== b.id;
+        if (owner !== undefined && !contact) continue; // interior face — hidden
+        faces.push({ corners: cellFaceCorners(c, f), normal: faceNormal(f), blockId: b.id, contact });
       }
     }
   }
@@ -133,15 +153,21 @@ export function orbitViewBox(blocks: Block[], pad = 0.7): string {
 }
 
 /** Build the depth-sorted, shaded, back-face-culled faces for the given orientation. */
-export function buildOrbitView(blocks: Block[], yaw: number, pitch: number): OrbitView {
+export function buildOrbitView(
+  blocks: Block[],
+  yaw: number,
+  pitch: number,
+  selectedId: number | null = null,
+): OrbitView {
   const centroid = clusterCentroid(blocks);
   const colorIdx = blockColorIndex(blocks);
-  const raw = buildFaces(blocks);
+  const raw = buildFaces(blocks, selectedId);
   const quads: OrbitQuad[] = [];
   let i = 0;
   for (const f of raw) {
     const nrot = rotate(f.normal, yaw, pitch);
-    if (nrot.y <= 0.0001) {
+    // Contact faces are shown from both sides (the rest of the model is see-through then).
+    if (!f.contact && nrot.y <= 0.0001) {
       i++;
       continue; // back-face: normal points away from the camera (+y is toward viewer)
     }
@@ -153,9 +179,11 @@ export function buildOrbitView(blocks: Block[], yaw: number, pitch: number): Orb
     const base = BLOCK_PALETTE[colorIdx.get(f.blockId) ?? 0]!;
     quads.push({
       points: projected.map((p) => p.screen),
-      fill: shadeColor(base, nrot),
+      fill: f.contact ? CONTACT_FILL : shadeColor(base, nrot),
       depth,
       key: `${f.blockId}-${i++}`,
+      blockId: f.blockId,
+      contact: f.contact,
     });
   }
   quads.sort((a, b) => a.depth - b.depth); // far → near

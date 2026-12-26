@@ -2,7 +2,8 @@ import { useEffect, useMemo, useRef, useState } from 'react';
 import { motion, AnimatePresence, useReducedMotion } from 'framer-motion';
 import type { Block } from './types';
 import { polygonPath } from '../matching-parts-puzzle/Piece';
-import { BLOCK_PALETTE, blockColorIndex, buildOrbitView } from './generate/orbit';
+import { BLOCK_PALETTE, CONTACT_FILL, blockColorIndex, buildOrbitView } from './generate/orbit';
+import { buildOccupancy, contactsOf, faceName } from './generate/geometry';
 
 type Props = { open: boolean; blocks: Block[]; onClose: () => void };
 
@@ -20,6 +21,7 @@ export function Block3DViewer({ open, blocks, onClose }: Props) {
   const [yaw, setYaw] = useState(INIT_YAW);
   const [pitch, setPitch] = useState(INIT_PITCH);
   const [spin, setSpin] = useState(false);
+  const [selected, setSelected] = useState<number | null>(null);
 
   const drag = useRef<{ x: number; y: number } | null>(null);
   const frame = useRef<number | null>(null);
@@ -49,11 +51,32 @@ export function Block3DViewer({ open, blocks, onClose }: Props) {
     return () => cancelAnimationFrame(raf);
   }, [open, spin, reduced]);
 
-  const view = useMemo(() => buildOrbitView(blocks, yaw, pitch), [blocks, yaw, pitch]);
+  const view = useMemo(
+    () => buildOrbitView(blocks, yaw, pitch, selected),
+    [blocks, yaw, pitch, selected],
+  );
+  const contacts = useMemo(() => {
+    const occ = buildOccupancy(blocks);
+    return new Map(blocks.map((b) => [b.id, contactsOf(b, occ)]));
+  }, [blocks]);
+  const byId = useMemo(() => new Map(blocks.map((b) => [b.id, b])), [blocks]);
   const colorIdx = useMemo(() => blockColorIndex(blocks), [blocks]);
+  // Lettered (asked) blocks first, then the numbered ones.
   const legend = useMemo(
-    () => blocks.slice().sort((a, b) => a.label.localeCompare(b.label)),
+    () =>
+      blocks
+        .slice()
+        .sort(
+          (a, b) =>
+            Number(b.target) - Number(a.target) ||
+            a.label.localeCompare(b.label, undefined, { numeric: true }),
+        ),
     [blocks],
+  );
+  // Contact faces are drawn last so they show through the see-through model.
+  const quads = useMemo(
+    () => [...view.quads.filter((q) => !q.contact), ...view.quads.filter((q) => q.contact)],
+    [view],
   );
 
   const onPointerDown = (e: React.PointerEvent) => {
@@ -140,13 +163,17 @@ export function Block3DViewer({ open, blocks, onClose }: Props) {
                   onPointerUp={endDrag}
                   onPointerCancel={endDrag}
                 >
-                  {view.quads.map((q) => (
+                  {quads.map((q) => (
                     <path
                       key={q.key}
                       d={polygonPath(q.points)}
                       fill={q.fill}
+                      fillOpacity={
+                        selected === null || q.contact ? 1 : q.blockId === selected ? 0.55 : 0.15
+                      }
                       stroke="#18181b"
-                      strokeWidth={0.02}
+                      strokeOpacity={selected === null || q.contact || q.blockId === selected ? 1 : 0.25}
+                      strokeWidth={q.contact ? 0.035 : 0.02}
                       strokeLinejoin="round"
                     />
                   ))}
@@ -158,23 +185,53 @@ export function Block3DViewer({ open, blocks, onClose }: Props) {
                   <div className="font-mono text-[11px] first-letter:uppercase text-text-dim mb-2">
                     Blocks
                   </div>
-                  <ul className="space-y-1.5">
+                  <ul className="space-y-1">
                     {legend.map((b) => {
                       const rgb = BLOCK_PALETTE[colorIdx.get(b.id) ?? 0]!;
+                      const active = selected === b.id;
                       return (
-                        <li key={b.id} className="flex items-center gap-2 font-mono text-xs">
-                          <span
-                            className="inline-block w-3 h-3 rounded-sm border border-black/30"
-                            style={{ background: `rgb(${rgb[0]}, ${rgb[1]}, ${rgb[2]})` }}
-                          />
-                          <span className="text-text font-semibold w-4">{b.label}</span>
-                          <span className="text-text-dim">
-                            touches <span className="text-accent tabular-nums">{b.touchingFaces}</span>
-                          </span>
+                        <li key={b.id}>
+                          <button
+                            onClick={() => setSelected(active ? null : b.id)}
+                            aria-pressed={active}
+                            className={`w-full flex items-center gap-2 rounded-md px-1.5 py-1 font-mono text-xs text-left transition ${active ? 'bg-accent/10 ring-1 ring-accent/50' : 'hover:bg-bg-card-hover'}`}
+                          >
+                            <span
+                              className="inline-block w-3 h-3 rounded-sm border border-black/30 shrink-0"
+                              style={{ background: `rgb(${rgb[0]}, ${rgb[1]}, ${rgb[2]})` }}
+                            />
+                            <span className={`w-4 ${b.target ? 'text-text font-semibold' : 'text-text-dim'}`}>
+                              {b.label}
+                            </span>
+                            <span className="text-text-dim">
+                              touches <span className="text-accent tabular-nums">{b.touchingFaces}</span>
+                            </span>
+                          </button>
                         </li>
                       );
                     })}
                   </ul>
+                  {selected !== null && (
+                    <div className="mt-2 pt-2 border-t border-border font-mono text-[11px] text-text-dim leading-snug space-y-0.5">
+                      <div className="flex items-center gap-1.5">
+                        <span
+                          className="inline-block w-2.5 h-2.5 rounded-sm border border-black/30"
+                          style={{ background: CONTACT_FILL }}
+                        />
+                        <span>
+                          {byId.get(selected)!.label}'s contact faces
+                        </span>
+                      </div>
+                      {(contacts.get(selected) ?? []).map((c, i) => (
+                        <div key={i}>
+                          {faceName(c.face)} →{' '}
+                          <span className="text-text">
+                            {c.partners.map((id) => byId.get(id)!.label).join(', ')}
+                          </span>
+                        </div>
+                      ))}
+                    </div>
+                  )}
                 </div>
 
                 <div className="grid grid-cols-3 gap-1.5">
@@ -194,7 +251,8 @@ export function Block3DViewer({ open, blocks, onClose }: Props) {
                   </button>
                 )}
                 <p className="text-[11px] text-text-dim/70 leading-snug">
-                  Drag the figure to look at it from any side and verify each block's touching faces.
+                  Drag the figure to look at it from any side. Click a block in the list to see its
+                  contact faces and which blocks press against them.
                 </p>
               </div>
             </div>

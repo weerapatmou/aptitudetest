@@ -15,7 +15,7 @@ import {
 import { makeRng } from '../../rotation-puzzle/generate/rng';
 
 function block(id: number, origin: Block['origin'], size: Block['size']): Block {
-  return { id, label: '', origin, size, touchingFaces: 0 };
+  return { id, label: '', target: false, labelAt: { x: 0, y: 0 }, origin, size, touchingFaces: 0 };
 }
 
 const cube = { x: 1, y: 1, z: 1 };

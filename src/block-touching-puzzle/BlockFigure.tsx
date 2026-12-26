@@ -1,25 +1,14 @@
+import { useMemo } from 'react';
 import clsx from 'clsx';
-import type { Block, Pt, Puzzle, Vec3 } from './types';
-import { polygonPath } from '../matching-parts-puzzle/Piece';
-import {
-  U,
-  boxCorners,
-  boxVisibleFaces,
-  cellTopCentroid,
-  convexHull,
-  faceGridLines,
-  floorGrid,
-  topFaceCentroid,
-} from './generate/projection';
-import { frontMostCellsByBlock } from './generate/fairness';
+import type { Block, Pt, Puzzle } from './types';
+import { U, floorGrid } from './generate/projection';
+import { blockTiles, tileEdges, tilePoints } from './generate/tiles';
 
 // Monochrome, paper-like fills with isometric shading (top lit, sides shaded). Every
 // block uses the SAME shades — telling blocks apart is the spatial skill.
-const FILL = { top: '#eef0f4', left: '#cdd2dd', right: '#b0b6c4' };
+const FILL = { top: '#eef0f4', left: '#cdd2dd', right: '#b0b6c4' } as const;
 const GRID = '#243044'; // thin unit-cube grid + face edges
-const OUTLINE = '#0b0e16'; // bold per-block silhouette
-const OUTLINE_CORRECT = '#16a34a';
-const OUTLINE_WRONG = '#dc2626';
+const OUTLINE = '#0b0e16'; // bold per-block outline
 
 const GRID_W = U * 0.04;
 const OUTLINE_W = U * 0.1;
@@ -28,13 +17,39 @@ const FLOOR_W = U * 0.03;
 type Props = {
   puzzle: Puzzle;
   className?: string;
-  /** When provided, each block's silhouette is coloured by correctness (reveal mode). */
+  /**
+   * Review mode: per-target correctness. Targets are tinted green/red and the
+   * other blocks get their number labels so the review can name partners.
+   */
   perLabel?: Record<string, boolean>;
 };
 
+function pts(p: Pt[]): string {
+  return p.map((q) => `${q.x.toFixed(2)},${q.y.toFixed(2)}`).join(' ');
+}
+
+/**
+ * The static figure, drawn triangle by triangle from exact tile ownership: each
+ * triangle of the isometric grid shows the nearest unit face, so occlusion is
+ * right for any arrangement of beams. Bold lines mark where one block meets
+ * another (or the background); thin lines mark unit-cube seams.
+ */
 export function BlockFigure({ puzzle, className, perLabel }: Props) {
-  const fronts = frontMostCellsByBlock(puzzle.blocks);
-  const floor = floorGrid(puzzle.blocks);
+  const scene = useMemo(() => {
+    const tiles = blockTiles(puzzle.blocks);
+    const tris = [...tiles.values()].map((t) => ({
+      owner: t.owner,
+      face: t.face,
+      pts: tilePoints(t.corners),
+    }));
+    return { tris, edges: tileEdges(tiles), floor: floorGrid(puzzle.blocks) };
+  }, [puzzle.blocks]);
+
+  const byId = useMemo(() => new Map(puzzle.blocks.map((b) => [b.id, b])), [puzzle.blocks]);
+  const review = perLabel !== undefined;
+  const tint = (b: Block): string | null =>
+    review && b.target ? (perLabel![b.label] ? 'var(--correct)' : 'var(--wrong)') : null;
+
   return (
     <svg
       viewBox={puzzle.viewBox}
@@ -44,74 +59,58 @@ export function BlockFigure({ puzzle, className, perLabel }: Props) {
     >
       {/* Faint ground grid (depth anchor), behind everything. */}
       <g stroke="#3a465c" strokeWidth={FLOOR_W} opacity={0.35}>
-        {floor.map((s, i) => (
+        {scene.floor.map((s, i) => (
           <line key={i} x1={s[0].x} y1={s[0].y} x2={s[1].x} y2={s[1].y} />
         ))}
       </g>
 
-      {/* Blocks far → near (drawOrder): shaded voxel faces + bold block outline. */}
-      {puzzle.blocks.map((b) => {
-        const outline = perLabel
-          ? perLabel[b.label]
-            ? OUTLINE_CORRECT
-            : OUTLINE_WRONG
-          : OUTLINE;
-        return <BlockSolid key={b.id} block={b} outline={outline} />;
-      })}
+      {/* Shaded faces (stroked in their own fill so no hairline gaps show). */}
+      <g strokeWidth={0.6} strokeLinejoin="round">
+        {scene.tris.map((t, i) => (
+          <polygon key={i} points={pts(t.pts)} fill={FILL[t.face]} stroke={FILL[t.face]} />
+        ))}
+      </g>
 
-      {/* Labels last, on top. */}
-      {puzzle.blocks.map((b) => (
-        <Label key={b.id} text={b.label} at={labelAnchor(b, fronts.get(b.id) ?? [])} />
-      ))}
+      {review && (
+        <g stroke="none">
+          {scene.tris.map((t, i) => {
+            const c = tint(byId.get(t.owner)!);
+            return c ? (
+              <polygon key={i} points={pts(t.pts)} style={{ fill: c }} fillOpacity={0.3} />
+            ) : null;
+          })}
+        </g>
+      )}
+
+      <g strokeLinecap="round">
+        {scene.edges
+          .filter((e) => e.kind === 'grid')
+          .map((e, i) => (
+            <line key={i} x1={e.a.x} y1={e.a.y} x2={e.b.x} y2={e.b.y} stroke={GRID} strokeWidth={GRID_W} />
+          ))}
+        {scene.edges
+          .filter((e) => e.kind === 'outline')
+          .map((e, i) => (
+            <line key={`o${i}`} x1={e.a.x} y1={e.a.y} x2={e.b.x} y2={e.b.y} stroke={OUTLINE} strokeWidth={OUTLINE_W} />
+          ))}
+      </g>
+
+      {/* Labels last, on top: targets always, other blocks only in review. */}
+      {puzzle.blocks
+        .filter((b) => b.target || review)
+        .map((b) => (
+          <Label key={b.id} text={b.label} at={b.labelAt} minor={!b.target} />
+        ))}
     </svg>
   );
 }
 
-function labelAnchor(block: Block, frontMost: Vec3[]): Pt {
-  if (frontMost.length === 0) return topFaceCentroid(block);
-  const near = frontMost.reduce((best, c) =>
-    c.x + c.y + c.z > best.x + best.y + best.z ? c : best,
-  );
-  return cellTopCentroid(near);
-}
-
-function BlockSolid({ block, outline }: { block: Block; outline: string }) {
-  const f = boxVisibleFaces(block);
-  const silhouette = convexHull(boxCorners(block));
-  const faces: Array<{ key: string; pts: Pt[]; fill: string; face: 'top' | 'left' | 'right' }> = [
-    { key: 'right', pts: f.right, fill: FILL.right, face: 'right' },
-    { key: 'left', pts: f.left, fill: FILL.left, face: 'left' },
-    { key: 'top', pts: f.top, fill: FILL.top, face: 'top' },
-  ];
-  return (
-    <g>
-      {faces.map(({ key, pts, fill, face }) => (
-        <g key={key}>
-          <path d={polygonPath(pts)} fill={fill} stroke={GRID} strokeWidth={GRID_W} strokeLinejoin="round" />
-          {faceGridLines(block, face).map((s, i) => (
-            <line key={i} x1={s[0].x} y1={s[0].y} x2={s[1].x} y2={s[1].y} stroke={GRID} strokeWidth={GRID_W} strokeLinecap="round" />
-          ))}
-        </g>
-      ))}
-      {/* Bold outline of the whole block — shows which cubes form one block. */}
-      <path
-        d={polygonPath(silhouette)}
-        fill="none"
-        stroke={outline}
-        strokeWidth={OUTLINE_W}
-        strokeLinejoin="round"
-        strokeLinecap="round"
-      />
-    </g>
-  );
-}
-
-function Label({ text, at }: { text: string; at: Pt }) {
+function Label({ text, at, minor }: { text: string; at: Pt; minor: boolean }) {
   const common = {
     x: at.x.toFixed(2),
     y: at.y.toFixed(2),
-    fontSize: U * 0.46,
-    fontWeight: 700,
+    fontSize: U * (minor ? 0.38 : 0.46),
+    fontWeight: minor ? 600 : 700,
     fontFamily: 'ui-monospace, monospace',
     textAnchor: 'middle' as const,
     dominantBaseline: 'central' as const,
@@ -121,7 +120,7 @@ function Label({ text, at }: { text: string; at: Pt }) {
       <text {...common} fill="none" stroke="#f8fafc" strokeWidth={3.5} strokeLinejoin="round">
         {text}
       </text>
-      <text {...common} fill="#0b0e16">
+      <text {...common} fill={minor ? '#475569' : '#0b0e16'}>
         {text}
       </text>
     </g>

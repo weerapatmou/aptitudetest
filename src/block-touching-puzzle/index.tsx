@@ -6,7 +6,8 @@ import { DifficultyBadge } from './DifficultyBadge';
 import { BlockFigure } from './BlockFigure';
 import { Block3DViewer } from './Block3DViewer';
 import { HowToPlay } from './HowToPlay';
-import { generateSession, signatureOf } from './generate';
+import { generateSession, signatureOf, targetsOf } from './generate';
+import { buildOccupancy, contactsOf, faceName, isHiddenFace } from './generate/geometry';
 import { useLocalStorage } from '@/rotation-puzzle/hooks/useLocalStorage';
 import { formatDuration, useTimer } from '@/rotation-puzzle/hooks/useTimer';
 import { SeedBar, useSeed, type UseSeed } from '@/shared/seed';
@@ -22,23 +23,24 @@ type Answers = Record<number, Record<string, number | null>>;
 
 type Props = { onHome?: () => void };
 
-function labelled(blocks: Block[]): Block[] {
-  return blocks.slice().sort((a, b) => a.label.localeCompare(b.label));
-}
-
+/** Each target block scores on its own; a figure is "correct" when all its targets are. */
 function gradePuzzle(puzzle: Puzzle, sel: Record<string, number | null>): SheetResult {
   const perLabel: Record<string, boolean> = {};
-  let correct = true;
-  for (const b of puzzle.blocks) {
+  let correctBlocks = 0;
+  const targets = targetsOf(puzzle);
+  for (const b of targets) {
     const ok = sel[b.label] === b.touchingFaces;
     perLabel[b.label] = ok;
-    if (!ok) correct = false;
+    if (ok) correctBlocks++;
   }
-  return { puzzle, selected: sel, correct, perLabel };
-}
-
-function isAnswered(sel: Record<string, number | null>): boolean {
-  return Object.values(sel).some((v) => v !== null && v !== undefined);
+  return {
+    puzzle,
+    selected: sel,
+    correct: correctBlocks === targets.length,
+    perLabel,
+    correctBlocks,
+    totalBlocks: targets.length,
+  };
 }
 
 export function BlockTouchingPuzzle({ onHome }: Props = {}) {
@@ -113,10 +115,15 @@ export function BlockTouchingPuzzle({ onHome }: Props = {}) {
     [puzzles, answers],
   );
 
-  const score = results.filter((r) => r.correct).length;
-  const total = puzzles.length;
+  // Scored per target block, not per figure.
+  const score = results.reduce((n, r) => n + r.correctBlocks, 0);
+  const total = results.reduce((n, r) => n + r.totalBlocks, 0);
   const answeredCount = useMemo(
-    () => Object.values(answers).filter(isAnswered).length,
+    () =>
+      Object.values(answers).reduce(
+        (n, sel) => n + Object.values(sel).filter((v) => v !== null && v !== undefined).length,
+        0,
+      ),
     [answers],
   );
   const showScore = phase === 'sheet' && submitted;
@@ -243,9 +250,9 @@ function SetupScreen({
   ];
 
   const difficultyHint: Record<DifficultyOrMixed, string> = {
-    easy: 'A few cubes, laid out flat — easy to read.',
-    normal: 'More cubes or beams, usually two layers (sometimes three).',
-    hard: 'Larger clusters of longer beams stacked up to four layers.',
+    easy: '4–6 unit cubes on two layers · 3 blocks to answer.',
+    normal: '5–7 beams (length 2–3) on 2–3 layers · 3 blocks to answer.',
+    hard: '7–9 beams (length 2–4) on 3–4 layers · 4 blocks to answer.',
     mixed: 'Each question independently rolls easy, normal, or hard.',
   };
 
@@ -253,9 +260,9 @@ function SetupScreen({
     <div className="max-w-xl mx-auto rounded-2xl border border-border bg-bg-card p-6 md:p-8">
       <h2 className="font-display text-2xl font-medium text-text mb-2">Block Touching</h2>
       <p className="text-text-dim text-sm mb-6 leading-relaxed">
-        Blocks of equal size are stacked in 3D. For each labelled block, type how many of its six
-        faces sit flat against another block (edges and corners don't count). Answer the whole
-        sheet, then submit to reveal every count at once.
+        Blocks of equal size are stacked in 3D. For each lettered block, type how many of its six
+        faces sit flat against another block (edges and corners don't count). Each block scores on
+        its own. Answer the whole sheet, then submit to reveal every count at once.
       </p>
 
       <div className="space-y-5">
@@ -390,7 +397,7 @@ function SheetScreen({
           <QuestionBlock
             key={r.puzzle.id}
             index={i}
-            total={total}
+            total={results.length}
             result={r}
             answer={answers[i] ?? {}}
             submitted={submitted}
@@ -445,7 +452,7 @@ function SheetScreen({
           ) : (
             <>
               <div className="font-mono text-xs text-text-dim">
-                Answered{' '}
+                Blocks answered{' '}
                 <span className="text-text tabular-nums">{answeredCount}</span>
                 <span className="text-text-dim/60">/{total}</span>
               </div>
@@ -479,8 +486,9 @@ function QuestionBlock({
   onSetAnswer: (label: string, value: number | null) => void;
 }) {
   const { puzzle } = result;
-  const blocks = labelled(puzzle.blocks);
+  const targets = targetsOf(puzzle);
   const [show3D, setShow3D] = useState(false);
+  const tall = puzzle.difficulty === 'hard';
 
   return (
     <section id={`q-${index}`} data-pdf-q={index} className="flex flex-col gap-4 scroll-mt-24">
@@ -502,7 +510,12 @@ function QuestionBlock({
               View 3D
             </button>
           )}
-          <div className="w-full h-52 md:h-64 flex items-center justify-center">
+          <div
+            className={clsx(
+              'w-full flex items-center justify-center',
+              tall ? 'h-72 md:h-96' : 'h-60 md:h-72',
+            )}
+          >
             <BlockFigure
               puzzle={puzzle}
               perLabel={submitted ? result.perLabel : undefined}
@@ -516,7 +529,7 @@ function QuestionBlock({
             Faces touched (0–6)
           </div>
           <div className="grid grid-cols-2 gap-2">
-            {blocks.map((b) => {
+            {targets.map((b) => {
               const value = answer[b.label] ?? null;
               const ok = result.perLabel[b.label];
               return (
@@ -552,6 +565,7 @@ function QuestionBlock({
                       min={0}
                       max={6}
                       inputMode="numeric"
+                      aria-label={`Faces block ${b.label} touches`}
                       value={value ?? ''}
                       onChange={(e) => {
                         const raw = e.target.value;
@@ -566,9 +580,47 @@ function QuestionBlock({
               );
             })}
           </div>
+          {submitted && <ContactBreakdown puzzle={puzzle} targets={targets} />}
         </div>
       </div>
     </section>
+  );
+}
+
+/**
+ * Review: which face of each target touches which block. Faces you cannot see
+ * in the picture (back-left, back-right, bottom) are marked, since those are
+ * the contacts people miss.
+ */
+function ContactBreakdown({ puzzle, targets }: { puzzle: Puzzle; targets: Block[] }) {
+  const occ = buildOccupancy(puzzle.blocks);
+  const byId = new Map(puzzle.blocks.map((b) => [b.id, b]));
+  return (
+    <div className="mt-3 space-y-1.5 font-mono text-[11px] text-text-dim leading-snug">
+      {targets.map((b) => {
+        const contacts = contactsOf(b, occ);
+        return (
+          <div key={b.label}>
+            <span className="text-text font-semibold">{b.label}</span>{' '}
+            <span className="text-accent tabular-nums">{b.touchingFaces}</span>
+            {': '}
+            {contacts.map((c, i) => (
+              <span key={i}>
+                {i > 0 && ' · '}
+                <span className={isHiddenFace(c.face) ? 'text-text underline decoration-dotted' : ''}>
+                  {faceName(c.face)}
+                </span>{' '}
+                {c.partners.map((id) => byId.get(id)!.label).join(', ')}
+              </span>
+            ))}
+          </div>
+        );
+      })}
+      <div className="text-text-dim/70">
+        Underlined faces are out of sight in the picture. Numbers name the unlettered blocks; open
+        View 3D and click a block to see its contact faces.
+      </div>
+    </div>
   );
 }
 
@@ -589,11 +641,16 @@ function SummaryScreen({
   onReplay: () => void;
   onAgain: () => void;
 }) {
-  const total = results.length;
-  const correct = results.filter((r) => r.correct).length;
-  const attempted = results.filter((r) => isAnswered(r.selected)).length;
+  // Every target block scores on its own.
+  const total = results.reduce((n, r) => n + r.totalBlocks, 0);
+  const correct = results.reduce((n, r) => n + r.correctBlocks, 0);
+  const attempted = results.reduce(
+    (n, r) => n + Object.values(r.selected).filter((v) => v !== null && v !== undefined).length,
+    0,
+  );
   const accuracyPct = attempted > 0 ? Math.round((correct / attempted) * 100) : 0;
   const scorePct = total > 0 ? Math.round((correct / total) * 100) : 0;
+  const figuresAllRight = results.filter((r) => r.correct).length;
 
   const byDifficulty: Record<Difficulty, { correct: number; total: number }> = {
     easy: { correct: 0, total: 0 },
@@ -602,15 +659,16 @@ function SummaryScreen({
   };
   for (const r of results) {
     const d = r.puzzle.difficulty;
-    byDifficulty[d].total += 1;
-    if (r.correct) byDifficulty[d].correct += 1;
+    byDifficulty[d].total += r.totalBlocks;
+    byDifficulty[d].correct += r.correctBlocks;
   }
 
   return (
     <div className="max-w-2xl mx-auto rounded-2xl border border-border bg-bg-card p-6 md:p-8">
       <ResultHeader correct={correct} total={total} className="mb-4" />
       <p className="text-text-dim text-sm mb-6">
-        You solved {correct} of {total} correctly in {formatDuration(elapsedMs)}.
+        You got {correct} of {total} blocks right ({figuresAllRight} of {results.length} figures
+        fully correct) in {formatDuration(elapsedMs)}.
       </p>
 
       <div className="rounded-xl border border-accent/30 bg-accent/5 p-4 mb-5">

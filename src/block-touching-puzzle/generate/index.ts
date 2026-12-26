@@ -1,79 +1,113 @@
 import { makeRng, type Rng } from '../../rotation-puzzle/generate/rng';
 import { generateDistinctSession } from '@/shared/coverage';
 import type { Block, Difficulty, Puzzle, Settings, Vec3 } from '../types';
-import { computeAllTouching, drawOrder, growCluster } from './geometry';
-import { computeViewBox, topFaceCentroid } from './projection';
+import { buildOccupancy, computeAllTouching, contactsOf, growCluster, isHiddenFace } from './geometry';
+import { computeViewBox } from './projection';
 import { isReadable } from './fairness';
+import { blockTiles, blockViews, labelAnchor } from './tiles';
+import { TIER_SPEC, type TierSpec } from './difficulty';
 
 const ALL_DIFFICULTIES: Difficulty[] = ['easy', 'normal', 'hard'];
 
-type TierConfig = { k: number; baseSize: Vec3; maxZ: number };
+/** Enough for every tier (the invariant tests sweep many seeds); never hit in practice. */
+const MAX_ATTEMPTS = 3000;
 
-/** Difficulty knobs: number of blocks, block shape (cube vs beam), stacking height. */
-function tierConfig(difficulty: Difficulty, rng: Rng): TierConfig {
-  switch (difficulty) {
-    case 'easy':
-      return { k: rng.int(3, 6), baseSize: { x: 1, y: 1, z: 1 }, maxZ: 1 };
-    case 'normal': {
-      const L = rng.bool(0.5) ? rng.int(2, 5) : 1; // cube, or beam of length 2–4
-      const maxZ = rng.bool(0.35) ? 3 : 2; // mostly two layers, sometimes three
-      return { k: rng.int(4, 8), baseSize: { x: L, y: 1, z: 1 }, maxZ };
-    }
-    case 'hard': {
-      const L = rng.int(2, 6); // beam of length 2–5
-      return { k: rng.int(6, 12), baseSize: { x: L, y: 1, z: 1 }, maxZ: 4 };
-    }
+function extent(blocks: Block[]): Vec3 {
+  const e = { x: 0, y: 0, z: 0 };
+  for (const b of blocks) {
+    e.x = Math.max(e.x, b.origin.x + b.size.x);
+    e.y = Math.max(e.y, b.origin.y + b.size.y);
+    e.z = Math.max(e.z, b.origin.z + b.size.z);
   }
+  return e;
 }
 
-/** Answers must vary, and at least one block must actually touch another. */
-function hasAnswerSpread(blocks: Block[]): boolean {
-  const vals = blocks.map((b) => b.touchingFaces);
-  return new Set(vals).size >= 2 && Math.max(...vals) >= 1;
+/**
+ * Pick the target blocks: their answers must not all be equal, at least one
+ * must touch a block on a face you cannot see (back or bottom), and on a
+ * two-layer easy figure at least one must have a top/bottom contact.
+ */
+function pickTargets(blocks: Block[], spec: TierSpec, rng: Rng): Block[] | null {
+  if (blocks.length < spec.targets) return null;
+  const occ = buildOccupancy(blocks);
+  const contacts = new Map(blocks.map((b) => [b.id, contactsOf(b, occ)]));
+  for (let tries = 0; tries < 24; tries++) {
+    const pick = rng.shuffle(blocks.slice()).slice(0, spec.targets);
+    const answers = new Set(pick.map((b) => b.touchingFaces));
+    if (answers.size < 2) continue;
+    const hidden = pick.filter((b) => contacts.get(b.id)!.some((c) => isHiddenFace(c.face)));
+    if (hidden.length < spec.hiddenContactTargets) continue;
+    const vertical = pick.some((b) => contacts.get(b.id)!.some((c) => c.face.axis === 'z'));
+    if (spec.layers[0] >= 2 && !vertical) continue;
+    if (Math.max(...pick.map((b) => b.touchingFaces)) < spec.minTopAnswer) continue;
+    return pick;
+  }
+  return null;
 }
 
-/** Label blocks A, B, C… in screen reading order (top → bottom, left → right). */
+/** Name blocks in screen reading order: targets A, B, C…; the rest 1, 2, 3… */
 function assignLabels(blocks: Block[]): void {
   const order = blocks
     .slice()
-    .sort((a, b) => {
-      const ca = topFaceCentroid(a);
-      const cb = topFaceCentroid(b);
-      if (ca.y !== cb.y) return ca.y - cb.y;
-      return ca.x - cb.x;
-    });
-  order.forEach((b, i) => {
-    b.label = String.fromCharCode(65 + i);
-  });
+    .sort((a, b) => a.labelAt.y - b.labelAt.y || a.labelAt.x - b.labelAt.x);
+  let letter = 0;
+  let num = 0;
+  for (const b of order) {
+    b.label = b.target ? String.fromCharCode(65 + letter++) : String(++num);
+  }
 }
 
 function tryGenerate(difficulty: Difficulty, rng: Rng, id: string): Puzzle | null {
-  const { k, baseSize, maxZ } = tierConfig(difficulty, rng);
-  const blocks = growCluster(rng, baseSize, k, maxZ);
+  const spec = TIER_SPEC[difficulty];
+  const k = rng.int(spec.blocks[0], spec.blocks[1] + 1);
+  const L = rng.int(spec.length[0], spec.length[1] + 1);
+  const maxZ = rng.int(spec.layers[0], spec.layers[1] + 1);
+  const blocks = growCluster(rng, { x: L, y: 1, z: 1 }, k, maxZ, spec.box);
   if (!blocks || blocks.length !== k) return null;
+
+  const ext = extent(blocks);
+  if (ext.x > spec.box.x || ext.y > spec.box.y || ext.z > spec.box.z) return null;
+  if (ext.z < spec.layers[0]) return null;
+
   computeAllTouching(blocks);
-  if (!hasAnswerSpread(blocks)) return null;
-  if (!isReadable(blocks)) return null;
+  const tiles = blockTiles(blocks);
+  if (!isReadable(blocks, tiles)) return null;
+
+  const views = blockViews(blocks, tiles);
+  for (const b of blocks) b.labelAt = labelAnchor(b, views.get(b.id)!, tiles)!.at;
+
+  const targets = pickTargets(blocks, spec, rng);
+  if (!targets) return null;
+  for (const t of targets) t.target = true;
   assignLabels(blocks);
-  const ordered = drawOrder(blocks);
-  return { id, blocks: ordered, difficulty, viewBox: computeViewBox(ordered) };
+
+  return { id, blocks, difficulty, viewBox: computeViewBox(blocks) };
 }
 
-/** Generate one puzzle, retrying then reseeding (deterministically) on failure. */
+/**
+ * Generate one puzzle. Failed layouts are retried with an RNG derived from the
+ * caller's (so a seed always replays the same item); never a silent fallback.
+ */
 export function generatePuzzle(difficulty: Difficulty, rng: Rng, id: string): Puzzle {
-  for (let i = 0; i < 40; i++) {
-    const p = tryGenerate(difficulty, rng, id);
+  const base = rng.int(0, 0x7fffffff);
+  for (let attempt = 0; attempt < MAX_ATTEMPTS; attempt++) {
+    const p = tryGenerate(difficulty, makeRng((base ^ Math.imul(attempt, 0x9e3779b1)) >>> 0), id);
     if (p) return p;
   }
-  return generatePuzzle(difficulty, makeRng(rng.int(0, 0x7fffffff)), id);
+  throw new Error(`block-touching: no ${difficulty} layout found in ${MAX_ATTEMPTS} attempts`);
+}
+
+/** The blocks the solver is asked about, in label order. */
+export function targetsOf(puzzle: Puzzle): Block[] {
+  return puzzle.blocks.filter((b) => b.target).sort((a, b) => a.label.localeCompare(b.label));
 }
 
 /**
  * The structural essence a solver memorizes: the cluster's block count plus the
- * sorted multiset of block sizes and of touching-face counts. The exact grid
- * placement and labels are excluded (they don't change the perceived shape).
- * Used to keep a session free of repeated clusters and to steer fresh sessions
- * away from recent ones.
+ * sorted multiset of block sizes and of touching-face counts, and the targets'
+ * answers. The exact grid placement and labels are excluded (they don't change
+ * the perceived shape). Used to keep a session free of repeated clusters and to
+ * steer fresh sessions away from recent ones.
  */
 export function signatureOf(puzzle: Puzzle): string {
   const count = puzzle.blocks.length;
@@ -85,7 +119,11 @@ export function signatureOf(puzzle: Puzzle): string {
     .map((b) => b.touchingFaces)
     .sort((a, b) => a - b)
     .join(',');
-  return `${count}:${sizes}:${faces}`;
+  const asked = targetsOf(puzzle)
+    .map((b) => b.touchingFaces)
+    .sort((a, b) => a - b)
+    .join(',');
+  return `${count}:${sizes}:${faces}:${asked}`;
 }
 
 /** Generate a full sheet of puzzles. Deterministic for a given `seed`. */

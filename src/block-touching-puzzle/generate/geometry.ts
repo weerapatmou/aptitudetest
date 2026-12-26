@@ -102,6 +102,34 @@ export function countTouchingFaces(block: Block, occ: Map<string, number>): numb
   return n;
 }
 
+/** Viewer-relative names of the six faces in this isometric view. */
+export function faceName(f: Face): string {
+  if (f.axis === 'z') return f.dir === 1 ? 'top' : 'bottom';
+  if (f.axis === 'x') return f.dir === 1 ? 'front-right' : 'back-left';
+  return f.dir === 1 ? 'front-left' : 'back-right';
+}
+
+/** Faces the camera never sees: back-left (−x), back-right (−y) and bottom (−z). */
+export function isHiddenFace(f: Face): boolean {
+  return f.dir === -1;
+}
+
+export type FaceContact = { face: Face; partners: number[] };
+
+/** For each touched face of `block`, the ids of the blocks pressed against it. */
+export function contactsOf(block: Block, occ: Map<string, number>): FaceContact[] {
+  const out: FaceContact[] = [];
+  for (const f of FACES) {
+    const partners = new Set<number>();
+    for (const c of boxCells(block)) {
+      const owner = occ.get(cellKey(step(c, f)));
+      if (owner !== undefined && owner !== block.id) partners.add(owner);
+    }
+    if (partners.size) out.push({ face: f, partners: [...partners].sort((a, b) => a - b) });
+  }
+  return out;
+}
+
 /** Fill in `touchingFaces` for every block (mutates in place). */
 export function computeAllTouching(blocks: Block[]): void {
   const occ = buildOccupancy(blocks);
@@ -210,22 +238,47 @@ export function orientationsOf(size: Vec3): Vec3[] {
  * the whole structure reads as one solid like the PDF figures. `maxZ` caps the
  * stacking height (number of layers). Returns null if it gets stuck.
  */
-export function growCluster(rng: Rng, baseSize: Vec3, k: number, maxZ: number): Block[] | null {
+export function growCluster(
+  rng: Rng,
+  baseSize: Vec3,
+  k: number,
+  maxZ: number,
+  box?: { x: number; y: number },
+): Block[] | null {
   const orientations = orientationsOf(baseSize);
   const blocks: Block[] = [];
   const occ = new Map<string, number>();
+  const lo = { x: Infinity, y: Infinity };
+  const hi = { x: -Infinity, y: -Infinity };
 
   const add = (b: Block) => {
     blocks.push(b);
     for (const c of boxCells(b)) occ.set(cellKey(c), b.id);
+    lo.x = Math.min(lo.x, b.origin.x);
+    lo.y = Math.min(lo.y, b.origin.y);
+    hi.x = Math.max(hi.x, b.origin.x + b.size.x);
+    hi.y = Math.max(hi.y, b.origin.y + b.size.y);
   };
+  /** Would adding this block keep the footprint inside the box? */
+  const fitsBox = (origin: Vec3, size: Vec3) =>
+    !box ||
+    (Math.max(hi.x, origin.x + size.x) - Math.min(lo.x, origin.x) <= box.x &&
+      Math.max(hi.y, origin.y + size.y) - Math.min(lo.y, origin.y) <= box.y);
 
   const fitsZ = (origin: Vec3, size: Vec3) =>
     origin.z >= 0 && origin.z + size.z - 1 <= maxZ - 1;
 
   // First block at the origin.
   const firstSize = rng.pick(orientations);
-  const first: Block = { id: 0, label: '', origin: { x: 0, y: 0, z: 0 }, size: firstSize, touchingFaces: 0 };
+  const first: Block = {
+    id: 0,
+    label: '',
+    target: false,
+    labelAt: { x: 0, y: 0 },
+    origin: { x: 0, y: 0, z: 0 },
+    size: firstSize,
+    touchingFaces: 0,
+  };
   if (!fitsZ(first.origin, first.size)) return null;
   add(first);
 
@@ -244,8 +297,22 @@ export function growCluster(rng: Rng, baseSize: Vec3, k: number, maxZ: number): 
     const t = rng.int(0, L); // which cell along the beam lands on the anchor
     const origin: Vec3 = { ...anchor, [lengthAxis]: anchor[lengthAxis] - t };
 
-    const cand: Block = { id: blocks.length, label: '', origin, size, touchingFaces: 0 };
-    if (!fitsZ(origin, size) || overlapsOccupancy(cand, occ) || !isSupported(cand, occ)) continue;
+    const cand: Block = {
+      id: blocks.length,
+      label: '',
+      target: false,
+      labelAt: { x: 0, y: 0 },
+      origin,
+      size,
+      touchingFaces: 0,
+    };
+    if (
+      !fitsZ(origin, size) ||
+      !fitsBox(origin, size) ||
+      overlapsOccupancy(cand, occ) ||
+      !isSupported(cand, occ)
+    )
+      continue;
     add(cand);
   }
 
