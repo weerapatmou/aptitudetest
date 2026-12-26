@@ -1,5 +1,6 @@
 import type { QCategory, Settings } from '../types';
 import { RECALL_WORDS, SPELL_WORDS } from './wordlists';
+import { digitWord, makeDigitSequence } from '../../read-back-drill/digits';
 
 export type Lang = 'th' | 'en';
 export type SpeechPart = { text: string; lang: Lang };
@@ -18,7 +19,7 @@ export type Question = {
 
 export const CATEGORY_LABELS: Record<QCategory, string> = {
   addsub: 'บวกลบเลข 2 หลัก',
-  multiply: 'คูณเลข 2 หลัก',
+  multiply: 'คูณเลข (2 หลัก × 1 หลัก)',
   time: 'บวกลบเวลา',
   wordrecall: 'ทวนชุดคำอังกฤษ',
   spellback: 'สะกดคำย้อนหลัง',
@@ -55,9 +56,20 @@ function genAddSub(lang: Lang): Pick<Question, 'prompt' | 'answer' | 'answerText
   return { prompt: [{ text, lang }], answer: [{ text: String(result), lang }], answerText: String(result) };
 }
 
-function genMultiply(lang: Lang): Pick<Question, 'prompt' | 'answer' | 'answerText'> {
-  const a = randInt(10, 99);
-  const b = randInt(10, 99);
+/** Operands for mental multiplication: 11–19 × 2–9 by default; 2-digit × 2-digit when `hard`. */
+export function multiplyOperands(hard: boolean): [number, number] {
+  if (!hard) return [randInt(11, 19), randInt(2, 9)];
+  // Hard: 2-digit × 2-digit, skipping round tens (×10, ×20 … are trivial).
+  const two = () => {
+    let n = randInt(11, 99);
+    while (n % 10 === 0) n = randInt(11, 99);
+    return n;
+  };
+  return [two(), two()];
+}
+
+function genMultiply(lang: Lang, hard: boolean): Pick<Question, 'prompt' | 'answer' | 'answerText'> {
+  const [a, b] = multiplyOperands(hard);
   const result = a * b;
   const text = lang === 'th' ? `${a} คูณ ${b} เท่ากับเท่าไหร่` : `${a} times ${b}`;
   return { prompt: [{ text, lang }], answer: [{ text: String(result), lang }], answerText: String(result) };
@@ -77,17 +89,38 @@ function durationPhrase(h: number, m: number, lang: Lang): string {
   return parts.join(' ');
 }
 
-function clockPhrase(h: number, m: number, lang: Lang): string {
-  return lang === 'th' ? `${h} นาฬิกา ${m} นาที` : `${h} hours ${m} minutes`;
+const EN_ONES = ['zero', 'one', 'two', 'three', 'four', 'five', 'six', 'seven', 'eight', 'nine',
+  'ten', 'eleven', 'twelve', 'thirteen', 'fourteen', 'fifteen', 'sixteen', 'seventeen', 'eighteen', 'nineteen'];
+const EN_TENS = ['', '', 'twenty', 'thirty', 'forty', 'fifty'];
+
+/** English words for 0–59. */
+export function enNumber(n: number): string {
+  if (n < 20) return EN_ONES[n]!;
+  const t = EN_TENS[Math.floor(n / 10)]!;
+  return n % 10 ? `${t}-${EN_ONES[n % 10]}` : t;
 }
 
-function genTime(lang: Lang): Pick<Question, 'prompt' | 'answer' | 'answerText'> {
-  const h = randInt(0, 23);
-  const m = randInt(0, 11) * 5;
-  let dH = randInt(0, 3);
-  let dM = randInt(0, 11) * 5;
-  if (dH === 0 && dM === 0) dM = 5; // ensure a non-zero delta
-  const plus = coin();
+/**
+ * A 24-hour clock time spoken the way a pilot/controller reads it:
+ * en 13:05 → "thirteen zero five", 08:30 → "zero eight thirty", 14:00 → "fourteen hundred";
+ * th 13:05 → "13 นาฬิกา 5 นาที", 14:00 → "14 นาฬิกา" (no "0 นาที").
+ */
+export function clockPhrase(h: number, m: number, lang: Lang): string {
+  if (lang === 'th') return m ? `${h} นาฬิกา ${m} นาที` : `${h} นาฬิกา`;
+  const hh = h < 10 ? `zero ${EN_ONES[h]}` : enNumber(h);
+  const mm = m === 0 ? 'hundred' : m < 10 ? `zero ${EN_ONES[m]}` : enNumber(m);
+  return `${hh} ${mm}`;
+}
+
+/** Build a time question from explicit numbers (exported for tests). */
+export function timeQuestion(
+  h: number,
+  m: number,
+  dH: number,
+  dM: number,
+  plus: boolean,
+  lang: Lang,
+): Pick<Question, 'prompt' | 'answer' | 'answerText'> {
   const base = h * 60 + m;
   const delta = dH * 60 + dM;
   const total = ((plus ? base + delta : base - delta) % 1440 + 1440) % 1440;
@@ -103,6 +136,15 @@ function genTime(lang: Lang): Pick<Question, 'prompt' | 'answer' | 'answerText'>
     answer: [{ text: clockPhrase(rh, rm, lang), lang }],
     answerText: `${pad2(rh)}:${pad2(rm)}`,
   };
+}
+
+function genTime(lang: Lang): Pick<Question, 'prompt' | 'answer' | 'answerText'> {
+  const h = randInt(0, 23);
+  const m = randInt(0, 11) * 5;
+  const dH = randInt(0, 3);
+  let dM = randInt(0, 11) * 5;
+  if (dH === 0 && dM === 0) dM = 5; // ensure a non-zero delta
+  return timeQuestion(h, m, dH, dM, coin(), lang);
 }
 
 function genWordRecall(instructionLang: Lang, source: string[]): Pick<Question, 'prompt' | 'answer' | 'answerText'> {
@@ -134,8 +176,10 @@ function genNumReadback(
   digits: number,
   direction: 'forward' | 'backward' | 'random',
 ): Pick<Question, 'prompt' | 'answer' | 'answerText'> {
-  const nums = Array.from({ length: Math.max(3, Math.min(8, digits)) }, () => randInt(0, 9));
+  // Same rules as the Read Back drill: no digit twice in a row, no repeats in short spans.
+  const nums = makeDigitSequence(Math.max(3, Math.min(8, digits)));
   const backward = direction === 'random' ? coin() : direction === 'backward';
+  const say = (ds: string[]): SpeechPart => ({ text: ds.map((d) => digitWord(d, lang)).join(' '), lang });
   const answered = backward ? [...nums].reverse() : nums;
   const instruction =
     lang === 'th'
@@ -146,11 +190,8 @@ function genNumReadback(
         ? ' now say them backward'
         : ' now repeat them in order';
   return {
-    prompt: [
-      { text: nums.join(' '), lang: 'en' },
-      { text: instruction, lang },
-    ],
-    answer: [{ text: answered.join(' '), lang: 'en' }],
+    prompt: [say(nums), { text: instruction, lang }],
+    answer: [say(answered)],
     answerText: answered.join(' '),
   };
 }
@@ -176,12 +217,13 @@ function generate(
   spell: string[],
   numDigits: number,
   numDir: 'forward' | 'backward' | 'random',
+  multiplyHard: boolean,
 ): Pick<Question, 'prompt' | 'answer' | 'answerText'> {
   switch (category) {
     case 'addsub':
       return genAddSub(lang);
     case 'multiply':
-      return genMultiply(lang);
+      return genMultiply(lang, multiplyHard);
     case 'time':
       return genTime(lang);
     case 'wordrecall':
@@ -205,10 +247,11 @@ export function pickQuestion(settings: Settings): Question | null {
     settings.spellWords ?? [],
     settings.numReadbackDigits ?? 4,
     settings.numReadbackDirection ?? 'random',
+    settings.multiplyHard ?? false,
   );
   return {
     category,
-    label: CATEGORY_LABELS[category],
+    label: category === 'multiply' && settings.multiplyHard ? 'คูณเลข (2 หลัก × 2 หลัก)' : CATEGORY_LABELS[category],
     answerSec: settings.questions[category]!.answerSec,
     ...body,
   };

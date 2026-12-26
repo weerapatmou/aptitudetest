@@ -3,6 +3,9 @@
 
 // Common concrete nouns for the recall drill (say a set, repeat forward/backward).
 // Wrapped in a Set so accidental duplicates can never break "distinct words".
+// No two words are within one typing/recognition slip of each other (Rocket/Locket,
+// Pillow/Willow, Kettle/Nettle, Monkey/Donkey were split up), so fuzzy grading
+// can never accept one list word for another.
 export const RECALL_WORDS: string[] = Array.from(new Set([
   'Airplane', 'Mango', 'Cloud', 'River', 'Table', 'Window', 'Garden', 'Pencil',
   'Bottle', 'Camera', 'Flower', 'Mountain', 'Island', 'Bridge', 'Rocket', 'Candle',
@@ -14,26 +17,36 @@ export const RECALL_WORDS: string[] = Array.from(new Set([
   'Tiger', 'Umbrella', 'Village', 'Walnut', 'Yogurt', 'Almond', 'Bucket', 'Cactus',
   'Diamond', 'Eagle', 'Falcon', 'Grape', 'Helmet', 'Insect', 'Jelly', 'Kettle',
   'Lizard', 'Monkey', 'Nugget', 'Onion', 'Peanut', 'Rocket', 'Sailor', 'Tunnel',
-  'Valley', 'Whistle', 'Yarn', 'Anchor', 'Bamboo', 'Cherry', 'Donkey', 'Elbow',
+  'Valley', 'Whistle', 'Yarn', 'Anchor', 'Bamboo', 'Cherry', 'Elbow',
   'Fabric', 'Goose', 'Honey', 'Iron', 'Jewel', 'Koala', 'Lobby', 'Melon',
   'Noodle', 'Otter', 'Panda', 'Quiver', 'Radish', 'Saucer', 'Teapot', 'Uncle',
   'Velvet', 'Wallet', 'Acorn', 'Beetle', 'Coral', 'Daisy', 'Ember', 'Fossil',
-  'Ginger', 'Hazel', 'Ivory', 'Jasmine', 'Kayak', 'Locket', 'Maple', 'Nectar',
+  'Ginger', 'Hazel', 'Ivory', 'Jasmine', 'Kayak', 'Maple', 'Nectar',
   'Olive', 'Pebble', 'Quartz', 'Raisin', 'Sponge', 'Timber', 'Urchin', 'Vessel',
-  'Willow', 'Yacht', 'Almond', 'Breeze', 'Cabin', 'Dune', 'Echo', 'Frost',
-  'Glacier', 'Harvest', 'Icicle', 'Jetty', 'Kernel', 'Lagoon', 'Marsh', 'Nettle',
+  'Yacht', 'Almond', 'Breeze', 'Cabin', 'Dune', 'Echo', 'Frost',
+  'Glacier', 'Harvest', 'Icicle', 'Jetty', 'Kernel', 'Lagoon', 'Marsh',
 ]));
 
-// Simple, unambiguous 3–6 letter words for the spell-backward drill.
+// Simple 3–6 letter words for the spell-backward drill. Each word's spelling follows
+// from its sound alone, so a heard word has exactly one correct backward spelling:
+// no homophones (bear/bare, pear/pair, rose/rows, sun/son, rain/reign, road/rode,
+// nose/knows, key/quay, bell/belle, bread/bred, horse/hoarse, ring/wring, bean/been),
+// no heteronyms (wind), and no silent or irregular letters (iron, palm, light, ocean).
 export const SPELL_WORDS: string[] = Array.from(new Set([
-  'Cloud', 'Water', 'Chair', 'Green', 'Table', 'Plant', 'Stone', 'Bread',
-  'Light', 'Music', 'River', 'Ocean', 'Tiger', 'Apple', 'Grape', 'Lemon',
-  'Horse', 'Snake', 'Bird', 'Fish', 'Lamp', 'Book', 'Door', 'Star',
-  'Moon', 'Tree', 'Milk', 'Rain', 'Snow', 'Wind', 'Fire', 'Gold',
-  'Ring', 'Rose', 'Leaf', 'Nest', 'Boat', 'Road', 'Cake', 'Corn',
-  'Frog', 'Goat', 'Hand', 'King', 'Lion', 'Nose', 'Pear', 'Ship',
-  'Bear', 'Cat', 'Dog', 'Sun', 'Sky', 'Key', 'Box', 'Cup',
-  'Pen', 'Hat', 'Bell', 'Coin', 'Duck', 'Farm', 'Gate', 'Hill',
-  'Kite', 'Lake', 'Mask', 'Note', 'Palm', 'Ruby', 'Sand', 'Vase',
-  'Wolf', 'Yarn', 'Bean', 'Clay', 'Dish', 'Fern', 'Glue', 'Iron',
+  'Cloud', 'Water', 'Chair', 'Green', 'Table', 'Plant', 'Stone', 'Truck',
+  'Music', 'River', 'Train', 'Tiger', 'Apple', 'Grape', 'Lemon', 'Snake',
+  'Bird', 'Fish', 'Lamp', 'Book', 'Door', 'Star', 'Moon', 'Tree',
+  'Milk', 'Snow', 'Fire', 'Gold', 'Leaf', 'Nest', 'Boat', 'Cake',
+  'Corn', 'Frog', 'Goat', 'Hand', 'King', 'Lion', 'Ship', 'Cat',
+  'Dog', 'Sky', 'Box', 'Cup', 'Pen', 'Hat', 'Coin', 'Duck',
+  'Farm', 'Gate', 'Hill', 'Kite', 'Lake', 'Mask', 'Belt', 'Ruby',
+  'Sand', 'Wolf', 'Yarn', 'Clay', 'Dish', 'Fern', 'Glue', 'Clock',
+  'Brick', 'Spoon', 'Glove', 'Tent', 'Drum', 'Crab', 'Desk', 'Fork',
+  'Pilot', 'Radar', 'Wing', 'Tower', 'Cabin', 'Jet', 'Map', 'Bag',
 ]));
+
+/** Words removed from SPELL_WORDS because their spelling can't be told from their sound. */
+export const SPELL_EXCLUDED = [
+  'Bear', 'Pear', 'Rose', 'Sun', 'Rain', 'Road', 'Note', 'Wind', 'Iron',
+  'Nose', 'Key', 'Bell', 'Bread', 'Horse', 'Ring', 'Bean', 'Vase', 'Palm', 'Light', 'Ocean',
+];

@@ -1,5 +1,5 @@
 import type { Circle, Side } from './types';
-import { LAYOUT } from './generate';
+import { LAYOUT, hitRadius } from './generate';
 
 export type Flash = { order: number; kind: 'correct' | 'wrong' };
 
@@ -21,6 +21,8 @@ export function DotColumn({ side, label, dashed, circles, flash, onTap, onTapEmp
   const { VB_W, VB_H, R } = LAYOUT;
 
   const ordered = [...circles].sort((a, b) => a.order - b.order);
+  // Touch areas never overlap (≤ half the closest centre spacing), so draw order can't steal taps.
+  const hitR = hitRadius(circles.length);
   const points = ordered.map((c) => `${c.x},${c.y}`).join(' ');
 
   return (
@@ -79,7 +81,7 @@ export function DotColumn({ side, label, dashed, circles, flash, onTap, onTapEmp
               }}
             >
               {/* Enlarged invisible hit area for comfortable touch. */}
-              <circle cx={c.x} cy={c.y} r={R * 1.7} fill="transparent" />
+              <circle cx={c.x} cy={c.y} r={hitR} fill="transparent" />
               <circle cx={c.x} cy={c.y} r={R} fill={fill} stroke="var(--bg)" strokeWidth={0.8} opacity={isFlash ? 1 : 0.85} />
             </g>
           );

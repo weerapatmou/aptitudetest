@@ -1,7 +1,7 @@
 import { useEffect, useRef, useState } from 'react';
 import clsx from 'clsx';
 import type { IntervalMode, Page, QCategory, QuestionConfig, Settings, Side } from './types';
-import { generatePage } from './generate';
+import { MAX_CIRCLES, MIN_CIRCLES, clampCircleCount, generatePage } from './generate';
 import { makeRng } from './generate/rng';
 import { createAudioEngine } from './audio';
 import { createSpeech } from './speech';
@@ -9,12 +9,14 @@ import { ALL_CATEGORIES, CATEGORY_LABELS, pickQuestion, type Question } from './
 import { RECALL_WORDS, SPELL_WORDS } from './questions/wordlists';
 import { DotColumn } from './DotColumn';
 import { HowToPlay } from './HowToPlay';
+import { SummaryPanel } from './Summary';
+import { summarize, type QuestionRecord, type SessionReport, type TapKind, type TapRecord } from './stats';
 import { useLocalStorage } from '../rotation-puzzle/hooks/useLocalStorage';
 import { formatDuration, useTimer } from '../rotation-puzzle/hooks/useTimer';
 import { LogoMark } from '@/shared/LogoMark';
 
 import { Icon } from '@/shared/Icon';
-import { ResultHeader } from '@/shared/ResultMascot';
+import { reportResult } from '@/shared/progress';
 const CIRCLE_COUNTS = [10, 15, 20];
 const LEAD_IN_MS = 700; // pause before the first knock
 const FLASH_CORRECT_MS = 320; // brief green flash on a correct tap
@@ -23,7 +25,7 @@ const QUESTION_START_MS = 1500; // delay before the first examiner question
 
 const DEFAULT_QUESTIONS: Record<QCategory, QuestionConfig> = {
   addsub: { enabled: true, answerSec: 6 },
-  multiply: { enabled: true, answerSec: 12 },
+  multiply: { enabled: true, answerSec: 10 },
   time: { enabled: true, answerSec: 8 },
   wordrecall: { enabled: true, answerSec: 8 },
   spellback: { enabled: true, answerSec: 8 },
@@ -49,6 +51,7 @@ const DEFAULT_SETTINGS: Settings = {
   spellWords: SPELL_WORDS,
   numReadbackDigits: 4,
   numReadbackDirection: 'random',
+  multiplyHard: false,
 };
 
 // Deep-merge the per-category question config so older/partial saved settings stay valid.
@@ -114,7 +117,13 @@ type Props = {
 
 export function DotWalkingTest({ onHome }: Props = {}) {
   const [rawSettings, setSettings] = useLocalStorage<Settings>('dotWalk:settings', DEFAULT_SETTINGS);
-  const settings: Settings = { ...DEFAULT_SETTINGS, ...rawSettings, questions: mergeQuestions(rawSettings.questions) };
+  const settings: Settings = {
+    ...DEFAULT_SETTINGS,
+    ...rawSettings,
+    // Older saves allowed up to 40 dots per side, where dots overlap → clamp to 3–20.
+    circlesPerSide: clampCircleCount(rawSettings.circlesPerSide ?? DEFAULT_SETTINGS.circlesPerSide),
+    questions: mergeQuestions(rawSettings.questions),
+  };
   const [score, setScore] = useLocalStorage('dotWalk:score', { correct: 0, total: 0 });
 
   const [game, setGameState] = useState<GameState | null>(null);
@@ -129,6 +138,15 @@ export function DotWalkingTest({ onHome }: Props = {}) {
   const [currentQ, setCurrentQ] = useState<Question | null>(null);
   const [qStatus, setQStatus] = useState<'idle' | 'asking' | 'answering' | 'revealing' | 'gap'>('idle');
   const [answerLeft, setAnswerLeft] = useState(0);
+  /** Self-grade of the current examiner question (null = not graded yet). */
+  const [qVerdict, setQVerdict] = useState<boolean | null>(null);
+  const [report, setReport] = useState<SessionReport>(() => summarize([], []));
+
+  // Session metrics (refs: written from timers, read once at Stop).
+  const tapLogRef = useRef<TapRecord[]>([]);
+  const qLogRef = useRef<QuestionRecord[]>([]);
+  const beatAtRef = useRef(0); // performance.now() of the last knock
+  const qLoadRef = useRef(false); // an examiner question is being asked/answered
 
   const gameRef = useRef<GameState | null>(null);
   const phaseRef = useRef<Phase>('idle');
@@ -187,9 +205,23 @@ export function DotWalkingTest({ onHome }: Props = {}) {
     clearDeadline();
   };
 
+  const pageErrorsRef = useRef(0); // reds on the current page (home progress)
   const registerResult = (correct: boolean) => {
     setSession((s) => ({ ...s, green: s.green + (correct ? 1 : 0), red: s.red + (correct ? 0 : 1) }));
     setScore((s) => ({ correct: s.correct + (correct ? 1 : 0), total: s.total + 1 }));
+    if (!correct) pageErrorsRef.current++;
+  };
+
+  /** Home progress counts one item per completed page (correct = no red on it), not per tap. */
+  const reportPage = () => {
+    reportResult('dot-walking', pageErrorsRef.current === 0 ? 1 : 0, 1);
+    pageErrorsRef.current = 0;
+  };
+
+  /** Log one tap outcome for the summary (separate from the score). */
+  const track = (kind: TapKind) => {
+    const rt = kind === 'hit' || kind === 'wrong' ? Math.round(performance.now() - beatAtRef.current) : undefined;
+    tapLogRef.current.push({ kind, loaded: qLoadRef.current, rt });
   };
 
   const showFlash = (t: Target, kind: 'correct' | 'wrong') => {
@@ -231,6 +263,7 @@ export function DotWalkingTest({ onHome }: Props = {}) {
     if (phaseRef.current !== 'running') return;
     if (!gameRef.current) return;
     audioRef.current.beep();
+    beatAtRef.current = performance.now();
     openWindow(true);
     const iv = sampleInterval(settingsRef.current);
     const resp = responseFor(iv, settingsRef.current);
@@ -246,6 +279,7 @@ export function DotWalkingTest({ onHome }: Props = {}) {
     const g = gameRef.current;
     if (!g) return;
     deadlineRef.current = null;
+    track('lapse');
     showFlash(targetOf(g), 'wrong');
     registerResult(false);
     audioRef.current.warn();
@@ -257,6 +291,7 @@ export function DotWalkingTest({ onHome }: Props = {}) {
   onDeadlineRef.current = onDeadline;
 
   const fail = (g: GameState) => {
+    track('wrong');
     clearDeadline();
     openWindow(false);
     showFlash(targetOf(g), 'wrong'); // brief red on where it should have been
@@ -269,6 +304,7 @@ export function DotWalkingTest({ onHome }: Props = {}) {
   const prematureFail = (g: GameState) => {
     if (prematureFlaggedRef.current) return;
     prematureFlaggedRef.current = true;
+    track('early');
     showFlash(targetOf(g), 'wrong');
     registerResult(false);
     audioRef.current.warn();
@@ -287,12 +323,16 @@ export function DotWalkingTest({ onHome }: Props = {}) {
 
     if (side === target.side && order === target.order) {
       // Correct — score green, flash briefly (no lasting colour), move on.
+      track('hit');
       clearDeadline();
       openWindow(false);
       registerResult(true);
       showFlash(target, 'correct');
       let next = advance(g, target.side);
-      if (pageComplete(next)) next = beginNewPage(next.pageCount + 1);
+      if (pageComplete(next)) {
+        reportPage();
+        next = beginNewPage(next.pageCount + 1);
+      }
       commit(next);
       // The pending knock cues the next target.
     } else {
@@ -336,8 +376,17 @@ export function DotWalkingTest({ onHome }: Props = {}) {
     clearQTimer();
     stopCountdown();
     speechRef.current.cancel();
+    qLoadRef.current = false;
     setQStatus('idle');
     setCurrentQ(null);
+  };
+
+  /** Self-grade the examiner question just revealed (✓ / ✗ or Y / N). */
+  const gradeQuestion = (ok: boolean) => {
+    const last = qLogRef.current[qLogRef.current.length - 1];
+    if (!last) return;
+    last.verdict = ok;
+    setQVerdict(ok);
   };
 
   const askNext = () => {
@@ -349,6 +398,9 @@ export function DotWalkingTest({ onHome }: Props = {}) {
       return;
     }
     setCurrentQ(q);
+    setQVerdict(null);
+    qLogRef.current.push({ category: q.category, verdict: null });
+    qLoadRef.current = true;
     setQStatus('asking');
     speechRef.current.speakParts(q.prompt, () => onPromptEndRef.current(q));
   };
@@ -361,6 +413,7 @@ export function DotWalkingTest({ onHome }: Props = {}) {
   const reveal = (q: Question) => {
     if (phaseRef.current !== 'running') return;
     stopCountdown();
+    qLoadRef.current = false;
     setQStatus('revealing');
     speechRef.current.speakParts(q.answer, () => {
       if (phaseRef.current !== 'running') return;
@@ -376,9 +429,14 @@ export function DotWalkingTest({ onHome }: Props = {}) {
     audioRef.current.resume(); // unlock audio on the Start gesture (iOS)
     const g = buildPage(1);
     setSession({ green: 0, red: 0, pages: 1 });
+    pageErrorsRef.current = 0;
     setSwapFlash(false);
     setFlash(null);
     resetTimer();
+    tapLogRef.current = [];
+    qLogRef.current = [];
+    qLoadRef.current = false;
+    setQVerdict(null);
     openWindow(false);
     commit(g);
     setPhase('running');
@@ -395,8 +453,25 @@ export function DotWalkingTest({ onHome }: Props = {}) {
     clearTimers();
     stopQuestions();
     openWindow(false);
+    setReport(summarize(tapLogRef.current, qLogRef.current));
     setPhase('stopped');
   };
+
+  // Y / N (or Enter / Backspace) self-grade the revealed examiner answer.
+  const canGrade =
+    phase === 'running' && settings.questionsEnabled && (qStatus === 'revealing' || qStatus === 'gap') && !!currentQ;
+  useEffect(() => {
+    if (!canGrade) return;
+    const onKey = (e: KeyboardEvent) => {
+      const k = e.key.toLowerCase();
+      if (k === 'y' || k === 'enter') gradeQuestion(true);
+      else if (k === 'n' || k === 'backspace') gradeQuestion(false);
+      else return;
+      e.preventDefault();
+    };
+    window.addEventListener('keydown', onKey);
+    return () => window.removeEventListener('keydown', onKey);
+  });
 
   // Cleanup on unmount.
   useEffect(() => {
@@ -499,14 +574,21 @@ export function DotWalkingTest({ onHome }: Props = {}) {
       )}
 
       {phase === 'stopped' && (
-        <SummaryPanel session={session} elapsed={elapsed} onStart={start} onHome={handleHome} />
+        <SummaryPanel
+          session={session}
+          report={report}
+          questionsOn={settings.questionsEnabled}
+          elapsed={elapsed}
+          onStart={start}
+          onHome={handleHome}
+        />
       )}
 
       {inPlay && game && (
         <>
           {/* Turn / control strip */}
           <div className="shrink-0 border-b border-border bg-bg/60">
-            <div className="max-w-7xl mx-auto px-4 md:px-8 py-2 flex items-center gap-3">
+            <div className="max-w-7xl mx-auto px-4 md:px-8 py-2 flex flex-wrap items-center gap-x-3 gap-y-1.5">
               <div className="font-mono text-[11px] first-letter:uppercase text-text-dim">
                 Page <span className="text-text">#{game.pageCount}</span>
               </div>
@@ -527,21 +609,49 @@ export function DotWalkingTest({ onHome }: Props = {}) {
               </div>
 
               {settings.questionsEnabled && qStatus !== 'idle' && (
+                // Mobile: own full-width row under the controls; desktop: inline.
                 <div
-                  className="hidden md:flex items-center gap-2 font-mono text-xs px-3 py-1 rounded-md bg-accent-warm/10 text-accent-warm"
+                  className="order-last w-full md:order-none md:w-auto flex flex-wrap items-center gap-x-2 gap-y-1 font-mono text-xs px-2.5 py-1 rounded-md bg-accent-warm/10 text-accent-warm"
                   aria-live="polite"
                 >
                   <Icon name="headphones" />
                   {qStatus === 'asking' && <span>ฟังคำถาม…</span>}
-                  {qStatus === 'answering' && <span>ตอบใน {answerLeft}s</span>}
-                  {qStatus === 'revealing' && (
+                  {qStatus === 'answering' && <span className="tabular-nums">ตอบใน {answerLeft}s</span>}
+                  {(qStatus === 'revealing' || qStatus === 'gap') && currentQ && (
                     <span className="text-text">
-                      เฉลย: <strong>{currentQ?.answerText}</strong>
+                      เฉลย: <strong>{currentQ.answerText}</strong>
                     </span>
                   )}
-                  {qStatus === 'gap' && <span className="opacity-60">…</span>}
-                  {currentQ && qStatus !== 'revealing' && (
+                  {currentQ && (qStatus === 'asking' || qStatus === 'answering') && (
                     <span className="opacity-60">· {currentQ.label}</span>
+                  )}
+                  {canGrade && (
+                    <span className="ml-auto inline-flex items-center gap-1">
+                      {qVerdict === null ? (
+                        <>
+                          <button
+                            onClick={() => gradeQuestion(true)}
+                            className="rounded border border-correct/50 px-2 py-0.5 text-correct hover:bg-correct/10 transition"
+                            aria-label="ตอบถูก (Y)"
+                            title="ตอบถูก (Y)"
+                          >
+                            ✓ <span className="hidden sm:inline opacity-60">Y</span>
+                          </button>
+                          <button
+                            onClick={() => gradeQuestion(false)}
+                            className="rounded border border-wrong/50 px-2 py-0.5 text-wrong hover:bg-wrong/10 transition"
+                            aria-label="ตอบผิด (N)"
+                            title="ตอบผิด (N)"
+                          >
+                            ✗ <span className="hidden sm:inline opacity-60">N</span>
+                          </button>
+                        </>
+                      ) : (
+                        <span className={qVerdict ? 'text-correct' : 'text-wrong'}>
+                          {qVerdict ? '✓ บันทึกว่าถูก' : '✗ บันทึกว่าผิด'}
+                        </span>
+                      )}
+                    </span>
                   )}
                 </div>
               )}
@@ -613,7 +723,7 @@ function SetupPanel({
     setSettings({ ...settings, questions: { ...settings.questions, [c]: { ...settings.questions[c], ...patch } } });
 
   const applyCount = (raw: string) => {
-    const n = Math.max(3, Math.min(40, parseInt(raw, 10) || settings.circlesPerSide));
+    const n = clampCircleCount(parseInt(raw, 10) || settings.circlesPerSide);
     setCountDraft(String(n));
     setSettings({ ...settings, circlesPerSide: n });
   };
@@ -658,8 +768,8 @@ function SetupPanel({
               ))}
               <input
                 type="number"
-                min={3}
-                max={40}
+                min={MIN_CIRCLES}
+                max={MAX_CIRCLES}
                 value={countDraft}
                 onChange={(e) => setCountDraft(e.target.value)}
                 onBlur={(e) => applyCount(e.target.value)}
@@ -786,7 +896,9 @@ function SetupPanel({
                     </button>
                   ))}
                 </div>
-                <p className="mt-1 font-mono text-[11px] text-text-dim/50">คำอังกฤษ (ทวนคำ/สะกด) เป็นภาษาอังกฤษเสมอ</p>
+                <p className="mt-1 font-mono text-[11px] text-text-dim/50">
+                  ใช้กับเลข เวลา และทวนตัวเลข · คำอังกฤษ (ทวนคำ/สะกด) เป็นภาษาอังกฤษเสมอ
+                </p>
               </div>
 
               <div>
@@ -847,6 +959,15 @@ function SetupPanel({
                         วิ
                       </label>
                     </div>
+                    {c === 'multiply' && settings.questions[c].enabled && (
+                      <div className="mt-2 ml-6">
+                        <Toggle
+                          label="โหมดยาก: 2 หลัก × 2 หลัก (ปกติ 11–19 × 2–9)"
+                          checked={!!settings.multiplyHard}
+                          onChange={(v) => setSettings({ ...settings, multiplyHard: v })}
+                        />
+                      </div>
+                    )}
                     {c === 'numreadback' && settings.questions[c].enabled && (
                       <div className="mt-2 ml-6 flex flex-wrap items-center gap-3">
                         <label className="flex items-center gap-1.5 font-mono text-[11px] text-text-dim/70">
@@ -1044,60 +1165,6 @@ function WordListEditor({
         </div>
       </div>
     </details>
-  );
-}
-
-// ─── Summary panel ────────────────────────────────────────────────────────────
-
-function SummaryPanel({
-  session,
-  elapsed,
-  onStart,
-  onHome,
-}: {
-  session: { green: number; red: number; pages: number };
-  elapsed: number;
-  onStart: () => void;
-  onHome: () => void;
-}) {
-  const total = session.green + session.red;
-  const acc = total > 0 ? Math.round((session.green / total) * 100) : 0;
-  return (
-    <div className="flex-1 min-h-0 overflow-auto">
-      <div className="max-w-md mx-auto px-4 py-12 space-y-6">
-        <ResultHeader correct={session.green} total={total} title="สรุปผล" as="h1" center />
-        <div className="rounded-2xl border border-border bg-bg-card p-6 grid grid-cols-2 gap-4">
-          <Stat label="ถูก (เขียว)" value={session.green} tone="text-correct" />
-          <Stat label="ผิด (แดง)" value={session.red} tone="text-wrong" />
-          <Stat label="ความแม่นยำ" value={`${acc}%`} tone="text-accent" />
-          <Stat label="เวลา" value={formatDuration(elapsed)} tone="text-text" />
-          <Stat label="หน้า" value={session.pages} tone="text-text" />
-        </div>
-        <div className="flex gap-3">
-          <button
-            onClick={onHome}
-            className="flex-1 py-2.5 rounded-xl border border-border text-text-dim hover:text-text hover:bg-bg-card-hover font-mono text-xs first-letter:uppercase transition"
-          >
-            หน้าแรก
-          </button>
-          <button
-            onClick={onStart}
-            className="flex-1 py-2.5 rounded-xl bg-accent text-bg font-mono text-xs first-letter:uppercase transition"
-          >
-            เริ่มใหม่
-          </button>
-        </div>
-      </div>
-    </div>
-  );
-}
-
-function Stat({ label, value, tone }: { label: string; value: string | number; tone: string }) {
-  return (
-    <div className="flex flex-col items-center gap-1 py-2">
-      <span className={clsx('font-display text-2xl font-semibold tabular-nums', tone)}>{value}</span>
-      <span className="font-mono text-[11px] first-letter:uppercase text-text-dim">{label}</span>
-    </div>
   );
 }
 

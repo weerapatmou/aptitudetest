@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import type { QCategory, Settings } from '../types';
-import { pickQuestion } from '../questions/generate';
+import { clockPhrase, pickQuestion, timeQuestion } from '../questions/generate';
 
 const N = 300;
 
@@ -61,37 +61,63 @@ describe('addsub', () => {
 });
 
 describe('multiply', () => {
-  it('equals a*b with both operands 2-digit', () => {
+  it('defaults to 11–19 × 2–9 (doable in a few seconds while tapping)', () => {
     const s = only('multiply', 'en');
     for (let i = 0; i < N; i++) {
       const q = pickQuestion(s)!;
       const m = q.prompt[0]!.text.match(/^(\d+) times (\d+)$/)!;
       const a = +m[1]!;
       const b = +m[2]!;
-      expect(a).toBeGreaterThanOrEqual(10);
-      expect(a).toBeLessThanOrEqual(99);
-      expect(b).toBeLessThanOrEqual(99);
+      expect(a).toBeGreaterThanOrEqual(11);
+      expect(a).toBeLessThanOrEqual(19);
+      expect(b).toBeGreaterThanOrEqual(2);
+      expect(b).toBeLessThanOrEqual(9);
       expect(q.answerText).toBe(String(a * b));
+    }
+  });
+
+  it('hard option gives 2-digit × 2-digit without round tens', () => {
+    const s = { ...only('multiply', 'en'), multiplyHard: true };
+    for (let i = 0; i < N; i++) {
+      const q = pickQuestion(s)!;
+      const m = q.prompt[0]!.text.match(/^(\d+) times (\d+)$/)!;
+      for (const v of [+m[1]!, +m[2]!]) {
+        expect(v).toBeGreaterThanOrEqual(11);
+        expect(v).toBeLessThanOrEqual(99);
+        expect(v % 10).not.toBe(0);
+      }
+      expect(q.answerText).toBe(String(+m[1]! * +m[2]!));
     }
   });
 });
 
 describe('time', () => {
   it('wraps mod 24h correctly', () => {
-    const s = only('time', 'en');
-    for (let i = 0; i < N; i++) {
-      const q = pickQuestion(s)!;
-      const m = q.prompt[0]!.text.match(/^(\d+) hours (\d+) minutes (plus|minus) (.+)$/)!;
-      const base = +m[1]! * 60 + +m[2]!;
-      const dur = m[4]!;
-      const dh = dur.match(/(\d+) hour/);
-      const dm = dur.match(/(\d+) minute/);
-      const delta = (dh ? +dh[1]! : 0) * 60 + (dm ? +dm[1]! : 0);
-      const total = (((m[3] === 'plus' ? base + delta : base - delta) % 1440) + 1440) % 1440;
-      const rh = Math.floor(total / 60);
-      const rm = total % 60;
-      const expected = `${String(rh).padStart(2, '0')}:${String(rm).padStart(2, '0')}`;
-      expect(q.answerText).toBe(expected);
+    expect(timeQuestion(23, 30, 1, 45, true, 'en').answerText).toBe('01:15');
+    expect(timeQuestion(0, 15, 2, 30, false, 'en').answerText).toBe('21:45');
+    expect(timeQuestion(9, 0, 0, 5, true, 'th').answerText).toBe('09:05');
+  });
+
+  it('speaks clock time the way it is read on the radio', () => {
+    expect(clockPhrase(13, 5, 'en')).toBe('thirteen zero five');
+    expect(clockPhrase(8, 30, 'en')).toBe('zero eight thirty');
+    expect(clockPhrase(14, 0, 'en')).toBe('fourteen hundred');
+    expect(clockPhrase(21, 45, 'en')).toBe('twenty-one forty-five');
+    expect(clockPhrase(13, 5, 'th')).toBe('13 นาฬิกา 5 นาที');
+    expect(clockPhrase(14, 0, 'th')).toBe('14 นาฬิกา');
+  });
+
+  it('never says "hours … minutes" for a clock time or "0 นาที"', () => {
+    for (const lang of ['en', 'th'] as const) {
+      const s = only('time', lang);
+      for (let i = 0; i < N; i++) {
+        const q = pickQuestion(s)!;
+        expect(q.answerText).toMatch(/^([01]\d|2[0-3]):[0-5][05]$/);
+        const [h, m] = q.answerText.split(':').map(Number);
+        expect(q.answer[0]!.text).toBe(clockPhrase(h!, m!, lang));
+        expect(q.answer[0]!.text).not.toMatch(/\bhours\b|\b0 นาที/);
+        expect(q.prompt[0]!.text).not.toMatch(/ 0 นาที/);
+      }
     }
   });
 });

@@ -33,7 +33,7 @@ export type Settings = {
   // ── Examiner questions (spoken multitask overlay) ──
   /** Master switch for the spoken-question layer. */
   questionsEnabled: boolean;
-  /** Language for math/time questions (word categories are always English). */
+  /** Language for math/time/digit questions (word categories are always English). */
   mathLang: 'th' | 'en';
   /** TTS speaking rate for the examiner voice (≈0.5 slow … 1.5 fast). */
   speechRate: number;
@@ -49,6 +49,8 @@ export type Settings = {
   numReadbackDigits: number;
   /** Direction for numreadback: forward, backward, or random each round. */
   numReadbackDirection: 'forward' | 'backward' | 'random';
+  /** Hard multiplication: 2-digit × 2-digit instead of 11–19 × 2–9. */
+  multiplyHard?: boolean;
 };
 
 export type Circle = {
