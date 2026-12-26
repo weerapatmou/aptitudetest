@@ -50,7 +50,7 @@ export function DotColumn({ side, label, dashed, circles, flash, onTap, onTapEmp
         <polyline
           points={points}
           fill="none"
-          stroke="var(--border-strong)"
+          stroke="var(--dot, var(--border-strong))"
           strokeWidth={1.1}
           strokeLinejoin="round"
           strokeLinecap="round"
@@ -65,7 +65,7 @@ export function DotColumn({ side, label, dashed, circles, flash, onTap, onTapEmp
             ? flash!.kind === 'correct'
               ? 'var(--correct)'
               : 'var(--wrong)'
-            : 'var(--border-strong)';
+            : 'var(--dot, var(--border-strong))';
 
           return (
             <g

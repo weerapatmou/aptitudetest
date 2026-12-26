@@ -100,12 +100,7 @@ export function App() {
       {mode === 'finding-rotated-shapes' && <FindingRotatedShapesPuzzle onHome={home} />}
       {mode === 'jigsaw-puzzle' && <JigsawPuzzle onHome={home} />}
       {mode === 'hidden-figures' && <HiddenFiguresPuzzle onHome={home} />}
-      {mode === 'dot-walking' && (
-        // Dot Walking mirrors the real test — it keeps the original dark theme.
-        <div className="theme-classic">
-          <DotWalkingTest onHome={home} />
-        </div>
-      )}
+      {mode === 'dot-walking' && <DotWalkingTest onHome={home} />}
       {mode === 'read-back' && <ReadBackDrill onHome={home} />}
     </div>
   );

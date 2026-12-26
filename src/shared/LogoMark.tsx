@@ -1,9 +1,4 @@
-/**
- * Brand mark: a swept-wing aircraft. In the bright theme it sits on a
- * gradient badge with a white stroke (`.logo-badge` in index.css); inside
- * `.theme-classic` (Dot Walking) the badge is reset and the plane draws in the
- * accent colour exactly as before.
- */
+/** Brand mark: a swept-wing aircraft on a gradient badge (`.logo-badge` in index.css). */
 export function LogoMark() {
   return (
     <span className="logo-badge shrink-0">
