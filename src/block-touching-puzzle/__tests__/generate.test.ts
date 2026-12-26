@@ -26,7 +26,7 @@ import { cameraBasis, deg } from '../generate/projection';
 import { layerCount } from '../generate/geometry';
 import { newBrick } from '../generate/pile';
 import { makeRng } from '../../rotation-puzzle/generate/rng';
-import { scaledTolerance, seedCount } from '@/shared/testing/seeds';
+import { scaledTolerance, seedCount, sweepYield } from '@/shared/testing/seeds';
 
 const LEVELS: Difficulty[] = ['easy', 'normal', 'hard'];
 const SEEDS = Array.from({ length: seedCount(30) }, (_, i) => i + 1);
@@ -122,18 +122,20 @@ describe.each(LEVELS)('%s level', (d) => {
   }
 
   for (const chunk of chunks(UNIQUE_SEEDS, 5)) {
-    it(`no single-brick move redraws the same picture (seeds ${chunk[0]}–${chunk.at(-1)})`, () => {
+    it(`no single-brick move redraws the same picture (seeds ${chunk[0]}–${chunk.at(-1)})`, async () => {
       for (const s of chunk) {
+        await sweepYield(1, 1);
         const p = puzzleFor(d, s);
         expect(findLookalike(p.bricks, cameraBasis(p.camera))).toBeNull();
       }
     });
   }
 
-  it('spreads answers across the level: no single value dominates', () => {
+  it('spreads answers across the level: no single value dominates', async () => {
     const hist = new Map<number, number>();
     let n = 0;
     for (const s of SEEDS) {
+      await sweepYield(s, 5);
       for (const t of targetsOf(puzzleFor(d, s))) {
         hist.set(answerOf(t), (hist.get(answerOf(t)) ?? 0) + 1);
         n++;
@@ -146,12 +148,13 @@ describe.each(LEVELS)('%s level', (d) => {
 });
 
 describe('levels really differ', () => {
-  const stats = (d: Difficulty) => {
+  const stats = async (d: Difficulty) => {
     let bricks = 0;
     let answer = 0;
     let hidden = 0;
     let targets = 0;
     for (const s of SEEDS) {
+      await sweepYield(s, 5);
       const p = puzzleFor(d, s);
       bricks += p.bricks.length;
       const basis = cameraBasis(p.camera);
@@ -163,8 +166,8 @@ describe('levels really differ', () => {
     }
     return { bricks: bricks / SEEDS.length, answer: answer / targets, hidden: hidden / targets };
   };
-  it('more bricks, more contacts per target and more of them hidden from easy to hard', () => {
-    const [e, n, h] = LEVELS.map(stats);
+  it('more bricks, more contacts per target and more of them hidden from easy to hard', async () => {
+    const [e, n, h] = [await stats(LEVELS[0]!), await stats(LEVELS[1]!), await stats(LEVELS[2]!)];
     expect(e!.bricks).toBeLessThan(n!.bricks);
     expect(n!.bricks).toBeLessThan(h!.bricks);
     expect(e!.answer).toBeLessThan(n!.answer);

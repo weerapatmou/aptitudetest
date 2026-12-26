@@ -4,7 +4,7 @@ import { generatePuzzle } from '../generate';
 import { cellsFromArms, type Cell } from '../generate/figure';
 import { matDet, matToQuat, quatNormalize, quatToMat, randomQuat, reflectionMat, type Quat } from '../generate/vec';
 import { makeRng } from '../../rotation-puzzle/generate/rng';
-import { seedCount } from '@/shared/testing/seeds';
+import { seedCount, sweepYield } from '@/shared/testing/seeds';
 import type { Difficulty } from '../types';
 
 describe('quaternion kit', () => {
@@ -53,10 +53,11 @@ describe("painter's order by cube-centre depth equals the z-buffer", () => {
   const levels: Difficulty[] = ['easy', 'normal', 'hard'];
   const n = seedCount(12);
   for (const level of levels)
-    it(`${level}: generated figures in random poses`, () => {
+    it(`${level}: generated figures in random poses`, async () => {
       const rng = makeRng(level.length * 101);
       let checked = 0;
       for (let s = 0; s < n; s++) {
+        await sweepYield(s, 1);
         const p = generatePuzzle(level, 2024 + s * 17);
         const figs = [p.reference, ...p.options];
         for (const f of figs) {

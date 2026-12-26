@@ -19,7 +19,7 @@ import {
   type Vec3,
 } from '../generate/vec';
 import type { Difficulty, Puzzle } from '../types';
-import { scaledTolerance, seedCount } from '@/shared/testing/seeds';
+import { scaledTolerance, seedCount, sweepYield } from '@/shared/testing/seeds';
 
 const LEVEL_IDS: Difficulty[] = ['easy', 'normal', 'hard'];
 const N = seedCount(16);
@@ -117,19 +117,23 @@ sweep('mirror-family pictures are neither a plain flip nor a depth flip of the r
 });
 
 describe('no position or "least turned" shortcut', () => {
-  it('the answer slot is uniform over A–D', () => {
+  it('the answer slot is uniform over A–D', async () => {
     const n = seedCount(80);
     const counts = [0, 0, 0, 0];
-    for (let s = 0; s < n; s++) counts[generatePuzzle(LEVEL_IDS[s % 3]!, 31337 + s * 7).correctIndex]!++;
+    for (let s = 0; s < n; s++) {
+      await sweepYield(s, 5);
+      counts[generatePuzzle(LEVEL_IDS[s % 3]!, 31337 + s * 7).correctIndex]!++;
+    }
     const tol = scaledTolerance(0.12, 80, n);
     for (const c of counts) expect(Math.abs(c / n - 0.25)).toBeLessThanOrEqual(tol);
   });
 
-  it('the answer is not the least- or most-turned option more than chance', () => {
+  it('the answer is not the least- or most-turned option more than chance', async () => {
     const n = seedCount(60);
     let least = 0;
     let most = 0;
     for (let s = 0; s < n; s++) {
+      await sweepYield(s, 5);
       const p = generatePuzzle(LEVEL_IDS[s % 3]!, 777 + s * 13);
       const a = p.options.map((o) => o.turn.angleDeg);
       const c = a[p.correctIndex]!;
