@@ -1,6 +1,7 @@
 import type { Rng } from '../../rotation-puzzle/generate/rng';
 import type { Cell, Difficulty, Polycube } from '../types';
 import { isChiral, normalize, orientations } from './polycube';
+import { DIFFICULTY_SPEC } from './difficulty';
 import { hiddenCellCount, renderSignature } from './iso';
 
 /** Distinct fully-visible orientations (no hidden cube) of a solid. */
@@ -15,24 +16,6 @@ export function fullyVisibleOrientations(solid: Polycube): Polycube[] {
     out.push(o);
   }
   return out;
-}
-
-type SizeSpec = { cells: number; maxDim: number };
-
-/**
- * Per-difficulty size. `hard` rolls a range so the shape space is larger:
- * 6–7 cells in a cube up to 4 wide. The larger/denser shapes hide more cubes,
- * so the puzzle assembler's fully-visible + retry-budget passes do the filtering.
- */
-function sizeSpec(difficulty: Difficulty, rng: Rng): SizeSpec {
-  switch (difficulty) {
-    case 'easy':
-      return { cells: 5, maxDim: 3 };
-    case 'normal':
-      return { cells: 6, maxDim: 3 };
-    case 'hard':
-      return { cells: rng.pick([6, 7]), maxDim: rng.pick([3, 4]) };
-  }
 }
 
 const OFFSETS: Cell[] = [
@@ -84,30 +67,22 @@ function grow(rng: Rng, count: number, maxDim: number): Polycube | null {
 }
 
 /**
- * A chiral base solid for the given difficulty. Chirality guarantees the mirror
- * distractor is a genuinely different orientation (not secretly a rotation) and
- * that the correct rotated choice is unambiguous.
+ * A chiral base solid for the given difficulty, or null if this draw failed
+ * (the caller retries with the same seeded rng, so a seed replays exactly).
+ * Chirality guarantees the mirror distractor is genuinely different (not
+ * secretly a rotation); a flat shape can always be flipped over, so chiral
+ * solids are always truly 3D.
  */
-export function generateBase(difficulty: Difficulty, rng: Rng): Polycube {
+export function generateBase(difficulty: Difficulty, rng: Rng): Polycube | null {
+  const spec = DIFFICULTY_SPEC[difficulty];
   for (let i = 0; i < 300; i++) {
-    const { cells, maxDim } = sizeSpec(difficulty, rng);
-    const solid = grow(rng, cells, maxDim);
+    const solid = grow(rng, spec.cells, rng.pick(spec.maxDim));
     if (!solid) continue;
-    // Require some height variation so it reads as a 3D block, not a flat tile.
-    const e = extent(solid);
-    const spreadAxes = [e.x > 1, e.y > 1, e.z > 1].filter(Boolean).length;
-    if (spreadAxes < 2) continue;
     if (!isChiral(solid)) continue;
     // Need ≥2 distinct fully-visible views so the reference and the correct
     // (re-oriented) choice can each show every cube while looking different.
     if (fullyVisibleOrientations(solid).length < 2) continue;
     return solid;
   }
-  // Fallback: a known chiral hexomino "screw" shape (always chiral).
-  return normalize([
-    { x: 0, y: 0, z: 0 },
-    { x: 1, y: 0, z: 0 },
-    { x: 1, y: 1, z: 0 },
-    { x: 1, y: 1, z: 1 },
-  ]);
+  return null;
 }

@@ -245,9 +245,9 @@ function SetupScreen({
   ];
 
   const difficultyHint: Record<DifficultyOrMixed, string> = {
-    easy: 'Compact 4-block shapes — a simple turn apart.',
-    normal: '5-block shapes with chiral twists.',
-    hard: '6-block staircases with subtle mirror and moved-block traps.',
+    easy: '5 cubes · the answer is one quarter turn (90°) about one axis away.',
+    normal: '6 cubes · a half turn or two quarter turns · every choice has the same cube count.',
+    hard: '7 cubes · compound turns about 2–3 axes · nudged-block and mirror traps.',
     mixed: 'Each question independently rolls easy, normal, or hard.',
   };
 
@@ -427,7 +427,7 @@ function SheetScreen({
               <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-6 gap-3 items-start">
                 <div className="relative rounded-2xl border-2 border-accent/40 bg-bg-card p-3 text-text">
                   <div className="absolute top-2 left-2 z-10 font-mono text-[11px] text-accent">
-                    ?
+                    Reference
                   </div>
                   {submitted ? (
                     <RotatableBlock
@@ -557,6 +557,9 @@ function RevealPanel({ result, onInspect }: { result: SheetResult; onInspect: ()
           </div>
         </div>
       </div>
+      <p className="mb-3 text-xs text-text-dim">
+        Drag any card to turn it. Orange cubes mark the block that moved or was added.
+      </p>
       <div className="grid grid-cols-1 sm:grid-cols-2 gap-2 text-xs">
         {puzzle.choices.map((c, i) => {
           const picked = selected === i;
@@ -575,9 +578,7 @@ function RevealPanel({ result, onInspect }: { result: SheetResult; onInspect: ()
               <span className="font-semibold mr-1 first-letter:uppercase">{LETTERS[i]}</span>
               <span className="opacity-90">
                 {c.isCorrect
-                  ? picked
-                    ? '— the same block, just rotated ✓'
-                    : '— the same block, just rotated (you missed it)'
+                  ? `— ${c.explanation}${picked ? ' ✓' : ' (you missed it)'}`
                   : `— ${c.explanation}`}
               </span>
             </div>

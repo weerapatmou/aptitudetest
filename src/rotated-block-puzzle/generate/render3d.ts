@@ -7,6 +7,8 @@ export type Facet3D = {
   points: Pt[];
   /** Lambert shade in [0,1] (1 = fully lit) used to pick a fill colour. */
   shade: number;
+  /** "x,y,z" of the cube this face belongs to (for review highlights). */
+  cell: string;
 };
 
 type Vec3 = { x: number; y: number; z: number };
@@ -87,8 +89,10 @@ const FACE_DEFS: Array<{ normal: Vec3; neighbour: Cell; corners: Vec3[] }> = [
 
 // Light from the upper-front; mostly top-down (+z) with a slight right bias so
 // the three rest faces read as top (brightest) / right (mid) / left (darker).
+// The weights are spaced so the rest faces land ~evenly apart in lightness
+// (see Block3DViewer's shade → L* mapping), matching the static cards.
 const LIGHT: Vec3 = (() => {
-  const l = { x: 0.35, y: 0.2, z: 0.95 };
+  const l = { x: 0.45, y: 0.12, z: 0.85 };
   const n = Math.hypot(l.x, l.y, l.z);
   return { x: l.x / n, y: l.y / n, z: l.z / n };
 })();
@@ -121,7 +125,7 @@ export function renderSolid(solid: Polycube, yawDeg: number, pitchDeg: number): 
   const occupied = new Set(solid.map(key));
   const ctr = centroid(solid);
 
-  const out: Array<{ points: Pt[]; shade: number; depth: number; tie: number }> = [];
+  const out: Array<{ points: Pt[]; shade: number; depth: number; tie: number; cell: string }> = [];
   for (const c of solid) {
     for (const def of FACE_DEFS) {
       const nb = { x: c.x + def.neighbour.x, y: c.y + def.neighbour.y, z: c.z + def.neighbour.z };
@@ -144,12 +148,12 @@ export function renderSolid(solid: Polycube, yawDeg: number, pitchDeg: number): 
       // Stable tiebreaker for equal-depth faces so draw order is a pure function
       // of the cell set (independent of input array order).
       const tie = points.reduce((s, p) => s + p.x * 1000 + p.y, 0);
-      out.push({ points, shade, depth: depth / 4, tie });
+      out.push({ points, shade, depth: depth / 4, tie, cell: key(c) });
     }
   }
 
   out.sort((a, b) => a.depth - b.depth || a.tie - b.tie); // far (small sum) first
-  return out.map((f) => ({ points: f.points, shade: f.shade }));
+  return out.map((f) => ({ points: f.points, shade: f.shade, cell: f.cell }));
 }
 
 /** Bounding-sphere radius of the solid in screen units (rotation-invariant). */

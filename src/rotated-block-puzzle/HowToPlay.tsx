@@ -48,14 +48,16 @@ export function HowToPlay({ open, onClose }: Props) {
             </div>
             <div className="space-y-3 text-sm text-text-dim leading-relaxed">
               <p>
-                Each question shows a 3D block on the left. Exactly one of the five choices
+                Each question shows a 3D block, the <span className="text-text">Reference</span>. Exactly one of the five choices
                 (<span className="text-accent">A, B, C, D, E</span>) is the{' '}
                 <span className="text-text">same block turned to a different angle</span>. Pick it.
               </p>
               <p>
-                The other four can never be made to match by turning. They are{' '}
-                <span className="text-text">mirror images</span>, or have a block moved, added or
-                removed, or stretched out of proportion. Rotate the block in your head and compare.
+                The other four can never be made to match by turning. One is always a{' '}
+                <span className="text-text">mirror image</span>; the others have one or two blocks
+                moved (on Easy, one may have a block added or removed). On Normal and Hard every
+                choice has the same number of cubes, so counting won&apos;t help — rotate the block
+                in your head and compare.
               </p>
               <p>
                 Answer every question in any order, then press{' '}

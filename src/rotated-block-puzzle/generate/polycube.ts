@@ -1,5 +1,5 @@
 import type { Rng } from '../../rotation-puzzle/generate/rng';
-import type { Cell, Polycube } from '../types';
+import type { Cell, Polycube, RotationClass } from '../types';
 
 /** A 3×3 integer matrix, row-major. */
 type Mat = readonly [
@@ -158,19 +158,6 @@ export function orientations(solid: Polycube): Polycube[] {
   return out;
 }
 
-/**
- * Apply a random rotation, then (optionally) keep drawing until the projected
- * silhouette differs from `avoid` so the correct choice never renders as a
- * pixel-identical copy of the reference.
- */
-export function orientDistinct(solid: Polycube, rng: Rng, avoidKey: string): Polycube {
-  for (let i = 0; i < 24; i++) {
-    const r = transform(solid, randomRotation(rng));
-    if (cellsKey(normalize(r)) !== avoidKey) return normalize(r);
-  }
-  return normalize(transform(solid, randomRotation(rng)));
-}
-
 export { cellsKey };
 
 // ---- mutation helpers (used to build distractors) ----
@@ -240,51 +227,114 @@ export function addBlock(solid: Polycube, rng: Rng): Polycube | null {
 }
 
 /**
- * Relocate one block: remove a removable cell and re-attach it at a different
- * free face-adjacent spot, keeping cell count the same but changing the shape.
+ * Relocate one block: remove a cell whose removal keeps the solid connected and
+ * re-attach it on a different free face-adjacent spot. The cell count stays the
+ * same, so the result can't be ruled out by counting. With `local`, the block
+ * only slides to a spot within one step (incl. diagonals) of where it was — the
+ * subtle "nudged block" trap used on hard. Returns null if no move exists.
  */
-export function moveBlock(solid: Polycube, rng: Rng): Polycube | null {
-  const reduced = removeBlock(solid, rng);
-  if (!reduced) return null;
-  const grown = addBlock(reduced, rng);
-  if (!grown) return null;
-  // Guard: must not accidentally reproduce the original shape.
-  if (isRotationCongruent(grown, solid)) return null;
-  return grown;
+export function moveBlock(
+  solid: Polycube,
+  rng: Rng,
+  opts: { local?: boolean } = {},
+): Polycube | null {
+  const order = rng.shuffle(solid.map((_, i) => i));
+  for (const i of order) {
+    const removed = solid[i]!;
+    const rest = solid.filter((_, j) => j !== i);
+    if (!connected(rest)) continue;
+    const set = toSet(rest);
+    const spots: Cell[] = [];
+    const seen = new Set<string>();
+    for (const c of rest) {
+      for (const o of NEIGHBOUR_OFFSETS) {
+        const n = { x: c.x + o.x, y: c.y + o.y, z: c.z + o.z };
+        const k = `${n.x},${n.y},${n.z}`;
+        if (set.has(k) || seen.has(k)) continue;
+        if (n.x === removed.x && n.y === removed.y && n.z === removed.z) continue;
+        if (
+          opts.local &&
+          Math.max(Math.abs(n.x - removed.x), Math.abs(n.y - removed.y), Math.abs(n.z - removed.z)) > 1
+        )
+          continue;
+        seen.add(k);
+        spots.push(n);
+      }
+    }
+    for (const spot of rng.shuffle(spots)) {
+      const moved = normalize([...rest.map((c) => ({ ...c })), spot]);
+      if (!isRotationCongruent(moved, solid)) return moved;
+    }
+  }
+  return null;
 }
 
 /**
- * Relocate two blocks: apply moveBlock twice, keeping the cell count the same
- * but reshaping more than a single move would. Each step keeps the solid
- * connected; the result is guarded to be neither the original nor (defensively)
- * a single-move shape so it reads as a distinct, harder trap.
+ * Relocate two blocks (two successive single moves). Same cell count as the
+ * original; guarded so the result is neither the original nor its mirror.
  */
-export function swapTwoBlocks(solid: Polycube, rng: Rng): Polycube | null {
+export function twoMoves(solid: Polycube, rng: Rng): Polycube | null {
   const first = moveBlock(solid, rng);
   if (!first) return null;
   const second = moveBlock(first, rng);
   if (!second) return null;
   if (isRotationCongruent(second, solid)) return null;
+  if (isRotationCongruent(second, reflect(solid))) return null;
   return second;
 }
 
+// ---- rotation classes (how much mental rotation a pose change needs) ----
+
 /**
- * Stretch the solid by duplicating it shifted one step along an axis where it is
- * thin — lengthens a run so the proportions read wrong.
+ * The 24 cube rotations fall into five classes. `turns` is the fewest 90°
+ * quarter-turns about the x/y/z axes that produce the rotation:
+ *  - identity (0), face90 (1: one axis, 90°), face180 (2: one axis, 180°),
+ *  - vertex120 (2: two different axes, 90° + 90°),
+ *  - edge180 (3: a compound of 90° + 180° about two axes).
  */
-export function stretch(solid: Polycube, rng: Rng): Polycube | null {
-  const axis = rng.pick(['x', 'y', 'z'] as const);
-  const set = toSet(solid);
-  const out = solid.map((c) => ({ ...c }));
-  let added = 0;
-  for (const c of solid) {
-    const n = { ...c, [axis]: c[axis] + 1 } as Cell;
-    if (!has(set, n)) {
-      out.push(n);
-      set.add(`${n.x},${n.y},${n.z}`);
-      added++;
-    }
-  }
-  if (added === 0) return null;
-  return normalize(out);
+
+export const ROTATION_TURNS: Record<RotationClass, number> = {
+  identity: 0,
+  face90: 1,
+  face180: 2,
+  vertex120: 2,
+  edge180: 3,
+};
+
+export function rotationClass(m: Mat): RotationClass {
+  const trace = m[0][0] + m[1][1] + m[2][2];
+  if (trace === 3) return 'identity';
+  if (trace === 1) return 'face90';
+  if (trace === 0) return 'vertex120';
+  // trace −1: a half-turn — about a face axis (diagonal matrix) or an edge axis.
+  const diagonal = m[0][1] === 0 && m[0][2] === 0 && m[1][0] === 0 && m[1][2] === 0 && m[2][0] === 0 && m[2][1] === 0;
+  return diagonal ? 'face180' : 'edge180';
 }
+
+export function rotationsOfClass(cls: RotationClass): Mat[] {
+  return ROTATIONS.filter((m) => rotationClass(m) === cls);
+}
+
+/**
+ * The easiest rotation that turns pose `from` into pose `to` (both already
+ * normalized), or null when `to` is not a rotation of `from`. A symmetric solid
+ * can be related by several rotations; the solver only needs the easiest one,
+ * so that is what sets the item's difficulty.
+ */
+export function easiestRotationBetween(from: Polycube, to: Polycube): RotationClass | null {
+  const target = cellsKey(normalize(to));
+  let best: RotationClass | null = null;
+  for (const m of ROTATIONS) {
+    if (cellsKey(normalize(transform(from, m))) !== target) continue;
+    const cls = rotationClass(m);
+    if (best === null || ROTATION_TURNS[cls] < ROTATION_TURNS[best]) best = cls;
+  }
+  return best;
+}
+
+/** Reflect a solid across the plane perpendicular to `axis` (a mirror image). */
+export function reflectAcross(solid: Polycube, axis: 'x' | 'y' | 'z'): Polycube {
+  return solid.map((c) => ({ ...c, [axis]: -c[axis] }));
+}
+
+export type { Mat, RotationClass };

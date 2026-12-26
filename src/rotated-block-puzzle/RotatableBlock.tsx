@@ -8,13 +8,15 @@ type Props = {
   viewBox?: string;
   className?: string;
   ariaLabel?: string;
+  /** "x,y,z" keys of cubes to tint (the changed block in the review). */
+  highlight?: ReadonlySet<string>;
 };
 
 /**
  * A block you can spin 360° by dragging, with its own local rotation state.
  * Each instance is independent. Double-click resets to the starting view.
  */
-export function RotatableBlock({ solid, viewBox, className, ariaLabel }: Props) {
+export function RotatableBlock({ solid, viewBox, className, ariaLabel, highlight }: Props) {
   const [yaw, setYaw] = useState(0);
   const [pitch, setPitch] = useState(0);
   const dragging = useRef(false);
@@ -63,7 +65,7 @@ export function RotatableBlock({ solid, viewBox, className, ariaLabel }: Props) 
       onDoubleClick={reset}
       title="Drag to rotate · double-click to reset"
     >
-      <Block3DViewer solid={solid} yaw={yaw} pitch={pitch} viewBox={viewBox} className="w-full h-full" ariaLabel={ariaLabel} />
+      <Block3DViewer solid={solid} yaw={yaw} pitch={pitch} viewBox={viewBox} className="w-full h-full" ariaLabel={ariaLabel} highlight={highlight} />
       {rotated && (
         <button
           type="button"

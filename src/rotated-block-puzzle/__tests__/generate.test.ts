@@ -21,7 +21,8 @@ describe('base solids are chiral', () => {
   for (const diff of ALL) {
     it(`${diff}: every base is chiral (mirror is not a rotation of itself)`, () => {
       for (let i = 0; i < 80; i++) {
-        const base = generateBase(diff, makeRng(0x5e3d + i));
+        const base = generateBase(diff, makeRng(0x5e3d + i))!;
+        expect(base).not.toBeNull();
         expect(isChiral(base)).toBe(true);
         // Concretely: the reflection's canonical key differs from the solid's.
         expect(canonicalKey(base)).not.toBe(canonicalKey(reflect(base)));

@@ -1,4 +1,4 @@
-import { useRef } from 'react';
+import { useMemo, useRef } from 'react';
 import { motion } from 'framer-motion';
 import clsx from 'clsx';
 import type { Choice } from './types';
@@ -33,6 +33,10 @@ export function ChoiceCard({
   onSelect,
   reduced,
 }: Props) {
+  const highlight = useMemo(
+    () => new Set(choice.changed.map((c) => `${c.x},${c.y},${c.z}`)),
+    [choice.changed],
+  );
   const correctPick = revealed && choice.isCorrect && selected;
   const wrongPick = revealed && !choice.isCorrect && selected;
   const missed = revealed && choice.isCorrect && !selected;
@@ -85,6 +89,7 @@ export function ChoiceCard({
           viewBox={viewBox3d}
           className="w-full aspect-square flex items-center justify-center"
           ariaLabel={`Choice ${letter}`}
+          highlight={highlight}
         />
       </div>
     );

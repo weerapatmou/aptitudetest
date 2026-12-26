@@ -1,5 +1,6 @@
 import type { Polycube } from './types';
 import { facets, facetPath, type FaceKind } from './generate/iso';
+import { EDGE, FACE_FILL } from './shading';
 
 type Props = {
   solid: Polycube;
@@ -9,12 +10,12 @@ type Props = {
   ariaLabel?: string;
 };
 
-// Subtle top-lit shading so the three visible faces read apart, while keeping
-// the clean line-art look of the source test (dark edges on light faces).
+// Top-lit shading with ~17 L* between faces so the three faces read apart on
+// small cards, keeping the line-art look (dark edges on light faces).
 const FILL: Record<FaceKind, string> = {
-  top: 'var(--block-top, #f4f5f7)',
-  left: 'var(--block-left, #c9cdd6)',
-  right: 'var(--block-right, #dde0e7)',
+  top: `var(--block-top, ${FACE_FILL.top})`,
+  left: `var(--block-left, ${FACE_FILL.left})`,
+  right: `var(--block-right, ${FACE_FILL.right})`,
 };
 
 export function BlockFigure({ solid, viewBox, className, ariaLabel }: Props) {
@@ -32,7 +33,7 @@ export function BlockFigure({ solid, viewBox, className, ariaLabel }: Props) {
           key={i}
           d={facetPath(f)}
           fill={FILL[f.kind]}
-          stroke="#1b1d22"
+          stroke={EDGE}
           strokeWidth={0.7}
           strokeLinejoin="round"
         />
