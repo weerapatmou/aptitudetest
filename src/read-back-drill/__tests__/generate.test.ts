@@ -4,7 +4,8 @@ import type { Settings } from '../types';
 
 const N = 400;
 
-const cfg = (patch: Partial<Settings>): Settings => ({ ...DEFAULT_SETTINGS, ...patch });
+// Length-range tests use random lengths; adaptive (the default) is tested separately.
+const cfg = (patch: Partial<Settings>): Settings => ({ ...DEFAULT_SETTINGS, adaptive: false, ...patch });
 
 describe('makeRound — lengths', () => {
   it('numbers stay within the chosen range', () => {
@@ -35,9 +36,27 @@ describe('makeRound — lengths', () => {
     expect(normalizeRange({ min: 9, max: 5 }, NUMBER_LIMITS)).toEqual({ min: 5, max: 9 });
   });
 
-  it('adaptive level fixes the length', () => {
+  it('adaptive level fixes the length, per (kind, order)', () => {
     const s = cfg({ kind: 'numbers', adaptive: true });
-    for (let i = 0; i < 50; i++) expect(makeRound(s, { numbers: 7 }).items.length).toBe(7);
+    const levels = {
+      'numbers|forward': { level: 7, streak: 0 },
+      'numbers|backward': { level: 5, streak: 0 },
+      'numbers|asc': { level: 6, streak: 1 },
+      'numbers|desc': { level: 4, streak: 0 },
+    };
+    const want = { forward: 7, backward: 5, asc: 6, desc: 4 } as const;
+    for (let i = 0; i < 100; i++) {
+      const r = makeRound(s, levels);
+      expect(r.items.length).toBe(want[r.order]);
+    }
+  });
+
+  it('adaptive is on by default and starts at 5 digits / 4 words', () => {
+    expect(DEFAULT_SETTINGS.adaptive).toBe(true);
+    for (let i = 0; i < 100; i++) {
+      const r = makeRound({ ...DEFAULT_SETTINGS, kind: 'mixed' });
+      expect(r.items.length).toBe(r.kind === 'numbers' ? 5 : 4);
+    }
   });
 
   it('mixed produces both kinds', () => {

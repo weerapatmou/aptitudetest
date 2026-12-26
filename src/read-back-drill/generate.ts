@@ -1,6 +1,10 @@
 import { RECALL_WORDS } from '@/dot-walking-test/questions/wordlists';
 import type { SpeechPart } from '@/dot-walking-test/questions/generate';
 import type { DrillKind, Lang, Order, Range, Round, Settings, WordOrder } from './types';
+import { digitWord, makeDigitSequence } from './digits';
+import { levelFor, type Levels } from './staircase';
+
+export type { Levels } from './staircase';
 
 export const WORD_LIMITS: Range = { min: 3, max: 6 };
 export const NUMBER_LIMITS: Range = { min: 4, max: 10 };
@@ -19,7 +23,7 @@ export const DEFAULT_SETTINGS: Settings = {
   kind: 'mixed',
   wordRange: { ...WORD_LIMITS },
   numberRange: { ...NUMBER_LIMITS },
-  adaptive: false,
+  adaptive: true,
   wordOrders: { forward: true, backward: true },
   numberOrders: { forward: true, backward: true, desc: true, asc: true },
   present: 'audio',
@@ -55,9 +59,6 @@ export function enabledOrders(settings: Settings, kind: DrillKind): Order[] {
   return list.length ? list : ['forward'];
 }
 
-/** Per-kind adaptive level (current length); undefined → pick randomly in range. */
-export type Levels = Partial<Record<DrillKind, number>>;
-
 function shuffle<T>(arr: readonly T[], rand: Rand): T[] {
   const a = arr.slice();
   for (let i = a.length - 1; i > 0; i--) {
@@ -65,21 +66,6 @@ function shuffle<T>(arr: readonly T[], rand: Rand): T[] {
     [a[i]!, a[j]!] = [a[j]!, a[i]!];
   }
   return a;
-}
-
-/** Random digits 0–9, each appearing at most twice. */
-function makeDigits(n: number, rand: Rand): string[] {
-  const count = new Array<number>(10).fill(0);
-  const out: string[] = [];
-  while (out.length < n) {
-    const d = randInt(rand, 0, 9);
-    if (count[d]! >= 2) continue;
-    // Avoid the same digit twice in a row — it's ambiguous when heard.
-    if (out.length && out[out.length - 1] === String(d)) continue;
-    count[d]!++;
-    out.push(String(d));
-  }
-  return out;
 }
 
 export function orderItems(items: string[], order: Order, kind: DrillKind): string[] {
@@ -99,22 +85,26 @@ export function orderItems(items: string[], order: Order, kind: DrillKind): stri
   }
 }
 
+/** The word pool in use (custom list, or the bundled one). Also the grading vocabulary. */
+export function wordPool(settings: Pick<Settings, 'words'>): string[] {
+  const src = settings.words?.length ? settings.words : RECALL_WORDS;
+  return Array.from(new Set(src.map((w) => w.normalize('NFC').trim()).filter(Boolean)));
+}
+
 export function makeRound(settings: Settings, levels: Levels = {}, rand: Rand = Math.random): Round {
   const kind: DrillKind = settings.kind === 'mixed' ? (rand() < 0.5 ? 'words' : 'numbers') : settings.kind;
   const limits = kind === 'words' ? WORD_LIMITS : NUMBER_LIMITS;
   const range = normalizeRange(kind === 'words' ? settings.wordRange : settings.numberRange, limits);
-  const level = levels[kind];
-  const length =
-    settings.adaptive && level !== undefined ? clamp(level, range.min, range.max) : randInt(rand, range.min, range.max);
-
   const orders = enabledOrders(settings, kind);
   const order = orders[Math.floor(rand() * orders.length)]!;
+  // Adaptive: one staircase per (kind, order) — backward/sorted spans are shorter than forward.
+  const length = settings.adaptive ? levelFor(levels, kind, order, range) : randInt(rand, range.min, range.max);
 
   let items: string[];
   if (kind === 'numbers') {
-    items = makeDigits(length, rand);
+    items = makeDigitSequence(length, rand);
   } else {
-    const pool = Array.from(new Set((settings.words?.length ? settings.words : RECALL_WORDS).map((w) => w.trim()).filter(Boolean)));
+    const pool = wordPool(settings);
     const src = pool.length >= length ? pool : Array.from(new Set([...pool, ...RECALL_WORDS]));
     items = shuffle(src, rand).slice(0, length);
   }
@@ -124,11 +114,9 @@ export function makeRound(settings: Settings, levels: Levels = {}, rand: Rand = 
 
 // ── Spoken text ───────────────────────────────────────────────────────────────
 
-const TH_DIGITS = ['ศูนย์', 'หนึ่ง', 'สอง', 'สาม', 'สี่', 'ห้า', 'หก', 'เจ็ด', 'แปด', 'เก้า'];
-
 /** How one item is spoken. */
 export function itemSpeech(item: string, kind: DrillKind, lang: Lang): SpeechPart {
-  if (kind === 'numbers' && lang === 'th') return { text: TH_DIGITS[Number(item)] ?? item, lang: 'th' };
+  if (kind === 'numbers' && lang === 'th') return { text: digitWord(item, 'th'), lang: 'th' };
   return { text: item, lang: 'en' };
 }
 

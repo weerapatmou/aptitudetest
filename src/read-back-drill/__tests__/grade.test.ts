@@ -47,7 +47,9 @@ describe('wordMatches', () => {
 describe('gradeTokens', () => {
   it('all correct', () => {
     const g = gradeTokens(['4', '7', '2'], ['4', '7', '2'], 'numbers');
-    expect(g).toEqual({ correct: true, marks: ['ok', 'ok', 'ok'] });
+    expect(g.correct).toBe(true);
+    expect(g.marks).toEqual(['ok', 'ok', 'ok']);
+    expect(g.givenMarks).toEqual(['ok', 'ok', 'ok']);
   });
 
   it('marks wrong, missing and extra', () => {

@@ -16,14 +16,18 @@ import {
   itemSpeech,
   makeRound,
   normalizeRange,
-  type Levels,
+  wordPool,
 } from './generate';
-import { gradeText, normalize } from './grade';
+import { explainGrade, gradeText, normalize } from './grade';
 import { createRecognizer } from './recognition';
+import { levelFor, updateLevels, type Levels } from './staircase';
+import { HowToPlay } from './HowToPlay';
 import type {
+  AlignOp,
   AnswerMode,
   DrillKind,
   Grade,
+  Mark,
   KindSetting,
   Order,
   Present,
@@ -34,6 +38,7 @@ import type {
 } from './types';
 
 import { ResultHeader } from '@/shared/ResultMascot';
+import { useTestScore } from '@/shared/progress';
 type Phase = 'setup' | 'presenting' | 'answering' | 'revealed' | 'summary';
 
 type Props = { onHome?: () => void };
@@ -42,10 +47,16 @@ type Pending = { given: string[]; raw: string; auto: Grade | null };
 
 const statKey = (r: Round) => `${r.kind}|${r.order}|${r.items.length}`;
 
+/** Settings schema version. v2: adaptive staircase is on by default. */
+const SETTINGS_VERSION = 2;
+
 function mergeSettings(raw: Partial<Settings> | null | undefined): Settings {
   const s = { ...DEFAULT_SETTINGS, ...(raw ?? {}) };
+  // One-time migration: older saves stored adaptive:false (the old default) → switch it on once.
+  if ((raw?.settingsVersion ?? 1) < SETTINGS_VERSION) s.adaptive = true;
   return {
     ...s,
+    settingsVersion: SETTINGS_VERSION,
     wordRange: normalizeRange(s.wordRange, WORD_LIMITS),
     numberRange: normalizeRange(s.numberRange, NUMBER_LIMITS),
     wordOrders: { ...DEFAULT_SETTINGS.wordOrders, ...(raw?.wordOrders ?? {}) },
@@ -69,7 +80,8 @@ export function ReadBackDrill({ onHome }: Props = {}) {
     (patch: Partial<Settings>) => setRawSettings((prev) => ({ ...mergeSettings(prev), ...patch })),
     [setRawSettings],
   );
-  const [score, setScore] = useLocalStorage('readBack:score', { correct: 0, total: 0 });
+  // Cumulative score, shared with the home page (key 'readBack:score').
+  const [score, reportScore, resetScore] = useTestScore('read-back');
   const [stats, setStats] = useLocalStorage<StatsMap>('readBack:stats', {});
 
   const [phase, setPhase] = useState<Phase>('setup');
@@ -77,7 +89,9 @@ export function ReadBackDrill({ onHome }: Props = {}) {
   const [roundNo, setRoundNo] = useState(0);
   const [results, setResults] = useState<RoundResult[]>([]);
   const [levels, setLevels] = useState<Levels>({});
-  const streakRef = useRef<Partial<Record<DrillKind, number>>>({});
+  const [showHelp, setShowHelp] = useState(false);
+  /** Audio-only was asked for but nothing can be heard (muted / no TTS) → items are shown instead. */
+  const [visualFallback, setVisualFallback] = useState(false);
 
   // Presentation display
   const [shownItem, setShownItem] = useState<string | null>(null);
@@ -144,7 +158,8 @@ export function ReadBackDrill({ onHome }: Props = {}) {
       // Nothing heard → self-grade.
       setPending({ given: [], raw: '', auto: null });
     } else {
-      const { given, grade } = gradeText(r.expected, trimmed, r.kind, s.numberLang);
+      const vocab = r.kind === 'words' ? [...wordPool(s), ...RECALL_WORDS] : [];
+      const { given, grade } = gradeText(r.expected, trimmed, r.kind, s.numberLang, vocab);
       setPending({ given, raw: trimmed, auto: grade });
     }
     setPhase('revealed');
@@ -214,8 +229,14 @@ export function ReadBackDrill({ onHome }: Props = {}) {
       const id = ++runIdRef.current;
       const alive = () => runIdRef.current === id;
       const s = settingsRef.current;
-      const audio = s.present !== 'visual';
-      const visual = s.present !== 'audio';
+      const wantAudio = s.present !== 'visual';
+      // Audio is only real if speech can be heard right now. Muted or no TTS in
+      // audio-only mode would leave a blank screen → show the items instead.
+      const canHear = () => speechRef.current.audible();
+      const fallback = s.present === 'audio' && !canHear();
+      setVisualFallback(fallback);
+      const audio = wantAudio && !fallback;
+      const visual = s.present !== 'audio' || fallback;
       const instr = instructionText(r.order, r.kind, s.numberLang);
       const instrLang = s.numberLang;
 
@@ -239,13 +260,16 @@ export function ReadBackDrill({ onHome }: Props = {}) {
       }
       for (const item of r.items) {
         if (!alive()) return;
-        if (visual) setShownItem(item);
+        // Muted mid-presentation in audio-only mode → switch to showing the items.
+        const showNow = visual || !canHear();
+        if (showNow && !visual) setVisualFallback(true);
+        if (showNow) setShownItem(item);
         else setShownItem('•');
-        if (audio) {
+        if (audio && canHear()) {
           const part = itemSpeech(item, r.kind, s.numberLang);
           await speak(part.text, part.lang);
           if (!alive()) return;
-          if (visual) await wait(Math.max(0, s.itemShowMs - 500));
+          if (showNow) await wait(Math.max(0, s.itemShowMs - 500));
         } else {
           await wait(s.itemShowMs);
         }
@@ -283,9 +307,8 @@ export function ReadBackDrill({ onHome }: Props = {}) {
   const start = () => {
     haltAll();
     speechRef.current.prime();
-    const s = settingsRef.current;
-    const lv: Levels = s.adaptive ? { words: s.wordRange.min, numbers: s.numberRange.min } : {};
-    streakRef.current = {};
+    // Fresh staircases each session: every (kind, order) starts at its start level.
+    const lv: Levels = {};
     setLevels(lv);
     setResults([]);
     setRoundNo(0);
@@ -299,7 +322,7 @@ export function ReadBackDrill({ onHome }: Props = {}) {
     const res: RoundResult = { round: r, given: pending.given, raw: pending.raw, auto: pending.auto, correct };
     const all = [...results, res];
     setResults(all);
-    setScore((p) => ({ correct: p.correct + (correct ? 1 : 0), total: p.total + 1 }));
+    reportScore(correct ? 1 : 0, 1);
     setStats((p) => {
       const k = statKey(r);
       const cur = p[k] ?? { correct: 0, total: 0 };
@@ -308,21 +331,9 @@ export function ReadBackDrill({ onHome }: Props = {}) {
 
     let lv = levels;
     if (settings.adaptive) {
-      const k = r.kind;
-      const range = k === 'words' ? settings.wordRange : settings.numberRange;
-      const st = streakRef.current[k] ?? 0;
-      const ns = correct ? (st > 0 ? st + 1 : 1) : st < 0 ? st - 1 : -1;
-      let level = lv[k] ?? range.min;
-      if (ns >= 2) {
-        level = Math.min(range.max, level + 1);
-        streakRef.current[k] = 0;
-      } else if (ns <= -2) {
-        level = Math.max(range.min, level - 1);
-        streakRef.current[k] = 0;
-      } else {
-        streakRef.current[k] = ns;
-      }
-      lv = { ...lv, [k]: level };
+      // 2 correct in a row → +1, one error → −1, tracked per (kind, order).
+      const range = r.kind === 'words' ? settings.wordRange : settings.numberRange;
+      lv = updateLevels(lv, r.kind, r.order, correct, range);
       setLevels(lv);
     }
 
@@ -378,6 +389,7 @@ export function ReadBackDrill({ onHome }: Props = {}) {
 
   return (
     <div className="h-[100dvh] flex flex-col bg-instrument overflow-hidden">
+      {showHelp && <HowToPlay onClose={() => setShowHelp(false)} />}
       {/* Header */}
       <header className="shrink-0 border-b border-border bg-bg">
         <div className="max-w-5xl mx-auto px-4 md:px-8 py-3 flex items-center gap-4">
@@ -387,13 +399,14 @@ export function ReadBackDrill({ onHome }: Props = {}) {
             className="group flex items-center gap-3 rounded-md px-1 -mx-1 hover:bg-bg-card-hover transition"
           >
             <LogoMark />
-            <div className="font-mono text-xs first-letter:uppercase text-text-dim leading-tight text-left">
+            {/* Title hidden on phones: the header also carries score, mute, help and Stop. */}
+            <div className="hidden sm:block font-mono text-xs first-letter:uppercase text-text-dim leading-tight text-left">
               <div className="group-hover:text-text">ทวนคำ/ตัวเลข · Read Back</div>
               <div className="text-[11px] text-text-dim/70 group-hover:text-accent">← Aptitude Practice</div>
             </div>
           </button>
 
-          <div className="ml-auto flex items-center gap-3 font-mono text-xs">
+          <div className="ml-auto flex items-center gap-2 sm:gap-3 font-mono text-xs">
             <div className="flex items-center gap-2 px-2.5 py-1.5 rounded-md border border-border bg-bg-card">
               <span className="text-correct tabular-nums">{score.correct}</span>
               <span className="text-text-dim/40">/</span>
@@ -404,7 +417,7 @@ export function ReadBackDrill({ onHome }: Props = {}) {
                 onClick={() => {
                   if (score.total === 0) return;
                   if (!window.confirm('Reset score to 0/0?')) return;
-                  setScore({ correct: 0, total: 0 });
+                  resetScore();
                 }}
                 disabled={score.total === 0}
                 aria-label="Reset score"
@@ -420,6 +433,13 @@ export function ReadBackDrill({ onHome }: Props = {}) {
               className="px-2 py-1.5 rounded-md border border-border bg-bg-card text-text-dim hover:text-text transition"
             >
               {settings.muted ? <Icon name="volume-off" /> : <Icon name="volume-on" />}
+            </button>
+            <button
+              onClick={() => setShowHelp(true)}
+              aria-label="How to play"
+              className="px-2.5 py-1.5 rounded-md border border-border bg-bg-card text-text-dim hover:text-text transition text-[11px]"
+            >
+              ?
             </button>
             {inPlay && (
               <button
@@ -442,6 +462,7 @@ export function ReadBackDrill({ onHome }: Props = {}) {
           onResetStats={() => setStats({})}
           ttsSupported={speechRef.current.supported}
           recSupported={recRef.current.supported}
+          onHelp={() => setShowHelp(true)}
         />
       )}
 
@@ -449,6 +470,8 @@ export function ReadBackDrill({ onHome }: Props = {}) {
         <SummaryPanel
           results={results}
           stats={stats}
+          levels={settings.adaptive ? levels : null}
+          settings={settings}
           onStart={start}
           onSetup={() => setPhase('setup')}
           onHome={handleHome}
@@ -484,8 +507,9 @@ export function ReadBackDrill({ onHome }: Props = {}) {
               <PresentingView
                 item={shownItem}
                 instruction={shownInstr}
-                present={settings.present}
+                present={visualFallback ? 'visual' : settings.present}
                 kind={round.kind}
+                fallback={visualFallback}
               />
             )}
 
@@ -535,17 +559,24 @@ function PresentingView({
   instruction,
   present,
   kind,
+  fallback,
 }: {
   item: string | null;
   instruction: string | null;
   present: Present;
   kind: DrillKind;
+  fallback: boolean;
 }) {
   return (
     <div className="rounded-2xl border border-border bg-bg-card p-8 min-h-[260px] flex flex-col items-center justify-center gap-6">
       <div className="font-mono text-[11px] first-letter:uppercase text-text-dim" aria-live="polite">
         {present === 'visual' ? 'ดู…' : 'ฟัง…'}
       </div>
+      {fallback && (
+        <div className="-mt-3 rounded-md border border-accent-warm/40 bg-accent-warm/10 px-2.5 py-1 font-mono text-[11px] text-accent-warm">
+          ปิดเสียงอยู่ / ไม่มีเสียงอ่าน — แสดงเป็นภาพแทน
+        </div>
+      )}
       <div className="h-24 flex items-center justify-center">
         {item && present !== 'audio' ? (
           <span
@@ -736,6 +767,7 @@ function RevealView({
   replaying: boolean;
 }) {
   const auto = pending.auto;
+  const reason = auto ? explainGrade(auto, round.items, pending.given, round.order, round.kind) : null;
   return (
     <div className="rounded-2xl border border-border bg-bg-card p-6 md:p-8 space-y-6">
       <div className="text-center">
@@ -750,6 +782,11 @@ function RevealView({
           {round.kind === 'words' ? 'คำศัพท์' : 'ตัวเลข'} · {ORDER_LABELS[round.order]} · {round.items.length}{' '}
           {round.kind === 'words' ? 'คำ' : 'ตัว'}
         </div>
+        {reason && !auto?.correct && (
+          <div className="mt-2 inline-block rounded-md bg-accent-warm/10 px-2.5 py-1 font-mono text-xs text-accent-warm">
+            {reason}
+          </div>
+        )}
       </div>
 
       <div className="space-y-2">
@@ -757,26 +794,21 @@ function RevealView({
         <ChipRow items={round.items} />
       </div>
 
-      <div className="space-y-2">
-        <Label>คำตอบที่ถูก ({ORDER_LABELS[round.order]})</Label>
-        <ChipRow items={round.expected} marks={auto?.marks} />
-      </div>
-
-      {(pending.raw || auto) && (
+      {auto ? (
         <div className="space-y-2">
-          <Label>{mode === 'speak' ? 'ที่จับเสียงได้' : 'ที่คุณพิมพ์'}</Label>
-          {pending.given.length ? (
-            <ChipRow
-              items={pending.given}
-              marks={auto?.marks.slice(0, pending.given.length)}
-              muted
-            />
-          ) : (
-            <div className="font-mono text-sm text-text-dim">—</div>
-          )}
+          <Label>
+            เทียบคำตอบทีละตำแหน่ง · บน = ที่ถูก ({ORDER_LABELS[round.order]}) · ล่าง ={' '}
+            {mode === 'speak' ? 'ที่จับเสียงได้' : 'ที่คุณพิมพ์'}
+          </Label>
+          <AlignedDiff ops={auto.aligned} />
           {mode === 'speak' && pending.raw && (
             <div className="font-mono text-[11px] text-text-dim/60">"{pending.raw}"</div>
           )}
+        </div>
+      ) : (
+        <div className="space-y-2">
+          <Label>คำตอบที่ถูก ({ORDER_LABELS[round.order]})</Label>
+          <ChipRow items={round.expected} />
         </div>
       )}
 
@@ -813,6 +845,44 @@ function RevealView({
           Enter = ยืนยันผลตรวจอัตโนมัติ · กด ✓ / ✗ เพื่อแก้ผลถ้าระบบจับผิด
         </div>
       )}
+    </div>
+  );
+}
+
+/**
+ * Edit-distance alignment shown as columns: expected item on top, the response
+ * below. A missing item leaves a dashed gap; an extra token has no item above it.
+ */
+function AlignedDiff({ ops }: { ops: AlignOp[] }) {
+  const tone: Record<Mark, string> = {
+    ok: 'border-correct/50 bg-correct/10 text-correct',
+    wrong: 'border-wrong/50 bg-wrong/10 text-wrong',
+    missing: 'border-dashed border-wrong/50 text-wrong/70',
+    extra: 'border-wrong/50 bg-wrong/10 text-wrong',
+  };
+  const tag: Record<Mark, string> = { ok: '', wrong: 'ผิด', missing: 'ขาด', extra: 'เกิน' };
+  return (
+    <div className="flex flex-wrap gap-x-2 gap-y-3" role="table" aria-label="Aligned answer">
+      {ops.map((o, i) => (
+        <div key={i} className="flex flex-col items-stretch gap-1 min-w-[2.75rem]" role="row">
+          <span
+            role="cell"
+            className={clsx(
+              'px-3 py-1.5 rounded-lg border font-mono text-lg tabular-nums text-center',
+              o.exp === null ? 'border-transparent text-transparent select-none' : 'border-border text-text',
+            )}
+          >
+            {o.exp ?? '·'}
+          </span>
+          <span
+            role="cell"
+            className={clsx('px-3 py-1.5 rounded-lg border font-mono text-lg tabular-nums text-center', tone[o.mark])}
+          >
+            {o.got ?? '—'}
+          </span>
+          <span className="h-3 text-center font-mono text-[10px] leading-3 text-wrong/80">{tag[o.mark]}</span>
+        </div>
+      ))}
     </div>
   );
 }
@@ -953,6 +1023,7 @@ function SetupPanel({
   onResetStats,
   ttsSupported,
   recSupported,
+  onHelp,
 }: {
   settings: Settings;
   setSettings: (p: Partial<Settings>) => void;
@@ -961,6 +1032,7 @@ function SetupPanel({
   onResetStats: () => void;
   ttsSupported: boolean;
   recSupported: boolean;
+  onHelp: () => void;
 }) {
   const showWords = settings.kind !== 'numbers';
   const showNumbers = settings.kind !== 'words';
@@ -976,6 +1048,9 @@ function SetupPanel({
           <p className="text-text-dim text-sm">
             ฟังหรือดูชุดคำ/ตัวเลข แล้วทวนตามลำดับ ย้อนกลับ หรือเรียงจากมากไปน้อย / น้อยไปมาก
           </p>
+          <button onClick={onHelp} className="mt-2 font-mono text-[11px] text-accent hover:underline">
+            วิธีเล่น / ทำไมต้องฝึก read back →
+          </button>
         </div>
 
         <div className="rounded-2xl border border-border bg-bg-card p-5 space-y-5">
@@ -1060,7 +1135,8 @@ function SetupPanel({
             />
             {settings.adaptive && (
               <p className="mt-1.5 font-mono text-[11px] text-text-dim/70">
-                เริ่มที่ค่าต่ำสุด · ถูก 2 ข้อติด +1 · ผิด 2 ข้อติด −1
+                เริ่ม 5 ตัวเลข / 4 คำ · ถูก 2 ข้อติด +1 · ผิด 1 ข้อ −1 · แยกระดับตามรูปแบบ (ตาม/ย้อน/เรียง) ·
+                อยู่ในช่วงที่ตั้งไว้ด้านบน
               </p>
             )}
           </Field>
@@ -1076,7 +1152,14 @@ function SetupPanel({
               onChange={(present) => setSettings({ present })}
             />
             {!ttsSupported && settings.present !== 'visual' && (
-              <p className="mt-1.5 font-mono text-[11px] text-wrong">เบราว์เซอร์นี้ไม่รองรับเสียงอ่าน (TTS)</p>
+              <p className="mt-1.5 font-mono text-[11px] text-wrong">
+                เบราว์เซอร์นี้ไม่รองรับเสียงอ่าน (TTS){settings.present === 'audio' && ' — โหมดฟังจะแสดงเป็นภาพแทน'}
+              </p>
+            )}
+            {ttsSupported && settings.muted && settings.present !== 'visual' && (
+              <p className="mt-1.5 font-mono text-[11px] text-accent-warm">
+                ปิดเสียงอยู่{settings.present === 'audio' ? ' — โหมดฟังจะแสดงเป็นภาพแทน (กดปุ่มลำโพงด้านบนเพื่อเปิดเสียง)' : ' — จะเห็นแต่ภาพ'}
+              </p>
             )}
           </Field>
 
@@ -1358,16 +1441,30 @@ function StatsGrid({ stats, onReset }: { stats: StatsMap; onReset?: () => void }
 function SummaryPanel({
   results,
   stats,
+  levels,
+  settings,
   onStart,
   onSetup,
   onHome,
 }: {
   results: RoundResult[];
   stats: StatsMap;
+  /** Final staircase levels (adaptive sessions only). */
+  levels: Levels | null;
+  settings: Settings;
   onStart: () => void;
   onSetup: () => void;
   onHome: () => void;
 }) {
+  // Final adaptive length for each (kind, order) actually practised this session.
+  const practised = Array.from(new Set(results.map((r) => `${r.round.kind}|${r.round.order}`)));
+  const spans = levels
+    ? practised.map((k) => {
+        const [kind, order] = k.split('|') as [DrillKind, Order];
+        const range = kind === 'words' ? settings.wordRange : settings.numberRange;
+        return { k, kind, order, level: levelFor(levels, kind, order, range) };
+      })
+    : [];
   const correct = results.filter((r) => r.correct).length;
   const acc = results.length ? Math.round((correct / results.length) * 100) : 0;
 
@@ -1390,6 +1487,22 @@ function SummaryPanel({
           <Stat label="ผิด" value={results.length - correct} tone="text-wrong" />
           <Stat label="ความแม่นยำ" value={`${acc}%`} tone="text-accent" />
         </div>
+
+        {spans.length > 0 && (
+          <div className="rounded-2xl border border-border bg-bg-card p-5 space-y-2">
+            <div className="font-mono text-[11px] first-letter:uppercase text-text-dim/70">
+              ความยาวล่าสุดของแต่ละรูปแบบ (Adaptive) — ใกล้ช่วงความจำที่ตอบถูก ~70%
+            </div>
+            <div className="flex flex-wrap gap-2">
+              {spans.map((s) => (
+                <span key={s.k} className="rounded-lg border border-border bg-bg px-2.5 py-1 font-mono text-xs text-text">
+                  {s.kind === 'words' ? 'คำศัพท์' : 'ตัวเลข'} · {ORDER_LABELS[s.order]}{' '}
+                  <strong className="text-accent-warm tabular-nums">{s.level}</strong>
+                </span>
+              ))}
+            </div>
+          </div>
+        )}
 
         {groups.size > 0 && (
           <div className="rounded-2xl border border-border bg-bg-card p-5 space-y-2">

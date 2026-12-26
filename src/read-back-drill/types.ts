@@ -19,8 +19,10 @@ export type Settings = {
   wordRange: Range;
   /** Digit count range, clamped to 4–10. */
   numberRange: Range;
-  /** Staircase difficulty instead of random length within the range. */
+  /** Staircase difficulty (per kind × order) instead of random length within the range. */
   adaptive: boolean;
+  /** Settings schema version (2 = adaptive on by default). */
+  settingsVersion?: number;
   wordOrders: Record<WordOrder, boolean>;
   numberOrders: Record<Order, boolean>;
   present: Present;
@@ -54,10 +56,23 @@ export type Round = {
 
 export type Mark = 'ok' | 'wrong' | 'missing' | 'extra';
 
+/** One column of the edit-distance alignment (response vs expected). */
+export type AlignOp = {
+  /** Expected item, or null for an extra (inserted) response token. */
+  exp: string | null;
+  /** Response token, or null when the expected item is missing. */
+  got: string | null;
+  mark: Mark;
+};
+
 export type Grade = {
   correct: boolean;
-  /** One mark per expected position, followed by 'extra' for surplus tokens. */
+  /** One mark per expected position (ok / wrong / missing), followed by 'extra' per surplus token. */
   marks: Mark[];
+  /** One mark per response token (ok / wrong / extra). */
+  givenMarks: Mark[];
+  /** Full alignment, in reading order. */
+  aligned: AlignOp[];
 };
 
 export type RoundResult = {
