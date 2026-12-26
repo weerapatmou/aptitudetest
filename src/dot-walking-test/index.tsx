@@ -5,7 +5,15 @@ import { MAX_CIRCLES, MIN_CIRCLES, clampCircleCount, generatePage } from './gene
 import { makeRng } from './generate/rng';
 import { createAudioEngine } from './audio';
 import { createSpeech } from './speech';
-import { ALL_CATEGORIES, CATEGORY_LABELS, pickQuestion, type Question } from './questions/generate';
+import {
+  ALL_CATEGORIES,
+  CATEGORY_LABELS,
+  DEFAULT_SIAP_QUESTIONS,
+  SIAP_CATEGORIES,
+  SIAP_CATEGORY_LABELS,
+  pickQuestion,
+  type Question,
+} from './questions/generate';
 import { RECALL_WORDS, SPELL_WORDS } from './questions/wordlists';
 import { DotColumn } from './DotColumn';
 import { HowToPlay } from './HowToPlay';
@@ -23,6 +31,10 @@ const FLASH_CORRECT_MS = 320; // brief green flash on a correct tap
 const FLASH_WRONG_MS = 550; // brief red flash on a miss (then it clears)
 const QUESTION_START_MS = 1500; // delay before the first examiner question
 
+const SETTINGS_CATEGORIES: QCategory[] = [...ALL_CATEGORIES, ...SIAP_CATEGORIES];
+const labelOf = (c: QCategory): string =>
+  (CATEGORY_LABELS as Record<string, string>)[c] ?? (SIAP_CATEGORY_LABELS as Record<string, string>)[c];
+
 const DEFAULT_QUESTIONS: Record<QCategory, QuestionConfig> = {
   addsub: { enabled: true, answerSec: 6 },
   multiply: { enabled: true, answerSec: 10 },
@@ -30,6 +42,7 @@ const DEFAULT_QUESTIONS: Record<QCategory, QuestionConfig> = {
   wordrecall: { enabled: true, answerSec: 8 },
   spellback: { enabled: true, answerSec: 8 },
   numreadback: { enabled: true, answerSec: 8 },
+  ...DEFAULT_SIAP_QUESTIONS,
 };
 
 const DEFAULT_SETTINGS: Settings = {
@@ -57,7 +70,7 @@ const DEFAULT_SETTINGS: Settings = {
 // Deep-merge the per-category question config so older/partial saved settings stay valid.
 function mergeQuestions(raw?: Partial<Record<QCategory, Partial<QuestionConfig>>>): Record<QCategory, QuestionConfig> {
   const out = {} as Record<QCategory, QuestionConfig>;
-  for (const c of ALL_CATEGORIES) out[c] = { ...DEFAULT_QUESTIONS[c], ...(raw?.[c] ?? {}) };
+  for (const c of SETTINGS_CATEGORIES) out[c] = { ...DEFAULT_QUESTIONS[c], ...(raw?.[c] ?? {}) };
   return out;
 }
 
@@ -719,8 +732,9 @@ function SetupPanel({
 }) {
   const [countDraft, setCountDraft] = useState(String(settings.circlesPerSide));
 
+  const cfgOf = (c: QCategory): QuestionConfig => settings.questions[c] ?? DEFAULT_QUESTIONS[c];
   const setCat = (c: QCategory, patch: Partial<QuestionConfig>) =>
-    setSettings({ ...settings, questions: { ...settings.questions, [c]: { ...settings.questions[c], ...patch } } });
+    setSettings({ ...settings, questions: { ...settings.questions, [c]: { ...cfgOf(c), ...patch } } });
 
   const applyCount = (raw: string) => {
     const n = clampCircleCount(parseInt(raw, 10) || settings.circlesPerSide);
@@ -933,12 +947,12 @@ function SetupPanel({
                 <div className="font-mono text-[11px] first-letter:uppercase text-text-dim/70">
                   หมวดคำถาม + เวลาให้ตอบ (วินาที)
                 </div>
-                {ALL_CATEGORIES.map((c) => (
+                {SETTINGS_CATEGORIES.map((c) => (
                   <div key={c}>
                     <div className="flex items-center justify-between gap-3">
                       <Toggle
-                        label={CATEGORY_LABELS[c]}
-                        checked={settings.questions[c].enabled}
+                        label={labelOf(c)}
+                        checked={cfgOf(c).enabled}
                         onChange={(v) => setCat(c, { enabled: v })}
                       />
                       <label className="flex shrink-0 items-center gap-1 font-mono text-[11px] text-text-dim/70">
@@ -947,14 +961,14 @@ function SetupPanel({
                           type="number"
                           min={2}
                           max={30}
-                          value={settings.questions[c].answerSec}
+                          value={cfgOf(c).answerSec}
                           onChange={(e) =>
                             setCat(c, {
-                              answerSec: Math.max(2, Math.min(30, parseInt(e.target.value, 10) || settings.questions[c].answerSec)),
+                              answerSec: Math.max(2, Math.min(30, parseInt(e.target.value, 10) || cfgOf(c).answerSec)),
                             })
                           }
                           className="w-[3.5ch] rounded bg-bg border border-border px-1 py-0.5 text-center text-text outline-none focus:border-accent [appearance:textfield] [&::-webkit-outer-spin-button]:appearance-none [&::-webkit-inner-spin-button]:appearance-none"
-                          aria-label={`เวลาให้ตอบ ${CATEGORY_LABELS[c]}`}
+                          aria-label={`เวลาให้ตอบ ${labelOf(c)}`}
                         />
                         วิ
                       </label>

@@ -5,7 +5,10 @@ export type Side = 'right' | 'left';
 export type IntervalMode = 'fixed' | 'random' | 'mixed';
 
 /** Examiner question categories asked aloud while walking the dots. */
-export type QCategory = 'addsub' | 'multiply' | 'time' | 'wordrecall' | 'spellback' | 'numreadback';
+export type BaseCategory = 'addsub' | 'multiply' | 'time' | 'wordrecall' | 'spellback' | 'numreadback';
+/** SIAP-style kinds drawn from the shared verbal bank (opt-in). */
+export type SiapCategory = 'teentimes' | 'dayarith' | 'capital';
+export type QCategory = BaseCategory | SiapCategory;
 
 /** Per-category config: whether it's asked, and seconds to answer before the reveal. */
 export type QuestionConfig = { enabled: boolean; answerSec: number };
@@ -40,7 +43,7 @@ export type Settings = {
   /** Silence (seconds) after the answer is spoken before the next question. */
   questionGapSec: number;
   /** Per-category enable + answer time. */
-  questions: Record<QCategory, QuestionConfig>;
+  questions: Record<BaseCategory, QuestionConfig> & Partial<Record<SiapCategory, QuestionConfig>>;
   /** Editable word pool for the "word recall" category. */
   recallWords: string[];
   /** Editable word pool for the "spell backward" category. */

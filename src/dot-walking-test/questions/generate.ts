@@ -1,6 +1,9 @@
-import type { QCategory, Settings } from '../types';
+import type { BaseCategory, QCategory, QuestionConfig, Settings, SiapCategory } from '../types';
 import { RECALL_WORDS, SPELL_WORDS } from './wordlists';
 import { digitWord, makeDigitSequence } from '../../read-back-drill/digits';
+import { makeRng } from '../../rotation-puzzle/generate/rng';
+import { makeKindItem } from '../../shared/verbal/generate';
+import type { VerbalKind } from '../../shared/verbal/types';
 
 export type Lang = 'th' | 'en';
 export type SpeechPart = { text: string; lang: Lang };
@@ -17,7 +20,7 @@ export type Question = {
   answerText: string;
 };
 
-export const CATEGORY_LABELS: Record<QCategory, string> = {
+export const CATEGORY_LABELS: Record<BaseCategory, string> = {
   addsub: 'บวกลบเลข 2 หลัก',
   multiply: 'คูณเลข (2 หลัก × 1 หลัก)',
   time: 'บวกลบเวลา',
@@ -26,7 +29,7 @@ export const CATEGORY_LABELS: Record<QCategory, string> = {
   numreadback: 'ทวนตัวเลข',
 };
 
-export const ALL_CATEGORIES: QCategory[] = ['addsub', 'multiply', 'time', 'wordrecall', 'spellback', 'numreadback'];
+export const ALL_CATEGORIES: BaseCategory[] = ['addsub', 'multiply', 'time', 'wordrecall', 'spellback', 'numreadback'];
 
 // ── small random helpers (live drill → plain Math.random) ──────────────────────
 const randInt = (min: number, maxIncl: number) => min + Math.floor(Math.random() * (maxIncl - min + 1));
@@ -211,7 +214,7 @@ function genSpellBack(instructionLang: Lang, source: string[]): Pick<Question, '
 }
 
 function generate(
-  category: QCategory,
+  category: BaseCategory,
   lang: Lang,
   recall: string[],
   spell: string[],
@@ -235,11 +238,71 @@ function generate(
   }
 }
 
+// ── SIAP-style kinds from the shared verbal bank ───────────────────────────────
+// SIAP's joystick test asks "What is 13 times 11?" and the multitask test asks
+// "What day was it 2 days ago?" / "What is the capital of Germany?". These come
+// from src/shared/verbal so every test asks them the same way.
+
+export type { SiapCategory };
+export type ExaminerCategory = QCategory;
+
+export const SIAP_CATEGORIES: SiapCategory[] = ['teentimes', 'dayarith', 'capital'];
+
+export const SIAP_CATEGORY_LABELS: Record<SiapCategory, string> = {
+  teentimes: 'คูณ 11–19 × 11–19 (SIAP)',
+  dayarith: 'นับวันในสัปดาห์ (SIAP)',
+  capital: 'เมืองหลวง (SIAP)',
+};
+
+/** Defaults for the SIAP kinds (off, so existing sessions are unchanged). */
+export const DEFAULT_SIAP_QUESTIONS: Record<SiapCategory, QuestionConfig> = {
+  teentimes: { enabled: false, answerSec: 10 },
+  dayarith: { enabled: false, answerSec: 8 },
+  capital: { enabled: false, answerSec: 6 },
+};
+
+const SIAP_KIND: Record<SiapCategory, VerbalKind> = {
+  teentimes: 'teenTimes',
+  dayarith: 'dayArith',
+  capital: 'capital',
+};
+
+/** A SIAP-style examiner question from the shared bank (exported for tests). */
+export function siapQuestion(
+  category: SiapCategory,
+  lang: Lang,
+  seed: number = (Math.random() * 0xffffffff) >>> 0,
+  today: number = new Date().getDay(),
+): Pick<Question, 'prompt' | 'answer' | 'answerText'> {
+  const item = makeKindItem(makeRng(seed), SIAP_KIND[category], 2, today);
+  return { prompt: item.speech[lang], answer: item.spokenAnswer[lang], answerText: item.answer[lang] };
+}
+
+const isSiap = (c: ExaminerCategory): c is SiapCategory => (SIAP_CATEGORIES as string[]).includes(c);
+
+/** SIAP categories are optional in saved settings (older saves lack them). */
+function siapConfig(settings: Settings, c: SiapCategory): QuestionConfig | undefined {
+  return settings.questions[c];
+}
+
 /** Pick a random enabled category and build a full question, or null if none enabled. */
 export function pickQuestion(settings: Settings): Question | null {
-  const enabled = ALL_CATEGORIES.filter((c) => settings.questions[c]?.enabled);
+  const enabled: ExaminerCategory[] = [
+    ...ALL_CATEGORIES.filter((c) => settings.questions[c]?.enabled),
+    ...SIAP_CATEGORIES.filter((c) => siapConfig(settings, c)?.enabled),
+  ];
   if (enabled.length === 0) return null;
-  const category = pick(enabled);
+  const picked = pick(enabled);
+  if (isSiap(picked)) {
+    const cfg = siapConfig(settings, picked);
+    return {
+      category: picked,
+      label: SIAP_CATEGORY_LABELS[picked],
+      answerSec: cfg?.answerSec ?? DEFAULT_SIAP_QUESTIONS[picked].answerSec,
+      ...siapQuestion(picked, settings.mathLang),
+    };
+  }
+  const category = picked;
   const body = generate(
     category,
     settings.mathLang,
