@@ -87,6 +87,9 @@ export function OptionCard({
   const revealed = phase === 'revealed' || phase === 'revealing';
   const showCorrectRing = phase === 'revealed' && isCorrect;
   const showWrongRing = phase === 'revealed' && selected && !isCorrect;
+  // Exam sheet: a pick stays in the answering phase until submit. (In practice a
+  // pick leaves the answering phase at once, so this never shows there.)
+  const showPendingRing = phase === 'answering' && selected;
 
   useEffect(() => {
     if (focused && ref.current) ref.current.focus({ preventScroll: true });
@@ -112,7 +115,8 @@ export function OptionCard({
         !revealed && 'hover:bg-bg-card-hover hover:border-border-strong',
         showCorrectRing && 'border-correct',
         showWrongRing && 'border-wrong',
-        !showCorrectRing && !showWrongRing && 'border-border',
+        showPendingRing && 'border-accent',
+        !showCorrectRing && !showWrongRing && !showPendingRing && 'border-border',
       )}
       style={{
         // Fixed width so the review line wraps instead of widening the card.
@@ -121,6 +125,8 @@ export function OptionCard({
           ? { boxShadow: '0 0 0 2px var(--correct)' }
           : showWrongRing
           ? { boxShadow: '0 0 0 2px var(--wrong)' }
+          : showPendingRing
+          ? { boxShadow: '0 0 0 2px var(--accent)' }
           : {}),
       }}
     >

@@ -10,13 +10,17 @@ import { ModeChips } from './ModeChips';
 import { DifficultyChips } from '../rotation-puzzle/DifficultyChips';
 import { useLocalStorage } from '../rotation-puzzle/hooks/useLocalStorage';
 import { formatDuration, useTimer } from '../rotation-puzzle/hooks/useTimer';
-import { SeedBar, useSeedSequence } from '@/shared/seed';
+import { SeedBar, useSeed, useSeedSequence } from '@/shared/seed';
 import { pickFreshSeed, useSignatureHistory } from '@/shared/coverage';
 import { LogoMark } from '@/shared/LogoMark';
 import { exportPolygonAssemblyPdf } from './exportPdf';
 
 import { ResultBadge } from '@/shared/ResultMascot';
 import { useTestScore } from '@/shared/progress';
+import { ExamModeToggle, tallyAnswers, type PracticeMode } from '@/shared/exam';
+import { EXAM_K, EXAM_SEC_PER_ITEM } from './exam';
+import { ExamSetup, ExamSheet } from './ExamView';
+import { CLOCK_ZERO, ExamClock, ExamClockChip, scrollTop, type ExamClockState } from '../rotation-puzzle/examKit';
 const LETTERS = ['A', 'B', 'C', 'D'] as const;
 
 type Phase = 'answering' | 'revealing' | 'revealed';
@@ -45,6 +49,76 @@ export function PolygonAssemblyPuzzle({ difficulty: difficultyProp, onHome }: Pr
   const { elapsed } = useTimer(true);
 
   const history = useSignatureHistory('assembly:sigHistory', { max: 60 });
+
+  // ── Exam mode: a timed sheet of items, scored right − wrong/3 at submit. ──
+  // Stored under its own keys, like the other settings here (absent = practice).
+  const [testMode, setTestMode] = useLocalStorage<PracticeMode>('assembly:testMode', 'practice');
+  const [examCount, setExamCount] = useLocalStorage<number>('assembly:examCount', 10);
+  const isExamMode = testMode === 'exam';
+  const examPickSeed = useCallback(
+    () =>
+      pickFreshSeed({
+        recent: history.recent,
+        previewSignatures: (s) =>
+          Array.from({ length: Math.min(examCount, 5) }, (_, i) => previewSignature(difficulty, mode, s + i)),
+      }).seed,
+    [history.recent, difficulty, mode, examCount],
+  );
+  const examSeed = useSeed('assembly:examSeed', undefined, { pickSeed: examPickSeed });
+  const [examPhase, setExamPhase] = useState<'setup' | 'sheet'>('setup');
+  const [examItems, setExamItems] = useState<AssemblyPuzzle[]>([]);
+  const [examAnswers, setExamAnswers] = useState<Array<number | null>>([]);
+  const [examSubmitted, setExamSubmitted] = useState(false);
+  const [examLimit, setExamLimit] = useState(0);
+  const [examRunId, setExamRunId] = useState(0);
+  const [examClock, setExamClock] = useState<ExamClockState>(CLOCK_ZERO);
+  const inExamSheet = isExamMode && examPhase === 'sheet';
+
+  const launchExam = useCallback(
+    (base: number) => {
+      examSeed.commit(base);
+      // Item i uses seed base + i, the same stream the practice sequence walks.
+      const items = Array.from({ length: examCount }, (_, i) => generateAssemblyPuzzle(difficulty, mode, base + i));
+      history.add(items.map(signatureOf));
+      setExamItems(items);
+      setExamAnswers(items.map(() => null));
+      setExamSubmitted(false);
+      setExamLimit(items.length * EXAM_SEC_PER_ITEM[difficulty]);
+      setExamRunId((n) => n + 1);
+      setExamClock(CLOCK_ZERO);
+      setExamPhase('sheet');
+      scrollTop();
+    },
+    // history.add is stable.
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+    [examSeed, examCount, difficulty, mode],
+  );
+
+  const pickExam = useCallback(
+    (q: number, c: number) => {
+      if (examSubmitted) return;
+      // Change freely; tap the same option again to leave it blank.
+      setExamAnswers((a) => a.map((v, i) => (i === q ? (v === c ? null : c) : v)));
+    },
+    [examSubmitted],
+  );
+  const clearExam = useCallback(
+    (q: number) => {
+      if (examSubmitted) return;
+      setExamAnswers((a) => a.map((v, i) => (i === q ? null : v)));
+    },
+    [examSubmitted],
+  );
+
+  const submitExam = useCallback(() => {
+    if (examSubmitted) return;
+    const right = examItems.filter((p, i) => examAnswers[i] === p.correctIndex).length;
+    reportScore(right, examItems.length);
+    setExamSubmitted(true);
+    scrollTop();
+  }, [examSubmitted, examItems, examAnswers, reportScore]);
+
+  const examTally = tallyAnswers(examAnswers, (a, i) => a === examItems[i]!.correctIndex, EXAM_K);
 
   const pickSeed = useCallback(
     () =>
@@ -100,7 +174,7 @@ export function PolygonAssemblyPuzzle({ difficulty: difficultyProp, onHome }: Pr
 
   useEffect(() => {
     const onKey = (e: KeyboardEvent) => {
-      if (!puzzle || showHelp) return;
+      if (!puzzle || showHelp || isExamMode) return;
       if (e.key === 'n' || e.key === 'N') {
         e.preventDefault();
         newPuzzle();
@@ -126,7 +200,7 @@ export function PolygonAssemblyPuzzle({ difficulty: difficultyProp, onHome }: Pr
     };
     window.addEventListener('keydown', onKey);
     return () => window.removeEventListener('keydown', onKey);
-  }, [puzzle, phase, focused, handlePick, newPuzzle, showHelp]);
+  }, [puzzle, phase, focused, handlePick, newPuzzle, showHelp, isExamMode]);
 
   const options = puzzle?.options ?? [];
   const accuracy = score.total > 0 ? Math.round((score.correct / score.total) * 100) : 0;
@@ -134,6 +208,15 @@ export function PolygonAssemblyPuzzle({ difficulty: difficultyProp, onHome }: Pr
   return (
     <div className="min-h-full bg-instrument">
       <HowToPlay open={showHelp} onClose={() => setShowHelp(false)} />
+      {examItems.length > 0 && (
+        <ExamClock
+          key={examRunId}
+          limitSec={examLimit}
+          running={inExamSheet && !examSubmitted}
+          onExpire={submitExam}
+          onTick={setExamClock}
+        />
+      )}
 
       <header className="sticky top-0 z-30 border-b border-border bg-bg">
         <div className="max-w-7xl mx-auto px-4 md:px-8 py-3 flex items-center gap-4">
@@ -158,25 +241,45 @@ export function PolygonAssemblyPuzzle({ difficulty: difficultyProp, onHome }: Pr
               </div>
             </div>
           )}
-          <div className="hidden md:flex items-center gap-2 ml-4 font-mono text-xs text-text-dim">
-            <span className="text-text-dim/70">Question</span>
-            <span className="text-text font-medium">#{String(puzzleNumber).padStart(3, '0')}</span>
-          </div>
-          <div className="ml-auto flex items-center gap-3 md:gap-5 font-mono text-xs">
-            <ScoreReadout
-              score={score.correct}
-              total={score.total}
-              accuracy={accuracy}
-              onReset={() => {
-                if (score.total === 0) return;
-                if (typeof window !== 'undefined' && !window.confirm('Reset score to 0/0?')) return;
-                resetScore();
-              }}
-            />
-            <div className="hidden sm:flex items-center gap-1.5 px-2.5 py-1.5 rounded-md border border-border bg-bg-card">
-              <span className="text-text-dim/70">T</span>
-              <span className="text-text tabular-nums">{formatDuration(elapsed)}</span>
+          {!isExamMode && (
+            <div className="hidden md:flex items-center gap-2 ml-4 font-mono text-xs text-text-dim">
+              <span className="text-text-dim/70">Question</span>
+              <span className="text-text font-medium">#{String(puzzleNumber).padStart(3, '0')}</span>
             </div>
+          )}
+          {inExamSheet && (
+            <div className="hidden md:flex items-center gap-2 ml-4 font-mono text-xs text-text-dim">
+              <span className="text-text-dim/70">จำลองสอบ</span>
+              <span className="text-text-dim/40">·</span>
+              <span className="text-text-dim/70">Seed</span>
+              <span className="text-text font-medium">#{examSeed.seed}</span>
+            </div>
+          )}
+          <div className="ml-auto flex items-center gap-3 md:gap-5 font-mono text-xs">
+            {(() => {
+              const readout = (
+                <ScoreReadout
+                  score={score.correct}
+                  total={score.total}
+                  accuracy={accuracy}
+                  onReset={() => {
+                    if (score.total === 0) return;
+                    if (typeof window !== 'undefined' && !window.confirm('Reset score to 0/0?')) return;
+                    resetScore();
+                  }}
+                />
+              );
+              // On a phone the exam clock takes the score chip's place.
+              return inExamSheet ? <div className="hidden sm:block">{readout}</div> : readout;
+            })()}
+            {inExamSheet ? (
+              <ExamClockChip clock={examClock} limitSec={examLimit} submitted={examSubmitted} />
+            ) : (
+              <div className="hidden sm:flex items-center gap-1.5 px-2.5 py-1.5 rounded-md border border-border bg-bg-card">
+                <span className="text-text-dim/70">T</span>
+                <span className="text-text tabular-nums">{formatDuration(elapsed)}</span>
+              </div>
+            )}
             <button
               onClick={() => setShowHelp(true)}
               aria-label="How to play"
@@ -196,24 +299,67 @@ export function PolygonAssemblyPuzzle({ difficulty: difficultyProp, onHome }: Pr
           ['--pa-slot' as string]: 'clamp(13rem, calc((min(100vw, 80rem) - 7rem) / 4 - 2.2rem), var(--svg-slot))',
         }}
       >
-        <div className="mb-6 flex flex-wrap items-center gap-3">
-          <DifficultyChips value={difficulty} onChange={setDifficulty} />
-          <ModeChips value={mode} onChange={setMode} />
-          <SeedBar
-            variant="full"
-            seed={seedSeq.current}
-            draft={seedSeq.draft}
-            draftValid={seedSeq.draftValid}
-            onDraftChange={seedSeq.setDraft}
-            onNew={() => regenerate(seedSeq.fresh())}
-            onReplay={() => regenerate(seedSeq.restart())}
-            onApply={() => {
-              const n = seedSeq.applyDraft();
-              if (n !== null) regenerate(n);
+        {!inExamSheet && (
+          <>
+            <div className="mb-4 flex flex-wrap items-center gap-3">
+              <DifficultyChips value={difficulty} onChange={setDifficulty} />
+              <ModeChips value={mode} onChange={setMode} />
+              {!isExamMode && (
+                <SeedBar
+                  variant="full"
+                  seed={seedSeq.current}
+                  draft={seedSeq.draft}
+                  draftValid={seedSeq.draftValid}
+                  onDraftChange={seedSeq.setDraft}
+                  onNew={() => regenerate(seedSeq.fresh())}
+                  onReplay={() => regenerate(seedSeq.restart())}
+                  onApply={() => {
+                    const n = seedSeq.applyDraft();
+                    if (n !== null) regenerate(n);
+                  }}
+                />
+              )}
+            </div>
+            <div className="mb-6 max-w-md">
+              <div className="font-mono text-[11px] text-text-dim mb-2">โหมด · Practice / Exam</div>
+              <ExamModeToggle value={testMode} onChange={setTestMode} />
+            </div>
+          </>
+        )}
+
+        {isExamMode && examPhase === 'setup' && (
+          <ExamSetup
+            difficulty={difficulty}
+            count={examCount}
+            onCount={setExamCount}
+            seedState={examSeed}
+            onStart={() => launchExam(examSeed.fresh())}
+            onReplay={() => launchExam(examSeed.seed)}
+            onApplySeed={() => {
+              const n = examSeed.applyDraft();
+              if (n !== null) launchExam(n);
             }}
           />
-        </div>
+        )}
 
+        {inExamSheet && (
+          <ExamSheet
+            items={examItems}
+            answers={examAnswers}
+            submitted={examSubmitted}
+            tally={examTally}
+            limitSec={examLimit}
+            elapsedSec={examClock.elapsed}
+            reduced={!!reduced}
+            onPick={pickExam}
+            onClear={clearExam}
+            onSubmit={submitExam}
+            onExit={() => setExamPhase('setup')}
+            onReplay={() => launchExam(examSeed.seed)}
+          />
+        )}
+
+        {!isExamMode && (
         <div data-pdf-q="0" className="flex flex-col items-center gap-6">
           <section aria-label="Target shape" className="flex justify-center">
             {puzzle && <PromptCard puzzle={puzzle} />}
@@ -286,6 +432,7 @@ export function PolygonAssemblyPuzzle({ difficulty: difficultyProp, onHome }: Pr
             </div>
           </section>
         </div>
+        )}
       </main>
     </div>
   );
