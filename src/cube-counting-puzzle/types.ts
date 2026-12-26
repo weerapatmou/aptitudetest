@@ -1,3 +1,5 @@
+import type { PracticeMode } from '@/shared/exam';
+
 import type { Pt } from '../rotation-puzzle/types';
 
 export type { Pt };
@@ -111,6 +113,8 @@ export type Puzzle = {
 export type Settings = {
   count: number;
   difficulty: DifficultyOrMixed;
+  /** Optional: settings saved before exam mode existed load as practice. */
+  mode?: PracticeMode;
 };
 
 export type SheetResult = {
