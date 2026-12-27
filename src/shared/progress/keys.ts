@@ -50,6 +50,8 @@ export const SCORE_KEYS: Record<TestId, string> = {
   'mock-cube-assembly': 'mockCubeAssembly:score',
   'mock-jigsaw': 'mockJigsaw:score',
   'mock-similarity': 'mockSimilarity:score',
+  'cube-paint-assembly': 'cubePaintAssembly:score',
+  'scan-matching': 'scanMatching:score',
 };
 
 /** Items answered today: `{ date: 'YYYY-MM-DD', count }`. Independent of score resets. */

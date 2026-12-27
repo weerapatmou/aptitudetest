@@ -19,6 +19,7 @@ export function PartSummary({
   actions,
   children,
   source = PRO1_SOURCE,
+  paceLabel = 'ข้อสอบจริงเฉลี่ย',
 }: {
   result: PartResult;
   spec: Pick<Pro1PartSpec, 'title' | 'items' | 'seconds' | 'estimate'>;
@@ -28,6 +29,8 @@ export function PartSummary({
   children?: ReactNode;
   /** Where the counts and times come from (default: the Pro 1 review). */
   source?: string;
+  /** Words before the reference pace (default: the real exam's average). */
+  paceLabel?: string;
 }) {
   const realPace = spec.seconds / spec.items;
   const pace = paceSec(result);
@@ -44,7 +47,7 @@ export function PartSummary({
       'ความเร็ว',
       pace === null
         ? '—'
-        : `${pace.toFixed(1)} วินาที/ข้อ (ข้อสอบจริงเฉลี่ย ${realPace.toFixed(realPace < 10 ? 1 : 0)} วินาที/ข้อ)`,
+        : `${pace.toFixed(1)} วินาที/ข้อ (${paceLabel} ${realPace.toFixed(realPace < 10 ? 1 : 0)} วินาที/ข้อ)`,
     ],
   ];
   return (
