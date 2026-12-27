@@ -1,10 +1,13 @@
 import type { ReactNode } from 'react';
 import { LogoMark } from '@/shared/LogoMark';
 import type { TestId } from '../home/catalog';
+import { PRO1_MEMORY, PRO1_PARTS, PRO1_SOURCE, pro1Line } from '@/pro1';
 
 // "About SIAP" — what the Thai Airways pilot aptitude assessment is, as far as
 // public sources describe it. Every claim here comes from one of SOURCES; keep
-// it that way (no invented cut-offs, weights or time limits).
+// it that way (no invented cut-offs, weights or time limits). The Pro 1
+// section is the one exception: it reports one candidate's account, labelled
+// as such (`PRO1_SOURCE`).
 
 const SOURCES = {
   lager: {
@@ -356,6 +359,84 @@ export function SiapPage({ onHome, onSelect }: { onHome: () => void; onSelect: (
             <p className="mt-4 text-xs">
               แบบทดสอบอื่นในเว็บนี้ (เช่น Rotation, Hidden Figures, Block Counting) ฝึกทักษะพื้นฐานกลุ่มเดียวกัน
               แต่ไม่มีแหล่งข้อมูลยืนยันว่ารูปแบบตรงกับข้อสอบจริง
+            </p>
+          </Card>
+        </Section>
+
+        {/* ── Pro 1 from a candidate ──────────────────────────────── */}
+        <Section
+          title="Pro 1 จากรีวิวผู้สอบจริง"
+          kicker="ผู้สอบที่ผ่านเป็นนักบินแล้วเล่าโครงสร้างข้อสอบรอบล่าสุด (สอบบนคอมพิวเตอร์ มีผู้คุมสอบ)"
+        >
+          <Card>
+            <p className="text-sm">
+              ข้อสอบมี 7 พาร์ท บวกช่วงพูดคั่น ทำทีละพาร์ท แต่ละพาร์ทจับเวลาของตัวเอง สอบบนคอมพิวเตอร์จึงไม่ต้องฝนกระดาษคำตอบ
+              ผู้สอบบอกว่าส่วนใหญ่ทำทัน ยกเว้น Shape Scanning กับ Deviation และพาร์ทที่ยากที่สุดคือ Shape Scanning กับ 3D Cube
+            </p>
+            <div className="mt-4 overflow-x-auto">
+              <table className="w-full text-sm">
+                <thead className="text-left text-xs text-text-dim">
+                  <tr className="border-b border-border">
+                    <th className="py-2 pr-3 font-normal">#</th>
+                    <th className="py-2 pr-3 font-normal">พาร์ท</th>
+                    <th className="py-2 pr-3 font-normal">ข้อ · เวลา</th>
+                    <th className="py-2 pr-3 font-normal">ผู้สอบเล่าว่า</th>
+                    <th className="py-2 font-normal">หมวดของ SIAP</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  {PRO1_PARTS.map((p) => (
+                    <tr key={p.id} className="border-b border-border last:border-0 align-top">
+                      <td className="py-2.5 pr-3 tabular-nums text-text-dim">{p.order}</td>
+                      <td className="py-2.5 pr-3">
+                        <div className="text-text">{p.title}</div>
+                        <div className="text-xs">{p.thai}</div>
+                        <button onClick={() => onSelect(p.testId)} className="mt-1 text-xs font-medium text-accent hover:underline">
+                          ฝึก →
+                        </button>
+                      </td>
+                      <td className="py-2.5 pr-3 whitespace-nowrap tabular-nums">
+                        {p.id === 'memory-passage' ? `อ่าน 3:30 · ตอบ ${p.items} ข้อ` : pro1Line(p)}
+                      </td>
+                      <td className="py-2.5 pr-3">{p.review}</td>
+                      <td className="py-2.5 text-xs">{p.siap}</td>
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
+            <p className="mt-4 text-sm">
+              ระหว่างพาร์ทความจำ ผู้คุมสอบพูดคั่นค่อนข้างนาน แล้วแจกกระดาษประมาณค่า {PRO1_MEMORY.approxItems} ข้อ (เวลาเหลือเยอะ)
+              และมีคำถามไม่คิดคะแนนว่าเวลาอ่านพอหรือไม่
+            </p>
+            <div className="mt-4 flex flex-wrap gap-2">
+              <button
+                onClick={() => onSelect('pro1-sim')}
+                className="rounded-full bg-accent px-4 py-1.5 text-sm font-medium text-white hover:opacity-90"
+              >
+                จำลองสอบ Pro 1 ทั้งชุด →
+              </button>
+              <button
+                onClick={() => onSelect('pro1-approximation')}
+                className="rounded-full border border-border px-3 py-1 text-xs font-medium text-accent hover:border-accent"
+              >
+                ฝึก Approximation →
+              </button>
+            </div>
+          </Card>
+          <Card>
+            <h3 className="font-medium text-text">เทียบกับแบตเตอรี SIAP</h3>
+            <ul className="mt-3 space-y-2 text-sm">
+              <li>• <span className="text-text">Box Folding</span> ตรงกับแบบทดสอบมิติสัมพันธ์ของ SIAP ที่ให้พับแบบคลี่ 2 มิติเป็น 3 มิติ และมี 4 ตัวเลือก</li>
+              <li>• <span className="text-text">Memory Passage</span> ตรงกับ Memory retention ของ SIAP: อ่าน แล้วทำงานคั่น แล้วตอบปรนัย</li>
+              <li>• <span className="text-text">Shape Scanning และ Deviation</span> อยู่ในกลุ่ม Perceptual speed: หาและเทียบรายละเอียดภายใต้เวลาบีบ</li>
+              <li>• <span className="text-text">Series Picture</span> อยู่ในกลุ่มเหตุผลเชิงนามธรรม เช่นเดียวกับ matrices</li>
+              <li>• <span className="text-text">Number Series และประมาณค่า</span> ตรงกับหัวข้อ Numerical understanding ในคู่มือ TG</li>
+              <li>• <span className="text-text">3D Cube</span> เป็นมิติสัมพันธ์ 3 มิติแบบหมุนหลายแกน รีวิวไม่ได้บอกรูปแบบละเอียด แบบฝึกในเว็บนี้จึงเป็นการออกแบบตามคำบอกเล่า</li>
+            </ul>
+            <p className="mt-4 text-xs">
+              {PRO1_SOURCE} รอบอื่นอาจต่างออกไป ผู้สอบคนเดียวกันบอกว่าบางพาร์ทง่ายกว่าที่ฝึกมา จึงไม่ควรจำโจทย์
+              แต่ให้คุ้นกับรูปแบบและจังหวะเวลา
             </p>
           </Card>
         </Section>
