@@ -1,13 +1,12 @@
 import { useMemo, useState } from 'react';
 import clsx from 'clsx';
-import { pro1Part } from '@/pro1';
+import { SPEC } from './spec';
 import { fmtClock } from '@/shared/exam';
 import { ITEMS_PER_PAGE } from './difficulty';
 import { CLASS_SHORT, ROLE_TH, WRONG_ROLES, gradeSession, type Grade, type Outcome, type Row } from './grade';
 import { PageView, TargetIcon, type Ring } from './PageView';
 import { SHAPE_TH, type Item, type Session } from './types';
 
-const SPEC = pro1Part('shape-scanning');
 const REAL_PACE = SPEC.seconds / SPEC.items; // 9 s
 
 const shapeNum = (s: Session, item: Item, cellIndex: number) => {

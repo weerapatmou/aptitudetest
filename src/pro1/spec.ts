@@ -63,11 +63,12 @@ export const PRO1_PARTS: Pro1PartSpec[] = [
   },
   {
     id: 'shape-scanning',
-    testId: 'pro1-shape-scanning',
+    testId: 'pro1-shape-field',
     order: 3,
     title: 'Shape Scanning',
     thai: 'สแกนรูปทรง',
-    items: 40,
+    // The review gives 40 items; the user set 50 (5 pictures × 10) in the same 6 min.
+    items: 50,
     seconds: 6 * 60,
     noSkip: true,
     siap: 'Perceptual speed',
@@ -98,13 +99,15 @@ export const PRO1_PARTS: Pro1PartSpec[] = [
   },
   {
     id: 'cube-3d',
-    testId: 'pro1-cube-3d',
+    // The mock file's "3D Spatial Imagination" (3×3×3 cube in 3 parts) has the
+    // same 14 items and fits the review ("rotates a lot, unlike practice").
+    testId: 'mock-cube-assembly',
     order: 6,
-    title: '3D Cube',
-    thai: 'ลูกบาศก์ 3 มิติ',
+    title: '3D Spatial',
+    thai: 'ลูกบาศก์ 3 ชิ้น',
     items: 14,
     seconds: 15 * 60,
-    siap: 'Spatial ability (3D rotation)',
+    siap: 'Spatial ability (3D rotation + assembly)',
     review: 'ยากมาก รูปหมุนเยอะ ไม่ค่อยเหมือนที่ฝึก — หนึ่งในสองพาร์ทที่ยากสุด',
   },
   {

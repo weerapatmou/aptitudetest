@@ -1,6 +1,7 @@
 import { useCallback, useEffect, useRef, useState } from 'react';
 import clsx from 'clsx';
-import { PartShell, pro1Part, useNoSkipCursor } from '@/pro1';
+import { PartShell, useNoSkipCursor } from '@/pro1';
+import { SPEC } from './spec';
 import { reportResult } from '@/shared/progress';
 import { CHOICES, ITEMS_PER_PAGE } from './difficulty';
 import { ROLE_TH, type Outcome } from './grade';
@@ -9,7 +10,6 @@ import { explain } from './Review';
 import { SHAPE_TH, type Session } from './types';
 
 export const TEST_ID = 'pro1-shape-scanning' as const;
-const SPEC = pro1Part('shape-scanning');
 
 export type RunMode = 'practice' | 'exam' | 'simulation';
 

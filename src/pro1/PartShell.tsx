@@ -22,6 +22,7 @@ export function PartShell({
   onHome,
   homeLabel = '← Aptitude Practice',
   noSkip,
+  prefix = 'Pro 1 · ',
   children,
 }: {
   title: string;
@@ -39,6 +40,8 @@ export function PartShell({
   homeLabel?: string;
   /** Shows the "ห้ามข้ามข้อ" rule in the header. */
   noSkip?: boolean;
+  /** Text before the title in the header (mock-file formats pass 'ข้อสอบเก่า · '). */
+  prefix?: string;
   children: ReactNode;
 }) {
   const { remaining, elapsed } = useExamClock(limitSec, running, onExpire);
@@ -56,7 +59,8 @@ export function PartShell({
             <LogoMark />
             <div className="min-w-0 font-mono text-xs text-text-dim leading-tight text-left">
               <div className="truncate group-hover:text-text">
-                Pro 1 · {title}
+                {prefix}
+                {title}
                 {thai && <span className="hidden text-text-dim sm:inline"> · {thai}</span>}
               </div>
               {onHome && <div className="text-[11px] text-text-dim/70 group-hover:text-accent">{homeLabel}</div>}

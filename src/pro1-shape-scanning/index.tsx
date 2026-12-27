@@ -7,7 +7,8 @@ import { LogoMark } from '@/shared/LogoMark';
 import { useLocalStorage } from '@/rotation-puzzle/hooks/useLocalStorage';
 import { useSeed } from '@/shared/seed';
 import { reportResult } from '@/shared/progress';
-import { LEVEL_LABEL, PartSummary, Pro1Setup, pro1Part, type PartProps, type Pro1Level, type Pro1Start } from '@/pro1';
+import { LEVEL_LABEL, PartSummary, Pro1Setup, type PartProps, type Pro1Level, type Pro1Start } from '@/pro1';
+import { SPEC } from './spec';
 import { generateSession } from './generate';
 import { gradeSession, ROLE_TH, toPartResult, type Outcome } from './grade';
 import { HowToPlay } from './HowToPlay';
@@ -20,7 +21,6 @@ import { LEVELS_ORDER, type Session } from './types';
 export { generateSession } from './generate';
 export type { Outcome } from './grade';
 
-const SPEC = pro1Part('shape-scanning');
 const SETTINGS_KEY = 'pro1ShapeScanning:settings';
 const SEED_KEY = 'pro1ShapeScanning:lastSeed';
 

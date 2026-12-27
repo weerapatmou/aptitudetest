@@ -383,6 +383,13 @@ function TestCard({
             >
               PRO 1
             </span>
+          ) : test.source === 'MOCK' ? (
+            <span
+              className="rounded-full border border-border px-2 py-px text-[11px] leading-4 text-text-dim"
+              title="รูปแบบ จำนวนข้อ และเวลาตามไฟล์ข้อสอบ Mock ที่เคยออก ข้อทั้งหมดสร้างใหม่ (ไม่ใช่ข้อมูลทางการ)"
+            >
+              ข้อสอบเก่า
+            </span>
           ) : test.source ? (
             <span
               className="rounded-full border border-border px-2 py-px text-[11px] leading-4 text-text-dim"

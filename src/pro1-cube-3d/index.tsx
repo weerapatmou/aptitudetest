@@ -31,7 +31,15 @@ import { HowToPlay, HowToText } from './HowToPlay';
 import { exportCubePdf } from './exportPdf';
 import { LETTERS } from './review';
 
-export const SPEC = pro1Part(PART_ID);
+// The Pro 1 3D part now points at mock-cube-assembly; this dice-comparison
+// version ("· ชุดเดิม") keeps its own id and name.
+export const SPEC = {
+  ...pro1Part(PART_ID),
+  testId: 'pro1-cube-3d',
+  title: '3D Cube',
+  thai: 'ลูกบาศก์ 3 มิติ',
+  siap: 'Spatial ability (3D rotation)',
+};
 export const SETTINGS_KEY = 'pro1Cube3d:settings';
 export const SEED_KEY = 'pro1Cube3d:lastSeed';
 const LEVELS: Pro1Level[] = ['easy', 'normal', 'hard'];

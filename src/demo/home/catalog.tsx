@@ -33,7 +33,12 @@ export type Mode =
   | 'pro1-approximation'
   | 'pro1-deviation'
   | 'pro1-cube-3d'
-  | 'pro1-number-series';
+  | 'pro1-number-series'
+  | 'pro1-shape-field'
+  | 'mock-solid-nets'
+  | 'mock-cube-assembly'
+  | 'mock-jigsaw'
+  | 'mock-similarity';
 
 /** Content pages that are not tests. */
 export type PageId = 'home' | 'about-siap';
@@ -47,8 +52,8 @@ export type TestDef = {
   description: string;
   icon: ReactNode;
   /** Where the format comes from: SIAP's published battery or the TG recruitment guide. */
-  source?: 'SIAP' | 'TG' | 'PRO1';
-  /** Pro 1 tests: the real item count and time, e.g. "20 ข้อ · 12 นาที". */
+  source?: 'SIAP' | 'TG' | 'PRO1' | 'MOCK';
+  /** Pro 1 / mock tests: the real item count and time, e.g. "20 ข้อ · 12 นาที". */
   pro1Line?: string;
 };
 
@@ -73,6 +78,24 @@ const Svg = ({ children, size = 30 }: { children: ReactNode; size?: number }) =>
   </svg>
 );
 
+
+/** Listed under Pro 1 (it is the review's "3D Cube" part) and under the mock-file formats. */
+const CUBE_ASSEMBLY_TEST: TestDef = {
+  id: 'mock-cube-assembly',
+  source: 'PRO1',
+  pro1Line: '14 ข้อ · 15 นาที',
+  title: 'Pro 1 · 3D Spatial',
+  thai: 'ลูกบาศก์ 3 ชิ้น',
+  tagline: 'Cube Assembly',
+  description: 'ลูกบาศก์ 3×3×3 ถูกแบ่งเป็น 3 ชิ้น สีตามชั้น ดูชิ้นที่ 1 และ 2 ที่ถูกหมุน แล้วหาชิ้นที่ 3 ที่ประกอบได้พอดีและสีตรงชั้น · สอบได้ทั้ง 15 นาที (รีวิว Pro 1) หรือ 12 นาที (ไฟล์ข้อสอบเก่า)',
+  icon: (
+    <Svg>
+      <path d="M 0 -10 L 9 -5 L 9 5 L 0 10 L -9 5 L -9 -5 Z" />
+      <path d="M -9 -1.7 L 0 3.3 L 9 -1.7 M -9 1.7 L 0 6.7 L 9 1.7" opacity={0.6} />
+      <path d="M 0 0 V 10" />
+    </Svg>
+  ),
+};
 
 export const CATEGORIES: CategoryDef[] = [
   {
@@ -135,19 +158,19 @@ export const CATEGORIES: CategoryDef[] = [
         ),
       },
       {
-        id: 'pro1-shape-scanning',
+        id: 'pro1-shape-field',
         source: 'PRO1',
-        pro1Line: '40 ข้อ · 6 นาที',
+        pro1Line: '50 ข้อ · 6 นาที',
         title: 'Pro 1 · Shape Scanning',
         thai: 'สแกนรูปทรง',
         tagline: 'Visual Search',
-        description: 'หน้ากระดาษเต็มไปด้วยสามเหลี่ยม สี่เหลี่ยม วงกลม ห้าเหลี่ยม หารูปและเลขที่กำหนดแล้วตอบตัวอักษรข้าง ๆ ห้ามข้ามข้อ',
+        description: 'ภาพรูปทรงซ้อนกันเต็มหน้า แต่ละรูปมีเลขกับตัวอักษร หารูปและเลขที่โจทย์ให้แล้วเลือกตัวอักษร 5 ภาพ × 10 ข้อ ห้ามข้ามข้อ',
         icon: (
           <Svg>
-            <path d="M -9 -2 L -5 -9 L -1 -2 Z" />
-            <rect x={2} y={-9} width={7} height={7} />
-            <circle cx={-5} cy={5} r={3.5} />
-            <path d="M 5.5 1.5 L 9 4 L 7.7 8 H 3.3 L 2 4 Z" />
+            <path d="M -9 -1 L -5 -9 L -1 -1 Z" />
+            <rect x={-3} y={-6} width={8} height={8} transform="rotate(15 1 -2)" />
+            <circle cx={-4} cy={5} r={4} />
+            <path d="M 4 2 L 9 4.5 L 7.5 9.5 H 2.5 L 1 4.5 Z" />
           </Svg>
         ),
       },
@@ -196,20 +219,7 @@ export const CATEGORIES: CategoryDef[] = [
           </Svg>
         ),
       },
-      {
-        id: 'pro1-cube-3d',
-        source: 'PRO1',
-        pro1Line: '14 ข้อ · 15 นาที',
-        title: 'Pro 1 · 3D Cube',
-        thai: 'ลูกบาศก์ 3 มิติ',
-        tagline: '3D Rotation',
-        description: 'ดูลูกบาศก์ที่มีสัญลักษณ์ครบ 6 หน้าจาก 2 มุม แล้วหาว่าตัวเลือกไหนคือลูกเดิมที่ถูกหมุนหลายแกน',
-        icon: (
-          <Svg>
-            <path d="M 0 -10 L 9 -5 L 9 5 L 0 10 L -9 5 L -9 -5 Z M 0 -10 V 0 M 0 0 L 9 -5 M 0 0 L -9 -5" />
-          </Svg>
-        ),
-      },
+      CUBE_ASSEMBLY_TEST,
       {
         id: 'pro1-number-series',
         source: 'PRO1',
@@ -221,6 +231,99 @@ export const CATEGORIES: CategoryDef[] = [
         icon: (
           <Svg>
             <text x={-11} y={3} fontSize={7} fill="currentColor" stroke="none" fontWeight={700}>2 4 8</text>
+          </Svg>
+        ),
+      },
+      {
+        id: 'pro1-shape-scanning',
+        source: 'PRO1',
+        pro1Line: '40 ข้อ · 6 นาที',
+        title: 'Pro 1 · Shape Scanning · ชุดเดิม',
+        thai: 'สแกนรูปทรง',
+        tagline: 'Grid Scanning',
+        description: 'แบบตาราง 40 ข้อ · แบบภาพ 50 ข้อใช้ในจำลองสอบแล้ว — หน้ากระดาษเต็มไปด้วยสามเหลี่ยม สี่เหลี่ยม วงกลม ห้าเหลี่ยม หารูปและเลขที่กำหนดแล้วตอบตัวอักษรข้าง ๆ ห้ามข้ามข้อ',
+        icon: (
+          <Svg>
+            <path d="M -9 -2 L -5 -9 L -1 -2 Z" />
+            <rect x={2} y={-9} width={7} height={7} />
+            <circle cx={-5} cy={5} r={3.5} />
+            <path d="M 5.5 1.5 L 9 4 L 7.7 8 H 3.3 L 2 4 Z" />
+          </Svg>
+        ),
+      },
+      {
+        id: 'pro1-cube-3d',
+        source: 'PRO1',
+        pro1Line: '14 ข้อ · 15 นาที',
+        title: 'Pro 1 · 3D Cube · ชุดเดิม',
+        thai: 'ลูกบาศก์ 3 มิติ',
+        tagline: '3D Rotation',
+        description: 'แบบเทียบลูกเต๋า · พาร์ท 3D ในจำลองสอบเปลี่ยนเป็นลูกบาศก์ 3 ชิ้นแล้ว — ดูลูกบาศก์ที่มีสัญลักษณ์ครบ 6 หน้าจาก 2 มุม แล้วหาว่าตัวเลือกไหนคือลูกเดิมที่ถูกหมุนหลายแกน',
+        icon: (
+          <Svg>
+            <path d="M 0 -10 L 9 -5 L 9 5 L 0 10 L -9 5 L -9 -5 Z M 0 -10 V 0 M 0 0 L 9 -5 M 0 0 L -9 -5" />
+          </Svg>
+        ),
+      },
+    ],
+  },
+  {
+    id: 'mock',
+    label: 'Past Paper Formats',
+    thai: 'ข้อสอบเก่า · รูปแบบจากไฟล์ Mock',
+    description: 'รูปแบบ จำนวนข้อ และเวลาตามไฟล์ข้อสอบ Mock ที่เคยออก ข้อทั้งหมดสร้างใหม่ ไม่ได้คัดลอกจากไฟล์ (ไม่ใช่ข้อมูลทางการ)',
+    color: '#9A3412',
+    tint: '#FBEFE8',
+    icon: (
+      <Svg size={22}>
+        <path d="M -7 -9 H 4 L 8 -5 V 9 H -7 Z" opacity={0.4} />
+        <path d="M -3 -3 h 7 M -3 1 h 7 M -3 5 h 4" />
+      </Svg>
+    ),
+    tests: [
+      {
+        id: 'mock-solid-nets',
+        source: 'MOCK',
+        pro1Line: '25 ข้อ · 8 นาที',
+        title: 'Solid Nets',
+        thai: 'รูปคลี่ทรงตัน',
+        tagline: 'Net → Solid',
+        description: 'รูปคลี่ของทรงหลายแบบ พีระมิด ปริซึม บ้าน ทรงตัว L ทรงแปดหน้า หน้าแรเงาหรือมีลาย เลือกทรงที่พับได้จริงจาก 5 รูป',
+        icon: (
+          <Svg>
+            <path d="M -4 -4 h 8 v 8 h -8 Z M -4 -4 L 0 -11 L 4 -4 M 4 -4 L 11 0 L 4 4 M 4 4 L 0 11 L -4 4 M -4 4 L -11 0 L -4 -4" />
+          </Svg>
+        ),
+      },
+      CUBE_ASSEMBLY_TEST,
+      {
+        id: 'mock-jigsaw',
+        source: 'MOCK',
+        pro1Line: '20 ข้อ · 6 นาที',
+        title: 'Jigsaw',
+        thai: 'จิ๊กซอว์ หมุนและพลิกได้',
+        tagline: 'Pieces → Figure',
+        description: 'ชิ้นส่วน 3–6 ชิ้น มีทั้งเส้นตรงและเส้นโค้ง หมุนหรือพลิกได้ เลือกรูปที่ต่อจากชิ้นทั้งหมดได้พอดีจาก 5 รูป',
+        icon: (
+          <Svg>
+            <circle cx={0} cy={0} r={9} />
+            <path d="M -9 0 Q 0 -4 6 -7 M 0 -2 L 3 9" />
+          </Svg>
+        ),
+      },
+      {
+        id: 'mock-similarity',
+        source: 'MOCK',
+        pro1Line: '60 ข้อ · 5 นาที',
+        title: 'Similarity',
+        thai: 'หารูปที่เหมือน',
+        tagline: 'Perceptual Speed',
+        description: 'รูปสัญลักษณ์ต้นแบบกับ 5 รูปที่เกือบเหมือน หารูปที่เหมือนต้นแบบทุกจุด 60 ข้อใน 5 นาที',
+        icon: (
+          <Svg>
+            <rect x={-10} y={-5} width={8} height={10} rx={1} fill="currentColor" />
+            <rect x={2} y={-5} width={8} height={10} rx={1} />
+            <circle cx={6} cy={0} r={2} />
           </Svg>
         ),
       },
@@ -296,10 +399,10 @@ export const CATEGORIES: CategoryDef[] = [
       },
       {
         id: 'jigsaw-puzzle',
-        title: 'Jigsaw Puzzle',
+        title: 'Jigsaw Puzzle · ชุดเดิม',
         thai: 'จิ๊กซอว์',
         tagline: 'Spatial Reconstruction',
-        description: 'รูปถูกตัดเป็น 2–5 ชิ้น เลือกตัวเลือกที่ประกอบทุกชิ้นได้พอดี ไม่มีช่องว่างหรือซ้อนกัน',
+        description: 'แบบตัดเส้นตรง ห้ามพลิก · แบบไฟล์ข้อสอบเก่าอยู่ในหมวดข้อสอบเก่า — รูปถูกตัดเป็น 2–5 ชิ้น เลือกตัวเลือกที่ประกอบทุกชิ้นได้พอดี ไม่มีช่องว่างหรือซ้อนกัน',
         icon: (
           <Svg>
             <polygon points="-9,-9 9,-9 9,9 -9,9" opacity={0.3} />
@@ -639,9 +742,11 @@ export const CATEGORIES: CategoryDef[] = [
   },
 ];
 
+// A test may be listed in two categories (the cube assembly is both a Pro 1
+// part and a mock-file format); it counts once, under its first category.
 export const ALL_TESTS: (TestDef & { category: CategoryDef })[] = CATEGORIES.flatMap((c) =>
   c.tests.map((t) => ({ ...t, category: c })),
-);
+).filter((t, i, all) => all.findIndex((u) => u.id === t.id) === i);
 
 export const TEST_IDS: TestId[] = ALL_TESTS.map((t) => t.id);
 

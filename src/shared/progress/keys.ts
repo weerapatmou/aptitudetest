@@ -45,6 +45,11 @@ export const SCORE_KEYS: Record<TestId, string> = {
   'pro1-deviation': 'pro1Deviation:score',
   'pro1-cube-3d': 'pro1Cube3d:score',
   'pro1-number-series': 'pro1NumberSeries:score',
+  'pro1-shape-field': 'pro1ShapeField:score',
+  'mock-solid-nets': 'mockSolidNets:score',
+  'mock-cube-assembly': 'mockCubeAssembly:score',
+  'mock-jigsaw': 'mockJigsaw:score',
+  'mock-similarity': 'mockSimilarity:score',
 };
 
 /** Items answered today: `{ date: 'YYYY-MM-DD', count }`. Independent of score resets. */

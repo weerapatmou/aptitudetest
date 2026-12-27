@@ -18,6 +18,7 @@ export function PartSummary({
   spec,
   actions,
   children,
+  source = PRO1_SOURCE,
 }: {
   result: PartResult;
   spec: Pick<Pro1PartSpec, 'title' | 'items' | 'seconds' | 'estimate'>;
@@ -25,6 +26,8 @@ export function PartSummary({
   actions?: ReactNode;
   /** Part-specific extras under the table. */
   children?: ReactNode;
+  /** Where the counts and times come from (default: the Pro 1 review). */
+  source?: string;
 }) {
   const realPace = spec.seconds / spec.items;
   const pace = paceSec(result);
@@ -62,7 +65,7 @@ export function PartSummary({
       )}
       {children}
       <p className="mt-4 text-xs text-text-dim">
-        จำนวนข้อและเวลา{spec.estimate ? ' (บางส่วนเป็นค่าประมาณ)' : ''}: {PRO1_SOURCE}
+        จำนวนข้อและเวลา{spec.estimate ? ' (บางส่วนเป็นค่าประมาณ)' : ''}: {source}
       </p>
       {actions && <div className="mt-5 flex flex-wrap gap-2">{actions}</div>}
     </section>

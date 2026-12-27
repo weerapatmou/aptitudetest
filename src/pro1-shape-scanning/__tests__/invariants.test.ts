@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import { seedCount, sweepYield } from '@/shared/testing/seeds';
-import { pro1Part } from '@/pro1';
+import { SPEC } from '../spec';
 import { generateSession } from '../generate';
 import { LETTERS } from '../generate/letters';
 import { CHOICES, ITEMS_PER_PAGE, LEVELS, NUM_FS, PAGES, SESSION_ITEMS, pageSize } from '../difficulty';
@@ -25,8 +25,8 @@ async function sessions(level: Level): Promise<Session[]> {
 }
 
 describe('Pro 1 Shape Scanning — session shape', () => {
-  it('the real part: 40 items, 6 min, no skipping', () => {
-    const p = pro1Part('shape-scanning');
+  it('the grid version keeps the review 40 items, 6 min, no skipping', () => {
+    const p = SPEC;
     expect(p.items).toBe(SESSION_ITEMS);
     expect(p.seconds).toBe(360);
     expect(p.noSkip).toBe(true);

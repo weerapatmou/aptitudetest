@@ -1,4 +1,8 @@
+import type { MockPartId } from '@/mock/spec';
 import type { Pro1PartId } from './spec';
+
+/** A Pro 1 part, or a mock-file part (those modules reuse this kit). */
+export type PartId = Pro1PartId | MockPartId;
 
 /** Practice levels. `normal` is pitched at the reported Pro 1 difficulty. */
 export type Pro1Level = 'easy' | 'normal' | 'hard';
@@ -9,7 +13,7 @@ export type Pro1Mode = 'practice' | 'exam' | 'simulation';
 export type ItemOutcome = { correct: boolean | null; ms: number };
 
 export type PartResult = {
-  partId: Pro1PartId;
+  partId: PartId;
   total: number;
   right: number;
   wrong: number;
@@ -40,7 +44,7 @@ export type PartProps = {
 };
 
 export function makePartResult(
-  partId: Pro1PartId,
+  partId: PartId,
   items: ItemOutcome[],
   elapsedSec: number,
   k?: number,
