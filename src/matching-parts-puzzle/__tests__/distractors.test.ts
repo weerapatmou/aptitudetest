@@ -1,123 +1,104 @@
 import { describe, it, expect } from 'vitest';
-import { generateReferenceShape } from '../generate/shapes';
-import {
-  buildAltCut,
-  buildMirror,
-  buildNotch,
-  buildOptions,
-  notchDepth,
-  sampleMainCut,
-  type BuildCtx,
-} from '../generate/distractors';
-import { bboxDiag, chiralityDistance, isSimplePolygon, polyArea, scaleAbout } from '../generate/congruence';
-import { makeRng } from '../../rotation-puzzle/generate/rng';
+import { generateItem } from '../generate';
+import { canTile } from '../generate/tiling';
+import { area, congruent, dist, interiorAngle, mirrorX, visiblyApart } from '../generate/poly';
 import { LEVELS } from '../difficulty';
-import { REFERENCE_KINDS, type Difficulty } from '../types';
+import { LEVEL_IDS, type MatchItem, type PoolPiece } from '../model';
+import { seedCount } from '@/shared/testing/seeds';
 
-function makeCtx(seed: number, difficulty: Difficulty): BuildCtx | null {
-  const rng = makeRng(seed);
-  const spec = LEVELS[difficulty];
-  const reference = generateReferenceShape(rng.pick(REFERENCE_KINDS), rng);
-  const main = sampleMainCut(reference.polygon, rng.pick(spec.bends), rng);
-  if (!main) return null;
-  return { reference, params: main.params, cut: main.cut, pieces: main.pieces, difficulty, spec, rng };
-}
+const N = seedCount(10);
+const items: MatchItem[] = LEVEL_IDS.flatMap((level) => Array.from({ length: N }, (_, s) => generateItem(level, (2024 + s * 65537) >>> 0)));
 
-describe('distractors — notch', () => {
-  for (const diff of ['easy', 'medium', 'hard', 'expert'] as const) {
-    it(`${diff}: the notch is ${LEVELS[diff].notchFrac * 100}% of the reference size (≥ 9 units) and keeps the piece simple`, () => {
-      let built = 0;
-      for (let i = 0; i < 80; i++) {
-        const ctx = makeCtx(0x3300 + i, diff);
-        if (!ctx) continue;
-        const v = buildNotch(ctx, (i % 2) as 0 | 1, i % 3 === 0);
-        if (!v) continue;
-        built++;
-        expect(isSimplePolygon(v.poly)).toBe(true);
-        expect(v.fault.kind).toBe('overlaps-gaps');
-        if (v.fault.kind === 'overlaps-gaps') {
-          expect(v.fault.depth).toBeCloseTo(notchDepth(ctx.reference.polygon, ctx.spec), 6);
-          expect(v.fault.depth).toBeGreaterThanOrEqual(9);
+const sourceOf = (p: MatchItem, x: PoolPiece) => p.pool.find((y) => y.role === x.source)!;
+const partnerOf = (p: MatchItem, x: PoolPiece) => p.pool.find((y) => y.role !== 'near-miss' && y.role !== x.source)!;
+const singles = (kind: string) =>
+  items.flatMap((p) => p.pool.filter((x) => x.ops.length === 1 && x.ops[0]!.kind === kind).map((x) => ({ p, x })));
+
+describe('near-miss kinds do exactly what they say', () => {
+  it('cut-angle: one bend moved, area exactly the same', () => {
+    const list = singles('cut-angle');
+    expect(list.length).toBeGreaterThan(0);
+    for (const { p, x } of list) {
+      const src = sourceOf(p, x);
+      expect(area(x.poly)).toBeCloseTo(area(src.poly), 9);
+      const moved = x.poly.filter((q, i) => dist(q, src.poly[i]!) > 1e-9);
+      expect(moved).toHaveLength(1);
+    }
+  });
+
+  it('cut-length / outline: one vertex slid along one of its edges by the stated distance', () => {
+    for (const kind of ['cut-length', 'outline']) {
+      const list = singles(kind);
+      expect(list.length).toBeGreaterThan(0);
+      for (const { p, x } of list) {
+        const src = sourceOf(p, x);
+        const v = x.ops[0]!.vertices[0]!;
+        const n = x.poly.length;
+        expect(dist(x.poly[v]!, src.poly[v]!)).toBeCloseTo(x.ops[0]!.units, 9);
+        x.poly.forEach((q, i) => {
+          if (i !== v) expect(dist(q, src.poly[i]!)).toBeLessThan(1e-9);
+        });
+        // One adjacent edge keeps its direction and changes length by exactly that distance.
+        const changed = [(v - 1 + n) % n, (v + 1) % n].some(
+          (j) => Math.abs(Math.abs(dist(x.poly[v]!, x.poly[j]!) - dist(src.poly[v]!, src.poly[j]!)) - x.ops[0]!.units) < 1e-9,
+        );
+        expect(changed).toBe(true);
+      }
+    }
+  });
+
+  it('outline: the cut still locks with the partner, yet the pair is not the reference', () => {
+    for (const { p, x } of singles('outline')) {
+      const src = sourceOf(p, x);
+      // Every vertex of the real piece's cut (its highlight edges) is unchanged.
+      for (const e of src.highlight) {
+        expect(dist(x.poly[e]!, src.poly[e]!)).toBeLessThan(1e-9);
+        expect(dist(x.poly[(e + 1) % x.poly.length]!, src.poly[(e + 1) % src.poly.length]!)).toBeLessThan(1e-9);
+      }
+      expect(canTile(x.poly, partnerOf(p, x).poly, p.reference)).toBe(false);
+      // No give-away dent: every outer corner stays convex, as on a real piece of a convex shape.
+      const onCut = new Set(src.highlight.flatMap((e) => [e, (e + 1) % src.poly.length]));
+      for (let c = 0; c < x.poly.length; c++) if (!onCut.has(c)) expect(interiorAngle(x.poly, c)).toBeLessThanOrEqual(170);
+    }
+  });
+
+  it('mirror: the flipped real piece, never the same under any turn', () => {
+    const list = singles('mirror');
+    expect(list.length).toBeGreaterThan(0);
+    for (const { p, x } of list) {
+      const src = sourceOf(p, x);
+      expect(congruent(mirrorX(src.poly), x.poly)).toBe(true);
+      expect(congruent(src.poly, x.poly)).toBe(false);
+      expect(visiblyApart(src.poly, x.poly, LEVELS[p.difficulty].minVisible)).toBe(true);
+    }
+  });
+
+  it('scale: the whole piece resized by the level’s error', () => {
+    const list = singles('scale');
+    expect(list.length).toBeGreaterThan(0);
+    for (const { p, x } of list) {
+      const src = sourceOf(p, x);
+      const s = 1 + x.ops[0]!.sign * LEVELS[p.difficulty].scaleErr;
+      expect(area(x.poly) / area(src.poly)).toBeCloseTo(s * s, 9);
+    }
+  });
+});
+
+describe('every near-miss is proven unable to complete the reference', () => {
+  it('with its real partner, with the other real piece, and with every other pool piece', () => {
+    for (const p of items) {
+      for (const x of p.pool) {
+        if (x.role !== 'near-miss') continue;
+        for (const y of p.pool) {
+          if (y === x) continue;
+          expect(canTile(x.poly, y.poly, p.reference)).toBe(false);
         }
-        // A dent removes area, a bump adds it — by a visible amount.
-        const d = polyArea(v.poly) - polyArea(ctx.pieces[i % 2]!);
-        expect(Math.abs(d)).toBeGreaterThan(50);
-      }
-      expect(built).toBeGreaterThan(60);
-    });
-  }
-});
-
-describe('distractors — alternative cut', () => {
-  it('builds a visibly different piece whose partner is not the original partner', () => {
-    let built = 0;
-    for (let i = 0; i < 60; i++) {
-      const ctx = makeCtx(0x9000 + i, 'expert');
-      if (!ctx) continue;
-      const v = buildAltCut(ctx, 0);
-      if (!v) continue;
-      built++;
-      expect(isSimplePolygon(v.poly)).toBe(true);
-      expect(v.complements.length).toBe(1);
-    }
-    expect(built).toBeGreaterThan(45);
-  });
-});
-
-describe('distractors — mirror (hard / expert)', () => {
-  it('only mirrors clearly chiral pieces (≥ 0.12 · diag from every rotation)', () => {
-    let built = 0;
-    let refused = 0;
-    for (let i = 0; i < 120; i++) {
-      const ctx = makeCtx(0x7100 + i, 'hard');
-      if (!ctx) continue;
-      const v = buildMirror(ctx, 0);
-      const chi = chiralityDistance(ctx.pieces[0]) / bboxDiag(ctx.pieces[0]);
-      if (v) {
-        built++;
-        expect(chi).toBeGreaterThan(0.11);
-      } else {
-        refused++;
-        expect(chi).toBeLessThan(0.13);
       }
     }
-    expect(built).toBeGreaterThan(10);
-    expect(refused).toBeGreaterThan(10);
   });
-});
 
-describe('distractors — pair-scale scales about the shared origin', () => {
-  it('the two scaled pieces still meet edge to edge (union = scaled reference)', () => {
-    let checked = 0;
-    for (let i = 0; i < 40; i++) {
-      const ctx = makeCtx(0x5500 + i, 'medium');
-      if (!ctx) continue;
-      const built = buildOptions(ctx, 'pair-scale');
-      if (!built) continue;
-      checked++;
-      const both = built.wrong.find((o) => o.faultyPieces?.length === 2)!;
-      const s = (built.faults[0] as { scale: number }).scale;
-      const sum = polyArea(both.pieces[0].polygon) + polyArea(both.pieces[1].polygon);
-      expect(sum).toBeCloseTo(polyArea(scaleAbout(ctx.reference.polygon, s)), 3);
-      expect(both.kind).toBe('scale-error');
-      expect(both.explanation).toMatch(/whole shape/);
-    }
-    expect(checked).toBeGreaterThan(30);
-  });
-});
-
-describe('distractors — independent design never pairs two notches or two mirrors', () => {
-  it('A2 and B2 faults', () => {
-    let checked = 0;
-    for (let i = 0; i < 80; i++) {
-      const ctx = makeCtx(0x6600 + i, 'expert');
-      if (!ctx) continue;
-      const built = buildOptions(ctx, 'independent');
-      if (!built) continue;
-      checked++;
-      const [a, b] = built.faults;
-      if (a.kind === b.kind) expect(a.kind).toBe('incompatible-cut');
-    }
-    expect(checked).toBeGreaterThan(40);
+  it('highlights point at real edges of the piece', () => {
+    for (const p of items)
+      for (const x of p.pool) for (const e of x.highlight) expect(e >= 0 && e < x.poly.length).toBe(true);
   });
 });
