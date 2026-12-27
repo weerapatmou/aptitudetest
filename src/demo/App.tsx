@@ -30,6 +30,11 @@ import { Pro1ApproximationTest } from '@/pro1-approximation';
 import { Pro1DeviationTest } from '@/pro1-deviation';
 import { Pro1Cube3dTest } from '@/pro1-cube-3d';
 import { Pro1NumberSeriesTest } from '@/pro1-number-series';
+import { Pro1ShapeFieldTest } from '@/pro1-shape-field';
+import { MockSolidNetsTest } from '@/mock-solid-nets';
+import { MockCubeAssemblyTest } from '@/mock-cube-assembly';
+import { MockJigsawTest } from '@/mock-jigsaw';
+import { MockSimilarityTest } from '@/mock-similarity';
 import { HomePage } from './home/HomePage';
 import { SiapPage } from './about/SiapPage';
 import { isMode, isTestId, type Mode } from './home/catalog';
@@ -136,6 +141,11 @@ export function App() {
       {mode === 'pro1-deviation' && <Pro1DeviationTest onHome={home} />}
       {mode === 'pro1-cube-3d' && <Pro1Cube3dTest onHome={home} />}
       {mode === 'pro1-number-series' && <Pro1NumberSeriesTest onHome={home} />}
+      {mode === 'pro1-shape-field' && <Pro1ShapeFieldTest onHome={home} />}
+      {mode === 'mock-solid-nets' && <MockSolidNetsTest onHome={home} />}
+      {mode === 'mock-cube-assembly' && <MockCubeAssemblyTest onHome={home} />}
+      {mode === 'mock-jigsaw' && <MockJigsawTest onHome={home} />}
+      {mode === 'mock-similarity' && <MockSimilarityTest onHome={home} />}
     </div>
   );
 }

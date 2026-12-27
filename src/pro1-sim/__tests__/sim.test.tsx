@@ -11,7 +11,7 @@ function fakePart(id: string) {
         onClick={() =>
           onFinish(
             makePartResult(
-              PRO1_PARTS.find((p) => p.testId === `pro1-${id}`)!.id,
+              PRO1_PARTS.find((p) => p.id === id)!.id,
               [
                 { correct: true, ms: 1000 },
                 { correct: id === 'deviation' ? false : true, ms: 1000 },
@@ -31,10 +31,10 @@ function fakePart(id: string) {
 }
 vi.mock('@/pro1-series-picture', () => ({ SeriesPicturePart: fakePart('series-picture') }));
 vi.mock('@/pro1-box-folding', () => ({ BoxFoldingPart: fakePart('box-folding') }));
-vi.mock('@/pro1-shape-scanning', () => ({ ShapeScanningPart: fakePart('shape-scanning') }));
+vi.mock('@/pro1-shape-field', () => ({ ShapeFieldPart: fakePart('shape-scanning') }));
 vi.mock('@/pro1-memory-passage', () => ({ MemoryPassagePart: fakePart('memory-passage') }));
 vi.mock('@/pro1-deviation', () => ({ DeviationPart: fakePart('deviation') }));
-vi.mock('@/pro1-cube-3d', () => ({ Cube3dPart: fakePart('cube-3d') }));
+vi.mock('@/mock-cube-assembly', () => ({ CubeAssemblyPart: fakePart('cube-3d') }));
 vi.mock('@/pro1-number-series', () => ({ NumberSeriesPart: fakePart('number-series') }));
 
 import { Pro1Simulation, partSeed, restoreRun, weakestPart, SIM_STORAGE_KEY } from '../index';
@@ -52,7 +52,7 @@ describe('Pro 1 simulation', () => {
     for (const p of PRO1_PARTS) {
       expect(screen.getByRole('heading', { level: 1 }).textContent).toContain(p.title);
       fireEvent.click(screen.getByText('เริ่มพาร์ทนี้'));
-      fireEvent.click(screen.getByText(`finish ${p.testId.replace('pro1-', '')}`));
+      fireEvent.click(screen.getByText(`finish ${p.id}`));
     }
     expect(screen.getByText('สรุปผลจำลองสอบ Pro 1')).toBeTruthy();
     // Deviation scored 1/3, every other part 2/3 → the weakest part.

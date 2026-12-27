@@ -27,23 +27,26 @@ import {
 } from '@/pro1';
 import { SeriesPicturePart } from '@/pro1-series-picture';
 import { BoxFoldingPart } from '@/pro1-box-folding';
-import { ShapeScanningPart } from '@/pro1-shape-scanning';
+import { ShapeFieldPart } from '@/pro1-shape-field';
 import { MemoryPassagePart } from '@/pro1-memory-passage';
 import { DeviationPart } from '@/pro1-deviation';
-import { Cube3dPart } from '@/pro1-cube-3d';
+import { CubeAssemblyPart } from '@/mock-cube-assembly';
 import { NumberSeriesPart } from '@/pro1-number-series';
 
 const PART_COMPONENTS: Record<Pro1PartId, ComponentType<PartProps>> = {
   'series-picture': SeriesPicturePart,
   'box-folding': BoxFoldingPart,
-  'shape-scanning': ShapeScanningPart,
+  // Picture format (5 pictures × 10 items); the grid version is "· ชุดเดิม".
+  'shape-scanning': ShapeFieldPart,
   'memory-passage': MemoryPassagePart,
   deviation: DeviationPart,
-  'cube-3d': Cube3dPart,
+  // 3×3×3 cube in 3 parts; the dice-comparison version is "· ชุดเดิม".
+  'cube-3d': CubeAssemblyPart,
   'number-series': NumberSeriesPart,
 };
 
-export const SIM_STORAGE_KEY = 'pro1sim:run';
+// v2: parts 3 and 6 changed format, so an older saved run is not resumed.
+export const SIM_STORAGE_KEY = 'pro1sim:run:v2';
 
 type Phase = 'intro' | 'gate' | 'part' | 'report';
 
@@ -148,7 +151,8 @@ export function Pro1Simulation({ onHome, onSelect }: { onHome?: () => void; onSe
     setRun((r) => {
       if (r.idx !== i || r.phase !== 'part') return r;
       const results = r.results.slice();
-      results[i] = result;
+      // A shared mock-format part reports its own id; file it under this slot.
+      results[i] = { ...result, partId: PRO1_PARTS[i]!.id };
       const idx = i + 1;
       return { ...r, results, idx, phase: idx >= PRO1_PARTS.length ? 'report' : 'gate', restarted: false };
     });
