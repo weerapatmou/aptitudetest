@@ -6,9 +6,10 @@ import { CHOICES, CHROME_H, ITEMS_PER_PICTURE, PANEL_GAP, PANEL_W, PHONE_ZOOM_SC
 import type { Outcome } from './grade';
 import { PictureView, TargetPrompt, type Ring } from './PictureView';
 import { AMBER, GREEN, RED, explain, scanTip } from './Review';
+import { TEST_ID } from './testId';
 import { KIND_TH, type Session } from './types';
 
-export const TEST_ID = 'pro1-shape-field' as const;
+export { TEST_ID };
 const SPEC = pro1Part('shape-scanning');
 
 export type RunMode = 'practice' | 'exam' | 'simulation';

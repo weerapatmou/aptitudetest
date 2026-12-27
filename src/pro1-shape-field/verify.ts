@@ -11,7 +11,6 @@ import {
   REF_H,
   REF_W,
   WIDE_MAX,
-  DIAMOND_TILT_CAP,
   FS,
   ITEMS_PER_PICTURE,
   LABEL_GAP,
@@ -20,20 +19,26 @@ import {
   MAX_TRAP_CHOICES,
   MIN_CLEAR_OUTLINE,
   MIN_OVERLAP,
-  NOMINAL,
   OTHER_CLEAR,
   OWN_MARGIN,
+  PHONE_SHEET_SCALE,
+  PHONE_STRIP_SCALE,
   SHAPE_GAP,
+  SHEET_PANEL_W,
   SQUARE_TILT_CAP,
   VERTEX_CLEAR,
+  geoSpec,
+  typedSpec,
+  type GeoSpec,
 } from './difficulty';
+import { cellOf } from './generate/cells';
 import { area, bboxGap, bboxOf, clipConvex } from './generate/geom';
 import { clearOutlineShare, lensArea } from './generate/layout';
 import { LETTERS } from './generate/letters';
 import { MAX_N, MIN_N, classify, comboKey } from './generate/numbers';
 import { boxBoxDist, boxInside, boxRegionDist, cornersOf, lineDist, regionDist } from './generate/ops';
 import { fitScale, shapeArea } from './generate/shapes';
-import type { DecoyClass, Picture, Shape } from './types';
+import type { DecoyClass, Level, Picture, Shape } from './types';
 
 const EPS = 1e-6;
 
@@ -50,7 +55,15 @@ export function overlapArea(a: Shape, b: Shape): number {
   return area(clipConvex(a.poly, b.poly));
 }
 
+/** Every invariant of a picture, by its layout. An empty list means the picture is valid. */
 export function checkPicture(pic: Picture): string[] {
+  const layout = pic.layout ?? 'choice';
+  const issues = layout === 'choice' ? checkChoiceContent(pic) : checkTypedContent(pic);
+  return issues.concat(checkGeometry(pic, geoSpec(layout, pic.level)));
+}
+
+/** Round-5 content rules of the 5-choice layout. */
+function checkChoiceContent(pic: Picture): string[] {
   const spec = LEVELS[pic.level];
   const issues: string[] = [];
   const { shapes, items } = pic;
@@ -121,7 +134,71 @@ export function checkPicture(pic: Picture): string[] {
   if (reversal !== spec.reversal) issues.push(`reversal traps ${reversal} ≠ ${spec.reversal}`);
   if (lookalike !== spec.lookalike) issues.push(`look-alike traps ${lookalike} ≠ ${spec.lookalike}`);
   if (perCell.some((n) => n > 3)) issues.push('targets bunched in one 3×3 cell');
+  return issues;
+}
 
+/**
+ * Content rules of the typed layouts (strip / sheet), round 5 adapted:
+ * (kind, number) unique; each item's traps on the picture are exactly its
+ * recorded decoys, every target has group − 1 same-number traps and the
+ * picture holds exactly the level's reversed / look-alike traps (never
+ * another target); a target and its traps have distinct letters; targets
+ * spread over the grid; enough distinct letters on the picture.
+ */
+function checkTypedContent(pic: Picture): string[] {
+  const spec = typedSpec(pic.layout as 'strip' | 'sheet', pic.level);
+  const issues: string[] = [];
+  const { shapes, items } = pic;
+  if (pic.width !== spec.width || pic.height !== spec.height) issues.push('picture size');
+  if (shapes.length !== spec.shapes) issues.push(`shape count ${shapes.length}`);
+  const keys = shapes.map(comboKey);
+  if (new Set(keys).size !== keys.length) issues.push('duplicate (kind, number)');
+  for (const [i, s] of shapes.entries()) {
+    if (!spec.kinds.includes(s.kind)) issues.push(`shape ${i}: kind ${s.kind} not on this level`);
+    if (!Number.isInteger(s.number) || s.number < MIN_N || s.number > MAX_N) issues.push(`shape ${i}: number`);
+    if (!LETTERS.includes(s.letter)) issues.push(`shape ${i}: letter`);
+  }
+  if (items.length !== spec.items) issues.push('item count');
+  if (new Set(items.map((t) => t.shapeIndex)).size !== items.length) issues.push('two items share a target');
+  const targetSet = new Set(items.map((t) => t.shapeIndex));
+  let reversal = 0;
+  let lookalike = 0;
+  const perCell = Array(spec.cols * spec.rows).fill(0);
+  for (const it of items) {
+    const tc = shapes[it.shapeIndex];
+    if (!tc || tc.kind !== it.kind || tc.number !== it.number || tc.letter !== it.letter || it.picture !== pic.index) {
+      issues.push(`item ${it.index}: target shape`);
+      continue;
+    }
+    if (it.choices.length !== 0 || it.answer !== -1) issues.push(`item ${it.index}: typed items carry no choices`);
+    if (shapes.filter((c) => c.kind === it.kind && c.number === it.number).length !== 1) issues.push(`item ${it.index}: target not unique`);
+    const onPic = shapes.map((c, i) => ({ i, cls: classify(it, c) })).filter((x) => x.cls !== null);
+    if (onPic.length !== it.decoys.length || !onPic.every((x) => it.decoys.some((d) => d.shapeIndex === x.i && d.cls === x.cls)))
+      issues.push(`item ${it.index}: uncontrolled trap`);
+    const count = (cls: DecoyClass) => it.decoys.filter((d) => d.cls === cls).length;
+    const ok = count('otherKind');
+    if (ok < spec.group[0] - 1 || ok > spec.group[1] - 1) issues.push(`item ${it.index}: ${ok} other-kind traps`);
+    if (count('reversal') > 1 || count('lookalike') > 1) issues.push(`item ${it.index}: two same-kind traps of a class`);
+    for (const d of it.decoys) if (d.cls !== 'otherKind' && targetSet.has(d.shapeIndex)) issues.push(`item ${it.index}: a digit trap is another target`);
+    reversal += count('reversal');
+    lookalike += count('lookalike');
+    const tl = [tc.letter, ...it.decoys.map((d) => shapes[d.shapeIndex]!.letter)];
+    if (new Set(tl).size !== tl.length) issues.push(`item ${it.index}: trap shares a letter`);
+    perCell[cellOf(spec, tc.cx, tc.cy)]++;
+  }
+  if (reversal !== spec.reversal) issues.push(`reversal traps ${reversal} ≠ ${spec.reversal}`);
+  if (lookalike !== spec.lookalike) issues.push(`look-alike traps ${lookalike} ≠ ${spec.lookalike}`);
+  if (perCell.some((n) => n > spec.maxPerCell)) issues.push('targets bunched in one cell');
+  if (new Set(shapes.map((s) => s.letter)).size < spec.minLetters) issues.push('too few distinct letters');
+  const roles = new Set([...targetSet, ...items.flatMap((it) => it.decoys.map((d) => d.shapeIndex))]);
+  if (shapes.length - roles.size < spec.minFillers) issues.push('too few fillers');
+  return issues;
+}
+
+/** Geometry of every shape and pair (the same rules at every layout, with its spec). */
+export function checkGeometry(pic: Picture, spec: GeoSpec): string[] {
+  const issues: string[] = [];
+  const { shapes } = pic;
   // ── geometry: each shape ───────────────────────────────────────────────────
   const tilt = spec.tilt;
   for (const [i, s] of shapes.entries()) {
@@ -130,7 +207,7 @@ export function checkPicture(pic: Picture): string[] {
     if (Math.min(bb.x0, s.cx - r) < MARGIN - EPS || Math.min(bb.y0, s.cy - r) < MARGIN - EPS || Math.max(bb.x1, s.cx + r) > pic.width - MARGIN + EPS || Math.max(bb.y1, s.cy + r) > pic.height - MARGIN + EPS)
       issues.push(`shape ${i}: off the picture`);
     // Size within the level's band of the fitted size.
-    const f = s.s / (fitScale(s.kind, s.rot) * NOMINAL);
+    const f = s.s / (fitScale(s.kind, s.rot) * spec.nominal);
     if (f < spec.sizeMin - 1e-6 || f > spec.sizeMax + 1e-6) issues.push(`shape ${i}: size ${f.toFixed(3)}`);
     // Tilt within the level's limit and the per-kind caps.
     if (s.kind !== 'circle') {
@@ -140,7 +217,7 @@ export function checkPicture(pic: Picture): string[] {
       if (tilt === 'none' && s.rot !== 0) issues.push(`shape ${i}: tilted on an upright level`);
       if (typeof tilt === 'number' && a > tilt) issues.push(`shape ${i}: tilt ${a}`);
       if (s.kind === 'square' && sq > SQUARE_TILT_CAP) issues.push(`shape ${i}: square on its corner`);
-      if (s.kind === 'diamond' && dm > DIAMOND_TILT_CAP[pic.level]) issues.push(`shape ${i}: diamond tilt`);
+      if (s.kind === 'diamond' && dm > spec.diamondCap) issues.push(`shape ${i}: diamond tilt`);
     }
     // Label: the full-width box inside its own outline, with the margin.
     if (s.label.w < (2 * 0.556 + 0.944) * FS - EPS) issues.push(`shape ${i}: label box too narrow`);
@@ -188,7 +265,6 @@ export function checkPicture(pic: Picture): string[] {
   }
   return issues;
 }
-
 /** Targets per 3×3 cell (for tests and the review). */
 export function targetsPerCell(pic: Picture): number[] {
   const n = Array(9).fill(0);
@@ -210,3 +286,28 @@ export function labelPx(viewW: number, viewH: number): number {
   const col = Math.min(viewW - 48, WIDE_MAX) - PANEL_W - PANEL_GAP;
   return FS * Math.min(col / REF_W, (viewH - CHROME_H) / REF_H);
 }
+
+/** Rendered label px of a strip: on desktop it spans the part's width, min(viewW − 48, WIDE_MAX); on a phone it is drawn at PHONE_STRIP_SCALE and pans. */
+export function stripLabelPx(viewW: number, level: Level): number {
+  if (viewW < 768) return FS * PHONE_STRIP_SCALE;
+  return (FS * Math.min(viewW - 48, WIDE_MAX)) / typedSpec('strip', level).width;
+}
+
+/** Vertical room the sheet's sticky picture pane leaves for the header and paddings. */
+export const SHEET_CHROME_H = 130;
+/** The sheet's px per unit never drops below this (13 px labels); above it, the picture fits the window height when it can. */
+export const SHEET_MIN_SCALE = 13 / FS;
+
+/**
+ * Sheet px per unit, mirroring the TypedRunner's CSS: as large as the column
+ * allows while the whole picture fits the window height, but never below
+ * 13 px labels (the pane scrolls then). Phone: PHONE_SHEET_SCALE (pans).
+ */
+export function sheetScale(viewW: number, viewH: number, level: Level): number {
+  if (viewW < 768) return PHONE_SHEET_SCALE;
+  const spec = typedSpec('sheet', level);
+  const col = Math.min(viewW - 48, WIDE_MAX) - SHEET_PANEL_W - PANEL_GAP;
+  return Math.max(SHEET_MIN_SCALE, Math.min(col / spec.width, (viewH - SHEET_CHROME_H) / spec.height));
+}
+
+export const sheetLabelPx = (viewW: number, viewH: number, level: Level) => FS * sheetScale(viewW, viewH, level);

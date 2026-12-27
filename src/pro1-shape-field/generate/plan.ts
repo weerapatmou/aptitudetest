@@ -10,7 +10,7 @@ import { MAX_N, MIN_N, classify, comboKey, lookalikesOf, reversalOf, type Combo 
 export type PlannedDecoy = Combo & { cls: DecoyClass };
 export type PlannedTarget = Combo & { decoys: PlannedDecoy[] };
 
-const NUMBERS = Array.from({ length: MAX_N - MIN_N + 1 }, (_, i) => i + MIN_N);
+export const NUMBERS = Array.from({ length: MAX_N - MIN_N + 1 }, (_, i) => i + MIN_N);
 
 /** Which of the 10 targets carry a reversal / look-alike trap: exactly the level's counts. */
 function assignFlags(level: Level, rng: Rng): Array<{ reversal: boolean; lookalike: boolean }> {
@@ -76,12 +76,21 @@ export function planTargets(level: Level, kinds: ShapeKind[], rng: Rng): Planned
  * null when no valid number is left.
  */
 export function planFillers(level: Level, targets: PlannedTarget[], fillerKinds: ShapeKind[], rng: Rng): { numbers: number[]; copyOf: number[] } | null {
-  const spec = LEVELS[level];
-  const used = new Set<string>();
-  for (const t of targets) {
-    used.add(comboKey(t));
-    for (const d of t.decoys) used.add(comboKey(d));
-  }
+  return fillerNumbers(
+    LEVELS[level].fillerRepeat,
+    targets.flatMap((t) => [t, ...t.decoys]),
+    targets,
+    fillerKinds,
+    rng,
+  );
+}
+
+/**
+ * Filler numbers: never a duplicate of a used (kind, number) and never a trap
+ * of any target; a share `repeat` reuses a filler number in another kind.
+ */
+export function fillerNumbers(repeat: number, usedCombos: Combo[], targets: Combo[], fillerKinds: ShapeKind[], rng: Rng): { numbers: number[]; copyOf: number[] } | null {
+  const used = new Set<string>(usedCombos.map(comboKey));
   const ok = (c: Combo) => !used.has(comboKey(c)) && targets.every((t) => classify(t, c) === null);
   const numbers: number[] = [];
   const copyOf: number[] = [];
@@ -92,7 +101,7 @@ export function planFillers(level: Level, targets: PlannedTarget[], fillerKinds:
     const kind = fillerKinds[i]!;
     let n: number | null = null;
     let src = -1;
-    if (numbers.length && rng.bool(spec.fillerRepeat)) {
+    if (numbers.length && rng.bool(repeat)) {
       const cands = rng.shuffle(numbers.map((_, j) => j)).filter((j) => fillerKinds[j] !== kind && ok({ kind, number: numbers[j]! }));
       if (cands.length) {
         src = cands[0]!;

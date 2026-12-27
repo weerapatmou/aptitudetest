@@ -145,3 +145,58 @@ export function kindIconString(kind: ShapeKind, size = 22): string {
     `<path d="${iconPath(kind)}" fill="#fff" stroke="${INK}" stroke-width="3.5" stroke-linejoin="round"/></svg>`
   );
 }
+
+// ── question cards of the typed layouts ──────────────────────────────────────
+
+/** Where the number sits inside each kind's 64×64 card outline (its visual centre), and the font size. */
+const CARD_ANCHOR: Record<ShapeKind, { y: number; fs: number }> = {
+  circle: { y: 32, fs: 21 },
+  square: { y: 32, fs: 21 },
+  triangle: { y: 44, fs: 18 },
+  pentagon: { y: 35, fs: 20 },
+  hexagon: { y: 32, fs: 21 },
+  diamond: { y: 32, fs: 18 },
+  trapezoid: { y: 33, fs: 20 },
+};
+
+/** Card outline: the kind's icon path with a little more room for the number. */
+function cardPath(kind: ShapeKind): string {
+  switch (kind) {
+    case 'circle':
+      return shapePath('circle', 32, 32, 28, 0);
+    case 'square':
+      return shapePath('square', 32, 32, 26, 0);
+    case 'triangle':
+      return shapePath('triangle', 32, 38.5, 33, 0);
+    case 'pentagon':
+      return shapePath('pentagon', 32, 34.5, 30, 0);
+    case 'hexagon':
+      return shapePath('hexagon', 32, 32, 30, 0);
+    case 'diamond':
+      return shapePath('diamond', 32, 32, 19.5, 0);
+    case 'trapezoid':
+      return shapePath('trapezoid', 32, 32, 30, 0);
+  }
+}
+
+/** A question card's picture: the kind outline with the number written inside it. */
+export function CardIcon({ kind, number, size = 44, className }: { kind: ShapeKind; number: number; size?: number; className?: string }) {
+  const a = CARD_ANCHOR[kind];
+  return (
+    <svg viewBox="0 0 64 64" width={size} height={size} className={clsx('shrink-0', className)} role="img" aria-label={`${kind} ${number}`} data-testid="card-icon" data-kind={kind} data-number={number}>
+      <path d={cardPath(kind)} fill="#fff" stroke={INK} strokeWidth={2.6} strokeLinejoin="round" />
+      <text x={32} y={a.y + (CAP_EM * a.fs) / 2} fontSize={a.fs} fontWeight={700} textAnchor="middle" fill={INK} fontFamily={LABEL_FONT}>
+        {number}
+      </text>
+    </svg>
+  );
+}
+
+export function cardIconString(kind: ShapeKind, number: number, size = 40): string {
+  const a = CARD_ANCHOR[kind];
+  return (
+    `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="${size}" height="${size}" style="display:inline-block;vertical-align:middle;width:${size}px;height:${size}px">` +
+    `<path d="${cardPath(kind)}" fill="#fff" stroke="${INK}" stroke-width="2.6" stroke-linejoin="round"/>` +
+    `<text x="32" y="${(a.y + (CAP_EM * a.fs) / 2).toFixed(2)}" font-size="${a.fs}" font-weight="700" text-anchor="middle" fill="${INK}" font-family='${LABEL_FONT}'>${esc(number)}</text></svg>`
+  );
+}

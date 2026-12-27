@@ -35,16 +35,24 @@ afterEach(() => {
 
 describe('Shape Field — setup', () => {
   it('shows the format, the levels and the how-to; old or garbage settings load safely', () => {
-    expect(sanitizeSettings(null)).toEqual({ level: 'normal' });
-    expect(sanitizeSettings('x')).toEqual({ level: 'normal' });
-    expect(sanitizeSettings({ level: 'expert', count: 9 })).toEqual({ level: 'normal' });
-    expect(sanitizeSettings({ level: 'hard' })).toEqual({ level: 'hard' });
+    expect(sanitizeSettings(null)).toEqual({ level: 'normal', layout: 'strip' });
+    expect(sanitizeSettings('x')).toEqual({ level: 'normal', layout: 'strip' });
+    expect(sanitizeSettings({ level: 'expert', count: 9 })).toEqual({ level: 'normal', layout: 'strip' });
+    expect(sanitizeSettings({ level: 'hard' })).toEqual({ level: 'hard', layout: 'strip' });
+    expect(sanitizeSettings({ level: 'easy', layout: 'sheet' })).toEqual({ level: 'easy', layout: 'sheet' });
+    expect(sanitizeSettings({ layout: 'grid' })).toEqual({ level: 'normal', layout: 'strip' });
+    expect(sanitizeSettings({ layout: 7 })).toEqual({ level: 'normal', layout: 'strip' });
     window.localStorage.setItem('pro1ShapeField:settings', '{"level":42,"mode":"exam"}');
     window.localStorage.setItem('pro1ShapeField:lastSeed', '"garbage"');
     const { container } = render(<Pro1ShapeFieldTest />);
     expect(container.textContent).toMatch(/50 ข้อ · 6 นาที/);
     expect(container.textContent).toMatch(/ห้ามข้ามข้อ/);
     expect(within(container).getByRole('radio', { name: 'ระดับ Pro 1' }).getAttribute('aria-checked')).toBe('true');
+    // The answer layout defaults to the strip; the choice is persisted.
+    expect(within(container).getByRole('radio', { name: /แถบ 10 ข้อ/ }).getAttribute('aria-checked')).toBe('true');
+    fireEvent.click(within(container).getByRole('radio', { name: /เลือก 1 ใน 5/ }));
+    expect(JSON.parse(window.localStorage.getItem('pro1ShapeField:settings')!)).toMatchObject({ layout: 'choice' });
+    expect(within(container).getByRole('radio', { name: /เลือก 1 ใน 5/ }).getAttribute('aria-checked')).toBe('true');
     fireEvent.click(within(container).getByText('เริ่มฝึก'));
     expect(container.textContent).toMatch(/กำลังสร้างภาพ/);
     build();
@@ -52,8 +60,11 @@ describe('Shape Field — setup', () => {
   });
 });
 
-describe('Shape Field — practice', () => {
+const choiceLayout = () => window.localStorage.setItem('pro1ShapeField:settings', JSON.stringify({ level: 'normal', layout: 'choice' }));
+
+describe('Shape Field — choice layout, practice', () => {
   it('in order only; each answer is checked, explained, ringed and reported once; review at the end', () => {
+    choiceLayout();
     const { container } = render(<Pro1ShapeFieldTest />);
     fireEvent.click(within(container).getByRole('radio', { name: 'ง่าย' }));
     fireEvent.click(within(container).getByText('เริ่มฝึก'));
@@ -95,8 +106,9 @@ describe('Shape Field — practice', () => {
   });
 });
 
-describe('Shape Field — exam', () => {
+describe('Shape Field — choice layout, exam', () => {
   it('50 items, 6:00, no feedback; next prompt at once; auto-submits at 0:00 and reports once', () => {
+    choiceLayout();
     const { container } = render(<Pro1ShapeFieldTest />);
     fireEvent.click(within(container).getByText('เริ่มสอบ'));
     build();
@@ -131,6 +143,7 @@ describe('Shape Field — exam', () => {
   });
 
   it('the picture changes after every 10th item', () => {
+    choiceLayout();
     const { container } = render(<Pro1ShapeFieldTest />);
     fireEvent.click(within(container).getByText('เริ่มสอบ'));
     build();
@@ -145,10 +158,10 @@ describe('Shape Field — exam', () => {
   });
 });
 
-describe('Shape Field — Part (simulation)', () => {
+describe('Shape Field — Part (simulation), choice layout', () => {
   it('calls onFinish once at time-out, stops, and shows the review', () => {
     const onFinish = vi.fn<(r: PartResult) => void>();
-    const { container } = render(<ShapeFieldPart seed={777} mode="simulation" onFinish={onFinish} />);
+    const { container } = render(<ShapeFieldPart seed={777} mode="simulation" onFinish={onFinish} layout="choice" />);
     build();
     const s = generateSession(777, 'normal');
     expect(container.textContent).toMatch(/0\/50/);
@@ -174,7 +187,7 @@ describe('Shape Field — Part (simulation)', () => {
 
   it('calls onFinish once on submit and after the last answer', () => {
     const onFinish = vi.fn();
-    const { container } = render(<ShapeFieldPart seed={99} mode="simulation" onFinish={onFinish} />);
+    const { container } = render(<ShapeFieldPart seed={99} mode="simulation" onFinish={onFinish} layout="choice" />);
     build();
     fireEvent.click(within(container).getByText('ส่งคำตอบ'));
     fireEvent.click(within(container).queryByText('ส่งคำตอบ') ?? document.body);
@@ -184,7 +197,7 @@ describe('Shape Field — Part (simulation)', () => {
 
     const onFinish2 = vi.fn<(r: PartResult) => void>();
     const s = generateSession(5, 'normal');
-    const v = render(<ShapeFieldPart seed={5} mode="simulation" onFinish={onFinish2} />);
+    const v = render(<ShapeFieldPart seed={5} mode="simulation" onFinish={onFinish2} layout="choice" />);
     build();
     for (const it of s.items) key(String(it.answer + 1));
     expect(onFinish2).toHaveBeenCalledTimes(1);

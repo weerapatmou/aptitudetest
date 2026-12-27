@@ -3,6 +3,11 @@ import type { Pro1Level } from '@/pro1';
 export type Level = Pro1Level;
 export const LEVELS_ORDER: Level[] = ['easy', 'normal', 'hard'];
 
+/** How the 50 items are answered: typed under a strip, typed beside one sheet, or 1 of 5 buttons. */
+export type AnswerLayout = 'strip' | 'sheet' | 'choice';
+export const ANSWER_LAYOUTS: AnswerLayout[] = ['strip', 'sheet', 'choice'];
+export type TypedLayout = Exclude<AnswerLayout, 'choice'>;
+
 /** The 7 outline kinds on a picture. */
 export type ShapeKind = 'square' | 'circle' | 'triangle' | 'pentagon' | 'hexagon' | 'diamond' | 'trapezoid';
 export const ALL_KINDS: ShapeKind[] = ['square', 'circle', 'triangle', 'pentagon', 'hexagon', 'diamond', 'trapezoid'];
@@ -68,13 +73,15 @@ export type Choice = { letter: string; role: ChoiceRole; shapeIndex: number | nu
 export type Item = {
   /** 0-based index within the whole session. */
   index: number;
+  /** The answer letter (the target's label letter). */
+  letter: string;
   picture: number;
   kind: ShapeKind;
   number: number;
   shapeIndex: number;
   /** Every shape on the picture that is a trap for this item. */
   decoys: Decoy[];
-  /** Exactly 5 distinct letters; `choices[answer]` is the target's letter. */
+  /** Choice layout: exactly 5 distinct letters, `choices[answer]` is the target's letter. Typed layouts: [] and −1. */
   choices: Choice[];
   answer: number;
 };
@@ -82,6 +89,7 @@ export type Item = {
 export type Picture = {
   index: number;
   level: Level;
+  layout: AnswerLayout;
   width: number;
   height: number;
   shapes: Shape[];
@@ -92,6 +100,7 @@ export type Picture = {
 export type Session = {
   seed: number;
   level: Level;
+  layout: AnswerLayout;
   pictures: Picture[];
   items: Item[];
 };

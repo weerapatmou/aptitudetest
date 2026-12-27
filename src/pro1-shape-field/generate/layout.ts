@@ -4,19 +4,17 @@
 
 import type { Rng } from '@/rotation-puzzle/generate/rng';
 import {
-  DIAMOND_TILT_CAP,
   LABEL_GAP,
-  LEVELS,
   MARGIN,
   MIN_CLEAR_OUTLINE,
   MIN_OVERLAP,
-  NOMINAL,
   OTHER_CLEAR,
   SHAPE_GAP,
   SQUARE_TILT_CAP,
   VERTEX_CLEAR,
+  type GeoSpec,
 } from '../difficulty';
-import type { Box, Level, Pt, ShapeKind } from '../types';
+import type { Box, Pt, ShapeKind } from '../types';
 import { area, bboxGap, bboxOf, boxPoly, clipConvex, outlineSamples, type BBox } from './geom';
 import { boxBoxDist, boxRegionDist, cornersOf, inside, lineDist, regionDist } from './ops';
 import { fitScale, labelBox, shapeArea, shapePoly } from './shapes';
@@ -43,13 +41,13 @@ export type Slot = { kind: ShapeKind; region?: { x0: number; y0: number; x1: num
 
 const OUTLINE_STEP = 3;
 
-export function sampleRot(level: Level, kind: ShapeKind, rng: Rng): number {
+export function sampleRot(geo: GeoSpec, kind: ShapeKind, rng: Rng): number {
   if (kind === 'circle') return 0;
-  const t = LEVELS[level].tilt;
+  const t = geo.tilt;
   if (t === 'none') return 0;
   let cap = t === 'any' ? 180 : t;
   if (kind === 'square') cap = Math.min(cap, SQUARE_TILT_CAP);
-  if (kind === 'diamond') cap = Math.min(cap, DIAMOND_TILT_CAP[level]);
+  if (kind === 'diamond') cap = Math.min(cap, geo.diamondCap);
   if (cap >= 180) return rng.int(0, 360);
   return rng.int(-cap, cap + 1);
 }
@@ -163,8 +161,7 @@ const DEAD_AFTER = 2;
  * from a raster of free space, so the picture fills to its real capacity.
  * Returns null when the picture cannot be filled.
  */
-export function layout(level: Level, slots: Slot[], rng: Rng, opts: { shapes?: number; partial?: boolean } = {}): Layout | null {
-  const spec = LEVELS[level];
+export function layout(spec: GeoSpec, slots: Slot[], rng: Rng, opts: { shapes?: number; partial?: boolean } = {}): Layout | null {
   const want = opts.shapes ?? spec.shapes;
   const W = spec.width;
   const H = spec.height;
@@ -207,8 +204,8 @@ export function layout(level: Level, slots: Slot[], rng: Rng, opts: { shapes?: n
   };
 
   const tryAt = (kind: ShapeKind, x: number, y: number): boolean => {
-    const rot = sampleRot(level, kind, rng);
-    const s = fitScale(kind, rot) * NOMINAL * rng.range(spec.sizeMin, spec.sizeMax);
+    const rot = sampleRot(spec, kind, rng);
+    const s = fitScale(kind, rot) * spec.nominal * rng.range(spec.sizeMin, spec.sizeMax);
     const cand = makePlaced(kind, x, y, s, rot);
     if (!cand) return false;
     const bb = cand.bbox;

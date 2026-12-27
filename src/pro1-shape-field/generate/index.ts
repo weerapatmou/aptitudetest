@@ -9,12 +9,13 @@
 // seed on failure.
 
 import { makeRng, type Rng } from '@/rotation-puzzle/generate/rng';
-import { CHOICES, ITEMS_PER_PICTURE, LEVELS, MAX_TRAP_CHOICES, PICTURES } from '../difficulty';
-import { DECOY_CLASSES, type Choice, type Decoy, type Item, type Level, type Picture, type Session, type Shape, type ShapeKind } from '../types';
+import { CHOICES, ITEMS_PER_PICTURE, LEVELS, MAX_TRAP_CHOICES, PICTURES, geoSpec } from '../difficulty';
+import { DECOY_CLASSES, type AnswerLayout, type Choice, type Decoy, type Item, type Level, type Picture, type Session, type Shape, type ShapeKind } from '../types';
 import { checkPicture } from '../verify';
 import { layout, type Slot } from './layout';
 import { LETTERS } from './letters';
 import { planFillers, planTargets } from './plan';
+import { balancedKinds, generateTypedSession } from './typed';
 
 export { LETTERS };
 
@@ -74,7 +75,7 @@ function tryBuild(level: Level, index: number, kinds: ShapeKind[], answerPos: nu
     ...targets.map((t, i) => ({ kind: t.kind, region: cells[targetCell[i]!]! })),
     ...targets.flatMap((t) => t.decoys.map((d) => ({ kind: d.kind }))),
   ];
-  const lay = layout(level, slots, rng);
+  const lay = layout(geoSpec('choice', level), slots, rng);
   if (!lay) return null;
   const fill = planFillers(level, targets, lay.fillerKinds, rng);
   if (!fill) return null;
@@ -130,13 +131,14 @@ function tryBuild(level: Level, index: number, kinds: ShapeKind[], answerPos: nu
       picture: index,
       kind: t.kind,
       number: t.number,
+      letter: shapes[shapeIndex]!.letter,
       shapeIndex,
       decoys,
       choices: buildChoices(shapes, shapeIndex, decoys, answerPos[i]!, rng),
       answer: answerPos[i]!,
     };
   });
-  return { index, level, width: spec.width, height: spec.height, shapes, items };
+  return { index, level, layout: 'choice', width: spec.width, height: spec.height, shapes, items };
 }
 
 const MAX_ATTEMPTS = 60;
@@ -154,23 +156,7 @@ export const pictureSeed = (seed: number, p: number) => (seed ^ Math.imul(p + 1,
 
 /** Target kinds for the session: every picture has each kind at least once when it can, and the totals are balanced. */
 export function sessionKinds(level: Level, rng: Rng): ShapeKind[][] {
-  const kinds = LEVELS[level].kinds;
-  const total = new Map<ShapeKind, number>(kinds.map((k) => [k, 0]));
-  return Array.from({ length: PICTURES }, () => {
-    const pic: ShapeKind[] = [];
-    while (pic.length < ITEMS_PER_PICTURE) {
-      const room = ITEMS_PER_PICTURE - pic.length;
-      // Least-used kinds first (ties random), never the same kind 3 times on one picture when avoidable.
-      const ranked = rng
-        .shuffle([...kinds])
-        .sort((a, b) => pic.filter((k) => k === a).length - pic.filter((k) => k === b).length || total.get(a)! - total.get(b)!);
-      for (const k of ranked.slice(0, Math.min(room, kinds.length))) {
-        pic.push(k);
-        total.set(k, total.get(k)! + 1);
-      }
-    }
-    return rng.shuffle(pic);
-  });
+  return balancedKinds(LEVELS[level].kinds, PICTURES, ITEMS_PER_PICTURE, rng);
 }
 
 /** Answer slots for the session: each of the 5 positions exactly 10 times, shuffled. */
@@ -178,12 +164,17 @@ export function sessionAnswers(rng: Rng): number[] {
   return rng.shuffle(Array.from({ length: PICTURES * ITEMS_PER_PICTURE }, (_, i) => i % CHOICES));
 }
 
-export function generateSession(seed: number, level: Level): Session {
+/**
+ * A session of 50 items. `choice` (round 5): 5 pictures × 10 items with 5
+ * letter buttons. `strip` and `sheet` (typed answers) are built in typed.ts.
+ */
+export function generateSession(seed: number, level: Level, layout: AnswerLayout = 'choice'): Session {
+  if (layout !== 'choice') return generateTypedSession(seed, level, layout);
   const rng = makeRng(seed >>> 0);
   const kinds = sessionKinds(level, rng);
   const answers = sessionAnswers(rng);
   const pictures = Array.from({ length: PICTURES }, (_, p) =>
     generatePicture(pictureSeed(seed, p), level, p, kinds[p]!, answers.slice(p * ITEMS_PER_PICTURE, (p + 1) * ITEMS_PER_PICTURE)),
   );
-  return { seed, level, pictures, items: pictures.flatMap((p) => p.items) };
+  return { seed, level, layout: 'choice', pictures, items: pictures.flatMap((p) => p.items) };
 }
