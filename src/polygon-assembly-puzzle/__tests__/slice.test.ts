@@ -10,10 +10,23 @@ import {
   sliceWithTree,
   trySliceTarget,
 } from '../generate/slice';
-import { ASSEMBLY_SPEC } from '../difficulty';
-import type { Difficulty } from '../types';
+import { CONCAVE_KINDS, CONVEX_KINDS, HOUSE_TRAP_KINDS, LT_KINDS } from '../generate/target';
 
-const LEVELS: Difficulty[] = ['easy', 'medium', 'hard', 'expert'];
+// The frozen slicer (generate/slice.ts, generate/target.ts) is still used by
+// the Jigsaw module, so its tests stay. These were the round-2 Polygon
+// Assembly levels that exercised it.
+type Level = 'easy' | 'medium' | 'hard' | 'expert';
+const LEVELS: Level[] = ['easy', 'medium', 'hard', 'expert'];
+const ASSEMBLY_SPEC = {
+  easy: { pieces: 3, targetKinds: CONVEX_KINDS, targetScale: 1 },
+  medium: { pieces: 4, targetKinds: [...CONVEX_KINDS, ...HOUSE_TRAP_KINDS], targetScale: 1.05 },
+  hard: { pieces: 5, targetKinds: [...CONVEX_KINDS, ...HOUSE_TRAP_KINDS, ...LT_KINDS], targetScale: 1.2 },
+  expert: {
+    pieces: 6,
+    targetKinds: [...CONVEX_KINDS, ...HOUSE_TRAP_KINDS, ...LT_KINDS, ...CONCAVE_KINDS],
+    targetScale: 1.35,
+  },
+} as const;
 
 describe('slicePolygon', () => {
   for (const level of LEVELS) {
