@@ -434,7 +434,8 @@ export function SiapPage({ onHome, onSelect }: { onHome: () => void; onSelect: (
               <li>• <span className="text-text">Series Picture</span> อยู่ในกลุ่มเหตุผลเชิงนามธรรม เช่นเดียวกับ matrices</li>
               <li>• <span className="text-text">Number Series และประมาณค่า</span> ตรงกับหัวข้อ Numerical understanding ในคู่มือ TG</li>
               <li>• <span className="text-text">3D Spatial</span> รีวิวไม่ได้บอกรูปแบบละเอียด แต่ไฟล์ข้อสอบเก่ามีพาร์ทลูกบาศก์ 3×3×3 แบ่ง 3 ชิ้น 14 ข้อ เท่ากันพอดี และตรงกับคำว่า &ldquo;รูปหมุนเยอะ ไม่เหมือนที่ฝึก&rdquo; จำลองสอบจึงใช้รูปแบบนี้ (แบบเทียบลูกเต๋าเดิมยังฝึกได้ในชื่อ &ldquo;· ชุดเดิม&rdquo;)</li>
-              <li>• <span className="text-text">Shape Scanning</span> ทำเป็นภาพรูปทรงซ้อนกันตามตัวอย่างหน้ากระดาษจริง 5 ภาพ × 10 ข้อ = 50 ข้อใน 6 นาที (รีวิวบอก 40 ข้อ แบบฝึกจึงบีบกว่าเล็กน้อย)</li>
+              <li>• <span className="text-text">Shape Scanning</span> ทำเป็นภาพรูปทรงตามตัวอย่างหน้ากระดาษจริง 50 ข้อใน 6 นาที (รีวิวบอก 40 ข้อ แบบฝึกจึงบีบกว่าเล็กน้อย) พิมพ์ตัวอักษรตอบ เลือกฝึกได้ 3 แบบ: แถบภาพละ 10 ข้อ, แผ่นเต็ม 50 ข้อ หรือเลือก 1 ใน 5</li>
+              <li>• <span className="text-text">Deviation</span> ตอบเป็นสเกล A–E ตามแบบสอบบนคอมพิวเตอร์ (A = ไม่มีจุดผิด … E = ผิด 4 จุดขึ้นไป) หรือสเกลกระดาษ A–F ห้ามข้าม ห้ามย้อน ห้ามทด</li>
             </ul>
             <p className="mt-4 text-xs">
               {PRO1_SOURCE} รอบอื่นอาจต่างออกไป ผู้สอบคนเดียวกันบอกว่าบางพาร์ทง่ายกว่าที่ฝึกมา จึงไม่ควรจำโจทย์
@@ -489,6 +490,14 @@ export function SiapPage({ onHome, onSelect }: { onHome: () => void; onSelect: (
               <li>• <span className="text-text">Jigsaw</span> ใกล้กับแบบทดสอบประกอบรูป 2 มิติของ SIAP ต่างตรงที่ชิ้นส่วนพลิกได้และมีเส้นโค้ง</li>
               <li>• <span className="text-text">Similarity</span> อยู่ในกลุ่ม Perceptual speed: เทียบรายละเอียดเล็ก ๆ ให้เร็ว ประมาณ 5 วินาทีต่อข้อ</li>
             </ul>
+          </Card>
+          <Card>
+            <h3 className="font-medium text-text">แบบฝึกเพิ่มจากตัวอย่างแบบฝึกออนไลน์</h3>
+            <ul className="mt-3 space-y-2 text-sm">
+              <li>• <span className="text-text">Scan Similarity Matching</span> หาคู่รูปที่เหมือนกันระหว่างสองกลุ่ม 20 คู่ใน 3 นาที อยู่ในกลุ่ม Perceptual speed</li>
+              <li>• <span className="text-text">Cube Assembly · Painted</span> ลูกบาศก์ทาสีผิวนอกแล้วตัด 3 ชิ้น ภาพหมุนได้ทุกมุม อยู่ในกลุ่ม Spatial ability (หมุนในใจ + ประกอบ)</li>
+            </ul>
+            <p className="mt-4 text-xs">รูปแบบจากแบบฝึกออนไลน์ที่ส่งมาเป็นตัวอย่าง ทุกข้อสร้างใหม่ ไม่ใช่ข้อมูลทางการ</p>
             <p className="mt-4 text-xs">{MOCK_SOURCE} ไฟล์ Mock เป็นการคาดเดาของผู้ทำแบบฝึก ข้อสอบจริงอาจต่างออกไป</p>
           </Card>
         </Section>

@@ -36,15 +36,17 @@ export function HomePage({ onSelect, onOpenSiap }: { onSelect: (id: TestId) => v
 
   const lastTest = snap.last ? ALL_TESTS.find((t) => t.id === snap.last) : undefined;
   const recommendation = useMemo(() => {
-    const fresh = ALL_TESTS.find((t) => !snap.visited.has(t.id));
-    const scored = ALL_TESTS.map((t) => ({ t, p: pct(snap.scores[t.id]) }))
-      .filter((x): x is { t: (typeof ALL_TESTS)[number]; p: number } => x.p !== null && (snap.scores[x.t.id]?.total ?? 0) >= 5)
+    // The archive ("· ชุดเดิม") is kept for practice but never recommended.
+    const active = ALL_TESTS.filter((t) => !t.category.collapsible);
+    const fresh = active.find((t) => !snap.visited.has(t.id));
+    const scored = active.map((t) => ({ t, p: pct(snap.scores[t.id]) }))
+      .filter((x): x is { t: (typeof active)[number]; p: number } => x.p !== null && (snap.scores[x.t.id]?.total ?? 0) >= 5)
       .sort((a, b) => a.p - b.p);
     const weak = scored[0];
     if (weak && weak.p < 75) return { test: weak.t, reason: `แม่นยำ ${weak.p}%` };
     if (fresh) return { test: fresh, reason: 'ยังไม่เคยลอง' };
     if (weak) return { test: weak.t, reason: `แม่นยำ ${weak.p}%` };
-    return { test: ALL_TESTS[0]!, reason: 'เริ่มจากตรงนี้' };
+    return { test: active[0]!, reason: 'เริ่มจากตรงนี้' };
   }, [snap]);
 
   const cycleGoal = () => {
@@ -232,7 +234,14 @@ export function HomePage({ onSelect, onOpenSiap }: { onSelect: (id: TestId) => v
           </div>
 
           {shown.map((cat) => (
-            <CategoryBlock key={cat.id} cat={cat} scores={snap.scores} visited={snap.visited} onSelect={onSelect} />
+            <CategoryBlock
+              key={cat.id}
+              cat={cat}
+              open={!cat.collapsible || filter === cat.id}
+              scores={snap.scores}
+              visited={snap.visited}
+              onSelect={onSelect}
+            />
           ))}
         </section>
 
@@ -310,15 +319,45 @@ function WeekRoute({ week, today }: { week: { key: string; done: boolean }[]; to
 
 function CategoryBlock({
   cat,
+  open,
   scores,
   visited,
   onSelect,
 }: {
   cat: CategoryDef;
+  /** A collapsible category (the archive) starts closed unless filtered to. */
+  open: boolean;
   scores: Partial<Record<TestId, Score>>;
   visited: Set<TestId>;
   onSelect: (id: TestId) => void;
 }) {
+  const grid = (
+    <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
+      {cat.tests.map((t) => (
+        <TestCard key={t.id} test={t} score={scores[t.id]} isNew={!visited.has(t.id)} onSelect={onSelect} />
+      ))}
+    </div>
+  );
+  if (cat.collapsible) {
+    return (
+      <details key={String(open)} open={open} className="group/arch rounded-2xl border border-border bg-bg-card/50 p-4 md:p-5">
+        <summary className="flex cursor-pointer list-none items-center gap-3 [&::-webkit-details-marker]:hidden">
+          <div className="min-w-0">
+            <h2 className="font-display text-xl font-medium text-text leading-tight flex items-center gap-2.5">
+              <Dot color={cat.color} />
+              {cat.thai} <span className="hidden sm:inline text-text-dim text-sm font-body font-normal">· {cat.label}</span>
+            </h2>
+            <p className="text-sm text-text-dim mt-0.5 pl-[18px]">{cat.description}</p>
+          </div>
+          <span className="ml-auto shrink-0 text-sm text-accent">
+            <span className="group-open/arch:hidden">แสดง {cat.tests.length} แบบทดสอบ ▾</span>
+            <span className="hidden group-open/arch:inline">ซ่อน ▴</span>
+          </span>
+        </summary>
+        <div className="mt-4">{grid}</div>
+      </details>
+    );
+  }
   return (
     <div>
       <div className="flex items-end gap-3 mb-4">
@@ -333,11 +372,7 @@ function CategoryBlock({
           {cat.tests.length} แบบทดสอบ
         </span>
       </div>
-      <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
-        {cat.tests.map((t) => (
-          <TestCard key={t.id} test={t} score={scores[t.id]} isNew={!visited.has(t.id)} onSelect={onSelect} />
-        ))}
-      </div>
+      {grid}
     </div>
   );
 }
@@ -389,6 +424,13 @@ function TestCard({
               title="รูปแบบ จำนวนข้อ และเวลาตามไฟล์ข้อสอบ Mock ที่เคยออก ข้อทั้งหมดสร้างใหม่ (ไม่ใช่ข้อมูลทางการ)"
             >
               ข้อสอบเก่า
+            </span>
+          ) : test.source === 'EXTRA' ? (
+            <span
+              className="rounded-full border border-border px-2 py-px text-[11px] leading-4 text-text-dim"
+              title="รูปแบบจากแบบฝึกออนไลน์ที่ส่งมาเป็นตัวอย่าง ทุกข้อสร้างใหม่ (ไม่ใช่ข้อมูลทางการ)"
+            >
+              ฝึกเพิ่ม
             </span>
           ) : test.source ? (
             <span

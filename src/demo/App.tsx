@@ -35,6 +35,8 @@ import { MockSolidNetsTest } from '@/mock-solid-nets';
 import { MockCubeAssemblyTest } from '@/mock-cube-assembly';
 import { MockJigsawTest } from '@/mock-jigsaw';
 import { MockSimilarityTest } from '@/mock-similarity';
+import { CubePaintAssemblyTest } from '@/cube-paint-assembly';
+import { ScanMatchingTest } from '@/scan-matching';
 import { HomePage } from './home/HomePage';
 import { SiapPage } from './about/SiapPage';
 import { isMode, isTestId, type Mode } from './home/catalog';
@@ -146,6 +148,8 @@ export function App() {
       {mode === 'mock-cube-assembly' && <MockCubeAssemblyTest onHome={home} />}
       {mode === 'mock-jigsaw' && <MockJigsawTest onHome={home} />}
       {mode === 'mock-similarity' && <MockSimilarityTest onHome={home} />}
+      {mode === 'cube-paint-assembly' && <CubePaintAssemblyTest onHome={home} />}
+      {mode === 'scan-matching' && <ScanMatchingTest onHome={home} />}
     </div>
   );
 }
