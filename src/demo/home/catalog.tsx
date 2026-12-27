@@ -82,8 +82,8 @@ export const CATEGORIES: CategoryDef[] = [
         id: 'rotation',
         title: 'Rotation Test',
         thai: 'หมุนภาพ',
-        tagline: 'Spatial Reasoning',
-        description: 'หาตัวเลือกที่เป็นภาพเดิมแค่หมุน — ระวังภาพกลับด้าน สลับ หรือรูปทรงที่ถูกแก้',
+        tagline: '2D Mental Rotation',
+        description: 'เลือกรูปที่เป็นต้นแบบแค่หมุนบนระนาบ แยกให้ออกจากภาพกระจกและรูปที่จุดสังเกตย้ายที่',
         icon: (
           <Svg>
             <circle cx={0} cy={0} r={10} />
@@ -96,8 +96,8 @@ export const CATEGORIES: CategoryDef[] = [
         id: 'matching',
         title: 'Matching Parts',
         thai: 'จับคู่ชิ้นส่วน',
-        tagline: 'Visual Assembly',
-        description: 'เลือกคู่ชิ้นส่วนที่ต่อกันแล้วได้รูปต้นแบบ ระวังสัดส่วนและขนาดที่ผิด',
+        tagline: 'Two-Piece Fit',
+        description: 'เลือก 2 ชิ้นจากกองชิ้นส่วนที่ประกบกันได้รูปต้นแบบพอดี ระวังชิ้นที่เกือบใช่และชิ้นกลับด้าน',
         icon: (
           <Svg>
             <polygon points="-9,-2 -1,-2 -5,7" />
@@ -109,8 +109,8 @@ export const CATEGORIES: CategoryDef[] = [
         id: 'polygon-assembly',
         title: 'Polygon Assembly',
         thai: 'ประกอบรูปหลายเหลี่ยม',
-        tagline: 'Spatial Construction',
-        description: 'เลือกชุดชิ้นส่วน 3–6 ชิ้นที่ประกอบเป็นเงารูปเป้าหมายได้จริง ดูแอนิเมชันประกอบเทียบกันได้',
+        tagline: 'Form Board',
+        description: 'เลือกชุดชิ้นส่วน (A–E) ที่หมุนต่อกันได้รูปเป้าหมายพอดี ไม่เหลือช่อง ไม่ทับ ห้ามพลิก',
         icon: (
           <Svg>
             <polygon points="-9,-9 9,-9 9,9 -9,9" opacity={0.35} />
@@ -123,8 +123,8 @@ export const CATEGORIES: CategoryDef[] = [
         id: 'two-d-puzzle',
         title: '2D Puzzle',
         thai: 'เติมชิ้นที่หายไป',
-        tagline: 'Spatial Assembly',
-        description: 'สี่เหลี่ยมขาดไปบางส่วน เลือกชิ้นส่วนที่หมุนและรวมกันแล้วเติมเต็มได้พอดี',
+        tagline: 'Fill the Gap',
+        description: 'แผ่นรูปทรงมีช่องเว้าหายไป เลือกชิ้นที่หมุนแล้วเติมช่องได้พอดี ห้ามพลิก',
         icon: (
           <Svg>
             <path d="M -9 -9 H 2 V -2 H 9 V 9 H -9 Z" />
@@ -150,8 +150,8 @@ export const CATEGORIES: CategoryDef[] = [
         id: 'finding-rotated-shapes',
         title: 'Finding Rotated Shapes',
         thai: 'หารูปที่หมุน',
-        tagline: 'Spatial Reasoning',
-        description: 'หารูปเส้นขอบที่เหมือนต้นแบบแค่หมุนมุม ตัวหลอกคือภาพกลับด้าน หรือมุมถูกย้าย/เพิ่ม/ลด/ยืด',
+        tagline: 'Speed + Rotation',
+        description: 'กาทุกรูปที่เป็นต้นแบบแค่หมุน ไม่ใช่ภาพกลับด้านหรือรูปที่ถูกแก้ แข่งทั้งเร็วและแม่น',
         icon: (
           <Svg>
             <polygon points="-9,-6 -2,-9 1,-2 -4,3 -8,1" />
@@ -163,8 +163,8 @@ export const CATEGORIES: CategoryDef[] = [
         id: 'hidden-figures',
         title: 'Hidden Figures',
         thai: 'ภาพซ่อน',
-        tagline: 'Perceptual Reasoning',
-        description: 'มีรูปง่าย ๆ (A)–(E) ซ่อนอยู่ในภาพซับซ้อนที่มีเส้นรบกวน หาว่ารูปไหนถูกซ่อนไว้',
+        tagline: 'Embedded Figures',
+        description: 'รูปง่าย A–E ซ่อนอยู่ในลายเส้น ขนาดและมุมเดิม หาว่าเป็นรูปไหน ระวังรูปที่ขาดแค่ด้านเดียว',
         icon: (
           <Svg>
             <polygon points="-7,-7 7,-7 7,7 -7,7" opacity={0.3} />
