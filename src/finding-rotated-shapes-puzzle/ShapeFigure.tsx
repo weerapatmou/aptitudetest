@@ -1,38 +1,48 @@
-import { OuterShape as OuterShapeView } from '@/rotation-puzzle/OuterShape';
-import type { OuterShape, Transform } from './types';
+import type { ReactNode } from 'react';
+import type { Pt } from './types';
+
+export const pointsAttr = (pts: ReadonlyArray<Pt>) => pts.map((p) => `${p.x.toFixed(2)},${p.y.toFixed(2)}`).join(' ');
 
 type Props = {
-  shape: OuterShape;
-  transform?: Transform;
-  /** Shared viewBox string so the reference and all choices share one scale. */
-  viewBox: string;
+  /** Outline as drawn (already turned, pivot at the origin). */
+  points: ReadonlyArray<Pt>;
+  /** Half-size of the square drawing box: one scale for the whole row. */
+  half: number;
   className?: string;
   ariaLabel?: string;
+  /** Overlays drawn above the outline (review only). */
+  children?: ReactNode;
+  /** Tag for the PDF export (question figures only). */
+  fig?: boolean;
+  /** Fainter outline (behind a review overlay). */
+  faded?: boolean;
 };
 
-const IDENTITY: Transform = { rotate: 0, flipX: false };
-
 /**
- * Renders one stroked outline under a rotate/flip transform.
- * SVG `rotate` is clockwise-positive while our angle convention is CCW-positive,
- * hence the negation (same as rotation-puzzle's Figure).
+ * One filled outline. Strokes don't scale with the box, so every card draws
+ * the same 2 px line whatever its size.
  */
-export function ShapeFigure({ shape, transform = IDENTITY, viewBox, className, ariaLabel }: Props) {
-  const scaleX = transform.flipX ? -1 : 1;
-  const innerTransform = `scale(${scaleX},1) rotate(${(-transform.rotate).toFixed(2)})`;
-
+export function ShapeFigure({ points, half, className, ariaLabel, children, fig, faded }: Props) {
   return (
     <svg
-      viewBox={viewBox}
+      viewBox={`${-half} ${-half} ${2 * half} ${2 * half}`}
       className={className}
       role="img"
       aria-label={ariaLabel}
       preserveAspectRatio="xMidYMid meet"
-      data-frs-fig=""
+      {...(fig ? { 'data-frs-fig': '' } : {})}
     >
-      <g transform={innerTransform}>
-        <OuterShapeView shape={shape} />
-      </g>
+      <polygon
+        points={pointsAttr(points)}
+        fill="var(--color-accent)"
+        fillOpacity={faded ? 0.06 : 0.14}
+        stroke="var(--color-text)"
+        strokeOpacity={faded ? 0.35 : 1}
+        strokeWidth={2}
+        strokeLinejoin="round"
+        vectorEffect="non-scaling-stroke"
+      />
+      {children}
     </svg>
   );
 }

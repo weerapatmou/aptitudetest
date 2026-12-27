@@ -31,12 +31,12 @@ export function HowToPlay({ open, onClose }: Props) {
             animate={{ scale: 1, y: 0, opacity: 1 }}
             exit={{ scale: 0.95, y: 8, opacity: 0 }}
             transition={{ duration: 0.18 }}
-            className="max-w-md w-full rounded-2xl border border-border-strong bg-bg-card p-6 shadow-2xl"
+            className="max-w-md w-full max-h-[90vh] overflow-y-auto rounded-2xl border border-border-strong bg-bg-card p-6 shadow-2xl"
             onClick={(e) => e.stopPropagation()}
           >
             <div className="flex items-center justify-between mb-4">
               <h2 id="frs-howto-title" className="text-lg font-medium">
-                How to play
+                วิธีทำ <span className="text-text-dim text-sm font-normal">(How to play)</span>
               </h2>
               <button
                 onClick={onClose}
@@ -48,25 +48,27 @@ export function HowToPlay({ open, onClose }: Props) {
             </div>
             <div className="space-y-3 text-sm text-text-dim leading-relaxed">
               <p>
-                Each question shows one outline (<span className="text-accent">Question</span>).
-                Exactly one of the five choices (<span className="text-accent">A, B, C, D, E</span>)
-                is the <span className="text-text">same outline simply turned</span>. Every choice
-                is drawn at its own angle. Pick the turned one.
+                แต่ละแถวมี <span className="text-text">รูปต้นแบบ</span> หนึ่งรูป ตามด้วยรูปให้ตรวจ 6–10 รูป{' '}
+                <span className="text-text">กาทุกรูปที่เป็นต้นแบบที่แค่หมุนไป</span> (แตะเพื่อกา แตะซ้ำเพื่อยกเลิก)
+                ในแถวหนึ่งมีรูปที่ต้องกาอย่างน้อย 1 รูป และอาจมีหลายรูป — ไม่บอกจำนวน
               </p>
               <p>
-                The other four can never be made to match by turning. They are{' '}
-                <span className="text-text">mirror images</span> (they would need flipping over), or
-                the outline itself has changed: a corner moved, added or removed, or the proportions
-                stretched or slanted (always at the same size, so size is never the clue).
+                รูปที่ไม่ต้องกามี 2 แบบ: <span className="text-text">ภาพกลับด้าน</span> (ต้องพลิกเหมือนส่องกระจกจึงจะทับได้
+                หมุนอย่างเดียวไม่มีทาง) และ <span className="text-text">รูปที่ถูกแก้</span> — มุมหนึ่งหรือด้านหนึ่งถูกเลื่อนไปเล็กน้อย
+                ทุกรูปมีพื้นที่และจำนวนมุมเท่าต้นแบบ ขนาดหรือการนับมุมจึงช่วยไม่ได้
               </p>
               <p>
-                Difficulty sets the angle and how many mirror traps there are — from Medium up,
-                several choices are mirrors, so turn each one in your head before deciding.
+                เคล็ดลับ: หาจุดเด่นของต้นแบบ (รอยบากหรือส่วนที่ยื่น) แล้วดูว่าในแต่ละรูป จุดเด่นนั้นอยู่ทางซ้ายหรือขวาของด้านยาวเมื่อหมุนให้ตรงกัน
+                ถ้าสลับข้าง = ภาพกลับด้าน
               </p>
               <p>
-                Answer every question in any order, then press{' '}
-                <span className="text-text">Submit</span> to reveal the correct letters and why each
-                wrong outline is different.
+                <span className="text-text">คะแนน</span> = กาถูก − กาผิด — กาผิด 1 รูปหักเท่ากาถูก 1 รูป
+                ส่วนรูปที่ไม่กาไม่ได้ไม่เสีย จึงควรกาเฉพาะรูปที่มั่นใจเกินครึ่ง แบบทดสอบนี้วัดทั้งความเร็วและความแม่นยำ
+              </p>
+              <p>
+                <span className="text-text">โหมดฝึก</span> กด “ตรวจแถวนี้” เพื่อดูเฉลยทันที แตะรูปใดก็ได้เพื่อดูภาพเคลื่อนไหวการซ้อนทับกับต้นแบบ ·{' '}
+                <span className="text-text">โหมดจำลองสอบ</span> ไม่เฉลยจนกว่าจะส่ง เวลาที่ตั้งไว้เป็นค่าประมาณเพื่อการฝึก
+                ไม่ใช่เวลาทางการ
               </p>
             </div>
           </motion.div>

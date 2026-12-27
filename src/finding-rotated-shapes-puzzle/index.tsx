@@ -1,205 +1,187 @@
 import { useCallback, useMemo, useRef, useState } from 'react';
 import { useReducedMotion } from 'framer-motion';
 import clsx from 'clsx';
-import type { Puzzle, Settings, SheetResult } from './types';
-import { ChoiceCard } from './ChoiceCard';
+import type { Difficulty, Puzzle, Settings } from './types';
+import { CandidateCard } from './CandidateCard';
 import { ShapeFigure } from './ShapeFigure';
-import { CompareFigure, MirrorCompare } from './CompareFigure';
-import { DifficultyChips } from '@/rotation-puzzle/DifficultyChips';
-import { levelBlurb } from './generate/difficulty';
+import { RowReview } from './Review';
 import { HowToPlay } from './HowToPlay';
-import { generateSession, signatureOf } from './generate';
+import { drawnOutline, generateSession, levelOf } from './generate';
+import { place } from './generate/fit';
+import { DIFFICULTY_HINT, LEVELS } from './difficulty';
+import { EMPTY_TALLY, outcomeOf, rowTally, sheetTally, type Tally } from './score';
+import { ExamClockChip, ExamNotice, ExamTimeHint, TallyResult, confirmUntouched, examLimitSec } from './exam';
+import { exportFindingRotatedPdf } from './exportPdf';
+import { DifficultyChips } from '@/rotation-puzzle/DifficultyChips';
 import { useLocalStorage } from '@/rotation-puzzle/hooks/useLocalStorage';
 import { formatDuration, useTimer } from '@/rotation-puzzle/hooks/useTimer';
 import { SeedBar, useSeed, type UseSeed } from '@/shared/seed';
-import { pickFreshSeed, useSignatureHistory } from '@/shared/coverage';
 import { LogoMark } from '@/shared/LogoMark';
-import { exportFindingRotatedPdf } from './exportPdf';
-
 import { ResultHeader } from '@/shared/ResultMascot';
 import { reportResult } from '@/shared/progress';
-import { ExamModeToggle, ExamResult, tallyAnswers, type ExamTally, type PracticeMode } from '@/shared/exam';
-import { EXAM_K, ExamClockChip, ExamNotice, ExamTimeHint, confirmBlanks, examLimitSec } from './exam';
-const LETTERS = ['A', 'B', 'C', 'D', 'E'] as const;
-const COUNT_PRESETS = [10, 15, 20, 30] as const;
+import { ExamModeToggle, fmtClock, type PracticeMode } from '@/shared/exam';
+
+const TEST_ID = 'finding-rotated-shapes';
+const COUNT_PRESETS = [5, 10, 15, 20] as const;
+const MAX_ROWS = 40;
+const DEFAULT_SETTINGS = { count: 10, difficulty: 'medium', mode: 'practice' } as const;
 
 type Phase = 'setup' | 'sheet' | 'summary';
+type Run = { difficulty: Difficulty; mode: PracticeMode; limitSec: number };
 
-type Props = {
-  onHome?: () => void;
-};
+/**
+ * Settings from localStorage may be from an older version (count = items of
+ * the old pick-one format, no mode) or hand-edited: keep what is valid,
+ * fall back for the rest, ignore unknown fields.
+ */
+export function normaliseSettings(raw: unknown): Required<Settings> {
+  const s = (raw && typeof raw === 'object' ? raw : {}) as Record<string, unknown>;
+  const n = Math.round(Number(s.count));
+  return {
+    count: Number.isFinite(n) && n >= 1 ? Math.min(MAX_ROWS, n) : DEFAULT_SETTINGS.count,
+    difficulty: levelOf({ difficulty: s.difficulty as Difficulty }),
+    mode: s.mode === 'exam' ? 'exam' : 'practice',
+  };
+}
+
+/** Scroll to the top (skipped under jsdom, which does not implement it). */
+function toTop() {
+  if (typeof window === 'undefined' || /jsdom/i.test(window.navigator.userAgent)) return;
+  window.scrollTo({ top: 0 });
+}
+
+/** The candidate to review first: the first mistake, else the first match. */
+function firstFocus(p: Puzzle, marks: ReadonlyArray<boolean>): number {
+  const wrong = p.candidates.findIndex((c, i) => c.isMatch !== !!marks[i]);
+  return wrong >= 0 ? wrong : Math.max(0, p.candidates.findIndex((c) => c.isMatch));
+}
+
+type Props = { onHome?: () => void };
 
 export function FindingRotatedShapesPuzzle({ onHome }: Props = {}) {
-  const [storedSettings, setSettings] = useLocalStorage<Settings>('findingRotatedShapes:settings', {
-    count: 10,
-    difficulty: 'medium',
-  });
-  // Older saved settings have no difficulty.
-  const settings = useMemo<Settings>(
-    () => ({ ...storedSettings, difficulty: storedSettings.difficulty ?? 'medium', mode: storedSettings.mode ?? 'practice' }),
-    [storedSettings],
-  );
-  const history = useSignatureHistory('findingRotatedShapes:sigHistory', { max: 40 });
-  const pickSeed = useCallback(
-    () =>
-      pickFreshSeed({
-        recent: history.recent,
-        previewSignatures: (s) =>
-          generateSession({ ...settings, count: Math.min(settings.count, 8) }, s).map(signatureOf),
-      }).seed,
-    [history.recent, settings],
-  );
-  const seedState = useSeed('findingRotatedShapes:lastSeed', undefined, { pickSeed });
+  const [stored, setSettings] = useLocalStorage<Settings>('findingRotatedShapes:settings', DEFAULT_SETTINGS);
+  const settings = useMemo(() => normaliseSettings(stored), [stored]);
+  const seedState = useSeed('findingRotatedShapes:lastSeed');
   const seed = seedState.seed;
 
   const [phase, setPhase] = useState<Phase>('setup');
+  const [run, setRun] = useState<Run>({ difficulty: 'medium', mode: 'practice', limitSec: 0 });
   const [puzzles, setPuzzles] = useState<Puzzle[]>([]);
-  const [answers, setAnswers] = useState<Record<number, number | null>>({});
+  const [marks, setMarks] = useState<boolean[][]>([]);
+  /** Practice: rows already checked. */
+  const [checked, setChecked] = useState<boolean[]>([]);
+  /** Exam: sheet submitted. */
   const [submitted, setSubmitted] = useState(false);
+  const [focus, setFocus] = useState<number[]>([]);
   const [showHelp, setShowHelp] = useState(false);
-  const reduced = useReducedMotion();
-  // Exam mode is fixed per run; the clock chip is keyed by runId so it restarts at 0.
-  const [sheetMode, setSheetMode] = useState<PracticeMode>('practice');
   const [runId, setRunId] = useState(0);
   const examStartRef = useRef(0);
   const [examElapsed, setExamElapsed] = useState(0);
-  const isExam = sheetMode === 'exam';
+  const reduced = !!useReducedMotion();
 
-  const { elapsed, reset: resetTimer } = useTimer(phase === 'sheet' && !submitted);
+  const isExam = run.mode === 'exam';
+  const running = phase !== 'setup' && !submitted;
+  const { elapsed, reset: resetTimer } = useTimer(phase === 'sheet' && !isExam);
 
   const launch = useCallback(
-    (useSeed: number) => {
-      seedState.commit(useSeed);
-      const pz = generateSession(settings, useSeed);
+    (s: number) => {
+      seedState.commit(s);
+      const pz = generateSession(settings, s);
       setPuzzles(pz);
-      history.add(pz.map(signatureOf));
-      setAnswers({});
+      setMarks(pz.map((p) => p.candidates.map(() => false)));
+      setChecked(pz.map(() => false));
+      setFocus(pz.map(() => 0));
       setSubmitted(false);
-      resetTimer();
-      setSheetMode(settings.mode ?? 'practice');
+      setRun({ difficulty: settings.difficulty, mode: settings.mode, limitSec: examLimitSec(settings.difficulty, pz.length) });
       setRunId((n) => n + 1);
       examStartRef.current = performance.now();
       setExamElapsed(0);
+      resetTimer();
       setPhase('sheet');
+      toTop();
     },
-    [settings, resetTimer, seedState, history],
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+    [settings.count, settings.difficulty, settings.mode, seedState],
   );
-
-  // A fresh set of brand-new shape patterns (new random seed each time).
   const startSession = useCallback(() => launch(seedState.fresh()), [launch, seedState]);
-  // The exact same set again, rebuilt deterministically from the stored seed.
   const replaySet = useCallback(() => launch(seed), [launch, seed]);
-  // Reproduce an exact set from a typed/pasted seed.
   const applyTypedSeed = useCallback(() => {
     const n = seedState.applyDraft();
     if (n !== null) launch(n);
   }, [seedState, launch]);
 
-  const selectChoice = useCallback(
-    (qIdx: number, choiceIdx: number) => {
-      if (submitted) return;
-      setAnswers((prev) => ({
-        ...prev,
-        [qIdx]: prev[qIdx] === choiceIdx ? null : choiceIdx,
-      }));
+  const revealedAt = useCallback((q: number) => (isExam ? submitted : !!checked[q]), [isExam, submitted, checked]);
+
+  const tapCandidate = useCallback(
+    (q: number, c: number) => {
+      if (revealedAt(q)) {
+        setFocus((f) => f.map((v, i) => (i === q ? c : v)));
+        return;
+      }
+      setMarks((m) => m.map((row, i) => (i === q ? row.map((v, j) => (j === c ? !v : v)) : row)));
     },
-    [submitted],
+    [revealedAt],
   );
 
-  const backToSetup = useCallback(() => {
-    setPhase('setup');
-    setPuzzles([]);
-    setAnswers({});
-    setSubmitted(false);
-  }, []);
-
-  const results = useMemo<SheetResult[]>(
-    () =>
-      puzzles.map((p, i) => {
-        const selected = answers[i] ?? null;
-        return { puzzle: p, selected, correct: selected === p.correctIndex };
-      }),
-    [puzzles, answers],
+  // Practice: check one row; one progress report per row (exactly right = 1).
+  const checkRow = useCallback(
+    (q: number) => {
+      if (isExam || checked[q]) return;
+      const p = puzzles[q]!;
+      const row = marks[q]!;
+      setChecked((a) => a.map((v, i) => (i === q ? true : v)));
+      setFocus((f) => f.map((v, i) => (i === q ? firstFocus(p, row) : v)));
+      reportResult(TEST_ID, rowTally(p, row).exactRows, 1);
+    },
+    [isExam, checked, puzzles, marks],
   );
 
-  const score = results.filter((r) => r.correct).length;
-  const total = puzzles.length;
-  const examLimit = useMemo(() => examLimitSec(puzzles), [puzzles]);
-  const examTally = useMemo<ExamTally | null>(
-    () =>
-      isExam
-        ? tallyAnswers(
-            puzzles.map((_, i) => answers[i] ?? null),
-            (a, i) => a === puzzles[i]!.correctIndex,
-            EXAM_K,
-          )
-        : null,
-    [isExam, puzzles, answers],
-  );
-
-  // One report per submitted sheet, for the home page's progress (both modes).
-  const submit = useCallback(() => {
+  // Exam: one report per submitted sheet (rows exactly right / rows).
+  const submitExam = useCallback(() => {
     if (submitted) return;
     setSubmitted(true);
-    if (isExam) setExamElapsed(Math.min(examLimit, Math.ceil((performance.now() - examStartRef.current) / 1000)));
-    reportResult('finding-rotated-shapes', score, total);
-  }, [submitted, score, total, isExam, examLimit]);
+    setExamElapsed(Math.min(run.limitSec, Math.ceil((performance.now() - examStartRef.current) / 1000)));
+    setFocus(puzzles.map((p, i) => firstFocus(p, marks[i]!)));
+    reportResult(TEST_ID, sheetTally(puzzles, marks).exactRows, puzzles.length);
+    setPhase('summary');
+    toTop();
+  }, [submitted, run.limitSec, puzzles, marks]);
 
-  const answeredCount = useMemo(
-    () => Object.values(answers).filter((a) => a !== null && a !== undefined).length,
-    [answers],
+  const touched = marks.filter((row) => row.some(Boolean)).length;
+  const checkedCount = checked.filter(Boolean).length;
+  const tally = useMemo<Tally>(
+    () => (puzzles.length === 0 ? EMPTY_TALLY : sheetTally(puzzles, marks, isExam ? undefined : (i) => !!checked[i])),
+    [puzzles, marks, isExam, checked],
   );
-  const showScore = phase === 'sheet' && submitted;
-  const showTimer = phase === 'sheet';
+  const elapsedSec = isExam ? examElapsed : elapsed / 1000;
 
   return (
     <div className="min-h-full bg-instrument">
       <HowToPlay open={showHelp} onClose={() => setShowHelp(false)} />
 
       <header className="sticky top-0 z-30 border-b border-border bg-bg">
-        <div className="max-w-5xl mx-auto px-4 md:px-8 py-3 flex items-center gap-4">
-          {onHome ? (
-            <button
-              onClick={onHome}
-              aria-label="Back to home"
-              className="group flex items-center gap-3 rounded-md px-1 -mx-1 hover:bg-bg-card-hover transition"
-            >
-              <LogoMark />
-              <div className="font-mono text-xs first-letter:uppercase text-text-dim leading-tight text-left">
-                <div className="group-hover:text-text">Finding Rotated Shapes</div>
-                <div className="text-[11px] text-text-dim/70 group-hover:text-accent">← Aptitude Practice</div>
-              </div>
-            </button>
-          ) : (
-            <div className="flex items-center gap-3">
-              <LogoMark />
-              <div className="font-mono text-xs first-letter:uppercase text-text-dim leading-tight">
-                <div>Finding Rotated Shapes</div>
-                <div className="text-[11px] text-text-dim/70">Aptitude Practice</div>
+        <div className="max-w-6xl mx-auto px-4 md:px-8 py-3 flex items-center gap-4">
+          <button
+            onClick={onHome}
+            disabled={!onHome}
+            aria-label="Back to home"
+            className="group flex items-center gap-3 rounded-md px-1 -mx-1 enabled:hover:bg-bg-card-hover transition"
+          >
+            <LogoMark />
+            <div className="font-mono text-xs text-text-dim leading-tight text-left">
+              <div className="group-enabled:group-hover:text-text">Finding Rotated Shapes · หารูปที่หมุน</div>
+              <div className="text-[11px] text-text-dim/70 group-enabled:group-hover:text-accent">
+                {onHome ? '← Aptitude Practice' : 'Aptitude Practice'}
               </div>
             </div>
-          )}
-          <div className="ml-auto flex items-center gap-3 md:gap-5 font-mono text-xs">
-            {showScore && (
-              <div className="flex items-center gap-2 px-2.5 py-1.5 rounded-md border border-border bg-bg-card">
-                <span className="text-text-dim/70">Score</span>
-                <span className="text-text tabular-nums">
-                  {score}<span className="text-text-dim/60">/{total}</span>
-                </span>
-              </div>
+          </button>
+          <div className="ml-auto flex items-center gap-3 font-mono text-xs">
+            {phase !== 'setup' && isExam && (
+              <ExamClockChip key={runId} limitSec={run.limitSec} running={running} onExpire={submitExam} finalSec={examElapsed} />
             )}
-            {showTimer && isExam && (
-              <ExamClockChip
-                key={runId}
-                limitSec={examLimit}
-                running={!submitted}
-                onExpire={submit}
-                finalSec={examElapsed}
-              />
-            )}
-            {showTimer && !isExam && (
+            {phase === 'sheet' && !isExam && (
               <div className="hidden sm:flex items-center gap-1.5 px-2.5 py-1.5 rounded-md border border-border bg-bg-card">
-                <span className="text-text-dim/70">T</span>
+                <span className="text-text-dim/70">เวลา</span>
                 <span className="text-text tabular-nums">{formatDuration(elapsed)}</span>
               </div>
             )}
@@ -214,7 +196,7 @@ export function FindingRotatedShapesPuzzle({ onHome }: Props = {}) {
         </div>
       </header>
 
-      <main className="max-w-5xl mx-auto px-4 md:px-8 py-6 md:py-10">
+      <main className="max-w-6xl mx-auto px-4 md:px-8 py-6 md:py-10">
         {phase === 'setup' && (
           <SetupScreen
             settings={settings}
@@ -227,30 +209,64 @@ export function FindingRotatedShapesPuzzle({ onHome }: Props = {}) {
         )}
 
         {phase === 'sheet' && (
-          <SheetScreen
-            results={results}
-            answers={answers}
-            submitted={submitted}
-            answeredCount={answeredCount}
-            score={score}
-            total={total}
-            seed={seed}
-            reduced={!!reduced}
-            exam={isExam ? { limitSec: examLimit, tally: examTally!, elapsedSec: examElapsed } : null}
-            onSelect={selectChoice}
-            onSubmit={submit}
-            onEndSession={backToSetup}
-            onViewSummary={() => setPhase('summary')}
-          />
+          <>
+            <div className="mb-5 flex flex-wrap items-center gap-x-3 gap-y-1 font-mono text-[11px] text-text-dim/80">
+              <span>Seed #{seed}</span>
+              <span>·</span>
+              <span>{isExam ? 'จำลองสอบ (Exam)' : 'ฝึก (Practice)'}</span>
+              <span>·</span>
+              <span className="first-letter:uppercase">{run.difficulty}</span>
+            </div>
+            {isExam && !submitted && <ExamNotice limitSec={run.limitSec} />}
+            <div className="flex flex-col gap-10 pb-28">
+              {puzzles.map((p, i) => (
+                <Row
+                  key={p.id}
+                  index={i}
+                  total={puzzles.length}
+                  puzzle={p}
+                  marks={marks[i]!}
+                  revealed={revealedAt(i)}
+                  practice={!isExam}
+                  focus={focus[i] ?? 0}
+                  reduced={reduced}
+                  onTap={(c) => tapCandidate(i, c)}
+                  onCheck={() => checkRow(i)}
+                />
+              ))}
+            </div>
+            <BottomBar
+              exam={isExam}
+              submitted={submitted}
+              done={isExam ? touched : checkedCount}
+              total={puzzles.length}
+              onEnd={() => setPhase('setup')}
+              onSubmit={() => {
+                if (!confirmUntouched(puzzles.length - touched)) return;
+                submitExam();
+              }}
+              onSummary={() => {
+                setPhase('summary');
+                toTop();
+              }}
+              onPdf={() => exportFindingRotatedPdf(puzzles)}
+            />
+          </>
         )}
 
         {phase === 'summary' && (
           <SummaryScreen
-            results={results}
-            elapsedMs={isExam ? examElapsed * 1000 : elapsed}
+            tally={tally}
+            exam={isExam}
+            elapsedSec={elapsedSec}
             seed={seed}
-            exam={isExam ? { tally: examTally!, elapsedSec: examElapsed } : null}
-            onBack={() => setPhase('sheet')}
+            puzzles={puzzles}
+            marks={marks}
+            include={(i) => isExam || !!checked[i]}
+            onReview={() => {
+              setPhase('sheet');
+              toTop();
+            }}
             onReplay={replaySet}
             onAgain={() => setPhase('setup')}
           />
@@ -260,7 +276,22 @@ export function FindingRotatedShapesPuzzle({ onHome }: Props = {}) {
   );
 }
 
-// ---- Setup ----
+// ---- Setup -------------------------------------------------------------------
+
+function Chip({ active, onClick, children }: { active: boolean; onClick: () => void; children: React.ReactNode }) {
+  return (
+    <button
+      onClick={onClick}
+      aria-pressed={active}
+      className={clsx(
+        'px-3 py-1.5 rounded-lg text-xs font-mono transition',
+        active ? 'bg-accent text-bg' : 'text-text-dim hover:text-text hover:bg-bg-card-hover',
+      )}
+    >
+      {children}
+    </button>
+  );
+}
 
 function SetupScreen({
   settings,
@@ -270,7 +301,7 @@ function SetupScreen({
   onApplySeed,
   onReplay,
 }: {
-  settings: Settings;
+  settings: Required<Settings>;
   onChange: (s: Settings) => void;
   onStart: () => void;
   seedState: UseSeed;
@@ -279,488 +310,293 @@ function SetupScreen({
 }) {
   return (
     <div className="max-w-xl mx-auto rounded-2xl border border-border bg-bg-card p-6 md:p-8">
-      <h2 className="font-display text-2xl font-medium text-text mb-2">Finding Rotated Shapes</h2>
-      <p className="text-text-dim text-sm mb-6 leading-relaxed">
-        One outline is shown as the question. Pick the one choice (A–E) that is the same outline
-        simply turned. Every choice is drawn at its own angle. The others are mirror images or
-        have a changed outline (a corner moved, added or removed, or the proportions changed).
-        Answer the whole sheet, then submit to reveal everything at once.
+      <h2 className="font-display text-2xl font-medium text-text">Finding Rotated Shapes</h2>
+      <p className="text-sm text-text-dim mt-1 mb-6 leading-relaxed">
+        หารูปที่หมุน — แต่ละแถวมีรูปต้นแบบหนึ่งรูปกับรูปให้ตรวจหลายรูป กาทุกรูปที่เป็นต้นแบบที่แค่หมุนไป
+        ไม่ต้องกาภาพกลับด้านหรือรูปที่มุม/ด้านถูกเลื่อน แบบทดสอบความเร็วผสมการหมุนภาพในใจ คะแนน = กาถูก − กาผิด
       </p>
-
       <div className="space-y-5">
         <div>
-          <label className="block font-mono text-[11px] first-letter:uppercase text-text-dim mb-2">
-            Difficulty
-          </label>
-          <DifficultyChips
-            value={settings.difficulty ?? 'medium'}
-            onChange={(d) => onChange({ ...settings, difficulty: d })}
-          />
-          <p className="mt-2 text-[11px] text-text-dim/80 font-mono">
-            {levelBlurb(settings.difficulty ?? 'medium')}
-          </p>
+          <div className="text-xs text-text-dim mb-2">โหมด (Mode)</div>
+          <ExamModeToggle value={settings.mode} onChange={(m) => onChange({ ...settings, mode: m })} />
+          {settings.mode === 'exam' && <ExamTimeHint difficulty={settings.difficulty} rows={settings.count} />}
         </div>
         <div>
-          <label className="block font-mono text-[11px] first-letter:uppercase text-text-dim mb-2">
-            Questions
-          </label>
+          <div className="text-xs text-text-dim mb-2">ระดับ (Difficulty)</div>
+          <DifficultyChips value={settings.difficulty} onChange={(d) => onChange({ ...settings, difficulty: d })} />
+          <p className="mt-2 text-[11px] text-text-dim/80">{DIFFICULTY_HINT[settings.difficulty]}</p>
+        </div>
+        <div>
+          <div className="text-xs text-text-dim mb-2">จำนวนแถว (Rows)</div>
           <div className="flex flex-wrap items-center gap-1.5 rounded-xl border border-border bg-bg p-1.5">
-            {COUNT_PRESETS.map((c) => {
-              const active = settings.count === c;
-              return (
-                <button
-                  key={c}
-                  onClick={() => onChange({ ...settings, count: c })}
-                  className={clsx(
-                    'px-3 py-1.5 rounded-lg text-xs first-letter:uppercase font-mono transition',
-                    active
-                      ? 'bg-accent text-bg'
-                      : 'text-text-dim hover:text-text hover:bg-bg-card-hover',
-                  )}
-                >
-                  {c}
-                </button>
-              );
-            })}
-            <div className="flex items-center gap-2 px-2 py-1">
-              <span className="text-[11px] text-text-dim font-mono">Custom:</span>
+            {COUNT_PRESETS.map((c) => (
+              <Chip key={c} active={settings.count === c} onClick={() => onChange({ ...settings, count: c })}>
+                {c}
+              </Chip>
+            ))}
+            <label className="flex items-center gap-2 px-2 py-1 text-[11px] text-text-dim font-mono">
+              Custom
               <input
                 type="number"
                 min={1}
-                max={100}
+                max={MAX_ROWS}
                 value={settings.count}
-                onChange={(e) => {
-                  const n = Math.max(1, Math.min(100, Number(e.target.value) || 1));
-                  onChange({ ...settings, count: n });
-                }}
-                className="w-16 px-2 py-1 rounded-md border border-border bg-bg-card text-text font-mono text-xs tabular-nums focus:outline-none focus:border-accent"
+                onChange={(e) => onChange({ ...settings, count: Math.max(1, Math.min(MAX_ROWS, Number(e.target.value) || 1)) })}
+                className="w-16 px-2 py-1 rounded-md border border-border bg-bg-card text-text text-xs tabular-nums focus:outline-none focus:border-accent"
               />
-            </div>
+            </label>
           </div>
+          <p className="mt-2 text-[11px] text-text-dim/80">
+            {LEVELS[settings.difficulty].candidates} รูปต่อแถว · รวม {settings.count * LEVELS[settings.difficulty].candidates} รูปให้ตัดสิน
+          </p>
         </div>
         <div>
-          <label className="block font-mono text-[11px] text-text-dim mb-2">โหมด · Mode</label>
-          <ExamModeToggle
-            value={settings.mode ?? 'practice'}
-            onChange={(m) => onChange({ ...settings, mode: m })}
+          <div className="text-xs text-text-dim mb-2">
+            Seed <span className="text-text-dim/60">— ใส่เลขเดิมเพื่อทำชุดเดิมซ้ำ</span>
+          </div>
+          <SeedBar
+            seed={seedState.seed}
+            draft={seedState.draft}
+            draftValid={seedState.draftValid}
+            onDraftChange={seedState.setDraft}
+            onApply={onApplySeed}
+            onNew={onStart}
+            onReplay={onReplay}
           />
-          {settings.mode === 'exam' && (
-            <ExamTimeHint difficulty={settings.difficulty ?? 'medium'} count={settings.count} />
-          )}
         </div>
       </div>
-
-      <div className="mt-6">
-        <label className="block font-mono text-[11px] first-letter:uppercase text-text-dim mb-2">
-          Seed <span className="text-text-dim/50 normal-case tracking-normal">— paste one to replay an exact set</span>
-        </label>
-        <SeedBar
-          seed={seedState.seed}
-          draft={seedState.draft}
-          draftValid={seedState.draftValid}
-          onDraftChange={seedState.setDraft}
-          onApply={onApplySeed}
-          onNew={onStart}
-          onReplay={onReplay}
-        />
-      </div>
-
-      <button
-        onClick={onStart}
-        className="mt-7 w-full px-4 py-3 rounded-xl bg-accent text-bg font-mono first-letter:uppercase text-sm font-semibold transition"
-      >
-        Start session →
+      <button onClick={onStart} className="mt-7 w-full px-4 py-3 rounded-xl bg-accent text-bg text-sm font-semibold transition">
+        เริ่ม (Start) →
       </button>
     </div>
   );
 }
 
-// ---- Sheet ----
+// ---- One row -----------------------------------------------------------------
 
-function SheetScreen({
-  results,
-  answers,
-  submitted,
-  answeredCount,
-  score,
-  total,
-  seed,
-  reduced,
-  exam,
-  onSelect,
-  onSubmit,
-  onEndSession,
-  onViewSummary,
-}: {
-  results: SheetResult[];
-  answers: Record<number, number | null>;
-  submitted: boolean;
-  answeredCount: number;
-  score: number;
-  total: number;
-  seed: number;
-  reduced: boolean;
-  /** Exam mode: time limit and, after submit, the tally. null = practice. */
-  exam: { limitSec: number; tally: ExamTally; elapsedSec: number } | null;
-  onSelect: (qIdx: number, choiceIdx: number) => void;
-  onSubmit: () => void;
-  onEndSession: () => void;
-  onViewSummary: () => void;
-}) {
-  const scorePct = total > 0 ? Math.round((score / total) * 100) : 0;
-  const accuracyPct = answeredCount > 0 ? Math.round((score / answeredCount) * 100) : 0;
+/**
+ * One grid per row holds the reference and the candidates, so every card —
+ * reference included — is the same size: one scale for the whole row. From
+ * md up the reference is the first cell (spanning two rows when the row
+ * wraps); on phones it is pinned above the grid at exactly one column's width.
+ */
+const ROW_GRID: Record<number, { cols: string; ref: string; max?: string }> = {
+  6: { cols: 'grid-cols-3 md:grid-cols-4 lg:grid-cols-7', ref: 'md:row-span-2 lg:row-span-1' },
+  8: { cols: 'grid-cols-3 md:grid-cols-5', ref: 'md:row-span-2', max: 'md:max-w-[880px]' },
+  10: { cols: 'grid-cols-3 md:grid-cols-6', ref: 'md:row-span-2', max: 'md:max-w-[1000px]' },
+};
 
+function ReferenceCard({ points, half, fig }: { points: ReturnType<typeof place>; half: number; fig?: boolean }) {
   return (
-    <>
-      <div className="mb-6 font-mono text-[11px] first-letter:uppercase text-text-dim/70">
-        Seed <span className="text-text-dim">#{seed}</span>
-      </div>
-      {exam && !submitted && <ExamNotice limitSec={exam.limitSec} />}
-      {exam && submitted && (
-        <div className="mb-8">
-          <ExamResult tally={exam.tally} elapsedSec={exam.elapsedSec} />
-        </div>
-      )}
-      <div className="flex flex-col gap-12 pb-28">
-        {results.map((r, i) => {
-          const selected = answers[i] ?? null;
-          const vb = r.puzzle.viewBox;
-          return (
-            <section key={r.puzzle.id} id={`q-${i}`} data-pdf-q={i} className="flex flex-col gap-4 scroll-mt-24">
-              <div className="flex items-center justify-between gap-3">
-                <div className="font-mono text-xs text-text-dim">
-                  Question <span className="text-text">{i + 1}</span> / {total}
-                </div>
-                {!submitted && (
-                  <div className="flex items-center gap-2 font-mono text-[11px]">
-                    <span className="text-text-dim/70 first-letter:uppercase">Your answer:</span>
-                    <span className={clsx('tabular-nums', selected !== null ? 'text-accent' : 'text-text-dim/50')}>
-                      {selected !== null ? LETTERS[selected] : '—'}
-                    </span>
-                    {selected !== null && (
-                      <button
-                        onClick={() => onSelect(i, selected)}
-                        className="ml-1 rounded border border-border px-1.5 py-0.5 text-[11px] first-letter:uppercase text-text-dim hover:text-text hover:bg-bg-card-hover transition"
-                      >
-                        Clear
-                      </button>
-                    )}
-                  </div>
-                )}
-              </div>
-
-              <div className="flex flex-col md:flex-row gap-3 md:items-start">
-                {/* The question stays in view on phones while the choices scroll under it. */}
-                <div
-                  className="sticky top-[57px] z-10 -mx-1 px-1 pt-1 pb-2 bg-bg md:static md:m-0 md:p-0 md:bg-transparent md:w-[calc((100%-3.75rem)/6)] md:shrink-0"
-                  data-frs-reference
-                >
-                  <div className="relative mx-auto w-36 sm:w-40 md:w-full rounded-2xl border-2 border-accent/40 bg-bg-card p-3 text-text">
-                    <div className="absolute top-2 left-2 z-10 font-mono text-[11px] text-accent">
-                      Question
-                    </div>
-                    <div className="w-full aspect-square flex items-center justify-center">
-                      <ShapeFigure
-                        shape={r.puzzle.reference}
-                        viewBox={vb}
-                        className="w-full h-full"
-                        ariaLabel="Question outline"
-                      />
-                    </div>
-                  </div>
-                </div>
-
-                <div className="grid grid-cols-3 md:grid-cols-5 gap-3 items-start flex-1">
-                  {r.puzzle.choices.map((choice, ci) => (
-                    <ChoiceCard
-                      key={`${r.puzzle.id}-${ci}`}
-                      choice={choice}
-                      letter={LETTERS[ci]!}
-                      index={ci}
-                      selected={selected === ci}
-                      revealed={submitted}
-                      viewBox={vb}
-                      onSelect={() => onSelect(i, ci)}
-                      reduced={reduced}
-                    />
-                  ))}
-                </div>
-              </div>
-
-              {submitted && <RevealPanel result={r} />}
-            </section>
-          );
-        })}
-      </div>
-
-      <div className="fixed bottom-0 inset-x-0 z-20 border-t border-border bg-bg">
-        <div className="max-w-5xl mx-auto px-4 md:px-8 py-3 flex items-center justify-between gap-3">
-          <div className="flex items-center gap-2">
-            <button
-              onClick={onEndSession}
-              className="px-3 py-2 rounded-lg font-mono first-letter:uppercase text-[11px] text-text-dim hover:text-text hover:bg-bg-card-hover border border-border"
-            >
-              {submitted ? '← New session' : '← End session'}
-            </button>
-            <button
-              onClick={() => exportFindingRotatedPdf(results.map((r) => r.puzzle))}
-              disabled={results.length === 0}
-              className="px-4 py-2 rounded-lg font-mono first-letter:uppercase text-xs border border-accent/40 text-accent hover:bg-accent/10 disabled:opacity-30 disabled:cursor-not-allowed transition"
-            >
-              Export PDF
-            </button>
-          </div>
-          {submitted ? (
-            <>
-              <div className="font-mono text-xs text-text-dim flex flex-wrap items-center gap-x-2 gap-y-0.5 justify-center">
-                <span>
-                  Accuracy{' '}
-                  <span className="text-text tabular-nums">
-                    {score}<span className="text-text-dim/60">/{answeredCount}</span>
-                  </span>{' '}
-                  <span className="text-accent tabular-nums">({accuracyPct}%)</span>
-                </span>
-                <span className="text-text-dim/40">·</span>
-                <span>
-                  Score{' '}
-                  <span className="text-text tabular-nums">
-                    {score}<span className="text-text-dim/60">/{total}</span>
-                  </span>{' '}
-                  <span className="text-accent tabular-nums">({scorePct}%)</span>
-                </span>
-              </div>
-              <button
-                onClick={onViewSummary}
-                className="px-4 py-2 rounded-lg font-mono first-letter:uppercase text-xs bg-accent text-bg transition shrink-0"
-              >
-                View summary →
-              </button>
-            </>
-          ) : (
-            <>
-              <div className="font-mono text-xs text-text-dim">
-                Answered{' '}
-                <span className="text-text tabular-nums">{answeredCount}</span>
-                <span className="text-text-dim/60">/{total}</span>
-              </div>
-              <button
-                onClick={() => {
-                  if (exam && !confirmBlanks(total - answeredCount)) return;
-                  onSubmit();
-                }}
-                className="px-4 py-2 rounded-lg font-mono first-letter:uppercase text-xs bg-accent text-bg transition shrink-0"
-              >
-                {exam ? 'ส่งคำตอบ' : 'Submit'}
-              </button>
-            </>
-          )}
-        </div>
-      </div>
-    </>
+    <div className="relative rounded-xl border-2 border-accent/60 bg-bg-card p-1.5 pt-5">
+      <span className="absolute top-1 left-1.5 z-10 font-mono text-[11px] text-accent">ต้นแบบ</span>
+      <ShapeFigure points={points} half={half} fig={fig} className="block w-full aspect-square" ariaLabel="Reference outline" />
+    </div>
   );
 }
 
-function isMirrorChoice(c: { kind: string }): boolean {
-  return c.kind === 'mirror' || c.kind === 'mirror-moved';
+function Row({
+  index,
+  total,
+  puzzle,
+  marks,
+  revealed,
+  practice,
+  focus,
+  reduced,
+  onTap,
+  onCheck,
+}: {
+  index: number;
+  total: number;
+  puzzle: Puzzle;
+  marks: boolean[];
+  revealed: boolean;
+  practice: boolean;
+  focus: number;
+  reduced: boolean;
+  onTap: (c: number) => void;
+  onCheck: () => void;
+}) {
+  const refPoints = useMemo(() => place(puzzle.reference, puzzle.centre, 0), [puzzle]);
+  const drawn = useMemo(() => puzzle.candidates.map(drawnOutline), [puzzle]);
+  const markedCount = marks.filter(Boolean).length;
+  const t = revealed ? rowTally(puzzle, marks) : null;
+  const layout = ROW_GRID[puzzle.candidates.length] ?? ROW_GRID[8]!;
+  return (
+    <section id={`q-${index}`} data-pdf-q={index} className="flex flex-col gap-3 scroll-mt-24">
+      <div className="flex items-center justify-between gap-3 min-h-8 flex-wrap">
+        <div className="font-mono text-xs text-text-dim">
+          แถว <span className="text-text">{index + 1}</span> / {total}
+          {!revealed && (
+            <span className="ml-3">
+              กาแล้ว <span className={markedCount > 0 ? 'text-accent' : 'text-text-dim/60'}>{markedCount}</span>
+            </span>
+          )}
+        </div>
+        {t && (
+          <div className="font-mono text-[11px] text-text-dim" role="status">
+            <span className="text-correct">กาถูก {t.hits}</span> · <span className="text-wrong">กาผิด {t.falseAlarms}</span> · ตกหล่น{' '}
+            {t.misses}
+            {t.exactRows === 1 && <span className="ml-2 text-correct">ถูกครบทั้งแถว</span>}
+          </div>
+        )}
+        {practice && !revealed && (
+          <button
+            onClick={onCheck}
+            className="px-3 py-1.5 rounded-lg border border-accent/40 bg-accent/5 text-[11px] font-mono text-accent hover:bg-accent/15 transition"
+          >
+            ตรวจแถวนี้
+          </button>
+        )}
+      </div>
+      {/* Phones: the reference stays pinned while the candidates scroll under it. */}
+      <div className="md:hidden sticky top-[57px] z-20 -mx-1 px-1 pt-1 pb-2 bg-bg flex items-end gap-2">
+        <div className="w-[calc((100%-1rem)/3)] shrink-0">
+          <ReferenceCard points={refPoints} half={puzzle.half} />
+        </div>
+        <p className="pb-1 text-[11px] leading-snug text-text-dim">กาทุกรูปที่เป็นต้นแบบแค่หมุน — ไม่ใช่ภาพกลับด้าน ไม่ใช่รูปที่ถูกแก้</p>
+      </div>
+      <div className={clsx('grid gap-2 items-start', layout.cols, layout.max)}>
+        <div className={clsx('hidden md:block', layout.ref)}>
+          <ReferenceCard points={refPoints} half={puzzle.half} fig />
+        </div>
+        {puzzle.candidates.map((c, ci) => (
+          <CandidateCard
+            key={ci}
+            number={ci + 1}
+            points={drawn[ci]!}
+            half={puzzle.half}
+            marked={!!marks[ci]}
+            outcome={revealed ? outcomeOf(c.isMatch, !!marks[ci]) : null}
+            focused={revealed && focus === ci}
+            onClick={() => onTap(ci)}
+          />
+        ))}
+      </div>
+      {revealed && <RowReview puzzle={puzzle} marks={marks} focus={focus} onFocus={onTap} reduced={reduced} />}
+    </section>
+  );
 }
 
-function RevealPanel({ result }: { result: SheetResult }) {
-  const { puzzle, selected, correct } = result;
-  const correctLetter = LETTERS[puzzle.correctIndex];
-  const unanswered = selected === null;
-  const firstMirror = puzzle.choices.findIndex((c) => c.kind === 'mirror');
+// ---- Bottom bar ----------------------------------------------------------------
 
+function BottomBar({
+  exam,
+  submitted,
+  done,
+  total,
+  onEnd,
+  onSubmit,
+  onSummary,
+  onPdf,
+}: {
+  exam: boolean;
+  submitted: boolean;
+  done: number;
+  total: number;
+  onEnd: () => void;
+  onSubmit: () => void;
+  onSummary: () => void;
+  onPdf: () => void;
+}) {
+  const btn = 'px-3 py-2 rounded-lg font-mono text-[11px] border border-border text-text-dim hover:text-text hover:bg-bg-card-hover';
   return (
-    <div className="rounded-xl border border-border bg-bg-card p-4 md:p-5">
-      <div className="flex items-center justify-between gap-3 flex-wrap mb-3">
-        <div className={clsx('text-sm font-medium', correct ? 'text-correct' : 'text-wrong')}>
-          {unanswered ? 'Not answered' : correct ? 'Correct' : 'Incorrect'}
+    <div className="fixed bottom-0 inset-x-0 z-20 border-t border-border bg-bg">
+      <div className="max-w-6xl mx-auto px-4 md:px-8 py-3 flex items-center justify-between gap-2">
+        <div className="flex items-center gap-2">
+          <button onClick={onEnd} className={btn}>
+            ← จบ
+          </button>
+          <button onClick={onPdf} className={clsx(btn, 'hidden sm:inline-block')}>
+            PDF
+          </button>
         </div>
-        <div className="font-mono text-xs text-text-dim">
-          Answer: <span className="text-accent">{correctLetter}</span>
+        <div className="font-mono text-xs text-text-dim text-center">
+          {exam ? 'กาแล้ว' : 'ตรวจแล้ว'} <span className="text-text tabular-nums">{done}</span>/{total} แถว
         </div>
-      </div>
-      <div className="grid grid-cols-1 sm:grid-cols-2 gap-2 text-xs">
-        {puzzle.choices.map((c, i) => {
-          const picked = selected === i;
-          return (
-            <div
-              key={i}
-              className={clsx(
-                'rounded-md p-2 border font-mono',
-                c.isCorrect
-                  ? 'border-correct/30 bg-correct/5 text-correct'
-                  : picked
-                    ? 'border-wrong/30 bg-wrong/5 text-wrong'
-                    : 'border-border bg-bg/30 text-text-dim',
-              )}
-            >
-              <span className="font-semibold mr-1 first-letter:uppercase">{LETTERS[i]}</span>
-              <span className="opacity-90">
-                {c.isCorrect
-                  ? picked
-                    ? '— the same outline, just turned ✓'
-                    : '— the same outline, just turned (you missed it)'
-                  : `— ${c.explanation}`}
-              </span>
-            </div>
-          );
-        })}
-      </div>
-
-      <div className="mt-4 border-t border-border/60 pt-4">
-        <div className="flex items-center justify-between gap-2 mb-3 flex-wrap">
-          <div className="font-mono text-[11px] first-letter:uppercase text-text-dim">
-            Compare with the question
-          </div>
-          <div className="flex items-center gap-3 font-mono text-[11px] text-text-dim/70">
-            <span className="flex items-center gap-1.5">
-              <span className="inline-block w-4 border-t border-dashed border-text-dim/70" /> question
-            </span>
-            <span className="flex items-center gap-1.5">
-              <span className="inline-block w-4 border-t-2 border-wrong" /> differs
-            </span>
-            <span className="flex items-center gap-1.5">
-              <span className="inline-block w-4 border-t-2 border-dashed border-wrong" /> mirror axis
-            </span>
-          </div>
-        </div>
-        <div className="flex flex-wrap gap-4">
-          <div className="w-32 md:w-36">
-            <CompareFigure
-              option={puzzle.choices[puzzle.correctIndex]!}
-              reference={puzzle.reference}
-              caption="Correct vs question"
-              tone="correct"
-            />
-          </div>
-          {selected !== null && !correct && (
-            <div className="w-32 md:w-36">
-              {isMirrorChoice(puzzle.choices[selected]!) ? (
-                <MirrorCompare
-                  option={puzzle.choices[selected]!}
-                  reference={puzzle.reference}
-                  caption="Your answer: flip needed"
-                />
-              ) : (
-                <CompareFigure
-                  option={puzzle.choices[selected]!}
-                  reference={puzzle.reference}
-                  caption="Your answer vs question"
-                  tone="wrong"
-                />
-              )}
-            </div>
-          )}
-          {firstMirror >= 0 && firstMirror !== selected && (
-            <div className="w-32 md:w-36">
-              <MirrorCompare
-                option={puzzle.choices[firstMirror]!}
-                reference={puzzle.reference}
-                caption={`${LETTERS[firstMirror]}: mirror — flip needed`}
-              />
-            </div>
-          )}
-        </div>
+        {exam && !submitted ? (
+          <button onClick={onSubmit} className="px-4 py-2 rounded-lg font-mono text-xs bg-accent text-bg shrink-0">
+            ส่งคำตอบ
+          </button>
+        ) : (
+          <button onClick={onSummary} className="px-4 py-2 rounded-lg font-mono text-xs bg-accent text-bg shrink-0">
+            สรุปผล →
+          </button>
+        )}
       </div>
     </div>
   );
 }
 
-// ---- Summary ----
+// ---- Summary -------------------------------------------------------------------
 
 function SummaryScreen({
-  results,
-  elapsedMs,
-  seed,
+  tally,
   exam,
-  onBack,
+  elapsedSec,
+  seed,
+  puzzles,
+  marks,
+  include,
+  onReview,
   onReplay,
   onAgain,
 }: {
-  results: SheetResult[];
-  elapsedMs: number;
+  tally: Tally;
+  exam: boolean;
+  elapsedSec: number;
   seed: number;
-  exam: { tally: ExamTally; elapsedSec: number } | null;
-  onBack: () => void;
+  puzzles: Puzzle[];
+  marks: boolean[][];
+  include: (i: number) => boolean;
+  onReview: () => void;
   onReplay: () => void;
   onAgain: () => void;
 }) {
-  const total = results.length;
-  const correct = results.filter((r) => r.correct).length;
-  const attempted = results.filter((r) => r.selected !== null).length;
-  const accuracyPct = attempted > 0 ? Math.round((correct / attempted) * 100) : 0;
-  const scorePct = total > 0 ? Math.round((correct / total) * 100) : 0;
-
+  // Which trap caught the false alarms: mirror images or edited outlines.
+  let mirrorFA = 0;
+  let editFA = 0;
+  puzzles.forEach((p, i) => {
+    if (!include(i)) return;
+    p.candidates.forEach((c, j) => {
+      if (!marks[i]![j] || c.isMatch) return;
+      if (c.kind === 'mirror') mirrorFA++;
+      else editFA++;
+    });
+  });
   return (
-    <div className="max-w-2xl mx-auto rounded-2xl border border-border bg-bg-card p-6 md:p-8">
-      <ResultHeader correct={correct} total={total} className="mb-4" />
-      <p className="text-text-dim text-sm mb-6">
-        You solved {correct} of {total} correctly in {formatDuration(elapsedMs)}.
-      </p>
-
-      {exam && (
-        <div className="mb-5">
-          <ExamResult tally={exam.tally} elapsedSec={exam.elapsedSec} />
-        </div>
-      )}
-
-      <div className="rounded-xl border border-accent/30 bg-accent/5 p-4 mb-5">
-        <div className="font-mono text-[11px] first-letter:uppercase text-accent mb-2">Overall</div>
-        <div className="grid grid-cols-2 gap-4">
-          <div>
-            <div className="font-mono text-[11px] first-letter:uppercase text-text-dim mb-1">
-              Accuracy
-            </div>
-            <div className="flex items-baseline gap-2">
-              <div className="font-display text-4xl text-text tabular-nums">{accuracyPct}%</div>
-              <div className="text-text-dim text-sm tabular-nums">
-                {correct}/{attempted}
-              </div>
-            </div>
-          </div>
-          <div>
-            <div className="font-mono text-[11px] first-letter:uppercase text-text-dim mb-1">
-              Score
-            </div>
-            <div className="flex items-baseline gap-2">
-              <div className="font-display text-4xl text-text tabular-nums">{scorePct}%</div>
-              <div className="text-text-dim text-sm tabular-nums">
-                {correct}/{total}
-              </div>
-            </div>
-          </div>
-        </div>
+    <div className="max-w-2xl mx-auto space-y-5">
+      <div className="rounded-2xl border border-border bg-bg-card p-6 md:p-8">
+        <ResultHeader correct={tally.exactRows} total={tally.rows} title="สรุปผล · Finding Rotated Shapes" className="mb-4" />
+        <p className="text-sm text-text-dim">
+          {exam ? `ถูกครบทั้งแถว ${tally.exactRows} จาก ${tally.rows} แถว` : `ตรวจไป ${tally.rows} แถว ถูกครบทั้งแถว ${tally.exactRows}`} · เวลา{' '}
+          {fmtClock(elapsedSec)}
+        </p>
+        {(mirrorFA > 0 || editFA > 0) && (
+          <p className="mt-2 text-sm text-text-dim">
+            กาผิด: ภาพกลับด้าน {mirrorFA} ครั้ง · รูปที่ถูกแก้ {editFA} ครั้ง
+            {mirrorFA >= editFA
+              ? ' — ก่อนกา ดูว่ารอยบาก/ส่วนยื่นอยู่ข้างเดียวกับต้นแบบไหมเมื่อหมุนให้ตรง'
+              : ' — ก่อนกา ไล่ดูความยาวด้านและมุมทีละมุม ไม่ใช่แค่รูปทรงรวม'}
+          </p>
+        )}
+        <div className="mt-5 font-mono text-[11px] text-text-dim/70">Seed #{seed} — กด “ทำชุดนี้ซ้ำ” เพื่อทำชุดเดิม</div>
       </div>
-
-      <div className="mb-6 font-mono text-[11px] first-letter:uppercase text-text-dim/70">
-        Seed <span className="text-text-dim">#{seed}</span>{' '}
-        <span className="text-text-dim/50">— replay to retry this exact set</span>
-      </div>
-
+      <TallyResult tally={tally} elapsedSec={elapsedSec} title={exam ? 'ผลจำลองสอบ' : 'ผลการฝึก'} />
       <div className="flex flex-col sm:flex-row gap-3">
-        <button
-          onClick={onBack}
-          className="sm:w-auto px-4 py-3 rounded-xl border border-border text-text-dim hover:text-text hover:bg-bg-card-hover font-mono first-letter:uppercase text-sm transition"
-        >
-          ← Review answers
+        <button onClick={onReview} className="px-4 py-3 rounded-xl border border-border text-text-dim hover:text-text hover:bg-bg-card-hover text-sm">
+          ← ดูเฉลย
         </button>
-        <button
-          onClick={onReplay}
-          className="sm:w-auto px-4 py-3 rounded-xl border border-accent/40 text-accent hover:bg-accent/10 font-mono first-letter:uppercase text-sm transition"
-        >
-          Replay this set
+        <button onClick={onReplay} className="px-4 py-3 rounded-xl border border-accent/40 text-accent hover:bg-accent/10 text-sm">
+          ทำชุดนี้ซ้ำ
         </button>
-        <button
-          onClick={onAgain}
-          className="flex-1 px-4 py-3 rounded-xl bg-accent text-bg font-mono first-letter:uppercase text-sm font-semibold transition"
-        >
-          New session
+        <button onClick={onAgain} className="flex-1 px-4 py-3 rounded-xl bg-accent text-bg text-sm font-semibold">
+          ชุดใหม่
         </button>
       </div>
     </div>
   );
 }
-
 
 export default FindingRotatedShapesPuzzle;

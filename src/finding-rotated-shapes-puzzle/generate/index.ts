@@ -1,103 +1,27 @@
-import { makeRng, defaultRng, type Rng } from '@/rotation-puzzle/generate/rng';
+// Finding Rotated Shapes: item generator.
+//
+// An item is one reference outline and a row of candidates. Each candidate is
+// built from an exact integer outline (the reference itself, its mirror image,
+// or an area-preserving edit of it) and then drawn turned. Its status is
+// decided by construction AND proved with exact lattice congruence
+// (lattice.ts); every visibility gate is measured (fit.ts). Any failed gate
+// rejects the attempt and retries on a derived seed, so a seed always replays
+// the same item.
+
+import { makeRng, type Rng } from '@/rotation-puzzle/generate/rng';
 import { generateDistinctSession } from '@/shared/coverage';
-import { pickOuterShape } from '@/rotation-puzzle/generate/outerShapes';
-import { outerRotationalSymmetries, partsDistanceAtLeast } from '@/rotation-puzzle/generate/symmetry';
 import {
-  angleDistance,
-  bboxDiagonal,
-  normalizeAngle,
-  polygonBounds,
-  samplePolygon,
-} from '@/rotation-puzzle/generate/geometry';
-import { buildDistractor, isSimplePolygon } from './distractors';
-import { polyRenderSignature } from './equivalence';
-import { displayedCloud, sharedViewBox } from './viewBox';
-import { areaCentroid, areaMismatch } from './overlap';
-import {
-  DISTORTION_KINDS,
-  FRS_LEVEL_SPEC,
-  MIN_VISIBLE_UNITS,
-  MIRROR_MIN_AREA_MISMATCH,
-  MIRROR_MIN_HAUSDORFF,
+  CARD_MIN_PX,
+  LEVELS,
+  MIN_EDGE_PX,
+  MIN_VISIBLE_PX,
+  SAME_SHAPE_MIN_SEPARATION,
   type FrsLevelSpec,
-} from './difficulty';
-import type { Choice, Difficulty, DistractorKind, OuterShape, Pt, Puzzle, Settings, Transform } from '../types';
-
-const IDENTITY: Transform = { rotate: 0, flipX: false };
-/** Every reference is scaled so its farthest point sits at this radius. */
-const REFERENCE_RADIUS = 80;
-
-/** Any outline kind that carries explicit vertices (everything except the ellipse). */
-type PolygonShape = Extract<OuterShape, { vertices: Pt[] }>;
-
-function isPolygonShape(s: OuterShape): s is PolygonShape {
-  return s.kind !== 'asymmetricEllipse';
-}
-
-/** A random simple polygon outline at the standard size, or null. */
-function pickReference(rng: Rng): PolygonShape | null {
-  const s = pickOuterShape(rng);
-  if (!isPolygonShape(s) || !isSimplePolygon(s.vertices)) return null;
-  let r = 0;
-  for (const p of s.vertices) r = Math.max(r, Math.hypot(p.x, p.y));
-  if (r <= 0) return null;
-  const k = REFERENCE_RADIUS / r;
-  return { ...s, vertices: s.vertices.map((p) => ({ x: p.x * k, y: p.y * k })) };
-}
-
-/** Outline samples centred on the area centroid, optionally mirrored (x → −x). */
-function centredOutline(shape: PolygonShape, flipX = false): Pt[] {
-  const c = areaCentroid(shape.vertices);
-  return samplePolygon(shape, 120).map((p) => ({ x: flipX ? -(p.x - c.x) : p.x - c.x, y: p.y - c.y }));
-}
-
-/** Rotation-invariant: do two outlines differ by at least `units` at every relative angle? */
-function differBy(a: Pt[], b: Pt[], units: number): boolean {
-  return partsDistanceAtLeast([a], [b], units);
-}
-
-function diagOf(shape: PolygonShape): number {
-  return bboxDiagonal(polygonBounds(shape.vertices));
-}
-
-/**
- * The mirror image must be clearly different from every rotation: enough of
- * its area on the "wrong side" and some part of the outline visibly off.
- */
-export function mirrorIsVisible(reference: PolygonShape): boolean {
-  const a = centredOutline(reference);
-  const m = centredOutline(reference, true);
-  const units = Math.max(MIN_VISIBLE_UNITS, MIRROR_MIN_HAUSDORFF * diagOf(reference));
-  if (!differBy(a, m, units)) return false;
-  const mirroredVerts = reference.vertices.map((p) => ({ x: -p.x, y: p.y }));
-  return areaMismatch(reference.vertices, mirroredVerts) >= MIRROR_MIN_AREA_MISMATCH;
-}
-
-/** Signed angle with |θ| uniform in the band, normalised to (−180, 180]. */
-function signedInBand([lo, hi]: [number, number], rng: Rng): number {
-  const mag = rng.range(lo, hi);
-  return normalizeAngle(rng.bool() ? mag : -mag);
-}
-
-/** [correct, d1..d4]: correct in its band, all five ≥ minSeparation apart. */
-function sampleAngles(spec: FrsLevelSpec, syms: number[], rng: Rng): number[] | null {
-  const nearSym = (t: number) => syms.some((s) => angleDistance(t, s) < 8 || angleDistance(t, -s) < 8);
-  for (let attempt = 0; attempt < 40; attempt++) {
-    let theta = signedInBand(spec.theta, rng);
-    for (let i = 0; i < 50 && nearSym(theta); i++) theta = signedInBand(spec.theta, rng);
-    if (nearSym(theta)) continue;
-    const out = [theta];
-    for (let tries = 0; tries < 300 && out.length < 5; tries++) {
-      const t = signedInBand(spec.distractorTheta, rng);
-      if (out.every((o) => angleDistance(o, t) >= spec.minSeparation)) out.push(t);
-    }
-    if (out.length === 5) return out;
-  }
-  return null;
-}
-
-type WrongKind = Exclude<DistractorKind, 'correct'>;
-
+} from '../difficulty';
+import type { Candidate, Difficulty, DistortionKind, Puzzle, Settings } from '../types';
+import { area2, areaPreservingStep, classify, properlyCongruent, reflectX, slide, type IPoly } from './lattice';
+import { areaCentroid, cornerGap, maxRadius, minEdge, type Pt } from './fit';
+import { buildReference, canonicalKey, readable, type Reference } from './shape';
 
 /** Diagnostics only: how often each gate rejected an attempt. */
 export const rejectionCounts: Record<string, number> = {};
@@ -106,133 +30,261 @@ function reject(why: string): null {
   return null;
 }
 
-function tryBuild(rng: Rng, id: string, difficulty: Difficulty): Puzzle | null {
-  const spec = FRS_LEVEL_SPEC[difficulty];
-  const reference = pickReference(rng);
-  if (!reference) return reject('reference');
-  if (!mirrorIsVisible(reference)) return reject('mirror visibility');
+/** Derived stream for retry `attempt` of `seed` (never Math.random). */
+export function derivedRng(seed: number, attempt: number): Rng {
+  return makeRng((seed ^ Math.imul(attempt + 1, 0x9e3779b1)) >>> 0);
+}
 
-  const angles = sampleAngles(spec, outerRotationalSymmetries(reference), rng);
-  if (!angles) return reject('angles');
-  const [theta, ...dAngles] = angles as [number, number, number, number, number];
+/** Circular distance between two angles, degrees. */
+export function angleGap(a: number, b: number): number {
+  const d = (((a - b) % 360) + 360) % 360;
+  return Math.min(d, 360 - d);
+}
 
-  const correct: Choice = {
-    shape: reference,
-    transform: { rotate: theta, flipX: false },
-    isCorrect: true,
-    kind: 'correct',
-    explanation: 'the same outline, just turned.',
-  };
+type Distorted = { poly: IPoly; kind: DistortionKind; changed: number[]; gap: number };
 
-  const diag = diagOf(reference);
-  const refOutline = centredOutline(reference);
-  const refMirror = centredOutline(reference, true);
-  const distortionUnits = Math.max(MIN_VISIBLE_UNITS, spec.distortionVisible * diag);
-
-  // 'distortion' slots draw different distortion kinds; if one cannot be made
-  // visible on this outline (e.g. no corner sticks out enough to remove), the
-  // slot falls through to the next kind instead of discarding the item.
-  const distortionPool: WrongKind[] = rng.shuffle([...DISTORTION_KINDS]);
-  const distractors: Choice[] = [];
-  const outlines: Pt[][] = [];
-
-  /** Build one wrong option of `kind` for slot `k` and run its visibility gates. */
-  const attempt = (kind: WrongKind, k: number): { choice: Choice; outline: Pt[] } | null => {
-    const c = buildDistractor(kind, { reference, rng, theta: dAngles[k]!, vertexShift: spec.vertexShift });
-    if (!c) return reject(`build ${kind}`);
-    const outline = centredOutline(c.shape as PolygonShape, c.transform.flipX);
-    if (kind !== 'mirror') {
-      // Clearly not a rotation of the reference …
-      if (!differBy(refOutline, outline, distortionUnits)) return reject(`visible ${kind}`);
-      // … and not a look-alike of the plain mirror (a flipped edit must show
-      // its edit as clearly as an unflipped one).
-      const vsMirror = kind === 'mirror-moved' ? distortionUnits : MIN_VISIBLE_UNITS;
-      if (!differBy(refMirror, outline, vsMirror)) return reject(`vs-mirror ${kind}`);
+/**
+ * One distorted outline: the reference with one corner (or one edge) slid by
+ * a whole number of lattice steps along its area-preserving direction.
+ * Same area, same corner count; exactly not a rotation nor a mirror image;
+ * visibly different from both, by an amount inside the level's band.
+ */
+function buildDistortion(
+  rng: Rng,
+  ref: Reference,
+  spec: FrsLevelSpec,
+  others: Distorted[],
+  prefer: DistortionKind,
+): Distorted | null {
+  const p = ref.poly;
+  const n = p.length;
+  const centre = areaCentroid(p);
+  const R = maxRadius(p, centre);
+  const mirror = reflectX(p);
+  const [lo, hi] = spec.distortionGap;
+  // Every (kind, corner/edge, signed step count) whose slide length could
+  // give a gap in the band; a slide of length L leaves a corner gap of
+  // roughly 0.5–0.9 × L after the best overlay.
+  // The preferred kind first, the other only as a fallback, so both kinds
+  // appear even though corner slides pass the gates more often.
+  const kinds = [prefer, ...spec.distortionKinds.filter((k) => k !== prefer)];
+  const options: { kind: DistortionKind; i: number; k: number }[] = [];
+  for (const kind of kinds) {
+    const own: { kind: DistortionKind; i: number; k: number }[] = [];
+    for (let i = 0; i < n; i++) {
+      const step = areaPreservingStep(p, kind, i);
+      const len = Math.hypot(step.x, step.y);
+      const kMin = Math.max(1, Math.ceil((lo * ref.size) / len));
+      const kMax = Math.floor((hi * ref.size) / (0.5 * len));
+      for (let k = kMin; k <= kMax; k++) own.push({ kind, i, k }, { kind, i, k: -k });
     }
-    // Wrong options must not look alike — except plain mirrors, which are
-    // deliberately the same shape at different angles.
-    const clash = distractors.some(
-      (d, i) => !(d.kind === 'mirror' && kind === 'mirror') && !differBy(outlines[i]!, outline, MIN_VISIBLE_UNITS),
-    );
-    if (clash) return reject(`clash ${kind}`);
-    return { choice: c, outline };
-  };
-
-  for (let k = 0; k < 4; k++) {
-    const slot = spec.distractors[k]!;
-    const kinds: WrongKind[] =
-      slot === 'distortion' ? distortionPool.filter((kd) => !distractors.some((d) => d.kind === kd)) : [slot];
-    let got: { choice: Choice; outline: Pt[] } | null = null;
-    for (const kind of kinds) {
-      // Deterministic builders get one try; randomised ones a few.
-      const tries = kind === 'mirror' || kind === 'vertex-removed' ? 1 : 8;
-      for (let t = 0; t < tries && !got; t++) got = attempt(kind, k);
-      if (got) break;
+    options.push(...rng.shuffle(own));
+  }
+  if (options.length === 0) return reject('distortion step');
+  const fits: Record<string, number> = {};
+  for (const { kind, i, k } of options) {
+    if ((fits[kind] ?? 0) >= 24) continue;
+    const { poly, changed } = slide(p, kind, i, k);
+    if (area2(poly) !== area2(p)) throw new Error('area-preserving slide changed the area');
+    if (!readable(poly).ok) {
+      reject('distortion unreadable');
+      continue;
     }
-    if (!got) return null;
-    distractors.push(got.choice);
-    outlines.push(got.outline);
+    if (classify(poly, p) !== 'different') {
+      reject('distortion congruent');
+      continue;
+    }
+    if (others.some((o) => properlyCongruent(o.poly, poly))) {
+      reject('distortion duplicate');
+      continue;
+    }
+    // Size is never the cue: the edit stays inside the reference's reach.
+    if (maxRadius(poly, centre) > R * 1.06) {
+      reject('distortion reach');
+      continue;
+    }
+    fits[kind] = (fits[kind] ?? 0) + 1;
+    const gap = cornerGap(poly, p).dist / ref.size;
+    if (gap < lo || gap > hi) {
+      reject('distortion gap');
+      continue;
+    }
+    // It must not pass for the mirror image either (the review names one reason).
+    if (cornerGap(poly, mirror).dist / ref.size < lo) {
+      reject('distortion near mirror');
+      continue;
+    }
+    return { poly, kind, changed, gap };
+  }
+  return null;
+}
+
+type Mix = { matches: number; mirrors: number };
+
+/** Matches and mirror images: the same range, drawn independently (rest: distortions). */
+export function drawMix(rng: Rng, spec: FrsLevelSpec): Mix {
+  for (;;) {
+    const matches = rng.int(spec.matches[0], spec.matches[1] + 1);
+    const mirrors = rng.int(spec.matches[0], spec.matches[1] + 1);
+    if (matches + mirrors <= spec.candidates) return { matches, mirrors };
+  }
+}
+
+/** Signed turn with |θ| in the band. */
+function turnInBand(rng: Rng, [lo, hi]: readonly [number, number]): number {
+  const m = rng.range(lo, hi);
+  return rng.bool() ? m : -m;
+}
+
+/** `count` turns in the band, pairwise ≥ SAME_SHAPE_MIN_SEPARATION apart. */
+function spreadTurns(rng: Rng, count: number, band: readonly [number, number]): number[] | null {
+  for (let attempt = 0; attempt < 30; attempt++) {
+    const out: number[] = [];
+    for (let t = 0; t < 200 && out.length < count; t++) {
+      const a = turnInBand(rng, band);
+      if (out.every((b) => angleGap(a, b) >= SAME_SHAPE_MIN_SEPARATION)) out.push(a);
+    }
+    if (out.length === count) return out;
+  }
+  return null;
+}
+
+function tryBuild(rng: Rng, seed: number, id: string, difficulty: Difficulty, mix: Mix): Puzzle | null {
+  const spec = LEVELS[difficulty];
+  const ref = buildReference(rng, spec.recipes, spec.mirrorGap, reject);
+  if (!ref) return null;
+  const p = ref.poly;
+  const centre = areaCentroid(p);
+  const mirrorPivot = { x: -centre.x, y: centre.y };
+
+  const { matches: a, mirrors: b } = mix;
+  const d = spec.candidates - a - b;
+
+  // Distorted outlines; some are shown twice.
+  const shapes: Distorted[] = [];
+  const uses: number[] = [];
+  const slots: number[] = [];
+  const firstKind = rng.int(0, spec.distortionKinds.length);
+  for (let k = 0; k < d; k++) {
+    const reusable = uses.findIndex((u) => u === 1);
+    if (reusable >= 0 && rng.bool(spec.pairDistortion)) {
+      uses[reusable]!++;
+      slots.push(reusable);
+      continue;
+    }
+    // Kinds alternate along the row (random start), so a row mixes them.
+    const prefer = spec.distortionKinds[(firstKind + shapes.length) % spec.distortionKinds.length]!;
+    const s = buildDistortion(rng, ref, spec, shapes, prefer);
+    if (!s) return reject('no distortion');
+    shapes.push(s);
+    uses.push(1);
+    slots.push(shapes.length - 1);
   }
 
-  const all = [correct, ...distractors];
-  // Distinctness on screen: all five images differ from each other AND from the
-  // reference (so the correct option reads as genuinely re-oriented).
-  const refSig = polyRenderSignature(reference, IDENTITY);
-  const sigs = all.map((c) => polyRenderSignature(c.shape, c.transform));
-  if (new Set(sigs).size !== 5 || sigs.some((s) => s === refSig)) return reject('signature');
+  const matchTurns = spreadTurns(rng, a, spec.turn);
+  const mirrorTurns = spreadTurns(rng, b, spec.turn);
+  if (!matchTurns || !mirrorTurns) return reject('turns');
+  const shapeTurns: number[][] = [];
+  for (let s = 0; s < shapes.length; s++) {
+    const t = spreadTurns(rng, uses[s]!, spec.turn);
+    if (!t) return reject('turns');
+    shapeTurns.push(t);
+  }
 
-  const shuffled = rng.shuffle(all);
-  const clouds = [
-    displayedCloud(reference, IDENTITY),
-    ...shuffled.map((c) => displayedCloud(c.shape, c.transform)),
+  const mirror = reflectX(p);
+  const candidates: Candidate[] = [
+    ...matchTurns.map<Candidate>((turn) => ({ kind: 'match', isMatch: true, base: p, turn, pivot: centre, changed: [], shapeId: -1 })),
+    ...mirrorTurns.map<Candidate>((turn) => ({ kind: 'mirror', isMatch: false, base: mirror, turn, pivot: mirrorPivot, changed: [], shapeId: -1 })),
+    ...slots.map<Candidate>((s) => ({
+      kind: shapes[s]!.kind,
+      isMatch: false,
+      base: shapes[s]!.poly,
+      turn: shapeTurns[s]!.pop()!,
+      pivot: centre,
+      changed: shapes[s]!.changed,
+      shapeId: s,
+    })),
   ];
+
+  // Proof of every candidate's status (exact, independent of construction).
+  for (const c of candidates) {
+    const cls = classify(c.base, p);
+    const want = c.kind === 'match' ? 'rotation' : c.kind === 'mirror' ? 'mirror' : 'different';
+    if (cls !== want) throw new Error(`finding-rotated: candidate ${c.kind} classified as ${cls}`);
+  }
+
+  // One scale for the row: the box holds every outline at any turn.
+  let reach = maxRadius(p, centre);
+  for (const c of candidates) reach = Math.max(reach, maxRadius(c.base, c.pivot));
+  const half = reach * 1.1;
+  const pxPerUnit = CARD_MIN_PX / (2 * half);
+
+  // Readable at the smallest card.
+  const outlines = [p, ...shapes.map((s) => s.poly)];
+  if (outlines.some((o) => minEdge(o) * pxPerUnit < MIN_EDGE_PX)) return reject('edge px');
+  // Every wrong candidate is visibly wrong at the smallest card.
+  if (ref.mirrorGap * ref.size * pxPerUnit < MIN_VISIBLE_PX) return reject('mirror px');
+  if (shapes.some((s) => s.gap * ref.size * pxPerUnit < MIN_VISIBLE_PX)) return reject('distortion px');
+
   return {
     id,
-    reference,
-    choices: shuffled,
-    correctIndex: shuffled.indexOf(correct),
-    rotation: theta,
-    viewBox: sharedViewBox(clouds),
+    seed,
     difficulty,
+    reference: p,
+    centre,
+    candidates: rng.shuffle(candidates),
+    half,
+    shapeKey: canonicalKey(p),
+    gaps: { mirror: ref.mirrorGap, distortions: shapes.map((s) => s.gap) },
   };
 }
 
 /**
- * Build one item. Every gate is a hard reject-and-retry on the same seeded
- * stream; after a full round fails, a derived seed is used. No Math.random,
- * so a seed always replays the same item.
+ * Build one item from its own seed. Every gate is a hard reject; each retry
+ * uses a derived seeded stream, so a seed always replays the same item.
  */
-export function generatePuzzle(rng: Rng, id: string, difficulty: Difficulty = 'medium'): Puzzle {
-  let stream = rng;
-  for (let round = 0; round < 6; round++) {
-    for (let attempt = 0; attempt < 80; attempt++) {
-      const p = tryBuild(stream, id, difficulty);
-      if (p) return p;
-    }
-    stream = makeRng((rng.int(1, 0x7fffffff) ^ Math.imul(round + 1, 0x9e3779b1)) >>> 0);
+export function generatePuzzle(difficulty: Difficulty, seed: number, id = `frs-${seed}`): Puzzle {
+  // The row's mix is drawn once, before any retry, so rejected attempts can
+  // never skew how many matches / mirrors / distortions a row has.
+  const mix = drawMix(makeRng(seed), LEVELS[difficulty]);
+  for (let attempt = 0; attempt < 400; attempt++) {
+    const p = tryBuild(derivedRng(seed, attempt), seed, id, difficulty, mix);
+    if (p) return p;
   }
-  throw new Error(`finding-rotated: could not build a valid ${difficulty} item (${id})`);
+  throw new Error(`finding-rotated: could not build a valid ${difficulty} item (seed ${seed})`);
 }
 
-/**
- * The structural essence a solver memorizes: the outline KIND plus its vertex
- * count (the continuous per-instance jitter and rotation angle are excluded —
- * they're what the eye is meant to see through). Used to keep a session free of
- * repeated outline types and to steer fresh sessions away from recent ones.
- */
-export function signatureOf(puzzle: Puzzle): string {
-  const ref = puzzle.reference;
-  const vcount = isPolygonShape(ref) ? ref.vertices.length : 0;
-  return `${ref.kind}:${vcount}`;
+export function signatureOf(p: Puzzle): string {
+  return p.shapeKey;
 }
 
-export function generateSession(settings: Settings, seed?: number): Puzzle[] {
-  const rng = seed !== undefined ? makeRng(seed) : defaultRng;
-  const difficulty = settings.difficulty ?? 'medium';
+const DIFFICULTIES: Difficulty[] = ['easy', 'medium', 'hard', 'expert'];
+
+/** Old saved settings may hold anything: fall back to Medium. */
+export function levelOf(settings: Pick<Settings, 'difficulty'>): Difficulty {
+  return DIFFICULTIES.includes(settings.difficulty as Difficulty) ? (settings.difficulty as Difficulty) : 'medium';
+}
+
+/** A session of `count` rows; each row has its own seed (drawn from the session seed). */
+export function generateSession(settings: Settings, seed: number): Puzzle[] {
+  const rng = makeRng(seed);
+  const difficulty = levelOf(settings);
   let i = 0;
   return generateDistinctSession(
     settings.count,
-    () => generatePuzzle(rng, `frs-${i++}`, difficulty),
+    () => generatePuzzle(difficulty, rng.int(1, 0x7fffffff), `frs-${i++}`),
     signatureOf,
   );
+}
+
+/** Where a candidate's outline is drawn: turned about its pivot, pivot at the origin. */
+export function drawnOutline(c: Pick<Candidate, 'base' | 'pivot' | 'turn'>): Pt[] {
+  const r = (c.turn * Math.PI) / 180;
+  const cs = Math.cos(r);
+  const sn = Math.sin(r);
+  return c.base.map((v) => {
+    const x = v.x - c.pivot.x;
+    const y = v.y - c.pivot.y;
+    return { x: x * cs - y * sn, y: x * sn + y * cs };
+  });
 }

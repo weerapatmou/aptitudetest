@@ -1,71 +1,62 @@
-import type { Difficulty, OuterShape, Pt, Polygon } from '@/rotation-puzzle/types';
 import type { PracticeMode } from '@/shared/exam';
+import type { IPt } from './generate/lattice';
+import type { Pt } from './generate/fit';
 
-export type { Difficulty, OuterShape, Pt, Polygon };
+export type { IPt, Pt };
 
-/** How an option is rendered relative to the reference outline. */
-export type Transform = {
-  /** Rotation in degrees, CCW-positive (matches rotation-puzzle convention). */
-  rotate: number;
-  /** Mirror flip across the y-axis. */
-  flipX: boolean;
-};
+/** Same four levels as the other 2D shape tests (old saved settings keep working). */
+export type Difficulty = 'easy' | 'medium' | 'hard' | 'expert';
 
-export type DistractorKind =
-  | 'correct'
-  | 'mirror'
-  | 'mirror-moved'
-  | 'vertex-moved'
-  | 'vertex-added'
-  | 'vertex-removed'
-  | 'stretched'
-  | 'skewed';
+/** Area-preserving edits that make a distorted copy. */
+export type DistortionKind = 'corner' | 'edge';
 
-export const DISTRACTOR_EXPLANATION: Record<Exclude<DistractorKind, 'correct'>, string> = {
-  mirror: 'a mirror image — it only matches after flipping it over the dashed line; turning alone never works.',
-  'mirror-moved': 'a mirror image with one corner moved as well — flipping is needed, and even then one corner is off.',
-  'vertex-moved': 'one corner has been moved — a different outline, not a rotation.',
-  'vertex-added': 'it has an extra corner — a different outline, not a rotation.',
-  'vertex-removed': 'it is missing a corner — a different outline, not a rotation.',
-  stretched: 'it has been stretched out of proportion (same area) — no turn can ever match it.',
-  skewed: 'it has been slanted (sheared) — no turn can ever match it.',
-};
+/**
+ * What a candidate is:
+ *  - match: the reference, only turned;
+ *  - mirror: the reference flipped over, then turned;
+ *  - corner / edge: the reference with one corner / one edge moved (same area,
+ *    same number of corners), then turned.
+ */
+export type CandidateKind = 'match' | DistortionKind | 'mirror';
 
-/** One of the five A–E options. */
-export type Choice = {
-  /** The outline to render (mutated for distortion distractors). */
-  shape: OuterShape;
-  /** Rotation/flip applied at render time. */
-  transform: Transform;
-  isCorrect: boolean;
-  kind: DistractorKind;
-  explanation: string;
+export type Candidate = {
+  kind: CandidateKind;
+  isMatch: boolean;
   /**
-   * For corner edits: the edited corner in the option's own (untransformed)
-   * outline coordinates, so the review can mark it.
+   * Integer outline, vertex i corresponding to the reference's vertex i
+   * (mirror: reflected x → −x; corner/edge: `changed` vertices moved).
    */
-  marker?: Pt;
+  base: IPt[];
+  /** Turn on screen, degrees, positive = clockwise. */
+  turn: number;
+  /** The point of `base` drawn at the centre of the card. */
+  pivot: Pt;
+  /** Vertex indices moved from the reference (corner/edge only). */
+  changed: number[];
+  /** Which distorted outline this is (pairs share an id); -1 for match/mirror. */
+  shapeId: number;
 };
 
 export type Puzzle = {
   id: string;
-  /** The reference outline, rendered with the identity transform. */
-  reference: OuterShape;
-  /** Exactly five shuffled options. */
-  choices: Choice[];
-  correctIndex: number;
-  /** The correct answer's rotation angle (for summary copy). */
-  rotation: number;
-  /** Shared SVG viewBox so reference + all choices share one scale. */
-  viewBox: string;
+  /** Seed that replays exactly this item. */
+  seed: number;
   difficulty: Difficulty;
+  /** Integer outline, drawn untouched about its area centroid. */
+  reference: IPt[];
+  /** Area centroid of the reference (the pivot every match and distortion turns about). */
+  centre: Pt;
+  candidates: Candidate[];
+  /** Half-size of the shared square drawing box: one scale for the whole row. */
+  half: number;
+  /** Exact canonical key of the reference outline (for a varied session). */
+  shapeKey: string;
+  /** Measured visibility (fraction of size): best-fit gap of the mirror image and of each distorted outline. */
+  gaps: { mirror: number; distortions: number[] };
 };
 
-/** `mode` is optional: settings saved before exam mode existed load as practice. */
+/** `mode` is optional: settings saved before exam mode existed load as practice. Unknown fields are ignored. */
 export type Settings = { count: number; difficulty?: Difficulty; mode?: PracticeMode };
 
-export type SheetResult = {
-  puzzle: Puzzle;
-  selected: number | null;
-  correct: boolean;
-};
+/** Per-candidate outcome once a row is checked. */
+export type Outcome = 'hit' | 'miss' | 'false-alarm' | 'correct-rejection';

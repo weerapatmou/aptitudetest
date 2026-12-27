@@ -1,6 +1,5 @@
 import type { Puzzle } from './types';
 import {
-  PRINT_LETTERS,
   buildPageHtml,
   collectQuestionContainers,
   openPrintWindow,
@@ -10,51 +9,37 @@ import {
   svgPromptBox,
 } from '../shared/exportPdf';
 
-function renderQuestion(_puzzle: Puzzle, svgs: string[], qIdx: number): string {
-  const promptSvg = svgs[0] ?? '';
-  const optSvgs = svgs.slice(1, 6); // up to 5 choices A–E
+/** The numbers to circle in a row, e.g. "2,5,7". */
+export function answerNumbers(p: Puzzle): string {
+  return p.candidates
+    .map((c, i) => (c.isMatch ? String(i + 1) : null))
+    .filter(Boolean)
+    .join(',');
+}
 
-  const opts = optSvgs.map((s, i) => svgOptionBox(s, PRINT_LETTERS[i]!)).join('');
-
+function renderRow(svgs: string[], qIdx: number): string {
+  const ref = svgs[0] ?? '';
+  const cands = svgs.slice(1).map((s, i) => svgOptionBox(s, String(i + 1), 64)).join('');
   return (
     `<div class="question">` +
-    `<div class="q-label">Q${qIdx + 1} — Which outline is a rotation of the reference shape?</div>` +
+    `<div class="q-label">Row ${qIdx + 1} — circle every shape that is the reference only rotated (not flipped, not changed)</div>` +
     `<div style="display:flex;gap:10px;align-items:flex-start;">` +
-    `<div>` +
-    `<div style="font-size:9px;color:#64748b;margin-bottom:3px;">Reference</div>` +
-    svgPromptBox(promptSvg, 80) +
-    `</div>` +
-    `<div>` +
-    `<div style="font-size:9px;color:#64748b;margin-bottom:3px;">Options</div>` +
-    `<div class="opts-row">${opts}</div>` +
-    `</div>` +
-    `</div>` +
-    `</div>`
+    `<div><div style="font-size:9px;color:#64748b;margin-bottom:3px;">Reference</div>${svgPromptBox(ref, 72)}</div>` +
+    `<div><div style="font-size:9px;color:#64748b;margin-bottom:3px;">Mark all that match</div><div class="opts-row">${cands}</div></div>` +
+    `</div></div>`
   );
 }
 
 export function exportFindingRotatedPdf(puzzles: Puzzle[]): void {
   const containers = collectQuestionContainers();
   if (containers.length === 0) return;
-
   const body = containers
     .map((container, i) => {
-      // Only the outline figures (question first, then A–E) — not icons or review overlays.
+      // Only the question figures (reference first, then the candidates) — never review overlays.
       const svgs = Array.from(container.querySelectorAll<SVGSVGElement>('svg[data-frs-fig]')).map(serializeSvg);
-      return renderQuestion(puzzles[i]!, svgs, i);
+      return renderRow(svgs, i);
     })
     .join('');
-
-  const answerKey = renderAnswerKey(
-    puzzles.slice(0, containers.length).map((p) => ({
-      letter: PRINT_LETTERS[p.correctIndex] ?? '?',
-    })),
-  );
-
-  const html = buildPageHtml(
-    'Finding Rotated Shapes — Practice Sheet',
-    containers.length,
-    body + answerKey,
-  );
-  openPrintWindow(html);
+  const key = renderAnswerKey(puzzles.slice(0, containers.length).map((p) => ({ letter: answerNumbers(p) })));
+  openPrintWindow(buildPageHtml('Finding Rotated Shapes — Practice Sheet', containers.length, body + key));
 }
