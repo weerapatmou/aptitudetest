@@ -1,230 +1,188 @@
 import { useCallback, useMemo, useState } from 'react';
 import { useReducedMotion } from 'framer-motion';
 import clsx from 'clsx';
-import type { Difficulty, DifficultyOrMixed, Puzzle, Settings, ShapeScope, SheetResult } from './types';
-import { DIFFICULTY_LABEL } from './types';
+import type { Difficulty, DifficultyOrMixed, Puzzle, Settings, SheetResult } from './types';
 import { DifficultyBadge } from './DifficultyBadge';
-import { PromptFigure } from './PromptFigure';
-import { ChoiceCard } from './ChoiceCard';
-import { SolutionFigure } from './SolutionFigure';
+import { PlateFigure, OverlayFigure } from './Figures';
+import { OptionCard } from './OptionCard';
+import { FitReplay } from './FitReplay';
 import { HowToPlay } from './HowToPlay';
 import { generateSession, signatureOf } from './generate';
+import { DIFFICULTY_HINT } from './difficulty';
+import { EXAM_K, examLimitSec } from './exam';
+import { exportTwoDPdf } from './exportPdf';
 import { useLocalStorage } from '@/rotation-puzzle/hooks/useLocalStorage';
 import { formatDuration, useTimer } from '@/rotation-puzzle/hooks/useTimer';
 import { SeedBar, useSeed, type UseSeed } from '@/shared/seed';
 import { pickFreshSeed, useSignatureHistory } from '@/shared/coverage';
 import { LogoMark } from '@/shared/LogoMark';
-import { exportTwoDPdf } from './exportPdf';
-
 import { ResultHeader } from '@/shared/ResultMascot';
-import { reportResult } from '@/shared/progress';
-import { ExamModeToggle, ExamResult, tallyAnswers, type ExamTally } from '@/shared/exam';
-import { EXAM_K, EXAM_SEC_PER_ITEM, examLimitEstimate, examLimitSec } from './exam';
-import {
-  CLOCK_ZERO,
-  ExamAnswerTag,
-  ExamClock,
-  ExamClockChip,
-  ExamSetupTime,
-  ExamSheetNotice,
-  scrollTop,
-  type ExamClockState,
-} from '../rotation-puzzle/examKit';
-const LETTERS = ['a', 'b', 'c', 'd', 'e'] as const;
-const COUNT_PRESETS = [10, 20, 30, 40] as const;
+import { useTestScore } from '@/shared/progress';
+import { ExamModeToggle, ExamResult, fmtClock, tallyAnswers, useExamClock, type PracticeMode } from '@/shared/exam';
+
+const LETTERS = ['A', 'B', 'C', 'D'] as const;
+const COUNT_PRESETS = [10, 15, 20, 30] as const;
+const LEVEL_IDS: DifficultyOrMixed[] = ['easy', 'normal', 'hard', 'mixed'];
+const DEFAULT_SETTINGS: Required<Settings> = { count: 10, difficulty: 'normal', mode: 'practice' };
+
+/**
+ * Saved settings from any version (older ones carry `shapeScope` and may hold
+ * odd values): keep what is valid, drop the rest.
+ */
+export function readSettings(stored: unknown): Required<Settings> {
+  const s = (stored && typeof stored === 'object' ? stored : {}) as Record<string, unknown>;
+  const count =
+    typeof s.count === 'number' && Number.isFinite(s.count) ? Math.max(1, Math.min(60, Math.round(s.count))) : DEFAULT_SETTINGS.count;
+  const difficulty = LEVEL_IDS.includes(s.difficulty as DifficultyOrMixed)
+    ? (s.difficulty as DifficultyOrMixed)
+    : DEFAULT_SETTINGS.difficulty;
+  const mode: PracticeMode = s.mode === 'exam' ? 'exam' : 'practice';
+  return { count, difficulty, mode };
+}
 
 type Phase = 'setup' | 'sheet' | 'summary';
 
-type Props = {
-  onHome?: () => void;
-};
-
-function setsEqual(a: number[], b: number[]): boolean {
-  if (a.length !== b.length) return false;
-  const sb = new Set(b);
-  return a.every((x) => sb.has(x));
+/** Scroll to the top (skipped under jsdom, which does not implement it). */
+function toTop() {
+  if (typeof window === 'undefined' || /jsdom/i.test(window.navigator.userAgent)) return;
+  window.scrollTo({ top: 0 });
 }
 
+type Props = { onHome?: () => void };
+
 export function TwoDPuzzle({ onHome }: Props = {}) {
-  const [settings, setSettings] = useLocalStorage<Settings>('twoDPuzzle:settings', {
-    count: 20,
-    difficulty: 'mixed',
-    shapeScope: 'varied',
-  });
+  const [, reportScore] = useTestScore('two-d-puzzle');
+  const [stored, setSettings] = useLocalStorage<Settings>('twoDPuzzle:settings', DEFAULT_SETTINGS);
+  const settings = readSettings(stored);
   const history = useSignatureHistory('twoDPuzzle:sigHistory', { max: 80 });
   const pickSeed = useCallback(
     () =>
       pickFreshSeed({
         recent: history.recent,
-        previewSignatures: (s) =>
-          generateSession({ ...settings, count: Math.min(settings.count, 8) }, s).map(signatureOf),
+        previewSignatures: (s) => generateSession({ ...settings, count: Math.min(settings.count, 3) }, s).map(signatureOf),
       }).seed,
-    [history.recent, settings],
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+    [history.recent, settings.count, settings.difficulty],
   );
   const seedState = useSeed('twoDPuzzle:lastSeed', undefined, { pickSeed });
   const seed = seedState.seed;
 
   const [phase, setPhase] = useState<Phase>('setup');
+  const [mode, setMode] = useState<PracticeMode>('practice');
   const [puzzles, setPuzzles] = useState<Puzzle[]>([]);
-  const [answers, setAnswers] = useState<Record<number, number[]>>({});
+  const [answers, setAnswers] = useState<(number | null)[]>([]);
+  /** Practice: items already checked. */
+  const [checked, setChecked] = useState<boolean[]>([]);
+  /** Exam: sheet submitted. */
   const [submitted, setSubmitted] = useState(false);
+  const [limitSec, setLimitSec] = useState(0);
   const [showHelp, setShowHelp] = useState(false);
-  /** Exam run: fixed at launch, so changing the setting mid-run changes nothing. */
-  const [isExam, setIsExam] = useState(false);
-  const [examLimit, setExamLimit] = useState(0);
-  const [runId, setRunId] = useState(0);
-  const [examClock, setExamClock] = useState<ExamClockState>(CLOCK_ZERO);
-  const reduced = useReducedMotion();
+  const reduced = !!useReducedMotion();
 
-  const { elapsed, reset: resetTimer } = useTimer(phase === 'sheet' && !submitted);
+  const running = phase === 'sheet' && !submitted;
+  const { elapsed, reset: resetTimer } = useTimer(running && mode === 'practice');
+
+  const submitExam = useCallback(() => {
+    if (submitted) return;
+    setSubmitted(true);
+    const right = puzzles.filter((p, i) => answers[i] === p.correctIndex).length;
+    reportScore(right, puzzles.length);
+    setPhase('summary');
+    toTop();
+  }, [submitted, puzzles, answers, reportScore]);
+
+  const clock = useExamClock(mode === 'exam' ? limitSec : null, running && mode === 'exam', submitExam);
 
   const launch = useCallback(
-    (useSeed: number) => {
-      seedState.commit(useSeed);
-      const pz = generateSession(settings, useSeed);
-      setPuzzles(pz);
+    (s: number) => {
+      seedState.commit(s);
+      const pz = generateSession(settings, s);
       history.add(pz.map(signatureOf));
-      setAnswers({});
+      setPuzzles(pz);
+      setAnswers(pz.map(() => null));
+      setChecked(pz.map(() => false));
       setSubmitted(false);
-      const exam = settings.mode === 'exam';
-      setIsExam(exam);
-      if (exam) {
-        setExamLimit(examLimitSec(pz));
-        setRunId((n) => n + 1);
-        setExamClock(CLOCK_ZERO);
-      }
+      setMode(settings.mode);
+      setLimitSec(examLimitSec(settings.difficulty, settings.count));
       resetTimer();
       setPhase('sheet');
+      toTop();
     },
-    [settings, resetTimer, seedState, history],
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+    [settings.count, settings.difficulty, settings.mode, seedState, history, resetTimer],
   );
-
-  // A fresh set of brand-new puzzles (new random seed each time).
   const startSession = useCallback(() => launch(seedState.fresh()), [launch, seedState]);
-  // The exact same set again, rebuilt deterministically from the stored seed.
   const replaySet = useCallback(() => launch(seed), [launch, seed]);
-  // Reproduce an exact set from a typed/pasted seed.
   const applyTypedSeed = useCallback(() => {
     const n = seedState.applyDraft();
     if (n !== null) launch(n);
   }, [seedState, launch]);
 
-  const toggleChoice = useCallback(
-    (qIdx: number, choiceIdx: number) => {
+  const select = useCallback(
+    (q: number, c: number) => {
+      if (mode === 'practice') {
+        if (checked[q]) return;
+        setAnswers((a) => a.map((v, i) => (i === q ? c : v)));
+        setChecked((a) => a.map((v, i) => (i === q ? true : v)));
+        reportScore(c === puzzles[q]!.correctIndex ? 1 : 0, 1);
+        return;
+      }
       if (submitted) return;
-      setAnswers((prev) => {
-        const cur = prev[qIdx] ?? [];
-        const next = cur.includes(choiceIdx)
-          ? cur.filter((i) => i !== choiceIdx)
-          : [...cur, choiceIdx];
-        return { ...prev, [qIdx]: next };
-      });
+      setAnswers((a) => a.map((v, i) => (i === q ? (v === c ? null : c) : v)));
     },
-    [submitted],
+    [mode, checked, submitted, puzzles, reportScore],
   );
-
-  const clearChoices = useCallback(
-    (qIdx: number) => {
-      if (submitted) return;
-      setAnswers((prev) => ({ ...prev, [qIdx]: [] }));
-    },
-    [submitted],
-  );
-
-  const backToSetup = useCallback(() => {
-    setPhase('setup');
-    setPuzzles([]);
-    setAnswers({});
-    setSubmitted(false);
-  }, []);
+  const clear = useCallback((q: number) => setAnswers((a) => a.map((v, i) => (i === q ? null : v))), []);
 
   const results = useMemo<SheetResult[]>(
     () =>
       puzzles.map((p, i) => {
-        const selected = answers[i] ?? [];
-        return { puzzle: p, selected, correct: setsEqual(selected, p.correctIndices) };
+        const selected = answers[i] ?? null;
+        return { puzzle: p, selected, correct: selected === p.correctIndex };
       }),
     [puzzles, answers],
   );
-
-  const score = results.filter((r) => r.correct).length;
-  const total = puzzles.length;
-
-  // One report per submitted sheet, for the home page's progress.
-  const submit = useCallback(() => {
-    if (submitted) return;
-    setSubmitted(true);
-    reportResult('two-d-puzzle', score, total);
-    if (isExam) scrollTop();
-  }, [submitted, score, total, isExam]);
-
-  // Exam: an item with no piece selected is a blank.
-  const examTally: ExamTally | null = isExam
-    ? tallyAnswers(
-        results.map((r) => (r.selected.length > 0 ? r : null)),
-        (r) => r.correct,
-        EXAM_K,
-      )
-    : null;
-
-  const answeredCount = useMemo(
-    () => Object.values(answers).filter((a) => a.length > 0).length,
-    [answers],
-  );
-  const showScore = phase === 'sheet' && submitted;
-  const showTimer = phase === 'sheet';
+  const revealedAt = (i: number) => (mode === 'practice' ? !!checked[i] : submitted);
+  const answeredCount = answers.filter((a) => a !== null).length;
+  const rightCount = results.filter((r) => r.correct).length;
 
   return (
     <div className="min-h-full bg-instrument">
       <HowToPlay open={showHelp} onClose={() => setShowHelp(false)} />
-      {isExam && puzzles.length > 0 && (
-        <ExamClock
-          key={runId}
-          limitSec={examLimit}
-          running={phase === 'sheet' && !submitted}
-          onExpire={submit}
-          onTick={setExamClock}
-        />
-      )}
 
       <header className="sticky top-0 z-30 border-b border-border bg-bg">
-        <div className="max-w-5xl mx-auto px-4 md:px-8 py-3 flex items-center gap-4">
-          {onHome ? (
-            <button
-              onClick={onHome}
-              aria-label="Back to home"
-              className="group flex items-center gap-3 rounded-md px-1 -mx-1 hover:bg-bg-card-hover transition"
-            >
-              <LogoMark />
-              <div className="font-mono text-xs first-letter:uppercase text-text-dim leading-tight text-left">
-                <div className="group-hover:text-text">2D Puzzle</div>
-                <div className="text-[11px] text-text-dim/70 group-hover:text-accent">← Aptitude Practice</div>
-              </div>
-            </button>
-          ) : (
-            <div className="flex items-center gap-3">
-              <LogoMark />
-              <div className="font-mono text-xs first-letter:uppercase text-text-dim leading-tight">
-                <div>2D Puzzle</div>
-                <div className="text-[11px] text-text-dim/70">Aptitude Practice</div>
+        <div className="max-w-6xl mx-auto px-4 md:px-8 py-3 flex items-center gap-4">
+          <button
+            onClick={onHome}
+            disabled={!onHome}
+            aria-label="Back to home"
+            className="group flex items-center gap-3 rounded-md px-1 -mx-1 enabled:hover:bg-bg-card-hover transition"
+          >
+            <LogoMark />
+            <div className="font-mono text-xs text-text-dim leading-tight text-left">
+              <div className="group-enabled:group-hover:text-text">2D Puzzle · เติมช่องว่าง</div>
+              <div className="text-[11px] text-text-dim/70 group-enabled:group-hover:text-accent">
+                {onHome ? '← Aptitude Practice' : 'Aptitude Practice'}
               </div>
             </div>
-          )}
-          <div className="ml-auto flex items-center gap-3 md:gap-5 font-mono text-xs">
-            {showScore && (
-              <div className="flex items-center gap-2 px-2.5 py-1.5 rounded-md border border-border bg-bg-card">
-                <span className="text-text-dim/70">Score</span>
-                <span className="text-text tabular-nums">
-                  {score}<span className="text-text-dim/60">/{total}</span>
-                </span>
-              </div>
-            )}
-            {showTimer && isExam ? (
-              <ExamClockChip clock={examClock} limitSec={examLimit} submitted={submitted} />
-            ) : showTimer && (
-              <div className="hidden sm:flex items-center gap-1.5 px-2.5 py-1.5 rounded-md border border-border bg-bg-card">
-                <span className="text-text-dim/70">T</span>
-                <span className="text-text tabular-nums">{formatDuration(elapsed)}</span>
+          </button>
+          <div className="ml-auto flex items-center gap-3 font-mono text-xs">
+            {phase === 'sheet' && (
+              <div
+                role={mode === 'exam' ? 'timer' : undefined}
+                className={clsx(
+                  'flex items-center gap-1.5 px-2.5 py-1.5 rounded-md border bg-bg-card',
+                  mode === 'exam' && clock.remaining !== null && clock.remaining < 60 ? 'border-wrong text-wrong' : 'border-border',
+                )}
+              >
+                {mode === 'exam' && submitted ? (
+                  <span>ส่งแล้ว</span>
+                ) : (
+                  <>
+                    <span className="text-text-dim/70">{mode === 'exam' ? 'เหลือ' : 'เวลา'}</span>
+                    <span className="tabular-nums">{mode === 'exam' ? fmtClock(clock.remaining ?? 0) : formatDuration(elapsed)}</span>
+                  </>
+                )}
               </div>
             )}
             <button
@@ -238,7 +196,7 @@ export function TwoDPuzzle({ onHome }: Props = {}) {
         </div>
       </header>
 
-      <main className="max-w-5xl mx-auto px-4 md:px-8 py-6 md:py-10">
+      <main className="max-w-6xl mx-auto px-4 md:px-8 py-6 md:py-10">
         {phase === 'setup' && (
           <SetupScreen
             settings={settings}
@@ -251,34 +209,57 @@ export function TwoDPuzzle({ onHome }: Props = {}) {
         )}
 
         {phase === 'sheet' && (
-          <SheetScreen
-            results={results}
-            answers={answers}
-            submitted={submitted}
-            answeredCount={answeredCount}
-            score={score}
-            total={total}
-            seed={seed}
-            reduced={!!reduced}
-            onToggle={toggleChoice}
-            onSubmit={submit}
-            onEndSession={backToSetup}
-            onViewSummary={() => setPhase('summary')}
-            exam={
-              isExam && examTally
-                ? { tally: examTally, limitSec: examLimit, elapsedSec: examClock.elapsed, onClear: clearChoices }
-                : undefined
-            }
-          />
+          <>
+            <div className="mb-5 flex flex-wrap items-center gap-x-3 gap-y-1 font-mono text-[11px] text-text-dim/80">
+              <span>Seed #{seed}</span>
+              <span>·</span>
+              <span>{mode === 'exam' ? 'จำลองสอบ (Exam)' : 'ฝึก (Practice)'}</span>
+              {mode === 'exam' && !submitted && (
+                <span>· เวลารวม {fmtClock(limitSec)} (ประมาณการเพื่อฝึก ไม่ใช่เวลาทางการ) · ตอบผิดหัก 1/{EXAM_K - 1} · เว้นว่างได้</span>
+              )}
+            </div>
+            <div className="flex flex-col gap-10 pb-28">
+              {results.map((r, i) => (
+                <Item
+                  key={r.puzzle.id}
+                  index={i}
+                  total={results.length}
+                  result={r}
+                  mode={mode}
+                  revealed={revealedAt(i)}
+                  reduced={reduced}
+                  onSelect={(c) => select(i, c)}
+                  onClear={() => clear(i)}
+                />
+              ))}
+            </div>
+            <BottomBar
+              mode={mode}
+              submitted={submitted}
+              answered={answeredCount}
+              right={rightCount}
+              total={results.length}
+              onEnd={() => setPhase('setup')}
+              onSubmit={submitExam}
+              onSummary={() => {
+                setPhase('summary');
+                toTop();
+              }}
+              onPdf={() => exportTwoDPdf(puzzles)}
+            />
+          </>
         )}
 
         {phase === 'summary' && (
           <SummaryScreen
             results={results}
-            elapsedMs={isExam ? examClock.elapsed * 1000 : elapsed}
-            examTally={examTally}
+            mode={mode}
+            elapsedSec={mode === 'exam' ? clock.elapsed : elapsed / 1000}
             seed={seed}
-            onBack={() => setPhase('sheet')}
+            onReview={() => {
+              setPhase('sheet');
+              toTop();
+            }}
             onReplay={replaySet}
             onAgain={() => setPhase('setup')}
           />
@@ -288,7 +269,22 @@ export function TwoDPuzzle({ onHome }: Props = {}) {
   );
 }
 
-// ---- Setup ----
+// ---- Setup -------------------------------------------------------------------
+
+function Chip({ active, onClick, children }: { active: boolean; onClick: () => void; children: React.ReactNode }) {
+  return (
+    <button
+      onClick={onClick}
+      aria-pressed={active}
+      className={clsx(
+        'px-3 py-1.5 rounded-lg text-xs font-mono transition',
+        active ? 'bg-accent text-bg' : 'text-text-dim hover:text-text hover:bg-bg-card-hover',
+      )}
+    >
+      {children}
+    </button>
+  );
+}
 
 function SetupScreen({
   settings,
@@ -298,592 +294,350 @@ function SetupScreen({
   onApplySeed,
   onReplay,
 }: {
-  settings: Settings;
+  settings: Required<Settings>;
   onChange: (s: Settings) => void;
   onStart: () => void;
   seedState: UseSeed;
   onApplySeed: () => void;
   onReplay: () => void;
 }) {
-  const difficulties: Array<{ value: DifficultyOrMixed; label: string }> = [
+  const levels: { value: DifficultyOrMixed; label: string }[] = [
     { value: 'easy', label: 'Easy' },
     { value: 'normal', label: 'Normal' },
     { value: 'hard', label: 'Hard' },
     { value: 'mixed', label: 'Mixed' },
   ];
-  const scopes: Array<{ value: ShapeScope; label: string; hint: string }> = [
-    { value: 'square', label: 'Square only', hint: 'Every puzzle completes to a perfect square.' },
-    {
-      value: 'square-rect',
-      label: 'Square + Rectangle',
-      hint: 'Puzzles complete to a square or a rectangle, for more variety.',
-    },
-    {
-      value: 'varied',
-      label: 'Varied shapes',
-      hint: 'Squares, rectangles, rotated squares, parallelograms, trapezoids, pentagons and hexagons — the most variety.',
-    },
-  ];
-
-  const difficultyHint: Record<DifficultyOrMixed, string> = {
-    easy: 'Exactly one piece fills the gap.',
-    normal: 'One or two pieces combine to fill the gap.',
-    hard: 'Two or three pieces combine; wrong pieces have the same area.',
-    mixed: 'Each question independently rolls easy, normal, or hard.',
-  };
-  const testMode = settings.mode ?? 'practice';
-  const sec = EXAM_SEC_PER_ITEM;
-
   return (
     <div className="max-w-xl mx-auto rounded-2xl border border-border bg-bg-card p-6 md:p-8">
-      <h2 className="font-display text-2xl font-medium text-text mb-2">2D Puzzle</h2>
-      <p className="text-text-dim text-sm mb-6 leading-relaxed">
-        A shape is shown with a chunk missing. Pick the combination of pieces that — rotated and
-        combined — fills the gap to complete the shape. Answer the whole sheet, then submit to
-        reveal everything at once.
+      <h2 className="font-display text-2xl font-medium text-text">2D Puzzle</h2>
+      <p className="text-sm text-text-dim mt-1 mb-6 leading-relaxed">
+        เติมช่องว่าง — แผ่นรูปทรงมีช่องเว้าหายไปหนึ่งส่วน เลือกตัวเลือก (A–D) ข้อเดียวที่หมุนแล้วใส่ลงช่องได้พอดีเป๊ะ
+        ไม่เหลือช่อง ไม่ล้น ห้ามพลิกชิ้น ฝึกให้คุ้นกับรูปแบบข้อสอบ ไม่ใช่จำข้อ — ทุกชุดสร้างใหม่ไม่ซ้ำ
       </p>
-
       <div className="space-y-5">
         <div>
-          <label className="block font-mono text-[11px] text-text-dim mb-2">โหมด · Practice / Exam</label>
-          <ExamModeToggle value={testMode} onChange={(m) => onChange({ ...settings, mode: m })} />
-          {testMode === 'exam' && (
-            <ExamSetupTime
-              totalSec={examLimitEstimate(settings.difficulty, settings.count)}
-              perItem={
-                settings.difficulty === 'mixed'
-                  ? `ต่อข้อตามระดับของข้อ: ง่าย ${sec.easy} · ปกติ ${sec.normal} · ยาก ${sec.hard} วินาที`
-                  : `${sec[settings.difficulty]} วินาที/ข้อ × ${settings.count} ข้อ`
-              }
-            />
+          <div className="text-xs text-text-dim mb-2">โหมด (Mode)</div>
+          <ExamModeToggle value={settings.mode} onChange={(m) => onChange({ ...settings, mode: m })} />
+          {settings.mode === 'exam' && (
+            <p className="mt-1.5 text-[11px] text-text-dim/80">
+              เวลา {fmtClock(examLimitSec(settings.difficulty, settings.count))} สำหรับ {settings.count} ข้อ — เป็นค่าประมาณเพื่อการฝึก
+              ไม่ใช่เวลาทางการของ SIAP
+            </p>
           )}
         </div>
-
         <div>
-          <label className="block font-mono text-[11px] first-letter:uppercase text-text-dim mb-2">
-            Shape mode
-          </label>
+          <div className="text-xs text-text-dim mb-2">ระดับ (Difficulty)</div>
           <div className="flex flex-wrap gap-1.5 rounded-xl border border-border bg-bg p-1.5">
-            {scopes.map((s) => {
-              const active = settings.shapeScope === s.value;
-              return (
-                <button
-                  key={s.value}
-                  onClick={() => onChange({ ...settings, shapeScope: s.value })}
-                  className={clsx(
-                    'px-3 py-1.5 rounded-lg text-xs first-letter:uppercase font-mono transition',
-                    active
-                      ? 'bg-accent text-bg'
-                      : 'text-text-dim hover:text-text hover:bg-bg-card-hover',
-                  )}
-                >
-                  {s.label}
-                </button>
-              );
-            })}
+            {levels.map((d) => (
+              <Chip key={d.value} active={settings.difficulty === d.value} onClick={() => onChange({ ...settings, difficulty: d.value })}>
+                {d.label}
+              </Chip>
+            ))}
           </div>
-          <p className="mt-2 text-[11px] text-text-dim/80">
-            {scopes.find((s) => s.value === settings.shapeScope)?.hint}
-          </p>
+          <p className="mt-2 text-[11px] text-text-dim/80">{DIFFICULTY_HINT[settings.difficulty]}</p>
         </div>
-
         <div>
-          <label className="block font-mono text-[11px] first-letter:uppercase text-text-dim mb-2">
-            Difficulty
-          </label>
-          <div className="flex flex-wrap gap-1.5 rounded-xl border border-border bg-bg p-1.5">
-            {difficulties.map((d) => {
-              const active = settings.difficulty === d.value;
-              return (
-                <button
-                  key={d.value}
-                  onClick={() => onChange({ ...settings, difficulty: d.value })}
-                  className={clsx(
-                    'px-3 py-1.5 rounded-lg text-xs first-letter:uppercase font-mono transition',
-                    active
-                      ? 'bg-accent text-bg'
-                      : 'text-text-dim hover:text-text hover:bg-bg-card-hover',
-                  )}
-                >
-                  {d.label}
-                </button>
-              );
-            })}
-          </div>
-          <p className="mt-2 text-[11px] text-text-dim/80">{difficultyHint[settings.difficulty]}</p>
-        </div>
-
-        <div>
-          <label className="block font-mono text-[11px] first-letter:uppercase text-text-dim mb-2">
-            Questions
-          </label>
+          <div className="text-xs text-text-dim mb-2">จำนวนข้อ (Questions)</div>
           <div className="flex flex-wrap items-center gap-1.5 rounded-xl border border-border bg-bg p-1.5">
-            {COUNT_PRESETS.map((c) => {
-              const active = settings.count === c;
-              return (
-                <button
-                  key={c}
-                  onClick={() => onChange({ ...settings, count: c })}
-                  className={clsx(
-                    'px-3 py-1.5 rounded-lg text-xs first-letter:uppercase font-mono transition',
-                    active
-                      ? 'bg-accent text-bg'
-                      : 'text-text-dim hover:text-text hover:bg-bg-card-hover',
-                  )}
-                >
-                  {c}
-                </button>
-              );
-            })}
-            <div className="flex items-center gap-2 px-2 py-1">
-              <span className="text-[11px] text-text-dim font-mono">Custom:</span>
+            {COUNT_PRESETS.map((c) => (
+              <Chip key={c} active={settings.count === c} onClick={() => onChange({ ...settings, count: c })}>
+                {c}
+              </Chip>
+            ))}
+            <label className="flex items-center gap-2 px-2 py-1 text-[11px] text-text-dim font-mono">
+              Custom
               <input
                 type="number"
                 min={1}
-                max={100}
+                max={60}
                 value={settings.count}
-                onChange={(e) => {
-                  const n = Math.max(1, Math.min(100, Number(e.target.value) || 1));
-                  onChange({ ...settings, count: n });
-                }}
-                className="w-16 px-2 py-1 rounded-md border border-border bg-bg-card text-text font-mono text-xs tabular-nums focus:outline-none focus:border-accent"
+                onChange={(e) => onChange({ ...settings, count: Math.max(1, Math.min(60, Number(e.target.value) || 1)) })}
+                className="w-16 px-2 py-1 rounded-md border border-border bg-bg-card text-text text-xs tabular-nums focus:outline-none focus:border-accent"
               />
-            </div>
+            </label>
           </div>
         </div>
+        <div>
+          <div className="text-xs text-text-dim mb-2">
+            Seed <span className="text-text-dim/60">— ใส่เลขเดิมเพื่อทำชุดเดิมซ้ำ</span>
+          </div>
+          <SeedBar
+            seed={seedState.seed}
+            draft={seedState.draft}
+            draftValid={seedState.draftValid}
+            onDraftChange={seedState.setDraft}
+            onApply={onApplySeed}
+            onNew={onStart}
+            onReplay={onReplay}
+          />
+        </div>
       </div>
-
-      <div className="mt-6">
-        <label className="block font-mono text-[11px] first-letter:uppercase text-text-dim mb-2">
-          Seed <span className="text-text-dim/50 normal-case tracking-normal">— paste one to replay an exact set</span>
-        </label>
-        <SeedBar
-          seed={seedState.seed}
-          draft={seedState.draft}
-          draftValid={seedState.draftValid}
-          onDraftChange={seedState.setDraft}
-          onApply={onApplySeed}
-          onNew={onStart}
-          onReplay={onReplay}
-        />
-      </div>
-
-      <button
-        onClick={onStart}
-        className="mt-7 w-full px-4 py-3 rounded-xl bg-accent text-bg font-mono first-letter:uppercase text-sm font-semibold transition"
-      >
-        Start session →
+      <button onClick={onStart} className="mt-7 w-full px-4 py-3 rounded-xl bg-accent text-bg text-sm font-semibold transition">
+        เริ่ม (Start) →
       </button>
     </div>
   );
 }
 
-// ---- Sheet ----
+// ---- One item ----------------------------------------------------------------
 
-function SheetScreen({
-  results,
-  answers,
-  submitted,
-  answeredCount,
-  score,
+function Item({
+  index,
   total,
-  seed,
+  result,
+  mode,
+  revealed,
   reduced,
-  onToggle,
-  onSubmit,
-  onEndSession,
-  onViewSummary,
-  exam,
+  onSelect,
+  onClear,
 }: {
-  results: SheetResult[];
-  answers: Record<number, number[]>;
-  submitted: boolean;
-  answeredCount: number;
-  score: number;
+  index: number;
   total: number;
-  seed: number;
+  result: SheetResult;
+  mode: PracticeMode;
+  revealed: boolean;
   reduced: boolean;
-  onToggle: (qIdx: number, choiceIdx: number) => void;
-  onSubmit: () => void;
-  onEndSession: () => void;
-  onViewSummary: () => void;
-  /** Exam run: no feedback until submit, blanks allowed, formula score. */
-  exam?: { tally: ExamTally; limitSec: number; elapsedSec: number; onClear: (qIdx: number) => void };
+  onSelect: (c: number) => void;
+  onClear: () => void;
 }) {
-  const scorePct = total > 0 ? Math.round((score / total) * 100) : 0;
-  const accuracyPct = answeredCount > 0 ? Math.round((score / answeredCount) * 100) : 0;
-
+  const { puzzle, selected } = result;
+  const set = puzzle.options[0]!.pieces.length > 1;
   return (
-    <>
-      <div className="mb-6 font-mono text-[11px] first-letter:uppercase text-text-dim/70">
-        Seed <span className="text-text-dim">#{seed}</span>
-      </div>
-      {exam && (
-        <div className="mb-8">
-          {submitted ? (
-            <ExamResult tally={exam.tally} elapsedSec={exam.elapsedSec} />
-          ) : (
-            <ExamSheetNotice
-              limitSec={exam.limitSec}
-              k={EXAM_K}
-              clearHint='แตะชิ้นเดิมซ้ำเพื่อเอาออก หรือกด "ล้าง" เพื่อเว้นว่าง'
-            />
-          )}
+    <section id={`q-${index}`} data-pdf-q={index} className="flex flex-col gap-3 scroll-mt-24">
+      <div className="flex items-center justify-between gap-3 min-h-7">
+        <div className="font-mono text-xs text-text-dim">
+          ข้อ <span className="text-text">{index + 1}</span> / {total}
+          <span className="ml-2 text-text-dim/70">
+            {set ? 'ชุด 2 ชิ้นไหนต่อกันแล้วเต็มช่องพอดี?' : 'ชิ้นไหนใส่ลงช่องได้พอดี?'}
+          </span>
         </div>
-      )}
-      <div className="flex flex-col gap-12 pb-28">
-        {results.map((r, i) => {
-          const selected = answers[i] ?? [];
-          // One shared scale for the main shape and all four pieces of this question.
-          const vb = r.puzzle.viewBox;
-          return (
-            <section key={r.puzzle.id} id={`q-${i}`} data-pdf-q={i} className="flex flex-col gap-4 scroll-mt-24">
-              <div className="flex items-center justify-between gap-3">
-                <div className="font-mono text-xs text-text-dim">
-                  Question <span className="text-text">{i + 1}</span> / {total}
-                </div>
-                {submitted && <DifficultyBadge difficulty={r.puzzle.difficulty} />}
-                {exam && !submitted && (
-                  <ExamAnswerTag
-                    label={
-                      selected.length > 0
-                        ? selected
-                            .slice()
-                            .sort((a, b) => a - b)
-                            .map((c) => LETTERS[c])
-                            .join(', ')
-                        : null
-                    }
-                    onClear={() => exam.onClear(i)}
-                  />
-                )}
-              </div>
-
-              <div
-                className={clsx(
-                  'grid grid-cols-2 sm:grid-cols-3 gap-3 items-start',
-                  r.puzzle.choices.length > 4 ? 'md:grid-cols-6' : 'md:grid-cols-5',
-                )}
-              >
-                <div className="relative rounded-2xl border-2 border-accent/40 bg-bg-card p-3 text-text">
-                  <div className="absolute top-2 left-2 z-10 font-mono text-[11px] text-accent">
-                    ?
-                  </div>
-                  <div className="w-full aspect-square flex items-center justify-center">
-                    <PromptFigure
-                      main={r.puzzle.main}
-                      completed={r.puzzle.showOutline ? r.puzzle.completed : undefined}
-                      viewBox={vb}
-                      className="w-full h-full"
-                    />
-                  </div>
-                </div>
-
-                {r.puzzle.choices.map((choice, ci) => (
-                  <ChoiceCard
-                    key={`${r.puzzle.id}-${ci}`}
-                    choice={choice}
-                    letter={LETTERS[ci]!}
-                    index={ci}
-                    selected={selected.includes(ci)}
-                    revealed={submitted}
-                    focused={false}
-                    viewBox={vb}
-                    onToggle={() => onToggle(i, ci)}
-                    onFocus={() => {}}
-                    reduced={reduced}
-                  />
-                ))}
-              </div>
-
-              {submitted && <RevealPanel result={r} />}
-            </section>
-          );
-        })}
+        {revealed ? (
+          <DifficultyBadge difficulty={puzzle.difficulty} />
+        ) : (
+          mode === 'exam' && (
+            <div className="flex items-center gap-2 font-mono text-[11px] text-text-dim">
+              คำตอบ:
+              <span className={selected !== null ? 'text-accent' : 'text-text-dim/50'}>
+                {selected !== null ? LETTERS[selected] : 'เว้นว่าง'}
+              </span>
+              {selected !== null && (
+                <button
+                  onClick={onClear}
+                  className="rounded border border-border px-1.5 py-0.5 hover:text-text hover:bg-bg-card-hover transition"
+                >
+                  ล้าง
+                </button>
+              )}
+            </div>
+          )
+        )}
       </div>
-
-      <div className="fixed bottom-0 inset-x-0 z-20 border-t border-border bg-bg">
-        <div className="max-w-5xl mx-auto px-4 md:px-8 py-3 flex items-center justify-between gap-3">
-          <div className="flex items-center gap-2">
-            <button
-              onClick={onEndSession}
-              className="px-3 py-2 rounded-lg font-mono first-letter:uppercase text-[11px] text-text-dim hover:text-text hover:bg-bg-card-hover border border-border"
-            >
-              {submitted ? '← New session' : '← End session'}
-            </button>
-            <button
-              onClick={() => exportTwoDPdf(results.map((r) => r.puzzle))}
-              disabled={results.length === 0}
-              className="px-4 py-2 rounded-lg font-mono first-letter:uppercase text-xs border border-accent/40 text-accent hover:bg-accent/10 disabled:opacity-30 disabled:cursor-not-allowed transition"
-            >
-              Export PDF
-            </button>
-          </div>
-          {submitted ? (
-            <>
-              <div className="font-mono text-xs text-text-dim flex flex-wrap items-center gap-x-2 gap-y-0.5 justify-center">
-                <span>
-                  Accuracy{' '}
-                  <span className="text-text tabular-nums">
-                    {score}<span className="text-text-dim/60">/{answeredCount}</span>
-                  </span>{' '}
-                  <span className="text-accent tabular-nums">({accuracyPct}%)</span>
-                </span>
-                <span className="text-text-dim/40">·</span>
-                <span>
-                  Score{' '}
-                  <span className="text-text tabular-nums">
-                    {score}<span className="text-text-dim/60">/{total}</span>
-                  </span>{' '}
-                  <span className="text-accent tabular-nums">({scorePct}%)</span>
-                </span>
-              </div>
-              <button
-                onClick={onViewSummary}
-                className="px-4 py-2 rounded-lg font-mono first-letter:uppercase text-xs bg-accent text-bg transition shrink-0"
-              >
-                View summary →
-              </button>
-            </>
-          ) : exam ? (
-            <>
-              <div className="font-mono text-xs text-text-dim text-center">
-                ตอบแล้ว <span className="text-text tabular-nums">{answeredCount}</span>
-                <span className="text-text-dim/60">/{total}</span>
-                <span className="hidden sm:inline"> · เว้นว่าง {total - answeredCount}</span>
-              </div>
-              <button
-                onClick={onSubmit}
-                className="px-4 py-2 rounded-lg font-mono text-xs bg-accent text-bg transition shrink-0"
-              >
-                ส่งคำตอบ
-              </button>
-            </>
-          ) : (
-            <>
-              <div className="font-mono text-xs text-text-dim">
-                Answered{' '}
-                <span className="text-text tabular-nums">{answeredCount}</span>
-                <span className="text-text-dim/60">/{total}</span>
-              </div>
-              <button
-                onClick={onSubmit}
-                className="px-4 py-2 rounded-lg font-mono first-letter:uppercase text-xs bg-accent text-bg transition shrink-0"
-              >
-                Submit
-              </button>
-            </>
-          )}
+      <div className="grid grid-cols-2 sm:grid-cols-5 gap-2.5 sm:gap-3 items-start">
+        <div className="col-span-2 sm:col-span-1 mx-auto w-[calc(50%-0.3125rem)] sm:w-full relative rounded-2xl border-2 border-accent/50 bg-bg-card p-2">
+          <span className="absolute top-1.5 left-2 z-10 font-mono text-[11px] text-accent">ช่องว่าง</span>
+          <PlateFigure puzzle={puzzle} className="w-full aspect-square block" />
         </div>
+        {puzzle.options.map((o, c) => (
+          <OptionCard
+            key={c}
+            option={o}
+            letter={LETTERS[c]!}
+            extent={puzzle.extent}
+            selected={selected === c}
+            revealed={revealed}
+            disabled={revealed}
+            onSelect={() => onSelect(c)}
+          />
+        ))}
       </div>
-    </>
+      {revealed && <Review result={result} reduced={reduced} />}
+    </section>
   );
 }
 
-function RevealPanel({ result }: { result: SheetResult }) {
+function Review({ result, reduced }: { result: SheetResult; reduced: boolean }) {
   const { puzzle, selected, correct } = result;
-  const correctLetters = puzzle.correctIndices
-    .slice()
-    .sort((a, b) => a - b)
-    .map((i) => LETTERS[i])
-    .join(', ');
-  const unanswered = selected.length === 0;
-
   return (
-    <div className="rounded-xl border border-border bg-bg-card p-4 md:p-5">
-      <div className="flex flex-col sm:flex-row gap-4 md:gap-6">
-        <div className="shrink-0 self-center">
-          <div
-            className="flex items-center justify-center"
-            style={{ width: 'calc(var(--svg-slot) * 0.9)', height: 'calc(var(--svg-slot) * 0.9)' }}
-          >
-            <SolutionFigure
-              puzzle={puzzle}
-              wrongPicks={selected.map((i) => puzzle.choices[i]!).filter((c) => !c.isCorrect)}
-              className="w-full h-full"
-            />
-          </div>
+    <div className="rounded-xl border border-border bg-bg-card p-3 md:p-4 grid gap-4 md:grid-cols-[240px_1fr]">
+      <div className="max-w-[260px] w-full mx-auto md:mx-0">
+        <FitReplay puzzle={puzzle} reduced={reduced} />
+      </div>
+      <div className="min-w-0">
+        <div className={clsx('text-sm font-medium mb-2', correct ? 'text-correct' : selected === null ? 'text-text-dim' : 'text-wrong')}>
+          {selected === null ? 'ไม่ได้ตอบ' : correct ? 'ถูกต้อง' : 'ยังไม่ถูก'}
+          <span className="ml-2 font-mono text-xs text-text-dim">
+            เฉลย <span className="text-correct">{LETTERS[puzzle.correctIndex]}</span>
+          </span>
         </div>
-        <div className="flex-1 min-w-0">
-          <div className="flex items-center justify-between gap-3 flex-wrap mb-3">
-            <div
-              className={clsx('text-sm font-medium', correct ? 'text-correct' : 'text-wrong')}
+        <ul className="grid gap-1.5 text-xs">
+          {puzzle.options.map((o, i) => (
+            <li
+              key={i}
+              className={clsx(
+                'flex items-center gap-2.5 rounded-md border px-2 py-1.5 leading-snug',
+                o.isCorrect
+                  ? 'border-correct/30 bg-correct/5 text-text'
+                  : selected === i
+                    ? 'border-wrong/30 bg-wrong/5 text-text'
+                    : 'border-border text-text-dim',
+              )}
             >
-              {unanswered ? 'Not answered' : correct ? 'Correct' : 'Incorrect'}
-            </div>
-            <div className="font-mono text-xs text-text-dim">
-              Answer: <span className="text-accent">{correctLetters}</span>
-            </div>
-          </div>
-          <div className="grid grid-cols-1 sm:grid-cols-2 gap-2 text-xs">
-            {puzzle.choices.map((c, i) => {
-              const picked = selected.includes(i);
-              return (
-                <div
-                  key={i}
-                  className={clsx(
-                    'rounded-md p-2 border font-mono',
-                    c.isCorrect
-                      ? 'border-correct/30 bg-correct/5 text-correct'
-                      : picked
-                        ? 'border-wrong/30 bg-wrong/5 text-wrong'
-                        : 'border-border bg-bg/30 text-text-dim',
-                  )}
-                >
-                  <span className="font-semibold mr-1 lowercase">{LETTERS[i]}</span>
-                  <span className="opacity-90">
-                    {c.isCorrect
-                      ? picked
-                        ? '— fits the gap ✓'
-                        : '— fits the gap (you missed it)'
-                      : `— ${c.explanation}`}
-                  </span>
-                </div>
-              );
-            })}
-          </div>
-        </div>
+              <OverlayFigure puzzle={puzzle} option={o} className="w-20 h-20 shrink-0 rounded bg-bg" />
+              <span>
+                <span className={clsx('font-mono font-semibold mr-1.5', o.isCorrect ? 'text-correct' : selected === i ? 'text-wrong' : '')}>
+                  {LETTERS[i]}
+                </span>
+                {o.explanation}
+              </span>
+            </li>
+          ))}
+        </ul>
+        <p className="mt-2 text-[11px] text-text-dim/80">
+          ภาพเล็กคือตัวเลือกที่วางทับช่องในตำแหน่งที่เข้ากันที่สุด · สีแดง = ช่องที่ยังว่าง หรือส่วนที่ล้นออก/ซ้อนกัน
+        </p>
       </div>
     </div>
   );
 }
 
-// ---- Summary ----
+// ---- Bottom bar ----------------------------------------------------------------
+
+function BottomBar({
+  mode,
+  submitted,
+  answered,
+  right,
+  total,
+  onEnd,
+  onSubmit,
+  onSummary,
+  onPdf,
+}: {
+  mode: PracticeMode;
+  submitted: boolean;
+  answered: number;
+  right: number;
+  total: number;
+  onEnd: () => void;
+  onSubmit: () => void;
+  onSummary: () => void;
+  onPdf: () => void;
+}) {
+  const btn = 'px-3 py-2 rounded-lg font-mono text-[11px] border border-border text-text-dim hover:text-text hover:bg-bg-card-hover';
+  return (
+    <div className="fixed bottom-0 inset-x-0 z-20 border-t border-border bg-bg">
+      <div className="max-w-6xl mx-auto px-4 md:px-8 py-3 flex items-center justify-between gap-2">
+        <div className="flex items-center gap-2">
+          <button onClick={onEnd} className={btn}>
+            ← จบ
+          </button>
+          <button onClick={onPdf} className={clsx(btn, 'hidden sm:inline-block')}>
+            PDF
+          </button>
+        </div>
+        <div className="font-mono text-xs text-text-dim text-center">
+          ตอบแล้ว <span className="text-text tabular-nums">{answered}</span>/{total}
+          {(mode === 'practice' || submitted) && (
+            <>
+              {' '}
+              · ถูก <span className="text-correct tabular-nums">{right}</span>
+            </>
+          )}
+        </div>
+        {mode === 'exam' && !submitted ? (
+          <button onClick={onSubmit} className="px-4 py-2 rounded-lg font-mono text-xs bg-accent text-bg shrink-0">
+            ส่งคำตอบ
+          </button>
+        ) : (
+          <button onClick={onSummary} className="px-4 py-2 rounded-lg font-mono text-xs bg-accent text-bg shrink-0">
+            สรุปผล →
+          </button>
+        )}
+      </div>
+    </div>
+  );
+}
+
+// ---- Summary -------------------------------------------------------------------
 
 function SummaryScreen({
   results,
-  elapsedMs,
-  examTally,
+  mode,
+  elapsedSec,
   seed,
-  onBack,
+  onReview,
   onReplay,
   onAgain,
 }: {
   results: SheetResult[];
-  elapsedMs: number;
-  /** Exam run: shown with the formula score. */
-  examTally?: ExamTally | null;
+  mode: PracticeMode;
+  elapsedSec: number;
   seed: number;
-  onBack: () => void;
+  onReview: () => void;
   onReplay: () => void;
   onAgain: () => void;
 }) {
-  const total = results.length;
-  const correct = results.filter((r) => r.correct).length;
-  const attempted = results.filter((r) => r.selected.length > 0).length;
-  const accuracyPct = attempted > 0 ? Math.round((correct / attempted) * 100) : 0;
-  const scorePct = total > 0 ? Math.round((correct / total) * 100) : 0;
-
-  const byDifficulty: Record<Difficulty, { correct: number; total: number }> = {
-    easy: { correct: 0, total: 0 },
-    normal: { correct: 0, total: 0 },
-    hard: { correct: 0, total: 0 },
-  };
-  for (const r of results) {
-    const d = r.puzzle.difficulty;
-    byDifficulty[d].total += 1;
-    if (r.correct) byDifficulty[d].correct += 1;
+  const answered = results.filter((r) => r.selected !== null);
+  const scored = mode === 'exam' ? results : answered;
+  const correct = scored.filter((r) => r.correct).length;
+  const tally = tallyAnswers(
+    results.map((r) => r.selected),
+    (a, i) => a === results[i]!.puzzle.correctIndex,
+    EXAM_K,
+  );
+  const by: Record<Difficulty, { c: number; t: number }> = { easy: { c: 0, t: 0 }, normal: { c: 0, t: 0 }, hard: { c: 0, t: 0 } };
+  for (const r of scored) {
+    by[r.puzzle.difficulty].t++;
+    if (r.correct) by[r.puzzle.difficulty].c++;
   }
+  // Which trap caught the wrong picks: a mirror image, or a moved cell / wrong size.
+  const wrongPicks = answered.filter((r) => !r.correct).map((r) => r.puzzle.options[r.selected!]!);
+  const mirrorPicks = wrongPicks.filter((o) => o.pieces.some((p) => p.kind.startsWith('mirror'))).length;
+  const shapePicks = wrongPicks.length - mirrorPicks;
 
   return (
-    <div className="max-w-2xl mx-auto rounded-2xl border border-border bg-bg-card p-6 md:p-8">
-      <ResultHeader correct={correct} total={total} className="mb-4" />
-      <p className="text-text-dim text-sm mb-6">
-        You solved {correct} of {total} correctly in {formatDuration(elapsedMs)}.
-      </p>
-
-      {examTally && (
-        <div className="mb-5">
-          <ExamResult tally={examTally} elapsedSec={elapsedMs / 1000} />
-        </div>
-      )}
-
-      <div className="rounded-xl border border-accent/30 bg-accent/5 p-4 mb-5">
-        <div className="font-mono text-[11px] first-letter:uppercase text-accent mb-2">
-          Overall
-        </div>
-        <div className="grid grid-cols-2 gap-4">
-          <div>
-            <div className="font-mono text-[11px] first-letter:uppercase text-text-dim mb-1">
-              Accuracy
-            </div>
-            <div className="flex items-baseline gap-2">
-              <div className="font-display text-4xl text-text tabular-nums">{accuracyPct}%</div>
-              <div className="text-text-dim text-sm tabular-nums">
-                {correct}/{attempted}
-              </div>
-            </div>
-          </div>
-          <div>
-            <div className="font-mono text-[11px] first-letter:uppercase text-text-dim mb-1">
-              Score
-            </div>
-            <div className="flex items-baseline gap-2">
-              <div className="font-display text-4xl text-text tabular-nums">{scorePct}%</div>
-              <div className="text-text-dim text-sm tabular-nums">
-                {correct}/{total}
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-
-      <div className="space-y-2 mb-6">
-        <div className="font-mono text-[11px] first-letter:uppercase text-text-dim mb-1">
-          Breakdown by difficulty
-        </div>
-        {(Object.entries(byDifficulty) as Array<[Difficulty, { correct: number; total: number }]>).map(
-          ([d, s]) => {
-            if (s.total === 0) return null;
-            const pct = s.total > 0 ? Math.round((s.correct / s.total) * 100) : 0;
-            return (
-              <div
-                key={d}
-                className="flex items-center justify-between gap-3 rounded-md border border-border bg-bg/30 px-3 py-2"
-              >
-                <DifficultyBadge difficulty={d} />
-                <div className="flex items-center gap-3 font-mono text-xs">
-                  <span className="text-text tabular-nums">
-                    {s.correct}<span className="text-text-dim/60">/{s.total}</span>
-                  </span>
-                  <span className="text-accent tabular-nums w-10 text-right">{pct}%</span>
-                </div>
-              </div>
-            );
-          },
+    <div className="max-w-2xl mx-auto space-y-5">
+      <div className="rounded-2xl border border-border bg-bg-card p-6 md:p-8">
+        <ResultHeader correct={correct} total={scored.length} title="สรุปผล · 2D Puzzle" className="mb-4" />
+        <p className="text-sm text-text-dim">
+          {mode === 'exam' ? `ถูก ${correct} จาก ${results.length} ข้อ` : `ฝึกไป ${answered.length} ข้อ ถูก ${correct} ข้อ`} · เวลา{' '}
+          {fmtClock(elapsedSec)}
+        </p>
+        {wrongPicks.length > 0 && (
+          <p className="mt-1.5 text-sm text-text-dim">
+            ตอบผิดเพราะเลือกภาพกลับด้าน {mirrorPicks} ครั้ง · เลือกชิ้นที่รูปทรง/ขนาดต่างไป {shapePicks} ครั้ง
+            {mirrorPicks > shapePicks ? ' — ลองดูว่าขั้นหรือมุมเฉียงของช่องอยู่ฝั่งซ้ายหรือขวาเมื่อหันจุดเด่นให้ตรงกัน' : ''}
+          </p>
         )}
+        <div className="mt-5 space-y-2">
+          {(Object.keys(by) as Difficulty[]).map((d) =>
+            by[d].t === 0 ? null : (
+              <div key={d} className="flex items-center justify-between rounded-md border border-border bg-bg/30 px-3 py-2">
+                <DifficultyBadge difficulty={d} />
+                <span className="font-mono text-xs text-text tabular-nums">
+                  {by[d].c}/{by[d].t}
+                  <span className="ml-3 text-accent">{Math.round((by[d].c / by[d].t) * 100)}%</span>
+                </span>
+              </div>
+            ),
+          )}
+        </div>
+        <div className="mt-5 font-mono text-[11px] text-text-dim/70">Seed #{seed} — กด “ทำชุดนี้ซ้ำ” เพื่อทำชุดเดิม</div>
       </div>
-
-      <div className="mb-6 font-mono text-[11px] first-letter:uppercase text-text-dim/70">
-        Seed <span className="text-text-dim">#{seed}</span>{' '}
-        <span className="text-text-dim/50">— replay to retry this exact set</span>
-      </div>
-
+      {mode === 'exam' && <ExamResult tally={tally} elapsedSec={elapsedSec} />}
       <div className="flex flex-col sm:flex-row gap-3">
-        <button
-          onClick={onBack}
-          className="sm:w-auto px-4 py-3 rounded-xl border border-border text-text-dim hover:text-text hover:bg-bg-card-hover font-mono first-letter:uppercase text-sm transition"
-        >
-          ← Review answers
+        <button onClick={onReview} className="px-4 py-3 rounded-xl border border-border text-text-dim hover:text-text hover:bg-bg-card-hover text-sm">
+          ← ดูเฉลย
         </button>
-        <button
-          onClick={onReplay}
-          className="sm:w-auto px-4 py-3 rounded-xl border border-accent/40 text-accent hover:bg-accent/10 font-mono first-letter:uppercase text-sm transition"
-        >
-          Replay this set
+        <button onClick={onReplay} className="px-4 py-3 rounded-xl border border-accent/40 text-accent hover:bg-accent/10 text-sm">
+          ทำชุดนี้ซ้ำ
         </button>
-        <button
-          onClick={onAgain}
-          className="flex-1 px-4 py-3 rounded-xl bg-accent text-bg font-mono first-letter:uppercase text-sm font-semibold transition"
-        >
-          New session
+        <button onClick={onAgain} className="flex-1 px-4 py-3 rounded-xl bg-accent text-bg text-sm font-semibold">
+          ชุดใหม่
         </button>
       </div>
-
-      <span className="sr-only">{DIFFICULTY_LABEL.easy}</span>
     </div>
   );
 }
-
 
 export default TwoDPuzzle;

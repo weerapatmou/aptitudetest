@@ -1,47 +1,8 @@
-import type { Pt, Polygon } from '../rotation-puzzle/types';
+import type { PracticeMode } from '@/shared/exam';
+import type { Pt, Quarter } from './generate/lattice';
 
-export type { Pt, Polygon };
-
-/** A single piece as drawn inside a choice card. */
-export type Piece = {
-  /**
-   * Polygon vertices. For a correct piece these are in the completed-shape's
-   * local coords (its TRUE position inside the square), so the solution figure
-   * can render the exact assembly. For a distractor these are recentered on the
-   * origin (the piece has no true position).
-   */
-  polygon: Polygon;
-  /** Display rotation in degrees (CCW positive) applied around the centroid. */
-  displayRotation: number;
-  /** Where the centroid-shifted piece is translated to inside the choice viewBox. */
-  displayCenter: Pt;
-};
-
-/** How a wrong choice fails to belong in the correct fill. */
-export type DistractorKind =
-  | 'correct'
-  | 'scale-error'
-  | 'overlap'
-  | 'gap-short'
-  | 'angle-mismatch'
-  | 'proportion'
-  | 'mirror-only'
-  | 'redundant'
-  | 'near-twin'
-  | 'incompatible-cut';
-
-export type Choice = {
-  piece: Piece;
-  isCorrect: boolean;
-  kind: DistractorKind;
-  /** Short reason shown on reveal. */
-  explanation: string;
-  /**
-   * Wrong pieces only: the piece laid over its source's true place in the gap
-   * (completed-shape coords), so the review can show the mismatch.
-   */
-  overlay?: Polygon;
-};
+export type { Pt, Quarter };
+export type Polygon = Pt[];
 
 export type Difficulty = 'easy' | 'normal' | 'hard';
 export type DifficultyOrMixed = Difficulty | 'mixed';
@@ -52,42 +13,80 @@ export const DIFFICULTY_LABEL: Record<Difficulty, string> = {
   hard: 'Hard',
 };
 
-/** Which completed base shapes a session draws from. */
-export type ShapeScope = 'square' | 'square-rect' | 'varied';
+/**
+ * How an option relates to the gap:
+ *  - correct: the gap's own shape (or, on Hard, the two pieces that tile it);
+ *  - mirror: its mirror image;
+ *  - move: one cell moved (a notch/step shifted, an edge one unit too long and
+ *    another too short);
+ *  - scale: the right shape at the wrong size (Easy only);
+ *  - mirror-move / mirror-scale: both.
+ */
+export type PieceKind = 'correct' | 'mirror' | 'move' | 'scale' | 'mirror-move' | 'mirror-scale';
+
+export type OptionPiece = {
+  kind: PieceKind;
+  /** The piece in its own lattice frame (normalized); null for a scaled piece. */
+  shape: Quarter[] | null;
+  /** Outline as drawn in the option card (rotated, positioned; card units, origin = card centre). */
+  shown: Polygon;
+  /** Clockwise display turn, degrees in [0, 360). */
+  angle: number;
+  /** Linear size factor (1 except for the wrong-size near-miss). */
+  scale: number;
+  /**
+   * Where the review lays this piece over the gap (plate coordinates): the
+   * true place for a correct piece, else the best-overlapping placement.
+   */
+  overlay: Polygon;
+  /** Lattice version of `overlay` (null for a scaled piece). */
+  overlayShape: Quarter[] | null;
+  /** Moved-cell distance for a 'move' near-miss (Manhattan, cells). */
+  moveDist?: number;
+};
+
+export type Option = {
+  pieces: OptionPiece[];
+  isCorrect: boolean;
+  explanation: string;
+};
 
 export type Puzzle = {
   id: string;
-  /** The full square (or rectangle) the pieces complete. */
-  completed: Polygon;
-  /** The notched main shape shown on the left. */
-  main: Polygon;
-  /** 4 choices (a–d), or 5 (a–e) when the gap takes 3 pieces — always ≥ 2 wrong ones. */
-  choices: Choice[];
-  /** Indices into `choices` that together fill the gap. */
-  correctIndices: number[];
+  /** Seed that replays exactly this item. */
+  seed: number;
   difficulty: Difficulty;
-  /** The notch template that carved the gap (e.g. 'cornerTriangle', 'edgeRect'). */
-  notchTemplate: string;
-  /** The completed base-shape kind (e.g. 'square', 'hexagon', 'arrow'). */
-  baseKind: string;
-  /** Shared origin-centered viewBox so the main shape and all pieces share one scale. */
-  viewBox: string;
-  /** Draw the completed outline faintly dashed on the prompt (easy, and the varied shape scope). */
-  showOutline: boolean;
+  /** The plate with the gap cut out (plate coordinates, lattice). */
+  plate: Quarter[];
+  /** The gap (plate coordinates, lattice). */
+  gap: Quarter[];
+  /** Outlines for drawing (plate coordinates). */
+  platePoly: Polygon;
+  gapPoly: Polygon;
+  /** Outer rectangle of the plate (the dashed line closes the gap's mouth). */
+  frame: { x: number; y: number; w: number; h: number };
+  /** Unit vector pointing out of the gap's mouth. */
+  mouthOut: Pt;
+  /** On Hard: the gap split into the two correct pieces (plate coordinates). */
+  parts: Quarter[][];
+  /** Exactly 4 options (A–D). */
+  options: Option[];
+  correctIndex: number;
+  /** Side of the shared square drawing box, in units (one scale per item). */
+  extent: number;
+  /** Rotation key of the gap (mirror images differ). */
+  gapKey: string;
 };
 
 export type Settings = {
   count: number;
   difficulty: DifficultyOrMixed;
-  shapeScope: ShapeScope;
-  /** Practice (as before) or exam (timed, formula-scored). Absent in old saves = practice. */
-  mode?: 'practice' | 'exam';
+  mode?: PracticeMode;
 };
 
 export type SheetResult = {
   puzzle: Puzzle;
-  /** Choice indices the solver selected. */
-  selected: number[];
-  /** True only if `selected` equals `correctIndices` exactly. */
+  /** Option index chosen, or null when left blank. */
+  selected: number | null;
   correct: boolean;
 };

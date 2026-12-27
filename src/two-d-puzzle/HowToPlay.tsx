@@ -31,12 +31,12 @@ export function HowToPlay({ open, onClose }: Props) {
             animate={{ scale: 1, y: 0, opacity: 1 }}
             exit={{ scale: 0.95, y: 8, opacity: 0 }}
             transition={{ duration: 0.18 }}
-            className="max-w-md w-full rounded-2xl border border-border-strong bg-bg-card p-6 shadow-2xl"
+            className="max-w-md w-full max-h-[90vh] overflow-y-auto rounded-2xl border border-border-strong bg-bg-card p-6 shadow-2xl"
             onClick={(e) => e.stopPropagation()}
           >
             <div className="flex items-center justify-between mb-4">
               <h2 id="twod-howto-title" className="text-lg font-medium">
-                How to play
+                วิธีทำ <span className="text-text-dim text-sm font-normal">(How to play)</span>
               </h2>
               <button
                 onClick={onClose}
@@ -48,29 +48,25 @@ export function HowToPlay({ open, onClose }: Props) {
             </div>
             <div className="space-y-3 text-sm text-text-dim leading-relaxed">
               <p>
-                Each question shows a main shape on the left — a shape with a chunk missing.
-                Select the combination of pieces (<span className="text-accent">a–d</span>, or a–e when the gap takes three pieces)
-                that can be <span className="text-text">rotated and combined</span> to fit
-                perfectly into the gap and complete the shape.
+                แต่ละข้อมี <span className="text-text">แผ่นรูปทรงที่มีช่องว่าง</span> (ช่องเว้าเข้าไปจากขอบ เส้นประคือขอบเดิมของแผ่น)
+                เลือกตัวเลือก <span className="text-accent">A–D</span> ข้อเดียวที่ใส่ลงช่องได้
+                <span className="text-text"> พอดีเป๊ะ</span> — ไม่เหลือช่องว่าง ไม่ล้นออก ไม่ซ้อนกัน
               </p>
               <p>
-                <span className="text-text">More than one piece can be correct.</span> A question
-                may need one piece, or several together. Pieces are never flipped — a mirror image
-                is always a wrong choice.
+                ชิ้นในตัวเลือก<span className="text-text">หมุนได้แต่ห้ามพลิก</span> ทุกชิ้นถูกหมุนไปคนละมุม และขนาดเท่าของจริง
+                (ยกเว้นระดับง่ายที่บางข้อหลอกด้วยขนาดผิด) ระดับยากตัวเลือกเป็นชุด 2 ชิ้น ต้องต่อกันแล้วเต็มช่องพอดี
               </p>
               <p>
-                <span className="text-text">Easy</span>: one piece; wrong pieces differ in size or
-                proportion. <span className="text-text">Normal</span>: one or two pieces; wrong pieces
-                have the same area but a turned corner, a wrong edge, a bump/notch or a mirror image.{' '}
-                <span className="text-text">Hard</span>: two or three pieces; smaller corner and edge
-                errors and mirror images. A faint dashed line shows the completed outline on Easy and
-                with varied shapes.
+                ตัวหลอกที่ต้องระวัง: <span className="text-text">ภาพกลับด้าน</span> (เหมือนส่องกระจก หมุนอย่างไรก็ไม่ลงช่อง) และ
+                <span className="text-text"> ชิ้นที่ช่องหนึ่งย้ายที่</span> (ขั้นหรือรอยบากเลื่อนไป ขอบด้านหนึ่งยาวไป อีกด้านสั้นไป 1 หน่วย)
               </p>
               <p>
-                Answer every question in any order, then press{' '}
-                <span className="text-text">Submit</span> to reveal the completed shape, the
-                correct letters, and why each wrong piece doesn't belong. Difficulty labels stay
-                hidden until you submit, so you can scan and tackle the easy ones first.
+                เคล็ดลับ: หาจุดเด่นของช่อง เช่น ขั้นบันไดหรือมุมเฉียง หมุนชิ้นในใจให้จุดนั้นหันทางเดียวกับในช่อง แล้วไล่เช็กว่าขั้นถัดไปอยู่ฝั่งเดียวกันไหม
+              </p>
+              <p>
+                <span className="text-text">โหมดฝึก</span> เฉลยทันทีที่เลือก มีภาพชิ้นที่ถูกหมุนลงช่อง และวางตัวหลอกทับช่องให้เห็นส่วนที่เหลือ/ล้นเป็นสีแดง ·{' '}
+                <span className="text-text">โหมดจำลองสอบ</span> เปลี่ยนคำตอบหรือเว้นว่างได้จนกว่าจะส่ง ตอบผิดหัก 1/3 คะแนน
+                เวลาที่ตั้งไว้เป็นค่าประมาณเพื่อการฝึก ไม่ใช่เวลาทางการของ SIAP/การบินไทย
               </p>
             </div>
           </motion.div>
