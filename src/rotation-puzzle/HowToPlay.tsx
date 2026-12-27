@@ -24,19 +24,19 @@ export function HowToPlay({ open, onClose }: Props) {
           onClick={onClose}
           role="dialog"
           aria-modal="true"
-          aria-labelledby="howto-title"
+          aria-labelledby="rot-howto-title"
         >
           <motion.div
             initial={{ scale: 0.95, y: 8, opacity: 0 }}
             animate={{ scale: 1, y: 0, opacity: 1 }}
             exit={{ scale: 0.95, y: 8, opacity: 0 }}
             transition={{ duration: 0.18 }}
-            className="max-w-md w-full rounded-2xl border border-border-strong bg-bg-card p-6 shadow-2xl"
+            className="max-w-md w-full max-h-[90vh] overflow-y-auto rounded-2xl border border-border-strong bg-bg-card p-6 shadow-2xl"
             onClick={(e) => e.stopPropagation()}
           >
             <div className="flex items-center justify-between mb-4">
-              <h2 id="howto-title" className="text-lg font-medium">
-                How to play
+              <h2 id="rot-howto-title" className="text-lg font-medium">
+                วิธีทำ <span className="text-text-dim text-sm font-normal">(How to play)</span>
               </h2>
               <button
                 onClick={onClose}
@@ -48,27 +48,25 @@ export function HowToPlay({ open, onClose }: Props) {
             </div>
             <div className="space-y-3 text-sm text-text-dim leading-relaxed">
               <p>
-                <span className="text-text font-medium">Find the option</span> that is the
-                original figure <span className="text-accent">turned</span> — nothing else changed.
-                Every option is drawn at its own angle, so turn each one in your head and compare.
+                แต่ละข้อมี <span className="text-text">รูปต้นแบบ</span> เป็นแผ่นช่องสี่เหลี่ยมต่อกันพร้อมจุดสังเกต (●, ○, ■)
+                ตัวเลือก <span className="text-accent">A–D</span> มีเพียงข้อเดียวที่เป็น{' '}
+                <span className="text-text">รูปเดิมที่แค่หมุนบนพื้นกระดาษ</span> — ไม่ได้พลิกและไม่ได้แก้ส่วนใด
               </p>
               <p>
-                <span className="text-accent">Reject</span> an option that is a{' '}
-                <span className="text-text">mirror image</span> (it would need flipping over), or
-                where two elements have <span className="text-text">swapped places</span>, one
-                element has <span className="text-text">moved</span>, one element is{' '}
-                <span className="text-text">turned on its own</span>, or one element has become a{' '}
-                <span className="text-text">different shape</span>.
+                ตัวหลอกมี <span className="text-text">ภาพกระจก</span> (พลิกด้านแล้ว หมุนอย่างไรก็ไม่ทับต้นแบบ) และในบางระดับมี
+                รูปที่ <span className="text-text">จุดสังเกตหรือมุมหนึ่งย้ายที่</span> ทุกตัวเลือกมีจำนวนช่อง จำนวนมุม และขนาดกรอบเท่ากัน
+                และถูกหมุนไปคนละมุม การนับหรือเลือกรูปที่ “หมุนน้อยสุด” จึงช่วยไม่ได้
               </p>
               <p>
-                Higher levels use bigger angles, more elements and more mirror traps. After you
-                answer, the changed element is ringed and mirrors flip across a dashed axis.
+                เคล็ดลับ: หาส่วนเด่นหนึ่งจุด เช่น แขนที่ยาวที่สุด หมุนตัวเลือกในใจให้ส่วนนั้นชี้ทางเดียวกับต้นแบบ
+                แล้วดูว่าส่วนที่เหลือ (และจุดสังเกต) อยู่ด้านเดียวกันหรือไม่ ถ้าอยู่คนละด้าน คือภาพกระจก
               </p>
-              <div className="rounded-lg border border-border bg-bg p-3 font-mono text-xs space-y-1">
-                <div><kbd className="px-1.5 py-0.5 rounded bg-bg-card-hover">←/→/↑/↓</kbd> move focus</div>
-                <div><kbd className="px-1.5 py-0.5 rounded bg-bg-card-hover">Enter</kbd> select</div>
-                <div><kbd className="px-1.5 py-0.5 rounded bg-bg-card-hover">N</kbd> next question</div>
-              </div>
+              <p>
+                <span className="text-text">โหมดฝึก</span> เฉลยทันทีที่เลือก พร้อมภาพเคลื่อนไหวการหมุนจากต้นแบบไปคำตอบ
+                ภาพกระจกจะพลิกข้ามเส้นประให้ดู และช่องที่ถูกย้ายจะมีสีส้ม ·{' '}
+                <span className="text-text">โหมดจำลองสอบ</span> เปลี่ยนคำตอบหรือเว้นว่างได้จนกว่าจะส่ง ตอบผิดหัก 1/3 คะแนน
+                เวลาที่ตั้งไว้เป็นค่าประมาณเพื่อการฝึก ไม่ใช่เวลาทางการ
+              </p>
             </div>
           </motion.div>
         </motion.div>

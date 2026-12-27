@@ -1,49 +1,57 @@
 import { describe, it, expect } from 'vitest';
-import type { Candidate } from '../types';
-import { generatePuzzle } from '../generate';
 import { makeRng } from '../generate/rng';
-import { applyTransform, outerEdgePoly, rotatePolygon } from '../generate/geometry';
+import { applyTransform, centroid as polyCentroid, outerEdgePoly, rotatePolygon } from '../generate/geometry';
+import { pickOuterShape } from '../generate/outerShapes';
 import { hausdorff } from '../generate/symmetry';
+import { centroid, placePt, type Shape } from '../generate/poly';
 import { seedCount } from '@/shared/testing/seeds';
+
+// The shared geometry helpers (other modules import them) keep their contract,
+// and the rebuilt figure's drawing transform uses the same convention:
+// reflect x → −x first, then turn counter-clockwise.
 
 const N = seedCount(30);
 
-describe('acceptance #1 — geometric identity of correct candidate', () => {
-  it('correct candidate transform of original outer == original outer rotated by θ', () => {
+describe('shared geometry: applyTransform', () => {
+  it('without a flip it is a plain CCW rotation', () => {
     for (let i = 0; i < N; i++) {
-      const p = generatePuzzle('medium', { rng: makeRng(0xbeef + i) });
-      const correct = p.candidates[p.correctIndex]!;
-      const outer = outerEdgePoly(p.original.outer, 80);
-      const viaTransform = applyTransform(outer, correct.transform);
-      const viaRotation = rotatePolygon(outer, p.rotation);
-      expect(hausdorff(viaTransform, viaRotation)).toBeLessThan(0.5);
+      const rng = makeRng(0xbeef + i);
+      const outer = outerEdgePoly(pickOuterShape(rng), 80);
+      const deg = rng.range(-180, 180);
+      expect(hausdorff(applyTransform(outer, { rotate: deg, flipX: false }), rotatePolygon(outer, deg))).toBeLessThan(1e-9);
     }
+  });
+
+  it('flipping twice is the identity; a flip is x → −x before the turn', () => {
+    const rng = makeRng(7);
+    const outer = outerEdgePoly(pickOuterShape(rng), 40);
+    const once = applyTransform(outer, { rotate: 0, flipX: true });
+    expect(hausdorff(applyTransform(once, { rotate: 0, flipX: true }), outer)).toBeLessThan(1e-9);
+    once.forEach((p, i) => {
+      expect(p.x).toBeCloseTo(-outer[i]!.x, 12);
+      expect(p.y).toBeCloseTo(outer[i]!.y, 12);
+    });
   });
 });
 
-/**
- * Distinctness now lives at the structural level (kind/size/filled/fillStyle/
- * center/rotation + transform.flipX). Two distractors may share a point cloud
- * (e.g. `attribute` and `fillstyle-changed` only differ in colors, not in
- * geometry) yet must still differ structurally because they alter different
- * fields.
- */
-function structuralSignature(c: Candidate): string {
-  const internals = [...c.figure.internals]
-    .map((e) =>
-      `${e.kind}|${e.center.x.toFixed(2)}|${e.center.y.toFixed(2)}|${e.size.toFixed(2)}|${e.filled}|${e.fillStyle ?? 'none'}|${e.rotation.toFixed(2)}`,
-    )
-    .sort();
-  return `flip:${c.transform.flipX}|rot:${c.transform.rotate.toFixed(2)}|n:${internals.length}|${internals.join(',')}`;
-}
-
-describe('acceptance #2 — candidate structural distinctness', () => {
-  it('no two candidates share the same structural signature', () => {
-    for (let i = 0; i < N; i++) {
-      const p = generatePuzzle('medium', { rng: makeRng(0xface + i) });
-      const sigs = p.candidates.map(structuralSignature);
-      const unique = new Set(sigs);
-      expect(unique.size).toBe(sigs.length);
-    }
+describe('rotation figure: placePt matches applyTransform', () => {
+  const shape: Shape = { cells: [[0, 0], [1, 0], [2, 0], [2, 1], [0, 1], [0, 2]], marks: [] };
+  it.each([
+    [37, false],
+    [-112, true],
+    [165, true],
+  ])('rotation %s°, mirrored %s', (rot, mirrored) => {
+    const c = centroid(shape.cells);
+    const pts = shape.cells.map(([x, y]) => ({ x: x + 0.5, y: y + 0.5 }));
+    const centred = pts.map((p) => ({ x: p.x - c.x, y: p.y - c.y }));
+    const viaShared = applyTransform(centred, { rotate: rot, flipX: mirrored });
+    const viaPlace = pts.map((p) => placePt(p, c, rot, mirrored));
+    viaPlace.forEach((p, i) => {
+      expect(p.x).toBeCloseTo(viaShared[i]!.x, 12);
+      expect(p.y).toBeCloseTo(viaShared[i]!.y, 12);
+    });
+    // Drawn about the centroid.
+    const m = polyCentroid(viaPlace);
+    expect(Math.hypot(m.x, m.y)).toBeLessThan(1e-12);
   });
 });

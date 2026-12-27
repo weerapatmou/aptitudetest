@@ -1,168 +1,295 @@
-import type { Candidate, Difficulty, Figure, Puzzle, RotationSettings } from '../types';
-import { sampleOptionAngles } from './angles';
-import { buildDistractor, correctExplanation, pickSwapPair } from './distractors';
-import { placeInternals, placeOptsFor } from './internals';
-import { pickRotationOuter } from './outerPool';
-import { defaultRng, makeRng, type Rng } from './rng';
-import { outerRotationalSymmetries } from './symmetry';
-import { LEVEL_SPEC, MIN_VISIBLE, type DistractorRecipe } from './difficulty';
-import {
-  chiralityGateFor,
-  internalsChiralityAtLeast,
-  layoutValid,
-  outerDiag,
-  viewHalfFor,
-  visuallyDistinct,
-} from './figureGeometry';
-import { isPureRotationOf } from '../validation';
+// Rotation Test generator: 2D mental rotation, rotation vs mirror.
+//
+// One item = a reference figure R (a chiral, asymmetric polyomino with 1–3
+// landmarks) and four options A–D, each drawn turned by its own angle:
+//   - the answer: R itself;
+//   - MR: R's mirror image (every level);
+//   - variants V: R with one landmark or one corner cell moved (bold on
+//     Easy/Normal, 1–2 cells on Hard/Expert), shown plain or mirrored.
+// Easy:   R, MR, V1, V2        (1 mirror)
+// Normal: R, MR, V, M(V)       (2 mirrors; a balanced 2×2: answer/mirror × same/changed)
+// Hard:   R, MR, V, M(V)       (2 mirrors, near-identical V)
+// Expert: R, MR, M(V1), M(V2)  (3 mirrors, near-identical V1, V2)
+// Checked here (exactly, on the lattice) and again in the tests: exactly one
+// option is R turned; no two options are the same figure turned; every
+// distractor differs visibly from R under its best turn; all options share
+// area, outline vertex count, perimeter, bounding box and landmarks; every
+// option's apparent turn (the angle at which the reference's outline best
+// fits it, with no second reading nearly as good) is in the level's band, no
+// option is drawn square-on, and the answer's rank among the four turns is
+// random.
 
-export type GenerateOptions = {
-  rng?: Rng;
-  seed?: number;
+import { defaultRng, makeRng, type Rng } from './rng';
+import { generateDistinctSession } from '@/shared/coverage';
+import { GATE, LEVELS, type LevelSpec } from '../difficulty';
+import { LEVEL_IDS, type Level, type Option, type OptionKind, type Puzzle, type Settings } from '../model';
+import { cellMoves, markMoves, sampleFigure, type Variant } from './figure';
+import {
+  bestFit,
+  drawRadius,
+  isRotationOf,
+  mirrorShape,
+  rotationDiff,
+  rotationKey,
+  wrapDeg,
+  type Change,
+  type MarkKind,
+  type Shape,
+} from './poly';
+
+const MAX_ATTEMPTS = 400;
+
+export const MARK_NAME: Record<MarkKind, string> = {
+  dot: 'จุดทึบ',
+  ring: 'วงกลมกลวง',
+  square: 'สี่เหลี่ยมทึบ',
 };
 
-const ATTEMPTS_PER_ROUND = 60;
-const ROUNDS = 6;
-
-/**
- * Build one Rotation Test item. Every check is a hard gate: an item that
- * fails any of them is discarded and rebuilt from the same seeded stream (and,
- * if a whole round fails, from a derived seed) — never patched with a
- * fallback, so a seed always replays the same item.
- */
-export function generatePuzzle(difficulty: Difficulty, opts: GenerateOptions = {}): Puzzle {
-  const base: Rng = opts.rng ?? (opts.seed !== undefined ? makeRng(opts.seed) : defaultRng);
-  const seed0 = opts.seed ?? base.int(1, 0x7fffffff);
-  for (let round = 0; round < ROUNDS; round++) {
-    const rng = round === 0 ? base : makeRng((seed0 ^ Math.imul(round, 0x9e3779b1)) >>> 0);
-    for (let attempt = 0; attempt < ATTEMPTS_PER_ROUND; attempt++) {
-      const p = tryBuild(difficulty, rng);
-      if (p) return p;
-    }
-  }
-  throw new Error(`rotation-puzzle: could not build a valid ${difficulty} item for seed ${seed0}`);
+/** "72° ทวนเข็มนาฬิกา" (CCW positive). */
+export function formatTurn(deg: number): string {
+  const a = Math.round(Math.abs(deg));
+  if (a === 0 || a === 180) return `${a}°`;
+  return `${a}° ${deg > 0 ? 'ทวนเข็มนาฬิกา' : 'ตามเข็มนาฬิกา'}`;
 }
 
-/** Diagnostics only: how often each gate rejected an attempt. */
-export const rejectionCounts: Record<string, number> = {};
+const movedBy = (c: Change) => Math.max(Math.abs(c.from[0] - c.to[0]), Math.abs(c.from[1] - c.to[1]));
 
-function reject(why: string): null {
-  rejectionCounts[why] = (rejectionCounts[why] ?? 0) + 1;
+/** What a variant changed, as a clause: "<thing> <moved> (<where>)". */
+function changeText(c: Change, also: boolean): string {
+  const too = also ? 'ด้วย' : '';
+  return c.type === 'mark'
+    ? `${MARK_NAME[c.kind]}อยู่ผิดช่อง${too} (ห่างจากที่ถูก ${movedBy(c)} ช่อง)`
+    : `มีช่องหนึ่งย้ายที่${too} (สีส้ม — กรอบประคือที่ที่ถูก)`;
+}
+
+export function explanationFor(kind: OptionKind, turn: number, change: Change | null): string {
+  switch (kind) {
+    case 'correct':
+      return `รูปเดิม แค่หมุน ${formatTurn(turn)}`;
+    case 'mirror':
+      return 'ภาพกระจกของต้นแบบ — ต้องพลิกข้ามเส้นประจึงจะทับได้ หมุนอย่างเดียวไม่มีทางทับ';
+    case 'variant':
+      return `หมุนแล้วเกือบทับ แต่${changeText(change!, false)}`;
+    case 'mirror-variant':
+      return `ภาพกระจก และ${changeText(change!, true)}`;
+  }
+}
+
+type Planned = { kind: OptionKind; base: Shape; mirrored: boolean; change: Change | null; baseTurn: number };
+
+const effective = (p: Planned) => (p.mirrored ? mirrorShape(p.base) : p.base);
+
+/** Base turn of a shape drawn un-turned (plain or mirrored), or null if its reading is ambiguous. Memoised per item. */
+type ClearTurn = (base: Shape, mirrored: boolean) => number | null;
+
+function clearTurnFor(R: Shape): ClearTurn {
+  const memo = new Map<string, number | null>();
+  return (base, mirrored) => {
+    const k = `${mirrored ? 'M' : 'P'}|${base.cells.map((c) => c.join(',')).join(';')}`;
+    if (!memo.has(k)) memo.set(k, baseTurn(R, { kind: 'variant', base, mirrored }));
+    return memo.get(k)!;
+  };
+}
+
+/** The three distractors for the level (see the file header), or null. */
+function planDistractors(R: Shape, spec: LevelSpec, clear: ClearTurn, rng: Rng): Planned[] | null {
+  const mrTurn = clear(R, true);
+  if (mrTurn === null) return null;
+  const keyR = rotationKey(R);
+  const keyMR = rotationKey(mirrorShape(R));
+  const used = new Set([keyR, keyMR]);
+  const fresh = (v: Variant) => {
+    const k = rotationKey(v.shape);
+    const km = rotationKey(mirrorShape(v.shape));
+    return !used.has(k) && !used.has(km) && k !== km;
+  };
+  const take = (v: Variant) => {
+    used.add(rotationKey(v.shape));
+    used.add(rotationKey(mirrorShape(v.shape)));
+  };
+  // Alternate the change type (landmark / corner) between variants, when both exist.
+  const pools: Record<'cell' | 'mark', Variant[]> = {
+    cell: rng.shuffle(cellMoves(R, spec)),
+    mark: rng.shuffle(markMoves(R, spec)),
+  };
+  let nextType: 'cell' | 'mark' = rng.bool() ? 'cell' : 'mark';
+  /** A fresh variant whose drawing reads clearly in every orientation it will be shown in. */
+  const pickVariant = (shownAs: boolean[]): Variant | null => {
+    const order: ('cell' | 'mark')[] = [nextType, nextType === 'cell' ? 'mark' : 'cell'];
+    for (const t of order) {
+      const v = pools[t].find((x) => fresh(x) && shownAs.every((m) => clear(x.shape, m) !== null));
+      if (v) {
+        nextType = t === 'cell' ? 'mark' : 'cell';
+        take(v);
+        return v;
+      }
+    }
+    return null;
+  };
+
+  const slots = spec.slots;
+  const paired = slots.includes('variant') && slots.includes('mirror-variant');
+  const out: Planned[] = [];
+  let shared: Variant | null = null;
+  for (const slot of slots) {
+    if (slot === 'mirror') {
+      out.push({ kind: 'mirror', base: R, mirrored: true, change: null, baseTurn: mrTurn });
+      continue;
+    }
+    const mirrored = slot === 'mirror-variant';
+    const v = paired ? (shared ??= pickVariant([false, true])) : pickVariant([mirrored]);
+    if (!v) return null;
+    out.push({ kind: slot, base: v.shape, mirrored, change: v.change, baseTurn: clear(v.shape, mirrored)! });
+  }
+  return out;
+}
+
+/** Distance (degrees) from `a` to the nearest multiple of 90°. */
+export const tiltOf = (a: number) => {
+  const m = ((a % 90) + 90) % 90;
+  return Math.min(m, 90 - m);
+};
+
+/**
+ * Four signed apparent turns (index 0 = the answer), i.i.d. from the band
+ * and then kept only if pairwise apart. Each option is drawn turned by
+ * (turn − its base turn); every candidate turn must keep EVERY option's
+ * drawing at least GATE.minTiltDeg off square-on, whichever option it ends
+ * up on. So the four turns are exchangeable and the answer is the least (or
+ * most) turned of the four only by chance.
+ */
+function sampleTurns(spec: LevelSpec, bases: readonly number[], rng: Rng): number[] | null {
+  const [lo, hi] = spec.angle;
+  const fits = (t: number) => bases.every((b) => tiltOf(t - b) >= GATE.minTiltDeg);
+  for (let t = 0; t < 200; t++) {
+    const out: number[] = [];
+    for (let i = 0; i < 4; i++) {
+      let turn = NaN;
+      for (let k = 0; k < 80; k++) {
+        const mag = rng.range(lo, hi);
+        const cand = rng.bool() ? mag : -mag;
+        if (fits(cand)) {
+          turn = cand;
+          break;
+        }
+      }
+      if (Number.isNaN(turn)) return null;
+      out.push(turn);
+    }
+    let ok = true;
+    for (let i = 0; i < 4 && ok; i++)
+      for (let j = i + 1; j < 4 && ok; j++) if (Math.abs(wrapDeg(out[i]! - out[j]!)) < spec.minSeparation) ok = false;
+    if (ok) return out;
+  }
   return null;
 }
 
-function tryBuild(difficulty: Difficulty, rng: Rng): Puzzle | null {
-  const spec = LEVEL_SPEC[difficulty];
-
-  // 1. A roomy outline and elements that genuinely fit inside it.
-  const outer = pickRotationOuter(spec.elements, rng);
-  if (!outer) return reject('outer not simple');
-  const diag = outerDiag(outer);
-
-  // 2. The whole figure must look clearly different from its mirror image at
-  //    every angle — otherwise the mirror option could pass for a rotation.
-  //    Several layouts are tried per outline (placement is cheap once the
-  //    outline's clearance grid is built).
-  const chiralEnough = chiralityGateFor(outer, spec.chirality * diag);
-  let figure: Figure | null = null;
-  for (let layout = 0; layout < 16 && !figure; layout++) {
-    const internals = placeInternals(outer, placeOptsFor(difficulty), rng);
-    if (!internals) { reject('placement'); break; }
-    const f: Figure = { outer, internals };
-    if (!layoutValid(f)) { reject('layout'); continue; }
-    if (!chiralEnough(f)) { reject('chirality'); continue; }
-    if (difficulty === 'expert' && !internalsChiralityAtLeast(f, spec.chirality * diag)) {
-      reject('internals chirality');
-      continue;
-    }
-    figure = f;
-  }
-  if (!figure) return null;
-
-  // 3. Every option gets its own angle (≥ minSeparation apart).
-  const angles = sampleOptionAngles(difficulty, outerRotationalSymmetries(outer), rng);
-  if (!angles) return reject('angles');
-  const [theta, ...dAngles] = angles as [number, number, number, number];
-
-  const correct: Candidate = {
-    figure,
-    transform: { rotate: theta, flipX: false },
-    kind: 'correct',
-    explanation: correctExplanation(theta),
-  };
-
-  // 4–5. The three wrong options for this level. Each must be clearly visible
-  //      as different from the correct option AND from every other option at
-  //      any relative angle (no two options are rotations of each other, so
-  //      spotting a matching pair never eliminates options).
-  //      Randomised builders (shift, kind change, self-turn) get a few tries.
-  const needsSwap = spec.distractors.some((r) => r === 'swap' || r === 'mirror-swap');
-  const swapPair = needsSwap ? pickSwapPair(figure, rng) : null;
-  if (needsSwap && !swapPair) return reject('swap');
-  const options: Candidate[] = [correct];
-  for (let k = 0; k < 3; k++) {
-    const recipe: DistractorRecipe = spec.distractors[k]!;
-    const randomised = recipe === 'shift' || recipe === 'kind-changed' || recipe === 'inner-rotated';
-    let accepted: Candidate | null = null;
-    for (let tryNo = 0; tryNo < (randomised ? 6 : 1) && !accepted; tryNo++) {
-      const c = buildDistractor(recipe, {
-        figure,
-        theta: dAngles[k]!,
-        rng,
-        innerTurn: spec.innerTurn,
-        swapPair: swapPair ?? undefined,
-      });
-      if (!c) { reject(`build ${recipe}`); break; }
-      if (!layoutValid(c.figure)) { reject(`layout ${recipe}`); continue; }
-      const clash = options.find((o) => {
-        // A mirror must be far from the answer by the level's chirality margin;
-        // any other pair of options just has to look clearly different.
-        const vsAnswer = o.kind === 'correct' && c.transform.flipX;
-        const need = vsAnswer ? spec.chirality * diag : MIN_VISIBLE;
-        return !visuallyDistinct(o, c, need);
-      });
-      if (clash) { reject(`visible ${clash.kind}/${c.kind}`); continue; }
-      accepted = c;
-    }
-    if (!accepted) return null;
-    options.push(accepted);
-  }
-  const distractors = options.slice(1);
-  const all = options;
-
-  // 6. Structural answer key: exactly the correct option is a pure rotation.
-  if (distractors.some((d) => isPureRotationOf(figure, d))) return reject('structural');
-
-  const shuffled = rng.shuffle(all);
-  return {
-    original: figure,
-    candidates: shuffled,
-    correctIndex: shuffled.indexOf(correct),
-    rotation: theta,
-    difficulty,
-    viewHalf: viewHalfFor(outer),
-  };
+/**
+ * How far an option drawn un-turned looks turned from R (the eye's best
+ * match), or null when that reading is ambiguous: another fit ≥ 30° away is
+ * nearly as good, so the option could look turned by either angle (typical
+ * of a mirror image of a nearly symmetric outline). Drawing the option
+ * turned by φ adds φ, so φ = target − baseTurn.
+ */
+export function baseTurn(R: Shape, p: { kind: OptionKind; base: Shape; mirrored: boolean }): number | null {
+  if (p.kind === 'correct') return 0;
+  const fit = bestFit(R, p.base, 0, p.mirrored);
+  return fitIsClear(fit) ? fit.turn : null;
 }
 
-export { formatAngle } from './angles';
+/** The best fit beats every clearly different reading by a visible margin. */
+export function fitIsClear(fit: { cost: number; runnerUp: number }): boolean {
+  return fit.runnerUp >= fit.cost + Math.max(GATE.fitClarityAbs, GATE.fitClarityRel * fit.cost);
+}
 
-export function generateSession(settings: RotationSettings, seed: number): Puzzle[] {
-  return Array.from({ length: settings.count }, (_, i) =>
-    generatePuzzle(settings.difficulty, { seed: seed + i * 997 }),
-  );
+/** Derived per-attempt rng, so a seed always replays the same item. */
+const attemptRng = (seed: number, attempt: number) => makeRng((seed ^ Math.imul(attempt, 0x9e3779b1)) >>> 0);
+
+/** Checks every option set must pass (also asserted in the tests). */
+export function optionSetFair(R: Shape, effs: readonly Shape[]): boolean {
+  if (effs.filter((s) => isRotationOf(R, s)).length !== 1) return false;
+  const keys = new Set(effs.map(rotationKey));
+  if (keys.size !== effs.length) return false;
+  return effs.every((s, i) => {
+    if (i === 0) return true;
+    const d = rotationDiff(R, s);
+    return d >= 1;
+  });
+}
+
+/** One fair item for `level`, reproducible from `seed`. Throws rather than emit an unfair item. */
+export function generatePuzzle(level: Level, seed: number, id = `rot-${seed}`): Puzzle {
+  const spec = LEVELS[level];
+  for (let attempt = 0; attempt < MAX_ATTEMPTS; attempt++) {
+    const rng = attemptRng(seed, attempt);
+    const R = sampleFigure(spec, rng);
+    if (!R) continue;
+    const plan = planDistractors(R, spec, clearTurnFor(R), rng);
+    if (!plan) continue;
+    const all: Planned[] = [{ kind: 'correct', base: R, mirrored: false, change: null, baseTurn: 0 }, ...plan];
+    const effs = all.map(effective);
+    if (!optionSetFair(R, effs)) continue;
+    // Mirror-family options must look clearly unlike R under every turn.
+    if (all.some((p, i) => p.mirrored && rotationDiff(R, effs[i]!) < spec.mirrorMargin)) continue;
+
+    const bases = all.map((p) => p.baseTurn);
+    const turns = sampleTurns(spec, bases, rng);
+    if (!turns) continue;
+    const options: Option[] = all.map((p, i) => {
+      const turn = turns[i]!;
+      const rotation = wrapDeg(turn - bases[i]!);
+      return {
+        kind: p.kind,
+        base: p.base,
+        display: { rotation, mirrored: p.mirrored },
+        isCorrect: p.kind === 'correct',
+        turn,
+        axis: p.mirrored ? mirrorAxis(turn, rotation) : null,
+        change: p.change,
+        explanation: explanationFor(p.kind, turn, p.change),
+      };
+    });
+
+    // Answer slot uniform over A–D, from its own stream (independent of every
+    // draw that decided whether this attempt succeeded); distractors in random order.
+    const order = attemptRng(Math.imul(seed, 0x85ebca6b) ^ 0x5bd1e995, attempt);
+    const slot = order.int(0, 4);
+    const ordered = order.shuffle(options.slice(1));
+    ordered.splice(slot, 0, options[0]!);
+
+    const extent = Math.max(...all.map((p) => drawRadius(p.base.cells))) + GATE.pad;
+    return { id, seed, level, reference: R, options: ordered, correctIndex: slot, extent, shapeKey: rotationKey(R) };
+  }
+  throw new Error(`rotation: no fair ${level} item for seed ${seed}`);
 }
 
 /**
- * A stable signature capturing the memorable structure of a puzzle — the outer
- * shape kind plus the (order-independent) multiset of internal elements by
- * kind/fill/style. Deliberately EXCLUDES the rotation angle and any continuous
- * position/size jitter, so two puzzles that "look the same to practice" collapse
- * to the same signature. Used only for anti-repeat seed selection.
+ * Axis (degrees, drawn frame) of the flip that turns a mirror-family option
+ * drawn as Rot(rotation)·S into its base shape turned by `turn`:
+ * F = Rot(turn)·S·Rot(−rotation) = Rot(turn + rotation)·S, a reflection in
+ * the line at 90° + (turn + rotation)/2.
  */
-export function signatureOf(puzzle: Puzzle): string {
-  const { outer, internals } = puzzle.original;
-  const tuples = internals
-    .map((el) => `${el.kind}|${el.filled}|${el.fillStyle ?? 'none'}`)
-    .sort();
-  return `${outer.kind}:${internals.length}:${tuples.join(',')}`;
+export function mirrorAxis(turn: number, rotation: number): number {
+  const a = 90 + (turn + rotation) / 2;
+  return ((a % 180) + 180) % 180;
+}
+
+/** What a solver could remember about an item: the figure (mirror images differ). */
+export function signatureOf(p: Puzzle): string {
+  return `${p.level}:${p.shapeKey}`;
+}
+
+/** A reproducible session for the settings (same seed → same items). */
+export function generateSession(settings: Pick<Settings, 'count' | 'difficulty'>, seed?: number): Puzzle[] {
+  const rng = seed !== undefined ? makeRng(seed) : defaultRng;
+  let i = 0;
+  return generateDistinctSession(
+    settings.count,
+    () => {
+      const level = settings.difficulty === 'mixed' ? rng.pick(LEVEL_IDS) : settings.difficulty;
+      const itemSeed = rng.int(1, 0x7fffffff);
+      return generatePuzzle(level, itemSeed, `rot-${i++}`);
+    },
+    signatureOf,
+  );
 }

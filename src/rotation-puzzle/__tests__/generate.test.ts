@@ -1,73 +1,97 @@
 import { describe, it, expect } from 'vitest';
-import { generatePuzzle, generateSession } from '../generate';
-import { makeRng } from '../generate/rng';
-import { ALL_INTERNAL_KINDS, type Difficulty } from '../types';
-import { isPureRotationOf } from '../validation';
-import { LEVEL_SPEC } from '../generate/difficulty';
+import { generatePuzzle, generateSession, signatureOf, formatTurn } from '../generate';
+import { LEVELS } from '../difficulty';
+import { LEVEL_IDS, type Level, type Puzzle } from '../model';
+import { isAsymmetric, chiralityMargin, isSimpleRegion, bounds } from '../generate/poly';
 import { seedCount } from '@/shared/testing/seeds';
 
-const DIFFS: Difficulty[] = ['easy', 'medium', 'hard', 'expert'];
+const N = seedCount(16);
+const CHUNK = 8;
 
-describe('exact correctness contract', () => {
-  for (const diff of DIFFS) {
-    it(`${diff}: exactly the canonical correct candidate passes isPureRotationOf`, () => {
-      for (let i = 0; i < seedCount(15); i++) {
-        const p = generatePuzzle(diff, { rng: makeRng(0xbe11 + i) });
-        const passing = p.candidates
-          .map((c, j) => ({ c, j, ok: isPureRotationOf(p.original, c) }))
-          .filter((x) => x.ok);
-        expect(passing.length).toBe(1);
-        expect(passing[0]!.j).toBe(p.correctIndex);
-        expect(passing[0]!.c.kind).toBe('correct');
-      }
+function sweep(level: Level, check: (p: Puzzle) => void) {
+  for (let start = 0; start < N; start += CHUNK)
+    it(`${level} seeds ${start}–${Math.min(N, start + CHUNK) - 1}`, () => {
+      for (let s = start; s < Math.min(N, start + CHUNK); s++) check(generatePuzzle(level, 1000 + s * 7919));
     });
-  }
-});
+}
 
-describe('distractor mix follows the level spec', () => {
-  for (const diff of DIFFS) {
-    it(`${diff}: wrong options are exactly ${LEVEL_SPEC[diff].distractors.join(', ')}`, () => {
-      for (let i = 0; i < 25; i++) {
-        const p = generatePuzzle(diff, { seed: 0x5eed + i });
-        const kinds = p.candidates.filter((c) => c.kind !== 'correct').map((c) => c.kind).sort();
-        expect(kinds).toEqual([...LEVEL_SPEC[diff].distractors].sort());
-        expect(p.original.internals.length).toBe(LEVEL_SPEC[diff].elements);
-      }
-    });
-  }
-});
+describe('determinism and sessions', () => {
+  it('the same seed replays the same item', () => {
+    for (const level of LEVEL_IDS) expect(JSON.stringify(generatePuzzle(level, 4242))).toBe(JSON.stringify(generatePuzzle(level, 4242)));
+  });
 
-describe('internal-element kind coverage', () => {
-  it('every internal-element kind appears across Medium ∪ Hard ∪ Expert', () => {
-    const seen = new Set<string>();
-    for (const diff of ['medium', 'hard', 'expert'] as const) {
-      for (let i = 0; i < 40; i++) {
-        const p = generatePuzzle(diff, { seed: 0xa55e + i * 7 });
-        for (const el of p.original.internals) seen.add(el.kind);
-      }
+  it('a session is deterministic per seed and has distinct figures', () => {
+    for (const difficulty of [...LEVEL_IDS, 'mixed'] as const) {
+      const a = generateSession({ count: 6, difficulty }, 777);
+      const b = generateSession({ count: 6, difficulty }, 777);
+      expect(a.map(signatureOf)).toEqual(b.map(signatureOf));
+      expect(new Set(a.map(signatureOf)).size).toBe(6);
+      expect(new Set(a.map((p) => p.id)).size).toBe(6);
     }
-    for (const k of ALL_INTERNAL_KINDS) expect(seen, `missing kind "${k}"`).toContain(k);
+  });
+
+  it('mixed sessions draw from every level', () => {
+    const levels = new Set(generateSession({ count: 30, difficulty: 'mixed' }, 31).map((p) => p.level));
+    expect(levels.size).toBe(4);
+  });
+
+  it('formats turns with a direction', () => {
+    expect(formatTurn(72.4)).toBe('72° ทวนเข็มนาฬิกา');
+    expect(formatTurn(-105.6)).toBe('106° ตามเข็มนาฬิกา');
   });
 });
 
-describe('determinism', () => {
-  it('the same seed replays the same session; different seeds differ', () => {
-    const s = { count: 4, difficulty: 'hard' as const, mode: 'sheet' as const };
-    expect(generateSession(s, 4242)).toEqual(generateSession(s, 4242));
-    expect(generateSession(s, 1)).not.toEqual(generateSession(s, 2));
+describe.each(LEVEL_IDS)('level spec — %s', (level) => {
+  const spec = LEVELS[level];
+  sweep(level, (p) => {
+    const R = p.reference;
+    expect(p.level).toBe(level);
+    expect(spec.cells).toContain(R.cells.length);
+    expect(R.marks).toHaveLength(spec.marks);
+    expect(isSimpleRegion(R.cells)).toBe(true);
+    // No rotational symmetry and no mirror line: the turn is unique and the mirror is a different figure.
+    expect(isAsymmetric(R.cells)).toBe(true);
+    expect(chiralityMargin(R.cells)).toBeGreaterThanOrEqual(spec.mirrorMargin);
+    const b = bounds(R.cells);
+    expect(Math.max(b.w, b.h)).toBeLessThanOrEqual(spec.maxSide);
+    // The level's distractor mix.
+    const kinds = p.options.filter((o) => !o.isCorrect).map((o) => o.kind).sort();
+    expect(kinds).toEqual([...spec.slots].sort());
+    expect(p.options.filter((o) => o.display.mirrored)).toHaveLength(spec.slots.filter((s) => s !== 'variant').length);
+    // Normal/Hard: the variant and the mirrored variant are one variant and its mirror image (balanced 2×2).
+    if (spec.slots.includes('variant') && spec.slots.includes('mirror-variant')) {
+      const v = p.options.find((o) => o.kind === 'variant')!;
+      const mv = p.options.find((o) => o.kind === 'mirror-variant')!;
+      expect(JSON.stringify(mv.base)).toBe(JSON.stringify(v.base));
+    }
   });
 });
 
-describe('generatePuzzle smoke', () => {
-  it('always produces 4 candidates with a valid correctIndex', () => {
-    for (let i = 0; i < 30; i++) {
-      const p = generatePuzzle('expert', { rng: makeRng(i) });
-      expect(p.candidates.length).toBe(4);
-      expect(p.correctIndex).toBeGreaterThanOrEqual(0);
-      expect(p.correctIndex).toBeLessThan(4);
-      expect(p.candidates[p.correctIndex]!.kind).toBe('correct');
-      expect(p.viewHalf).toBeGreaterThanOrEqual(72);
-      expect(p.viewHalf).toBeLessThanOrEqual(100);
-    }
+describe('levels really differ', () => {
+  const stats = (level: Level) => {
+    const ps = Array.from({ length: seedCount(24) }, (_, s) => generatePuzzle(level, 50 + s * 31));
+    const turns = ps.flatMap((p) => p.options.map((o) => Math.abs(o.turn)));
+    const moves = ps.flatMap((p) => p.options.filter((o) => o.change).map((o) => Math.max(Math.abs(o.change!.from[0] - o.change!.to[0]), Math.abs(o.change!.from[1] - o.change!.to[1]))));
+    return {
+      cells: ps.reduce((s, p) => s + p.reference.cells.length, 0) / ps.length,
+      meanTurn: turns.reduce((s, x) => s + x, 0) / turns.length,
+      maxMove: Math.max(...moves),
+      minMove: Math.min(...moves),
+    };
+  };
+  it('more cells, larger turns, closer variants as the level rises', () => {
+    const e = stats('easy');
+    const n = stats('normal');
+    const h = stats('hard');
+    const x = stats('expert');
+    expect(e.cells).toBeLessThan(n.cells);
+    expect(n.cells).toBeLessThan(h.cells);
+    expect(h.cells).toBeLessThan(x.cells);
+    expect(e.meanTurn).toBeLessThan(n.meanTurn);
+    expect(n.meanTurn).toBeLessThan(h.meanTurn);
+    expect(e.minMove).toBeGreaterThanOrEqual(3);
+    expect(n.minMove).toBeGreaterThanOrEqual(3);
+    expect(h.maxMove).toBeLessThanOrEqual(2);
+    expect(x.maxMove).toBeLessThanOrEqual(2);
   });
 });

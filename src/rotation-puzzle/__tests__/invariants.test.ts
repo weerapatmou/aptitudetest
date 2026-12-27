@@ -1,164 +1,185 @@
-/**
- * Psychometric invariants of the Rotation Test, checked over many seeds per
- * level. Each chunk generates 10 items and checks every invariant on them, so
- * no single test blocks the worker for long; per-level aggregates (answer
- * position, angle bands) are checked once all chunks have run.
- */
 import { describe, it, expect } from 'vitest';
-import { generatePuzzle } from '../generate';
-import { LEVEL_SPEC, MIN_VISIBLE, EDGE_GAP } from '../generate/difficulty';
+import { generatePuzzle, tiltOf } from '../generate';
+import { GATE, LEVELS } from '../difficulty';
+import { LEVEL_IDS, type Level, type Option, type Puzzle } from '../model';
 import {
-  figureChirality,
-  internalsChirality,
-  outerDiag,
-  outerPoly,
-  visualDistance,
-} from '../generate/figureGeometry';
-import { elementOutline } from '../generate/primitives';
-import {
-  angleDistance,
-  distanceToPolygonEdge,
-  isSimplePolygon,
-  pointInPolygon,
-} from '../generate/geometry';
-import { ROOMY_OUTER_KINDS, MEDIUM_OUTER_KINDS } from '../generate/outerPool';
-import { hausdorff } from '../generate/symmetry';
-import type { Difficulty, Puzzle } from '../types';
-import { seedCount } from '@/shared/testing/seeds';
+  cellCentres,
+  centroid,
+  drawRadius,
+  features,
+  isRotationOf,
+  mirrorShape,
+  placePt,
+  bestFit,
+  fitCostAt,
+  rotPt,
+  rotationDiff,
+  rotationKey,
+  wrapDeg,
+  type Pt,
+  type Shape,
+} from '../generate/poly';
+import { scaledTolerance, seedCount, sweepYield } from '@/shared/testing/seeds';
 
-const DIFFS: Difficulty[] = ['easy', 'medium', 'hard', 'expert'];
-/** 30 items per level by default; SEEDS_SCALE=10 → 300. */
-const CHUNKS = seedCount(3);
-const PER_CHUNK = 10;
-/** Expensive rotation sweeps are re-measured on every 2nd item. */
-const DEEP_EVERY = 2;
+const N = seedCount(16);
+const CHUNK = 8;
+const items = new Map<string, Puzzle>();
+const item = (level: Level, s: number) => {
+  const k = `${level}:${s}`;
+  if (!items.has(k)) items.set(k, generatePuzzle(level, 900 + s * 104729));
+  return items.get(k)!;
+};
 
-const slots: Record<Difficulty, number[]> = { easy: [0, 0, 0, 0], medium: [0, 0, 0, 0], hard: [0, 0, 0, 0], expert: [0, 0, 0, 0] };
-const thetas: Record<Difficulty, number[]> = { easy: [], medium: [], hard: [], expert: [] };
-
-const THIN_OR_STAR = ['eShape', 'rShape', 'uShape', 'nShape', 'vShape', 'fShape', 'yShape', 'bracketShape', 'starFour', 'starSix', 'starSeven', 'starEight', 'waveRibbon'];
-
-function minGapBetween(a: { x: number; y: number }[], b: { x: number; y: number }[]): number {
-  let best = Infinity;
-  for (const p of a) for (const q of b) best = Math.min(best, Math.hypot(p.x - q.x, p.y - q.y));
-  return best;
-}
-
-function checkItem(p: Puzzle, diff: Difficulty, deep: boolean) {
-  const spec = LEVEL_SPEC[diff];
-  const { outer, internals } = p.original;
-  const poly = outerPoly(outer);
-
-  // Outline: simple, roomy kind (no thin letters or stars).
-  if (outer.kind !== 'asymmetricEllipse') expect(isSimplePolygon(outer.vertices)).toBe(true);
-  expect(THIN_OR_STAR).not.toContain(outer.kind);
-  expect([...ROOMY_OUTER_KINDS, ...MEDIUM_OUTER_KINDS]).toContain(outer.kind);
-
-  // Elements: right count and size, fully inside with clearance, never touching.
-  expect(internals.length).toBe(spec.elements);
-  const outlines = internals.map((el) => elementOutline(el, 32));
-  for (const el of internals) {
-    expect(el.size).toBeGreaterThanOrEqual(spec.elementSize[0] - 1e-9);
-    expect(el.size).toBeLessThanOrEqual(spec.elementSize[1] + 1e-9);
-  }
-  for (const o of outlines) {
-    for (const pt of o) {
-      expect(pointInPolygon(pt, poly)).toBe(true);
-      expect(distanceToPolygonEdge(pt, poly)).toBeGreaterThanOrEqual(EDGE_GAP - 0.5);
-    }
-  }
-  for (let i = 0; i < outlines.length; i++) {
-    for (let j = i + 1; j < outlines.length; j++) {
-      expect(minGapBetween(outlines[i]!, outlines[j]!)).toBeGreaterThanOrEqual(6);
-    }
-  }
-  // Every wrong option's figure is also a valid layout.
-  for (const c of p.candidates) {
-    for (const el of c.figure.internals) {
-      for (const pt of elementOutline(el, 24)) expect(pointInPolygon(pt, poly)).toBe(true);
-    }
-  }
-
-  // Angles: normalised; correct in its band; all four ≥ minSeparation apart.
-  const angles = p.candidates.map((c) => c.transform.rotate);
-  for (const a of angles) {
-    expect(a).toBeGreaterThan(-180);
-    expect(a).toBeLessThanOrEqual(180);
-  }
-  const correct = p.candidates[p.correctIndex]!;
-  expect(correct.kind).toBe('correct');
-  expect(Math.abs(correct.transform.rotate)).toBeGreaterThanOrEqual(spec.theta[0] - 1e-9);
-  expect(Math.abs(correct.transform.rotate)).toBeLessThanOrEqual(spec.theta[1] + 1e-9);
-  expect(p.rotation).toBe(correct.transform.rotate);
-  for (let i = 0; i < 4; i++) {
-    for (let j = i + 1; j < 4; j++) {
-      expect(angleDistance(angles[i]!, angles[j]!)).toBeGreaterThanOrEqual(spec.minSeparation - 1e-9);
-    }
-  }
-
-  // Every wrong option (except plain mirrors) records what changed.
-  for (const c of p.candidates) {
-    if (c.kind === 'correct' || c.kind === 'mirror') continue;
-    expect(c.changed?.length).toBeGreaterThan(0);
-  }
-
-  if (!deep) return;
-  // Chirality (re-measured with the refined sweep): the mirror is clearly not a rotation.
-  const diag = outerDiag(outer);
-  expect(figureChirality(p.original)).toBeGreaterThanOrEqual(spec.chirality * diag);
-  if (diag > 0 && diff === 'expert') expect(internalsChirality(p.original)).toBeGreaterThanOrEqual(spec.chirality * diag);
-  // Every wrong option differs visibly from every rotation of the answer.
-  for (const c of p.candidates) {
-    if (c.kind === 'correct') continue;
-    const need = c.transform.flipX ? spec.chirality * diag : MIN_VISIBLE;
-    expect(visualDistance(c, correct), `${diff} ${c.kind}`).toBeGreaterThanOrEqual(need);
-  }
-  // A changed element is changed by a visible amount at its own place.
-  for (const c of p.candidates) {
-    if (c.kind !== 'kind-changed' && c.kind !== 'inner-rotated') continue;
-    const i = c.changed![0]!;
-    expect(hausdorff(elementOutline(internals[i]!, 32), elementOutline(c.figure.internals[i]!, 32))).toBeGreaterThanOrEqual(MIN_VISIBLE);
-  }
-}
-
-for (const diff of DIFFS) {
-  describe(`rotation invariants — ${diff}`, () => {
-    for (let chunk = 0; chunk < CHUNKS; chunk++) {
-      it(`items ${chunk * PER_CHUNK}–${(chunk + 1) * PER_CHUNK - 1}: valid, fair, visible`, () => {
-        for (let k = 0; k < PER_CHUNK; k++) {
-          const n = chunk * PER_CHUNK + k;
-          const p = generatePuzzle(diff, { seed: 0x1000 + n * 131 + diff.length });
-          checkItem(p, diff, n % DEEP_EVERY === 0);
-          slots[diff][p.correctIndex]!++;
-          thetas[diff].push(Math.abs(p.rotation));
-        }
+function sweep(name: string, check: (p: Puzzle, level: Level) => void) {
+  describe.each(LEVEL_IDS)(`${name} — %s`, (level) => {
+    for (let start = 0; start < N; start += CHUNK)
+      it(`seeds ${start}–${Math.min(N, start + CHUNK) - 1}`, () => {
+        for (let s = start; s < Math.min(N, start + CHUNK); s++) check(item(level, s), level);
       });
-    }
-
-    it('answer position is uniform over A–D (chi², p > 0.01)', () => {
-      const obs = slots[diff];
-      const total = obs.reduce((a, b) => a + b, 0);
-      expect(total).toBe(CHUNKS * PER_CHUNK);
-      const e = total / 4;
-      const chi = obs.reduce((acc, o) => acc + (o - e) ** 2 / e, 0);
-      expect(chi).toBeLessThan(11.345);
-    });
   });
 }
 
-describe('levels really differ', () => {
-  it('the answer angle rises with level (bands and means)', () => {
-    const mean = (a: number[]) => a.reduce((x, y) => x + y, 0) / a.length;
-    const m = DIFFS.map((d) => mean(thetas[d]));
-    for (let i = 1; i < m.length; i++) expect(m[i]!).toBeGreaterThan(m[i - 1]!);
-    expect(Math.max(...thetas.easy)).toBeLessThanOrEqual(75);
-    expect(Math.min(...thetas.expert)).toBeGreaterThanOrEqual(120);
+/** The figure an option shows, as a lattice shape (mirror applied). */
+const eff = (o: Option): Shape => (o.display.mirrored ? mirrorShape(o.base) : o.base);
+/** Cell centres where the option is drawn (centred on its own centroid). */
+const drawn = (s: Shape, rotation: number, mirrored: boolean): Pt[] =>
+  cellCentres(s.cells).map((p) => placePt(p, centroid(s.cells), rotation, mirrored));
+const close = (a: Pt[], b: Pt[], eps = 1e-9) => a.every((p, i) => Math.hypot(p.x - b[i]!.x, p.y - b[i]!.y) < eps);
+
+sweep('exactly one answer, proven on the lattice', (p) => {
+  const R = p.reference;
+  const hits = p.options.map((o) => isRotationOf(R, eff(o)));
+  expect(hits.filter(Boolean)).toHaveLength(1);
+  expect(hits.indexOf(true)).toBe(p.correctIndex);
+  p.options.forEach((o, i) => expect(o.isCorrect).toBe(i === p.correctIndex));
+  expect(p.options[p.correctIndex]!.kind).toBe('correct');
+  // No two options are the same figure turned (no "matching pair" elimination).
+  expect(new Set(p.options.map((o) => rotationKey(eff(o)))).size).toBe(4);
+});
+
+sweep('distractors are visibly wrong', (p, level) => {
+  const R = p.reference;
+  for (const o of p.options) {
+    if (o.isCorrect) continue;
+    const d = rotationDiff(R, eff(o));
+    // At best alignment at least one whole cell or landmark differs (≥ 18 px on a phone).
+    expect(d).toBeGreaterThanOrEqual(1);
+    if (o.display.mirrored) expect(d).toBeGreaterThanOrEqual(LEVELS[level].mirrorMargin);
+  }
+  for (let i = 0; i < 4; i++)
+    for (let j = i + 1; j < 4; j++) expect(rotationDiff(eff(p.options[i]!), eff(p.options[j]!))).toBeGreaterThanOrEqual(1);
+});
+
+sweep('no simple-feature shortcut', (p) => {
+  const f0 = features(p.reference);
+  for (const o of p.options) expect(features(eff(o))).toEqual(f0);
+});
+
+sweep('drawing: the answer is the reference turned in the plane', (p) => {
+  const ans = p.options[p.correctIndex]!;
+  expect(ans.display.mirrored).toBe(false);
+  expect(ans.display.rotation).toBeCloseTo(ans.turn, 9);
+  const turnedRef = drawn(p.reference, 0, false).map((q) => rotPt(q, ans.turn));
+  expect(close(drawn(ans.base, ans.display.rotation, false), turnedRef)).toBe(true);
+});
+
+sweep('apparent turns: in band, apart, never square-on', (p, level) => {
+  const spec = LEVELS[level];
+  for (const o of p.options) {
+    // How far the drawn option looks turned (the reference's best visual match) is its `turn`.
+    // `turn` is where the reference best fits the option as drawn (ties allowed).
+    const fit = bestFit(p.reference, o.base, o.display.rotation, o.display.mirrored);
+    const atTurn = fitCostAt(p.reference, o.base, o.display.rotation, o.display.mirrored, o.turn);
+    expect(atTurn).toBeLessThanOrEqual(fit.cost + 0.01); // ≈ 0.2 px of outline: the same reading
+    // A flat valley can move the optimum a few degrees, never to another reading.
+    expect(Math.abs(wrapDeg(fit.turn - o.turn))).toBeLessThanOrEqual(10);
+    if (o.isCorrect) expect(atTurn).toBeLessThan(1e-9);
+    else {
+      if (o.display.mirrored || o.change?.type === 'cell') expect(fit.cost).toBeGreaterThan(0.02);
+      // One clear reading: no other fit ≥ 30° away comes close (half the generator's margin, for the search grid).
+      const margin = Math.max(GATE.fitClarityAbs, GATE.fitClarityRel * fit.cost);
+      expect(fit.runnerUp).toBeGreaterThanOrEqual(fit.cost + margin / 2);
+    }
+    expect(Math.abs(o.turn)).toBeGreaterThanOrEqual(spec.angle[0]);
+    expect(Math.abs(o.turn)).toBeLessThanOrEqual(spec.angle[1]);
+    expect(tiltOf(o.turn)).toBeGreaterThanOrEqual(GATE.minTiltDeg);
+    expect(tiltOf(o.display.rotation)).toBeGreaterThanOrEqual(GATE.minTiltDeg);
+  }
+  for (let i = 0; i < 4; i++)
+    for (let j = i + 1; j < 4; j++)
+      expect(Math.abs(wrapDeg(p.options[i]!.turn - p.options[j]!.turn))).toBeGreaterThanOrEqual(spec.minSeparation);
+});
+
+sweep('mirror axis flips the option onto its base turned by its apparent turn', (p) => {
+  for (const o of p.options) {
+    if (!o.display.mirrored) {
+      expect(o.axis).toBeNull();
+      continue;
+    }
+    expect(o.axis).not.toBeNull();
+    const a = (o.axis! * Math.PI) / 180;
+    const ux = Math.cos(a);
+    const uy = Math.sin(a);
+    const reflect = (q: Pt): Pt => {
+      const t = q.x * ux + q.y * uy;
+      return { x: 2 * t * ux - q.x, y: 2 * t * uy - q.y };
+    };
+    const flipped = drawn(o.base, o.display.rotation, true).map(reflect);
+    const target = drawn(o.base, 0, false).map((q) => rotPt(q, o.turn));
+    expect(close(flipped, target, 1e-9)).toBe(true);
+    // For a plain mirror that target is the reference itself, turned.
+    if (o.kind === 'mirror') expect(JSON.stringify(o.base)).toBe(JSON.stringify(p.reference));
+  }
+});
+
+sweep('one scale per item, large enough on a phone', (p) => {
+  for (const s of [p.reference, ...p.options.map((o) => o.base)]) expect(drawRadius(s.cells) + GATE.pad).toBeLessThanOrEqual(p.extent + 1e-12);
+  expect(GATE.minCardPx / (2 * p.extent)).toBeGreaterThanOrEqual(GATE.minCellPx);
+});
+
+sweep('variants carry their change; the answer and mirrors carry none', (p) => {
+  for (const o of p.options) {
+    if (o.kind === 'correct' || o.kind === 'mirror') expect(o.change).toBeNull();
+    else expect(o.change).not.toBeNull();
+    expect(o.explanation.length).toBeGreaterThan(10);
+  }
+});
+
+sweep('no consensus shortcut: the answer’s figure is not the one the options agree on', (p) => {
+  // Ignoring handedness, how many other options show the same figure as each option.
+  const loose = (s: Shape) => [rotationKey(s), rotationKey(mirrorShape(s))].sort().join('/');
+  const keys = p.options.map((o) => loose(eff(o)));
+  const mult = keys.map((k, i) => keys.filter((x, j) => j !== i && x === k).length);
+  const ans = mult[p.correctIndex]!;
+  expect(mult.some((m, i) => i !== p.correctIndex && m >= ans)).toBe(true);
+});
+
+describe('no position or "least turned" shortcut', () => {
+  it('the answer slot is uniform over A–D', async () => {
+    const n = seedCount(120);
+    const counts = [0, 0, 0, 0];
+    for (let s = 0; s < n; s++) {
+      await sweepYield(s, 5);
+      counts[generatePuzzle(LEVEL_IDS[s % 4]!, 31337 + s * 7).correctIndex]!++;
+    }
+    const tol = scaledTolerance(0.12, 80, n);
+    for (const c of counts) expect(Math.abs(c / n - 0.25), counts.join('/')).toBeLessThanOrEqual(tol);
   });
 
-  it('element count and chirality bar never decrease with level', () => {
-    for (let i = 1; i < DIFFS.length; i++) {
-      expect(LEVEL_SPEC[DIFFS[i]!].elements).toBeGreaterThanOrEqual(LEVEL_SPEC[DIFFS[i - 1]!].elements);
-      expect(LEVEL_SPEC[DIFFS[i]!].theta[0]).toBeGreaterThan(LEVEL_SPEC[DIFFS[i - 1]!].theta[0]);
+  it('the answer is not the least- or most-turned option more than chance', async () => {
+    const n = seedCount(80);
+    let least = 0;
+    let most = 0;
+    for (let s = 0; s < n; s++) {
+      await sweepYield(s, 5);
+      const p = generatePuzzle(LEVEL_IDS[s % 4]!, 777 + s * 13);
+      const a = p.options.map((o) => Math.abs(o.turn));
+      const c = a[p.correctIndex]!;
+      if (a.every((x) => x >= c)) least++;
+      if (a.every((x) => x <= c)) most++;
     }
+    const tol = scaledTolerance(0.13, 80, n);
+    expect(Math.abs(least / n - 0.25)).toBeLessThanOrEqual(tol);
+    expect(Math.abs(most / n - 0.25)).toBeLessThanOrEqual(tol);
   });
 });

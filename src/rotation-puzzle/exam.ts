@@ -1,17 +1,19 @@
-import type { Difficulty } from './types';
+import { LEVELS } from './difficulty';
+import { LEVEL_IDS, type LevelOrMixed, type Settings } from './model';
 
-/** Options per item (A–D): wrong answers cost 1/(k−1) in exam mode. */
+/** Options per item (A–D): a wrong answer costs 1/(k−1) in exam mode. */
 export const EXAM_K = 4;
 
 /**
- * Exam-mode seconds per item. Our own practice estimate — each of the four
- * options is shown at its own angle and has to be turned back in the head,
- * and the higher levels add elements and closer traps — not an official
- * SIAP/TG figure.
+ * Exam-mode seconds per item: our own practice estimate (see LEVELS), not an
+ * official SIAP/TG figure. Mixed uses the average of the four levels.
  */
-export const EXAM_SEC_PER_ITEM: Record<Difficulty, number> = {
-  easy: 20,
-  medium: 25,
-  hard: 30,
-  expert: 40,
-};
+export function examSecPerItem(level: LevelOrMixed): number {
+  if (level !== 'mixed') return LEVELS[level].examSecPerItem;
+  return Math.round(LEVEL_IDS.reduce((s, l) => s + LEVELS[l].examSecPerItem, 0) / LEVEL_IDS.length);
+}
+
+/** Practice-estimate exam time for a whole session. */
+export function examLimitSec(settings: Pick<Settings, 'count' | 'difficulty'>): number {
+  return settings.count * examSecPerItem(settings.difficulty);
+}
