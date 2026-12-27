@@ -1,61 +1,51 @@
-// Name pools: Swedish, Thai (romanised, RTGS-style) and English. Plain ASCII
-// letters only, so every character on screen is one the error rules cover
-// (no å/ä/ö, which would add a second kind of look-alike). Each person takes
-// a surname and a first name from the same pool.
+// Name pools: romanised Thai (RTGS-style, with the long surnames Thai
+// candidates really meet) and English. Upper-case ASCII letters only, so every
+// character on screen is one the error rules cover. Each person takes a first
+// name and a surname from the same pool and is shown as FIRST LAST.
 
-export type Culture = 'sv' | 'th' | 'en';
+export type Culture = 'th' | 'en';
 
-export const CULTURES: Culture[] = ['sv', 'th', 'en'];
+export const CULTURES: Culture[] = ['th', 'en'];
 
-export const SURNAMES: Record<Culture, string[]> = {
-  sv: [
-    'Lindqvist', 'Andersson', 'Johansson', 'Karlsson', 'Nilsson', 'Eriksson', 'Larsson', 'Olsson', 'Persson', 'Svensson',
-    'Gustafsson', 'Pettersson', 'Jonsson', 'Jansson', 'Hansson', 'Bengtsson', 'Jakobsson', 'Magnusson', 'Lindberg', 'Lindgren',
-    'Axelsson', 'Berglund', 'Lundberg', 'Lundgren', 'Mattsson', 'Berg', 'Fredriksson', 'Sandberg', 'Henriksson', 'Forsberg',
-    'Wallin', 'Danielsson', 'Lundin', 'Holm', 'Gunnarsson', 'Samuelsson', 'Fransson', 'Lindholm', 'Nyberg', 'Holmberg',
-    'Arvidsson', 'Isaksson', 'Nordin', 'Lundqvist', 'Bergqvist', 'Blomqvist', 'Hedlund', 'Dahlberg', 'Sundberg', 'Ekstrand',
-    'Westberg', 'Lindahl', 'Nordqvist', 'Bergman', 'Sundqvist', 'Hellberg', 'Ekman', 'Nyman', 'Strand', 'Lindell',
-    'Wahlberg', 'Hedberg', 'Ahlgren', 'Ljung', 'Ekberg', 'Granberg', 'Viklund', 'Edlund', 'Falk', 'Sjoblad',
-  ],
+export const LAST_NAMES: Record<Culture, string[]> = {
   th: [
-    'Srisawat', 'Chaiyaporn', 'Saetang', 'Wongsuwan', 'Thongchai', 'Somboon', 'Kongsiri', 'Rattanakul', 'Boonmee', 'Suksawat',
-    'Charoenkul', 'Jitpanya', 'Kaewkla', 'Phromsri', 'Sangthong', 'Thammasat', 'Intharakul', 'Siriwat', 'Wongsakul', 'Kittikun',
-    'Pongpanich', 'Sukprasert', 'Rungruang', 'Chaisiri', 'Thongdee', 'Panyasiri', 'Ruangsri', 'Sombat', 'Suwannarat', 'Chaowalit',
-    'Saelim', 'Saengchai', 'Pattanapong', 'Kaewmanee', 'Boonyarit', 'Chanthawong', 'Inthasorn', 'Jaidee', 'Kamonrat', 'Khemthong',
-    'Limpakorn', 'Malaiwong', 'Nakprasit', 'Ongsakul', 'Phetcharat', 'Promma', 'Rakchat', 'Sakulrat', 'Sirikul', 'Sitthichai',
-    'Sonsuk', 'Tangsiri', 'Thepsuwan', 'Uthaiwan', 'Wattana', 'Wiriya', 'Yodsuk', 'Chuenjai', 'Kittisak', 'Paisan',
-    'Sriwong', 'Bunnag', 'Ketsiri', 'Netsuwan', 'Pinthong',
+    'SRISAWAT', 'CHAIYAPORN', 'SAETANG', 'WONGSUWAN', 'THONGCHAI', 'SOMBOON', 'KONGSIRI', 'RATTANAKUL', 'SUKSAWAT', 'CHAROENKUL',
+    'JITPANYA', 'KAEWKLA', 'PHROMSRI', 'SANGTHONG', 'THAMMASAT', 'INTHARAKUL', 'SIRIWAT', 'WONGSAKUL', 'KITTIKUN', 'PONGPANICH',
+    'SUKPRASERT', 'RUNGRUANG', 'CHAISIRI', 'THONGDEE', 'PANYASIRI', 'RUANGSRI', 'SOMBAT', 'SUWANNARAT', 'CHAOWALIT', 'SAELIM',
+    'SAENGCHAI', 'PATTANAPONG', 'KAEWMANEE', 'BOONYARIT', 'CHANTHAWONG', 'INTHASORN', 'JAIDEE', 'KAMONRAT', 'KHEMTHONG', 'LIMPAKORN',
+    'MALAIWONG', 'NAKPRASIT', 'ONGSAKUL', 'PHETCHARAT', 'PROMMA', 'RAKCHAT', 'SAKULRAT', 'SIRIKUL', 'SITTHICHAI', 'SONSUK',
+    'TANGSIRI', 'THEPSUWAN', 'UTHAIWAN', 'WATTANA', 'WIRIYA', 'YODSUK', 'CHUENJAI', 'PAISAN', 'SRIWONG', 'KETSIRI',
+    'NETSUWAN', 'PINTHONG', 'POOLSAWAT', 'SUKSOMBOON', 'KONGKAEW', 'NILPAN', 'SANGSAWANG', 'TONGPRASERT', 'ARUNSAWAT', 'WATTANASIRI',
+    'KITTIWONGSA', 'PRASERTSRI', 'PANICHPHAN', 'TECHAWONGSA', 'SINTHUSIRI', 'SAKDIKUL', 'PIYASIRIKUL', 'YENSABAI', 'NGAMSRI',
+    'PRAPHATSARAWANIT', 'WONGWATTANAKUL', 'TANTIWATTANAKUL', 'KIATTISAKUNWONG', 'PHONGPHAISAN', 'RUNGROJWANICH', 'CHAIYASITTHIPHON',
+    'SIRIWATTANAKUL', 'JIRAPHATTHANAKUL', 'SRIPRASERTSUK', 'SUWANNAPHUM', 'THANASOMBOONKIT', 'PHATTHARAKOSOL', 'CHAROENSUKSAWAT',
   ],
   en: [
-    'Smith', 'Johnson', 'Williams', 'Brown', 'Taylor', 'Wilson', 'Davies', 'Evans', 'Thomas', 'Roberts',
-    'Walker', 'Wright', 'Robinson', 'Thompson', 'White', 'Hughes', 'Edwards', 'Green', 'Hall', 'Wood',
-    'Harris', 'Lewis', 'Martin', 'Jackson', 'Clarke', 'Turner', 'Hill', 'Scott', 'Cooper', 'Morris',
-    'Ward', 'Moore', 'King', 'Watson', 'Baker', 'Harrison', 'Morgan', 'Young', 'Allen', 'Mitchell',
-    'Bell', 'Russell', 'Campbell', 'Kelly', 'Bennett', 'Abbott', 'Elliott', 'Sullivan', 'Fletcher', 'Marshall',
-    'Barnett', 'Spencer', 'Murphy', 'Collins', 'Stewart', 'Henderson', 'Kennedy', 'Matthews', 'Chapman', 'Webster',
-    'Gardner', 'Holloway', 'Pennington', 'Griffiths', 'Lambert', 'Powell', 'Carter', 'Parker', 'Foster', 'Howell',
+    'SMITH', 'JOHNSON', 'WILLIAMS', 'BROWN', 'TAYLOR', 'WILSON', 'DAVIES', 'EVANS', 'THOMAS', 'ROBERTS',
+    'WALKER', 'ROBINSON', 'THOMPSON', 'WHITE', 'HUGHES', 'GREEN', 'HALL', 'WOOD', 'HARRIS', 'LEWIS',
+    'MARTIN', 'JACKSON', 'CLARKE', 'TURNER', 'HILL', 'SCOTT', 'COOPER', 'MORRIS', 'WARD', 'MOORE',
+    'KING', 'WATSON', 'BAKER', 'HARRISON', 'MORGAN', 'YOUNG', 'ALLEN', 'MITCHELL', 'BELL', 'RUSSELL',
+    'CAMPBELL', 'KELLY', 'BENNETT', 'ABBOTT', 'ELLIOTT', 'SULLIVAN', 'FLETCHER', 'MARSHALL', 'BARNETT', 'SPENCER',
+    'MURPHY', 'COLLINS', 'STEWART', 'HENDERSON', 'KENNEDY', 'MATTHEWS', 'CHAPMAN', 'WEBSTER', 'GARDNER', 'HOLLOWAY',
+    'PENNINGTON', 'GRIFFITHS', 'LAMBERT', 'POWELL', 'CARTER', 'PARKER', 'FOSTER', 'HOWELL', 'WORTHINGTON', 'BLACKWOOD',
+    'FITZGERALD', 'CUNNINGHAM', 'MONTGOMERY', 'HUNTINGTON', 'ASHWORTH', 'SUTHERLAND', 'WHITAKER', 'BUCKINGHAM', 'CHAMBERLAIN', 'KINGSLEY',
   ],
 };
 
 export const FIRST_NAMES: Record<Culture, string[]> = {
-  sv: [
-    'Anna', 'Erik', 'Lars', 'Karin', 'Johan', 'Elin', 'Anders', 'Maria', 'Nils', 'Ingrid',
-    'Per', 'Sofia', 'Olof', 'Linnea', 'Gustav', 'Astrid', 'Henrik', 'Malin', 'Magnus', 'Sara',
-    'Fredrik', 'Mikael', 'Ebba', 'Stefan', 'Frida', 'Jonas', 'Hanna', 'Mattias', 'Lena', 'Kristina',
-    'Oskar', 'Annika', 'Viktor', 'Jenny', 'Axel', 'Helena', 'Lennart', 'Birgitta', 'Ulf', 'Agneta',
-    'Sven', 'Ylva', 'Bengt', 'Ingela', 'Torbjorn',
-  ],
   th: [
-    'Anan', 'Somchai', 'Kittisak', 'Nattapong', 'Pimchanok', 'Siriporn', 'Apinya', 'Thanakorn', 'Chaiwat', 'Wiroj',
-    'Supachai', 'Nipon', 'Pornthip', 'Kanokwan', 'Wanida', 'Sasithorn', 'Jirayu', 'Thitima', 'Rattana', 'Natthida',
-    'Pakorn', 'Sompong', 'Teerawat', 'Wichai', 'Narong', 'Duangjai', 'Sunisa', 'Anucha', 'Chatchai', 'Ekkachai',
-    'Kamon', 'Lalita', 'Manop', 'Nuttawut', 'Orathai', 'Prasert', 'Rungnapa', 'Sakchai', 'Tanawat', 'Usa',
-    'Waraporn', 'Yupin', 'Issara', 'Itsaree',
+    'ANAN', 'SOMCHAI', 'KITTISAK', 'NATTAPONG', 'PIMCHANOK', 'SIRIPORN', 'APINYA', 'THANAKORN', 'CHAIWAT', 'WIROJ',
+    'SUPACHAI', 'NIPON', 'PORNTHIP', 'KANOKWAN', 'WANIDA', 'SASITHORN', 'JIRAYU', 'THITIMA', 'RATTANA', 'NATTHIDA',
+    'PAKORN', 'SOMPONG', 'TEERAWAT', 'WICHAI', 'NARONG', 'DUANGJAI', 'SUNISA', 'ANUCHA', 'CHATCHAI', 'EKKACHAI',
+    'KAMON', 'LALITA', 'MANOP', 'NUTTAWUT', 'ORATHAI', 'PRASERT', 'RUNGNAPA', 'SAKCHAI', 'TANAWAT', 'USA',
+    'WARAPORN', 'YUPIN', 'ISSARA', 'PATCHARA', 'PHONGSAK', 'SURACHET', 'KRITSADA', 'PANUWAT', 'CHANINTORN', 'ARTHIT',
+    'WORAWUT', 'SIRINYA', 'NONGLAK', 'JARUWAN', 'KHEMIKA', 'PIYAPORN',
   ],
   en: [
-    'James', 'Emma', 'Oliver', 'Sophie', 'William', 'Grace', 'Thomas', 'Lucy', 'Henry', 'Emily',
-    'Jack', 'Hannah', 'George', 'Isabel', 'Daniel', 'Chloe', 'Samuel', 'Ella', 'Joseph', 'Molly',
-    'Matthew', 'Holly', 'Benjamin', 'Jessica', 'Edward', 'Rebecca', 'Harry', 'Annabel', 'Charlotte', 'Philip',
-    'Laura', 'Peter', 'Alice', 'Michael', 'Sarah', 'Robert', 'Bethany', 'Gemma', 'Isaac', 'Imogen',
+    'JAMES', 'EMMA', 'OLIVER', 'SOPHIE', 'WILLIAM', 'GRACE', 'THOMAS', 'LUCY', 'HENRY', 'EMILY',
+    'JACK', 'HANNAH', 'GEORGE', 'ISABEL', 'CHLOE', 'SAMUEL', 'ELLA', 'JOSEPH', 'MOLLY', 'MATTHEW',
+    'HOLLY', 'BENJAMIN', 'JESSICA', 'EDWARD', 'REBECCA', 'HARRY', 'ANNABEL', 'CHARLOTTE', 'PHILIP', 'LAURA',
+    'PETER', 'ALICE', 'SARAH', 'ROBERT', 'BETHANY', 'GEMMA', 'ISAAC', 'IMOGEN', 'VICTORIA', 'NATHAN',
+    'OSCAR', 'FIONA', 'GORDON', 'PATRICIA', 'VINCENT',
   ],
 };

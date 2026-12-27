@@ -1,24 +1,27 @@
-// Deviation sheet generator (TG Pro 1 "Perception": compare a person's name
-// and number, original vs copy, and count the errors in the copy).
+// Deviation sheet generator (TG Pro 1 "Perception"): two typed lines,
+// LINE A and LINE B, each FIRST LAST NN:NNNNNN; count the errors in LINE B
+// and answer on a letter scale (A = 0 … E = 4 or more on the computer test,
+// or A–F with F = 5 or more on paper).
 //
-// 1. The answer sequence is fixed first: exact per-level quotas of 0–4,
-//    arranged so no answer repeats more than MAX_RUN rows in a row.
-// 2. Each row gets a fresh person and exactly `answer` edits, placed at least
-//    two untouched characters apart so no two errors can merge or cancel.
+// 1. The answer letters are fixed first: every letter of the scale gets
+//    ⌊n/L⌋ or ⌈n/L⌉ rows, arranged so no letter repeats more than MAX_RUN
+//    rows in a row. The top letter's rows get 4, 5 (or 6) errors by the
+//    level's weights.
+// 2. Each row gets a fresh person and exactly `answer` edits, kept apart by
+//    the level's gap rule so no two errors can merge or cancel.
 // 3. Every row is checked (verify.ts): the optimal-string-alignment distance
 //    per field equals the edits applied there, so the count is the only
-//    reading. A failed row is rebuilt from a derived seed; a failed sheet too.
+//    reading. A failed row is rebuilt; a failed sheet is rebuilt from a
+//    derived seed.
 
 import { makeRng, type Rng } from '@/rotation-puzzle/generate/rng';
 import type { Pro1Level } from '@/pro1';
 import { LEVELS, MAX_RUN, type LevelSpec } from './difficulty';
-import { DIGITS, LOWER, anatomy, answerQuotas, lookalikesOf, plainSub, positions, touchesDouble, type Anatomy } from './rules';
-import { applyEdits, gapBetween } from './edits';
-import { CULTURES, FIRST_NAMES, SURNAMES } from './names';
+import { DIGITS, UPPER, anatomy, gapOk, letterQuotas, lookalikesOf, plainSub, positions, touchesDouble, type Anatomy } from './rules';
+import { applyEdits } from './edits';
+import { CULTURES, FIRST_NAMES, LAST_NAMES } from './names';
 import { checkItem, checkSheet } from './verify';
-import { nameOf, type Edit, type EditType, type Item, type Person, type Sheet } from './types';
-
-export { answerQuotas };
+import { SCALES, nameOf, type Edit, type EditType, type Item, type Person, type Scale, type Sheet } from './types';
 
 function makeEdit(rng: Rng, a: Anatomy, type: EditType, p: number, spec: LevelSpec): Edit | null {
   const { s, field } = a;
@@ -27,8 +30,7 @@ function makeEdit(rng: Rng, a: Anatomy, type: EditType, p: number, spec: LevelSp
     case 'sub': {
       const ch = s[p]!;
       if (rng.bool(spec.lookalikeP)) {
-        let like = lookalikesOf(ch, field, false);
-        if (field === 'number' && ch === '0' && rng.bool(spec.zeroToOP)) like = ['O'];
+        const like = lookalikesOf(ch, field);
         if (like.length) return { field, type, pos: p, from: ch, to: rng.pick(like), lookalike: true, nearDouble };
       }
       const to = plainSub(rng, ch, field);
@@ -37,10 +39,9 @@ function makeEdit(rng: Rng, a: Anatomy, type: EditType, p: number, spec: LevelSp
     case 'del':
       return { field, type, pos: p, from: s[p]!, to: '', nearDouble, repeat: s[p - 1] === s[p] || s[p + 1] === s[p] };
     case 'ins': {
-      // Typing slips: double the previous character, or a neighbour-ish random one.
-      const prev = s[p - 1];
-      const pool = field === 'number' ? DIGITS : LOWER;
-      const to = prev && rng.bool(0.5) ? (field === 'name' ? prev.toLowerCase() : prev) : rng.pick(pool);
+      // Typing slips: double the previous letter, or a random one.
+      const prev = s[p - 1]!;
+      const to = rng.bool(0.5) ? prev : rng.pick(field === 'number' ? DIGITS : UPPER);
       const repeat = to === prev || to === s[p];
       return { field, type, pos: p, from: '', to, nearDouble: nearDouble || repeat, repeat };
     }
@@ -71,7 +72,7 @@ function editsForField(rng: Rng, a: Anatomy, count: number, spec: LevelSpec): Ed
   for (let j = 0; j < count; j++) {
     let placed = false;
     for (const type of weightedOrder(rng, spec.typeWeights)) {
-      let ps = positions(a, type, spec).filter((p) => chosen.every((c) => gapBetween(c, { type, pos: p }) >= 2));
+      let ps = positions(a, type, spec).filter((p) => chosen.every((c) => gapOk(c, { type, pos: p }, spec)));
       if (!ps.length) continue;
       if (spec.doubleP > 0 && rng.bool(spec.doubleP)) {
         const near = ps.filter((p) => touchesDouble(a.s, type, p));
@@ -92,45 +93,44 @@ function editsForField(rng: Rng, a: Anatomy, count: number, spec: LevelSpec): Ed
 
 const inLen = (s: string, [lo, hi]: [number, number]) => s.length >= lo && s.length <= hi;
 
+const digits = (rng: Rng, len: number, first19: boolean) => {
+  const d: string[] = [];
+  for (let i = 0; i < len; i++) d.push(String(i === 0 && first19 ? rng.int(1, 10) : rng.int(0, 10)));
+  return d.join('');
+};
+
+/** NN:NNNNNN — two digits (not starting with 0), a colon, six digits; never three equal digits in a row. */
 export function makeNumber(rng: Rng, spec: LevelSpec): string {
-  const len = rng.int(spec.numberLen[0], spec.numberLen[1] + 1);
   for (;;) {
-    const d: string[] = [String(rng.int(1, 10))];
-    while (d.length < len) d.push(String(rng.int(0, 10)));
-    const s = d.join('');
-    const hasDouble = /(\d)\1/.test(s);
-    if (/(\d)\1\1/.test(s)) continue;
-    if (rng.bool(spec.numberDoubleP)) {
-      if (!hasDouble) {
-        const p = rng.int(1, len);
-        const t = s.slice(0, p) + s[p - 1] + s.slice(p + 1);
-        if (!/(\d)\1\1/.test(t)) return t;
-        continue;
-      }
-      return s;
+    const head = digits(rng, 2, true);
+    let tail = digits(rng, 6, false);
+    if (rng.bool(spec.numberDoubleP) && !/(\d)\1/.test(tail)) {
+      const p = rng.int(1, 6);
+      tail = tail.slice(0, p) + tail[p - 1] + tail.slice(p + 1);
     }
-    return s;
+    if (/(\d)\1\1/.test(tail)) continue;
+    return `${head}:${tail}`;
   }
 }
 
-function makePerson(rng: Rng, spec: LevelSpec, usedSurnames: Set<string>): Person | null {
+function makePerson(rng: Rng, spec: LevelSpec, usedLast: Set<string>): Person | null {
   const culture = rng.pick(CULTURES);
-  const surnames = SURNAMES[culture].filter((x) => inLen(x, spec.surnameLen) && !usedSurnames.has(x));
+  const lasts = LAST_NAMES[culture].filter((x) => inLen(x, spec.lastLen) && !usedLast.has(x));
   const firsts = FIRST_NAMES[culture].filter((x) => inLen(x, spec.firstLen));
-  if (!surnames.length || !firsts.length) return null;
-  const surname = rng.pick(surnames);
-  const first = rng.pick(firsts.filter((f) => f !== surname));
-  return { surname, first, number: makeNumber(rng, spec) };
+  if (!lasts.length || !firsts.length) return null;
+  const last = rng.pick(lasts);
+  const first = rng.pick(firsts.filter((f) => f !== last));
+  return { first, last, number: makeNumber(rng, spec) };
 }
 
 // ── items ────────────────────────────────────────────────────────────────────
 
-const ITEM_ATTEMPTS = 60;
+const ITEM_ATTEMPTS = 80;
 
-export function buildItem(rng: Rng, level: Pro1Level, answer: number, usedSurnames: Set<string>): Item | null {
+export function buildItem(rng: Rng, level: Pro1Level, answer: number, usedLast: Set<string>): Item | null {
   const spec = LEVELS[level];
   for (let attempt = 0; attempt < ITEM_ATTEMPTS; attempt++) {
-    const person = makePerson(rng, spec, usedSurnames);
+    const person = makePerson(rng, spec, usedLast);
     if (!person) return null;
     // Split the errors between name and number, within the per-field caps.
     let nName = 0;
@@ -140,7 +140,7 @@ export function buildItem(rng: Rng, level: Pro1Level, answer: number, usedSurnam
       if (toNum) nNum++;
       else nName++;
     }
-    if (nName > spec.maxPerField.name) continue;
+    if (nName > spec.maxPerField.name) return null;
     const name = nameOf(person);
     const nameEdits = editsForField(rng, anatomy(name, 'name'), nName, spec);
     const numEdits = editsForField(rng, anatomy(person.number, 'number'), nNum, spec);
@@ -159,9 +159,20 @@ export function buildItem(rng: Rng, level: Pro1Level, answer: number, usedSurnam
 
 // ── answer sequence ──────────────────────────────────────────────────────────
 
-/** Arrange the quotas with no answer repeated more than MAX_RUN times in a row. */
-export function answerSequence(rng: Rng, level: Pro1Level, n: number): number[] | null {
-  const quota = answerQuotas(level, n);
+function pickWeighted(rng: Rng, w: Record<number, number>): number {
+  const keys = Object.keys(w).map(Number);
+  const total = keys.reduce((s, k) => s + w[k]!, 0);
+  let r = rng.next() * total;
+  for (const k of keys) {
+    r -= w[k]!;
+    if (r < 0) return k;
+  }
+  return keys[keys.length - 1]!;
+}
+
+/** Answer letters (option indices) for `n` rows: near-uniform quotas, no letter more than MAX_RUN in a row. */
+export function letterSequence(rng: Rng, scale: Scale, n: number): number[] | null {
+  const quota = letterQuotas(rng, scale, n);
   for (let attempt = 0; attempt < 50; attempt++) {
     const left = quota.slice();
     const seq: number[] = [];
@@ -195,30 +206,38 @@ export function answerSequence(rng: Rng, level: Pro1Level, n: number): number[] 
   return null;
 }
 
+/** Error counts for `n` rows: letters below the top are exact counts; the top letter spreads over 4/5/6 by level. */
+export function answerSequence(rng: Rng, level: Pro1Level, scale: Scale, n: number): number[] | null {
+  const letters = letterSequence(rng, scale, n);
+  if (!letters) return null;
+  const top = SCALES[scale].top;
+  return letters.map((c) => (c < top ? c : pickWeighted(rng, LEVELS[level].topWeights[scale])));
+}
+
 // ── sheet ────────────────────────────────────────────────────────────────────
 
 const SHEET_ATTEMPTS = 40;
 
-function tryBuild(seed: number, level: Pro1Level, n: number, rng: Rng): Sheet | null {
-  const seq = answerSequence(rng, level, n);
+function tryBuild(seed: number, level: Pro1Level, scale: Scale, n: number, rng: Rng): Sheet | null {
+  const seq = answerSequence(rng, level, scale, n);
   if (!seq) return null;
   const used = new Set<string>();
   const items: Item[] = [];
   for (const answer of seq) {
     const it = buildItem(rng, level, answer, used);
     if (!it) return null;
-    used.add(it.left.surname);
+    used.add(it.left.last);
     items.push(it);
   }
-  const sheet: Sheet = { seed, level, items };
+  const sheet: Sheet = { seed, level, scale, items };
   return checkSheet(sheet, n).length === 0 ? sheet : null;
 }
 
-export function generateSheet(seed: number, level: Pro1Level, n: number): Sheet {
+export function generateSheet(seed: number, level: Pro1Level, n: number, scale: Scale = 'cbt'): Sheet {
   for (let attempt = 0; attempt < SHEET_ATTEMPTS; attempt++) {
     const rng = makeRng((seed ^ Math.imul(attempt, 0x9e3779b1)) >>> 0);
-    const sheet = tryBuild(seed, level, n, rng);
+    const sheet = tryBuild(seed, level, scale, n, rng);
     if (sheet) return sheet;
   }
-  throw new Error(`pro1-deviation: no valid sheet for seed ${seed} (${level}, ${n})`);
+  throw new Error(`pro1-deviation: no valid sheet for seed ${seed} (${level}, ${scale}, ${n})`);
 }

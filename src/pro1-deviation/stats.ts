@@ -1,13 +1,27 @@
 // Scoring and the review's error-type statistics (pure, tested).
 
-import { EDIT_LABEL, EDIT_TYPES, type Answer, type Edit, type EditType, type Field, type Item } from './types';
+import {
+  EDIT_LABEL,
+  EDIT_TYPES,
+  SCALES,
+  choiceOf,
+  letterOf,
+  type Answer,
+  type Edit,
+  type EditType,
+  type Field,
+  type Item,
+  type Scale,
+} from './types';
 
 export type Verdict = 'right' | 'under' | 'over' | 'blank';
 
-export function verdict(item: Item, a: Answer): Verdict {
+/** Compares the chosen letter with the right letter on the scale (E covers 4+, F covers 5+). */
+export function verdict(item: Item, a: Answer, scale: Scale): Verdict {
   if (a === null) return 'blank';
-  if (a === item.answer) return 'right';
-  return a < item.answer ? 'under' : 'over';
+  const c = choiceOf(item.answer, scale);
+  if (a === c) return 'right';
+  return a < c ? 'under' : 'over';
 }
 
 export type TypeStat = { type: EditType; seen: number; inUnder: number };
@@ -22,11 +36,11 @@ export type ReviewStats = {
   types: TypeStat[];
   fields: Record<Field, { seen: number; inUnder: number }>;
   lookalike: { seen: number; inUnder: number };
-  /** Error-free rows answered, and how many were answered 0. */
+  /** Error-free rows answered, and how many were answered A. */
   zero: { answered: number; right: number };
 };
 
-export function reviewStats(items: Item[], answers: Answer[]): ReviewStats {
+export function reviewStats(items: Item[], answers: Answer[], scale: Scale): ReviewStats {
   const types = new Map<EditType, TypeStat>(EDIT_TYPES.map((t) => [t, { type: t, seen: 0, inUnder: 0 }]));
   const fields: ReviewStats['fields'] = { name: { seen: 0, inUnder: 0 }, number: { seen: 0, inUnder: 0 } };
   const lookalike = { seen: 0, inUnder: 0 };
@@ -36,7 +50,7 @@ export function reviewStats(items: Item[], answers: Answer[]): ReviewStats {
   let over = 0;
   let blank = 0;
   items.forEach((it, i) => {
-    const v = verdict(it, answers[i] ?? null);
+    const v = verdict(it, answers[i] ?? null, scale);
     if (v === 'blank') {
       blank++;
       return;
@@ -78,13 +92,22 @@ export function describeEdit(e: Edit): string {
   }
 }
 
+/** "D (3 จุด)" or "E (5 จุด = 4 ขึ้นไป)". */
+export function keyLabel(item: Item, scale: Scale): string {
+  const c = choiceOf(item.answer, scale);
+  const L = letterOf(c, scale);
+  const top = SCALES[scale].top;
+  return item.answer >= top ? `${L} (${item.answer} จุด = ${top} ขึ้นไป)` : `${L} (${item.answer} จุด)`;
+}
+
 /** The teaching line under a reviewed row. */
-export function rowLesson(item: Item, a: Answer): string {
-  const v = verdict(item, a);
+export function rowLesson(item: Item, a: Answer, scale: Scale): string {
+  const v = verdict(item, a, scale);
+  const key = keyLabel(item, scale);
   if (item.answer === 0) {
-    if (v === 'right') return 'ไม่มีจุดผิด ตอบ 0 ถูกต้อง';
-    if (v === 'blank') return 'ไม่มีจุดผิด — คำตอบคือ 0';
-    return `ไม่มีจุดผิดเลย แต่ตอบ ${a} — อ่านตัวต่อตัวอีกครั้ง อย่าเดาจากหน้าตาคำ`;
+    if (v === 'right') return 'ไม่มีจุดผิด ตอบ A ถูกต้อง';
+    if (v === 'blank') return 'ไม่มีจุดผิด — คำตอบคือ A';
+    return `ไม่มีจุดผิดเลย แต่ตอบ ${letterOf(a!, scale)} — กวาดตาเทียบอีกครั้ง อย่าเดาจากรูปคำ`;
   }
   const hard = item.edits.filter((e) => e.lookalike || e.type === 'swap' || e.nearDouble);
   const hint = hard.length
@@ -92,8 +115,9 @@ export function rowLesson(item: Item, a: Answer): string {
         .map((e) => (e.lookalike ? `${e.from}/${e.to} หน้าตาคล้าย` : e.type === 'swap' ? `สลับ ${e.from}→${e.to}` : e.repeat ? 'ตัวซ้ำ' : 'ข้างตัวซ้ำ'))
         .join(', ')}`
     : '';
-  if (v === 'right') return `ถูก — ${item.answer} จุด${hint ? ` · ${hint}` : ''}`;
-  if (v === 'blank') return `ไม่ได้ตอบ — มี ${item.answer} จุด${hint ? ` · ${hint}` : ''}`;
-  if (v === 'under') return `นับขาด ${item.answer - a!} จุด${hint ? ` · ${hint}` : ''}`;
-  return `นับเกิน ${a! - item.answer} จุด — ทุกจุดนับ 1 เท่านั้น (สลับสองตัว = 1, ตัวหายก็ = 1)`;
+  const tail = hint ? ` · ${hint}` : '';
+  if (v === 'right') return `ถูก — ${key}${tail}`;
+  if (v === 'blank') return `ไม่ได้ตอบ — เฉลย ${key}${tail}`;
+  if (v === 'under') return `นับขาด — เฉลย ${key}${tail}`;
+  return `นับเกิน — เฉลย ${key} · ทุกจุดนับ 1 เท่านั้น (สลับสองตัว = 1, ตัวหายก็ = 1)`;
 }

@@ -1,137 +1,156 @@
-// Shared rules of the format: look-alike tables, where an edit may go, and
-// the answer quotas. Used by the generator and re-checked by verify.ts.
+// Shared rules of the format: look-alike tables, where an edit may go, the
+// gap between edits and the answer quotas. Used by the generator and
+// re-checked by verify.ts.
+//
+// Counting rule (documented once, here): every error unit counts 1 —
+// a changed letter or digit, a missing letter, an extra letter, and two
+// neighbouring characters in swapped order (1, not 2). This is exactly the
+// optimal-string-alignment distance (osa.ts), and every row is proven to
+// have that distance equal to its answer.
 
 import type { Rng } from '@/rotation-puzzle/generate/rng';
-import type { Pro1Level } from '@/pro1';
-import { LEVELS, type LevelSpec } from './difficulty';
-import { footprint } from './edits';
-import type { EditType, Field } from './types';
+import type { LevelSpec } from './difficulty';
+import { footprint, gapBetween } from './edits';
+import { SCALES, type Edit, type EditType, type Field, type Scale } from './types';
 
 // ── look-alikes ──────────────────────────────────────────────────────────────
 
-const LOWER_LIKE: Record<string, string[]> = {
-  a: ['o', 'e'], b: ['h', 'd'], c: ['e', 'o'], d: ['b'], e: ['c', 'o'], f: ['t'], g: ['q', 'y'], h: ['n', 'b'],
-  i: ['l', 'j'], j: ['i'], k: ['h'], l: ['i', 't'], m: ['n'], n: ['m', 'h', 'u'], o: ['a', 'c', 'e'], p: ['q'],
-  q: ['g', 'p'], r: ['n'], s: ['z'], t: ['f', 'l'], u: ['n', 'v'], v: ['u', 'y'], w: ['v'], x: ['k'], y: ['v', 'g'], z: ['s'],
-};
-/** Word-start capitals. I → l (lower-case L) is the classic. */
+/** Upper-case look-alikes in a typewriter face: I/L, E/F, N/H, O/Q, C/G, M/N, U/V, R/P, plus a few close pairs. */
 const UPPER_LIKE: Record<string, string[]> = {
-  A: ['R'], B: ['R', 'E'], C: ['G', 'O'], D: ['O'], E: ['F', 'B'], F: ['E', 'P'], G: ['C'], H: ['N'], I: ['l'], J: ['I'],
-  K: ['X', 'R'], L: ['I'], M: ['N'], N: ['M', 'H'], O: ['Q', 'D'], P: ['R', 'F'], R: ['P', 'B'], S: ['G'], T: ['I', 'Y'],
-  U: ['V', 'O'], V: ['U', 'Y'], W: ['V', 'M'], Y: ['V', 'T'],
+  I: ['L'],
+  L: ['I'],
+  E: ['F'],
+  F: ['E'],
+  N: ['H', 'M'],
+  H: ['N'],
+  M: ['N'],
+  O: ['Q', 'D'],
+  Q: ['O'],
+  D: ['O'],
+  C: ['G'],
+  G: ['C'],
+  U: ['V'],
+  V: ['U', 'Y'],
+  Y: ['V'],
+  R: ['P'],
+  P: ['R'],
+  K: ['X'],
+  X: ['K'],
+  B: ['R'],
 };
 const DIGIT_LIKE: Record<string, string[]> = {
   '0': ['8', '6'], '1': ['7'], '2': ['7'], '3': ['8'], '4': ['9'], '5': ['6'], '6': ['8', '5'], '7': ['1'], '8': ['3', '6'], '9': ['4'],
 };
 
-export function lookalikesOf(ch: string, field: Field, allowO: boolean): string[] {
-  if (field === 'number') return [...(DIGIT_LIKE[ch] ?? []), ...(allowO && ch === '0' ? ['O'] : [])];
-  if (ch >= 'A' && ch <= 'Z') return UPPER_LIKE[ch] ?? [];
-  return LOWER_LIKE[ch] ?? [];
+export function lookalikesOf(ch: string, field: Field): string[] {
+  return (field === 'number' ? DIGIT_LIKE[ch] : UPPER_LIKE[ch]) ?? [];
 }
 
-export const LOWER = 'abcdefghijklmnopqrstuvwxyz'.split('');
-const UPPER = 'ABCDEFGHIJKLMNOPRSTUVWY'.split('');
+export const UPPER = 'ABCDEFGHIJKLMNOPQRSTUVWXYZ'.split('');
 export const DIGITS = '0123456789'.split('');
 
 /** A clearly different character of the same kind (not a look-alike). */
 export function plainSub(rng: Rng, ch: string, field: Field): string | null {
-  const pool = field === 'number' ? DIGITS : ch >= 'A' && ch <= 'Z' ? UPPER : LOWER;
-  const avoid = new Set([ch, ...lookalikesOf(ch, field, true)]);
+  const pool = field === 'number' ? DIGITS : UPPER;
+  const avoid = new Set([ch, ...lookalikesOf(ch, field)]);
   const opts = pool.filter((c) => !avoid.has(c));
   return opts.length ? rng.pick(opts) : null;
 }
 
 // ── field anatomy ────────────────────────────────────────────────────────────
 
-export const isLetter = (c: string | undefined) => !!c && /[A-Za-z]/.test(c);
-export const isLower = (c: string | undefined) => !!c && c >= 'a' && c <= 'z';
+const isUpper = (c: string | undefined) => !!c && c >= 'A' && c <= 'Z';
+const isDigit = (c: string | undefined) => !!c && c >= '0' && c <= '9';
+/** A character that may carry an error: a letter in the name, a digit in the number (never the space or colon). */
+export const isBody = (field: Field, c: string | undefined) => (field === 'name' ? isUpper(c) : isDigit(c));
 
 export type Anatomy = {
   s: string;
   field: Field;
-  /** Index of each word's first and last character (name: two words; number: one). */
+  /** First and last index of each word (name: FIRST, LAST) or digit group (number: NN, NNNNNN). */
   words: Array<[number, number]>;
 };
 
 export function anatomy(s: string, field: Field): Anatomy {
-  if (field === 'number') return { s, field, words: [[0, s.length - 1]] };
-  const comma = s.indexOf(', ');
-  return { s, field, words: [[0, comma - 1], [comma + 2, s.length - 1]] };
+  const sep = field === 'name' ? ' ' : ':';
+  const k = s.indexOf(sep);
+  return { s, field, words: [[0, k - 1], [k + 1, s.length - 1]] };
 }
 
 export const wordOf = (a: Anatomy, p: number) => a.words.find(([w0, w1]) => p >= w0 && p <= w1);
 
-/** Does the edit sit in, or right next to, a doubled character (tt, ss, 44)? */
+/** Does the edit sit in, or right next to, a doubled character (TT, SS, 44)? */
 export function touchesDouble(s: string, type: EditType, p: number): boolean {
   const [a, b] = footprint({ type, pos: p });
-  // Characters a-1 … b (inclusive): the footprint plus one neighbour each side.
-  for (let i = Math.max(0, a - 2); i <= b && i + 1 < s.length; i++) if (s[i] === s[i + 1]) return true;
+  for (let i = Math.max(0, a - 2); i <= b && i + 1 < s.length; i++) if (s[i] === s[i + 1] && s[i] !== ' ') return true;
   return false;
+}
+
+function placementOk(spec: LevelSpec, field: Field, type: EditType, p: number, w0: number, w1: number, n: number): boolean {
+  if (spec.placement === 'mixed') return true;
+  if (spec.placement === 'salient') {
+    // Word / group starts and ends.
+    if (type === 'ins') return p === w0 + 1 || p === w1 + 1;
+    if (type === 'swap') return p === w0 || p === w1 - 1;
+    return p <= w0 + 1 || p >= w1 - 1;
+  }
+  // interior
+  if (field === 'name') {
+    if (type === 'ins') return p > w0 + 1 && p <= w1;
+    if (type === 'swap') return p > w0 && p + 1 < w1;
+    if (type === 'sub') return p < w1; // word-start look-alikes are a Hard trap
+    return p > w0 && p < w1;
+  }
+  // number: anything but the very first and very last digit
+  if (type === 'swap') return p >= 1 && p + 1 <= n - 2;
+  return p >= 1 && p <= n - 2;
 }
 
 /** Candidate positions for an edit type under the level's placement rule. */
 export function positions(a: Anatomy, type: EditType, spec: LevelSpec): number[] {
   const { s, field } = a;
   const out: number[] = [];
+  // Numbers keep their NN:NNNNNN shape: only changed or swapped digits.
+  if (field === 'number' && (type === 'del' || type === 'ins')) return out;
   const n = s.length;
   const range = type === 'ins' ? n + 1 : n;
   for (let p = 0; p < range; p++) {
-    if (field === 'name') {
-      if (type === 'ins') {
-        // After a letter only: never an extra capital at a word start.
-        if (!isLetter(s[p - 1])) continue;
-      } else if (type === 'swap') {
-        if (!isLower(s[p]) || !isLower(s[p + 1]) || s[p] === s[p + 1]) continue;
-      } else if (!isLetter(s[p])) continue;
-      const w = wordOf(a, type === 'ins' ? p - 1 : p)!;
-      const [w0, w1] = w;
-      // A deleted capital leaves a lower-case word start: allowed only as an easy, salient error.
-      if (type === 'del' && p === w0 && spec.placement !== 'salient') continue;
-      // Never delete a letter of a 3-letter word (it reads as a different name).
-      if (type === 'del' && w1 - w0 < 3) continue;
-      if (spec.placement === 'salient') {
-        const ok =
-          type === 'ins' ? p === w0 + 1 || p === w0 + 2 : type === 'swap' ? p === w0 + 1 : p === w0 || p === w0 + 1;
-        if (!ok) continue;
-      } else if (spec.placement === 'interior') {
-        const ok = type === 'ins' ? p > w0 + 1 && p <= w1 : type === 'swap' ? p > w0 && p + 1 < w1 : type === 'sub' ? p < w1 : p > w0 && p < w1;
-        if (!ok) continue;
-      }
-    } else {
-      if (type === 'swap' && (p + 1 >= n || s[p] === s[p + 1])) continue;
-      if (spec.placement === 'salient') {
-        const ok =
-          type === 'ins'
-            ? p <= 1 || p >= n - 1
-            : type === 'swap'
-              ? p === 0 || p === n - 2
-              : p <= 1 || p === n - 1;
-        if (!ok) continue;
-      } else if (spec.placement === 'interior') {
-        const ok = type === 'ins' ? p >= 1 && p <= n - 1 : type === 'swap' ? p >= 1 && p + 2 <= n - 1 : p >= 1 && p <= n - 2;
-        if (!ok) continue;
-      }
+    // An insertion is anchored on the letter before it (never at a word start).
+    const at = type === 'ins' ? p - 1 : p;
+    if (!isBody(field, s[at])) continue;
+    if (type === 'swap' && (!isBody(field, s[p + 1]) || s[p] === s[p + 1])) continue;
+    const [w0, w1] = wordOf(a, at)!;
+    if (type === 'del') {
+      // A missing first letter is an Easy, salient error only; never shorten a word below 3 letters.
+      if (p === w0 && spec.placement !== 'salient') continue;
+      if (w1 - w0 < 3) continue;
     }
+    if (!placementOk(spec, field, type, p, w0, w1, n)) continue;
     out.push(p);
   }
   return out;
 }
 
-// ── answers ──────────────────────────────────────────────────────────────────
-
-/** Exact counts of each answer for `n` rows (largest remainder). */
-export function answerQuotas(level: Pro1Level, n: number): number[] {
-  const w = LEVELS[level].answerWeights;
-  const raw = w.map((x) => x * n);
-  const q = raw.map(Math.floor);
-  let left = n - q.reduce((s, x) => s + x, 0);
-  const order = raw.map((x, i) => [x - Math.floor(x), i] as const).sort((a, b) => b[0] - a[0] || a[1] - b[1]);
-  for (const [, i] of order) {
-    if (left <= 0) break;
-    q[i]!++;
-    left--;
-  }
-  return q;
+/** May `b` be added next to `a` under the level's gap rule? */
+export function gapOk(a: Pick<Edit, 'type' | 'pos'>, b: Pick<Edit, 'type' | 'pos'>, spec: LevelSpec): boolean {
+  const g = gapBetween(a, b);
+  if (g >= spec.minGap) return true;
+  return spec.adjacentSubs && g >= 0 && a.type === 'sub' && b.type === 'sub';
 }
 
+// ── answers ──────────────────────────────────────────────────────────────────
+
+/** Rows per answer letter on an `n`-row sheet: every letter gets ⌊n/L⌋ or ⌈n/L⌉. */
+export function letterBounds(scale: Scale, n: number): [number, number] {
+  const L = SCALES[scale].letters.length;
+  return [Math.floor(n / L), Math.ceil(n / L)];
+}
+
+/** Exact rows per letter: the remainder goes to letters picked by the seeded RNG. */
+export function letterQuotas(rng: Rng, scale: Scale, n: number): number[] {
+  const L = SCALES[scale].letters.length;
+  const q = Array<number>(L).fill(Math.floor(n / L));
+  const order = rng.shuffle(Array.from({ length: L }, (_, i) => i));
+  for (let k = 0; k < n - Math.floor(n / L) * L; k++) q[order[k]!]!++;
+  return q;
+}

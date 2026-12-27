@@ -1,51 +1,37 @@
 import { useEffect, useRef } from 'react';
 import clsx from 'clsx';
-import { SideText } from './RowText';
+import { CaptionedLine } from './RowText';
 import { describeEdit, rowLesson, verdict } from './stats';
-import type { Answer, Item } from './types';
+import { SCALES, choiceOf, letterOf, type Answer, type Item, type Scale } from './types';
 
-export const CHOICES = [0, 1, 2, 3, 4] as const;
-
-/** Desktop grid: row number · original · copy · answer chips. Phones stack original over copy. */
-export const ROW_GRID =
-  'grid grid-cols-[1.75rem_minmax(0,1fr)] md:grid-cols-[2.25rem_minmax(0,1fr)_minmax(0,1fr)_auto] gap-x-3 md:gap-x-5';
-
-export function SheetHeader() {
-  return (
-    <div className={clsx(ROW_GRID, 'px-3 pb-1 text-[11px] text-text-dim')}>
-      <span>ข้อ</span>
-      <span className="md:hidden">บรรทัดบน = ต้นฉบับ · บรรทัดล่าง = สำเนา · กดจำนวนจุดผิด</span>
-      <span className="hidden md:block">ต้นฉบับ</span>
-      <span className="hidden md:block">สำเนา</span>
-      <span className="hidden md:block w-[12.75rem] text-center">จำนวนจุดผิด</span>
-    </div>
-  );
-}
-
-export function Chips({
+/** Letter buttons with the count each stands for underneath (A·0 … E·4+). */
+export function Choices({
   index,
+  scale,
   value,
   correct,
   disabled,
   onPick,
 }: {
   index: number;
+  scale: Scale;
   value: Answer;
-  /** Shown after reveal: the right count gets a green ring. */
+  /** Shown after reveal: the right letter gets a green ring. */
   correct?: number;
   disabled?: boolean;
   onPick?: (v: number) => void;
 }) {
+  const { letters, hints } = SCALES[scale];
   return (
-    <div className="flex gap-1.5" role="group" aria-label={`ข้อ ${index + 1} จำนวนจุดผิด`}>
-      {CHOICES.map((v) => {
+    <div className="flex gap-1.5" role="group" aria-label={`ข้อ ${index + 1} คำตอบ`}>
+      {letters.map((L, v) => {
         const picked = value === v;
         const isRight = correct !== undefined && correct === v;
         return (
           <button
-            key={v}
+            key={L}
             type="button"
-            aria-label={`ข้อ ${index + 1} ตอบ ${v}`}
+            aria-label={`ข้อ ${index + 1} ตอบ ${L}`}
             aria-pressed={picked}
             disabled={disabled}
             onClick={(e) => {
@@ -53,16 +39,17 @@ export function Chips({
               onPick?.(v);
             }}
             className={clsx(
-              'h-10 w-10 md:h-9 md:w-9 rounded-lg border text-[15px] font-semibold tabular-nums',
+              'flex h-12 min-w-0 flex-1 flex-col items-center justify-center rounded-lg border leading-none sm:w-11 sm:flex-none',
               picked && correct === undefined && 'border-accent bg-accent text-white',
               picked && correct !== undefined && (isRight ? 'border-correct bg-correct text-white' : 'border-wrong bg-wrong text-white'),
               !picked && isRight && 'border-correct text-correct ring-2 ring-correct/40',
               !picked && !isRight && 'border-border bg-bg-card text-text',
               !disabled && !picked && 'hover:border-accent hover:text-accent',
-              disabled && !picked && !isRight && 'opacity-50',
+              disabled && !picked && !isRight && 'opacity-45',
             )}
           >
-            {v}
+            <span className="text-[16px] font-semibold">{L}</span>
+            <span className={clsx('mt-1 text-[10px] tabular-nums', picked ? 'text-white/85' : 'text-text-dim')}>{hints[v]}</span>
           </button>
         );
       })}
@@ -74,26 +61,22 @@ export function Chips({
 export function RowExplain({
   item,
   answer,
+  scale,
   animate,
   withAnswer = true,
 }: {
   item: Item;
   answer: Answer;
+  scale: Scale;
   animate?: boolean;
   withAnswer?: boolean;
 }) {
-  const v = verdict(item, answer);
+  const v = verdict(item, answer, scale);
   return (
-    <div className="mt-2 rounded-lg border border-border bg-bg px-3 py-2" data-review>
-      <div className="grid gap-1 md:grid-cols-2 md:gap-x-5 text-[15px]">
-        <div>
-          <div className="text-[11px] text-text-dim">ต้นฉบับ</div>
-          <SideText item={item} side="left" marked animate={animate} />
-        </div>
-        <div>
-          <div className="text-[11px] text-text-dim">สำเนา</div>
-          <SideText item={item} side="right" marked animate={animate} />
-        </div>
+    <div className="mt-2 rounded-lg border border-border bg-white px-3 py-2" data-review>
+      <div className="grid gap-2 sm:grid-cols-2 sm:gap-x-6">
+        <CaptionedLine item={item} side="left" marked animate={animate} />
+        <CaptionedLine item={item} side="right" marked animate={animate} />
       </div>
       {item.edits.length > 0 && (
         <ul className="mt-2 flex flex-wrap gap-1.5 text-xs">
@@ -104,121 +87,122 @@ export function RowExplain({
           ))}
         </ul>
       )}
-      <p
-        className={clsx(
-          'mt-1.5 text-sm',
-          v === 'right' ? 'text-correct' : v === 'blank' ? 'text-text-dim' : 'text-wrong',
+      <p className={clsx('mt-1.5 text-sm', v === 'right' ? 'text-correct' : v === 'blank' ? 'text-text-dim' : 'text-wrong')}>
+        {withAnswer && answer !== null && (
+          <span className="font-medium">
+            ตอบ {letterOf(answer, scale)} · เฉลย {letterOf(choiceOf(item.answer, scale), scale)} —{' '}
+          </span>
         )}
-      >
-        {withAnswer && answer !== null && <span className="font-medium">ตอบ {answer} · เฉลย {item.answer} — </span>}
-        {rowLesson(item, answer)}
+        {rowLesson(item, answer, scale)}
       </p>
     </div>
   );
 }
 
+export type RowState = 'done' | 'current' | 'later';
+
+/**
+ * One row card: number, LINE A and LINE B side by side (stacked under
+ * 640 px), and the letter buttons (right of the card on wide screens, below
+ * otherwise). Only the current row takes an answer.
+ */
 export function SheetRow({
   index,
   item,
+  scale,
   answer,
-  active,
+  state,
   reveal,
   animate,
-  locked,
-  onActivate,
   onPick,
 }: {
   index: number;
   item: Item;
+  scale: Scale;
   answer: Answer;
-  active: boolean;
+  state: RowState;
   /** Practice: show the marked differences under the row. */
   reveal?: boolean;
   animate?: boolean;
-  locked?: boolean;
-  onActivate?: () => void;
   onPick?: (v: number) => void;
 }) {
+  const current = state === 'current';
   return (
     <div
       id={`dev-row-${index}`}
       data-row={index}
-      data-active={active || undefined}
-      onClick={onActivate}
+      data-active={current || undefined}
+      data-state={state}
       className={clsx(
-        'scroll-mt-28 scroll-mb-6 rounded-xl border px-3 py-2',
-        active ? 'border-accent bg-accent/5 ring-1 ring-accent' : 'border-border bg-bg-card',
+        'scroll-mt-28 scroll-mb-6 rounded-xl border bg-white px-3 py-2.5',
+        current ? 'border-accent ring-1 ring-accent' : 'border-border',
       )}
     >
-      <div className={clsx(ROW_GRID, 'items-center gap-y-1')}>
-        <span className="row-span-3 md:row-span-1 self-start md:self-center pt-0.5 md:pt-0 text-xs font-semibold text-text-dim tabular-nums">
+      <div className="grid grid-cols-[1.75rem_minmax(0,1fr)] items-center gap-x-3 gap-y-2.5 lg:grid-cols-[2rem_minmax(0,1fr)_auto] lg:gap-x-5">
+        <span className="row-span-2 self-start pt-3 text-sm font-semibold tabular-nums text-text-dim lg:row-span-1 lg:self-center lg:pt-0">
           {index + 1}
         </span>
-        <SideText item={item} side="left" className="text-[15px] md:text-base" />
-        <SideText
-          item={item}
-          side="right"
-          className="text-[15px] md:text-base rounded bg-bg md:bg-transparent -mx-1 px-1 md:mx-0 md:px-0"
-        />
-        <div className="pt-1 md:pt-0">
-          <Chips index={index} value={answer} correct={reveal ? item.answer : undefined} disabled={locked} onPick={onPick} />
+        <div className="grid gap-y-2 sm:grid-cols-2 sm:gap-x-6">
+          <CaptionedLine item={item} side="left" />
+          <CaptionedLine item={item} side="right" />
+        </div>
+        <div className="col-start-2 lg:col-start-3">
+          <Choices
+            index={index}
+            scale={scale}
+            value={answer}
+            correct={reveal ? choiceOf(item.answer, scale) : undefined}
+            disabled={!current}
+            onPick={onPick}
+          />
         </div>
       </div>
-      {reveal && <RowExplain item={item} answer={answer} animate={animate} />}
+      {reveal && <RowExplain item={item} answer={answer} scale={scale} animate={animate} />}
     </div>
   );
 }
 
+/** A–E (or A–F) and 1–5 (or 1–6) → option index; anything else → null. */
+export function keyToChoice(key: string, scale: Scale): number | null {
+  const L = SCALES[scale].letters.length;
+  if (/^[1-9]$/.test(key)) {
+    const v = Number(key) - 1;
+    return v < L ? v : null;
+  }
+  if (/^[a-z]$/i.test(key)) {
+    const v = key.toUpperCase().charCodeAt(0) - 65;
+    return v < L ? v : null;
+  }
+  return null;
+}
+
 /**
- * Keyboard while a sheet is live: 0–4 answer the active row and move on,
- * ↑ / ↓ move, Enter skips, Backspace / Delete clears (when allowed).
- * Detached as soon as `live` goes false, so a finished part that stays
- * mounted (simulation) never reacts to keys meant for the next part.
+ * Keyboard while a sheet is live: a letter of the scale or its position
+ * number answers the current row. No arrows, no clearing: answers go in
+ * order and never back. Detached as soon as `live` goes false, so a finished
+ * part that stays mounted (simulation) never reacts to keys meant for the
+ * next part.
  */
-export function useSheetKeys({
-  live,
-  count,
-  active,
-  setActive,
-  answer,
-  clear,
-}: {
-  live: boolean;
-  count: number;
-  active: number;
-  setActive: (i: number) => void;
-  answer: (i: number, v: number) => void;
-  clear?: (i: number) => void;
-}) {
-  const ref = useRef({ active, setActive, answer, clear, count });
-  ref.current = { active, setActive, answer, clear, count };
+export function useSheetKeys({ live, scale, onChoice }: { live: boolean; scale: Scale; onChoice: (v: number) => void }) {
+  const ref = useRef({ scale, onChoice });
+  ref.current = { scale, onChoice };
   useEffect(() => {
     if (!live) return;
     const onKey = (e: KeyboardEvent) => {
-      if (e.ctrlKey || e.metaKey || e.altKey) return;
+      if (e.ctrlKey || e.metaKey || e.altKey || e.repeat) return;
       const t = e.target as HTMLElement | null;
       if (t && (t.tagName === 'INPUT' || t.tagName === 'TEXTAREA')) return;
-      const r = ref.current;
-      if (/^[0-4]$/.test(e.key)) {
-        e.preventDefault();
-        r.answer(r.active, Number(e.key));
-      } else if (e.key === 'ArrowDown' || e.key === 'Enter') {
-        e.preventDefault();
-        r.setActive(Math.min(r.count - 1, r.active + 1));
-      } else if (e.key === 'ArrowUp') {
-        e.preventDefault();
-        r.setActive(Math.max(0, r.active - 1));
-      } else if ((e.key === 'Backspace' || e.key === 'Delete') && r.clear) {
-        e.preventDefault();
-        r.clear(r.active);
-      }
+      const v = keyToChoice(e.key, ref.current.scale);
+      if (v === null) return;
+      e.preventDefault();
+      ref.current.onChoice(v);
     };
     window.addEventListener('keydown', onKey);
     return () => window.removeEventListener('keydown', onKey);
   }, [live]);
 }
 
-/** Keep the active row on screen (instant: no animation while the clock runs). */
+/** Keep the current row on screen (instant: no animation while the clock runs). */
 export function useScrollActive(active: number, live: boolean) {
   const first = useRef(true);
   useEffect(() => {

@@ -4,35 +4,33 @@ import { segments, type Seg } from './edits';
 import { nameOf, type EditType, type Field, type Item } from './types';
 
 /**
- * Proportional, but every confusable glyph is distinct: IBM Plex Sans has a
- * barred capital I, a tailed l, a based 1 and a narrow 0 next to a round O
- * (not slashed, so 0 → O stays a real look-alike). Digits are tabular so
- * numbers line up between original and copy. Verdana / Tahoma are the
- * fallbacks while the web font loads.
+ * Typewriter face, as on the test: upper case, monospace, black on white.
+ * No webfont is bundled in the repo, so this is a pure stack — Courier Prime
+ * where the taker has it installed, else Courier New, else the system mono.
+ * Monospace keeps LINE A and LINE B column-aligned, so a missing or extra
+ * letter shows as a shifted tail.
  */
+export const ROW_FONT_STACK = '"Courier Prime", "Courier New", ui-monospace, monospace';
+
 export const ROW_FONT: CSSProperties = {
-  fontFamily: "'IBM Plex Sans', Verdana, Tahoma, sans-serif",
-  fontVariantNumeric: 'tabular-nums lining-nums',
-  letterSpacing: '0.01em',
+  fontFamily: ROW_FONT_STACK,
+  // Courier New's regular strokes are hairlines at 15 px; its bold reads like a typewriter ribbon.
+  fontWeight: 700,
+  fontVariantLigatures: 'none',
+  letterSpacing: '0.02em',
 };
 
-const FONT_HREF = 'https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;600&display=swap';
-
-/** Load the row font once (the app's global CSS is shared, so the module adds its own link). */
-export function ensureRowFont(): void {
-  if (typeof document === 'undefined' || document.getElementById('pro1-deviation-font')) return;
-  const l = document.createElement('link');
-  l.id = 'pro1-deviation-font';
-  l.rel = 'stylesheet';
-  l.href = FONT_HREF;
-  document.head.appendChild(l);
-}
+/**
+ * Kept for the call sites: the face is a local stack now, so there is
+ * nothing to load. (The old version linked a Google font.)
+ */
+export function ensureRowFont(): void {}
 
 export const MARK_CLASS: Record<EditType, string> = {
-  sub: 'rounded-[3px] font-semibold bg-amber-200 text-amber-950 ring-1 ring-amber-400',
-  del: 'rounded-[3px] font-semibold bg-rose-200 text-rose-900 ring-1 ring-rose-400',
-  ins: 'rounded-[3px] font-semibold bg-violet-200 text-violet-950 ring-1 ring-violet-400',
-  swap: 'rounded-[3px] font-semibold bg-teal-200 text-teal-950 ring-1 ring-teal-500',
+  sub: 'rounded-[3px] font-bold bg-amber-200 text-amber-950 ring-1 ring-amber-400',
+  del: 'rounded-[3px] font-bold bg-rose-200 text-rose-900 ring-1 ring-rose-400',
+  ins: 'rounded-[3px] font-bold bg-violet-200 text-violet-950 ring-1 ring-violet-400',
+  swap: 'rounded-[3px] font-bold bg-teal-200 text-teal-950 ring-1 ring-teal-500',
 };
 
 /** Marked segments of one side of one field. */
@@ -44,7 +42,7 @@ function Segs({ segs, animate }: { segs: Seg[]; animate?: boolean }) {
           <span
             key={i}
             data-mark={s.mark.type}
-            className={clsx(MARK_CLASS[s.mark.type], s.text === '' && 'px-px', animate && 'inline-block motion-safe:animate-[devmark_900ms_ease-out_both]')}
+            className={clsx(MARK_CLASS[s.mark.type], animate && 'inline-block motion-safe:animate-[devmark_900ms_ease-out_both]')}
             style={animate ? { animationDelay: `${s.mark.idx * 180}ms` } : undefined}
           >
             {s.text === '' ? '‸' : s.text}
@@ -62,7 +60,9 @@ export const MARK_KEYFRAMES =
 
 export type Side = 'left' | 'right';
 
-/** Name + number of one side, plain or with the differences marked. */
+export const SIDE_CAPTION: Record<Side, string> = { left: 'LINE A', right: 'LINE B' };
+
+/** FIRST LAST NN:NNNNNN of one side, plain or with the differences marked. */
 export function SideText({
   item,
   side,
@@ -86,13 +86,30 @@ export function SideText({
     return <Segs segs={seg[side]} animate={animate} />;
   };
   return (
-    <div style={ROW_FONT} className={clsx('grid grid-cols-[minmax(0,1fr)_auto] items-baseline gap-x-3', className)}>
-      <span className="min-w-0 break-words" data-field="name">
-        {field('name')}
-      </span>
-      <span className="text-right whitespace-nowrap" data-field="number">
+    <div style={ROW_FONT} className={clsx('break-words uppercase text-[#111]', className)} data-side={side}>
+      <span data-field="name">{field('name')}</span> <span className="whitespace-nowrap" data-field="number">
         {field('number')}
       </span>
+    </div>
+  );
+}
+
+/** One captioned line: small bold blue "LINE A" above the typewriter text. */
+export function CaptionedLine({
+  item,
+  side,
+  marked,
+  animate,
+}: {
+  item: Item;
+  side: Side;
+  marked?: boolean;
+  animate?: boolean;
+}) {
+  return (
+    <div className="min-w-0">
+      <div className="font-sans text-[11px] font-bold leading-none tracking-wide text-accent">{SIDE_CAPTION[side]}</div>
+      <SideText item={item} side={side} marked={marked} animate={animate} className="mt-1 text-[15px] leading-snug" />
     </div>
   );
 }

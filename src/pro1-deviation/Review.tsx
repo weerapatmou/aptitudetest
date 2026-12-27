@@ -3,13 +3,13 @@ import clsx from 'clsx';
 import { MARK_CLASS } from './RowText';
 import { RowExplain } from './Sheet';
 import { reviewStats, verdict } from './stats';
-import { EDIT_LABEL, EDIT_TYPES, type Answer, type Item } from './types';
+import { EDIT_LABEL, EDIT_TYPES, choiceOf, letterOf, type Answer, type Item, type Scale } from './types';
 
 const pct = (a: number, b: number) => (b > 0 ? `${Math.round((a / b) * 100)}%` : '—');
 
 /** Which kinds of error the taker tends to miss. */
-export function MissStats({ items, answers }: { items: Item[]; answers: Answer[] }) {
-  const s = useMemo(() => reviewStats(items, answers), [items, answers]);
+export function MissStats({ items, answers, scale }: { items: Item[]; answers: Answer[]; scale: Scale }) {
+  const s = useMemo(() => reviewStats(items, answers, scale), [items, answers, scale]);
   if (s.answered === 0) return <p className="text-sm text-text-dim">ยังไม่ได้ตอบข้อไหนเลย จึงยังไม่มีสถิติจุดที่พลาด</p>;
   const rows: Array<[string, number, number]> = [
     ...s.types.map((t) => [EDIT_LABEL[t.type], t.seen, t.inUnder] as [string, number, number]),
@@ -28,7 +28,7 @@ export function MissStats({ items, answers }: { items: Item[]; answers: Answer[]
           นับเกิน <b className="text-wrong">{s.over}</b> ข้อ
         </span>
         <span>
-          ข้อที่ไม่มีจุดผิด ตอบ 0 ถูก {s.zero.right}/{s.zero.answered}
+          ข้อที่ไม่มีจุดผิด ตอบ A ถูก {s.zero.right}/{s.zero.answered}
         </span>
       </div>
       <table className="mt-3 w-full max-w-md text-sm">
@@ -55,12 +55,12 @@ export function MissStats({ items, answers }: { items: Item[]; answers: Answer[]
         <p className="mt-2 text-sm text-text-dim">
           จุดที่พลาดบ่อยสุด: <b className="text-text">{EDIT_LABEL[worst.type]}</b> —{' '}
           {worst.type === 'swap'
-            ? 'อ่านตัวเลขทีละคู่ เช่น 48-27-19-3 แล้วเทียบคู่ต่อคู่'
+            ? 'อ่านตัวเลขเป็นก้อนสองตัว เช่น 50-72-84 แล้วเทียบก้อนต่อก้อน'
             : worst.type === 'del'
-              ? 'นับความยาว/ตัวซ้ำ (tt, ss, 44) — ตัวที่หายไปมักอยู่ในตัวซ้ำ'
+              ? 'ดูความยาวคำและตัวซ้ำ (TT, SS) — ตัวอักษรฟอนต์พิมพ์ดีดกว้างเท่ากัน ตัวที่หายทำให้ท้ายคำเลื่อน'
               : worst.type === 'ins'
                 ? 'สังเกตคำที่ยาวกว่าต้นฉบับ โดยเฉพาะตัวที่พิมพ์ซ้ำ'
-                : 'ดูรูปร่างตัวอักษรจริง ๆ ไม่ใช่รูปคำ: e/c, n/m, i/l, 3/8'}
+                : 'ดูรูปร่างตัวอักษรจริง ๆ ไม่ใช่รูปคำ: I/L, E/F, N/H, O/Q, C/G, 3/8'}
         </p>
       )}
     </div>
@@ -72,25 +72,25 @@ export function Legend() {
     <div className="flex flex-wrap gap-2 text-xs text-text-dim">
       {EDIT_TYPES.map((t) => (
         <span key={t} className="flex items-center gap-1">
-          <span className={clsx(MARK_CLASS[t], 'px-1')}>{t === 'del' || t === 'ins' ? '‸' : 'a'}</span>
+          <span className={clsx(MARK_CLASS[t], 'px-1')}>{t === 'del' || t === 'ins' ? '‸' : 'A'}</span>
           {EDIT_LABEL[t]}
         </span>
       ))}
-      <span>· ‸ = ตำแหน่งที่ตัวหายไป (ในสำเนา) หรือตัวที่เกินมา (ในต้นฉบับ)</span>
+      <span>· ‸ = ตำแหน่งที่ตัวหายไป (ใน LINE B) หรือตัวที่เกินมา (ใน LINE A)</span>
     </div>
   );
 }
 
 /** Full item-by-item review with the differences marked on both sides. */
-export function Review({ items, answers }: { items: Item[]; answers: Answer[] }) {
+export function Review({ items, answers, scale }: { items: Item[]; answers: Answer[]; scale: Scale }) {
   const [onlyWrong, setOnlyWrong] = useState(false);
-  const shown = items.map((it, i) => ({ it, i })).filter(({ it, i }) => !onlyWrong || verdict(it, answers[i] ?? null) !== 'right');
+  const shown = items.map((it, i) => ({ it, i })).filter(({ it, i }) => !onlyWrong || verdict(it, answers[i] ?? null, scale) !== 'right');
   return (
     <section className="mt-6" aria-label="เฉลยทีละข้อ">
       <div className="rounded-2xl border border-border bg-bg-card p-4 md:p-5">
         <h2 className="font-display text-lg">จุดที่พลาด แยกตามชนิด</h2>
         <div className="mt-2">
-          <MissStats items={items} answers={answers} />
+          <MissStats items={items} answers={answers} scale={scale} />
         </div>
       </div>
       <div className="mt-5 flex flex-wrap items-center gap-3">
@@ -114,7 +114,7 @@ export function Review({ items, answers }: { items: Item[]; answers: Answer[] })
       <ol className="mt-3 space-y-2">
         {shown.map(({ it, i }) => {
           const a = answers[i] ?? null;
-          const v = verdict(it, a);
+          const v = verdict(it, a, scale);
           return (
             <li key={i} aria-label="Review" className="rounded-xl border border-border bg-bg-card px-3 py-2">
               <div className="flex items-center gap-2 text-sm">
@@ -128,10 +128,10 @@ export function Review({ items, answers }: { items: Item[]; answers: Answer[] })
                   {v === 'right' ? 'ถูก' : v === 'blank' ? 'ไม่ได้ตอบ' : v === 'under' ? 'นับขาด' : 'นับเกิน'}
                 </span>
                 <span className="ml-auto text-xs text-text-dim">
-                  คุณตอบ {a ?? '—'} · เฉลย <b className="text-text">{it.answer}</b>
+                  คุณตอบ {a === null ? '—' : letterOf(a, scale)} · เฉลย <b className="text-text">{letterOf(choiceOf(it.answer, scale), scale)}</b> ({it.answer} จุด)
                 </span>
               </div>
-              <RowExplain item={it} answer={a} withAnswer={false} />
+              <RowExplain item={it} answer={a} scale={scale} withAnswer={false} />
             </li>
           );
         })}

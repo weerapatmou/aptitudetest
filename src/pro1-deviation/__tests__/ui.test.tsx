@@ -5,6 +5,8 @@ import type { PartResult } from '@/pro1';
 import { DeviationPart, Pro1DeviationTest, SETTINGS_KEY, TEST_ID, examSheet, practiceSheet, sanitizeSettings, seedSource } from '..';
 import { EXAM_ITEMS, EXAM_SECONDS, LEVELS } from '../difficulty';
 import { sheetHtml } from '../exportPdf';
+import { keyToChoice } from '../Sheet';
+import { SCALES, choiceOf, type Sheet } from '../types';
 
 const SEED = 4711;
 const fakeClock = () =>
@@ -14,7 +16,12 @@ const realNext = seedSource.next;
 const rows = (c: HTMLElement) => c.querySelectorAll('[data-row]');
 const activeRow = (c: HTMLElement) => Number(c.querySelector('[data-active]')?.getAttribute('data-row'));
 const key = (k: string) => fireEvent.keyDown(window, { key: k });
-const chip = (c: HTMLElement, i: number, v: number) => within(c).getByRole('button', { name: `ข้อ ${i + 1} ตอบ ${v}` });
+const btn = (c: HTMLElement, i: number, L: string) => within(c).getByRole('button', { name: `ข้อ ${i + 1} ตอบ ${L}` });
+const rightLetter = (s: Sheet, i: number) => SCALES[s.scale].letters[choiceOf(s.items[i]!.answer, s.scale)]!;
+const wrongLetter = (s: Sheet, i: number) => {
+  const L = SCALES[s.scale].letters;
+  return L[(choiceOf(s.items[i]!.answer, s.scale) + 1) % L.length]!;
+};
 
 beforeEach(() => {
   window.localStorage.clear();
@@ -29,40 +36,73 @@ afterEach(() => {
 });
 
 describe('settings', () => {
-  it('old or garbage settings load safely', () => {
-    for (const raw of [null, 'x', 42, [], {}, { level: 'insane' }, { difficulty: 'hard', mode: 'exam' }])
-      expect(sanitizeSettings(raw)).toEqual({ level: 'normal' });
-    expect(sanitizeSettings({ level: 'hard', extra: 1 })).toEqual({ level: 'hard' });
-    window.localStorage.setItem(SETTINGS_KEY, '{"level":12,"junk":[1,2]}');
+  it('old or garbage settings load safely; the scale is sanitised', () => {
+    for (const raw of [null, 'x', 42, [], {}, { level: 'insane' }, { difficulty: 'hard', mode: 'exam' }, { scale: 'abc' }, { scale: 5 }])
+      expect(sanitizeSettings(raw)).toEqual({ level: 'normal', scale: 'cbt' });
+    expect(sanitizeSettings({ level: 'hard', extra: 1 })).toEqual({ level: 'hard', scale: 'cbt' });
+    expect(sanitizeSettings({ level: 'easy', scale: 'paper' })).toEqual({ level: 'easy', scale: 'paper' });
+    expect(sanitizeSettings({ level: 'easy', scale: 'PAPER' })).toEqual({ level: 'easy', scale: 'cbt' });
+    window.localStorage.setItem(SETTINGS_KEY, '{"level":12,"scale":"x","junk":[1,2]}');
     render(<Pro1DeviationTest />);
     expect(screen.getByRole('radio', { name: 'ระดับ Pro 1' }).getAttribute('aria-checked')).toBe('true');
+    expect(screen.getByRole('radio', { name: 'คอมพิวเตอร์ A–E' }).getAttribute('aria-checked')).toBe('true');
     window.localStorage.setItem(SETTINGS_KEY, 'not json');
     expect(() => render(<Pro1DeviationTest />)).not.toThrow();
+  });
+
+  it('the setup shows the no-skip rule and the eye-sweep tip; the paper scale persists and is used', () => {
+    const { container } = render(<Pro1DeviationTest />);
+    expect(container.textContent).toContain('ห้ามข้าม · ห้ามย้อน · ห้ามทด');
+    expect(container.textContent).toContain('กวาดสายตาซ้าย–ขวา');
+    fireEvent.click(screen.getByRole('radio', { name: 'สเกลกระดาษ A–F' }));
+    expect(JSON.parse(window.localStorage.getItem(SETTINGS_KEY)!)).toMatchObject({ scale: 'paper' });
+    fireEvent.click(screen.getByText('เริ่มฝึก'));
+    expect(within(container.querySelector('[data-row="0"]') as HTMLElement).getAllByRole('button')).toHaveLength(6);
+    expect(btn(container, 0, 'F').textContent).toBe('F5+');
+    expect(JSON.parse(window.localStorage.getItem(SETTINGS_KEY)!)).toEqual({ level: 'normal', scale: 'paper' });
+  });
+});
+
+describe('keys', () => {
+  it('A–E / 1–5 on the computer scale, A–F / 1–6 on paper', () => {
+    expect(['a', 'B', 'e', '1', '5'].map((k) => keyToChoice(k, 'cbt'))).toEqual([0, 1, 4, 0, 4]);
+    expect(['f', '6', '0', 'z', 'Enter', 'ArrowUp'].map((k) => keyToChoice(k, 'cbt'))).toEqual([null, null, null, null, null, null]);
+    expect(['f', 'F', '6'].map((k) => keyToChoice(k, 'paper'))).toEqual([5, 5, 5]);
+    expect(keyToChoice('7', 'paper')).toBeNull();
   });
 });
 
 describe('practice', () => {
-  it('feedback per row, one report per row, review at the end', () => {
+  it('in order only: feedback per row with marks, one report per row, answers final, review at the end', () => {
     const { container } = render(<Pro1DeviationTest />);
     fireEvent.click(screen.getByRole('radio', { name: 'ง่าย' }));
     fireEvent.click(screen.getByText('เริ่มฝึก'));
     const sheet = practiceSheet(SEED, 'easy');
     expect(rows(container)).toHaveLength(LEVELS.easy.practiceItems);
-    expect(JSON.parse(window.localStorage.getItem(SETTINGS_KEY)!)).toEqual({ level: 'easy' });
+    expect(JSON.parse(window.localStorage.getItem(SETTINGS_KEY)!)).toEqual({ level: 'easy', scale: 'cbt' });
     expect(container.querySelector('[data-review]')).toBeNull();
-
-    key(String(sheet.items[0]!.answer));
-    expect(readTestScore(TEST_ID)).toEqual({ correct: 1, total: 1 });
+    // Card format: captions and the 5-letter scale with hints.
     const row0 = container.querySelector('[data-row="0"]') as HTMLElement;
+    expect(row0.textContent).toContain('LINE A');
+    expect(row0.textContent).toContain('LINE B');
+    expect(btn(container, 0, 'E').textContent).toBe('E4+');
+    // Later rows can't be answered.
+    expect(btn(container, 3, 'A').hasAttribute('disabled')).toBe(true);
+    fireEvent.click(btn(container, 3, 'A'));
+    expect(readTestScore(TEST_ID)).toEqual({ correct: 0, total: 0 });
+
+    key(rightLetter(sheet, 0).toLowerCase());
+    expect(readTestScore(TEST_ID)).toEqual({ correct: 1, total: 1 });
     expect(row0.querySelector('[data-review]')).not.toBeNull();
-    expect(row0.textContent).toContain(`เฉลย ${sheet.items[0]!.answer}`);
+    expect(row0.textContent).toContain(`เฉลย ${rightLetter(sheet, 0)}`);
     expect(activeRow(container)).toBe(1);
-    // Answers are final in practice.
-    fireEvent.click(chip(container, 0, (sheet.items[0]!.answer + 1) % 5));
+    // Answers are final in practice; no arrows back.
+    fireEvent.click(btn(container, 0, wrongLetter(sheet, 0)));
+    key('ArrowUp');
+    expect(activeRow(container)).toBe(1);
     expect(readTestScore(TEST_ID)).toEqual({ correct: 1, total: 1 });
 
-    const wrong = (sheet.items[1]!.answer + 1) % 5;
-    fireEvent.click(chip(container, 1, wrong));
+    fireEvent.click(btn(container, 1, wrongLetter(sheet, 1)));
     expect(readTestScore(TEST_ID)).toEqual({ correct: 1, total: 2 });
     const row1 = container.querySelector('[data-row="1"]') as HTMLElement;
     expect(row1.textContent).toMatch(/นับ(ขาด|เกิน)/);
@@ -77,7 +117,7 @@ describe('practice', () => {
 });
 
 describe('exam', () => {
-  it('47 rows, 6:00, keyboard answers and moves, no feedback, auto-submit at 0 with one report', () => {
+  it('47 rows, 6:00, keys answer in order with no going back, no feedback, auto-submit at 0 with one report', () => {
     fakeClock();
     const confirm = vi.spyOn(window, 'confirm');
     const { container } = render(<Pro1DeviationTest />);
@@ -85,19 +125,21 @@ describe('exam', () => {
     const sheet = examSheet(SEED);
     expect(rows(container)).toHaveLength(EXAM_ITEMS);
     expect(screen.getByLabelText('เวลาที่เหลือ').textContent).toBe('6:00');
+    expect(container.textContent).toContain('ห้ามข้ามข้อ');
 
-    key(String(sheet.items[0]!.answer)); // row 1 right
+    key(rightLetter(sheet, 0)); // row 1 right, by letter
     expect(activeRow(container)).toBe(1);
-    key(String((sheet.items[1]!.answer + 1) % 5)); // row 2 wrong
-    key('ArrowUp');
-    expect(activeRow(container)).toBe(1);
-    key('Backspace'); // row 2 cleared
-    key('ArrowDown');
-    key('ArrowDown');
+    key(String(choiceOf(sheet.items[1]!.answer, 'cbt') + 1)); // row 2 right, by position number
+    // No way back or forward without answering.
+    for (const k of ['ArrowUp', 'ArrowDown', 'Enter', 'Backspace', 'Delete']) key(k);
+    expect(activeRow(container)).toBe(2);
+    // Locked earlier row, disabled later row.
+    expect(btn(container, 0, wrongLetter(sheet, 0)).hasAttribute('disabled')).toBe(true);
+    expect(btn(container, 0, rightLetter(sheet, 0)).getAttribute('aria-pressed')).toBe('true');
+    fireEvent.click(btn(container, 5, 'A'));
+    expect(btn(container, 5, 'A').getAttribute('aria-pressed')).toBe('false');
+    fireEvent.click(btn(container, 2, wrongLetter(sheet, 2))); // row 3 wrong, by tap
     expect(activeRow(container)).toBe(3);
-    fireEvent.click(chip(container, 3, sheet.items[3]!.answer)); // row 4 right, by tap
-    fireEvent.click(chip(container, 5, (sheet.items[5]!.answer + 2) % 5)); // row 6 wrong
-    expect(chip(container, 1, (sheet.items[1]!.answer + 1) % 5).getAttribute('aria-pressed')).toBe('false');
     expect(container.querySelector('[data-review]')).toBeNull();
     expect(readTestScore(TEST_ID)).toEqual({ correct: 0, total: 0 });
 
@@ -109,7 +151,7 @@ describe('exam', () => {
     expect(readTestScore(TEST_ID)).toEqual({ correct: 2, total: EXAM_ITEMS });
     expect(container.querySelectorAll('[aria-label="Review"]')).toHaveLength(EXAM_ITEMS);
     // Keys after the end change nothing and the clock has stopped.
-    key('3');
+    key('c');
     act(() => {
       vi.advanceTimersByTime(60_000);
     });
@@ -120,7 +162,7 @@ describe('exam', () => {
     const confirm = vi.spyOn(window, 'confirm').mockReturnValueOnce(false).mockReturnValueOnce(true);
     const { container } = render(<Pro1DeviationTest />);
     fireEvent.click(screen.getByText('เริ่มสอบ'));
-    key('0');
+    key('a');
     fireEvent.click(within(container.querySelector('header')!).getByText('ส่งคำตอบ'));
     expect(confirm).toHaveBeenCalledTimes(1);
     expect(container.querySelector('[data-sheet]')).not.toBeNull();
@@ -131,15 +173,18 @@ describe('exam', () => {
 });
 
 describe('Part (simulation)', () => {
-  it('time-out: onFinish once, review stays rendered, timers stop, keys ignored', () => {
+  it('time-out: onFinish once with k = 5, review stays rendered, timers stop, keys ignored', () => {
     fakeClock();
+    // The page's paper choice must not reach the simulation.
+    window.localStorage.setItem(SETTINGS_KEY, JSON.stringify({ level: 'normal', scale: 'paper' }));
     const onFinish = vi.fn<(r: PartResult) => void>();
     const { container } = render(<DeviationPart seed={99} mode="simulation" onFinish={onFinish} />);
-    const sheet = examSheet(99);
+    const sheet = examSheet(99, 'cbt');
     expect(rows(container)).toHaveLength(EXAM_ITEMS);
+    expect(within(container.querySelector('[data-row="0"]') as HTMLElement).getAllByRole('button')).toHaveLength(5);
     expect(container.querySelector('[aria-label="Back to home"]')?.hasAttribute('disabled')).toBe(true);
-    key(String(sheet.items[0]!.answer));
-    key(String((sheet.items[1]!.answer + 1) % 5));
+    key(rightLetter(sheet, 0));
+    key(wrongLetter(sheet, 1));
     act(() => {
       vi.advanceTimersByTime((EXAM_SECONDS + 1) * 1000);
     });
@@ -151,7 +196,7 @@ describe('Part (simulation)', () => {
     // No score card in the simulation, and no submit button any more.
     expect(container.textContent).not.toContain('ความแม่นในข้อที่ทำ');
     expect(within(container).queryByText('ส่งคำตอบ')).toBeNull();
-    key('2');
+    key('b');
     act(() => {
       vi.advanceTimersByTime(120_000);
     });
@@ -166,26 +211,32 @@ describe('Part (simulation)', () => {
     fireEvent.click(within(container.querySelector('header')!).getByText('ส่งคำตอบ'));
     expect(onFinish).toHaveBeenCalledTimes(1);
     expect(onFinish.mock.calls[0]![0].blank).toBe(EXAM_ITEMS);
+    expect(onFinish.mock.calls[0]![0].k).toBe(5);
     expect(container.querySelectorAll('[aria-label="Review"]')).toHaveLength(EXAM_ITEMS);
   });
 
-  it('practice mode Part finishes once at its level', () => {
+  it('practice mode Part finishes once at its level, on the computer scale', () => {
     const onFinish = vi.fn();
     const { container } = render(<DeviationPart seed={7} mode="practice" level="hard" onFinish={onFinish} />);
     expect(rows(container)).toHaveLength(LEVELS.hard.practiceItems);
-    key('1');
+    key('b');
     fireEvent.click(screen.getByText('จบชุดฝึก'));
     expect(onFinish).toHaveBeenCalledTimes(1);
-    expect(onFinish.mock.calls[0]![0].total).toBe(LEVELS.hard.practiceItems);
+    expect(onFinish.mock.calls[0]![0]).toMatchObject({ total: LEVELS.hard.practiceItems, k: 5, attempted: 1 });
   });
 });
 
 describe('PDF', () => {
-  it('prints every row and an answer key', () => {
+  it('prints every row in LINE A / LINE B form with the scale, and a letter answer key', () => {
     const sheet = examSheet(SEED);
     const html = sheetHtml(sheet);
     expect(html.match(/data-pdf-row=/g)).toHaveLength(EXAM_ITEMS);
     expect(html).toContain('ANSWER KEY');
-    expect(html).toContain(sheet.items[0]!.right.name.replace(/&/g, '&amp;'));
+    expect(html).toContain('LINE A');
+    expect(html).toContain(sheet.items[0]!.right.name);
+    expect(html).toContain('4+');
+    const paper = sheetHtml(examSheet(SEED, 'paper'));
+    expect(paper).toContain('5+');
+    expect(paper).toMatch(/ak-letter">F</);
   });
 });
