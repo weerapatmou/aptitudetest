@@ -2,6 +2,7 @@ import type { ReactNode } from 'react';
 import { LogoMark } from '@/shared/LogoMark';
 import type { TestId } from '../home/catalog';
 import { PRO1_MEMORY, PRO1_PARTS, PRO1_SOURCE, pro1Line } from '@/pro1';
+import { MOCK_PARTS, MOCK_SOURCE } from '@/mock';
 
 // "About SIAP" — what the Thai Airways pilot aptitude assessment is, as far as
 // public sources describe it. Every claim here comes from one of SOURCES; keep
@@ -432,12 +433,63 @@ export function SiapPage({ onHome, onSelect }: { onHome: () => void; onSelect: (
               <li>• <span className="text-text">Shape Scanning และ Deviation</span> อยู่ในกลุ่ม Perceptual speed: หาและเทียบรายละเอียดภายใต้เวลาบีบ</li>
               <li>• <span className="text-text">Series Picture</span> อยู่ในกลุ่มเหตุผลเชิงนามธรรม เช่นเดียวกับ matrices</li>
               <li>• <span className="text-text">Number Series และประมาณค่า</span> ตรงกับหัวข้อ Numerical understanding ในคู่มือ TG</li>
-              <li>• <span className="text-text">3D Cube</span> เป็นมิติสัมพันธ์ 3 มิติแบบหมุนหลายแกน รีวิวไม่ได้บอกรูปแบบละเอียด แบบฝึกในเว็บนี้จึงเป็นการออกแบบตามคำบอกเล่า</li>
+              <li>• <span className="text-text">3D Spatial</span> รีวิวไม่ได้บอกรูปแบบละเอียด แต่ไฟล์ข้อสอบเก่ามีพาร์ทลูกบาศก์ 3×3×3 แบ่ง 3 ชิ้น 14 ข้อ เท่ากันพอดี และตรงกับคำว่า &ldquo;รูปหมุนเยอะ ไม่เหมือนที่ฝึก&rdquo; จำลองสอบจึงใช้รูปแบบนี้ (แบบเทียบลูกเต๋าเดิมยังฝึกได้ในชื่อ &ldquo;· ชุดเดิม&rdquo;)</li>
+              <li>• <span className="text-text">Shape Scanning</span> ทำเป็นภาพรูปทรงซ้อนกันตามตัวอย่างหน้ากระดาษจริง 5 ภาพ × 10 ข้อ = 50 ข้อใน 6 นาที (รีวิวบอก 40 ข้อ แบบฝึกจึงบีบกว่าเล็กน้อย)</li>
             </ul>
             <p className="mt-4 text-xs">
               {PRO1_SOURCE} รอบอื่นอาจต่างออกไป ผู้สอบคนเดียวกันบอกว่าบางพาร์ทง่ายกว่าที่ฝึกมา จึงไม่ควรจำโจทย์
               แต่ให้คุ้นกับรูปแบบและจังหวะเวลา
             </p>
+          </Card>
+        </Section>
+
+        {/* ── Past mock-file formats ─────────────────────────────── */}
+        <Section
+          title="รูปแบบจากไฟล์ข้อสอบเก่า"
+          kicker="ไฟล์ Mock ที่ผู้สอบเคยใช้เตรียมตัว มี 4 พาร์ทที่รูปแบบต่างจากแบบฝึกเดิมในเว็บนี้"
+        >
+          <Card>
+            <p className="text-sm">
+              เว็บนี้เลียนแบบเฉพาะรูปแบบ จำนวนข้อ และเวลา ทุกข้อสร้างใหม่ด้วยโปรแกรม ไม่ได้คัดลอกโจทย์หรือรูปจากไฟล์
+            </p>
+            <div className="mt-4 overflow-x-auto">
+              <table className="w-full text-sm">
+                <thead className="text-left text-xs text-text-dim">
+                  <tr className="border-b border-border">
+                    <th className="py-2 pr-3 font-normal">พาร์ท</th>
+                    <th className="py-2 pr-3 font-normal">ข้อ · เวลา</th>
+                    <th className="py-2 pr-3 font-normal">รูปแบบ</th>
+                    <th className="py-2 font-normal">หมวดของ SIAP</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  {MOCK_PARTS.map((p) => (
+                    <tr key={p.id} className="border-b border-border last:border-0 align-top">
+                      <td className="py-2.5 pr-3">
+                        <div className="text-text">{p.title}</div>
+                        <div className="text-xs">{p.thai}</div>
+                        <button onClick={() => onSelect(p.testId)} className="mt-1 text-xs font-medium text-accent hover:underline">
+                          ฝึก →
+                        </button>
+                      </td>
+                      <td className="py-2.5 pr-3 whitespace-nowrap tabular-nums">{pro1Line(p)}</td>
+                      <td className="py-2.5 pr-3">{p.format}</td>
+                      <td className="py-2.5 text-xs">{p.siap}</td>
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
+          </Card>
+          <Card>
+            <h3 className="font-medium text-text">เทียบกับแบตเตอรี SIAP</h3>
+            <ul className="mt-3 space-y-2 text-sm">
+              <li>• <span className="text-text">Solid Nets</span> คือการพับ 2 มิติเป็น 3 มิติแบบเดียวกับ SIAP แต่มีทรงหลายแบบ ไม่ใช่แค่ลูกบาศก์</li>
+              <li>• <span className="text-text">3D Spatial</span> รวมการหมุนในใจกับการประกอบชิ้นส่วน 3 มิติ สีตามชั้นช่วยตรวจคำตอบ (นับสีแต่ละชั้นให้ได้ 9)</li>
+              <li>• <span className="text-text">Jigsaw</span> ใกล้กับแบบทดสอบประกอบรูป 2 มิติของ SIAP ต่างตรงที่ชิ้นส่วนพลิกได้และมีเส้นโค้ง</li>
+              <li>• <span className="text-text">Similarity</span> อยู่ในกลุ่ม Perceptual speed: เทียบรายละเอียดเล็ก ๆ ให้เร็ว ประมาณ 5 วินาทีต่อข้อ</li>
+            </ul>
+            <p className="mt-4 text-xs">{MOCK_SOURCE} ไฟล์ Mock เป็นการคาดเดาของผู้ทำแบบฝึก ข้อสอบจริงอาจต่างออกไป</p>
           </Card>
         </Section>
 
