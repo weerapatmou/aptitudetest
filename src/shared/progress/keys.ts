@@ -36,6 +36,15 @@ export const SCORE_KEYS: Record<TestId, string> = {
   'instrument-reading': 'instrumentReading:score',
   'siap-multitask': 'siapMultitask:score',
   'target-tracking': 'targetTracking:score',
+  'pro1-sim': 'pro1Sim:score',
+  'pro1-series-picture': 'pro1SeriesPicture:score',
+  'pro1-box-folding': 'pro1BoxFolding:score',
+  'pro1-shape-scanning': 'pro1ShapeScanning:score',
+  'pro1-memory-passage': 'pro1MemoryPassage:score',
+  'pro1-approximation': 'pro1Approximation:score',
+  'pro1-deviation': 'pro1Deviation:score',
+  'pro1-cube-3d': 'pro1Cube3d:score',
+  'pro1-number-series': 'pro1NumberSeries:score',
 };
 
 /** Items answered today: `{ date: 'YYYY-MM-DD', count }`. Independent of score resets. */

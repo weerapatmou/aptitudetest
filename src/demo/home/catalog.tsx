@@ -24,7 +24,16 @@ export type Mode =
   | 'abstract-matrices'
   | 'instrument-reading'
   | 'siap-multitask'
-  | 'target-tracking';
+  | 'target-tracking'
+  | 'pro1-sim'
+  | 'pro1-series-picture'
+  | 'pro1-box-folding'
+  | 'pro1-shape-scanning'
+  | 'pro1-memory-passage'
+  | 'pro1-approximation'
+  | 'pro1-deviation'
+  | 'pro1-cube-3d'
+  | 'pro1-number-series';
 
 /** Content pages that are not tests. */
 export type PageId = 'home' | 'about-siap';
@@ -38,7 +47,9 @@ export type TestDef = {
   description: string;
   icon: ReactNode;
   /** Where the format comes from: SIAP's published battery or the TG recruitment guide. */
-  source?: 'SIAP' | 'TG';
+  source?: 'SIAP' | 'TG' | 'PRO1';
+  /** Pro 1 tests: the real item count and time, e.g. "20 ข้อ · 12 นาที". */
+  pro1Line?: string;
 };
 
 export type CategoryDef = {
@@ -64,6 +75,157 @@ const Svg = ({ children, size = 30 }: { children: ReactNode; size?: number }) =>
 
 
 export const CATEGORIES: CategoryDef[] = [
+  {
+    id: 'pro1',
+    label: 'Real Exam Format',
+    thai: 'TG Pro 1 · รูปแบบสอบจริง',
+    description: 'จำนวนข้อ เวลา และรูปแบบตามรีวิวผู้สอบ Pro 1 จริง (1 คน ไม่ใช่ข้อมูลทางการ) พร้อมจำลองสอบทั้งชุด',
+    color: '#0F766E',
+    tint: '#E6F6F4',
+    icon: (
+      <Svg size={22}>
+        <rect x={-9} y={-9} width={18} height={18} rx={3} opacity={0.4} />
+        <path d="M -4 -4 h 8 M -4 0 h 8 M -4 4 h 5" />
+      </Svg>
+    ),
+    tests: [
+      {
+        id: 'pro1-sim',
+        source: 'PRO1',
+        pro1Line: '7 พาร์ท · ประมาณ 67 นาที',
+        title: 'Pro 1 · จำลองสอบทั้งชุด',
+        thai: 'จำลองสอบ 7 พาร์ท',
+        tagline: 'Full Simulation',
+        description: 'ทำ 7 พาร์ทต่อกันตามลำดับและเวลาจริง แต่ละพาร์ทจับเวลาของตัวเอง แล้วสรุปผลรายพาร์ท',
+        icon: (
+          <Svg>
+            <circle cx={0} cy={0} r={9} />
+            <path d="M 0 -5 V 0 L 4 3" />
+          </Svg>
+        ),
+      },
+      {
+        id: 'pro1-series-picture',
+        source: 'PRO1',
+        pro1Line: '20 ข้อ · 12 นาที',
+        title: 'Pro 1 · Series Picture',
+        thai: 'อนุกรมภาพ',
+        tagline: 'Figure Series',
+        description: 'ดูภาพ 5 ภาพที่เปลี่ยนตามกฎ แล้วเลือกภาพที่ 6 และ 7 จากตัวเลือก ต้องถูกทั้งคู่',
+        icon: (
+          <Svg>
+            <rect x={-11} y={-4} width={6} height={8} rx={1} />
+            <rect x={-3} y={-4} width={6} height={8} rx={1} />
+            <rect x={5} y={-4} width={6} height={8} rx={1} strokeDasharray="2 1.5" />
+          </Svg>
+        ),
+      },
+      {
+        id: 'pro1-box-folding',
+        source: 'PRO1',
+        pro1Line: '24 ข้อ · 6 นาที',
+        title: 'Pro 1 · Box Folding',
+        thai: 'พับกล่อง',
+        tagline: 'Net → Cube, fast',
+        description: 'รูปคลี่ลายเส้น (จุด เส้นโค้ง สามเหลี่ยม ลายแถบ) พับในใจแล้วเลือกกล่องที่ถูกจาก 4 รูป เร็วแบบข้อสอบจริง',
+        icon: (
+          <Svg>
+            <path d="M -4 -10 h 8 v 6 h 6 v 8 h -6 v 6 h -8 v -6 h -6 v -8 h 6 z" />
+          </Svg>
+        ),
+      },
+      {
+        id: 'pro1-shape-scanning',
+        source: 'PRO1',
+        pro1Line: '40 ข้อ · 6 นาที',
+        title: 'Pro 1 · Shape Scanning',
+        thai: 'สแกนรูปทรง',
+        tagline: 'Visual Search',
+        description: 'หน้ากระดาษเต็มไปด้วยสามเหลี่ยม สี่เหลี่ยม วงกลม ห้าเหลี่ยม หารูปและเลขที่กำหนดแล้วตอบตัวอักษรข้าง ๆ ห้ามข้ามข้อ',
+        icon: (
+          <Svg>
+            <path d="M -9 -2 L -5 -9 L -1 -2 Z" />
+            <rect x={2} y={-9} width={7} height={7} />
+            <circle cx={-5} cy={5} r={3.5} />
+            <path d="M 5.5 1.5 L 9 4 L 7.7 8 H 3.3 L 2 4 Z" />
+          </Svg>
+        ),
+      },
+      {
+        id: 'pro1-memory-passage',
+        source: 'PRO1',
+        pro1Line: 'อ่าน 3:30 · ตอบ 20 ข้อ',
+        title: 'Pro 1 · Memory Passage',
+        thai: 'ความจำบทความ',
+        tagline: 'Short-Term Memory',
+        description: 'อ่านบทความภาษาอังกฤษ 3:30 นาที ฟังผู้คุมสอบพูดคั่น ทำประมาณค่า 10 ข้อ แล้วตอบ 20 ข้อจากความจำ',
+        icon: (
+          <Svg>
+            <rect x={-8} y={-10} width={16} height={20} rx={2} />
+            <path d="M -5 -5 h 10 M -5 -1 h 10 M -5 3 h 10 M -5 7 h 6" opacity={0.6} />
+          </Svg>
+        ),
+      },
+      {
+        id: 'pro1-approximation',
+        source: 'PRO1',
+        pro1Line: '10 ข้อ · 5 นาที (เวลาประมาณ)',
+        title: 'Pro 1 · Approximation',
+        thai: 'ประมาณค่า',
+        tagline: 'Quick Estimation',
+        description: 'ประมาณผลคูณ หาร และเปอร์เซ็นต์ในใจ เลือกคำตอบที่ใกล้ที่สุด (ชุดคั่นของพาร์ทความจำ)',
+        icon: (
+          <Svg>
+            <path d="M -8 -3 q 2 -3 4 0 t 4 0 M -8 3 q 2 -3 4 0 t 4 0" />
+            <text x={3} y={4} fontSize={9} fill="currentColor" stroke="none" fontWeight={700}>?</text>
+          </Svg>
+        ),
+      },
+      {
+        id: 'pro1-deviation',
+        source: 'PRO1',
+        pro1Line: '47 ข้อ · 6 นาที',
+        title: 'Pro 1 · Deviation',
+        thai: 'ตรวจชื่อและตัวเลข',
+        tagline: 'Name & Number Check',
+        description: 'เทียบชื่อและเลขต้นฉบับกับสำเนา นับจุดผิด 0–4 ตัวอักษรหาย เกิน ผิด หรือสลับ นับจุดละ 1',
+        icon: (
+          <Svg>
+            <path d="M -10 -5 h 8 M -10 0 h 6 M -10 5 h 8" />
+            <path d="M 2 -5 h 8 M 2 0 h 4 M 2 5 h 8" opacity={0.6} />
+          </Svg>
+        ),
+      },
+      {
+        id: 'pro1-cube-3d',
+        source: 'PRO1',
+        pro1Line: '14 ข้อ · 15 นาที',
+        title: 'Pro 1 · 3D Cube',
+        thai: 'ลูกบาศก์ 3 มิติ',
+        tagline: '3D Rotation',
+        description: 'ดูลูกบาศก์ที่มีสัญลักษณ์ครบ 6 หน้าจาก 2 มุม แล้วหาว่าตัวเลือกไหนคือลูกเดิมที่ถูกหมุนหลายแกน',
+        icon: (
+          <Svg>
+            <path d="M 0 -10 L 9 -5 L 9 5 L 0 10 L -9 5 L -9 -5 Z M 0 -10 V 0 M 0 0 L 9 -5 M 0 0 L -9 -5" />
+          </Svg>
+        ),
+      },
+      {
+        id: 'pro1-number-series',
+        source: 'PRO1',
+        pro1Line: '20 ข้อ · 6 นาที',
+        title: 'Pro 1 · Number Series',
+        thai: 'อนุกรมตัวเลข',
+        tagline: 'Number Series',
+        description: 'หากฎของอนุกรมแล้วเลือกตัวถัดไป ไม่มีแบบผลต่าง 3 ชั้น มีเศษส่วนบางข้อ เร็วแบบข้อสอบจริง 18 วินาที/ข้อ',
+        icon: (
+          <Svg>
+            <text x={-11} y={3} fontSize={7} fill="currentColor" stroke="none" fontWeight={700}>2 4 8</text>
+          </Svg>
+        ),
+      },
+    ],
+  },
   {
     id: '2d-spatial',
     label: '2D Spatial',
@@ -253,10 +415,10 @@ export const CATEGORIES: CategoryDef[] = [
       {
         id: 'net-folding',
         source: 'SIAP',
-        title: 'Net Folding',
+        title: 'Net Folding · ชุดเดิม',
         thai: 'พับแบบคลี่',
         tagline: 'Spatial Visualization · SIAP',
-        description: 'พับแบบคลี่ 2 มิติในใจให้เป็นกล่อง 3 มิติ แล้วเลือกจาก 4 ตัวเลือกว่ารูปไหนพับได้จริง',
+        description: 'ฝึกพื้นฐาน · แบบ Pro 1 อยู่ในหมวด TG Pro 1 — พับแบบคลี่ 2 มิติในใจให้เป็นกล่อง 3 มิติ แล้วเลือกจาก 4 ตัวเลือกว่ารูปไหนพับได้จริง',
         icon: (
           <Svg>
             <path d="M -3 -10 h 6 v 6 h 6 v 6 h -6 v 6 h -6 v -6 h -6 v -6 h 6 Z" />
@@ -282,10 +444,10 @@ export const CATEGORIES: CategoryDef[] = [
     tests: [
       {
         id: 'number-series',
-        title: 'Number Series',
+        title: 'Number Series · ชุดเดิม',
         thai: 'อนุกรมตัวเลข',
         tagline: 'Numerical Reasoning',
-        description: 'หากฎของลำดับแล้วเลือกตัวเลขที่หายไป ความยากไล่จากบวกลบง่าย ๆ ถึงลำดับซ้อนกัน',
+        description: 'ฝึกพื้นฐาน · แบบ Pro 1 อยู่ในหมวด TG Pro 1 — หากฎของลำดับแล้วเลือกตัวเลขที่หายไป ความยากไล่จากบวกลบง่าย ๆ ถึงลำดับซ้อนกัน',
         icon: (
           <Svg>
             <text x={-11} y={4} fontSize={9.5} fill="currentColor" stroke="none" fontWeight={800} opacity={0.8}>
@@ -300,10 +462,10 @@ export const CATEGORIES: CategoryDef[] = [
       },
       {
         id: 'approximate-calculation',
-        title: 'Approximate Calculation',
+        title: 'Approximate Calculation · ชุดเดิม',
         thai: 'ประมาณค่า',
         tagline: 'Numerical Estimation',
-        description: 'โจทย์ปัญหาที่ตัวเลขไม่กลม ปัดเศษ คิดในใจ แล้วเลือกคำตอบที่ใกล้ที่สุดจาก 5 ตัวเลือก',
+        description: 'ฝึกพื้นฐาน · แบบ Pro 1 อยู่ในหมวด TG Pro 1 — โจทย์ปัญหาที่ตัวเลขไม่กลม ปัดเศษ คิดในใจ แล้วเลือกคำตอบที่ใกล้ที่สุดจาก 5 ตัวเลือก',
         icon: (
           <Svg>
             <path d="M -8 -4 q 4 -5 8 0 t 8 0" />
@@ -347,10 +509,10 @@ export const CATEGORIES: CategoryDef[] = [
       {
         id: 'perceptual-speed',
         source: 'SIAP',
-        title: 'Perceptual Speed',
+        title: 'Perceptual Speed · ชุดเดิม',
         thai: 'ความเร็วการรับรู้',
         tagline: 'Perceptual Speed · SIAP',
-        description: 'หาตัวเลขบนหน้ากระดาษที่แน่นไปด้วยรูปและตัวเลข แล้วเขียนตัวอักษรที่อยู่ข้างตัวเลขนั้นให้เร็วและแม่น',
+        description: 'ฝึกพื้นฐาน · แบบ Pro 1 อยู่ในหมวด TG Pro 1 — หาตัวเลขบนหน้ากระดาษที่แน่นไปด้วยรูปและตัวเลข แล้วเขียนตัวอักษรที่อยู่ข้างตัวเลขนั้นให้เร็วและแม่น',
         icon: (
           <Svg>
             <text x={-10} y={-2} fontSize={7} fill="currentColor" stroke="none" fontWeight={700}>17</text>
@@ -363,10 +525,10 @@ export const CATEGORIES: CategoryDef[] = [
       {
         id: 'flight-memory',
         source: 'SIAP',
-        title: 'Flight Story Memory',
+        title: 'Flight Story Memory · ชุดเดิม',
         thai: 'ความจำเรื่องเที่ยวบิน',
         tagline: 'Memory Retention · SIAP',
-        description: 'อ่านเรื่องราวเที่ยวบิน ทำงานคั่น 2 นาที แล้วตอบคำถามปรนัยเรื่องตัวเลขและรายละเอียดที่อ่าน',
+        description: 'ฝึกพื้นฐาน · แบบ Pro 1 อยู่ในหมวด TG Pro 1 — อ่านเรื่องราวเที่ยวบิน ทำงานคั่น 2 นาที แล้วตอบคำถามปรนัยเรื่องตัวเลขและรายละเอียดที่อ่าน',
         icon: (
           <Svg>
             <rect x={-8} y={-10} width={16} height={20} rx={2} />

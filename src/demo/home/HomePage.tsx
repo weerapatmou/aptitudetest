@@ -376,16 +376,24 @@ function TestCard({
       <div>
         <div className="flex items-center gap-2 text-xs text-text-dim">
           <span>{test.thai}</span>
-          {test.source && (
+          {test.source === 'PRO1' ? (
+            <span
+              className="rounded-full border border-accent/40 px-2 py-px text-[11px] leading-4 text-accent"
+              title="จำนวนข้อ เวลา และรูปแบบตามรีวิวผู้สอบ TG Pro 1 จริง (1 คน ไม่ใช่ข้อมูลทางการ)"
+            >
+              PRO 1
+            </span>
+          ) : test.source ? (
             <span
               className="rounded-full border border-border px-2 py-px text-[11px] leading-4 text-text-dim"
               title={test.source === 'SIAP' ? 'รูปแบบตามแบบทดสอบของ SIAP (สถาบันจิตวิทยาการบินสแกนดิเนเวีย)' : 'อยู่ในรายการข้อสอบของคู่มือรับสมัครนักบินการบินไทย'}
             >
               {test.source === 'SIAP' ? 'รูปแบบ SIAP' : 'ตามคู่มือ TG'}
             </span>
-          )}
+          ) : null}
         </div>
         <div className="font-display text-lg font-medium text-text leading-snug">{test.title}</div>
+        {test.pro1Line && <div className="mt-0.5 text-xs text-accent tabular-nums">{test.pro1Line}</div>}
         <p className="mt-1 text-sm text-text-dim leading-relaxed line-clamp-2">{test.description}</p>
       </div>
 
