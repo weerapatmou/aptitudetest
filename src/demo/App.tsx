@@ -21,6 +21,15 @@ import { AbstractMatricesPuzzle } from '@/abstract-matrices';
 import { InstrumentReadingTest } from '@/instrument-reading';
 import { SiapMultitaskTest } from '@/siap-multitask';
 import { TargetTrackingTest } from '@/target-tracking';
+import { Pro1Simulation } from '@/pro1-sim';
+import { Pro1SeriesPictureTest } from '@/pro1-series-picture';
+import { Pro1BoxFoldingTest } from '@/pro1-box-folding';
+import { Pro1ShapeScanningTest } from '@/pro1-shape-scanning';
+import { Pro1MemoryPassageTest } from '@/pro1-memory-passage';
+import { Pro1ApproximationTest } from '@/pro1-approximation';
+import { Pro1DeviationTest } from '@/pro1-deviation';
+import { Pro1Cube3dTest } from '@/pro1-cube-3d';
+import { Pro1NumberSeriesTest } from '@/pro1-number-series';
 import { HomePage } from './home/HomePage';
 import { SiapPage } from './about/SiapPage';
 import { isMode, isTestId, type Mode } from './home/catalog';
@@ -118,6 +127,15 @@ export function App() {
       {mode === 'instrument-reading' && <InstrumentReadingTest onHome={home} />}
       {mode === 'siap-multitask' && <SiapMultitaskTest onHome={home} />}
       {mode === 'target-tracking' && <TargetTrackingTest onHome={home} />}
+      {mode === 'pro1-sim' && <Pro1Simulation onHome={home} onSelect={navigate} />}
+      {mode === 'pro1-series-picture' && <Pro1SeriesPictureTest onHome={home} />}
+      {mode === 'pro1-box-folding' && <Pro1BoxFoldingTest onHome={home} />}
+      {mode === 'pro1-shape-scanning' && <Pro1ShapeScanningTest onHome={home} />}
+      {mode === 'pro1-memory-passage' && <Pro1MemoryPassageTest onHome={home} />}
+      {mode === 'pro1-approximation' && <Pro1ApproximationTest onHome={home} />}
+      {mode === 'pro1-deviation' && <Pro1DeviationTest onHome={home} />}
+      {mode === 'pro1-cube-3d' && <Pro1Cube3dTest onHome={home} />}
+      {mode === 'pro1-number-series' && <Pro1NumberSeriesTest onHome={home} />}
     </div>
   );
 }
