@@ -1,6 +1,6 @@
 import type { PracticeMode } from '@/shared/exam';
-
-export type Pt = [number, number];
+import type { P, Seg } from './generate/lattice';
+import type { ShapeDef } from './generate/shapes';
 
 export type Difficulty = 'easy' | 'normal' | 'hard';
 
@@ -10,51 +10,58 @@ export const DIFFICULTY_LABEL: Record<Difficulty, string> = {
   hard: 'Hard',
 };
 
-export type ShapeDef = {
-  kind: string;
-  /** Look-alike group; a legend never holds two shapes of one family. */
-  family: string;
-  /** Outline in figure units, centred on its bounding-box centre. */
-  points: Pt[];
-  convex: boolean;
-};
-
 export type Label = 'A' | 'B' | 'C' | 'D' | 'E';
+export const LABELS: readonly Label[] = ['A', 'B', 'C', 'D', 'E'];
 
-export type SimpleShape = {
-  label: Label;
-  def: ShapeDef;
+export type { ShapeDef };
+
+/** Where a legend shape comes closest to fitting (translation of its outline). */
+export type NearPlacement = {
+  t: P;
+  /** Per edge of the shape: fully drawn. */
+  covered: boolean[];
+  coveredCount: number;
+  /** Per edge: undrawn length, figure units. */
+  missing: number[];
 };
 
-export type Segment = {
-  x1: number;
-  y1: number;
-  x2: number;
-  y2: number;
+export type HiddenItem = {
+  /** Seed that replays exactly this figure (with the session's legend). */
+  seed: number;
+  difficulty: Difficulty;
+  /** Figure box, lattice units ([0, size]²). */
+  size: number;
+  /** Outer frame polygon. */
+  frame: P[];
+  /** Every drawn line (frame included), merged per lattice line. */
+  segments: Seg[];
+  answerIndex: number;
+  /** Translation of the answer shape (its only fit). */
+  answerAt: P;
+  /**
+   * Per legend shape: its closest placement inside the frame. For the answer
+   * this is the fit itself; for a wrong shape at most n − 1 edges are drawn.
+   */
+  near: NearPlacement[];
+  stats: {
+    /** Target edges whose line runs on past at least one corner. */
+    continued: number;
+    /** Lines drawn across the target's interior. */
+    crossings: number;
+    /** Closed decoy regions sharing part of a target edge. */
+    regions: number;
+    /** Wrong legend shapes with every edge but one drawn somewhere. */
+    nearMisses: number;
+    /** Distinct lattice lines drawn (frame included). */
+    lines: number;
+    /** Side of the largest square of unit cells no line touches (spread of the drawing). */
+    emptiest: number;
+  };
 };
 
-export type ComplexFigure = {
-  /** Every drawn line, in figure units (viewBox = FIGURE_VIEWBOX). */
-  segments: Segment[];
-  /** The hidden legend shape as placed in this figure (same size and angle as the legend). */
-  answerPoints: Pt[];
-  frameKind: 'rect' | 'diamond';
-  /** Hard only: a non-answer legend shape drawn with some of its edges missing. */
-  decoy: { shapeIndex: number; points: Pt[]; drawnEdges: number } | null;
-  /** Lines added on top of the frame and the hidden shape's edges. */
-  noiseLines: number;
-};
-
-export type HiddenQuestion = {
-  number: number;
-  complexFigure: ComplexFigure;
-  correctLabel: Label;
-  correctIndex: number;
-};
-
-export type HiddenFiguresSession = {
-  simpleShapes: SimpleShape[];
-  questions: HiddenQuestion[];
+export type HiddenSession = {
+  legend: ShapeDef[];
+  items: HiddenItem[];
   seed: number;
   difficulty: Difficulty;
 };

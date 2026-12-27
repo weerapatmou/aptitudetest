@@ -1,230 +1,309 @@
 import { describe, expect, it } from 'vitest';
-import { generateSession, LABELS, signatureOf } from '../generate';
-import { LEVELS } from '../generate/difficulty';
-import { SHAPE_POOL } from '../generate/shapes';
-import { bbox, collinear, polygonArea } from '../generate/geometry';
-import {
-  EXACT,
-  NEAR,
-  QUALITY,
-  arrangementIssue,
-  arrangementPoints,
-  bestPartialPlacement,
-  findPlacements,
-  minVertexGap,
-  outlineFits,
-  smallestCell,
-} from '../generate/verify';
-import { FIGURE_SIZE, LEGEND_SIZE } from '../generate/buildComplexFigure';
-import type { Difficulty, HiddenFiguresSession, Segment } from '../types';
-import { seedCount } from '@/shared/testing/seeds';
+import { generateSession, signatureOf, legendSignature, balancedAnswers } from '../generate';
+import { LEVELS } from '../difficulty';
+import { segEnds, type P, type Seg } from '../generate/lattice';
+import { Drawing } from '../generate/lattice';
+import { findFits } from '../generate/verify';
+import type { Difficulty, HiddenItem, HiddenSession, ShapeDef } from '../types';
+import { makeRng } from '../../rotation-puzzle/generate/rng';
+import { scaledTolerance, seedCount } from '@/shared/testing/seeds';
 
-const LEVEL_NAMES: Difficulty[] = ['easy', 'normal', 'hard'];
-const SEEDS = seedCount(60); // sessions per level (SEEDS_SCALE=2 → the old 120)
-const PER_SESSION = 5;
+// Invariants of the Hidden Figures generator, checked with an oracle that
+// does not use the engine: plain point geometry on the raw segment list.
 
-const sessions: Record<Difficulty, HiddenFiguresSession[]> = { easy: [], normal: [], hard: [] };
-for (const d of LEVEL_NAMES) {
-  for (let s = 1; s <= SEEDS; s++) sessions[d].push(generateSession(s * 7919, PER_SESSION, d));
+const LEVEL_IDS: Difficulty[] = ['easy', 'normal', 'hard'];
+const SESSIONS = seedCount(10);
+const PER_SESSION = 6;
+const CHUNK = 5;
+
+const cache = new Map<string, HiddenSession>();
+const session = (d: Difficulty, s: number) => {
+  const key = `${d}:${s}`;
+  if (!cache.has(key)) cache.set(key, generateSession(1000 + s * 7919, PER_SESSION, d));
+  return cache.get(key)!;
+};
+const allItems = (d: Difficulty) => {
+  const out: { sess: HiddenSession; item: HiddenItem }[] = [];
+  for (let s = 0; s < SESSIONS; s++) {
+    const sess = session(d, s);
+    for (const item of sess.items) out.push({ sess, item });
+  }
+  return out;
+};
+
+function sweep(name: string, check: (sess: HiddenSession, d: Difficulty) => void) {
+  describe.each(LEVEL_IDS)(`${name} — %s`, (d) => {
+    for (let start = 0; start < SESSIONS; start += CHUNK)
+      it(`sessions ${start}–${Math.min(SESSIONS, start + CHUNK) - 1}`, () => {
+        for (let s = start; s < Math.min(SESSIONS, start + CHUNK); s++) check(session(d, s), d);
+      });
+  });
 }
-const items = (d: Difficulty) =>
-  sessions[d].flatMap((sess) => sess.questions.map((q) => ({ sess, q })));
 
-/** Distinct infinite lines in a drawing (collinear pieces merged). */
-function lineCount(segs: Segment[]): number {
-  const lines: Segment[] = [];
-  for (const s of segs) if (!lines.some((l) => collinear(l, s))) lines.push(s);
-  return lines.length;
+// ── Oracle ───────────────────────────────────────────────────────────────────
+
+type Pt = readonly [number, number];
+const ends = (segs: Seg[]) => segs.map((s) => segEnds(s) as [Pt, Pt]);
+const cross = (o: Pt, a: Pt, b: Pt) => (a[0] - o[0]) * (b[1] - o[1]) - (a[1] - o[1]) * (b[0] - o[0]);
+
+/** Undrawn length of edge a→b: union of collinear drawn pieces, by projection. */
+function undrawn(a: Pt, b: Pt, lines: [Pt, Pt][]): number {
+  const L2 = (b[0] - a[0]) ** 2 + (b[1] - a[1]) ** 2;
+  const iv: [number, number][] = [];
+  for (const [p, q] of lines) {
+    if (cross(a, b, p) !== 0 || cross(a, b, q) !== 0) continue;
+    const tp = ((p[0] - a[0]) * (b[0] - a[0]) + (p[1] - a[1]) * (b[1] - a[1])) / L2;
+    const tq = ((q[0] - a[0]) * (b[0] - a[0]) + (q[1] - a[1]) * (b[1] - a[1])) / L2;
+    const lo = Math.max(0, Math.min(tp, tq));
+    const hi = Math.min(1, Math.max(tp, tq));
+    if (hi > lo) iv.push([lo, hi]);
+  }
+  iv.sort((x, y) => x[0] - y[0]);
+  let covered = 0;
+  let end = 0;
+  for (const [lo, hi] of iv) {
+    if (hi <= end) continue;
+    covered += hi - Math.max(lo, end);
+    end = hi;
+  }
+  return (1 - covered) * Math.sqrt(L2);
 }
 
-describe('hidden-figures shape pool', () => {
-  it('every shape fits the legend cell at the shared scale', () => {
-    for (const s of SHAPE_POOL) {
-      const b = bbox(s.points);
-      expect(b.maxX - b.minX).toBeLessThanOrEqual(LEGEND_SIZE - 8);
-      expect(b.maxY - b.minY).toBeLessThanOrEqual(LEGEND_SIZE - 8);
-      expect(Math.abs(b.minX + b.maxX)).toBeLessThan(1e-9);
-      expect(Math.abs(b.minY + b.maxY)).toBeLessThan(1e-9);
+/** Every integer translation in the figure box at which the shape's outline is fully drawn. */
+function oracleFits(shape: ShapeDef, item: HiddenItem): { fits: P[]; minMissing: number } {
+  const lines = ends(item.segments);
+  const fits: P[] = [];
+  let minMissing = Infinity;
+  for (let ty = 0; ty <= item.size - shape.h; ty++) {
+    for (let tx = 0; tx <= item.size - shape.w; tx++) {
+      let miss = 0;
+      for (let i = 0; i < shape.pts.length; i++) {
+        const a = shape.pts[i]!;
+        const b = shape.pts[(i + 1) % shape.pts.length]!;
+        miss += undrawn([a[0] + tx, a[1] + ty], [b[0] + tx, b[1] + ty], lines);
+      }
+      if (miss < 1e-9) fits.push([tx, ty]);
+      else minMissing = Math.min(minMissing, miss);
+    }
+  }
+  return { fits, minMissing };
+}
+
+// ── Correctness ──────────────────────────────────────────────────────────────
+
+sweep('exactly one legend shape fits, in exactly one place (independent oracle)', (sess) => {
+  for (const item of sess.items) {
+    sess.legend.forEach((shape, i) => {
+      const { fits, minMissing } = oracleFits(shape, item);
+      if (i === item.answerIndex) {
+        expect(fits).toEqual([item.answerAt]);
+      } else {
+        expect(fits).toEqual([]);
+        // Any wrong placement misses at least one whole lattice unit (≥ 13 px on a phone).
+        expect(minMissing).toBeGreaterThanOrEqual(1 - 1e-9);
+      }
+    });
+  }
+});
+
+sweep('the engine verifier agrees with the oracle', (sess) => {
+  for (const item of sess.items) {
+    const dr = new Drawing();
+    for (const s of item.segments) dr.add(s);
+    sess.legend.forEach((shape, i) => {
+      expect(findFits(shape, dr)).toEqual(i === item.answerIndex ? [item.answerAt] : []);
+    });
+  }
+});
+
+sweep('readable drawing: lattice ends, 45° steps, no loose ends, no double lines', (sess) => {
+  for (const item of sess.items) {
+    const lines = ends(item.segments);
+    const parities = new Set<number>();
+    for (const s of item.segments) {
+      expect(['H', 'V', 'D', 'A']).toContain(s.dir);
+      expect(Number.isInteger(s.lo) && Number.isInteger(s.hi) && Number.isInteger(s.k)).toBe(true);
+      expect(s.hi - s.lo).toBeGreaterThanOrEqual(1);
+      if (s.dir === 'D' || s.dir === 'A') parities.add(((s.k % 2) + 2) % 2);
+    }
+    // One diagonal parity per figure: every crossing is a lattice point, so
+    // distinct crossings are ≥ 1 unit apart and parallel lines ≥ 1 unit apart.
+    expect(parities.size).toBeLessThanOrEqual(1);
+    for (const [a, b] of lines) {
+      for (const p of [a, b]) {
+        expect(p[0]).toBeGreaterThanOrEqual(0);
+        expect(p[1]).toBeGreaterThanOrEqual(0);
+        expect(p[0]).toBeLessThanOrEqual(item.size);
+        expect(p[1]).toBeLessThanOrEqual(item.size);
+        // No loose end: every end lies on another, non-parallel line.
+        const onOther = lines.some(
+          ([c, d]) =>
+            !(cross(a, b, c) === 0 && cross(a, b, d) === 0) && // not the same line
+            cross(c, d, p) === 0 &&
+            Math.min(c[0], d[0]) <= p[0] &&
+            p[0] <= Math.max(c[0], d[0]) &&
+            Math.min(c[1], d[1]) <= p[1] &&
+            p[1] <= Math.max(c[1], d[1]),
+        );
+        expect(onOther).toBe(true);
+      }
+    }
+    // Collinear pieces never touch or overlap (they would be one line).
+    for (let i = 0; i < lines.length; i++) {
+      for (let j = i + 1; j < lines.length; j++) {
+        const [a, b] = lines[i]!;
+        const [c, d] = lines[j]!;
+        if (cross(a, b, c) !== 0 || cross(a, b, d) !== 0) continue;
+        const s1 = item.segments[i]!;
+        const s2 = item.segments[j]!;
+        expect(s1.hi < s2.lo || s2.hi < s1.lo).toBe(true);
+      }
+    }
+    // Every direction is present, so no shape is ruled out by "that slant isn't there".
+    for (const d of ['H', 'V', 'D', 'A']) expect(item.segments.filter((s) => s.dir === d).length).toBeGreaterThanOrEqual(2);
+  }
+});
+
+sweep('the answer is the legend shape translated, inside the frame', (sess) => {
+  for (const item of sess.items) {
+    const shape = sess.legend[item.answerIndex]!;
+    const [tx, ty] = item.answerAt;
+    expect(Number.isInteger(tx) && Number.isInteger(ty)).toBe(true);
+    expect(tx).toBeGreaterThanOrEqual(0);
+    expect(ty).toBeGreaterThanOrEqual(0);
+    expect(tx + shape.w).toBeLessThanOrEqual(item.size);
+    expect(ty + shape.h).toBeLessThanOrEqual(item.size);
+    expect(item.near[item.answerIndex]!.coveredCount).toBe(shape.edges.length);
+  }
+});
+
+sweep('near placements are honest: wrong shapes miss ≥ 1 edge, and "almost there" per level', (sess, d) => {
+  const spec = LEVELS[d];
+  for (const item of sess.items) {
+    const lines = ends(item.segments);
+    let almost = 0;
+    sess.legend.forEach((shape, i) => {
+      if (i === item.answerIndex) return;
+      const near = item.near[i]!;
+      const n = shape.edges.length;
+      expect(near.coveredCount).toBeLessThan(n);
+      // Recompute coverage of the shown placement independently.
+      shape.pts.forEach((a, e) => {
+        const b = shape.pts[(e + 1) % n]!;
+        const miss = undrawn([a[0] + near.t[0], a[1] + near.t[1]], [b[0] + near.t[0], b[1] + near.t[1]], lines);
+        expect(miss < 1e-9).toBe(near.covered[e]);
+        if (!near.covered[e]) expect(miss).toBeGreaterThanOrEqual(1 - 1e-9);
+      });
+      if (near.coveredCount === n - 1) almost++;
+    });
+    expect(almost).toBe(item.stats.nearMisses);
+    expect(almost).toBeGreaterThanOrEqual(spec.nearMisses);
+    if (d === 'hard') expect(almost).toBe(4);
+  }
+});
+
+sweep('camouflage follows the level spec', (sess, d) => {
+  const spec = LEVELS[d];
+  for (const item of sess.items) {
+    const n = sess.legend[item.answerIndex]!.edges.length;
+    expect(item.size).toBe(spec.size);
+    expect(item.stats.continued).toBeGreaterThanOrEqual(Math.round(spec.continueFrac * n));
+    expect(item.stats.crossings).toBeGreaterThanOrEqual(spec.crossings[0]);
+    expect(item.stats.regions).toBeGreaterThanOrEqual(spec.regions[0]);
+    // The total line count comes from a band independent of the target.
+    expect(item.stats.lines).toBeGreaterThanOrEqual(spec.lines[0]);
+    expect(item.stats.lines).toBeLessThanOrEqual(spec.lines[1]);
+  }
+});
+
+// ── Levels and shortcuts ─────────────────────────────────────────────────────
+
+describe('hidden-figures levels differ along the camouflage', () => {
+  const mean = (d: Difficulty, f: (it: HiddenItem, sess: HiddenSession) => number) => {
+    const all = allItems(d);
+    return all.reduce((s, { item, sess }) => s + f(item, sess), 0) / all.length;
+  };
+  it('more lines, more continued edges and more "almost there" shapes as the level rises', () => {
+    const lines = LEVEL_IDS.map((d) => mean(d, (it) => it.stats.lines));
+    const cont = LEVEL_IDS.map((d) => mean(d, (it, s) => it.stats.continued / s.legend[it.answerIndex]!.edges.length));
+    const near = LEVEL_IDS.map((d) => mean(d, (it) => it.stats.nearMisses));
+    const sides = LEVEL_IDS.map((d) => mean(d, (it, s) => s.legend[it.answerIndex]!.edges.length));
+    for (let i = 1; i < 3; i++) {
+      expect(lines[i]!).toBeGreaterThan(lines[i - 1]! + 3);
+      expect(cont[i]!).toBeGreaterThan(cont[i - 1]! + 0.15);
+      expect(near[i]!).toBeGreaterThan(near[i - 1]! + 0.5);
+      expect(sides[i]!).toBeGreaterThan(sides[i - 1]! + 0.5);
     }
   });
 });
 
-describe.each(LEVEL_NAMES)('hidden-figures generator — %s', (d) => {
-  const spec = LEVELS[d];
-
-  it('is deterministic per seed', () => {
-    const a = generateSession(424242, 4, d);
-    const b = generateSession(424242, 4, d);
-    expect(JSON.stringify(a)).toBe(JSON.stringify(b));
-  });
-
-  it('the answer is drawn at the legend size and angle (a pure translation)', () => {
-    for (const { sess, q } of items(d)) {
-      const legend = sess.simpleShapes[q.correctIndex]!.def.points;
-      const placed = q.complexFigure.answerPoints;
-      const dx = placed[0]![0] - legend[0]![0];
-      const dy = placed[0]![1] - legend[0]![1];
-      placed.forEach((p, i) => {
-        expect(p[0] - legend[i]![0]).toBeCloseTo(dx, 9);
-        expect(p[1] - legend[i]![1]).toBeCloseTo(dy, 9);
-      });
-      expect(outlineFits(placed, q.complexFigure.segments, EXACT)).toBe(true);
-    }
-  });
-
-  it('exactly one legend shape fits (verifier, generous tolerance)', () => {
-    for (const { sess, q } of items(d)) {
-      const segs = q.complexFigure.segments;
-      const anchors = arrangementPoints(segs);
-      const fitting = sess.simpleShapes
-        .map((s, i) => (findPlacements(s.def.points, segs, NEAR, anchors).length > 0 ? i : -1))
-        .filter((i) => i >= 0);
-      expect(fitting).toEqual([q.correctIndex]);
-    }
-  });
-
-  it('draws inside the shared viewBox without slivers, double lines or glancing crossings', () => {
-    for (const { q } of items(d)) {
-      const segs = q.complexFigure.segments;
-      expect(arrangementIssue(segs)).toBeNull();
-      expect(minVertexGap(arrangementPoints(segs))).toBeGreaterThanOrEqual(QUALITY.minVertexGap);
-      // No sliver cells: every cell of the drawing has a visible area and thickness.
-      const cell = smallestCell(segs);
-      expect(cell.area).toBeGreaterThanOrEqual(QUALITY.minCellArea);
-      expect(cell.width).toBeGreaterThanOrEqual(QUALITY.minCellWidth);
-      for (const s of segs) {
-        for (const v of [s.x1, s.y1, s.x2, s.y2]) expect(Math.abs(v)).toBeLessThanOrEqual(FIGURE_SIZE / 2 - 4);
-      }
-    }
-  });
-
-  it('legend shapes respect the level spec', () => {
-    for (const sess of sessions[d]) {
-      const shapes = sess.simpleShapes.map((s) => s.def);
-      expect(new Set(shapes.map((s) => s.family)).size).toBe(5);
-      for (const s of shapes) {
-        expect(s.points.length).toBeGreaterThanOrEqual(spec.vertices[0]);
-        expect(s.points.length).toBeLessThanOrEqual(spec.vertices[1]);
-      }
-      const counts = new Map<number, number>();
-      for (const s of shapes) counts.set(s.points.length, (counts.get(s.points.length) ?? 0) + 1);
-      if (d !== 'easy') {
-        // Side counts are shared, so counting lines can't single out the answer.
-        expect(Math.max(...counts.values())).toBeGreaterThanOrEqual(2);
-        expect([...counts.values()].filter((c) => c === 1).length).toBeLessThanOrEqual(1);
-      }
-      expect(shapes.filter((s) => !s.convex).length).toBeGreaterThanOrEqual(spec.minConcave);
-    }
-  });
-
-  it('noise and camouflage follow the spec', () => {
-    for (const { q } of items(d)) {
-      const f = q.complexFigure;
-      expect(f.noiseLines).toBeGreaterThanOrEqual(spec.noise[0]);
-      expect(f.noiseLines).toBeLessThanOrEqual(spec.noise[1]);
-      expect(spec.frames).toContain(f.frameKind);
-      if (spec.decoyEdges) {
-        expect(f.decoy).not.toBeNull();
-        const n = f.decoy!.points.length;
-        expect(f.decoy!.drawnEdges).toBeGreaterThanOrEqual(Math.ceil(n * 0.6));
-        expect(f.decoy!.drawnEdges).toBeLessThan(n);
-        expect(f.decoy!.shapeIndex).not.toBe(q.correctIndex);
-      } else {
-        expect(f.decoy).toBeNull();
-      }
-    }
-  });
+describe.each(LEVEL_IDS)('hidden-figures shortcuts — %s', (d) => {
+  const all = () => allItems(d);
 
   it('each answer letter is used about 20% of the time', () => {
     const tally = [0, 0, 0, 0, 0];
-    for (const { q } of items(d)) tally[q.correctIndex]!++;
-    const n = items(d).length;
-    for (const c of tally) {
-      expect(c / n).toBeGreaterThan(0.14);
-      expect(c / n).toBeLessThan(0.26);
-    }
-    for (const { q } of items(d)) expect(q.correctLabel).toBe(LABELS[q.correctIndex]);
+    for (const { item } of all()) tally[item.answerIndex]!++;
+    const n = all().length;
+    const tol = scaledTolerance(0.08, 60, n);
+    for (const c of tally) expect(Math.abs(c / n - 0.2)).toBeLessThan(tol);
   });
 
   it('counting lines does not reveal the answer', () => {
-    // Strategy: guess the legend shape whose side count best matches
-    // (distinct lines − frame sides − mean noise).
-    const meanNoise = (spec.noise[0] + spec.noise[1]) / 2;
+    // Guess the legend shape whose side count best matches the extra lines.
     let hits = 0;
-    const all = items(d);
-    for (const { sess, q } of all) {
-      const est = lineCount(q.complexFigure.segments) - 4 - meanNoise;
+    const items = all();
+    const meanLines = items.reduce((s, { item }) => s + item.stats.lines, 0) / items.length;
+    const meanSides = items.reduce((s, { item, sess }) => s + sess.legend[item.answerIndex]!.edges.length, 0) / items.length;
+    for (const { item, sess } of items) {
+      const est = item.stats.lines - meanLines + meanSides;
       let best = 0;
-      sess.simpleShapes.forEach((s, i) => {
-        const e = Math.abs(s.def.points.length - est);
-        const eb = Math.abs(sess.simpleShapes[best]!.def.points.length - est);
-        if (e < eb) best = i;
+      sess.legend.forEach((s, i) => {
+        if (Math.abs(s.edges.length - est) < Math.abs(sess.legend[best]!.edges.length - est)) best = i;
       });
-      if (best === q.correctIndex) hits++;
+      if (best === item.answerIndex) hits++;
     }
-    expect(hits / all.length).toBeLessThan(0.36);
+    expect(hits / items.length).toBeLessThan(0.2 + scaledTolerance(0.15, 60, items.length));
   });
 
-  it('a wrong legend shape never has every edge drawn (review near-miss)', () => {
-    for (const { sess, q } of items(d).slice(0, 60)) {
-      for (let i = 0; i < 5; i++) {
-        if (i === q.correctIndex) continue;
-        const best = bestPartialPlacement(sess.simpleShapes[i]!.def.points, q.complexFigure.segments);
-        expect(best.presentCount).toBeLessThan(best.points.length);
-      }
+  it('the mix of slants in the figure does not reveal the answer', () => {
+    // Guess the legend shape whose direction profile best matches the figure's.
+    let hits = 0;
+    const items = all();
+    const DIRS = ['H', 'V', 'D', 'A'] as const;
+    for (const { item, sess } of items) {
+      const fig = DIRS.map((dd) => item.segments.filter((s) => s.dir === dd).reduce((t, s) => t + s.hi - s.lo, 0));
+      const cos = (v: number[]) => {
+        const dot = v.reduce((t, x, i) => t + x * fig[i]!, 0);
+        return dot / (Math.hypot(...v) * Math.hypot(...fig) || 1);
+      };
+      const scores = sess.legend.map((s) => cos(DIRS.map((dd) => s.edges.filter((e) => e.dir === dd).reduce((t, e) => t + e.hi - e.lo, 0))));
+      if (scores.indexOf(Math.max(...scores)) === item.answerIndex) hits++;
     }
+    expect(hits / items.length).toBeLessThan(0.2 + scaledTolerance(0.15, 60, items.length));
   });
 });
 
-describe('hidden-figures levels differ', () => {
-  const stat = (d: Difficulty) => {
-    const all = items(d);
-    const lines = all.reduce((s, { q }) => s + lineCount(q.complexFigure.segments), 0) / all.length;
-    const verts = all.reduce((s, { q }) => s + q.complexFigure.answerPoints.length, 0) / all.length;
-    const area =
-      all.reduce((s, { q }) => s + Math.abs(polygonArea(q.complexFigure.answerPoints)), 0) / all.length;
-    return { lines, verts, area };
-  };
+// ── Session ──────────────────────────────────────────────────────────────────
 
-  it('more lines and more complex shapes as the level rises', () => {
-    const e = stat('easy');
-    const n = stat('normal');
-    const h = stat('hard');
-    expect(n.lines).toBeGreaterThan(e.lines + 2);
-    expect(h.lines).toBeGreaterThan(n.lines + 2);
-    expect(n.verts).toBeGreaterThan(e.verts + 0.6);
-    expect(h.verts).toBeGreaterThan(n.verts + 0.6);
-    expect(e.area).toBeGreaterThan(0);
+describe('hidden-figures session', () => {
+  it('is deterministic per seed', () => {
+    for (const d of LEVEL_IDS) expect(JSON.stringify(generateSession(4242, 4, d))).toBe(JSON.stringify(generateSession(4242, 4, d)));
   });
 
-  it('easy leaves some hidden edges ending at the corners; normal/hard carry every edge on', () => {
-    // On easy some edges are drawn corner to corner, so a drawn endpoint sits on a hidden vertex
-    // with nothing beyond it. On normal/hard every hidden edge continues past its vertices.
-    const endsAtCorner = (d: Difficulty) =>
-      items(d).filter(({ q }) =>
-        q.complexFigure.segments.some((s) =>
-          q.complexFigure.answerPoints.some(
-            (p, i) =>
-              Math.hypot(s.x1 - p[0], s.y1 - p[1]) < 0.01 &&
-              (() => {
-                const nx = q.complexFigure.answerPoints[(i + 1) % q.complexFigure.answerPoints.length]!;
-                return Math.hypot(s.x2 - nx[0], s.y2 - nx[1]) < 0.01;
-              })(),
-          ),
-        ),
-      ).length / items(d).length;
-    expect(endsAtCorner('easy')).toBeGreaterThan(0.5);
-    expect(endsAtCorner('normal')).toBe(0);
-    expect(endsAtCorner('hard')).toBe(0);
+  it('balanced answers: counts differ by at most one, never three in a row', () => {
+    for (let s = 0; s < 40; s++) {
+      const n = 5 + (s % 23);
+      const a = balancedAnswers(makeRng(s), n);
+      const counts = [0, 1, 2, 3, 4].map((k) => a.filter((x) => x === k).length);
+      expect(Math.max(...counts) - Math.min(...counts)).toBeLessThanOrEqual(1);
+      for (let i = 2; i < a.length; i++) expect(a[i] === a[i - 1] && a[i] === a[i - 2]).toBe(false);
+    }
   });
-});
 
-describe('hidden-figures signature', () => {
-  it('is the legend only — the answer key is not part of it', () => {
-    const s = generateSession(99, 6, 'normal');
-    const sig = signatureOf(s);
-    expect(sig.startsWith('normal:')).toBe(true);
-    for (const shape of s.simpleShapes) expect(sig).toContain(shape.def.kind);
-    expect(sig).not.toMatch(/:[0-4]+$/);
+  it('the signature is the legend only, and matches the preview', () => {
+    const sess = generateSession(99, 3, 'normal');
+    const sig = signatureOf(sess);
+    expect(sig).toBe(legendSignature(99, 'normal'));
+    for (const s of sess.legend) expect(sig).toContain(s.id);
   });
 });

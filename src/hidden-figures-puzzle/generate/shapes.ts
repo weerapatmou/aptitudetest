@@ -1,106 +1,164 @@
-import type { Pt, ShapeDef } from '../types';
+import { area2, bboxOf, dirOf, isDiag, offsetOf, paramOf, type Dir, type P } from './lattice';
 
-// Raw outlines are authored in a ~[-55, 55] box, clockwise on screen (y down).
-// `SHAPE_POOL` rescales every shape by ONE constant factor and centres it on
-// its bounding-box centre, so the legend and the complex figures share one
-// unit system: classic Embedded Figures rules — the hidden shape is drawn at
-// exactly the legend's size and orientation, never rotated or resized.
-export const SHAPE_SCALE = 0.55;
+// The simple shapes (legend pool). Every shape is a lattice polygon with
+// edges in the four lattice directions (0°, 45°, 90°, 135°), drawn in a 4-unit
+// box: one size class, so "the big one" or "the small one" is never a cue.
+// Shapes are hidden at exactly this size and orientation (translation only).
 
-type RawShape = { kind: string; family: string; points: [number, number][] };
+export type ShapeEdge = {
+  dir: Dir;
+  /** Line offset and param span with the shape at its authored position. */
+  k: number;
+  lo: number;
+  hi: number;
+  /** Index of the edge's first vertex. */
+  from: number;
+};
 
-function regPoly(n: number, r: number, startAngle = -Math.PI / 2): [number, number][] {
-  return Array.from({ length: n }, (_, i) => {
-    const a = startAngle + (2 * Math.PI * i) / n;
-    return [Math.round(r * Math.cos(a)), Math.round(r * Math.sin(a))] as [number, number];
-  });
-}
+export type ShapeDef = {
+  id: string;
+  /** Look-alike group: a legend holds at most one shape per family. */
+  family: string;
+  /** Vertices, integer, clockwise on screen (y down), bbox min at (0, 0). */
+  pts: P[];
+  edges: ShapeEdge[];
+  w: number;
+  h: number;
+  area: number;
+  convex: boolean;
+  dirs: Dir[];
+  /** Parity of every diagonal edge's offset (null when there are none). */
+  diagParity: 0 | 1 | null;
+};
 
-// `family` groups shapes that look alike (e.g. the three parallelograms); a
-// legend never holds two shapes of one family, so legend shapes stay easy to
-// tell apart and the task is about disembedding, not fine shape comparison.
-const RAW: RawShape[] = [
-  // ── Triangles ──
-  { kind: 'equilateral-tri', family: 'tri-iso', points: [[0, -52], [45, 26], [-45, 26]] },
-  { kind: 'isosceles-tri', family: 'tri-iso', points: [[0, -52], [28, 40], [-28, 40]] },
-  { kind: 'thin-acute-tri', family: 'tri-iso', points: [[0, -52], [18, 52], [-18, 52]] },
-  { kind: 'right-tri', family: 'tri-right', points: [[-45, -45], [45, -45], [-45, 45]] },
-  { kind: 'right-isosceles-tri', family: 'tri-right', points: [[-45, -45], [45, -45], [45, 45]] },
-  { kind: 'wide-obtuse-tri', family: 'tri-flat', points: [[-52, 30], [-10, -35], [52, 30]] },
-  { kind: 'very-flat-tri', family: 'tri-flat', points: [[-55, 20], [0, -15], [55, 20]] },
-  { kind: 'scalene-tri', family: 'tri-scalene', points: [[-40, -40], [50, -10], [-20, 50]] },
+type Raw = [id: string, family: string, pts: [number, number][]];
 
-  // ── Quadrilaterals ──
-  { kind: 'square', family: 'rect', points: [[-42, -42], [42, -42], [42, 42], [-42, 42]] },
-  { kind: 'rectangle-wide', family: 'rect', points: [[-55, -30], [55, -30], [55, 30], [-55, 30]] },
-  { kind: 'rectangle-tall', family: 'rect', points: [[-30, -55], [30, -55], [30, 55], [-30, 55]] },
-  { kind: 'parallelogram-right', family: 'para', points: [[-30, -35], [55, -35], [30, 35], [-55, 35]] },
-  { kind: 'parallelogram-left', family: 'para', points: [[-55, -35], [30, -35], [55, 35], [-30, 35]] },
-  { kind: 'trapezoid-wide', family: 'trap', points: [[-25, -35], [25, -35], [50, 35], [-50, 35]] },
-  { kind: 'trapezoid-narrow', family: 'trap', points: [[-45, -35], [45, -35], [20, 35], [-20, 35]] },
-  { kind: 'rhombus', family: 'rhombus', points: [[0, -52], [42, 0], [0, 52], [-42, 0]] },
-  { kind: 'tall-diamond', family: 'rhombus', points: [[0, -55], [24, 0], [0, 55], [-24, 0]] },
-  { kind: 'kite', family: 'kite', points: [[0, -55], [35, 5], [0, 25], [-35, 5]] },
-  { kind: 'chevron-quad', family: 'rhombus', points: [[55, 0], [0, 40], [-30, 0], [0, -40]] },
-  { kind: 'irregular-quad', family: 'quad-irr', points: [[-40, -45], [50, -20], [35, 45], [-30, 30]] },
-
-  // ── Pentagons ──
-  { kind: 'regular-pent', family: 'pent', points: regPoly(5, 52) },
-  { kind: 'irregular-pent', family: 'pent', points: [[-10, -52], [45, -20], [40, 45], [-30, 50], [-52, 10]] },
-  { kind: 'house', family: 'house', points: [[-45, -10], [0, -52], [45, -10], [45, 42], [-45, 42]] },
-  { kind: 'shield-pent', family: 'house', points: [[-45, -45], [45, -45], [45, 15], [0, 52], [-45, 15]] },
-  { kind: 'flag-shape', family: 'house', points: [[-45, -45], [45, -45], [45, 15], [0, 45], [-45, 45]] },
-  { kind: 'tag-pent', family: 'tag', points: [[-50, -35], [20, -35], [52, 0], [20, 35], [-50, 35]] },
-
-  // ── Hexagons ──
-  { kind: 'regular-hex', family: 'hex', points: regPoly(6, 50, 0) },
-  { kind: 'elongated-hex', family: 'hex', points: [[-20, -50], [20, -50], [50, 0], [20, 50], [-20, 50], [-50, 0]] },
-  { kind: 'irregular-hex', family: 'hex-irr', points: [[-30, -50], [35, -45], [55, 5], [20, 50], [-40, 40], [-55, -5]] },
-
-  // ── Concave ──
-  { kind: 'l-shape', family: 'L', points: [[-45, -45], [10, -45], [10, 0], [45, 0], [45, 45], [-45, 45]] },
-  { kind: 'stepped-shape', family: 'L', points: [[-50, -50], [0, -50], [0, 0], [50, 0], [50, 50], [-50, 50]] },
-  { kind: 'notched-rect', family: 'notched', points: [[-50, -45], [50, -45], [50, 10], [10, -20], [10, 45], [-50, 45]] },
-  { kind: 'chevron-hex', family: 'chevron6', points: [[-50, -35], [20, -35], [52, 0], [20, 35], [-50, 35], [-25, 0]] },
-  { kind: 'arrow-right', family: 'arrow', points: [[-50, -25], [10, -25], [10, -45], [52, 0], [10, 45], [10, 25], [-50, 25]] },
-  { kind: 'arrow-up', family: 'arrow', points: [[-25, 50], [-25, -10], [-45, -10], [0, -52], [45, -10], [25, -10], [25, 50]] },
-  { kind: 'arrow-down', family: 'arrow', points: [[-25, -50], [25, -50], [25, 10], [45, 10], [0, 52], [-45, 10], [-25, 10]] },
-  { kind: 'arrow-left', family: 'arrow', points: [[50, -25], [50, 25], [-10, 25], [-10, 45], [-52, 0], [-10, -45], [-10, -25]] },
-  { kind: 't-shape', family: 't', points: [[-50, -45], [50, -45], [50, -10], [20, -10], [20, 45], [-20, 45], [-20, -10], [-50, -10]] },
-  { kind: 'u-shape', family: 'u', points: [[-45, -45], [-15, -45], [-15, 15], [15, 15], [15, -45], [45, -45], [45, 45], [-45, 45]] },
+const RAW: Raw[] = [
+  // Right-isosceles triangles (the only lattice triangles with 45° steps).
+  ['tri-tl', 'tri', [[0, 0], [4, 0], [0, 4]]],
+  ['tri-tr', 'tri', [[0, 0], [4, 0], [4, 4]]],
+  ['tri-bl', 'tri', [[0, 0], [4, 4], [0, 4]]],
+  ['tri-br', 'tri', [[4, 0], [4, 4], [0, 4]]],
+  // Rectangles.
+  ['rect-w', 'rect', [[0, 0], [4, 0], [4, 2], [0, 2]]],
+  ['rect-t', 'rect', [[0, 0], [2, 0], [2, 4], [0, 4]]],
+  ['rect-43', 'rect', [[0, 0], [4, 0], [4, 3], [0, 3]]],
+  ['rect-34', 'rect', [[0, 0], [3, 0], [3, 4], [0, 4]]],
+  // Parallelograms leaning on a lattice diagonal.
+  ['para-hd', 'para', [[0, 0], [2, 0], [4, 2], [2, 2]]],
+  ['para-ha', 'para', [[2, 0], [4, 0], [2, 2], [0, 2]]],
+  ['para-vd', 'para', [[0, 0], [2, 2], [2, 4], [0, 2]]],
+  ['para-va', 'para', [[2, 0], [2, 2], [0, 4], [0, 2]]],
+  // Diamond and tilted rectangles.
+  ['diamond', 'diamond', [[2, 0], [4, 2], [2, 4], [0, 2]]],
+  ['tilt-d', 'tilt', [[1, 0], [4, 3], [3, 4], [0, 1]]],
+  ['tilt-a', 'tilt', [[3, 0], [4, 1], [1, 4], [0, 3]]],
+  // Right trapezoids, 4 × 2.
+  ['trap-r', 'rtrap', [[0, 0], [2, 0], [4, 2], [0, 2]]],
+  ['trap-l', 'rtrap', [[2, 0], [4, 0], [4, 2], [0, 2]]],
+  ['trap-t', 'rtrap', [[0, 0], [2, 2], [2, 4], [0, 4]]],
+  ['trap-b', 'rtrap', [[0, 0], [2, 0], [2, 4], [0, 2]]],
+  // Right trapezoids, 4 × 3 (same family as the 4 × 2 ones: they look alike).
+  ['wedge-1', 'rtrap', [[0, 0], [4, 0], [4, 3], [3, 3]]],
+  ['wedge-2', 'rtrap', [[0, 0], [4, 0], [1, 3], [0, 3]]],
+  ['wedge-3', 'rtrap', [[0, 0], [1, 0], [4, 3], [0, 3]]],
+  ['wedge-4', 'rtrap', [[3, 0], [4, 0], [4, 3], [0, 3]]],
+  // Houses (pentagons with a 90° point).
+  ['house-up', 'house', [[2, 0], [4, 2], [4, 4], [0, 4], [0, 2]]],
+  ['house-down', 'house', [[0, 0], [4, 0], [4, 2], [2, 4], [0, 2]]],
+  ['house-right', 'house', [[0, 0], [2, 0], [4, 2], [2, 4], [0, 4]]],
+  ['house-left', 'house', [[2, 0], [4, 0], [4, 4], [2, 4], [0, 2]]],
+  // Rectangle 4 × 3 with one corner cut.
+  ['cut-tr', 'cut', [[0, 0], [2, 0], [4, 2], [4, 3], [0, 3]]],
+  ['cut-br', 'cut', [[0, 0], [4, 0], [4, 1], [2, 3], [0, 3]]],
+  ['cut-bl', 'cut', [[0, 0], [4, 0], [4, 3], [2, 3], [0, 1]]],
+  ['cut-tl', 'cut', [[2, 0], [4, 0], [4, 3], [0, 3], [0, 2]]],
+  // Square with a V-notch (concave pentagons).
+  ['notch-r', 'vnotch', [[0, 0], [4, 0], [2, 2], [4, 4], [0, 4]]],
+  ['notch-t', 'vnotch', [[0, 0], [2, 2], [4, 0], [4, 4], [0, 4]]],
+  ['notch-l', 'vnotch', [[0, 0], [4, 0], [4, 4], [0, 4], [2, 2]]],
+  ['notch-b', 'vnotch', [[0, 0], [4, 0], [4, 4], [2, 2], [0, 4]]],
+  // Long hexagons.
+  ['hex-w', 'hex', [[1, 0], [3, 0], [4, 1], [3, 2], [1, 2], [0, 1]]],
+  ['hex-t', 'hex', [[1, 0], [2, 1], [2, 3], [1, 4], [0, 3], [0, 1]]],
+  // Square with two opposite corners cut.
+  ['hexp-a', 'hexp', [[2, 0], [4, 0], [4, 2], [2, 4], [0, 4], [0, 2]]],
+  ['hexp-d', 'hexp', [[0, 0], [2, 0], [4, 2], [4, 4], [2, 4], [0, 2]]],
+  // Rectangle 4 × 3 with two corners on one side cut.
+  ['roof-up', 'roof', [[1, 0], [3, 0], [4, 1], [4, 3], [0, 3], [0, 1]]],
+  ['roof-down', 'roof', [[0, 0], [4, 0], [4, 2], [3, 3], [1, 3], [0, 2]]],
+  // Chevrons (concave hexagons). Same family as the V-notches: they look alike.
+  ['chev-r', 'vnotch', [[0, 0], [2, 0], [4, 2], [2, 4], [0, 4], [2, 2]]],
+  ['chev-l', 'vnotch', [[2, 0], [4, 0], [2, 2], [4, 4], [2, 4], [0, 2]]],
+  ['chev-d', 'vnotch', [[0, 0], [2, 2], [4, 0], [4, 2], [2, 4], [0, 2]]],
+  ['chev-u', 'vnotch', [[2, 0], [4, 2], [4, 4], [2, 2], [0, 4], [0, 2]]],
+  // L shapes.
+  ['l-1', 'l', [[0, 0], [2, 0], [2, 2], [4, 2], [4, 4], [0, 4]]],
+  ['l-2', 'l', [[0, 0], [4, 0], [4, 2], [2, 2], [2, 4], [0, 4]]],
+  ['l-3', 'l', [[0, 0], [4, 0], [4, 4], [2, 4], [2, 2], [0, 2]]],
+  ['l-4', 'l', [[2, 0], [4, 0], [4, 4], [0, 4], [0, 2], [2, 2]]],
+  // Arrows (heptagons).
+  ['arrow-r', 'arrow', [[0, 1], [2, 1], [2, 0], [4, 2], [2, 4], [2, 3], [0, 3]]],
+  ['arrow-l', 'arrow', [[2, 0], [2, 1], [4, 1], [4, 3], [2, 3], [2, 4], [0, 2]]],
+  ['arrow-d', 'arrow', [[1, 0], [3, 0], [3, 2], [4, 2], [2, 4], [0, 2], [1, 2]]],
+  ['arrow-u', 'arrow', [[2, 0], [4, 2], [3, 2], [3, 4], [1, 4], [1, 2], [0, 2]]],
+  // L with one corner cut (heptagons).
+  ['lcut-1', 'lcut', [[0, 0], [2, 0], [2, 2], [4, 2], [4, 4], [1, 4], [0, 3]]],
+  ['lcut-2', 'lcut', [[1, 0], [4, 0], [4, 2], [2, 2], [2, 4], [0, 4], [0, 1]]],
+  // T shapes.
+  ['t-down', 't', [[0, 0], [4, 0], [4, 2], [3, 2], [3, 4], [1, 4], [1, 2], [0, 2]]],
+  ['t-up', 't', [[1, 0], [3, 0], [3, 2], [4, 2], [4, 4], [0, 4], [0, 2], [1, 2]]],
+  ['t-right', 't', [[0, 0], [2, 0], [2, 1], [4, 1], [4, 3], [2, 3], [2, 4], [0, 4]]],
+  ['t-left', 't', [[2, 0], [4, 0], [4, 4], [2, 4], [2, 3], [0, 3], [0, 1], [2, 1]]],
+  // U shapes.
+  ['u-up', 'u', [[0, 0], [1, 0], [1, 2], [3, 2], [3, 0], [4, 0], [4, 4], [0, 4]]],
+  ['u-down', 'u', [[0, 0], [4, 0], [4, 4], [3, 4], [3, 2], [1, 2], [1, 4], [0, 4]]],
+  // Octagon.
+  ['oct', 'oct', [[1, 0], [3, 0], [4, 1], [4, 3], [3, 4], [1, 4], [0, 3], [0, 1]]],
 ];
 
-function cross(o: Pt, a: Pt, b: Pt): number {
-  return (a[0] - o[0]) * (b[1] - o[1]) - (a[1] - o[1]) * (b[0] - o[0]);
-}
-
-/** Scale by SHAPE_SCALE, centre on the bbox centre, drop collinear vertices. */
-function normalise(points: [number, number][]): Pt[] {
-  const xs = points.map((p) => p[0]);
-  const ys = points.map((p) => p[1]);
-  const cx = (Math.min(...xs) + Math.max(...xs)) / 2;
-  const cy = (Math.min(...ys) + Math.max(...ys)) / 2;
-  const scaled = points.map(([x, y]) => [(x - cx) * SHAPE_SCALE, (y - cy) * SHAPE_SCALE] as Pt);
-  return scaled.filter((p, i) => {
-    const prev = scaled[(i - 1 + scaled.length) % scaled.length]!;
-    const next = scaled[(i + 1) % scaled.length]!;
-    return Math.abs(cross(prev, p, next)) > 1e-6;
+/** Build a shape from raw lattice vertices (any winding, any offset). */
+export function makeShape(id: string, family: string, raw: [number, number][]): ShapeDef {
+  let pts: P[] = raw.map(([x, y]) => [x, y] as P);
+  // Clockwise on screen (positive shoelace with y down).
+  if (area2(pts) < 0) pts = pts.slice().reverse();
+  const b = bboxOf(pts);
+  pts = pts.map(([x, y]) => [x - b.minX, y - b.minY] as P);
+  const edges: ShapeEdge[] = pts.map((a, i) => {
+    const c = pts[(i + 1) % pts.length]!;
+    const dir = dirOf(a, c);
+    if (!dir) throw new Error(`hidden-figures: shape ${id} edge ${i} is off-lattice`);
+    const pa = paramOf(dir, a);
+    const pc = paramOf(dir, c);
+    return { dir, k: offsetOf(dir, a), lo: Math.min(pa, pc), hi: Math.max(pa, pc), from: i };
   });
-}
-
-export function isConvex(points: Pt[]): boolean {
-  let sign = 0;
-  for (let i = 0; i < points.length; i++) {
-    const c = cross(points[i]!, points[(i + 1) % points.length]!, points[(i + 2) % points.length]!);
-    if (Math.abs(c) < 1e-9) continue;
-    const s = Math.sign(c);
-    if (sign === 0) sign = s;
-    else if (s !== sign) return false;
+  // Convex: every turn has the same sign.
+  let convex = true;
+  for (let i = 0; i < pts.length; i++) {
+    const o = pts[i]!;
+    const a = pts[(i + 1) % pts.length]!;
+    const c = pts[(i + 2) % pts.length]!;
+    if ((a[0] - o[0]) * (c[1] - o[1]) - (a[1] - o[1]) * (c[0] - o[0]) < 0) convex = false;
   }
-  return true;
+  const diag = edges.filter((e) => isDiag(e.dir)).map((e) => ((e.k % 2) + 2) % 2);
+  const parity = diag.length === 0 ? null : (diag[0] as 0 | 1);
+  if (diag.some((p) => p !== parity)) throw new Error(`hidden-figures: shape ${id} mixes diagonal parities`);
+  return {
+    id,
+    family,
+    pts,
+    edges,
+    w: Math.max(...pts.map((p) => p[0])),
+    h: Math.max(...pts.map((p) => p[1])),
+    area: area2(pts) / 2,
+    convex,
+    dirs: [...new Set(edges.map((e) => e.dir))],
+    diagParity: parity,
+  };
 }
 
-export const SHAPE_POOL: ShapeDef[] = RAW.map((r) => {
-  const points = normalise(r.points);
-  return { kind: r.kind, family: r.family, points, convex: isConvex(points) };
-});
+export const SHAPE_POOL: ShapeDef[] = RAW.map(([id, family, pts]) => makeShape(id, family, pts));
+export const SHAPE_BY_ID: ReadonlyMap<string, ShapeDef> = new Map(SHAPE_POOL.map((s) => [s.id, s]));
+
+/** Legend cell size, figure units (every shape's bbox fits with a margin). */
+export const LEGEND_UNITS = 5;

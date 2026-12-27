@@ -1,46 +1,49 @@
-import type { SimpleShape } from './types';
-import { LEGEND_SIZE, LEGEND_VIEWBOX } from './generate/buildComplexFigure';
+import type { ShapeDef } from './types';
+import { LABELS } from './types';
+import { LEGEND_UNITS } from './generate/shapes';
+import { STROKE, polyPoints } from './FigureSvg';
 
-type Props = {
-  shapes: SimpleShape[];
-};
-
-export const STROKE = 1.8;
-
-export function shapeToPath(points: [number, number][]): string {
-  if (points.length === 0) return '';
-  const [first, ...rest] = points;
-  return `M ${first![0]} ${first![1]} ` + rest.map(([x, y]) => `L ${x} ${y}`).join(' ') + ' Z';
+/** One legend shape, centred in a LEGEND_UNITS box at the figures' scale. */
+export function LegendShape({ shape, units = LEGEND_UNITS }: { shape: ShapeDef; units?: number }) {
+  const ox = (units - shape.w) / 2;
+  const oy = (units - shape.h) / 2;
+  return (
+    <svg
+      viewBox={`0 0 ${units} ${units}`}
+      className="block"
+      style={{ width: `calc(var(--hf-u) * ${units})`, height: `calc(var(--hf-u) * ${units})` }}
+      role="img"
+      aria-label={`Shape ${shape.id}`}
+    >
+      <polygon
+        points={polyPoints(shape.pts.map((p) => [p[0] + ox, p[1] + oy] as const))}
+        fill="none"
+        stroke="currentColor"
+        strokeWidth={STROKE}
+        strokeLinejoin="round"
+        className="text-text"
+      />
+    </svg>
+  );
 }
 
 /**
- * Legend cells use a fixed viewBox and the same px-per-unit (`--hf-u`) as the
- * complex figures, so each shape is shown at exactly the size it is hidden at.
+ * The five simple shapes. Cells use the same px per unit (--hf-u) as the
+ * figures, so each shape is shown at exactly the size it is hidden at.
  */
-export function ShapeLegend({ shapes }: Props) {
+export function ShapeLegend({ legend, highlight = null }: { legend: readonly ShapeDef[]; highlight?: number | null }) {
   return (
-    <div className="flex items-start justify-center gap-2 md:gap-4 flex-wrap">
-      {shapes.map((shape) => (
-        <div key={shape.label} className="flex flex-col items-center gap-1">
-          <div className="rounded-lg border border-border bg-bg">
-            <svg
-              viewBox={LEGEND_VIEWBOX}
-              className="block"
-              style={{ width: `calc(var(--hf-u) * ${LEGEND_SIZE})`, height: `calc(var(--hf-u) * ${LEGEND_SIZE})` }}
-              aria-label={`Shape ${shape.label}`}
-            >
-              <path
-                d={shapeToPath(shape.def.points)}
-                stroke="currentColor"
-                strokeWidth={STROKE}
-                fill="none"
-                strokeLinejoin="round"
-                strokeLinecap="round"
-                className="text-text"
-              />
-            </svg>
+    <div className="flex items-start justify-center gap-1.5 sm:gap-3 md:gap-4">
+      {legend.map((shape, i) => (
+        <div key={shape.id} className="flex flex-col items-center gap-0.5">
+          <div
+            className={
+              'rounded-lg border bg-bg p-px ' + (highlight === i ? 'border-accent' : 'border-border')
+            }
+          >
+            <LegendShape shape={shape} units={4.3} />
           </div>
-          <span className="font-mono text-xs font-semibold text-accent">({shape.label})</span>
+          <span className="font-mono text-xs font-semibold text-accent">{LABELS[i]}</span>
         </div>
       ))}
     </div>

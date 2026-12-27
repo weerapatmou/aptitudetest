@@ -1,46 +1,54 @@
-import { useCallback, useMemo, useRef, useState, type ReactNode } from 'react';
+import { useCallback, useState, type ReactNode } from 'react';
+import { useReducedMotion } from 'framer-motion';
 import clsx from 'clsx';
-import type { Difficulty, HiddenFiguresSession, Settings } from './types';
-import { DIFFICULTY_LABEL } from './types';
-import { LABELS, generateSession, legendSignature, signatureOf } from './generate';
-import { DIFFICULTY_HINT } from './generate/difficulty';
+import type { Difficulty, HiddenSession, Settings } from './types';
+import { DIFFICULTY_LABEL, LABELS } from './types';
+import { generateSession, legendSignature, signatureOf } from './generate';
+import { DIFFICULTY_HINT, LEVELS } from './difficulty';
 import { ShapeLegend } from './ShapeLegend';
-import { ComplexFigureCard } from './ComplexFigureCard';
+import { ItemCard } from './ItemCard';
 import { HowToPlay } from './HowToPlay';
+import { exportHiddenFiguresPdf } from './exportPdf';
+import { EXAM_K, ExamNotice, ExamTimeHint, confirmBlanks, examLimitSec } from './exam';
 import { useLocalStorage } from '../rotation-puzzle/hooks/useLocalStorage';
 import { formatDuration, useTimer } from '../rotation-puzzle/hooks/useTimer';
 import { SeedBar, useSeed, type UseSeed } from '@/shared/seed';
 import { pickFreshSeed, useSignatureHistory } from '@/shared/coverage';
 import { LogoMark } from '@/shared/LogoMark';
-import { ResultBadge, ResultHeader } from '@/shared/ResultMascot';
+import { ResultHeader } from '@/shared/ResultMascot';
 import { useTestScore } from '@/shared/progress';
-import { exportHiddenFiguresPdf } from './exportPdf';
-import { ExamModeToggle, ExamResult, tallyAnswers, type ExamTally, type PracticeMode } from '@/shared/exam';
-import { EXAM_K, EXAM_SEC_PER_ITEM, ExamClockChip, ExamNotice, ExamTimeHint, confirmBlanks } from './exam';
+import { ExamModeToggle, ExamResult, fmtClock, tallyAnswers, useExamClock, type PracticeMode } from '@/shared/exam';
 
-const QUESTION_COUNTS = [7, 14, 21, 28];
+const COUNT_PRESETS = [8, 16, 24] as const;
 const DIFFICULTIES: Difficulty[] = ['easy', 'normal', 'hard'];
+const DEFAULT_SETTINGS: Required<Settings> = { questionCount: 8, difficulty: 'normal', mode: 'practice' };
 
-const DEFAULT_SETTINGS: Settings = {
-  questionCount: 7,
-  difficulty: 'normal',
-  mode: 'practice',
-};
+/** Saved settings from any earlier version load safely: unknown or bad fields fall back to defaults. */
+export function sanitizeSettings(raw: unknown): Required<Settings> {
+  const r = (raw && typeof raw === 'object' ? raw : {}) as Record<string, unknown>;
+  const difficulty = DIFFICULTIES.includes(r.difficulty as Difficulty) ? (r.difficulty as Difficulty) : DEFAULT_SETTINGS.difficulty;
+  const n = Number(r.questionCount);
+  const questionCount = Number.isFinite(n) && n >= 1 ? Math.min(40, Math.round(n)) : DEFAULT_SETTINGS.questionCount;
+  const mode: PracticeMode = r.mode === 'exam' ? 'exam' : 'practice';
+  return { questionCount, difficulty, mode };
+}
 
 type Phase = 'setup' | 'sheet' | 'summary';
 
-type Props = {
-  onHome?: () => void;
-};
+/** Scroll to the top (skipped under jsdom, which does not implement it). */
+function toTop() {
+  if (typeof window === 'undefined' || /jsdom/i.test(window.navigator.userAgent)) return;
+  window.scrollTo({ top: 0 });
+}
+
+type Props = { onHome?: () => void };
 
 export function HiddenFiguresPuzzle({ onHome }: Props = {}) {
   // Cumulative score, shared with the home page (key 'hiddenFigures:score').
-  const [score, reportScore, resetScore] = useTestScore('hidden-figures');
-  const [storedSettings, setSettings] = useLocalStorage<Settings>('hiddenFigures:settings', DEFAULT_SETTINGS);
-  // Older saved settings have no difficulty.
-  const settings: Settings = { ...DEFAULT_SETTINGS, ...storedSettings };
+  const [, reportScore] = useTestScore('hidden-figures');
+  const [stored, setSettings] = useLocalStorage<Settings>('hiddenFigures:settings', DEFAULT_SETTINGS);
+  const settings = sanitizeSettings(stored);
   const history = useSignatureHistory('hiddenFigures:sigHistory', { max: 60 });
-
   const pickSeed = useCallback(
     () =>
       pickFreshSeed({
@@ -53,38 +61,49 @@ export function HiddenFiguresPuzzle({ onHome }: Props = {}) {
   const seed = seedState.seed;
 
   const [phase, setPhase] = useState<Phase>('setup');
-  const [session, setSession] = useState<HiddenFiguresSession | null>(null);
-  const [answers, setAnswers] = useState<Record<number, number>>({});
+  const [mode, setMode] = useState<PracticeMode>('practice');
+  const [session, setSession] = useState<HiddenSession | null>(null);
+  const [answers, setAnswers] = useState<(number | null)[]>([]);
+  /** Practice: items already checked. */
+  const [checked, setChecked] = useState<boolean[]>([]);
+  /** Exam: sheet submitted. */
   const [submitted, setSubmitted] = useState(false);
+  const [limitSec, setLimitSec] = useState(0);
   const [showHelp, setShowHelp] = useState(false);
-  // Exam mode is fixed per run; the clock chip is keyed by runId so it restarts at 0.
-  const [sheetMode, setSheetMode] = useState<PracticeMode>('practice');
-  const [runId, setRunId] = useState(0);
-  const examStartRef = useRef(0);
-  const [examElapsed, setExamElapsed] = useState(0);
-  const isExam = sheetMode === 'exam';
+  const reduced = !!useReducedMotion();
 
-  const { elapsed, reset: resetTimer } = useTimer(phase === 'sheet' && !submitted);
+  const running = phase === 'sheet' && !submitted;
+  const { elapsed, reset: resetTimer } = useTimer(running && mode === 'practice');
+
+  const submitExam = useCallback(() => {
+    if (submitted || !session) return;
+    setSubmitted(true);
+    const right = session.items.filter((it, i) => answers[i] === it.answerIndex).length;
+    reportScore(right, session.items.length);
+    setPhase('summary');
+    toTop();
+  }, [submitted, session, answers, reportScore]);
+
+  const clock = useExamClock(mode === 'exam' ? limitSec : null, running && mode === 'exam', submitExam);
 
   const launch = useCallback(
-    (useSeedValue: number) => {
-      seedState.commit(useSeedValue);
-      const sess = generateSession(useSeedValue, settings.questionCount, settings.difficulty);
+    (s: number) => {
+      seedState.commit(s);
+      const sess = generateSession(s, settings.questionCount, settings.difficulty);
       history.add([signatureOf(sess)]);
       setSession(sess);
-      setAnswers({});
+      setAnswers(sess.items.map(() => null));
+      setChecked(sess.items.map(() => false));
       setSubmitted(false);
+      setMode(settings.mode);
+      setLimitSec(examLimitSec(settings.difficulty, sess.items.length));
       resetTimer();
-      setSheetMode(settings.mode ?? 'practice');
-      setRunId((n) => n + 1);
-      examStartRef.current = performance.now();
-      setExamElapsed(0);
       setPhase('sheet');
-      if (typeof window !== 'undefined') window.scrollTo({ top: 0 });
+      toTop();
     },
+    // eslint-disable-next-line react-hooks/exhaustive-deps
     [settings.questionCount, settings.difficulty, settings.mode, seedState, history, resetTimer],
   );
-
   const startSession = useCallback(() => launch(seedState.fresh()), [launch, seedState]);
   const replaySet = useCallback(() => launch(seed), [launch, seed]);
   const applyTypedSeed = useCallback(() => {
@@ -92,132 +111,75 @@ export function HiddenFiguresPuzzle({ onHome }: Props = {}) {
     if (n !== null) launch(n);
   }, [seedState, launch]);
 
-  const handlePick = useCallback(
-    (qIdx: number, labelIdx: number) => {
-      if (submitted) return;
-      if (isExam) {
-        // Exam: tap the same letter again to clear it (leave the item blank).
-        setAnswers((prev) => {
-          const next = { ...prev };
-          if (next[qIdx] === labelIdx) delete next[qIdx];
-          else next[qIdx] = labelIdx;
-          return next;
-        });
+  const select = useCallback(
+    (q: number, c: number) => {
+      if (!session) return;
+      if (mode === 'practice') {
+        if (checked[q]) return;
+        setAnswers((a) => a.map((v, i) => (i === q ? c : v)));
+        setChecked((a) => a.map((v, i) => (i === q ? true : v)));
+        reportScore(c === session.items[q]!.answerIndex ? 1 : 0, 1);
         return;
       }
-      setAnswers((prev) => ({ ...prev, [qIdx]: labelIdx }));
+      if (submitted) return;
+      // Exam: tap the same letter again to clear it (leave the item blank).
+      setAnswers((a) => a.map((v, i) => (i === q ? (v === c ? null : c) : v)));
     },
-    [submitted, isExam],
+    [mode, checked, submitted, session, reportScore],
   );
 
-  const examLimit = session ? session.questions.length * EXAM_SEC_PER_ITEM[session.difficulty] : 0;
-
-  // One report per submitted sheet (both modes).
-  const handleSubmit = useCallback(() => {
-    if (submitted || !session) return;
-    let correct = 0;
-    session.questions.forEach((q, i) => {
-      if (answers[i] === q.correctIndex) correct++;
-    });
-    reportScore(correct, session.questions.length);
-    if (isExam) setExamElapsed(Math.min(examLimit, Math.ceil((performance.now() - examStartRef.current) / 1000)));
-    setSubmitted(true);
-  }, [submitted, session, answers, reportScore, isExam, examLimit]);
-
-  const backToSetup = useCallback(() => {
-    setPhase('setup');
-    setSession(null);
-    setAnswers({});
-    setSubmitted(false);
-  }, []);
-
-  const answeredCount = Object.keys(answers).length;
-  const totalCount = session?.questions.length ?? 0;
-  const sheetCorrect = session ? session.questions.filter((q, i) => answers[i] === q.correctIndex).length : 0;
-  const accuracy = score.total > 0 ? Math.round((score.correct / score.total) * 100) : 0;
-  const examTally = useMemo<ExamTally | null>(
-    () =>
-      isExam && session
-        ? tallyAnswers(
-            session.questions.map((_, i) => answers[i] ?? null),
-            (a, i) => a === session.questions[i]!.correctIndex,
-            EXAM_K,
-          )
-        : null,
-    [isExam, session, answers],
-  );
+  const revealedAt = (i: number) => (mode === 'practice' ? !!checked[i] : submitted);
+  const answered = answers.filter((a) => a !== null).length;
+  const right = session ? session.items.filter((it, i) => answers[i] === it.answerIndex).length : 0;
 
   return (
-    // --hf-u: px per figure unit, shared by the legend and every figure.
-    <div className="min-h-full bg-instrument [--hf-u:0.8px] md:[--hf-u:1.3px]">
+    // --hf-u: px per lattice unit, shared by the legend and every figure.
+    <div className="min-h-full bg-instrument [--hf-u:14px] sm:[--hf-u:16px] md:[--hf-u:20px]">
       {showHelp && <HowToPlay onClose={() => setShowHelp(false)} />}
 
       <header className="sticky top-0 z-30 border-b border-border bg-bg">
-        <div className="max-w-7xl mx-auto px-4 md:px-8 py-3 flex items-center gap-4">
-          {onHome ? (
-            <button
-              onClick={onHome}
-              aria-label="Back to home"
-              className="group flex items-center gap-3 rounded-md px-1 -mx-1 hover:bg-bg-card-hover transition"
-            >
-              <LogoMark />
-              <div className="font-mono text-xs first-letter:uppercase text-text-dim leading-tight text-left">
-                <div className="group-hover:text-text">Hidden Figures</div>
-                <div className="text-[11px] text-text-dim/70 group-hover:text-accent">← Aptitude Practice</div>
-              </div>
-            </button>
-          ) : (
-            <div className="flex items-center gap-3">
-              <LogoMark />
-              <div className="font-mono text-xs first-letter:uppercase text-text-dim leading-tight">
-                <div>Hidden Figures</div>
-                <div className="text-[11px] text-text-dim/70">Aptitude Practice</div>
+        <div className="max-w-6xl mx-auto px-4 md:px-8 py-3 flex items-center gap-4">
+          <button
+            onClick={onHome}
+            disabled={!onHome}
+            aria-label="Back to home"
+            className="group flex items-center gap-3 rounded-md px-1 -mx-1 enabled:hover:bg-bg-card-hover transition"
+          >
+            <LogoMark />
+            <div className="font-mono text-xs text-text-dim leading-tight text-left">
+              <div className="group-enabled:group-hover:text-text">Hidden Figures · ภาพซ่อน</div>
+              <div className="text-[11px] text-text-dim/70 group-enabled:group-hover:text-accent">
+                {onHome ? '← Aptitude Practice' : 'Aptitude Practice'}
               </div>
             </div>
-          )}
-
-          {phase !== 'setup' && session && (
-            <div className="hidden md:flex items-center gap-2 ml-4 font-mono text-xs text-text-dim">
-              <span className="text-text-dim/70">{DIFFICULTY_LABEL[session.difficulty]}</span>
-              <span className="text-text-dim/40">·</span>
-              <span className="text-text-dim/70">Seed</span>
-              <span className="text-text font-medium">#{session.seed}</span>
-            </div>
-          )}
-
-          <div className="ml-auto flex items-center gap-3 md:gap-5 font-mono text-xs">
-            {/* Exam on a phone: the countdown takes this slot until submit, so the running score steps aside. */}
-            <div className={clsx(phase === 'sheet' && isExam && !submitted && 'hidden sm:block')}>
-              <ScoreReadout
-                score={score.correct}
-                total={score.total}
-                accuracy={accuracy}
-                onReset={() => {
-                  if (score.total === 0) return;
-                  if (typeof window !== 'undefined' && !window.confirm('Reset score to 0/0?')) return;
-                  resetScore();
-                }}
-              />
-            </div>
-            {phase === 'sheet' && isExam && (
-              <ExamClockChip
-                key={runId}
-                limitSec={examLimit}
-                running={!submitted}
-                onExpire={handleSubmit}
-                finalSec={examElapsed}
-              />
-            )}
-            {phase === 'sheet' && !isExam && (
-              <div className="hidden sm:flex items-center gap-1.5 px-2.5 py-1.5 rounded-md border border-border bg-bg-card">
-                <span className="text-text-dim/70">T</span>
-                <span className="text-text tabular-nums">{formatDuration(elapsed)}</span>
+          </button>
+          <div className="ml-auto flex items-center gap-3 font-mono text-xs">
+            {phase === 'sheet' && (
+              <div
+                role="timer"
+                className={clsx(
+                  'flex items-center gap-1.5 px-2.5 py-1.5 rounded-md border bg-bg-card',
+                  mode === 'exam' && clock.remaining !== null && clock.remaining < 60 && !submitted
+                    ? 'border-wrong text-wrong'
+                    : 'border-border',
+                )}
+              >
+                {mode === 'exam' && submitted ? (
+                  <span>ส่งแล้ว</span>
+                ) : (
+                  <>
+                    <span className="text-text-dim/70">{mode === 'exam' ? 'เหลือ' : 'เวลา'}</span>
+                    <span className="tabular-nums">
+                      {mode === 'exam' ? fmtClock(clock.remaining ?? 0) : formatDuration(elapsed)}
+                    </span>
+                  </>
+                )}
               </div>
             )}
             <button
               onClick={() => setShowHelp(true)}
               aria-label="How to play"
-              className="px-2.5 py-1.5 rounded-md border border-border bg-bg-card text-text-dim hover:text-text transition text-[11px] first-letter:uppercase"
+              className="px-2.5 py-1.5 rounded-md border border-border bg-bg-card hover:bg-bg-card-hover text-text-dim hover:text-text"
             >
               ?
             </button>
@@ -225,7 +187,7 @@ export function HiddenFiguresPuzzle({ onHome }: Props = {}) {
         </div>
       </header>
 
-      <main className="max-w-7xl mx-auto px-4 md:px-8 py-6 md:py-8">
+      <main className="max-w-6xl mx-auto px-4 md:px-8 py-5 md:py-8">
         {phase === 'setup' && (
           <SetupScreen
             settings={settings}
@@ -239,35 +201,52 @@ export function HiddenFiguresPuzzle({ onHome }: Props = {}) {
 
         {phase === 'sheet' && session && (
           <div className="pb-28">
-            {isExam && !submitted && <ExamNotice limitSec={examLimit} />}
-            {examTally && submitted && (
-              <div className="mb-5">
-                <ExamResult tally={examTally} elapsedSec={examElapsed} />
-              </div>
-            )}
-            <div className="sticky top-[57px] z-20 mb-5 rounded-xl border border-border bg-bg-card px-3 md:px-4 py-3 shadow-sm">
-              <div className="font-mono text-[11px] first-letter:uppercase text-text-dim/60 mb-2 text-center">
-                Simple shapes — hidden at exactly this size and angle
-              </div>
-              <div data-pdf-preamble>
-                <ShapeLegend shapes={session.simpleShapes} />
-              </div>
+            <div className="mb-3 flex flex-wrap items-center gap-x-3 gap-y-1 font-mono text-[11px] text-text-dim/80">
+              <span>Seed #{session.seed}</span>
+              <span>·</span>
+              <span>{DIFFICULTY_LABEL[session.difficulty]}</span>
+              <span>·</span>
+              <span>{mode === 'exam' ? 'จำลองสอบ (Exam)' : 'ฝึก (Practice)'}</span>
             </div>
-
-            <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-3">
-              {session.questions.map((question, qIdx) => (
-                <div key={`${session.seed}-${qIdx}`} data-pdf-q={qIdx}>
-                  <ComplexFigureCard
-                    question={question}
-                    qIdx={qIdx}
-                    shapes={session.simpleShapes}
-                    answer={answers[qIdx] ?? -1}
-                    submitted={submitted}
-                    onPick={(labelIdx) => handlePick(qIdx, labelIdx)}
-                  />
-                </div>
+            {mode === 'exam' && !submitted && <ExamNotice limitSec={limitSec} />}
+            <div className="sticky top-[57px] z-20 mb-4 rounded-xl border border-border bg-bg-card px-3 py-2 shadow-sm">
+              <div className="text-[11px] text-text-dim/70 mb-1.5 text-center">
+                รูปต้นแบบ — ซ่อนอยู่ในแต่ละข้อ 1 รูป ขนาดและมุมเท่านี้พอดี
+              </div>
+              <ShapeLegend legend={session.legend} />
+            </div>
+            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3 items-start">
+              {session.items.map((item, i) => (
+                <ItemCard
+                  key={`${session.seed}-${i}`}
+                  item={item}
+                  index={i}
+                  legend={session.legend}
+                  selected={answers[i] ?? null}
+                  revealed={revealedAt(i)}
+                  mode={mode}
+                  reduced={reduced}
+                  onSelect={(c) => select(i, c)}
+                />
               ))}
             </div>
+            <BottomBar
+              mode={mode}
+              submitted={submitted}
+              answered={answered}
+              right={right}
+              total={session.items.length}
+              onEnd={() => setPhase('setup')}
+              onSubmit={() => {
+                if (!confirmBlanks(session.items.length - answered)) return;
+                submitExam();
+              }}
+              onSummary={() => {
+                setPhase('summary');
+                toTop();
+              }}
+              onPdf={() => exportHiddenFiguresPdf(session)}
+            />
           </div>
         )}
 
@@ -275,90 +254,17 @@ export function HiddenFiguresPuzzle({ onHome }: Props = {}) {
           <SummaryScreen
             session={session}
             answers={answers}
-            elapsedMs={isExam ? examElapsed * 1000 : elapsed}
-            exam={examTally ? { tally: examTally, elapsedSec: examElapsed } : null}
-            onBack={() => setPhase('sheet')}
+            mode={mode}
+            elapsedSec={mode === 'exam' ? clock.elapsed : elapsed / 1000}
+            onReview={() => {
+              setPhase('sheet');
+              toTop();
+            }}
             onReplay={replaySet}
-            onAgain={backToSetup}
+            onAgain={() => setPhase('setup')}
           />
         )}
       </main>
-
-      {phase === 'sheet' && session && (
-        <div className="fixed bottom-0 left-0 right-0 z-30 border-t border-border bg-bg">
-          <div className="max-w-7xl mx-auto px-4 md:px-8 py-3 flex items-center justify-between gap-3">
-            <div className="flex items-center gap-2">
-              <button
-                onClick={backToSetup}
-                className="px-3 py-2 rounded-lg font-mono first-letter:uppercase text-[11px] text-text-dim hover:text-text hover:bg-bg-card-hover border border-border"
-              >
-                {submitted ? '← New session' : '← End session'}
-              </button>
-              <button
-                onClick={() => exportHiddenFiguresPdf(session)}
-                className="hidden sm:inline-block px-4 py-2 rounded-lg font-mono first-letter:uppercase text-xs border border-accent/40 text-accent hover:bg-accent/10 transition"
-              >
-                Export PDF
-              </button>
-            </div>
-
-            {submitted ? (
-              <>
-                <div className="font-mono text-sm flex items-center gap-3 min-w-0">
-                  <ResultBadge correct={sheetCorrect} total={totalCount} showLine={false} size={32} />
-                  <span className="shrink-0">
-                    <span
-                      className={clsx(
-                        'font-semibold',
-                        sheetCorrect === totalCount
-                          ? 'text-correct'
-                          : sheetCorrect >= totalCount * 0.6
-                            ? 'text-accent'
-                            : 'text-wrong',
-                      )}
-                    >
-                      {sheetCorrect}/{totalCount}
-                    </span>
-                    <span className="text-text-dim/60 text-xs ml-2">
-                      ({Math.round((sheetCorrect / Math.max(1, totalCount)) * 100)}%)
-                    </span>
-                  </span>
-                </div>
-                <button
-                  onClick={() => setPhase('summary')}
-                  className="px-4 py-2 rounded-lg font-mono first-letter:uppercase text-xs bg-accent text-bg transition shrink-0"
-                >
-                  Summary →
-                </button>
-              </>
-            ) : (
-              <>
-                <div className="font-mono text-xs text-text-dim">
-                  Answered{' '}
-                  <span className={clsx('font-medium', answeredCount === totalCount ? 'text-accent' : 'text-text')}>
-                    {answeredCount}/{totalCount}
-                  </span>
-                </div>
-                <button
-                  onClick={() => {
-                    if (isExam && !confirmBlanks(totalCount - answeredCount)) return;
-                    handleSubmit();
-                  }}
-                  disabled={answeredCount === 0 && !isExam}
-                  className={clsx(
-                    'px-5 py-2 rounded-lg font-mono first-letter:uppercase text-xs transition shrink-0',
-                    answeredCount > 0 || isExam
-                      ? 'bg-accent text-bg'
-                      : 'bg-bg-card text-text-dim/50 border border-border cursor-not-allowed',
-                  )}
-                >
-                  {isExam ? 'ส่งคำตอบ' : 'Submit'}
-                </button>
-              </>
-            )}
-          </div>
-        </div>
-      )}
     </div>
   );
 }
@@ -369,10 +275,9 @@ function Chip({ active, onClick, children }: { active: boolean; onClick: () => v
   return (
     <button
       onClick={onClick}
-      role="radio"
-      aria-checked={active}
+      aria-pressed={active}
       className={clsx(
-        'px-3 py-1.5 rounded-lg text-xs first-letter:uppercase font-mono transition',
+        'px-3 py-1.5 rounded-lg text-xs font-mono transition',
         active ? 'bg-accent text-bg' : 'text-text-dim hover:text-text hover:bg-bg-card-hover',
       )}
     >
@@ -389,7 +294,7 @@ function SetupScreen({
   onApplySeed,
   onReplay,
 }: {
-  settings: Settings;
+  settings: Required<Settings>;
   onChange: (s: Settings) => void;
   onStart: () => void;
   seedState: UseSeed;
@@ -398,17 +303,21 @@ function SetupScreen({
 }) {
   return (
     <div className="max-w-xl mx-auto rounded-2xl border border-border bg-bg-card p-6 md:p-8">
-      <h2 className="font-display text-2xl font-medium text-text mb-2">Hidden Figures</h2>
-      <p className="text-text-dim text-sm mb-6 leading-relaxed">
-        Five simple shapes (A–E) sit at the top of the sheet. Each complex figure hides exactly one of them — at the{' '}
-        <strong className="text-text">same size and the same angle</strong>, never turned or resized. Find which one, for
-        every figure, then submit to check them all.
+      <h2 className="font-display text-2xl font-medium text-text">Hidden Figures</h2>
+      <p className="text-sm text-text-dim mt-1 mb-6 leading-relaxed">
+        ภาพซ่อน — มีรูปง่าย ๆ 5 รูป (A–E) แต่ละข้อมีรูปเส้นซับซ้อนที่ซ่อนรูปเหล่านี้ไว้{' '}
+        <strong className="text-text">รูปเดียว ขนาดและมุมเดิมพอดี</strong> ไม่หมุน ไม่ย่อขยาย หาให้เจอว่าเป็นรูปไหน
+        ระวังรูปที่ "เกือบครบ" แต่ขาดด้านเดียว ฝึกให้คุ้นกับรูปแบบข้อสอบ ไม่ใช่จำข้อ — ทุกชุดสร้างใหม่ไม่ซ้ำ
       </p>
-
       <div className="space-y-5">
         <div>
-          <label className="block font-mono text-[11px] first-letter:uppercase text-text-dim mb-2">Difficulty</label>
-          <div role="radiogroup" aria-label="Difficulty" className="flex flex-wrap gap-1.5 rounded-xl border border-border bg-bg p-1.5">
+          <div className="text-xs text-text-dim mb-2">โหมด (Mode)</div>
+          <ExamModeToggle value={settings.mode} onChange={(m) => onChange({ ...settings, mode: m })} />
+          {settings.mode === 'exam' && <ExamTimeHint difficulty={settings.difficulty} count={settings.questionCount} />}
+        </div>
+        <div>
+          <div className="text-xs text-text-dim mb-2">ระดับ (Difficulty)</div>
+          <div className="flex flex-wrap gap-1.5 rounded-xl border border-border bg-bg p-1.5">
             {DIFFICULTIES.map((d) => (
               <Chip key={d} active={settings.difficulty === d} onClick={() => onChange({ ...settings, difficulty: d })}>
                 {DIFFICULTY_LABEL[d]}
@@ -417,61 +326,105 @@ function SetupScreen({
           </div>
           <p className="mt-2 text-[11px] text-text-dim/80">{DIFFICULTY_HINT[settings.difficulty]}</p>
         </div>
-
         <div>
-          <label className="block font-mono text-[11px] first-letter:uppercase text-text-dim mb-2">Questions</label>
-          <div role="radiogroup" aria-label="Questions" className="flex flex-wrap items-center gap-1.5 rounded-xl border border-border bg-bg p-1.5">
-            {QUESTION_COUNTS.map((c) => (
+          <div className="text-xs text-text-dim mb-2">จำนวนข้อ (Questions)</div>
+          <div className="flex flex-wrap items-center gap-1.5 rounded-xl border border-border bg-bg p-1.5">
+            {COUNT_PRESETS.map((c) => (
               <Chip key={c} active={settings.questionCount === c} onClick={() => onChange({ ...settings, questionCount: c })}>
                 {c}
               </Chip>
             ))}
-            <div className="flex items-center gap-2 px-2 py-1">
-              <span className="text-[11px] text-text-dim font-mono">Custom:</span>
+            <label className="flex items-center gap-2 px-2 py-1 text-[11px] text-text-dim font-mono">
+              Custom
               <input
                 type="number"
                 min={1}
                 max={40}
                 value={settings.questionCount}
-                onChange={(e) => {
-                  const n = Math.max(1, Math.min(40, Number(e.target.value) || 1));
-                  onChange({ ...settings, questionCount: n });
-                }}
-                aria-label="Custom question count"
-                className="w-16 px-2 py-1 rounded-md border border-border bg-bg-card text-text font-mono text-xs tabular-nums focus:outline-none focus:border-accent"
+                onChange={(e) =>
+                  onChange({ ...settings, questionCount: Math.max(1, Math.min(40, Number(e.target.value) || 1)) })
+                }
+                className="w-16 px-2 py-1 rounded-md border border-border bg-bg-card text-text text-xs tabular-nums focus:outline-none focus:border-accent"
               />
-            </div>
+            </label>
           </div>
         </div>
-
         <div>
-          <label className="block font-mono text-[11px] text-text-dim mb-2">โหมด · Mode</label>
-          <ExamModeToggle value={settings.mode ?? 'practice'} onChange={(m) => onChange({ ...settings, mode: m })} />
-          {settings.mode === 'exam' && <ExamTimeHint difficulty={settings.difficulty} count={settings.questionCount} />}
+          <div className="text-xs text-text-dim mb-2">
+            Seed <span className="text-text-dim/60">— ใส่เลขเดิมเพื่อทำชุดเดิมซ้ำ</span>
+          </div>
+          <SeedBar
+            seed={seedState.seed}
+            draft={seedState.draft}
+            draftValid={seedState.draftValid}
+            onDraftChange={seedState.setDraft}
+            onApply={onApplySeed}
+            onNew={onStart}
+            onReplay={onReplay}
+          />
         </div>
       </div>
-
-      <div className="mt-6">
-        <label className="block font-mono text-[11px] first-letter:uppercase text-text-dim mb-2">
-          Seed <span className="text-text-dim/50 normal-case tracking-normal">— paste one to replay an exact set</span>
-        </label>
-        <SeedBar
-          seed={seedState.seed}
-          draft={seedState.draft}
-          draftValid={seedState.draftValid}
-          onDraftChange={seedState.setDraft}
-          onApply={onApplySeed}
-          onNew={onStart}
-          onReplay={onReplay}
-        />
-      </div>
-
-      <button
-        onClick={onStart}
-        className="mt-7 w-full px-4 py-3 rounded-xl bg-accent text-bg font-mono first-letter:uppercase text-sm font-semibold transition"
-      >
-        Start session →
+      <button onClick={onStart} className="mt-7 w-full px-4 py-3 rounded-xl bg-accent text-bg text-sm font-semibold transition">
+        เริ่ม (Start) →
       </button>
+    </div>
+  );
+}
+
+// ── Bottom bar ────────────────────────────────────────────────────────────────
+
+function BottomBar({
+  mode,
+  submitted,
+  answered,
+  right,
+  total,
+  onEnd,
+  onSubmit,
+  onSummary,
+  onPdf,
+}: {
+  mode: PracticeMode;
+  submitted: boolean;
+  answered: number;
+  right: number;
+  total: number;
+  onEnd: () => void;
+  onSubmit: () => void;
+  onSummary: () => void;
+  onPdf: () => void;
+}) {
+  const btn = 'px-3 py-2 rounded-lg font-mono text-[11px] border border-border text-text-dim hover:text-text hover:bg-bg-card-hover';
+  return (
+    <div className="fixed bottom-0 inset-x-0 z-30 border-t border-border bg-bg">
+      <div className="max-w-6xl mx-auto px-4 md:px-8 py-3 flex items-center justify-between gap-2">
+        <div className="flex items-center gap-2">
+          <button onClick={onEnd} className={btn}>
+            ← จบ
+          </button>
+          <button onClick={onPdf} className={clsx(btn, 'hidden sm:inline-block')}>
+            PDF
+          </button>
+        </div>
+        <div className="font-mono text-xs text-text-dim text-center">
+          ตอบแล้ว <span className="text-text tabular-nums">{answered}</span>/{total}
+          {(mode === 'practice' || submitted) && (
+            <>
+              {' '}
+              · ถูก <span className="text-correct tabular-nums">{right}</span>
+            </>
+          )}
+        </div>
+        {mode === 'exam' && !submitted ? (
+          <button onClick={onSubmit} className="px-4 py-2 rounded-lg font-mono text-xs bg-accent text-bg shrink-0">
+            ส่งคำตอบ
+          </button>
+        ) : (
+          <button onClick={onSummary} className="px-4 py-2 rounded-lg font-mono text-xs bg-accent text-bg shrink-0">
+            สรุปผล →
+          </button>
+        )}
+      </div>
     </div>
   );
 }
@@ -481,160 +434,81 @@ function SetupScreen({
 function SummaryScreen({
   session,
   answers,
-  elapsedMs,
-  exam,
-  onBack,
+  mode,
+  elapsedSec,
+  onReview,
   onReplay,
   onAgain,
 }: {
-  session: HiddenFiguresSession;
-  answers: Record<number, number>;
-  elapsedMs: number;
-  exam: { tally: ExamTally; elapsedSec: number } | null;
-  onBack: () => void;
+  session: HiddenSession;
+  answers: (number | null)[];
+  mode: PracticeMode;
+  elapsedSec: number;
+  onReview: () => void;
   onReplay: () => void;
   onAgain: () => void;
 }) {
-  const total = session.questions.length;
-  const correct = session.questions.filter((q, i) => answers[i] === q.correctIndex).length;
-  const attempted = Object.keys(answers).length;
-  const accuracyPct = attempted > 0 ? Math.round((correct / attempted) * 100) : 0;
-  const scorePct = total > 0 ? Math.round((correct / total) * 100) : 0;
-
-  // Which hidden shapes were hardest to find.
-  const byShape = useMemo(
-    () =>
-      session.simpleShapes.map((_, si) => {
-        const qs = session.questions.map((q, i) => ({ q, i })).filter(({ q }) => q.correctIndex === si);
-        return { total: qs.length, found: qs.filter(({ q, i }) => answers[i] === q.correctIndex).length };
-      }),
-    [session, answers],
-  );
+  const items = session.items;
+  const answeredIdx = items.map((_, i) => i).filter((i) => answers[i] !== null && answers[i] !== undefined);
+  const scored = mode === 'exam' ? items.map((_, i) => i) : answeredIdx;
+  const correct = scored.filter((i) => answers[i] === items[i]!.answerIndex).length;
+  const tally = tallyAnswers(answers, (a, i) => a === items[i]!.answerIndex, EXAM_K);
+  // Wrong picks that were an "almost there" shape (every edge but one drawn).
+  const almostPicks = answeredIdx.filter((i) => {
+    const a = answers[i]!;
+    return a !== items[i]!.answerIndex && items[i]!.near[a]!.coveredCount === session.legend[a]!.edges.length - 1;
+  }).length;
+  const wrongPicks = answeredIdx.filter((i) => answers[i] !== items[i]!.answerIndex).length;
+  const byShape = session.legend.map((_, si) => {
+    const qs = scored.filter((i) => items[i]!.answerIndex === si);
+    return { total: qs.length, found: qs.filter((i) => answers[i] === si).length };
+  });
 
   return (
-    <div className="max-w-2xl mx-auto rounded-2xl border border-border bg-bg-card p-6 md:p-8">
-      <ResultHeader correct={correct} total={total} className="mb-4" />
-      <p className="text-text-dim text-sm mb-6">
-        {DIFFICULTY_LABEL[session.difficulty]} · you found {correct} of {total} hidden shapes in{' '}
-        {formatDuration(elapsedMs)}.
-      </p>
-
-      {exam && (
-        <div className="mb-5">
-          <ExamResult tally={exam.tally} elapsedSec={exam.elapsedSec} />
-        </div>
-      )}
-
-      <div className="rounded-xl border border-accent/30 bg-accent/5 p-4 mb-5 grid grid-cols-2 gap-4">
-        <div>
-          <div className="font-mono text-[11px] first-letter:uppercase text-text-dim mb-1">Accuracy</div>
-          <div className="flex items-baseline gap-2">
-            <div className="font-display text-4xl text-text tabular-nums">{accuracyPct}%</div>
-            <div className="text-text-dim text-sm tabular-nums">
-              {correct}/{attempted}
-            </div>
-          </div>
-        </div>
-        <div>
-          <div className="font-mono text-[11px] first-letter:uppercase text-text-dim mb-1">Score</div>
-          <div className="flex items-baseline gap-2">
-            <div className="font-display text-4xl text-text tabular-nums">{scorePct}%</div>
-            <div className="text-text-dim text-sm tabular-nums">
-              {correct}/{total}
-            </div>
-          </div>
-        </div>
-      </div>
-
-      <div className="mb-6">
-        <div className="font-mono text-[11px] first-letter:uppercase text-text-dim mb-2">Found, by hidden shape</div>
-        <div className="grid grid-cols-5 gap-2">
-          {byShape.map((s, i) => (
-            <div key={i} className="rounded-md border border-border bg-bg/30 px-2 py-2 text-center font-mono text-xs">
-              <div className="text-accent font-semibold">{LABELS[i]}</div>
-              <div className="text-text tabular-nums">
-                {s.total === 0 ? '–' : `${s.found}/${s.total}`}
+    <div className="max-w-2xl mx-auto space-y-5">
+      <div className="rounded-2xl border border-border bg-bg-card p-6 md:p-8">
+        <ResultHeader correct={correct} total={scored.length} title="สรุปผล · Hidden Figures" className="mb-4" />
+        <p className="text-sm text-text-dim">
+          {DIFFICULTY_LABEL[session.difficulty]} ·{' '}
+          {mode === 'exam' ? `ถูก ${correct} จาก ${items.length} ข้อ` : `ฝึกไป ${answeredIdx.length} ข้อ ถูก ${correct} ข้อ`} · เวลา{' '}
+          {fmtClock(elapsedSec)}
+        </p>
+        {wrongPicks > 0 && (
+          <p className="mt-2 text-sm text-text-dim">
+            ตอบผิด {wrongPicks} ข้อ — {almostPicks} ข้อเป็นรูปที่ "เกือบครบ" (ขาดแค่ด้านเดียว) ·
+            ก่อนตอบให้ไล่ตรวจให้ครบทุกด้าน
+          </p>
+        )}
+        <div className="mt-5">
+          <div className="text-xs text-text-dim mb-2">หาเจอ แยกตามรูปที่ซ่อน</div>
+          <div className="grid grid-cols-5 gap-2">
+            {byShape.map((s, i) => (
+              <div key={i} className="rounded-md border border-border bg-bg/30 px-2 py-2 text-center font-mono text-xs">
+                <div className="text-accent font-semibold">{LABELS[i]}</div>
+                <div className="text-text tabular-nums">{s.total === 0 ? '–' : `${s.found}/${s.total}`}</div>
               </div>
-            </div>
-          ))}
+            ))}
+          </div>
+        </div>
+        <div className="mt-5 font-mono text-[11px] text-text-dim/70">
+          Seed #{session.seed} — กด “ทำชุดนี้ซ้ำ” เพื่อทำชุดเดิม · {LEVELS[session.difficulty].size}×
+          {LEVELS[session.difficulty].size} หน่วย
         </div>
       </div>
-
-      <div className="mb-6 font-mono text-[11px] first-letter:uppercase text-text-dim/70">
-        Seed <span className="text-text-dim">#{session.seed}</span>{' '}
-        <span className="text-text-dim/50">— replay to retry this exact set</span>
-      </div>
-
+      {mode === 'exam' && <ExamResult tally={tally} elapsedSec={elapsedSec} />}
       <div className="flex flex-col sm:flex-row gap-3">
-        <button
-          onClick={onBack}
-          className="sm:w-auto px-4 py-3 rounded-xl border border-border text-text-dim hover:text-text hover:bg-bg-card-hover font-mono first-letter:uppercase text-sm transition"
-        >
-          ← Review answers
+        <button onClick={onReview} className="px-4 py-3 rounded-xl border border-border text-text-dim hover:text-text hover:bg-bg-card-hover text-sm">
+          ← ดูเฉลย
         </button>
-        <button
-          onClick={onReplay}
-          className="sm:w-auto px-4 py-3 rounded-xl border border-accent/40 text-accent hover:bg-accent/10 font-mono first-letter:uppercase text-sm transition"
-        >
-          Replay this set
+        <button onClick={onReplay} className="px-4 py-3 rounded-xl border border-accent/40 text-accent hover:bg-accent/10 text-sm">
+          ทำชุดนี้ซ้ำ
         </button>
-        <button
-          onClick={onAgain}
-          className="flex-1 px-4 py-3 rounded-xl bg-accent text-bg font-mono first-letter:uppercase text-sm font-semibold transition"
-        >
-          New session
+        <button onClick={onAgain} className="flex-1 px-4 py-3 rounded-xl bg-accent text-bg text-sm font-semibold">
+          ชุดใหม่
         </button>
       </div>
     </div>
   );
 }
 
-// ── Score readout ─────────────────────────────────────────────────────────────
-
-function ScoreReadout({
-  score,
-  total,
-  accuracy,
-  onReset,
-}: {
-  score: number;
-  total: number;
-  accuracy: number;
-  onReset?: () => void;
-}) {
-  return (
-    <div className="flex items-center gap-2 px-2.5 py-1.5 rounded-md border border-border bg-bg-card">
-      <span className="text-text-dim/70">Score</span>
-      <span className="text-text tabular-nums">
-        {score}
-        <span className="text-text-dim/60">/{total}</span>
-      </span>
-      <span className="text-text-dim/40">·</span>
-      <span className="text-accent tabular-nums">{accuracy}%</span>
-      {onReset && (
-        <button
-          onClick={onReset}
-          disabled={total === 0}
-          aria-label="Reset score"
-          title="Reset score"
-          className="ml-1 -mr-0.5 inline-flex items-center justify-center w-5 h-5 rounded text-text-dim/70 hover:text-wrong hover:bg-wrong/10 disabled:opacity-30 disabled:cursor-not-allowed transition"
-        >
-          <svg
-            width={12}
-            height={12}
-            viewBox="0 0 24 24"
-            fill="none"
-            stroke="currentColor"
-            strokeWidth={2.4}
-            strokeLinecap="round"
-            strokeLinejoin="round"
-            aria-hidden="true"
-          >
-            <path d="M3 12a9 9 0 1 0 3-6.7" />
-            <path d="M3 4v5h5" />
-          </svg>
-        </button>
-      )}
-    </div>
-  );
-}
+export default HiddenFiguresPuzzle;
