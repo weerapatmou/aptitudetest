@@ -52,6 +52,7 @@ export const SCORE_KEYS: Record<TestId, string> = {
   'mock-similarity': 'mockSimilarity:score',
   'cube-paint-assembly': 'cubePaintAssembly:score',
   'scan-matching': 'scanMatching:score',
+  'captain-drill': 'captainDrill:score',
 };
 
 /** Items answered today: `{ date: 'YYYY-MM-DD', count }`. Independent of score resets. */
