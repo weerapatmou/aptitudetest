@@ -113,7 +113,7 @@ export function App() {
   const home = useCallback(() => navigate('home'), [navigate]);
 
   if (mode === 'home')
-    return <HomePage onSelect={navigate} onOpenSiap={() => navigate('about-siap')} onOpenInterview={() => navigate('interview')} />;
+    return <HomePage onSelect={navigate} onOpenSiap={() => navigate('about-siap')} onOpenPage={navigate} />;
   if (mode === 'about-siap') return <SiapPage onHome={home} onSelect={navigate} />;
   if (mode === 'interview') return <InterviewHub onHome={home} onNav={navigate} />;
   if (mode === 'interview-guide') return <InterviewGuide onHome={home} onNav={navigate} />;

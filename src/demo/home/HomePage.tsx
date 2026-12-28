@@ -3,7 +3,7 @@ import { motion, useReducedMotion } from 'framer-motion';
 import clsx from 'clsx';
 import { LogoMark } from '@/shared/LogoMark';
 import { Mascot } from '@/shared/brand/Mascot';
-import { ALL_TESTS, CATEGORIES, TEST_IDS, type CategoryDef, type TestDef, type TestId } from './catalog';
+import { ALL_TESTS, CATEGORIES, INTERVIEW_CATEGORY_ID, INTERVIEW_TOOLS, TEST_IDS, type CategoryDef, type InterviewTool, type Mode, type TestDef, type TestId } from './catalog';
 import { badges, dayKey, lastDays, type Badge, type Score } from './progress';
 import { loadHome, setGoal } from './store';
 
@@ -11,16 +11,22 @@ const GOAL_PRESETS = [10, 20, 30, 50, 100];
 const TH_DAYS = ['อา', 'จ', 'อ', 'พ', 'พฤ', 'ศ', 'ส'];
 const EASE = [0.22, 1, 0.36, 1] as const;
 
+/** The aptitude tests: everything except the interview category, which has its own part. */
+const APTITUDE_CATEGORIES = CATEGORIES.filter((c) => c.id !== INTERVIEW_CATEGORY_ID);
+const APTITUDE_COUNT = new Set(APTITUDE_CATEGORIES.flatMap((c) => c.tests.map((t) => t.id))).size;
+const INTERVIEW_COLOR = CATEGORIES.find((c) => c.id === INTERVIEW_CATEGORY_ID)?.color ?? '#7C3AED';
+
 const pct = (s: Score | undefined) => (s && s.total > 0 ? Math.round((s.correct / s.total) * 100) : null);
 
 export function HomePage({
   onSelect,
   onOpenSiap,
-  onOpenInterview,
+  onOpenPage,
 }: {
   onSelect: (id: TestId) => void;
   onOpenSiap?: () => void;
-  onOpenInterview?: () => void;
+  /** Opens a page such as the interview tools. */
+  onOpenPage?: (m: Mode) => void;
 }) {
   const [snap] = useState(() => loadHome(TEST_IDS));
   const [goal, setGoalState] = useState(snap.goal);
@@ -45,7 +51,7 @@ export function HomePage({
   const lastTest = snap.last ? ALL_TESTS.find((t) => t.id === snap.last) : undefined;
   const recommendation = useMemo(() => {
     // The archive ("· ชุดเดิม") is kept for practice but never recommended.
-    const active = ALL_TESTS.filter((t) => !t.category.collapsible);
+    const active = ALL_TESTS.filter((t) => !t.category.collapsible && t.category.id !== INTERVIEW_CATEGORY_ID);
     const fresh = active.find((t) => !snap.visited.has(t.id));
     const scored = active.map((t) => ({ t, p: pct(snap.scores[t.id]) }))
       .filter((x): x is { t: (typeof active)[number]; p: number } => x.p !== null && (snap.scores[x.t.id]?.total ?? 0) >= 5)
@@ -64,7 +70,7 @@ export function HomePage({
     setGoal(next);
   };
 
-  const shown = filter === 'all' ? CATEGORIES : CATEGORIES.filter((c) => c.id === filter);
+  const shown = filter === 'all' ? APTITUDE_CATEGORIES : APTITUDE_CATEGORIES.filter((c) => c.id === filter);
 
   return (
     <div className="min-h-full bg-bg">
@@ -107,7 +113,7 @@ export function HomePage({
               <div className="text-sm text-text-dim">{dateLabel}</div>
               <h1 className="font-display text-3xl md:text-4xl font-medium text-text mt-1 leading-tight">แผนฝึกวันนี้</h1>
               <p className="text-text-dim mt-2 max-w-md leading-relaxed">
-                {TEST_IDS.length} แบบทดสอบ ทั้งมิติสัมพันธ์ ตัวเลข และ multitask สุ่มโจทย์ใหม่ทุกครั้ง จับเวลา และตรวจทันที
+                {APTITUDE_COUNT} แบบทดสอบ ทั้งมิติสัมพันธ์ ตัวเลข และ multitask สุ่มโจทย์ใหม่ทุกครั้ง จับเวลา และตรวจทันที
               </p>
               <p className="text-sm text-text-dim mt-2 max-w-md leading-relaxed">
                 คู่มือรับสมัครนักบินของการบินไทยระบุว่าข้อสอบจริงไม่ออกซ้ำแบบเดิม ฝึกให้คุ้นกับรูปแบบ ไม่ใช่จำโจทย์
@@ -118,14 +124,6 @@ export function HomePage({
                   className="mt-2 self-start inline-flex items-center gap-1 text-sm font-medium text-accent hover:underline underline-offset-4"
                 >
                   SIAP คือใคร สอบอะไรบ้าง และขั้นตอนคัดเลือก <ArrowIcon className="w-4 h-4" />
-                </button>
-              )}
-              {onOpenInterview && (
-                <button
-                  onClick={onOpenInterview}
-                  className="mt-1 self-start inline-flex items-center gap-1 text-sm font-medium text-accent hover:underline underline-offset-4"
-                >
-                  เตรียมสัมภาษณ์: กัปตัน, Pro 2, Pro 3 <ArrowIcon className="w-4 h-4" />
                 </button>
               )}
 
@@ -225,23 +223,24 @@ export function HomePage({
           </div>
         </motion.section>
 
-        {/* ── Badges ─────────────────────────────────────────────────────── */}
-        <section>
-          <SectionTitle title="เหรียญรางวัล" meta={`${earnedCount} / ${earned.length}`} />
-          <div className="flex gap-3 overflow-x-auto pb-2 -mx-1 px-1">
-            {earned.map((b) => (
-              <BadgeChip key={b.id} badge={b} />
-            ))}
-          </div>
-        </section>
+        {/* ── Part 1: Interview ──────────────────────────────────────────── */}
+        {onOpenPage && <InterviewPart scores={snap.scores} onOpen={onOpenPage} />}
 
-        {/* ── Tests ──────────────────────────────────────────────────────── */}
-        <section className="space-y-10">
+        {/* ── Part 2: Aptitude tests ─────────────────────────────────────── */}
+        <section className="space-y-10" aria-labelledby="part-aptitude">
+          <PartHeader
+            id="part-aptitude"
+            kicker="Aptitude Test"
+            title="แบบทดสอบความถนัด"
+            meta={`${APTITUDE_COUNT} แบบทดสอบ`}
+            description="Pro 1 ข้อสอบข้อเขียน, multitask และ joystick ของ SIAP สุ่มโจทย์ใหม่ทุกครั้ง"
+            color="var(--color-accent)"
+          />
           <div className="flex flex-wrap items-center gap-2" role="group" aria-label="กรองหมวด">
             <FilterChip active={filter === 'all'} onClick={() => setFilter('all')}>
-              ทั้งหมด <span className="tabular-nums opacity-60">{TEST_IDS.length}</span>
+              ทั้งหมด <span className="tabular-nums opacity-60">{APTITUDE_COUNT}</span>
             </FilterChip>
-            {CATEGORIES.map((c) => (
+            {APTITUDE_CATEGORIES.map((c) => (
               <FilterChip key={c.id} active={filter === c.id} onClick={() => setFilter(c.id)}>
                 <Dot color={c.color} />
                 {c.thai}
@@ -259,6 +258,16 @@ export function HomePage({
               onSelect={onSelect}
             />
           ))}
+        </section>
+
+        {/* ── Badges ─────────────────────────────────────────────────────── */}
+        <section>
+          <SectionTitle title="เหรียญรางวัล" meta={`${earnedCount} / ${earned.length}`} />
+          <div className="flex gap-3 overflow-x-auto pb-2 -mx-1 px-1">
+            {earned.map((b) => (
+              <BadgeChip key={b.id} badge={b} />
+            ))}
+          </div>
         </section>
 
         <footer className="pt-4 text-center text-xs text-text-dim">
@@ -332,6 +341,91 @@ function WeekRoute({ week, today }: { week: { key: string; done: boolean }[]; to
 }
 
 // ─── Pieces ─────────────────────────────────────────────────────────────────
+
+function PartHeader({
+  id,
+  kicker,
+  title,
+  meta,
+  description,
+  color,
+}: {
+  id: string;
+  kicker: string;
+  title: string;
+  meta: string;
+  description: string;
+  color: string;
+}) {
+  return (
+    <div className="flex items-end gap-4 border-b border-border pb-4">
+      <span className="self-stretch w-1 rounded-full shrink-0" style={{ background: color }} aria-hidden />
+      <div className="min-w-0">
+        <div className="text-sm font-medium" style={{ color }}>
+          {kicker}
+        </div>
+        <h2 id={id} className="font-display text-2xl md:text-3xl font-medium text-text leading-tight">
+          {title}
+        </h2>
+        <p className="text-sm text-text-dim mt-1">{description}</p>
+      </div>
+      <span className="ml-auto shrink-0 hidden sm:inline text-sm text-text-dim tabular-nums pb-1">{meta}</span>
+    </div>
+  );
+}
+
+function InterviewPart({ scores, onOpen }: { scores: Partial<Record<TestId, Score>>; onOpen: (m: Mode) => void }) {
+  return (
+    <section className="space-y-6" aria-labelledby="part-interview">
+      <PartHeader
+        id="part-interview"
+        kicker="Interview"
+        title="เตรียมสัมภาษณ์"
+        meta={`${INTERVIEW_TOOLS.length} เครื่องมือ`}
+        description="รอบกัปตัน, Pro 2 กิจกรรมกลุ่มและฟอร์ม, Pro 3 สัมภาษณ์กับนักจิตวิทยา SIAP"
+        color={INTERVIEW_COLOR}
+      />
+      <div className="grid grid-cols-2 lg:grid-cols-5 gap-3 sm:gap-4 [&>*:last-child]:col-span-2 lg:[&>*:last-child]:col-span-1">
+        {INTERVIEW_TOOLS.map((t) => (
+          <InterviewCard key={t.mode} tool={t} score={t.testId ? scores[t.testId] : undefined} onOpen={onOpen} />
+        ))}
+      </div>
+    </section>
+  );
+}
+
+function InterviewCard({ tool, score, onOpen }: { tool: InterviewTool; score: Score | undefined; onOpen: (m: Mode) => void }) {
+  const p = pct(score);
+  return (
+    <button
+      onClick={() => onOpen(tool.mode)}
+      className="group h-full w-full text-left rounded-2xl bg-bg-card border border-border p-4 sm:p-5 flex flex-col gap-3 card-focus-ring hover:border-border-strong active:scale-[0.99] transition-[border-color,transform]"
+    >
+      <div className="flex items-start justify-between gap-3">
+        <div
+          className="w-11 h-11 rounded-xl border flex items-center justify-center [&_svg]:w-6 [&_svg]:h-6"
+          style={{ color: INTERVIEW_COLOR, background: '#F3EEFE', borderColor: '#E4D9FC' }}
+        >
+          {tool.icon}
+        </div>
+        {p !== null && (
+          <span className="inline-flex items-center gap-1.5 text-xs text-text-dim tabular-nums">
+            <Dot color={p >= 80 ? 'var(--correct)' : p < 50 ? 'var(--wrong)' : 'var(--border-strong)'} />
+            {p}%
+          </span>
+        )}
+      </div>
+      <div>
+        <div className="text-xs text-text-dim">{tool.thai}</div>
+        <div className="font-display text-lg font-medium text-text leading-snug">{tool.title}</div>
+        <p className="hidden sm:block mt-1 text-sm text-text-dim leading-relaxed line-clamp-3">{tool.description}</p>
+      </div>
+      <span className="mt-auto inline-flex items-center gap-1 text-sm font-medium text-accent">
+        เปิด <ArrowIcon className="w-4 h-4 transition-transform group-hover:translate-x-0.5" />
+      </span>
+    </button>
+  );
+}
 
 function CategoryBlock({
   cat,
