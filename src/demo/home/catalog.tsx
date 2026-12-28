@@ -40,10 +40,17 @@ export type Mode =
   | 'mock-jigsaw'
   | 'mock-similarity'
   | 'cube-paint-assembly'
-  | 'scan-matching';
+  | 'scan-matching'
+  | 'interview'
+  | 'interview-guide'
+  | 'interview-mock'
+  | 'interview-form'
+  | 'captain-drill';
 
 /** Content pages that are not tests. */
-export type PageId = 'home' | 'about-siap';
+export type PageId = 'home' | 'about-siap' | 'interview' | 'interview-guide' | 'interview-mock' | 'interview-form';
+
+export const PAGE_IDS: readonly PageId[] = ['home', 'about-siap', 'interview', 'interview-guide', 'interview-mock', 'interview-form'];
 export type TestId = Exclude<Mode, PageId>;
 
 export type TestDef = {
@@ -623,6 +630,35 @@ export const CATEGORIES: CategoryDef[] = [
     ],
   },
   {
+    id: 'interview',
+    label: 'Interview',
+    thai: 'เตรียมสัมภาษณ์ · Captain / Pro 2 / Pro 3',
+    description: 'โจทย์พูดตอบแบบที่กัปตันถามระหว่างสัมภาษณ์ — คลังคำถาม จำลองสัมภาษณ์ และฟอร์ม Pro 2 อยู่ในหน้าเตรียมสัมภาษณ์',
+    color: '#7C3AED',
+    tint: '#F3EEFE',
+    icon: (
+      <Svg size={22}>
+        <path d="M -9 -6 a 3 3 0 0 1 3 -3 h 12 a 3 3 0 0 1 3 3 v 7 a 3 3 0 0 1 -3 3 h -7 l -5 4 v -4 a 3 3 0 0 1 -3 -3 Z" />
+        <path d="M -4 -3 h 8 M -4 1 h 5" opacity={0.6} />
+      </Svg>
+    ),
+    tests: [
+      {
+        id: 'captain-drill',
+        title: 'Captain Drill',
+        thai: 'โจทย์พูดรอบกัปตัน',
+        tagline: 'Mental Math · Memory · Verbal',
+        description: 'ฟังโจทย์แล้วตอบปากเปล่า: คูณ 2 หลัก ย้อนเวลา สะกดย้อนหลัง ทวนเลข 9 ตัวย้อน จำคำ จำตาราง หันหน้าทิศไหน และบรรยายภาพเป็นภาษาอังกฤษ',
+        icon: (
+          <Svg>
+            <rect x={-4} y={-11} width={8} height={13} rx={4} />
+            <path d="M -8 -1 a 8 8 0 0 0 16 0 M 0 7 v 4 M -4 11 h 8" />
+          </Svg>
+        ),
+      },
+    ],
+  },
+  {
     id: 'archive',
     label: 'Previous Versions',
     thai: 'ชุดเดิม · เก็บไว้ฝึกต่อได้',
@@ -770,7 +806,7 @@ export const ALL_TESTS: (TestDef & { category: CategoryDef })[] = CATEGORIES.fla
 export const TEST_IDS: TestId[] = ALL_TESTS.map((t) => t.id);
 
 export function isMode(v: unknown): v is Mode {
-  return v === 'home' || v === 'about-siap' || (typeof v === 'string' && (TEST_IDS as string[]).includes(v));
+  return typeof v === 'string' && ((PAGE_IDS as readonly string[]).includes(v) || (TEST_IDS as string[]).includes(v));
 }
 
 export function isTestId(v: unknown): v is TestId {

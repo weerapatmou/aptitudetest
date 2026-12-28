@@ -39,6 +39,11 @@ import { CubePaintAssemblyTest } from '@/cube-paint-assembly';
 import { ScanMatchingTest } from '@/scan-matching';
 import { HomePage } from './home/HomePage';
 import { SiapPage } from './about/SiapPage';
+import { InterviewHub } from '@/interview/InterviewHub';
+import { InterviewGuide } from '@/interview/InterviewGuide';
+import { MockInterview } from '@/interview/MockInterview';
+import { Pro2Form } from '@/interview/Pro2Form';
+import { CaptainDrill } from '@/interview/CaptainDrill';
 import { isMode, isTestId, type Mode } from './home/catalog';
 import { recordVisit } from './home/store';
 
@@ -107,8 +112,14 @@ export function App() {
 
   const home = useCallback(() => navigate('home'), [navigate]);
 
-  if (mode === 'home') return <HomePage onSelect={navigate} onOpenSiap={() => navigate('about-siap')} />;
+  if (mode === 'home')
+    return <HomePage onSelect={navigate} onOpenSiap={() => navigate('about-siap')} onOpenInterview={() => navigate('interview')} />;
   if (mode === 'about-siap') return <SiapPage onHome={home} onSelect={navigate} />;
+  if (mode === 'interview') return <InterviewHub onHome={home} onNav={navigate} />;
+  if (mode === 'interview-guide') return <InterviewGuide onHome={home} onNav={navigate} />;
+  if (mode === 'interview-mock') return <MockInterview onHome={home} onNav={navigate} />;
+  if (mode === 'interview-form') return <Pro2Form onHome={home} onNav={navigate} />;
+  if (mode === 'captain-drill') return <CaptainDrill onHome={home} onNav={navigate} />;
 
   return (
     <div className="relative">

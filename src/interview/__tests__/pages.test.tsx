@@ -1,0 +1,55 @@
+import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
+import { fireEvent, render, screen } from '@testing-library/react';
+import { InterviewHub } from '../InterviewHub';
+import { InterviewGuide } from '../InterviewGuide';
+import { MockInterview } from '../MockInterview';
+import { Pro2Form } from '../Pro2Form';
+import { CaptainDrill } from '../CaptainDrill';
+import { KEYS, setLaunch } from '../store';
+import { FORM_FIELDS } from '../data/pro2Form';
+
+const noop = () => {};
+
+beforeEach(() => {
+  window.localStorage.clear();
+  window.sessionStorage.clear();
+});
+afterEach(() => vi.restoreAllMocks());
+
+describe('interview pages render', () => {
+  it('hub lists questions and saves an answer', () => {
+    render(<InterviewHub onHome={noop} onNav={noop} />);
+    const first = screen.getAllByRole('button', { expanded: false })[0]!;
+    fireEvent.click(first);
+    const box = screen.getByLabelText(/คำตอบของฉัน/);
+    fireEvent.change(box, { target: { value: 'My honest answer' } });
+    expect(window.localStorage.getItem(KEYS.answers)).toContain('My honest answer');
+  });
+
+  it('guide renders every section', () => {
+    render(<InterviewGuide onHome={noop} onNav={noop} />);
+    for (const id of ['summary', 'competencies', 'group', 'captain', 'sources']) expect(document.getElementById(id)).not.toBeNull();
+  });
+
+  it('form autosaves and launches Pro 3', () => {
+    const nav = vi.fn();
+    render(<Pro2Form onHome={noop} onNav={nav} />);
+    fireEvent.change(screen.getByLabelText(new RegExp(FORM_FIELDS[0]!.label.slice(0, 15).replace(/[?()]/g, '.'))), { target: { value: 'With my parents' } });
+    expect(window.localStorage.getItem(KEYS.form)).toContain('With my parents');
+    fireEvent.click(screen.getAllByRole('button', { name: /เริ่ม Pro 3 จากฟอร์มนี้/ })[0]!);
+    expect(nav).toHaveBeenCalledWith('interview-mock');
+    expect(window.sessionStorage.getItem(KEYS.launch)).toContain('form');
+  });
+
+  it('mock interview shows setup and a pending launch', () => {
+    setLaunch({ kind: 'questions', ids: ['c-why-pilot'] });
+    render(<MockInterview onHome={noop} onNav={noop} />);
+    expect(screen.getByText(/พร้อมฝึก 1 ข้อ/)).toBeInTheDocument();
+    expect(screen.getByRole('button', { name: 'เริ่มสัมภาษณ์' })).toBeInTheDocument();
+  });
+
+  it('captain drill renders its settings', () => {
+    render(<CaptainDrill onHome={noop} onNav={noop} />);
+    expect(screen.getAllByRole('button').length).toBeGreaterThan(3);
+  });
+});

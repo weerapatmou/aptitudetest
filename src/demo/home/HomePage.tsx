@@ -13,7 +13,15 @@ const EASE = [0.22, 1, 0.36, 1] as const;
 
 const pct = (s: Score | undefined) => (s && s.total > 0 ? Math.round((s.correct / s.total) * 100) : null);
 
-export function HomePage({ onSelect, onOpenSiap }: { onSelect: (id: TestId) => void; onOpenSiap?: () => void }) {
+export function HomePage({
+  onSelect,
+  onOpenSiap,
+  onOpenInterview,
+}: {
+  onSelect: (id: TestId) => void;
+  onOpenSiap?: () => void;
+  onOpenInterview?: () => void;
+}) {
   const [snap] = useState(() => loadHome(TEST_IDS));
   const [goal, setGoalState] = useState(snap.goal);
   const [filter, setFilter] = useState<string>('all');
@@ -110,6 +118,14 @@ export function HomePage({ onSelect, onOpenSiap }: { onSelect: (id: TestId) => v
                   className="mt-2 self-start inline-flex items-center gap-1 text-sm font-medium text-accent hover:underline underline-offset-4"
                 >
                   SIAP คือใคร สอบอะไรบ้าง และขั้นตอนคัดเลือก <ArrowIcon className="w-4 h-4" />
+                </button>
+              )}
+              {onOpenInterview && (
+                <button
+                  onClick={onOpenInterview}
+                  className="mt-1 self-start inline-flex items-center gap-1 text-sm font-medium text-accent hover:underline underline-offset-4"
+                >
+                  เตรียมสัมภาษณ์: กัปตัน, Pro 2, Pro 3 <ArrowIcon className="w-4 h-4" />
                 </button>
               )}
 
