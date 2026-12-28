@@ -65,7 +65,7 @@ export type FrameworkId =
   | 'observe';
 
 /** Where a question was reported. Candidate sources only; research sources live in sources.ts. */
-export type QuestionSource = 'sheet' | 'friends' | 'form' | 'blog' | 'pantip' | 'tutor' | 'siap';
+export type QuestionSource = 'sheet' | 'friends' | 'form' | 'blog' | 'pantip' | 'tutor' | 'siap' | 'common';
 
 export type InterviewQuestion = {
   /** Stable id: stored answers are keyed by it, so never renumber. */

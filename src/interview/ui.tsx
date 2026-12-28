@@ -1,6 +1,6 @@
 import clsx from 'clsx';
 import type { ReactNode } from 'react';
-import { LogoMark } from '@/shared/LogoMark';
+import { AppHeader } from '@/shared/AppHeader';
 import type { Mode } from '@/demo/home/catalog';
 import type { CompetencyId } from './types';
 import { COMPETENCY_BY_ID } from './data/competencies';
@@ -8,23 +8,26 @@ import { COMPETENCY_BY_ID } from './data/competencies';
 export type Nav = (m: Mode) => void;
 
 const TABS: { id: Mode; label: string }[] = [
+  { id: 'interview-prep', label: 'แผนเตรียมตัว' },
   { id: 'interview', label: 'คลังคำถาม' },
   { id: 'interview-mock', label: 'จำลองสัมภาษณ์' },
   { id: 'interview-form', label: 'ฟอร์ม Pro 2' },
   { id: 'captain-drill', label: 'Drill กัปตัน' },
+  { id: 'interview-tech', label: 'Technical Q&A' },
+  { id: 'interview-avmed', label: 'เวชศาสตร์การบิน' },
   { id: 'interview-guide', label: 'คู่มือ: เขาวัดอะไร' },
 ];
 
 export function InterviewShell({
   current,
   title,
-  onHome,
   onNav,
   children,
   wide = false,
 }: {
   current: Mode;
   title: string;
+  /** Kept for callers; the logo in the header goes home. */
   onHome: () => void;
   onNav: Nav;
   children: ReactNode;
@@ -32,18 +35,7 @@ export function InterviewShell({
 }) {
   return (
     <div className="min-h-full bg-bg text-text">
-      <header className="sticky top-0 z-20 border-b border-border bg-bg">
-        <div className="max-w-6xl mx-auto px-4 md:px-8 h-16 flex items-center gap-3">
-          <button onClick={onHome} aria-label="กลับหน้าแรก" className="shrink-0">
-            <LogoMark />
-          </button>
-          <div className="leading-tight min-w-0">
-            <div className="font-display text-lg font-medium text-text truncate">{title}</div>
-            <button onClick={onHome} className="text-xs text-text-dim hover:text-accent">
-              ← หน้าแรก
-            </button>
-          </div>
-        </div>
+      <AppHeader section="interview" onNav={onNav} subtitle={title}>
         <nav className="max-w-6xl mx-auto px-4 md:px-8 flex gap-1 overflow-x-auto -mb-px" aria-label="เตรียมสัมภาษณ์">
           {TABS.map((t) => (
             <button
@@ -59,7 +51,7 @@ export function InterviewShell({
             </button>
           ))}
         </nav>
-      </header>
+      </AppHeader>
       <main className={clsx('mx-auto px-4 md:px-8 pt-6 md:pt-10 pb-20', wide ? 'max-w-6xl' : 'max-w-3xl')}>{children}</main>
     </div>
   );

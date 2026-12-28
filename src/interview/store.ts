@@ -12,6 +12,9 @@ export const KEYS = {
   form: 'interview:form',
   ratings: 'interview:ratings',
   launch: 'interview:launch',
+  prep: 'interview:prep',
+  techqa: 'interview:techqa',
+  avmed: 'interview:avmed',
 } as const;
 
 export type Answer = { text: string; updated: number };
@@ -146,7 +149,7 @@ function write(key: string, v: unknown) {
   }
 }
 
-function useStored<T>(key: string, parse: (raw: unknown) => T): [T, (next: T | ((prev: T) => T)) => void] {
+export function useStored<T>(key: string, parse: (raw: unknown) => T): [T, (next: T | ((prev: T) => T)) => void] {
   const [v, setV] = useState<T>(() => parse(typeof window === 'undefined' ? null : read(key)));
   useEffect(() => {
     const sync = (e: StorageEvent) => {
@@ -167,10 +170,35 @@ function useStored<T>(key: string, parse: (raw: unknown) => T): [T, (next: T | (
   return [v, set];
 }
 
+/** A list of checked ids (prep roadmap, checklists). */
+export function parseIdList(raw: unknown): string[] {
+  return Array.isArray(raw) ? Array.from(new Set(raw.filter((x): x is string => typeof x === 'string'))) : [];
+}
+
+/** Leitner box per flashcard id: 1 = review soon … LEITNER_MAX = known. */
+export const LEITNER_MAX = 5;
+export type Leitner = Record<string, number>;
+
+export function parseLeitner(raw: unknown): Leitner {
+  const out: Leitner = {};
+  if (typeof raw !== 'object' || raw === null || Array.isArray(raw)) return out;
+  for (const [k, v] of Object.entries(raw)) if (typeof v === 'number' && Number.isFinite(v)) out[k] = Math.max(1, Math.min(LEITNER_MAX, Math.round(v)));
+  return out;
+}
+
+/** "Know it" moves a card up one box; "again" sends it back to box 1. */
+export function leitnerMark(l: Leitner, id: string, known: boolean): Leitner {
+  const box = l[id] ?? 1;
+  return { ...l, [id]: known ? Math.min(LEITNER_MAX, box + 1) : 1 };
+}
+
 export const useAnswers = () => useStored(KEYS.answers, parseAnswers);
 export const useStars = () => useStored(KEYS.stars, parseStars);
 export const useForm = () => useStored(KEYS.form, parseForm);
 export const useRatings = () => useStored(KEYS.ratings, parseRatings);
+export const usePrepChecks = () => useStored(KEYS.prep, parseIdList);
+export const useTechBoxes = () => useStored(KEYS.techqa, parseLeitner);
+export const useAvmedChecks = () => useStored(KEYS.avmed, parseIdList);
 
 // ── launching a mock session from another page ───────────────────────────────
 

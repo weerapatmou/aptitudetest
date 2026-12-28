@@ -1,9 +1,9 @@
 import { useMemo, useState, type ReactNode } from 'react';
 import { motion, useReducedMotion } from 'framer-motion';
 import clsx from 'clsx';
-import { LogoMark } from '@/shared/LogoMark';
+import { AppHeader } from '@/shared/AppHeader';
 import { Mascot } from '@/shared/brand/Mascot';
-import { ALL_TESTS, CATEGORIES, INTERVIEW_CATEGORY_ID, INTERVIEW_TOOLS, TEST_IDS, type CategoryDef, type InterviewTool, type Mode, type TestDef, type TestId } from './catalog';
+import { ALL_TESTS, CATEGORIES, INTERVIEW_CATEGORY_ID, TEST_IDS, type CategoryDef, type Mode, type TestDef, type TestId } from './catalog';
 import { badges, dayKey, lastDays, type Badge, type Score } from './progress';
 import { loadHome, setGoal } from './store';
 
@@ -14,7 +14,6 @@ const EASE = [0.22, 1, 0.36, 1] as const;
 /** The aptitude tests: everything except the interview category, which has its own part. */
 const APTITUDE_CATEGORIES = CATEGORIES.filter((c) => c.id !== INTERVIEW_CATEGORY_ID);
 const APTITUDE_COUNT = new Set(APTITUDE_CATEGORIES.flatMap((c) => c.tests.map((t) => t.id))).size;
-const INTERVIEW_COLOR = CATEGORIES.find((c) => c.id === INTERVIEW_CATEGORY_ID)?.color ?? '#7C3AED';
 
 const pct = (s: Score | undefined) => (s && s.total > 0 ? Math.round((s.correct / s.total) * 100) : null);
 
@@ -74,30 +73,26 @@ export function HomePage({
 
   return (
     <div className="min-h-full bg-bg">
-      {/* ── Header ───────────────────────────────────────────────────────── */}
-      <header className="sticky top-0 z-20 border-b border-border bg-bg">
-        <div className="max-w-6xl mx-auto px-4 md:px-8 h-16 flex items-center gap-3">
-          <LogoMark />
-          <div className="leading-tight">
-            <div className="font-display text-lg font-medium text-text">TG Aptitude</div>
-            <div className="hidden sm:block text-xs text-text-dim">ฝึกแบบทดสอบความถนัดนักบิน</div>
-          </div>
-          <div className="ml-auto flex items-center gap-4 text-sm text-text-dim">
+      <AppHeader
+        section="aptitude"
+        onNav={(m) => onOpenPage?.(m)}
+        right={
+          <>
             <span title="วันที่ฝึกต่อเนื่อง" className="inline-flex items-center gap-1.5">
               <FlameIcon className={clsx('w-4 h-4', snap.streak > 0 ? 'text-accent-warm' : 'text-text-dim/50')} />
               <span className="tabular-nums text-text font-medium">{snap.streak}</span>
-              <span className="hidden sm:inline">วันติดต่อกัน</span>
+              <span className="hidden lg:inline">วันติดต่อกัน</span>
             </span>
             <span className="w-px h-4 bg-border" aria-hidden />
             <span title="เป้าหมายวันนี้" className="inline-flex items-center gap-1.5">
               <span className="tabular-nums text-text font-medium">
                 {snap.todayCount}/{goal}
               </span>
-              <span className="hidden sm:inline">ข้อวันนี้</span>
+              <span className="hidden lg:inline">ข้อวันนี้</span>
             </span>
-          </div>
-        </div>
-      </header>
+          </>
+        }
+      />
 
       <main className="max-w-6xl mx-auto px-4 md:px-8 pt-8 md:pt-12 pb-16 space-y-12">
         {/* ── Today ─────────────────────────────────────────────────────── */}
@@ -223,10 +218,7 @@ export function HomePage({
           </div>
         </motion.section>
 
-        {/* ── Part 1: Interview ──────────────────────────────────────────── */}
-        {onOpenPage && <InterviewPart scores={snap.scores} onOpen={onOpenPage} />}
-
-        {/* ── Part 2: Aptitude tests ─────────────────────────────────────── */}
+        {/* ── Aptitude tests ─────────────────────────────────────────────── */}
         <section className="space-y-10" aria-labelledby="part-aptitude">
           <PartHeader
             id="part-aptitude"
@@ -371,59 +363,6 @@ function PartHeader({
       </div>
       <span className="ml-auto shrink-0 hidden sm:inline text-sm text-text-dim tabular-nums pb-1">{meta}</span>
     </div>
-  );
-}
-
-function InterviewPart({ scores, onOpen }: { scores: Partial<Record<TestId, Score>>; onOpen: (m: Mode) => void }) {
-  return (
-    <section className="space-y-6" aria-labelledby="part-interview">
-      <PartHeader
-        id="part-interview"
-        kicker="Interview"
-        title="เตรียมสัมภาษณ์"
-        meta={`${INTERVIEW_TOOLS.length} เครื่องมือ`}
-        description="รอบกัปตัน, Pro 2 กิจกรรมกลุ่มและฟอร์ม, Pro 3 สัมภาษณ์กับนักจิตวิทยา SIAP"
-        color={INTERVIEW_COLOR}
-      />
-      <div className="grid grid-cols-2 lg:grid-cols-5 gap-3 sm:gap-4 [&>*:last-child]:col-span-2 lg:[&>*:last-child]:col-span-1">
-        {INTERVIEW_TOOLS.map((t) => (
-          <InterviewCard key={t.mode} tool={t} score={t.testId ? scores[t.testId] : undefined} onOpen={onOpen} />
-        ))}
-      </div>
-    </section>
-  );
-}
-
-function InterviewCard({ tool, score, onOpen }: { tool: InterviewTool; score: Score | undefined; onOpen: (m: Mode) => void }) {
-  const p = pct(score);
-  return (
-    <button
-      onClick={() => onOpen(tool.mode)}
-      className="group h-full w-full text-left rounded-2xl bg-bg-card border border-border p-4 sm:p-5 flex flex-col gap-3 card-focus-ring hover:border-border-strong active:scale-[0.99] transition-[border-color,transform]"
-    >
-      <div className="flex items-start justify-between gap-3">
-        <div
-          className="w-11 h-11 rounded-xl border flex items-center justify-center [&_svg]:w-6 [&_svg]:h-6"
-          style={{ color: INTERVIEW_COLOR, background: '#F3EEFE', borderColor: '#E4D9FC' }}
-        >
-          {tool.icon}
-        </div>
-        {p !== null && (
-          <span className="inline-flex items-center gap-1.5 text-xs text-text-dim tabular-nums">
-            <Dot color={p >= 80 ? 'var(--correct)' : p < 50 ? 'var(--wrong)' : 'var(--border-strong)'} />
-            {p}%
-          </span>
-        )}
-      </div>
-      <div>
-        <div className="text-xs text-text-dim">{tool.thai}</div>
-        <div className="font-display text-lg font-medium text-text leading-snug">{tool.title}</div>
-        <p className="hidden sm:block mt-1 text-sm text-text-dim leading-relaxed line-clamp-3">{tool.description}</p>
-      </div>
-      <span className="mt-auto inline-flex items-center gap-1 text-sm font-medium text-accent">
-        เปิด <ArrowIcon className="w-4 h-4 transition-transform group-hover:translate-x-0.5" />
-      </span>
-    </button>
   );
 }
 

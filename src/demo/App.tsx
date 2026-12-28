@@ -1,4 +1,4 @@
-import { useCallback, useEffect, useRef, useState } from 'react';
+import { lazy, Suspense, useCallback, useEffect, useRef, useState } from 'react';
 import { RotationPuzzle } from '@/rotation-puzzle';
 import { MatchingPartsPuzzle } from '@/matching-parts-puzzle';
 import { PolygonAssemblyPuzzle } from '@/polygon-assembly-puzzle';
@@ -44,50 +44,58 @@ import { InterviewGuide } from '@/interview/InterviewGuide';
 import { MockInterview } from '@/interview/MockInterview';
 import { Pro2Form } from '@/interview/Pro2Form';
 import { CaptainDrill } from '@/interview/CaptainDrill';
+import { InterviewPrep } from '@/interview/InterviewPrep';
+import { TechQA } from '@/interview/TechQA';
+import { AvMed } from '@/interview/AvMed';
 import { isMode, isTestId, type Mode } from './home/catalog';
+import { hashFor, parseHash, type Route } from './route';
 import { recordVisit } from './home/store';
 
-const STORAGE_KEY = 'puzzle:active';
+// Basic Knowledge is large (lessons, figures, past papers): load it on first visit only.
+const BasicKnowledge = lazy(() => import('@/basic-knowledge').then((m) => ({ default: m.BasicKnowledge })));
 
-/** Mode from the URL hash (#/rotation), falling back to the last-used module. */
-function hashMode(): Mode | null {
+const STORAGE_KEY = 'puzzle:active';
+const SUB_KEY = 'puzzle:active-sub';
+
+/** Route from the URL hash (#/rotation, #/bk/tang/physics/incline). */
+function hashRoute(): Route | null {
   if (typeof window === 'undefined') return null;
-  const h = window.location.hash.replace(/^#\/?/, '');
-  if (!h) return null;
-  return isMode(h) ? h : null;
+  return parseHash(window.location.hash);
 }
 
-function readMode(): Mode {
-  if (typeof window === 'undefined') return 'home';
-  const fromHash = hashMode();
+function readRoute(): Route {
+  if (typeof window === 'undefined') return { mode: 'home', sub: '' };
+  const fromHash = hashRoute();
   if (fromHash) return fromHash;
   const raw = window.localStorage.getItem(STORAGE_KEY);
-  return isMode(raw) ? raw : 'home';
+  if (!isMode(raw)) return { mode: 'home', sub: '' };
+  return { mode: raw, sub: window.localStorage.getItem(SUB_KEY) ?? '' };
 }
 
-const urlFor = (m: Mode) =>
-  m === 'home' ? window.location.pathname + window.location.search : `#/${m}`;
+const urlFor = (m: Mode, sub = '') => (m === 'home' ? window.location.pathname + window.location.search : hashFor(m, sub));
 
 export function App() {
-  const [mode, setModeState] = useState<Mode>(() => readMode());
-  const modeRef = useRef(mode);
-  modeRef.current = mode;
+  const [route, setRoute] = useState<Route>(() => readRoute());
+  const { mode, sub } = route;
+  const routeRef = useRef(route);
+  routeRef.current = route;
 
   // Keep localStorage + URL in step with the active mode.
   useEffect(() => {
     window.localStorage.setItem(STORAGE_KEY, mode);
+    window.localStorage.setItem(SUB_KEY, sub);
     if (isTestId(mode)) recordVisit(mode);
-  }, [mode]);
+  }, [mode, sub]);
 
   // On first load, reflect a restored module in the URL without a new entry.
   useEffect(() => {
-    if (mode !== 'home' && !hashMode()) window.history.replaceState({ fromHome: false }, '', urlFor(mode));
+    if (mode !== 'home' && !hashRoute()) window.history.replaceState({ fromHome: false }, '', urlFor(mode, sub));
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, []);
 
   // Browser Back / Forward and manual hash edits.
   useEffect(() => {
-    const sync = () => setModeState(hashMode() ?? 'home');
+    const sync = () => setRoute(hashRoute() ?? { mode: 'home', sub: '' });
     window.addEventListener('popstate', sync);
     window.addEventListener('hashchange', sync);
     return () => {
@@ -96,30 +104,41 @@ export function App() {
     };
   }, []);
 
-  const navigate = useCallback((next: Mode) => {
-    const cur = modeRef.current;
-    if (cur === next) return;
+  const navigate = useCallback((next: Mode, nextSub = '') => {
+    const cur = routeRef.current;
+    if (cur.mode === next && cur.sub === nextSub) return;
     if (next === 'home' && window.history.state?.fromHome) {
       // We came from home — step back so Back/Forward stay natural.
       window.history.back();
     } else {
-      window.history.pushState({ fromHome: cur === 'home' }, '', urlFor(next));
+      window.history.pushState({ fromHome: cur.mode === 'home' }, '', urlFor(next, nextSub));
     }
-    modeRef.current = next;
-    setModeState(next);
+    const r = { mode: next, sub: nextSub };
+    routeRef.current = r;
+    setRoute(r);
     window.scrollTo(0, 0);
   }, []);
 
+  const nav = useCallback((m: Mode) => navigate(m), [navigate]);
   const home = useCallback(() => navigate('home'), [navigate]);
+  const bkNav = useCallback((s: string) => navigate('bk', s), [navigate]);
 
-  if (mode === 'home')
-    return <HomePage onSelect={navigate} onOpenSiap={() => navigate('about-siap')} onOpenPage={navigate} />;
-  if (mode === 'about-siap') return <SiapPage onHome={home} onSelect={navigate} />;
-  if (mode === 'interview') return <InterviewHub onHome={home} onNav={navigate} />;
-  if (mode === 'interview-guide') return <InterviewGuide onHome={home} onNav={navigate} />;
-  if (mode === 'interview-mock') return <MockInterview onHome={home} onNav={navigate} />;
-  if (mode === 'interview-form') return <Pro2Form onHome={home} onNav={navigate} />;
-  if (mode === 'captain-drill') return <CaptainDrill onHome={home} onNav={navigate} />;
+  if (mode === 'home') return <HomePage onSelect={nav} onOpenSiap={() => nav('about-siap')} onOpenPage={nav} />;
+  if (mode === 'about-siap') return <SiapPage onHome={home} onSelect={nav} />;
+  if (mode === 'interview-prep') return <InterviewPrep onHome={home} onNav={nav} />;
+  if (mode === 'interview') return <InterviewHub onHome={home} onNav={nav} />;
+  if (mode === 'interview-guide') return <InterviewGuide onHome={home} onNav={nav} />;
+  if (mode === 'interview-mock') return <MockInterview onHome={home} onNav={nav} />;
+  if (mode === 'interview-form') return <Pro2Form onHome={home} onNav={nav} />;
+  if (mode === 'interview-tech') return <TechQA onHome={home} onNav={nav} />;
+  if (mode === 'interview-avmed') return <AvMed onHome={home} onNav={nav} />;
+  if (mode === 'captain-drill') return <CaptainDrill onHome={home} onNav={nav} />;
+  if (mode === 'bk')
+    return (
+      <Suspense fallback={<div className="min-h-full bg-bg flex items-center justify-center text-text-dim">กำลังโหลด Basic Knowledge…</div>}>
+        <BasicKnowledge sub={sub} onSub={bkNav} onNav={nav} />
+      </Suspense>
+    );
 
   return (
     <div className="relative">
@@ -145,7 +164,7 @@ export function App() {
       {mode === 'instrument-reading' && <InstrumentReadingTest onHome={home} />}
       {mode === 'siap-multitask' && <SiapMultitaskTest onHome={home} />}
       {mode === 'target-tracking' && <TargetTrackingTest onHome={home} />}
-      {mode === 'pro1-sim' && <Pro1Simulation onHome={home} onSelect={navigate} />}
+      {mode === 'pro1-sim' && <Pro1Simulation onHome={home} onSelect={nav} />}
       {mode === 'pro1-series-picture' && <Pro1SeriesPictureTest onHome={home} />}
       {mode === 'pro1-box-folding' && <Pro1BoxFoldingTest onHome={home} />}
       {mode === 'pro1-shape-scanning' && <Pro1ShapeScanningTest onHome={home} />}

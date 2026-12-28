@@ -128,4 +128,5 @@ export const QUESTION_SOURCE_LABEL: Record<QuestionSource, string> = {
   pantip: 'Pantip',
   tutor: 'สถาบันติว',
   siap: 'หัวข้อของ SIAP',
+  common: 'คำถามทั่วไปสายนักบิน (เพิ่มไว้ฝึก)',
 };

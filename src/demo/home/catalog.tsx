@@ -45,12 +45,37 @@ export type Mode =
   | 'interview-guide'
   | 'interview-mock'
   | 'interview-form'
-  | 'captain-drill';
+  | 'captain-drill'
+  | 'interview-prep'
+  | 'interview-tech'
+  | 'interview-avmed'
+  | 'bk';
 
 /** Content pages that are not tests. */
-export type PageId = 'home' | 'about-siap' | 'interview' | 'interview-guide' | 'interview-mock' | 'interview-form';
+export type PageId =
+  | 'home'
+  | 'about-siap'
+  | 'interview'
+  | 'interview-guide'
+  | 'interview-mock'
+  | 'interview-form'
+  | 'interview-prep'
+  | 'interview-tech'
+  | 'interview-avmed'
+  | 'bk';
 
-export const PAGE_IDS: readonly PageId[] = ['home', 'about-siap', 'interview', 'interview-guide', 'interview-mock', 'interview-form'];
+export const PAGE_IDS: readonly PageId[] = [
+  'home',
+  'about-siap',
+  'interview',
+  'interview-guide',
+  'interview-mock',
+  'interview-form',
+  'interview-prep',
+  'interview-tech',
+  'interview-avmed',
+  'bk',
+];
 export type TestId = Exclude<Mode, PageId>;
 
 export type TestDef = {
