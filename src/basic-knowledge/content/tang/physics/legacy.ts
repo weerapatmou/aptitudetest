@@ -1,6 +1,6 @@
-import type { Lesson, Subject } from '../../types';
+import type { Lesson, Subject } from '../../../types';
 
-// Tang · Physics. About 25 questions in the real paper: high-school mechanics
+// LEGACY (being replaced chapter by chapter, see index.ts). Tang · Physics. About 25 questions in the real paper: high-school mechanics
 // first (SAT Physics level, no calculus), then waves, DC circuits and flight
 // physics. Each lesson: concept → animated figure → formula → worked
 // examples in the exam's style → quick check.
@@ -1163,7 +1163,7 @@ const flightPhysics: Lesson = {
   ],
 };
 
-export const tangPhysics: Subject = {
+export const legacyPhysics: Subject = {
   id: 'physics',
   title: { th: 'ฟิสิกส์ (Physics)', en: 'Physics' },
   blurb: {

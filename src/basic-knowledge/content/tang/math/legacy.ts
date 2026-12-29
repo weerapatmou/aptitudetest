@@ -1,13 +1,13 @@
-import type { Bi, Subject } from '../../types';
+import type { Bi, Subject } from '../../../types';
 
-// Tang · Mathematics. About 25 questions in the real paper, all in English,
+// LEGACY (being replaced chapter by chapter, see index.ts). Tang · Mathematics. About 25 questions in the real paper, all in English,
 // SAT/GMAT style at lower-to-upper secondary level: the trick is reading the
 // question fast, not hard maths. Lessons follow the 2025 recalled paper.
 
 const NONE: Bi = { th: 'ไม่มีข้อถูก', en: 'None of the above' };
 const PI = 3.14;
 
-export const tangMath: Subject = {
+export const legacyMath: Subject = {
   id: 'math',
   title: { th: 'คณิตศาสตร์ (Mathematics)', en: 'Mathematics' },
   blurb: {

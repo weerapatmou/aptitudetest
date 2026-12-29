@@ -12,3 +12,8 @@ dist-ssr
 # Picture Grammar source site: the book PDF and extracted book text must never be committed.
 # The React port reads src/english/content (regenerate with scripts/english-import.mjs).
 /English-Grammar/
+
+# Basic Knowledge sources (textbooks, tutoring-school pack, past-paper scans): never committed.
+# Lessons in src/basic-knowledge are written fresh from them.
+/Basic Knowledge Tang/
+/Basic Knowledge Tutor/

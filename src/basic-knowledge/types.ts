@@ -56,7 +56,15 @@ export type Lesson = {
   minutes?: number;
   /** How often it shows up, e.g. "2025: 6 ข้อ". */
   weight?: Bi;
+  /** Unit header; consecutive lessons with the same group are listed together. */
+  group?: Bi;
+  /** The book chapter this lesson teaches: "Schaum's College Physics · Ch. 14". */
+  ref?: string;
+  /** Syllabus subsections this lesson covers (ids from content/tang/syllabus.ts). */
+  covers?: string[];
   blocks: Block[];
+  /** End-of-chapter quiz, run in the exam runner. */
+  quiz?: ExamQuestion[];
 };
 
 export type Subject = {
@@ -66,6 +74,26 @@ export type Subject = {
   /** CSS colour for the subject dot and accents. */
   color: string;
   lessons: Lesson[];
+};
+
+/** A lesson as the course and subject pages list it: everything but its blocks and quiz. */
+export type LessonInfo = Pick<Lesson, 'id' | 'title' | 'summary' | 'minutes' | 'weight' | 'group' | 'ref'> & {
+  quizCount: number;
+  /** The on-demand part (chapter group) that holds the full lesson, in subjects that load lazily. */
+  part?: string;
+};
+
+/**
+ * A subject as the pages see it. Small subjects hold their lessons in memory;
+ * big ones (Tang physics and maths) list lesson infos up front and load a
+ * chapter group's full lessons the first time one of them opens.
+ */
+export type SubjectEntry = Omit<Subject, 'lessons'> & {
+  lessons: LessonInfo[];
+  /** The full lesson: right away once its part has loaded, otherwise a promise. */
+  lesson: (id: string) => Lesson | Promise<Lesson>;
+  /** Every full lesson in list order (tests and tooling). */
+  loadAll: () => Promise<Lesson[]>;
 };
 
 export type ExamQuestion = {
@@ -99,7 +127,7 @@ export type Course = {
   id: CourseId;
   title: Bi;
   blurb: Bi;
-  subjects: Subject[];
+  subjects: SubjectEntry[];
   exams: ExamSet[];
 };
 

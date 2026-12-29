@@ -927,15 +927,15 @@ function SoundTempFigure({ lang, params }: FigureProps) {
   return (
     <FigureFrame
       lang={lang}
-      title={{ th: 'ความเร็วเสียงในอากาศขึ้นกับอุณหภูมิ: v ≈ 331 + 0.6T', en: 'The speed of sound in air depends on temperature: v ≈ 331 + 0.6T' }}
+      title={{ th: 'ความเร็วเสียงในอากาศขึ้นกับอุณหภูมิ: v ≈ 331 + 0.6t (t เป็น °C)', en: 'The speed of sound in air depends on temperature: v ≈ 331 + 0.6t (t in °C)' }}
       anim={anim}
-      controls={<Slider label={th ? 'อุณหภูมิอากาศ T' : 'Air temperature T'} value={T} min={-40} max={50} unit="°C" onChange={setT} />}
+      controls={<Slider label={th ? 'อุณหภูมิอากาศ t' : 'Air temperature t'} value={T} min={-40} max={50} unit="°C" onChange={setT} />}
       readout={
         <Readout
           rows={[
-            { label: 'v = 331 + 0.6T', value: `${fmt(v, 1)} m/s`, strong: true, color: C.accent },
+            { label: 'v = 331 + 0.6t', value: `${fmt(v, 1)} m/s`, strong: true, color: C.accent },
             { label: th ? 'เวลาเดินทาง 343 m' : 'time over 343 m', value: `${fmt(travel, 3)} s` },
-            { label: 'T (K) = °C + 273', value: `${T + 273} K` },
+            { label: 'T (K) = t + 273', value: `${T + 273} K` },
           ]}
         />
       }

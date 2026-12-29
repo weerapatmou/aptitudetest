@@ -115,7 +115,7 @@ export const sptg2025: ExamSet = {
             'ข้อสอบจริงมีรูปวงกลม ที่นี่สมมติว่า 88° คือมุมที่จุดศูนย์กลาง ซึ่งเข้ากับช้อยส์ 22/33/44/88 ที่สุด',
             'the real item had a circle diagram. Here 88° is taken as the central angle, which fits the 22/33/44/88 choices best.',
           ),
-          lesson: M('geometry'),
+          lesson: M('circles'),
           calc: { got: () => 88 / 2, want: 44 },
         },
         {
@@ -156,7 +156,7 @@ export const sptg2025: ExamSet = {
             th: 'เส้นทแยงมุมของสี่เหลี่ยมคือเส้นผ่านศูนย์กลาง: `d = 2r = 10√2`\n\nด้าน `s = d / √2 = 10` ความยาวรอบรูป `4s = 40`',
             en: 'The square’s diagonal is the circle’s diameter: `d = 2r = 10√2`.\n\nSide `s = d / √2 = 10`, so the perimeter is `4s = 40`.',
           },
-          lesson: M('geometry'),
+          lesson: M('circles'),
           calc: { got: () => 4 * ((2 * 5 * Math.SQRT2) / Math.SQRT2), want: 40, tol: 1e-9 },
         },
         {
@@ -171,7 +171,7 @@ export const sptg2025: ExamSet = {
             th: 'กว้าง + ยาว = 120/2 = 60 และยาวกว่า 4: `w + (w + 4) = 60 → w = 28` ยาว 32\n\nพื้นที่ `28 × 32 = 896 m²` (ตัวลวง 900 คือถ้าเป็นจัตุรัส 30 × 30)',
             en: 'Width + length = 120/2 = 60, and one is 4 longer: `w + (w + 4) = 60 → w = 28`, length 32.\n\nArea `28 × 32 = 896 m²`. (900 is the trap: a 30 × 30 square.)',
           },
-          lesson: M('geometry'),
+          lesson: M('word-problems'),
           calc: { got: () => 28 * 32, want: 896 },
         },
         {
@@ -299,7 +299,7 @@ export const sptg2025: ExamSet = {
             'จดไว้ว่า "radius 3" ตามด้วยเครื่องหมาย ∛ ลอย ๆ รัศมี ∛3 เป็นค่าเดียวที่ได้ช้อยส์ 11.56 (ถ้ารัศมี 3 จริงจะได้ 112.04)',
             'the note read "radius 3" with a stray ∛. A radius of ∛3 is the only reading that gives the 11.56 choice (radius 3 would give 112.04).',
           ),
-          lesson: M('geometry'),
+          lesson: M('volume'),
           calc: { got: () => (4 / 3) * 3.14 * 3 - 1, want: 11.56, tol: 1e-9 },
         },
         {
@@ -311,7 +311,7 @@ export const sptg2025: ExamSet = {
             th: 'ด้าน `s = ∛343 = 7 m` พื้นที่ผิว `6s² = 6 × 49 = 294 m²`',
             en: 'Side `s = ∛343 = 7 m`; surface area `6s² = 6 × 49 = 294 m²`.',
           },
-          lesson: M('geometry'),
+          lesson: M('volume'),
           calc: { got: () => 6 * Math.cbrt(343) ** 2, want: 294, tol: 1e-9 },
         },
         {
@@ -378,7 +378,7 @@ export const sptg2025: ExamSet = {
             th: 'โจทย์กำกวม: ที่นี่ตีความว่ารู้ว่ารหัสเป็นเลขซ้ำทั้ง 3 วง (ตามที่โจทย์บอก) จึงสุ่มจาก 100 แบบ',
             en: 'Ambiguous wording: read here as knowing the code repeats one number on all three wheels (as stated), so the guess is among 100 codes.',
           },
-          lesson: M('statistics'),
+          lesson: M('probability'),
           calc: { got: () => 1 / 100, want: 0.01 },
         },
         {
@@ -393,7 +393,7 @@ export const sptg2025: ExamSet = {
             th: 'พื้นที่วงแหวน `= π(r² − 2²) = 12π → r² − 4 = 12 → r² = 16 → r = 4`',
             en: 'Ring area `= π(r² − 2²) = 12π → r² − 4 = 12 → r² = 16 → r = 4`.',
           },
-          lesson: M('geometry'),
+          lesson: M('circles'),
           calc: { got: () => Math.sqrt(12 + 4), want: 4 },
         },
         {
@@ -446,7 +446,7 @@ export const sptg2025: ExamSet = {
             th: '`v ≈ 331 + 0.6T` m/s (T เป็น °C) ที่ 0 °C ได้ **331 m/s** ส่วน 340 m/s คือที่ประมาณ 15 °C',
             en: '`v ≈ 331 + 0.6T` m/s (T in °C). At 0 °C that is **331 m/s**; 340 m/s is roughly 15 °C.',
           },
-          lesson: P('waves'),
+          lesson: P('sound'),
           calc: { got: () => 331 + 0.6 * 0, want: 331 },
         },
         {

@@ -7,14 +7,32 @@ import { tutorFigures } from './tutor';
 import { tutor2Figures } from './tutor2';
 import { avmedFigures } from './avmed';
 
-const parts = [physicsFigures, mathFigures, gkFigures, tutorFigures, tutor2Figures, avmedFigures];
+/** One figure file's figures, by id. */
+export type FigurePart = Record<string, ComponentType<FigureProps>>;
 
-/** Every figure by id. A duplicate id across files is a bug (the content test checks it). */
-export const FIGURES: Record<string, ComponentType<FigureProps>> = Object.assign({}, ...parts);
+/**
+ * Every registered figure by id. The files above are always here; the chapter
+ * figure files (phy-*, math-alg*, math-geo, math-data) are registered when the
+ * chapter group that uses them loads (see content/entries.ts).
+ */
+export const FIGURES: FigurePart = {};
 
-/** Ids that appear in more than one figure file. */
-export const DUPLICATE_FIGURE_IDS: string[] = (() => {
-  const seen = new Map<string, number>();
-  for (const p of parts) for (const id of Object.keys(p)) seen.set(id, (seen.get(id) ?? 0) + 1);
-  return [...seen].filter(([, n]) => n > 1).map(([id]) => id);
-})();
+const registered = new Set<FigurePart>();
+const owners = new Map<string, number>();
+
+/** Adds figure files to FIGURES. Registering the same file again does nothing. */
+export function registerFigures(...parts: FigurePart[]) {
+  for (const part of parts) {
+    if (registered.has(part)) continue;
+    registered.add(part);
+    for (const [id, fig] of Object.entries(part)) {
+      owners.set(id, (owners.get(id) ?? 0) + 1);
+      FIGURES[id] = fig;
+    }
+  }
+}
+
+/** Ids that appear in more than one registered figure file (a bug; the content test checks it). */
+export const duplicateFigureIds = () => [...owners].filter(([, n]) => n > 1).map(([id]) => id);
+
+registerFigures(physicsFigures, mathFigures, gkFigures, tutorFigures, tutor2Figures, avmedFigures);

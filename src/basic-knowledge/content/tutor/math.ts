@@ -546,7 +546,7 @@ export const tutorMath: Subject = {
           why: { th: 'ค่าเฉลี่ย `40 ÷ 5 = 8` มัธยฐาน (ตัวกลาง) = 7 ต่างกัน 1', en: 'Mean `40 ÷ 5 = 8`; median (middle value) = 7. Difference 1.' },
           calc: { got: () => (4 + 7 + 7 + 9 + 13) / 5 - 7, want: 1 },
         },
-        { kind: 'see', to: 'tang/math/statistics', label: { th: 'บทเต็ม: สถิติและความน่าจะเป็น', en: 'Full lesson: statistics and probability' } },
+        { kind: 'see', to: 'tang/math/statistics', label: { th: 'บทเต็ม: สถิติ (ต่อด้วยบทความน่าจะเป็น)', en: 'Full lesson: statistics (then probability)' } },
       ],
     },
   ],
