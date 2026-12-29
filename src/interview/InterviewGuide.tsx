@@ -1,6 +1,7 @@
 import clsx from 'clsx';
 import type { ReactNode } from 'react';
 import { Mascot } from '@/shared/brand/Mascot';
+import { InPageLink } from '@/shared/inPage';
 import { COMPETENCIES } from './data/competencies';
 import { GROUP_DONTS, GROUP_DOS, GROUP_FORMATS, PHRASES } from './data/groupExercise';
 import { RESEARCH_SOURCES, SOURCE_KIND_LABEL, type ResearchSourceId, type SourceKind } from './data/sources';
@@ -42,9 +43,9 @@ function Src({ ids }: { ids: ResearchSourceId[] }) {
   return (
     <span className="inline-flex flex-wrap gap-1 align-middle ml-1">
       {ids.map((id) => (
-        <a key={id} href={`#src-${id}`} className="text-[11px] leading-5 rounded-full border border-border px-1.5 text-text-dim hover:text-accent hover:border-accent/40">
+        <InPageLink key={id} to={`src-${id}`} className="text-[11px] leading-5 rounded-full border border-border px-1.5 text-text-dim hover:text-accent hover:border-accent/40">
           {SHORT[id]}
-        </a>
+        </InPageLink>
       ))}
     </span>
   );
@@ -120,9 +121,9 @@ export function InterviewGuide({ onHome, onNav }: { onHome: () => void; onNav: N
           <ol className="sticky top-32 space-y-1.5 text-sm">
             {TOC.map((t) => (
               <li key={t.id}>
-                <a href={`#${t.id}`} className="text-text-dim hover:text-accent">
+                <InPageLink to={t.id} className="text-text-dim hover:text-accent">
                   {t.label}
-                </a>
+                </InPageLink>
               </li>
             ))}
           </ol>

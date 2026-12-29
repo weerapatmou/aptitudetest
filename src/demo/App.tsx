@@ -50,6 +50,7 @@ import { AvMed } from '@/interview/AvMed';
 import { isMode, isTestId, type Mode } from './home/catalog';
 import { hashFor, parseHash, type Route } from './route';
 import { recordVisit } from './home/store';
+import { isAnchorHash, scrollToId } from '@/shared/inPage';
 
 // Basic Knowledge is large (lessons, figures, past papers): load it on first visit only.
 const BasicKnowledge = lazy(() => import('@/basic-knowledge').then((m) => ({ default: m.BasicKnowledge })));
@@ -88,14 +89,27 @@ export function App() {
   }, [mode, sub]);
 
   // On first load, reflect a restored module in the URL without a new entry.
+  // A section hash (#summary, e.g. from a new tab) is kept as a scroll target.
   useEffect(() => {
+    const anchor = isAnchorHash(window.location.hash) && !hashRoute() ? window.location.hash.slice(1) : null;
     if (mode !== 'home' && !hashRoute()) window.history.replaceState({ fromHome: false }, '', urlFor(mode, sub));
+    if (anchor) requestAnimationFrame(() => scrollToId(decodeURIComponent(anchor)));
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, []);
 
-  // Browser Back / Forward and manual hash edits.
+  // Browser Back / Forward and manual hash edits. A section hash (#summary)
+  // is not a route: stay on the page, put the route back and scroll to it.
   useEffect(() => {
-    const sync = () => setRoute(hashRoute() ?? { mode: 'home', sub: '' });
+    const sync = () => {
+      const hash = window.location.hash;
+      if (isAnchorHash(hash) && !hashRoute()) {
+        const cur = routeRef.current;
+        window.history.replaceState(window.history.state, '', urlFor(cur.mode, cur.sub));
+        scrollToId(decodeURIComponent(hash.slice(1)));
+        return;
+      }
+      setRoute(hashRoute() ?? { mode: 'home', sub: '' });
+    };
     window.addEventListener('popstate', sync);
     window.addEventListener('hashchange', sync);
     return () => {

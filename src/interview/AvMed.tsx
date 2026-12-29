@@ -1,5 +1,6 @@
 import { Mascot } from '@/shared/brand/Mascot';
 import { avmedFigures } from '@/basic-knowledge/figures/avmed';
+import { InPageLink } from '@/shared/inPage';
 import {
   AVMED_CHECK_BEFORE,
   CAAT_CLASS1,
@@ -177,12 +178,9 @@ export function AvMed({ onHome, onNav }: { onHome: () => void; onNav: Nav }) {
         <aside className="hidden lg:block">
           <nav className="sticky top-32 space-y-1 text-sm" aria-label="หัวข้อ">
             {NAV_ITEMS.map(([id, label]) => (
-              <a key={id} href={`#${id}`} onClick={(e) => {
-                e.preventDefault();
-                document.getElementById(id)?.scrollIntoView({ behavior: 'smooth', block: 'start' });
-              }} className="block rounded-lg px-2 py-1 text-text-dim hover:text-text hover:bg-bg-card-hover">
+              <InPageLink key={id} to={id} className="block rounded-lg px-2 py-1 text-text-dim hover:text-text hover:bg-bg-card-hover">
                 {label}
-              </a>
+              </InPageLink>
             ))}
           </nav>
         </aside>
