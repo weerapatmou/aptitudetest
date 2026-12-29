@@ -5,6 +5,7 @@ import { createRecognizer } from '@/read-back-drill/recognition';
 import { makeRng } from '@/rotation-puzzle/generate/rng';
 import { useLocalStorage } from '@/rotation-puzzle/hooks/useLocalStorage';
 import { Mascot } from '@/shared/brand/Mascot';
+import { PageTitle } from '@/shared/layout';
 import { randomSeed } from '@/shared/seed';
 import type { CompetencyId } from './types';
 import { COMPETENCIES, COMPETENCY_BY_ID } from './data/competencies';
@@ -87,7 +88,7 @@ export function MockInterview({ onHome, onNav }: { onHome: () => void; onNav: Na
   };
 
   return (
-    <InterviewShell current="interview-mock" title="จำลองสัมภาษณ์" onHome={onHome} onNav={onNav}>
+    <InterviewShell current="interview-mock" title="จำลองสัมภาษณ์" onHome={onHome} onNav={onNav} next={!session}>
       {session && !takes ? (
         <RunSession
           session={session}
@@ -149,18 +150,11 @@ function Setup({
 
   return (
     <div className="space-y-6">
-      <div className="flex items-start gap-4">
-        <div>
-          <h1 className="font-display text-3xl font-medium">จำลองสัมภาษณ์</h1>
-          <p className="mt-2 text-text-dim leading-relaxed">
-            ระบบอ่านคำถามออกเสียง แล้วจับเวลาให้ตอบออกเสียงจริง อัดเสียงไว้ฟังย้อน (อยู่ในเบราว์เซอร์นี้ ไม่ถูกส่งไปไหน) บางข้อจะมีคำถามต่อแบบที่ผู้สอบเจอ
-            จบแล้วให้คะแนนตัวเองตามมิติที่นักจิตน่าจะวัด
-          </p>
-        </div>
-        <div className="hidden sm:block shrink-0">
-          <Mascot pose="hello" size={80} />
-        </div>
-      </div>
+      <PageTitle
+        title="จำลองสัมภาษณ์"
+        lead="ระบบอ่านคำถามออกเสียง แล้วจับเวลาให้ตอบออกเสียงจริง อัดเสียงไว้ฟังย้อน (อยู่ในเบราว์เซอร์นี้ ไม่ถูกส่งไปไหน) บางข้อจะมีคำถามต่อแบบที่ผู้สอบเจอ จบแล้วให้คะแนนตัวเองตามมิติที่นักจิตน่าจะวัด"
+        mascot="hello"
+      />
 
       {pending && (
         <Card className="border-accent/50 flex flex-wrap items-center gap-3 justify-between">

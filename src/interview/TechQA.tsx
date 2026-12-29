@@ -2,6 +2,7 @@ import clsx from 'clsx';
 import { useMemo, useState } from 'react';
 import { motion, useReducedMotion } from 'framer-motion';
 import { Mascot } from '@/shared/brand/Mascot';
+import { PageTitle } from '@/shared/layout';
 import { TECH_CARDS, TECH_CAT_LABEL, type TechCat } from './data/techQA';
 import { LEITNER_MAX, leitnerMark, useTechBoxes } from './store';
 import { InterviewShell, Card, Chip, Segmented, btnPrimary, btnSecondary, btnSmall, type Nav } from './ui';
@@ -53,15 +54,11 @@ export function TechQA({ onHome, onNav }: { onHome: () => void; onNav: Nav }) {
     <InterviewShell current="interview-tech" title="Technical Q&A" onHome={onHome} onNav={onNav} wide>
       <div className="grid lg:grid-cols-[1fr_280px] gap-6 lg:gap-8">
         <div className="space-y-6 min-w-0">
-          <div className="flex items-start gap-4">
-            <div className="min-w-0">
-              <h1 className="font-display text-3xl md:text-4xl font-medium leading-tight">Technical Q&A</h1>
-              <p className="mt-2 text-text-dim leading-relaxed max-w-2xl">
-                {TECH_CARDS.length} คำถามเทคนิคที่ผู้สอบเล่าว่าเจอในรอบกัปตันและข้อเขียนเทคนิค: Nav/ATC อุตุฯ อากาศพลศาสตร์ เครื่องวัด และกฎการบิน ตอบในใจก่อน แล้วพลิกดูเฉลย
-              </p>
-            </div>
-            <Mascot pose="think" size={80} className="hidden md:inline-block shrink-0 ml-auto" />
-          </div>
+          <PageTitle
+            title="Technical Q&A"
+            lead={`${TECH_CARDS.length} คำถามเทคนิคที่ผู้สอบเล่าว่าเจอในรอบกัปตันและข้อเขียนเทคนิค: Nav/ATC อุตุฯ อากาศพลศาสตร์ เครื่องวัด และกฎการบิน ตอบในใจก่อน แล้วพลิกดูเฉลย`}
+            mascot="think"
+          />
 
           <div className="flex flex-wrap gap-3 items-center">
             <Segmented<CatFilter>

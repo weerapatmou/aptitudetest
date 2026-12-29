@@ -1,13 +1,24 @@
 import clsx from 'clsx';
 import { useState } from 'react';
-import { Mascot } from '@/shared/brand/Mascot';
+import { InPageLink } from '@/shared/inPage';
+import { PageTitle } from '@/shared/layout';
 import { DOCUMENTS, OUTFIT, ROADMAP, SELECTION_STAGES, type CheckItem, type PrepTask } from './data/prep';
 import { CHECK_BEFORE_EXAM } from './data/tgFacts';
-import { usePrepChecks } from './store';
+import { setGuideTarget, usePrepChecks } from './store';
 import { InterviewShell, Card, Chip, Section, btnSecondary, type Nav } from './ui';
 
 // The Interview landing page: the whole selection process, a phased prep
 // roadmap and checklists. Checked items stay in this browser.
+
+/** Rounds that have a chapter in the guide. */
+const GUIDE_CHAPTERS = new Set(['pro2', 'pro3', 'captain']);
+
+const JUMPS = [
+  { id: 'stages', label: 'ขั้นตอนคัดเลือก' },
+  { id: 'roadmap', label: 'แผนรายช่วง' },
+  { id: 'checklists', label: 'เอกสารและการแต่งกาย' },
+  { id: 'check', label: 'เช็กก่อนสอบ' },
+];
 
 export function InterviewPrep({ onHome, onNav }: { onHome: () => void; onNav: Nav }) {
   const [checked, setChecked] = usePrepChecks();
@@ -23,18 +34,28 @@ export function InterviewPrep({ onHome, onNav }: { onHome: () => void; onNav: Na
   return (
     <InterviewShell current="interview-prep" title="แผนเตรียมตัว" onHome={onHome} onNav={onNav} wide>
       <div className="space-y-12">
-        <div className="flex items-start gap-4">
-          <div className="min-w-0">
-            <h1 className="font-display text-3xl md:text-4xl font-medium leading-tight">แผนเตรียมสอบนักบินฝึกหัดการบินไทย</h1>
-            <p className="mt-2 text-text-dim leading-relaxed max-w-2xl">
-              ภาพรวมทุกรอบตั้งแต่ข้อเขียนจนตรวจร่างกาย แต่ละรอบวัดอะไร และควรเตรียมอย่างไร พร้อมแผนรายสัปดาห์ให้ติ๊กตามได้ (บันทึกในเบราว์เซอร์นี้เท่านั้น)
-            </p>
-            <p className="mt-2 text-sm text-text-dim">
+        <PageTitle
+          title="แผนเตรียมสอบนักบินฝึกหัดการบินไทย"
+          lead="ภาพรวมทุกรอบตั้งแต่ข้อเขียนจนตรวจร่างกาย แต่ละรอบวัดอะไร และควรเตรียมอย่างไร พร้อมแผนรายสัปดาห์ให้ติ๊กตามได้ (บันทึกในเบราว์เซอร์นี้เท่านั้น)"
+          meta={
+            <>
               ทำแล้ว <span className="tabular-nums text-text font-medium">{doneTasks}</span>/{allTasks.length} งาน
-            </p>
-          </div>
-          <Mascot pose="hello" size={88} className="hidden md:inline-block shrink-0 ml-auto" />
-        </div>
+            </>
+          }
+          mascot="hello"
+        />
+
+        <nav aria-label="ไปยังส่วน" className="flex flex-wrap gap-2 -mt-4">
+          {JUMPS.map((j) => (
+            <InPageLink
+              key={j.id}
+              to={j.id}
+              className="rounded-full border border-border bg-bg-card px-3 py-1.5 text-sm text-text-dim hover:text-text hover:border-border-strong"
+            >
+              {j.label}
+            </InPageLink>
+          ))}
+        </nav>
 
         {/* Next things to do */}
         <Card className="space-y-3">
@@ -102,6 +123,17 @@ export function InterviewPrep({ onHome, onNav }: { onHome: () => void; onNav: Na
                     {s.tool && (
                       <button className={btnSecondary} onClick={() => onNav(s.tool!.mode)}>
                         {s.tool.label} →
+                      </button>
+                    )}
+                    {GUIDE_CHAPTERS.has(s.id) && (
+                      <button
+                        className="text-sm text-accent hover:underline underline-offset-4"
+                        onClick={() => {
+                          setGuideTarget(s.id);
+                          onNav('interview-guide');
+                        }}
+                      >
+                        อ่านในคู่มือ: เขาดูอะไร →
                       </button>
                     )}
                     <span className="text-xs text-text-dim">ที่มา: {s.source}</span>

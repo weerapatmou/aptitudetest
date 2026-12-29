@@ -1,6 +1,5 @@
-import { Mascot } from '@/shared/brand/Mascot';
 import { avmedFigures } from '@/basic-knowledge/figures/avmed';
-import { InPageLink } from '@/shared/inPage';
+import { ReadingPage, type TocGroup } from '@/shared/layout';
 import {
   AVMED_CHECK_BEFORE,
   CAAT_CLASS1,
@@ -28,16 +27,26 @@ import { InterviewShell, Card, Section, type Nav } from './ui';
 const HypoxiaFig = avmedFigures['avmed-hypoxia']!;
 const GForceFig = avmedFigures['avmed-gforce']!;
 
-const NAV_ITEMS = [
-  ['hypoxia', 'ภาวะขาดออกซิเจน'],
-  ['g', 'แรง G'],
-  ['disorientation', 'การหลงทิศทาง'],
-  ['gas', 'ก๊าซขยายตัว'],
-  ['imsafe', 'IMSAFE'],
-  ['vision', 'การมองเห็น'],
-  ['caat', 'ใบสำคัญแพทย์ กพท.'],
-  ['premed', 'เตรียมตรวจร่างกาย'],
-] as const;
+const TOC: TocGroup[] = [
+  {
+    label: 'ร่างกายกับการบิน',
+    items: [
+      { id: 'hypoxia', label: 'ภาวะขาดออกซิเจน' },
+      { id: 'g', label: 'แรง G' },
+      { id: 'disorientation', label: 'การหลงทิศทาง' },
+      { id: 'gas', label: 'ก๊าซขยายตัว' },
+      { id: 'imsafe', label: 'IMSAFE' },
+      { id: 'vision', label: 'การมองเห็น' },
+    ],
+  },
+  {
+    label: 'ตรวจร่างกาย',
+    items: [
+      { id: 'caat', label: 'ใบสำคัญแพทย์ กพท.' },
+      { id: 'premed', label: 'เตรียมตรวจร่างกาย' },
+    ],
+  },
+];
 
 export function AvMed({ onHome, onNav }: { onHome: () => void; onNav: Nav }) {
   const [checked, setChecked] = useAvmedChecks();
@@ -45,18 +54,12 @@ export function AvMed({ onHome, onNav }: { onHome: () => void; onNav: Nav }) {
 
   return (
     <InterviewShell current="interview-avmed" title="เวชศาสตร์การบิน" onHome={onHome} onNav={onNav} wide>
-      <div className="grid lg:grid-cols-[1fr_220px] gap-8">
-        <div className="space-y-12 min-w-0">
-          <div className="flex items-start gap-4">
-            <div className="min-w-0">
-              <h1 className="font-display text-3xl md:text-4xl font-medium leading-tight">เวชศาสตร์การบิน (Aviation medicine)</h1>
-              <p className="mt-2 text-text-dim leading-relaxed max-w-2xl">
-                ร่างกายเปลี่ยนอย่างไรเมื่อขึ้นสูง เลี้ยวแรง หรือบินในเมฆ หัวข้อที่ออกในข้อเขียน GK (hypoxia, G-force) และกัปตันชอบถาม พร้อมสรุปมาตรฐานใบสำคัญแพทย์ของ กพท. และรายการเตรียมตัวก่อนตรวจร่างกาย
-              </p>
-            </div>
-            <Mascot pose="think" size={84} className="hidden md:inline-block shrink-0 ml-auto" />
-          </div>
-
+      <ReadingPage
+        title="เวชศาสตร์การบิน (Aviation medicine)"
+        lead="ร่างกายเปลี่ยนอย่างไรเมื่อขึ้นสูง เลี้ยวแรง หรือบินในเมฆ หัวข้อที่ออกในข้อเขียน GK (hypoxia, G-force) และกัปตันชอบถาม พร้อมสรุปมาตรฐานใบสำคัญแพทย์ของ กพท. และรายการเตรียมตัวก่อนตรวจร่างกาย"
+        mascot="think"
+        toc={TOC}
+      >
           <Section id="hypoxia" title="ภาวะขาดออกซิเจน (Hypoxia)" kicker="ข้อสอบ 2025 ถามอาการที่พบบ่อยที่สุด คำตอบคือครึ้มใจและตัดสินใจแย่ลง (euphoria, impaired judgement)">
             <HypoxiaFig lang="th" />
             <div className="grid md:grid-cols-2 gap-4">
@@ -173,18 +176,7 @@ export function AvMed({ onHome, onNav }: { onHome: () => void; onNav: Nav }) {
               </p>
             </Card>
           </Section>
-        </div>
-
-        <aside className="hidden lg:block">
-          <nav className="sticky top-32 space-y-1 text-sm" aria-label="หัวข้อ">
-            {NAV_ITEMS.map(([id, label]) => (
-              <InPageLink key={id} to={id} className="block rounded-lg px-2 py-1 text-text-dim hover:text-text hover:bg-bg-card-hover">
-                {label}
-              </InPageLink>
-            ))}
-          </nav>
-        </aside>
-      </div>
+      </ReadingPage>
     </InterviewShell>
   );
 }

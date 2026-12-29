@@ -1,7 +1,7 @@
 import clsx from 'clsx';
 import { useMemo, useRef, useState } from 'react';
 import { createSpeech } from '@/dot-walking-test/speech';
-import { Mascot } from '@/shared/brand/Mascot';
+import { PageTitle } from '@/shared/layout';
 import type { InterviewQuestion, Stage, ThemeId } from './types';
 import { QUESTIONS, STAGE_LABEL, THEME_LABEL, textOf } from './data/questions';
 import { FRAMEWORKS } from './data/frameworks';
@@ -71,19 +71,16 @@ export function InterviewHub({ onHome, onNav }: { onHome: () => void; onNav: Nav
     <InterviewShell current="interview" title="เตรียมสัมภาษณ์" onHome={onHome} onNav={onNav} wide>
       <div className="grid lg:grid-cols-[1fr_280px] gap-6 lg:gap-8">
         <div className="space-y-6 min-w-0">
-          <div className="flex items-start gap-4">
-            <div className="min-w-0">
-              <h1 className="font-display text-3xl md:text-4xl font-medium leading-tight">คลังคำถามสัมภาษณ์</h1>
-              <p className="mt-2 text-text-dim leading-relaxed max-w-2xl">
-                {QUESTIONS.length} คำถามจากรอบกัปตัน Pro 2 และ Pro 3 ที่ผู้สอบเจอจริง พร้อมคำถามต่อ ("What if…") โครงคำตอบ และสิ่งที่นักจิต/กัปตันน่าจะวัด
-                เขียนคำตอบของตัวเองเก็บไว้ได้ทุกข้อ (บันทึกในเบราว์เซอร์นี้เท่านั้น)
-              </p>
-              <p className="mt-2 text-sm text-text-dim">
+          <PageTitle
+            title="คลังคำถามสัมภาษณ์"
+            lead={`${QUESTIONS.length} คำถามจากรอบกัปตัน Pro 2 และ Pro 3 ที่ผู้สอบเจอจริง พร้อมคำถามต่อ ("What if…") โครงคำตอบ และสิ่งที่นักจิต/กัปตันน่าจะวัด เขียนคำตอบของตัวเองเก็บไว้ได้ทุกข้อ (บันทึกในเบราว์เซอร์นี้เท่านั้น)`}
+            meta={
+              <>
                 เขียนแล้ว <span className="tabular-nums text-text font-medium">{answered}</span>/{QUESTIONS.length} ข้อ · ติดดาว {stars.length}
-              </p>
-            </div>
-            <Mascot pose="think" size={88} className="hidden md:inline-block shrink-0 ml-auto" />
-          </div>
+              </>
+            }
+            mascot="think"
+          />
 
           <div className="space-y-3">
             <div className="flex flex-wrap gap-3 items-center">
@@ -164,14 +161,27 @@ export function InterviewHub({ onHome, onNav }: { onHome: () => void; onNav: Nav
         </div>
 
         <aside className="space-y-3 lg:sticky lg:top-32 self-start">
-          <EntryCard title="จำลองสัมภาษณ์" text="ฟังคำถามเป็นเสียง ตอบออกเสียง อัดเสียงไว้ฟังย้อน และมีคำถามต่อแบบสุ่ม" onClick={() => onNav('interview-mock')} />
-          <EntryCard
-            title="ฟอร์ม Pro 2 → Pro 3"
-            text={form.submittedAt ? 'กรอกฟอร์มแล้ว · ฝึกให้นักจิตซักจากฟอร์มของคุณ' : 'กรอกฟอร์มจริงหลังกิจกรรมกลุ่ม แล้วให้ระบบซักต่อแบบนักจิต'}
-            onClick={() => onNav('interview-form')}
-          />
-          <EntryCard title="Drill รอบกัปตัน" text="คูณเลข ย้อนเวลา สะกดย้อนหลัง จำตาราง หันหน้าทิศไหน บรรยายภาพ" onClick={() => onNav('captain-drill')} />
-          <EntryCard title="คู่มือ: เขาวัดอะไร" text="SIAP ประเมินอะไร คำตอบแบบไหนผ่าน/ตก จากงานวิจัยและผู้สอบ" onClick={() => onNav('interview-guide')} />
+          <Card className="space-y-3 !p-4">
+            <div className="text-sm font-medium">ความคืบหน้าแต่ละรอบ</div>
+            {(['captain', 'pro2', 'pro3'] as const).map((st) => {
+              const all = QUESTIONS.filter((q) => q.stage === st);
+              const n = all.filter((q) => answers[q.id]?.text.trim()).length;
+              return (
+                <button key={st} onClick={() => setStage(st)} className="block w-full text-left group">
+                  <div className="flex justify-between text-sm">
+                    <span className="text-text group-hover:text-accent">{STAGE_LABEL[st]}</span>
+                    <span className="text-text-dim tabular-nums">
+                      {n}/{all.length}
+                    </span>
+                  </div>
+                  <div className="mt-1 h-1.5 rounded-full bg-border overflow-hidden">
+                    <div className="h-full rounded-full bg-accent" style={{ width: `${(n / Math.max(1, all.length)) * 100}%` }} />
+                  </div>
+                </button>
+              );
+            })}
+            <p className="text-xs text-text-dim">เขียนครบแล้ว ไปฝึกพูดที่แท็บจำลองสัมภาษณ์</p>
+          </Card>
           <Card className="space-y-2 !p-4">
             <div className="text-sm font-medium">สำรองคำตอบ</div>
             <div className="flex flex-wrap gap-2">
@@ -201,15 +211,6 @@ export function InterviewHub({ onHome, onNav }: { onHome: () => void; onNav: Nav
         </aside>
       </div>
     </InterviewShell>
-  );
-}
-
-function EntryCard({ title, text, onClick }: { title: string; text: string; onClick: () => void }) {
-  return (
-    <button onClick={onClick} className="w-full text-left rounded-2xl bg-bg-card border border-border p-4 hover:border-accent transition-colors">
-      <div className="font-medium text-text">{title} →</div>
-      <div className="mt-1 text-sm text-text-dim">{text}</div>
-    </button>
   );
 }
 

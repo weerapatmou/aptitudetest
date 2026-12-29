@@ -1,6 +1,6 @@
 import clsx from 'clsx';
 import { useEffect, useState, type ReactNode } from 'react';
-import { Mascot } from '@/shared/brand/Mascot';
+import { PageTitle } from '@/shared/layout';
 import { FORM_CHECKLIST, FORM_FIELDS, FORM_TITLE, type FormField } from './data/pro2Form';
 import { emptyForm, setLaunch, useForm, type FormState, type TimelineRow } from './store';
 import { InterviewShell, Card, Chip, btnPrimary, btnSecondary, btnSmall, type Nav } from './ui';
@@ -37,17 +37,11 @@ export function Pro2Form({ onHome, onNav }: { onHome: () => void; onNav: Nav }) 
   return (
     <InterviewShell current="interview-form" title="ฟอร์ม Pro 2" onHome={onHome} onNav={onNav}>
       <div className="space-y-6">
-        <div className="flex items-start gap-4">
-          <div>
-            <h1 className="font-display text-3xl font-medium">ฟอร์มหลังกิจกรรมกลุ่ม</h1>
-            <p className="mt-2 text-text-dim leading-relaxed">
-              หลัง Pro 2 ผู้สอบจะเขียนฟอร์มนี้ด้วยภาษาอังกฤษ แล้วนักจิตใช้ซักใน Pro 3 ทุกบรรทัด ลองเขียนจริงแบบจับเวลา แล้วกด “เริ่ม Pro 3 จากฟอร์มนี้” เพื่อฝึกถูกซัก
-            </p>
-          </div>
-          <div className="hidden sm:block shrink-0">
-            <Mascot pose="think" size={80} />
-          </div>
-        </div>
+        <PageTitle
+          title="ฟอร์มหลังกิจกรรมกลุ่ม"
+          lead="หลัง Pro 2 ผู้สอบจะเขียนฟอร์มนี้ด้วยภาษาอังกฤษ แล้วนักจิตใช้ซักใน Pro 3 ทุกบรรทัด ลองเขียนจริงแบบจับเวลา แล้วกด “เริ่ม Pro 3 จากฟอร์มนี้” เพื่อฝึกถูกซัก"
+          mascot="think"
+        />
 
         <Card className="flex flex-wrap items-center gap-3 justify-between">
           <div className="text-sm text-text-dim">

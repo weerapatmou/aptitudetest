@@ -7,6 +7,7 @@ import { useLocalStorage } from '@/rotation-puzzle/hooks/useLocalStorage';
 import { makeRng } from '@/rotation-puzzle/generate/rng';
 import { useTestScore } from '@/shared/progress';
 import { ResultHeader } from '@/shared/ResultMascot';
+import { PageTitle } from '@/shared/layout';
 import { randomSeed } from '@/shared/seed';
 import {
   DRILL_KINDS,
@@ -71,24 +72,23 @@ export function CaptainDrill({ onHome, onNav }: { onHome: () => void; onNav: Nav
   };
 
   return (
-    <InterviewShell current="captain-drill" title="Drill รอบกัปตัน" onHome={onHome} onNav={onNav}>
+    <InterviewShell current="captain-drill" title="Drill รอบกัปตัน" onHome={onHome} onNav={onNav} next={!run}>
       {run ? (
         <DrillRun key={run.seed} run={run} settings={settings} onExit={() => setRun(null)} onAgain={start} />
       ) : (
         <div className="space-y-6">
-          <div>
-            <h1 className="font-display text-3xl font-medium">โจทย์พูดรอบกัปตัน</h1>
-            <p className="mt-2 text-text-dim leading-relaxed">
-              ผู้สอบเล่าว่ากัปตันให้คิดเลข ย้อนเวลา สะกดย้อนหลัง ทวนเลข ทวนคำ และถามว่าหันหน้าทิศไหน บางครั้งให้ทำพร้อมเดินจุด
-              ตอบด้วยปาก ถ้าไม่แน่ใจขอโจทย์ใหม่เพื่อ recheck ได้ (ผู้สอบคนหนึ่งขอแล้วกัปตันโอเค)
-            </p>
-            <p className="mt-1 text-sm text-text-dim">
-              คะแนนสะสม {score.correct}/{score.total} ·{' '}
-              <button className="text-accent hover:underline" onClick={() => onNav('dot-walking')}>
-                ฝึกเดินจุดพร้อมคำถาม →
-              </button>
-            </p>
-          </div>
+          <PageTitle
+            title="โจทย์พูดรอบกัปตัน"
+            lead="ผู้สอบเล่าว่ากัปตันให้คิดเลข ย้อนเวลา สะกดย้อนหลัง ทวนเลข ทวนคำ และถามว่าหันหน้าทิศไหน บางครั้งให้ทำพร้อมเดินจุด ตอบด้วยปาก ถ้าไม่แน่ใจขอโจทย์ใหม่เพื่อ recheck ได้ (ผู้สอบคนหนึ่งขอแล้วกัปตันโอเค)"
+            meta={
+              <>
+                คะแนนสะสม {score.correct}/{score.total} ·{' '}
+                <button className="text-accent hover:underline" onClick={() => onNav('dot-walking')}>
+                  ฝึกเดินจุดพร้อมคำถาม →
+                </button>
+              </>
+            }
+          />
           <Segmented
             label="โหมด"
             value={tab}
