@@ -135,7 +135,7 @@ function ManDaysFigure({ lang, params }: FigureProps) {
           rows={[
             { label: th ? 'งานทั้งหมด' : 'Total work', value: `${total} ${th ? 'คน-วัน' : 'man-days'}`, strong: true },
             { label: th ? 'คนใหม่' : 'New crew', value: `${after}` },
-            { label: th ? 'วันใหม่ = งาน ÷ คน' : 'New days = work ÷ crew', value: `${fmt(newDays, 2)}`, strong: true, color: C.warm },
+            { label: th ? 'วันใหม่ = งาน ÷ คน' : '{New} days = work ÷ crew', value: `${fmt(newDays, 2)}`, strong: true, color: C.warm },
           ]}
         />
       }
@@ -242,8 +242,8 @@ function CrosswindFigure({ lang, params }: FigureProps) {
       readout={
         <Readout
           rows={[
-            { label: 'headwind = V cosθ', value: `${fmt(head, 1)} kt`, color: C.accent },
-            { label: 'crosswind = V sinθ', value: `${fmt(cross, 1)} kt`, color: C.warm, strong: true },
+            { label: 'headwind = V cos θ', value: `${fmt(head, 1)} kt`, color: C.accent },
+            { label: 'crosswind = V sin θ', value: `${fmt(cross, 1)} kt`, color: C.warm, strong: true },
             { label: th ? 'กฎหน้าปัดนาฬิกา' : 'Clock rule', value: `${fmt(clock * wind, 1)} kt` },
           ]}
         />
@@ -329,7 +329,7 @@ function RelativeSpeedFigure({ lang, params }: FigureProps) {
         <Readout
           rows={[
             { label: mode === 'toward' ? 'S_rel = S₁ + S₂' : 'S_rel = |S₁ − S₂|', value: `${rel} kt`, strong: true },
-            { label: 't = gap ÷ S_rel', value: Number.isFinite(hours) ? `${fmt(hours, 2)} h` : th ? 'ไม่มีวันถึง' : 'never', strong: true, color: C.warm },
+            { label: 't = {gap} ÷ S_rel', value: Number.isFinite(hours) ? `${fmt(hours, 2)} h` : th ? 'ไม่มีวันถึง' : 'never', strong: true, color: C.warm },
             { label: th ? 'เป็นนาที' : 'In minutes', value: Number.isFinite(hours) ? `${fmt(hours * 60, 0)} min` : '—' },
           ]}
         />
@@ -408,7 +408,7 @@ function TrigFigure({ lang, params }: FigureProps) {
           {th ? 'ฉาก (hyp)' : 'hypotenuse'}
         </Label>
         <Label x={ox + 40} y={oy - 8} size={13} color={C.dim}>
-          θ = {a}°
+          {`θ = ${a}°`}
         </Label>
         <Label x={540} y={30} anchor="end" size={12} color={C.dim}>
           {th ? 'ลองตั้ง 30°, 45°, 60° ดูค่าที่ต้องจำ' : 'Try 30°, 45° and 60° for the values to memorise'}
@@ -475,7 +475,7 @@ function SuvatFigure({ lang, params }: FigureProps) {
           <circle cx={10} cy={6} r={5} fill={C.ink} />
         </g>
         <Label x={30} y={180} size={12} color={C.dim}>
-          s = {fmt(s, 1)} m
+          {`s = ${fmt(s, 1)} m`}
         </Label>
         <Axes x={gx} y={gy} w={gw} h={gh} xLabel="t (s)" yLabel="v (m/s)" />
         <path d={area} fill={C.warm} opacity={0.25} />
@@ -595,7 +595,7 @@ function GasFigure({ lang, params }: FigureProps) {
         <Readout
           rows={[
             { label: th ? 'เริ่ม' : 'Start', value: '100 kPa · 1.00 L · 300 K' },
-            { label: 'T₂ = °C + 273', value: `${T2} K` },
+            { label: 'T₂ = {°C} + 273', value: `${T2} K` },
             { label: 'V₂ = P₁V₁T₂ / (T₁P₂)', value: `${fmt(V2, 2)} L`, strong: true, color: C.warm },
           ]}
         />
@@ -621,7 +621,7 @@ function GasFigure({ lang, params }: FigureProps) {
             {th ? 'P คงที่: V₁/T₁ = V₂/T₂ (ชาร์ลส์ Charles)' : 'P constant: V₁/T₁ = V₂/T₂ (Charles)'}
           </Label>
           <Label x={0} y={88} size={12} color={C.dim}>
-            {th ? 'V คงที่: P₁/T₁ = P₂/T₂ (เกย์-ลูสแซก)' : 'V constant: P₁/T₁ = P₂/T₂ (Gay-Lussac)'}
+            {th ? 'V คงที่: P₁/T₁ = P₂/T₂ (เกย์-ลูสแซก)' : 'V constant: P₁/T₁ = P₂/T₂ ({Gay}-Lussac)'}
           </Label>
           <Label x={0} y={130} size={12} color={C.accent}>
             {th ? 'บินสูงขึ้น ความดันอากาศลด →' : 'Climb, outside pressure falls →'}
@@ -651,7 +651,7 @@ function ResistorFigure({ lang, params }: FigureProps) {
     <g transform={`translate(${x} ${y}) ${vertical ? 'rotate(90)' : ''}`}>
       <rect x={-24} y={-9} width={48} height={18} rx={3} fill={C.paper} stroke={C.ink} strokeWidth={1.5} />
       <text x={0} y={vertical ? -14 : 4} transform={vertical ? 'rotate(-90)' : undefined} fontSize={11} textAnchor="middle" fill={C.ink} fontFamily={FONT}>
-        {label} {r}Ω
+        {label} {r} Ω
       </text>
     </g>
   );
@@ -742,7 +742,7 @@ function SoundWaveFigure({ lang, params }: FigureProps) {
   return (
     <FigureFrame
       lang={lang}
-      title={{ th: 'คลื่นเสียงในอากาศ: v = fλ และ v ≈ 331 + 0.6T', en: 'Sound in air: v = fλ and v ≈ 331 + 0.6T' }}
+      title={{ th: 'คลื่นเสียงในอากาศ: v = fλ และ v ≈ 331 + 0.6T', en: 'Sound in {air}: v = fλ, v ≈ 331 + 0.6T' }}
       anim={anim}
       controls={
         <>
@@ -769,7 +769,7 @@ function SoundWaveFigure({ lang, params }: FigureProps) {
             <line x1={30} y1={194} x2={30} y2={206} stroke={C.warm} strokeWidth={2} />
             <line x1={30 + lam * pxPerM} y1={194} x2={30 + lam * pxPerM} y2={206} stroke={C.warm} strokeWidth={2} />
             <Label x={30 + (lam * pxPerM) / 2} y={220} anchor="middle" size={12} color={C.warm} weight={600}>
-              λ = {fmt(lam, 2)} m
+              {`λ = ${fmt(lam, 2)} m`}
             </Label>
           </g>
         )}
@@ -1043,13 +1043,13 @@ function LapseFigure({ lang, params }: FigureProps) {
         <>
           <Slider label={th ? 'อุณหภูมิผิวพื้น' : 'Surface temperature'} value={t0} min={0} max={40} unit="°C" onChange={setT0} />
           <Slider label={th ? 'จุดน้ำค้าง (dew point)' : 'Dew point'} value={tdv} min={-10} max={t0} unit="°C" onChange={setTd} />
-          <Slider label={th ? 'อัตราลดของอากาศรอบข้าง' : 'Environmental lapse rate'} value={env} min={0} max={4} step={0.5} unit="°C/1000ft" onChange={setEnv} />
+          <Slider label={th ? 'อัตราลดของอากาศรอบข้าง' : 'Environmental lapse rate'} value={env} min={0} max={4} step={0.5} unit="°C/1000 ft" onChange={setEnv} />
         </>
       }
       readout={
         <Readout
           rows={[
-            { label: th ? 'ฐานเมฆ ≈ (T−Td)/2.5 × 1000' : 'Cloud base ≈ (T−Td)/2.5 × 1000', value: `${fmt(base, 0)} ft`, strong: true, color: C.accent },
+            { label: th ? 'ฐานเมฆ ≈ (T−T_d)/2.5 × 1000' : 'Cloud base ≈ (T−T_d)/2.5 × 1000', value: `${fmt(base, 0)} ft`, strong: true, color: C.accent },
             { label: 'ISA', value: '2 °C/1000 ft' },
             { label: th ? 'อากาศแห้งยกตัว' : 'Dry parcel', value: '3 °C/1000 ft' },
             { label: th ? 'สภาพ' : 'Air mass', value: unstable ? (th ? 'ไม่เสถียร' : 'Unstable') : th ? 'เสถียร' : 'Stable', color: unstable ? C.red : C.green, strong: true },

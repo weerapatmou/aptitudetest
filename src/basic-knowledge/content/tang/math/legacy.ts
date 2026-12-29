@@ -44,7 +44,7 @@ export const legacyMath: Subject = {
             { en: 'Coefficient', th: 'สัมประสิทธิ์ (ตัวเลขหน้าตัวแปร a, b)' },
             { en: 'Constant term', th: 'พจน์ค่าคงที่ (c)' },
             { en: 'Factorise', th: 'แยกตัวประกอบ' },
-            { en: 'Vertex', th: 'จุดยอดของพาราโบลา', note: { th: 'อยู่ที่ x = −b/2a เป็นจุดต่ำสุดหรือสูงสุด', en: 'At x = −b/2a, the minimum or maximum point' } },
+            { en: 'Vertex', th: 'จุดยอดของพาราโบลา', note: { th: 'อยู่ที่ x = −b/(2a) เป็นจุดต่ำสุดหรือสูงสุด', en: 'At x = −b/(2a), the minimum or maximum point' } },
           ],
         },
         {
@@ -127,8 +127,8 @@ export const legacyMath: Subject = {
           choices: ['2', '3', '6', '11'],
           answer: 0,
           why: {
-            th: 'จุดยอดอยู่ที่ `x = −b/2a = 6/2 = 3` แทนค่า `f(3) = 9 − 18 + 11 = 2` (หรือจัดรูป (x − 3)² + 2)',
-            en: 'The vertex is at `x = −b/2a = 3`, and `f(3) = 9 − 18 + 11 = 2`. Or complete the square: (x − 3)² + 2.',
+            th: 'จุดยอดอยู่ที่ `x = −b/(2a) = 6/2 = 3` แทนค่า `f(3) = 9 − 18 + 11 = 2` (หรือจัดรูป (x − 3)² + 2)',
+            en: 'The vertex is at `x = −b/(2a) = 3`, and `f(3) = 9 − 18 + 11 = 2`. Or complete the square: (x − 3)² + 2.',
           },
           calc: { got: () => 3 * 3 - 6 * 3 + 11, want: 2 },
         },
@@ -373,8 +373,8 @@ export const legacyMath: Subject = {
         {
           kind: 'text',
           body: {
-            th: 'ถ้า A ทำงานเสร็จใน a วัน แปลว่าใน 1 วัน A ทำได้ `1/a` ของงาน นี่คือ **อัตราการทำงาน (work rate)**\n\nเวลาบวกกันไม่ได้ แต่อัตราบวกกันได้: ทำพร้อมกัน → `1/T = 1/a + 1/b`\n\n- คนหนึ่งออกไป (หรือหาเวลาของคนที่ขาดไป): ลบอัตราออก `1/z = 1/T − 1/T(x+y)`\n- ท่อเติมกับท่อระบาย: ท่อระบายมีอัตราเป็น **ลบ**\n- จำนวนคนกับจำนวนวัน **แปรผกผัน (inverse proportion)**: `คน × วัน = งานทั้งหมด (man-days)` คงที่',
-            en: 'If A finishes a job in a days, A does `1/a` of the job per day. That is A\'s **work rate**.\n\nTimes do not add, rates do. Working together: `1/T = 1/a + 1/b`.\n\n- Someone leaves, or you need the missing worker\'s time: subtract rates, `1/z = 1/T − 1/T(x+y)`.\n- Fill pipe versus drain: the drain\'s rate is **negative**.\n- Workers and days are in **inverse proportion**: `workers × days = total man-days`, which stays constant.',
+            th: 'ถ้า A ทำงานเสร็จใน a วัน แปลว่าใน 1 วัน A ทำได้ `1/a` ของงาน นี่คือ **อัตราการทำงาน (work rate)**\n\nเวลาบวกกันไม่ได้ แต่อัตราบวกกันได้: ทำพร้อมกัน → `1/T = 1/a + 1/b`\n\n- คนหนึ่งออกไป (หรือหาเวลาของคนที่ขาดไป): ลบอัตราออก `1/z = 1/T − 1/T(x+y)`\n- ท่อเติมกับท่อระบาย: ท่อระบายมีอัตราเป็น **ลบ**\n- จำนวนคนกับจำนวนวัน **แปรผกผัน (inverse proportion)**: `คน × วัน = งานทั้งหมด ({man-days})` คงที่',
+            en: 'If A finishes a job in a days, A does `1/a` of the job per day. That is A\'s **work rate**.\n\nTimes do not add, rates do. Working together: `1/T = 1/a + 1/b`.\n\n- Someone leaves, or you need the missing worker\'s time: subtract rates, `1/z = 1/T − 1/T(x+y)`.\n- Fill pipe versus drain: the drain\'s rate is **negative**.\n- Workers and days are in **inverse proportion**: `workers × days = total {man-days}`, which stays constant.',
           },
         },
         {

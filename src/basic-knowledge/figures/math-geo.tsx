@@ -433,7 +433,7 @@ function SpecialTrianglesFigure({ lang, params }: FigureProps) {
           {kind === '45' ? `${fmt(x * x, 2)} + ${fmt(x * x, 2)} = ${fmt(2 * x * x, 2)}` : `${fmt(x * x, 2)} + ${fmt(3 * x * x, 2)} = ${fmt(4 * x * x, 2)}`}
         </Label>
         <Label x={330} y={190} size={12} color={C.red}>
-          {kind === '30' ? (th ? 'ระวัง: 60° เป็น 2 เท่าของ 30°' : 'Careful: 60° is twice 30°,') : th ? 'ขา = ด้านตรงข้ามมุมฉาก ÷ √2' : 'leg = hypotenuse ÷ √2'}
+          {kind === '30' ? (th ? 'ระวัง: 60° เป็น 2 เท่าของ 30°' : 'Careful: 60° is twice 30°,') : th ? 'ขา = ด้านตรงข้ามมุมฉาก ÷ √2' : '{leg} = hypotenuse ÷ √2'}
         </Label>
         {kind === '30' && (
           <Label x={330} y={210} size={12} color={C.red}>
@@ -847,8 +847,8 @@ function UnitCircleFigure({ lang, params }: FigureProps) {
         <Label x={340} y={84} size={12}>{th ? '2. มุมอ้างอิง (มุมแหลมถึงแกน x)' : '2. Reference angle to the x-axis'}</Label>
         <Label x={340} y={104} size={12}>{th ? '3. ค่าจากสามเหลี่ยมพิเศษ' : '3. Value from a special triangle'}</Label>
         <Label x={340} y={124} size={12}>{th ? '4. ใส่เครื่องหมายจากข้อ 1' : '4. Attach the sign from step 1'}</Label>
-        <Label x={340} y={164} size={12} color={C.dim}>{th ? 'แท่งแดง = sin (แนวตั้ง)' : 'red bar = sin (up/down)'}</Label>
-        <Label x={340} y={184} size={12} color={C.dim}>{th ? 'แท่งน้ำเงิน = cos (แนวนอน)' : 'blue bar = cos (left/right)'}</Label>
+        <Label x={340} y={164} size={12} color={C.dim}>{th ? 'แท่งแดง = sin (แนวตั้ง)' : '{red bar} = sin ({up}/down)'}</Label>
+        <Label x={340} y={184} size={12} color={C.dim}>{th ? 'แท่งน้ำเงิน = cos (แนวนอน)' : 'blue {bar} = cos (left/right)'}</Label>
         <Label x={340} y={204} size={12} color={C.dim}>tan = sin / cos</Label>
         {q > 0 && (
           <Label x={340} y={240} size={12} weight={700} color={C.warm}>

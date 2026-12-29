@@ -136,7 +136,7 @@ const mathWord: ExamSet = {
           q: { th: 'เครื่องบินบินระยะ 1,260 NM ด้วยความเร็วภาคพื้น 420 kt ออกเวลา 09:50 UTC จะถึงเวลาใด', en: 'An aircraft flies 1,260 NM at a groundspeed of 420 kt, departing 09:50 UTC. When does it arrive?' },
           choices: ['12:20 UTC', '12:50 UTC', '13:00 UTC', '13:20 UTC'],
           answer: 1,
-          explain: { th: 'เวลา `= 1,260 ÷ 420 = 3` ชั่วโมง → `09:50 + 3:00 = 12:50 UTC`', en: 'Time `= 1,260 ÷ 420 = 3` hours → `09:50 + 3:00 = 12:50 UTC`.' },
+          explain: { th: 'เวลา `= 1,260 ÷ 420 = 3` ชั่วโมง → `09:50 + 3:00 = 12:50 {UTC}`', en: 'Time `= 1,260 ÷ 420 = 3` hours → `09:50 + 3:00 = 12:50 {UTC}`.' },
           lesson: 'tang/math/speed-units',
           calc: { got: () => 1260 / 420, want: 3 },
         },
@@ -490,7 +490,7 @@ const writtenTech: ExamSet = {
         {
           id: 'd7',
           q: { th: 'ปีกจะเกิดการร่วงหล่น (Stall) เมื่อใด', en: 'A wing stalls when:' },
-          choices: ['The airspeed is above Vne', 'The critical angle of attack is exceeded', 'The engines fail', 'The flaps are extended'],
+          choices: ['The airspeed is above V_NE', 'The critical angle of attack is exceeded', 'The engines fail', 'The flaps are extended'],
           answer: 1,
           explain: { th: 'Stall เกิดเมื่อมุมปะทะเกินมุมวิกฤต อากาศแยกตัวจากผิวปีก แรงยกลดลงทันที เกิดได้ทุกความเร็ว', en: 'A stall happens when the critical angle of attack is exceeded: the airflow separates and lift drops, at any speed.' },
           lesson: 'tutor/aviation/how-planes-fly',

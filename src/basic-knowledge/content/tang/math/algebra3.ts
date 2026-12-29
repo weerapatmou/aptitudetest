@@ -84,10 +84,10 @@ const quadratics: Lesson = {
     {
       kind: 'formula',
       label: { th: 'รูปทั่วไปเมื่อ a ≠ 0', en: 'General form for any a ≠ 0' },
-      expr: 'ax² + bx + c = a(x + b/2a)² + (c − b²/4a)',
+      expr: 'ax² + bx + c = a(x + b/(2a))² + (c − b²/(4a))',
       vars: [
-        { sym: 'h = −b/2a', meaning: { th: 'พิกัด x ของจุดยอด', en: 'x-coordinate of the vertex' } },
-        { sym: 'k = c − b²/4a', meaning: { th: 'พิกัด y ของจุดยอด (= (4ac − b²)/4a)', en: 'y-coordinate of the vertex (= (4ac − b²)/4a)' } },
+        { sym: 'h = −b/(2a)', meaning: { th: 'พิกัด x ของจุดยอด', en: 'x-coordinate of the vertex' } },
+        { sym: 'k = c − b²/(4a)', meaning: { th: 'พิกัด y ของจุดยอด (= (4ac − b²)/(4a))', en: 'y-coordinate of the vertex (= (4ac − b²)/(4a))' } },
       ],
     },
     {
@@ -104,8 +104,8 @@ const quadratics: Lesson = {
     {
       kind: 'text',
       body: {
-        th: '**จุดยอด (vertex)** คือจุดกลางที่พาราโบลาเลี้ยวกลับ และเป็นจุดที่ให้ **ค่าสูงสุดหรือต่ำสุด** เสมอ\n\n- `a > 0` กราฟหงาย (รูป U) → จุดยอดคือ **ค่าต่ำสุด (minimum)**\n- `a < 0` กราฟคว่ำ (รูป U กลับหัว) → จุดยอดคือ **ค่าสูงสุด (maximum)**\n\n(หนังสือ The College Panda หน้า 131 พิมพ์ผิดว่าค่าที่จุดยอดของ 2x² + 5x − 3 ซึ่งกราฟหงายเป็น "ค่าสูงสุด" ที่ถูกคือ **ค่าต่ำสุด** เพราะ a = 2 > 0)\n\n**หาจุดยอดได้ 3 ทาง**\n\n1. **เฉลี่ยราก:** พาราโบลาสมมาตร จุดยอดจึงอยู่ตรงกลางระหว่างรากสองตัว `h = (r + s)/2` แล้วแทน h ใน f เพื่อหา k\n2. **สูตร** `h = −b/2a` (มาจาก (r + s)/2 = (−b/a)/2) ใช้ได้แม้รากเป็นจำนวนเชิงซ้อน แล้ว `k = f(h)`\n3. **ทำเป็นกำลังสองสมบูรณ์** ให้อยู่ในรูปจุดยอด\n\n**รูปของสมการกำลังสองสามแบบ** แต่ละแบบ "โชว์" ข้อมูลคนละอย่าง\n\n- **รูปมาตรฐาน (standard form)** `y = ax² + bx + c` → โชว์จุดตัดแกน y คือ (0, c)\n- **รูปแยกตัวประกอบ (factored form)** `y = a(x − r)(x − s)` → โชว์ราก r และ s\n- **รูปจุดยอด (vertex form)** `y = a(x − h)² + k` → โชว์จุดยอด (h, k) และค่าสูงสุด/ต่ำสุด k\n\nข้อสอบชอบถาม "รูปใดแสดงค่าสูงสุดเป็นค่าคงที่หรือสัมประสิทธิ์" คำตอบคือรูปจุดยอด และ "รูปใดแสดงจุดตัดแกน x" คือรูปแยกตัวประกอบ\n\n**กับดักอันดับหนึ่ง:** `y = (x − 2)² − 25` มีจุดยอดที่ **(2, −25)** ไม่ใช่ (−2, −25) ให้ถามตัวเองว่า "x เท่าไรทำให้ในวงเล็บเป็นศูนย์" ซึ่งก็คือ x = 2 ส่วน `(x + 4)²` ให้ h = −4\n\n**หาสมการจากกราฟ:** อ่านจุดยอด (h, k) แล้วใช้อีกหนึ่งจุดบนกราฟ (เช่น จุดตัดแกน x) แทนค่าเพื่อหา a\n\n**ใช้ความสมมาตร:** สองจุดที่มีค่า y เท่ากันอยู่ห่างแกนสมมาตรเท่ากัน เช่น ถ้ารากหนึ่งคือ 1 และจุดยอดอยู่ที่ x = 4 รากอีกตัวต้องเป็น 7',
-        en: 'The **vertex** is the middle turning point of the parabola, and it always gives the **maximum or minimum value**.\n\n- `a > 0`: opens up (U shape) → the vertex is the **minimum**.\n- `a < 0`: opens down (upside-down U) → the vertex is the **maximum**.\n\n(The College Panda, p. 131, misprints the vertex value of the upward parabola 2x² + 5x − 3 as a "maximum"; it is the **minimum**, because a = 2 > 0.)\n\n**Three ways to find the vertex**\n\n1. **Average the roots:** the parabola is symmetric, so the vertex sits halfway between the roots, `h = (r + s)/2`; then plug h into f to get k.\n2. **The formula** `h = −b/2a` (it is just (r + s)/2 = (−b/a)/2). It works even when the roots are complex; then `k = f(h)`.\n3. **Complete the square** to reach vertex form.\n\n**Three forms of a quadratic**, each showing something different:\n\n- **Standard form** `y = ax² + bx + c` → shows the y-intercept (0, c).\n- **Factored form** `y = a(x − r)(x − s)` → shows the roots r and s.\n- **Vertex form** `y = a(x − h)² + k` → shows the vertex (h, k) and the max/min value k.\n\nThe exam likes "which form displays the maximum value as a constant or coefficient?" (vertex form) and "which form displays the x-intercepts?" (factored form).\n\n**The number-one trap:** `y = (x − 2)² − 25` has its vertex at **(2, −25)**, not (−2, −25). Ask "which x makes the bracket zero?" That is x = 2. Likewise `(x + 4)²` gives h = −4.\n\n**Equation from a graph:** read the vertex (h, k), then plug in one more point on the graph (an x-intercept, say) to find a.\n\n**Use symmetry:** two points with the same y are the same distance from the axis. If one root is 1 and the vertex is at x = 4, the other root must be 7.',
+        th: '**จุดยอด (vertex)** คือจุดกลางที่พาราโบลาเลี้ยวกลับ และเป็นจุดที่ให้ **ค่าสูงสุดหรือต่ำสุด** เสมอ\n\n- `a > 0` กราฟหงาย (รูป U) → จุดยอดคือ **ค่าต่ำสุด (minimum)**\n- `a < 0` กราฟคว่ำ (รูป U กลับหัว) → จุดยอดคือ **ค่าสูงสุด (maximum)**\n\n(หนังสือ The College Panda หน้า 131 พิมพ์ผิดว่าค่าที่จุดยอดของ 2x² + 5x − 3 ซึ่งกราฟหงายเป็น "ค่าสูงสุด" ที่ถูกคือ **ค่าต่ำสุด** เพราะ a = 2 > 0)\n\n**หาจุดยอดได้ 3 ทาง**\n\n1. **เฉลี่ยราก:** พาราโบลาสมมาตร จุดยอดจึงอยู่ตรงกลางระหว่างรากสองตัว `h = (r + s)/2` แล้วแทน h ใน f เพื่อหา k\n2. **สูตร** `h = −b/(2a)` (มาจาก (r + s)/2 = (−b/a)/2) ใช้ได้แม้รากเป็นจำนวนเชิงซ้อน แล้ว `k = f(h)`\n3. **ทำเป็นกำลังสองสมบูรณ์** ให้อยู่ในรูปจุดยอด\n\n**รูปของสมการกำลังสองสามแบบ** แต่ละแบบ "โชว์" ข้อมูลคนละอย่าง\n\n- **รูปมาตรฐาน (standard form)** `y = ax² + bx + c` → โชว์จุดตัดแกน y คือ (0, c)\n- **รูปแยกตัวประกอบ (factored form)** `y = a(x − r)(x − s)` → โชว์ราก r และ s\n- **รูปจุดยอด (vertex form)** `y = a(x − h)² + k` → โชว์จุดยอด (h, k) และค่าสูงสุด/ต่ำสุด k\n\nข้อสอบชอบถาม "รูปใดแสดงค่าสูงสุดเป็นค่าคงที่หรือสัมประสิทธิ์" คำตอบคือรูปจุดยอด และ "รูปใดแสดงจุดตัดแกน x" คือรูปแยกตัวประกอบ\n\n**กับดักอันดับหนึ่ง:** `y = (x − 2)² − 25` มีจุดยอดที่ **(2, −25)** ไม่ใช่ (−2, −25) ให้ถามตัวเองว่า "x เท่าไรทำให้ในวงเล็บเป็นศูนย์" ซึ่งก็คือ x = 2 ส่วน `(x + 4)²` ให้ h = −4\n\n**หาสมการจากกราฟ:** อ่านจุดยอด (h, k) แล้วใช้อีกหนึ่งจุดบนกราฟ (เช่น จุดตัดแกน x) แทนค่าเพื่อหา a\n\n**ใช้ความสมมาตร:** สองจุดที่มีค่า y เท่ากันอยู่ห่างแกนสมมาตรเท่ากัน เช่น ถ้ารากหนึ่งคือ 1 และจุดยอดอยู่ที่ x = 4 รากอีกตัวต้องเป็น 7',
+        en: 'The **vertex** is the middle turning point of the parabola, and it always gives the **maximum or minimum value**.\n\n- `a > 0`: opens up (U shape) → the vertex is the **minimum**.\n- `a < 0`: opens down (upside-down U) → the vertex is the **maximum**.\n\n(The College Panda, p. 131, misprints the vertex value of the upward parabola 2x² + 5x − 3 as a "maximum"; it is the **minimum**, because a = 2 > 0.)\n\n**Three ways to find the vertex**\n\n1. **Average the roots:** the parabola is symmetric, so the vertex sits halfway between the roots, `h = (r + s)/2`; then plug h into f to get k.\n2. **The formula** `h = −b/(2a)` (it is just (r + s)/2 = (−b/a)/2). It works even when the roots are complex; then `k = f(h)`.\n3. **Complete the square** to reach vertex form.\n\n**Three forms of a quadratic**, each showing something different:\n\n- **Standard form** `y = ax² + bx + c` → shows the y-intercept (0, c).\n- **Factored form** `y = a(x − r)(x − s)` → shows the roots r and s.\n- **Vertex form** `y = a(x − h)² + k` → shows the vertex (h, k) and the max/min value k.\n\nThe exam likes "which form displays the maximum value as a constant or coefficient?" (vertex form) and "which form displays the x-intercepts?" (factored form).\n\n**The number-one trap:** `y = (x − 2)² − 25` has its vertex at **(2, −25)**, not (−2, −25). Ask "which x makes the bracket zero?" That is x = 2. Likewise `(x + 4)²` gives h = −4.\n\n**Equation from a graph:** read the vertex (h, k), then plug in one more point on the graph (an x-intercept, say) to find a.\n\n**Use symmetry:** two points with the same y are the same distance from the axis. If one root is 1 and the vertex is at x = 4, the other root must be 7.',
       },
     },
     {
@@ -120,7 +120,7 @@ const quadratics: Lesson = {
     {
       kind: 'formula',
       label: { th: 'พิกัดจุดยอดจากรูปมาตรฐาน', en: 'Vertex from standard form' },
-      expr: 'h = −b/2a = (r + s)/2      k = f(h)',
+      expr: 'h = −b/(2a) = (r + s)/2      k = f(h)',
     },
     { kind: 'formula', label: { th: 'รูปแยกตัวประกอบ', en: 'Factored form' }, expr: 'y = a(x − r)(x − s)  →  roots r, s;  axis x = (r + s)/2' },
     {
@@ -144,7 +144,7 @@ const quadratics: Lesson = {
     {
       kind: 'formula',
       label: { th: 'ดิสคริมิแนนต์', en: 'The discriminant' },
-      expr: 'D = b² − 4ac      D > 0: 2 real roots   D = 0: 1 repeated root   D < 0: no real roots',
+      expr: 'D = b² − 4ac      D > 0: 2 real roots   D = 0: 1 repeated root   D < 0: {no} real roots',
     },
     {
       kind: 'figure',
@@ -244,7 +244,7 @@ const quadratics: Lesson = {
       choices: ['45 m', '8 m', '143 m', '53 m'],
       answer: 3,
       steps: [
-        { th: '"สูงสุด" → จุดยอด: `t = −b/2a = −30/(2 · −5) = 3` วินาที', en: '"Maximum" → vertex: `t = −b/2a = −30/(2 · −5) = 3` s.' },
+        { th: '"สูงสุด" → จุดยอด: `t = −b/(2a) = −30/(2 · −5) = 3` วินาที', en: '"Maximum" → vertex: `t = −b/(2a) = −30/(2 · −5) = 3` s.' },
         { th: '`h(3) = −5(9) + 30(3) + 8 = −45 + 90 + 8 = 53` เมตร ตอบ D', en: '`h(3) = −5(9) + 30(3) + 8 = −45 + 90 + 8 = 53` m. Answer D.' },
         { th: 'ตัวลวง: 45 ลืม +8 (ความสูงหลังคา), 8 ใช้ t = −b/a = 6 (ผลบวกราก ไม่ใช่ครึ่งหนึ่ง) แล้ว h(6) = 8, 143 ลืมเครื่องหมายลบของ −5t²', en: 'Traps: 45 forgets the +8 (the roof height); 8 uses t = −b/a = 6 (the sum of the roots, not half of it), and h(6) = 8; 143 drops the minus on −5t².' },
       ],
@@ -280,8 +280,8 @@ const quadratics: Lesson = {
       choices: ['2', '3', '6', '11'],
       answer: 0,
       why: {
-        th: 'จุดยอดอยู่ที่ `x = −b/2a = 6/2 = 3` แทนค่า `f(3) = 9 − 18 + 11 = 2` (หรือจัดรูป (x − 3)² + 2) ตัวลวง 3 คือพิกัด x ของจุดยอด ไม่ใช่ค่าต่ำสุด',
-        en: 'The vertex is at `x = −b/2a = 3`, and `f(3) = 9 − 18 + 11 = 2`. Or complete the square: (x − 3)² + 2. The trap 3 is the x-coordinate of the vertex, not the minimum value.',
+        th: 'จุดยอดอยู่ที่ `x = −b/(2a) = 6/2 = 3` แทนค่า `f(3) = 9 − 18 + 11 = 2` (หรือจัดรูป (x − 3)² + 2) ตัวลวง 3 คือพิกัด x ของจุดยอด ไม่ใช่ค่าต่ำสุด',
+        en: 'The vertex is at `x = −b/(2a) = 3`, and `f(3) = 9 − 18 + 11 = 2`. Or complete the square: (x − 3)² + 2. The trap 3 is the x-coordinate of the vertex, not the minimum value.',
       },
       calc: { got: () => 3 * 3 - 6 * 3 + 11, want: 2 },
     },
@@ -399,8 +399,8 @@ const quadratics: Lesson = {
       choices: ['3', '−2', '−5', '−21'],
       answer: 2,
       explain: {
-        th: '`x = −b/2a = −8/4 = −2` แล้ว `g(−2) = 2(4) − 16 + 3 = −5` (3 คือจุดตัดแกน y, −2 คือพิกัด x ของจุดยอด, −21 ยกกำลังสอง −2 ได้ −4 ผิด)',
-        en: '`x = −b/2a = −8/4 = −2`, then `g(−2) = 2(4) − 16 + 3 = −5`. (3 is the y-intercept, −2 is the vertex x-coordinate, −21 squares −2 as −4.)',
+        th: '`x = −b/(2a) = −8/4 = −2` แล้ว `g(−2) = 2(4) − 16 + 3 = −5` (3 คือจุดตัดแกน y, −2 คือพิกัด x ของจุดยอด, −21 ยกกำลังสอง −2 ได้ −4 ผิด)',
+        en: '`x = −b/(2a) = −8/4 = −2`, then `g(−2) = 2(4) − 16 + 3 = −5`. (3 is the y-intercept, −2 is the vertex x-coordinate, −21 squares −2 as −4.)',
       },
       lesson: L('quadratics'),
       calc: {
@@ -488,8 +488,8 @@ const quadratics: Lesson = {
       choices: ['60', '30', '800', '20'],
       answer: 1,
       explain: {
-        th: 'จุดยอด `n = −b/2a = −120/(−4) = 30` ชุด (800 คือกำไรสูงสุด P(30) = −1,800 + 3,600 − 1,000 ไม่ใช่จำนวนชุด, 60 คือ −b/a ลืมหาร 2)',
-        en: 'Vertex: `n = −b/2a = −120/(−4) = 30` kits. (800 is the maximum profit, P(30) = −1,800 + 3,600 − 1,000, not the number of kits; 60 is −b/a, forgetting the 2.)',
+        th: 'จุดยอด `n = −b/(2a) = −120/(−4) = 30` ชุด (800 คือกำไรสูงสุด P(30) = −1,800 + 3,600 − 1,000 ไม่ใช่จำนวนชุด, 60 คือ −b/a ลืมหาร 2)',
+        en: 'Vertex: `n = −b/(2a) = −120/(−4) = 30` kits. (800 is the maximum profit, P(30) = −1,800 + 3,600 − 1,000, not the number of kits; 60 is −b/a, forgetting the 2.)',
       },
       lesson: L('quadratics'),
       calc: { got: () => -120 / (2 * -2), want: 30 },
@@ -663,7 +663,7 @@ const synthetic: Lesson = {
       label: { th: 'ทฤษฎีบทเศษเหลือ', en: 'Remainder theorem' },
       expr: 'P(x) ÷ (x − r)  →  remainder = P(r)      P(x) ÷ (ax + b)  →  remainder = P(−b/a)',
     },
-    { kind: 'formula', label: { th: 'ทฤษฎีบทตัวประกอบ', en: 'Factor theorem' }, expr: 'P(r) = 0  ⇔  (x − r) is a factor of P(x)  ⇔  P(x) is divisible by (x − r)' },
+    { kind: 'formula', label: { th: 'ทฤษฎีบทตัวประกอบ', en: 'Factor theorem' }, expr: 'P(r) = 0  ⇔  (x − r) is {a} factor of P(x)  ⇔  P(x) is divisible by (x − r)' },
 
     {
       kind: 'example',
@@ -1086,11 +1086,11 @@ const complex: Lesson = {
     {
       kind: 'text',
       body: {
-        th: 'เมื่อดิสคริมิแนนต์ `D = b² − 4ac < 0` สูตรคำตอบมีรากที่สองของจำนวนลบ ตอนนี้เราเขียนมันด้วย i ได้แล้ว รากจึงเป็นจำนวนเชิงซ้อนคู่สังยุค `x = −b/2a ± (√(−D)/2a)i`\n\nตัวอย่าง `x² − 4x + 13 = 0`: `D = 16 − 52 = −36` → `x = (4 ± √−36)/2 = (4 ± 6i)/2 = 2 ± 3i` เช็กด้วยผลบวก `(2 + 3i) + (2 − 3i) = 4 = −b/a` และผลคูณ `4 + 9 = 13 = c/a` ตรงกัน',
-        en: 'When the discriminant `D = b² − 4ac < 0`, the quadratic formula contains the square root of a negative. Now we can write it with i, so the roots are a conjugate pair of complex numbers: `x = −b/2a ± (√(−D)/2a)i`.\n\nExample `x² − 4x + 13 = 0`: `D = 16 − 52 = −36` → `x = (4 ± √−36)/2 = (4 ± 6i)/2 = 2 ± 3i`. Check: sum `(2 + 3i) + (2 − 3i) = 4 = −b/a`, product `4 + 9 = 13 = c/a`.',
+        th: 'เมื่อดิสคริมิแนนต์ `D = b² − 4ac < 0` สูตรคำตอบมีรากที่สองของจำนวนลบ ตอนนี้เราเขียนมันด้วย i ได้แล้ว รากจึงเป็นจำนวนเชิงซ้อนคู่สังยุค `x = −b/(2a) ± (√(−D)/(2a))i`\n\nตัวอย่าง `x² − 4x + 13 = 0`: `D = 16 − 52 = −36` → `x = (4 ± √−36)/2 = (4 ± 6i)/2 = 2 ± 3i` เช็กด้วยผลบวก `(2 + 3i) + (2 − 3i) = 4 = −b/a` และผลคูณ `4 + 9 = 13 = c/a` ตรงกัน',
+        en: 'When the discriminant `D = b² − 4ac < 0`, the quadratic formula contains the square root of a negative. Now we can write it with i, so the roots are a conjugate pair of complex numbers: `x = −b/(2a) ± (√(−D)/(2a))i`.\n\nExample `x² − 4x + 13 = 0`: `D = 16 − 52 = −36` → `x = (4 ± √−36)/2 = (4 ± 6i)/2 = 2 ± 3i`. Check: sum `(2 + 3i) + (2 − 3i) = 4 = −b/a`, product `4 + 9 = 13 = c/a`.',
       },
     },
-    { kind: 'formula', label: { th: 'รากเมื่อ D < 0', en: 'Roots when D < 0' }, expr: 'x = −b/2a ± (√(4ac − b²) / 2a)·i' },
+    { kind: 'formula', label: { th: 'รากเมื่อ D < 0', en: 'Roots when D < 0' }, expr: 'x = −b/(2a) ± (√(4ac − b²) / 2a)·i' },
 
     {
       kind: 'example',
@@ -1408,7 +1408,7 @@ const absolute: Lesson = {
         en: '`|x − a| = r` means "x is at distance r from a", which happens at two points: one to the right, one to the left.\n\n**Steps**\n\n1. **Isolate the absolute value first:** `2|x − 1| + 3 = 11` → `|x − 1| = 4`.\n2. Look at the right side k: if **k > 0**, split into `inside = k` or `inside = −k`; if **k = 0**, one solution; if **k < 0**, no solution.\n3. Solve both equations.\n\nExample: `|x − 1| = 4` → `x − 1 = 4` or `x − 1 = −4` → x = 5 or −3.\n\nShortcut: the two solutions sit symmetrically around the centre, so they add up to twice the centre (`5 + (−3) = 2 = 2 · 1`).\n\n**When you know the sign of the inside,** drop the bars directly: if x < 5, then x − 5 < 0, so `|x − 5| = 5 − x` (put a minus in front). If stuck, plug in a number that meets the condition and test the choices.\n\nWith two variables, such as `|2x + 2| = 6` and `|3y − 3| = 9`, find each variable’s possible values (two each) and try every pairing to get the largest or smallest result.',
       },
     },
-    { kind: 'formula', label: { th: 'สมการ', en: 'Equations' }, expr: '|E| = k  (k > 0)  ⇔  E = k  or  E = −k      |E| = 0 ⇔ E = 0      |E| = negative: no solution' },
+    { kind: 'formula', label: { th: 'สมการ', en: 'Equations' }, expr: '|E| = k  (k > 0)  ⇔  E = k  or  E = −k      |E| = 0 ⇔ E = 0      |E| = negative: {no} solution' },
 
     { kind: 'heading', text: { th: '3. อสมการค่าสัมบูรณ์และการนับจำนวนเต็ม', en: '3. Absolute value inequalities and counting integers' } },
     {
@@ -1448,7 +1448,7 @@ const absolute: Lesson = {
         en: 'The graph of `y = |x|` is a **V shape** with its vertex at the origin, slope +1 on the right and −1 on the left.\n\n**Shifts:** `y = |x − h| + k` is the same V with its vertex moved to (h, k).\n\n- `|x − 2|` shifts **right** 2 (not left) · `|x + 2|` shifts **left** 2.\n- `|x| − 2` shifts **down** 2 · `|x| + 2` shifts **up** 2.\n- `−|x|` is an upside-down V; `a|x|` with a large a makes the V narrower.\n\nA very common trap: a V with its vertex below the origin at (0, −3) is `y = |x| − 3`, not `y = |x − 3|` (that one has its vertex at (3, 0), on the x-axis).\n\n**The graph of y = |f(x)|:** where f(x) ≥ 0 (above the x-axis) nothing changes; where f(x) < 0 (below the axis, quadrants III and IV) the graph is **reflected up across the x-axis**. So |f(x)| never goes below the x-axis. A table shows the same: negative f-values turn positive, positive ones stay.\n\n**Picking a graph fast:** find easy points, such as x = 0 for the y-intercept and where y = 0, and cross out choices that miss them. `y = |3x − 6|` must pass through (0, 6) and touch the x-axis once, at (2, 0).\n\nGraphs also solve equations: `|x − h| + k = r` is where the V meets the horizontal line y = r: two points if r > k, one if r = k, none if r < k.',
       },
     },
-    { kind: 'formula', label: { th: 'กราฟตัว V ที่เลื่อนแล้ว', en: 'Shifted V' }, expr: 'y = a|x − h| + k   →  vertex (h, k);  a > 0 opens up, a < 0 opens down' },
+    { kind: 'formula', label: { th: 'กราฟตัว V ที่เลื่อนแล้ว', en: 'Shifted V' }, expr: 'y = a|x − h| + k   →  vertex (h, k);  a > 0 opens {up}, a < 0 opens down' },
     {
       kind: 'figure',
       id: 'ma3-absgraph',

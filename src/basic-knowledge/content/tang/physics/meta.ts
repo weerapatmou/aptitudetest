@@ -353,8 +353,8 @@ export const physicsInfo: LessonInfo[] = [
       "en": "Kinetic theory of gases"
     },
     "summary": {
-      "th": "แก๊สคืออนุภาคเล็ก ๆ ที่วิ่งชนกันแบบสุ่ม เลขอาโวกาโดร มวลของหนึ่งโมเลกุล m₀ = M/N_A พลังงานจลน์เฉลี่ย (3/2)k_BT อัตราเร็ว rms √(3RT/M) ความหมายของอุณหภูมิสัมบูรณ์ ความดันจากการชนผนัง P = ⅓ρv²_rms และระยะเสรีเฉลี่ย",
-      "en": "A gas as tiny particles in random motion, Avogadro’s number, the mass of one molecule m₀ = M/N_A, the average kinetic energy (3/2)k_BT, the rms speed √(3RT/M), what absolute temperature means, pressure from wall collisions P = ⅓ρv²_rms, and the mean free path."
+      "th": "แก๊สคืออนุภาคเล็ก ๆ ที่วิ่งชนกันแบบสุ่ม เลขอาโวกาโดร มวลของหนึ่งโมเลกุล m₀ = M/N_A พลังงานจลน์เฉลี่ย (3/2)k_{B}T อัตราเร็ว rms √(3RT/M) ความหมายของอุณหภูมิสัมบูรณ์ ความดันจากการชนผนัง P = ⅓ρv²_rms และระยะเสรีเฉลี่ย",
+      "en": "A gas as tiny particles in random motion, Avogadro’s number, the mass of one molecule m₀ = M/N_A, the average kinetic energy (3/2)k_{B}T, the rms speed √(3RT/M), what absolute temperature means, pressure from wall collisions P = ⅓ρv²_rms, and the mean free path."
     },
     "quizCount": 14,
     "minutes": 30,
@@ -639,8 +639,8 @@ export const physicsInfo: LessonInfo[] = [
       "en": "Sources of magnetic fields"
     },
     "summary": {
-      "th": "กระแสไฟฟ้าสร้างสนามแม่เหล็ก: ลวดตรงยาว μ0I/2πr ขดวงกลม μ0NI/2a โซลีนอยด์ μ0nI ทอรอยด์ μ0NI/2πr กฎกำมือขวา แรงระหว่างลวดขนาน วัสดุเฟอร์โรแมกเนติกและโดเมน โมเมนต์แม่เหล็ก IA และกฎของบิโอต์–ซาวาร์ต",
-      "en": "Currents make magnetic fields: a long straight wire μ0I/2πr, a circular coil μ0NI/2a, a solenoid μ0nI, a toroid μ0NI/2πr; the right-hand grip rule, forces between parallel wires, ferromagnetic materials and domains, the magnetic moment IA, and the Biot–Savart law."
+      "th": "กระแสไฟฟ้าสร้างสนามแม่เหล็ก: ลวดตรงยาว μ₀I/(2πr) ขดวงกลม μ₀NI/(2a) โซลีนอยด์ μ₀nI ทอรอยด์ μ₀NI/(2πr) กฎกำมือขวา แรงระหว่างลวดขนาน วัสดุเฟอร์โรแมกเนติกและโดเมน โมเมนต์แม่เหล็ก IA และกฎของบิโอต์–ซาวาร์ต",
+      "en": "Currents make magnetic fields: a long straight wire μ₀I/(2πr), a circular coil μ₀NI/(2a), a solenoid μ₀nI, a toroid μ₀NI/(2πr); the right-hand grip rule, forces between parallel wires, ferromagnetic materials and domains, the magnetic moment IA, and the Biot–Savart law."
     },
     "quizCount": 16,
     "minutes": 35,
@@ -886,8 +886,8 @@ export const physicsInfo: LessonInfo[] = [
       "en": "Multielectron atoms"
     },
     "summary": {
-      "th": "อะตอมที่เป็นกลางมี Z อิเล็กตรอน เลขควอนตัมสี่ตัว n, ℓ, mℓ, ms หลักการกีดกันของเพาลี ความจุของเปลือกและชั้นย่อย ตารางธาตุ และรังสีเอกซ์จากอิเล็กตรอนวงใน",
-      "en": "A neutral atom has Z electrons; the four quantum numbers n, ℓ, mℓ, ms; the Pauli exclusion principle; shell and subshell capacities; the periodic table; and X-rays from inner-shell electrons."
+      "th": "อะตอมที่เป็นกลางมี Z อิเล็กตรอน เลขควอนตัมสี่ตัว n, ℓ, m_{ℓ}, m_s หลักการกีดกันของเพาลี ความจุของเปลือกและชั้นย่อย ตารางธาตุ และรังสีเอกซ์จากอิเล็กตรอนวงใน",
+      "en": "A neutral atom has Z electrons; the four quantum numbers n, ℓ, m_{ℓ}, m_s; the Pauli exclusion principle; shell and subshell capacities; the periodic table; and X-rays from inner-shell electrons."
     },
     "quizCount": 14,
     "minutes": 25,

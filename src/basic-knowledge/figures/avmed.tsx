@@ -125,7 +125,7 @@ function HypoxiaFigure({ lang, params }: FigureProps) {
           rows={[
             { label: th ? 'ความสูง' : 'Altitude', value: `${fmt(alt, 0)} ft` },
             { label: th ? 'ความดันอากาศ' : 'Pressure', value: `${fmt(p, 0)} hPa (${fmt((p / 1013.25) * 100, 0)}%)` },
-            { label: 'PO₂', value: `${fmt(po2, 0)} mmHg` },
+            { label: 'P_{O₂}', value: `${fmt(po2, 0)} mmHg` },
             { label: 'SpO₂ ≈', value: `${fmt(sat, 0)}%`, strong: true, color: satColor },
             { label: 'TUC', value: tucAt(alt, lang), strong: true },
           ]}
@@ -242,7 +242,7 @@ function GForceFigure({ lang, params }: FigureProps) {
       anim={anim}
       controls={
         <>
-          <Slider label={th ? 'แรง G (Gz)' : 'Load factor (Gz)'} value={g} min={-3} max={9} step={0.5} unit="G" onChange={setG} />
+          <Slider label={th ? 'แรง G (G_z)' : 'Load factor (G_z)'} value={g} min={-3} max={9} step={0.5} unit="G" onChange={setG} />
           <div className="flex flex-col gap-1">
             <span className="text-xs text-text-dim">{th ? 'ป้องกัน' : 'Protection'}</span>
             <Toggle
@@ -287,7 +287,7 @@ function GForceFigure({ lang, params }: FigureProps) {
             <g>
               <line x1={206} y1={g > 0 ? 90 : 270} x2={206} y2={g > 0 ? 90 + Math.min(180, 20 * Math.abs(g)) : 270 - Math.min(180, 20 * Math.abs(g))} stroke={g > 0 ? C.accent : C.red} strokeWidth={4} strokeLinecap="round" />
               <Label x={216} y={g > 0 ? 100 : 266} size={12} weight={600} color={g > 0 ? C.accent : C.red}>
-                {g > 0 ? '+Gz' : '−Gz'}
+                {g > 0 ? '+G_z' : '−G_z'}
               </Label>
             </g>
           )}

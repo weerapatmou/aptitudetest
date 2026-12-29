@@ -81,8 +81,8 @@ const energy: Lesson = {
     {
       kind: 'text',
       body: {
-        th: 'หน่วย SI ของงานคือ **นิวตัน-เมตร** เรียกว่า **จูล (joule, J)** งาน 1 J คือแรง 1 N ดันวัตถุไปได้ 1 m ในทิศของแรง เมื่อแตกหน่วยจะได้ `1 J = 1 N·m = 1 kg·m²/s²`\n\nหน่วยอื่นที่อาจเจอ: เอิร์ก (erg) `1 erg = 10⁻⁷ J` และฟุต-ปอนด์ (ft·lb) `1 ft·lb = 1.355 J`\n\nระวัง: N·m ของงานกับ N·m ของทอร์ก (Torque) หน้าตาเหมือนกัน แต่ทอร์กไม่เรียกว่าจูล',
-        en: 'The SI unit of work is the **newton-metre**, called the **joule (J)**. One joule is the work done when a 1 N force moves an object 1 m along the force. Broken down, `1 J = 1 N·m = 1 kg·m²/s²`.\n\nOther units you may meet: the erg, `1 erg = 10⁻⁷ J`, and the foot-pound, `1 ft·lb = 1.355 J`.\n\nCareful: the N·m of work looks like the N·m of torque, but torque is never called a joule.',
+        th: 'หน่วย SI ของงานคือ **นิวตัน-เมตร** เรียกว่า **จูล (joule, J)** งาน 1 J คือแรง 1 N ดันวัตถุไปได้ 1 m ในทิศของแรง เมื่อแตกหน่วยจะได้ `1 J = 1 N·m = 1 kg·m²/s²`\n\nหน่วยอื่นที่อาจเจอ: เอิร์ก (erg) `{1 erg = 10⁻⁷ J}` และฟุต-ปอนด์ (ft·lb) `1 ft·lb = 1.355 J`\n\nระวัง: N·m ของงานกับ N·m ของทอร์ก (Torque) หน้าตาเหมือนกัน แต่ทอร์กไม่เรียกว่าจูล',
+        en: 'The SI unit of work is the **newton-metre**, called the **joule (J)**. One joule is the work done when a 1 N force moves an object 1 m along the force. Broken down, `1 J = 1 N·m = 1 kg·m²/s²`.\n\nOther units you may meet: the erg, `{1 erg = 10⁻⁷ J}`, and the foot-pound, `1 ft·lb = 1.355 J`.\n\nCareful: the N·m of work looks like the N·m of torque, but torque is never called a joule.',
       },
     },
     { kind: 'formula', label: { th: 'นิยามของจูล', en: 'Definition of the joule' }, expr: '1 J = 1 N · 1 m = 1 kg·m²/s²' },
@@ -213,7 +213,7 @@ const energy: Lesson = {
     {
       kind: 'text',
       body: {
-        th: '**กำลัง** คืออัตราการทำงาน หรืออัตราการถ่ายโอนพลังงาน ยกของชิ้นเดียวกันขึ้นที่สูงเท่ากัน งานเท่ากัน แต่ถ้าทำเสร็จเร็วกว่าแปลว่ากำลังมากกว่า\n\nเมื่อแรงคงที่ดันวัตถุด้วยความเร็วคงที่ `P = F·v` (v ในทิศของแรง) สูตรนี้ใช้บ่อยมาก: เครื่องยนต์ที่ความเร็วคงที่ แรงขับเท่ากับแรงต้าน กำลัง = แรงต้าน × ความเร็ว และมอเตอร์ยกของขึ้นด้วยความเร็วคงที่ `P = mg·v`\n\nหน่วยคือ **วัตต์** `1 W = 1 J/s` และ **แรงม้า** `1 hp = 746 W` ถ้ามีทั้งเร่งความเร็วและขึ้นที่สูง งานรวม = ΔKE + ΔPE แล้วหารด้วยเวลา (ถ้าเร่งสม่ำเสมอจากหยุดนิ่ง ระยะทางที่ใช้หาความสูงคือ `s = v_เฉลี่ย × t = ½(v_i + v_f)t`)\n\nรูปแบบโจทย์กำลังที่พบบ่อย:\n\n- รถเร่งจากหยุดนิ่ง: `P = ½mv²/t`\n- มอเตอร์ยกของขึ้นด้วยความเร็วคงที่ v: `P = mgv` จึงยกได้มวลมากสุด `m = P/(gv)`\n- สายพาน/ลิฟต์ขนของต่อเนื่อง m กิโลกรัมต่อวินาที ขึ้นสูง h และปล่อยออกด้วยความเร็ว v: `P = (m/t)(½v² + gh)`\n- ลากของบนพื้นราบด้วยความเร็วคงที่ แรงลากเท่ากับแรงเสียดทาน: `P = μmg·v`\n- รถขึ้นทางชันด้วยความเร็วคงที่ (ไม่คิดแรงเสียดทาน): `P = mg·v·sinθ` (ความเร็วในแนวดิ่งคือ v sinθ)',
+        th: '**กำลัง** คืออัตราการทำงาน หรืออัตราการถ่ายโอนพลังงาน ยกของชิ้นเดียวกันขึ้นที่สูงเท่ากัน งานเท่ากัน แต่ถ้าทำเสร็จเร็วกว่าแปลว่ากำลังมากกว่า\n\nเมื่อแรงคงที่ดันวัตถุด้วยความเร็วคงที่ `P = F·v` (v ในทิศของแรง) สูตรนี้ใช้บ่อยมาก: เครื่องยนต์ที่ความเร็วคงที่ แรงขับเท่ากับแรงต้าน กำลัง = แรงต้าน × ความเร็ว และมอเตอร์ยกของขึ้นด้วยความเร็วคงที่ `P = mg·v`\n\nหน่วยคือ **วัตต์** `1 W = 1 J/s` และ **แรงม้า** `1 hp = 746 W` ถ้ามีทั้งเร่งความเร็วและขึ้นที่สูง งานรวม = ΔKE + ΔPE แล้วหารด้วยเวลา (ถ้าเร่งสม่ำเสมอจากหยุดนิ่ง ระยะทางที่ใช้หาความสูงคือ `s = v_av × t = ½(v_i + v_f)t`)\n\nรูปแบบโจทย์กำลังที่พบบ่อย:\n\n- รถเร่งจากหยุดนิ่ง: `P = ½mv²/t`\n- มอเตอร์ยกของขึ้นด้วยความเร็วคงที่ v: `P = mgv` จึงยกได้มวลมากสุด `m = P/(gv)`\n- สายพาน/ลิฟต์ขนของต่อเนื่อง m กิโลกรัมต่อวินาที ขึ้นสูง h และปล่อยออกด้วยความเร็ว v: `P = (m/t)(½v² + gh)`\n- ลากของบนพื้นราบด้วยความเร็วคงที่ แรงลากเท่ากับแรงเสียดทาน: `P = μmg·v`\n- รถขึ้นทางชันด้วยความเร็วคงที่ (ไม่คิดแรงเสียดทาน): `P = mg·v·sinθ` (ความเร็วในแนวดิ่งคือ v sinθ)',
         en: '**Power** is the rate of doing work, or the rate of transferring energy. Lifting the same load to the same height takes the same work, but finishing sooner means more power.\n\nWhen a constant force moves something at constant velocity, `P = F·v` (v along the force). This one is used constantly: an engine at steady speed pushes with a force equal to the drag, so power = drag × speed; a motor lifting at constant speed gives `P = mg·v`.\n\nUnits: the **watt**, `1 W = 1 J/s`, and the **horsepower**, `1 hp = 746 W`. If something both speeds up and climbs, total work = ΔKE + ΔPE, then divide by the time. (For steady acceleration from rest, the distance that sets the height is `s = v_av × t = ½(v_i + v_f)t`.)\n\nCommon power questions:\n\n- A car speeding up from rest: `P = ½mv²/t`.\n- A motor lifting at constant speed v: `P = mgv`, so the largest mass it can lift is `m = P/(gv)`.\n- A conveyor or elevator carrying m kilograms per second up a height h and releasing it at speed v: `P = (m/t)(½v² + gh)`.\n- Dragging a load across level ground at constant speed, where the pull equals friction: `P = μmg·v`.\n- A car climbing a slope at constant speed (no friction): `P = mg·v·sinθ` (its vertical speed is v sinθ).',
       },
     },
@@ -1196,8 +1196,8 @@ const momentum: Lesson = {
     {
       kind: 'text',
       body: {
-        th: 'ระหว่างการชนหรือการระเบิด แรงที่ชิ้นต่าง ๆ กระทำต่อกันมีขนาดใหญ่มากแต่เกิดในเวลาสั้นมาก แรงภายนอก (เช่น แรงเสียดทาน แรงโน้มถ่วง) แทบไม่มีผลในช่วงนั้น โมเมนตัมรวม **ทันทีก่อน = ทันทีหลัง** เสมอ ไม่ว่าการชนจะเสียพลังงานไปเท่าใด\n\n- **ชนแล้วติดกัน:** ความเร็วร่วม `v = (m₁u₁ + m₂u₂)/(m₁ + m₂)`\n- **การระเบิด/แยกตัวจากหยุดนิ่ง:** `0 = m₁v₁ + m₂v₂` ชิ้นที่เบากว่าพุ่งเร็วกว่า สวนทางกัน (ปืนสะท้อนถอยหลัง นิวเคลียสปล่อยอนุภาค นักบินอวกาศขว้างเครื่องมือ)\n- **สองมิติ:** อนุรักษ์ **แยกแกน** x และ y ทีละแกน แล้วรวมเป็นขนาดด้วยพีทาโกรัส ทิศด้วย tan⁻¹\n- **ลูกตุ้มขีปนะ (Ballistic pendulum):** กระสุนฝังในก้อนไม้ที่แขวนไว้ ใช้ **โมเมนตัม** ช่วงชน แล้วใช้ **พลังงาน** ช่วงแกว่งขึ้น ห้ามใช้พลังงานข้ามช่วงชน เพราะ KE หายไปเป็นความร้อนและการเสียรูป\n- **แรงขับไอพ่น/จรวด:** แรง = (มวลที่พ่นออกต่อวินาที) × (ความเร็วไอพ่น) จาก `F = Δp/Δt` จรวดตั้งตรงจะ **ยกตัวขึ้นได้** เมื่อแรงขับอย่างน้อยเท่ากับน้ำหนัก `(Δm/Δt)v ≥ Mg`\n- **สายน้ำฉีดใส่กำแพง:** แรงที่น้ำกระทำ `F = (Δm/Δt) × Δv` ถ้าน้ำหยุดที่กำแพง Δv = v ถ้าน้ำกระเด็นกลับด้วยอัตราเร็วเท่าเดิม Δv = 2v\n- **ของตกใส่รถที่กำลังวิ่ง** (ทรายเทลงรถบรรทุก): ในแนวราบไม่มีแรงภายนอก โมเมนตัมแนวราบคงที่ `Mu = (M + m)v` รถจึงช้าลง\n- **ปืนยิงเฉียงขึ้น:** พื้นดันปืนในแนวดิ่ง (แรงภายนอก) จึงอนุรักษ์ได้เฉพาะ **แนวราบ** ใช้องค์ประกอบแนวราบของความเร็วกระสุน `v cosθ`\n- **ระเบิดกลางอากาศ:** โมเมนตัมรวมก่อนและหลังเท่ากัน ถ้าเริ่มจากนิ่ง CM ไม่ขยับ ชิ้นส่วนต้องพุ่งออกให้ผลรวมเวกเตอร์ของ mv เป็นศูนย์\n- **ตรวจว่าการชนยืดหยุ่นหรือไม่:** หาความเร็วหลังชนด้วยโมเมนตัม แล้วเทียบ KE รวมก่อนกับหลัง ถ้าเท่ากันคือยืดหยุ่นสมบูรณ์\n- **กระสุนทะลุ/หยุดในเป้า:** ถ้าความหน่วงคงที่ เวลาที่ใช้ `Δt = s/v_เฉลี่ย` โดย `v_เฉลี่ย = (v_i + v_f)/2` แล้วแรงเฉลี่ย `F = mΔv/Δt`',
-        en: 'During a collision or explosion the parts push on each other with huge forces for a very short time, so outside forces (friction, gravity) hardly matter then. Total momentum **just before = just after**, always, however much energy the collision wastes.\n\n- **They stick together:** common velocity `v = (m₁u₁ + m₂u₂)/(m₁ + m₂)`.\n- **Explosion or push-off from rest:** `0 = m₁v₁ + m₂v₂`. The lighter piece flies faster, the opposite way (gun recoil, a nucleus emitting a particle, an astronaut throwing a tool).\n- **Two dimensions:** conserve the x and y components **separately**, then combine with Pythagoras for the size and tan⁻¹ for the direction.\n- **Ballistic pendulum:** a bullet embeds in a hanging block. Use **momentum** for the collision, then **energy** for the swing up. Never use energy across the collision: KE is lost to heat and deformation.\n- **Jet or rocket thrust:** force = (mass ejected per second) × (exhaust speed), from `F = Δp/Δt`. A rocket standing upright **lifts off** once the thrust at least equals its weight, `(Δm/Δt)v ≥ Mg`.\n- **A water jet hitting a wall:** the force is `F = (Δm/Δt) × Δv`. If the water stops at the wall, Δv = v; if it splashes straight back at the same speed, Δv = 2v.\n- **Mass dropped into a moving car** (sand poured into a moving wagon): no horizontal outside force, so horizontal momentum stays the same, `Mu = (M + m)v`, and the car slows down.\n- **A gun fired at an angle:** the ground pushes the gun vertically (an outside force), so only the **horizontal** momentum is conserved. Use the bullet’s horizontal component `v cosθ`.\n- **An explosion in mid-air:** total momentum is the same before and after. Starting from rest, the CM does not move and the pieces fly off so the vector sum of their mv is zero.\n- **Is the collision elastic?** Find the velocities after from momentum, then compare total KE before and after. Equal means perfectly elastic.\n- **A bullet stopping in (or passing through) a block:** with a steady slowing, the time is `Δt = s/v_avg` with `v_avg = (v_i + v_f)/2`; then the average force is `F = mΔv/Δt`.',
+        th: 'ระหว่างการชนหรือการระเบิด แรงที่ชิ้นต่าง ๆ กระทำต่อกันมีขนาดใหญ่มากแต่เกิดในเวลาสั้นมาก แรงภายนอก (เช่น แรงเสียดทาน แรงโน้มถ่วง) แทบไม่มีผลในช่วงนั้น โมเมนตัมรวม **ทันทีก่อน = ทันทีหลัง** เสมอ ไม่ว่าการชนจะเสียพลังงานไปเท่าใด\n\n- **ชนแล้วติดกัน:** ความเร็วร่วม `v = (m₁u₁ + m₂u₂)/(m₁ + m₂)`\n- **การระเบิด/แยกตัวจากหยุดนิ่ง:** `0 = m₁v₁ + m₂v₂` ชิ้นที่เบากว่าพุ่งเร็วกว่า สวนทางกัน (ปืนสะท้อนถอยหลัง นิวเคลียสปล่อยอนุภาค นักบินอวกาศขว้างเครื่องมือ)\n- **สองมิติ:** อนุรักษ์ **แยกแกน** x และ y ทีละแกน แล้วรวมเป็นขนาดด้วยพีทาโกรัส ทิศด้วย tan⁻¹\n- **ลูกตุ้มขีปนะ (Ballistic pendulum):** กระสุนฝังในก้อนไม้ที่แขวนไว้ ใช้ **โมเมนตัม** ช่วงชน แล้วใช้ **พลังงาน** ช่วงแกว่งขึ้น ห้ามใช้พลังงานข้ามช่วงชน เพราะ KE หายไปเป็นความร้อนและการเสียรูป\n- **แรงขับไอพ่น/จรวด:** แรง = (มวลที่พ่นออกต่อวินาที) × (ความเร็วไอพ่น) จาก `F = Δp/Δt` จรวดตั้งตรงจะ **ยกตัวขึ้นได้** เมื่อแรงขับอย่างน้อยเท่ากับน้ำหนัก `(Δm/Δt)v ≥ Mg`\n- **สายน้ำฉีดใส่กำแพง:** แรงที่น้ำกระทำ `F = (Δm/Δt) × Δv` ถ้าน้ำหยุดที่กำแพง Δv = v ถ้าน้ำกระเด็นกลับด้วยอัตราเร็วเท่าเดิม Δv = 2v\n- **ของตกใส่รถที่กำลังวิ่ง** (ทรายเทลงรถบรรทุก): ในแนวราบไม่มีแรงภายนอก โมเมนตัมแนวราบคงที่ `Mu = (M + m)v` รถจึงช้าลง\n- **ปืนยิงเฉียงขึ้น:** พื้นดันปืนในแนวดิ่ง (แรงภายนอก) จึงอนุรักษ์ได้เฉพาะ **แนวราบ** ใช้องค์ประกอบแนวราบของความเร็วกระสุน `v cosθ`\n- **ระเบิดกลางอากาศ:** โมเมนตัมรวมก่อนและหลังเท่ากัน ถ้าเริ่มจากนิ่ง CM ไม่ขยับ ชิ้นส่วนต้องพุ่งออกให้ผลรวมเวกเตอร์ของ mv เป็นศูนย์\n- **ตรวจว่าการชนยืดหยุ่นหรือไม่:** หาความเร็วหลังชนด้วยโมเมนตัม แล้วเทียบ KE รวมก่อนกับหลัง ถ้าเท่ากันคือยืดหยุ่นสมบูรณ์\n- **กระสุนทะลุ/หยุดในเป้า:** ถ้าความหน่วงคงที่ เวลาที่ใช้ `Δt = s/v_av` โดย `v_av = (v_i + v_f)/2` แล้วแรงเฉลี่ย `F = mΔv/Δt`',
+        en: 'During a collision or explosion the parts push on each other with huge forces for a very short time, so outside forces (friction, gravity) hardly matter then. Total momentum **just before = just after**, always, however much energy the collision wastes.\n\n- **They stick together:** common velocity `v = (m₁u₁ + m₂u₂)/(m₁ + m₂)`.\n- **Explosion or push-off from rest:** `0 = m₁v₁ + m₂v₂`. The lighter piece flies faster, the opposite way (gun recoil, a nucleus emitting a particle, an astronaut throwing a tool).\n- **Two dimensions:** conserve the x and y components **separately**, then combine with Pythagoras for the size and tan⁻¹ for the direction.\n- **Ballistic pendulum:** a bullet embeds in a hanging block. Use **momentum** for the collision, then **energy** for the swing up. Never use energy across the collision: KE is lost to heat and deformation.\n- **Jet or rocket thrust:** force = (mass ejected per second) × (exhaust speed), from `F = Δp/Δt`. A rocket standing upright **lifts off** once the thrust at least equals its weight, `(Δm/Δt)v ≥ Mg`.\n- **A water jet hitting a wall:** the force is `F = (Δm/Δt) × Δv`. If the water stops at the wall, Δv = v; if it splashes straight back at the same speed, Δv = 2v.\n- **Mass dropped into a moving car** (sand poured into a moving wagon): no horizontal outside force, so horizontal momentum stays the same, `Mu = (M + m)v`, and the car slows down.\n- **A gun fired at an angle:** the ground pushes the gun vertically (an outside force), so only the **horizontal** momentum is conserved. Use the bullet’s horizontal component `v cosθ`.\n- **An explosion in mid-air:** total momentum is the same before and after. Starting from rest, the CM does not move and the pieces fly off so the vector sum of their mv is zero.\n- **Is the collision elastic?** Find the velocities after from momentum, then compare total KE before and after. Equal means perfectly elastic.\n- **A bullet stopping in (or passing through) a block:** with a steady slowing, the time is `Δt = s/v_av` with `v_av = (v_i + v_f)/2`; then the average force is `F = mΔv/Δt`.',
       },
     },
     {
@@ -1240,7 +1240,7 @@ const momentum: Lesson = {
     {
       kind: 'text',
       body: {
-        th: 'สำหรับการชนตรงตามแนวเส้นตรงเดียว นิยาม **e** = อัตราเร็วสัมพัทธ์ที่แยกจากกัน ÷ อัตราเร็วสัมพัทธ์ที่เข้าหากัน เป็นตัวเลขไม่มีหน่วย บอกว่าการชน "เด้ง" แค่ไหน\n\n- `e = 1` ยืดหยุ่นสมบูรณ์ (KE ไม่หาย)\n- `0 < e < 1` ไม่ยืดหยุ่น (KE หายบางส่วน)\n- `e = 0` ติดกันไป (ไม่ยืดหยุ่นสมบูรณ์)\n\nวิธีแก้โจทย์: ใช้สมการโมเมนตัม + สมการ e สองสมการสองตัวแปร ง่ายกว่าใช้สมการ KE มาก\n\n**ลูกบอลตกกระทบพื้น:** พื้นไม่ขยับ `e = v_ขึ้น/v_ลง = √(h_กระดอน/h_ปล่อย)` และแต่ละครั้งที่กระดอน ความสูงคูณด้วย e²',
+        th: 'สำหรับการชนตรงตามแนวเส้นตรงเดียว นิยาม **e** = อัตราเร็วสัมพัทธ์ที่แยกจากกัน ÷ อัตราเร็วสัมพัทธ์ที่เข้าหากัน เป็นตัวเลขไม่มีหน่วย บอกว่าการชน "เด้ง" แค่ไหน\n\n- `e = 1` ยืดหยุ่นสมบูรณ์ (KE ไม่หาย)\n- `0 < e < 1` ไม่ยืดหยุ่น (KE หายบางส่วน)\n- `e = 0` ติดกันไป (ไม่ยืดหยุ่นสมบูรณ์)\n\nวิธีแก้โจทย์: ใช้สมการโมเมนตัม + สมการ e สองสมการสองตัวแปร ง่ายกว่าใช้สมการ KE มาก\n\n**ลูกบอลตกกระทบพื้น:** พื้นไม่ขยับ `e = v_{ขึ้น}/v_{ลง} = √(h_{กระดอน}/h_{ปล่อย})` และแต่ละครั้งที่กระดอน ความสูงคูณด้วย e²',
         en: 'For a head-on collision along one line, define **e** = relative speed of separation ÷ relative speed of approach. It has no unit and says how "bouncy" the collision is.\n\n- `e = 1`: perfectly elastic (no KE lost)\n- `0 < e < 1`: inelastic (some KE lost)\n- `e = 0`: they stick (perfectly inelastic)\n\nMethod: use the momentum equation plus the e equation, two equations in two unknowns, far easier than the KE equation.\n\n**A ball hitting the floor:** the floor does not move, so `e = v_up/v_down = √(h_rebound/h_drop)`, and each bounce multiplies the height by e².',
       },
     },
@@ -1432,7 +1432,7 @@ const momentum: Lesson = {
       q: { th: 'ปล่อยลูกบอลจากความสูง 1.6 m กระดอนขึ้นได้ 0.90 m สัมประสิทธิ์การกระดอนกลับระหว่างลูกบอลกับพื้นเท่าใด', en: 'A ball dropped from 1.6 m rebounds to 0.90 m. What is the coefficient of restitution between ball and floor?' },
       choices: ['0.75', '0.56', '0.94', '1.33'],
       answer: 0,
-      why: { th: '`e = √(h_กระดอน/h_ปล่อย) = √(0.90/1.6) = √0.5625 = 0.75` (0.56 คือลืมถอดราก)', en: '`e = √(h_rebound/h_drop) = √(0.90/1.6) = √0.5625 = 0.75`. (0.56 forgets the square root.)' },
+      why: { th: '`e = √(h_{กระดอน}/h_{ปล่อย}) = √(0.90/1.6) = √0.5625 = 0.75` (0.56 คือลืมถอดราก)', en: '`e = √(h_rebound/h_drop) = √(0.90/1.6) = √0.5625 = 0.75`. (0.56 forgets the square root.)' },
       calc: { got: () => Math.sqrt(0.9 / 1.6), want: 0.75, tol: 1e-9 },
     },
     {
@@ -1705,11 +1705,11 @@ const circularMotion: Lesson = {
       kind: 'table',
       head: [{ th: 'แนวตรง', en: 'Linear' }, { th: 'เชิงมุม', en: 'Angular' }],
       rows: [
-        ['v_av = ½(v_i + v_f)', 'ω_av = ½(ω_i + ω_f)'],
-        ['s = v_av t', 'θ = ω_av t'],
-        ['v_f = v_i + at', 'ω_f = ω_i + αt'],
-        ['v_f² = v_i² + 2as', 'ω_f² = ω_i² + 2αθ'],
-        ['s = v_i t + ½at²', 'θ = ω_i t + ½αt²'],
+        ['`v_av = ½(v_i + v_f)`', '`ω_av = ½(ω_i + ω_f)`'],
+        ['`s = v_av t`', '`θ = ω_av t`'],
+        ['`v_f = v_i + at`', '`ω_f = ω_i + αt`'],
+        ['`v_f² = v_i² + 2as`', '`ω_f² = ω_i² + 2αθ`'],
+        ['`s = v_i t + ½at²`', '`θ = ω_i t + ½αt²`'],
       ],
       caption: { th: 'สมการคู่กัน: แทน s, v, a ด้วย θ, ω, α (มุมเป็นเรเดียน)', en: 'Matching equations: replace s, v, a with θ, ω, α (angles in radians)' },
     },
@@ -1766,8 +1766,8 @@ const circularMotion: Lesson = {
     {
       kind: 'text',
       body: {
-        th: 'จากกฎข้อที่สองของนิวตัน การจะมีความเร่ง a_c ต้องมีแรงลัพธ์ชี้เข้าศูนย์กลาง `F_c = mv²/r = mω²r` **แรงเข้าสู่ศูนย์กลางไม่ใช่แรงชนิดใหม่** มันคือชื่อเรียกของแรงลัพธ์ในแนวรัศมี ซึ่งต้องมีแรงจริงสักตัวมาทำหน้าที่:\n\n- **แรงตึงเชือก:** แกว่งของเป็นวงกลมแนวราบ `T = mv²/r`\n- **แรงเสียดทาน:** รถเลี้ยวบนถนนราบ ความเร็วสูงสุดก่อนไถล `mv²/r = μ_s mg` → `v_max = √(μ_s g r)` (ไม่ขึ้นกับมวล)\n- **ทางโค้งยกขอบ (ไม่มีแรงเสียดทาน):** แรงปฏิกิริยาตั้งฉากเอียงเข้า `N cosθ = mg` และ `N sinθ = mv²/r` → `tanθ = v²/(gr)` เครื่องบินเลี้ยวระดับก็เหมือนกัน แต่แรงยก (Lift) ทำหน้าที่แทน N: `r = v²/(g tanφ)`\n- **แรงโน้มถ่วง:** ดาวเทียมโคจร `GMm/R² = mv²/R` → `v = √(GM/R)` (R วัดจาก **จุดศูนย์กลางดาว** ไม่ใช่จากผิว) วงในโคจรเร็วกว่า\n- **ลูกตุ้มกรวย (Conical pendulum):** `T cosθ = mg`, `T sinθ = mv²/r` หารกันได้ `tanθ = v²/(rg)` → `v = √(rg tanθ)` โดยรัศมีวง `r = L sinθ` (L = ความยาวเชือก θ = มุมกับแนวดิ่ง)\n- **ของวางบนจานหมุน (Turntable):** แรงเสียดทานสถิตเป็นแรงเข้าศูนย์กลาง ของเริ่มไถลเมื่อ `mω²r = μ_s mg` → `ω_max = √(μ_s g/r)`\n- **ถังหมุนในสวนสนุก (Rotor):** คนติดผนังถังหมุน แรงปฏิกิริยาจากผนัง `N = mω²r` เป็นแรงเข้าศูนย์กลาง แรงเสียดทาน `μ_s N` ต้องพยุงน้ำหนัก `μ_s mω²r ≥ mg` → `ω_min = √(g/(μ_s r))`\n- **คาบของวงโคจร:** รอบละหนึ่งเส้นรอบวง `T = 2πR/v`\n- **ลูกปัดที่ด้านข้างของวงกลมแนวดิ่ง** (ตำแหน่งเดียวกับจุดศูนย์กลาง): น้ำหนักชี้ลงตั้งฉากกับรัศมี จึงไม่ช่วยเป็นแรงเข้าศูนย์กลาง แรงปฏิกิริยาจากราง/ลวดตัวเดียวต้องเท่ากับ `mv²/r`\n- **น้ำหนักปรากฏที่เส้นศูนย์สูตร:** โลกหมุน คนบนเส้นศูนย์สูตรเคลื่อนเป็นวงกลม `mg − N = mω²R` ตาชั่งจึงอ่านค่าน้อยกว่า mg เล็กน้อย (`ω²R ≈ 0.034 m/s²`)\n- **วงกลมแนวดิ่ง:** ที่จุดบนสุด `T + mg = mv²/r` ความเร็วต่ำสุดที่เชือกยังตึงคือเมื่อ T = 0: `v_min = √(gr)` ที่จุดล่างสุด `T − mg = mv²/r` ดังนั้น `T = m(g + v²/r)` นักบินที่ดึงเครื่องขึ้นจากการดิ่งรู้สึกหนักขึ้นด้วยเหตุนี้\n\nสิ่งที่เรา "รู้สึก" ว่าถูกเหวี่ยงออก (แรงหนีศูนย์กลาง) คือความเฉื่อยที่อยากวิ่งเป็นเส้นตรง ไม่ใช่แรงจริงที่ต้องวาดในรูปแรง',
-        en: 'By Newton’s second law, an acceleration a_c needs a net force toward the centre, `F_c = mv²/r = mω²r`. **Centripetal force is not a new kind of force.** It is the name for the net radial force, and some real force must supply it:\n\n- **String tension:** whirling something in a horizontal circle, `T = mv²/r`.\n- **Friction:** a car turning on a flat road. The top speed before skidding, `mv²/r = μ_s mg` → `v_max = √(μ_s g r)` (independent of mass).\n- **Banked curve (no friction):** the normal force tilts inward, `N cosθ = mg` and `N sinθ = mv²/r` → `tanθ = v²/(gr)`. An aircraft in a level turn is the same, with lift in place of N: `r = v²/(g tanφ)`.\n- **Gravity:** a satellite in orbit, `GMm/R² = mv²/R` → `v = √(GM/R)` (R from the **planet’s centre**, not the surface). Lower orbits are faster.\n- **Conical pendulum:** `T cosθ = mg`, `T sinθ = mv²/r`. Dividing, `tanθ = v²/(rg)` → `v = √(rg tanθ)`, with circle radius `r = L sinθ` (L = string length, θ = angle from the vertical).\n- **An object on a turntable:** static friction supplies the centripetal force, so it starts to slide when `mω²r = μ_s mg` → `ω_max = √(μ_s g/r)`.\n- **The rotor ride:** people pinned to the spinning wall. The wall’s normal force `N = mω²r` is the centripetal force, and friction `μ_s N` must hold up the weight: `μ_s mω²r ≥ mg` → `ω_min = √(g/(μ_s r))`.\n- **Orbital period:** one circumference per orbit, `T = 2πR/v`.\n- **A bead at the side of a vertical circle** (level with the centre): the weight points down, perpendicular to the radius, so it adds nothing toward the centre. The normal force from the track or wire alone must equal `mv²/r`.\n- **Apparent weight at the equator:** Earth spins, so a person on the equator moves in a circle, `mg − N = mω²R`. A scale reads slightly less than mg (`ω²R ≈ 0.034 m/s²`).\n- **Vertical circle:** at the top `T + mg = mv²/r`; the slowest speed that keeps the cord tight has T = 0: `v_min = √(gr)`. At the bottom `T − mg = mv²/r`, so `T = m(g + v²/r)`. That is why a pilot pulling out of a dive feels heavier.\n\nThe "outward fling" you feel (centrifugal) is your inertia trying to go straight, not a real force to draw on a force diagram.',
+        th: 'จากกฎข้อที่สองของนิวตัน การจะมีความเร่ง a_c ต้องมีแรงลัพธ์ชี้เข้าศูนย์กลาง `F_c = mv²/r = mω²r` **แรงเข้าสู่ศูนย์กลางไม่ใช่แรงชนิดใหม่** มันคือชื่อเรียกของแรงลัพธ์ในแนวรัศมี ซึ่งต้องมีแรงจริงสักตัวมาทำหน้าที่:\n\n- **แรงตึงเชือก:** แกว่งของเป็นวงกลมแนวราบ `F_T = mv²/r`\n- **แรงเสียดทาน:** รถเลี้ยวบนถนนราบ ความเร็วสูงสุดก่อนไถล `mv²/r = μ_s mg` → `v_max = √(μ_s g r)` (ไม่ขึ้นกับมวล)\n- **ทางโค้งยกขอบ (ไม่มีแรงเสียดทาน):** แรงปฏิกิริยาตั้งฉากเอียงเข้า `N cosθ = mg` และ `N sinθ = mv²/r` → `tanθ = v²/(gr)` เครื่องบินเลี้ยวระดับก็เหมือนกัน แต่แรงยก (Lift) ทำหน้าที่แทน N: `r = v²/(g tanφ)`\n- **แรงโน้มถ่วง:** ดาวเทียมโคจร `GMm/R² = mv²/R` → `v = √(GM/R)` (R วัดจาก **จุดศูนย์กลางดาว** ไม่ใช่จากผิว) วงในโคจรเร็วกว่า\n- **ลูกตุ้มกรวย (Conical pendulum):** `F_T cosθ = mg`, `F_T sinθ = mv²/r` หารกันได้ `tanθ = v²/(rg)` → `v = √(rg tanθ)` โดยรัศมีวง `r = L sinθ` (L = ความยาวเชือก θ = มุมกับแนวดิ่ง)\n- **ของวางบนจานหมุน (Turntable):** แรงเสียดทานสถิตเป็นแรงเข้าศูนย์กลาง ของเริ่มไถลเมื่อ `mω²r = μ_s mg` → `ω_max = √(μ_s g/r)`\n- **ถังหมุนในสวนสนุก (Rotor):** คนติดผนังถังหมุน แรงปฏิกิริยาจากผนัง `N = mω²r` เป็นแรงเข้าศูนย์กลาง แรงเสียดทาน `μ_s N` ต้องพยุงน้ำหนัก `μ_s mω²r ≥ mg` → `ω_min = √(g/(μ_s r))`\n- **คาบของวงโคจร:** รอบละหนึ่งเส้นรอบวง `T = 2πR/v`\n- **ลูกปัดที่ด้านข้างของวงกลมแนวดิ่ง** (ตำแหน่งเดียวกับจุดศูนย์กลาง): น้ำหนักชี้ลงตั้งฉากกับรัศมี จึงไม่ช่วยเป็นแรงเข้าศูนย์กลาง แรงปฏิกิริยาจากราง/ลวดตัวเดียวต้องเท่ากับ `mv²/r`\n- **น้ำหนักปรากฏที่เส้นศูนย์สูตร:** โลกหมุน คนบนเส้นศูนย์สูตรเคลื่อนเป็นวงกลม `mg − N = mω²R` ตาชั่งจึงอ่านค่าน้อยกว่า mg เล็กน้อย (`ω²R ≈ 0.034 m/s²`)\n- **วงกลมแนวดิ่ง:** ที่จุดบนสุด `F_T + mg = mv²/r` ความเร็วต่ำสุดที่เชือกยังตึงคือเมื่อ F_T = 0: `v_min = √(gr)` ที่จุดล่างสุด `F_T − mg = mv²/r` ดังนั้น `F_T = m(g + v²/r)` นักบินที่ดึงเครื่องขึ้นจากการดิ่งรู้สึกหนักขึ้นด้วยเหตุนี้\n\nสิ่งที่เรา "รู้สึก" ว่าถูกเหวี่ยงออก (แรงหนีศูนย์กลาง) คือความเฉื่อยที่อยากวิ่งเป็นเส้นตรง ไม่ใช่แรงจริงที่ต้องวาดในรูปแรง',
+        en: 'By Newton’s second law, an acceleration a_c needs a net force toward the centre, `F_c = mv²/r = mω²r`. **Centripetal force is not a new kind of force.** It is the name for the net radial force, and some real force must supply it:\n\n- **String tension:** whirling something in a horizontal circle, `F_T = mv²/r`.\n- **Friction:** a car turning on a flat road. The top speed before skidding, `mv²/r = μ_s mg` → `v_max = √(μ_s g r)` (independent of mass).\n- **Banked curve (no friction):** the normal force tilts inward, `N cosθ = mg` and `N sinθ = mv²/r` → `tanθ = v²/(gr)`. An aircraft in a level turn is the same, with lift in place of N: `r = v²/(g tanφ)`.\n- **Gravity:** a satellite in orbit, `GMm/R² = mv²/R` → `v = √(GM/R)` (R from the **planet’s centre**, not the surface). Lower orbits are faster.\n- **Conical pendulum:** `F_T cosθ = mg`, `F_T sinθ = mv²/r`. Dividing, `tanθ = v²/(rg)` → `v = √(rg tanθ)`, with circle radius `r = L sinθ` (L = string length, θ = angle from the vertical).\n- **An object on a turntable:** static friction supplies the centripetal force, so it starts to slide when `mω²r = μ_s mg` → `ω_max = √(μ_s g/r)`.\n- **The rotor ride:** people pinned to the spinning wall. The wall’s normal force `N = mω²r` is the centripetal force, and friction `μ_s N` must hold up the weight: `μ_s mω²r ≥ mg` → `ω_min = √(g/(μ_s r))`.\n- **Orbital period:** one circumference per orbit, `T = 2πR/v`.\n- **A bead at the side of a vertical circle** (level with the centre): the weight points down, perpendicular to the radius, so it adds nothing toward the centre. The normal force from the track or wire alone must equal `mv²/r`.\n- **Apparent weight at the equator:** Earth spins, so a person on the equator moves in a circle, `mg − N = mω²R`. A scale reads slightly less than mg (`ω²R ≈ 0.034 m/s²`).\n- **Vertical circle:** at the top `F_T + mg = mv²/r`; the slowest speed that keeps the cord tight has F_T = 0: `v_min = √(gr)`. At the bottom `F_T − mg = mv²/r`, so `F_T = m(g + v²/r)`. That is why a pilot pulling out of a dive feels heavier.\n\nThe "outward fling" you feel (centrifugal) is your inertia trying to go straight, not a real force to draw on a force diagram.',
       },
     },
     {
@@ -1832,7 +1832,7 @@ const circularMotion: Lesson = {
       steps: [
         { th: '`ω_i = 3,000 × 2π/60 = 314.2 rad/s` และ `ω_f = 0`', en: '`ω_i = 3,000 × 2π/60 = 314.2 rad/s` and `ω_f = 0`.' },
         { th: '`θ = ω_av t = ½(314.2 + 0) × 60 = 9,425 rad`', en: '`θ = ω_av t = ½(314.2 + 0) × 60 = 9,425 rad`.' },
-        { th: 'แปลงเป็นรอบ: `9,425/2π = 1,500 rev` ตอบ C (9,425 คือยังเป็นเรเดียน) ส่วน `α = −314.2/60 = −5.24 rad/s²`', en: 'In turns: `9,425/2π = 1,500 rev`. Answer C. (9,425 is still radians.) Also `α = −314.2/60 = −5.24 rad/s²`.' },
+        { th: 'แปลงเป็นรอบ: `9,425/(2π) = 1,500 rev` ตอบ C (9,425 คือยังเป็นเรเดียน) ส่วน `α = −314.2/60 = −5.24 rad/s²`', en: 'In turns: `9,425/(2π) = 1,500 rev`. Answer C. (9,425 is still radians.) Also `α = −314.2/60 = −5.24 rad/s²`.' },
       ],
       calc: { got: () => (0.5 * ((3000 * 2 * Math.PI) / 60) * 60) / (2 * Math.PI), want: 1500, tol: 1e-6 },
     },
@@ -1910,7 +1910,7 @@ const circularMotion: Lesson = {
       q: { th: 'ล้อรถรัศมี 0.30 m กลิ้งโดยไม่ไถล รถวิ่ง 24 m/s ล้อหมุนด้วยอัตราเร็วเชิงมุมเท่าใด', en: 'A car wheel of radius 0.30 m rolls without slipping while the car does 24 m/s. What is the wheel’s angular speed?' },
       choices: ['7.2 rad/s', '12.7 rad/s', '0.0125 rad/s', '80 rad/s'],
       answer: 3,
-      why: { th: '`ω = v/r = 24/0.30 = 80 rad/s` (12.7 คือแปลงเป็นรอบต่อวินาทีแล้ว 80/2π)', en: '`ω = v/r = 24/0.30 = 80 rad/s`. (12.7 is that in rev/s, 80/2π.)' },
+      why: { th: '`ω = v/r = 24/0.30 = 80 rad/s` (12.7 คือแปลงเป็นรอบต่อวินาทีแล้ว 80/(2π))', en: '`ω = v/r = 24/0.30 = 80 rad/s`. (12.7 is that in rev/s, 80/(2π).)' },
       calc: { got: () => 24 / 0.3, want: 80, tol: 1e-9 },
     },
     {
@@ -1972,8 +1972,8 @@ const circularMotion: Lesson = {
     {
       kind: 'tip',
       body: {
-        th: 'จุดที่พลาดบ่อยในบทนี้:\n\n- ลืมแปลง rpm หรือ rev เป็นเรเดียน: rpm × 2π/60 = rad/s และจำนวนรอบ = θ(rad)/2π\n- ใช้องศาใน `v = ωr`, `l = rθ` หรือ `a = ω²r` ผิดเสมอ ต้องเป็นเรเดียน\n- วาด "แรงเข้าสู่ศูนย์กลาง" เพิ่มเป็นแรงอีกตัวในรูปแรง ผิด มันคือแรงลัพธ์ของแรงจริง (แรงตึง แรงเสียดทาน แรงโน้มถ่วง แรงยก)\n- วงกลมแนวดิ่ง: จุดบนสุด `T + mg = mv²/r` จุดล่างสุด `T − mg = mv²/r` อย่าสลับเครื่องหมาย\n- วงโคจร: R วัดจากจุดศูนย์กลางดาว = รัศมีดาว + ความสูง\n- ใช้ rad/s² ใน τ, α ทุกครั้ง ถ้าโจทย์ให้ rev/s² ให้คูณ 2π',
-        en: 'Where people slip in this chapter:\n\n- Not converting rpm or rev to radians: rpm × 2π/60 = rad/s, and turns = θ(rad)/2π.\n- Degrees in `v = ωr`, `l = rθ` or `a = ω²r` are always wrong; use radians.\n- Drawing "centripetal force" as an extra force on the diagram. It is the net of the real forces (tension, friction, gravity, lift).\n- Vertical circle: top `T + mg = mv²/r`, bottom `T − mg = mv²/r`. Do not swap the signs.\n- Orbits: R is from the planet’s centre = planet radius + altitude.\n- Always use rad/s² for α. If a question gives rev/s², multiply by 2π.',
+        th: 'จุดที่พลาดบ่อยในบทนี้:\n\n- ลืมแปลง rpm หรือ rev เป็นเรเดียน: rpm × 2π/60 = rad/s และจำนวนรอบ = θ(rad)/(2π)\n- ใช้องศาใน `v = ωr`, `l = rθ` หรือ `a = ω²r` ผิดเสมอ ต้องเป็นเรเดียน\n- วาด "แรงเข้าสู่ศูนย์กลาง" เพิ่มเป็นแรงอีกตัวในรูปแรง ผิด มันคือแรงลัพธ์ของแรงจริง (แรงตึง แรงเสียดทาน แรงโน้มถ่วง แรงยก)\n- วงกลมแนวดิ่ง: จุดบนสุด `F_T + mg = mv²/r` จุดล่างสุด `F_T − mg = mv²/r` อย่าสลับเครื่องหมาย\n- วงโคจร: R วัดจากจุดศูนย์กลางดาว = รัศมีดาว + ความสูง\n- ใช้ rad/s² ใน τ, α ทุกครั้ง ถ้าโจทย์ให้ rev/s² ให้คูณ 2π',
+        en: 'Where people slip in this chapter:\n\n- Not converting rpm or rev to radians: rpm × 2π/60 = rad/s, and turns = θ(rad)/(2π).\n- Degrees in `v = ωr`, `l = rθ` or `a = ω²r` are always wrong; use radians.\n- Drawing "centripetal force" as an extra force on the diagram. It is the net of the real forces (tension, friction, gravity, lift).\n- Vertical circle: top `F_T + mg = mv²/r`, bottom `F_T − mg = mv²/r`. Do not swap the signs.\n- Orbits: R is from the planet’s centre = planet radius + altitude.\n- Always use rad/s² for α. If a question gives rev/s², multiply by 2π.',
       },
     },
     { kind: 'see', to: 'tang/physics/kinematics', label: { th: 'ทบทวน: สมการการเคลื่อนที่แนวตรง (คู่ของสมการเชิงมุม)', en: 'Review: straight-line motion equations (the twins of the angular ones)' } },
@@ -1986,7 +1986,7 @@ const circularMotion: Lesson = {
       q: { th: '1 เรเดียนประมาณกี่องศา', en: 'One radian is approximately how many degrees?' },
       choices: ['57.3°', '3.14°', '180°', '6.28°', NONE],
       answer: 0,
-      explain: { th: '`1 rad = 360°/2π = 180°/π ≈ 57.3°` (180° คือ π rad)', en: '`1 rad = 360°/2π = 180°/π ≈ 57.3°`. (180° is π rad.)' },
+      explain: { th: '`1 rad = 360°/(2π) = 180°/π ≈ 57.3°` (180° คือ π rad)', en: '`1 rad = 360°/(2π) = 180°/π ≈ 57.3°`. (180° is π rad.)' },
       lesson: 'tang/physics/circular-motion',
       calc: { got: () => 180 / Math.PI, want: 57.3, tol: 0.01 },
     },
@@ -2013,7 +2013,7 @@ const circularMotion: Lesson = {
       q: { th: 'ล้อเริ่มจากหยุดนิ่ง หมุนด้วยความเร่งเชิงมุม 4.0 rad/s² นาน 10 s หมุนไปกี่รอบ', en: 'A wheel starts from rest with an angular acceleration of 4.0 rad/s² for 10 s. How many revolutions does it make?' },
       choices: ['200 rev', '31.8 rev', '63.7 rev', '15.9 rev', NONE],
       answer: 1,
-      explain: { th: '`θ = ω_i t + ½αt² = 0 + ½ × 4.0 × 10² = 200 rad` แปลงเป็นรอบ `200/2π ≈ 31.8 rev` (200 คือยังเป็นเรเดียน)', en: '`θ = ω_i t + ½αt² = 0 + ½ × 4.0 × 10² = 200 rad`, which is `200/2π ≈ 31.8 rev`. (200 is still radians.)' },
+      explain: { th: '`θ = ω_i t + ½αt² = 0 + ½ × 4.0 × 10² = 200 rad` แปลงเป็นรอบ `200/(2π) ≈ 31.8 rev` (200 คือยังเป็นเรเดียน)', en: '`θ = ω_i t + ½αt² = 0 + ½ × 4.0 × 10² = 200 rad`, which is `200/(2π) ≈ 31.8 rev`. (200 is still radians.)' },
       lesson: 'tang/physics/circular-motion',
       calc: { got: () => (0.5 * 4 * 10 ** 2) / (2 * Math.PI), want: 31.8, tol: 0.05 },
     },
@@ -2040,7 +2040,7 @@ const circularMotion: Lesson = {
       q: { th: 'แกว่งมวล 0.50 kg ด้วยเชือกยาว 0.80 m เป็นวงกลมแนวราบด้วยอัตราเร็ว 4.0 m/s (ไม่คิดแรงโน้มถ่วง) แรงตึงเชือกเท่าใด', en: 'A 0.50 kg mass is whirled on a 0.80 m cord in a horizontal circle at 4.0 m/s (ignore gravity). What is the tension in the cord?' },
       choices: ['2.5 N', '6.4 N', '4.9 N', '10 N', NONE],
       answer: 3,
-      explain: { th: 'แรงตึงคือแรงเข้าสู่ศูนย์กลาง `T = mv²/r = 0.50 × 4.0²/0.80 = 8.0/0.80 = 10 N` (2.5 N ลืมยกกำลังสอง 6.4 N คูณ r แทนการหาร 4.9 N คือน้ำหนักซึ่งโจทย์ให้ไม่คิด)', en: 'The tension is the centripetal force: `T = mv²/r = 0.50 × 4.0²/0.80 = 8.0/0.80 = 10 N`. (2.5 N forgets the square; 6.4 N multiplies by r; 4.9 N is the weight, which the question says to ignore.)' },
+      explain: { th: 'แรงตึงคือแรงเข้าสู่ศูนย์กลาง `F_T = mv²/r = 0.50 × 4.0²/0.80 = 8.0/0.80 = 10 N` (2.5 N ลืมยกกำลังสอง 6.4 N คูณ r แทนการหาร 4.9 N คือน้ำหนักซึ่งโจทย์ให้ไม่คิด)', en: 'The tension is the centripetal force: `F_T = mv²/r = 0.50 × 4.0²/0.80 = 8.0/0.80 = 10 N`. (2.5 N forgets the square; 6.4 N multiplies by r; 4.9 N is the weight, which the question says to ignore.)' },
       lesson: 'tang/physics/circular-motion',
       calc: { got: () => (0.5 * 4 ** 2) / 0.8, want: 10, tol: 1e-9 },
     },
@@ -2163,15 +2163,15 @@ const rotation: Lesson = {
     },
     {
       kind: 'table',
-      head: [{ th: 'วัตถุ (มวล M)', en: 'Body (mass M)' }, { th: 'แกน', en: 'Axis' }, { th: 'I', en: 'I' }],
+      head: [{ th: 'วัตถุ (มวล M)', en: 'Body (mass M)' }, { th: 'แกน', en: 'Axis' }, { th: '`I`', en: '`I`' }],
       rows: [
-        [{ th: 'ห่วงบาง / ท่อผนังบาง รัศมี R', en: 'Thin hoop / thin-walled tube, radius R' }, { th: 'ผ่านจุดศูนย์กลาง ตั้งฉากกับวง', en: 'through the centre, perpendicular to it' }, 'MR²'],
-        [{ th: 'จาน / ทรงกระบอกตัน รัศมี R', en: 'Solid disk / solid cylinder, radius R' }, { th: 'ผ่านจุดศูนย์กลาง ตามแกนทรงกระบอก', en: 'through the centre, along the cylinder axis' }, '½MR²'],
-        [{ th: 'ทรงกลมตัน รัศมี R', en: 'Solid sphere, radius R' }, { th: 'ผ่านจุดศูนย์กลาง', en: 'through the centre' }, '⅖MR²'],
-        [{ th: 'ทรงกลมกลวงผนังบาง รัศมี R (เสริม)', en: 'Thin hollow sphere, radius R (extra)' }, { th: 'ผ่านจุดศูนย์กลาง', en: 'through the centre' }, '⅔MR²'],
-        [{ th: 'แท่งบาง ยาว L', en: 'Thin rod, length L' }, { th: 'ผ่านกึ่งกลาง ตั้งฉากกับแท่ง', en: 'through the middle, perpendicular' }, '¹⁄₁₂ML²'],
-        [{ th: 'แท่งบาง ยาว L', en: 'Thin rod, length L' }, { th: 'ผ่านปลายข้างหนึ่ง ตั้งฉากกับแท่ง', en: 'through one end, perpendicular' }, '⅓ML²'],
-        [{ th: 'แผ่นบางสี่เหลี่ยม a × b', en: 'Thin rectangular plate a × b' }, { th: 'ผ่านจุดศูนย์กลาง ตั้งฉากกับแผ่น', en: 'through the centre, perpendicular to it' }, '¹⁄₁₂M(a² + b²)'],
+        [{ th: 'ห่วงบาง / ท่อผนังบาง รัศมี R', en: 'Thin hoop / thin-walled tube, radius R' }, { th: 'ผ่านจุดศูนย์กลาง ตั้งฉากกับวง', en: 'through the centre, perpendicular to it' }, '`MR²`'],
+        [{ th: 'จาน / ทรงกระบอกตัน รัศมี R', en: 'Solid disk / solid cylinder, radius R' }, { th: 'ผ่านจุดศูนย์กลาง ตามแกนทรงกระบอก', en: 'through the centre, along the cylinder axis' }, '`½MR²`'],
+        [{ th: 'ทรงกลมตัน รัศมี R', en: 'Solid sphere, radius R' }, { th: 'ผ่านจุดศูนย์กลาง', en: 'through the centre' }, '`⅖MR²`'],
+        [{ th: 'ทรงกลมกลวงผนังบาง รัศมี R (เสริม)', en: 'Thin hollow sphere, radius R (extra)' }, { th: 'ผ่านจุดศูนย์กลาง', en: 'through the centre' }, '`⅔MR²`'],
+        [{ th: 'แท่งบาง ยาว L', en: 'Thin rod, length L' }, { th: 'ผ่านกึ่งกลาง ตั้งฉากกับแท่ง', en: 'through the middle, perpendicular' }, '`¹⁄₁₂ML²`'],
+        [{ th: 'แท่งบาง ยาว L', en: 'Thin rod, length L' }, { th: 'ผ่านปลายข้างหนึ่ง ตั้งฉากกับแท่ง', en: 'through one end, perpendicular' }, '`⅓ML²`'],
+        [{ th: 'แผ่นบางสี่เหลี่ยม a × b', en: 'Thin rectangular plate a × b' }, { th: 'ผ่านจุดศูนย์กลาง ตั้งฉากกับแผ่น', en: 'through the centre, perpendicular to it' }, '`¹⁄₁₂M(a² + b²)`'],
       ],
       caption: { th: 'โมเมนต์ความเฉื่อยของรูปทรงที่ใช้บ่อย: มวลยิ่งอยู่ไกลแกน ตัวเลขหน้า MR² ยิ่งใหญ่', en: 'Moments of inertia of common shapes: the further out the mass, the bigger the number in front of MR²' },
     },
@@ -2238,7 +2238,7 @@ const rotation: Lesson = {
     {
       kind: 'text',
       body: {
-        th: 'กำลัง = งานต่อเวลา = `τθ/t` จึงได้ `P = τω` (คู่กับ P = Fv) สเปกเครื่องยนต์ลูกสูบและมอเตอร์บอกทอร์กกับรอบ ใช้สูตรนี้หากำลังได้ทันที **อย่าลืมแปลง rpm เป็น rad/s**\n\n- **สายพานขับพูลเลย์:** ทอร์กสุทธิมาจากแรงตึงสองข้างที่ไม่เท่ากัน `τ = (T_ตึง − T_หย่อน)r` จึง `P = (T_ตึง − T_หย่อน)rω`\n- **มอเตอร์กำลัง P ปั่นล้อจากหยุดนิ่ง** (ไม่มีการสูญเสีย): งานทั้งหมดกลายเป็น KE ของการหมุน `Pt = ½Iω²`',
+        th: 'กำลัง = งานต่อเวลา = `τθ/t` จึงได้ `P = τω` (คู่กับ P = Fv) สเปกเครื่องยนต์ลูกสูบและมอเตอร์บอกทอร์กกับรอบ ใช้สูตรนี้หากำลังได้ทันที **อย่าลืมแปลง rpm เป็น rad/s**\n\n- **สายพานขับพูลเลย์:** ทอร์กสุทธิมาจากแรงตึงสองข้างที่ไม่เท่ากัน `τ = (T_{ตึง} − T_{หย่อน})r` จึง `P = (T_{ตึง} − T_{หย่อน})rω`\n- **มอเตอร์กำลัง P ปั่นล้อจากหยุดนิ่ง** (ไม่มีการสูญเสีย): งานทั้งหมดกลายเป็น KE ของการหมุน `Pt = ½Iω²`',
         en: 'Power is work per unit time, `τθ/t`, so `P = τω` (the twin of P = Fv). Piston-engine and motor specs give torque and rpm, and this formula turns them straight into power. **Remember to convert rpm to rad/s.**\n\n- **A belt driving a pulley:** the net torque comes from the unequal tensions on the two sides, `τ = (T_tight − T_slack)r`, so `P = (T_tight − T_slack)rω`.\n- **A motor of power P spinning a wheel up from rest** (no losses): all the work becomes rotational KE, `Pt = ½Iω²`.',
       },
     },
@@ -2248,7 +2248,7 @@ const rotation: Lesson = {
     {
       kind: 'text',
       body: {
-        th: '**โมเมนตัมเชิงมุม** `L = Iω` (คู่กับ p = mv) เป็นเวกเตอร์ตามแกนหมุน (กฎมือขวา)\n\n**กฎอนุรักษ์โมเมนตัมเชิงมุม:** ถ้าทอร์กภายนอกลัพธ์รอบแกนเป็นศูนย์ L คงที่ `I_iω_i = I_fω_f` ถ้า I ลดลง ω ต้องเพิ่ม นักสเก็ตหุบแขนหมุนเร็วขึ้น นักกระโดดน้ำม้วนตัวตีลังกาได้เร็ว ดาวที่ยุบตัวหมุนเร็วขึ้นมาก (ทรงกลม `I ∝ R²` จึง `ω ∝ 1/R²` รัศมีเหลือ 1/100 หมุนเร็วขึ้น 10,000 เท่า)\n\nกรณีที่พบบ่อยอีกสองแบบ:\n\n- **ดาวเทียม/ดาวเคราะห์วงโคจรรี:** แรงโน้มถ่วงชี้ผ่านจุดศูนย์กลาง ไม่มีทอร์ก `mv r` คงที่ (ที่จุดใกล้สุดและไกลสุดความเร็วตั้งฉากกับรัศมี) → `v_ใกล้/v_ไกล = r_ไกล/r_ใกล้`\n- **คนเดินบนม้าหมุนที่หมุนได้อิสระ:** เริ่มจากนิ่ง L รวม = 0 คนเดินไปทางหนึ่ง ม้าหมุนจะหมุนสวนทาง `I_คน ω_คน + I_ม้าหมุน ω_ม้าหมุน = 0` (คิดคนเป็นมวลจุด `I = mr²`)\n\nสังเกต: KE ของการหมุน **ไม่** อนุรักษ์ในกรณีนี้ `KE = L²/(2I)` เมื่อ I ลด KE เพิ่ม พลังงานส่วนเพิ่มมาจากงานของกล้ามเนื้อที่ดึงแขนเข้ามา\n\nไจโรสโคปที่หมุนเร็วรักษาทิศของแกนไว้ได้ด้วยหลักนี้ เครื่องวัดท่าทางการบินแบบไจโร (Attitude indicator) ใช้ประโยชน์จากมัน',
+        th: '**โมเมนตัมเชิงมุม** `L = Iω` (คู่กับ p = mv) เป็นเวกเตอร์ตามแกนหมุน (กฎมือขวา)\n\n**กฎอนุรักษ์โมเมนตัมเชิงมุม:** ถ้าทอร์กภายนอกลัพธ์รอบแกนเป็นศูนย์ L คงที่ `I_iω_i = I_fω_f` ถ้า I ลดลง ω ต้องเพิ่ม นักสเก็ตหุบแขนหมุนเร็วขึ้น นักกระโดดน้ำม้วนตัวตีลังกาได้เร็ว ดาวที่ยุบตัวหมุนเร็วขึ้นมาก (ทรงกลม `I ∝ R²` จึง `ω ∝ 1/R²` รัศมีเหลือ 1/100 หมุนเร็วขึ้น 10,000 เท่า)\n\nกรณีที่พบบ่อยอีกสองแบบ:\n\n- **ดาวเทียม/ดาวเคราะห์วงโคจรรี:** แรงโน้มถ่วงชี้ผ่านจุดศูนย์กลาง ไม่มีทอร์ก `mv r` คงที่ (ที่จุดใกล้สุดและไกลสุดความเร็วตั้งฉากกับรัศมี) → `v_{ใกล้}/v_{ไกล} = r_{ไกล}/r_{ใกล้}`\n- **คนเดินบนม้าหมุนที่หมุนได้อิสระ:** เริ่มจากนิ่ง L รวม = 0 คนเดินไปทางหนึ่ง ม้าหมุนจะหมุนสวนทาง `I_{คน} ω_{คน} + I_{ม้าหมุน} ω_{ม้าหมุน} = 0` (คิดคนเป็นมวลจุด `I = mr²`)\n\nสังเกต: KE ของการหมุน **ไม่** อนุรักษ์ในกรณีนี้ `KE = L²/(2I)` เมื่อ I ลด KE เพิ่ม พลังงานส่วนเพิ่มมาจากงานของกล้ามเนื้อที่ดึงแขนเข้ามา\n\nไจโรสโคปที่หมุนเร็วรักษาทิศของแกนไว้ได้ด้วยหลักนี้ เครื่องวัดท่าทางการบินแบบไจโร (Attitude indicator) ใช้ประโยชน์จากมัน',
         en: '**Angular momentum** is `L = Iω` (the twin of p = mv), a vector along the axis (right-hand rule).\n\n**Conservation of angular momentum:** if the net external torque about the axis is zero, L stays constant, `I_iω_i = I_fω_f`. If I falls, ω must rise: a skater pulling in her arms spins faster, a diver tucks to somersault quickly, a collapsing star spins up enormously (for a sphere `I ∝ R²`, so `ω ∝ 1/R²`: shrink to 1/100 of the radius and it spins 10,000 times faster).\n\nTwo more common cases:\n\n- **A satellite or planet in an elliptical orbit:** gravity points through the centre, so there is no torque and `mvr` stays constant (at the nearest and farthest points the velocity is perpendicular to the radius) → `v_near/v_far = r_far/r_near`.\n- **A person walking on a free merry-go-round:** starting at rest, total L = 0. Walk one way and the platform turns the other: `I_person ω_person + I_platform ω_platform = 0` (treat the person as a point mass, `I = mr²`).\n\nNote that rotational KE is **not** conserved here. `KE = L²/(2I)`, so as I drops KE rises; the extra energy comes from the work the muscles do pulling the arms in.\n\nA fast-spinning gyroscope holds its axis direction for the same reason, which gyro flight instruments such as the attitude indicator rely on.',
       },
     },
@@ -2300,17 +2300,17 @@ const rotation: Lesson = {
       kind: 'table',
       head: [{ th: 'แนวตรง', en: 'Linear' }, { th: 'การหมุน', en: 'Rotation' }],
       rows: [
-        ['s (m)', 'θ (rad)'],
-        ['v (m/s)', 'ω (rad/s)'],
-        ['a (m/s²)', 'α (rad/s²)'],
-        [{ th: 'มวล m (kg)', en: 'mass m (kg)' }, { th: 'โมเมนต์ความเฉื่อย I (kg·m²)', en: 'moment of inertia I (kg·m²)' }],
-        [{ th: 'แรง F (N)', en: 'force F (N)' }, { th: 'ทอร์ก τ (N·m)', en: 'torque τ (N·m)' }],
-        ['F = ma', 'τ = Iα'],
-        ['KE = ½mv²', 'KE = ½Iω²'],
-        ['W = Fs', 'W = τθ'],
-        ['P = Fv', 'P = τω'],
-        ['p = mv', 'L = Iω'],
-        ['FΔt = Δp', 'τΔt = ΔL'],
+        ['`s` (m)', '`θ` (rad)'],
+        ['`v` (m/s)', '`ω` (rad/s)'],
+        ['`a` (m/s²)', '`α` (rad/s²)'],
+        [{ th: 'มวล `m` (kg)', en: 'mass `m` (kg)' }, { th: 'โมเมนต์ความเฉื่อย `I` (kg·m²)', en: 'moment of inertia `I` (kg·m²)' }],
+        [{ th: 'แรง `F` (N)', en: 'force `F` (N)' }, { th: 'ทอร์ก `τ` (N·m)', en: 'torque `τ` (N·m)' }],
+        ['`F = ma`', '`τ = Iα`'],
+        ['`KE = ½mv²`', '`KE = ½Iω²`'],
+        ['`W = Fs`', '`W = τθ`'],
+        ['`P = Fv`', '`P = τω`'],
+        ['`p = mv`', '`L = Iω`'],
+        ['`FΔt = Δp`', '`τΔt = ΔL`'],
       ],
       caption: { th: 'คู่เหมือนระหว่างแนวตรงกับการหมุน', en: 'Linear and rotational twins' },
     },
@@ -2372,7 +2372,7 @@ const rotation: Lesson = {
       steps: [
         { th: 'ไม่มีทอร์กภายนอกรอบแกน L คงที่: `I_iω_i = I_fω_f`', en: 'No external torque about the axis, so L is constant: `I_iω_i = I_fω_f`.' },
         { th: '`ω_f = 4.0 × 1.0/1.6 = 2.5 rev/s` ตอบ C (ใช้ rev/s ได้ เพราะสองข้างหน่วยเดียวกัน)', en: '`ω_f = 4.0 × 1.0/1.6 = 2.5 rev/s`. Answer C. (rev/s is fine here because both sides use the same unit.)' },
-        { th: 'KE เพิ่มเป็น 2.5 เท่า (`KE = L²/2I`) จากงานของกล้ามเนื้อ 0.40 rev/s คือคูณกลับด้าน', en: 'KE rises 2.5 times (`KE = L²/2I`), supplied by the muscles. 0.40 rev/s inverts the ratio.' },
+        { th: 'KE เพิ่มเป็น 2.5 เท่า (`KE = L²/(2I)`) จากงานของกล้ามเนื้อ 0.40 rev/s คือคูณกลับด้าน', en: 'KE rises 2.5 times (`KE = L²/(2I)`), supplied by the muscles. 0.40 rev/s inverts the ratio.' },
       ],
       calc: { got: () => (4.0 * 1.0) / 1.6, want: 2.5, tol: 1e-9 },
     },
@@ -2521,7 +2521,7 @@ const rotation: Lesson = {
       q: { th: 'ทอร์กลัพธ์ 5.0 N·m กระทำต่อล้อที่มี I = 0.50 kg·m² ความเร่งเชิงมุมเท่าใด', en: 'A net torque of 5.0 N·m acts on a wheel with I = 0.50 kg·m². What is its angular acceleration?' },
       choices: ['10 rad/s²', '2.5 rad/s²', '0.10 rad/s²', '1.6 rad/s²', NONE],
       answer: 0,
-      explain: { th: '`α = τ/I = 5.0/0.50 = 10 rad/s²` (1.6 คือแปลงเป็น rev/s² แล้ว 10/2π)', en: '`α = τ/I = 5.0/0.50 = 10 rad/s²`. (1.6 is that in rev/s², 10/2π.)' },
+      explain: { th: '`α = τ/I = 5.0/0.50 = 10 rad/s²` (1.6 คือแปลงเป็น rev/s² แล้ว 10/(2π))', en: '`α = τ/I = 5.0/0.50 = 10 rad/s²`. (1.6 is that in rev/s², 10/(2π).)' },
       lesson: 'tang/physics/rotation',
       calc: { got: () => 5 / 0.5, want: 10, tol: 1e-9 },
     },
@@ -2733,7 +2733,7 @@ const springs: Lesson = {
     {
       kind: 'text',
       body: {
-        th: '**กฎของฮุก (Hooke’s law):** สปริงและวัตถุยืดหยุ่นหลายชนิด เมื่อยืดหรือหดไม่เกิน **ขีดจำกัดสภาพยืดหยุ่น** แรงคืนตัวแปรตามระยะยืดหรือหด `F = −kx` เครื่องหมายลบบอกว่าแรงสวนการกระจัด ระบบที่เป็นแบบนี้เรียกว่าระบบฮุก และจะสั่นแบบ SHM เสมอ\n\n- **k (Spring constant)** คือความแข็งของสปริง หน่วย N/m ยิ่งมากยิ่งแข็ง หาได้จาก `k = F/x` (แรงที่ใช้ ÷ ระยะยืด)\n- **สปริงแนวดิ่ง:** แขวนมวล m แล้วสปริงยืด x₀ จนสมดุล `kx₀ = mg` ใช้หา k ได้ และมวลจะสั่นรอบตำแหน่งสมดุลใหม่นี้ด้วยคาบเดิม\n- **ต่อสปริงขนาน** (รับน้ำหนักร่วมกัน เช่น แท่นยึดเครื่องยนต์หลายตัว): `k_รวม = k₁ + k₂ + …` **ต่ออนุกรม** (ปลายต่อปลาย): `1/k_รวม = 1/k₁ + 1/k₂ + …`\n- **มวลอยู่ระหว่างสปริงสองตัว** (ซ้ายหนึ่ง ขวาหนึ่ง ยึดผนังทั้งสองข้าง): ขยับมวลไป x สปริงหนึ่งยืด อีกตัวหด แรงทั้งสองดึงกลับทิศเดียวกัน จึงเหมือนต่อขนาน `k_รวม = k₁ + k₂`\n- **ปล่อยมวลจากความยาวปกติของสปริงแนวดิ่ง** (ไม่ได้ค่อย ๆ หย่อน): มวลจะตกลงไปไกลที่สุด `2mg/k` (จาก `mgd = ½kd²`) แล้วสั่นรอบตำแหน่งสมดุล `mg/k` ด้วยแอมพลิจูด `mg/k`\n- **มวลวิ่งเข้าชนสปริง** ด้วยอัตราเร็ว v: KE ทั้งหมดกลายเป็น ½kx² จึงหดได้มากที่สุด (แอมพลิจูด) `A = v√(m/k)`',
+        th: '**กฎของฮุก (Hooke’s law):** สปริงและวัตถุยืดหยุ่นหลายชนิด เมื่อยืดหรือหดไม่เกิน **ขีดจำกัดสภาพยืดหยุ่น** แรงคืนตัวแปรตามระยะยืดหรือหด `F = −kx` เครื่องหมายลบบอกว่าแรงสวนการกระจัด ระบบที่เป็นแบบนี้เรียกว่าระบบฮุก และจะสั่นแบบ SHM เสมอ\n\n- **k (Spring constant)** คือความแข็งของสปริง หน่วย N/m ยิ่งมากยิ่งแข็ง หาได้จาก `k = F/x` (แรงที่ใช้ ÷ ระยะยืด)\n- **สปริงแนวดิ่ง:** แขวนมวล m แล้วสปริงยืด x₀ จนสมดุล `kx₀ = mg` ใช้หา k ได้ และมวลจะสั่นรอบตำแหน่งสมดุลใหม่นี้ด้วยคาบเดิม\n- **ต่อสปริงขนาน** (รับน้ำหนักร่วมกัน เช่น แท่นยึดเครื่องยนต์หลายตัว): `k_{รวม} = k₁ + k₂ + …` **ต่ออนุกรม** (ปลายต่อปลาย): `1/k_{รวม} = 1/k₁ + 1/k₂ + …`\n- **มวลอยู่ระหว่างสปริงสองตัว** (ซ้ายหนึ่ง ขวาหนึ่ง ยึดผนังทั้งสองข้าง): ขยับมวลไป x สปริงหนึ่งยืด อีกตัวหด แรงทั้งสองดึงกลับทิศเดียวกัน จึงเหมือนต่อขนาน `k_{รวม} = k₁ + k₂`\n- **ปล่อยมวลจากความยาวปกติของสปริงแนวดิ่ง** (ไม่ได้ค่อย ๆ หย่อน): มวลจะตกลงไปไกลที่สุด `2mg/k` (จาก `mgd = ½kd²`) แล้วสั่นรอบตำแหน่งสมดุล `mg/k` ด้วยแอมพลิจูด `mg/k`\n- **มวลวิ่งเข้าชนสปริง** ด้วยอัตราเร็ว v: KE ทั้งหมดกลายเป็น ½kx² จึงหดได้มากที่สุด (แอมพลิจูด) `A = v√(m/k)`',
         en: '**Hooke’s law:** for springs and many elastic objects stretched or compressed within the **elastic limit**, the restoring force is proportional to the stretch or compression, `F = −kx`. The minus sign means the force opposes the displacement. Such a system is called Hookean, and it always vibrates in SHM.\n\n- **k (spring constant)** is the stiffness in N/m; bigger means stiffer. Find it from `k = F/x` (applied force ÷ stretch).\n- **Vertical spring:** hang a mass m and the spring stretches x₀ to equilibrium, `kx₀ = mg`. That gives k, and the mass then oscillates about this new equilibrium with the same period.\n- **Springs in parallel** (sharing a load, like several engine mounts): `k_total = k₁ + k₂ + …`. **In series** (end to end): `1/k_total = 1/k₁ + 1/k₂ + …`.\n- **A mass between two springs** (one on each side, each fixed to a wall): move the mass x and one spring stretches while the other compresses; both pull it back the same way, so it acts like parallel springs, `k_total = k₁ + k₂`.\n- **A mass released from the natural length of a vertical spring** (dropped, not lowered gently): it falls a greatest distance `2mg/k` (from `mgd = ½kd²`), then oscillates about the equilibrium point `mg/k` with amplitude `mg/k`.\n- **A moving mass running into a spring** at speed v: all its KE becomes ½kx², so the largest compression (the amplitude) is `A = v√(m/k)`.',
       },
     },
@@ -2798,8 +2798,8 @@ const springs: Lesson = {
     {
       kind: 'text',
       body: {
-        th: 'จาก F = ma และ F = −kx ได้ `a = −(k/m)x` ความเร่งแปรตามการกระจัดและชี้เข้าหาตำแหน่งสมดุลเสมอ **ความเร่งมากที่สุดที่ปลายทาง** (x = ±A ตรงที่วัตถุหยุดชั่วขณะ) และ **เป็นศูนย์ที่ตำแหน่งสมดุล** (ตรงที่วิ่งเร็วสุด) ซึ่งตรงข้ามกับความเร็ว อย่าสับสน\n\n**ของวางบนสิ่งที่สั่นขึ้นลง** (แหวนรองวางบนลูกสูบ ก้อนเล็กบนก้อนใหญ่): ที่ปลายบนสุด ความเร่งชี้ลงขนาด `a_max = (2πf)²A` ถ้าเกิน g แรงโน้มถ่วงดึงของลงเร็วไม่ทัน ของจึงลอยออก เงื่อนไขเริ่มลอยคือ `(2πf)²A = g` → `f = (1/2π)√(g/A)` ถ้าเป็นการสั่นแนวราบ ก้อนบนจะเริ่มไถลเมื่อ `a_max = μ_s g`',
-        en: 'From F = ma and F = −kx, `a = −(k/m)x`. The acceleration is proportional to the displacement and always points toward equilibrium. It is **largest at the ends** (x = ±A, where the body momentarily stops) and **zero at equilibrium** (where it is fastest), the opposite of the speed. Do not mix them up.\n\n**Something resting on a body that vibrates up and down** (a washer on a piston, a small block on a big one): at the top, the acceleration points down with size `a_max = (2πf)²A`. If that exceeds g, gravity cannot pull the object down fast enough and it lifts off. It starts to leave when `(2πf)²A = g` → `f = (1/2π)√(g/A)`. For horizontal vibration, a block on top starts to slip when `a_max = μ_s g`.',
+        th: 'จาก F = ma และ F = −kx ได้ `a = −(k/m)x` ความเร่งแปรตามการกระจัดและชี้เข้าหาตำแหน่งสมดุลเสมอ **ความเร่งมากที่สุดที่ปลายทาง** (x = ±A ตรงที่วัตถุหยุดชั่วขณะ) และ **เป็นศูนย์ที่ตำแหน่งสมดุล** (ตรงที่วิ่งเร็วสุด) ซึ่งตรงข้ามกับความเร็ว อย่าสับสน\n\n**ของวางบนสิ่งที่สั่นขึ้นลง** (แหวนรองวางบนลูกสูบ ก้อนเล็กบนก้อนใหญ่): ที่ปลายบนสุด ความเร่งชี้ลงขนาด `a_max = (2πf)²A` ถ้าเกิน g แรงโน้มถ่วงดึงของลงเร็วไม่ทัน ของจึงลอยออก เงื่อนไขเริ่มลอยคือ `(2πf)²A = g` → `f = (1/(2π))√(g/A)` ถ้าเป็นการสั่นแนวราบ ก้อนบนจะเริ่มไถลเมื่อ `a_max = μ_s g`',
+        en: 'From F = ma and F = −kx, `a = −(k/m)x`. The acceleration is proportional to the displacement and always points toward equilibrium. It is **largest at the ends** (x = ±A, where the body momentarily stops) and **zero at equilibrium** (where it is fastest), the opposite of the speed. Do not mix them up.\n\n**Something resting on a body that vibrates up and down** (a washer on a piston, a small block on a big one): at the top, the acceleration points down with size `a_max = (2πf)²A`. If that exceeds g, gravity cannot pull the object down fast enough and it lifts off. It starts to leave when `(2πf)²A = g` → `f = (1/(2π))√(g/A)`. For horizontal vibration, a block on top starts to slip when `a_max = μ_s g`.',
       },
     },
     { kind: 'formula', label: { th: 'ความเร่งใน SHM', en: 'Acceleration in SHM' }, expr: 'a = −(k/m) x      a_max = (k/m) A' },
@@ -2846,7 +2846,7 @@ const springs: Lesson = {
     {
       kind: 'formula',
       label: { th: 'คาบและความถี่ของสปริง–มวล', en: 'Period and frequency of a spring–mass system' },
-      expr: 'T = 2π √(m/k)      f = (1/2π) √(k/m)',
+      expr: 'T = 2π √(m/k)      f = (1/(2π)) √(k/m)',
       vars: [
         { sym: 'm', meaning: { th: 'มวลที่สั่น (kg)', en: 'vibrating mass (kg)' } },
         { sym: 'k', meaning: { th: 'N/m', en: 'N/m' } },
@@ -3033,8 +3033,8 @@ const springs: Lesson = {
       choices: ['14.0 Hz', '0.45 Hz', '2.23 Hz', '1.58 Hz'],
       answer: 2,
       why: {
-        th: 'ที่ปลายบน ความเร่งของลูกสูบชี้ลง `(2πf)²A` แหวนเริ่มลอยเมื่อค่านี้เท่ากับ g: `f = (1/2π)√(g/A) = (1/2π)√(9.8/0.050) = 14.0/2π ≈ 2.23 Hz` (14.0 คือ ω ในหน่วย rad/s, 0.45 คือคาบ, 1.58 Hz คือใช้ 2A)',
-        en: 'At the top the piston’s acceleration points down with size `(2πf)²A`; the washer starts to leave when that equals g: `f = (1/2π)√(g/A) = (1/2π)√(9.8/0.050) = 14.0/2π ≈ 2.23 Hz`. (14.0 is ω in rad/s; 0.45 is the period; 1.58 Hz uses 2A.)',
+        th: 'ที่ปลายบน ความเร่งของลูกสูบชี้ลง `(2πf)²A` แหวนเริ่มลอยเมื่อค่านี้เท่ากับ g: `f = (1/(2π))√(g/A) = (1/(2π))√(9.8/0.050) = 14.0/(2π) ≈ 2.23 Hz` (14.0 คือ ω ในหน่วย rad/s, 0.45 คือคาบ, 1.58 Hz คือใช้ 2A)',
+        en: 'At the top the piston’s acceleration points down with size `(2πf)²A`; the washer starts to leave when that equals g: `f = (1/(2π))√(g/A) = (1/(2π))√(9.8/0.050) = 14.0/(2π) ≈ 2.23 Hz`. (14.0 is ω in rad/s; 0.45 is the period; 1.58 Hz uses 2A.)',
       },
       calc: { got: () => Math.sqrt(g / 0.05) / (2 * Math.PI), want: 2.23, tol: 0.005 },
     },
@@ -3141,7 +3141,7 @@ const springs: Lesson = {
       q: { th: 'เครื่องยนต์มวล 200 kg วางบนแท่นยึดยาง 4 ตัว แต่ละตัวมีค่า k = 20,000 N/m (ต่อแบบขนาน) ความถี่ธรรมชาติในแนวดิ่งเท่าใด', en: 'A 200 kg engine sits on 4 rubber mounts, each with k = 20,000 N/m (acting in parallel). What is its natural vertical frequency?' },
       choices: ['1.59 Hz', '20 Hz', '0.31 Hz', '3.18 Hz', NONE],
       answer: 3,
-      explain: { th: 'ขนาน: `k_รวม = 4 × 20,000 = 80,000 N/m` แล้ว `f = (1/2π)√(k/m) = (1/2π)√(80,000/200) = 20/2π ≈ 3.18 Hz` (1.59 คือใช้ k ตัวเดียว, 20 คือ ω ในหน่วย rad/s)', en: 'In parallel: `k_total = 4 × 20,000 = 80,000 N/m`, so `f = (1/2π)√(k/m) = (1/2π)√(80,000/200) = 20/2π ≈ 3.18 Hz`. (1.59 uses one mount; 20 is ω in rad/s.)' },
+      explain: { th: 'ขนาน: `k_{รวม} = 4 × 20,000 = 80,000 N/m` แล้ว `f = (1/(2π))√(k/m) = (1/(2π))√(80,000/200) = 20/(2π) ≈ 3.18 Hz` (1.59 คือใช้ k ตัวเดียว, 20 คือ ω ในหน่วย rad/s)', en: 'In parallel: `k_total = 4 × 20,000 = 80,000 N/m`, so `f = (1/(2π))√(k/m) = (1/(2π))√(80,000/200) = 20/(2π) ≈ 3.18 Hz`. (1.59 uses one mount; 20 is ω in rad/s.)' },
       lesson: 'tang/physics/springs',
       calc: { got: () => Math.sqrt((4 * 20000) / 200) / (2 * Math.PI), want: 3.18, tol: 0.005 },
     },

@@ -334,7 +334,7 @@ export const tangGK: Subject = {
         {
           kind: 'formula',
           label: { th: 'บรรยากาศมาตรฐาน (ISA) ในโทรโพสเฟียร์', en: 'International Standard Atmosphere (ISA) in the troposphere' },
-          expr: 'T = 15 °C − 2 °C × (ft ÷ 1,000)',
+          expr: 'T = 15 °C − 2 °C × ({ft} ÷ 1,000)',
           vars: [
             { sym: '15 °C', meaning: { th: 'อุณหภูมิมาตรฐานที่ระดับน้ำทะเล (ความดัน 1013.25 hPa)', en: 'standard sea-level temperature (pressure 1013.25 hPa)' } },
             { sym: '2 °C', meaning: { th: 'ลดลงทุก 1,000 ft (= 6.5 °C ต่อ km) จนถึง −56.5 °C ที่ 36,000 ft', en: 'drop per 1,000 ft (= 6.5 °C per km) down to −56.5 °C at 36,000 ft' } },
@@ -361,8 +361,8 @@ export const tangGK: Subject = {
         {
           kind: 'text',
           body: {
-            th: '**จุดน้ำค้าง (Dew point)** คืออุณหภูมิที่ต้องทำให้อากาศเย็นลงจนไอน้ำอิ่มตัวและเริ่มควบแน่น จุดน้ำค้าง **ไม่มีทางสูงกว่าอุณหภูมิอากาศ** แต่ **เท่ากันได้** (ความชื้นสัมพัทธ์ 100%) ช่วงต่าง `T − Td` ยิ่งน้อยยิ่งใกล้เกิดเมฆหรือหมอก\n\nอากาศที่ยกตัวขึ้นเย็นลงราว 3 °C ต่อ 1,000 ft ส่วนจุดน้ำค้างลดราว 0.5 °C จึงไล่กันทันที่ความสูงประมาณ `400 ft × (T − Td)` คือฐานเมฆ',
-            en: 'The **dew point** is the temperature air must cool to before its water vapour saturates and starts to condense. The dew point **can never be higher than the air temperature** but **can equal it** (100% relative humidity). The smaller the spread `T − Td`, the closer you are to cloud or fog.\n\nRising air cools about 3 °C per 1,000 ft while its dew point drops about 0.5 °C, so they meet near `400 ft × (T − Td)`: the cloud base.',
+            th: '**จุดน้ำค้าง (Dew point)** คืออุณหภูมิที่ต้องทำให้อากาศเย็นลงจนไอน้ำอิ่มตัวและเริ่มควบแน่น จุดน้ำค้าง **ไม่มีทางสูงกว่าอุณหภูมิอากาศ** แต่ **เท่ากันได้** (ความชื้นสัมพัทธ์ 100%) ช่วงต่าง `T − T_d` ยิ่งน้อยยิ่งใกล้เกิดเมฆหรือหมอก\n\nอากาศที่ยกตัวขึ้นเย็นลงราว 3 °C ต่อ 1,000 ft ส่วนจุดน้ำค้างลดราว 0.5 °C จึงไล่กันทันที่ความสูงประมาณ `400 ft × (T − T_d)` คือฐานเมฆ',
+            en: 'The **dew point** is the temperature air must cool to before its water vapour saturates and starts to condense. The dew point **can never be higher than the air temperature** but **can equal it** (100% relative humidity). The smaller the spread `T − T_d`, the closer you are to cloud or fog.\n\nRising air cools about 3 °C per 1,000 ft while its dew point drops about 0.5 °C, so they meet near `400 ft × (T − T_d)`: the cloud base.',
           },
         },
         { kind: 'figure', id: 'gk-dew-point' },
@@ -624,8 +624,8 @@ export const tangGK: Subject = {
           choices: ['13:00', '20:00', '02:00', '22:00', none],
           answer: 0,
           steps: [
-            { th: 'แปลงเป็น UTC: `08:00 − 7 = 01:00 UTC`', en: 'To UTC: `08:00 − 7 = 01:00 UTC`.' },
-            { th: 'บวกเวลาบิน: `01:00 + 12 = 13:00 UTC`', en: 'Add the flight: `01:00 + 12 = 13:00 UTC`.' },
+            { th: 'แปลงเป็น UTC: `08:00 − 7 = 01:00 {UTC}`', en: 'To UTC: `08:00 − 7 = 01:00 {UTC}`.' },
+            { th: 'บวกเวลาบิน: `01:00 + 12 = 13:00 {UTC}`', en: 'Add the flight: `01:00 + 12 = 13:00 {UTC}`.' },
             { th: 'ลอนดอน UTC+0 → **13:00** ตอบ A (20:00 คือเวลาไทยตอนถึง)', en: 'London is UTC+0 → **13:00**. Answer A. (20:00 is the time in Thailand on arrival.)' },
           ],
           calc: { got: () => arrival(8, 12, 7, 0).local, want: 13 },
@@ -639,7 +639,7 @@ export const tangGK: Subject = {
           choices: ['05:00 next day', '07:00 next day', '04:00 next day', '07:00 same day'],
           answer: 1,
           steps: [
-            { th: '`23 − 7 = 16:00 UTC` → `+6 = 22:00 UTC`', en: '`23 − 7 = 16:00 UTC` → `+6 = 22:00 UTC`.' },
+            { th: '`23 − 7 = 16:00 {UTC}` → `+6 = 22:00 {UTC}`', en: '`23 − 7 = 16:00 {UTC}` → `+6 = 22:00 {UTC}`.' },
             { th: '`22 + 9 = 31` → เกิน 24 → **07:00 วันรุ่งขึ้น** ตอบ B', en: '`22 + 9 = 31` → past 24 → **07:00 the next day**. Answer B.' },
           ],
           calc: { got: () => arrival(23, 6, 7, 9).local + 24 * arrival(23, 6, 7, 9).days, want: 31 },
@@ -653,8 +653,8 @@ export const tangGK: Subject = {
           choices: ['21:00', '07:00', '14:00', '02:00'],
           answer: 1,
           why: {
-            th: 'เวลาท้องถิ่น − offset = UTC → `14 − 7 = 07:00 UTC` (ไทยเดินหน้า UTC 7 ชั่วโมง)',
-            en: 'Local − offset = UTC → `14 − 7 = 07:00 UTC`. Thailand runs 7 hours ahead of UTC.',
+            th: 'เวลาท้องถิ่น − offset = UTC → `14 − 7 = 07:00 {UTC}` (ไทยเดินหน้า UTC 7 ชั่วโมง)',
+            en: 'Local − offset = UTC → `14 − 7 = 07:00 {UTC}`. Thailand runs 7 hours ahead of UTC.',
           },
           calc: { got: () => 14 - 7, want: 7 },
         },
@@ -835,7 +835,7 @@ export const tangGK: Subject = {
         { kind: 'figure', id: 'gk-one-in-sixty', params: { dist: 90, err: 3 } },
         {
           kind: 'formula',
-          expr: 'off-track (NM) = distance (NM) × error (°) ÷ 60',
+          expr: 'off-track ({NM}) = distance ({NM}) × error (°) ÷ 60',
           vars: [{ sym: '÷ 60', meaning: { th: 'มาจาก 1 เรเดียน ≈ 57.3° ปัดเป็น 60 เพื่อคิดในใจ', en: 'from 1 radian ≈ 57.3°, rounded to 60 for mental maths' } }],
         },
         {
@@ -849,7 +849,7 @@ export const tangGK: Subject = {
           answer: 2,
           steps: [
             { th: '`90 × 3 ÷ 60 = 4.5 NM` ตอบ C', en: '`90 × 3 ÷ 60 = 4.5 NM`. Answer C.' },
-            { th: 'ตรวจด้วยตรีโกณมิติ: `90 × tan3° ≈ 4.72` ใกล้เคียงกัน', en: 'Check with trig: `90 × tan 3° ≈ 4.72`, close enough.' },
+            { th: 'ตรวจด้วยตรีโกณมิติ: `90 × tan 3° ≈ 4.72` ใกล้เคียงกัน', en: 'Check with trig: `90 × tan 3° ≈ 4.72`, close enough.' },
           ],
           calc: { got: () => (90 * 3) / 60, want: 4.5 },
         },
@@ -968,8 +968,8 @@ export const tangGK: Subject = {
           ],
           answer: 0,
           steps: [
-            { th: 'x: `+3 (E) +1 (SE) −1 (W) = +3` → ตะวันออก 3', en: 'x: `+3 (E) +1 (SE) −1 (W) = +3` → 3 east.' },
-            { th: 'y: `+2 (N) −1 (SE) −2 (S) = −1` → ใต้ 1 ตอบ A', en: 'y: `+2 (N) −1 (SE) −2 (S) = −1` → 1 south. Answer A.' },
+            { th: 'x: `+3 ({E}) +1 ({SE}) −1 ({W}) = +3` → ตะวันออก 3', en: 'x: `+3 ({E}) +1 ({SE}) −1 ({W}) = +3` → 3 east.' },
+            { th: 'y: `+2 ({N}) −1 ({SE}) −2 ({S}) = −1` → ใต้ 1 ตอบ A', en: 'y: `+2 ({N}) −1 ({SE}) −2 ({S}) = −1` → 1 south. Answer A.' },
           ],
           calc: { got: () => walk([['N', 2], ['E', 3], ['SE', 1], ['S', 2], ['W', 1]])[0] * 10 + walk([['N', 2], ['E', 3], ['SE', 1], ['S', 2], ['W', 1]])[1], want: 29 },
         },

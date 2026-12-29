@@ -92,7 +92,7 @@ function PhaseFigure({ lang, params }: FigureProps) {
         <Readout
           rows={[
             { label: 'd / λ', value: fmt(d, 2) },
-            { label: th ? 'เฟสต่างกัน = 360° × d/λ' : 'phase gap = 360° × d/λ', value: `${fmt(d * 360, 0)}° ≡ ${phase}°`, strong: true, color: inPhase ? C.green : opposite ? C.red : C.amber },
+            { label: th ? 'เฟสต่างกัน = 360° × d/λ' : '{phase gap} = 360° × d/λ', value: `${fmt(d * 360, 0)}° ≡ ${phase}°`, strong: true, color: inPhase ? C.green : opposite ? C.red : C.amber },
             { label: 'v = fλ', value: th ? 'ทุกจุดใช้ f เดียวกัน' : 'same f at every point' },
           ]}
         />
@@ -166,7 +166,7 @@ function PhaseFigure({ lang, params }: FigureProps) {
         <line x1={x1} y1={216} x2={x1} y2={228} stroke={C.ink} />
         <line x1={x2} y1={216} x2={x2} y2={228} stroke={C.ink} />
         <Label x={(x1 + x2) / 2} y={216} anchor="middle" size={11}>
-          d = {fmt(d, 2)}λ
+          {`d = ${fmt(d, 2)}λ`}
         </Label>
       </Stage>
     </FigureFrame>
@@ -253,7 +253,7 @@ function StandingFigure({ lang, params }: FigureProps) {
           rows={[
             { label: th ? 'ฮาร์มอนิกที่ n' : 'harmonic n', value: `${n} (${name})` },
             { label: closed ? 'λₙ = 4L/n' : 'λₙ = 2L/n', value: `${fmt(lamN, 3)} m` },
-            { label: closed ? 'f₁ = v/4L' : 'f₁ = v/2L', value: `${fmt(f1, 1)} Hz` },
+            { label: closed ? 'f₁ = v/(4L)' : 'f₁ = v/(2L)', value: `${fmt(f1, 1)} Hz` },
             { label: 'fₙ = n·f₁ = v/λₙ', value: `${fmt(fN, 1)} Hz`, strong: true, color: C.accent },
             { label: th ? 'จำนวนบัพ / ปฏิบัพ' : 'nodes / antinodes', value: `${ns.length} / ${as.length}` },
           ]}
@@ -297,7 +297,7 @@ function StandingFigure({ lang, params }: FigureProps) {
         ))}
         <line x1={left} y1={226} x2={right} y2={226} stroke={C.ink} />
         <Label x={(left + right) / 2} y={242} anchor="middle" size={11}>
-          L = {fmt(L, 2)} m = {closed ? `${n} × λ/4` : `${n} × λ/2`}
+          {`L = ${fmt(L, 2)} m = ${n} × λ/${closed ? 4 : 2}`}
         </Label>
         <Label x={20} y={22} size={11} color={C.dim}>
           {kind === 'string' || kind === 'open'
@@ -306,7 +306,7 @@ function StandingFigure({ lang, params }: FigureProps) {
               : 'every harmonic n = 1, 2, 3, …'
             : th
               ? 'ได้เฉพาะฮาร์มอนิกคี่ n = 1, 3, 5, …'
-              : 'odd harmonics only, n = 1, 3, 5, …'}
+              : '{odd harmonics only,} n = 1, 3, 5, …'}
         </Label>
       </Stage>
     </FigureFrame>
@@ -350,7 +350,7 @@ function DecibelFigure({ lang, params }: FigureProps) {
       anim={anim}
       controls={
         <>
-          <Slider label={th ? 'กำลังเสียงของแหล่งกำเนิด P = 10ˣ W, x' : 'Source power P = 10ˣ W, x'} value={e} min={-3} max={3} step={0.5} onChange={setE} digits={1} />
+          <Slider label={th ? 'กำลังเสียงของแหล่งกำเนิด P = 10ˣ W, x' : 'Source power P = 10ˣ {W}, x'} value={e} min={-3} max={3} step={0.5} onChange={setE} digits={1} />
           <Slider label={th ? 'ระยะผู้ฟัง r' : 'Listener distance r'} value={r} min={1} max={500} step={1} unit="m" onChange={setR} />
           <Slider label={th ? 'จำนวนแหล่งกำเนิดที่เหมือนกัน N' : 'Number of identical sources N'} value={N} min={1} max={10} step={1} onChange={setN} />
         </>
@@ -380,7 +380,7 @@ function DecibelFigure({ lang, params }: FigureProps) {
         <rect x={lx - 7} y={cy + 10} width={14} height={26} rx={5} fill={C.warm} />
         <line x1={srcX} y1={cy + 56} x2={lx} y2={cy + 56} stroke={C.ink} />
         <Label x={(srcX + lx) / 2} y={cy + 72} anchor="middle" size={11}>
-          r = {r} m
+          {`r = ${r} m`}
         </Label>
         <Label x={20} y={24} size={11} color={C.dim}>
           {th ? 'ระยะ ×2 → I ÷ 4 → ลด 6 dB · I ×10 → เพิ่ม 10 dB' : 'r ×2 → I ÷ 4 → −6 dB · I ×10 → +10 dB'}
@@ -461,10 +461,10 @@ function BeatsFigure({ lang, params }: FigureProps) {
         <path d={envPath(1)} fill="none" stroke={C.ink} strokeWidth={1.2} strokeDasharray="5 4" opacity={0.7} />
         <path d={envPath(-1)} fill="none" stroke={C.ink} strokeWidth={1.2} strokeDasharray="5 4" opacity={0.7} />
         <Label x={x0} y={22} size={11} color={C.accent}>
-          f₁ = {fmt(f1, 1)} Hz
+          {`f₁ = ${fmt(f1, 1)} Hz`}
         </Label>
         <Label x={x0} y={82} size={11} color={C.warm}>
-          f₂ = {fmt(f2, 1)} Hz
+          {`f₂ = ${fmt(f2, 1)} Hz`}
         </Label>
         <Label x={x0} y={146} size={11} color={C.violet}>
           {th ? 'ผลรวม (ภาพช้าลง ×¼ ช่วงเวลา 1.5 s)' : 'sum (slowed ×¼, 1.5 s window)'}

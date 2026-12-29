@@ -1041,8 +1041,8 @@ export const sptg2025: ExamSet = {
           choices: ['13:00', '20:00', '02:00', '22:00', NOTA],
           answer: 0,
           explain: {
-            th: 'แปลงเป็น UTC ก่อน: `08:00 − 7 = 01:00 UTC` บวกเวลาบิน 12 ชม. → `13:00 UTC` = **13:00 ที่ลอนดอน**\n\nทางลัด: ไทยเร็วกว่าลอนดอน 7 ชม. → `08:00 + 12 − 7 = 13:00` (ถ้าฤดูร้อน ลอนดอนเป็น UTC+1 จะเป็น 14:00)',
-            en: 'Go via UTC: `08:00 − 7 = 01:00 UTC`, plus 12 h → `13:00 UTC` = **13:00 in London**.\n\nShortcut: Thailand is 7 h ahead, so `08:00 + 12 − 7 = 13:00`. (In British Summer Time, UTC+1, it would be 14:00.)',
+            th: 'แปลงเป็น UTC ก่อน: `08:00 − 7 = 01:00 {UTC}` บวกเวลาบิน 12 ชม. → `13:00 {UTC}` = **13:00 ที่ลอนดอน**\n\nทางลัด: ไทยเร็วกว่าลอนดอน 7 ชม. → `08:00 + 12 − 7 = 13:00` (ถ้าฤดูร้อน ลอนดอนเป็น UTC+1 จะเป็น 14:00)',
+            en: 'Go via UTC: `08:00 − 7 = 01:00 {UTC}`, plus 12 h → `13:00 {UTC}` = **13:00 in London**.\n\nShortcut: Thailand is 7 h ahead, so `08:00 + 12 − 7 = 13:00`. (In British Summer Time, UTC+1, it would be 14:00.)',
           },
           lesson: G('time-zones'),
           calc: { got: () => (8 - 7 + 12 + 24) % 24, want: 13 },

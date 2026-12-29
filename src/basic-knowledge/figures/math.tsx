@@ -144,13 +144,13 @@ function NumberLineFigure({ lang, params }: FigureProps) {
         {/* distance bracket */}
         <path d={`M ${px(a - r)} ${y - 60} Q ${px(a - r / 2)} ${y - 105} ${px(a)} ${y - 60}`} fill="none" stroke={C.warm} strokeWidth={2} strokeDasharray="5 4" />
         <path d={`M ${px(a)} ${y - 60} Q ${px(a + r / 2)} ${y - 105} ${px(a + r)} ${y - 60}`} fill="none" stroke={C.warm} strokeWidth={2} strokeDasharray="5 4" />
-        <Label x={px(a - r / 2)} y={y - 92} anchor="middle" size={13} color={C.warm} weight={600}>r = {r}</Label>
-        <Label x={px(a + r / 2)} y={y - 92} anchor="middle" size={13} color={C.warm} weight={600}>r = {r}</Label>
+        <Label x={px(a - r / 2)} y={y - 92} anchor="middle" size={13} color={C.warm} weight={600}>{`r = ${r}`}</Label>
+        <Label x={px(a + r / 2)} y={y - 92} anchor="middle" size={13} color={C.warm} weight={600}>{`r = ${r}`}</Label>
         <rect x={px(a - r)} y={y - 8} width={px(a + r) - px(a - r)} height={16} rx={8} fill={C.accent} opacity={0.12} />
         <circle cx={px(a - r)} cy={y} r={7} fill={C.paper} stroke={C.accent} strokeWidth={2} />
         <circle cx={px(a + r)} cy={y} r={7} fill={C.paper} stroke={C.accent} strokeWidth={2} />
         <line x1={px(a)} y1={y - 60} x2={px(a)} y2={y} stroke={C.warm} strokeWidth={2} />
-        <Label x={px(a)} y={y - 66} anchor="middle" size={13} weight={600} color={C.warm}>a = {a}</Label>
+        <Label x={px(a)} y={y - 66} anchor="middle" size={13} weight={600} color={C.warm}>{`a = ${a}`}</Label>
         {ints.map((x) => {
           const lit = inside(x) && x <= scan;
           return (
@@ -247,7 +247,7 @@ function MachineFigure({ lang, params }: FigureProps) {
             <Label x={bx} y={140} anchor="middle" size={13} weight={700} color={C.paper}>{fmt(val, 2)}</Label>
           </g>
         )}
-        <Label x={40} y={205} anchor="middle" size={12} color={C.dim}>{th ? 'เข้า' : 'in'} x = {x}</Label>
+        <Label x={40} y={205} anchor="middle" size={12} color={C.dim}>{`${th ? 'เข้า' : 'in'} x = ${x}`}</Label>
         <Label x={300} y={205} anchor="middle" size={12} color={C.dim}>{t >= 1.6 ? fmt(mid, 3) : '?'}</Label>
         <Label x={515} y={205} anchor="middle" size={12} color={C.dim}>{th ? 'ออก' : 'out'} {t >= 3.8 ? fmt(out, 3) : '?'}</Label>
         <Label x={280} y={235} anchor="middle" size={12} color={C.dim}>
@@ -353,7 +353,7 @@ function AgesFigure({ lang, params }: FigureProps) {
         <>
           <Slider label={th ? 'อายุลูกตอนนี้' : "Child's age now"} value={kid} min={1} max={40} onChange={setKid} />
           <Slider label={th ? 'พ่อแก่กว่า (ปี)' : 'Parent is older by'} value={gap} min={15} max={50} onChange={setGap} />
-          <Slider label={th ? 'อีก n ปี (ติดลบ = ย้อนหลัง)' : 'n years from now (− = ago)'} value={n} min={-10} max={30} onChange={setN} />
+          <Slider label={th ? 'อีก n ปี (ติดลบ = ย้อนหลัง)' : 'n years from {now} (− = {ago})'} value={n} min={-10} max={30} onChange={setN} />
         </>
       }
       readout={
@@ -512,8 +512,8 @@ function CircleAngleFigure({ lang, params }: FigureProps) {
         <circle cx={P.x} cy={P.y} r={6} fill={C.warm} />
         <Label x={P.x + (P.x < cx ? -18 : 10)} y={P.y + 18} size={14} weight={700} color={C.warm}>P</Label>
         <Label x={cx + 8} y={cy + 18} size={13} weight={700}>O</Label>
-        <Label x={360} y={80} size={14} weight={600} color={C.accent}>∠AOB = {central}°</Label>
-        <Label x={360} y={108} size={14} weight={600} color={C.warm}>∠APB = {fmt(inscribed, 1)}°</Label>
+        <Label x={360} y={80} size={14} weight={600} color={C.accent}>{`∠AOB = ${central}°`}</Label>
+        <Label x={360} y={108} size={14} weight={600} color={C.warm}>{`∠APB = ${fmt(inscribed, 1)}°`}</Label>
         <Label x={360} y={150} size={12} color={C.dim}>{th ? 'P วิ่งไปรอบวง' : 'P moves around the circle,'}</Label>
         <Label x={360} y={168} size={12} color={C.dim}>{th ? 'มุม APB ไม่เปลี่ยนเลย' : 'yet ∠APB never changes'}</Label>
       </Stage>
@@ -644,7 +644,7 @@ function PlanesFigure({ lang, params }: FigureProps) {
             </Label>
           </>
         )}
-        <Label x={20} y={30} size={13} weight={600}>t = {fmt(tSim, 2)} h</Label>
+        <Label x={20} y={30} size={13} weight={600}>{`t = ${fmt(tSim, 2)} h`}</Label>
         {met && (
           <Label x={280} y={60} anchor="middle" size={15} weight={700} color={C.green}>
             {mode === 'toward' ? (th ? `พบกันที่ ${fmt(T, 2)} ชม.` : `They meet after ${fmt(T, 2)} h`) : th ? `ไล่ทันที่ ${fmt(T, 2)} ชม.` : `Caught up after ${fmt(T, 2)} h`}
@@ -681,7 +681,7 @@ function UnitCircleFigure({ lang, params }: FigureProps) {
   return (
     <FigureFrame
       lang={lang}
-      title={{ th: 'วงกลมหนึ่งหน่วย: cos = ระยะแนวนอน, sin = ระยะแนวตั้ง', en: 'Unit circle: cos = across, sin = up' }}
+      title={{ th: 'วงกลมหนึ่งหน่วย: cos = ระยะแนวนอน, sin = ระยะแนวตั้ง', en: 'Unit circle: cos = across, sin = {up}' }}
       anim={anim}
       controls={
         <>

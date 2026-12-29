@@ -169,7 +169,7 @@ const wavesLesson: Lesson = {
       expr: 'L = n(λₙ/2)      fₙ = n·v/(2L) = n·f₁      n = 1, 2, 3, …',
       vars: [
         { sym: 'n', meaning: { th: 'จำนวนลูป = เลขฮาร์มอนิก', en: 'number of loops = harmonic number' } },
-        { sym: 'f₁ = v/2L', meaning: { th: 'ความถี่มูลฐาน (Hz)', en: 'fundamental frequency (Hz)' } },
+        { sym: 'f₁ = v/(2L)', meaning: { th: 'ความถี่มูลฐาน (Hz)', en: 'fundamental frequency (Hz)' } },
         { sym: 'v', meaning: { th: 'อัตราเร็วคลื่นในเชือก `√(F_T/μ)` (m/s)', en: 'wave speed on the string, `√(F_T/μ)` (m/s)' } },
       ],
     },
@@ -196,14 +196,14 @@ const wavesLesson: Lesson = {
       label: { th: 'ท่อปิดหนึ่งปลาย (ฮาร์มอนิกคี่เท่านั้น)', en: 'Pipe closed at one end (odd harmonics only)' },
       expr: 'L = n(λₙ/4)      fₙ = n·v/(4L) = n·f₁      n = 1, 3, 5, …',
       vars: [
-        { sym: 'f₁ = v/4L', meaning: { th: 'ความถี่มูลฐานของท่อปิด (Hz)', en: 'fundamental of the closed pipe (Hz)' } },
+        { sym: 'f₁ = v/(4L)', meaning: { th: 'ความถี่มูลฐานของท่อปิด (Hz)', en: 'fundamental of the closed pipe (Hz)' } },
         { sym: 'v', meaning: { th: 'อัตราเร็วเสียงในอากาศในท่อ (m/s)', en: 'speed of sound in the air in the pipe (m/s)' } },
       ],
     },
     {
       kind: 'formula',
       label: { th: 'แท่งหนีบกลาง ปลายอิสระ', en: 'Rod clamped at its middle, free ends' },
-      expr: 'lowest: L = 2(λ/4)  →  λ = 2L,  f₁ = v/(2L)      1st overtone: L = 3(λ/2)  →  f = 3f₁',
+      expr: 'lowest: L = 2(λ/4)  →  λ = 2L,  f₁ = v/(2L)      {1st overtone:} L = 3(λ/2)  →  f = 3f₁',
       vars: [{ sym: 'v', meaning: { th: 'อัตราเร็วคลื่นอัดในแท่ง (m/s)', en: 'speed of compressional waves in the rod (m/s)' } }],
     },
     {
@@ -295,7 +295,7 @@ const wavesLesson: Lesson = {
       steps: [
         { th: 'ท่อปิด: `f₁ = v/4L = 340 / (4 × 0.85) = 340/3.4 = 100 Hz`', en: 'Closed pipe: `f₁ = v/4L = 340 / (4 × 0.85) = 340/3.4 = 100 Hz`.' },
         { th: 'ท่อปิดมีเฉพาะฮาร์มอนิกคี่ ค่าถัดไปคือ `3f₁ = 300 Hz` ซึ่งไม่มีในตัวเลือก ตอบ E (ไม่มีข้อใดถูก)', en: 'A closed pipe has odd harmonics only, so the next one is `3f₁ = 300 Hz`, which is not listed. Answer E (none of the above).' },
-        { th: '200 Hz คือคิดว่ามีฮาร์มอนิกคู่ (2f₁), 100 Hz คือความถี่มูลฐานเอง, 400 Hz และ 600 Hz คือใช้สูตรท่อเปิด f₁ = v/2L = 200 Hz แล้วคูณ 2 และ 3', en: '200 Hz assumes even harmonics (2f₁); 100 Hz is the fundamental itself; 400 Hz and 600 Hz use the open-pipe f₁ = v/2L = 200 Hz times 2 and 3.' },
+        { th: '200 Hz คือคิดว่ามีฮาร์มอนิกคู่ (2f₁), 100 Hz คือความถี่มูลฐานเอง, 400 Hz และ 600 Hz คือใช้สูตรท่อเปิด f₁ = v/(2L) = 200 Hz แล้วคูณ 2 และ 3', en: '200 Hz assumes even harmonics (2f₁); 100 Hz is the fundamental itself; 400 Hz and 600 Hz use the open-pipe f₁ = v/(2L) = 200 Hz times 2 and 3.' },
       ],
     },
 
@@ -505,8 +505,8 @@ const wavesLesson: Lesson = {
       choices: ['0.25 m', '0.50 m', '2.0 m', '0.125 m', NONE],
       answer: 4,
       explain: {
-        th: 'ท่อปิด `f₁ = v/4L_c` ท่อเปิด `f₁ = v/2L_o` เท่ากันเมื่อ `L_o = 2L_c = 1.0 m` ไม่มีในตัวเลือก ตอบ E (0.25 m หารแทนคูณ, 0.50 m คิดว่ายาวเท่ากัน, 2.0 m คือ λ = 4L_c, 0.125 m หาร 4)',
-        en: 'Closed `f₁ = v/4L_c`, open `f₁ = v/2L_o`; equal when `L_o = 2L_c = 1.0 m`, which is not listed: answer E. (0.25 m halves instead of doubling; 0.50 m assumes equal lengths; 2.0 m is λ = 4L_c; 0.125 m divides by 4.)',
+        th: 'ท่อปิด `f₁ = v/(4L_c)` ท่อเปิด `f₁ = v/(2L_o)` เท่ากันเมื่อ `L_o = 2L_c = 1.0 m` ไม่มีในตัวเลือก ตอบ E (0.25 m หารแทนคูณ, 0.50 m คิดว่ายาวเท่ากัน, 2.0 m คือ λ = 4L_c, 0.125 m หาร 4)',
+        en: 'Closed `f₁ = v/(4L_c)`, open `f₁ = v/(2L_o)`; equal when `L_o = 2L_c = 1.0 m`, which is not listed: answer E. (0.25 m halves instead of doubling; 0.50 m assumes equal lengths; 2.0 m is λ = 4L_c; 0.125 m divides by 4.)',
       },
       lesson: 'tang/physics/waves',
     },
@@ -617,7 +617,7 @@ const sound: Lesson = {
     {
       kind: 'text',
       body: {
-        th: 'อัตราเร็วเสียงขึ้นกับ "ความแข็ง" ของตัวกลาง (ดันกลับแรงแค่ไหนเมื่อถูกอัด) หารด้วย "ความเฉื่อย" (ความหนาแน่น)\n\n**แก๊สอุดมคติ:** `v = √(γRT/M)` โดย T เป็น **เคลวิน** M เป็นมวลโมเลกุล (มวลต่อโมล) และ γ = c_p/c_v ≈ **1.67** สำหรับแก๊สอะตอมเดี่ยว (He, Ne, Ar) ≈ **1.40** สำหรับแก๊สอะตอมคู่ (N₂, O₂, H₂ และอากาศ) ใช้ R = 8.314 J/(mol·K) คู่กับ M เป็น kg/mol (เช่น He = 0.004 kg/mol, อากาศ ≈ 0.029 kg/mol) หรือ R = 8314 J/(kmol·K) คู่กับ M เป็น kg/kmol ได้ผลเท่ากัน\n\nจากกฎแก๊ส `PV = (m/M)RT` ได้ `RT/M = P/ρ` จึงเขียนได้อีกแบบ `v = √(γP/ρ)` ใช้เมื่อโจทย์ให้ความดันและความหนาแน่น\n\n- แก๊สเบา (M น้อย) เสียงเร็ว: ไฮโดรเจนเร็วกว่าอากาศเกือบ 4 เท่า ฮีเลียมราว 1 km/s\n- เทียบสองแก๊สที่ γ เท่ากันและความดันเท่ากัน: `v₂/v₁ = √(ρ₁/ρ₂) = √(M₁/M₂)` เช่น ถ้าโจทย์ให้ความถ่วงจำเพาะ (specific gravity) ของแก๊สเทียบอากาศ s ได้ `v_แก๊ส = v_อากาศ/√s`\n- ร้อนขึ้น (T มาก) เสียงเร็วขึ้น\n- ย้อนกลับได้: รู้ v, γ, T หามวลโมเลกุล `M = γRT/v²` ระบุชนิดแก๊สได้\n\n**ของแข็งและของเหลว:** `v = √(มอดุลัส/ความหนาแน่น)` แท่งของแข็งใช้ **มอดุลัสของยัง Y** ของเหลวใช้ **มอดุลัสเชิงปริมาตร B** (เช่น น้ำ B ≈ 2.2 × 10⁹ Pa ได้ราว 1.5 km/s) ลำดับโดยทั่วไป: อากาศ (~340 m/s) < น้ำ (~1,500 m/s) < เหล็ก (~5,000 m/s) ถ้าโจทย์ให้ความถี่สั่นพ้องของแท่ง ให้หา v จากบทที่แล้วก่อน แล้ว `Y = ρv²` เมื่อได้ Y แล้วยังใช้ต่อกับเรื่องสภาพยืดหยุ่นได้ เช่น แท่งถูกดึงด้วยแรง F จะยืด `ΔL = FL/(AY)` ส่วนของเหลว หา B จากความดันที่เพิ่ม ÷ สัดส่วนปริมาตรที่ลด (`B = ΔP/(ΔV/V)`) ก่อน',
+        th: 'อัตราเร็วเสียงขึ้นกับ "ความแข็ง" ของตัวกลาง (ดันกลับแรงแค่ไหนเมื่อถูกอัด) หารด้วย "ความเฉื่อย" (ความหนาแน่น)\n\n**แก๊สอุดมคติ:** `v = √(γRT/M)` โดย T เป็น **เคลวิน** M เป็นมวลโมเลกุล (มวลต่อโมล) และ γ = c_p/c_v ≈ **1.67** สำหรับแก๊สอะตอมเดี่ยว (He, Ne, Ar) ≈ **1.40** สำหรับแก๊สอะตอมคู่ (N₂, O₂, H₂ และอากาศ) ใช้ R = 8.314 J/(mol·K) คู่กับ M เป็น kg/mol (เช่น He = 0.004 kg/mol, อากาศ ≈ 0.029 kg/mol) หรือ R = 8314 J/(kmol·K) คู่กับ M เป็น kg/kmol ได้ผลเท่ากัน\n\nจากกฎแก๊ส `PV = (m/M)RT` ได้ `RT/M = P/ρ` จึงเขียนได้อีกแบบ `v = √(γP/ρ)` ใช้เมื่อโจทย์ให้ความดันและความหนาแน่น\n\n- แก๊สเบา (M น้อย) เสียงเร็ว: ไฮโดรเจนเร็วกว่าอากาศเกือบ 4 เท่า ฮีเลียมราว 1 km/s\n- เทียบสองแก๊สที่ γ เท่ากันและความดันเท่ากัน: `v₂/v₁ = √(ρ₁/ρ₂) = √(M₁/M₂)` เช่น ถ้าโจทย์ให้ความถ่วงจำเพาะ (specific gravity) ของแก๊สเทียบอากาศ s ได้ `v_{แก๊ส} = v_{อากาศ}/√s`\n- ร้อนขึ้น (T มาก) เสียงเร็วขึ้น\n- ย้อนกลับได้: รู้ v, γ, T หามวลโมเลกุล `M = γRT/v²` ระบุชนิดแก๊สได้\n\n**ของแข็งและของเหลว:** `v = √(มอดุลัส/ความหนาแน่น)` แท่งของแข็งใช้ **มอดุลัสของยัง Y** ของเหลวใช้ **มอดุลัสเชิงปริมาตร B** (เช่น น้ำ B ≈ 2.2 × 10⁹ Pa ได้ราว 1.5 km/s) ลำดับโดยทั่วไป: อากาศ (~340 m/s) < น้ำ (~1,500 m/s) < เหล็ก (~5,000 m/s) ถ้าโจทย์ให้ความถี่สั่นพ้องของแท่ง ให้หา v จากบทที่แล้วก่อน แล้ว `Y = ρv²` เมื่อได้ Y แล้วยังใช้ต่อกับเรื่องสภาพยืดหยุ่นได้ เช่น แท่งถูกดึงด้วยแรง F จะยืด `ΔL = FL/(AY)` ส่วนของเหลว หา B จากความดันที่เพิ่ม ÷ สัดส่วนปริมาตรที่ลด (`B = ΔP/(ΔV/V)`) ก่อน',
         en: 'The speed of sound depends on how "stiff" the medium is (how hard it pushes back when squeezed) divided by its "inertia" (its density).\n\n**Ideal gas:** `v = √(γRT/M)`, with T in **kelvin**, M the molar mass, and γ = c_p/c_v ≈ **1.67** for monatomic gases (He, Ne, Ar) and ≈ **1.40** for diatomic gases (N₂, O₂, H₂, and air). Use R = 8.314 J/(mol·K) with M in kg/mol (He = 0.004 kg/mol, air ≈ 0.029 kg/mol), or R = 8314 J/(kmol·K) with M in kg/kmol; the result is the same.\n\nFrom the gas law `PV = (m/M)RT`, `RT/M = P/ρ`, so another form is `v = √(γP/ρ)`, for when a question gives pressure and density.\n\n- Lighter gas (small M), faster sound: hydrogen is nearly 4 times faster than air, helium about 1 km/s.\n- Two gases with the same γ at the same pressure: `v₂/v₁ = √(ρ₁/ρ₂) = √(M₁/M₂)`. Given a gas’s specific gravity s relative to air, `v_gas = v_air/√s`.\n- Hotter gas (large T), faster sound.\n- It works backwards too: from v, γ and T, the molar mass `M = γRT/v²` identifies the gas.\n\n**Solids and liquids:** `v = √(modulus/density)`. A solid bar uses **Young’s modulus Y**; a liquid uses the **bulk modulus B** (water, B ≈ 2.2 × 10⁹ Pa, gives about 1.5 km/s). The usual order: air (~340 m/s) < water (~1,500 m/s) < steel (~5,000 m/s). If a question gives a rod’s resonant frequency, find v as in the last chapter, then `Y = ρv²`. Once you have Y it carries over to elasticity: a rod pulled by a force F stretches `ΔL = FL/(AY)`. For a liquid, get B first from the pressure rise ÷ the fractional volume drop (`B = ΔP/(ΔV/V)`).',
       },
     },
@@ -636,7 +636,7 @@ const sound: Lesson = {
     {
       kind: 'formula',
       label: { th: 'อัตราเร็วเสียงในของแข็ง (แท่ง) และของเหลว', en: 'Speed of sound in a solid bar and in a liquid' },
-      expr: 'bar: v = √(Y / ρ)      liquid: v = √(B / ρ)',
+      expr: '{bar:} v = √(Y / ρ)      liquid: v = √(B / ρ)',
       vars: [
         { sym: 'Y', meaning: { th: 'มอดุลัสของยัง (N/m² = Pa)', en: "Young's modulus (N/m² = Pa)" } },
         { sym: 'B', meaning: { th: 'มอดุลัสเชิงปริมาตร (Pa) = ความดันที่เพิ่ม ÷ สัดส่วนปริมาตรที่ลด', en: 'bulk modulus (Pa) = pressure rise ÷ fractional volume decrease' } },
@@ -648,14 +648,14 @@ const sound: Lesson = {
     {
       kind: 'text',
       body: {
-        th: 'ที่ **0°C อัตราเร็วเสียงในอากาศ = 331 m/s** และเพิ่มขึ้นราว **0.6 m/s ทุก 1°C** (หนังสือ Schaum ใช้ 0.61) ใกล้ ๆ อุณหภูมิห้องจึงใช้ `v ≈ 331 + 0.6t` (t เป็น °C) เช่น 15°C ได้ราว 340 m/s ซึ่งเป็นค่ามาตรฐาน ISA ที่ระดับน้ำทะเล\n\nสูตรที่แม่นกว่ามาจาก `v ∝ √T`: `v₁/v₂ = √(T₁/T₂)` ต้องใช้ **เคลวิน** เท่านั้น\n\nอัตราเร็วเสียงในอากาศ **แทบไม่ขึ้นกับความดัน ความถี่ หรือความยาวคลื่น** เสียงทุกความถี่จึงมาถึงหูพร้อมกัน (ฟังดนตรีไกล ๆ ก็ยังเป็นเพลงเดิม) สิ่งที่สำคัญคืออุณหภูมิ\n\n**ผลที่ใช้บ่อย:**\n\n- ท่อออร์แกนยาวคงที่: λ ถูกกำหนดโดยความยาวท่อ ร้อนขึ้น v เพิ่ม ความถี่จึงสูงขึ้นตาม `f₂ = f₁(v₂/v₁)`\n- **ลม:** เสียงเดินทางด้วย v เทียบกับอากาศ ถ้าอากาศเคลื่อน (ลม w) อัตราเร็วเทียบพื้นคือ `v + w` เมื่อตามลม และ `v − w` เมื่อทวนลม การวัดอัตราเร็วเสียงจึงยิงสัญญาณจากสองฝั่งสวนกัน (ระยะ d เวลา t₁ และ t₂) แล้ว `v = ½(d/t₁ + d/t₂)` ผลของลมหักล้างกัน และ `w = ½(d/t₁ − d/t₂)` (ใช้ได้ไม่ว่าฝั่งไหนจะตามลม)\n- **การบิน:** ขึ้นสูง อากาศเย็นลง อัตราเร็วเสียงลดลง ที่ระดับเดินทาง (ราว −50°C) เหลือราว 300 m/s **เลขมัค (Mach number)** `M = v_เครื่องบิน / v_เสียง` จึงขึ้นกับอุณหภูมิ ไม่ใช่แค่ความเร็ว',
+        th: 'ที่ **0°C อัตราเร็วเสียงในอากาศ = 331 m/s** และเพิ่มขึ้นราว **0.6 m/s ทุก 1°C** (หนังสือ Schaum ใช้ 0.61) ใกล้ ๆ อุณหภูมิห้องจึงใช้ `v ≈ 331 + 0.6t` (t เป็น °C) เช่น 15°C ได้ราว 340 m/s ซึ่งเป็นค่ามาตรฐาน ISA ที่ระดับน้ำทะเล\n\nสูตรที่แม่นกว่ามาจาก `v ∝ √T`: `v₁/v₂ = √(T₁/T₂)` ต้องใช้ **เคลวิน** เท่านั้น\n\nอัตราเร็วเสียงในอากาศ **แทบไม่ขึ้นกับความดัน ความถี่ หรือความยาวคลื่น** เสียงทุกความถี่จึงมาถึงหูพร้อมกัน (ฟังดนตรีไกล ๆ ก็ยังเป็นเพลงเดิม) สิ่งที่สำคัญคืออุณหภูมิ\n\n**ผลที่ใช้บ่อย:**\n\n- ท่อออร์แกนยาวคงที่: λ ถูกกำหนดโดยความยาวท่อ ร้อนขึ้น v เพิ่ม ความถี่จึงสูงขึ้นตาม `f₂ = f₁(v₂/v₁)`\n- **ลม:** เสียงเดินทางด้วย v เทียบกับอากาศ ถ้าอากาศเคลื่อน (ลม w) อัตราเร็วเทียบพื้นคือ `v + w` เมื่อตามลม และ `v − w` เมื่อทวนลม การวัดอัตราเร็วเสียงจึงยิงสัญญาณจากสองฝั่งสวนกัน (ระยะ d เวลา t₁ และ t₂) แล้ว `v = ½(d/t₁ + d/t₂)` ผลของลมหักล้างกัน และ `w = ½(d/t₁ − d/t₂)` (ใช้ได้ไม่ว่าฝั่งไหนจะตามลม)\n- **การบิน:** ขึ้นสูง อากาศเย็นลง อัตราเร็วเสียงลดลง ที่ระดับเดินทาง (ราว −50°C) เหลือราว 300 m/s **เลขมัค (Mach number)** `M = v_{เครื่องบิน} / v_{เสียง}` จึงขึ้นกับอุณหภูมิ ไม่ใช่แค่ความเร็ว',
         en: 'At **0°C the speed of sound in air is 331 m/s**, and it rises about **0.6 m/s for each 1°C** (Schaum uses 0.61). Near room temperature `v ≈ 331 + 0.6t` (t in °C): 15°C gives about 340 m/s, the ISA sea-level value.\n\nThe more exact rule comes from `v ∝ √T`: `v₁/v₂ = √(T₁/T₂)`, in **kelvin** only.\n\nThe speed of sound in air **hardly depends on pressure, frequency or wavelength**, so every frequency reaches you together (distant music still sounds like the same tune). Temperature is what matters.\n\n**Results used often:**\n\n- An organ pipe of fixed length: λ is fixed by the pipe, so when it warms up v rises and the frequency rises with it, `f₂ = f₁(v₂/v₁)`.\n- **Wind:** sound moves at v relative to the air. If the air itself moves (wind w), the speed over the ground is `v + w` downwind and `v − w` upwind. So the speed of sound is measured by sending signals both ways over the same distance d (times t₁ and t₂): `v = ½(d/t₁ + d/t₂)`, where the wind cancels, and `w = ½(d/t₁ − d/t₂)` (whichever way the wind blows).\n- **Aviation:** air gets colder with altitude, so the speed of sound drops: about 300 m/s at cruise (around −50°C). The **Mach number** `M = v_aircraft / v_sound` therefore depends on temperature, not just on speed.',
       },
     },
     {
       kind: 'formula',
       label: { th: 'อัตราเร็วเสียงในอากาศกับอุณหภูมิ', en: 'Speed of sound in air and temperature' },
-      expr: 'v ≈ 331 + 0.6t  (t in °C)      v₁/v₂ = √(T₁/T₂)  (T in K)      M = v_aircraft / v_sound',
+      expr: 'v ≈ 331 + 0.6t  (t in {°C})      v₁/v₂ = √(T₁/T₂)  (T in {K})      M = v_aircraft / v_sound',
       vars: [
         { sym: '331 m/s', meaning: { th: 'อัตราเร็วเสียงในอากาศที่ 0°C', en: 'speed of sound in air at 0°C' } },
         { sym: '0.6', meaning: { th: 'm/s ต่อ °C (ประมาณ ใช้ได้ดีใกล้อุณหภูมิห้อง; หนังสือใช้ 0.61)', en: 'm/s per °C (approximate, good near room temperature; the book uses 0.61)' } },
@@ -676,8 +676,8 @@ const sound: Lesson = {
     {
       kind: 'text',
       body: {
-        th: '**ความเข้ม (I)** ของคลื่นคือพลังงานที่ผ่านพื้นที่หนึ่งตารางเมตรที่ตั้งฉากกับทิศคลื่นในหนึ่งวินาที คือกำลังเฉลี่ยต่อพื้นที่ `I = ΔE/(ΔA Δt) = P/A` หน่วย **W/m²**\n\nสำหรับคลื่นเสียงแอมพลิจูดการกระจัด a₀ (การขยับสูงสุดของโมเลกุล) ความถี่ f ในตัวกลางความหนาแน่น ρ ที่อัตราเร็ว v: `I = 2π²f²ρva₀²` ผลสำคัญคือ **I ∝ a₀²** และ **I ∝ f²** แอมพลิจูด 2 เท่า ความเข้ม 4 เท่า\n\n**แหล่งกำเนิดจุดที่แผ่เสียงเท่ากันทุกทิศ:** พลังงานกระจายออกบนผิวทรงกลมพื้นที่ 4πr² จึง `I = P/(4πr²)` นี่คือ **กฎกำลังสองผกผัน (inverse-square law)** ไกลเป็น 2 เท่า ความเข้มเหลือ ¼ ไกลเป็น 3 เท่า เหลือ ⅑ ย้อนกลับก็ได้: รู้ I ที่ระยะ r หากำลังของแหล่ง `P = I × 4πr²` จะเห็นว่าเสียงพากำลังน้อยมาก แหล่งที่ดัง 90 dB (I = 10⁻³ W/m²) ที่ระยะ 5 m ปล่อยกำลังเสียงเพียง `10⁻³ × 4π × 5² ≈ 0.3 W`\n\n**หาแอมพลิจูดจากความเข้ม:** จัดสูตรใหม่ `a₀ = (1/πf)√(I/(2ρv))` (ใช้ ρ ของอากาศ ≈ 1.2–1.3 kg/m³) แอมพลิจูดของโมเลกุลอากาศเล็กมาก ระดับไมโครเมตรหรือเล็กกว่า',
-        en: 'The **intensity (I)** of a wave is the energy passing each square metre perpendicular to the wave each second: the average power per area, `I = ΔE/(ΔA Δt) = P/A`, in **W/m²**.\n\nFor a sound wave of displacement amplitude a₀ (the largest movement of the molecules) and frequency f, in a medium of density ρ with speed v: `I = 2π²f²ρva₀²`. The key results: **I ∝ a₀²** and **I ∝ f²**; twice the amplitude gives four times the intensity.\n\n**A point source radiating equally in all directions** spreads its power over a sphere of area 4πr², so `I = P/(4πr²)`. This is the **inverse-square law**: twice as far, a quarter of the intensity; three times as far, a ninth. It works backwards too: knowing I at distance r, the source power is `P = I × 4πr²`, which shows how little power sound carries. A source giving 90 dB (I = 10⁻³ W/m²) at 5 m radiates only `10⁻³ × 4π × 5² ≈ 0.3 W`.\n\n**Amplitude from intensity:** rearrange to `a₀ = (1/πf)√(I/(2ρv))` (air ρ ≈ 1.2–1.3 kg/m³). The air molecules’ amplitude is tiny, micrometres or less.',
+        th: '**ความเข้ม (I)** ของคลื่นคือพลังงานที่ผ่านพื้นที่หนึ่งตารางเมตรที่ตั้งฉากกับทิศคลื่นในหนึ่งวินาที คือกำลังเฉลี่ยต่อพื้นที่ `I = ΔE/(ΔA Δt) = P/A` หน่วย **W/m²**\n\nสำหรับคลื่นเสียงแอมพลิจูดการกระจัด a₀ (การขยับสูงสุดของโมเลกุล) ความถี่ f ในตัวกลางความหนาแน่น ρ ที่อัตราเร็ว v: `I = 2π²f²ρva₀²` ผลสำคัญคือ **I ∝ a₀²** และ **I ∝ f²** แอมพลิจูด 2 เท่า ความเข้ม 4 เท่า\n\n**แหล่งกำเนิดจุดที่แผ่เสียงเท่ากันทุกทิศ:** พลังงานกระจายออกบนผิวทรงกลมพื้นที่ 4πr² จึง `I = P/(4πr²)` นี่คือ **กฎกำลังสองผกผัน (inverse-square law)** ไกลเป็น 2 เท่า ความเข้มเหลือ ¼ ไกลเป็น 3 เท่า เหลือ ⅑ ย้อนกลับก็ได้: รู้ I ที่ระยะ r หากำลังของแหล่ง `P = I × 4πr²` จะเห็นว่าเสียงพากำลังน้อยมาก แหล่งที่ดัง 90 dB (I = 10⁻³ W/m²) ที่ระยะ 5 m ปล่อยกำลังเสียงเพียง `10⁻³ × 4π × 5² ≈ 0.3 W`\n\n**หาแอมพลิจูดจากความเข้ม:** จัดสูตรใหม่ `a₀ = (1/(πf))√(I/(2ρv))` (ใช้ ρ ของอากาศ ≈ 1.2–1.3 kg/m³) แอมพลิจูดของโมเลกุลอากาศเล็กมาก ระดับไมโครเมตรหรือเล็กกว่า',
+        en: 'The **intensity (I)** of a wave is the energy passing each square metre perpendicular to the wave each second: the average power per area, `I = ΔE/(ΔA Δt) = P/A`, in **W/m²**.\n\nFor a sound wave of displacement amplitude a₀ (the largest movement of the molecules) and frequency f, in a medium of density ρ with speed v: `I = 2π²f²ρva₀²`. The key results: **I ∝ a₀²** and **I ∝ f²**; twice the amplitude gives four times the intensity.\n\n**A point source radiating equally in all directions** spreads its power over a sphere of area 4πr², so `I = P/(4πr²)`. This is the **inverse-square law**: twice as far, a quarter of the intensity; three times as far, a ninth. It works backwards too: knowing I at distance r, the source power is `P = I × 4πr²`, which shows how little power sound carries. A source giving 90 dB (I = 10⁻³ W/m²) at 5 m radiates only `10⁻³ × 4π × 5² ≈ 0.3 W`.\n\n**Amplitude from intensity:** rearrange to `a₀ = (1/(πf))√(I/(2ρv))` (air ρ ≈ 1.2–1.3 kg/m³). The air molecules’ amplitude is tiny, micrometres or less.',
       },
     },
     {
@@ -705,7 +705,7 @@ const sound: Lesson = {
     {
       kind: 'text',
       body: {
-        th: '**ระดับความเข้มเสียง (β)** เป็นสเกลที่ตั้งขึ้นให้ใกล้กับความรู้สึกของหู ศูนย์ของสเกลอยู่ที่ `I₀ = 1.00 × 10⁻¹² W/m²` (เสียงเบาที่สุดที่ได้ยินโดยประมาณ) แล้วนิยาม `β = 10 log(I/I₀)` หน่วย **เดซิเบล (dB)** ซึ่งไม่มีมิติ หูปกติแยกความต่างได้ราว 1 dB\n\n**กฎลัดที่ต้องจำ:**\n\n- ความเข้ม ×10 → **+10 dB**; ×100 → +20 dB; ×1000 → +30 dB\n- ความเข้ม ×2 → **+3 dB** (log 2 = 0.301)\n- ต่างกัน Δβ dB → อัตราส่วนความเข้ม `I₂/I₁ = 10^(Δβ/10)` เช่น ต่าง 7 dB → `10^0.7 ≈ 5.0` เท่า\n- ย้อนกลับ: `I = I₀ × 10^(β/10)` เช่น 65 dB → `10⁻¹² × 10^6.5 ≈ 3.2 × 10⁻⁶ W/m²`\n- ระยะ ×2 (แหล่งกำเนิดจุด) → I ÷ 4 → **−6 dB**\n\n**รวมแหล่งกำเนิดหลายแหล่ง: บวก "ความเข้ม" ไม่ใช่บวก dB** แปลงแต่ละแหล่งเป็น W/m² รวมกัน แล้วแปลงกลับ แหล่งที่เหมือนกัน N แหล่ง: `β_รวม = β₁ + 10 log N` เช่น เครื่องยนต์ 3 เครื่องที่ดังเครื่องละ 60 dB รวมได้ `60 + 10 log 3 = 64.8 dB` (ไม่ใช่ 180 dB และไม่ใช่ 60.5 dB ซึ่งเกิดจากลืมคูณ 10 หน้า log) ระวัง: หนังสือ Schaum ข้อ 23.15 พิมพ์คำตอบ 60.5 dB สำหรับโจทย์แบบนี้ ซึ่งผิด ค่าที่ถูกคือ 64.8 dB',
+        th: '**ระดับความเข้มเสียง (β)** เป็นสเกลที่ตั้งขึ้นให้ใกล้กับความรู้สึกของหู ศูนย์ของสเกลอยู่ที่ `I₀ = 1.00 × 10⁻¹² W/m²` (เสียงเบาที่สุดที่ได้ยินโดยประมาณ) แล้วนิยาม `β = 10 log(I/I₀)` หน่วย **เดซิเบล (dB)** ซึ่งไม่มีมิติ หูปกติแยกความต่างได้ราว 1 dB\n\n**กฎลัดที่ต้องจำ:**\n\n- ความเข้ม ×10 → **+10 dB**; ×100 → +20 dB; ×1000 → +30 dB\n- ความเข้ม ×2 → **+3 dB** (log 2 = 0.301)\n- ต่างกัน Δβ dB → อัตราส่วนความเข้ม `I₂/I₁ = 10^(Δβ/10)` เช่น ต่าง 7 dB → `10^0.7 ≈ 5.0` เท่า\n- ย้อนกลับ: `I = I₀ × 10^(β/10)` เช่น 65 dB → `10⁻¹² × 10^6.5 ≈ 3.2 × 10⁻⁶ W/m²`\n- ระยะ ×2 (แหล่งกำเนิดจุด) → I ÷ 4 → **−6 dB**\n\n**รวมแหล่งกำเนิดหลายแหล่ง: บวก "ความเข้ม" ไม่ใช่บวก dB** แปลงแต่ละแหล่งเป็น W/m² รวมกัน แล้วแปลงกลับ แหล่งที่เหมือนกัน N แหล่ง: `β_{รวม} = β₁ + 10 log N` เช่น เครื่องยนต์ 3 เครื่องที่ดังเครื่องละ 60 dB รวมได้ `60 + 10 log 3 = 64.8 dB` (ไม่ใช่ 180 dB และไม่ใช่ 60.5 dB ซึ่งเกิดจากลืมคูณ 10 หน้า log) ระวัง: หนังสือ Schaum ข้อ 23.15 พิมพ์คำตอบ 60.5 dB สำหรับโจทย์แบบนี้ ซึ่งผิด ค่าที่ถูกคือ 64.8 dB',
         en: 'The **intensity level (β)** is a scale built to follow the ear roughly. Its zero is `I₀ = 1.00 × 10⁻¹² W/m²` (about the faintest audible sound), and `β = 10 log(I/I₀)`, in **decibels (dB)**, a dimensionless unit. A normal ear can tell apart levels about 1 dB different.\n\n**Shortcuts to know:**\n\n- Intensity ×10 → **+10 dB**; ×100 → +20 dB; ×1000 → +30 dB.\n- Intensity ×2 → **+3 dB** (log 2 = 0.301).\n- A difference of Δβ dB means an intensity ratio `I₂/I₁ = 10^(Δβ/10)`: 7 dB → `10^0.7 ≈ 5.0` times.\n- Backwards: `I = I₀ × 10^(β/10)`: 65 dB → `10⁻¹² × 10^6.5 ≈ 3.2 × 10⁻⁶ W/m²`.\n- Distance ×2 (point source) → I ÷ 4 → **−6 dB**.\n\n**Combining sources: add the intensities, never the decibels.** Convert each to W/m², add, convert back. For N identical sources: `β_total = β₁ + 10 log N`. Three engines at 60 dB each give `60 + 10 log 3 = 64.8 dB` (not 180 dB, and not 60.5 dB, which comes from dropping the 10 in front of the log). Careful: Schaum’s problem 23.15 prints 60.5 dB for this kind of sum, which is wrong; the correct value is 64.8 dB.',
       },
     },
@@ -1075,8 +1075,8 @@ const sound: Lesson = {
       choices: ['74.8 dB', '143 dB', '71.5 dB', '76.0 dB', NONE],
       answer: 0,
       explain: {
-        th: 'บวกความเข้ม: `I = 10⁻⁵ + 10⁻⁴·⁷ = 1.0 × 10⁻⁵ + 2.0 × 10⁻⁵ = 3.0 × 10⁻⁵ W/m²` → `β = 10 log(3.0 × 10⁷) ≈ 74.8 dB` (143 บวก dB ตรง ๆ, 71.5 เฉลี่ย dB, 76.0 คิดเหมือนสองเสียงเท่ากัน 73 + 3)',
-        en: 'Add intensities: `I = 10⁻⁵ + 10⁻⁴·⁷ = 1.0 × 10⁻⁵ + 2.0 × 10⁻⁵ = 3.0 × 10⁻⁵ W/m²` → `β = 10 log(3.0 × 10⁷) ≈ 74.8 dB`. (143 adds decibels; 71.5 averages them; 76.0 treats them as equal, 73 + 3.)',
+        th: 'บวกความเข้ม: `I = 10⁻⁵ + 10^(−4.7) = 1.0 × 10⁻⁵ + 2.0 × 10⁻⁵ = 3.0 × 10⁻⁵ W/m²` → `β = 10 log(3.0 × 10⁷) ≈ 74.8 dB` (143 บวก dB ตรง ๆ, 71.5 เฉลี่ย dB, 76.0 คิดเหมือนสองเสียงเท่ากัน 73 + 3)',
+        en: 'Add intensities: `I = 10⁻⁵ + 10^(−4.7) = 1.0 × 10⁻⁵ + 2.0 × 10⁻⁵ = 3.0 × 10⁻⁵ W/m²` → `β = 10 log(3.0 × 10⁷) ≈ 74.8 dB`. (143 adds decibels; 71.5 averages them; 76.0 treats them as equal, 73 + 3.)',
       },
       lesson: 'tang/physics/sound',
       calc: { got: () => dB(1e-12 * 10 ** 7 + 1e-12 * 10 ** 7.3), want: 74.8, tol: 0.05 },

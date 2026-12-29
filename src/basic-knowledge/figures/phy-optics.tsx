@@ -211,7 +211,7 @@ function MirrorFigure({ lang, params }: FigureProps) {
           {!img.infinite && <Arrow x={xi} base={axis} tip={clamp(yi, -50, H + 50)} color={virtual ? C.violet : C.green} dashed={virtual} label={th ? 'ภาพ' : 'image'} />}
         </g>
         <Label x={20} y={24} size={12} color={C.dim}>
-          {th ? 'ด้านหน้ากระจก: s > 0 (ภาพจริง)' : 'In front: s > 0 (real image)'}
+          {th ? 'ด้านหน้ากระจก: s > 0 (ภาพจริง)' : '{In front:} s > 0 (real image)'}
         </Label>
         <Label x={W - 14} y={24} anchor="end" size={12} color={C.dim}>
           {th ? 'หลังกระจก: s_i < 0 (ภาพเสมือน)' : 'Behind: s_i < 0 (virtual)'}
@@ -287,10 +287,10 @@ function SnellFigure({ lang, params }: FigureProps) {
           {th ? 'เส้นแนวฉาก (normal)' : 'normal'}
         </Label>
         <Label x={20} y={30} size={14} weight={700}>
-          n₁ = {fmt(n1, 2)}
+          {`n₁ = ${fmt(n1, 2)}`}
         </Label>
         <Label x={20} y={H - 16} size={14} weight={700}>
-          n₂ = {fmt(n2, 2)}
+          {`n₂ = ${fmt(n2, 2)}`}
         </Label>
         <Ray x1={ox - L * s1} y1={oy - L * Math.cos(deg(a1))} x2={ox} y2={oy} t={t} color={C.warm} width={3} />
         <Ray x1={ox} y1={oy} x2={ox + L * s1} y2={oy - L * Math.cos(deg(a1))} t={t} color={C.warm} width={tir ? 3 : 1.6} opacity={tir ? 1 : 0.45} />
@@ -424,7 +424,7 @@ function PrismFigure({ lang, params }: FigureProps) {
             </g>
           ))}
           <Label x={apex[0]} y={apex[1] - 8} anchor="middle" size={12} weight={700}>
-            A = {A}°
+            {`A = ${A}°`}
           </Label>
         </g>
         <Label x={18} y={H - 14} size={11} color={C.dim}>
@@ -502,7 +502,7 @@ function LensFigure({ lang, params }: FigureProps) {
         <Readout
           rows={[
             { label: 'f', value: `${fmt(f, 0)} cm` },
-            { label: 'P = 1/f (m)', value: `${fmt(100 / f, 2)} D` },
+            { label: 'P = 1/f {(m)}', value: `${fmt(100 / f, 2)} D` },
             { label: 's_i = 1/(1/f − 1/s_o)', value: img.infinite ? '∞' : `${fmt(img.si, 1)} cm`, strong: true, color: virtual ? C.violet : C.green },
             { label: 'm = −s_i/s_o', value: img.infinite ? '∞' : fmt(img.m, 2) },
             { label: th ? 'ภาพ' : 'Image', value: describe(img, th) },
@@ -904,14 +904,14 @@ function GratingFigure({ lang, params }: FigureProps) {
           rows={
             white === 'mono'
               ? [
-                  { label: 'a = 1/N', value: `${fmt(aNm / 1000, 3)} µm` },
+                  { label: 'a = 1/N', value: `${fmt(aNm / 1000, 3)} μm` },
                   { label: 'θ₁ = sin⁻¹(λ/a)', value: Number.isFinite(th1) ? `${fmt(th1, 1)}°` : '—', strong: true, color: C.accent },
                   { label: 'θ₂ = sin⁻¹(2λ/a)', value: Number.isFinite(th2) ? `${fmt(th2, 1)}°` : th ? 'ไม่มี' : 'none' },
                   { label: th ? 'อันดับสูงสุด m ≤ a/λ' : 'Highest order m ≤ a/λ', value: String(mMax) },
                 ]
               : [
-                  { label: 'a = 1/N', value: `${fmt(aNm / 1000, 3)} µm` },
-                  { label: th ? 'sinθ แดงอันดับ 2' : 'sinθ, red m = 2', value: r2 <= 1 ? fmt(r2, 3) : '—' },
+                  { label: 'a = 1/N', value: `${fmt(aNm / 1000, 3)} μm` },
+                  { label: th ? 'sinθ แดงอันดับ 2' : 'sinθ, {red} m = 2', value: r2 <= 1 ? fmt(r2, 3) : '—' },
                   { label: th ? 'sinθ ม่วงอันดับ 3' : 'sinθ, violet m = 3', value: v3 <= 1 ? fmt(v3, 3) : '—' },
                   { label: th ? 'อันดับ 2 กับ 3 ซ้อนกัน?' : 'Orders 2 and 3 overlap?', value: r2 <= 1 && v3 <= 1 ? (th ? 'ใช่ (2×700 > 3×400)' : 'yes (2×700 > 3×400)') : '—', strong: true },
                 ]
@@ -944,7 +944,7 @@ function GratingFigure({ lang, params }: FigureProps) {
           }),
         )}
         <Label x={W - 14} y={24} anchor="end" size={12} color={C.dim}>
-          {th ? `a = ${fmt(aNm / 1000, 3)} µm (1 mm ÷ ${N})` : `a = ${fmt(aNm / 1000, 3)} µm (1 mm ÷ ${N})`}
+          {th ? `a = ${fmt(aNm / 1000, 3)} μm (1 mm ÷ ${N})` : `a = ${fmt(aNm / 1000, 3)} μm (1 mm ÷ ${N})`}
         </Label>
         <Label x={W - 14} y={44} anchor="end" size={12} color={C.dim}>
           {th ? 'มุม θ วัดจากแนวตั้งฉากกับเกรตติง' : 'θ is measured from the normal to the grating'}

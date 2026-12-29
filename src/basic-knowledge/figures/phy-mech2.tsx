@@ -88,7 +88,7 @@ function WorkFigure({ lang, params }: FigureProps) {
           {status}
         </Label>
         <Label x={540} y={48} anchor="end" size={12} color={C.dim}>
-          θ = {ang}°
+          {`θ = ${ang}°`}
         </Label>
       </Stage>
     </FigureFrame>
@@ -229,10 +229,10 @@ function MachineFigure({ lang, params }: FigureProps) {
         <Vec x1={bx} y1={by} x2={bx + 60 * Math.cos(alpha)} y2={by - 60 * Math.sin(alpha)} color={C.accent} label="F" />
         <Vec x1={bx} y1={by} x2={bx} y2={by + 50} color={C.ink} label="W" labelDy={14} />
         <Label x={(ox + tx) / 2 - 10} y={(oy + ty) / 2 - 14} anchor="end" size={11} color={C.dim}>
-          L = {fmt(L, 1)} m
+          {`L = ${fmt(L, 1)} m`}
         </Label>
         <Label x={tx + 6} y={(oy + ty) / 2} size={11} color={C.dim}>
-          h = {fmt(hh, 2)} m
+          {`h = ${fmt(hh, 2)} m`}
         </Label>
       </g>
     );
@@ -257,10 +257,10 @@ function MachineFigure({ lang, params }: FigureProps) {
         <line x1={cx - rpx} y1={cy} x2={cx - rpx} y2={232 - lift} stroke={C.ink} strokeWidth={2} />
         <rect x={cx - rpx - 22} y={232 - lift} width={44} height={34} rx={4} fill={C.amber} stroke={C.ink} />
         <Label x={cx + Rpx + 10} y={cy - 8} size={11} color={C.dim}>
-          R = {R} cm
+          {`R = ${R} cm`}
         </Label>
         <Label x={cx - rpx - 30} y={cy - 8} anchor="end" size={11} color={C.dim}>
-          r = {r} cm
+          {`r = ${r} cm`}
         </Label>
       </g>
     );
@@ -443,7 +443,7 @@ function CenterOfMassFigure({ lang, params }: FigureProps) {
       anim={anim}
       controls={
         <>
-          <Slider label={th ? 'm₁ (ที่ x = 0)' : 'm₁ (at x = 0)'} value={m1} min={1} max={8} unit="kg" onChange={setM1} />
+          <Slider label={th ? 'm₁ (ที่ x = 0)' : 'm₁ ({at} x = 0)'} value={m1} min={1} max={8} unit="kg" onChange={setM1} />
           <Slider label="m₂" value={m2} min={1} max={8} unit="kg" onChange={setM2} />
           <Slider label="m₃" value={m3} min={1} max={8} unit="kg" onChange={setM3} />
           <Slider label={th ? 'ตำแหน่ง x₂' : 'Position x₂'} value={x2} min={0.5} max={2} step={0.1} unit="m" digits={1} onChange={setX2} />
@@ -475,7 +475,7 @@ function CenterOfMassFigure({ lang, params }: FigureProps) {
         ))}
         <line x1={X(xcm)} y1={150} x2={X(xcm)} y2={172} stroke={C.accent} strokeWidth={2} />
         <Label x={X(xcm)} y={204} anchor="middle" size={11} weight={600} color={C.accent}>
-          x_cm = {fmt(xcm, 2)} m
+          {`x_cm = ${fmt(xcm, 2)} m`}
         </Label>
       </Stage>
     </FigureFrame>
@@ -505,7 +505,7 @@ function DiscFigure({ lang, params }: FigureProps) {
   return (
     <FigureFrame
       lang={lang}
-      title={{ th: 'จุดบนจานหมุน: ทุกจุดมี ω เท่ากัน แต่ v = ωr และ a = ω²r โตตามรัศมี', en: 'A point on a spinning disc: every point shares ω, but v = ωr and a = ω²r grow with radius' }}
+      title={{ th: 'จุดบนจานหมุน: ทุกจุดมี ω เท่ากัน แต่ v = ωr และ a_c = ω²r โตตามรัศมี', en: 'A point on a spinning disc: every point shares ω, but v = ωr and a_c = ω²r grow with radius' }}
       anim={anim}
       controls={
         <>
@@ -606,10 +606,10 @@ function LoopFigure({ lang, params }: FigureProps) {
         <Readout
           rows={[
             { label: 'v_min (top) = √(gr)', value: `${fmt(vMin, 2)} m/s` },
-            { label: 'T_top = m(v²/r − g)', value: `${fmt(tTop, 1)} N`, color: slack ? C.red : C.ink },
+            { label: 'F_T,top = m(v²/r − g)', value: `${fmt(tTop, 1)} N`, color: slack ? C.red : C.ink },
             { label: 'v_bottom = √(v_top² + 4gr)', value: `${fmt(vb, 2)} m/s` },
-            { label: 'T_bottom = m(v²/r + g)', value: `${fmt(tBot, 1)} N`, strong: true },
-            { label: th ? 'T ตอนนี้' : 'T now', value: `${fmt(tNow, 1)} N` },
+            { label: 'F_T,bottom = m(v²/r + g)', value: `${fmt(tBot, 1)} N`, strong: true },
+            { label: th ? 'F_T ตอนนี้' : 'F_T now', value: `${fmt(tNow, 1)} N` },
           ]}
         />
       }
@@ -618,14 +618,14 @@ function LoopFigure({ lang, params }: FigureProps) {
         <circle cx={cx} cy={cy} r={Rp} fill="none" stroke={C.faint} strokeWidth={2} strokeDasharray="5 5" />
         <line x1={cx} y1={cy} x2={bx} y2={by} stroke={slack ? C.red : C.dim} strokeWidth={2} strokeDasharray={slack ? '4 4' : undefined} />
         <circle cx={cx} cy={cy} r={4} fill={C.ink} />
-        {tLen > 2 && <Vec x1={bx} y1={by} x2={bx + ((cx - bx) / Rp) * tLen} y2={by + ((cy - by) / Rp) * tLen} color={C.accent} label="T" labelDx={8} />}
+        {tLen > 2 && <Vec x1={bx} y1={by} x2={bx + ((cx - bx) / Rp) * tLen} y2={by + ((cy - by) / Rp) * tLen} color={C.accent} label="F_T" labelDx={8} />}
         <Vec x1={bx} y1={by} x2={bx} y2={by + 30} color={C.ink} label="mg" labelDx={6} labelDy={14} />
         <circle cx={bx} cy={by} r={10} fill={C.warm} stroke={C.ink} />
         <Label x={350} y={60} size={12} color={C.dim}>
-          {th ? 'บนสุด: T + mg = mv²/r' : 'top: T + mg = mv²/r'}
+          {th ? 'บนสุด: F_T + mg = mv²/r' : 'top: F_T + mg = mv²/r'}
         </Label>
         <Label x={350} y={82} size={12} color={C.dim}>
-          {th ? 'ล่างสุด: T − mg = mv²/r' : 'bottom: T − mg = mv²/r'}
+          {th ? 'ล่างสุด: F_T − mg = mv²/r' : 'bottom: F_T − mg = mv²/r'}
         </Label>
         <Label x={350} y={116} size={12} weight={600} color={slack ? C.red : C.green}>
           {slack ? (th ? 'ช้ากว่า √(gr): เชือกหย่อนที่จุดบนสุด' : 'Slower than √(gr): the cord goes slack at the top') : th ? 'เร็วพอ: เชือกตึงตลอดรอบ' : 'Fast enough: the cord stays tight'}
@@ -713,7 +713,7 @@ function RollingFigure({ lang, params }: FigureProps) {
       readout={
         <Readout
           rows={[
-            { label: 'v = √(2gh / (1 + I/MR²))', value: '' },
+            { label: 'v = √(2gh / (1 + I/(MR²)))', value: '' },
             { label: th ? 'ไถล (I/MR² = 0)' : 'slide (I/MR² = 0)', value: `${fmt(Math.sqrt(2 * G * h), 2)} m/s` },
             { label: th ? 'ทรงกลม (0.4)' : 'sphere (0.4)', value: `${fmt(Math.sqrt((10 * G * h) / 7), 2)} m/s`, color: C.accent },
             { label: th ? 'จาน (0.5)' : 'disk (0.5)', value: `${fmt(Math.sqrt((4 * G * h) / 3), 2)} m/s`, color: C.teal },
@@ -959,13 +959,13 @@ function PendulumFigure({ lang, params }: FigureProps) {
         <line x1={px} y1={py} x2={bx} y2={by} stroke={C.dim} strokeWidth={2} />
         <circle cx={bx} cy={by} r={8 + m * 2} fill={C.warm} stroke={C.ink} />
         <Label x={20} y={50} size={12} color={C.dim}>
-          L = {fmt(L, 2)} m
+          {`L = ${fmt(L, 2)} m`}
         </Label>
         <Label x={20} y={72} size={12} color={C.dim}>
-          g = {g} m/s²
+          {`g = ${g} m/s²`}
         </Label>
         <Label x={540} y={50} anchor="end" size={12} weight={600} color={C.accent}>
-          T = {fmt(T, 2)} s
+          {`T = ${fmt(T, 2)} s`}
         </Label>
       </Stage>
     </FigureFrame>

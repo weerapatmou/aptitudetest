@@ -53,7 +53,7 @@ const angles: Lesson = {
         en: 'Before this chapter’s theorems, four facts run through almost every angle question:\n\n- **Angles on a straight line add to 180°** (a linear pair): a straight line is a half turn.\n- **Angles around a point add to 360°** (a full turn).\n- **Vertical angles are equal.** Two crossing lines make four angles; opposite ones are equal because each adds to 180° with the same angle between them.\n- **The angles of a triangle add to 180°.**\n\nGeneral strategy: write every angle you can find onto the figure, one at a time, and keep spreading with these four facts until you reach the one asked for. Never measure a figure marked **not drawn to scale**.',
       },
     },
-    { kind: 'formula', label: { th: 'ข้อเท็จจริงพื้นฐาน', en: 'Basic facts' }, expr: 'line: a + b = 180°      point: a + b + c + … = 360°\ntriangle: A + B + C = 180°      vertical angles are equal' },
+    { kind: 'formula', label: { th: 'ข้อเท็จจริงพื้นฐาน', en: 'Basic facts' }, expr: 'line: a + b = 180°      point: a + b + c + … = 360°\ntriangle: A + B + C = 180°      vertical angles {are} equal' },
 
     { kind: 'heading', text: { th: '1. ทฤษฎีบทมุมภายนอก (Exterior angle theorem)', en: '1. The exterior angle theorem' } },
     {
@@ -529,7 +529,7 @@ const triangles: Lesson = {
         en: 'A **radian** is just another unit for angles, like metres and feet. The one relation to know:\n\n**π rad = 180°**\n\n(One radian is the central angle whose arc is as long as the radius, about 57.3°. The circumference is 2π radii, so a full turn is 2π rad = 360°.)\n\n- Degrees → radians: multiply by `π/180°`, e.g. `45° × π/180° = π/4`.\n- Radians → degrees: multiply by `180°/π` (or replace π with 180°), e.g. `3π/2 = 3(180°)/2 = 270°`.\n- The units cancel as in any conversion. π is only a number (≈ 3.14), but answers are usually written as multiples of π.\n\nCommon angles: 30° = π/6, 45° = π/4, 60° = π/3, 90° = π/2, 120° = 2π/3, 135° = 3π/4, 150° = 5π/6, 180° = π, 270° = 3π/2, 360° = 2π.\n\n**Angles and slopes:** a line through the origin with slope m makes an angle θ with the positive x-axis, and m = rise/run = opposite/adjacent. Drop a perpendicular to the x-axis to get a right triangle. Slope √3 → sides 1, √3, 2 → 60° = π/3. Slope 1 → 45° = π/4. Slope 1/√3 → 30° = π/6. For a point in another quadrant, such as (−1, √3), find the acute angle with the x-axis first (60°), then the angle from the positive x-axis (180° − 60° = 120° = 2π/3).',
       },
     },
-    { kind: 'formula', label: { th: 'แปลงหน่วยมุม', en: 'Converting angle units' }, expr: 'π rad = 180°      rad = deg × π/180      deg = rad × 180/π      1 rad ≈ 57.3°' },
+    { kind: 'formula', label: { th: 'แปลงหน่วยมุม', en: 'Converting angle units' }, expr: 'π rad = 180°      rad = {deg} × π/180      {deg} = rad × 180/π      1 rad ≈ 57.3°' },
 
     {
       kind: 'example',
@@ -921,7 +921,7 @@ const circles: Lesson = {
         en: 'A **central angle** has its vertex at the centre and **equals the measure of the arc it cuts off** (60° angle, 60° arc).\n\nAn **inscribed angle** has its vertex on the circle and **equals half the arc it cuts off**, which is half the central angle on the same arc. (The most tested theorem; the 2025 paper had it.)\n\nThe seven circle theorems (from your summary sheet). All follow from theorem 2 and equal radii:\n\n1. **Alternate segment:** the angle between a tangent and a chord equals the inscribed angle on that chord in the opposite segment.\n2. **Angle at the centre = 2 × the angle at the circumference** on the same arc.\n3. **Angles in the same segment are equal:** slide the vertex anywhere along the same arc and the angle does not change.\n4. **The angle in a semicircle is 90°:** an angle standing on a diameter (arc 180°, half is 90°). So a triangle with a diameter as one side and its third vertex on the circle is right-angled.\n5. **The perpendicular from the centre to a chord bisects the chord.** Pair it with Pythagoras: (half-chord)² + (distance from centre)² = r².\n6. **Cyclic quadrilateral: opposite angles add to 180°** (they stand on two arcs totalling 360°, half of which is 180°).\n7. **Tangents:** (A) the radius to the point of contact is **perpendicular** to the tangent (90°); (B) **the two tangents from one outside point are equal in length.**\n\nConsequences: a triangle with one vertex at the centre and two on the circle is always isosceles (two radii); an inscribed equilateral triangle splits the circle into three 120° arcs; and for tangents PA, PB from an outside point P, quadrilateral OAPB has two right angles, so `∠APB = 180° − ∠AOB`.',
       },
     },
-    { kind: 'formula', label: { th: 'มุมในวงกลม', en: 'Angles in a circle' }, expr: 'central angle = arc measure      inscribed angle = ½ arc = ½ central\nangle in a semicircle = 90°      cyclic quad: A + C = B + D = 180°\nradius ⟂ tangent      (½ chord)² + d² = r²' },
+    { kind: 'formula', label: { th: 'มุมในวงกลม', en: 'Angles in a circle' }, expr: 'central angle = arc measure      inscribed angle = ½ arc = ½ central\nangle in {a} semicircle = 90°      cyclic quad: A + C = B + D = 180°\nradius ⟂ tangent      (½ chord)² + d² = r²' },
     {
       kind: 'table',
       caption: { th: 'ทฤษฎีบทวงกลม 7 ข้อ (ชีตสรุป)', en: 'The seven circle theorems (summary sheet)' },
@@ -1373,7 +1373,7 @@ const trig: Lesson = {
         en: 'Angles above 90° do not fit in a right triangle, so they are defined with the **unit circle**: turn a ray anticlockwise from the positive x-axis through θ; it meets the circle of radius 1 at **`(cos θ, sin θ)`**. cos is the horizontal coordinate, sin the vertical one, and tan = sin/cos.\n\n**Quadrant signs (ASTC: All Students Take Calculus)**\n\n- Quadrant I (0°–90°): **All** positive.\n- Quadrant II (90°–180°): only **Sin** positive (x negative, y positive).\n- Quadrant III (180°–270°): only **Tan** positive (x and y both negative, their ratio positive).\n- Quadrant IV (270°–360°): only **Cos** positive.\n\n**Four steps without a calculator**\n\n1. Find the quadrant → the sign.\n2. Find the **reference angle**, the acute angle between the ray and the **x-axis** (not the y-axis): quadrant II `180° − θ`, III `θ − 180°`, IV `360° − θ` (a sketch beats a memorised rule).\n3. Use the 45-45-90 or 30-60-90 triangle for the reference angle’s value.\n4. Attach the sign from step 1.\n\nExamples: `sin 300°` is in quadrant IV (sin negative), reference 60° → `−√3/2`. `cos 150°` is in quadrant II (cos negative), reference 30° → `−√3/2`. `tan 225°` is in quadrant III (tan positive), reference 45° → `1`.\n\n**Angles on the axes** come straight from the unit-circle coordinates: 0° → (1, 0), 90° → (0, 1), 180° → (−1, 0), 270° → (0, −1). So `sin 0° = 0, cos 0° = 1, tan 0° = 0`, and `sin 90° = 1, cos 90° = 0`, while `tan 90°` is **undefined** (division by zero). In radians: `sin(π/2) = 1`, `cos(π/2) = 0`, `cos π = −1`.\n\nIt works backwards too: sin θ = cos θ means the same sign and a 45° reference angle → θ = 45° (π/4) or 225° (5π/4) only.',
       },
     },
-    { kind: 'formula', label: { th: 'วงกลมหนึ่งหน่วยและมุมอ้างอิง', en: 'Unit circle and reference angles' }, expr: 'point on unit circle = (cos θ, sin θ)\nQII: 180° − θ    QIII: θ − 180°    QIV: 360° − θ\nsigns: I all +, II sin +, III tan +, IV cos +' },
+    { kind: 'formula', label: { th: 'วงกลมหนึ่งหน่วยและมุมอ้างอิง', en: 'Unit circle and reference angles' }, expr: 'point on unit circle = (cos θ, sin θ)\n{QII}: 180° − θ    {QIII}: θ − 180°    {QIV}: 360° − θ\nsigns: {I} all +, {II} sin +, {III} tan +, {IV} cos +' },
     {
       kind: 'figure',
       id: 'mge-unit-circle',
@@ -1733,7 +1733,7 @@ const volume: Lesson = {
         en: '- **Sphere**: `V = (4/3)πr³` (= `πD³/6` with diameter D); surface area `4πr²`.\n- **Hemisphere**: `V = (2/3)πr³`; curved surface `2πr²`, and for a solid hemisphere (with its flat lid) total surface `2πr² + πr² = 3πr²`.\n\nArchimedes’ fact: a sphere that just fits in a cylinder (height 2r) is **⅔ of the cylinder** (`(4/3)πr³ ÷ 2πr³ = 2/3`).\n\nNumber sense: a cube-root radius such as r = ∛3 means the setter wants r³ = 3 to come out round (2025 paper Q17). Know your cubes: 4³ = 64, 5³ = 125, 6³ = 216, 7³ = 343, 8³ = 512, 9³ = 729.',
       },
     },
-    { kind: 'formula', label: { th: 'ทรงกลมและครึ่งทรงกลม', en: 'Sphere and hemisphere' }, expr: 'sphere V = (4/3)πr³ = πD³/6      SA = 4πr²\nhemisphere V = (2/3)πr³      curved SA = 2πr²      total SA = 3πr²' },
+    { kind: 'formula', label: { th: 'ทรงกลมและครึ่งทรงกลม', en: 'Sphere and hemisphere' }, expr: 'sphere V = (4/3)πr³ = πD³/6      {SA} = 4πr²\nhemisphere V = (2/3)πr³      curved {SA} = 2πr²      total {SA} = 3πr²' },
     {
       kind: 'figure',
       id: 'mge-solids',
@@ -1845,7 +1845,7 @@ const volume: Lesson = {
       steps: [
         { th: 'สูงตั้งฉากของกรวย: `h = √(10² − 6²) = 8` (สามเหลี่ยม 6-8-10)', en: 'The cone’s perpendicular height: `h = √(10² − 6²) = 8` (a 6-8-10 triangle).' },
         { th: 'กรวย `⅓π(6²)(8) = 96π` ครึ่งทรงกลม `(2/3)π(6³) = 144π`', en: 'Cone `⅓π(6²)(8) = 96π`; hemisphere `(2/3)π(6³) = 144π`.' },
-        { th: 'รวม `96π + 144π = 240π cm³` ตอบ C (96π คือกรวยอย่างเดียว, ถ้าใช้สูงเอียง 10 แทน 8 กรวยจะเป็น 120π ผิด)', en: 'Total `96π + 144π = 240π cm³`. Answer C. (96π is the cone alone; using the slant height 10 instead of 8 would wrongly give a 120π cone.)' },
+        { th: 'รวม `96π + 144π = 240π {cm³}` ตอบ C (96π คือกรวยอย่างเดียว, ถ้าใช้สูงเอียง 10 แทน 8 กรวยจะเป็น 120π ผิด)', en: 'Total `96π + 144π = 240π {cm³}`. Answer C. (96π is the cone alone; using the slant height 10 instead of 8 would wrongly give a 120π cone.)' },
       ],
       calc: { got: () => (1 / 3) * 36 * Math.sqrt(100 - 36) + (2 / 3) * 216, want: 240, tol: 1e-9 },
     },
@@ -1866,8 +1866,8 @@ const volume: Lesson = {
       choices: ['320π cm³', '500π cm³', '20π cm³', '180π cm³', NONE],
       answer: 3,
       steps: [
-        { th: 'หน้าตัดเป็นวงแหวน: `π(5² − 4²) = 9π cm²`', en: 'The cross-section is a ring: `π(5² − 4²) = 9π cm²`.' },
-        { th: 'ปริมาตร = หน้าตัด × ความยาว `= 9π × 20 = 180π cm³` ตอบ D', en: 'Volume = cross-section × length `= 9π × 20 = 180π cm³`. Answer D.' },
+        { th: 'หน้าตัดเป็นวงแหวน: `π(5² − 4²) = 9π {cm²}`', en: 'The cross-section is a ring: `π(5² − 4²) = 9π {cm²}`.' },
+        { th: 'ปริมาตร = หน้าตัด × ความยาว `= 9π × 20 = 180π {cm³}` ตอบ D', en: 'Volume = cross-section × length `= 9π × 20 = 180π {cm³}`. Answer D.' },
         { th: 'ตัวลวง: 500π คือทรงกระบอกตัน (ไม่หักรู), 320π คือรูข้างใน, 20π คือ π(5 − 4)² × 20 ผิดสูตร', en: 'Traps: 500π is the solid cylinder (hole not removed), 320π is the hole, 20π is the wrong π(5 − 4)² × 20.' },
       ],
       calc: { got: () => (5 ** 2 - 4 ** 2) * 20, want: 180 },
@@ -2004,7 +2004,7 @@ const volume: Lesson = {
       q: { th: 'บีกเกอร์ทรงกระบอกรัศมี 5 cm มีน้ำอยู่ หย่อนลูกเหล็กทรงกลมรัศมี 3 cm ลงไปจนจมมิด ระดับน้ำสูงขึ้นเท่าใด', en: 'A cylindrical beaker of radius 5 cm holds some water. A steel ball of radius 3 cm is dropped in and is fully submerged. How much does the water level rise?' },
       choices: ['1.08 cm', '1.44 cm', '3.6 cm', '4.32 cm', NONE],
       answer: 1,
-      explain: { th: 'ปริมาตรลูกเหล็ก `(4/3)π(27) = 36π` ÷ พื้นที่ฐาน `25π` = `1.44 cm` (1.08 คือลืม 4/3 → 27π/25π)', en: 'Ball volume `(4/3)π(27) = 36π` ÷ base area `25π` = `1.44 cm`. (1.08 forgets the 4/3: 27π/25π.)' },
+      explain: { th: 'ปริมาตรลูกเหล็ก `(4/3)π(27) = 36π` ÷ พื้นที่ฐาน `25π` = `1.44 cm` (1.08 คือลืม 4/3 → 27π/(25π))', en: 'Ball volume `(4/3)π(27) = 36π` ÷ base area `25π` = `1.44 cm`. (1.08 forgets the 4/3: 27π/(25π).)' },
       lesson: L('volume'),
       calc: { got: () => ((4 / 3) * 27) / 25, want: 1.44, tol: 1e-9 },
     },

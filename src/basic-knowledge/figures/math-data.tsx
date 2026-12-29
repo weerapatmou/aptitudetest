@@ -216,7 +216,7 @@ function RateAreaFigure({ lang, params }: FigureProps) {
         <line x1={px(tNow)} y1={Y0} x2={px(tNow)} y2={Y0 + H} stroke={C.ink} strokeDasharray="3 3" />
         <g transform="translate(410 60)">
           <Label x={0} y={0} size={12} weight={700}>{th ? 'อ่านแกนก่อน:' : 'Read the axes:'}</Label>
-          <Label x={0} y={22} size={12} color={C.dim}>{th ? 'แกนตั้ง = อัตรา' : 'y = a rate'}</Label>
+          <Label x={0} y={22} size={12} color={C.dim}>{th ? 'แกนตั้ง = อัตรา' : 'y = {a} rate'}</Label>
           <Label x={0} y={42} size={12} color={C.dim}>{th ? '(kg ต่อชั่วโมง)' : '(kg per hour)'}</Label>
           <Label x={0} y={70} size={12} color={C.dim}>{th ? 'ผลรวม = พื้นที่' : 'total = area'}</Label>
           <Label x={0} y={98} size={20} weight={700} color={C.accent}>{`${fmt(running * 100, 0)} kg`}</Label>
@@ -537,7 +537,7 @@ function DotPlotFigure({ lang, params }: FigureProps) {
             { label: th ? 'ค่าเฉลี่ย = Σx/n' : 'mean = Σx/n', value: `${data.reduce((s, v) => s + v, 0)}/${n} = ${fmt(mean, 2)}`, color: C.accent, strong: true },
             { label: th ? 'มัธยฐาน (ตัวที่ 5)' : 'median (5th value)', value: fmt(median, 0), color: C.green, strong: true },
             { label: th ? 'ฐานนิยม' : 'mode', value: modes.join(', '), color: C.amber },
-            { label: th ? 'พิสัย = max − min' : 'range = max − min', value: `${data[n - 1]} − ${data[0]} = ${range}` },
+            { label: th ? 'พิสัย = max − min' : 'range = maximum − minimum', value: `${data[n - 1]} − ${data[0]} = ${range}` },
             { label: th ? 'SD σ (หารด้วย n)' : 'SD σ (divide by n)', value: fmt(sd, 2), color: C.violet },
           ]}
         />
@@ -615,9 +615,9 @@ function ScatterFigure({ lang, params }: FigureProps) {
       anim={anim}
       controls={
         <>
-          <Slider label={th ? 'เลือกจุดที่ (x)' : 'Pick the point at x ='} value={pick} min={1} max={10} onChange={setPick} />
+          <Slider label={th ? 'เลือกจุดที่ (x)' : 'Pick the point {at} x ='} value={pick} min={1} max={10} onChange={setPick} />
           <Slider label={th ? 'ยกจุดนั้นขึ้น/ลง' : 'Move that point up/down'} value={shift} min={-4} max={4} step={0.5} onChange={setShift} />
-          <Slider label={th ? 'ทำนายที่ x =' : 'Predict at x ='} value={xq} min={0} max={12} step={0.5} onChange={setXq} />
+          <Slider label={th ? 'ทำนายที่ x =' : 'Predict {at} x ='} value={xq} min={0} max={12} step={0.5} onChange={setXq} />
         </>
       }
       readout={
@@ -626,7 +626,7 @@ function ScatterFigure({ lang, params }: FigureProps) {
             { label: th ? 'เส้นแนวโน้ม' : 'best-fit line', value: `ŷ = ${fmt(m, 2)}x ${b < 0 ? '−' : '+'} ${fmt(Math.abs(b), 2)}`, strong: true, color: C.accent },
             { label: th ? 'ความชัน' : 'slope', value: th ? `${m < 0 ? '−' : '+'}${fmt(Math.abs(m), 2)} ต่อ x เพิ่ม 1` : `${m < 0 ? '−' : '+'}${fmt(Math.abs(m), 2)} per 1 unit of x` },
             { label: `ŷ(${fmt(xq, 1)})`, value: `${fmt(yhat(xq), 2)}${extrap ? (th ? '  นอกช่วงข้อมูล!' : '  outside the data!') : ''}`, color: extrap ? C.red : C.ink },
-            { label: th ? `ส่วนเหลือที่ x = ${pick}` : `residual at x = ${pick}`, value: `${fmt(ys[pick - 1]!, 1)} − ${fmt(yhat(pick), 2)} = ${fmt(resid[pick - 1]!, 2)}`, color: C.warm },
+            { label: th ? `ส่วนเหลือที่ x = ${pick}` : `residual {at} x = ${pick}`, value: `${fmt(ys[pick - 1]!, 1)} − ${fmt(yhat(pick), 2)} = ${fmt(resid[pick - 1]!, 2)}`, color: C.warm },
             { label: th ? 'ไกลเส้นที่สุด' : 'farthest point', value: `x = ${SX[far]}` },
           ]}
         />
@@ -699,7 +699,7 @@ function MarginFigure({ lang, params }: FigureProps) {
         <Readout
           rows={[
             { label: th ? 'ค่าคลาดเคลื่อน ≈ 1.96·SD/√n' : 'margin of error ≈ 1.96·SD/√n', value: `1.96·${fmt(sd, 1)}/√${n} = ${fmt(moe, 2)} kg`, strong: true, color: C.accent },
-            { label: th ? 'ช่วง = ค่าเฉลี่ยตัวอย่าง ± MOE' : 'interval = sample mean ± MOE', value: th ? `กว้าง ${fmt(2 * moe, 2)} kg` : `width ${fmt(2 * moe, 2)} kg` },
+            { label: th ? 'ช่วง = ค่าเฉลี่ยตัวอย่าง ± MOE' : 'interval = sample mean ± {MOE}', value: th ? `กว้าง ${fmt(2 * moe, 2)} kg` : `width ${fmt(2 * moe, 2)} kg` },
             { label: th ? 'ครอบค่าจริง μ' : 'contain the true μ', value: `${hits}/20 = ${fmt((hits / 20) * 100, 0)}%`, color: C.green },
             { label: th ? 'n × 4' : 'n × 4', value: th ? 'MOE เหลือครึ่งเดียว' : 'MOE halves' },
           ]}
@@ -728,10 +728,10 @@ function MarginFigure({ lang, params }: FigureProps) {
           );
         })}
         <g transform="translate(400 50)">
-          <Label x={0} y={0} size={12} weight={700}>{th ? 'แต่ละเส้น = 1 การสุ่ม' : 'each bar = one sample'}</Label>
+          <Label x={0} y={0} size={12} weight={700}>{th ? 'แต่ละเส้น = 1 การสุ่ม' : 'each {bar} = one sample'}</Label>
           <Label x={0} y={22} size={12} color={C.accent}>{th ? 'ครอบ μ' : 'contains μ'}</Label>
           <Label x={0} y={42} size={12} color={C.red}>{th ? 'พลาด μ' : 'misses μ'}</Label>
-          <Label x={0} y={72} size={11} color={C.dim}>{th ? '"95%" = อัตราที่วิธีนี้' : '"95%" = how often the'}</Label>
+          <Label x={0} y={72} size={11} color={C.dim}>{th ? '"95%" = อัตราที่วิธีนี้' : '"95%" = {how} often the'}</Label>
           <Label x={0} y={88} size={11} color={C.dim}>{th ? 'ครอบค่าจริงในระยะยาว' : 'method catches μ'}</Label>
           <Label x={0} y={104} size={11} color={C.dim}>{th ? 'ไม่ใช่โอกาสของช่วงเดียว' : 'in the long run'}</Label>
         </g>

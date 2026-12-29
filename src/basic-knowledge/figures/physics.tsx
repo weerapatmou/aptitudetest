@@ -77,7 +77,7 @@ function InclineFigure({ lang, params }: FigureProps) {
         <path d={`M ${ox} ${oy} L ${ox + L * ux} ${oy} L ${ox + L * ux} ${oy + L * uy} Z`} fill="#dbe7f8" stroke={C.dim} strokeWidth={1.5} />
         <path d={`M ${ox + 46} ${oy} A 46 46 0 0 0 ${ox + 46 * ux} ${oy + 46 * uy}`} fill="none" stroke={C.dim} />
         <Label x={ox + 54} y={oy - 8} size={13} color={C.dim}>
-          θ = {angle}°
+          {`θ = ${angle}°`}
         </Label>
 
         {/* block */}
@@ -290,10 +290,10 @@ function FreeFallFigure({ lang, params }: FigureProps) {
             { label: 'v', value: `${fmt(Math.abs(vel), 1)} m/s ${vel > 0.05 ? '↑' : vel < -0.05 ? '↓' : ''}`, color: C.accent },
             mode === 'drop'
               ? { label: 't = √(2h/g)', value: `${fmt(tf, 2)} s`, strong: true }
-              : { label: 'H = u²/2g', value: `${fmt(peak, 1)} m`, strong: true },
+              : { label: 'H = u²/(2g)', value: `${fmt(peak, 1)} m`, strong: true },
             mode === 'drop'
               ? { label: 'v = √(2gh)', value: `${fmt(Math.sqrt(2 * G * h), 1)} m/s`, strong: true }
-              : { label: th ? 't ขึ้น = u/g' : 't up = u/g', value: `${fmt(v0 / G, 2)} s`, strong: true },
+              : { label: th ? 't_up = u/g' : 't_up = u/g', value: `${fmt(v0 / G, 2)} s`, strong: true },
           ]}
         />
       }
@@ -372,8 +372,8 @@ function TwoRopesFigure({ lang, params }: FigureProps) {
           rows={[
             { label: 'T₁ = W cosθ₂ / sin(θ₁+θ₂)', value: `${fmt(T1, 1)} N`, color: C.accent, strong: true },
             { label: 'T₂ = W cosθ₁ / sin(θ₁+θ₂)', value: `${fmt(T2, 1)} N`, color: C.green, strong: true },
-            { label: 'ΣFx = T₁cosθ₁ − T₂cosθ₂', value: fmt(T1 * Math.cos(deg(a1)) - T2 * Math.cos(deg(a2)), 2) },
-            { label: 'ΣFy = T₁sinθ₁ + T₂sinθ₂ − W', value: fmt(T1 * Math.sin(deg(a1)) + T2 * Math.sin(deg(a2)) - W, 2) },
+            { label: 'ΣF_x = T₁cosθ₁ − T₂cosθ₂', value: fmt(T1 * Math.cos(deg(a1)) - T2 * Math.cos(deg(a2)), 2) },
+            { label: 'ΣF_y = T₁sinθ₁ + T₂sinθ₂ − W', value: fmt(T1 * Math.sin(deg(a1)) + T2 * Math.sin(deg(a2)) - W, 2) },
           ]}
         />
       }
@@ -565,7 +565,7 @@ function BrakingFigure({ lang, params }: FigureProps) {
           rows={[
             { label: 'a = F/m', value: `${fmt(a, 2)} m/s²` },
             { label: 'KE = ½mv²', value: `${fmt(KE0 / 1000, 1)} kJ`, color: C.warm },
-            { label: 'd = KE/F = v²/2a', value: `${fmt(d, 1)} m`, strong: true },
+            { label: 'd = KE/F = v²/(2a)', value: `${fmt(d, 1)} m`, strong: true },
             { label: 't = v/a', value: `${fmt(tStop, 2)} s` },
           ]}
         />
@@ -721,7 +721,7 @@ function BounceFigure({ lang, params }: FigureProps) {
   return (
     <FigureFrame
       lang={lang}
-      title={{ th: 'ลูกบอลกระดอน: ความเร็วเปลี่ยนทิศ Δp = m(v ขึ้น + v ลง)', en: 'A bouncing ball: velocity reverses, so Δp = m(v up + v down)' }}
+      title={{ th: 'ลูกบอลกระดอน: ความเร็วเปลี่ยนทิศ Δp = m(v ขึ้น + v ลง)', en: 'A bouncing ball: velocity reverses, so Δp = m(v_up + v_down)' }}
       anim={anim}
       controls={
         <>
@@ -819,7 +819,7 @@ function SpringFigure({ lang, params }: FigureProps) {
         <line x1={wall + 150} y1={sy + 26} x2={wall + 150} y2={sy + 40} stroke={C.red} />
         <line x1={blockX} y1={sy + 26} x2={blockX} y2={sy + 40} stroke={C.red} />
         <Label x={(wall + 150 + blockX) / 2} y={sy + 52} anchor="middle" size={11} color={C.red}>
-          x = {fmt(xNow, 2)} m
+          {`x = ${fmt(xNow, 2)} m`}
         </Label>
         <Axes x={gx} y={gy} w={gw} h={gh} xLabel="x (m)" yLabel="F (N)" />
         {[0, 0.5, 1, 1.5, 2].map((m) => (
@@ -900,7 +900,7 @@ function WaveFigure({ lang, params }: FigureProps) {
           <g>
             <line x1={x0 + 0.25 * lam * S} y1={185} x2={x0 + 1.25 * lam * S} y2={185} stroke={C.green} strokeWidth={2} />
             <Label x={x0 + 0.75 * lam * S} y={180} anchor="middle" size={12} color={C.green} weight={600}>
-              λ = {lam} m
+              {`λ = ${lam} m`}
             </Label>
           </g>
         )}
@@ -935,7 +935,7 @@ function SoundTempFigure({ lang, params }: FigureProps) {
           rows={[
             { label: 'v = 331 + 0.6t', value: `${fmt(v, 1)} m/s`, strong: true, color: C.accent },
             { label: th ? 'เวลาเดินทาง 343 m' : 'time over 343 m', value: `${fmt(travel, 3)} s` },
-            { label: 'T (K) = t + 273', value: `${T + 273} K` },
+            { label: 'T {(K)} = t + 273', value: `${T + 273} K` },
           ]}
         />
       }

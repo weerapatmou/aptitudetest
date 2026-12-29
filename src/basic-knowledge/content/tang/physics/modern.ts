@@ -184,7 +184,7 @@ const relativity: Lesson = {
       kind: 'text',
       body: {
         th: 'วัตถุยาว **L₀** เมื่อวัดขณะมันอยู่นิ่งเทียบกับผู้วัด (**ความยาวแท้** หนังสือเขียน `L_S`) เมื่อวัตถุเคลื่อนที่ด้วยอัตราเร็ว v ผ่านผู้สังเกต ผู้สังเกตจะวัดได้ว่ามัน **สั้นลง** เฉพาะในทิศการเคลื่อนที่: `L = L₀√(1 − v²/c²) = L₀/γ` (หนังสือเขียน `L_M`) ขนาดในทิศตั้งฉาก (y, z) **ไม่เปลี่ยน**\n\n- ความยาวแท้ยาวที่สุดเสมอ `L₀ > L`\n- คนที่ถือไม้เมตรอยู่บนยานเห็นไม้ยาว 1 m เสมอ ไม่ว่าหมุนไปทางไหน เพราะไม้นิ่งเทียบกับเขา คนบนพื้นต่างหากที่เห็นไม้สั้นลงเมื่อไม้ขนานกับทิศการเคลื่อนที่ และยาว 1 m เมื่อไม้ตั้งฉาก\n- **เวลายืดกับความยาวหดเป็นเรื่องเดียวกันมองคนละกรอบ:** มิวออนในกรอบของโลกอายุยืด γ เท่า ส่วนในกรอบของมิวออนเอง ชั้นบรรยากาศหนา 10 km หดเหลือ 10/γ km ทั้งสองแบบได้ข้อสรุปเดียวกันว่ามันถึงพื้น\n- นักเดินทางไปดาวที่ไกล 4 ปีแสงด้วย 0.8c: คนบนโลกวัดเวลาเดินทาง `4/0.8 = 5 ปี` นักเดินทางเห็นระยะหดเหลือ `4 × 0.6 = 2.4 ปีแสง` ใช้เวลา `2.4/0.8 = 3 ปี` (= 5/γ) และทั้งสองฝ่ายวัดอัตราเร็วสัมพัทธ์ได้ 0.8c เท่ากัน',
-        en: 'An object has length **L₀** when measured at rest relative to the observer (the **proper length**, the book’s `L_S`). When it moves past an observer at speed v, that observer finds it **shorter**, only along the direction of motion: `L = L₀√(1 − v²/c²) = L₀/γ` (the book’s `L_M`). Sizes across the motion (y, z) **do not change**.\n\n- The proper length is always the longest, `L₀ > L`.\n- A person holding a metre stick on the ship always sees it 1 m long, however it is turned, because it is at rest relative to them. It is the ground observer who sees it shortened when it lies along the motion, and 1 m long when it is perpendicular.\n- **Time dilation and length contraction are one effect seen from two frames:** in Earth’s frame the muon lives γ times longer; in the muon’s frame the 10 km of atmosphere shrinks to 10/γ km. Both conclude it reaches the ground.\n- A trip to a star 4 light years away at 0.8c: Earth measures `4/0.8 = 5 years`; the travellers see the distance contracted to `4 × 0.6 = 2.4 ly`, taking `2.4/0.8 = 3 years` (= 5/γ). Both sides measure the same relative speed, 0.8c.',
+        en: 'An object has length **L₀** when measured at rest relative to the observer (the **proper length**, the book’s `L_S`). When it moves past an observer at speed v, that observer finds it **shorter**, only along the direction of motion: `L = L₀√(1 − v²/c²) = L₀/γ` (the book’s `L_M`). Sizes across the motion (y, z) **do not change**.\n\n- The proper length is always the longest, `L₀ > L`.\n- A person holding a metre stick on the ship always sees it 1 m long, however it is turned, because it is at rest relative to them. It is the ground observer who sees it shortened when it lies along the motion, and 1 m long when it is perpendicular.\n- **Time dilation and length contraction are one effect seen from two frames:** in Earth’s frame the muon lives γ times longer; in the muon’s frame the 10 km of atmosphere shrinks to 10/γ km. Both conclude it reaches the ground.\n- A trip to a star 4 light years away at 0.8c: Earth measures `4/0.8 = 5 years`; the travellers see the distance contracted to `4 × 0.6 = 2.4 {ly}`, taking `2.4/0.8 = 3 years` (= 5/γ). Both sides measure the same relative speed, 0.8c.',
       },
     },
     {
@@ -194,7 +194,7 @@ const relativity: Lesson = {
       vars: [
         { sym: 'L₀', meaning: { th: 'ความยาวแท้ วัดขณะวัตถุนิ่งเทียบกับผู้วัด (m)', en: 'proper length, measured at rest relative to the observer (m)' } },
         { sym: 'L', meaning: { th: 'ความยาวที่ผู้สังเกตซึ่งเห็นวัตถุเคลื่อนที่วัดได้ (m)', en: 'length measured by an observer who sees it moving (m)' } },
-        { sym: '1 ly', meaning: { th: '= c × 1 ปี = 9.46 × 10¹⁵ m (1 ปี ≈ 3.16 × 10⁷ s)', en: '= c × 1 year = 9.46 × 10¹⁵ m (1 year ≈ 3.16 × 10⁷ s)' } },
+        { sym: '1 {ly}', meaning: { th: '= c × 1 ปี = 9.46 × 10¹⁵ m (1 ปี ≈ 3.16 × 10⁷ s)', en: '= c × 1 year = 9.46 × 10¹⁵ m (1 year ≈ 3.16 × 10⁷ s)' } },
       ],
     },
 
@@ -202,17 +202,17 @@ const relativity: Lesson = {
     {
       kind: 'text',
       body: {
-        th: 'กรอบ S′ (เช่น ยาน) เคลื่อนที่ด้วยอัตราเร็ว `v_O′O` เทียบกับกรอบ S (เช่น โลก) วัตถุ P เคลื่อนที่ในแนว x ด้วยอัตราเร็ว `v_PO′` เทียบกับ S′ แบบนิวตันเราจะบวกตรง ๆ แต่ถ้าบวกตรง ๆ จะได้เร็วกว่า c ได้ สูตรที่ถูกคือ\n\n`v_PO = (v_PO′ + v_O′O) / (1 + v_PO′ v_O′O / c²)`\n\n- ถ้าความเร็วทั้งสองน้อยมากเมื่อเทียบกับ c ตัวส่วน ≈ 1 ได้ผลบวกธรรมดา\n- ผลลัพธ์ไม่เกิน c เสมอ ถ้า `v_PO′ = c` (ยิงแสงออกจากยาน) ได้ `v_PO = c` พอดี ตรงกับสมมุติฐานข้อ 2\n- ถ้าวัตถุวิ่ง **สวนทาง** กับการเคลื่อนที่ของ S′ ให้ใส่ v_PO′ เป็นลบ\n- ยานสองลำวิ่งเข้าหากันด้วย 0.5c ต่างก็เทียบกับโลก ลำหนึ่งวัดอีกลำได้ `(0.5 + 0.5)c/(1 + 0.25) = 0.8c` ไม่ใช่ 1.0c',
-        en: 'Frame S′ (say a ship) moves at speed `v_O′O` relative to frame S (say Earth). An object P moves along x at `v_PO′` relative to S′. Newton would simply add them, but simple addition can exceed c. The correct rule is\n\n`v_PO = (v_PO′ + v_O′O) / (1 + v_PO′ v_O′O / c²)`\n\n- When both speeds are much less than c, the denominator ≈ 1 and you get ordinary addition.\n- The result never exceeds c. With `v_PO′ = c` (light sent from the ship), `v_PO = c` exactly, as postulate 2 demands.\n- If the object moves **against** the motion of S′, put v_PO′ in as negative.\n- Two ships approaching each other at 0.5c each, relative to Earth: one measures the other at `(0.5 + 0.5)c/(1 + 0.25) = 0.8c`, not 1.0c.',
+        th: 'กรอบ S′ (เช่น ยาน) เคลื่อนที่ด้วยอัตราเร็ว `v_{O′O}` เทียบกับกรอบ S (เช่น โลก) วัตถุ P เคลื่อนที่ในแนว x ด้วยอัตราเร็ว `v_{PO′}` เทียบกับ S′ แบบนิวตันเราจะบวกตรง ๆ แต่ถ้าบวกตรง ๆ จะได้เร็วกว่า c ได้ สูตรที่ถูกคือ\n\n`v_PO = (v_{PO′} + v_{O′O}) / (1 + v_{PO′} v_{O′O} / c²)`\n\n- ถ้าความเร็วทั้งสองน้อยมากเมื่อเทียบกับ c ตัวส่วน ≈ 1 ได้ผลบวกธรรมดา\n- ผลลัพธ์ไม่เกิน c เสมอ ถ้า `v_{PO′} = c` (ยิงแสงออกจากยาน) ได้ `v_PO = c` พอดี ตรงกับสมมุติฐานข้อ 2\n- ถ้าวัตถุวิ่ง **สวนทาง** กับการเคลื่อนที่ของ S′ ให้ใส่ v_{PO′} เป็นลบ\n- ยานสองลำวิ่งเข้าหากันด้วย 0.5c ต่างก็เทียบกับโลก ลำหนึ่งวัดอีกลำได้ `(0.5 + 0.5)c/(1 + 0.25) = 0.8c` ไม่ใช่ 1.0c',
+        en: 'Frame S′ (say a ship) moves at speed `v_{O′O}` relative to frame S (say Earth). An object P moves along x at `v_{PO′}` relative to S′. Newton would simply add them, but simple addition can exceed c. The correct rule is\n\n`v_PO = (v_{PO′} + v_{O′O}) / (1 + v_{PO′} v_{O′O} / c²)`\n\n- When both speeds are much less than c, the denominator ≈ 1 and you get ordinary addition.\n- The result never exceeds c. With `v_{PO′} = c` (light sent from the ship), `v_PO = c` exactly, as postulate 2 demands.\n- If the object moves **against** the motion of S′, put v_{PO′} in as negative.\n- Two ships approaching each other at 0.5c each, relative to Earth: one measures the other at `(0.5 + 0.5)c/(1 + 0.25) = 0.8c`, not 1.0c.',
       },
     },
     {
       kind: 'formula',
       label: { th: 'การรวมความเร็วเชิงสัมพัทธภาพ', en: 'Relativistic velocity addition' },
-      expr: 'v_PO = (v_PO′ + v_O′O) / (1 + v_PO′·v_O′O / c²)',
+      expr: 'v_PO = (v_{PO′} + v_{O′O}) / (1 + v_{PO′}·v_{O′O} / c²)',
       vars: [
-        { sym: 'v_O′O', meaning: { th: 'อัตราเร็วของกรอบ S′ เทียบกับ S', en: 'speed of frame S′ relative to S' } },
-        { sym: 'v_PO′', meaning: { th: 'อัตราเร็วของวัตถุเทียบกับ S′ (ลบ ถ้าสวนทาง)', en: 'speed of the object relative to S′ (negative if opposite)' } },
+        { sym: 'v_{O′O}', meaning: { th: 'อัตราเร็วของกรอบ S′ เทียบกับ S', en: 'speed of frame S′ relative to S' } },
+        { sym: 'v_{PO′}', meaning: { th: 'อัตราเร็วของวัตถุเทียบกับ S′ (ลบ ถ้าสวนทาง)', en: 'speed of the object relative to S′ (negative if opposite)' } },
         { sym: 'v_PO', meaning: { th: 'อัตราเร็วของวัตถุเทียบกับ S (ไม่เกิน c)', en: 'speed of the object relative to S (never above c)' } },
       ],
     },
@@ -283,13 +283,13 @@ const relativity: Lesson = {
     {
       kind: 'example',
       q: {
-        th: 'เครื่องบินโดยสารบินด้วยอัตราเร็ว 250 m/s นาน 10.0 ชั่วโมง (เวลาตามนาฬิกาบนพื้น) นาฬิกาบนเครื่องเดินช้ากว่าบนพื้นเท่าใด (คิดเฉพาะสัมพัทธภาพพิเศษ ใช้ γ ≈ 1 + v²/2c², c = 3.00 × 10⁸ m/s)',
-        en: 'An airliner flies at 250 m/s for 10.0 hours of ground time. By how much does an onboard clock fall behind a ground clock? (Special relativity only; use γ ≈ 1 + v²/2c², c = 3.00 × 10⁸ m/s.)',
+        th: 'เครื่องบินโดยสารบินด้วยอัตราเร็ว 250 m/s นาน 10.0 ชั่วโมง (เวลาตามนาฬิกาบนพื้น) นาฬิกาบนเครื่องเดินช้ากว่าบนพื้นเท่าใด (คิดเฉพาะสัมพัทธภาพพิเศษ ใช้ γ ≈ 1 + v²/(2c²), c = 3.00 × 10⁸ m/s)',
+        en: 'An airliner flies at 250 m/s for 10.0 hours of ground time. By how much does an onboard clock fall behind a ground clock? (Special relativity only; use γ ≈ 1 + v²/(2c²), c = 3.00 × 10⁸ m/s.)',
       },
       choices: ['25.0 ns', '3.5 × 10⁻¹³ s', '12.5 μs', '12.5 ns', NONE],
       answer: 3,
       steps: [
-        { th: 'ส่วนต่าง `Δt − Δt₀ ≈ Δt × v²/(2c²)` เพราะ `Δt₀ = Δt/γ ≈ Δt(1 − v²/2c²)`', en: 'The lag is `Δt − Δt₀ ≈ Δt × v²/(2c²)`, since `Δt₀ = Δt/γ ≈ Δt(1 − v²/2c²)`.' },
+        { th: 'ส่วนต่าง `Δt − Δt₀ ≈ Δt × v²/(2c²)` เพราะ `Δt₀ = Δt/γ ≈ Δt(1 − v²/(2c²))`', en: 'The lag is `Δt − Δt₀ ≈ Δt × v²/(2c²)`, since `Δt₀ = Δt/γ ≈ Δt(1 − v²/(2c²))`.' },
         { th: '`v²/(2c²) = 250²/(2 × 9.00 × 10¹⁶) = 62,500/1.80 × 10¹⁷ = 3.47 × 10⁻¹³`', en: '`v²/(2c²) = 250²/(2 × 9.00 × 10¹⁶) = 62,500/1.80 × 10¹⁷ = 3.47 × 10⁻¹³`' },
         { th: '`Δt = 10.0 h = 36,000 s` → ส่วนต่าง `= 36,000 × 3.47 × 10⁻¹³ = 1.25 × 10⁻⁸ s = 12.5 ns` ตอบ D (นาฬิกาอะตอมวัดได้จริง แต่ไม่มีผลต่อชีวิตนักบิน)', en: '`Δt = 10.0 h = 36,000 s`, so the lag `= 36,000 × 3.47 × 10⁻¹³ = 1.25 × 10⁻⁸ s = 12.5 ns`. Answer D. (Atomic clocks can measure this; it has no effect on a pilot’s life.)' },
         { th: '25.0 ns คือลืม ½, 3.5 × 10⁻¹³ s คือได้แค่สัดส่วนแต่ลืมคูณเวลา และ 12.5 μs คือแปลงคำอุปสรรคผิด (10⁻⁸ s = 10 ns ไม่ใช่ μs)', en: '25.0 ns drops the ½; 3.5 × 10⁻¹³ s is only the fraction, not multiplied by the time; 12.5 μs is a prefix slip (10⁻⁸ s is 10 ns, not μs).' },
@@ -566,7 +566,7 @@ const quantum: Lesson = {
         { en: 'Photoelectric effect', th: 'ปรากฏการณ์โฟโตอิเล็กทริก' },
         { en: 'Photoelectron', th: 'โฟโตอิเล็กตรอน' },
         { en: 'Work function (φ)', th: 'ฟังก์ชันงาน (พลังงานยึดเหนี่ยวที่ผิวโลหะ)' },
-        { en: 'Stopping potential (Vs)', th: 'ศักย์หยุดยั้ง' },
+        { en: 'Stopping potential (V_s)', th: 'ศักย์หยุดยั้ง' },
         { en: 'Threshold frequency / wavelength', th: 'ความถี่ขีดเริ่ม / ความยาวคลื่นขีดเริ่ม' },
         { en: 'Compton effect', th: 'ปรากฏการณ์คอมป์ตัน', note: { th: 'โฟตอนชนอิเล็กตรอนแล้วความยาวคลื่นยาวขึ้น', en: 'a photon scatters off an electron and its wavelength grows' } },
         { en: 'de Broglie wavelength', th: 'ความยาวคลื่นเดอบรอยล์' },
@@ -582,14 +582,14 @@ const quantum: Lesson = {
     {
       kind: 'text',
       body: {
-        th: 'รังสีแม่เหล็กไฟฟ้าทุกชนิด (คลื่นวิทยุ อินฟราเรด แสง UV รังสีเอกซ์ รังสีแกมมา) มี **ธรรมชาติสองแบบ**:\n\n- ขณะ **เดินทาง** ประพฤติตัวเป็น **คลื่น** จึงแทรกสอดและเลี้ยวเบนได้ (บทที่ 40)\n- ขณะ **ทำอันตรกิริยากับอะตอมหรือโมเลกุล** (ถูกดูดกลืนหรือปล่อยออก) ประพฤติตัวเป็นกระแสของ **ก้อนพลังงาน** เรียกว่า **โฟตอน** หรือควอนตัมของแสง\n\nพลังงานของโฟตอนหนึ่งตัวขึ้นกับความถี่เท่านั้น: `E = hf = hc/λ` ความถี่สูง (λ สั้น) โฟตอนพลังงานสูง: รังสีแกมมา > เอกซ์ > UV > แสงม่วง > แสงแดง > อินฟราเรด > วิทยุ\n\nสูตรลัดที่ต้องจำ: **hc = 1240 eV·nm** ดังนั้น `E (eV) = 1240/λ (nm)` เช่น แสง 1240 nm (อินฟราเรด) = 1.00 eV แสงที่ตามองเห็น 400–700 nm มีพลังงาน 3.1–1.8 eV และ UV ที่ทำให้ผิวไหม้ (~3.5 eV) มี λ ≈ 354 nm\n\n**ความเข้มของแสง** = พลังงานต่อเวลา ลำแสงกำลัง P ที่ความยาวคลื่น λ มีโฟตอนต่อวินาที `N = P/(hc/λ)` แสงจ้าขึ้นหมายถึง **โฟตอนมากขึ้น** ไม่ใช่โฟตอนแต่ละตัวมีพลังงานมากขึ้น\n\nการบิน: ที่ระดับบินเดินทาง ชั้นบรรยากาศที่กรองรังสี UV เหลือน้อยลง โฟตอน UV พลังงานสูงพอจะทำลายพันธะเคมีในผิวหนังและตา จึงต้องใช้แว่นกันแดดที่กัน UV ได้',
-        en: 'All electromagnetic radiation (radio, infrared, light, UV, X-rays, gamma rays) has a **dual nature**:\n\n- While **travelling** it behaves as a **wave**, so it interferes and diffracts (chapter 40).\n- When it **interacts with atoms and molecules** (absorbed or emitted) it behaves as a stream of **energy packets** called **photons**, or light quanta.\n\nA single photon’s energy depends only on the frequency: `E = hf = hc/λ`. High frequency (short λ) means high-energy photons: gamma > X-ray > UV > violet > red > infrared > radio.\n\nA shortcut worth memorising: **hc = 1240 eV·nm**, so `E (eV) = 1240/λ (nm)`. Light of 1240 nm (infrared) is 1.00 eV; visible light, 400–700 nm, is 3.1–1.8 eV; the UV that causes sunburn (~3.5 eV) has λ ≈ 354 nm.\n\n**Intensity** is energy per unit time. A beam of power P at wavelength λ carries `N = P/(hc/λ)` photons per second. Brighter light means **more photons**, not more energetic ones.\n\nAviation: at cruise altitude there is less atmosphere above to filter UV, and UV photons carry enough energy to break chemical bonds in skin and eyes, which is why pilots wear UV-blocking sunglasses.',
+        th: 'รังสีแม่เหล็กไฟฟ้าทุกชนิด (คลื่นวิทยุ อินฟราเรด แสง UV รังสีเอกซ์ รังสีแกมมา) มี **ธรรมชาติสองแบบ**:\n\n- ขณะ **เดินทาง** ประพฤติตัวเป็น **คลื่น** จึงแทรกสอดและเลี้ยวเบนได้ (บทที่ 40)\n- ขณะ **ทำอันตรกิริยากับอะตอมหรือโมเลกุล** (ถูกดูดกลืนหรือปล่อยออก) ประพฤติตัวเป็นกระแสของ **ก้อนพลังงาน** เรียกว่า **โฟตอน** หรือควอนตัมของแสง\n\nพลังงานของโฟตอนหนึ่งตัวขึ้นกับความถี่เท่านั้น: `E = hf = hc/λ` ความถี่สูง (λ สั้น) โฟตอนพลังงานสูง: รังสีแกมมา > เอกซ์ > UV > แสงม่วง > แสงแดง > อินฟราเรด > วิทยุ\n\nสูตรลัดที่ต้องจำ: **hc = 1240 eV·nm** ดังนั้น `E {(eV)} = 1240/λ {(nm)}` เช่น แสง 1240 nm (อินฟราเรด) = 1.00 eV แสงที่ตามองเห็น 400–700 nm มีพลังงาน 3.1–1.8 eV และ UV ที่ทำให้ผิวไหม้ (~3.5 eV) มี λ ≈ 354 nm\n\n**ความเข้มของแสง** = พลังงานต่อเวลา ลำแสงกำลัง P ที่ความยาวคลื่น λ มีโฟตอนต่อวินาที `N = P/(hc/λ)` แสงจ้าขึ้นหมายถึง **โฟตอนมากขึ้น** ไม่ใช่โฟตอนแต่ละตัวมีพลังงานมากขึ้น\n\nการบิน: ที่ระดับบินเดินทาง ชั้นบรรยากาศที่กรองรังสี UV เหลือน้อยลง โฟตอน UV พลังงานสูงพอจะทำลายพันธะเคมีในผิวหนังและตา จึงต้องใช้แว่นกันแดดที่กัน UV ได้',
+        en: 'All electromagnetic radiation (radio, infrared, light, UV, X-rays, gamma rays) has a **dual nature**:\n\n- While **travelling** it behaves as a **wave**, so it interferes and diffracts (chapter 40).\n- When it **interacts with atoms and molecules** (absorbed or emitted) it behaves as a stream of **energy packets** called **photons**, or light quanta.\n\nA single photon’s energy depends only on the frequency: `E = hf = hc/λ`. High frequency (short λ) means high-energy photons: gamma > X-ray > UV > violet > red > infrared > radio.\n\nA shortcut worth memorising: **hc = 1240 eV·nm**, so `E {(eV)} = 1240/λ {(nm)}`. Light of 1240 nm (infrared) is 1.00 eV; visible light, 400–700 nm, is 3.1–1.8 eV; the UV that causes sunburn (~3.5 eV) has λ ≈ 354 nm.\n\n**Intensity** is energy per unit time. A beam of power P at wavelength λ carries `N = P/(hc/λ)` photons per second. Brighter light means **more photons**, not more energetic ones.\n\nAviation: at cruise altitude there is less atmosphere above to filter UV, and UV photons carry enough energy to break chemical bonds in skin and eyes, which is why pilots wear UV-blocking sunglasses.',
       },
     },
     {
       kind: 'formula',
       label: { th: 'พลังงานของโฟตอน', en: 'Photon energy' },
-      expr: 'E = h f = h c / λ      E (eV) = 1240 / λ (nm)',
+      expr: 'E = h f = h c / λ      E {(eV)} = 1240 / λ {(nm)}',
       vars: [
         { sym: 'h', meaning: { th: 'ค่าคงตัวของพลังค์ 6.63 × 10⁻³⁴ J·s', en: 'Planck’s constant, 6.63 × 10⁻³⁴ J·s' } },
         { sym: 'f', meaning: { th: 'ความถี่ (Hz)', en: 'frequency (Hz)' } },
@@ -608,24 +608,24 @@ const quantum: Lesson = {
     {
       kind: 'text',
       body: {
-        th: 'เมื่อแสงที่เหมาะสมตกกระทบผิวโลหะ อิเล็กตรอนหลุดออกมาได้ ภาพที่ถูกต้องคือ **โฟตอนหนึ่งตัวถูกดูดกลืนโดยอิเล็กตรอนหนึ่งตัว** ทั้งก้อน ถ้าพลังงานพอ อิเล็กตรอนจะขึ้นมาถึงผิวและหลุดออกพร้อมพลังงานจลน์\n\n**ฟังก์ชันงาน φ** คือพลังงานน้อยที่สุดที่ต้องใช้ดึงอิเล็กตรอนหลุดจากผิวโลหะ (ค่าเฉพาะของโลหะแต่ละชนิด) อิเล็กตรอนที่อยู่ลึกกว่าต้องเสียพลังงานระหว่างทางมากกว่า จึงออกมาด้วยพลังงานจลน์หลายค่า ตัวที่อยู่ใกล้ผิวที่สุดได้พลังงานจลน์ **สูงสุด** ตามสมการโฟโตอิเล็กทริกของไอน์สไตน์ `KEmax = hf − φ`\n\n**ศักย์หยุดยั้ง Vs:** ถ้าต่อขั้วไฟฟ้าต้านอิเล็กตรอน ต้องใช้ความต่างศักย์ Vs จึงหยุดตัวที่เร็วที่สุดได้: `eVs = KEmax = hf − φ` ถ้าใช้หน่วย eV ตัวเลขของ KEmax (eV) เท่ากับ Vs (V) พอดี เช่น KEmax = 1.2 eV ต้องใช้ศักย์หยุดยั้ง 1.2 V\n\n**ขีดเริ่ม (threshold):** ถ้า hf < φ ไม่มีอิเล็กตรอนหลุดเลย **ไม่ว่าแสงจะจ้าแค่ไหน** ที่ขีดเริ่มพอดี `hf₀ = φ` → `λ₀ = hc/φ` แสงที่ λ ยาวกว่า λ₀ ใช้ไม่ได้ สำหรับโลหะทั่วไป λ₀ อยู่ในช่วงแสงที่มองเห็นหรือ UV รังสีเอกซ์ดึงอิเล็กตรอนหลุดได้ง่าย ส่วนอินฟราเรดไกลทำไม่ได้\n\n**ผลการทดลองที่ทฤษฎีคลื่นอธิบายไม่ได้ (ใช้ตอบข้อสอบแนวคิด):**\n\n- พลังงานจลน์สูงสุดขึ้นกับ **ความถี่** ไม่ขึ้นกับความเข้ม\n- **ความเข้ม** เพิ่ม → จำนวนอิเล็กตรอน (กระแส) เพิ่ม แต่ KEmax และ Vs เท่าเดิม\n- มีความถี่ขีดเริ่ม ต่ำกว่านั้นไม่หลุดเลย\n- อิเล็กตรอนหลุดทันที ไม่ต้องรอสะสมพลังงาน\n- กราฟ KEmax กับ f เป็นเส้นตรง **ความชัน = h** ตัดแกน f ที่ f₀ และต่อเส้นไปตัดแกน KE ที่ −φ\n\nการใช้งาน: โฟโตเซลล์ เซนเซอร์แสง และหลอดโฟโตมัลติพลายเออร์',
-        en: 'When suitable light falls on a metal, electrons can be knocked out. The correct picture: **one photon is absorbed whole by one electron**. If the energy is enough, the electron reaches the surface and escapes with kinetic energy.\n\nThe **work function φ** is the least energy needed to free an electron from the surface (a property of each metal). Electrons from deeper inside lose more on the way out, so electrons emerge with a range of kinetic energies. Those near the surface get the **maximum**, given by Einstein’s photoelectric equation `KEmax = hf − φ`.\n\n**Stopping potential Vs:** apply a retarding voltage and it takes Vs to stop the fastest electrons: `eVs = KEmax = hf − φ`. Working in eV, the number for KEmax (eV) equals Vs (V): KEmax = 1.2 eV needs a 1.2 V stopping potential.\n\n**Threshold:** if hf < φ, no electrons come out at all, **however bright the light**. At threshold `hf₀ = φ`, so `λ₀ = hc/φ`; light with λ longer than λ₀ does nothing. For ordinary metals λ₀ is in the visible or UV. X-rays free photoelectrons easily; far-infrared photons cannot.\n\n**Results the wave theory could not explain (use these for concept questions):**\n\n- The maximum kinetic energy depends on **frequency**, not intensity.\n- More **intensity** → more electrons (more current), but the same KEmax and Vs.\n- There is a threshold frequency; below it, nothing.\n- Emission is instant; there is no waiting to "soak up" energy.\n- A graph of KEmax against f is a straight line with **slope h**, crossing the f-axis at f₀ and, extended, the KE-axis at −φ.\n\nUses: photocells, light sensors and photomultiplier tubes.',
+        th: 'เมื่อแสงที่เหมาะสมตกกระทบผิวโลหะ อิเล็กตรอนหลุดออกมาได้ ภาพที่ถูกต้องคือ **โฟตอนหนึ่งตัวถูกดูดกลืนโดยอิเล็กตรอนหนึ่งตัว** ทั้งก้อน ถ้าพลังงานพอ อิเล็กตรอนจะขึ้นมาถึงผิวและหลุดออกพร้อมพลังงานจลน์\n\n**ฟังก์ชันงาน φ** คือพลังงานน้อยที่สุดที่ต้องใช้ดึงอิเล็กตรอนหลุดจากผิวโลหะ (ค่าเฉพาะของโลหะแต่ละชนิด) อิเล็กตรอนที่อยู่ลึกกว่าต้องเสียพลังงานระหว่างทางมากกว่า จึงออกมาด้วยพลังงานจลน์หลายค่า ตัวที่อยู่ใกล้ผิวที่สุดได้พลังงานจลน์ **สูงสุด** ตามสมการโฟโตอิเล็กทริกของไอน์สไตน์ `KE_max = hf − φ`\n\n**ศักย์หยุดยั้ง V_s:** ถ้าต่อขั้วไฟฟ้าต้านอิเล็กตรอน ต้องใช้ความต่างศักย์ V_s จึงหยุดตัวที่เร็วที่สุดได้: `eV_s = KE_max = hf − φ` ถ้าใช้หน่วย eV ตัวเลขของ KE_max (eV) เท่ากับ V_s (V) พอดี เช่น KE_max = 1.2 eV ต้องใช้ศักย์หยุดยั้ง 1.2 V\n\n**ขีดเริ่ม (threshold):** ถ้า hf < φ ไม่มีอิเล็กตรอนหลุดเลย **ไม่ว่าแสงจะจ้าแค่ไหน** ที่ขีดเริ่มพอดี `hf₀ = φ` → `λ₀ = hc/φ` แสงที่ λ ยาวกว่า λ₀ ใช้ไม่ได้ สำหรับโลหะทั่วไป λ₀ อยู่ในช่วงแสงที่มองเห็นหรือ UV รังสีเอกซ์ดึงอิเล็กตรอนหลุดได้ง่าย ส่วนอินฟราเรดไกลทำไม่ได้\n\n**ผลการทดลองที่ทฤษฎีคลื่นอธิบายไม่ได้ (ใช้ตอบข้อสอบแนวคิด):**\n\n- พลังงานจลน์สูงสุดขึ้นกับ **ความถี่** ไม่ขึ้นกับความเข้ม\n- **ความเข้ม** เพิ่ม → จำนวนอิเล็กตรอน (กระแส) เพิ่ม แต่ KE_max และ V_s เท่าเดิม\n- มีความถี่ขีดเริ่ม ต่ำกว่านั้นไม่หลุดเลย\n- อิเล็กตรอนหลุดทันที ไม่ต้องรอสะสมพลังงาน\n- กราฟ KE_max กับ f เป็นเส้นตรง **ความชัน = h** ตัดแกน f ที่ f₀ และต่อเส้นไปตัดแกน KE ที่ −φ\n\nการใช้งาน: โฟโตเซลล์ เซนเซอร์แสง และหลอดโฟโตมัลติพลายเออร์',
+        en: 'When suitable light falls on a metal, electrons can be knocked out. The correct picture: **one photon is absorbed whole by one electron**. If the energy is enough, the electron reaches the surface and escapes with kinetic energy.\n\nThe **work function φ** is the least energy needed to free an electron from the surface (a property of each metal). Electrons from deeper inside lose more on the way out, so electrons emerge with a range of kinetic energies. Those near the surface get the **maximum**, given by Einstein’s photoelectric equation `KE_max = hf − φ`.\n\n**Stopping potential V_s:** apply a retarding voltage and it takes V_s to stop the fastest electrons: `eV_s = KE_max = hf − φ`. Working in eV, the number for KE_max (eV) equals V_s (V): KE_max = 1.2 eV needs a 1.2 V stopping potential.\n\n**Threshold:** if hf < φ, no electrons come out at all, **however bright the light**. At threshold `hf₀ = φ`, so `λ₀ = hc/φ`; light with λ longer than λ₀ does nothing. For ordinary metals λ₀ is in the visible or UV. X-rays free photoelectrons easily; far-infrared photons cannot.\n\n**Results the wave theory could not explain (use these for concept questions):**\n\n- The maximum kinetic energy depends on **frequency**, not intensity.\n- More **intensity** → more electrons (more current), but the same KE_max and V_s.\n- There is a threshold frequency; below it, nothing.\n- Emission is instant; there is no waiting to "soak up" energy.\n- A graph of KE_max against f is a straight line with **slope h**, crossing the f-axis at f₀ and, extended, the KE-axis at −φ.\n\nUses: photocells, light sensors and photomultiplier tubes.',
       },
     },
     {
       kind: 'formula',
       label: { th: 'สมการโฟโตอิเล็กทริกของไอน์สไตน์', en: 'Einstein’s photoelectric equation' },
-      expr: 'KEmax = ½ m v²max = h f − φ = e Vs',
+      expr: 'KE_max = ½ m v_max² = h f − φ = e V_s',
       vars: [
         { sym: 'φ', meaning: { th: 'ฟังก์ชันงานของโลหะ (J หรือ eV)', en: 'work function of the metal (J or eV)' } },
-        { sym: 'Vs', meaning: { th: 'ศักย์หยุดยั้ง (V)', en: 'stopping potential (V)' } },
+        { sym: 'V_s', meaning: { th: 'ศักย์หยุดยั้ง (V)', en: 'stopping potential (V)' } },
         { sym: 'e', meaning: { th: 'ประจุอิเล็กตรอน 1.60 × 10⁻¹⁹ C', en: 'electron charge, 1.60 × 10⁻¹⁹ C' } },
       ],
     },
     {
       kind: 'formula',
       label: { th: 'ขีดเริ่ม', en: 'Threshold' },
-      expr: 'h f₀ = φ      λ₀ = h c / φ = 1240 / φ(eV)  nm',
+      expr: 'h f₀ = φ      λ₀ = h c / φ = 1240 / φ{(eV)} {nm}',
       vars: [{ sym: 'λ₀', meaning: { th: 'ความยาวคลื่นยาวที่สุดที่ยังดึงอิเล็กตรอนหลุดได้', en: 'longest wavelength that can still free electrons' } }],
     },
     {
@@ -660,16 +660,16 @@ const quantum: Lesson = {
     {
       kind: 'text',
       body: {
-        th: 'โฟตอนชนกับอนุภาคที่มีมวลได้ เหมือนลูกบิลเลียด เมื่อโฟตอนความยาวคลื่น λᵢ ชนอิเล็กตรอนอิสระที่อยู่นิ่ง แล้วกระเจิงออกไปทำมุม θ กับแนวเดิม มันส่งพลังงานและโมเมนตัมบางส่วนให้อิเล็กตรอน โฟตอนที่กระเจิงจึง **พลังงานลดลง ความยาวคลื่นยาวขึ้น** เป็น λs\n\n- ค่า `h/(mₑc) = 2.43 × 10⁻¹² m = 2.43 pm` เรียกว่าความยาวคลื่นคอมป์ตันของอิเล็กตรอน\n- θ = 0° ไม่เปลี่ยน θ = 90° เพิ่ม 2.43 pm θ = 180° (สะท้อนกลับ) เพิ่มมากสุด 4.86 pm\n- การเพิ่มนี้เล็กมาก สังเกตได้ชัดเฉพาะกับรังสีพลังงานสูง เช่น รังสีเอกซ์หรือแกมมา ที่ λ เองก็สั้นระดับ pm (แสงที่มองเห็น 500 nm เพิ่ม 2.43 pm แทบไม่มีผล)\n- อัตราเร็วของโฟตอนหลังชนยังเป็น c เสมอ สิ่งที่เปลี่ยนคือ λ\n- ถ้าชนโปรตอนแทน ใช้มวลโปรตอนในสูตร การเปลี่ยนแปลงเล็กลง 1836 เท่า\n\nปรากฏการณ์นี้ยืนยันว่าโฟตอนมีโมเมนตัม p = h/λ จริง',
-        en: 'A photon can collide with a particle that has mass, like billiard balls. When a photon of wavelength λᵢ hits a free electron at rest and scatters at angle θ to its original direction, it hands some energy and momentum to the electron, so the scattered photon has **less energy and a longer wavelength** λs.\n\n- `h/(mₑc) = 2.43 × 10⁻¹² m = 2.43 pm` is the electron’s Compton wavelength.\n- θ = 0°: no change; θ = 90°: +2.43 pm; θ = 180° (straight back): the largest increase, 4.86 pm.\n- The shift is tiny and only noticeable for high-energy radiation such as X-rays or gamma rays, whose own λ is a few pm. (For 500 nm light, 2.43 pm is negligible.)\n- The photon still travels at c afterwards; only λ changes.\n- Scattering off a proton uses the proton mass: a shift 1836 times smaller.\n\nThe effect confirms that photons really carry momentum p = h/λ.',
+        th: 'โฟตอนชนกับอนุภาคที่มีมวลได้ เหมือนลูกบิลเลียด เมื่อโฟตอนความยาวคลื่น λᵢ ชนอิเล็กตรอนอิสระที่อยู่นิ่ง แล้วกระเจิงออกไปทำมุม θ กับแนวเดิม มันส่งพลังงานและโมเมนตัมบางส่วนให้อิเล็กตรอน โฟตอนที่กระเจิงจึง **พลังงานลดลง ความยาวคลื่นยาวขึ้น** เป็น λ_s\n\n- ค่า `h/(mₑc) = 2.43 × 10⁻¹² m = 2.43 {pm}` เรียกว่าความยาวคลื่นคอมป์ตันของอิเล็กตรอน\n- θ = 0° ไม่เปลี่ยน θ = 90° เพิ่ม 2.43 pm θ = 180° (สะท้อนกลับ) เพิ่มมากสุด 4.86 pm\n- การเพิ่มนี้เล็กมาก สังเกตได้ชัดเฉพาะกับรังสีพลังงานสูง เช่น รังสีเอกซ์หรือแกมมา ที่ λ เองก็สั้นระดับ pm (แสงที่มองเห็น 500 nm เพิ่ม 2.43 pm แทบไม่มีผล)\n- อัตราเร็วของโฟตอนหลังชนยังเป็น c เสมอ สิ่งที่เปลี่ยนคือ λ\n- ถ้าชนโปรตอนแทน ใช้มวลโปรตอนในสูตร การเปลี่ยนแปลงเล็กลง 1836 เท่า\n\nปรากฏการณ์นี้ยืนยันว่าโฟตอนมีโมเมนตัม p = h/λ จริง',
+        en: 'A photon can collide with a particle that has mass, like billiard balls. When a photon of wavelength λᵢ hits a free electron at rest and scatters at angle θ to its original direction, it hands some energy and momentum to the electron, so the scattered photon has **less energy and a longer wavelength** λ_s.\n\n- `h/(mₑc) = 2.43 × 10⁻¹² m = 2.43 {pm}` is the electron’s Compton wavelength.\n- θ = 0°: no change; θ = 90°: +2.43 pm; θ = 180° (straight back): the largest increase, 4.86 pm.\n- The shift is tiny and only noticeable for high-energy radiation such as X-rays or gamma rays, whose own λ is a few pm. (For 500 nm light, 2.43 pm is negligible.)\n- The photon still travels at c afterwards; only λ changes.\n- Scattering off a proton uses the proton mass: a shift 1836 times smaller.\n\nThe effect confirms that photons really carry momentum p = h/λ.',
       },
     },
     {
       kind: 'formula',
       label: { th: 'การกระเจิงคอมป์ตัน', en: 'Compton scattering' },
-      expr: 'λs = λᵢ + (h / mₑc)(1 − cos θ)      h/mₑc = 2.43 × 10⁻¹² m',
+      expr: 'λ_s = λᵢ + (h / mₑc)(1 − cos θ)      h/mₑc = 2.43 × 10⁻¹² m',
       vars: [
-        { sym: 'λᵢ, λs', meaning: { th: 'ความยาวคลื่นก่อนและหลังกระเจิง (m)', en: 'wavelength before and after scattering (m)' } },
+        { sym: 'λᵢ, λ_s', meaning: { th: 'ความยาวคลื่นก่อนและหลังกระเจิง (m)', en: 'wavelength before and after scattering (m)' } },
         { sym: 'θ', meaning: { th: 'มุมกระเจิงของโฟตอนจากแนวเดิม', en: 'angle the photon is scattered through' } },
         { sym: 'mₑ', meaning: { th: 'มวลอิเล็กตรอน 9.11 × 10⁻³¹ kg', en: 'electron mass, 9.11 × 10⁻³¹ kg' } },
       ],
@@ -686,8 +686,8 @@ const quantum: Lesson = {
     {
       kind: 'text',
       body: {
-        th: 'ถ้าคลื่นแสงมีสมบัติของอนุภาคได้ อนุภาคก็มีสมบัติของคลื่นได้เช่นกัน อนุภาคมวล m ที่มีโมเมนตัม p มี **ความยาวคลื่นเดอบรอยล์** `λ = h/p = h/(mv)` ลำอนุภาค (เช่น อิเล็กตรอน) จึงเลี้ยวเบนและแทรกสอดได้เหมือนแสง ถ้าช่องหรือระยะห่างอะตอมใกล้เคียงกับ λ\n\n- อิเล็กตรอนที่เร่งจากหยุดนิ่งผ่านความต่างศักย์ V (ไม่สัมพัทธภาพ): `KE = eV = p²/2m` → `p = √(2meV)` → `λ = h/√(2meV) ≈ 1.226/√V nm` เช่น 100 V ให้ λ ≈ 0.123 nm ใกล้ระยะห่างอะตอมในผลึก นี่คือหลักของ **กล้องจุลทรรศน์อิเล็กตรอน** (λ สั้นกว่าแสงมาก จึงเห็นรายละเอียดเล็กกว่า)\n- ถ้ารู้ KE ใช้ `p = √(2m·KE)` เช่น นิวตรอนความร้อนที่ 20 °C มี `KE = (3/2)kT` (บทที่ 17)\n- วัตถุขนาดใหญ่ เช่น ลูกบอล 0.2 kg ที่ 30 m/s มี λ ≈ 10⁻³⁴ m เล็กเกินกว่าจะเห็นผลของคลื่น ฟิสิกส์คลาสสิกจึงใช้ได้กับของชิ้นใหญ่\n- ที่อัตราเร็วเท่ากัน อิเล็กตรอนมี λ ยาวกว่าโปรตอน 1836 เท่า (มวลน้อยกว่า)\n- **ความต่างศักย์สูงมาก (ระดับแสนโวลต์ขึ้นไป):** KE เทียบได้กับ mₑc² = 0.511 MeV สูตร √(2meV) ใช้ไม่ได้ ต้องหา p จาก `E² = (pc)² + (mc²)²` ซึ่งได้ `pc = √(KE² + 2·KE·mc²)` แล้ว `λ = hc/(pc)` เช่น อิเล็กตรอนที่ผ่าน 500 kV มี pc = 0.872 MeV ได้ λ = 1.42 × 10⁻¹² m (สูตรนิวตันให้ 1.73 × 10⁻¹² m ผิดไปราว 20%)\n- **การเลี้ยวเบนของอิเล็กตรอน:** ลำอิเล็กตรอนผ่านเกรตติงหรือผลึกที่มีระยะห่างช่อง d จะออกมาแรงที่มุมที่ `d sinθ = nλ` (n = 1, 2, 3, …) สูตรเดียวกับแสง (บทที่ 40) เพียงใช้ λ ของเดอบรอยล์\n- **หลักความไม่แน่นอนของไฮเซนเบิร์ก (Heisenberg uncertainty principle)** (ไม่อยู่ในบทนี้ของหนังสือ แต่ออกสอบบ่อย): เพราะอนุภาคเป็นคลื่น จึงรู้ตำแหน่งและโมเมนตัมให้แม่นพร้อมกันไม่ได้ `Δx·Δp ≥ h/(4π)` ยิ่งกักอนุภาคในที่แคบ (Δx เล็ก) โมเมนตัมยิ่งไม่แน่นอน ซึ่งสอดคล้องกับพลังงานต่ำสุดของอนุภาคในกล่องที่ไม่เป็นศูนย์',
-        en: 'If light waves can act like particles, particles can act like waves. A particle of mass m and momentum p has a **de Broglie wavelength** `λ = h/p = h/(mv)`. A beam of particles (electrons, say) diffracts and interferes like light when slits or atom spacings are comparable to λ.\n\n- An electron accelerated from rest through a potential difference V (non-relativistic): `KE = eV = p²/2m`, so `p = √(2meV)` and `λ = h/√(2meV) ≈ 1.226/√V nm`. 100 V gives λ ≈ 0.123 nm, close to atomic spacings in crystals. This is how the **electron microscope** works: λ far shorter than light, so finer detail.\n- Given KE, use `p = √(2m·KE)`; a thermal neutron at 20 °C has `KE = (3/2)kT` (chapter 17).\n- Large objects, such as a 0.2 kg ball at 30 m/s, have λ ≈ 10⁻³⁴ m, far too small to show wave effects, which is why classical physics works for big things.\n- At the same speed, an electron’s λ is 1836 times longer than a proton’s (smaller mass).\n- **Very high voltages (hundreds of kilovolts and up):** the KE is comparable with mₑc² = 0.511 MeV, so √(2meV) fails. Get p from `E² = (pc)² + (mc²)²`, which gives `pc = √(KE² + 2·KE·mc²)`, then `λ = hc/(pc)`. An electron through 500 kV has pc = 0.872 MeV, so λ = 1.42 × 10⁻¹² m (Newton’s formula gives 1.73 × 10⁻¹² m, about 20% off).\n- **Electron diffraction:** a beam of electrons through a grating or crystal with spacing d comes out strongly at angles where `d sinθ = nλ` (n = 1, 2, 3, …), the same rule as for light (chapter 40) with the de Broglie λ.\n- **Heisenberg uncertainty principle** (not in this chapter of the book, but often examined): because particles are waves, position and momentum cannot both be known exactly at once, `Δx·Δp ≥ h/(4π)`. Squeeze a particle into a small space (small Δx) and its momentum becomes very uncertain, which fits the non-zero lowest energy of a particle in a box.',
+        th: 'ถ้าคลื่นแสงมีสมบัติของอนุภาคได้ อนุภาคก็มีสมบัติของคลื่นได้เช่นกัน อนุภาคมวล m ที่มีโมเมนตัม p มี **ความยาวคลื่นเดอบรอยล์** `λ = h/p = h/(mv)` ลำอนุภาค (เช่น อิเล็กตรอน) จึงเลี้ยวเบนและแทรกสอดได้เหมือนแสง ถ้าช่องหรือระยะห่างอะตอมใกล้เคียงกับ λ\n\n- อิเล็กตรอนที่เร่งจากหยุดนิ่งผ่านความต่างศักย์ V (ไม่สัมพัทธภาพ): `KE = eV = p²/2m` → `p = √(2meV)` → `λ = h/√(2meV) ≈ 1.226/√V {nm}` เช่น 100 V ให้ λ ≈ 0.123 nm ใกล้ระยะห่างอะตอมในผลึก นี่คือหลักของ **กล้องจุลทรรศน์อิเล็กตรอน** (λ สั้นกว่าแสงมาก จึงเห็นรายละเอียดเล็กกว่า)\n- ถ้ารู้ KE ใช้ `p = √(2m·KE)` เช่น นิวตรอนความร้อนที่ 20 °C มี `KE = (3/2)kT` (บทที่ 17)\n- วัตถุขนาดใหญ่ เช่น ลูกบอล 0.2 kg ที่ 30 m/s มี λ ≈ 10⁻³⁴ m เล็กเกินกว่าจะเห็นผลของคลื่น ฟิสิกส์คลาสสิกจึงใช้ได้กับของชิ้นใหญ่\n- ที่อัตราเร็วเท่ากัน อิเล็กตรอนมี λ ยาวกว่าโปรตอน 1836 เท่า (มวลน้อยกว่า)\n- **ความต่างศักย์สูงมาก (ระดับแสนโวลต์ขึ้นไป):** KE เทียบได้กับ mₑc² = 0.511 MeV สูตร √(2meV) ใช้ไม่ได้ ต้องหา p จาก `E² = (pc)² + (mc²)²` ซึ่งได้ `pc = √(KE² + 2·KE·mc²)` แล้ว `λ = hc/(pc)` เช่น อิเล็กตรอนที่ผ่าน 500 kV มี pc = 0.872 MeV ได้ λ = 1.42 × 10⁻¹² m (สูตรนิวตันให้ 1.73 × 10⁻¹² m ผิดไปราว 20%)\n- **การเลี้ยวเบนของอิเล็กตรอน:** ลำอิเล็กตรอนผ่านเกรตติงหรือผลึกที่มีระยะห่างช่อง d จะออกมาแรงที่มุมที่ `d sinθ = nλ` (n = 1, 2, 3, …) สูตรเดียวกับแสง (บทที่ 40) เพียงใช้ λ ของเดอบรอยล์\n- **หลักความไม่แน่นอนของไฮเซนเบิร์ก (Heisenberg uncertainty principle)** (ไม่อยู่ในบทนี้ของหนังสือ แต่ออกสอบบ่อย): เพราะอนุภาคเป็นคลื่น จึงรู้ตำแหน่งและโมเมนตัมให้แม่นพร้อมกันไม่ได้ `Δx·Δp ≥ h/(4π)` ยิ่งกักอนุภาคในที่แคบ (Δx เล็ก) โมเมนตัมยิ่งไม่แน่นอน ซึ่งสอดคล้องกับพลังงานต่ำสุดของอนุภาคในกล่องที่ไม่เป็นศูนย์',
+        en: 'If light waves can act like particles, particles can act like waves. A particle of mass m and momentum p has a **de Broglie wavelength** `λ = h/p = h/(mv)`. A beam of particles (electrons, say) diffracts and interferes like light when slits or atom spacings are comparable to λ.\n\n- An electron accelerated from rest through a potential difference V (non-relativistic): `KE = eV = p²/2m`, so `p = √(2meV)` and `λ = h/√(2meV) ≈ 1.226/√V {nm}`. 100 V gives λ ≈ 0.123 nm, close to atomic spacings in crystals. This is how the **electron microscope** works: λ far shorter than light, so finer detail.\n- Given KE, use `p = √(2m·KE)`; a thermal neutron at 20 °C has `KE = (3/2)kT` (chapter 17).\n- Large objects, such as a 0.2 kg ball at 30 m/s, have λ ≈ 10⁻³⁴ m, far too small to show wave effects, which is why classical physics works for big things.\n- At the same speed, an electron’s λ is 1836 times longer than a proton’s (smaller mass).\n- **Very high voltages (hundreds of kilovolts and up):** the KE is comparable with mₑc² = 0.511 MeV, so √(2meV) fails. Get p from `E² = (pc)² + (mc²)²`, which gives `pc = √(KE² + 2·KE·mc²)`, then `λ = hc/(pc)`. An electron through 500 kV has pc = 0.872 MeV, so λ = 1.42 × 10⁻¹² m (Newton’s formula gives 1.73 × 10⁻¹² m, about 20% off).\n- **Electron diffraction:** a beam of electrons through a grating or crystal with spacing d comes out strongly at angles where `d sinθ = nλ` (n = 1, 2, 3, …), the same rule as for light (chapter 40) with the de Broglie λ.\n- **Heisenberg uncertainty principle** (not in this chapter of the book, but often examined): because particles are waves, position and momentum cannot both be known exactly at once, `Δx·Δp ≥ h/(4π)`. Squeeze a particle into a small space (small Δx) and its momentum becomes very uncertain, which fits the non-zero lowest energy of a particle in a box.',
       },
     },
     {
@@ -723,8 +723,8 @@ const quantum: Lesson = {
     {
       kind: 'text',
       body: {
-        th: 'แต่ละสถานะการสั่นพ้องมีพลังงานค่าเดียว และอนุภาคที่ถูกกักขังพบได้เฉพาะในสถานะการสั่นพ้อง พลังงานที่วัดได้จึงเป็น **ค่าเฉพาะไม่ต่อเนื่อง (quantized)** เหมือนขั้นบันได ไม่ใช่ทางลาด\n\nจาก `pₙ = nh/(2L)` และ `KE = p²/(2m)` ได้พลังงานของอนุภาคในกล่อง `Eₙ = n²h²/(8mL²)` สังเกตว่า:\n\n- Eₙ ∝ **n²**: ระดับ 2, 3, 4 มีพลังงาน 4, 9, 16 เท่าของระดับต่ำสุด\n- Eₙ ∝ **1/L²**: กล่องยิ่งเล็ก ระยะห่างระหว่างขั้นพลังงานยิ่งมาก\n- Eₙ ∝ **1/m**: อนุภาคยิ่งเบา ขั้นยิ่งห่าง\n- พลังงานต่ำสุด (n = 1) ไม่เป็นศูนย์: อนุภาคที่ถูกกักไม่มีวันหยุดนิ่งสนิท\n\nอิเล็กตรอนในกล่อง 0.50 nm มี `Eₙ ≈ 1.5n² eV` ช่องว่างระดับ eV นี้ใหญ่พอจะเห็นได้ชัด (เท่าพลังงานโฟตอนแสง) แต่สำหรับลูกแก้วในกล่องรองเท้า ช่องว่างเล็กจนพลังงานดูต่อเนื่อง ผลของการควอนไตซ์จึง **สังเกตได้ชัดเฉพาะในระบบระดับอะตอมหรือเล็กกว่า**\n\nสำหรับวงโคจรรัศมี R: `Eₙ = pₙ²/(2m) = n²h²/(8π²mR²)`',
-        en: 'Each resonance state has one definite energy, and a bound particle is only ever found in a resonance state, so its measured energies are **discrete (quantized)**, like a staircase rather than a ramp.\n\nFrom `pₙ = nh/(2L)` and `KE = p²/(2m)`, a particle in a box has `Eₙ = n²h²/(8mL²)`. Notice:\n\n- Eₙ ∝ **n²**: levels 2, 3, 4 have 4, 9, 16 times the lowest energy.\n- Eₙ ∝ **1/L²**: the smaller the box, the wider the gaps.\n- Eₙ ∝ **1/m**: the lighter the particle, the wider the gaps.\n- The lowest energy (n = 1) is not zero: a confined particle is never completely still.\n\nAn electron in a 0.50 nm box has `Eₙ ≈ 1.5n² eV`. Gaps of a few eV are easy to see (the size of light-photon energies), but for a marble in a shoebox the gaps are so tiny that energy looks continuous. Quantization is **only clearly observable in atomic (and smaller) systems**.\n\nFor an orbit of radius R: `Eₙ = pₙ²/(2m) = n²h²/(8π²mR²)`.',
+        th: 'แต่ละสถานะการสั่นพ้องมีพลังงานค่าเดียว และอนุภาคที่ถูกกักขังพบได้เฉพาะในสถานะการสั่นพ้อง พลังงานที่วัดได้จึงเป็น **ค่าเฉพาะไม่ต่อเนื่อง (quantized)** เหมือนขั้นบันได ไม่ใช่ทางลาด\n\nจาก `pₙ = nh/(2L)` และ `KE = p²/(2m)` ได้พลังงานของอนุภาคในกล่อง `Eₙ = n²h²/(8mL²)` สังเกตว่า:\n\n- Eₙ ∝ **n²**: ระดับ 2, 3, 4 มีพลังงาน 4, 9, 16 เท่าของระดับต่ำสุด\n- Eₙ ∝ **1/L²**: กล่องยิ่งเล็ก ระยะห่างระหว่างขั้นพลังงานยิ่งมาก\n- Eₙ ∝ **1/m**: อนุภาคยิ่งเบา ขั้นยิ่งห่าง\n- พลังงานต่ำสุด (n = 1) ไม่เป็นศูนย์: อนุภาคที่ถูกกักไม่มีวันหยุดนิ่งสนิท\n\nอิเล็กตรอนในกล่อง 0.50 nm มี `Eₙ ≈ 1.5n² {eV}` ช่องว่างระดับ eV นี้ใหญ่พอจะเห็นได้ชัด (เท่าพลังงานโฟตอนแสง) แต่สำหรับลูกแก้วในกล่องรองเท้า ช่องว่างเล็กจนพลังงานดูต่อเนื่อง ผลของการควอนไตซ์จึง **สังเกตได้ชัดเฉพาะในระบบระดับอะตอมหรือเล็กกว่า**\n\nสำหรับวงโคจรรัศมี R: `Eₙ = pₙ²/(2m) = n²h²/(8π²mR²)`',
+        en: 'Each resonance state has one definite energy, and a bound particle is only ever found in a resonance state, so its measured energies are **discrete (quantized)**, like a staircase rather than a ramp.\n\nFrom `pₙ = nh/(2L)` and `KE = p²/(2m)`, a particle in a box has `Eₙ = n²h²/(8mL²)`. Notice:\n\n- Eₙ ∝ **n²**: levels 2, 3, 4 have 4, 9, 16 times the lowest energy.\n- Eₙ ∝ **1/L²**: the smaller the box, the wider the gaps.\n- Eₙ ∝ **1/m**: the lighter the particle, the wider the gaps.\n- The lowest energy (n = 1) is not zero: a confined particle is never completely still.\n\nAn electron in a 0.50 nm box has `Eₙ ≈ 1.5n² {eV}`. Gaps of a few eV are easy to see (the size of light-photon energies), but for a marble in a shoebox the gaps are so tiny that energy looks continuous. Quantization is **only clearly observable in atomic (and smaller) systems**.\n\nFor an orbit of radius R: `Eₙ = pₙ²/(2m) = n²h²/(8π²mR²)`.',
       },
     },
     {
@@ -770,8 +770,8 @@ const quantum: Lesson = {
       answer: 2,
       steps: [
         { th: 'พลังงานโฟตอน: `E = 1240/250 = 4.96 eV` มากกว่า φ จึงมีอิเล็กตรอนหลุด', en: 'Photon energy: `E = 1240/250 = 4.96 eV`, above φ, so electrons are emitted.' },
-        { th: '`KEmax = E − φ = 4.96 − 4.3 = 0.66 eV` และ `eVs = KEmax` → `Vs = 0.66 V` ตอบ C', en: '`KEmax = E − φ = 4.96 − 4.3 = 0.66 eV`, and `eVs = KEmax` gives `Vs = 0.66 V`. Answer C.' },
-        { th: '4.96 คือลืมหักฟังก์ชันงาน 9.26 คือบวกแทนลบ และ 1.32 V คือคูณ 2 ผิด (ในหน่วย eV ตัวเลข KEmax เท่ากับ Vs ในหน่วยโวลต์พอดี)', en: '4.96 forgets the work function; 9.26 adds instead of subtracting; 1.32 V doubles wrongly (in eV, KEmax has the same number as Vs in volts).' },
+        { th: '`KE_max = E − φ = 4.96 − 4.3 = 0.66 eV` และ `eV_s = KE_max` → `V_s = 0.66 V` ตอบ C', en: '`KE_max = E − φ = 4.96 − 4.3 = 0.66 eV`, and `eV_s = KE_max` gives `V_s = 0.66 V`. Answer C.' },
+        { th: '4.96 คือลืมหักฟังก์ชันงาน 9.26 คือบวกแทนลบ และ 1.32 V คือคูณ 2 ผิด (ในหน่วย eV ตัวเลข KE_max เท่ากับ V_s ในหน่วยโวลต์พอดี)', en: '4.96 forgets the work function; 9.26 adds instead of subtracting; 1.32 V doubles wrongly (in eV, KE_max has the same number as V_s in volts).' },
       ],
       calc: { got: () => 1240 / 250 - 4.3, want: 0.66, tol: 1e-6 },
     },
@@ -821,7 +821,7 @@ const quantum: Lesson = {
       answer: 1,
       steps: [
         { th: '`h/(mₑc) = 6.63 × 10⁻³⁴ / (9.11 × 10⁻³¹ × 3.00 × 10⁸) = 2.43 × 10⁻¹² m = 0.00243 nm`', en: '`h/(mₑc) = 6.63 × 10⁻³⁴ / (9.11 × 10⁻³¹ × 3.00 × 10⁸) = 2.43 × 10⁻¹² m = 0.00243 nm`' },
-        { th: 'ที่ 90°: `1 − cos90° = 1` → `λs = 0.0500 + 0.00243 = 0.0524 nm` ตอบ B', en: 'At 90°: `1 − cos90° = 1`, so `λs = 0.0500 + 0.00243 = 0.0524 nm`. Answer B.' },
+        { th: 'ที่ 90°: `1 − cos90° = 1` → `λ_s = 0.0500 + 0.00243 = 0.0524 nm` ตอบ B', en: 'At 90°: `1 − cos90° = 1`, so `λ_s = 0.0500 + 0.00243 = 0.0524 nm`. Answer B.' },
         { th: '0.0476 คือลบแทนบวก (ความยาวคลื่นต้องยาวขึ้นเพราะโฟตอนเสียพลังงาน) 0.0549 คือใช้ (1 − cos180°) = 2 ซึ่งเป็นกรณีสะท้อนกลับ', en: '0.0476 subtracts (λ must grow, since the photon loses energy); 0.0549 uses (1 − cos180°) = 2, the straight-back case.' },
       ],
       calc: { got: () => 0.05 + (H / (ME * C0)) * 1e9 * (1 - Math.cos(Math.PI / 2)), want: 0.0524, tol: 0.00005 },
@@ -838,7 +838,7 @@ const quantum: Lesson = {
         { th: 'ไม่มีอะไรเปลี่ยนเลย', en: 'Nothing changes at all' },
       ],
       answer: 1,
-      why: { th: 'ความเข้มมากขึ้น = โฟตอนมากขึ้น แต่โฟตอนแต่ละตัวยังมีพลังงาน hf เท่าเดิม จึงได้อิเล็กตรอนมากขึ้น (กระแสมากขึ้น) โดย KEmax = hf − φ และ Vs เท่าเดิม', en: 'More intensity = more photons, each still carrying hf, so more electrons (more current) with the same KEmax = hf − φ and the same Vs.' },
+      why: { th: 'ความเข้มมากขึ้น = โฟตอนมากขึ้น แต่โฟตอนแต่ละตัวยังมีพลังงาน hf เท่าเดิม จึงได้อิเล็กตรอนมากขึ้น (กระแสมากขึ้น) โดย KE_max = hf − φ และ V_s เท่าเดิม', en: 'More intensity = more photons, each still carrying hf, so more electrons (more current) with the same KE_max = hf − φ and the same V_s.' },
     },
     {
       kind: 'check',
@@ -891,8 +891,8 @@ const quantum: Lesson = {
     {
       kind: 'tip',
       body: {
-        th: 'กลยุทธ์บทควอนตัม:\n\n- จำ **hc = 1240 eV·nm** ไว้ แปลง λ (nm) ↔ E (eV) ได้ในวินาทีเดียว และจำ 1 eV = 1.60 × 10⁻¹⁹ J\n- **ความถี่ (สี) กำหนดพลังงานต่ออิเล็กตรอน ความเข้มกำหนดจำนวน** ข้อสอบแนวคิดเกือบทุกข้อตอบด้วยประโยคนี้\n- KEmax (eV) = Vs (V) เป็นตัวเลขเดียวกัน\n- λ ยาวกว่า λ₀ = ไม่หลุดเลย ห้ามตอบว่า "หลุดแต่ช้า"\n- โฟตอน: `p = h/λ` อนุภาค: `λ = h/(mv)` เป็นสูตรเดียวกันอ่านคนละทาง ถ้าโจทย์ให้ V หรือ KE ใช้ `p = √(2m·KE)`\n- ระวังหน่วย: nm → m (× 10⁻⁹), Å = 10⁻¹⁰ m, mW → W\n- อนุภาคในกล่อง: E ∝ n²/(mL²)',
-        en: 'Quantum chapter strategy:\n\n- Memorise **hc = 1240 eV·nm** to switch λ (nm) ↔ E (eV) in a second, and 1 eV = 1.60 × 10⁻¹⁹ J.\n- **Frequency (colour) sets the energy per electron; intensity sets the number.** Almost every concept question is answered by that sentence.\n- KEmax in eV and Vs in volts are the same number.\n- λ longer than λ₀ means no emission at all; never answer "emitted but slow".\n- Photon: `p = h/λ`; particle: `λ = h/(mv)`, the same formula read two ways. Given V or KE, use `p = √(2m·KE)`.\n- Units: nm → m (× 10⁻⁹), Å = 10⁻¹⁰ m, mW → W.\n- Particle in a box: E ∝ n²/(mL²).',
+        th: 'กลยุทธ์บทควอนตัม:\n\n- จำ **hc = 1240 eV·nm** ไว้ แปลง λ (nm) ↔ E (eV) ได้ในวินาทีเดียว และจำ 1 eV = 1.60 × 10⁻¹⁹ J\n- **ความถี่ (สี) กำหนดพลังงานต่ออิเล็กตรอน ความเข้มกำหนดจำนวน** ข้อสอบแนวคิดเกือบทุกข้อตอบด้วยประโยคนี้\n- KE_max (eV) = V_s (V) เป็นตัวเลขเดียวกัน\n- λ ยาวกว่า λ₀ = ไม่หลุดเลย ห้ามตอบว่า "หลุดแต่ช้า"\n- โฟตอน: `p = h/λ` อนุภาค: `λ = h/(mv)` เป็นสูตรเดียวกันอ่านคนละทาง ถ้าโจทย์ให้ V หรือ KE ใช้ `p = √(2m·KE)`\n- ระวังหน่วย: nm → m (× 10⁻⁹), Å = 10⁻¹⁰ m, mW → W\n- อนุภาคในกล่อง: E ∝ n²/(mL²)',
+        en: 'Quantum chapter strategy:\n\n- Memorise **hc = 1240 eV·nm** to switch λ (nm) ↔ E (eV) in a second, and 1 eV = 1.60 × 10⁻¹⁹ J.\n- **Frequency (colour) sets the energy per electron; intensity sets the number.** Almost every concept question is answered by that sentence.\n- KE_max in eV and V_s in volts are the same number.\n- λ longer than λ₀ means no emission at all; never answer "emitted but slow".\n- Photon: `p = h/λ`; particle: `λ = h/(mv)`, the same formula read two ways. Given V or KE, use `p = √(2m·KE)`.\n- Units: nm → m (× 10⁻⁹), Å = 10⁻¹⁰ m, mW → W.\n- Particle in a box: E ∝ n²/(mL²).',
       },
     },
     { kind: 'see', to: 'tang/physics/interference', label: { th: 'ทบทวน: การแทรกสอดและการเลี้ยวเบนของแสง', en: 'Review: interference and diffraction of light' } },
@@ -939,7 +939,7 @@ const quantum: Lesson = {
       q: { th: 'แสง 200 nm ตกกระทบโลหะที่มีฟังก์ชันงาน 4.20 eV ศักย์หยุดยั้งเท่าใด (hc = 1240 eV·nm)', en: 'Light of 200 nm falls on a metal with work function 4.20 eV. What is the stopping potential? (hc = 1240 eV·nm)' },
       choices: ['6.20 V', '10.4 V', '4.20 V', '2.00 V', NONE],
       answer: 3,
-      explain: { th: '`E = 1240/200 = 6.20 eV` → `KEmax = 6.20 − 4.20 = 2.00 eV` → `Vs = 2.00 V` (6.20 V ลืมหัก φ, 10.4 V บวกแทนลบ)', en: '`E = 1240/200 = 6.20 eV`, `KEmax = 6.20 − 4.20 = 2.00 eV`, so `Vs = 2.00 V`. (6.20 V forgets φ; 10.4 V adds instead of subtracting.)' },
+      explain: { th: '`E = 1240/200 = 6.20 eV` → `KE_max = 6.20 − 4.20 = 2.00 eV` → `V_s = 2.00 V` (6.20 V ลืมหัก φ, 10.4 V บวกแทนลบ)', en: '`E = 1240/200 = 6.20 eV`, `KE_max = 6.20 − 4.20 = 2.00 eV`, so `V_s = 2.00 V`. (6.20 V forgets φ; 10.4 V adds instead of subtracting.)' },
       lesson: 'tang/physics/quantum',
       calc: { got: () => 1240 / 200 - 4.2, want: 2, tol: 1e-9 },
     },
@@ -948,7 +948,7 @@ const quantum: Lesson = {
       q: { th: 'ในการทดลองโฟโตอิเล็กทริก ถ้าเพิ่มความเข้มแสงเป็น 2 เท่าโดยความถี่เท่าเดิม ศักย์หยุดยั้งเป็นอย่างไร', en: 'In a photoelectric experiment the intensity is doubled at the same frequency. What happens to the stopping potential?' },
       choices: [{ th: 'เพิ่มเป็น 2 เท่า', en: 'It doubles' }, { th: 'ลดลงครึ่งหนึ่ง', en: 'It halves' }, { th: 'กลายเป็นศูนย์', en: 'It becomes zero' }, { th: 'เพิ่มขึ้น √2 เท่า', en: 'It rises by √2' }, NONE],
       answer: 4,
-      explain: { th: 'ศักย์หยุดยั้ง `eVs = hf − φ` ขึ้นกับความถี่เท่านั้น จึง **เท่าเดิม** ซึ่งไม่มีในตัวเลือก ตอบ "ไม่มีข้อใดถูก" ความเข้มเพิ่มแค่จำนวนอิเล็กตรอน (กระแส)', en: 'The stopping potential, `eVs = hf − φ`, depends only on frequency, so it **stays the same**, which is not listed: "None of the above". Intensity only raises the number of electrons (the current).' },
+      explain: { th: 'ศักย์หยุดยั้ง `eV_s = hf − φ` ขึ้นกับความถี่เท่านั้น จึง **เท่าเดิม** ซึ่งไม่มีในตัวเลือก ตอบ "ไม่มีข้อใดถูก" ความเข้มเพิ่มแค่จำนวนอิเล็กตรอน (กระแส)', en: 'The stopping potential, `eV_s = hf − φ`, depends only on frequency, so it **stays the same**, which is not listed: "None of the above". Intensity only raises the number of electrons (the current).' },
       lesson: 'tang/physics/quantum',
     },
     {
@@ -956,7 +956,7 @@ const quantum: Lesson = {
       q: { th: 'กราฟพลังงานจลน์สูงสุดของโฟโตอิเล็กตรอน (แกนตั้ง) กับความถี่แสง (แกนนอน) เป็นเส้นตรง ความชันของกราฟคือ', en: 'A graph of photoelectrons’ maximum KE (vertical) against light frequency (horizontal) is a straight line. Its slope is:' },
       choices: [{ th: 'ฟังก์ชันงาน φ', en: 'the work function φ' }, { th: 'ความถี่ขีดเริ่ม f₀', en: 'the threshold frequency f₀' }, { th: 'ประจุอิเล็กตรอน e', en: 'the electron charge e' }, { th: 'ค่าคงตัวของพลังค์ h', en: 'Planck’s constant h' }, NONE],
       answer: 3,
-      explain: { th: '`KEmax = hf − φ` อยู่ในรูป y = mx + c ความชัน = h จุดตัดแกนนอน = f₀ และจุดตัดแกนตั้ง (ต่อเส้น) = −φ', en: '`KEmax = hf − φ` has the form y = mx + c: slope h, horizontal intercept f₀, vertical intercept (extended) −φ.' },
+      explain: { th: '`KE_max = hf − φ` อยู่ในรูป y = mx + c ความชัน = h จุดตัดแกนนอน = f₀ และจุดตัดแกนตั้ง (ต่อเส้น) = −φ', en: '`KE_max = hf − φ` has the form y = mx + c: slope h, horizontal intercept f₀, vertical intercept (extended) −φ.' },
       lesson: 'tang/physics/quantum',
     },
     {
@@ -982,7 +982,7 @@ const quantum: Lesson = {
       q: { th: 'รังสีเอกซ์กระเจิงย้อนกลับ (θ = 180°) จากอิเล็กตรอนอิสระ ความยาวคลื่นเพิ่มขึ้นเท่าใด (h/mₑc = 2.43 pm)', en: 'X-rays scatter straight back (θ = 180°) from free electrons. By how much does the wavelength increase? (h/mₑc = 2.43 pm)' },
       choices: ['4.86 pm', '2.43 pm', '0', NONE],
       answer: 0,
-      explain: { th: '`Δλ = (h/mₑc)(1 − cos180°) = 2.43 × 2 = 4.86 pm` (2.43 pm คือกรณี 90°)', en: '`Δλ = (h/mₑc)(1 − cos180°) = 2.43 × 2 = 4.86 pm`. (2.43 pm is the 90° case.)' },
+      explain: { th: '`Δλ = (h/mₑc)(1 − cos180°) = 2.43 × 2 = 4.86 {pm}` (2.43 pm คือกรณี 90°)', en: '`Δλ = (h/mₑc)(1 − cos180°) = 2.43 × 2 = 4.86 {pm}`. (2.43 pm is the 90° case.)' },
       lesson: 'tang/physics/quantum',
       calc: { got: () => 2.43 * (1 - Math.cos(Math.PI)), want: 4.86, tol: 1e-9 },
     },
@@ -1064,7 +1064,7 @@ const hydrogenAtom: Lesson = {
         { en: 'Bohr model', th: 'แบบจำลองอะตอมของบอร์' },
         { en: 'Orbit / state', th: 'วงโคจร / สถานะ' },
         { en: 'Principal quantum number (n)', th: 'เลขควอนตัมหลัก' },
-        { en: 'Angular momentum', th: 'โมเมนตัมเชิงมุม', note: { th: 'mvr = nh/2π (ควอนไตซ์)', en: 'mvr = nh/2π (quantized)' } },
+        { en: 'Angular momentum', th: 'โมเมนตัมเชิงมุม', note: { th: 'mvr = nh/(2π) (ควอนไตซ์)', en: 'mvr = nh/(2π) (quantized)' } },
         { en: 'Ground state', th: 'สถานะพื้น (n = 1)' },
         { en: 'Excited state', th: 'สถานะกระตุ้น (n ≥ 2)' },
         { en: 'Ionization energy', th: 'พลังงานไอออไนเซชัน', note: { th: 'ไฮโดรเจนจากสถานะพื้น = 13.6 eV', en: '13.6 eV for hydrogen in its ground state' } },
@@ -1091,8 +1091,8 @@ const hydrogenAtom: Lesson = {
     {
       kind: 'text',
       body: {
-        th: 'แบบจำลองแรกที่ได้ผลคือของ **นีลส์ บอร์ (1913)** แม้กลศาสตร์ควอนตัมจะมาแทนที่แล้ว แต่ผลลัพธ์ง่าย ๆ หลายข้อยังถูกต้อง บอร์ให้อิเล็กตรอนโคจรเป็นวงกลมรอบโปรตอน โดยมีสองเงื่อนไข:\n\n- **คลื่นเดอบรอยล์ต้องพอดีวงโคจร** (บทที่ 42): `nλ = 2πr` กับ `λ = h/(mv)` ได้ **โมเมนตัมเชิงมุมเป็นขั้น** `m vₙ rₙ = nh/(2π)` (n = 1, 2, 3, …)\n- **แรงคูลอมบ์เป็นแรงสู่ศูนย์กลาง**: `ke²/r² = mv²/r`\n\nแก้สองสมการพร้อมกันได้ **รัศมีวงโคจร** `rₙ = 0.053 n² nm` (0.053 nm คือรัศมีบอร์) และ **พลังงานของอะตอม** ในสถานะ n: `Eₙ = −13.6/n² eV` พลังงานเป็นขั้นเพราะสถานะที่เสถียรต้องเป็นรูปแบบการสั่นพ้องของระบบที่ถูกกักขัง เหมือนอนุภาคในกล่อง\n\n- รัศมีโตตาม n²: n = 2 ใหญ่ 4 เท่า n = 3 ใหญ่ 9 เท่า\n- พลังงานเป็นลบและเข้าใกล้ศูนย์เมื่อ n โตขึ้น อิเล็กตรอนวงนอกยึดหลวมกว่า\n\n**ไอออนที่มีอิเล็กตรอนตัวเดียว (hydrogen-like):** นิวเคลียสประจุ +Ze กับอิเล็กตรอนตัวเดียว เช่น He⁺ (Z = 2) หรือ Li²⁺ (Z = 3) ใช้ `rₙ = 0.053 n²/Z nm` และ `Eₙ = −13.6 Z²/n² eV` (Z คือเลขอะตอม) He⁺ จึงมี `Eₙ = −54.4/n² eV` คือ −54.4, −13.6, −6.04, −3.40 eV สำหรับ n = 1–4 ระดับทุกระดับลึกกว่าไฮโดรเจน Z² เท่า เส้นสเปกตรัมจึงมีพลังงานมากกว่า Z² เท่า (λ สั้นกว่า Z² เท่า) สำหรับการเปลี่ยนระดับคู่เดียวกัน',
-        en: 'The first model that worked was **Niels Bohr’s (1913)**. Quantum mechanics has replaced it, but many of its simple results are still right. Bohr put the electron in a circular orbit around the proton with two conditions:\n\n- **The de Broglie wave must fit the orbit** (chapter 42): `nλ = 2πr` with `λ = h/(mv)` gives **quantized angular momentum** `m vₙ rₙ = nh/(2π)` (n = 1, 2, 3, …).\n- **The Coulomb force supplies the centripetal force:** `ke²/r² = mv²/r`.\n\nSolving them together gives the **orbit radii** `rₙ = 0.053 n² nm` (0.053 nm is the Bohr radius) and the **energy of the atom** in state n: `Eₙ = −13.6/n² eV`. The energy is quantized because a stable state must be a resonance form of the bound system, just like the particle in a box.\n\n- The radius grows as n²: n = 2 is 4 times bigger, n = 3 nine times.\n- The energy is negative and rises towards zero as n grows: outer electrons are held more loosely.\n\n**One-electron ions (hydrogen-like):** a nucleus of charge +Ze with a single electron, such as He⁺ (Z = 2) or Li²⁺ (Z = 3), has `rₙ = 0.053 n²/Z nm` and `Eₙ = −13.6 Z²/n² eV` (Z is the atomic number). So He⁺ has `Eₙ = −54.4/n² eV`: −54.4, −13.6, −6.04, −3.40 eV for n = 1–4. Every level is Z² times deeper than hydrogen’s, so for the same pair of levels the spectral line carries Z² times the energy (a wavelength Z² times shorter).',
+        th: 'แบบจำลองแรกที่ได้ผลคือของ **นีลส์ บอร์ (1913)** แม้กลศาสตร์ควอนตัมจะมาแทนที่แล้ว แต่ผลลัพธ์ง่าย ๆ หลายข้อยังถูกต้อง บอร์ให้อิเล็กตรอนโคจรเป็นวงกลมรอบโปรตอน โดยมีสองเงื่อนไข:\n\n- **คลื่นเดอบรอยล์ต้องพอดีวงโคจร** (บทที่ 42): `nλ = 2πr` กับ `λ = h/(mv)` ได้ **โมเมนตัมเชิงมุมเป็นขั้น** `m vₙ rₙ = nh/(2π)` (n = 1, 2, 3, …)\n- **แรงคูลอมบ์เป็นแรงสู่ศูนย์กลาง**: `ke²/r² = mv²/r`\n\nแก้สองสมการพร้อมกันได้ **รัศมีวงโคจร** `rₙ = 0.053 n² {nm}` (0.053 nm คือรัศมีบอร์) และ **พลังงานของอะตอม** ในสถานะ n: `Eₙ = −13.6/n² {eV}` พลังงานเป็นขั้นเพราะสถานะที่เสถียรต้องเป็นรูปแบบการสั่นพ้องของระบบที่ถูกกักขัง เหมือนอนุภาคในกล่อง\n\n- รัศมีโตตาม n²: n = 2 ใหญ่ 4 เท่า n = 3 ใหญ่ 9 เท่า\n- พลังงานเป็นลบและเข้าใกล้ศูนย์เมื่อ n โตขึ้น อิเล็กตรอนวงนอกยึดหลวมกว่า\n\n**ไอออนที่มีอิเล็กตรอนตัวเดียว (hydrogen-like):** นิวเคลียสประจุ +Ze กับอิเล็กตรอนตัวเดียว เช่น He⁺ (Z = 2) หรือ Li²⁺ (Z = 3) ใช้ `rₙ = 0.053 n²/Z {nm}` และ `Eₙ = −13.6 Z²/n² {eV}` (Z คือเลขอะตอม) He⁺ จึงมี `Eₙ = −54.4/n² {eV}` คือ −54.4, −13.6, −6.04, −3.40 eV สำหรับ n = 1–4 ระดับทุกระดับลึกกว่าไฮโดรเจน Z² เท่า เส้นสเปกตรัมจึงมีพลังงานมากกว่า Z² เท่า (λ สั้นกว่า Z² เท่า) สำหรับการเปลี่ยนระดับคู่เดียวกัน',
+        en: 'The first model that worked was **Niels Bohr’s (1913)**. Quantum mechanics has replaced it, but many of its simple results are still right. Bohr put the electron in a circular orbit around the proton with two conditions:\n\n- **The de Broglie wave must fit the orbit** (chapter 42): `nλ = 2πr` with `λ = h/(mv)` gives **quantized angular momentum** `m vₙ rₙ = nh/(2π)` (n = 1, 2, 3, …).\n- **The Coulomb force supplies the centripetal force:** `ke²/r² = mv²/r`.\n\nSolving them together gives the **orbit radii** `rₙ = 0.053 n² {nm}` (0.053 nm is the Bohr radius) and the **energy of the atom** in state n: `Eₙ = −13.6/n² {eV}`. The energy is quantized because a stable state must be a resonance form of the bound system, just like the particle in a box.\n\n- The radius grows as n²: n = 2 is 4 times bigger, n = 3 nine times.\n- The energy is negative and rises towards zero as n grows: outer electrons are held more loosely.\n\n**One-electron ions (hydrogen-like):** a nucleus of charge +Ze with a single electron, such as He⁺ (Z = 2) or Li²⁺ (Z = 3), has `rₙ = 0.053 n²/Z {nm}` and `Eₙ = −13.6 Z²/n² {eV}` (Z is the atomic number). So He⁺ has `Eₙ = −54.4/n² {eV}`: −54.4, −13.6, −6.04, −3.40 eV for n = 1–4. Every level is Z² times deeper than hydrogen’s, so for the same pair of levels the spectral line carries Z² times the energy (a wavelength Z² times shorter).',
       },
     },
     {
@@ -1108,7 +1108,7 @@ const hydrogenAtom: Lesson = {
     {
       kind: 'formula',
       label: { th: 'รัศมีและพลังงาน (Z = 1 สำหรับไฮโดรเจน)', en: 'Radii and energies (Z = 1 for hydrogen)' },
-      expr: 'rₙ = 0.053 n²/Z  nm      Eₙ = −13.6 Z²/n²  eV',
+      expr: 'rₙ = 0.053 n²/Z {nm}      Eₙ = −13.6 Z²/n² {eV}',
       vars: [
         { sym: 'Z', meaning: { th: 'เลขอะตอม (ประจุนิวเคลียส +Ze) ใช้กับไอออนอิเล็กตรอนเดียว', en: 'atomic number (nuclear charge +Ze), for one-electron ions' } },
         { sym: 'Eₙ', meaning: { th: 'พลังงานของอะตอม เทียบกับอะตอมที่แตกตัวเป็นไอออน (E = 0)', en: 'energy of the atom, relative to the ionized atom (E = 0)' } },
@@ -1146,14 +1146,14 @@ const hydrogenAtom: Lesson = {
     {
       kind: 'text',
       body: {
-        th: 'เมื่ออะตอมโดดเดี่ยว (เช่น แก๊สเบาบาง) ตกจากระดับพลังงานสูงลงระดับต่ำ มันปล่อย **โฟตอนหนึ่งตัว** ที่นำพลังงานส่วนที่อะตอมเสียไปพอดี: `hf = hc/λ = Eᵢ − E_f`\n\nเพราะระดับพลังงานเป็นค่าเฉพาะ โฟตอนที่ปล่อยจึงมี **ความยาวคลื่นแน่นอน** ปรากฏเป็น **เส้นสเปกตรัม** หนึ่งเส้นในสเปกตรัมการปล่อย ไม่ใช่แถบสีต่อเนื่อง แต่ละธาตุมีชุดเส้นเฉพาะเหมือนลายนิ้วมือ ใช้วิเคราะห์ว่าดาวหรือเปลวไฟประกอบด้วยอะไร\n\nสูตรลัด: **1240 nm ↔ 1 eV** และพลังงานแปรผกผันกับความยาวคลื่น `λ (nm) = 1240/ΔE (eV)`\n\nจำนวนเส้นที่อะตอมจากระดับ n ปล่อยได้ทั้งหมด (ตกลงได้หลายเส้นทาง) = `n(n − 1)/2` เช่น จาก n = 3 ได้ 3 เส้น (3→2, 3→1, 2→1) จาก n = 4 ได้ 6 เส้น\n\nอะตอมขึ้นไปอยู่ระดับสูงได้โดย **ถูกกระตุ้น**: ชนกับอิเล็กตรอนในหลอดปล่อยประจุ ได้รับความร้อน หรือดูดกลืนโฟตอน ถ้ายิงอิเล็กตรอนพลังงาน K ใส่อะตอมในสถานะพื้น อะตอมจะขึ้นได้สูงสุดเฉพาะระดับที่ `Eₙ − E₁ ≤ K`',
-        en: 'When an isolated atom (in a thin gas, say) drops from a higher energy level to a lower one, it emits **one photon** carrying exactly the energy the atom lost: `hf = hc/λ = Eᵢ − E_f`.\n\nBecause the levels are fixed, the photon has a **precise wavelength** and appears as a single **spectral line** in the emission spectrum, not a continuous rainbow. Each element has its own set of lines, like a fingerprint, used to tell what stars and flames are made of.\n\nShortcut: **1240 nm ↔ 1 eV**, with energy inversely proportional to wavelength: `λ (nm) = 1240/ΔE (eV)`.\n\nThe number of different lines atoms starting at level n can emit (dropping by every possible route) is `n(n − 1)/2`: 3 lines from n = 3 (3→2, 3→1, 2→1), 6 from n = 4.\n\nAtoms get to high levels by being **excited**: hit by electrons in a discharge tube, heated, or by absorbing photons. Electrons of energy K striking ground-state atoms can only raise them to levels with `Eₙ − E₁ ≤ K`.',
+        th: 'เมื่ออะตอมโดดเดี่ยว (เช่น แก๊สเบาบาง) ตกจากระดับพลังงานสูงลงระดับต่ำ มันปล่อย **โฟตอนหนึ่งตัว** ที่นำพลังงานส่วนที่อะตอมเสียไปพอดี: `hf = hc/λ = Eᵢ − E_f`\n\nเพราะระดับพลังงานเป็นค่าเฉพาะ โฟตอนที่ปล่อยจึงมี **ความยาวคลื่นแน่นอน** ปรากฏเป็น **เส้นสเปกตรัม** หนึ่งเส้นในสเปกตรัมการปล่อย ไม่ใช่แถบสีต่อเนื่อง แต่ละธาตุมีชุดเส้นเฉพาะเหมือนลายนิ้วมือ ใช้วิเคราะห์ว่าดาวหรือเปลวไฟประกอบด้วยอะไร\n\nสูตรลัด: **1240 nm ↔ 1 eV** และพลังงานแปรผกผันกับความยาวคลื่น `λ {(nm)} = 1240/ΔE {(eV)}`\n\nจำนวนเส้นที่อะตอมจากระดับ n ปล่อยได้ทั้งหมด (ตกลงได้หลายเส้นทาง) = `n(n − 1)/2` เช่น จาก n = 3 ได้ 3 เส้น (3→2, 3→1, 2→1) จาก n = 4 ได้ 6 เส้น\n\nอะตอมขึ้นไปอยู่ระดับสูงได้โดย **ถูกกระตุ้น**: ชนกับอิเล็กตรอนในหลอดปล่อยประจุ ได้รับความร้อน หรือดูดกลืนโฟตอน ถ้ายิงอิเล็กตรอนพลังงาน K ใส่อะตอมในสถานะพื้น อะตอมจะขึ้นได้สูงสุดเฉพาะระดับที่ `Eₙ − E₁ ≤ K`',
+        en: 'When an isolated atom (in a thin gas, say) drops from a higher energy level to a lower one, it emits **one photon** carrying exactly the energy the atom lost: `hf = hc/λ = Eᵢ − E_f`.\n\nBecause the levels are fixed, the photon has a **precise wavelength** and appears as a single **spectral line** in the emission spectrum, not a continuous rainbow. Each element has its own set of lines, like a fingerprint, used to tell what stars and flames are made of.\n\nShortcut: **1240 nm ↔ 1 eV**, with energy inversely proportional to wavelength: `λ {(nm)} = 1240/ΔE {(eV)}`.\n\nThe number of different lines atoms starting at level n can emit (dropping by every possible route) is `n(n − 1)/2`: 3 lines from n = 3 (3→2, 3→1, 2→1), 6 from n = 4.\n\nAtoms get to high levels by being **excited**: hit by electrons in a discharge tube, heated, or by absorbing photons. Electrons of energy K striking ground-state atoms can only raise them to levels with `Eₙ − E₁ ≤ K`.',
       },
     },
     {
       kind: 'formula',
       label: { th: 'โฟตอนจากการเปลี่ยนระดับ', en: 'Photon from a transition' },
-      expr: 'h f = h c / λ = Eᵢ − E_f      λ (nm) = 1240 / ΔE (eV)',
+      expr: 'h f = h c / λ = Eᵢ − E_f      λ {(nm)} = 1240 / ΔE {(eV)}',
       vars: [
         { sym: 'Eᵢ, E_f', meaning: { th: 'พลังงานระดับเริ่มและระดับปลาย (eV)', en: 'energies of the initial and final levels (eV)' } },
         { sym: 'N', meaning: { th: 'จำนวนเส้นจากระดับ n: N = n(n − 1)/2', en: 'number of lines from level n: N = n(n − 1)/2' } },
@@ -1232,7 +1232,7 @@ const hydrogenAtom: Lesson = {
       answer: 3,
       steps: [
         { th: 'ต้องยกจาก n = 2 ไปถึง n = ∞ (E = 0): `ΔE = 0 − (−3.40) = 3.40 eV`', en: 'It must go from n = 2 to n = ∞ (E = 0): `ΔE = 0 − (−3.40) = 3.40 eV`.' },
-        { th: '`λmax = 1240/3.40 = 365 nm` (ความยาวคลื่นสั้นกว่านี้ก็แตกตัวได้ และส่วนเกินเป็น KE ของอิเล็กตรอน) ตอบ D', en: '`λmax = 1240/3.40 = 365 nm`. (Shorter wavelengths also ionize it, with the surplus as electron KE.) Answer D.' },
+        { th: '`λ_max = 1240/3.40 = 365 nm` (ความยาวคลื่นสั้นกว่านี้ก็แตกตัวได้ และส่วนเกินเป็น KE ของอิเล็กตรอน) ตอบ D', en: '`λ_max = 1240/3.40 = 365 nm`. (Shorter wavelengths also ionize it, with the surplus as electron KE.) Answer D.' },
         { th: '91.2 nm คือจากสถานะพื้น (13.6 eV), 122 nm คือแค่ยกจาก 1 ไป 2 และ 656 nm คือเส้น 3→2', en: '91.2 nm is from the ground state (13.6 eV); 122 nm only lifts 1 → 2; 656 nm is the 3→2 line.' },
       ],
       calc: { got: () => 1240 / 3.4, want: 365, tol: 0.5 },
@@ -1283,7 +1283,7 @@ const hydrogenAtom: Lesson = {
       answer: 3,
       steps: [
         { th: 'ไอออนอิเล็กตรอนเดียวใช้ `Eₙ = −13.6Z²/n²` → `E₂ = −13.6 × 2²/2² = −13.6 eV`', en: 'For a one-electron ion, `Eₙ = −13.6Z²/n²`, so `E₂ = −13.6 × 2²/2² = −13.6 eV`.' },
-        { th: 'ยกไปที่ E = 0 ต้องใช้ 13.6 eV (เท่ากับไฮโดรเจนในสถานะพื้นพอดี เพราะ Z²/n² = 1 ทั้งคู่ ถ้าเป็นโฟตอน λmax = 1240/13.6 = 91.2 nm) ตอบ D', en: 'Lifting it to E = 0 takes 13.6 eV (exactly the same as ground-state hydrogen, since Z²/n² = 1 for both; as a photon, λmax = 1240/13.6 = 91.2 nm). Answer D.' },
+        { th: 'ยกไปที่ E = 0 ต้องใช้ 13.6 eV (เท่ากับไฮโดรเจนในสถานะพื้นพอดี เพราะ Z²/n² = 1 ทั้งคู่ ถ้าเป็นโฟตอน λ_max = 1240/13.6 = 91.2 nm) ตอบ D', en: 'Lifting it to E = 0 takes 13.6 eV (exactly the same as ground-state hydrogen, since Z²/n² = 1 for both; as a photon, λ_max = 1240/13.6 = 91.2 nm). Answer D.' },
         { th: '54.4 eV คือคิดจากสถานะพื้น (ลืม n = 2), 3.40 eV คือลืม Z² (ใช้ค่าของไฮโดรเจนที่ n = 2) และ 6.80 eV คือคูณ Z แทน Z²', en: '54.4 eV works from the ground state (ignores n = 2); 3.40 eV ignores Z² (hydrogen’s n = 2 value); 6.80 eV multiplies by Z instead of Z².' },
       ],
       calc: { got: () => (13.6 * 2 ** 2) / 2 ** 2, want: 13.6, tol: 1e-9 },
@@ -1369,7 +1369,7 @@ const hydrogenAtom: Lesson = {
       q: { th: 'เงื่อนไขการควอนไตซ์ในแบบจำลองของบอร์คือข้อใด', en: 'What is the quantization condition in Bohr’s model?' },
       choices: ['m v r = n h / 2π', 'm v = n h', 'E = n h f', 'r = n λ', NONE],
       answer: 0,
-      explain: { th: 'โมเมนตัมเชิงมุมเป็นขั้น `mvr = nh/2π` มาจากคลื่นเดอบรอยล์พอดีวงโคจร `nλ = 2πr` กับ `λ = h/mv` (ข้อ D ผิดเพราะต้องเป็นเส้นรอบวง 2πr ไม่ใช่ r)', en: 'Quantized angular momentum `mvr = nh/2π`, from the de Broglie wave fitting the orbit, `nλ = 2πr` with `λ = h/mv`. (D is wrong: it is the circumference 2πr, not r.)' },
+      explain: { th: 'โมเมนตัมเชิงมุมเป็นขั้น `mvr = nh/(2π)` มาจากคลื่นเดอบรอยล์พอดีวงโคจร `nλ = 2πr` กับ `λ = h/(mv)` (ข้อ D ผิดเพราะต้องเป็นเส้นรอบวง 2πr ไม่ใช่ r)', en: 'Quantized angular momentum `mvr = nh/(2π)`, from the de Broglie wave fitting the orbit, `nλ = 2πr` with `λ = h/(mv)`. (D is wrong: it is the circumference 2πr, not r.)' },
       lesson: 'tang/physics/hydrogen-atom',
     },
     {
@@ -1498,8 +1498,8 @@ const multielectronAtoms: Lesson = {
   id: 'multielectron-atoms',
   title: { th: 'อะตอมหลายอิเล็กตรอน', en: 'Multielectron atoms' },
   summary: {
-    th: 'อะตอมที่เป็นกลางมี Z อิเล็กตรอน เลขควอนตัมสี่ตัว n, ℓ, mℓ, ms หลักการกีดกันของเพาลี ความจุของเปลือกและชั้นย่อย ตารางธาตุ และรังสีเอกซ์จากอิเล็กตรอนวงใน',
-    en: 'A neutral atom has Z electrons; the four quantum numbers n, ℓ, mℓ, ms; the Pauli exclusion principle; shell and subshell capacities; the periodic table; and X-rays from inner-shell electrons.',
+    th: 'อะตอมที่เป็นกลางมี Z อิเล็กตรอน เลขควอนตัมสี่ตัว n, ℓ, m_{ℓ}, m_s หลักการกีดกันของเพาลี ความจุของเปลือกและชั้นย่อย ตารางธาตุ และรังสีเอกซ์จากอิเล็กตรอนวงใน',
+    en: 'A neutral atom has Z electrons; the four quantum numbers n, ℓ, m_{ℓ}, m_s; the Pauli exclusion principle; shell and subshell capacities; the periodic table; and X-rays from inner-shell electrons.',
   },
   minutes: 25,
   group: PHY.modern,
@@ -1514,8 +1514,8 @@ const multielectronAtoms: Lesson = {
         { en: 'Ground state', th: 'สถานะพื้น (พลังงานต่ำสุด)' },
         { en: 'Principal quantum number (n)', th: 'เลขควอนตัมหลัก', note: { th: 'บอกเปลือก (shell)', en: 'gives the shell' } },
         { en: 'Orbital quantum number (ℓ)', th: 'เลขควอนตัมออร์บิทัล (โมเมนตัมเชิงมุม)', note: { th: 'ℓ = 0…n−1 (s, p, d, f)', en: 'ℓ = 0…n−1 (s, p, d, f)' } },
-        { en: 'Magnetic quantum number (mℓ)', th: 'เลขควอนตัมแม่เหล็ก', note: { th: 'mℓ = −ℓ…+ℓ', en: 'mℓ = −ℓ…+ℓ' } },
-        { en: 'Spin quantum number (ms)', th: 'เลขควอนตัมสปิน', note: { th: 'ms = ±½', en: 'ms = ±½' } },
+        { en: 'Magnetic quantum number (m_{ℓ})', th: 'เลขควอนตัมแม่เหล็ก', note: { th: 'm_{ℓ} = −ℓ…+ℓ', en: 'm_{ℓ} = −ℓ…+ℓ' } },
+        { en: 'Spin quantum number (m_s)', th: 'เลขควอนตัมสปิน', note: { th: 'm_s = ±½', en: 'm_s = ±½' } },
         { en: 'Pauli exclusion principle', th: 'หลักการกีดกันของเพาลี' },
         { en: 'Shell / subshell', th: 'เปลือก / ชั้นย่อย' },
         { en: 'Closed shell', th: 'เปลือกเต็ม (แก๊สเฉื่อย)' },
@@ -1537,25 +1537,25 @@ const multielectronAtoms: Lesson = {
     {
       kind: 'text',
       body: {
-        th: 'อิเล็กตรอนแต่ละตัวในอะตอมระบุด้วยเลขควอนตัม 4 ตัว:\n\n- **n (เลขควอนตัมหลัก)** บอกเปลือก (วงโคจร) ที่อิเล็กตรอนอยู่ n = 1, 2, 3, … ในไฮโดรเจนบอกพลังงาน `Eₙ = −13.6/n² eV` ด้วย เปลือก n = 1, 2, 3, 4 มีชื่อเรียกว่า K, L, M, N\n- **ℓ (เลขควอนตัมออร์บิทัล)** บอกขนาดของโมเมนตัมเชิงมุมของอิเล็กตรอนในวงโคจร `L = (h/2π)√(ℓ(ℓ+1))` โดย `ℓ = 0, 1, 2, …, n − 1` ตั้งชื่อด้วยตัวอักษร ℓ = 0, 1, 2, 3 → **s, p, d, f** (เปลือก n = 1 มีแต่ s เปลือก n = 2 มี s กับ p)\n- **mℓ (เลขควอนตัมแม่เหล็ก)** บอกทิศของเวกเตอร์โมเมนตัมเชิงมุมเทียบกับแกน z (ทิศของสนามแม่เหล็กภายนอก) `L_z = (h/2π)mℓ` โดย `mℓ = 0, ±1, ±2, …, ±ℓ` มี (2ℓ + 1) ค่า\n- **ms (เลขควอนตัมสปิน)** มีได้แค่ **+½ หรือ −½** (สปินขึ้น/ลง)\n\nสังเกตว่า L ไม่เท่ากับ ℓ(h/2π) ตรง ๆ แต่มีรากที่สอง: สำหรับ ℓ = 1 `L = √2 ħ` (ħ = h/2π = 1.055 × 10⁻³⁴ J·s) ส่วน L_z มีค่าเป็นจำนวนเต็มเท่าของ ħ',
-        en: 'Each electron in an atom is labelled by four quantum numbers:\n\n- **n (principal)** gives the shell (orbit) the electron is in, n = 1, 2, 3, …; in hydrogen it also gives the energy `Eₙ = −13.6/n² eV`. Shells n = 1, 2, 3, 4 are also called K, L, M, N.\n- **ℓ (orbital)** gives the size of the electron’s orbital angular momentum, `L = (h/2π)√(ℓ(ℓ+1))`, with `ℓ = 0, 1, 2, …, n − 1`. Letters: ℓ = 0, 1, 2, 3 → **s, p, d, f** (the n = 1 shell has only s; n = 2 has s and p).\n- **mℓ (magnetic)** gives the direction of the angular momentum vector relative to the z axis (the direction of an applied magnetic field): `L_z = (h/2π)mℓ`, with `mℓ = 0, ±1, ±2, …, ±ℓ`, which is (2ℓ + 1) values.\n- **ms (spin)** can only be **+½ or −½** (spin up/down).\n\nNote that L is not simply ℓ(h/2π); it has a square root: for ℓ = 1, `L = √2 ħ` (ħ = h/2π = 1.055 × 10⁻³⁴ J·s). L_z, though, is a whole multiple of ħ.',
+        th: 'อิเล็กตรอนแต่ละตัวในอะตอมระบุด้วยเลขควอนตัม 4 ตัว:\n\n- **n (เลขควอนตัมหลัก)** บอกเปลือก (วงโคจร) ที่อิเล็กตรอนอยู่ n = 1, 2, 3, … ในไฮโดรเจนบอกพลังงาน `Eₙ = −13.6/n² {eV}` ด้วย เปลือก n = 1, 2, 3, 4 มีชื่อเรียกว่า K, L, M, N\n- **ℓ (เลขควอนตัมออร์บิทัล)** บอกขนาดของโมเมนตัมเชิงมุมของอิเล็กตรอนในวงโคจร `L = (h/(2π))√(ℓ(ℓ+1))` โดย `ℓ = 0, 1, 2, …, n − 1` ตั้งชื่อด้วยตัวอักษร ℓ = 0, 1, 2, 3 → **s, p, d, f** (เปลือก n = 1 มีแต่ s เปลือก n = 2 มี s กับ p)\n- **m_{ℓ} (เลขควอนตัมแม่เหล็ก)** บอกทิศของเวกเตอร์โมเมนตัมเชิงมุมเทียบกับแกน z (ทิศของสนามแม่เหล็กภายนอก) `L_z = (h/(2π))m_{ℓ}` โดย `m_{ℓ} = 0, ±1, ±2, …, ±ℓ` มี (2ℓ + 1) ค่า\n- **m_s (เลขควอนตัมสปิน)** มีได้แค่ **+½ หรือ −½** (สปินขึ้น/ลง)\n\nสังเกตว่า L ไม่เท่ากับ ℓ(h/(2π)) ตรง ๆ แต่มีรากที่สอง: สำหรับ ℓ = 1 `L = √2 ħ` (ħ = h/(2π) = 1.055 × 10⁻³⁴ J·s) ส่วน L_z มีค่าเป็นจำนวนเต็มเท่าของ ħ',
+        en: 'Each electron in an atom is labelled by four quantum numbers:\n\n- **n (principal)** gives the shell (orbit) the electron is in, n = 1, 2, 3, …; in hydrogen it also gives the energy `Eₙ = −13.6/n² {eV}`. Shells n = 1, 2, 3, 4 are also called K, L, M, N.\n- **ℓ (orbital)** gives the size of the electron’s orbital angular momentum, `L = (h/(2π))√(ℓ(ℓ+1))`, with `ℓ = 0, 1, 2, …, n − 1`. Letters: ℓ = 0, 1, 2, 3 → **s, p, d, f** (the n = 1 shell has only s; n = 2 has s and p).\n- **m_{ℓ} (magnetic)** gives the direction of the angular momentum vector relative to the z axis (the direction of an applied magnetic field): `L_z = (h/(2π))m_{ℓ}`, with `m_{ℓ} = 0, ±1, ±2, …, ±ℓ`, which is (2ℓ + 1) values.\n- **m_s (spin)** can only be **+½ or −½** (spin up/down).\n\nNote that L is not simply ℓ(h/(2π)); it has a square root: for ℓ = 1, `L = √2 ħ` (ħ = h/(2π) = 1.055 × 10⁻³⁴ J·s). L_z, though, is a whole multiple of ħ.',
       },
     },
     {
       kind: 'formula',
       label: { th: 'โมเมนตัมเชิงมุมของอิเล็กตรอน', en: 'Electron angular momentum' },
-      expr: 'L = (h/2π) √(ℓ(ℓ + 1))      L_z = (h/2π) mℓ',
+      expr: 'L = (h/(2π)) √(ℓ(ℓ + 1))      L_z = (h/(2π)) m_{ℓ}',
       vars: [
         { sym: 'ℓ', meaning: { th: '0, 1, 2, …, n − 1', en: '0, 1, 2, …, n − 1' } },
-        { sym: 'mℓ', meaning: { th: '0, ±1, …, ±ℓ (2ℓ + 1 ค่า)', en: '0, ±1, …, ±ℓ (2ℓ + 1 values)' } },
-        { sym: 'h/2π', meaning: { th: 'ħ = 1.055 × 10⁻³⁴ J·s', en: 'ħ = 1.055 × 10⁻³⁴ J·s' } },
-        { sym: 'ms', meaning: { th: '+½ หรือ −½', en: '+½ or −½' } },
+        { sym: 'm_{ℓ}', meaning: { th: '0, ±1, …, ±ℓ (2ℓ + 1 ค่า)', en: '0, ±1, …, ±ℓ (2ℓ + 1 values)' } },
+        { sym: 'h/(2π)', meaning: { th: 'ħ = 1.055 × 10⁻³⁴ J·s', en: 'ħ = 1.055 × 10⁻³⁴ J·s' } },
+        { sym: 'm_s', meaning: { th: '+½ หรือ −½', en: '+½ or −½' } },
       ],
     },
     {
       kind: 'table',
       caption: { th: 'ค่าที่เป็นไปได้ของเลขควอนตัม', en: 'Allowed quantum numbers' },
-      head: ['n', 'ℓ', { th: 'ชื่อ', en: 'name' }, 'mℓ', { th: 'จำนวนอิเล็กตรอน', en: 'electrons' }],
+      head: ['n', 'ℓ', { th: 'ชื่อ', en: 'name' }, 'm_{ℓ}', { th: 'จำนวนอิเล็กตรอน', en: 'electrons' }],
       rows: [
         ['1', '0', '1s', '0', '2'],
         ['2', '0', '2s', '0', '2'],
@@ -1568,8 +1568,8 @@ const multielectronAtoms: Lesson = {
     {
       kind: 'text',
       body: {
-        th: '**ไม่มีอิเล็กตรอนสองตัวในอะตอมเดียวกันที่มีชุดเลขควอนตัม (n, ℓ, mℓ, ms) เหมือนกันทั้ง 4 ตัว** หรือพูดอีกแบบว่า ไม่มีอิเล็กตรอนสองตัวอยู่ในสถานะเดียวกัน\n\nผลที่ตามมาคือ "ที่นั่ง" ในแต่ละเปลือกมีจำกัด:\n\n- **ชั้นย่อย ℓ** มี mℓ (2ℓ + 1) ค่า × ms 2 ค่า = **2(2ℓ + 1)** ที่: s = 2, p = 6, d = 10, f = 14\n- **เปลือก n** รับได้ **2n²** ตัว: n = 1 → 2, n = 2 → 8, n = 3 → 18\n\n**ลำดับการบรรจุในสถานะพื้น** (แบบจำลองอย่างง่ายของหนังสือ ใช้ได้ถึงอาร์กอน Z = 18):\n\n- H (1), He (2): เปลือก n = 1 เต็มที่ He → **ฮีเลียมเป็นแก๊สเฉื่อย** ไม่เสียอิเล็กตรอนง่าย\n- Li (3): n = 1 มีแค่ (1,0,0,+½) กับ (1,0,0,−½) อิเล็กตรอนตัวที่ 3 ต้องขึ้นไป n = 2 อยู่ไกลกว่าและยึดหลวม **หลุดง่ายกลายเป็น Li⁺** ลิเทียมจึงมีวาเลนซ์หนึ่ง\n- Ne (10): n = 2 เต็ม 8 ตัว (2s² 2p⁶) → **นีออนเป็นแก๊สเฉื่อยตัวถัดไป**\n- Na (11): ตัวที่ 11 ต้องขึ้น n = 3 → **โซเดียมเป็นอะตอมวาเลนซ์หนึ่งตัวถัดจากลิเทียม** สมบัติเคมีคล้ายกัน (เกิด Na⁺ ง่าย)\n- Ar (18): 3s² 3p⁶ เปลือกย่อยนอกเต็ม แก๊สเฉื่อยอีกตัว (ต่อจากนี้ 4s เริ่มบรรจุก่อน 3d ซึ่งเกินขอบเขตของแบบจำลองนี้)\n\nนี่คือเหตุผลที่ตารางธาตุมีแถวยาว 2, 8, 8, … และธาตุในแนวตั้งเดียวกันมีเคมีคล้ายกัน: มีอิเล็กตรอนเปลือกนอกจำนวนเท่ากัน\n\nลองนึกว่า **ถ้าอิเล็กตรอนไม่มีสปิน** (มีแค่ n, ℓ, mℓ) แต่ละสถานะจะรับได้แค่ตัวเดียว เปลือก n รับได้ n² ตัว (1, 4, 9) อิเล็กตรอนที่ขึ้นเปลือกใหม่จะเป็นตัวที่ 1, 2, 6, 15 อะตอมวาเลนซ์หนึ่งจึงเป็น Z = 1, 2, 6, 15 (H, He, C, P) แทน ส่วนถ้า **ไม่มี mℓ** (มี n, ℓ, ms) แต่ละชั้นย่อยรับได้ 2 ตัว เปลือก n รับได้ 2n ตัว (2, 4, 6) อะตอมวาเลนซ์หนึ่งจะเป็น Z = 1, 3, 7, 13 (H, Li, N, Al) วิธีคิดคือนับ "ที่นั่ง" ต่อเปลือกจากเลขควอนตัมที่เหลือ แล้วหาว่าตัวไหนเป็นตัวแรกของเปลือกใหม่ ตารางธาตุและเคมีทั้งหมดจะต่างไปจากที่เป็นอยู่',
-        en: '**No two electrons in the same atom can have the same set of all four quantum numbers (n, ℓ, mℓ, ms).** Put another way, no two electrons can be in the same state.\n\nSo each shell has a limited number of "seats":\n\n- A **subshell ℓ** has (2ℓ + 1) values of mℓ × 2 values of ms = **2(2ℓ + 1)** seats: s = 2, p = 6, d = 10, f = 14.\n- A **shell n** holds **2n²** electrons: n = 1 → 2, n = 2 → 8, n = 3 → 18.\n\n**Ground-state filling** (the book’s simple model, good up to argon, Z = 18):\n\n- H (1), He (2): the n = 1 shell is full at He, so **helium is a noble gas** that does not easily lose an electron.\n- Li (3): n = 1 has only (1,0,0,+½) and (1,0,0,−½), so the third electron must go to n = 2, farther out and loosely held. It is **easily removed, giving Li⁺**: lithium is univalent.\n- Ne (10): n = 2 is full with 8 (2s² 2p⁶), so **neon is the next noble gas**.\n- Na (11): the 11th electron must go to n = 3, so **sodium is the next univalent atom after lithium**, with similar chemistry (easily forms Na⁺).\n- Ar (18): 3s² 3p⁶, outer subshells full, another noble gas. (After this 4s fills before 3d, beyond this simple model.)\n\nThis is why the periodic table has rows of 2, 8, 8, … and why elements in the same column share their chemistry: they have the same number of outer electrons.\n\nImagine **electrons had no spin** (only n, ℓ, mℓ): each state could hold one electron and a shell n only n² (1, 4, 9). The first electron in each new shell would then be number 1, 2, 6 and 15, so the univalent atoms would be Z = 1, 2, 6, 15 (H, He, C, P). With **no mℓ** instead (only n, ℓ, ms), each subshell holds 2 and a shell n holds 2n (2, 4, 6), giving univalent atoms Z = 1, 3, 7, 13 (H, Li, N, Al). The method: count the seats per shell from the quantum numbers that remain, then find which electron starts each new shell. The periodic table and all of chemistry would be different.',
+        th: '**ไม่มีอิเล็กตรอนสองตัวในอะตอมเดียวกันที่มีชุดเลขควอนตัม (n, ℓ, m_{ℓ}, m_s) เหมือนกันทั้ง 4 ตัว** หรือพูดอีกแบบว่า ไม่มีอิเล็กตรอนสองตัวอยู่ในสถานะเดียวกัน\n\nผลที่ตามมาคือ "ที่นั่ง" ในแต่ละเปลือกมีจำกัด:\n\n- **ชั้นย่อย ℓ** มี m_{ℓ} (2ℓ + 1) ค่า × m_s 2 ค่า = **2(2ℓ + 1)** ที่: s = 2, p = 6, d = 10, f = 14\n- **เปลือก n** รับได้ **2n²** ตัว: n = 1 → 2, n = 2 → 8, n = 3 → 18\n\n**ลำดับการบรรจุในสถานะพื้น** (แบบจำลองอย่างง่ายของหนังสือ ใช้ได้ถึงอาร์กอน Z = 18):\n\n- H (1), He (2): เปลือก n = 1 เต็มที่ He → **ฮีเลียมเป็นแก๊สเฉื่อย** ไม่เสียอิเล็กตรอนง่าย\n- Li (3): n = 1 มีแค่ (1,0,0,+½) กับ (1,0,0,−½) อิเล็กตรอนตัวที่ 3 ต้องขึ้นไป n = 2 อยู่ไกลกว่าและยึดหลวม **หลุดง่ายกลายเป็น Li⁺** ลิเทียมจึงมีวาเลนซ์หนึ่ง\n- Ne (10): n = 2 เต็ม 8 ตัว (2s² 2p⁶) → **นีออนเป็นแก๊สเฉื่อยตัวถัดไป**\n- Na (11): ตัวที่ 11 ต้องขึ้น n = 3 → **โซเดียมเป็นอะตอมวาเลนซ์หนึ่งตัวถัดจากลิเทียม** สมบัติเคมีคล้ายกัน (เกิด Na⁺ ง่าย)\n- Ar (18): 3s² 3p⁶ เปลือกย่อยนอกเต็ม แก๊สเฉื่อยอีกตัว (ต่อจากนี้ 4s เริ่มบรรจุก่อน 3d ซึ่งเกินขอบเขตของแบบจำลองนี้)\n\nนี่คือเหตุผลที่ตารางธาตุมีแถวยาว 2, 8, 8, … และธาตุในแนวตั้งเดียวกันมีเคมีคล้ายกัน: มีอิเล็กตรอนเปลือกนอกจำนวนเท่ากัน\n\nลองนึกว่า **ถ้าอิเล็กตรอนไม่มีสปิน** (มีแค่ n, ℓ, m_{ℓ}) แต่ละสถานะจะรับได้แค่ตัวเดียว เปลือก n รับได้ n² ตัว (1, 4, 9) อิเล็กตรอนที่ขึ้นเปลือกใหม่จะเป็นตัวที่ 1, 2, 6, 15 อะตอมวาเลนซ์หนึ่งจึงเป็น Z = 1, 2, 6, 15 (H, He, C, P) แทน ส่วนถ้า **ไม่มี m_{ℓ}** (มี n, ℓ, m_s) แต่ละชั้นย่อยรับได้ 2 ตัว เปลือก n รับได้ 2n ตัว (2, 4, 6) อะตอมวาเลนซ์หนึ่งจะเป็น Z = 1, 3, 7, 13 (H, Li, N, Al) วิธีคิดคือนับ "ที่นั่ง" ต่อเปลือกจากเลขควอนตัมที่เหลือ แล้วหาว่าตัวไหนเป็นตัวแรกของเปลือกใหม่ ตารางธาตุและเคมีทั้งหมดจะต่างไปจากที่เป็นอยู่',
+        en: '**No two electrons in the same atom can have the same set of all four quantum numbers (n, ℓ, m_{ℓ}, m_s).** Put another way, no two electrons can be in the same state.\n\nSo each shell has a limited number of "seats":\n\n- A **subshell ℓ** has (2ℓ + 1) values of m_{ℓ} × 2 values of m_s = **2(2ℓ + 1)** seats: s = 2, p = 6, d = 10, f = 14.\n- A **shell n** holds **2n²** electrons: n = 1 → 2, n = 2 → 8, n = 3 → 18.\n\n**Ground-state filling** (the book’s simple model, good up to argon, Z = 18):\n\n- H (1), He (2): the n = 1 shell is full at He, so **helium is a noble gas** that does not easily lose an electron.\n- Li (3): n = 1 has only (1,0,0,+½) and (1,0,0,−½), so the third electron must go to n = 2, farther out and loosely held. It is **easily removed, giving Li⁺**: lithium is univalent.\n- Ne (10): n = 2 is full with 8 (2s² 2p⁶), so **neon is the next noble gas**.\n- Na (11): the 11th electron must go to n = 3, so **sodium is the next univalent atom after lithium**, with similar chemistry (easily forms Na⁺).\n- Ar (18): 3s² 3p⁶, outer subshells full, another noble gas. (After this 4s fills before 3d, beyond this simple model.)\n\nThis is why the periodic table has rows of 2, 8, 8, … and why elements in the same column share their chemistry: they have the same number of outer electrons.\n\nImagine **electrons had no spin** (only n, ℓ, m_{ℓ}): each state could hold one electron and a shell n only n² (1, 4, 9). The first electron in each new shell would then be number 1, 2, 6 and 15, so the univalent atoms would be Z = 1, 2, 6, 15 (H, He, C, P). With **no m_{ℓ}** instead (only n, ℓ, m_s), each subshell holds 2 and a shell n holds 2n (2, 4, 6), giving univalent atoms Z = 1, 3, 7, 13 (H, Li, N, Al). The method: count the seats per shell from the quantum numbers that remain, then find which electron starts each new shell. The periodic table and all of chemistry would be different.',
       },
     },
     {
@@ -1597,14 +1597,14 @@ const multielectronAtoms: Lesson = {
     {
       kind: 'text',
       body: {
-        th: 'อิเล็กตรอนในเปลือกในสุด (n = 1) ของอะตอมที่ Z สูง แทบไม่ได้รับผลจากอิเล็กตรอนวงนอกที่อยู่ไกล จึงประมาณได้ว่าเหมือนอิเล็กตรอนตัวเดียวรอบนิวเคลียสประจุ +Ze ใช้สูตรของบทก่อน `Eₙ ≈ −13.6Z²/n² eV`\n\n- พลังงานที่ใช้ดึงอิเล็กตรอน n = 1 ออกจากทอง (Z = 79): `13.6 × 79² ≈ 84.9 keV`\n- เมื่ออิเล็กตรอนวงในหลุด อิเล็กตรอนจาก n = 2 ตกลงมาแทน ปล่อยโฟตอน `ΔE ≈ 13.6Z²(1 − ¼)` ซึ่งสำหรับ Z สูงเป็นหลายสิบ keV คือ **รังสีเอกซ์** (ค่าจริงน้อยกว่าเล็กน้อย เพราะอิเล็กตรอนอีกตัวในเปลือกในบังประจุนิวเคลียสบางส่วน)\n- จะเกิดเส้นนี้ได้ อิเล็กตรอนที่ยิงเข้าไปต้องมีพลังงานพอดึงอิเล็กตรอน n = 1 ออกก่อน\n\n**หลอดรังสีเอกซ์:** อิเล็กตรอนเร่งผ่านความต่างศักย์ V แล้วชนเป้าโลหะ (เช่น ทังสเตน) โฟตอนที่เกิดมีพลังงานสูงสุดไม่เกินพลังงานของอิเล็กตรอน eV จึงมี **ความยาวคลื่นสั้นสุด** `λmin = hc/(eV)` ซึ่งในหน่วยลัด `λmin (nm) = 1240/V (โวลต์)` เครื่องเอกซเรย์สัมภาระที่สนามบินใช้ราว 100–160 kV',
-        en: 'An innermost (n = 1) electron in a high-Z atom is hardly affected by the distant outer electrons, so it behaves roughly like a lone electron around a nucleus of charge +Ze, and the previous chapter’s formula applies: `Eₙ ≈ −13.6Z²/n² eV`.\n\n- Energy to tear an n = 1 electron out of gold (Z = 79): `13.6 × 79² ≈ 84.9 keV`.\n- When an inner electron is knocked out, an n = 2 electron drops into the hole and emits a photon of `ΔE ≈ 13.6Z²(1 − ¼)`, tens of keV for high Z: **X-rays**. (Real values are a little lower because the other inner electron screens part of the nuclear charge.)\n- To produce that line, the bombarding electrons must first have enough energy to remove an n = 1 electron.\n\n**X-ray tubes:** electrons accelerated through V hit a metal target (tungsten, say). No photon can carry more than the electron’s energy eV, so there is a **shortest wavelength** `λmin = hc/(eV)`, or in shortcut units `λmin (nm) = 1240/V (volts)`. Airport baggage X-ray scanners run at about 100–160 kV.',
+        th: 'อิเล็กตรอนในเปลือกในสุด (n = 1) ของอะตอมที่ Z สูง แทบไม่ได้รับผลจากอิเล็กตรอนวงนอกที่อยู่ไกล จึงประมาณได้ว่าเหมือนอิเล็กตรอนตัวเดียวรอบนิวเคลียสประจุ +Ze ใช้สูตรของบทก่อน `Eₙ ≈ −13.6Z²/n² {eV}`\n\n- พลังงานที่ใช้ดึงอิเล็กตรอน n = 1 ออกจากทอง (Z = 79): `13.6 × 79² ≈ 84.9 keV`\n- เมื่ออิเล็กตรอนวงในหลุด อิเล็กตรอนจาก n = 2 ตกลงมาแทน ปล่อยโฟตอน `ΔE ≈ 13.6Z²(1 − ¼)` ซึ่งสำหรับ Z สูงเป็นหลายสิบ keV คือ **รังสีเอกซ์** (ค่าจริงน้อยกว่าเล็กน้อย เพราะอิเล็กตรอนอีกตัวในเปลือกในบังประจุนิวเคลียสบางส่วน)\n- จะเกิดเส้นนี้ได้ อิเล็กตรอนที่ยิงเข้าไปต้องมีพลังงานพอดึงอิเล็กตรอน n = 1 ออกก่อน\n\n**หลอดรังสีเอกซ์:** อิเล็กตรอนเร่งผ่านความต่างศักย์ V แล้วชนเป้าโลหะ (เช่น ทังสเตน) โฟตอนที่เกิดมีพลังงานสูงสุดไม่เกินพลังงานของอิเล็กตรอน eV จึงมี **ความยาวคลื่นสั้นสุด** `λ_min = hc/(eV)` ซึ่งในหน่วยลัด `λ_min {(nm)} = 1240/V (โวลต์)` เครื่องเอกซเรย์สัมภาระที่สนามบินใช้ราว 100–160 kV',
+        en: 'An innermost (n = 1) electron in a high-Z atom is hardly affected by the distant outer electrons, so it behaves roughly like a lone electron around a nucleus of charge +Ze, and the previous chapter’s formula applies: `Eₙ ≈ −13.6Z²/n² {eV}`.\n\n- Energy to tear an n = 1 electron out of gold (Z = 79): `13.6 × 79² ≈ 84.9 keV`.\n- When an inner electron is knocked out, an n = 2 electron drops into the hole and emits a photon of `ΔE ≈ 13.6Z²(1 − ¼)`, tens of keV for high Z: **X-rays**. (Real values are a little lower because the other inner electron screens part of the nuclear charge.)\n- To produce that line, the bombarding electrons must first have enough energy to remove an n = 1 electron.\n\n**X-ray tubes:** electrons accelerated through V hit a metal target (tungsten, say). No photon can carry more than the electron’s energy eV, so there is a **shortest wavelength** `λ_min = hc/(eV)`, or in shortcut units `λ_min {(nm)} = 1240/V (volts)`. Airport baggage X-ray scanners run at about 100–160 kV.',
       },
     },
     {
       kind: 'formula',
       label: { th: 'อิเล็กตรอนวงใน และความยาวคลื่นสั้นสุดของหลอดเอกซ์', en: 'Inner electrons and an X-ray tube’s shortest wavelength' },
-      expr: 'E₁ ≈ −13.6 Z² eV      ΔE(2→1) ≈ 13.6 Z² (1 − ¼) eV      λmin = hc/(eV) = 1240/V  nm',
+      expr: 'E₁ ≈ −13.6 Z² {eV}      ΔE(2→1) ≈ 13.6 Z² (1 − ¼) {eV}      λ_min = hc/(eV) = 1240/V {nm}',
       vars: [
         { sym: 'Z', meaning: { th: 'เลขอะตอมของธาตุเป้า', en: 'atomic number of the target element' } },
         { sym: 'V', meaning: { th: 'ความต่างศักย์เร่งของหลอด (V)', en: 'tube accelerating voltage (V)' } },
@@ -1626,13 +1626,13 @@ const multielectronAtoms: Lesson = {
     },
     {
       kind: 'example',
-      q: { th: 'ชุดเลขควอนตัม (n, ℓ, mℓ, ms) ใดของอิเล็กตรอนที่ **เป็นไปไม่ได้**', en: 'Which set of quantum numbers (n, ℓ, mℓ, ms) is **not allowed** for an electron?' },
-      choices: ['n = 2, ℓ = 1, mℓ = −1, ms = +½', 'n = 3, ℓ = 2, mℓ = 2, ms = −½', 'n = 2, ℓ = 2, mℓ = 0, ms = +½', 'n = 1, ℓ = 0, mℓ = 0, ms = −½', NONE],
+      q: { th: 'ชุดเลขควอนตัม (n, ℓ, m_{ℓ}, m_s) ใดของอิเล็กตรอนที่ **เป็นไปไม่ได้**', en: 'Which set of quantum numbers (n, ℓ, m_{ℓ}, m_s) is **not allowed** for an electron?' },
+      choices: ['n = 2, ℓ = 1, m_{ℓ} = −1, m_s = +½', 'n = 3, ℓ = 2, m_{ℓ} = 2, m_s = −½', 'n = 2, ℓ = 2, m_{ℓ} = 0, m_s = +½', 'n = 1, ℓ = 0, m_{ℓ} = 0, m_s = −½', NONE],
       answer: 2,
       steps: [
-        { th: 'กฎ: `ℓ ≤ n − 1`, `|mℓ| ≤ ℓ`, `ms = ±½`', en: 'Rules: `ℓ ≤ n − 1`, `|mℓ| ≤ ℓ`, `ms = ±½`.' },
+        { th: 'กฎ: `ℓ ≤ n − 1`, `|m_{ℓ}| ≤ ℓ`, `m_s = ±½`', en: 'Rules: `ℓ ≤ n − 1`, `|m_{ℓ}| ≤ ℓ`, `m_s = ±½`.' },
         { th: 'ข้อ C มี n = 2 แต่ ℓ = 2 ซึ่งเกิน n − 1 = 1 (เปลือก n = 2 ไม่มีชั้นย่อย d) จึงเป็นไปไม่ได้ ตอบ C', en: 'C has n = 2 but ℓ = 2, above n − 1 = 1 (the n = 2 shell has no d subshell), so it is impossible. Answer C.' },
-        { th: 'ข้อ B ถูกต้อง: n = 3 มี ℓ = 2 ได้ และ mℓ = 2 ไม่เกิน ℓ', en: 'B is fine: n = 3 allows ℓ = 2, and mℓ = 2 does not exceed ℓ.' },
+        { th: 'ข้อ B ถูกต้อง: n = 3 มี ℓ = 2 ได้ และ m_{ℓ} = 2 ไม่เกิน ℓ', en: 'B is fine: n = 3 allows ℓ = 2, and m_{ℓ} = 2 does not exceed ℓ.' },
       ],
     },
     {
@@ -1641,7 +1641,7 @@ const multielectronAtoms: Lesson = {
       choices: ['2.11 × 10⁻³⁴ J·s', '2.58 × 10⁻³⁴ J·s', '6.33 × 10⁻³⁴ J·s', '1.62 × 10⁻³³ J·s', NONE],
       answer: 1,
       steps: [
-        { th: '`ħ = h/2π = 6.63 × 10⁻³⁴ / 6.283 = 1.055 × 10⁻³⁴ J·s`', en: '`ħ = h/2π = 6.63 × 10⁻³⁴ / 6.283 = 1.055 × 10⁻³⁴ J·s`' },
+        { th: '`ħ = h/(2π) = 6.63 × 10⁻³⁴ / 6.283 = 1.055 × 10⁻³⁴ J·s`', en: '`ħ = h/(2π) = 6.63 × 10⁻³⁴ / 6.283 = 1.055 × 10⁻³⁴ J·s`' },
         { th: '`L = ħ√(ℓ(ℓ + 1)) = 1.055 × 10⁻³⁴ × √6 = 1.055 × 10⁻³⁴ × 2.449 = 2.58 × 10⁻³⁴ J·s` ตอบ B', en: '`L = ħ√(ℓ(ℓ + 1)) = 1.055 × 10⁻³⁴ × √6 = 1.055 × 10⁻³⁴ × 2.449 = 2.58 × 10⁻³⁴ J·s`. Answer B.' },
         { th: '2.11 คือ ℓħ = 2ħ (ลืม √(ℓ(ℓ+1))), 6.33 คือ ℓ(ℓ+1)ħ = 6ħ (ลืมถอดราก) และ 1.62 × 10⁻³³ คือ h√6 (ลืมหาร 2π)', en: '2.11 is ℓħ = 2ħ (skips √(ℓ(ℓ+1))); 6.33 is ℓ(ℓ+1)ħ = 6ħ (forgets the root); 1.62 × 10⁻³³ is h√6 (forgets the 2π).' },
       ],
@@ -1654,7 +1654,7 @@ const multielectronAtoms: Lesson = {
       answer: 0,
       steps: [
         { th: 'อิเล็กตรอนมีพลังงาน `eV = 140,000 eV` โฟตอนพลังงานสูงสุดเท่านี้ ให้ λ สั้นสุด', en: 'Each electron carries `eV = 140,000 eV`; the most energetic photon has exactly this, giving the shortest λ.' },
-        { th: '`λmin = 1240/140,000 = 0.00886 nm = 8.86 × 10⁻¹² m = 8.86 pm` ตอบ A', en: '`λmin = 1240/140,000 = 0.00886 nm = 8.86 × 10⁻¹² m = 8.86 pm`. Answer A.' },
+        { th: '`λ_min = 1240/140,000 = 0.00886 nm = 8.86 × 10⁻¹² m = 8.86 {pm}` ตอบ A', en: '`λ_min = 1240/140,000 = 0.00886 nm = 8.86 × 10⁻¹² m = 8.86 {pm}`. Answer A.' },
         { th: '8.86 nm คือลืมว่า 0.00886 nm เป็น pm ไม่ใช่ nm ส่วน 0.886 pm และ 88.6 pm คือเลื่อนจุดทศนิยมผิด', en: '8.86 nm forgets that 0.00886 nm is pm, not nm; 0.886 pm and 88.6 pm misplace the decimal point.' },
       ],
       calc: { got: () => (1240 / 140000) * 1000, want: 8.86, tol: 0.005 },
@@ -1683,14 +1683,14 @@ const multielectronAtoms: Lesson = {
         { th: 'ไม่มีอิเล็กตรอนสองตัวในอะตอมเดียวกันที่มีเลขควอนตัมทั้งสี่ตัวเหมือนกัน', en: 'No two electrons in an atom share all four quantum numbers' },
       ],
       answer: 3,
-      why: { th: 'นี่คือนิยามของหลักของเพาลี ผลคือแต่ละสถานะ (n, ℓ, mℓ) รับได้ 2 ตัวที่สปินตรงข้ามกัน', en: 'That is Pauli’s principle. As a result each (n, ℓ, mℓ) state holds two electrons of opposite spin.' },
+      why: { th: 'นี่คือนิยามของหลักของเพาลี ผลคือแต่ละสถานะ (n, ℓ, m_{ℓ}) รับได้ 2 ตัวที่สปินตรงข้ามกัน', en: 'That is Pauli’s principle. As a result each (n, ℓ, m_{ℓ}) state holds two electrons of opposite spin.' },
     },
     {
       kind: 'check',
       q: { th: 'ชั้นย่อย f (ℓ = 3) รับอิเล็กตรอนได้มากที่สุดกี่ตัว', en: 'How many electrons can an f subshell (ℓ = 3) hold at most?' },
       choices: ['7', '14', '6', '28'],
       answer: 1,
-      why: { th: 'mℓ มี 2ℓ + 1 = 7 ค่า × สปิน 2 ค่า = `2(2ℓ + 1) = 14` (7 คือลืมสปิน)', en: 'mℓ has 2ℓ + 1 = 7 values × 2 spins = `2(2ℓ + 1) = 14`. (7 forgets spin.)' },
+      why: { th: 'm_{ℓ} มี 2ℓ + 1 = 7 ค่า × สปิน 2 ค่า = `2(2ℓ + 1) = 14` (7 คือลืมสปิน)', en: 'm_{ℓ} has 2ℓ + 1 = 7 values × 2 spins = `2(2ℓ + 1) = 14`. (7 forgets spin.)' },
       calc: { got: () => 2 * (2 * 3 + 1), want: 14 },
     },
     {
@@ -1707,10 +1707,10 @@ const multielectronAtoms: Lesson = {
     },
     {
       kind: 'check',
-      q: { th: 'ถ้า ℓ = 2 เลขควอนตัมแม่เหล็ก mℓ มีค่าใดได้บ้าง', en: 'For ℓ = 2, which values can the magnetic quantum number mℓ take?' },
+      q: { th: 'ถ้า ℓ = 2 เลขควอนตัมแม่เหล็ก m_{ℓ} มีค่าใดได้บ้าง', en: 'For ℓ = 2, which values can the magnetic quantum number m_{ℓ} take?' },
       choices: ['0, 1, 2', '1, 2', '−2, −1, 0, 1, 2', '−1, 0, 1'],
       answer: 2,
-      why: { th: '`mℓ = 0, ±1, …, ±ℓ` ได้ 2ℓ + 1 = 5 ค่า: −2, −1, 0, 1, 2', en: '`mℓ = 0, ±1, …, ±ℓ`: 2ℓ + 1 = 5 values, −2, −1, 0, 1, 2.' },
+      why: { th: '`m_{ℓ} = 0, ±1, …, ±ℓ` ได้ 2ℓ + 1 = 5 ค่า: −2, −1, 0, 1, 2', en: '`m_{ℓ} = 0, ±1, …, ±ℓ`: 2ℓ + 1 = 5 values, −2, −1, 0, 1, 2.' },
     },
     {
       kind: 'check',
@@ -1721,16 +1721,16 @@ const multielectronAtoms: Lesson = {
     },
     {
       kind: 'check',
-      q: { th: 'อิเล็กตรอนที่มี mℓ = −1 มีองค์ประกอบโมเมนตัมเชิงมุมตามแกน z เท่าใด (ħ = h/2π)', en: 'An electron has mℓ = −1. What is its angular momentum component along z? (ħ = h/2π)' },
+      q: { th: 'อิเล็กตรอนที่มี m_{ℓ} = −1 มีองค์ประกอบโมเมนตัมเชิงมุมตามแกน z เท่าใด (ħ = h/(2π))', en: 'An electron has m_{ℓ} = −1. What is its angular momentum component along z? (ħ = h/(2π))' },
       choices: ['−ħ', '+ħ', '−√2 ħ', '0'],
       answer: 0,
-      why: { th: '`L_z = mℓ ħ = −ħ` (−√2 ħ คือสับสนกับขนาด L = √(ℓ(ℓ+1)) ħ ของ ℓ = 1)', en: '`L_z = mℓ ħ = −ħ`. (−√2 ħ confuses it with the magnitude L = √(ℓ(ℓ+1)) ħ for ℓ = 1.)' },
+      why: { th: '`L_z = m_{ℓ} ħ = −ħ` (−√2 ħ คือสับสนกับขนาด L = √(ℓ(ℓ+1)) ħ ของ ℓ = 1)', en: '`L_z = m_{ℓ} ħ = −ħ`. (−√2 ħ confuses it with the magnitude L = √(ℓ(ℓ+1)) ħ for ℓ = 1.)' },
     },
     {
       kind: 'tip',
       body: {
-        th: 'ทางลัดบทนี้:\n\n- กฎเลขควอนตัม: `ℓ = 0…n−1`, `mℓ = −ℓ…+ℓ`, `ms = ±½` ข้อสอบชอบถามชุดที่เป็นไปไม่ได้ ดูว่า ℓ เกิน n − 1 หรือ |mℓ| เกิน ℓ\n- ความจุ: ชั้นย่อย 2(2ℓ+1) → s2 p6 d10 f14, เปลือก 2n² → 2, 8, 18, 32\n- แก๊สเฉื่อย = เปลือกนอกเต็ม (He 2, Ne 10, Ar 18) วาเลนซ์หนึ่ง = ตัวถัดไป (Li 3, Na 11, K 19)\n- L = ħ√(ℓ(ℓ+1)) มีรากที่สอง ส่วน L_z = mℓħ ไม่มี\n- อิเล็กตรอนวงใน: 13.6Z² eV ใช้ Z² ไม่ใช่ Z\n- หลอดเอกซ์: λmin (nm) = 1240/V(โวลต์) อย่าลืมแปลง kV เป็น V',
-        en: 'Shortcuts for this chapter:\n\n- Quantum number rules: `ℓ = 0…n−1`, `mℓ = −ℓ…+ℓ`, `ms = ±½`. Questions love the impossible set: check whether ℓ exceeds n − 1 or |mℓ| exceeds ℓ.\n- Capacities: subshell 2(2ℓ+1) → s2 p6 d10 f14; shell 2n² → 2, 8, 18, 32.\n- Noble gas = full outer shell (He 2, Ne 10, Ar 18); univalent = the next one (Li 3, Na 11, K 19).\n- L = ħ√(ℓ(ℓ+1)) has a square root; L_z = mℓħ does not.\n- Inner electrons: 13.6Z² eV, with Z², not Z.\n- X-ray tube: λmin (nm) = 1240/V (volts); convert kV to V.',
+        th: 'ทางลัดบทนี้:\n\n- กฎเลขควอนตัม: `ℓ = 0…n−1`, `m_{ℓ} = −ℓ…+ℓ`, `m_s = ±½` ข้อสอบชอบถามชุดที่เป็นไปไม่ได้ ดูว่า ℓ เกิน n − 1 หรือ |m_{ℓ}| เกิน ℓ\n- ความจุ: ชั้นย่อย 2(2ℓ+1) → s2 p6 d10 f14, เปลือก 2n² → 2, 8, 18, 32\n- แก๊สเฉื่อย = เปลือกนอกเต็ม (He 2, Ne 10, Ar 18) วาเลนซ์หนึ่ง = ตัวถัดไป (Li 3, Na 11, K 19)\n- L = ħ√(ℓ(ℓ+1)) มีรากที่สอง ส่วน L_z = m_{ℓ}ħ ไม่มี\n- อิเล็กตรอนวงใน: 13.6Z² eV ใช้ Z² ไม่ใช่ Z\n- หลอดเอกซ์: λ_min (nm) = 1240/V(โวลต์) อย่าลืมแปลง kV เป็น V',
+        en: 'Shortcuts for this chapter:\n\n- Quantum number rules: `ℓ = 0…n−1`, `m_{ℓ} = −ℓ…+ℓ`, `m_s = ±½`. Questions love the impossible set: check whether ℓ exceeds n − 1 or |m_{ℓ}| exceeds ℓ.\n- Capacities: subshell 2(2ℓ+1) → s2 p6 d10 f14; shell 2n² → 2, 8, 18, 32.\n- Noble gas = full outer shell (He 2, Ne 10, Ar 18); univalent = the next one (Li 3, Na 11, K 19).\n- L = ħ√(ℓ(ℓ+1)) has a square root; L_z = m_{ℓ}ħ does not.\n- Inner electrons: 13.6Z² eV, with Z², not Z.\n- X-ray tube: λ_min (nm) = 1240/V (volts); convert kV to V.',
       },
     },
     { kind: 'see', to: 'tang/physics/hydrogen-atom', label: { th: 'ทบทวน: อะตอมไฮโดรเจนและ Eₙ = −13.6Z²/n²', en: 'Review: the hydrogen atom and Eₙ = −13.6Z²/n²' } },
@@ -1751,7 +1751,7 @@ const multielectronAtoms: Lesson = {
       q: { th: 'เลขควอนตัมหลัก n บอกอะไร', en: 'What does the principal quantum number n specify?' },
       choices: [{ th: 'ทิศของสปิน', en: 'The spin direction' }, { th: 'เปลือกที่อิเล็กตรอนอยู่ (และพลังงานในไฮโดรเจน)', en: 'The shell (and, in hydrogen, the energy)' }, { th: 'ทิศของโมเมนตัมเชิงมุมในสนามแม่เหล็ก', en: 'The orientation in a magnetic field' }, { th: 'รูปร่างของนิวเคลียส', en: 'The shape of the nucleus' }, NONE],
       answer: 1,
-      explain: { th: 'n บอกเปลือก (วงโคจร) และในไฮโดรเจนบอกพลังงาน −13.6/n² eV ส่วนสปินคือ ms และทิศในสนามแม่เหล็กคือ mℓ', en: 'n gives the shell (orbit) and, in hydrogen, the energy −13.6/n² eV. Spin is ms; orientation in a field is mℓ.' },
+      explain: { th: 'n บอกเปลือก (วงโคจร) และในไฮโดรเจนบอกพลังงาน −13.6/n² eV ส่วนสปินคือ m_s และทิศในสนามแม่เหล็กคือ m_{ℓ}', en: 'n gives the shell (orbit) and, in hydrogen, the energy −13.6/n² eV. Spin is m_s; orientation in a field is m_{ℓ}.' },
       lesson: 'tang/physics/multielectron-atoms',
     },
     {
@@ -1773,18 +1773,18 @@ const multielectronAtoms: Lesson = {
     },
     {
       id: 'q5',
-      q: { th: 'เลขควอนตัมสปิน ms มีค่าใดได้บ้าง', en: 'Which values can the spin quantum number ms take?' },
+      q: { th: 'เลขควอนตัมสปิน m_s มีค่าใดได้บ้าง', en: 'Which values can the spin quantum number m_s take?' },
       choices: ['0 and 1', '±1', '±½', '0, ±1', NONE],
       answer: 2,
-      explain: { th: 'ms มีได้แค่ +½ หรือ −½ (สปินขึ้นหรือลง) เพราะเหตุนี้แต่ละสถานะ (n, ℓ, mℓ) จึงรับอิเล็กตรอนได้ 2 ตัว', en: 'ms is only +½ or −½ (spin up or down), which is why each (n, ℓ, mℓ) state holds 2 electrons.' },
+      explain: { th: 'm_s มีได้แค่ +½ หรือ −½ (สปินขึ้นหรือลง) เพราะเหตุนี้แต่ละสถานะ (n, ℓ, m_{ℓ}) จึงรับอิเล็กตรอนได้ 2 ตัว', en: 'm_s is only +½ or −½ (spin up or down), which is why each (n, ℓ, m_{ℓ}) state holds 2 electrons.' },
       lesson: 'tang/physics/multielectron-atoms',
     },
     {
       id: 'q6',
-      q: { th: 'อิเล็กตรอนคู่ใดในอะตอมเดียวกัน **ขัด** หลักการกีดกันของเพาลี (เขียนเป็น n, ℓ, mℓ, ms)', en: 'Which pair of electrons in one atom **violates** the Pauli exclusion principle? (written n, ℓ, mℓ, ms)' },
+      q: { th: 'อิเล็กตรอนคู่ใดในอะตอมเดียวกัน **ขัด** หลักการกีดกันของเพาลี (เขียนเป็น n, ℓ, m_{ℓ}, m_s)', en: 'Which pair of electrons in one atom **violates** the Pauli exclusion principle? (written n, ℓ, m_{ℓ}, m_s)' },
       choices: ['(1, 0, 0, +½) and (1, 0, 0, −½)', '(2, 1, 0, +½) and (2, 1, 1, +½)', '(2, 0, 0, −½) and (2, 1, 0, −½)', '(2, 1, −1, +½) and (2, 1, −1, +½)', NONE],
       answer: 3,
-      explain: { th: 'ข้อ D มีเลขควอนตัมเหมือนกันครบทั้งสี่ตัว ซึ่งหลักของเพาลีห้าม คู่อื่นต่างกันอย่างน้อยหนึ่งตัว (ms, mℓ หรือ ℓ)', en: 'D has all four quantum numbers identical, which Pauli forbids. Every other pair differs in at least one (ms, mℓ or ℓ).' },
+      explain: { th: 'ข้อ D มีเลขควอนตัมเหมือนกันครบทั้งสี่ตัว ซึ่งหลักของเพาลีห้าม คู่อื่นต่างกันอย่างน้อยหนึ่งตัว (m_s, m_{ℓ} หรือ ℓ)', en: 'D has all four quantum numbers identical, which Pauli forbids. Every other pair differs in at least one (m_s, m_{ℓ} or ℓ).' },
       lesson: 'tang/physics/multielectron-atoms',
     },
     {
@@ -1792,7 +1792,7 @@ const multielectronAtoms: Lesson = {
       q: { th: 'ชั้นย่อย 3d (ℓ = 2) รับอิเล็กตรอนได้มากที่สุดกี่ตัว', en: 'How many electrons can the 3d subshell (ℓ = 2) hold at most?' },
       choices: ['10', '5', '6', '18', NONE],
       answer: 0,
-      explain: { th: '`2(2ℓ + 1) = 2 × 5 = 10` (5 คือจำนวนค่า mℓ ลืมสปิน, 18 คือทั้งเปลือก n = 3)', en: '`2(2ℓ + 1) = 2 × 5 = 10`. (5 is the number of mℓ values, forgetting spin; 18 is the whole n = 3 shell.)' },
+      explain: { th: '`2(2ℓ + 1) = 2 × 5 = 10` (5 คือจำนวนค่า m_{ℓ} ลืมสปิน, 18 คือทั้งเปลือก n = 3)', en: '`2(2ℓ + 1) = 2 × 5 = 10`. (5 is the number of m_{ℓ} values, forgetting spin; 18 is the whole n = 3 shell.)' },
       lesson: 'tang/physics/multielectron-atoms',
       calc: { got: () => 2 * (2 * 2 + 1), want: 10 },
     },
@@ -1801,7 +1801,7 @@ const multielectronAtoms: Lesson = {
       q: { th: 'อิเล็กตรอนตัวที่ 3 ของลิเทียมในสถานะพื้นมีเลขควอนตัม n และ ℓ เท่าใด', en: 'In ground-state lithium, what are n and ℓ for the third electron?' },
       choices: ['n = 1, ℓ = 0', 'n = 2, ℓ = 1', 'n = 2, ℓ = 0', 'n = 3, ℓ = 0', NONE],
       answer: 2,
-      explain: { th: 'n = 1 เต็มแล้วด้วยสองตัว (ms = ±½) ตัวที่ 3 จึงไปอยู่สถานะต่ำสุดถัดไป คือ n = 2, ℓ = 0 (2s) อยู่ไกลจึงหลุดง่าย ลิเทียมจึงเกิด Li⁺ ง่าย', en: 'n = 1 is full with two (ms = ±½), so the third goes to the next lowest state, n = 2, ℓ = 0 (2s). It is far out and easily lost, so lithium readily forms Li⁺.' },
+      explain: { th: 'n = 1 เต็มแล้วด้วยสองตัว (m_s = ±½) ตัวที่ 3 จึงไปอยู่สถานะต่ำสุดถัดไป คือ n = 2, ℓ = 0 (2s) อยู่ไกลจึงหลุดง่าย ลิเทียมจึงเกิด Li⁺ ง่าย', en: 'n = 1 is full with two (m_s = ±½), so the third goes to the next lowest state, n = 2, ℓ = 0 (2s). It is far out and easily lost, so lithium readily forms Li⁺.' },
       lesson: 'tang/physics/multielectron-atoms',
     },
     {
@@ -1826,7 +1826,7 @@ const multielectronAtoms: Lesson = {
       q: { th: 'หลอดรังสีเอกซ์ทำงานที่ 30 kV ความยาวคลื่นสั้นที่สุดของรังสีที่ได้เท่าใด (hc = 1240 eV·nm)', en: 'An X-ray tube runs at 30 kV. What is the shortest wavelength it produces? (hc = 1240 eV·nm)' },
       choices: ['0.0413 nm', '41.3 nm', '24.2 nm', NONE],
       answer: 0,
-      explain: { th: '`λmin = 1240/30,000 = 0.0413 nm` (41.3 nm คือใช้ 30 แทน 30,000 V, 24.2 คือหารกลับด้าน 30,000/1240)', en: '`λmin = 1240/30,000 = 0.0413 nm`. (41.3 nm uses 30 instead of 30,000 V; 24.2 divides 30,000/1240, upside down.)' },
+      explain: { th: '`λ_min = 1240/30,000 = 0.0413 nm` (41.3 nm คือใช้ 30 แทน 30,000 V, 24.2 คือหารกลับด้าน 30,000/1240)', en: '`λ_min = 1240/30,000 = 0.0413 nm`. (41.3 nm uses 30 instead of 30,000 V; 24.2 divides 30,000/1240, upside down.)' },
       lesson: 'tang/physics/multielectron-atoms',
       calc: { got: () => 1240 / 30000, want: 0.0413, tol: 0.00005 },
     },
@@ -1841,10 +1841,10 @@ const multielectronAtoms: Lesson = {
     },
     {
       id: 'q13',
-      q: { th: 'สมมุติว่าอิเล็กตรอนไม่มีสปิน (ไม่มี ms) แต่หลักของเพาลียังใช้กับ n, ℓ, mℓ เปลือก n = 2 จะรับอิเล็กตรอนได้กี่ตัว', en: 'Suppose electrons had no spin (no ms) but Pauli still applied to n, ℓ, mℓ. How many electrons could the n = 2 shell hold?' },
+      q: { th: 'สมมุติว่าอิเล็กตรอนไม่มีสปิน (ไม่มี m_s) แต่หลักของเพาลียังใช้กับ n, ℓ, m_{ℓ} เปลือก n = 2 จะรับอิเล็กตรอนได้กี่ตัว', en: 'Suppose electrons had no spin (no m_s) but Pauli still applied to n, ℓ, m_{ℓ}. How many electrons could the n = 2 shell hold?' },
       choices: ['8', '2', '16', '1', NONE],
       answer: 4,
-      explain: { th: 'ไม่มีสปิน แต่ละชุด (n, ℓ, mℓ) รับได้ตัวเดียว n = 2 มี ℓ = 0 (1 ชุด) และ ℓ = 1 (3 ชุด) รวม `n² = 4` ซึ่งไม่มีในตัวเลือก ตอบ "ไม่มีข้อใดถูก" (8 คือกรณีมีสปินจริง)', en: 'Without spin each (n, ℓ, mℓ) holds one electron. n = 2 has ℓ = 0 (1 set) and ℓ = 1 (3 sets): `n² = 4`, not listed, so "None of the above". (8 is the real case with spin.)' },
+      explain: { th: 'ไม่มีสปิน แต่ละชุด (n, ℓ, m_{ℓ}) รับได้ตัวเดียว n = 2 มี ℓ = 0 (1 ชุด) และ ℓ = 1 (3 ชุด) รวม `n² = 4` ซึ่งไม่มีในตัวเลือก ตอบ "ไม่มีข้อใดถูก" (8 คือกรณีมีสปินจริง)', en: 'Without spin each (n, ℓ, m_{ℓ}) holds one electron. n = 2 has ℓ = 0 (1 set) and ℓ = 1 (3 sets): `n² = 4`, not listed, so "None of the above". (8 is the real case with spin.)' },
       lesson: 'tang/physics/multielectron-atoms',
     },
     {
@@ -1978,11 +1978,11 @@ const nuclei: Lesson = {
     {
       kind: 'formula',
       label: { th: 'พลังงานยึดเหนี่ยว', en: 'Binding energy' },
-      expr: 'BE = [Z m(¹H) + N mₙ − m(atom)] × 931.5 MeV/u',
+      expr: '{BE} = [Z m(¹H) + N mₙ − m(atom)] × 931.5 MeV/u',
       vars: [
         { sym: 'm(¹H)', meaning: { th: 'มวลอะตอมไฮโดรเจน 1.007825 u', en: 'hydrogen atom mass, 1.007825 u' } },
         { sym: 'mₙ', meaning: { th: 'มวลนิวตรอน 1.008665 u', en: 'neutron mass, 1.008665 u' } },
-        { sym: 'BE/A', meaning: { th: 'พลังงานยึดเหนี่ยวต่อนิวคลีออน', en: 'binding energy per nucleon' } },
+        { sym: '{BE}/A', meaning: { th: 'พลังงานยึดเหนี่ยวต่อนิวคลีออน', en: 'binding energy per nucleon' } },
       ],
     },
 
@@ -2025,8 +2025,8 @@ const nuclei: Lesson = {
     {
       kind: 'text',
       body: {
-        th: '**พลังงานของปฏิกิริยา (ค่า Q):** เทียบมวลรวมก่อนและหลัง `Q = (Σm ก่อน − Σm หลัง) × 931.5 MeV/u` ถ้า Q > 0 ปฏิกิริยาปล่อยพลังงาน (เป็นพลังงานจลน์ของผลผลิตหรือรังสีแกมมา) ถ้า Q < 0 เป็นปฏิกิริยาดูดพลังงาน อนุภาคที่ยิงเข้าไปต้องนำพลังงานมาให้ และเพราะต้องอนุรักษ์โมเมนตัมด้วย (ผลผลิตยังต้องเคลื่อนที่) **พลังงานจลน์ต่ำสุด (threshold)** จึงมากกว่า |Q| เล็กน้อย: `KE_min = (1 + m/M)|Q|` โดย m คือมวลของอนุภาคที่ยิง และ M คือมวลของนิวเคลียสเป้า\n\n**ระวังมวลอิเล็กตรอน:** ตารางให้มวลของอะตอม (รวมอิเล็กตรอน) ในการสลาย α, β⁻ และปฏิกิริยาส่วนใหญ่ ถ้าใช้มวลอะตอมทั้งสองข้าง มวลอิเล็กตรอนหักล้างกันเอง แต่ใน **การสลาย β⁺** ไม่หักล้าง เพราะอะตอมลูกมีอิเล็กตรอนน้อยลงหนึ่งตัวและยังมีโพซิตรอนเกิดขึ้นอีกตัว มวลที่หายไปจึงเป็น `M(แม่) − M(ลูก) − 2mₑ` (ใช้มวลอะตอม)\n\n**พลังงานของบีตาถูกแบ่ง:** ในการสลายบีตา (แอนติ)นิวทริโนรับพลังงานไปส่วนหนึ่ง อิเล็กตรอนจึงมีพลังงานจลน์ตั้งแต่ 0 ถึง Q\n\n**รังสีแกมมาก็พามวลออกไป:** นิวเคลียสที่ปล่อยรังสีแกมมา 2.0 MeV เบาลง `2.0/931.5 = 0.0021 u`\n\n**แอลฟาเข้าใกล้นิวเคลียสได้แค่ไหน:** ยิงแอลฟาตรงเข้าหานิวเคลียสประจุ Ze แอลฟาจะหยุดเมื่อพลังงานจลน์กลายเป็นพลังงานศักย์ไฟฟ้าทั้งหมด `KE = k(2e)(Ze)/r` จึงได้ `r = k(2e)(Ze)/KE` สำหรับแอลฟาไม่กี่ MeV กับนิวเคลียสหนัก r ราวไม่กี่ × 10⁻¹⁴ m ยังอยู่นอกนิวเคลียส นี่คือวิธีที่รัทเทอร์ฟอร์ดประมาณขนาดนิวเคลียส (อย่าลืมแปลง MeV เป็นจูล)',
-        en: '**Energy of a reaction (Q value):** compare the total mass before and after, `Q = (Σm before − Σm after) × 931.5 MeV/u`. If Q > 0 the reaction releases energy (as kinetic energy of the products or a gamma ray). If Q < 0 it absorbs energy, which the projectile must bring in, and because momentum is also conserved (the products must still move) the **minimum (threshold) kinetic energy** is a little more than |Q|: `KE_min = (1 + m/M)|Q|`, where m is the projectile’s mass and M the target nucleus’s mass.\n\n**Watch the electron masses:** tables give atomic masses (electrons included). In α decay, β⁻ decay and most reactions, using atomic masses on both sides makes the electron masses cancel. In **β⁺ decay** they do not: the daughter atom has one electron fewer and a positron is created as well, so the mass lost is `M(parent) − M(daughter) − 2mₑ` (atomic masses).\n\n**Beta energy is shared:** in beta decay the (anti)neutrino takes part of the energy, so the electron’s kinetic energy can be anything from 0 up to Q.\n\n**A gamma ray carries mass away too:** a nucleus that emits a 2.0 MeV gamma ray gets lighter by `2.0/931.5 = 0.0021 u`.\n\n**How close can an alpha get?** Fired head-on at a nucleus of charge Ze, an alpha stops when all its kinetic energy has become electric potential energy, `KE = k(2e)(Ze)/r`, so `r = k(2e)(Ze)/KE`. For an alpha of a few MeV and a heavy nucleus, r is a few × 10⁻¹⁴ m, still outside the nucleus: this is how Rutherford estimated nuclear size. (Convert MeV to joules.)',
+        th: '**พลังงานของปฏิกิริยา (ค่า Q):** เทียบมวลรวมก่อนและหลัง `Q = (Σm_{ก่อน} − Σm_{หลัง}) × 931.5 MeV/u` ถ้า Q > 0 ปฏิกิริยาปล่อยพลังงาน (เป็นพลังงานจลน์ของผลผลิตหรือรังสีแกมมา) ถ้า Q < 0 เป็นปฏิกิริยาดูดพลังงาน อนุภาคที่ยิงเข้าไปต้องนำพลังงานมาให้ และเพราะต้องอนุรักษ์โมเมนตัมด้วย (ผลผลิตยังต้องเคลื่อนที่) **พลังงานจลน์ต่ำสุด (threshold)** จึงมากกว่า |Q| เล็กน้อย: `KE_min = (1 + m/M)|Q|` โดย m คือมวลของอนุภาคที่ยิง และ M คือมวลของนิวเคลียสเป้า\n\n**ระวังมวลอิเล็กตรอน:** ตารางให้มวลของอะตอม (รวมอิเล็กตรอน) ในการสลาย α, β⁻ และปฏิกิริยาส่วนใหญ่ ถ้าใช้มวลอะตอมทั้งสองข้าง มวลอิเล็กตรอนหักล้างกันเอง แต่ใน **การสลาย β⁺** ไม่หักล้าง เพราะอะตอมลูกมีอิเล็กตรอนน้อยลงหนึ่งตัวและยังมีโพซิตรอนเกิดขึ้นอีกตัว มวลที่หายไปจึงเป็น `M(แม่) − M(ลูก) − 2mₑ` (ใช้มวลอะตอม)\n\n**พลังงานของบีตาถูกแบ่ง:** ในการสลายบีตา (แอนติ)นิวทริโนรับพลังงานไปส่วนหนึ่ง อิเล็กตรอนจึงมีพลังงานจลน์ตั้งแต่ 0 ถึง Q\n\n**รังสีแกมมาก็พามวลออกไป:** นิวเคลียสที่ปล่อยรังสีแกมมา 2.0 MeV เบาลง `2.0/931.5 = 0.0021 u`\n\n**แอลฟาเข้าใกล้นิวเคลียสได้แค่ไหน:** ยิงแอลฟาตรงเข้าหานิวเคลียสประจุ Ze แอลฟาจะหยุดเมื่อพลังงานจลน์กลายเป็นพลังงานศักย์ไฟฟ้าทั้งหมด `KE = k(2e)(Ze)/r` จึงได้ `r = k(2e)(Ze)/KE` สำหรับแอลฟาไม่กี่ MeV กับนิวเคลียสหนัก r ราวไม่กี่ × 10⁻¹⁴ m ยังอยู่นอกนิวเคลียส นี่คือวิธีที่รัทเทอร์ฟอร์ดประมาณขนาดนิวเคลียส (อย่าลืมแปลง MeV เป็นจูล)',
+        en: '**Energy of a reaction (Q value):** compare the total mass before and after, `Q = (Σm_before − Σm_after) × 931.5 MeV/u`. If Q > 0 the reaction releases energy (as kinetic energy of the products or a gamma ray). If Q < 0 it absorbs energy, which the projectile must bring in, and because momentum is also conserved (the products must still move) the **minimum (threshold) kinetic energy** is a little more than |Q|: `KE_min = (1 + m/M)|Q|`, where m is the projectile’s mass and M the target nucleus’s mass.\n\n**Watch the electron masses:** tables give atomic masses (electrons included). In α decay, β⁻ decay and most reactions, using atomic masses on both sides makes the electron masses cancel. In **β⁺ decay** they do not: the daughter atom has one electron fewer and a positron is created as well, so the mass lost is `M(parent) − M(daughter) − 2mₑ` (atomic masses).\n\n**Beta energy is shared:** in beta decay the (anti)neutrino takes part of the energy, so the electron’s kinetic energy can be anything from 0 up to Q.\n\n**A gamma ray carries mass away too:** a nucleus that emits a 2.0 MeV gamma ray gets lighter by `2.0/931.5 = 0.0021 u`.\n\n**How close can an alpha get?** Fired head-on at a nucleus of charge Ze, an alpha stops when all its kinetic energy has become electric potential energy, `KE = k(2e)(Ze)/r`, so `r = k(2e)(Ze)/KE`. For an alpha of a few MeV and a heavy nucleus, r is a few × 10⁻¹⁴ m, still outside the nucleus: this is how Rutherford estimated nuclear size. (Convert MeV to joules.)',
       },
     },
     {
@@ -2064,7 +2064,7 @@ const nuclei: Lesson = {
       answer: 0,
       steps: [
         { th: 'ส่วนประกอบ: `2 × 1.007825 + 2 × 1.008665 = 4.032980 u`', en: 'Parts: `2 × 1.007825 + 2 × 1.008665 = 4.032980 u`.' },
-        { th: 'มวลพร่อง `Δm = 4.032980 − 4.002603 = 0.030377 u` → `BE = 0.030377 × 931.5 = 28.3 MeV`', en: 'Mass defect `Δm = 4.032980 − 4.002603 = 0.030377 u`, so `BE = 0.030377 × 931.5 = 28.3 MeV`.' },
+        { th: 'มวลพร่อง `Δm = 4.032980 − 4.002603 = 0.030377 u` → `{BE} = 0.030377 × 931.5 = 28.3 MeV`', en: 'Mass defect `Δm = 4.032980 − 4.002603 = 0.030377 u`, so `{BE} = 0.030377 × 931.5 = 28.3 MeV`.' },
         { th: 'ต่อนิวคลีออน `28.3/4 = 7.07 MeV` ตอบ A', en: 'Per nucleon: `28.3/4 = 7.07 MeV`. Answer A.' },
         { th: '28.3 MeV คือพลังงานยึดเหนี่ยวทั้งหมด (ยังไม่หาร 4), 0.00759 คือหาร 4 แต่ลืมแปลง u เป็น MeV และ 3728 MeV คือพลังงานนิ่งของอะตอมฮีเลียมทั้งอะตอม', en: '28.3 MeV is the total (not divided by 4); 0.00759 divides by 4 but leaves it in u; 3728 MeV is the rest energy of the whole helium atom.' },
       ],
@@ -2276,7 +2276,7 @@ const nuclei: Lesson = {
       q: { th: 'ไอโซโทปหนึ่งมีครึ่งชีวิต 10 วัน ต้องรอนานเท่าใดให้ 90% ของนิวเคลียสสลายไป', en: 'An isotope has a half-life of 10 days. How long until 90% of its nuclei have decayed?' },
       choices: ['20.0 d', '1.52 d', '90.0 d', '33.2 d', NONE],
       answer: 3,
-      explain: { th: 'เหลือ 10%: `(½)ⁿ = 0.10` → `n = log 10/log 2 = 3.32` ครึ่งชีวิต → `t = 33.2 d` (1.52 d คือเวลาที่สลายไปแค่ 10%)', en: '10% left: `(½)ⁿ = 0.10`, so `n = log 10/log 2 = 3.32` half-lives, `t = 33.2 d`. (1.52 d is the time for only 10% to decay.)' },
+      explain: { th: 'เหลือ 10%: `(½)ⁿ = 0.10` → `n = log 10/log 2 = 3.32` ครึ่งชีวิต → `t = 33.2 {d}` (1.52 d คือเวลาที่สลายไปแค่ 10%)', en: '10% left: `(½)ⁿ = 0.10`, so `n = log 10/log 2 = 3.32` half-lives, `t = 33.2 {d}`. (1.52 d is the time for only 10% to decay.)' },
       lesson: 'tang/physics/nuclei',
       calc: { got: () => 10 * Math.log2(10), want: 33.2, tol: 0.05 },
     },
@@ -2380,17 +2380,17 @@ const nuclearApplied: Lesson = {
     {
       kind: 'text',
       body: {
-        th: 'พลังงานยึดเหนี่ยวของนิวเคลียสสูงกว่าพลังงานยึดเหนี่ยวของอิเล็กตรอนในอะตอมมหาศาล (MeV เทียบกับ eV) ปฏิกิริยานิวเคลียร์จึงปล่อยพลังงานต่อมวลมากกว่าปฏิกิริยาเคมี (การเผาไหม้) เป็นล้านเท่า\n\nเมื่อวาดกราฟ **พลังงานยึดเหนี่ยวต่อนิวคลีออน (BE/A) เทียบกับเลขมวล A** จะได้เส้นที่ขึ้นเร็วจากธาตุเบา ไปสูงสุดที่นิวเคลียสขนาดกลาง แล้วค่อย ๆ ลดลงสำหรับนิวเคลียสหนัก หนังสือบอกว่าสูงสุดใกล้ Z ≈ 30 (A ≈ 60) ค่าที่แม่นกว่าคือ **ยอดอยู่ที่เหล็ก-56/นิกเกิล-62 ราว 8.8 MeV ต่อนิวคลีออน** ส่วนยูเรเนียมราว 7.6 MeV\n\nความหมาย: นิวเคลียสที่อยู่ตรงกลางกราฟยึดกันแน่นที่สุด ดังนั้น\n\n- **นิวเคลียสหนักแตกออก (ฟิชชัน)** เป็นชิ้นขนาดกลาง → BE/A สูงขึ้น → ปล่อยพลังงาน\n- **นิวเคลียสเบารวมกัน (ฟิวชัน)** → BE/A สูงขึ้น → ปล่อยพลังงาน\n\nทั้งสองทางเคลื่อนเข้าหายอดกลางกราฟ พลังงานที่ปล่อยประมาณได้จาก `Q ≈ A × (BE/A หลัง − BE/A ก่อน)` หรือแม่นยำด้วยมวล `Q = (Σm ก่อน − Σm หลัง) × 931.5 MeV/u` (Q > 0 คือปล่อยพลังงาน)',
-        en: 'Nuclear binding energies dwarf the binding energies of atomic electrons (MeV against eV), so nuclear reactions release about a million times more energy per unit mass than chemical ones (burning).\n\nPlot **binding energy per nucleon (BE/A) against mass number A** and the curve rises fast through the light elements, peaks for middle-sized nuclei, then slowly falls for heavy ones. The book puts the maximum near Z ≈ 30 (A ≈ 60); more precisely **the peak is at iron-56/nickel-62, about 8.8 MeV per nucleon**, while uranium is about 7.6 MeV.\n\nMeaning: nuclei in the middle are the most tightly bound, so\n\n- **heavy nuclei splitting (fission)** into middle-sized pieces raise BE/A and release energy;\n- **light nuclei joining (fusion)** raise BE/A and release energy.\n\nBoth move towards the peak. The energy released is roughly `Q ≈ A × (BE/A after − BE/A before)`, or exactly from masses, `Q = (Σm before − Σm after) × 931.5 MeV/u` (Q > 0 means energy is released).',
+        th: 'พลังงานยึดเหนี่ยวของนิวเคลียสสูงกว่าพลังงานยึดเหนี่ยวของอิเล็กตรอนในอะตอมมหาศาล (MeV เทียบกับ eV) ปฏิกิริยานิวเคลียร์จึงปล่อยพลังงานต่อมวลมากกว่าปฏิกิริยาเคมี (การเผาไหม้) เป็นล้านเท่า\n\nเมื่อวาดกราฟ **พลังงานยึดเหนี่ยวต่อนิวคลีออน (BE/A) เทียบกับเลขมวล A** จะได้เส้นที่ขึ้นเร็วจากธาตุเบา ไปสูงสุดที่นิวเคลียสขนาดกลาง แล้วค่อย ๆ ลดลงสำหรับนิวเคลียสหนัก หนังสือบอกว่าสูงสุดใกล้ Z ≈ 30 (A ≈ 60) ค่าที่แม่นกว่าคือ **ยอดอยู่ที่เหล็ก-56/นิกเกิล-62 ราว 8.8 MeV ต่อนิวคลีออน** ส่วนยูเรเนียมราว 7.6 MeV\n\nความหมาย: นิวเคลียสที่อยู่ตรงกลางกราฟยึดกันแน่นที่สุด ดังนั้น\n\n- **นิวเคลียสหนักแตกออก (ฟิชชัน)** เป็นชิ้นขนาดกลาง → BE/A สูงขึ้น → ปล่อยพลังงาน\n- **นิวเคลียสเบารวมกัน (ฟิวชัน)** → BE/A สูงขึ้น → ปล่อยพลังงาน\n\nทั้งสองทางเคลื่อนเข้าหายอดกลางกราฟ พลังงานที่ปล่อยประมาณได้จาก `Q ≈ A × ({BE}/A หลัง − {BE}/A ก่อน)` หรือแม่นยำด้วยมวล `Q = (Σm_{ก่อน} − Σm_{หลัง}) × 931.5 MeV/u` (Q > 0 คือปล่อยพลังงาน)',
+        en: 'Nuclear binding energies dwarf the binding energies of atomic electrons (MeV against eV), so nuclear reactions release about a million times more energy per unit mass than chemical ones (burning).\n\nPlot **binding energy per nucleon (BE/A) against mass number A** and the curve rises fast through the light elements, peaks for middle-sized nuclei, then slowly falls for heavy ones. The book puts the maximum near Z ≈ 30 (A ≈ 60); more precisely **the peak is at iron-56/nickel-62, about 8.8 MeV per nucleon**, while uranium is about 7.6 MeV.\n\nMeaning: nuclei in the middle are the most tightly bound, so\n\n- **heavy nuclei splitting (fission)** into middle-sized pieces raise BE/A and release energy;\n- **light nuclei joining (fusion)** raise BE/A and release energy.\n\nBoth move towards the peak. The energy released is roughly `Q ≈ A × ({BE}/A after − {BE}/A before)`, or exactly from masses, `Q = (Σm_before − Σm_after) × 931.5 MeV/u` (Q > 0 means energy is released).',
       },
     },
     {
       kind: 'formula',
       label: { th: 'พลังงานที่ปล่อยจากปฏิกิริยา', en: 'Energy released by a reaction' },
-      expr: 'Q = (Σm_before − Σm_after) × 931.5 MeV/u      Q ≈ A × Δ(BE/A)',
+      expr: 'Q = (Σm_before − Σm_after) × 931.5 MeV/u      Q ≈ A × Δ({BE}/A)',
       vars: [
         { sym: 'Q', meaning: { th: 'บวก = ปล่อยพลังงาน, ลบ = ต้องใส่พลังงาน', en: 'positive = released, negative = must be supplied' } },
-        { sym: 'BE/A', meaning: { th: 'ยอดราว 8.8 MeV ที่ A ≈ 56–62', en: 'peaks near 8.8 MeV at A ≈ 56–62' } },
+        { sym: '{BE}/A', meaning: { th: 'ยอดราว 8.8 MeV ที่ A ≈ 56–62', en: 'peaks near 8.8 MeV at A ≈ 56–62' } },
       ],
     },
     {
@@ -2434,8 +2434,8 @@ const nuclearApplied: Lesson = {
     {
       kind: 'text',
       body: {
-        th: 'รังสีต่างชนิดที่ให้ปริมาณรังสีดูดกลืนเท่ากัน (เช่น 1 Gy) ทำลายเนื้อเยื่อได้ไม่เท่ากัน จึงกำหนด **ตัวประกอบคุณภาพ (quality factor, QF)** หรือ **RBE (relative biological effectiveness)**:\n\n`QF = (ผลทางชีวภาพของรังสีนี้ 1 Gy) ÷ (ผลของรังสีเอกซ์ 200 keV 1 Gy)`\n\n- รังสีเอกซ์ แกมมา บีตา: QF ≈ 1\n- นิวตรอน: QF ราว 5–20 (ขึ้นกับพลังงาน)\n- แอลฟา: QF ราว 10–20 (แตกตัวเป็นไอออนหนาแน่นมากตามทาง) แอลฟาจึงอันตรายมากเมื่อเข้าไปในร่างกาย แม้จะทะลุผิวหนังไม่ได้',
-        en: 'Different radiations giving the same absorbed dose (1 Gy, say) do different amounts of biological damage, so we define the **quality factor (QF)**, or **RBE (relative biological effectiveness)**:\n\n`QF = (biological effect of 1 Gy of this radiation) ÷ (effect of 1 Gy of 200 keV X-rays)`\n\n- X-rays, gamma, beta: QF ≈ 1\n- neutrons: QF about 5–20 (depending on energy)\n- alpha: QF about 10–20 (dense ionization along its track), so alpha emitters are very dangerous inside the body even though they cannot get through skin.',
+        th: 'รังสีต่างชนิดที่ให้ปริมาณรังสีดูดกลืนเท่ากัน (เช่น 1 Gy) ทำลายเนื้อเยื่อได้ไม่เท่ากัน จึงกำหนด **ตัวประกอบคุณภาพ (quality factor, QF)** หรือ **RBE (relative biological effectiveness)**:\n\n`{QF} = (ผลทางชีวภาพของรังสีนี้ 1 Gy) ÷ (ผลของรังสีเอกซ์ 200 keV 1 Gy)`\n\n- รังสีเอกซ์ แกมมา บีตา: QF ≈ 1\n- นิวตรอน: QF ราว 5–20 (ขึ้นกับพลังงาน)\n- แอลฟา: QF ราว 10–20 (แตกตัวเป็นไอออนหนาแน่นมากตามทาง) แอลฟาจึงอันตรายมากเมื่อเข้าไปในร่างกาย แม้จะทะลุผิวหนังไม่ได้',
+        en: 'Different radiations giving the same absorbed dose (1 Gy, say) do different amounts of biological damage, so we define the **quality factor (QF)**, or **RBE (relative biological effectiveness)**:\n\n`{QF} = (biological effect of 1 Gy of this radiation) ÷ (effect of 1 Gy of 200 keV {X-rays})`\n\n- X-rays, gamma, beta: QF ≈ 1\n- neutrons: QF about 5–20 (depending on energy)\n- alpha: QF about 10–20 (dense ionization along its track), so alpha emitters are very dangerous inside the body even though they cannot get through skin.',
       },
     },
 
@@ -2443,18 +2443,18 @@ const nuclearApplied: Lesson = {
     {
       kind: 'text',
       body: {
-        th: '**ปริมาณรังสียังผล (effective dose)** = QF × ปริมาณรังสีดูดกลืน บอกผลทางชีวภาพโดยตรง ใช้เทียบอันตรายของรังสีต่างชนิดได้:\n\n- หน่วย SI: **ซีเวิร์ต** `Sv = QF × Gy`\n- หน่วยเก่า: **เรม** `rem = QF × rad` และ `1 rem = 0.01 Sv`\n\n**รังสีกับนักบินและลูกเรือ:** บรรยากาศเป็นเกราะกันรังสีคอสมิก ยิ่งสูงยิ่งบาง ที่ระดับเดินทาง (ราว 35,000–40,000 ft) อัตราปริมาณรังสียังผลโดยทั่วไป **ราว 2–6 μSv/h** (ค่าโดยประมาณ ต่ำใกล้เส้นศูนย์สูตร สูงขึ้นที่ละติจูดสูง เส้นทางใกล้ขั้วโลกและที่ระดับสูงอาจถึงราว 10 μSv/h และสูงขึ้นอีกช่วงพายุสุริยะ) ซึ่งสูงกว่ารังสีคอสมิกที่ระดับน้ำทะเลราว 100 เท่า ลูกเรือจึงได้รับโดยทั่วไป **ราว 1–5 mSv/ปี** (เฉลี่ยราว 2–3 mSv/ปี ขึ้นกับเส้นทางและชั่วโมงบิน) เทียบกับ:\n\n- รังสีพื้นหลังธรรมชาติเฉลี่ยของโลก ราว 2.4 mSv/ปี (ค่าของ UNSCEAR 2008 การประเมินใหม่ของ UNSCEAR ได้ราว 3 mSv/ปี และต่างกันมากตามสถานที่)\n- ขีดจำกัดของ ICRP สำหรับผู้ปฏิบัติงานทางรังสี 20 mSv/ปี (เฉลี่ย 5 ปี และไม่เกิน 50 mSv ในปีใดปีหนึ่ง) และประชาชนทั่วไป 1 mSv/ปี (ไม่นับรังสีธรรมชาติและการแพทย์)\n\nหลายประเทศ (เช่น กฎของสหภาพยุโรป) จึงกำหนดให้สายการบินประเมินปริมาณรังสีของลูกเรือที่อาจได้เกิน 1 mSv/ปี และจัดตารางบินให้ลูกเรือที่ตั้งครรภ์',
-        en: '**Effective dose** = QF × absorbed dose. It measures the biological effect directly, so different radiations can be compared:\n\n- SI unit: the **sievert**, `Sv = QF × Gy`\n- older unit: the **rem**, `rem = QF × rad`, with `1 rem = 0.01 Sv`\n\n**Radiation and aircrew:** the atmosphere shields us from cosmic rays and thins with height. At cruise (about 35,000–40,000 ft) the effective dose rate is typically **about 2–6 μSv/h** (approximate: lowest near the equator, higher at high latitudes, up to about 10 μSv/h on polar routes at high altitude, and more during solar storms), roughly 100 times the cosmic-ray dose rate at sea level. Crew therefore typically receive **about 1–5 mSv/yr** (an average of roughly 2–3 mSv/yr, depending on routes and hours flown), compared with:\n\n- the world-average natural background, about 2.4 mSv/yr (UNSCEAR 2008; UNSCEAR’s newer assessment gives about 3 mSv/yr, and it varies widely from place to place);\n- the ICRP limits of 20 mSv/yr for radiation workers (averaged over 5 years, and no more than 50 mSv in any single year) and 1 mSv/yr for the public (excluding natural and medical exposure).\n\nMany countries (EU rules, for example) therefore require airlines to assess the dose of crew likely to exceed 1 mSv/yr and to adjust rosters for pregnant crew.',
+        th: '**ปริมาณรังสียังผล (effective dose)** = QF × ปริมาณรังสีดูดกลืน บอกผลทางชีวภาพโดยตรง ใช้เทียบอันตรายของรังสีต่างชนิดได้:\n\n- หน่วย SI: **ซีเวิร์ต** `{Sv = QF × Gy}`\n- หน่วยเก่า: **เรม** `{rem = QF × rad}` และ `1 {rem} = 0.01 Sv`\n\n**รังสีกับนักบินและลูกเรือ:** บรรยากาศเป็นเกราะกันรังสีคอสมิก ยิ่งสูงยิ่งบาง ที่ระดับเดินทาง (ราว 35,000–40,000 ft) อัตราปริมาณรังสียังผลโดยทั่วไป **ราว 2–6 μSv/h** (ค่าโดยประมาณ ต่ำใกล้เส้นศูนย์สูตร สูงขึ้นที่ละติจูดสูง เส้นทางใกล้ขั้วโลกและที่ระดับสูงอาจถึงราว 10 μSv/h และสูงขึ้นอีกช่วงพายุสุริยะ) ซึ่งสูงกว่ารังสีคอสมิกที่ระดับน้ำทะเลราว 100 เท่า ลูกเรือจึงได้รับโดยทั่วไป **ราว 1–5 mSv/ปี** (เฉลี่ยราว 2–3 mSv/ปี ขึ้นกับเส้นทางและชั่วโมงบิน) เทียบกับ:\n\n- รังสีพื้นหลังธรรมชาติเฉลี่ยของโลก ราว 2.4 mSv/ปี (ค่าของ UNSCEAR 2008 การประเมินใหม่ของ UNSCEAR ได้ราว 3 mSv/ปี และต่างกันมากตามสถานที่)\n- ขีดจำกัดของ ICRP สำหรับผู้ปฏิบัติงานทางรังสี 20 mSv/ปี (เฉลี่ย 5 ปี และไม่เกิน 50 mSv ในปีใดปีหนึ่ง) และประชาชนทั่วไป 1 mSv/ปี (ไม่นับรังสีธรรมชาติและการแพทย์)\n\nหลายประเทศ (เช่น กฎของสหภาพยุโรป) จึงกำหนดให้สายการบินประเมินปริมาณรังสีของลูกเรือที่อาจได้เกิน 1 mSv/ปี และจัดตารางบินให้ลูกเรือที่ตั้งครรภ์',
+        en: '**Effective dose** = QF × absorbed dose. It measures the biological effect directly, so different radiations can be compared:\n\n- SI unit: the **sievert**, `{Sv = QF × Gy}`\n- older unit: the **rem**, `{rem = QF × rad}`, with `1 {rem} = 0.01 Sv`\n\n**Radiation and aircrew:** the atmosphere shields us from cosmic rays and thins with height. At cruise (about 35,000–40,000 ft) the effective dose rate is typically **about 2–6 μSv/h** (approximate: lowest near the equator, higher at high latitudes, up to about 10 μSv/h on polar routes at high altitude, and more during solar storms), roughly 100 times the cosmic-ray dose rate at sea level. Crew therefore typically receive **about 1–5 mSv/yr** (an average of roughly 2–3 mSv/yr, depending on routes and hours flown), compared with:\n\n- the world-average natural background, about 2.4 mSv/yr (UNSCEAR 2008; UNSCEAR’s newer assessment gives about 3 mSv/yr, and it varies widely from place to place);\n- the ICRP limits of 20 mSv/yr for radiation workers (averaged over 5 years, and no more than 50 mSv in any single year) and 1 mSv/yr for the public (excluding natural and medical exposure).\n\nMany countries (EU rules, for example) therefore require airlines to assess the dose of crew likely to exceed 1 mSv/yr and to adjust rosters for pregnant crew.',
       },
     },
     {
       kind: 'formula',
       label: { th: 'ปริมาณรังสี', en: 'Radiation dose' },
-      expr: 'D = E/m  (Gy = J/kg)      Effective dose = QF × D  (Sv)      1 rad = 0.01 Gy,  1 rem = 0.01 Sv',
+      expr: 'D = E/m {(Gy = J/kg)}      Effective dose = {QF} × D {(Sv)}      1 rad = 0.01 Gy,  1 {rem} = 0.01 Sv',
       vars: [
         { sym: 'E', meaning: { th: 'พลังงานรังสีที่ดูดกลืน (J)', en: 'radiation energy absorbed (J)' } },
         { sym: 'm', meaning: { th: 'มวลของเนื้อเยื่อที่ดูดกลืน (kg)', en: 'mass of tissue absorbing it (kg)' } },
-        { sym: 'QF', meaning: { th: 'X/γ/β ≈ 1, นิวตรอน 5–20, α 10–20', en: 'X/γ/β ≈ 1, neutrons 5–20, α 10–20' } },
+        { sym: '{QF}', meaning: { th: 'X/γ/β ≈ 1, นิวตรอน 5–20, α 10–20', en: 'X/γ/β ≈ 1, neutrons 5–20, α 10–20' } },
       ],
     },
     {
@@ -2484,8 +2484,8 @@ const nuclearApplied: Lesson = {
     {
       kind: 'text',
       body: {
-        th: 'ที่ความเร็วสูง สูตร KE = p²/(2m) ใช้ไม่ได้ ต้องใช้ความสัมพันธ์พลังงาน–โมเมนตัมของสัมพัทธภาพ (บทที่ 41) `E² = p²c² + m²c⁴` แล้วลบพลังงานนิ่งออก:\n\n`KE = √(p²c² + m²c⁴) − mc²`\n\nเทคนิค: คิดทุกอย่างเป็น MeV ใช้ `pc` (MeV) กับ `mc²` (MeV) โดยตรง เช่น อิเล็กตรอน mc² = 0.511 MeV, โปรตอน mc² = 938 MeV และ `pc (eV) = p × c / e`\n\n- ถ้า pc ≪ mc² ผลจะใกล้ p²/(2m) แบบคลาสสิก\n- ถ้า pc ≫ mc² จะได้ KE ≈ pc (อนุภาคทำตัวเหมือนโฟตอน)',
-        en: 'At high speed KE = p²/(2m) fails; use relativity’s energy–momentum relation (chapter 41), `E² = p²c² + m²c⁴`, and subtract the rest energy:\n\n`KE = √(p²c² + m²c⁴) − mc²`\n\nTrick: work in MeV throughout, with `pc` (MeV) and `mc²` (MeV): electron mc² = 0.511 MeV, proton mc² = 938 MeV, and `pc (eV) = p × c / e`.\n\n- If pc ≪ mc², the result approaches the classical p²/(2m).\n- If pc ≫ mc², KE ≈ pc (the particle behaves like a photon).',
+        th: 'ที่ความเร็วสูง สูตร KE = p²/(2m) ใช้ไม่ได้ ต้องใช้ความสัมพันธ์พลังงาน–โมเมนตัมของสัมพัทธภาพ (บทที่ 41) `E² = p²c² + m²c⁴` แล้วลบพลังงานนิ่งออก:\n\n`KE = √(p²c² + m²c⁴) − mc²`\n\nเทคนิค: คิดทุกอย่างเป็น MeV ใช้ `pc` (MeV) กับ `mc²` (MeV) โดยตรง เช่น อิเล็กตรอน mc² = 0.511 MeV, โปรตอน mc² = 938 MeV และ `pc {(eV)} = p × c / e`\n\n- ถ้า pc ≪ mc² ผลจะใกล้ p²/(2m) แบบคลาสสิก\n- ถ้า pc ≫ mc² จะได้ KE ≈ pc (อนุภาคทำตัวเหมือนโฟตอน)',
+        en: 'At high speed KE = p²/(2m) fails; use relativity’s energy–momentum relation (chapter 41), `E² = p²c² + m²c⁴`, and subtract the rest energy:\n\n`KE = √(p²c² + m²c⁴) − mc²`\n\nTrick: work in MeV throughout, with `pc` (MeV) and `mc²` (MeV): electron mc² = 0.511 MeV, proton mc² = 938 MeV, and `pc {(eV)} = p × c / e`.\n\n- If pc ≪ mc², the result approaches the classical p²/(2m).\n- If pc ≫ mc², KE ≈ pc (the particle behaves like a photon).',
       },
     },
     {
@@ -2539,8 +2539,8 @@ const nuclearApplied: Lesson = {
       choices: ['3.0 mSv', '0.30 mSv', '30 mSv', '3.0 Sv', NONE],
       answer: 0,
       steps: [
-        { th: '`4.0 μSv/h × 750 h = 3000 μSv`', en: '`4.0 μSv/h × 750 h = 3000 μSv`' },
-        { th: '`3000 μSv = 3.0 mSv` (มากกว่ารังสีธรรมชาติราว 2.4 mSv/ปี เล็กน้อย แต่ต่ำกว่าขีดจำกัดผู้ปฏิบัติงาน 20 mSv) ตอบ A', en: '`3000 μSv = 3.0 mSv` (a bit above the 2.4 mSv/yr natural background, well under the 20 mSv worker limit). Answer A.' },
+        { th: '`4.0 {μSv/h} × 750 h = 3000 {μSv}`', en: '`4.0 {μSv/h} × 750 h = 3000 {μSv}`' },
+        { th: '`3000 {μSv} = 3.0 {mSv}` (มากกว่ารังสีธรรมชาติราว 2.4 mSv/ปี เล็กน้อย แต่ต่ำกว่าขีดจำกัดผู้ปฏิบัติงาน 20 mSv) ตอบ A', en: '`3000 {μSv} = 3.0 {mSv}` (a bit above the 2.4 mSv/yr natural background, well under the 20 mSv worker limit). Answer A.' },
         { th: '0.30 mSv และ 30 mSv คือแปลง μ → m พลาดสิบเท่า และ 3.0 Sv คืออ่าน μSv เป็น mSv (พลาดพันเท่า)', en: '0.30 and 30 mSv slip a factor of ten converting μ to m; 3.0 Sv reads μSv as mSv (a factor of 1000).' },
       ],
       calc: { got: () => (4.0 * 750) / 1000, want: 3.0, tol: 1e-9 },
@@ -2555,7 +2555,7 @@ const nuclearApplied: Lesson = {
       answer: 2,
       steps: [
         { th: 'ปริมาณรังสีดูดกลืน `D = E/m = 0.050/2.0 = 0.025 Gy`', en: 'Absorbed dose `D = E/m = 0.050/2.0 = 0.025 Gy`.' },
-        { th: 'ปริมาณรังสียังผล `QF × D = 20 × 0.025 = 0.50 Sv` (= 50 rem) ตอบ C', en: 'Effective dose `QF × D = 20 × 0.025 = 0.50 Sv` (= 50 rem). Answer C.' },
+        { th: 'ปริมาณรังสียังผล `{QF} × D = 20 × 0.025 = 0.50 Sv` (= 50 rem) ตอบ C', en: 'Effective dose `{QF} × D = 20 × 0.025 = 0.50 Sv` (= 50 rem). Answer C.' },
         { th: '0.025 Sv คือลืมคูณ QF, 1.0 Sv คือลืมหารมวล และ 2.0 Sv คือคูณมวลแทนการหาร', en: '0.025 Sv forgets the QF; 1.0 Sv forgets to divide by mass; 2.0 Sv multiplies by the mass instead.' },
       ],
       calc: { got: () => (0.05 / 2.0) * 20, want: 0.5, tol: 1e-9 },
@@ -2614,7 +2614,7 @@ const nuclearApplied: Lesson = {
       q: { th: 'คนหนัก 60 kg ดูดกลืนพลังงานรังสี 3.0 mJ ทั่วร่างกาย ได้ปริมาณรังสีดูดกลืนเท่าใด', en: 'A 60 kg person absorbs 3.0 mJ of radiation spread through the body. What is the absorbed dose?' },
       choices: ['180 mGy', '5.0 μGy', '20 μGy', '50 μGy'],
       answer: 3,
-      why: { th: '`D = E/m = 3.0 × 10⁻³/60 = 5.0 × 10⁻⁵ Gy = 50 μGy` (180 mGy คือคูณมวล, 5.0 μGy คือเลื่อนจุดทศนิยมผิด)', en: '`D = E/m = 3.0 × 10⁻³/60 = 5.0 × 10⁻⁵ Gy = 50 μGy`. (180 mGy multiplies by the mass; 5.0 μGy slips a decimal place.)' },
+      why: { th: '`D = E/m = 3.0 × 10⁻³/60 = 5.0 × 10⁻⁵ Gy = 50 {μGy}` (180 mGy คือคูณมวล, 5.0 μGy คือเลื่อนจุดทศนิยมผิด)', en: '`D = E/m = 3.0 × 10⁻³/60 = 5.0 × 10⁻⁵ Gy = 50 {μGy}`. (180 mGy multiplies by the mass; 5.0 μGy slips a decimal place.)' },
       calc: { got: () => 3.0e-3 / 60 / 1e-6, want: 50 },
     },
     {
@@ -2634,7 +2634,7 @@ const nuclearApplied: Lesson = {
       q: { th: 'เนื้อเยื่อได้รับนิวตรอน 2.0 mGy โดยนิวตรอนพลังงานนี้มี QF = 10 ปริมาณรังสียังผลเท่าใด', en: 'Tissue receives 2.0 mGy of neutrons with QF = 10. What is the effective dose?' },
       choices: ['0.20 mSv', '2.0 mSv', '20 mSv', '200 mSv'],
       answer: 2,
-      why: { th: '`QF × D = 10 × 2.0 mGy = 20 mSv` (2.0 mSv คือลืม QF, 0.20 mSv คือหาร QF)', en: '`QF × D = 10 × 2.0 mGy = 20 mSv`. (2.0 mSv forgets the QF; 0.20 mSv divides by it.)' },
+      why: { th: '`{QF} × D = 10 × 2.0 {mGy} = 20 {mSv}` (2.0 mSv คือลืม QF, 0.20 mSv คือหาร QF)', en: '`{QF} × D = 10 × 2.0 {mGy} = 20 {mSv}`. (2.0 mSv forgets the QF; 0.20 mSv divides by it.)' },
       calc: { got: () => 10 * 2.0, want: 20 },
     },
     {
@@ -2734,7 +2734,7 @@ const nuclearApplied: Lesson = {
       q: { th: 'ปริมาณรังสียังผล 3.0 mSv เท่ากับกี่เรม', en: 'An effective dose of 3.0 mSv is how many rem?' },
       choices: ['3.0 rem', '0.030 rem', '300 rem', '0.30 rem', NONE],
       answer: 3,
-      explain: { th: '`1 rem = 0.01 Sv` → `0.0030 Sv/0.01 = 0.30 rem` (3.0 rem คือคิดว่า mSv = rem)', en: '`1 rem = 0.01 Sv`, so `0.0030 Sv/0.01 = 0.30 rem`. (3.0 rem assumes mSv = rem.)' },
+      explain: { th: '`1 {rem} = 0.01 Sv` → `0.0030 Sv/0.01 = 0.30 {rem}` (3.0 rem คือคิดว่า mSv = rem)', en: '`1 {rem} = 0.01 Sv`, so `0.0030 Sv/0.01 = 0.30 {rem}`. (3.0 rem assumes mSv = rem.)' },
       lesson: 'tang/physics/nuclear-applied',
       calc: { got: () => 3.0e-3 / 0.01, want: 0.3, tol: 1e-9 },
     },
@@ -2743,7 +2743,7 @@ const nuclearApplied: Lesson = {
       q: { th: 'ผู้โดยสารบินเที่ยวละ 12 ชั่วโมงที่อัตรา 6.0 μSv/h ต้องบินราวกี่เที่ยวจึงได้ปริมาณรังสียังผลเท่ากับขีดจำกัดประชาชน 1 mSv (ปัดเป็นจำนวนเที่ยวที่ใกล้ที่สุด)', en: 'A passenger’s 12-hour flights expose them to 6.0 μSv/h. About how many flights reach the 1 mSv public limit? (nearest whole flight)' },
       choices: ['14', '72', '167', '1.4', NONE],
       answer: 0,
-      explain: { th: 'เที่ยวละ `12 × 6.0 = 72 μSv` → `1000/72 = 13.9 ≈ 14` เที่ยว (72 คือ μSv ต่อเที่ยว, 167 คือ 1000/6 ชั่วโมงบิน)', en: 'Each flight gives `12 × 6.0 = 72 μSv`, so `1000/72 = 13.9 ≈ 14` flights. (72 is μSv per flight; 167 is 1000/6 hours of flying.)' },
+      explain: { th: 'เที่ยวละ `12 × 6.0 = 72 {μSv}` → `1000/72 = 13.9 ≈ 14` เที่ยว (72 คือ μSv ต่อเที่ยว, 167 คือ 1000/6 ชั่วโมงบิน)', en: 'Each flight gives `12 × 6.0 = 72 {μSv}`, so `1000/72 = 13.9 ≈ 14` flights. (72 is μSv per flight; 167 is 1000/6 hours of flying.)' },
       lesson: 'tang/physics/nuclear-applied',
       calc: { got: () => 1000 / (12 * 6.0), want: 14, tol: 0.15 },
     },
@@ -2770,7 +2770,7 @@ const nuclearApplied: Lesson = {
       q: { th: 'อิเล็กตรอนมี pc = 1.00 MeV พลังงานจลน์เท่าใด (mₑc² = 0.511 MeV)', en: 'An electron has pc = 1.00 MeV. What is its kinetic energy? (mₑc² = 0.511 MeV)' },
       choices: ['1.00 MeV', '1.51 MeV', '0.612 MeV', '0.978 MeV', NONE],
       answer: 2,
-      explain: { th: '`KE = √(1.00² + 0.511²) − 0.511 = 1.123 − 0.511 = 0.612 MeV` (0.978 คือสูตรคลาสสิก p²/2m ซึ่งใช้ไม่ได้ที่ความเร็วนี้, 1.51 คือบวก pc + mc², 1.00 คือ pc เอง)', en: '`KE = √(1.00² + 0.511²) − 0.511 = 1.123 − 0.511 = 0.612 MeV`. (0.978 is the classical p²/2m, invalid at this speed; 1.51 adds pc + mc²; 1.00 is pc itself.)' },
+      explain: { th: '`KE = √(1.00² + 0.511²) − 0.511 = 1.123 − 0.511 = 0.612 MeV` (0.978 คือสูตรคลาสสิก p²/(2m) ซึ่งใช้ไม่ได้ที่ความเร็วนี้, 1.51 คือบวก pc + mc², 1.00 คือ pc เอง)', en: '`KE = √(1.00² + 0.511²) − 0.511 = 1.123 − 0.511 = 0.612 MeV`. (0.978 is the classical p²/(2m), invalid at this speed; 1.51 adds pc + mc²; 1.00 is pc itself.)' },
       lesson: 'tang/physics/nuclear-applied',
       calc: { got: () => Math.sqrt(1 + 0.511 ** 2) - 0.511, want: 0.612, tol: 0.0005 },
     },
@@ -2793,7 +2793,7 @@ const nuclearApplied: Lesson = {
       q: { th: 'เนื้อเยื่อได้รับรังสีแอลฟา 1 rad (QF = 20) ปริมาณรังสียังผลเท่าใด', en: 'Tissue receives 1 rad of alpha radiation (QF = 20). What is the effective dose?' },
       choices: ['1 rem', '0.20 rem', '20 Sv', '0.05 rem', NONE],
       answer: 4,
-      explain: { th: '`rem = QF × rad = 20 × 1 = 20 rem = 0.20 Sv` ซึ่งไม่มีในตัวเลือก ตอบ "ไม่มีข้อใดถูก" (1 rem คือลืม QF, 0.20 rem คือเขียนตัวเลขของ Sv แต่ใช้หน่วย rem, 20 Sv คือลืมว่า rem = 0.01 Sv, 0.05 rem คือหาร QF)', en: '`rem = QF × rad = 20 × 1 = 20 rem = 0.20 Sv`, not listed: "None of the above". (1 rem forgets the QF; 0.20 rem puts the sievert number on the rem unit; 20 Sv forgets rem = 0.01 Sv; 0.05 rem divides by the QF.)' },
+      explain: { th: '`{rem = QF × rad} = 20 × 1 = 20 {rem} = 0.20 Sv` ซึ่งไม่มีในตัวเลือก ตอบ "ไม่มีข้อใดถูก" (1 rem คือลืม QF, 0.20 rem คือเขียนตัวเลขของ Sv แต่ใช้หน่วย rem, 20 Sv คือลืมว่า rem = 0.01 Sv, 0.05 rem คือหาร QF)', en: '`{rem = QF × rad} = 20 × 1 = 20 {rem} = 0.20 Sv`, not listed: "None of the above". (1 rem forgets the QF; 0.20 rem puts the sievert number on the rem unit; 20 Sv forgets rem = 0.01 Sv; 0.05 rem divides by the QF.)' },
       lesson: 'tang/physics/nuclear-applied',
     },
     {
@@ -2801,7 +2801,7 @@ const nuclearApplied: Lesson = {
       q: { th: 'ลำรังสีแกมมาพื้นที่หน้าตัด 1.5 cm² มีโฟตอน 4.0 × 10⁹ ตัวต่อวินาที แต่ละตัว 0.80 MeV ผ่านเนื้อเยื่อหนา 1.0 cm (ρ = 1000 kg/m³) ซึ่งดูดกลืนโฟตอนไว้ 3.0% อัตราปริมาณรังสีดูดกลืนในเนื้อเยื่อส่วนนี้เท่าใด (1 MeV = 1.60 × 10⁻¹³ J)', en: 'A gamma beam of cross-section 1.5 cm² carries 4.0 × 10⁹ photons/s of 0.80 MeV each through 1.0 cm of tissue (ρ = 1000 kg/m³), which absorbs 3.0% of the photons. What absorbed dose rate does that tissue receive? (1 MeV = 1.60 × 10⁻¹³ J)' },
       choices: ['341 mGy/s', '10.2 mGy/s', '0.102 mGy/s', '1.02 mGy/s', NONE],
       answer: 1,
-      explain: { th: 'โฟตอนที่ถูกดูดกลืน `0.030 × 4.0 × 10⁹ = 1.2 × 10⁸ ต่อ s` พลังงาน `1.2 × 10⁸ × 0.80 × 1.60 × 10⁻¹³ = 1.54 × 10⁻⁵ J/s` มวลเนื้อเยื่อ `ρ × A × d = 1000 × 1.5 × 10⁻⁴ m² × 0.010 m = 1.5 × 10⁻³ kg` → `1.54 × 10⁻⁵/1.5 × 10⁻³ = 1.02 × 10⁻² Gy/s = 10.2 mGy/s` (341 คือลืมคูณ 3.0%, 0.102 คือแปลง cm² เป็น m² ผิด (ใช้ 10⁻²), 1.02 คือใช้ความหนา 0.10 m)', en: 'Photons absorbed `0.030 × 4.0 × 10⁹ = 1.2 × 10⁸ per s`; energy `1.2 × 10⁸ × 0.80 × 1.60 × 10⁻¹³ = 1.54 × 10⁻⁵ J/s`; tissue mass `ρ × A × d = 1000 × 1.5 × 10⁻⁴ m² × 0.010 m = 1.5 × 10⁻³ kg`, so `1.54 × 10⁻⁵/1.5 × 10⁻³ = 1.02 × 10⁻² Gy/s = 10.2 mGy/s`. (341 forgets the 3.0%; 0.102 converts cm² to m² wrongly (10⁻²); 1.02 uses a 0.10 m thickness.)' },
+      explain: { th: 'โฟตอนที่ถูกดูดกลืน `0.030 × 4.0 × 10⁹ = 1.2 × 10⁸ {ต่อ s}` พลังงาน `1.2 × 10⁸ × 0.80 × 1.60 × 10⁻¹³ = 1.54 × 10⁻⁵ J/s` มวลเนื้อเยื่อ `ρ × A × d = 1000 × 1.5 × 10⁻⁴ m² × 0.010 m = 1.5 × 10⁻³ kg` → `1.54 × 10⁻⁵/1.5 × 10⁻³ = 1.02 × 10⁻² Gy/s = 10.2 {mGy/s}` (341 คือลืมคูณ 3.0%, 0.102 คือแปลง cm² เป็น m² ผิด (ใช้ 10⁻²), 1.02 คือใช้ความหนา 0.10 m)', en: 'Photons absorbed `0.030 × 4.0 × 10⁹ = 1.2 × 10⁸ {per s}`; energy `1.2 × 10⁸ × 0.80 × 1.60 × 10⁻¹³ = 1.54 × 10⁻⁵ J/s`; tissue mass `ρ × A × d = 1000 × 1.5 × 10⁻⁴ m² × 0.010 m = 1.5 × 10⁻³ kg`, so `1.54 × 10⁻⁵/1.5 × 10⁻³ = 1.02 × 10⁻² Gy/s = 10.2 {mGy/s}`. (341 forgets the 3.0%; 0.102 converts cm² to m² wrongly (10⁻²); 1.02 uses a 0.10 m thickness.)' },
       lesson: 'tang/physics/nuclear-applied',
       calc: { got: () => ((4.0e9 * 0.03 * 0.8 * 1.6e-13) / (1000 * 1.5e-4 * 0.01)) * 1000, want: 10.2, tol: 0.05 },
     },
@@ -2883,8 +2883,8 @@ const mathToolkit: Lesson = {
     {
       kind: 'text',
       body: {
-        th: '**สามเหลี่ยมมุมฉาก** ที่มุม θ: `sin θ = ข้าม/ฉาก`, `cos θ = ชิด/ฉาก`, `tan θ = ข้าม/ชิด` ใช้แตกเวกเตอร์เป็นองค์ประกอบ: `Fx = F cos θ`, `Fy = F sin θ`\n\n- มุมที่รวมกันได้ 90° (มุมประกอบมุมฉาก): `sin θ = cos(90° − θ)` เช่น sin 30° = cos 60°\n- เมื่อ θ เพิ่มจาก 0° ถึง 90°: sin เพิ่มจาก 0 ถึง 1, cos ลดจาก 1 ถึง 0, tan เพิ่มจาก 0 ถึง ∞\n- **มุมป้าน (90°–180°):** `sin θ = sin(180° − θ)` แต่ `cos θ = −cos(180° − θ)` เช่น sin 120° = sin 60° = 0.866 แต่ cos 120° = −0.500\n- หามุมจากค่าอัตราส่วนด้วยฟังก์ชันผกผัน `θ = sin⁻¹(…)`, `tan⁻¹(…)`\n\n**สามเหลี่ยมใด ๆ** (ด้าน A, B, C อยู่ตรงข้ามมุม α, β, γ):\n\n- **กฎของไซน์:** `A/sin α = B/sin β = C/sin γ` ใช้เมื่อรู้สองมุมกับหนึ่งด้าน หรือสองด้านกับมุมที่ไม่ใช่มุมระหว่าง\n- **กฎของโคไซน์:** `C² = A² + B² − 2AB cos γ` ใช้เมื่อรู้สองด้านกับมุมระหว่าง หรือรู้สามด้าน ถ้า γ = 90° จะกลายเป็นพีทาโกรัส\n\nการบิน: กฎของโคไซน์ใช้หาระยะกลับฐานหลังบินสองขา และสามเหลี่ยมความเร็วลม (wind triangle) ส่วน tan ใช้กับมุมร่อน เช่น glide path 3° ให้ความสูงราว 318 ft ต่อ 1 NM',
-        en: '**Right triangle** at angle θ: `sin θ = opposite/hypotenuse`, `cos θ = adjacent/hypotenuse`, `tan θ = opposite/adjacent`. Use them to split vectors: `Fx = F cos θ`, `Fy = F sin θ`.\n\n- Complementary angles (adding to 90°): `sin θ = cos(90° − θ)`, so sin 30° = cos 60°.\n- As θ goes from 0° to 90°, sin rises 0 → 1, cos falls 1 → 0, tan rises 0 → ∞.\n- **Obtuse angles (90°–180°):** `sin θ = sin(180° − θ)` but `cos θ = −cos(180° − θ)`: sin 120° = sin 60° = 0.866, but cos 120° = −0.500.\n- Get an angle back from a ratio with the inverse functions `θ = sin⁻¹(…)`, `tan⁻¹(…)`.\n\n**Any triangle** (sides A, B, C opposite angles α, β, γ):\n\n- **Law of sines:** `A/sin α = B/sin β = C/sin γ`, when you know two angles and a side, or two sides and an angle not between them.\n- **Law of cosines:** `C² = A² + B² − 2AB cos γ`, when you know two sides and the angle between them, or all three sides. With γ = 90° it becomes Pythagoras.\n\nAviation: the law of cosines gives the distance back to base after two legs and solves wind triangles; tan handles glide angles, e.g. a 3° glide path is about 318 ft of height per NM.',
+        th: '**สามเหลี่ยมมุมฉาก** ที่มุม θ: `sin θ = ข้าม/ฉาก`, `cos θ = ชิด/ฉาก`, `tan θ = ข้าม/ชิด` ใช้แตกเวกเตอร์เป็นองค์ประกอบ: `F_x = F cos θ`, `F_y = F sin θ`\n\n- มุมที่รวมกันได้ 90° (มุมประกอบมุมฉาก): `sin θ = cos(90° − θ)` เช่น sin 30° = cos 60°\n- เมื่อ θ เพิ่มจาก 0° ถึง 90°: sin เพิ่มจาก 0 ถึง 1, cos ลดจาก 1 ถึง 0, tan เพิ่มจาก 0 ถึง ∞\n- **มุมป้าน (90°–180°):** `sin θ = sin(180° − θ)` แต่ `cos θ = −cos(180° − θ)` เช่น sin 120° = sin 60° = 0.866 แต่ cos 120° = −0.500\n- หามุมจากค่าอัตราส่วนด้วยฟังก์ชันผกผัน `θ = sin⁻¹(…)`, `tan⁻¹(…)`\n\n**สามเหลี่ยมใด ๆ** (ด้าน A, B, C อยู่ตรงข้ามมุม α, β, γ):\n\n- **กฎของไซน์:** `A/sin α = B/sin β = C/sin γ` ใช้เมื่อรู้สองมุมกับหนึ่งด้าน หรือสองด้านกับมุมที่ไม่ใช่มุมระหว่าง\n- **กฎของโคไซน์:** `C² = A² + B² − 2AB cos γ` ใช้เมื่อรู้สองด้านกับมุมระหว่าง หรือรู้สามด้าน ถ้า γ = 90° จะกลายเป็นพีทาโกรัส\n\nการบิน: กฎของโคไซน์ใช้หาระยะกลับฐานหลังบินสองขา และสามเหลี่ยมความเร็วลม (wind triangle) ส่วน tan ใช้กับมุมร่อน เช่น glide path 3° ให้ความสูงราว 318 ft ต่อ 1 NM',
+        en: '**Right triangle** at angle θ: `sin θ = opposite/hypotenuse`, `cos θ = adjacent/hypotenuse`, `tan θ = opposite/adjacent`. Use them to split vectors: `F_x = F cos θ`, `F_y = F sin θ`.\n\n- Complementary angles (adding to 90°): `sin θ = cos(90° − θ)`, so sin 30° = cos 60°.\n- As θ goes from 0° to 90°, sin rises 0 → 1, cos falls 1 → 0, tan rises 0 → ∞.\n- **Obtuse angles (90°–180°):** `sin θ = sin(180° − θ)` but `cos θ = −cos(180° − θ)`: sin 120° = sin 60° = 0.866, but cos 120° = −0.500.\n- Get an angle back from a ratio with the inverse functions `θ = sin⁻¹(…)`, `tan⁻¹(…)`.\n\n**Any triangle** (sides A, B, C opposite angles α, β, γ):\n\n- **Law of sines:** `A/sin α = B/sin β = C/sin γ`, when you know two angles and a side, or two sides and an angle not between them.\n- **Law of cosines:** `C² = A² + B² − 2AB cos γ`, when you know two sides and the angle between them, or all three sides. With γ = 90° it becomes Pythagoras.\n\nAviation: the law of cosines gives the distance back to base after two legs and solves wind triangles; tan handles glide angles, e.g. a 3° glide path is about 318 ft of height per NM.',
       },
     },
     {
@@ -3014,18 +3014,18 @@ const mathToolkit: Lesson = {
     {
       kind: 'text',
       body: {
-        th: 'แปลงหน่วยด้วยการคูณ "เศษส่วนที่มีค่าเท่ากับ 1" แล้วตัดหน่วยทิ้ง เช่น `250 kt × (1852 m / 1 NM) × (1 h / 3600 s) = 129 m/s` ถ้าหน่วยตัดกันไม่ได้แปลว่ากลับเศษส่วนผิด\n\nหน่วยที่ใช้ในการบินไม่ใช่ SI แต่ใช้ทั่วโลก (ICAO): ความเร็วเป็น **นอต** ระยะทางเป็น **ไมล์ทะเล** ความสูงเป็น **ฟุต** ความกดอากาศเป็น **hPa** (หรือ **inHg** ในสหรัฐฯ) นักบินต้องแปลงเหล่านี้ได้คล่อง\n\n**อุณหภูมิ** ไม่ใช่การคูณอย่างเดียว เพราะจุดศูนย์ต่างกัน: `K = °C + 273.15`, `°C = (5/9)(°F − 32)`, `°F = (9/5)°C + 32` (บรรยากาศมาตรฐาน ISA ที่ระดับน้ำทะเล 15 °C = 59 °F = 288.15 K, 1013.25 hPa)',
-        en: 'Convert by multiplying by "fractions equal to 1" and cancelling units: `250 kt × (1852 m / 1 NM) × (1 h / 3600 s) = 129 m/s`. If the units will not cancel, a fraction is upside down.\n\nAviation units are not SI but are used worldwide (ICAO): speed in **knots**, distance in **nautical miles**, altitude in **feet**, pressure in **hPa** (or **inHg** in the US). Pilots must convert these fluently.\n\n**Temperature** is not just a multiplication, because the zeros differ: `K = °C + 273.15`, `°C = (5/9)(°F − 32)`, `°F = (9/5)°C + 32`. (ISA sea level is 15 °C = 59 °F = 288.15 K and 1013.25 hPa.)',
+        th: 'แปลงหน่วยด้วยการคูณ "เศษส่วนที่มีค่าเท่ากับ 1" แล้วตัดหน่วยทิ้ง เช่น `250 kt × (1852 m / 1 NM) × (1 h / 3600 s) = 129 m/s` ถ้าหน่วยตัดกันไม่ได้แปลว่ากลับเศษส่วนผิด\n\nหน่วยที่ใช้ในการบินไม่ใช่ SI แต่ใช้ทั่วโลก (ICAO): ความเร็วเป็น **นอต** ระยะทางเป็น **ไมล์ทะเล** ความสูงเป็น **ฟุต** ความกดอากาศเป็น **hPa** (หรือ **inHg** ในสหรัฐฯ) นักบินต้องแปลงเหล่านี้ได้คล่อง\n\n**อุณหภูมิ** ไม่ใช่การคูณอย่างเดียว เพราะจุดศูนย์ต่างกัน: `{K = °C + 273.15}`, `{°C = (5/9)(°F − 32)}`, `{°F = (9/5)°C + 32}` (บรรยากาศมาตรฐาน ISA ที่ระดับน้ำทะเล 15 °C = 59 °F = 288.15 K, 1013.25 hPa)',
+        en: 'Convert by multiplying by "fractions equal to 1" and cancelling units: `250 kt × (1852 m / 1 NM) × (1 h / 3600 s) = 129 m/s`. If the units will not cancel, a fraction is upside down.\n\nAviation units are not SI but are used worldwide (ICAO): speed in **knots**, distance in **nautical miles**, altitude in **feet**, pressure in **hPa** (or **inHg** in the US). Pilots must convert these fluently.\n\n**Temperature** is not just a multiplication, because the zeros differ: `{K = °C + 273.15}`, `{°C = (5/9)(°F − 32)}`, `{°F = (9/5)°C + 32}`. (ISA sea level is 15 °C = 59 °F = 288.15 K and 1013.25 hPa.)',
       },
     },
     {
       kind: 'formula',
       label: { th: 'การแปลงอุณหภูมิ', en: 'Temperature conversions' },
-      expr: 'K = °C + 273.15      °C = (5/9)(°F − 32)      °F = (9/5)°C + 32      K = (5/9)(°F + 459.67) = (5/9)°R',
+      expr: '{K = °C + 273.15}      {°C = (5/9)(°F − 32)}      {°F = (9/5)°C + 32}      {K = (5/9)(°F + 459.67) = (5/9)°R}',
       vars: [
-        { sym: 'K', meaning: { th: 'เคลวิน (SI)', en: 'kelvin (SI)' } },
-        { sym: '°C, °F', meaning: { th: 'เซลเซียส, ฟาเรนไฮต์', en: 'Celsius, Fahrenheit' } },
-        { sym: '°R', meaning: { th: 'แรงคิน (มาตราสัมบูรณ์ที่ใช้ขนาดองศาเท่าฟาเรนไฮต์)', en: 'Rankine (absolute scale with Fahrenheit-sized degrees)' } },
+        { sym: '{K}', meaning: { th: 'เคลวิน (SI)', en: 'kelvin (SI)' } },
+        { sym: '{°C, °F}', meaning: { th: 'เซลเซียส, ฟาเรนไฮต์', en: 'Celsius, Fahrenheit' } },
+        { sym: '{°R}', meaning: { th: 'แรงคิน (มาตราสัมบูรณ์ที่ใช้ขนาดองศาเท่าฟาเรนไฮต์)', en: 'Rankine (absolute scale with Fahrenheit-sized degrees)' } },
       ],
     },
     {
@@ -3230,7 +3230,7 @@ const mathToolkit: Lesson = {
       q: { th: 'อุณหภูมิที่โทรโพพอสในบรรยากาศมาตรฐาน (ISA) คือ −56.5 °C คิดเป็นกี่เคลวิน', en: 'The ISA tropopause temperature is −56.5 °C. What is it in kelvin?' },
       choices: ['−329.65 K', '56.5 K', '273.15 K', '216.65 K'],
       answer: 3,
-      why: { th: '`K = °C + 273.15 = −56.5 + 273.15 = 216.65 K` (−329.65 คือลบ 273.15 แทนบวก)', en: '`K = °C + 273.15 = −56.5 + 273.15 = 216.65 K`. (−329.65 subtracts 273.15 instead of adding.)' },
+      why: { th: '`{K = °C + 273.15} = −56.5 + 273.15 = 216.65 K` (−329.65 คือลบ 273.15 แทนบวก)', en: '`{K = °C + 273.15} = −56.5 + 273.15 = 216.65 K`. (−329.65 subtracts 273.15 instead of adding.)' },
       calc: { got: () => -56.5 + 273.15, want: 216.65 },
     },
     {
@@ -3385,7 +3385,7 @@ const mathToolkit: Lesson = {
       q: { th: 'ค่าคงตัวแก๊ส R ในหน่วยที่หนังสือ Schaum ใช้ (ต่อ kmol) เท่ากับเท่าใด', en: 'What is the gas constant R in the per-kmol units Schaum’s uses?' },
       choices: ['8.314 J/(kmol·K)', '8314 J/(kmol·K)', '0.08314 J/(kmol·K)', '83.14 J/(kmol·K)', NONE],
       answer: 1,
-      explain: { th: '`R = 8.314 J/(mol·K) = 8314 J/(kmol·K)` เพราะ 1 kmol = 1000 mol (8.314 คือค่าต่อ mol ไม่ใช่ต่อ kmol)', en: '`R = 8.314 J/(mol·K) = 8314 J/(kmol·K)`, since 1 kmol = 1000 mol. (8.314 is per mol, not per kmol.)' },
+      explain: { th: '`R = 8.314 J/(mol·K) = 8314 {J/(kmol·K)}` เพราะ 1 kmol = 1000 mol (8.314 คือค่าต่อ mol ไม่ใช่ต่อ kmol)', en: '`R = 8.314 J/(mol·K) = 8314 {J/(kmol·K)}`, since 1 kmol = 1000 mol. (8.314 is per mol, not per kmol.)' },
       lesson: 'tang/physics/math-toolkit',
     },
     {
@@ -3401,7 +3401,7 @@ const mathToolkit: Lesson = {
       q: { th: 'อุณหภูมิ 59 °F เท่ากับกี่องศาเซลเซียส', en: 'What is 59 °F in degrees Celsius?' },
       choices: ['33 °C', '27 °C', '48.6 °C', '−15 °C', NONE],
       answer: 4,
-      explain: { th: '`°C = (5/9)(59 − 32) = (5/9)(27) = 15 °C` (ค่า ISA ระดับน้ำทะเล) ซึ่งไม่มีในตัวเลือก ตอบ "ไม่มีข้อใดถูก" (33 คือลืมลบ 32, 27 คือลืมคูณ 5/9, 48.6 คือคูณ 9/5 แทน 5/9)', en: '`°C = (5/9)(59 − 32) = (5/9)(27) = 15 °C` (ISA sea level), not listed: "None of the above". (33 forgets to subtract 32; 27 forgets the 5/9; 48.6 uses 9/5 instead of 5/9.)' },
+      explain: { th: '`{°C} = (5/9)(59 − 32) = (5/9)(27) = 15 °C` (ค่า ISA ระดับน้ำทะเล) ซึ่งไม่มีในตัวเลือก ตอบ "ไม่มีข้อใดถูก" (33 คือลืมลบ 32, 27 คือลืมคูณ 5/9, 48.6 คือคูณ 9/5 แทน 5/9)', en: '`{°C} = (5/9)(59 − 32) = (5/9)(27) = 15 °C` (ISA sea level), not listed: "None of the above". (33 forgets to subtract 32; 27 forgets the 5/9; 48.6 uses 9/5 instead of 5/9.)' },
       lesson: 'tang/physics/math-toolkit',
     },
   ],

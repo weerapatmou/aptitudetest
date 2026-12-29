@@ -328,7 +328,7 @@ function CostFigure({ lang }: FigureProps) {
         ))}
         <Label x={540} y={26} anchor="end" size={12} color={C.dim}>
           {mode === 'fx'
-            ? T(th, 'บาทอ่อน = จ่าย USD แพงขึ้น', 'Weaker baht = USD bills cost more')
+            ? T(th, 'บาทอ่อน = จ่าย USD แพงขึ้น', 'Weaker baht = {USD} bills cost more')
             : T(th, 'สองการเปลี่ยนแปลงคูณกัน ไม่ใช่บวกกัน', 'Two changes multiply, they do not add')}
         </Label>
       </Stage>
@@ -452,7 +452,7 @@ function LapseFigure({ lang, params }: FigureProps) {
           T
         </Label>
         <Label x={xOf(dAt(top)) + 4} y={yOf(top) + 14} size={12} color={C.accent} weight={600}>
-          Td
+          T_d
         </Label>
         {base <= top && (
           <g>
@@ -837,9 +837,9 @@ function LoadFigure({ lang, params }: FigureProps) {
       readout={
         <Readout
           rows={[
-            { label: 'ASK = seats × km', value: fmt(ask, 0) },
-            { label: 'RPK = pax × km', value: fmt(rpk, 0) },
-            { label: 'Cabin factor = RPK ÷ ASK', value: `${fmt((rpk / ask) * 100, 1)}%`, strong: true },
+            { label: '{ASK} = seats × {km}', value: fmt(ask, 0) },
+            { label: '{RPK} = {pax} × {km}', value: fmt(rpk, 0) },
+            { label: 'Cabin factor = {RPK} ÷ {ASK}', value: `${fmt((rpk / ask) * 100, 1)}%`, strong: true },
           ]}
         />
       }

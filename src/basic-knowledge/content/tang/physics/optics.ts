@@ -84,7 +84,7 @@ const reflection: Lesson = {
     {
       kind: 'formula',
       label: { th: 'กฎการสะท้อนและคานแสง', en: 'Law of reflection and the optical lever' },
-      expr: 'θ_i = θ_r      mirror turns θ → reflected ray turns 2θ      spot moves L·tan2θ',
+      expr: 'θ_i = θ_r      mirror turns θ → reflected {ray} turns 2θ      spot moves L·tan2θ',
       vars: [
         { sym: 'θ_i, θ_r', meaning: { th: 'มุมตกกระทบและมุมสะท้อน วัดจากเส้นแนวฉาก', en: 'angles of incidence and reflection, measured from the normal' } },
         { sym: 'L', meaning: { th: 'ระยะจากกระจกถึงสเกล (m)', en: 'distance from the mirror to the scale (m)' } },
@@ -107,7 +107,7 @@ const reflection: Lesson = {
     {
       kind: 'formula',
       label: { th: 'กระจกเงาราบ', en: 'Plane mirror' },
-      expr: 's_i = −s_o      h_i = h_o      shortest full-length mirror = H/2, bottom edge at (eye height)/2',
+      expr: 's_i = −s_o      h_i = h_o      shortest full-length mirror = H/2, {bottom edge at (eye height)}/2',
       vars: [
         { sym: 's_i < 0', meaning: { th: 'ภาพเสมือนอยู่หลังกระจก', en: 'a virtual image behind the mirror' } },
         { sym: 'H', meaning: { th: 'ความสูงของคน (m)', en: 'height of the person (m)' } },
@@ -325,7 +325,7 @@ const reflection: Lesson = {
         { th: 'ภาพจริง หัวกลับ ขยาย ที่ F', en: 'Real, inverted, enlarged, at F' },
       ],
       answer: 2,
-      why: { th: '`s_o = 2f`: `1/s_i = 1/f − 1/2f = 1/2f` → `s_i = 2f` ภาพอยู่ที่ C เช่นกัน และ `m = −2f/2f = −1` หัวกลับขนาดเท่าวัตถุ (ไม่เกิดภาพเป็นกรณีวัตถุอยู่ที่ F)', en: '`s_o = 2f`: `1/s_i = 1/f − 1/2f = 1/2f` → `s_i = 2f`, also at C, and `m = −2f/2f = −1`: inverted, same size. ("No image" is the case of an object at F.)' },
+      why: { th: '`s_o = 2f`: `1/s_i = 1/f − 1/(2f) = 1/(2f)` → `s_i = 2f` ภาพอยู่ที่ C เช่นกัน และ `m = −2f/(2f) = −1` หัวกลับขนาดเท่าวัตถุ (ไม่เกิดภาพเป็นกรณีวัตถุอยู่ที่ F)', en: '`s_o = 2f`: `1/s_i = 1/f − 1/(2f) = 1/(2f)` → `s_i = 2f`, also at C, and `m = −2f/(2f) = −1`: inverted, same size. ("No image" is the case of an object at F.)' },
     },
     {
       kind: 'check',
@@ -535,7 +535,7 @@ const refraction: Lesson = {
         { en: 'Angle of incidence / angle of refraction (transmission)', th: 'มุมตกกระทบ / มุมหักเห' },
         { en: "Snell's law", th: 'กฎของสเนลล์' },
         { en: 'Apparent depth', th: 'ความลึกปรากฏ' },
-        { en: 'Critical angle (θc)', th: 'มุมวิกฤต' },
+        { en: 'Critical angle (θ_c)', th: 'มุมวิกฤต' },
         { en: 'Total internal reflection (TIR)', th: 'การสะท้อนกลับหมด' },
         { en: 'Internal / external reflection', th: 'การสะท้อนภายใน (จาก n มากไป n น้อย) / ภายนอก' },
         { en: 'Optical fibre (light pipe)', th: 'ใยแก้วนำแสง' },
@@ -607,7 +607,7 @@ const refraction: Lesson = {
     {
       kind: 'text',
       body: {
-        th: 'ปริมาณ `n sinθ` มีค่าเท่ากันทั้งสองข้างของรอยต่อ:\n\n`n₁ sinθ₁ = n₂ sinθ₂`\n\nสมการนี้ใช้ได้ทั้งสองทิศ (สอดคล้องกับการย้อนทางเดินแสง)\n\n**วิธีทำ:** เขียนเส้นแนวฉาก แปลงมุมให้วัดจากเส้นแนวฉาก แล้วแก้ `sinθ₂ = n₁ sinθ₁ / n₂` ถ้าได้ค่ามากกว่า 1 แปลว่าไม่มีรังสีหักเห (การสะท้อนกลับหมด หัวข้อถัดไป)\n\n**แผ่นขนานหลายชั้น:** แสงผ่านชั้นน้ำมันที่ลอยบนน้ำ `n_อากาศ sinθ_อากาศ = n_น้ำมัน sinθ_น้ำมัน = n_น้ำ sinθ_น้ำ` ชั้นกลางตัดทิ้งได้ มุมในน้ำจึงเหมือนไม่มีน้ำมันอยู่เลย และแผ่นแก้วหน้าขนาน (เช่น กระจกหน้าต่างห้องนักบิน) รังสีออกขนานกับรังสีเข้า แค่เลื่อนออกด้านข้างเล็กน้อย',
+        th: 'ปริมาณ `n sinθ` มีค่าเท่ากันทั้งสองข้างของรอยต่อ:\n\n`n₁ sinθ₁ = n₂ sinθ₂`\n\nสมการนี้ใช้ได้ทั้งสองทิศ (สอดคล้องกับการย้อนทางเดินแสง)\n\n**วิธีทำ:** เขียนเส้นแนวฉาก แปลงมุมให้วัดจากเส้นแนวฉาก แล้วแก้ `sinθ₂ = n₁ sinθ₁ / n₂` ถ้าได้ค่ามากกว่า 1 แปลว่าไม่มีรังสีหักเห (การสะท้อนกลับหมด หัวข้อถัดไป)\n\n**แผ่นขนานหลายชั้น:** แสงผ่านชั้นน้ำมันที่ลอยบนน้ำ `n_{อากาศ} sinθ_{อากาศ} = n_{น้ำมัน} sinθ_{น้ำมัน} = n_{น้ำ} sinθ_{น้ำ}` ชั้นกลางตัดทิ้งได้ มุมในน้ำจึงเหมือนไม่มีน้ำมันอยู่เลย และแผ่นแก้วหน้าขนาน (เช่น กระจกหน้าต่างห้องนักบิน) รังสีออกขนานกับรังสีเข้า แค่เลื่อนออกด้านข้างเล็กน้อย',
         en: 'The quantity `n sinθ` is the same on both sides of the boundary:\n\n`n₁ sinθ₁ = n₂ sinθ₂`\n\nIt works in either direction (matching the reversibility of rays).\n\n**Method:** draw the normal, make sure the angles are from the normal, then solve `sinθ₂ = n₁ sinθ₁ / n₂`. If this comes out above 1, there is no refracted ray (total internal reflection, next section).\n\n**Parallel layers:** light through oil floating on water obeys `n_air sinθ_air = n_oil sinθ_oil = n_water sinθ_water`. The middle layer drops out, so the angle in the water is as if the oil were not there. Through a parallel-sided slab (a cockpit window pane) the ray leaves parallel to the way it came in, only shifted sideways a little.',
       },
     },
@@ -634,14 +634,14 @@ const refraction: Lesson = {
     {
       kind: 'text',
       body: {
-        th: 'การสะท้อนที่รอยต่อเมื่อแสงมาจากตัวกลาง n น้อยไป n มาก เรียกว่า **การสะท้อนภายนอก (external reflection)** และเมื่อมาจาก n มากไป n น้อย เรียกว่า **การสะท้อนภายใน (internal reflection)**\n\nเมื่อแสงออกจากตัวกลาง n มาก (เช่น น้ำ แก้ว) ไป n น้อย (อากาศ) รังสีหักเหเบนออกจากเส้นแนวฉาก θ₂ > θ₁ ถ้าเพิ่ม θ₁ ไปเรื่อย ๆ จะถึงมุมหนึ่งที่ `θ₂ = 90°` (รังสีหักเหเลียดผิวรอยต่อ) มุมนั้นคือ **มุมวิกฤต θc** และถ้า θ₁ มากกว่า θc จะไม่มีรังสีหักเหเลย แสงสะท้อนกลับทั้งหมด เรียกว่า **การสะท้อนกลับหมด (total internal reflection, TIR)**\n\nจาก `n₁ sinθc = n₂ sin90°` ได้ `sinθc = n₂/n₁` เนื่องจาก sin มีค่าไม่เกิน 1 **TIR เกิดได้เฉพาะเมื่อ n₁ > n₂** (แสงจากตัวกลางหนาแน่นทางแสงไปยังตัวกลางที่โปร่งกว่า) เท่านั้น\n\nค่าที่ควรจำ (ออกสู่อากาศ): น้ำ 1.33 → 48.8° (ถ้าใช้ n = 4/3 ได้ 48.6°) · แก้ว 1.50 → 41.8° · เพชร 2.42 → 24.4° (มุมวิกฤตเล็ก แสงจึงสะท้อนวนในเพชรหลายครั้งก่อนออก เพชรจึงแวววาว)\n\n**การใช้งาน:**\n\n- **ใยแก้วนำแสง (optical fibre):** แสงสะท้อนกลับหมดซ้ำ ๆ ไปตามเส้นใย ใช้ในการสื่อสารข้อมูล กล้องส่องตรวจในร่างกาย (endoscope) และระบบควบคุมการบินด้วยแสง (fly-by-light) ถ้าแท่งแก้วมี `n > √2 ≈ 1.414` รังสีทุกเส้นที่เข้าทางปลายแท่งจะสะท้อนกลับหมดที่ผิวข้าง\n- **ปริซึมมุม 45°-45°-90°** ในกล้องสองตา (binoculars) และกล้องเพอริสโคป แสงตกที่ด้านยาวด้วยมุม 45° ถ้า θc < 45° (ต้องการ `n > 1/sin45° = 1.41` แก้วทั่วไปผ่าน) แสงจะสะท้อนกลับหมด เลี้ยว 90° หรือ 180° ได้ดีกว่ากระจกเงา (ไม่มีแสงสูญหาย)\n- **วงกลมแสงที่ผิวน้ำ:** หลอดไฟอยู่ก้นสระลึก d แสงออกจากน้ำได้เฉพาะในกรวยมุม θc จึงเห็นวงแสงรัศมี `R = d tanθc` (นักดำน้ำมองขึ้นจะเห็นท้องฟ้าทั้งหมดอัดอยู่ในวงนี้)',
-        en: 'Reflection at a boundary when light comes from lower n toward higher n is **external reflection**; from higher n toward lower n it is **internal reflection**.\n\nWhen light leaves a high-n material (water, glass) for a low-n one (air), the refracted ray bends away from the normal, θ₂ > θ₁. Increase θ₁ and at some angle `θ₂ = 90°` (the refracted ray skims along the boundary). That angle is the **critical angle θc**. For θ₁ larger than θc there is no refracted ray at all; all the light is reflected: **total internal reflection (TIR)**.\n\nFrom `n₁ sinθc = n₂ sin90°`, `sinθc = n₂/n₁`. Since a sine cannot exceed 1, **TIR can only happen when n₁ > n₂** (from the optically denser material toward the less dense one).\n\nValues to know (into air): water 1.33 → 48.8° (48.6° with n = 4/3) · glass 1.50 → 41.8° · diamond 2.42 → 24.4° (so small that light bounces around inside many times before escaping, which is why diamonds sparkle).\n\n**Uses:**\n\n- **Optical fibres:** light is totally reflected again and again along the fibre: data links, medical endoscopes and fly-by-light flight controls. If a glass rod has `n > √2 ≈ 1.414`, every ray entering its flat end is totally reflected at the sides.\n- **45°-45°-90° prisms** in binoculars and periscopes: light meets the long face at 45°. If θc < 45° (needs `n > 1/sin45° = 1.41`, which ordinary glass passes), it is totally reflected, turning the beam 90° or 180° better than a silvered mirror (no light is lost).\n- **A circle of light on the water:** a lamp on the bottom of a pool of depth d can only send light out within a cone of half-angle θc, so a bright circle of radius `R = d tanθc` appears. (A diver looking up sees the whole sky squeezed into this circle.)',
+        th: 'การสะท้อนที่รอยต่อเมื่อแสงมาจากตัวกลาง n น้อยไป n มาก เรียกว่า **การสะท้อนภายนอก (external reflection)** และเมื่อมาจาก n มากไป n น้อย เรียกว่า **การสะท้อนภายใน (internal reflection)**\n\nเมื่อแสงออกจากตัวกลาง n มาก (เช่น น้ำ แก้ว) ไป n น้อย (อากาศ) รังสีหักเหเบนออกจากเส้นแนวฉาก θ₂ > θ₁ ถ้าเพิ่ม θ₁ ไปเรื่อย ๆ จะถึงมุมหนึ่งที่ `θ₂ = 90°` (รังสีหักเหเลียดผิวรอยต่อ) มุมนั้นคือ **มุมวิกฤต θ_c** และถ้า θ₁ มากกว่า θ_c จะไม่มีรังสีหักเหเลย แสงสะท้อนกลับทั้งหมด เรียกว่า **การสะท้อนกลับหมด (total internal reflection, TIR)**\n\nจาก `n₁ sinθ_c = n₂ sin90°` ได้ `sinθ_c = n₂/n₁` เนื่องจาก sin มีค่าไม่เกิน 1 **TIR เกิดได้เฉพาะเมื่อ n₁ > n₂** (แสงจากตัวกลางหนาแน่นทางแสงไปยังตัวกลางที่โปร่งกว่า) เท่านั้น\n\nค่าที่ควรจำ (ออกสู่อากาศ): น้ำ 1.33 → 48.8° (ถ้าใช้ n = 4/3 ได้ 48.6°) · แก้ว 1.50 → 41.8° · เพชร 2.42 → 24.4° (มุมวิกฤตเล็ก แสงจึงสะท้อนวนในเพชรหลายครั้งก่อนออก เพชรจึงแวววาว)\n\n**การใช้งาน:**\n\n- **ใยแก้วนำแสง (optical fibre):** แสงสะท้อนกลับหมดซ้ำ ๆ ไปตามเส้นใย ใช้ในการสื่อสารข้อมูล กล้องส่องตรวจในร่างกาย (endoscope) และระบบควบคุมการบินด้วยแสง (fly-by-light) ถ้าแท่งแก้วมี `n > √2 ≈ 1.414` รังสีทุกเส้นที่เข้าทางปลายแท่งจะสะท้อนกลับหมดที่ผิวข้าง\n- **ปริซึมมุม 45°-45°-90°** ในกล้องสองตา (binoculars) และกล้องเพอริสโคป แสงตกที่ด้านยาวด้วยมุม 45° ถ้า θ_c < 45° (ต้องการ `n > 1/sin45° = 1.41` แก้วทั่วไปผ่าน) แสงจะสะท้อนกลับหมด เลี้ยว 90° หรือ 180° ได้ดีกว่ากระจกเงา (ไม่มีแสงสูญหาย)\n- **วงกลมแสงที่ผิวน้ำ:** หลอดไฟอยู่ก้นสระลึก d แสงออกจากน้ำได้เฉพาะในกรวยมุม θ_c จึงเห็นวงแสงรัศมี `R = d tanθ_c` (นักดำน้ำมองขึ้นจะเห็นท้องฟ้าทั้งหมดอัดอยู่ในวงนี้)',
+        en: 'Reflection at a boundary when light comes from lower n toward higher n is **external reflection**; from higher n toward lower n it is **internal reflection**.\n\nWhen light leaves a high-n material (water, glass) for a low-n one (air), the refracted ray bends away from the normal, θ₂ > θ₁. Increase θ₁ and at some angle `θ₂ = 90°` (the refracted ray skims along the boundary). That angle is the **critical angle θ_c**. For θ₁ larger than θ_c there is no refracted ray at all; all the light is reflected: **total internal reflection (TIR)**.\n\nFrom `n₁ sinθ_c = n₂ sin90°`, `sinθ_c = n₂/n₁`. Since a sine cannot exceed 1, **TIR can only happen when n₁ > n₂** (from the optically denser material toward the less dense one).\n\nValues to know (into air): water 1.33 → 48.8° (48.6° with n = 4/3) · glass 1.50 → 41.8° · diamond 2.42 → 24.4° (so small that light bounces around inside many times before escaping, which is why diamonds sparkle).\n\n**Uses:**\n\n- **Optical fibres:** light is totally reflected again and again along the fibre: data links, medical endoscopes and fly-by-light flight controls. If a glass rod has `n > √2 ≈ 1.414`, every ray entering its flat end is totally reflected at the sides.\n- **45°-45°-90° prisms** in binoculars and periscopes: light meets the long face at 45°. If θ_c < 45° (needs `n > 1/sin45° = 1.41`, which ordinary glass passes), it is totally reflected, turning the beam 90° or 180° better than a silvered mirror (no light is lost).\n- **A circle of light on the water:** a lamp on the bottom of a pool of depth d can only send light out within a cone of half-angle θ_c, so a bright circle of radius `R = d tanθ_c` appears. (A diver looking up sees the whole sky squeezed into this circle.)',
       },
     },
     {
       kind: 'formula',
-      label: { th: 'มุมวิกฤต (เกิด TIR เมื่อ n₁ > n₂ และ θ₁ > θc)', en: 'Critical angle (TIR when n₁ > n₂ and θ₁ > θc)' },
-      expr: 'sinθc = n₂/n₁      R = d·tanθc (circle of light)      fibre traps every ray if n > √2',
+      label: { th: 'มุมวิกฤต (เกิด TIR เมื่อ n₁ > n₂ และ θ₁ > θ_c)', en: 'Critical angle (TIR when n₁ > n₂ and θ₁ > θ_c)' },
+      expr: 'sinθ_c = n₂/n₁      R = d·tanθ_c (circle of light)      {fibre traps every ray if} n > √2',
       vars: [
         { sym: 'n₁', meaning: { th: 'ดัชนีของตัวกลางที่แสงอยู่ (ค่ามากกว่า)', en: 'index of the material the light is in (the larger one)' } },
         { sym: 'n₂', meaning: { th: 'ดัชนีของตัวกลางด้านนอก (ค่าน้อยกว่า) อากาศ = 1.00', en: 'index of the outside material (the smaller one); air = 1.00' } },
@@ -653,7 +653,7 @@ const refraction: Lesson = {
     {
       kind: 'text',
       body: {
-        th: 'ดัชนีหักเหของวัสดุ **ขึ้นกับความยาวคลื่น** เล็กน้อย ในวัสดุเกือบทุกชนิด แสงความยาวคลื่นสั้น (ม่วง น้ำเงิน) มี n มากกว่าแสงความยาวคลื่นยาว (แดง) เมื่อแสงขาวผ่านปริซึม แต่ละสีจึงหักเหไม่เท่ากัน **สีแดงหักเหน้อยที่สุด สีม่วงหักเหมากที่สุด** แสงขาวแยกออกเป็นสเปกตรัม แดง แสด เหลือง เขียว น้ำเงิน คราม ม่วง เรียกว่า **การกระจายแสง (dispersion)** (รุ้งกินน้ำเกิดจากการกระจายแสงในหยดน้ำบวกการสะท้อนภายใน)\n\n**มุมเบี่ยงเบน (angle of deviation) D** คือมุมระหว่างรังสีเข้ากับรังสีออก วิธีคิดทีละผิว: ใช้กฎของสเนลล์ที่ผิวแรก หามุมตกกระทบที่ผิวที่สองจากรูปเรขาคณิต (มุมหักเหที่ผิวแรก + มุมตกกระทบที่ผิวที่สอง = มุมยอด A) แล้วใช้กฎของสเนลล์อีกครั้ง ถ้ารังสีเข้าตั้งฉากกับผิวแรก รังสีไม่เบนที่ผิวแรก มุมตกกระทบที่ผิวที่สองจึงเท่ากับมุมยอด A และ `D = θ_ออก − A`\n\nการที่ n ขึ้นกับสีเป็นสาเหตุของ **ความคลาดสี (chromatic aberration)** ในเลนส์ด้วย (แต่ละสีโฟกัสคนละจุด แก้ได้ด้วยเลนส์อะโครแมติก บทถัดไป)',
+        th: 'ดัชนีหักเหของวัสดุ **ขึ้นกับความยาวคลื่น** เล็กน้อย ในวัสดุเกือบทุกชนิด แสงความยาวคลื่นสั้น (ม่วง น้ำเงิน) มี n มากกว่าแสงความยาวคลื่นยาว (แดง) เมื่อแสงขาวผ่านปริซึม แต่ละสีจึงหักเหไม่เท่ากัน **สีแดงหักเหน้อยที่สุด สีม่วงหักเหมากที่สุด** แสงขาวแยกออกเป็นสเปกตรัม แดง แสด เหลือง เขียว น้ำเงิน คราม ม่วง เรียกว่า **การกระจายแสง (dispersion)** (รุ้งกินน้ำเกิดจากการกระจายแสงในหยดน้ำบวกการสะท้อนภายใน)\n\n**มุมเบี่ยงเบน (angle of deviation) D** คือมุมระหว่างรังสีเข้ากับรังสีออก วิธีคิดทีละผิว: ใช้กฎของสเนลล์ที่ผิวแรก หามุมตกกระทบที่ผิวที่สองจากรูปเรขาคณิต (มุมหักเหที่ผิวแรก + มุมตกกระทบที่ผิวที่สอง = มุมยอด A) แล้วใช้กฎของสเนลล์อีกครั้ง ถ้ารังสีเข้าตั้งฉากกับผิวแรก รังสีไม่เบนที่ผิวแรก มุมตกกระทบที่ผิวที่สองจึงเท่ากับมุมยอด A และ `D = θ_{ออก} − A`\n\nการที่ n ขึ้นกับสีเป็นสาเหตุของ **ความคลาดสี (chromatic aberration)** ในเลนส์ด้วย (แต่ละสีโฟกัสคนละจุด แก้ได้ด้วยเลนส์อะโครแมติก บทถัดไป)',
         en: 'A material’s index of refraction **depends slightly on wavelength**. In nearly every material, short wavelengths (violet, blue) have a larger n than long ones (red). When white light passes through a prism, each colour bends a different amount: **red bends least, violet bends most**. White light spreads into a spectrum, red, orange, yellow, green, blue, indigo, violet: **dispersion**. (A rainbow is dispersion in raindrops plus an internal reflection.)\n\nThe **angle of deviation D** is the angle between the ray going in and the ray coming out. Work one face at a time: Snell’s law at the first face, then geometry for the angle of incidence at the second face (refraction angle at face 1 + incidence angle at face 2 = apex angle A), then Snell’s law again. If the ray enters along the normal to the first face, it does not bend there, the angle of incidence at the second face equals the apex angle A, and `D = θ_out − A`.\n\nThe colour dependence of n also causes **chromatic aberration** in lenses (each colour focuses at a different point; an achromatic lens fixes it, next chapter).',
       },
     },
@@ -717,9 +717,9 @@ const refraction: Lesson = {
       choices: ['1.13 m', '1.32 m', '1.71 m', '2.00 m', NONE],
       answer: 2,
       steps: [
-        { th: 'แสงที่ตกผิวน้ำด้วยมุมเกิน θc จะสะท้อนกลับหมด ขอบวงแสงจึงอยู่ที่มุม θc: `sinθc = 1.00/1.33 = 0.752` → `θc = 48.8°`', en: 'Light meeting the surface beyond θc is totally reflected, so the edge of the circle is at θc: `sinθc = 1.00/1.33 = 0.752` → `θc = 48.8°`.' },
-        { th: 'จากสามเหลี่ยมมุมฉาก (ความลึกเป็นด้านประชิด) `R = d tanθc = 1.5 × tan48.8° = 1.5 × 1.140 = 1.71 m` ตอบ C', en: 'From the right triangle (depth adjacent), `R = d tanθc = 1.5 × tan48.8° = 1.5 × 1.140 = 1.71 m`. Answer C.' },
-        { th: '1.13 m ใช้ sin แทน tan · 1.32 m ใช้ `d/tanθc` · 2.00 m คือ `1.5 × 1.33` ซึ่งไม่มีความหมายทางเรขาคณิต', en: '1.13 m uses sin instead of tan; 1.32 m uses `d/tanθc`; 2.00 m is `1.5 × 1.33`, which means nothing geometrically.' },
+        { th: 'แสงที่ตกผิวน้ำด้วยมุมเกิน θ_c จะสะท้อนกลับหมด ขอบวงแสงจึงอยู่ที่มุม θ_c: `sinθ_c = 1.00/1.33 = 0.752` → `θ_c = 48.8°`', en: 'Light meeting the surface beyond θ_c is totally reflected, so the edge of the circle is at θ_c: `sinθ_c = 1.00/1.33 = 0.752` → `θ_c = 48.8°`.' },
+        { th: 'จากสามเหลี่ยมมุมฉาก (ความลึกเป็นด้านประชิด) `R = d tanθ_c = 1.5 × tan48.8° = 1.5 × 1.140 = 1.71 m` ตอบ C', en: 'From the right triangle (depth adjacent), `R = d tanθ_c = 1.5 × tan48.8° = 1.5 × 1.140 = 1.71 m`. Answer C.' },
+        { th: '1.13 m ใช้ sin แทน tan · 1.32 m ใช้ `d/tanθ_c` · 2.00 m คือ `1.5 × 1.33` ซึ่งไม่มีความหมายทางเรขาคณิต', en: '1.13 m uses sin instead of tan; 1.32 m uses `d/tanθ_c`; 2.00 m is `1.5 × 1.33`, which means nothing geometrically.' },
       ],
       calc: { got: () => 1.5 * Math.tan(Math.asin(1 / 1.33)), want: 1.71, tol: 0.005 },
     },
@@ -748,7 +748,7 @@ const refraction: Lesson = {
       answer: 2,
       steps: [
         { th: 'ผิวแรก: ตกตั้งฉาก ไม่เบน รังสีในแก้วจึงตั้งฉากกับผิวแรก มุมตกกระทบที่ผิวที่สองเท่ากับมุมยอด `θ₁ = 35°` (เส้นแนวฉากของสองผิวทำมุมกันเท่ากับมุมยอด)', en: 'First face: along the normal, so no bending; inside, the ray is perpendicular to face 1 and meets face 2 at an angle of incidence equal to the apex angle, `θ₁ = 35°` (the two normals meet at the apex angle).' },
-        { th: 'ผิวที่สอง (แก้ว → อากาศ): `sinθ₂ = 1.50 × sin35° = 1.50 × 0.5736 = 0.860` → `θ₂ = 59.4°` (θc ของแก้ว = 41.8° > 35° จึงออกได้)', en: 'Second face (glass → air): `sinθ₂ = 1.50 × sin35° = 1.50 × 0.5736 = 0.860` → `θ₂ = 59.4°` (θc for glass is 41.8° > 35°, so it does get out).' },
+        { th: 'ผิวที่สอง (แก้ว → อากาศ): `sinθ₂ = 1.50 × sin35° = 1.50 × 0.5736 = 0.860` → `θ₂ = 59.4°` (θ_c ของแก้ว = 41.8° > 35° จึงออกได้)', en: 'Second face (glass → air): `sinθ₂ = 1.50 × sin35° = 1.50 × 0.5736 = 0.860` → `θ₂ = 59.4°` (θ_c for glass is 41.8° > 35°, so it does get out).' },
         { th: '`D = θ₂ − θ₁ = 59.4° − 35° = 24.4°` ตอบ C', en: '`D = θ₂ − θ₁ = 59.4° − 35° = 24.4°`. Answer C.' },
         { th: '59.4° คือมุมหักเห ไม่ใช่มุมเบี่ยงเบน · 22.5° คือหาร sin ด้วย n ผิดทิศ (ได้มุมหักเห 22.5° ซึ่งไม่ได้ถามหา) · 35.0° คือมุมยอด', en: '59.4° is the refraction angle, not the deviation; 22.5° divides by n the wrong way round (a refraction angle nobody asked for); 35.0° is the apex angle.' },
       ],
@@ -781,14 +781,14 @@ const refraction: Lesson = {
         { th: 'แสงจาก n มากไป n น้อย และมุมตกกระทบมากกว่ามุมวิกฤต', en: 'Light goes from higher n to lower n at more than the critical angle' },
       ],
       answer: 3,
-      why: { th: '`sinθc = n₂/n₁` ต้องน้อยกว่า 1 จึงต้องมี n₁ > n₂ และมุมตกกระทบต้องเกิน θc (จาก n น้อยไป n มาก รังสีเบนเข้าหาเส้นแนวฉากเสมอ ไม่มีทางเกิน 90°)', en: '`sinθc = n₂/n₁` must be below 1, so n₁ > n₂, and the angle of incidence must exceed θc. (From lower to higher n the ray always bends toward the normal and can never reach 90°.)' },
+      why: { th: '`sinθ_c = n₂/n₁` ต้องน้อยกว่า 1 จึงต้องมี n₁ > n₂ และมุมตกกระทบต้องเกิน θ_c (จาก n น้อยไป n มาก รังสีเบนเข้าหาเส้นแนวฉากเสมอ ไม่มีทางเกิน 90°)', en: '`sinθ_c = n₂/n₁` must be below 1, so n₁ > n₂, and the angle of incidence must exceed θ_c. (From lower to higher n the ray always bends toward the normal and can never reach 90°.)' },
     },
     {
       kind: 'check',
       q: { th: 'เพชร (n = 2.42) จมอยู่ในน้ำ (n = 1.33) มุมวิกฤตสำหรับแสงจากเพชรออกสู่น้ำเท่าใด', en: 'A diamond (n = 2.42) lies under water (n = 1.33). What is the critical angle for light going from the diamond into the water?' },
       choices: ['56.7°', '33.3°', '24.4°', '48.8°'],
       answer: 1,
-      why: { th: '`sinθc = n₂/n₁ = 1.33/2.42 = 0.550` → `θc = 33.3°` (24.4° คือเพชรกับอากาศ · 56.7° คือ 90° − 33.3° · 48.8° คือน้ำกับอากาศ) ในน้ำมุมวิกฤตใหญ่ขึ้น เพชรจึงแวววาวน้อยลงเมื่ออยู่ใต้น้ำ', en: '`sinθc = n₂/n₁ = 1.33/2.42 = 0.550` → `θc = 33.3°`. (24.4° is diamond to air; 56.7° is 90° − 33.3°; 48.8° is water to air.) The critical angle is larger in water, so a diamond sparkles less under water.' },
+      why: { th: '`sinθ_c = n₂/n₁ = 1.33/2.42 = 0.550` → `θ_c = 33.3°` (24.4° คือเพชรกับอากาศ · 56.7° คือ 90° − 33.3° · 48.8° คือน้ำกับอากาศ) ในน้ำมุมวิกฤตใหญ่ขึ้น เพชรจึงแวววาวน้อยลงเมื่ออยู่ใต้น้ำ', en: '`sinθ_c = n₂/n₁ = 1.33/2.42 = 0.550` → `θ_c = 33.3°`. (24.4° is diamond to air; 56.7° is 90° − 33.3°; 48.8° is water to air.) The critical angle is larger in water, so a diamond sparkles less under water.' },
       calc: { got: () => deg(Math.asin(1.33 / 2.42)), want: 33.3, tol: 0.05 },
     },
     {
@@ -813,8 +813,8 @@ const refraction: Lesson = {
     {
       kind: 'tip',
       body: {
-        th: 'จุดที่พลาดบ่อย:\n\n- มุมทุกมุมวัดจาก **เส้นแนวฉาก** ไม่ใช่จากผิว\n- หารหรือคูณที่ **ค่า sin** ไม่ใช่ที่มุม\n- เข้า n มาก เบนเข้าหาเส้นแนวฉาก · เข้า n น้อย เบนออก · ตกตั้งฉาก ไม่เบน\n- ความถี่ไม่เปลี่ยน อัตราเร็วและความยาวคลื่นลดลง n เท่า\n- TIR ต้อง n₁ > n₂ **และ** θ₁ > θc · `sinθc = n₂/n₁` (ตัวเล็กหารตัวใหญ่)\n- ความลึกปรากฏ = จริง ÷ n (ดูตื้นกว่าจริง) หลายชั้นให้หารทีละชั้นแล้วบวก\n- ปริซึม: ม่วงเบนมาก แดงเบนน้อย\n\nทางลัด: จำมุมวิกฤต น้ำ 49° แก้ว 42° เพชร 24° ไว้เช็กคำตอบเร็ว ๆ',
-        en: 'Common slips:\n\n- Every angle is from the **normal**, not the surface.\n- Divide or multiply the **sine**, never the angle.\n- Into higher n: toward the normal · into lower n: away · along the normal: no bend.\n- Frequency stays; speed and wavelength drop by a factor n.\n- TIR needs n₁ > n₂ **and** θ₁ > θc; `sinθc = n₂/n₁` (small over large).\n- Apparent depth = real ÷ n (looks shallower); with layers, divide each and add.\n- Prism: violet bends most, red least.\n\nShortcut: remember the critical angles, water 49°, glass 42°, diamond 24°, to sanity-check answers fast.',
+        th: 'จุดที่พลาดบ่อย:\n\n- มุมทุกมุมวัดจาก **เส้นแนวฉาก** ไม่ใช่จากผิว\n- หารหรือคูณที่ **ค่า sin** ไม่ใช่ที่มุม\n- เข้า n มาก เบนเข้าหาเส้นแนวฉาก · เข้า n น้อย เบนออก · ตกตั้งฉาก ไม่เบน\n- ความถี่ไม่เปลี่ยน อัตราเร็วและความยาวคลื่นลดลง n เท่า\n- TIR ต้อง n₁ > n₂ **และ** θ₁ > θ_c · `sinθ_c = n₂/n₁` (ตัวเล็กหารตัวใหญ่)\n- ความลึกปรากฏ = จริง ÷ n (ดูตื้นกว่าจริง) หลายชั้นให้หารทีละชั้นแล้วบวก\n- ปริซึม: ม่วงเบนมาก แดงเบนน้อย\n\nทางลัด: จำมุมวิกฤต น้ำ 49° แก้ว 42° เพชร 24° ไว้เช็กคำตอบเร็ว ๆ',
+        en: 'Common slips:\n\n- Every angle is from the **normal**, not the surface.\n- Divide or multiply the **sine**, never the angle.\n- Into higher n: toward the normal · into lower n: away · along the normal: no bend.\n- Frequency stays; speed and wavelength drop by a factor n.\n- TIR needs n₁ > n₂ **and** θ₁ > θ_c; `sinθ_c = n₂/n₁` (small over large).\n- Apparent depth = real ÷ n (looks shallower); with layers, divide each and add.\n- Prism: violet bends most, red least.\n\nShortcut: remember the critical angles, water 49°, glass 42°, diamond 24°, to sanity-check answers fast.',
       },
     },
     { kind: 'see', to: 'tang/physics/reflection', label: { th: 'ทบทวน: การสะท้อนของแสง', en: 'Review: reflection of light' } },
@@ -853,7 +853,7 @@ const refraction: Lesson = {
       q: { th: 'ดัชนีหักเหสัมพัทธ์ของแก้ว (n = 1.50) เทียบกับน้ำ (n = 1.33) เท่าใด', en: 'What is the relative index of glass (n = 1.50) with respect to water (n = 1.33)?' },
       choices: ['0.89', '2.83', '1.50', '1.13', NONE],
       answer: 3,
-      explain: { th: '`n_แก้ว/n_น้ำ = 1.50/1.33 = 1.13` (0.89 คือกลับเศษส่วน = น้ำเทียบกับแก้ว · 2.83 คือบวกกัน)', en: '`n_glass/n_water = 1.50/1.33 = 1.13`. (0.89 is upside down, water relative to glass; 2.83 adds them.)' },
+      explain: { th: '`n_{แก้ว}/n_{น้ำ} = 1.50/1.33 = 1.13` (0.89 คือกลับเศษส่วน = น้ำเทียบกับแก้ว · 2.83 คือบวกกัน)', en: '`n_glass/n_water = 1.50/1.33 = 1.13`. (0.89 is upside down, water relative to glass; 2.83 adds them.)' },
       lesson: 'tang/physics/refraction',
       calc: { got: () => 1.5 / 1.33, want: 1.13, tol: 0.005 },
     },
@@ -862,7 +862,7 @@ const refraction: Lesson = {
       q: { th: 'มุมวิกฤตสำหรับแสงจากแก้ว (n = 1.50) ไปยังน้ำ (n = 1.33) เท่าใด', en: 'What is the critical angle for light going from glass (n = 1.50) into water (n = 1.33)?' },
       choices: ['41.8°', '27.5°', '62.5°', '48.8°', NONE],
       answer: 2,
-      explain: { th: '`sinθc = n₂/n₁ = 1.33/1.50 = 0.887` → `θc = 62.5°` (41.8° คือแก้วกับอากาศ · 48.8° คือน้ำกับอากาศ · 27.5° คือ 90° − 62.5°) มุมวิกฤตระหว่างตัวกลางที่ n ใกล้กันจะใหญ่', en: '`sinθc = n₂/n₁ = 1.33/1.50 = 0.887` → `θc = 62.5°`. (41.8° is glass to air; 48.8° is water to air; 27.5° is 90° − 62.5°.) Close indices give a large critical angle.' },
+      explain: { th: '`sinθ_c = n₂/n₁ = 1.33/1.50 = 0.887` → `θ_c = 62.5°` (41.8° คือแก้วกับอากาศ · 48.8° คือน้ำกับอากาศ · 27.5° คือ 90° − 62.5°) มุมวิกฤตระหว่างตัวกลางที่ n ใกล้กันจะใหญ่', en: '`sinθ_c = n₂/n₁ = 1.33/1.50 = 0.887` → `θ_c = 62.5°`. (41.8° is glass to air; 48.8° is water to air; 27.5° is 90° − 62.5°.) Close indices give a large critical angle.' },
       lesson: 'tang/physics/refraction',
       calc: { got: () => deg(Math.asin(1.33 / 1.5)), want: 62.5, tol: 0.05 },
     },
@@ -879,7 +879,7 @@ const refraction: Lesson = {
       q: { th: 'ชั้นน้ำมัน (n = 1.47) ลอยบนน้ำ (n = 1.33) แสงจากอากาศตกผิวน้ำมันด้วยมุม 45° รังสีในน้ำทำมุมกับเส้นแนวฉากเท่าใด', en: 'A layer of oil (n = 1.47) floats on water (n = 1.33). Light from air strikes the oil at 45°. What angle does the ray make with the normal in the water?' },
       choices: ['28.8°', { th: 'ขึ้นกับความหนาของชั้นน้ำมัน', en: 'It depends on the oil thickness' }, '45.0°', '32.1°', NONE],
       answer: 3,
-      explain: { th: 'ผิวรอยต่อขนานกัน `n_อากาศ sin45° = n_น้ำมัน sinθ_น้ำมัน = n_น้ำ sinθ_น้ำ` ชั้นน้ำมันตัดทิ้ง: `sinθ_น้ำ = 0.707/1.33 = 0.532` → `32.1°` ไม่ขึ้นกับความหนา (28.8° คือมุมในน้ำมัน)', en: 'The boundaries are parallel: `n_air sin45° = n_oil sinθ_oil = n_water sinθ_water`, so the oil drops out: `sinθ_water = 0.707/1.33 = 0.532` → `32.1°`, whatever the thickness. (28.8° is the angle in the oil.)' },
+      explain: { th: 'ผิวรอยต่อขนานกัน `n_{อากาศ} sin45° = n_{น้ำมัน} sinθ_{น้ำมัน} = n_{น้ำ} sinθ_{น้ำ}` ชั้นน้ำมันตัดทิ้ง: `sinθ_{น้ำ} = 0.707/1.33 = 0.532` → `32.1°` ไม่ขึ้นกับความหนา (28.8° คือมุมในน้ำมัน)', en: 'The boundaries are parallel: `n_air sin45° = n_oil sinθ_oil = n_water sinθ_water`, so the oil drops out: `sinθ_water = 0.707/1.33 = 0.532` → `32.1°`, whatever the thickness. (28.8° is the angle in the oil.)' },
       lesson: 'tang/physics/refraction',
       calc: { got: () => snell(1.0, 45, 1.33), want: 32.1, tol: 0.05 },
     },
@@ -946,14 +946,14 @@ const refraction: Lesson = {
       id: 'q14',
       q: { th: 'ปริซึม 45°-45°-90° ทำจากแก้ว n = 1.52 ใช้เลี้ยวลำแสงในกล้องสองตา แสงตกด้านยาวจากด้านในด้วยมุม 45° ข้อใดถูก', en: 'A 45°-45°-90° prism of glass n = 1.52 turns the beam in binoculars. Light meets the long face from inside at 45°. Which is correct?' },
       choices: [
-        { th: 'θc = 41.1° น้อยกว่า 45° จึงสะท้อนกลับหมด', en: 'θc = 41.1°, less than 45°, so it is totally reflected' },
-        { th: 'θc = 48.9° มากกว่า 45° แสงจึงทะลุออกไป', en: 'θc = 48.9°, more than 45°, so the light escapes' },
-        { th: 'θc = 41.1° แต่ต้องเคลือบเงินจึงจะสะท้อน', en: 'θc = 41.1°, but the face must be silvered to reflect' },
+        { th: 'θ_c = 41.1° น้อยกว่า 45° จึงสะท้อนกลับหมด', en: 'θ_c = 41.1°, less than 45°, so it is totally reflected' },
+        { th: 'θ_c = 48.9° มากกว่า 45° แสงจึงทะลุออกไป', en: 'θ_c = 48.9°, more than 45°, so the light escapes' },
+        { th: 'θ_c = 41.1° แต่ต้องเคลือบเงินจึงจะสะท้อน', en: 'θ_c = 41.1°, but the face must be silvered to reflect' },
         { th: 'ไม่มีมุมวิกฤตเพราะแสงออกสู่อากาศ', en: 'There is no critical angle because the light heads into air' },
         NONE,
       ],
       answer: 0,
-      explain: { th: '`sinθc = 1/1.52 = 0.658` → `θc = 41.1°` มุมตกกระทบ 45° > θc จึงเกิดการสะท้อนกลับหมด ไม่ต้องเคลือบเงิน (48.9° คือ 90° − 41.1°) เงื่อนไขทั่วไปคือ `n > 1/sin45° = 1.41`', en: '`sinθc = 1/1.52 = 0.658` → `θc = 41.1°`. The 45° incidence exceeds θc, so the light is totally reflected without any silvering. (48.9° is 90° − 41.1°.) The general condition is `n > 1/sin45° = 1.41`.' },
+      explain: { th: '`sinθ_c = 1/1.52 = 0.658` → `θ_c = 41.1°` มุมตกกระทบ 45° > θ_c จึงเกิดการสะท้อนกลับหมด ไม่ต้องเคลือบเงิน (48.9° คือ 90° − 41.1°) เงื่อนไขทั่วไปคือ `n > 1/sin45° = 1.41`', en: '`sinθ_c = 1/1.52 = 0.658` → `θ_c = 41.1°`. The 45° incidence exceeds θ_c, so the light is totally reflected without any silvering. (48.9° is 90° − 41.1°.) The general condition is `n > 1/sin45° = 1.41`.' },
       lesson: 'tang/physics/refraction',
     },
     {
@@ -1084,7 +1084,7 @@ const lenses: Lesson = {
     {
       kind: 'formula',
       label: { th: 'สมการช่างทำเลนส์', en: "Lensmaker's equation" },
-      expr: '1/f = (n − 1)(1/r₁ − 1/r₂)      in a medium: n → n_lens/n_medium',
+      expr: '1/f = (n − 1)(1/r₁ − 1/r₂)      {in a medium:} n → n_lens/n_medium',
       vars: [
         { sym: 'n', meaning: { th: 'ดัชนีหักเหของวัสดุเลนส์ (เทียบกับตัวกลางรอบ ๆ)', en: 'index of the lens material (relative to its surroundings)' } },
         { sym: 'r₁, r₂', meaning: { th: 'รัศมีความโค้งผิวแรกและผิวที่สอง: บวกเมื่อจุดศูนย์กลางความโค้งอยู่ทางขวาของผิว ลบเมื่ออยู่ทางซ้าย ผิวราบ = ∞', en: 'radii of the first and second faces: positive if the center of curvature is to the right of the face, negative if to the left; flat = ∞' } },
@@ -1102,7 +1102,7 @@ const lenses: Lesson = {
     {
       kind: 'formula',
       label: { th: 'กำลังเลนส์', en: 'Lens power' },
-      expr: 'P = 1/f      (f in metres, P in diopters D = m⁻¹)',
+      expr: 'P = 1/f      (f in metres, P in diopters {D = m⁻¹})',
       vars: [{ sym: 'P', meaning: { th: 'บวก = รวมแสง ลบ = กระจายแสง', en: 'positive = converging, negative = diverging' } }],
     },
 
@@ -1368,7 +1368,7 @@ const lenses: Lesson = {
       q: { th: 'เลนส์แก้ว (n = 1.50) มีความยาวโฟกัส +15 cm ในอากาศ เมื่อจุ่มในน้ำ (n = 1.33) ความยาวโฟกัสเป็นเท่าใด', en: 'A glass lens (n = 1.50) has a focal length of +15 cm in air. What is its focal length in water (n = 1.33)?' },
       choices: ['15 cm', '20 cm', '44 cm', '59 cm', NONE],
       answer: 3,
-      explain: { th: 'รูปทรงเลนส์เท่าเดิม ส่วน (1/r₁ − 1/r₂) คงที่: `f_น้ำ/f_อากาศ = (1.50 − 1)/(1.50/1.33 − 1) = 0.50/0.128 = 3.91` → `f = 15 × 3.91 = 58.7 ≈ 59 cm` รวมแสงน้อยลง (44 cm คือใช้ 1.50 − 1.33 แทน 1.50/1.33 − 1 · 20 cm คือคูณ 1.33)', en: 'The shape is unchanged, so (1/r₁ − 1/r₂) is fixed: `f_water/f_air = (1.50 − 1)/(1.50/1.33 − 1) = 0.50/0.128 = 3.91` → `f = 15 × 3.91 = 58.7 ≈ 59 cm`; it converges less. (44 cm uses 1.50 − 1.33 instead of 1.50/1.33 − 1; 20 cm multiplies by 1.33.)' },
+      explain: { th: 'รูปทรงเลนส์เท่าเดิม ส่วน (1/r₁ − 1/r₂) คงที่: `f_{น้ำ}/f_{อากาศ} = (1.50 − 1)/(1.50/1.33 − 1) = 0.50/0.128 = 3.91` → `f = 15 × 3.91 = 58.7 ≈ 59 cm` รวมแสงน้อยลง (44 cm คือใช้ 1.50 − 1.33 แทน 1.50/1.33 − 1 · 20 cm คือคูณ 1.33)', en: 'The shape is unchanged, so (1/r₁ − 1/r₂) is fixed: `f_water/f_air = (1.50 − 1)/(1.50/1.33 − 1) = 0.50/0.128 = 3.91` → `f = 15 × 3.91 = 58.7 ≈ 59 cm`; it converges less. (44 cm uses 1.50 − 1.33 instead of 1.50/1.33 − 1; 20 cm multiplies by 1.33.)' },
       lesson: 'tang/physics/lenses',
       calc: { got: () => (15 * (1.5 - 1)) / (1.5 / 1.33 - 1), want: 59, tol: 0.5 },
     },
@@ -1514,7 +1514,7 @@ const opticalInstruments: Lesson = {
     {
       kind: 'formula',
       label: { th: 'กำลังขยายของแว่นขยาย', en: 'Magnifier magnification' },
-      expr: 'M = d_n/f + 1 (image at near point)      M = d_n/f (image at infinity)',
+      expr: 'M = d_n/f + 1 {(image at near point)}      M = d_n/f {(image at infinity)}',
       vars: [
         { sym: 'd_n', meaning: { th: 'ระยะจุดใกล้ 25 cm (ตาปกติ)', en: 'near-point distance, 25 cm (normal eye)' } },
         { sym: 'f', meaning: { th: 'ความยาวโฟกัสของแว่นขยาย หน่วยเดียวกับ d_n', en: 'focal length of the magnifier, same unit as d_n' } },
@@ -2011,8 +2011,8 @@ const interference: Lesson = {
     {
       kind: 'text',
       body: {
-        th: '**เกรตติง (diffraction grating)** คือแผ่นที่มีช่องหรือร่องขนานเท่า ๆ กันจำนวนมาก ระยะห่างระหว่างช่อง a (grating spacing) หาจาก `a = 1/(จำนวนเส้นต่อหน่วยความยาว)` เช่น 5000 เส้นต่อ cm → `a = 1/5000 cm = 2.0 × 10⁻⁴ cm = 2.0 µm`\n\nแสงความยาวคลื่น λ ตกตั้งฉาก จะเกิดแถบสว่างหลักที่มุม θ (วัดจากแนวตั้งฉากกับเกรตติง):\n\n`mλ = a sinθ` (m = 1, 2, 3, … คืออันดับ และ m = 0 คือแสงที่ผ่านตรงไป)\n\nสมการเดียวกันใช้กับสลิตสองหรือสามช่องได้ แต่เมื่อมีหลายร้อยช่อง แถบสว่าง **คมและสว่างกว่ามาก** จึงใช้วัดความยาวคลื่นได้แม่นยำ\n\n- **อันดับสูงสุด:** `sinθ ≤ 1` → `m ≤ a/λ` (ปัดลง) ถ้าได้ sinθ > 1 แปลว่าไม่มีอันดับนั้น\n- **แสงขาว:** แต่ละอันดับแยกเป็นสเปกตรัม ม่วงเบนน้อยที่สุด แดงมากที่สุด (กลับกับปริซึม!) แถบ m = 0 เป็นสีขาว และสเปกตรัมอันดับสูงซ้อนกันได้ เช่น แดง 700 nm อันดับ 2 (`2 × 700 = 1400`) เลยไปทับม่วง 400 nm อันดับ 3 (`3 × 400 = 1200`)\n- ถ้าโจทย์ให้ระยะบนฉาก ใช้ `tanθ = y/L` หามุมก่อน (มุมในเกรตติงมักใหญ่ ประมาณ sinθ ≈ tanθ ไม่ได้)',
-        en: 'A **diffraction grating** is a plate with a large number of equally spaced parallel slits or grooves. The grating spacing a is `a = 1/(lines per unit length)`: 5000 lines per cm → `a = 1/5000 cm = 2.0 × 10⁻⁴ cm = 2.0 µm`.\n\nLight of wavelength λ falling normally gives major bright maxima at angles θ (from the normal to the grating):\n\n`mλ = a sinθ` (m = 1, 2, 3, … is the order; m = 0 is the straight-through beam).\n\nThe same equation applies to two or three slits, but with hundreds of slits the maxima are **far sharper and brighter**, so gratings measure wavelengths precisely.\n\n- **Highest order:** `sinθ ≤ 1` → `m ≤ a/λ` (round down). If sinθ comes out above 1, that order does not exist.\n- **White light:** each order spreads into a spectrum, violet bent least and red most (the opposite of a prism!). The m = 0 line is white, and higher-order spectra can overlap: red 700 nm in order 2 (`2 × 700 = 1400`) lies beyond violet 400 nm in order 3 (`3 × 400 = 1200`).\n- If a question gives a distance on a screen, find the angle from `tanθ = y/L` first (grating angles are often large, so sinθ ≈ tanθ fails).',
+        th: '**เกรตติง (diffraction grating)** คือแผ่นที่มีช่องหรือร่องขนานเท่า ๆ กันจำนวนมาก ระยะห่างระหว่างช่อง a (grating spacing) หาจาก `a = 1/(จำนวนเส้นต่อหน่วยความยาว)` เช่น 5000 เส้นต่อ cm → `a = 1/5000 cm = 2.0 × 10⁻⁴ cm = 2.0 μm`\n\nแสงความยาวคลื่น λ ตกตั้งฉาก จะเกิดแถบสว่างหลักที่มุม θ (วัดจากแนวตั้งฉากกับเกรตติง):\n\n`mλ = a sinθ` (m = 1, 2, 3, … คืออันดับ และ m = 0 คือแสงที่ผ่านตรงไป)\n\nสมการเดียวกันใช้กับสลิตสองหรือสามช่องได้ แต่เมื่อมีหลายร้อยช่อง แถบสว่าง **คมและสว่างกว่ามาก** จึงใช้วัดความยาวคลื่นได้แม่นยำ\n\n- **อันดับสูงสุด:** `sinθ ≤ 1` → `m ≤ a/λ` (ปัดลง) ถ้าได้ sinθ > 1 แปลว่าไม่มีอันดับนั้น\n- **แสงขาว:** แต่ละอันดับแยกเป็นสเปกตรัม ม่วงเบนน้อยที่สุด แดงมากที่สุด (กลับกับปริซึม!) แถบ m = 0 เป็นสีขาว และสเปกตรัมอันดับสูงซ้อนกันได้ เช่น แดง 700 nm อันดับ 2 (`2 × 700 = 1400`) เลยไปทับม่วง 400 nm อันดับ 3 (`3 × 400 = 1200`)\n- ถ้าโจทย์ให้ระยะบนฉาก ใช้ `tanθ = y/L` หามุมก่อน (มุมในเกรตติงมักใหญ่ ประมาณ sinθ ≈ tanθ ไม่ได้)',
+        en: 'A **diffraction grating** is a plate with a large number of equally spaced parallel slits or grooves. The grating spacing a is `a = 1/(lines per unit length)`: 5000 lines per cm → `a = 1/5000 cm = 2.0 × 10⁻⁴ cm = 2.0 μm`.\n\nLight of wavelength λ falling normally gives major bright maxima at angles θ (from the normal to the grating):\n\n`mλ = a sinθ` (m = 1, 2, 3, … is the order; m = 0 is the straight-through beam).\n\nThe same equation applies to two or three slits, but with hundreds of slits the maxima are **far sharper and brighter**, so gratings measure wavelengths precisely.\n\n- **Highest order:** `sinθ ≤ 1` → `m ≤ a/λ` (round down). If sinθ comes out above 1, that order does not exist.\n- **White light:** each order spreads into a spectrum, violet bent least and red most (the opposite of a prism!). The m = 0 line is white, and higher-order spectra can overlap: red 700 nm in order 2 (`2 × 700 = 1400`) lies beyond violet 400 nm in order 3 (`3 × 400 = 1200`).\n- If a question gives a distance on a screen, find the angle from `tanθ = y/L` first (grating angles are often large, so sinθ ≈ tanθ fails).',
       },
     },
     {
@@ -2063,7 +2063,7 @@ const interference: Lesson = {
     {
       kind: 'formula',
       label: { th: 'ความยาวทางแสง', en: 'Optical path length' },
-      expr: 'OPL = n·d      extra path of a sheet = (n − 1)·d      fringe shift = (n − 1)d/λ₀',
+      expr: '{OPL} = n·d      {extra path of a sheet} = (n − 1)·d      fringe shift = (n − 1)d/λ₀',
       vars: [
         { sym: 'n', meaning: { th: 'ดัชนีหักเหของวัสดุ', en: 'index of the material' } },
         { sym: 'd', meaning: { th: 'ความหนาจริงที่แสงผ่าน', en: 'actual thickness crossed' } },
@@ -2181,7 +2181,7 @@ const interference: Lesson = {
       q: { th: 'แผ่นแก้วหนา 2.0 mm (n = 1.50) มีความยาวทางแสงเท่าใด', en: 'What is the optical path length of a 2.0 mm glass plate (n = 1.50)?' },
       choices: ['1.3 mm', '2.0 mm', '3.0 mm', '3.5 mm'],
       answer: 2,
-      why: { th: '`OPL = nd = 1.50 × 2.0 = 3.0 mm` (1.3 mm คือหารด้วย n · 3.5 mm คือบวก n เข้าไป)', en: '`OPL = nd = 1.50 × 2.0 = 3.0 mm`. (1.3 mm divides by n; 3.5 mm adds n.)' },
+      why: { th: '`{OPL} = nd = 1.50 × 2.0 = 3.0 mm` (1.3 mm คือหารด้วย n · 3.5 mm คือบวก n เข้าไป)', en: '`{OPL} = nd = 1.50 × 2.0 = 3.0 mm`. (1.3 mm divides by n; 3.5 mm adds n.)' },
       calc: { got: () => 1.5 * 2.0, want: 3.0, tol: 1e-9 },
     },
     {
@@ -2286,7 +2286,7 @@ const interference: Lesson = {
       q: { th: 'เกรตติง 400 เส้นต่อมิลลิเมตร ใช้แสง 700 nm ตกตั้งฉาก เห็นแถบสว่างได้สูงสุดถึงอันดับใด', en: 'A grating of 400 lines per millimetre is lit normally with 700 nm light. What is the highest order that can be seen?' },
       choices: ['4', '2', '3', '5', NONE],
       answer: 2,
-      explain: { th: '`a = 1/400 mm = 2.5 µm` · `m ≤ a/λ = 2500/700 = 3.57` → อันดับสูงสุดคือ 3 (อันดับ 4 ให้ sinθ = 1.12 > 1 เป็นไปไม่ได้)', en: '`a = 1/400 mm = 2.5 µm`; `m ≤ a/λ = 2500/700 = 3.57` → the highest order is 3 (order 4 would need sinθ = 1.12 > 1, impossible).' },
+      explain: { th: '`a = 1/400 mm = 2.5 μm` · `m ≤ a/λ = 2500/700 = 3.57` → อันดับสูงสุดคือ 3 (อันดับ 4 ให้ sinθ = 1.12 > 1 เป็นไปไม่ได้)', en: '`a = 1/400 mm = 2.5 μm`; `m ≤ a/λ = 2500/700 = 3.57` → the highest order is 3 (order 4 would need sinθ = 1.12 > 1, impossible).' },
       lesson: 'tang/physics/interference',
       calc: { got: () => Math.floor(1e6 / 400 / 700), want: 3, tol: 1e-9 },
     },
@@ -2311,26 +2311,26 @@ const interference: Lesson = {
     {
       id: 'q12',
       q: { th: 'ลิ่มอากาศระหว่างแผ่นแก้วสองแผ่น ส่องด้วยแสง 600 nm ในแนวตั้งฉาก นับแถบมืดได้ 9 แถบ โดยแถบแรกอยู่ที่ขอบที่แก้วแตะกันและแถบที่ 9 อยู่ที่ของคั่นพอดี ของคั่นหนาเท่าใด', en: 'An air wedge between two glass plates is lit normally with 600 nm light. Nine dark fringes are counted, the first at the touching edge and the ninth exactly at the spacer. How thick is the spacer?' },
-      choices: ['2.7 µm', '4.8 µm', '1.2 µm', '2.4 µm', NONE],
+      choices: ['2.7 μm', '4.8 μm', '1.2 μm', '2.4 μm', NONE],
       answer: 3,
-      explain: { th: 'ระหว่างแถบมืด 9 แถบมี 8 ช่วง แต่ละช่วงอากาศหนาขึ้น λ/2 = 300 nm: `t = 8 × 300 nm = 2.4 µm` (2.7 µm คือนับ 9 ช่วง · 4.8 µm คือใช้ λ ต่อช่วงแทน λ/2)', en: 'Nine dark fringes span 8 gaps, each adding λ/2 = 300 nm of air: `t = 8 × 300 nm = 2.4 µm`. (2.7 µm counts 9 gaps; 4.8 µm uses λ per gap instead of λ/2.)' },
+      explain: { th: 'ระหว่างแถบมืด 9 แถบมี 8 ช่วง แต่ละช่วงอากาศหนาขึ้น λ/2 = 300 nm: `t = 8 × 300 nm = 2.4 μm` (2.7 μm คือนับ 9 ช่วง · 4.8 μm คือใช้ λ ต่อช่วงแทน λ/2)', en: 'Nine dark fringes span 8 gaps, each adding λ/2 = 300 nm of air: `t = 8 × 300 nm = 2.4 μm`. (2.7 μm counts 9 gaps; 4.8 μm uses λ per gap instead of λ/2.)' },
       lesson: 'tang/physics/interference',
       calc: { got: () => ((9 - 1) * 600e-9) / 2 * 1e6, want: 2.4, tol: 1e-9 },
     },
     {
       id: 'q13',
       q: { th: 'ในการทดลองวงแหวนนิวตันด้วยแสง 550 nm (มองจากด้านบน จุดกลางมืด) ช่องอากาศที่วงมืดวงที่ 5 (ไม่นับจุดกลาง) หนาเท่าใด', en: 'In a Newton’s rings experiment with 550 nm light (viewed from above, dark centre), how thick is the air gap at the 5th dark ring (not counting the central spot)?' },
-      choices: ['2.75 µm', '0.69 µm', '1.10 µm', '0.55 µm', NONE],
+      choices: ['2.75 μm', '0.69 μm', '1.10 μm', '0.55 μm', NONE],
       answer: 4,
-      explain: { th: 'จากจุดกลางที่มืด (ช่องหนา 0) ไปแต่ละวงมืด ช่องหนาขึ้น λ/2 = 275 nm วงมืดที่ 5 หนา `5 × 275 = 1375 nm ≈ 1.38 µm` ซึ่งไม่มีในตัวเลือก จึงตอบ "ไม่มีข้อใดถูก" (1.10 µm คือนับจุดกลางเป็นวงที่ 1 · 2.75 µm คือใช้ λ ต่อวง)', en: 'From the dark centre (gap 0) the gap grows by λ/2 = 275 nm per dark ring, so the 5th is `5 × 275 = 1375 nm ≈ 1.38 µm`, which is not listed: "None of the above". (1.10 µm counts the centre as ring 1; 2.75 µm uses λ per ring.)' },
+      explain: { th: 'จากจุดกลางที่มืด (ช่องหนา 0) ไปแต่ละวงมืด ช่องหนาขึ้น λ/2 = 275 nm วงมืดที่ 5 หนา `5 × 275 = 1375 nm ≈ 1.38 μm` ซึ่งไม่มีในตัวเลือก จึงตอบ "ไม่มีข้อใดถูก" (1.10 μm คือนับจุดกลางเป็นวงที่ 1 · 2.75 μm คือใช้ λ ต่อวง)', en: 'From the dark centre (gap 0) the gap grows by λ/2 = 275 nm per dark ring, so the 5th is `5 × 275 = 1375 nm ≈ 1.38 μm`, which is not listed: "None of the above". (1.10 μm counts the centre as ring 1; 2.75 μm uses λ per ring.)' },
       lesson: 'tang/physics/interference',
     },
     {
       id: 'q14',
-      q: { th: 'แผ่นพลาสติกหนา 10 µm (n = 1.60) วางขวางลำแสงหนึ่งในสองลำ ความยาวทางแสงของลำนั้นเพิ่มขึ้นเท่าใดเมื่อเทียบกับเดินในอากาศระยะเท่ากัน', en: 'A 10 µm plastic sheet (n = 1.60) is placed across one of two beams. By how much does that beam’s optical path increase compared with the same distance of air?' },
-      choices: ['6.0 µm', '16 µm', '10 µm', '3.8 µm', NONE],
+      q: { th: 'แผ่นพลาสติกหนา 10 μm (n = 1.60) วางขวางลำแสงหนึ่งในสองลำ ความยาวทางแสงของลำนั้นเพิ่มขึ้นเท่าใดเมื่อเทียบกับเดินในอากาศระยะเท่ากัน', en: 'A 10 μm plastic sheet (n = 1.60) is placed across one of two beams. By how much does that beam’s optical path increase compared with the same distance of air?' },
+      choices: ['6.0 μm', '16 μm', '10 μm', '3.8 μm', NONE],
       answer: 0,
-      explain: { th: 'ความยาวทางแสงในพลาสติก `nd = 16 µm` เทียบกับอากาศ `10 µm` เพิ่มขึ้น `(n − 1)d = 0.60 × 10 = 6.0 µm` (16 µm คือ OPL ทั้งหมด ไม่ใช่ส่วนที่เพิ่ม · 3.8 µm คือ (1 − 1/n)d)', en: 'The optical path in the plastic is `nd = 16 µm` versus `10 µm` of air: an increase of `(n − 1)d = 0.60 × 10 = 6.0 µm`. (16 µm is the whole OPL, not the increase; 3.8 µm is (1 − 1/n)d.)' },
+      explain: { th: 'ความยาวทางแสงในพลาสติก `nd = 16 μm` เทียบกับอากาศ `10 μm` เพิ่มขึ้น `(n − 1)d = 0.60 × 10 = 6.0 μm` (16 μm คือ OPL ทั้งหมด ไม่ใช่ส่วนที่เพิ่ม · 3.8 μm คือ (1 − 1/n)d)', en: 'The optical path in the plastic is `nd = 16 μm` versus `10 μm` of air: an increase of `(n − 1)d = 0.60 × 10 = 6.0 μm`. (16 μm is the whole OPL, not the increase; 3.8 μm is (1 − 1/n)d.)' },
       lesson: 'tang/physics/interference',
       calc: { got: () => (1.6 - 1) * 10, want: 6.0, tol: 1e-9 },
     },

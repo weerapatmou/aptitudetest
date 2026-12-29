@@ -1,7 +1,8 @@
 import { useEffect, useId, useState } from 'react';
-import type { ComponentType, ReactElement } from 'react';
+import type { ComponentType, ReactElement, ReactNode } from 'react';
 import type { FigureProps } from '../types';
 import { C, FigureFrame, Label, Readout, Slider, Stage, Toggle, fmt, useAnim } from './kit';
+import { htmlText } from '../math';
 
 // Figures for Tang Algebra III (College Panda ch. 15–18); ids start with ma3-.
 // Every figure: sliders change the inputs, the readout shows the rule with the
@@ -462,7 +463,7 @@ function ComplexFigure({ lang, params }: FigureProps) {
   );
   const VAL = ['1', 'i', '−1', '−i'];
   let body: ReactElement;
-  let rows: { label: string; value: string; strong?: boolean; color?: string }[];
+  let rows: { label: string; value: ReactNode; strong?: boolean; color?: string }[];
   if (mode === 'powers') {
     const R = 4; // unit circle drawn with radius 4 units so it reads well
     const ang = p * n * (Math.PI / 2);
@@ -490,7 +491,7 @@ function ComplexFigure({ lang, params }: FigureProps) {
     rows = [
       { label: 'n', value: String(n) },
       { label: th ? 'n ÷ 4 เหลือเศษ' : 'n mod 4', value: `${n} = 4·${Math.floor(n / 4)} + ${rem}` },
-      { label: `i^${n}`, value: `= i^${rem} = ${VAL[rem]}`, strong: true, color: C.warm },
+      { label: `i^${n}`, value: htmlText(`= i^${rem} = ${VAL[rem]}`), strong: true, color: C.warm },
       { label: th ? 'มุมที่หมุน' : 'turned', value: `${n} × 90° = ${n * 90}°` },
     ];
   } else {
@@ -599,7 +600,7 @@ function AbsGraphFigure({ lang, params }: FigureProps) {
   };
   const p = ease(anim.t / 1.6);
   let content: ReactElement;
-  let rows: { label: string; value: string; strong?: boolean; color?: string }[];
+  let rows: { label: string; value: ReactNode; strong?: boolean; color?: string }[];
   if (mode === 'shift') {
     const d = r - k;
     const sols = d > 0 ? [h - d, h + d] : d === 0 ? [h] : [];

@@ -77,10 +77,10 @@ function VectorAddFigure({ lang, params }: FigureProps) {
       readout={
         <Readout
           rows={[
-            { label: 'Ax = A cosθ, Ay = A sinθ', value: `${fmt(Ax, 2)}, ${fmt(Ay, 2)}`, color: C.accent },
-            { label: `${bName}x, ${bName}y`, value: `${fmt(Bx, 2)}, ${fmt(By, 2)}`, color: C.green },
-            { label: 'Rx = ΣX, Ry = ΣY', value: `${fmt(Rx, 2)}, ${fmt(Ry, 2)}` },
-            { label: 'R = √(Rx² + Ry²)', value: fmt(R, 2), strong: true, color: C.warm },
+            { label: 'A_x = A cosθ, A_y = A sinθ', value: `${fmt(Ax, 2)}, ${fmt(Ay, 2)}`, color: C.accent },
+            { label: `${bName}_x, ${bName}_y`, value: `${fmt(Bx, 2)}, ${fmt(By, 2)}`, color: C.green },
+            { label: 'R_x = ΣX, R_y = ΣY', value: `${fmt(Rx, 2)}, ${fmt(Ry, 2)}` },
+            { label: 'R = √(R_x² + R_y²)', value: fmt(R, 2), strong: true, color: C.warm },
             { label: th ? 'มุมของ R จาก +x' : 'angle of R from +x', value: `${fmt(ang, 1)}°`, strong: true },
           ]}
         />
@@ -287,12 +287,12 @@ function ProjectileFigure({ lang, params }: FigureProps) {
       readout={
         <Readout
           rows={[
-            { label: 'vx = u cosθ', value: `${fmt(ux, 1)} m/s`, color: C.green },
-            { label: 'vy = u sinθ − gt', value: `${fmt(vy, 1)} m/s`, color: C.red },
+            { label: 'v_x = u cosθ', value: `${fmt(ux, 1)} m/s`, color: C.green },
+            { label: 'v_y = u sinθ − gt', value: `${fmt(vy, 1)} m/s`, color: C.red },
             { label: 't', value: `${fmt(t, 2)} s` },
             { label: th ? 'เวลาลอยทั้งหมด' : 'time of flight', value: `${fmt(T, 2)} s`, strong: true },
-            { label: th ? 'สูงสุด h + (u sinθ)²/2g' : 'peak h + (u sinθ)²/2g', value: `${fmt(top, 1)} m`, strong: true },
-            { label: th ? 'ระยะแนวราบ vx·t' : 'range vx·t', value: `${fmt(range, 1)} m`, strong: true, color: C.accent },
+            { label: th ? 'สูงสุด h + (u sinθ)²/(2g)' : 'peak h + (u sinθ)²/(2g)', value: `${fmt(top, 1)} m`, strong: true },
+            { label: th ? 'ระยะแนวราบ v_x·t' : 'range v_x·t', value: `${fmt(range, 1)} m`, strong: true, color: C.accent },
           ]}
         />
       }
@@ -303,8 +303,8 @@ function ProjectileFigure({ lang, params }: FigureProps) {
         <path d={traj} fill="none" stroke={C.faint} strokeWidth={2} strokeDasharray="5 5" />
         {uy > 0 && <line x1={X(ux * tTop) - 30} y1={Y(top)} x2={X(ux * tTop) + 30} y2={Y(top)} stroke={C.amber} strokeDasharray="3 3" />}
         <circle cx={bx} cy={by} r={8} fill={C.warm} />
-        <Vec x1={bx} y1={by} x2={bx + ux * ks} y2={by} color={C.green} label="vx" width={2.5} labelDy={14} />
-        <Vec x1={bx} y1={by} x2={bx} y2={by - vy * ks} color={C.red} label="vy" width={2.5} labelDx={-22} />
+        <Vec x1={bx} y1={by} x2={bx + ux * ks} y2={by} color={C.green} label="v_x" width={2.5} labelDy={14} />
+        <Vec x1={bx} y1={by} x2={bx} y2={by - vy * ks} color={C.red} label="v_y" width={2.5} labelDx={-22} />
         <Vec x1={bx} y1={by} x2={bx + ux * ks} y2={by - vy * ks} color={C.accent} label="v" />
         <Label x={X(range)} y={gy + 18} anchor="middle" size={11} color={C.accent}>
           {fmt(range, 1)} m
@@ -357,15 +357,15 @@ function FrictionFigure({ lang, params }: FigureProps) {
   return (
     <FigureFrame
       lang={lang}
-      title={{ th: 'แรงเสียดทานสถิตปรับตัวได้ถึง μsN จากนั้นเป็นแรงเสียดทานจลน์ μkN', en: 'Static friction adjusts up to μsN, then kinetic friction μkN takes over' }}
+      title={{ th: 'แรงเสียดทานสถิตปรับตัวได้ถึง μ_s N จากนั้นเป็นแรงเสียดทานจลน์ μ_k N', en: 'Static friction adjusts up to μ_s N, then kinetic friction μ_k N takes over' }}
       anim={anim}
       controls={
         <>
           <Slider label={th ? 'มวล m' : 'Mass m'} value={m} min={2} max={50} unit="kg" onChange={setM} />
           <Slider label={th ? 'แรงดึง F' : 'Pull F'} value={F} min={0} max={400} step={5} unit="N" onChange={setF} />
           <Slider label={th ? 'มุมดึงเหนือแนวราบ α (ติดลบ = ดันกดลง)' : 'Pull angle above horizontal α (negative = pushing down)'} value={alpha} min={-30} max={60} step={5} unit="°" onChange={setAlpha} />
-          <Slider label="μs" value={mus} min={0.05} max={1} step={0.05} onChange={setMus} />
-          <Slider label={th ? 'μk (ไม่เกิน μs)' : 'μk (at most μs)'} value={muk} min={0.05} max={1} step={0.05} onChange={setMuk} />
+          <Slider label="μ_s" value={mus} min={0.05} max={1} step={0.05} onChange={setMus} />
+          <Slider label={th ? 'μ_k (ไม่เกิน μ_s)' : 'μ_k (at most μ_s)'} value={muk} min={0.05} max={1} step={0.05} onChange={setMuk} />
         </>
       }
       readout={
@@ -373,8 +373,8 @@ function FrictionFigure({ lang, params }: FigureProps) {
           rows={[
             { label: 'N = mg − F sinα', value: `${fmt(N, 1)} N`, color: C.green },
             { label: 'F cosα', value: `${fmt(Fx, 1)} N`, color: C.accent },
-            { label: 'fs,max = μsN', value: `${fmt(fsMax, 1)} N` },
-            { label: sliding ? 'fk = μkN' : th ? 'fs = F cosα (นิ่ง)' : 'fs = F cosα (at rest)', value: `${fmt(f, 1)} N`, color: C.warm, strong: true },
+            { label: 'f_s,max = μ_s N', value: `${fmt(fsMax, 1)} N` },
+            { label: sliding ? 'f_k = μ_k N' : th ? 'f_s = F cosα (นิ่ง)' : 'f_s = F cosα {(at rest)}', value: `${fmt(f, 1)} N`, color: C.warm, strong: true },
             { label: 'a = (F cosα − f)/m', value: `${fmt(a, 2)} m/s²`, strong: true },
           ]}
         />
@@ -412,7 +412,7 @@ function FrictionFigure({ lang, params }: FigureProps) {
           {th ? 'สถิต: f = แรงดึง' : 'static: f = pull'}
         </Label>
         <Label x={gX + gW - 4} y={gy(mk * N) - 6} anchor="end" size={10} color={C.warm}>
-          {th ? 'จลน์: μkN' : 'kinetic: μkN'}
+          {th ? 'จลน์: μ_k N' : 'kinetic: μ_k N'}
         </Label>
       </Stage>
     </FigureFrame>
@@ -455,8 +455,8 @@ function ConnectedFigure({ lang, params }: FigureProps) {
             ]}
           />
           <span />
-          <Slider label={table ? (th ? 'มวลบนโต๊ะ mA' : 'Mass on table mA') : th ? 'มวลซ้าย m₁' : 'Left mass m₁'} value={mA} min={1} max={20} unit="kg" onChange={setMA} />
-          <Slider label={table ? (th ? 'มวลห้อย mB' : 'Hanging mass mB') : th ? 'มวลขวา m₂' : 'Right mass m₂'} value={mB} min={1} max={20} unit="kg" onChange={setMB} />
+          <Slider label={table ? (th ? 'มวลบนโต๊ะ m_A' : 'Mass on table m_A') : th ? 'มวลซ้าย m₁' : 'Left mass m₁'} value={mA} min={1} max={20} unit="kg" onChange={setMA} />
+          <Slider label={table ? (th ? 'มวลห้อย m_B' : 'Hanging mass m_B') : th ? 'มวลขวา m₂' : 'Right mass m₂'} value={mB} min={1} max={20} unit="kg" onChange={setMB} />
           {table && <Slider label={th ? 'สัมประสิทธิ์แรงเสียดทาน μ (บนโต๊ะ)' : 'Friction coefficient μ (table)'} value={mu} min={0} max={0.8} step={0.05} onChange={setMu} />}
         </>
       }
@@ -465,16 +465,16 @@ function ConnectedFigure({ lang, params }: FigureProps) {
           rows={
             table
               ? [
-                  { label: 'mB·g', value: `${fmt(mB * G, 1)} N` },
+                  { label: 'm_B·g', value: `${fmt(mB * G, 1)} N` },
                   moving
-                    ? { label: 'f = μ·mA·g', value: `${fmt(mu * mA * G, 1)} N`, color: C.warm }
-                    : { label: th ? 'fs = mB·g (≤ μ·mA·g, นิ่ง)' : 'fs = mB·g (≤ μ·mA·g, at rest)', value: `${fmt(mB * G, 1)} N`, color: C.warm },
-                  { label: 'a = (mB g − μ mA g)/(mA + mB)', value: `${fmt(a, 2)} m/s²`, strong: true },
-                  { label: 'T = mB(g − a)', value: `${fmt(T, 1)} N`, strong: true, color: C.accent },
+                    ? { label: 'f = μ·m_A·g', value: `${fmt(mu * mA * G, 1)} N`, color: C.warm }
+                    : { label: th ? 'f_s = m_B·g (≤ μ·m_A·g, นิ่ง)' : 'f_s = m_B·g (≤ μ·m_A·g, {at rest})', value: `${fmt(mB * G, 1)} N`, color: C.warm },
+                  { label: 'a = (m_B g − μm_A g)/(m_A + m_B)', value: `${fmt(a, 2)} m/s²`, strong: true },
+                  { label: 'F_T = m_B(g − a)', value: `${fmt(T, 1)} N`, strong: true, color: C.accent },
                 ]
               : [
                   { label: 'a = |m₂ − m₁|g/(m₁ + m₂)', value: `${fmt(Math.abs(a), 2)} m/s²`, strong: true },
-                  { label: 'T = 2m₁m₂g/(m₁ + m₂)', value: `${fmt(T, 1)} N`, strong: true, color: C.accent },
+                  { label: 'F_T = 2m₁m₂g/(m₁ + m₂)', value: `${fmt(T, 1)} N`, strong: true, color: C.accent },
                   { label: th ? 'ข้างที่ลง' : 'side going down', value: !moving ? (th ? 'สมดุล' : 'balanced') : a > 0 ? 'm₂' : 'm₁' },
                 ]
           }
@@ -497,9 +497,9 @@ function ConnectedFigure({ lang, params }: FigureProps) {
             <Label x={406} y={170 + d + sizeB / 2 + 4} anchor="middle" size={11} weight={600}>
               {mB} kg
             </Label>
-            <Vec x1={150 + d + sizeA} y1={120 - sizeA / 2} x2={150 + d + sizeA + 40} y2={120 - sizeA / 2} color={C.accent} label="T" labelDy={-8} width={2.5} />
+            <Vec x1={150 + d + sizeA} y1={120 - sizeA / 2} x2={150 + d + sizeA + 40} y2={120 - sizeA / 2} color={C.accent} label="F_T" labelDy={-8} width={2.5} />
             {mu > 0 && <Vec x1={150 + d} y1={116} x2={150 + d - 36} y2={116} color={C.warm} label="f" labelDx={-12} width={2.5} />}
-            <Vec x1={406 + sizeB / 2 + 8} y1={170 + d} x2={406 + sizeB / 2 + 8} y2={170 + d - 34} color={C.accent} label="T" width={2.5} />
+            <Vec x1={406 + sizeB / 2 + 8} y1={170 + d} x2={406 + sizeB / 2 + 8} y2={170 + d - 34} color={C.accent} label="F_T" width={2.5} />
           </g>
         ) : (
           <g>
@@ -528,7 +528,7 @@ function ConnectedFigure({ lang, params }: FigureProps) {
               : 'The system stays at rest'
             : th
               ? `เคลื่อนที่ a = ${fmt(Math.abs(a), 2)} m/s²`
-              : `Moving at a = ${fmt(Math.abs(a), 2)} m/s²`}
+              : `Moving {at} a = ${fmt(Math.abs(a), 2)} m/s²`}
         </Label>
       </Stage>
     </FigureFrame>
@@ -567,7 +567,7 @@ function KnotFigure({ lang, params }: FigureProps) {
   return (
     <FigureFrame
       lang={lang}
-      title={{ th: 'สมดุลที่ปมเชือก: แตกแรงแล้วตั้ง ΣFx = 0, ΣFy = 0', en: 'Equilibrium of a knot: resolve and set ΣFx = 0, ΣFy = 0' }}
+      title={{ th: 'สมดุลที่ปมเชือก: แตกแรงแล้วตั้ง ΣF_x = 0, ΣF_y = 0', en: 'Equilibrium of a knot: resolve and set ΣF_x = 0, ΣF_y = 0' }}
       anim={anim}
       controls={
         <>
@@ -581,7 +581,7 @@ function KnotFigure({ lang, params }: FigureProps) {
             { label: th ? 'แนวดิ่ง: T₁ sinθ = W' : 'vertical: T₁ sinθ = W', value: `T₁ = ${fmt(Ts, 1)} N`, color: C.accent, strong: true },
             { label: th ? 'แนวราบ: T₂ = T₁ cosθ' : 'horizontal: T₂ = T₁ cosθ', value: `T₂ = ${fmt(Th, 1)} N`, color: C.green, strong: true },
             { label: th ? 'มุมจากแนวดิ่ง' : 'angle from vertical', value: `${90 - theta}°` },
-            { label: 'ΣFx, ΣFy', value: `${fmt(Ts * Math.cos(deg(theta)) - Th, 2)}, ${fmt(Ts * Math.sin(deg(theta)) - W, 2)}` },
+            { label: 'ΣF_x, ΣF_y', value: `${fmt(Ts * Math.cos(deg(theta)) - Th, 2)}, ${fmt(Ts * Math.sin(deg(theta)) - W, 2)}` },
           ]}
         />
       }
@@ -602,7 +602,7 @@ function KnotFigure({ lang, params }: FigureProps) {
         <Vec x1={kx} y1={ky} x2={kx} y2={ky + W * k} color={C.ink} label="W" labelDx={8} labelDy={-4} />
         <path d={`M ${kx - 34} ${ky} A 34 34 0 0 1 ${kx - 34 * Math.cos(deg(theta))} ${ky - 34 * Math.sin(deg(theta))}`} fill="none" stroke={C.dim} />
         <Label x={kx - 70} y={ky + 16} size={12} color={C.dim}>
-          θ = {theta}°
+          {`θ = ${theta}°`}
         </Label>
         <g transform={`translate(${-shift} 0)`}>
           <Label x={P0[0]} y={36} anchor="middle" size={12} color={C.dim}>
@@ -680,7 +680,7 @@ function LeverArmFigure({ lang, params }: FigureProps) {
         <Vec x1={ax} y1={py} x2={ax + fx * F * k} y2={py + fy * F * k} color={C.red} label="F" />
         <circle cx={ax} cy={py} r={4} fill={C.red} />
         <Label x={(px + ax) / 2} y={py + 22} anchor="middle" size={11} color={C.dim}>
-          r = {fmt(r, 2)} m
+          {`r = ${fmt(r, 2)} m`}
         </Label>
         <g transform={`rotate(${-spin} ${px} ${py})`}>
           {Math.abs(tau) > 1e-6 && <path d={`M ${px + 30} ${py} A 30 30 0 0 0 ${px} ${py - 30}`} fill="none" stroke={C.accent} strokeWidth={2.5} />}
@@ -762,15 +762,15 @@ function BeamFigure({ lang, params }: FigureProps) {
           rows={
             seesaw
               ? [
-                  { label: 'τ₁ = W₁d₁ (ccw +)', value: `${fmt(tLeft, 0)} N·m`, color: C.accent },
-                  { label: 'τ₂ = W₂d₂ (cw −)', value: `${fmt(tRight, 0)} N·m`, color: C.green },
+                  { label: 'τ₁ = W₁d₁ {(ccw +)}', value: `${fmt(tLeft, 0)} N·m`, color: C.accent },
+                  { label: 'τ₂ = W₂d₂ {(cw −)}', value: `${fmt(tRight, 0)} N·m`, color: C.green },
                   { label: 'Στ', value: `${fmt(net, 0)} N·m`, strong: true },
-                  { label: th ? 'สมดุลเมื่อ d₂ = W₁d₁/W₂' : 'balances at d₂ = W₁d₁/W₂', value: `${fmt(xBal, 2)} m`, strong: true },
+                  { label: th ? 'สมดุลเมื่อ d₂ = W₁d₁/W₂' : 'balances {at} d₂ = W₁d₁/W₂', value: `${fmt(xBal, 2)} m`, strong: true },
                 ]
               : [
                   { label: th ? 'Στ รอบปลายซ้าย → R₂' : 'Στ about left end → R₂', value: `${fmt(R2, 1)} N`, color: C.green, strong: true },
-                  { label: 'R₁ = W + Wb − R₂', value: `${fmt(R1, 1)} N`, color: C.accent, strong: true },
-                  { label: 'R₂ = (Wb·L/2 + W·x)/L', value: `(${fmt(Wb * 3, 0)} + ${fmt(W2 * xs, 0)})/6` },
+                  { label: 'R₁ = W + W_b − R₂', value: `${fmt(R1, 1)} N`, color: C.accent, strong: true },
+                  { label: 'R₂ = (W_b·L/2 + W·x)/L', value: `(${fmt(Wb * 3, 0)} + ${fmt(W2 * xs, 0)})/6` },
                 ]
           }
         />
@@ -825,7 +825,7 @@ function BeamFigure({ lang, params }: FigureProps) {
             <Label x={cx - 200 + xs * pxm} y={cy - 42} anchor="middle" size={11} weight={600} color={C.green}>
               W {W2} N
             </Label>
-            {Wb > 0 && <Vec x1={cx} y1={cy + 5} x2={cx} y2={cy + 5 + Wb * k * p} color={C.dim} label="Wb" labelDx={6} labelDy={14} width={2.5} />}
+            {Wb > 0 && <Vec x1={cx} y1={cy + 5} x2={cx} y2={cy + 5 + Wb * k * p} color={C.dim} label="W_b" labelDx={6} labelDy={14} width={2.5} />}
             <Vec x1={cx - 200} y1={cy - 6} x2={cx - 200} y2={cy - 6 - R1 * k * p} color={C.accent} label={`R₁ ${fmt(R1, 0)} N`} labelDx={6} labelDy={4} />
             <Vec x1={cx + 200} y1={cy - 6} x2={cx + 200} y2={cy - 6 - R2 * k * p} color={C.accent} label={`R₂ ${fmt(R2, 0)} N`} labelDx={-80} labelDy={4} />
             <Label x={cx} y={30} anchor="middle" size={12} color={C.dim}>

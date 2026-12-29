@@ -356,9 +356,9 @@ export const tutorAviation: Subject = {
         },
         {
           kind: 'formula',
-          expr: 'Cloud base ≈ (T − Td) ÷ 2.5 × 1000 ft   ·   T_ISA = 15 − 2 × (ft ÷ 1000)',
+          expr: 'Cloud base ≈ (T − T_d) ÷ 2.5 × 1000 ft   ·   T_ISA = 15 − 2 × ({ft} ÷ 1000)',
           vars: [
-            { sym: 'T − Td', meaning: { th: 'ผลต่างอุณหภูมิกับจุดน้ำค้าง (dew point spread)', en: 'dew point spread' } },
+            { sym: 'T − T_d', meaning: { th: 'ผลต่างอุณหภูมิกับจุดน้ำค้าง (dew point spread)', en: 'dew point spread' } },
           ],
         },
         {
@@ -387,7 +387,7 @@ export const tutorAviation: Subject = {
           choices: ['2,500 ft', '4,000 ft', '5,000 ft', '10,000 ft', none],
           answer: 1,
           steps: [
-            { th: 'dew point spread `28 − 18 = 10°C`', en: 'Dew point spread `28 − 18 = 10°C`.' },
+            { th: 'dew point spread `28 − 18 = 10 °C`', en: 'Dew point spread `28 − 18 = 10 °C`.' },
             { th: '`10 ÷ 2.5 × 1,000 = 4,000 ft` ตอบ B', en: '`10 ÷ 2.5 × 1,000 = 4,000 ft`. Answer B.' },
           ],
           calc: { got: () => ((28 - 18) / 2.5) * 1000, want: 4000 },
@@ -398,7 +398,7 @@ export const tutorAviation: Subject = {
           choices: ['ISA +3°C', 'ISA −3°C', 'ISA −13°C', { th: 'เท่ากับ ISA', en: 'Equal to ISA' }, none],
           answer: 1,
           steps: [
-            { th: 'ISA ที่ 20,000 ft: `15 − 2 × 20 = −25°C`', en: 'ISA at 20,000 ft: `15 − 2 × 20 = −25°C`.' },
+            { th: 'ISA ที่ 20,000 ft: `15 − 2 × 20 = −25 °C`', en: 'ISA at 20,000 ft: `15 − 2 × 20 = −25 °C`.' },
             { th: 'จริง −28°C เย็นกว่า ISA 3°C = ISA −3 ตอบ B', en: 'Actual −28°C is 3°C colder: ISA −3. Answer B.' },
           ],
           calc: { got: () => -28 - (15 - 2 * 20), want: -3 },

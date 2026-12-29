@@ -366,7 +366,7 @@ function SlopeFigure({ lang, params }: FigureProps) {
   return (
     <FigureFrame
       lang={lang}
-      title={{ th: 'ความชัน = ระยะขึ้น / ระยะไปทางขวา (rise / run)', en: 'Slope = rise / run' }}
+      title={{ th: 'ความชัน = ระยะขึ้น / ระยะไปทางขวา (rise / run)', en: 'Slope = rise / {run}' }}
       anim={anim}
       controls={
         <>
@@ -380,7 +380,7 @@ function SlopeFigure({ lang, params }: FigureProps) {
         <Readout
           rows={[
             { label: 'rise = y₂ − y₁', value: num(rise, 0), color: C.green },
-            { label: 'run = x₂ − x₁', value: num(run, 0), color: C.warm },
+            { label: '{run} = x₂ − x₁', value: num(run, 0), color: C.warm },
             { label: 'm', value: same ? '—' : mFrac, strong: true, color: C.accent },
             { label: th ? 'จุดตัดแกน y (b)' : 'y-intercept b', value: vertical ? '—' : bFrac },
             { label: th ? 'จุดตัดแกน x' : 'x-intercept', value: same ? '—' : Number.isFinite(xInt) ? num(xInt, 2) : th ? 'ไม่มี' : 'none' },
@@ -419,7 +419,7 @@ function SlopeFigure({ lang, params }: FigureProps) {
               text: same
                 ? ''
                 : vertical
-                  ? th ? 'run = 0 → เส้นตั้ง ความชันไม่นิยาม' : 'run = 0 → vertical, slope undefined'
+                  ? th ? 'run = 0 → เส้นตั้ง ความชันไม่นิยาม' : '{run} = 0 → vertical, slope undefined'
                   : m === 0
                     ? th ? 'rise = 0 → เส้นนอน ความชัน 0' : 'rise = 0 → horizontal, slope 0'
                     : m > 0
@@ -574,7 +574,7 @@ function ModelFigure({ lang, params }: FigureProps) {
   const showStep = anim.t > 2.4;
   const xInt = ctx === 'fuel' ? -b / m : NaN;
   const L = ctx === 'fuel'
-    ? { y: th ? 'เชื้อเพลิงเหลือ F (kg)' : 'fuel left F (kg)', x: th ? 'เวลา t (ชม.)' : 'time t (h)', eq: `F = ${num(b, 0)} ${signed(m, 0)}t`, bMean: th ? 'เชื้อเพลิงตอนขึ้นบิน (t = 0)' : 'fuel at take-off (t = 0)', mMean: th ? `ทุก 1 ชม.: ${num(m, 0)} kg` : `per 1 h: ${num(m, 0)} kg`, unitX: th ? 'ชม.' : 'h', unitY: 'kg' }
+    ? { y: th ? 'เชื้อเพลิงเหลือ F (kg)' : 'fuel left F (kg)', x: th ? 'เวลา t (ชม.)' : 'time t (h)', eq: `F = ${num(b, 0)} ${signed(m, 0)}t`, bMean: th ? 'เชื้อเพลิงตอนขึ้นบิน (t = 0)' : 'fuel {at} take-off (t = 0)', mMean: th ? `ทุก 1 ชม.: ${num(m, 0)} kg` : `per 1 h: ${num(m, 0)} kg`, unitX: th ? 'ชม.' : 'h', unitY: 'kg' }
     : { y: th ? 'ค่าโดยสาร C (บาท)' : 'fare C (baht)', x: th ? 'ระยะทาง d (km)' : 'distance d (km)', eq: `C = ${num(b, 0)} ${signed(m, 0)}d`, bMean: th ? 'ค่าเริ่มต้น (d = 0)' : 'starting charge (d = 0)', mMean: th ? `ทุก 1 km: +${num(m, 0)} บาท` : `per 1 km: +${num(m, 0)} baht`, unitX: 'km', unitY: th ? 'บาท' : 'baht' };
   const stepX = Math.min(x, spec.xMax - 1);
   return (
@@ -640,7 +640,7 @@ function ModelFigure({ lang, params }: FigureProps) {
             ...(ctx === 'fuel'
               ? [
                   { text: th ? 'จุดตัดแกน t:' : 't-intercept:', color: C.teal, size: 13, weight: 700 },
-                  { text: th ? `น้ำมันหมดที่ t = ${num(xInt, 2)} ชม.` : `fuel runs out at t = ${num(xInt, 2)} h`, color: C.dim, size: 11, weight: 500 },
+                  { text: th ? `น้ำมันหมดที่ t = ${num(xInt, 2)} ชม.` : `fuel runs out {at} t = ${num(xInt, 2)} h`, color: C.dim, size: 11, weight: 500 },
                 ]
               : []),
           ]}

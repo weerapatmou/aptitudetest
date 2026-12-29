@@ -430,15 +430,15 @@ function DewPoint({ lang, params }: FigureProps) {
       controls={
         <>
           <Slider label={L(lang, 'อุณหภูมิอากาศ T', 'Air temperature T')} value={temp} min={-10} max={40} unit="°C" onChange={setTemp} />
-          <Slider label={L(lang, 'จุดน้ำค้าง Td', 'Dew point Td')} value={td} min={-10} max={40} unit="°C" onChange={setDew} />
+          <Slider label={L(lang, 'จุดน้ำค้าง T_d', 'Dew point T_d')} value={td} min={-10} max={40} unit="°C" onChange={setDew} />
         </>
       }
       readout={
         <Readout
           rows={[
-            { label: 'T − Td', value: `${fmt(spread, 0)} °C` },
+            { label: 'T−T_d', value: `${fmt(spread, 0)} °C` },
             { label: 'RH', value: `${fmt(rh, 0)} %` },
-            { label: L(lang, 'ฐานเมฆ ≈ 400 ft × (T−Td)', 'Cloud base ≈ 400 ft × (T−Td)'), value: `${fmt(base, 0)} ft`, strong: true },
+            { label: L(lang, 'ฐานเมฆ ≈ 400 ft × (T−T_d)', 'Cloud base ≈ 400 ft × (T−T_d)'), value: `${fmt(base, 0)} ft`, strong: true },
             { label: L(lang, 'ผล', 'Result'), value: fog ? L(lang, 'หมอก / อิ่มตัว', 'Fog / saturated') : L(lang, 'ยังไม่อิ่มตัว', 'Not saturated'), color: fog ? C.red : C.green },
           ]}
         />
@@ -473,7 +473,7 @@ function DewPoint({ lang, params }: FigureProps) {
           </>
         )}
         <Label x={536} y={22} anchor="end" size={11} color={C.dim}>
-          {L(lang, 'อากาศยกตัว เย็นลง ~3 °C / 1,000 ft · Td ลด ~0.5 °C / 1,000 ft', 'Rising air cools ~3 °C / 1,000 ft · Td drops ~0.5 °C / 1,000 ft')}
+          {L(lang, 'อากาศยกตัว เย็นลง ~3 °C / 1,000 ft · T_d ลด ~0.5 °C / 1,000 ft', 'Rising air cools ~3 °C / 1,000 ft · T_d drops ~0.5 °C / 1,000 ft')}
         </Label>
       </Stage>
     </FigureFrame>
@@ -783,7 +783,7 @@ function Tuc({ lang, params }: FigureProps) {
           rows={[
             { label: 'TUC', value: alt < 18000 ? L(lang, 'มากกว่า 30 นาที', 'over 30 min') : `${dur(lo, lang)} – ${dur(hi, lang)}`, strong: true, color: C.red },
             { label: 'p / p₀', value: fmt(pr, 2) },
-            { label: 'pO₂', value: `${fmt(760 * pr * 0.2095, 0)} mmHg` },
+            { label: 'p_{O₂}', value: `${fmt(760 * pr * 0.2095, 0)} mmHg` },
           ]}
         />
       }
@@ -1221,7 +1221,7 @@ function Spectrum({ lang, params }: FigureProps) {
       lang={lang}
       title={{ th: 'สเปกตรัมคลื่นแม่เหล็กไฟฟ้า', en: 'The electromagnetic spectrum' }}
       anim={anim}
-      controls={<Slider label={L(lang, 'ความยาวคลื่น λ = 10ˣ m', 'Wavelength λ = 10ˣ m')} value={ex} min={-12} max={3} step={0.1} onChange={setEx} digits={1} />}
+      controls={<Slider label={L(lang, 'ความยาวคลื่น λ = 10ˣ m', 'Wavelength λ = 10ˣ {m}')} value={ex} min={-12} max={3} step={0.1} onChange={setEx} digits={1} />}
       readout={
         <Readout
           rows={[

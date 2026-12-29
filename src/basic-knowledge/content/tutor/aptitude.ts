@@ -96,7 +96,7 @@ export const tutorAptitude: Subject = {
             en: 'The minute hand moves **6° per minute** (360° ÷ 60) and the hour hand **0.5° per minute** (30° per hour), so the angle between them changes by 5.5° a minute. If the result is over 180°, take it from 360°.\n\nMirror time (a mirror standing beside the clock): **subtract the real time from 11:60**. 3:40 reads 8:20 in the mirror. If the result is over 12, subtract 12.',
           },
         },
-        { kind: 'formula', expr: 'θ = |30H − 5.5M|   (if θ > 180°, use 360° − θ)', label: { th: 'มุมระหว่างเข็ม', en: 'Angle between the hands' }, vars: [{ sym: 'H', meaning: { th: 'ชั่วโมง (0–11)', en: 'hour (0–11)' } }, { sym: 'M', meaning: { th: 'นาที', en: 'minutes' } }] },
+        { kind: 'formula', expr: 'θ = |30H − 5.5M|   ({if} θ > 180°, use 360° − θ)', label: { th: 'มุมระหว่างเข็ม', en: 'Angle between the hands' }, vars: [{ sym: 'H', meaning: { th: 'ชั่วโมง (0–11)', en: 'hour (0–11)' } }, { sym: 'M', meaning: { th: 'นาที', en: 'minutes' } }] },
         { kind: 'figure', id: 'tut2-clock', params: { h: 3, m: 40 }, caption: { th: 'เลื่อนชั่วโมง/นาที แล้วสลับโหมดกระจก เข็มจะไปอยู่ที่เวลาที่เห็นในกระจก', en: 'Move the hour and minute, then switch to mirror mode: the hands jump to the time you would read in the mirror.' } },
         {
           kind: 'example',

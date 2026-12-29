@@ -6,7 +6,7 @@ import { NONE, PHY, SCHAUM, rad } from './groups';
 // are written fresh for this site; the book only sets what must be covered.
 // Constants used throughout (stated in the questions too):
 //   e = 1.60×10⁻¹⁹ C, m_p = 1.67×10⁻²⁷ kg, m_e = 9.11×10⁻³¹ kg,
-//   μ0 = 4π×10⁻⁷ T·m/A, 1 G = 10⁻⁴ T.
+//   μ₀ = 4π×10⁻⁷ T·m/A, 1 G = 10⁻⁴ T.
 
 const e = 1.6e-19;
 const mp = 1.67e-27;
@@ -251,7 +251,7 @@ const magneticForce: Lesson = {
       steps: [
         { th: 'ไม่เบี่ยงเมื่อแรงไฟฟ้าหักล้างแรงแม่เหล็กพอดี: `qE = qvB` ประจุ q ตัดกัน', en: 'No deflection when the electric and magnetic forces cancel: `qE = qvB`; the charge q cancels.' },
         { th: '`v = E/B = 1.5 × 10⁵ / 0.30 = 5.0 × 10⁵ m/s` ตอบ D', en: '`v = E/B = 1.5 × 10⁵ / 0.30 = 5.0 × 10⁵ m/s`. Answer D.' },
-        { th: '4.5 × 10⁴ คือ E × B และ 2.0 × 10⁻⁶ คือ B/E (กลับเศษส่วน) ตรวจหน่วยช่วยได้: `(V/m)/T = m/s` ไอออนบวก ไอออนลบ หรืออิเล็กตรอนที่อัตราเร็วนี้ก็ผ่านได้หมด เพราะคำตอบไม่ขึ้นกับ q และ m', en: '4.5 × 10⁴ is E × B, and 2.0 × 10⁻⁶ is B/E (upside down). Units help: `(V/m)/T = m/s`. Positive ions, negative ions or electrons at this speed all pass, because the answer depends on neither q nor m.' },
+        { th: '4.5 × 10⁴ คือ E × B และ 2.0 × 10⁻⁶ คือ B/E (กลับเศษส่วน) ตรวจหน่วยช่วยได้: `{(V/m)/T = m/s}` ไอออนบวก ไอออนลบ หรืออิเล็กตรอนที่อัตราเร็วนี้ก็ผ่านได้หมด เพราะคำตอบไม่ขึ้นกับ q และ m', en: '4.5 × 10⁴ is E × B, and 2.0 × 10⁻⁶ is B/E (upside down). Units help: `{(V/m)/T = m/s}`. Positive ions, negative ions or electrons at this speed all pass, because the answer depends on neither q nor m.' },
       ],
       calc: { got: () => 1.5e5 / 0.3, want: 5e5, tol: 1e-6 },
     },
@@ -316,7 +316,7 @@ const magneticForce: Lesson = {
       q: { th: 'หน่วยเทสลา (T) เท่ากับข้อใด', en: 'Which is equal to one tesla (T)?' },
       choices: ['N·A/m', 'N·m/A', 'N/(A·m)', 'A/(N·m)'],
       answer: 2,
-      why: { th: 'จาก `F = ILB` จะได้ `B = F/(IL)` หน่วยจึงเป็น `N/(A·m)` (เท่ากับ `N/(C·m/s)` และ `Wb/m²`)', en: 'From `F = ILB`, `B = F/(IL)`, so the unit is `N/(A·m)` (equal to `N/(C·m/s)` and `Wb/m²`).' },
+      why: { th: 'จาก `F = ILB` จะได้ `B = F/(IL)` หน่วยจึงเป็น `{N/(A·m)}` (เท่ากับ `{N/(C·m/s)}` และ `Wb/m²`)', en: 'From `F = ILB`, `B = F/(IL)`, so the unit is `{N/(A·m)}` (equal to `{N/(C·m/s)}` and `Wb/m²`).' },
     },
     {
       kind: 'check',
@@ -499,7 +499,7 @@ const magneticForce: Lesson = {
       q: { th: 'โปรตอนและอนุภาคแอลฟา (มวล ≈ 4m_p ประจุ +2e) ถูกเร่งจากหยุดนิ่งผ่านความต่างศักย์เท่ากัน แล้ววิ่งตั้งฉากเข้าสู่สนามแม่เหล็กเดียวกัน อัตราส่วนรัศมี r_α/r_p เท่าใด', en: 'A proton and an alpha particle (mass ≈ 4m_p, charge +2e) are accelerated from rest through the same potential difference and then enter the same magnetic field at right angles. What is the ratio of radii r_α/r_p?' },
       choices: ['2', '1/√2', '√2', '4', NONE],
       answer: 2,
-      explain: { th: '`r = (1/B)√(2mV/q)` จึง `r ∝ √(m/q)`: `r_α/r_p = √[(4m_p/2e)/(m_p/e)] = √2` (2 คือลืมถอดราก, 4 คือคิดแต่มวล)', en: '`r = (1/B)√(2mV/q)`, so `r ∝ √(m/q)`: `r_α/r_p = √[(4m_p/2e)/(m_p/e)] = √2`. (2 forgets the square root; 4 looks only at the mass.)' },
+      explain: { th: '`r = (1/B)√(2mV/q)` จึง `r ∝ √(m/q)`: `r_α/r_p = √[(4m_p/(2e))/(m_p/e)] = √2` (2 คือลืมถอดราก, 4 คือคิดแต่มวล)', en: '`r = (1/B)√(2mV/q)`, so `r ∝ √(m/q)`: `r_α/r_p = √[(4m_p/(2e))/(m_p/e)] = √2`. (2 forgets the square root; 4 looks only at the mass.)' },
       lesson: 'tang/physics/magnetic-force',
       calc: { got: () => Math.sqrt((4 * mp) / (2 * e) / (mp / e)), want: Math.SQRT2, tol: 1e-9 },
     },
@@ -535,8 +535,8 @@ const magneticSources: Lesson = {
   id: 'magnetic-sources',
   title: { th: 'แหล่งกำเนิดสนามแม่เหล็ก', en: 'Sources of magnetic fields' },
   summary: {
-    th: 'กระแสไฟฟ้าสร้างสนามแม่เหล็ก: ลวดตรงยาว μ0I/2πr ขดวงกลม μ0NI/2a โซลีนอยด์ μ0nI ทอรอยด์ μ0NI/2πr กฎกำมือขวา แรงระหว่างลวดขนาน วัสดุเฟอร์โรแมกเนติกและโดเมน โมเมนต์แม่เหล็ก IA และกฎของบิโอต์–ซาวาร์ต',
-    en: 'Currents make magnetic fields: a long straight wire μ0I/2πr, a circular coil μ0NI/2a, a solenoid μ0nI, a toroid μ0NI/2πr; the right-hand grip rule, forces between parallel wires, ferromagnetic materials and domains, the magnetic moment IA, and the Biot–Savart law.',
+    th: 'กระแสไฟฟ้าสร้างสนามแม่เหล็ก: ลวดตรงยาว μ₀I/(2πr) ขดวงกลม μ₀NI/(2a) โซลีนอยด์ μ₀nI ทอรอยด์ μ₀NI/(2πr) กฎกำมือขวา แรงระหว่างลวดขนาน วัสดุเฟอร์โรแมกเนติกและโดเมน โมเมนต์แม่เหล็ก IA และกฎของบิโอต์–ซาวาร์ต',
+    en: 'Currents make magnetic fields: a long straight wire μ₀I/(2πr), a circular coil μ₀NI/(2a), a solenoid μ₀nI, a toroid μ₀NI/(2πr); the right-hand grip rule, forces between parallel wires, ferromagnetic materials and domains, the magnetic moment IA, and the Biot–Savart law.',
   },
   minutes: 35,
   group: PHY.magnetism,
@@ -546,7 +546,7 @@ const magneticSources: Lesson = {
     {
       kind: 'terms',
       items: [
-        { en: 'Permeability of free space (μ0)', th: 'สภาพให้ซึมผ่านได้ของสุญญากาศ', note: { th: 'μ0 = 4π × 10⁻⁷ T·m/A', en: 'μ0 = 4π × 10⁻⁷ T·m/A' } },
+        { en: 'Permeability of free space (μ₀)', th: 'สภาพให้ซึมผ่านได้ของสุญญากาศ', note: { th: 'μ₀ = 4π × 10⁻⁷ T·m/A', en: 'μ₀ = 4π × 10⁻⁷ T·m/A' } },
         { en: 'Right-hand grip rule', th: 'กฎกำมือขวา' },
         { en: 'Long straight wire', th: 'ลวดตรงยาว' },
         { en: 'Circular coil / loop', th: 'ขดลวดวงกลม' },
@@ -566,16 +566,16 @@ const magneticSources: Lesson = {
     {
       kind: 'text',
       body: {
-        th: 'บทที่แล้วเราดูว่าสนามแม่เหล็ก **ออกแรง** กับประจุที่เคลื่อนที่ บทนี้ดูอีกด้าน: **ประจุที่เคลื่อนที่ (รวมถึงกระแสไฟฟ้า) เป็นผู้สร้างสนามแม่เหล็ก** แม้แต่แม่เหล็กถาวรก็ได้สนามมาจากการเคลื่อนที่ของอิเล็กตรอนในอะตอม\n\nสูตรสนามจากกระแสรูปทรงต่าง ๆ (ในสุญญากาศหรืออากาศ) ทุกสูตรมีค่าคงตัว **μ0 = 4π × 10⁻⁷ T·m/A** เรียกว่าสภาพให้ซึมผ่านได้ของสุญญากาศ (Permeability of free space) และทุกสูตร **B แปรตามกระแส I**\n\n- **ลวดตรงยาว:** `B = μ0I/(2πr)` เส้นสนามเป็นวงกลมรอบลวด B ลดลงแบบ 1/r (ห่างเป็น 2 เท่า สนามเหลือครึ่งหนึ่ง) เคล็ดลับคำนวณเร็ว: `μ0/(2π) = 2 × 10⁻⁷` จึงได้ `B = 2 × 10⁻⁷ × I/r`\n- **ที่จุดศูนย์กลางขดวงกลม** รัศมี a มี N รอบ: `B = μ0NI/(2a)` (ถ้าเป็นเพียงส่วนหนึ่งของวงกลม เช่น ครึ่งวง ก็คูณด้วยสัดส่วนนั้น)\n- **ภายในโซลีนอยด์ยาว** ที่มี n รอบต่อเมตร: `B = μ0nI` โดย `n = N/L` สนามภายใน **สม่ำเสมอ** และ **ไม่ขึ้นกับเส้นผ่านศูนย์กลาง** ของโซลีนอยด์\n- **ภายในทอรอยด์** N รอบ ที่วงกลมรัศมี r: `B = μ0NI/(2πr)` (สนามอยู่ในวงแหวน ภายนอกแทบเป็นศูนย์)',
-        en: 'Last chapter a magnetic field **pushed on** moving charges. This chapter is the other side: **moving charges, including currents, create magnetic fields.** Even a permanent magnet gets its field from the motion of electrons in its atoms.\n\nThe fields of the common shapes (in vacuum or air) all contain the constant **μ0 = 4π × 10⁻⁷ T·m/A**, the permeability of free space, and in every one **B is proportional to the current I**.\n\n- **Long straight wire:** `B = μ0I/(2πr)`. The lines are circles around the wire and B falls as 1/r (twice as far, half the field). Quick arithmetic: `μ0/(2π) = 2 × 10⁻⁷`, so `B = 2 × 10⁻⁷ × I/r`.\n- **Centre of a circular coil** of radius a and N turns: `B = μ0NI/(2a)`. (For part of a circle, e.g. half, multiply by that fraction.)\n- **Inside a long solenoid** with n turns per metre: `B = μ0nI`, with `n = N/L`. The interior field is **uniform** and **does not depend on the solenoid’s diameter**.\n- **Inside a toroid** of N turns, on a circle of radius r: `B = μ0NI/(2πr)`. (The field stays inside the ring; outside it is almost zero.)',
+        th: 'บทที่แล้วเราดูว่าสนามแม่เหล็ก **ออกแรง** กับประจุที่เคลื่อนที่ บทนี้ดูอีกด้าน: **ประจุที่เคลื่อนที่ (รวมถึงกระแสไฟฟ้า) เป็นผู้สร้างสนามแม่เหล็ก** แม้แต่แม่เหล็กถาวรก็ได้สนามมาจากการเคลื่อนที่ของอิเล็กตรอนในอะตอม\n\nสูตรสนามจากกระแสรูปทรงต่าง ๆ (ในสุญญากาศหรืออากาศ) ทุกสูตรมีค่าคงตัว **μ₀ = 4π × 10⁻⁷ T·m/A** เรียกว่าสภาพให้ซึมผ่านได้ของสุญญากาศ (Permeability of free space) และทุกสูตร **B แปรตามกระแส I**\n\n- **ลวดตรงยาว:** `B = μ₀I/(2πr)` เส้นสนามเป็นวงกลมรอบลวด B ลดลงแบบ 1/r (ห่างเป็น 2 เท่า สนามเหลือครึ่งหนึ่ง) เคล็ดลับคำนวณเร็ว: `μ₀/(2π) = 2 × 10⁻⁷` จึงได้ `B = 2 × 10⁻⁷ × I/r`\n- **ที่จุดศูนย์กลางขดวงกลม** รัศมี a มี N รอบ: `B = μ₀NI/(2a)` (ถ้าเป็นเพียงส่วนหนึ่งของวงกลม เช่น ครึ่งวง ก็คูณด้วยสัดส่วนนั้น)\n- **ภายในโซลีนอยด์ยาว** ที่มี n รอบต่อเมตร: `B = μ₀nI` โดย `n = N/L` สนามภายใน **สม่ำเสมอ** และ **ไม่ขึ้นกับเส้นผ่านศูนย์กลาง** ของโซลีนอยด์\n- **ภายในทอรอยด์** N รอบ ที่วงกลมรัศมี r: `B = μ₀NI/(2πr)` (สนามอยู่ในวงแหวน ภายนอกแทบเป็นศูนย์)',
+        en: 'Last chapter a magnetic field **pushed on** moving charges. This chapter is the other side: **moving charges, including currents, create magnetic fields.** Even a permanent magnet gets its field from the motion of electrons in its atoms.\n\nThe fields of the common shapes (in vacuum or air) all contain the constant **μ₀ = 4π × 10⁻⁷ T·m/A**, the permeability of free space, and in every one **B is proportional to the current I**.\n\n- **Long straight wire:** `B = μ₀I/(2πr)`. The lines are circles around the wire and B falls as 1/r (twice as far, half the field). Quick arithmetic: `μ₀/(2π) = 2 × 10⁻⁷`, so `B = 2 × 10⁻⁷ × I/r`.\n- **Centre of a circular coil** of radius a and N turns: `B = μ₀NI/(2a)`. (For part of a circle, e.g. half, multiply by that fraction.)\n- **Inside a long solenoid** with n turns per metre: `B = μ₀nI`, with `n = N/L`. The interior field is **uniform** and **does not depend on the solenoid’s diameter**.\n- **Inside a toroid** of N turns, on a circle of radius r: `B = μ₀NI/(2πr)`. (The field stays inside the ring; outside it is almost zero.)',
       },
     },
     {
       kind: 'formula',
       label: { th: 'สนามจากกระแสรูปแบบต่าง ๆ', en: 'Fields of common current shapes' },
-      expr: 'wire: B = μ0 I / (2π r)      coil centre: B = μ0 N I / (2a)\nsolenoid: B = μ0 n I  (n = N/L)      toroid: B = μ0 N I / (2π r)',
+      expr: 'wire: B = μ₀ I / (2π r)      coil centre: B = μ₀ N I / (2a)\nsolenoid: B = μ₀ n I  (n = N/L)      toroid: B = μ₀ N I / (2π r)',
       vars: [
-        { sym: 'μ0', meaning: { th: '4π × 10⁻⁷ T·m/A (μ0/2π = 2 × 10⁻⁷)', en: '4π × 10⁻⁷ T·m/A (μ0/2π = 2 × 10⁻⁷)' } },
+        { sym: 'μ₀', meaning: { th: '4π × 10⁻⁷ T·m/A (μ₀/(2π) = 2 × 10⁻⁷)', en: '4π × 10⁻⁷ T·m/A (μ₀/(2π) = 2 × 10⁻⁷)' } },
         { sym: 'r', meaning: { th: 'ระยะจากแกนลวด หรือรัศมีวงกลมกลางทอรอยด์ (m)', en: 'distance from the wire’s axis, or radius of the toroid’s central circle (m)' } },
         { sym: 'a', meaning: { th: 'รัศมีขดวงกลม (m) ระวังโจทย์ที่ให้เส้นผ่านศูนย์กลาง', en: 'radius of the coil (m); watch for questions that give the diameter' } },
         { sym: 'n', meaning: { th: 'จำนวนรอบต่อเมตร (รอบ/m)', en: 'turns per metre (1/m)' } },
@@ -593,14 +593,14 @@ const magneticSources: Lesson = {
     {
       kind: 'text',
       body: {
-        th: '**แรงระหว่างลวดขนานสองเส้น:** ลวดเส้นที่ 1 สร้างสนาม `B₁ = μ0I₁/(2πd)` ที่ตำแหน่งลวดเส้นที่ 2 ลวดเส้นที่ 2 ซึ่งมีกระแส I₂ จึงได้แรง (จากบทที่ 30) `F = I₂LB₁` ได้แรงต่อความยาว `F/L = μ0I₁I₂/(2πd)`\n\n- **กระแสทางเดียวกัน → ดูดกัน**\n- **กระแสสวนทางกัน → ผลักกัน**\n\n(ตรงข้ามกับประจุไฟฟ้าที่ "เหมือนกันผลักกัน" ระวังสับสน) ใช้มือขวาตรวจได้: หาทิศ B₁ ที่ลวด 2 ด้วยกฎกำมือ แล้วใช้กฎมือแบนหาแรงบนลวด 2\n\n**เชื่อมกับการบิน:** สายไฟ DC ที่เดินใกล้เข็มทิศมักเดินสายจ่ายกับสายกลับคู่ชิดกัน (หรือบิดเกลียว) กระแสเท่ากันแต่สวนทาง สนามของสองเส้นจึงเกือบหักล้างกันที่ระยะไกล ลด deviation ของเข็มทิศ',
-        en: '**Force between two parallel wires:** wire 1 makes a field `B₁ = μ0I₁/(2πd)` at wire 2. Wire 2, carrying I₂, therefore feels (chapter 30) `F = I₂LB₁`, i.e. a force per length `F/L = μ0I₁I₂/(2πd)`.\n\n- **Currents the same way → the wires attract.**\n- **Currents opposite → they repel.**\n\n(The reverse of electric charges, where "like repels". Don’t mix them up.) Check with your hands: grip rule for B₁ at wire 2, then the flat-hand rule for the force on wire 2.\n\n**Aviation link:** DC wiring near the compass is run as feed and return side by side (or twisted). Equal and opposite currents make fields that almost cancel at a distance, which keeps compass deviation small.',
+        th: '**แรงระหว่างลวดขนานสองเส้น:** ลวดเส้นที่ 1 สร้างสนาม `B₁ = μ₀I₁/(2πd)` ที่ตำแหน่งลวดเส้นที่ 2 ลวดเส้นที่ 2 ซึ่งมีกระแส I₂ จึงได้แรง (จากบทที่ 30) `F = I₂LB₁` ได้แรงต่อความยาว `F/L = μ₀I₁I₂/(2πd)`\n\n- **กระแสทางเดียวกัน → ดูดกัน**\n- **กระแสสวนทางกัน → ผลักกัน**\n\n(ตรงข้ามกับประจุไฟฟ้าที่ "เหมือนกันผลักกัน" ระวังสับสน) ใช้มือขวาตรวจได้: หาทิศ B₁ ที่ลวด 2 ด้วยกฎกำมือ แล้วใช้กฎมือแบนหาแรงบนลวด 2\n\n**เชื่อมกับการบิน:** สายไฟ DC ที่เดินใกล้เข็มทิศมักเดินสายจ่ายกับสายกลับคู่ชิดกัน (หรือบิดเกลียว) กระแสเท่ากันแต่สวนทาง สนามของสองเส้นจึงเกือบหักล้างกันที่ระยะไกล ลด deviation ของเข็มทิศ',
+        en: '**Force between two parallel wires:** wire 1 makes a field `B₁ = μ₀I₁/(2πd)` at wire 2. Wire 2, carrying I₂, therefore feels (chapter 30) `F = I₂LB₁`, i.e. a force per length `F/L = μ₀I₁I₂/(2πd)`.\n\n- **Currents the same way → the wires attract.**\n- **Currents opposite → they repel.**\n\n(The reverse of electric charges, where "like repels". Don’t mix them up.) Check with your hands: grip rule for B₁ at wire 2, then the flat-hand rule for the force on wire 2.\n\n**Aviation link:** DC wiring near the compass is run as feed and return side by side (or twisted). Equal and opposite currents make fields that almost cancel at a distance, which keeps compass deviation small.',
       },
     },
     {
       kind: 'formula',
       label: { th: 'แรงต่อความยาวระหว่างลวดขนาน', en: 'Force per length between parallel wires' },
-      expr: 'F / L = μ0 I₁ I₂ / (2π d)',
+      expr: 'F / L = μ₀ I₁ I₂ / (2π d)',
       vars: [
         { sym: 'd', meaning: { th: 'ระยะห่างระหว่างลวด (m)', en: 'separation of the wires (m)' } },
         { sym: 'F/L', meaning: { th: 'N/m ทางเดียวกันดูด สวนทางผลัก', en: 'N/m; same direction attract, opposite repel' } },
@@ -620,14 +620,14 @@ const magneticSources: Lesson = {
     {
       kind: 'text',
       body: {
-        th: '**วัสดุเฟอร์โรแมกเนติก** ได้แก่ เหล็กเป็นหลัก รวมถึงธาตุทรานซิชันบางตัว (นิกเกิล โคบอลต์) **เสริมสนามแม่เหล็กได้มหาศาล** วัสดุอื่น ๆ ส่วนใหญ่มีผลต่อสนามน้อยมาก\n\nภายในเหล็กมีบริเวณเล็ก ๆ ที่อะตอมเรียงตัวทางแม่เหล็กไปทางเดียวกัน เรียกว่า **โดเมน (Domain)** แต่ละโดเมนทำตัวเหมือนแม่เหล็กแท่งจิ๋ว ในเหล็กธรรมดาโดเมนชี้ไปคนละทาง สนามจึงหักล้างกัน เมื่อวางในสนามภายนอก (เช่น ในโซลีนอยด์) โดเมนจะหันมาเรียงตามสนาม วัตถุจึงกลายเป็นแม่เหล็ก\n\n- **แม่เหล็กถาวร:** โดเมนเรียงตัวแล้วไม่หลุดง่าย\n- **เหล็กอ่อน (Soft iron):** เรียงตัวง่ายและคืนสภาพง่าย จึงใช้ทำแกน **แม่เหล็กไฟฟ้า (Electromagnet)** หม้อแปลง และรีเลย์ ตัดกระแสแล้วแม่เหล็กหายไป\n- ใส่แกนเหล็กในโซลีนอยด์ สนามจะเพิ่มขึ้นเป็น **k_M เท่า** (สภาพให้ซึมผ่านได้สัมพัทธ์ ของเหล็กอาจเป็นหลายร้อยถึงหลายพัน): `B = k_M μ0 n I`\n- ความร้อนสูงมาก (เกินอุณหภูมิคูรี ของเหล็กราว 770 °C) หรือการกระแทกแรง ๆ ทำให้โดเมนกลับไปเรียงแบบสุ่ม แม่เหล็กจึงเสื่อมได้',
-        en: '**Ferromagnetic materials**, mainly iron and some other transition elements (nickel, cobalt), **strengthen magnetic fields enormously**. Most other materials barely affect a field.\n\nInside iron are small regions where the atoms are magnetically lined up the same way: **domains**. Each acts like a tiny bar magnet. In ordinary iron the domains point every which way and cancel. Put the iron in an outside field (inside a solenoid, say) and the domains swing into line, so the object becomes a magnet.\n\n- **Permanent magnets:** the domain alignment is not easily disturbed.\n- **Soft iron:** lines up easily and lets go easily, so it is used for the cores of **electromagnets**, transformers and relays: switch the current off and the magnetism goes.\n- An iron core inside a solenoid multiplies the field by **k_M**, the relative permeability (hundreds to thousands for iron): `B = k_M μ0 n I`.\n- Strong heating (above the Curie temperature, about 770 °C for iron) or hard knocks scramble the domains, so a magnet can be weakened.',
+        th: '**วัสดุเฟอร์โรแมกเนติก** ได้แก่ เหล็กเป็นหลัก รวมถึงธาตุทรานซิชันบางตัว (นิกเกิล โคบอลต์) **เสริมสนามแม่เหล็กได้มหาศาล** วัสดุอื่น ๆ ส่วนใหญ่มีผลต่อสนามน้อยมาก\n\nภายในเหล็กมีบริเวณเล็ก ๆ ที่อะตอมเรียงตัวทางแม่เหล็กไปทางเดียวกัน เรียกว่า **โดเมน (Domain)** แต่ละโดเมนทำตัวเหมือนแม่เหล็กแท่งจิ๋ว ในเหล็กธรรมดาโดเมนชี้ไปคนละทาง สนามจึงหักล้างกัน เมื่อวางในสนามภายนอก (เช่น ในโซลีนอยด์) โดเมนจะหันมาเรียงตามสนาม วัตถุจึงกลายเป็นแม่เหล็ก\n\n- **แม่เหล็กถาวร:** โดเมนเรียงตัวแล้วไม่หลุดง่าย\n- **เหล็กอ่อน (Soft iron):** เรียงตัวง่ายและคืนสภาพง่าย จึงใช้ทำแกน **แม่เหล็กไฟฟ้า (Electromagnet)** หม้อแปลง และรีเลย์ ตัดกระแสแล้วแม่เหล็กหายไป\n- ใส่แกนเหล็กในโซลีนอยด์ สนามจะเพิ่มขึ้นเป็น **k_M เท่า** (สภาพให้ซึมผ่านได้สัมพัทธ์ ของเหล็กอาจเป็นหลายร้อยถึงหลายพัน): `B = k_M μ₀ n I`\n- ความร้อนสูงมาก (เกินอุณหภูมิคูรี ของเหล็กราว 770 °C) หรือการกระแทกแรง ๆ ทำให้โดเมนกลับไปเรียงแบบสุ่ม แม่เหล็กจึงเสื่อมได้',
+        en: '**Ferromagnetic materials**, mainly iron and some other transition elements (nickel, cobalt), **strengthen magnetic fields enormously**. Most other materials barely affect a field.\n\nInside iron are small regions where the atoms are magnetically lined up the same way: **domains**. Each acts like a tiny bar magnet. In ordinary iron the domains point every which way and cancel. Put the iron in an outside field (inside a solenoid, say) and the domains swing into line, so the object becomes a magnet.\n\n- **Permanent magnets:** the domain alignment is not easily disturbed.\n- **Soft iron:** lines up easily and lets go easily, so it is used for the cores of **electromagnets**, transformers and relays: switch the current off and the magnetism goes.\n- An iron core inside a solenoid multiplies the field by **k_M**, the relative permeability (hundreds to thousands for iron): `B = k_M μ₀ n I`.\n- Strong heating (above the Curie temperature, about 770 °C for iron) or hard knocks scramble the domains, so a magnet can be weakened.',
       },
     },
     {
       kind: 'formula',
       label: { th: 'แม่เหล็กไฟฟ้าแกนเหล็ก', en: 'Iron-core electromagnet' },
-      expr: 'B = k_M μ0 n I',
+      expr: 'B = k_M μ₀ n I',
       vars: [{ sym: 'k_M', meaning: { th: 'สภาพให้ซึมผ่านได้สัมพัทธ์ของแกน (ไม่มีหน่วย อากาศ ≈ 1)', en: 'relative permeability of the core (no unit; air ≈ 1)' } }],
     },
 
@@ -635,8 +635,8 @@ const magneticSources: Lesson = {
     {
       kind: 'text',
       body: {
-        th: 'ขดลวดแบนหนึ่งรอบที่มีกระแส I และพื้นที่ A มี **โมเมนต์แม่เหล็ก (Magnetic moment)** ขนาด `IA` (หน่วย A·m²) ถ้ามี N รอบก็เป็น `NIA` โมเมนต์แม่เหล็กเป็น **เวกเตอร์** ชี้ตั้งฉากกับระนาบขด ไปทางเดียวกับสนามที่ผ่านกลางขด (ใช้กฎกำมือขวา: งอนิ้วตามกระแส นิ้วโป้ง = ทิศโมเมนต์)\n\nขดลวดที่มีกระแสจึงทำตัวเหมือนแม่เหล็กแท่งเล็ก ๆ ด้านที่โมเมนต์ชี้ออกคือขั้ว N เมื่ออยู่ในสนามภายนอก มันจะถูกบิดให้โมเมนต์หันไปตาม B เหมือนเข็มทิศ เขียนทอร์กในรูปโมเมนต์ได้ว่า\n\n`τ = N(IA)B sinθ` โดย θ คือมุมระหว่าง **B กับเวกเตอร์โมเมนต์แม่เหล็ก** (ซึ่งก็คือมุมระหว่าง B กับเส้นตั้งฉากของขดในบทที่ 30 นั่นเอง)\n\n**ขดลวดเล็กวางในโซลีนอยด์:** สนามภายนอกที่ใช้คือสนามของโซลีนอยด์ `B = μ0 n I_s` แทนลงใน `τ = N_c I_c A_c B sinθ` (ตัวห้อย c = ขดเล็ก, s = โซลีนอยด์) ถ้าแกนขดตั้งฉากกับแกนโซลีนอยด์ θ = 90° ทอร์กมากที่สุด\n\n**ประจุที่วิ่งวนก็เป็นวงกระแส:** ประจุ q วิ่งวงกลมรัศมี r ด้วยอัตราเร็ว v ผ่านจุดหนึ่งบนวง `f = v/(2πr)` ครั้งต่อวินาที เทียบเป็นกระแส `I = qf = qv/(2πr)` จึงสร้างสนามที่จุดศูนย์กลาง `B = μ0I/(2r)` เหมือนขดหนึ่งรอบ (เช่น อิเล็กตรอนที่วนรอบนิวเคลียสในแบบจำลองอะตอมของโบร์ ซึ่งให้สนามที่นิวเคลียสหลายเทสลา)',
-        en: 'A flat loop with current I and area A has a **magnetic moment** of size `IA` (unit A·m²); with N turns it is `NIA`. The magnetic moment is a **vector** perpendicular to the loop, pointing the same way as the field through its middle (grip rule: curl the fingers with the current, the thumb is the moment).\n\nSo a current loop behaves like a small bar magnet, with its N pole on the side the moment points out of. In an outside field it is twisted to line its moment up with B, just like a compass. In terms of the moment the torque is\n\n`τ = N(IA)B sinθ`, where θ is the angle between **B and the magnetic moment vector** (the same as the angle between B and the coil’s normal in chapter 30).\n\n**A small coil inside a solenoid:** the outside field is the solenoid’s, `B = μ0 n I_s`; put it into `τ = N_c I_c A_c B sinθ` (c = small coil, s = solenoid). With the coil’s axis perpendicular to the solenoid’s axis, θ = 90° and the torque is largest.\n\n**A circling charge is a current loop:** a charge q moving at speed v on a circle of radius r passes any point of the circle `f = v/(2πr)` times a second, which is a current `I = qf = qv/(2πr)`. It therefore makes a field at the centre `B = μ0I/(2r)`, like a one-turn coil (e.g. the electron circling the nucleus in Bohr’s model of the atom, which gives a field of several teslas at the nucleus).',
+        th: 'ขดลวดแบนหนึ่งรอบที่มีกระแส I และพื้นที่ A มี **โมเมนต์แม่เหล็ก (Magnetic moment)** ขนาด `IA` (หน่วย A·m²) ถ้ามี N รอบก็เป็น `NIA` โมเมนต์แม่เหล็กเป็น **เวกเตอร์** ชี้ตั้งฉากกับระนาบขด ไปทางเดียวกับสนามที่ผ่านกลางขด (ใช้กฎกำมือขวา: งอนิ้วตามกระแส นิ้วโป้ง = ทิศโมเมนต์)\n\nขดลวดที่มีกระแสจึงทำตัวเหมือนแม่เหล็กแท่งเล็ก ๆ ด้านที่โมเมนต์ชี้ออกคือขั้ว N เมื่ออยู่ในสนามภายนอก มันจะถูกบิดให้โมเมนต์หันไปตาม B เหมือนเข็มทิศ เขียนทอร์กในรูปโมเมนต์ได้ว่า\n\n`τ = N(IA)B sinθ` โดย θ คือมุมระหว่าง **B กับเวกเตอร์โมเมนต์แม่เหล็ก** (ซึ่งก็คือมุมระหว่าง B กับเส้นตั้งฉากของขดในบทที่ 30 นั่นเอง)\n\n**ขดลวดเล็กวางในโซลีนอยด์:** สนามภายนอกที่ใช้คือสนามของโซลีนอยด์ `B = μ₀ n I_s` แทนลงใน `τ = N_c I_c A_c B sinθ` (ตัวห้อย c = ขดเล็ก, s = โซลีนอยด์) ถ้าแกนขดตั้งฉากกับแกนโซลีนอยด์ θ = 90° ทอร์กมากที่สุด\n\n**ประจุที่วิ่งวนก็เป็นวงกระแส:** ประจุ q วิ่งวงกลมรัศมี r ด้วยอัตราเร็ว v ผ่านจุดหนึ่งบนวง `f = v/(2πr)` ครั้งต่อวินาที เทียบเป็นกระแส `I = qf = qv/(2πr)` จึงสร้างสนามที่จุดศูนย์กลาง `B = μ₀I/(2r)` เหมือนขดหนึ่งรอบ (เช่น อิเล็กตรอนที่วนรอบนิวเคลียสในแบบจำลองอะตอมของโบร์ ซึ่งให้สนามที่นิวเคลียสหลายเทสลา)',
+        en: 'A flat loop with current I and area A has a **magnetic moment** of size `IA` (unit A·m²); with N turns it is `NIA`. The magnetic moment is a **vector** perpendicular to the loop, pointing the same way as the field through its middle (grip rule: curl the fingers with the current, the thumb is the moment).\n\nSo a current loop behaves like a small bar magnet, with its N pole on the side the moment points out of. In an outside field it is twisted to line its moment up with B, just like a compass. In terms of the moment the torque is\n\n`τ = N(IA)B sinθ`, where θ is the angle between **B and the magnetic moment vector** (the same as the angle between B and the coil’s normal in chapter 30).\n\n**A small coil inside a solenoid:** the outside field is the solenoid’s, `B = μ₀ n I_s`; put it into `τ = N_c I_c A_c B sinθ` (c = small coil, s = solenoid). With the coil’s axis perpendicular to the solenoid’s axis, θ = 90° and the torque is largest.\n\n**A circling charge is a current loop:** a charge q moving at speed v on a circle of radius r passes any point of the circle `f = v/(2πr)` times a second, which is a current `I = qf = qv/(2πr)`. It therefore makes a field at the centre `B = μ₀I/(2r)`, like a one-turn coil (e.g. the electron circling the nucleus in Bohr’s model of the atom, which gives a field of several teslas at the nucleus).',
       },
     },
     {
@@ -644,7 +644,7 @@ const magneticSources: Lesson = {
       label: { th: 'โมเมนต์แม่เหล็กและทอร์ก', en: 'Magnetic moment and torque' },
       expr: 'μ = N I A      τ = μ B sinθ = N I A B sinθ',
       vars: [
-        { sym: 'μ', meaning: { th: 'โมเมนต์แม่เหล็ก (A·m²) อย่าสับสนกับ μ0', en: 'magnetic moment (A·m²); not to be confused with μ0' } },
+        { sym: 'μ', meaning: { th: 'โมเมนต์แม่เหล็ก (A·m²) อย่าสับสนกับ μ₀', en: 'magnetic moment (A·m²); not to be confused with μ₀' } },
         { sym: 'θ', meaning: { th: 'มุมระหว่าง B กับโมเมนต์แม่เหล็ก', en: 'angle between B and the magnetic moment' } },
       ],
     },
@@ -653,14 +653,14 @@ const magneticSources: Lesson = {
     {
       kind: 'text',
       body: {
-        th: 'สูตรทั้งหมดในหัวข้อ 1 มาจากการรวมผลของลวดสั้น ๆ ทีละชิ้น ลวดส่วนย่อยยาว ΔL ที่มีกระแส I ทำให้เกิดสนามที่จุด P ห่างออกไป r ขนาด\n\n`ΔB = μ0 I ΔL sinθ / (4π r²)`\n\nโดย θ คือมุมระหว่างทิศของ ΔL (ทิศกระแส) กับเส้นที่ลากจาก ΔL ไปยัง P ทิศของ ΔB ตั้งฉากกับระนาบที่มี ΔL และ r (หาด้วยกฎกำมือขวา)\n\nข้อสังเกตสำคัญ:\n\n- ΔB แปรผกผันกับ **r²** (ต่างจากลวดยาวทั้งเส้นที่แปรตาม 1/r เพราะเป็นผลรวมของหลายชิ้น)\n- ถ้าจุด P อยู่ **บนแนวของลวดตรง** (r ขนานกับ ΔL) `θ = 0` → `ΔB = 0` **ลวดตรงไม่สร้างสนามที่จุดบนแนวเส้นของตัวมันเอง** เคล็ดนี้ใช้กับโจทย์ลวดที่มีส่วนตรงพุ่งเข้าหาจุดศูนย์กลางของส่วนโค้ง: ส่วนตรงไม่ให้สนาม เหลือแค่ส่วนโค้ง\n- ส่วนโค้งของวงกลม (เช่น ครึ่งวง สามในสี่วง) ที่จุดศูนย์กลาง: `B = (สัดส่วนของวงกลม) × μ0I/(2r)`',
-        en: 'All the formulas of section 1 come from adding up short pieces of wire. A current element of length ΔL carrying I makes, at a point P a distance r away, a field of size\n\n`ΔB = μ0 I ΔL sinθ / (4π r²)`\n\nwhere θ is the angle between ΔL (the current direction) and the line from ΔL to P. ΔB is perpendicular to the plane containing ΔL and r (direction from the grip rule).\n\nKey points:\n\n- ΔB falls as **1/r²** (unlike a whole long wire, 1/r, which is the sum of many elements).\n- If P is **on the line of a straight wire** (r along ΔL), `θ = 0` and `ΔB = 0`: **a straight wire makes no field at points on its own line.** Use this for wires with straight leads pointing at the centre of an arc: the leads add nothing and only the arc counts.\n- An arc of a circle (half, three-quarters…) at its centre: `B = (fraction of the circle) × μ0I/(2r)`.',
+        th: 'สูตรทั้งหมดในหัวข้อ 1 มาจากการรวมผลของลวดสั้น ๆ ทีละชิ้น ลวดส่วนย่อยยาว ΔL ที่มีกระแส I ทำให้เกิดสนามที่จุด P ห่างออกไป r ขนาด\n\n`ΔB = μ₀ I ΔL sinθ / (4π r²)`\n\nโดย θ คือมุมระหว่างทิศของ ΔL (ทิศกระแส) กับเส้นที่ลากจาก ΔL ไปยัง P ทิศของ ΔB ตั้งฉากกับระนาบที่มี ΔL และ r (หาด้วยกฎกำมือขวา)\n\nข้อสังเกตสำคัญ:\n\n- ΔB แปรผกผันกับ **r²** (ต่างจากลวดยาวทั้งเส้นที่แปรตาม 1/r เพราะเป็นผลรวมของหลายชิ้น)\n- ถ้าจุด P อยู่ **บนแนวของลวดตรง** (r ขนานกับ ΔL) `θ = 0` → `ΔB = 0` **ลวดตรงไม่สร้างสนามที่จุดบนแนวเส้นของตัวมันเอง** เคล็ดนี้ใช้กับโจทย์ลวดที่มีส่วนตรงพุ่งเข้าหาจุดศูนย์กลางของส่วนโค้ง: ส่วนตรงไม่ให้สนาม เหลือแค่ส่วนโค้ง\n- ส่วนโค้งของวงกลม (เช่น ครึ่งวง สามในสี่วง) ที่จุดศูนย์กลาง: `B = (สัดส่วนของวงกลม) × μ₀I/(2r)`',
+        en: 'All the formulas of section 1 come from adding up short pieces of wire. A current element of length ΔL carrying I makes, at a point P a distance r away, a field of size\n\n`ΔB = μ₀ I ΔL sinθ / (4π r²)`\n\nwhere θ is the angle between ΔL (the current direction) and the line from ΔL to P. ΔB is perpendicular to the plane containing ΔL and r (direction from the grip rule).\n\nKey points:\n\n- ΔB falls as **1/r²** (unlike a whole long wire, 1/r, which is the sum of many elements).\n- If P is **on the line of a straight wire** (r along ΔL), `θ = 0` and `ΔB = 0`: **a straight wire makes no field at points on its own line.** Use this for wires with straight leads pointing at the centre of an arc: the leads add nothing and only the arc counts.\n- An arc of a circle (half, three-quarters…) at its centre: `B = (fraction of the circle) × μ₀I/(2r)`.',
       },
     },
     {
       kind: 'formula',
       label: { th: 'กฎของบิโอต์–ซาวาร์ต', en: 'Biot–Savart law' },
-      expr: 'ΔB = μ0 I ΔL sinθ / (4π r²)      arc at its centre: B = (fraction) × μ0 I / (2r)',
+      expr: 'ΔB = μ₀ I ΔL sinθ / (4π r²)      {arc at its centre}: B = (fraction) × μ₀ I / (2r)',
       vars: [
         { sym: 'ΔL', meaning: { th: 'ความยาวส่วนย่อยของลวด (m)', en: 'length of the current element (m)' } },
         { sym: 'θ', meaning: { th: 'มุมระหว่าง ΔL กับเส้นจาก ΔL ไป P', en: 'angle between ΔL and the line from ΔL to P' } },
@@ -672,28 +672,28 @@ const magneticSources: Lesson = {
     {
       kind: 'example',
       q: {
-        th: 'สายไฟตรงยาวในอากาศมีกระแส 25 A สนามแม่เหล็กที่จุดห่างจากสายไฟ 4.0 cm มีขนาดเท่าใด (μ0 = 4π × 10⁻⁷ T·m/A)',
-        en: 'A long straight cable in air carries 25 A. How strong is the magnetic field 4.0 cm from it? (μ0 = 4π × 10⁻⁷ T·m/A)',
+        th: 'สายไฟตรงยาวในอากาศมีกระแส 25 A สนามแม่เหล็กที่จุดห่างจากสายไฟ 4.0 cm มีขนาดเท่าใด (μ₀ = 4π × 10⁻⁷ T·m/A)',
+        en: 'A long straight cable in air carries 25 A. How strong is the magnetic field 4.0 cm from it? (μ₀ = 4π × 10⁻⁷ T·m/A)',
       },
       choices: ['1.25 × 10⁻⁴ T', '7.9 × 10⁻⁴ T', '6.3 × 10⁻⁵ T', '1.25 × 10⁻⁶ T', NONE],
       answer: 0,
       steps: [
-        { th: '`B = μ0I/(2πr) = 2 × 10⁻⁷ × I/r = 2 × 10⁻⁷ × 25 / 0.040 = 1.25 × 10⁻⁴ T` (125 μT หรือราว 2.5 เท่าของสนามโลก) ตอบ A', en: '`B = μ0I/(2πr) = 2 × 10⁻⁷ × I/r = 2 × 10⁻⁷ × 25 / 0.040 = 1.25 × 10⁻⁴ T` (125 μT, about 2.5 times the Earth’s field). Answer A.' },
-        { th: '7.9 × 10⁻⁴ T คือลืม 2π (`μ0I/r`), 6.3 × 10⁻⁵ T คือใช้ระยะ 8.0 cm (เข้าใจผิดว่าเป็นเส้นผ่านศูนย์กลาง) และ 1.25 × 10⁻⁶ T คือใส่ r = 4.0 โดยไม่แปลง cm เป็น m', en: '7.9 × 10⁻⁴ T forgets the 2π (`μ0I/r`); 6.3 × 10⁻⁵ T uses 8.0 cm (doubling the distance); 1.25 × 10⁻⁶ T plugs in r = 4.0 without converting cm to m.' },
+        { th: '`B = μ₀I/(2πr) = 2 × 10⁻⁷ × I/r = 2 × 10⁻⁷ × 25 / 0.040 = 1.25 × 10⁻⁴ T` (125 μT หรือราว 2.5 เท่าของสนามโลก) ตอบ A', en: '`B = μ₀I/(2πr) = 2 × 10⁻⁷ × I/r = 2 × 10⁻⁷ × 25 / 0.040 = 1.25 × 10⁻⁴ T` (125 μT, about 2.5 times the Earth’s field). Answer A.' },
+        { th: '7.9 × 10⁻⁴ T คือลืม 2π (`μ₀I/r`), 6.3 × 10⁻⁵ T คือใช้ระยะ 8.0 cm (เข้าใจผิดว่าเป็นเส้นผ่านศูนย์กลาง) และ 1.25 × 10⁻⁶ T คือใส่ r = 4.0 โดยไม่แปลง cm เป็น m', en: '7.9 × 10⁻⁴ T forgets the 2π (`μ₀I/r`); 6.3 × 10⁻⁵ T uses 8.0 cm (doubling the distance); 1.25 × 10⁻⁶ T plugs in r = 4.0 without converting cm to m.' },
       ],
       calc: { got: () => ((mu0 * 25) / (2 * Math.PI * 0.04)) / 1e-4, want: 1.25, tol: 1e-6 },
     },
     {
       kind: 'example',
       q: {
-        th: 'โซลีนอยด์แกนอากาศยาว 40 cm พันลวด 1200 รอบ มีกระแส 3.0 A สนามแม่เหล็กภายในเท่าใด (μ0 = 4π × 10⁻⁷ T·m/A)',
-        en: 'An air-core solenoid 40 cm long has 1200 turns and carries 3.0 A. What is the field inside? (μ0 = 4π × 10⁻⁷ T·m/A)',
+        th: 'โซลีนอยด์แกนอากาศยาว 40 cm พันลวด 1200 รอบ มีกระแส 3.0 A สนามแม่เหล็กภายในเท่าใด (μ₀ = 4π × 10⁻⁷ T·m/A)',
+        en: 'An air-core solenoid 40 cm long has 1200 turns and carries 3.0 A. What is the field inside? (μ₀ = 4π × 10⁻⁷ T·m/A)',
       },
       choices: ['4.5 mT', '11.3 mT', '1.8 mT', NONE],
       answer: 1,
       steps: [
-        { th: 'รอบต่อเมตร `n = N/L = 1200/0.40 = 3000 รอบ/m`', en: 'Turns per metre `n = N/L = 1200/0.40 = 3000 /m`.' },
-        { th: '`B = μ0nI = 4π × 10⁻⁷ × 3000 × 3.0 = 1.13 × 10⁻² T = 11.3 mT` ตอบ B', en: '`B = μ0nI = 4π × 10⁻⁷ × 3000 × 3.0 = 1.13 × 10⁻² T = 11.3 mT`. Answer B.' },
+        { th: 'รอบต่อเมตร `n = N/L = 1200/0.40 = 3000 {รอบ/m}`', en: 'Turns per metre `n = N/L = 1200/0.40 = 3000 {/m}`.' },
+        { th: '`B = μ₀nI = 4π × 10⁻⁷ × 3000 × 3.0 = 1.13 × 10⁻² T = 11.3 mT` ตอบ B', en: '`B = μ₀nI = 4π × 10⁻⁷ × 3000 × 3.0 = 1.13 × 10⁻² T = 11.3 mT`. Answer B.' },
         { th: '4.5 mT คือใช้ N แทน n (ไม่หารด้วยความยาว) และ 1.8 mT คือใส่ 2π ในตัวส่วนเหมือนสูตรลวดตรง เส้นผ่านศูนย์กลางของโซลีนอยด์ไม่ต้องใช้เลย', en: '4.5 mT uses N instead of n (no division by the length); 1.8 mT puts a 2π in the denominator as for a straight wire. The solenoid’s diameter is not needed at all.' },
       ],
       calc: { got: () => mu0 * (1200 / 0.4) * 3 * 1000, want: 11.3, tol: 0.02 },
@@ -701,8 +701,8 @@ const magneticSources: Lesson = {
     {
       kind: 'example',
       q: {
-        th: 'ลวดตรงยาวขนานกันสองเส้นห่างกัน 5.0 cm มีกระแส 20 A และ 15 A ไหลทิศเดียวกัน แรงต่อความยาวระหว่างลวดเป็นเท่าใด และดูดหรือผลัก (μ0 = 4π × 10⁻⁷ T·m/A)',
-        en: 'Two long parallel wires 5.0 cm apart carry 20 A and 15 A in the same direction. What is the force per length between them, and is it attractive or repulsive? (μ0 = 4π × 10⁻⁷ T·m/A)',
+        th: 'ลวดตรงยาวขนานกันสองเส้นห่างกัน 5.0 cm มีกระแส 20 A และ 15 A ไหลทิศเดียวกัน แรงต่อความยาวระหว่างลวดเป็นเท่าใด และดูดหรือผลัก (μ₀ = 4π × 10⁻⁷ T·m/A)',
+        en: 'Two long parallel wires 5.0 cm apart carry 20 A and 15 A in the same direction. What is the force per length between them, and is it attractive or repulsive? (μ₀ = 4π × 10⁻⁷ T·m/A)',
       },
       choices: [
         { th: '1.2 × 10⁻³ N/m ผลักกัน', en: '1.2 × 10⁻³ N/m, repulsive' },
@@ -713,17 +713,17 @@ const magneticSources: Lesson = {
       ],
       answer: 3,
       steps: [
-        { th: '`F/L = μ0I₁I₂/(2πd) = 2 × 10⁻⁷ × 20 × 15 / 0.050 = 1.2 × 10⁻³ N/m`', en: '`F/L = μ0I₁I₂/(2πd) = 2 × 10⁻⁷ × 20 × 15 / 0.050 = 1.2 × 10⁻³ N/m`.' },
+        { th: '`F/L = μ₀I₁I₂/(2πd) = 2 × 10⁻⁷ × 20 × 15 / 0.050 = 1.2 × 10⁻³ N/m`', en: '`F/L = μ₀I₁I₂/(2πd) = 2 × 10⁻⁷ × 20 × 15 / 0.050 = 1.2 × 10⁻³ N/m`.' },
         { th: 'กระแสทางเดียวกัน → ดูดกัน ตอบ D', en: 'Currents the same way → attract. Answer D.' },
-        { th: 'A ทิศผิด (สวนทางจึงจะผลัก) 3.8 × 10⁻³ คือใช้ `μ0I₁I₂/(2d)` ลืม π และ 1.2 × 10⁻⁵ คือใส่ d = 5.0 m โดยไม่แปลง cm', en: 'A has the wrong sense (opposite currents repel). 3.8 × 10⁻³ uses `μ0I₁I₂/(2d)`, dropping the π; 1.2 × 10⁻⁵ uses d = 5.0 m, not converting cm.' },
+        { th: 'A ทิศผิด (สวนทางจึงจะผลัก) 3.8 × 10⁻³ คือใช้ `μ₀I₁I₂/(2d)` ลืม π และ 1.2 × 10⁻⁵ คือใส่ d = 5.0 m โดยไม่แปลง cm', en: 'A has the wrong sense (opposite currents repel). 3.8 × 10⁻³ uses `μ₀I₁I₂/(2d)`, dropping the π; 1.2 × 10⁻⁵ uses d = 5.0 m, not converting cm.' },
       ],
       calc: { got: () => ((mu0 * 20 * 15) / (2 * Math.PI * 0.05)) / 1e-3, want: 1.2, tol: 1e-6 },
     },
     {
       kind: 'example',
       q: {
-        th: 'ลวดตรงยาวขนานสองเส้นห่างกัน 10 cm มีกระแส 30 A และ 10 A ไหล **สวนทางกัน** สนามแม่เหล็กลัพธ์ที่จุดกึ่งกลางระหว่างลวดเท่าใด (μ0 = 4π × 10⁻⁷ T·m/A)',
-        en: 'Two long parallel wires 10 cm apart carry 30 A and 10 A in **opposite** directions. What is the resultant magnetic field midway between them? (μ0 = 4π × 10⁻⁷ T·m/A)',
+        th: 'ลวดตรงยาวขนานสองเส้นห่างกัน 10 cm มีกระแส 30 A และ 10 A ไหล **สวนทางกัน** สนามแม่เหล็กลัพธ์ที่จุดกึ่งกลางระหว่างลวดเท่าใด (μ₀ = 4π × 10⁻⁷ T·m/A)',
+        en: 'Two long parallel wires 10 cm apart carry 30 A and 10 A in **opposite** directions. What is the resultant magnetic field midway between them? (μ₀ = 4π × 10⁻⁷ T·m/A)',
       },
       choices: ['8.0 × 10⁻⁵ T', '0 T', '1.6 × 10⁻⁴ T', NONE],
       answer: 2,
@@ -737,15 +737,15 @@ const magneticSources: Lesson = {
     {
       kind: 'example',
       q: {
-        th: 'ลวดเส้นหนึ่งวิ่งเป็นเส้นตรง แล้วโค้งเป็นครึ่งวงกลมรัศมี 2.0 cm แล้ววิ่งต่อเป็นเส้นตรงบนแนวเดิม (จุดศูนย์กลางของครึ่งวงกลมอยู่บนแนวเส้นตรงนั้น) มีกระแส 10 A สนามที่จุดศูนย์กลางครึ่งวงกลมเท่าใด (μ0 = 4π × 10⁻⁷ T·m/A)',
-        en: 'A wire runs straight, bends into a semicircle of radius 2.0 cm, and continues straight along the same line (the semicircle’s centre lies on that line). It carries 10 A. What is the field at the centre of the semicircle? (μ0 = 4π × 10⁻⁷ T·m/A)',
+        th: 'ลวดเส้นหนึ่งวิ่งเป็นเส้นตรง แล้วโค้งเป็นครึ่งวงกลมรัศมี 2.0 cm แล้ววิ่งต่อเป็นเส้นตรงบนแนวเดิม (จุดศูนย์กลางของครึ่งวงกลมอยู่บนแนวเส้นตรงนั้น) มีกระแส 10 A สนามที่จุดศูนย์กลางครึ่งวงกลมเท่าใด (μ₀ = 4π × 10⁻⁷ T·m/A)',
+        en: 'A wire runs straight, bends into a semicircle of radius 2.0 cm, and continues straight along the same line (the semicircle’s centre lies on that line). It carries 10 A. What is the field at the centre of the semicircle? (μ₀ = 4π × 10⁻⁷ T·m/A)',
       },
       choices: ['0.31 mT', '0.157 mT', '0.079 mT', '0.10 mT', NONE],
       answer: 1,
       steps: [
         { th: 'จุดศูนย์กลางอยู่บนแนวของส่วนตรงทั้งสอง จากกฎบิโอต์–ซาวาร์ต θ = 0 → ส่วนตรงไม่ให้สนามเลย', en: 'The centre lies on the line of both straight parts; by Biot–Savart θ = 0, so they contribute nothing.' },
-        { th: 'เหลือครึ่งวงกลม: `B = ½ × μ0I/(2r) = ½ × 4π × 10⁻⁷ × 10 / (2 × 0.020) = 1.57 × 10⁻⁴ T = 0.157 mT` ตอบ B', en: 'Only the half circle remains: `B = ½ × μ0I/(2r) = ½ × 4π × 10⁻⁷ × 10 / (2 × 0.020) = 1.57 × 10⁻⁴ T = 0.157 mT`. Answer B.' },
-        { th: '0.31 mT คือคิดเป็นวงกลมเต็มวง 0.079 mT คือหนึ่งในสี่วง และ 0.10 mT คือใช้สูตรลวดตรง μ0I/(2πr)', en: '0.31 mT counts a full circle; 0.079 mT a quarter; 0.10 mT uses the straight-wire formula μ0I/(2πr).' },
+        { th: 'เหลือครึ่งวงกลม: `B = ½ × μ₀I/(2r) = ½ × 4π × 10⁻⁷ × 10 / (2 × 0.020) = 1.57 × 10⁻⁴ T = 0.157 mT` ตอบ B', en: 'Only the half circle remains: `B = ½ × μ₀I/(2r) = ½ × 4π × 10⁻⁷ × 10 / (2 × 0.020) = 1.57 × 10⁻⁴ T = 0.157 mT`. Answer B.' },
+        { th: '0.31 mT คือคิดเป็นวงกลมเต็มวง 0.079 mT คือหนึ่งในสี่วง และ 0.10 mT คือใช้สูตรลวดตรง μ₀I/(2πr)', en: '0.31 mT counts a full circle; 0.079 mT a quarter; 0.10 mT uses the straight-wire formula μ₀I/(2πr).' },
       ],
       calc: { got: () => (0.5 * (mu0 * 10)) / (2 * 0.02) / 1e-3, want: 0.157, tol: 0.001 },
     },
@@ -773,14 +773,14 @@ const magneticSources: Lesson = {
         { th: 'เท่าเดิม', en: 'It stays the same' },
       ],
       answer: 0,
-      why: { th: '`B = μ0I/(2πr)` แปรผกผันกับ r ยกกำลังหนึ่ง (1/r² เป็นของส่วนย่อยตามบิโอต์–ซาวาร์ต ไม่ใช่ของลวดยาวทั้งเส้น)', en: '`B = μ0I/(2πr)` goes as 1/r. (1/r² belongs to a single current element in Biot–Savart, not to a whole long wire.)' },
+      why: { th: '`B = μ₀I/(2πr)` แปรผกผันกับ r ยกกำลังหนึ่ง (1/r² เป็นของส่วนย่อยตามบิโอต์–ซาวาร์ต ไม่ใช่ของลวดยาวทั้งเส้น)', en: '`B = μ₀I/(2πr)` goes as 1/r. (1/r² belongs to a single current element in Biot–Savart, not to a whole long wire.)' },
     },
     {
       kind: 'check',
-      q: { th: 'ขดลวดวงกลม 50 รอบ รัศมี 5.0 cm มีกระแส 2.0 A สนามที่จุดศูนย์กลางเท่าใด (μ0 = 4π × 10⁻⁷ T·m/A)', en: 'A 50-turn circular coil of radius 5.0 cm carries 2.0 A. What is the field at its centre? (μ0 = 4π × 10⁻⁷ T·m/A)' },
+      q: { th: 'ขดลวดวงกลม 50 รอบ รัศมี 5.0 cm มีกระแส 2.0 A สนามที่จุดศูนย์กลางเท่าใด (μ₀ = 4π × 10⁻⁷ T·m/A)', en: 'A 50-turn circular coil of radius 5.0 cm carries 2.0 A. What is the field at its centre? (μ₀ = 4π × 10⁻⁷ T·m/A)' },
       choices: ['0.40 mT', '2.5 mT', '0.63 mT', '1.26 mT'],
       answer: 3,
-      why: { th: '`B = μ0NI/(2a) = 4π × 10⁻⁷ × 50 × 2.0 / (2 × 0.050) = 1.26 × 10⁻³ T` (0.40 mT ใช้สูตรลวดตรงผิด 2.5 mT ลืมเลข 2 ในตัวส่วน 0.63 mT ใช้ 10 cm เป็นรัศมี)', en: '`B = μ0NI/(2a) = 4π × 10⁻⁷ × 50 × 2.0 / (2 × 0.050) = 1.26 × 10⁻³ T`. (0.40 mT wrongly uses the straight-wire formula; 2.5 mT drops the 2; 0.63 mT uses 10 cm as the radius.)' },
+      why: { th: '`B = μ₀NI/(2a) = 4π × 10⁻⁷ × 50 × 2.0 / (2 × 0.050) = 1.26 × 10⁻³ T` (0.40 mT ใช้สูตรลวดตรงผิด 2.5 mT ลืมเลข 2 ในตัวส่วน 0.63 mT ใช้ 10 cm เป็นรัศมี)', en: '`B = μ₀NI/(2a) = 4π × 10⁻⁷ × 50 × 2.0 / (2 × 0.050) = 1.26 × 10⁻³ T`. (0.40 mT wrongly uses the straight-wire formula; 2.5 mT drops the 2; 0.63 mT uses 10 cm as the radius.)' },
       calc: { got: () => ((mu0 * 50 * 2) / (2 * 0.05)) * 1000, want: 1.26, tol: 0.005 },
     },
     {
@@ -793,9 +793,9 @@ const magneticSources: Lesson = {
     {
       kind: 'check',
       q: { th: 'จุด P อยู่บนแนวต่อของลวดตรงที่มีกระแส (อยู่บนเส้นเดียวกับลวด) สนามที่ P จากลวดเส้นนั้นเท่าใด', en: 'Point P lies on the extension of a straight current-carrying wire (on the same line). What field does that wire make at P?' },
-      choices: ['μ0I/(2πr)', { th: 'ศูนย์', en: 'Zero' }, 'μ0I/(4πr)', { th: 'มากจนเป็นอนันต์', en: 'Infinite' }],
+      choices: ['μ₀I/(2πr)', { th: 'ศูนย์', en: 'Zero' }, 'μ₀I/(4πr)', { th: 'มากจนเป็นอนันต์', en: 'Infinite' }],
       answer: 1,
-      why: { th: 'ทุกส่วนย่อยของลวดมี r ขนานกับ ΔL จึง θ = 0 และ `ΔB = μ0IΔL sinθ/(4πr²) = 0` ผลรวมเป็นศูนย์', en: 'For every element, r is along ΔL, so θ = 0 and `ΔB = μ0IΔL sinθ/(4πr²) = 0`; the total is zero.' },
+      why: { th: 'ทุกส่วนย่อยของลวดมี r ขนานกับ ΔL จึง θ = 0 และ `ΔB = μ₀IΔL sinθ/(4πr²) = 0` ผลรวมเป็นศูนย์', en: 'For every element, r is along ΔL, so θ = 0 and `ΔB = μ₀IΔL sinθ/(4πr²) = 0`; the total is zero.' },
     },
     {
       kind: 'check',
@@ -812,8 +812,8 @@ const magneticSources: Lesson = {
     {
       kind: 'tip',
       body: {
-        th: 'จุดที่พลาดบ่อยในบทนี้:\n\n- เลือกสูตรให้ถูกรูปทรง: ลวดตรงมี 2π (`μ0I/2πr`) ขดวงกลมไม่มี π (`μ0NI/2a`) โซลีนอยด์ใช้ n = N/L ไม่ใช่ N\n- โจทย์ให้ "เส้นผ่านศูนย์กลาง" ต้องหารสองก่อน\n- `μ0/(2π) = 2 × 10⁻⁷` ช่วยคิดเลขเร็วมาก\n- ลวดขนาน: ทางเดียวกัน **ดูด** สวนทาง **ผลัก**\n- สนามจากหลายลวดต้องบวกแบบเวกเตอร์ หาทิศแต่ละเส้นก่อน ระหว่างลวดที่กระแสสวนทาง สนามบวกกัน\n- จุดบนแนวลวดตรง สนามเป็นศูนย์\n- กฎกำมือขวา (นิ้วโป้ง = กระแส นิ้วงอ = B) ใช้หาทิศ **สนาม** ส่วนกฎมือแบน (นิ้ว = B โป้ง = I ฝ่ามือ = F) ใช้หาทิศ **แรง** อย่าสลับกัน',
-        en: 'Where people slip in this chapter:\n\n- Match the formula to the shape: the straight wire has 2π (`μ0I/2πr`), the coil centre has no π (`μ0NI/2a`), the solenoid uses n = N/L, not N.\n- If the question gives a diameter, halve it first.\n- `μ0/(2π) = 2 × 10⁻⁷` makes the arithmetic quick.\n- Parallel wires: same direction **attract**, opposite **repel**.\n- Fields from several wires add as vectors; find each direction first. Between opposite currents the fields add.\n- On the line of a straight wire the field is zero.\n- The grip rule (thumb = current, curled fingers = B) gives the **field**; the flat-hand rule (fingers = B, thumb = I, palm = F) gives the **force**. Don’t swap them.',
+        th: 'จุดที่พลาดบ่อยในบทนี้:\n\n- เลือกสูตรให้ถูกรูปทรง: ลวดตรงมี 2π (`μ₀I/(2πr)`) ขดวงกลมไม่มี π (`μ₀NI/(2a)`) โซลีนอยด์ใช้ n = N/L ไม่ใช่ N\n- โจทย์ให้ "เส้นผ่านศูนย์กลาง" ต้องหารสองก่อน\n- `μ₀/(2π) = 2 × 10⁻⁷` ช่วยคิดเลขเร็วมาก\n- ลวดขนาน: ทางเดียวกัน **ดูด** สวนทาง **ผลัก**\n- สนามจากหลายลวดต้องบวกแบบเวกเตอร์ หาทิศแต่ละเส้นก่อน ระหว่างลวดที่กระแสสวนทาง สนามบวกกัน\n- จุดบนแนวลวดตรง สนามเป็นศูนย์\n- กฎกำมือขวา (นิ้วโป้ง = กระแส นิ้วงอ = B) ใช้หาทิศ **สนาม** ส่วนกฎมือแบน (นิ้ว = B โป้ง = I ฝ่ามือ = F) ใช้หาทิศ **แรง** อย่าสลับกัน',
+        en: 'Where people slip in this chapter:\n\n- Match the formula to the shape: the straight wire has 2π (`μ₀I/(2πr)`), the coil centre has no π (`μ₀NI/(2a)`), the solenoid uses n = N/L, not N.\n- If the question gives a diameter, halve it first.\n- `μ₀/(2π) = 2 × 10⁻⁷` makes the arithmetic quick.\n- Parallel wires: same direction **attract**, opposite **repel**.\n- Fields from several wires add as vectors; find each direction first. Between opposite currents the fields add.\n- On the line of a straight wire the field is zero.\n- The grip rule (thumb = current, curled fingers = B) gives the **field**; the flat-hand rule (fingers = B, thumb = I, palm = F) gives the **force**. Don’t swap them.',
       },
     },
     { kind: 'see', to: 'tang/physics/magnetic-force', label: { th: 'ทบทวน: แรงในสนามแม่เหล็ก', en: 'Review: forces in magnetic fields' } },
@@ -822,36 +822,36 @@ const magneticSources: Lesson = {
   quiz: [
     {
       id: 'q1',
-      q: { th: 'ค่าสภาพให้ซึมผ่านได้ของสุญญากาศ μ0 เท่ากับข้อใด', en: 'What is the permeability of free space, μ0?' },
+      q: { th: 'ค่าสภาพให้ซึมผ่านได้ของสุญญากาศ μ₀ เท่ากับข้อใด', en: 'What is the permeability of free space, μ₀?' },
       choices: ['4π × 10⁻⁷ T·m/A', '8.85 × 10⁻¹² C²/(N·m²)', '8.99 × 10⁹ N·m²/C²', '1.60 × 10⁻¹⁹ C', NONE],
       answer: 0,
-      explain: { th: 'μ0 = 4π × 10⁻⁷ T·m/A ส่วน 8.85 × 10⁻¹² คือ ε0 (สภาพยอมของสุญญากาศ) 8.99 × 10⁹ คือค่าคงตัวคูลอมบ์ k และ 1.60 × 10⁻¹⁹ C คือประจุมูลฐาน', en: 'μ0 = 4π × 10⁻⁷ T·m/A. 8.85 × 10⁻¹² is ε0 (permittivity of free space), 8.99 × 10⁹ is Coulomb’s constant k, and 1.60 × 10⁻¹⁹ C is the elementary charge.' },
+      explain: { th: 'μ₀ = 4π × 10⁻⁷ T·m/A ส่วน 8.85 × 10⁻¹² คือ ε₀ (สภาพยอมของสุญญากาศ) 8.99 × 10⁹ คือค่าคงตัวคูลอมบ์ k และ 1.60 × 10⁻¹⁹ C คือประจุมูลฐาน', en: 'μ₀ = 4π × 10⁻⁷ T·m/A. 8.85 × 10⁻¹² is ε₀ (permittivity of free space), 8.99 × 10⁹ is Coulomb’s constant k, and 1.60 × 10⁻¹⁹ C is the elementary charge.' },
       lesson: 'tang/physics/magnetic-sources',
     },
     {
       id: 'q2',
-      q: { th: 'สนามแม่เหล็กที่ระยะ 10 cm จากลวดตรงยาวซึ่งมีกระแส 50 A เท่าใด (μ0 = 4π × 10⁻⁷ T·m/A)', en: 'What is the magnetic field 10 cm from a long straight wire carrying 50 A? (μ0 = 4π × 10⁻⁷ T·m/A)' },
+      q: { th: 'สนามแม่เหล็กที่ระยะ 10 cm จากลวดตรงยาวซึ่งมีกระแส 50 A เท่าใด (μ₀ = 4π × 10⁻⁷ T·m/A)', en: 'What is the magnetic field 10 cm from a long straight wire carrying 50 A? (μ₀ = 4π × 10⁻⁷ T·m/A)' },
       choices: ['6.3 × 10⁻⁴ T', '3.1 × 10⁻⁴ T', '1.0 × 10⁻⁶ T', '1.0 × 10⁻⁴ T', NONE],
       answer: 3,
-      explain: { th: '`B = 2 × 10⁻⁷ × 50/0.10 = 1.0 × 10⁻⁴ T` (6.3 × 10⁻⁴ ลืม 2π, 3.1 × 10⁻⁴ ใช้สูตรขดวงกลม μ0I/2r, 1.0 × 10⁻⁶ ไม่แปลง cm เป็น m)', en: '`B = 2 × 10⁻⁷ × 50/0.10 = 1.0 × 10⁻⁴ T`. (6.3 × 10⁻⁴ forgets the 2π; 3.1 × 10⁻⁴ uses the coil formula μ0I/2r; 1.0 × 10⁻⁶ leaves the distance in cm.)' },
+      explain: { th: '`B = 2 × 10⁻⁷ × 50/0.10 = 1.0 × 10⁻⁴ T` (6.3 × 10⁻⁴ ลืม 2π, 3.1 × 10⁻⁴ ใช้สูตรขดวงกลม μ₀I/(2r), 1.0 × 10⁻⁶ ไม่แปลง cm เป็น m)', en: '`B = 2 × 10⁻⁷ × 50/0.10 = 1.0 × 10⁻⁴ T`. (6.3 × 10⁻⁴ forgets the 2π; 3.1 × 10⁻⁴ uses the coil formula μ₀I/(2r); 1.0 × 10⁻⁶ leaves the distance in cm.)' },
       lesson: 'tang/physics/magnetic-sources',
       calc: { got: () => ((mu0 * 50) / (2 * Math.PI * 0.1)) / 1e-4, want: 1.0, tol: 1e-6 },
     },
     {
       id: 'q3',
-      q: { th: 'ต้องการสนาม 0.20 mT ที่ระยะ 2.0 cm จากลวดตรงยาว ต้องใช้กระแสเท่าใด (μ0 = 4π × 10⁻⁷ T·m/A)', en: 'A field of 0.20 mT is wanted 2.0 cm from a long straight wire. What current is needed? (μ0 = 4π × 10⁻⁷ T·m/A)' },
+      q: { th: 'ต้องการสนาม 0.20 mT ที่ระยะ 2.0 cm จากลวดตรงยาว ต้องใช้กระแสเท่าใด (μ₀ = 4π × 10⁻⁷ T·m/A)', en: 'A field of 0.20 mT is wanted 2.0 cm from a long straight wire. What current is needed? (μ₀ = 4π × 10⁻⁷ T·m/A)' },
       choices: ['2.0 A', '20 A', '6.4 A', '200 A', NONE],
       answer: 1,
-      explain: { th: '`I = 2πrB/μ0 = rB/(2 × 10⁻⁷) = 0.020 × 2.0 × 10⁻⁴ / 2 × 10⁻⁷ = 20 A` (2.0 A คือใช้ r = 0.20 cm, 200 A คือใช้ r = 0.20 m, 6.4 A คือใช้สูตรขดวงกลม μ0I/2r)', en: '`I = 2πrB/μ0 = rB/(2 × 10⁻⁷) = 0.020 × 2.0 × 10⁻⁴ / 2 × 10⁻⁷ = 20 A`. (2.0 A uses r = 0.20 cm; 200 A uses r = 0.20 m; 6.4 A uses the coil formula μ0I/2r.)' },
+      explain: { th: '`I = 2πrB/μ₀ = rB/(2 × 10⁻⁷) = 0.020 × 2.0 × 10⁻⁴ / 2 × 10⁻⁷ = 20 A` (2.0 A คือใช้ r = 0.20 cm, 200 A คือใช้ r = 0.20 m, 6.4 A คือใช้สูตรขดวงกลม μ₀I/(2r))', en: '`I = 2πrB/μ₀ = rB/(2 × 10⁻⁷) = 0.020 × 2.0 × 10⁻⁴ / 2 × 10⁻⁷ = 20 A`. (2.0 A uses r = 0.20 cm; 200 A uses r = 0.20 m; 6.4 A uses the coil formula μ₀I/(2r).)' },
       lesson: 'tang/physics/magnetic-sources',
       calc: { got: () => (2e-4 * 2 * Math.PI * 0.02) / mu0, want: 20, tol: 1e-6 },
     },
     {
       id: 'q4',
-      q: { th: 'ทอรอยด์พันลวด 600 รอบ มีกระแส 1.5 A สนามบนวงกลมรัศมี 8.0 cm ภายในทอรอยด์เท่าใด (μ0 = 4π × 10⁻⁷ T·m/A)', en: 'A toroid of 600 turns carries 1.5 A. What is the field on the 8.0 cm radius circle inside it? (μ0 = 4π × 10⁻⁷ T·m/A)' },
+      q: { th: 'ทอรอยด์พันลวด 600 รอบ มีกระแส 1.5 A สนามบนวงกลมรัศมี 8.0 cm ภายในทอรอยด์เท่าใด (μ₀ = 4π × 10⁻⁷ T·m/A)', en: 'A toroid of 600 turns carries 1.5 A. What is the field on the 8.0 cm radius circle inside it? (μ₀ = 4π × 10⁻⁷ T·m/A)' },
       choices: ['14.1 mT', '7.07 mT', '2.25 mT', '3.75 μT', NONE],
       answer: 2,
-      explain: { th: '`B = μ0NI/(2πr) = 2 × 10⁻⁷ × 600 × 1.5 / 0.080 = 2.25 × 10⁻³ T` (14.1 mT ลืม 2π, 7.07 mT ใช้สูตรขดวงกลม μ0NI/2r, 3.75 μT ลืมคูณ N)', en: '`B = μ0NI/(2πr) = 2 × 10⁻⁷ × 600 × 1.5 / 0.080 = 2.25 × 10⁻³ T`. (14.1 mT forgets the 2π; 7.07 mT uses the coil formula μ0NI/2r; 3.75 μT forgets N.)' },
+      explain: { th: '`B = μ₀NI/(2πr) = 2 × 10⁻⁷ × 600 × 1.5 / 0.080 = 2.25 × 10⁻³ T` (14.1 mT ลืม 2π, 7.07 mT ใช้สูตรขดวงกลม μ₀NI/(2r), 3.75 μT ลืมคูณ N)', en: '`B = μ₀NI/(2πr) = 2 × 10⁻⁷ × 600 × 1.5 / 0.080 = 2.25 × 10⁻³ T`. (14.1 mT forgets the 2π; 7.07 mT uses the coil formula μ₀NI/(2r); 3.75 μT forgets N.)' },
       lesson: 'tang/physics/magnetic-sources',
       calc: { got: () => ((mu0 * 600 * 1.5) / (2 * Math.PI * 0.08)) * 1000, want: 2.25, tol: 1e-6 },
     },
@@ -860,21 +860,21 @@ const magneticSources: Lesson = {
       q: { th: 'โซลีนอยด์ยาว ถ้าเพิ่มเส้นผ่านศูนย์กลางเป็น 2 เท่า โดยจำนวนรอบต่อเมตรและกระแสเท่าเดิม สนามภายในเปลี่ยนอย่างไร', en: 'A long solenoid’s diameter is doubled while its turns per metre and current stay the same. What happens to the field inside?' },
       choices: [{ th: 'เพิ่มเป็น 2 เท่า', en: 'It doubles' }, { th: 'ลดลงครึ่งหนึ่ง', en: 'It halves' }, { th: 'เพิ่มเป็น 4 เท่า', en: 'It quadruples' }, { th: 'เท่าเดิม', en: 'It is unchanged' }, NONE],
       answer: 3,
-      explain: { th: '`B = μ0nI` ไม่มีเส้นผ่านศูนย์กลางหรือพื้นที่อยู่ในสูตร (แต่ฟลักซ์ Φ = BA จะเพิ่ม 4 เท่า ซึ่งเป็นอีกปริมาณหนึ่ง บทที่ 32)', en: '`B = μ0nI` contains no diameter or area. (The flux Φ = BA would grow 4 times, but that is a different quantity: chapter 32.)' },
+      explain: { th: '`B = μ₀nI` ไม่มีเส้นผ่านศูนย์กลางหรือพื้นที่อยู่ในสูตร (แต่ฟลักซ์ Φ = BA จะเพิ่ม 4 เท่า ซึ่งเป็นอีกปริมาณหนึ่ง บทที่ 32)', en: '`B = μ₀nI` contains no diameter or area. (The flux Φ = BA would grow 4 times, but that is a different quantity: chapter 32.)' },
       lesson: 'tang/physics/magnetic-sources',
     },
     {
       id: 'q6',
-      q: { th: 'แม่เหล็กไฟฟ้าเป็นโซลีนอยด์ยาว 10 cm พัน 400 รอบ บนแกนเหล็กที่มีสภาพให้ซึมผ่านได้สัมพัทธ์ 250 เมื่อกระแส 0.50 A สนามในแกนเหล็กเท่าใด (μ0 = 4π × 10⁻⁷ T·m/A)', en: 'An electromagnet is a 10 cm solenoid of 400 turns on an iron core with relative permeability 250. With 0.50 A, what is the field in the iron? (μ0 = 4π × 10⁻⁷ T·m/A)' },
+      q: { th: 'แม่เหล็กไฟฟ้าเป็นโซลีนอยด์ยาว 10 cm พัน 400 รอบ บนแกนเหล็กที่มีสภาพให้ซึมผ่านได้สัมพัทธ์ 250 เมื่อกระแส 0.50 A สนามในแกนเหล็กเท่าใด (μ₀ = 4π × 10⁻⁷ T·m/A)', en: 'An electromagnet is a 10 cm solenoid of 400 turns on an iron core with relative permeability 250. With 0.50 A, what is the field in the iron? (μ₀ = 4π × 10⁻⁷ T·m/A)' },
       choices: ['2.5 mT', '0.63 T', '6.3 × 10⁻² T', NONE],
       answer: 1,
-      explain: { th: '`n = 400/0.10 = 4000 /m` → `B = k_M μ0 n I = 250 × 4π × 10⁻⁷ × 4000 × 0.50 = 0.628 ≈ 0.63 T` (2.5 mT คือลืมแกนเหล็ก, 6.3 × 10⁻² T คือใช้ N = 400 แทน n)', en: '`n = 400/0.10 = 4000 /m` → `B = k_M μ0 n I = 250 × 4π × 10⁻⁷ × 4000 × 0.50 = 0.628 ≈ 0.63 T`. (2.5 mT forgets the core; 6.3 × 10⁻² T uses N = 400 instead of n.)' },
+      explain: { th: '`n = 400/0.10 = 4000 {/m}` → `B = k_M μ₀ n I = 250 × 4π × 10⁻⁷ × 4000 × 0.50 = 0.628 ≈ 0.63 T` (2.5 mT คือลืมแกนเหล็ก, 6.3 × 10⁻² T คือใช้ N = 400 แทน n)', en: '`n = 400/0.10 = 4000 {/m}` → `B = k_M μ₀ n I = 250 × 4π × 10⁻⁷ × 4000 × 0.50 = 0.628 ≈ 0.63 T`. (2.5 mT forgets the core; 6.3 × 10⁻² T uses N = 400 instead of n.)' },
       lesson: 'tang/physics/magnetic-sources',
       calc: { got: () => 250 * mu0 * (400 / 0.1) * 0.5, want: 0.63, tol: 0.005 },
     },
     {
       id: 'q7',
-      q: { th: 'สายป้อนไฟ (feed) และสายกลับ (return) ของเครื่องบินวางขนานกันห่าง 1.0 cm มีกระแส 100 A สวนทางกัน แรงบนสายแต่ละเส้นในช่วงยาว 3.0 m เป็นเท่าใด และดูดหรือผลัก (μ0 = 4π × 10⁻⁷ T·m/A)', en: 'An aircraft feed cable and its return run parallel 1.0 cm apart, each carrying 100 A in opposite directions. What is the force on each over a 3.0 m length, and is it attractive or repulsive? (μ0 = 4π × 10⁻⁷ T·m/A)' },
+      q: { th: 'สายป้อนไฟ (feed) และสายกลับ (return) ของเครื่องบินวางขนานกันห่าง 1.0 cm มีกระแส 100 A สวนทางกัน แรงบนสายแต่ละเส้นในช่วงยาว 3.0 m เป็นเท่าใด และดูดหรือผลัก (μ₀ = 4π × 10⁻⁷ T·m/A)', en: 'An aircraft feed cable and its return run parallel 1.0 cm apart, each carrying 100 A in opposite directions. What is the force on each over a 3.0 m length, and is it attractive or repulsive? (μ₀ = 4π × 10⁻⁷ T·m/A)' },
       choices: [
         { th: '0.60 N ดูดกัน', en: '0.60 N, attractive' },
         { th: '0.20 N ผลักกัน', en: '0.20 N, repulsive' },
@@ -883,7 +883,7 @@ const magneticSources: Lesson = {
         NONE,
       ],
       answer: 3,
-      explain: { th: '`F = μ0I₁I₂L/(2πd) = 2 × 10⁻⁷ × 100 × 100 × 3.0 / 0.010 = 0.60 N` กระแสสวนทางจึงผลักกัน (0.20 N คือแรงต่อเมตร ลืมคูณ 3.0 m, 1.9 N คือใช้ 2d แทน 2πd)', en: '`F = μ0I₁I₂L/(2πd) = 2 × 10⁻⁷ × 100 × 100 × 3.0 / 0.010 = 0.60 N`, repulsive because the currents are opposite. (0.20 N is per metre, forgetting the 3.0 m; 1.9 N uses 2d instead of 2πd.)' },
+      explain: { th: '`F = μ₀I₁I₂L/(2πd) = 2 × 10⁻⁷ × 100 × 100 × 3.0 / 0.010 = 0.60 N` กระแสสวนทางจึงผลักกัน (0.20 N คือแรงต่อเมตร ลืมคูณ 3.0 m, 1.9 N คือใช้ 2d แทน 2πd)', en: '`F = μ₀I₁I₂L/(2πd) = 2 × 10⁻⁷ × 100 × 100 × 3.0 / 0.010 = 0.60 N`, repulsive because the currents are opposite. (0.20 N is per metre, forgetting the 3.0 m; 1.9 N uses 2d instead of 2πd.)' },
       lesson: 'tang/physics/magnetic-sources',
       calc: { got: () => (mu0 * 100 * 100 * 3) / (2 * Math.PI * 0.01), want: 0.6, tol: 1e-6 },
     },
@@ -926,7 +926,7 @@ const magneticSources: Lesson = {
     },
     {
       id: 'q11',
-      q: { th: 'ลวดตรงยาววางตามแกนของโซลีนอยด์ยาว สนามของโซลีนอยด์เท่ากับ 3.0 mT ลวดมีกระแส 10 A สนามลัพธ์ที่จุดห่างจากแกน 1.0 mm เท่าใด (μ0 = 4π × 10⁻⁷ T·m/A)', en: 'A long straight wire runs along the axis of a long solenoid whose own field is 3.0 mT. The wire carries 10 A. What is the resultant field 1.0 mm from the axis? (μ0 = 4π × 10⁻⁷ T·m/A)' },
+      q: { th: 'ลวดตรงยาววางตามแกนของโซลีนอยด์ยาว สนามของโซลีนอยด์เท่ากับ 3.0 mT ลวดมีกระแส 10 A สนามลัพธ์ที่จุดห่างจากแกน 1.0 mm เท่าใด (μ₀ = 4π × 10⁻⁷ T·m/A)', en: 'A long straight wire runs along the axis of a long solenoid whose own field is 3.0 mT. The wire carries 10 A. What is the resultant field 1.0 mm from the axis? (μ₀ = 4π × 10⁻⁷ T·m/A)' },
       choices: ['5.0 mT', '1.0 mT', '3.6 mT', '2.0 mT', NONE],
       answer: 2,
       explain: { th: 'ลวด: `B_w = 2 × 10⁻⁷ × 10/0.0010 = 2.0 mT` วนรอบลวด จึงตั้งฉากกับสนามโซลีนอยด์ที่ขนานแกน ใช้พีทาโกรัส: `B = √(3.0² + 2.0²) = 3.6 mT` (5.0 คือบวกตรง ๆ, 1.0 คือลบ, 2.0 คือสนามลวดอย่างเดียว)', en: 'Wire: `B_w = 2 × 10⁻⁷ × 10/0.0010 = 2.0 mT`, circling the wire, so perpendicular to the solenoid’s axial field. Pythagoras: `B = √(3.0² + 2.0²) = 3.6 mT`. (5.0 adds them directly, 1.0 subtracts, 2.0 is the wire alone.)' },
@@ -971,16 +971,16 @@ const magneticSources: Lesson = {
     },
     {
       id: 'q15',
-      q: { th: 'อิเล็กตรอนวิ่งเป็นวงกลมรัศมี 1.0 × 10⁻¹⁰ m ด้วยอัตราเร็ว 1.0 × 10⁶ m/s สนามแม่เหล็กที่จุดศูนย์กลางวงโคจรซึ่งเกิดจากการเคลื่อนที่นี้เท่าใด (e = 1.60 × 10⁻¹⁹ C, μ0 = 4π × 10⁻⁷ T·m/A)', en: 'An electron moves in a circle of radius 1.0 × 10⁻¹⁰ m at 1.0 × 10⁶ m/s. What magnetic field does this motion produce at the centre of the orbit? (e = 1.60 × 10⁻¹⁹ C, μ0 = 4π × 10⁻⁷ T·m/A)' },
+      q: { th: 'อิเล็กตรอนวิ่งเป็นวงกลมรัศมี 1.0 × 10⁻¹⁰ m ด้วยอัตราเร็ว 1.0 × 10⁶ m/s สนามแม่เหล็กที่จุดศูนย์กลางวงโคจรซึ่งเกิดจากการเคลื่อนที่นี้เท่าใด (e = 1.60 × 10⁻¹⁹ C, μ₀ = 4π × 10⁻⁷ T·m/A)', en: 'An electron moves in a circle of radius 1.0 × 10⁻¹⁰ m at 1.0 × 10⁶ m/s. What magnetic field does this motion produce at the centre of the orbit? (e = 1.60 × 10⁻¹⁹ C, μ₀ = 4π × 10⁻⁷ T·m/A)' },
       choices: ['0.51 T', '3.2 T', '1.6 T', '10 T', NONE],
       answer: 2,
-      explain: { th: 'อิเล็กตรอนวนรอบละ `T = 2πr/v` เทียบเป็นกระแส `I = e/T = ev/(2πr) = (1.60 × 10⁻¹⁹)(1.0 × 10⁶)/(2π × 1.0 × 10⁻¹⁰) = 2.55 × 10⁻⁴ A` แล้วใช้สูตรจุดศูนย์กลางวงหนึ่งรอบ `B = μ0I/(2r) = (4π × 10⁻⁷)(2.55 × 10⁻⁴)/(2.0 × 10⁻¹⁰) = 1.6 T` (0.51 T ใช้สูตรลวดตรง μ0I/(2πr), 3.2 T ลืมเลข 2 ใน 2r, 10 T ลืม 2π ตอนหากระแส)', en: 'The electron goes round once every `T = 2πr/v`, which is a current `I = e/T = ev/(2πr) = (1.60 × 10⁻¹⁹)(1.0 × 10⁶)/(2π × 1.0 × 10⁻¹⁰) = 2.55 × 10⁻⁴ A`. The centre of a one-turn loop: `B = μ0I/(2r) = (4π × 10⁻⁷)(2.55 × 10⁻⁴)/(2.0 × 10⁻¹⁰) = 1.6 T`. (0.51 T uses the straight-wire formula μ0I/(2πr); 3.2 T drops the 2 in 2r; 10 T forgets the 2π when finding the current.)' },
+      explain: { th: 'อิเล็กตรอนวนรอบละ `T = 2πr/v` เทียบเป็นกระแส `I = e/T = ev/(2πr) = (1.60 × 10⁻¹⁹)(1.0 × 10⁶)/(2π × 1.0 × 10⁻¹⁰) = 2.55 × 10⁻⁴ A` แล้วใช้สูตรจุดศูนย์กลางวงหนึ่งรอบ `B = μ₀I/(2r) = (4π × 10⁻⁷)(2.55 × 10⁻⁴)/(2.0 × 10⁻¹⁰) = 1.6 T` (0.51 T ใช้สูตรลวดตรง μ₀I/(2πr), 3.2 T ลืมเลข 2 ใน 2r, 10 T ลืม 2π ตอนหากระแส)', en: 'The electron goes round once every `T = 2πr/v`, which is a current `I = e/T = ev/(2πr) = (1.60 × 10⁻¹⁹)(1.0 × 10⁶)/(2π × 1.0 × 10⁻¹⁰) = 2.55 × 10⁻⁴ A`. The centre of a one-turn loop: `B = μ₀I/(2r) = (4π × 10⁻⁷)(2.55 × 10⁻⁴)/(2.0 × 10⁻¹⁰) = 1.6 T`. (0.51 T uses the straight-wire formula μ₀I/(2πr); 3.2 T drops the 2 in 2r; 10 T forgets the 2π when finding the current.)' },
       lesson: 'tang/physics/magnetic-sources',
       calc: { got: () => (mu0 * ((e * 1e6) / (2 * Math.PI * 1e-10))) / (2 * 1e-10), want: 1.6, tol: 1e-6 },
     },
     {
       id: 'q16',
-      q: { th: 'ลวดตรงยาวขนานกันสามเส้นอยู่ในระนาบกระดาษ: ลวด X มีกระแส 40 A ขึ้นไปทางบนกระดาษ ลวด Y อยู่ทางขวาของ X ห่าง 2.0 cm มีกระแส 10 A ลงไปทางล่างกระดาษ ลวด Z อยู่ทางขวาของ Y ห่าง 4.0 cm มีกระแส 20 A ขึ้นไปทางบน แรงลัพธ์บนลวด Y ช่วงยาว 0.50 m มีขนาดและทิศใด (μ0 = 4π × 10⁻⁷ T·m/A)', en: 'Three long parallel wires lie in the plane of the page. Wire X carries 40 A up the page. Wire Y, 2.0 cm to the right of X, carries 10 A down the page. Wire Z, 4.0 cm to the right of Y, carries 20 A up the page. What are the size and direction of the net force on a 0.50 m length of Y? (μ0 = 4π × 10⁻⁷ T·m/A)' },
+      q: { th: 'ลวดตรงยาวขนานกันสามเส้นอยู่ในระนาบกระดาษ: ลวด X มีกระแส 40 A ขึ้นไปทางบนกระดาษ ลวด Y อยู่ทางขวาของ X ห่าง 2.0 cm มีกระแส 10 A ลงไปทางล่างกระดาษ ลวด Z อยู่ทางขวาของ Y ห่าง 4.0 cm มีกระแส 20 A ขึ้นไปทางบน แรงลัพธ์บนลวด Y ช่วงยาว 0.50 m มีขนาดและทิศใด (μ₀ = 4π × 10⁻⁷ T·m/A)', en: 'Three long parallel wires lie in the plane of the page. Wire X carries 40 A up the page. Wire Y, 2.0 cm to the right of X, carries 10 A down the page. Wire Z, 4.0 cm to the right of Y, carries 20 A up the page. What are the size and direction of the net force on a 0.50 m length of Y? (μ₀ = 4π × 10⁻⁷ T·m/A)' },
       choices: [
         { th: '1.5 × 10⁻³ N ไปทาง Z', en: '1.5 × 10⁻³ N, toward Z' },
         { th: '2.5 × 10⁻³ N ไปทาง Z', en: '2.5 × 10⁻³ N, toward Z' },
@@ -1013,8 +1013,8 @@ const induction: Lesson = {
     {
       kind: 'terms',
       items: [
-        { en: 'Relative permeability (k_M = B/B0)', th: 'สภาพให้ซึมผ่านได้สัมพัทธ์' },
-        { en: 'Permeability (μ = k_M μ0)', th: 'สภาพให้ซึมผ่านได้ของวัสดุ' },
+        { en: 'Relative permeability (k_M = B/B₀)', th: 'สภาพให้ซึมผ่านได้สัมพัทธ์' },
+        { en: 'Permeability (μ = k_M μ₀)', th: 'สภาพให้ซึมผ่านได้ของวัสดุ' },
         { en: 'Diamagnetic', th: 'ไดอาแมกเนติก', note: { th: 'k_M น้อยกว่า 1 เล็กน้อย เช่น ตะกั่ว ทองแดง', en: 'k_M slightly below 1, e.g. lead, copper' } },
         { en: 'Paramagnetic', th: 'พาราแมกเนติก', note: { th: 'k_M มากกว่า 1 เล็กน้อย เช่น อะลูมิเนียม', en: 'k_M slightly above 1, e.g. aluminium' } },
         { en: 'Ferromagnetic', th: 'เฟอร์โรแมกเนติก', note: { th: 'k_M ตั้งแต่ราว 50 ขึ้นไป เช่น เหล็ก', en: 'k_M about 50 or more, e.g. iron' } },
@@ -1032,17 +1032,17 @@ const induction: Lesson = {
     {
       kind: 'text',
       body: {
-        th: 'วัสดุส่วนใหญ่มีผลต่อสนามแม่เหล็กคงที่น้อยมาก วิธีวัดผลนี้: นำโซลีนอยด์ยาวหรือทอรอยด์ไว้ในสุญญากาศ ปล่อยกระแสคงที่ อ่านสนามได้ B0 แล้วเติมวัสดุเข้าไปเป็นแกน สนามจะเปลี่ยนเป็น B นิยาม\n\n- **สภาพให้ซึมผ่านได้สัมพัทธ์ (Relative permeability):** `k_M = B/B0` (ไม่มีหน่วย)\n- **สภาพให้ซึมผ่านได้ (Permeability) ของวัสดุ:** `μ = k_M μ0`\n\nแบ่งวัสดุได้ 3 กลุ่ม:\n\n- **ไดอาแมกเนติก (Diamagnetic):** k_M **น้อยกว่า 1 เล็กน้อย** (ตะกั่วแข็ง 0.999984) ทำให้ B **ลดลงเล็กน้อย**\n- **พาราแมกเนติก (Paramagnetic):** k_M **มากกว่า 1 เล็กน้อย** (อะลูมิเนียม 1.000021) ทำให้ B **เพิ่มขึ้นเล็กน้อย**\n- **เฟอร์โรแมกเนติก (Ferromagnetic):** เหล็กและโลหะผสม k_M **ราว 50 ขึ้นไป** (หลายร้อยถึงหลายพันก็มี) ทำให้ B **เพิ่มขึ้นมาก**\n\nเนื่องจาก B และฟลักซ์ Φ = BA แปรตามกัน (A เท่าเดิม) ถ้าโจทย์ให้ฟลักซ์ก่อนและหลังใส่แกน `k_M = Φ/Φ0` ได้เลย',
-        en: 'Most materials affect a steady magnetic field only very slightly. To measure the effect, put a long solenoid or a toroid in vacuum with a fixed current: the field inside is B0. Fill the core with a material and the field becomes B. Define\n\n- **Relative permeability:** `k_M = B/B0` (no unit).\n- **Permeability of the material:** `μ = k_M μ0`.\n\nThree groups of materials:\n\n- **Diamagnetic:** k_M **slightly less than 1** (solid lead 0.999984): B **decreases slightly**.\n- **Paramagnetic:** k_M **slightly more than 1** (aluminium 1.000021): B **increases slightly**.\n- **Ferromagnetic:** iron and its alloys, k_M **about 50 or more** (hundreds or thousands): B **increases greatly**.\n\nBecause B and the flux Φ = BA go together (same A), if a question gives the flux before and after the core goes in, `k_M = Φ/Φ0` directly.',
+        th: 'วัสดุส่วนใหญ่มีผลต่อสนามแม่เหล็กคงที่น้อยมาก วิธีวัดผลนี้: นำโซลีนอยด์ยาวหรือทอรอยด์ไว้ในสุญญากาศ ปล่อยกระแสคงที่ อ่านสนามได้ B₀ แล้วเติมวัสดุเข้าไปเป็นแกน สนามจะเปลี่ยนเป็น B นิยาม\n\n- **สภาพให้ซึมผ่านได้สัมพัทธ์ (Relative permeability):** `k_M = B/B₀` (ไม่มีหน่วย)\n- **สภาพให้ซึมผ่านได้ (Permeability) ของวัสดุ:** `μ = k_M μ₀`\n\nแบ่งวัสดุได้ 3 กลุ่ม:\n\n- **ไดอาแมกเนติก (Diamagnetic):** k_M **น้อยกว่า 1 เล็กน้อย** (ตะกั่วแข็ง 0.999984) ทำให้ B **ลดลงเล็กน้อย**\n- **พาราแมกเนติก (Paramagnetic):** k_M **มากกว่า 1 เล็กน้อย** (อะลูมิเนียม 1.000021) ทำให้ B **เพิ่มขึ้นเล็กน้อย**\n- **เฟอร์โรแมกเนติก (Ferromagnetic):** เหล็กและโลหะผสม k_M **ราว 50 ขึ้นไป** (หลายร้อยถึงหลายพันก็มี) ทำให้ B **เพิ่มขึ้นมาก**\n\nเนื่องจาก B และฟลักซ์ Φ = BA แปรตามกัน (A เท่าเดิม) ถ้าโจทย์ให้ฟลักซ์ก่อนและหลังใส่แกน `k_M = Φ/Φ₀` ได้เลย',
+        en: 'Most materials affect a steady magnetic field only very slightly. To measure the effect, put a long solenoid or a toroid in vacuum with a fixed current: the field inside is B₀. Fill the core with a material and the field becomes B. Define\n\n- **Relative permeability:** `k_M = B/B₀` (no unit).\n- **Permeability of the material:** `μ = k_M μ₀`.\n\nThree groups of materials:\n\n- **Diamagnetic:** k_M **slightly less than 1** (solid lead 0.999984): B **decreases slightly**.\n- **Paramagnetic:** k_M **slightly more than 1** (aluminium 1.000021): B **increases slightly**.\n- **Ferromagnetic:** iron and its alloys, k_M **about 50 or more** (hundreds or thousands): B **increases greatly**.\n\nBecause B and the flux Φ = BA go together (same A), if a question gives the flux before and after the core goes in, `k_M = Φ/Φ₀` directly.',
       },
     },
     {
       kind: 'formula',
       label: { th: 'สภาพให้ซึมผ่านได้', en: 'Permeability' },
-      expr: 'k_M = B / B0      μ = k_M μ0      B = k_M μ0 n I',
+      expr: 'k_M = B / B₀      μ = k_M μ₀      B = k_M μ₀ n I',
       vars: [
-        { sym: 'B0', meaning: { th: 'สนามเมื่อแกนเป็นสุญญากาศ (อากาศใช้แทนได้) ด้วยกระแสเดียวกัน', en: 'field with a vacuum (or air) core and the same current' } },
-        { sym: 'μ0', meaning: { th: '4π × 10⁻⁷ T·m/A', en: '4π × 10⁻⁷ T·m/A' } },
+        { sym: 'B₀', meaning: { th: 'สนามเมื่อแกนเป็นสุญญากาศ (อากาศใช้แทนได้) ด้วยกระแสเดียวกัน', en: 'field with a vacuum (or air) core and the same current' } },
+        { sym: 'μ₀', meaning: { th: '4π × 10⁻⁷ T·m/A', en: '4π × 10⁻⁷ T·m/A' } },
       ],
     },
 
@@ -1086,7 +1086,7 @@ const induction: Lesson = {
     {
       kind: 'text',
       body: {
-        th: 'ขดลวด N รอบ ถ้าฟลักซ์ผ่านแต่ละรอบเปลี่ยนไป ΔΦ ในเวลา Δt **emf เฉลี่ย** ที่เกิดระหว่างปลายทั้งสองของขดคือ\n\n`emf = −N ΔΦ/Δt` (โวลต์ เมื่อ ΔΦ/Δt เป็น Wb/s)\n\n- ยิ่งรอบมาก ยิ่งเปลี่ยนเร็ว emf ยิ่งมาก (แต่ละรอบเหมือนแบตเตอรี่ต่ออนุกรม)\n- **เครื่องหมายลบ** บอกว่า emf เหนี่ยวนำ **ต้านการเปลี่ยนแปลง** ที่ทำให้มันเกิด (กฎของเลนซ์ หัวข้อถัดไป) เวลาคำนวณขนาดใช้ค่าสัมบูรณ์ `|emf| = N|ΔΦ|/Δt`\n- ΔΦ = Φ_ปลาย − Φ_ต้น ถ้าสนาม **กลับทิศ** ฟลักซ์เปลี่ยนจาก +BA เป็น −BA ได้ `|ΔΦ| = 2BA`\n\n**ประจุที่ไหลผ่านวงจร:** ถ้าวงจรมีความต้านทานรวม R กระแส `I = emf/R` ประจุทั้งหมด `Δq = IΔt = NΔΦ/R` **ไม่ขึ้นกับว่าเปลี่ยนเร็วหรือช้า** หลักนี้ใช้ในขดค้นหา (Search coil) ต่อกับกัลวานอมิเตอร์เพื่อวัด B: ดึงขดออกจากสนามแล้ววัดประจุ ได้ `B = RΔq/(NA)`',
+        th: 'ขดลวด N รอบ ถ้าฟลักซ์ผ่านแต่ละรอบเปลี่ยนไป ΔΦ ในเวลา Δt **emf เฉลี่ย** ที่เกิดระหว่างปลายทั้งสองของขดคือ\n\n`emf = −N ΔΦ/Δt` (โวลต์ เมื่อ ΔΦ/Δt เป็น Wb/s)\n\n- ยิ่งรอบมาก ยิ่งเปลี่ยนเร็ว emf ยิ่งมาก (แต่ละรอบเหมือนแบตเตอรี่ต่ออนุกรม)\n- **เครื่องหมายลบ** บอกว่า emf เหนี่ยวนำ **ต้านการเปลี่ยนแปลง** ที่ทำให้มันเกิด (กฎของเลนซ์ หัวข้อถัดไป) เวลาคำนวณขนาดใช้ค่าสัมบูรณ์ `|emf| = N|ΔΦ|/Δt`\n- `ΔΦ = Φ_{ปลาย} − Φ_{ต้น}` ถ้าสนาม **กลับทิศ** ฟลักซ์เปลี่ยนจาก +BA เป็น −BA ได้ `|ΔΦ| = 2BA`\n\n**ประจุที่ไหลผ่านวงจร:** ถ้าวงจรมีความต้านทานรวม R กระแส `I = emf/R` ประจุทั้งหมด `Δq = IΔt = NΔΦ/R` **ไม่ขึ้นกับว่าเปลี่ยนเร็วหรือช้า** หลักนี้ใช้ในขดค้นหา (Search coil) ต่อกับกัลวานอมิเตอร์เพื่อวัด B: ดึงขดออกจากสนามแล้ววัดประจุ ได้ `B = RΔq/(NA)`',
         en: 'For a coil of N turns, if the flux through each turn changes by ΔΦ in a time Δt, the **average emf** between its ends is\n\n`emf = −N ΔΦ/Δt` (volts when ΔΦ/Δt is in Wb/s).\n\n- More turns and faster change mean more emf (each turn acts like a cell in series).\n- **The minus sign** says the induced emf **opposes the change** that causes it (Lenz’s law, next). For the size, use `|emf| = N|ΔΦ|/Δt`.\n- ΔΦ = Φ_final − Φ_initial. If the field **reverses**, the flux goes from +BA to −BA: `|ΔΦ| = 2BA`.\n\n**Charge through the circuit:** with total resistance R, `I = emf/R`, so the total charge `Δq = IΔt = NΔΦ/R`, **however fast or slowly the change happens**. A search coil with a galvanometer uses this to measure B: pull the coil out of the field, measure the charge, and `B = RΔq/(NA)`.',
       },
     },
@@ -1122,7 +1122,7 @@ const induction: Lesson = {
     {
       kind: 'formula',
       label: { th: 'แรงเคลื่อนไฟฟ้าจากการเคลื่อนที่', en: 'Motional emf' },
-      expr: 'emf = B L v      I = BLv / R      F = B²L²v / R      P = Fv = I²R\nrotating rod: emf = ½ B ω L² = B π L² f\nfalling rod: v_t = m g R / (B² L²)      incline, vertical B: v_t = m g R sinθ / (B² L² cos²θ)',
+      expr: 'emf = B L v      I = BLv / R      F = B²L²v / R      P = Fv = I²R\n{rotating rod}: emf = ½ B ω L² = B π L² f\n{falling rod}: v_t = m g R / (B² L²)      incline, vertical B: v_t = m g R sinθ / (B² L² cos²θ)',
       vars: [
         { sym: 'L', meaning: { th: 'ความยาวแท่งที่ตัดเส้นสนาม (m)', en: 'length of rod cutting the field (m)' } },
         { sym: 'v', meaning: { th: 'ความเร็วตั้งฉากกับ B และแท่ง (m/s)', en: 'velocity perpendicular to B and to the rod (m/s)' } },
@@ -1245,7 +1245,7 @@ const induction: Lesson = {
       q: { th: 'หน่วยเวเบอร์ (Wb) ของฟลักซ์แม่เหล็กเท่ากับข้อใด', en: 'The weber (Wb), the unit of magnetic flux, equals' },
       choices: ['T/m²', 'T·m', 'T·m²', 'T/m'],
       answer: 2,
-      why: { th: '`Φ = BA` หน่วยจึงเป็น `T × m²` (กลับกัน `1 T = 1 Wb/m²`) และ `1 Wb = 1 V·s` จากกฎของฟาราเดย์', en: '`Φ = BA`, so the unit is `T × m²` (conversely `1 T = 1 Wb/m²`), and `1 Wb = 1 V·s` from Faraday’s law.' },
+      why: { th: '`Φ = BA` หน่วยจึงเป็น `{T × m²}` (กลับกัน `1 T = 1 Wb/m²`) และ `1 Wb = 1 V·s` จากกฎของฟาราเดย์', en: '`Φ = BA`, so the unit is `{T × m²}` (conversely `1 T = 1 Wb/m²`), and `1 Wb = 1 V·s` from Faraday’s law.' },
     },
     {
       kind: 'check',
@@ -1303,7 +1303,7 @@ const induction: Lesson = {
       q: { th: 'ฟลักซ์ในโซลีนอยด์แกนอากาศเท่ากับ 2.0 × 10⁻⁶ Wb เมื่อใส่แกนเหล็กโดยกระแสเท่าเดิม ฟลักซ์เป็น 1.5 × 10⁻³ Wb สภาพให้ซึมผ่านได้สัมพัทธ์ของเหล็กเท่าใด', en: 'The flux in an air-core solenoid is 2.0 × 10⁻⁶ Wb. With an iron core and the same current it is 1.5 × 10⁻³ Wb. What is the relative permeability of the iron?' },
       choices: ['1.3 × 10⁻³', '750', '7.5', NONE],
       answer: 1,
-      explain: { th: '`k_M = B/B0 = Φ/Φ0 = 1.5 × 10⁻³ / 2.0 × 10⁻⁶ = 750` (1.3 × 10⁻³ คือหารกลับด้าน)', en: '`k_M = B/B0 = Φ/Φ0 = 1.5 × 10⁻³ / 2.0 × 10⁻⁶ = 750`. (1.3 × 10⁻³ divides the wrong way.)' },
+      explain: { th: '`k_M = B/B₀ = Φ/Φ₀ = 1.5 × 10⁻³ / 2.0 × 10⁻⁶ = 750` (1.3 × 10⁻³ คือหารกลับด้าน)', en: '`k_M = B/B₀ = Φ/Φ₀ = 1.5 × 10⁻³ / 2.0 × 10⁻⁶ = 750`. (1.3 × 10⁻³ divides the wrong way.)' },
       lesson: 'tang/physics/induction',
       calc: { got: () => 1.5e-3 / 2e-6, want: 750, tol: 1e-6 },
     },
@@ -1449,10 +1449,10 @@ const induction: Lesson = {
     },
     {
       id: 'q16',
-      q: { th: 'โซลีนอยด์ยาว 50 cm พัน 2000 รอบบนแกนเหล็กรัศมี 1.0 cm ที่มีสภาพให้ซึมผ่านได้สัมพัทธ์ 400 เมื่อกระแส 0.50 A ฟลักซ์ผ่านหน้าตัดของโซลีนอยด์เท่าใด (μ0 = 4π × 10⁻⁷ T·m/A)', en: 'A 50 cm solenoid has 2000 turns wound on an iron core of radius 1.0 cm with relative permeability 400. With 0.50 A, what is the flux through its cross-section? (μ0 = 4π × 10⁻⁷ T·m/A)' },
+      q: { th: 'โซลีนอยด์ยาว 50 cm พัน 2000 รอบบนแกนเหล็กรัศมี 1.0 cm ที่มีสภาพให้ซึมผ่านได้สัมพัทธ์ 400 เมื่อกระแส 0.50 A ฟลักซ์ผ่านหน้าตัดของโซลีนอยด์เท่าใด (μ₀ = 4π × 10⁻⁷ T·m/A)', en: 'A 50 cm solenoid has 2000 turns wound on an iron core of radius 1.0 cm with relative permeability 400. With 0.50 A, what is the flux through its cross-section? (μ₀ = 4π × 10⁻⁷ T·m/A)' },
       choices: ['0.32 mWb', '0.16 mWb', '1.26 mWb', '7.9 × 10⁻⁷ Wb', NONE],
       answer: 0,
-      explain: { th: '`n = 2000/0.50 = 4000 /m` → `B = k_M μ0 n I = 400 × 4π × 10⁻⁷ × 4000 × 0.50 = 1.01 T` เส้นสนามตั้งฉากกับหน้าตัด `Φ = BA = 1.01 × π(0.010)² = 3.2 × 10⁻⁴ Wb = 0.32 mWb` (0.16 mWb ใช้ N = 2000 แทน n, 1.26 mWb ใช้เส้นผ่านศูนย์กลาง 2.0 cm เป็นรัศมี, 7.9 × 10⁻⁷ Wb ลืมแกนเหล็ก)', en: '`n = 2000/0.50 = 4000 /m` → `B = k_M μ0 n I = 400 × 4π × 10⁻⁷ × 4000 × 0.50 = 1.01 T`. The lines cross the section at right angles: `Φ = BA = 1.01 × π(0.010)² = 3.2 × 10⁻⁴ Wb = 0.32 mWb`. (0.16 mWb uses N = 2000 instead of n; 1.26 mWb takes the 2.0 cm diameter as the radius; 7.9 × 10⁻⁷ Wb forgets the iron.)' },
+      explain: { th: '`n = 2000/0.50 = 4000 {/m}` → `B = k_M μ₀ n I = 400 × 4π × 10⁻⁷ × 4000 × 0.50 = 1.01 T` เส้นสนามตั้งฉากกับหน้าตัด `Φ = BA = 1.01 × π(0.010)² = 3.2 × 10⁻⁴ Wb = 0.32 mWb` (0.16 mWb ใช้ N = 2000 แทน n, 1.26 mWb ใช้เส้นผ่านศูนย์กลาง 2.0 cm เป็นรัศมี, 7.9 × 10⁻⁷ Wb ลืมแกนเหล็ก)', en: '`n = 2000/0.50 = 4000 {/m}` → `B = k_M μ₀ n I = 400 × 4π × 10⁻⁷ × 4000 × 0.50 = 1.01 T`. The lines cross the section at right angles: `Φ = BA = 1.01 × π(0.010)² = 3.2 × 10⁻⁴ Wb = 0.32 mWb`. (0.16 mWb uses N = 2000 instead of n; 1.26 mWb takes the 2.0 cm diameter as the radius; 7.9 × 10⁻⁷ Wb forgets the iron.)' },
       lesson: 'tang/physics/induction',
       calc: { got: () => 400 * mu0 * (2000 / 0.5) * 0.5 * Math.PI * 0.01 ** 2 * 1000, want: 0.32, tol: 0.005 },
     },
@@ -1495,7 +1495,7 @@ const generatorsMotors: Lesson = {
     {
       kind: 'text',
       body: {
-        th: '**เครื่องกำเนิดไฟฟ้า** เปลี่ยน **พลังงานกลเป็นพลังงานไฟฟ้า** แหล่งพลังงานภายนอก (เครื่องยนต์ดีเซล กังหันไอน้ำ กังหันลม หรือเครื่องยนต์อากาศยาน) หมุน **ขดอาร์เมเจอร์ (Armature)** ในสนามแม่เหล็ก B ลวดของขดตัดเส้นสนาม ฟลักซ์ผ่านขดเปลี่ยนตลอดเวลา จึงเกิด emf ตามกฎของฟาราเดย์\n\nขด N รอบ พื้นที่ A หมุนด้วยความถี่ f รอบต่อวินาที (ω = 2πf): ฟลักซ์ `Φ = BA cos ωt` และ\n\n`emf = 2πNABf sin 2πft = NABω sin ωt`\n\n(ตำราบางเล่มเขียนเป็น cos ต่างกันแค่จุดเริ่มนับเวลา t = 0)\n\n- **แอมพลิจูด (ค่าสูงสุด)** `emf₀ = 2πNABf = NABω` แปรตาม N, A, B และ **ความเร็วรอบ** เพิ่มฟลักซ์ต่อขั้วเป็น 2 เท่า หรือหมุนเร็วขึ้น 2 เท่า emf ก็ 2 เท่า (หมุนเร็วขึ้นยังทำให้ความถี่ของไฟเพิ่มด้วย)\n- emf สูงสุดเมื่อระนาบขด **ขนาน** กับ B (ฟลักซ์เป็นศูนย์แต่เปลี่ยนเร็วที่สุด) และเป็นศูนย์เมื่อระนาบขดตั้งฉากกับ B (ฟลักซ์สูงสุด)\n- **วงแหวนลื่น (Slip rings) กับแปรงถ่าน:** ปลายขดแต่ละข้างต่อกับวงแหวนของตัวเอง ไฟที่ออกมาสลับขั้วตามขด → **ไฟสลับ (AC)**\n- **คอมมิวเทเตอร์ (Commutator):** วงแหวนผ่าซีกสลับขั้วการต่อทุกครึ่งรอบ ไฟที่ออกมาจึงไม่เปลี่ยนขั้ว → **ไฟตรงแบบกระเพื่อม (Pulsating DC)** ค่าเฉลี่ย = 0.637 emf₀\n- **emf เฉลี่ยต่อรอบ:** ในหนึ่งรอบ ฟลักซ์ผ่านขดเปลี่ยน BA → −BA → BA รวมเปลี่ยนไป 4BA ขนาด emf เฉลี่ยจึงเป็น `N × 4BA × f = 0.637 emf₀` บางโจทย์บอกเป็น "ฟลักซ์ที่ตัดต่อรอบ Φ_cut" ก็ใช้ `emf เฉลี่ย = N Φ_cut f` (f เป็นรอบ/s)\n\n**พลังงานมาจากไหน:** เมื่อดึงกระแสจากเครื่องกำเนิด กระแสในขดอยู่ในสนามจึงถูกแรงที่ **ต้านการหมุน** (กฎของเลนซ์) ยิ่งใช้ไฟมาก ยิ่งหมุนยาก งานที่ต้องทำสู้แรงนี้คือแหล่งพลังงานไฟฟ้า:\n\n`พลังงานกลที่ใส่ = พลังงานไฟฟ้าที่ได้ + การสูญเสียจากแรงเสียดทานและความร้อน` (ปกติสูญเสียเพียงส่วนน้อย)\n\nจึงหาได้ว่าต้องใช้ทอร์กเท่าใดหมุนเครื่องกำเนิด: `τ = (P_ออก + การสูญเสีย)/ω` และกังหันลมจ่ายไฟได้ไม่เกินพลังงานจลน์ที่อากาศเสียไปต่อวินาที `½(Δm/Δt)(v₁² − v₂²)`',
+        th: '**เครื่องกำเนิดไฟฟ้า** เปลี่ยน **พลังงานกลเป็นพลังงานไฟฟ้า** แหล่งพลังงานภายนอก (เครื่องยนต์ดีเซล กังหันไอน้ำ กังหันลม หรือเครื่องยนต์อากาศยาน) หมุน **ขดอาร์เมเจอร์ (Armature)** ในสนามแม่เหล็ก B ลวดของขดตัดเส้นสนาม ฟลักซ์ผ่านขดเปลี่ยนตลอดเวลา จึงเกิด emf ตามกฎของฟาราเดย์\n\nขด N รอบ พื้นที่ A หมุนด้วยความถี่ f รอบต่อวินาที (ω = 2πf): ฟลักซ์ `Φ = BA cos ωt` และ\n\n`emf = 2πNABf sin 2πft = NABω sin ωt`\n\n(ตำราบางเล่มเขียนเป็น cos ต่างกันแค่จุดเริ่มนับเวลา t = 0)\n\n- **แอมพลิจูด (ค่าสูงสุด)** `emf₀ = 2πNABf = NABω` แปรตาม N, A, B และ **ความเร็วรอบ** เพิ่มฟลักซ์ต่อขั้วเป็น 2 เท่า หรือหมุนเร็วขึ้น 2 เท่า emf ก็ 2 เท่า (หมุนเร็วขึ้นยังทำให้ความถี่ของไฟเพิ่มด้วย)\n- emf สูงสุดเมื่อระนาบขด **ขนาน** กับ B (ฟลักซ์เป็นศูนย์แต่เปลี่ยนเร็วที่สุด) และเป็นศูนย์เมื่อระนาบขดตั้งฉากกับ B (ฟลักซ์สูงสุด)\n- **วงแหวนลื่น (Slip rings) กับแปรงถ่าน:** ปลายขดแต่ละข้างต่อกับวงแหวนของตัวเอง ไฟที่ออกมาสลับขั้วตามขด → **ไฟสลับ (AC)**\n- **คอมมิวเทเตอร์ (Commutator):** วงแหวนผ่าซีกสลับขั้วการต่อทุกครึ่งรอบ ไฟที่ออกมาจึงไม่เปลี่ยนขั้ว → **ไฟตรงแบบกระเพื่อม (Pulsating DC)** ค่าเฉลี่ย = 0.637 emf₀\n- **emf เฉลี่ยต่อรอบ:** ในหนึ่งรอบ ฟลักซ์ผ่านขดเปลี่ยน BA → −BA → BA รวมเปลี่ยนไป 4BA ขนาด emf เฉลี่ยจึงเป็น `N × 4BA × f = 0.637 emf₀` บางโจทย์บอกเป็น "ฟลักซ์ที่ตัดต่อรอบ Φ_cut" ก็ใช้ `emf เฉลี่ย = N Φ_cut f` (f เป็นรอบ/s)\n\n**พลังงานมาจากไหน:** เมื่อดึงกระแสจากเครื่องกำเนิด กระแสในขดอยู่ในสนามจึงถูกแรงที่ **ต้านการหมุน** (กฎของเลนซ์) ยิ่งใช้ไฟมาก ยิ่งหมุนยาก งานที่ต้องทำสู้แรงนี้คือแหล่งพลังงานไฟฟ้า:\n\n`พลังงานกลที่ใส่ = พลังงานไฟฟ้าที่ได้ + การสูญเสียจากแรงเสียดทานและความร้อน` (ปกติสูญเสียเพียงส่วนน้อย)\n\nจึงหาได้ว่าต้องใช้ทอร์กเท่าใดหมุนเครื่องกำเนิด: `τ = (P_{ออก} + การสูญเสีย)/ω` และกังหันลมจ่ายไฟได้ไม่เกินพลังงานจลน์ที่อากาศเสียไปต่อวินาที `½(Δm/Δt)(v₁² − v₂²)`',
         en: 'A **generator** converts **mechanical energy into electrical energy**. An outside energy source (a diesel engine, a steam turbine, a wind turbine, an aircraft engine) turns the **armature** coil in a magnetic field B. The wires cut the field lines, the flux through the coil keeps changing, and by Faraday’s law an emf appears.\n\nA coil of N turns and area A turning at f revolutions per second (ω = 2πf) has flux `Φ = BA cos ωt`, and\n\n`emf = 2πNABf sin 2πft = NABω sin ωt`\n\n(Some books write cos; the difference is only where t = 0 is.)\n\n- **Amplitude (peak)** `emf₀ = 2πNABf = NABω`: proportional to N, A, B and **the speed**. Double the flux per pole, or double the speed, and the emf doubles. (Turning faster also raises the frequency.)\n- The emf is largest when the coil’s plane is **parallel** to B (zero flux, but changing fastest) and zero when the plane is perpendicular to B (largest flux).\n- **Slip rings and brushes:** each end of the coil has its own ring, so the output reverses with the coil → **alternating current (AC)**.\n- **Commutator:** a split ring swaps the connections every half turn, so the output never reverses → **pulsating DC**, average = 0.637 emf₀.\n- **Average emf over a turn:** in one turn the flux through the coil goes BA → −BA → BA, a total change of 4BA, so the average size of the emf is `N × 4BA × f = 0.637 emf₀`. When a problem gives the "flux cut per rotation" Φ_cut, use `average emf = N Φ_cut f` (f in rev/s).\n\n**Where the energy comes from:** when current is drawn, the current in the coil sits in the field and feels a force that **opposes the rotation** (Lenz’s law). The more electricity is used, the harder the coil is to turn. The work done against this force is the source of the electrical energy:\n\n`mechanical energy in = electrical energy out + friction and heat losses` (the losses are usually small).\n\nSo the torque needed to drive a generator is `τ = (P_out + losses)/ω`, and a wind turbine can deliver no more than the kinetic energy the air loses each second, `½(Δm/Δt)(v₁² − v₂²)`.',
       },
     },
@@ -1522,7 +1522,7 @@ const generatorsMotors: Lesson = {
     {
       kind: 'text',
       body: {
-        th: '**เครื่องกำเนิดไฟฟ้าเหมือนแบตเตอรี่ที่มีความต้านทานภายใน:** ขดอาร์เมเจอร์มีความต้านทาน r เมื่อจ่ายกระแส I แรงดันที่ขั้ว (Terminal voltage) ลดลง:\n\n`V_ขั้ว = emf − I r_a`\n\n**เครื่องกำเนิดแบบชันต์ (Shunt generator):** ใช้แม่เหล็กไฟฟ้าแทนแม่เหล็กถาวร ขดสนาม (Field coil) ต่อ **ขนาน** กับอาร์เมเจอร์ และได้ไฟจากแรงดันที่เครื่องผลิตเอง วิธีคิด:\n\n1. กระแสออกวงจรภายนอก `I_x = P/V`\n2. กระแสขดสนาม `I_f = V/R_f`\n3. กระแสอาร์เมเจอร์ `I_a = I_x + I_f` (อาร์เมเจอร์ต้องผลิตทั้งสองส่วน)\n4. emf ที่ผลิต `= V + I_a r_a`\n5. กำลังที่อาร์เมเจอร์ผลิต `= I_a × emf` = กำลังที่จ่ายออก + `I_a²r_a` + `I_f²R_f`',
+        th: '**เครื่องกำเนิดไฟฟ้าเหมือนแบตเตอรี่ที่มีความต้านทานภายใน:** ขดอาร์เมเจอร์มีความต้านทาน r เมื่อจ่ายกระแส I แรงดันที่ขั้ว (Terminal voltage) ลดลง:\n\n`V_{ขั้ว} = emf − I r_a`\n\n**เครื่องกำเนิดแบบชันต์ (Shunt generator):** ใช้แม่เหล็กไฟฟ้าแทนแม่เหล็กถาวร ขดสนาม (Field coil) ต่อ **ขนาน** กับอาร์เมเจอร์ และได้ไฟจากแรงดันที่เครื่องผลิตเอง วิธีคิด:\n\n1. กระแสออกวงจรภายนอก `I_x = P/V`\n2. กระแสขดสนาม `I_f = V/R_f`\n3. กระแสอาร์เมเจอร์ `I_a = I_x + I_f` (อาร์เมเจอร์ต้องผลิตทั้งสองส่วน)\n4. emf ที่ผลิต `= V + I_a r_a`\n5. กำลังที่อาร์เมเจอร์ผลิต `= I_a × emf` = กำลังที่จ่ายออก + `I_a²r_a` + `I_f²R_f`',
         en: '**A generator behaves like a battery with internal resistance.** The armature has resistance r, so when it supplies a current I the terminal voltage drops:\n\n`V_terminal = emf − I r_a`\n\n**Shunt generator:** electromagnets replace the permanent magnets; the field coil is connected **in parallel** with the armature and is fed by the machine’s own output. Method:\n\n1. Current to the outside circuit `I_x = P/V`.\n2. Field-coil current `I_f = V/R_f`.\n3. Armature current `I_a = I_x + I_f` (the armature must supply both).\n4. Generated emf `= V + I_a r_a`.\n5. Power developed in the armature `= I_a × emf` = power delivered + `I_a²r_a` + `I_f²R_f`.',
       },
     },
@@ -1548,7 +1548,7 @@ const generatorsMotors: Lesson = {
       kind: 'text',
       body: {
         th: '**มอเตอร์ไฟฟ้า** ทำกลับกัน: เปลี่ยน **พลังงานไฟฟ้าเป็นพลังงานกล** มอเตอร์ไฟฟ้ากระแสตรงอย่างง่ายคือขดอาร์เมเจอร์ในสนามแม่เหล็ก ป้อนกระแสผ่านแปรงถ่าน กระแสในขดทำให้เกิดทอร์ก (บทที่ 30)\n\n`τ = NIAB sinθ`\n\nปัญหาคือ เมื่อขดหมุนผ่านตำแหน่งที่ sinθ เปลี่ยนเครื่องหมาย ทอร์กจะกลับทิศและดึงขดกลับ **คอมมิวเทเตอร์แบบวงแหวนผ่าซีก (Split-ring commutator)** แก้ปัญหานี้โดย **กลับทิศกระแสในขดทุกครั้งที่ sinθ เปลี่ยนเครื่องหมาย** ทอร์กจึงหมุนไปทางเดียวกันตลอด ทอร์กเฉลี่ยแปรตาม `|NIAB|` สรุปว่า **ทอร์กของมอเตอร์แปรตามกระแสอาร์เมเจอร์และความแรงของสนาม** ใช้ทำโจทย์สัดส่วนได้: `τ₂/τ₁ = (I₂/I₁)(B₂/B₁)`\n\n**แรงเคลื่อนไฟฟ้าต้านกลับ (Back emf):** ขดที่หมุนอยู่ในสนามก็ **เป็นเครื่องกำเนิดไฟฟ้าไปด้วย** จึงเกิด emf ที่ **ต้าน** แรงดันที่ป้อน (เลนซ์) เรียกว่า back emf หรือ counter emf ขนาดแปรตามความเร็วรอบ\n\n`ความต่างศักย์สุทธิคร่อมอาร์เมเจอร์ = V − E_b` → `I_a = (V − E_b)/R_a`\n\n- **ตอนเริ่มหมุน** ขดยังไม่หมุน E_b = 0 กระแส `V/R_a` สูงมาก (R_a มักน้อยกว่า 1 Ω) อาจทำให้ขดไหม้ จึงต้องต่อ **ตัวต้านทานช่วยสตาร์ต** อนุกรม: `I = V/(R_a + R)` แล้วค่อย ๆ ลด R เมื่อมอเตอร์เร่งรอบ\n- **ไม่มีโหลด** มอเตอร์หมุนเร็วจน E_b เกือบเท่ากับ V กระแสน้อย\n- **เพิ่มโหลด** มอเตอร์ช้าลง E_b ลดลง (แปรตามรอบ) กระแสจึงเพิ่มขึ้นเอง ให้ทอร์กมากขึ้นสู้โหลด\n\n**กำลังกลที่อาร์เมเจอร์พัฒนาได้:** `P = I_a × E_b` (กำลังที่ใส่ VI ส่วนหนึ่งเป็นความร้อน `I_a²R_a` ที่เหลือคือ I_a E_b) กำลังใช้งานจริงน้อยกว่านี้เล็กน้อยเพราะแรงเสียดทาน แรงต้านอากาศ และการสูญเสียในแกนเหล็ก\n\nเชื่อมกับการหมุน: `P = τω` โดย `ω = 2π × (rpm/60)` rad/s และ `1 hp = 746 W`\n\n**มอเตอร์แบบชันต์:** ขดสนามต่อขนานกับอาร์เมเจอร์ คร่อมแรงดันเต็ม: `I_f = V/R_f` กระแสรวมจากสาย `I = I_a + I_f` ประสิทธิภาพ = `(I_a E_b)/(V I)` (ถ้าคิดเฉพาะความร้อนในอาร์เมเจอร์และขดสนาม)\n\nเครื่องเดียวกันใช้ได้ทั้งเป็นมอเตอร์และเครื่องกำเนิด: เป็น **มอเตอร์** `E_b = V − I_a r_a` (emf น้อยกว่าแรงดันขั้ว) เป็น **เครื่องกำเนิด** `emf = V + I_a r_a` (emf มากกว่าแรงดันขั้ว)',
-        en: 'An **electric motor** does the reverse: it converts **electrical energy into mechanical energy**. A simple DC motor is an armature coil in a magnetic field, fed through brushes; the current in the coil gives a torque (chapter 30):\n\n`τ = NIAB sinθ`\n\nThe catch: when the coil turns past the point where sinθ changes sign, the torque would reverse and pull it back. The **split-ring commutator** fixes this by **reversing the current in the coil every time sinθ changes sign**, so the torque always turns the coil the same way. The average torque is proportional to `|NIAB|`: **a motor’s torque is proportional to the armature current and to the field strength**, which gives ratio problems: `τ₂/τ₁ = (I₂/I₁)(B₂/B₁)`.\n\n**Back emf:** a coil turning in a field is **also a generator**, so an emf appears that **opposes** the applied voltage (Lenz). It is called the back emf or counter emf, and it is proportional to the speed.\n\n`net p.d. across the armature = V − E_b` → `I_a = (V − E_b)/R_a`\n\n- **At start-up** the coil is not turning, E_b = 0, and the current `V/R_a` is huge (R_a is often below 1 Ω) and can burn the winding. So a **starting resistance** goes in series, `I = V/(R_a + R)`, and is reduced as the motor speeds up.\n- **No load:** the motor spins until E_b is nearly V; the current is small.\n- **More load:** the motor slows, E_b falls (it goes with speed), so the current rises by itself and gives more torque to meet the load.\n\n**Mechanical power developed in the armature:** `P = I_a × E_b`. (Of the input VI, `I_a²R_a` becomes heat and the rest is I_a E_b.) The useful output is slightly less because of friction, windage and iron losses.\n\nLink to rotation: `P = τω` with `ω = 2π × (rpm/60)` rad/s, and `1 hp = 746 W`.\n\n**Shunt motor:** the field coil is in parallel with the armature, across the full voltage: `I_f = V/R_f`, line current `I = I_a + I_f`, efficiency `= (I_a E_b)/(V I)` (counting only the heat in the armature and field).\n\nThe same machine can run either way. As a **motor**, `E_b = V − I_a r_a` (emf below the terminal voltage); as a **generator**, `emf = V + I_a r_a` (emf above it).',
+        en: 'An **electric motor** does the reverse: it converts **electrical energy into mechanical energy**. A simple DC motor is an armature coil in a magnetic field, fed through brushes; the current in the coil gives a torque (chapter 30):\n\n`τ = NIAB sinθ`\n\nThe catch: when the coil turns past the point where sinθ changes sign, the torque would reverse and pull it back. The **split-ring commutator** fixes this by **reversing the current in the coil every time sinθ changes sign**, so the torque always turns the coil the same way. The average torque is proportional to `|NIAB|`: **a motor’s torque is proportional to the armature current and to the field strength**, which gives ratio problems: `τ₂/τ₁ = (I₂/I₁)(B₂/B₁)`.\n\n**Back emf:** a coil turning in a field is **also a generator**, so an emf appears that **opposes** the applied voltage (Lenz). It is called the back emf or counter emf, and it is proportional to the speed.\n\n`net {p.d.} across the armature = V − E_b` → `I_a = (V − E_b)/R_a`\n\n- **At start-up** the coil is not turning, E_b = 0, and the current `V/R_a` is huge (R_a is often below 1 Ω) and can burn the winding. So a **starting resistance** goes in series, `I = V/(R_a + R)`, and is reduced as the motor speeds up.\n- **No load:** the motor spins until E_b is nearly V; the current is small.\n- **More load:** the motor slows, E_b falls (it goes with speed), so the current rises by itself and gives more torque to meet the load.\n\n**Mechanical power developed in the armature:** `P = I_a × E_b`. (Of the input VI, `I_a²R_a` becomes heat and the rest is I_a E_b.) The useful output is slightly less because of friction, windage and iron losses.\n\nLink to rotation: `P = τω` with `ω = 2π × (rpm/60)` rad/s, and `1 hp = 746 W`.\n\n**Shunt motor:** the field coil is in parallel with the armature, across the full voltage: `I_f = V/R_f`, line current `I = I_a + I_f`, efficiency `= (I_a E_b)/(V I)` (counting only the heat in the armature and field).\n\nThe same machine can run either way. As a **motor**, `E_b = V − I_a r_a` (emf below the terminal voltage); as a **generator**, `emf = V + I_a r_a` (emf above it).',
       },
     },
     {
@@ -1701,8 +1701,8 @@ const generatorsMotors: Lesson = {
     {
       kind: 'tip',
       body: {
-        th: 'จุดที่พลาดบ่อยในบทนี้:\n\n- อ่าน ω จาก sin(ωt) แล้ว `f = ω/2π` อย่าตอบ ω เป็น Hz\n- rpm ต้องหาร 60 ก่อนเป็นรอบ/s และ `ω = 2π × rpm/60`\n- **มอเตอร์:** `E_b = V − Ir` ลบ **เครื่องกำเนิด:** `emf = V + Ir` บวก\n- กำลังกลของมอเตอร์ = `I × E_b` ไม่ใช่ `V × I` (ส่วนต่างคือความร้อน I²R)\n- ชันต์: อาร์เมเจอร์ของเครื่องกำเนิดจ่าย I_load + I_field ส่วนมอเตอร์ กระแสจากสาย = I_a + I_f\n- emf ∝ ความเร็วรอบ ทอร์ก ∝ กระแส × สนาม\n- 1 hp = 746 W',
-        en: 'Where people slip in this chapter:\n\n- Read ω from sin(ωt), then `f = ω/2π`. Don’t give ω as the frequency in Hz.\n- Divide rpm by 60 to get rev/s, and `ω = 2π × rpm/60`.\n- **Motor:** `E_b = V − Ir` (minus). **Generator:** `emf = V + Ir` (plus).\n- A motor’s mechanical power is `I × E_b`, not `V × I` (the difference is the I²R heat).\n- Shunt machines: a generator’s armature supplies I_load + I_field; a motor’s line current is I_a + I_f.\n- emf ∝ speed; torque ∝ current × field.\n- 1 hp = 746 W.',
+        th: 'จุดที่พลาดบ่อยในบทนี้:\n\n- อ่าน ω จาก sin(ωt) แล้ว `f = ω/(2π)` อย่าตอบ ω เป็น Hz\n- rpm ต้องหาร 60 ก่อนเป็นรอบ/s และ `ω = 2π × rpm/60`\n- **มอเตอร์:** `E_b = V − Ir` ลบ **เครื่องกำเนิด:** `emf = V + Ir` บวก\n- กำลังกลของมอเตอร์ = `I × E_b` ไม่ใช่ `V × I` (ส่วนต่างคือความร้อน I²R)\n- ชันต์: อาร์เมเจอร์ของเครื่องกำเนิดจ่าย I_load + I_field ส่วนมอเตอร์ กระแสจากสาย = I_a + I_f\n- emf ∝ ความเร็วรอบ ทอร์ก ∝ กระแส × สนาม\n- 1 hp = 746 W',
+        en: 'Where people slip in this chapter:\n\n- Read ω from sin(ωt), then `f = ω/(2π)`. Don’t give ω as the frequency in Hz.\n- Divide rpm by 60 to get rev/s, and `ω = 2π × rpm/60`.\n- **Motor:** `E_b = V − Ir` (minus). **Generator:** `emf = V + Ir` (plus).\n- A motor’s mechanical power is `I × E_b`, not `V × I` (the difference is the I²R heat).\n- Shunt machines: a generator’s armature supplies I_load + I_field; a motor’s line current is I_a + I_f.\n- emf ∝ speed; torque ∝ current × field.\n- 1 hp = 746 W.',
       },
     },
     { kind: 'see', to: 'tang/physics/induction', label: { th: 'ทบทวน: กฎของฟาราเดย์และเลนซ์', en: 'Review: Faraday’s and Lenz’s laws' } },
@@ -1852,7 +1852,7 @@ const generatorsMotors: Lesson = {
       q: { th: 'ขด 500 รอบ พื้นที่ 40 cm² หมุนในสนาม 0.050 T ต้องหมุนด้วยความถี่เท่าใดจึงได้ emf แอมพลิจูด 12 V', en: 'A 500-turn coil of area 40 cm² turns in a 0.050 T field. At what rotation rate does it give an emf amplitude of 12 V?' },
       choices: ['19.1 rev/s', '120 rev/s', '38.2 rev/s', NONE],
       answer: 0,
-      explain: { th: '`emf₀ = 2πNABf` → `f = emf₀/(2πNAB) = 12/(2π × 500 × 40 × 10⁻⁴ × 0.050) = 12/(2π × 0.10) = 19.1 รอบ/s` (≈ 1150 rpm) (120 คือลืม 2π, 38.2 คือใช้ π แทน 2π)', en: '`emf₀ = 2πNABf` → `f = emf₀/(2πNAB) = 12/(2π × 500 × 40 × 10⁻⁴ × 0.050) = 12/(2π × 0.10) = 19.1 rev/s` (≈ 1150 rpm). (120 forgets the 2π; 38.2 uses π instead of 2π.)' },
+      explain: { th: '`emf₀ = 2πNABf` → `f = emf₀/(2πNAB) = 12/(2π × 500 × 40 × 10⁻⁴ × 0.050) = 12/(2π × 0.10) = 19.1 {รอบ/s}` (≈ 1150 rpm) (120 คือลืม 2π, 38.2 คือใช้ π แทน 2π)', en: '`emf₀ = 2πNABf` → `f = emf₀/(2πNAB) = 12/(2π × 500 × 40 × 10⁻⁴ × 0.050) = 12/(2π × 0.10) = 19.1 rev/s` (≈ 1150 rpm). (120 forgets the 2π; 38.2 uses π instead of 2π.)' },
       lesson: 'tang/physics/generators-motors',
       calc: { got: () => 12 / (2 * Math.PI * 500 * 40e-4 * 0.05), want: 19.1, tol: 0.05 },
     },
@@ -1920,14 +1920,14 @@ const rcRl: Lesson = {
     {
       kind: 'text',
       body: {
-        th: 'ขดลวดเหนี่ยวนำ emf ให้ตัวเองได้: เมื่อกระแสในขดเปลี่ยน ฟลักซ์ที่ขดสร้างผ่านตัวเองก็เปลี่ยนตาม จึงเกิด emf ในขดนั้นเอง (กฎของฟาราเดย์) เพราะฟลักซ์แปรตามกระแส emf จึงแปรตามอัตราการเปลี่ยนกระแส:\n\n`emf = −L Δi/Δt`\n\nค่าคงตัว L เรียกว่า **ความเหนี่ยวนำตัวเอง (Self-inductance)** ขึ้นกับรูปร่างของขด (จำนวนรอบ พื้นที่ ความยาว และแกน) หน่วย **เฮนรี (H)** `1 H = 1 V·s/A` (ใช้ i ตัวเล็กแทนกระแสที่เปลี่ยนตามเวลา)\n\n**เครื่องหมายลบ:** emf เหนี่ยวนำตัวเองเป็น **back emf ที่ต้านการเปลี่ยนแปลงของกระแส** กระแสกำลังเพิ่ม มันต้านการเพิ่ม กระแสกำลังลด มันพยายามรักษากระแสไว้ ตัวเหนี่ยวนำจึงเหมือน "ความเฉื่อย" ของกระแส: ไม่ยอมให้กระแสเปลี่ยนทันที\n\n**คำนวณ L จากฟลักซ์:** `L = NΦ/I` (ฟลักซ์คล้อง NΦ ต่อหนึ่งแอมแปร์)\n\n**โซลีนอยด์ยาว** N รอบ ยาว d พื้นที่หน้าตัด A: แทน `B = μ0NI/d` ได้ `L = μ0N²A/d` ถ้ามีแกนที่สภาพให้ซึมผ่านได้ μ = k_M μ0 จะได้ `L = μN²A/d` (แกนเหล็กทำให้ L มากขึ้น k_M เท่า) สังเกตว่า L ∝ **N²** (จากสูตรนี้ หน่วยของ μ0 เขียนเป็น H/m ได้: `1 H/m = 1 T·m/A = 1 Wb/(A·m)`)\n\n**ขดที่มีความต้านทาน:** มองเป็นตัวต้านทาน R อนุกรมกับ emf เหนี่ยวนำ แรงดันคร่อมขด `V = iR + L(Δi/Δt)` เมื่อกระแสเพิ่ม และ `V = iR − L|Δi/Δt|` เมื่อกระแสลด',
-        en: 'A coil can induce an emf in itself: when its current changes, the flux it makes through itself changes too, so an emf appears in the same coil (Faraday). Since the flux is proportional to the current, the emf is proportional to the rate of change of current:\n\n`emf = −L Δi/Δt`\n\nThe constant L is the **self-inductance**. It depends on the coil’s geometry (turns, area, length, core) and is measured in **henries (H)**, `1 H = 1 V·s/A`. (Lower-case i means a current that changes with time.)\n\n**The minus sign:** the self-induced emf is a **back emf that opposes the change in current**. If the current is rising it fights the rise; if falling, it tries to keep the current going. An inductor acts like "inertia" for current: it will not let the current change instantly.\n\n**L from flux:** `L = NΦ/I` (flux linkage NΦ per ampere).\n\n**A long solenoid** of N turns, length d and cross-section A: with `B = μ0NI/d`, `L = μ0N²A/d`. With a core of permeability μ = k_M μ0, `L = μN²A/d` (an iron core makes L k_M times larger). Note L ∝ **N²**. (This formula also shows that μ0’s unit can be written H/m: `1 H/m = 1 T·m/A = 1 Wb/(A·m)`.)\n\n**A coil with resistance:** treat it as a resistance R in series with the induced emf. The voltage across the coil is `V = iR + L(Δi/Δt)` while the current rises and `V = iR − L|Δi/Δt|` while it falls.',
+        th: 'ขดลวดเหนี่ยวนำ emf ให้ตัวเองได้: เมื่อกระแสในขดเปลี่ยน ฟลักซ์ที่ขดสร้างผ่านตัวเองก็เปลี่ยนตาม จึงเกิด emf ในขดนั้นเอง (กฎของฟาราเดย์) เพราะฟลักซ์แปรตามกระแส emf จึงแปรตามอัตราการเปลี่ยนกระแส:\n\n`emf = −L Δi/Δt`\n\nค่าคงตัว L เรียกว่า **ความเหนี่ยวนำตัวเอง (Self-inductance)** ขึ้นกับรูปร่างของขด (จำนวนรอบ พื้นที่ ความยาว และแกน) หน่วย **เฮนรี (H)** `1 H = 1 V·s/A` (ใช้ i ตัวเล็กแทนกระแสที่เปลี่ยนตามเวลา)\n\n**เครื่องหมายลบ:** emf เหนี่ยวนำตัวเองเป็น **back emf ที่ต้านการเปลี่ยนแปลงของกระแส** กระแสกำลังเพิ่ม มันต้านการเพิ่ม กระแสกำลังลด มันพยายามรักษากระแสไว้ ตัวเหนี่ยวนำจึงเหมือน "ความเฉื่อย" ของกระแส: ไม่ยอมให้กระแสเปลี่ยนทันที\n\n**คำนวณ L จากฟลักซ์:** `L = NΦ/I` (ฟลักซ์คล้อง NΦ ต่อหนึ่งแอมแปร์)\n\n**โซลีนอยด์ยาว** N รอบ ยาว d พื้นที่หน้าตัด A: แทน `B = μ₀NI/d` ได้ `L = μ₀N²A/d` ถ้ามีแกนที่สภาพให้ซึมผ่านได้ μ = k_M μ₀ จะได้ `L = μN²A/d` (แกนเหล็กทำให้ L มากขึ้น k_M เท่า) สังเกตว่า L ∝ **N²** (จากสูตรนี้ หน่วยของ μ₀ เขียนเป็น H/m ได้: `1 H/m = 1 T·m/A = 1 Wb/(A·m)`)\n\n**ขดที่มีความต้านทาน:** มองเป็นตัวต้านทาน R อนุกรมกับ emf เหนี่ยวนำ แรงดันคร่อมขด `V = iR + L(Δi/Δt)` เมื่อกระแสเพิ่ม และ `V = iR − L|Δi/Δt|` เมื่อกระแสลด',
+        en: 'A coil can induce an emf in itself: when its current changes, the flux it makes through itself changes too, so an emf appears in the same coil (Faraday). Since the flux is proportional to the current, the emf is proportional to the rate of change of current:\n\n`emf = −L Δi/Δt`\n\nThe constant L is the **self-inductance**. It depends on the coil’s geometry (turns, area, length, core) and is measured in **henries (H)**, `1 H = 1 V·s/A`. (Lower-case i means a current that changes with time.)\n\n**The minus sign:** the self-induced emf is a **back emf that opposes the change in current**. If the current is rising it fights the rise; if falling, it tries to keep the current going. An inductor acts like "inertia" for current: it will not let the current change instantly.\n\n**L from flux:** `L = NΦ/I` (flux linkage NΦ per ampere).\n\n**A long solenoid** of N turns, length d and cross-section A: with `B = μ₀NI/d`, `L = μ₀N²A/d`. With a core of permeability μ = k_M μ₀, `L = μN²A/d` (an iron core makes L k_M times larger). Note L ∝ **N²**. (This formula also shows that μ₀’s unit can be written H/m: `1 H/m = 1 T·m/A = 1 Wb/(A·m)`.)\n\n**A coil with resistance:** treat it as a resistance R in series with the induced emf. The voltage across the coil is `V = iR + L(Δi/Δt)` while the current rises and `V = iR − L|Δi/Δt|` while it falls.',
       },
     },
     {
       kind: 'formula',
       label: { th: 'ความเหนี่ยวนำตัวเอง', en: 'Self-inductance' },
-      expr: 'emf = −L Δi/Δt      L = NΦ / I      solenoid: L = μ0 N² A / d  (core: μ = k_M μ0)',
+      expr: 'emf = −L Δi/Δt      L = NΦ / I      solenoid: L = μ₀ N² A / d  (core: μ = k_M μ₀)',
       vars: [
         { sym: 'L', meaning: { th: 'ความเหนี่ยวนำ (H = V·s/A)', en: 'inductance (H = V·s/A)' } },
         { sym: 'Δi/Δt', meaning: { th: 'อัตราการเปลี่ยนกระแส (A/s)', en: 'rate of change of current (A/s)' } },
@@ -1940,8 +1940,8 @@ const rcRl: Lesson = {
     {
       kind: 'text',
       body: {
-        th: 'เมื่อฟลักซ์จากขดหนึ่งผ่านอีกขดหนึ่ง การเปลี่ยนกระแสในขดหนึ่งจะเหนี่ยวนำ emf ในอีกขด ขดที่ต่อกับแหล่งจ่ายเรียกว่า **ขดปฐมภูมิ (Primary)** ขดที่ถูกเหนี่ยวนำเรียกว่า **ขดทุติยภูมิ (Secondary)**\n\n`emf_s = M Δi_p/Δt`\n\nM คือ **ความเหนี่ยวนำร่วม (Mutual inductance)** ของระบบสองขด หน่วยเฮนรีเหมือนกัน หาได้จาก `M = N_s Φ_s / i_p` (ฟลักซ์คล้องในขดทุติยภูมิต่อกระแสปฐมภูมิหนึ่งแอมแปร์) ถ้าพันสองขดบนแกนเหล็กเดียวกัน ฟลักซ์เกือบทั้งหมดจากขดหนึ่งผ่านอีกขด M จึงมาก เช่น ขดทุติยภูมิ N_s รอบพันทับบนโซลีนอยด์ยาว (N_p รอบ ยาว d พื้นที่ A แกน k_M): ฟลักซ์ `Φ = k_M μ0 (N_p/d) i_p A` ผ่านทุกรอบของขดทุติยภูมิ จึงได้ `M = k_M μ0 N_p N_s A/d`\n\nนี่คือหลักการของ **หม้อแปลงไฟฟ้า** (บทที่ 35) และ **คอยล์จุดระเบิด (Ignition coil)**: ตัดกระแสปฐมภูมิทันที Δi/Δt สูงมาก ขดทุติยภูมิที่มีรอบมากจึงได้แรงดันหลายพันโวลต์ไปทำให้เกิดประกายไฟ (แมกนีโตของเครื่องยนต์ลูกสูบก็มีขดปฐมภูมิและทุติยภูมิทำงานแบบนี้)',
-        en: 'When the flux from one coil passes through another, a changing current in one induces an emf in the other. The coil with the power source is the **primary**; the coil in which the emf is induced is the **secondary**:\n\n`emf_s = M Δi_p/Δt`\n\nM is the **mutual inductance** of the pair, also in henries. It can be found from `M = N_s Φ_s / i_p` (secondary flux linkage per ampere of primary current). Two coils wound on the same iron core share almost all their flux, so M is large. For example, a secondary of N_s turns wound over a long solenoid (N_p turns, length d, area A, core k_M) has the flux `Φ = k_M μ0 (N_p/d) i_p A` through every turn, so `M = k_M μ0 N_p N_s A/d`.\n\nThis is how a **transformer** works (chapter 35), and the **ignition coil**: break the primary current suddenly, Δi/Δt is huge, and the many-turn secondary gives thousands of volts for a spark. (A piston engine’s magneto has primary and secondary windings that work this way.)',
+        th: 'เมื่อฟลักซ์จากขดหนึ่งผ่านอีกขดหนึ่ง การเปลี่ยนกระแสในขดหนึ่งจะเหนี่ยวนำ emf ในอีกขด ขดที่ต่อกับแหล่งจ่ายเรียกว่า **ขดปฐมภูมิ (Primary)** ขดที่ถูกเหนี่ยวนำเรียกว่า **ขดทุติยภูมิ (Secondary)**\n\n`emf_s = M Δi_p/Δt`\n\nM คือ **ความเหนี่ยวนำร่วม (Mutual inductance)** ของระบบสองขด หน่วยเฮนรีเหมือนกัน หาได้จาก `M = N_s Φ_s / i_p` (ฟลักซ์คล้องในขดทุติยภูมิต่อกระแสปฐมภูมิหนึ่งแอมแปร์) ถ้าพันสองขดบนแกนเหล็กเดียวกัน ฟลักซ์เกือบทั้งหมดจากขดหนึ่งผ่านอีกขด M จึงมาก เช่น ขดทุติยภูมิ N_s รอบพันทับบนโซลีนอยด์ยาว (N_p รอบ ยาว d พื้นที่ A แกน k_M): ฟลักซ์ `Φ = k_M μ₀ (N_p/d) i_p A` ผ่านทุกรอบของขดทุติยภูมิ จึงได้ `M = k_M μ₀ N_p N_s A/d`\n\nนี่คือหลักการของ **หม้อแปลงไฟฟ้า** (บทที่ 35) และ **คอยล์จุดระเบิด (Ignition coil)**: ตัดกระแสปฐมภูมิทันที Δi/Δt สูงมาก ขดทุติยภูมิที่มีรอบมากจึงได้แรงดันหลายพันโวลต์ไปทำให้เกิดประกายไฟ (แมกนีโตของเครื่องยนต์ลูกสูบก็มีขดปฐมภูมิและทุติยภูมิทำงานแบบนี้)',
+        en: 'When the flux from one coil passes through another, a changing current in one induces an emf in the other. The coil with the power source is the **primary**; the coil in which the emf is induced is the **secondary**:\n\n`emf_s = M Δi_p/Δt`\n\nM is the **mutual inductance** of the pair, also in henries. It can be found from `M = N_s Φ_s / i_p` (secondary flux linkage per ampere of primary current). Two coils wound on the same iron core share almost all their flux, so M is large. For example, a secondary of N_s turns wound over a long solenoid (N_p turns, length d, area A, core k_M) has the flux `Φ = k_M μ₀ (N_p/d) i_p A` through every turn, so `M = k_M μ₀ N_p N_s A/d`.\n\nThis is how a **transformer** works (chapter 35), and the **ignition coil**: break the primary current suddenly, Δi/Δt is huge, and the many-turn secondary gives thousands of volts for a spark. (A piston engine’s magneto has primary and secondary windings that work this way.)',
       },
     },
     {
@@ -1976,7 +1976,7 @@ const rcRl: Lesson = {
     {
       kind: 'formula',
       label: { th: 'วงจร RC', en: 'RC circuit' },
-      expr: 'τ = R C      i₀ = ℰ / R      q∞ = C ℰ      at t = τ: i = 0.368 i₀, q = 0.632 q∞ (charging)',
+      expr: 'τ = R C      i₀ = ℰ / R      q∞ = C ℰ      {at} t = τ: i = 0.368 i₀, q = 0.632 q∞ (charging)',
       vars: [
         { sym: 'τ', meaning: { th: 'ค่าคงตัวเวลา (s) Ω × F = s', en: 'time constant (s); Ω × F = s' } },
         { sym: 'ℰ', meaning: { th: 'emf ของแบตเตอรี่ (V)', en: 'battery emf (V)' } },
@@ -2014,14 +2014,14 @@ const rcRl: Lesson = {
     {
       kind: 'text',
       body: {
-        th: 'เส้นโค้งทั้งหมดข้างบนเขียนด้วยฟังก์ชันเอกซ์โพเนนเชียล (e = 2.718 คือฐานลอการิทึมธรรมชาติ):\n\n- กระแสตัวเก็บประจุ (ทั้งอัดและคาย): `i = i₀ e^(−t/RC)`\n- ประจุขณะอัด: `q = q∞(1 − e^(−t/RC))`\n- ประจุขณะคาย: `q = q₀ e^(−t/RC)` (แรงดันก็เช่นกัน เพราะ v = q/C)\n- กระแสในตัวเหนี่ยวนำขณะเพิ่ม: `i = i∞(1 − e^(−t/(L/R)))`\n\nที่ t = τ: `e^(−1) = 0.368` และ `1 − e^(−1) = 0.632`\n\n**คุณสมบัติที่ใช้คิดเร็ว:** ทุก ๆ หนึ่ง τ ปริมาณที่ "ลด" จะคูณ 0.368 ซ้ำ ๆ หลัง n ค่าคงตัวเวลา `i = i₀(0.368)ⁿ` และ `q = q₀(0.368)ⁿ`\n\n- เหลืออยู่ (ส่วนที่ลด) หลัง 1, 2, 3, 4, 5 τ: 36.8%, 13.5%, 5.0%, 1.8%, 0.67%\n- ส่วนที่ขึ้น (อัดประจุ/RL): 63.2%, 86.5%, 95.0%, 98.2%, 99.3%\n\nหลัง 5τ ถือว่า "เสร็จ" (ต่างจากค่าสุดท้ายไม่ถึง 1%)\n\n**หาเวลาจากสัดส่วน:** ใช้ลอการิทึม เช่น เหลือครึ่งหนึ่งเมื่อ `e^(−t/τ) = 0.5` → `t = τ ln2 = 0.693τ` และอัดถึง 90% เมื่อ `e^(−t/τ) = 0.1` → `t = τ ln10 = 2.30τ`\n\nค่าที่ t ใด ๆ: คำนวณ t/τ แล้วหา e^(−t/τ) เช่น t/τ = 2 → `e^(−2) = 0.135`',
-        en: 'All the curves above are exponential functions (e = 2.718, the base of natural logarithms):\n\n- Capacitor current (charging and discharging): `i = i₀ e^(−t/RC)`\n- Charge while charging: `q = q∞(1 − e^(−t/RC))`\n- Charge while discharging: `q = q₀ e^(−t/RC)` (and the voltage too, since v = q/C)\n- Inductor current building up: `i = i∞(1 − e^(−t/(L/R)))`\n\nAt t = τ: `e^(−1) = 0.368` and `1 − e^(−1) = 0.632`.\n\n**A property for quick work:** every τ, a decaying quantity is multiplied by 0.368 again. After n time constants, `i = i₀(0.368)ⁿ` and `q = q₀(0.368)ⁿ`.\n\n- Left (decaying quantity) after 1, 2, 3, 4, 5 τ: 36.8%, 13.5%, 5.0%, 1.8%, 0.67%\n- Reached (charging / RL rise): 63.2%, 86.5%, 95.0%, 98.2%, 99.3%\n\nAfter 5τ it is effectively "done" (within 1% of the final value).\n\n**Time from a fraction:** use logarithms. Half left when `e^(−t/τ) = 0.5` → `t = τ ln2 = 0.693τ`; charged to 90% when `e^(−t/τ) = 0.1` → `t = τ ln10 = 2.30τ`.\n\nValue at any t: work out t/τ, then e^(−t/τ); e.g. t/τ = 2 → `e^(−2) = 0.135`.',
+        th: 'เส้นโค้งทั้งหมดข้างบนเขียนด้วยฟังก์ชันเอกซ์โพเนนเชียล (e = 2.718 คือฐานลอการิทึมธรรมชาติ):\n\n- กระแสตัวเก็บประจุ (ทั้งอัดและคาย): `i = i₀ e^(−t/(RC))`\n- ประจุขณะอัด: `q = q∞(1 − e^(−t/(RC)))`\n- ประจุขณะคาย: `q = q₀ e^(−t/(RC))` (แรงดันก็เช่นกัน เพราะ v = q/C)\n- กระแสในตัวเหนี่ยวนำขณะเพิ่ม: `i = i∞(1 − e^(−t/(L/R)))`\n\nที่ t = τ: `e^(−1) = 0.368` และ `1 − e^(−1) = 0.632`\n\n**คุณสมบัติที่ใช้คิดเร็ว:** ทุก ๆ หนึ่ง τ ปริมาณที่ "ลด" จะคูณ 0.368 ซ้ำ ๆ หลัง n ค่าคงตัวเวลา `i = i₀(0.368)ⁿ` และ `q = q₀(0.368)ⁿ`\n\n- เหลืออยู่ (ส่วนที่ลด) หลัง 1, 2, 3, 4, 5 τ: 36.8%, 13.5%, 5.0%, 1.8%, 0.67%\n- ส่วนที่ขึ้น (อัดประจุ/RL): 63.2%, 86.5%, 95.0%, 98.2%, 99.3%\n\nหลัง 5τ ถือว่า "เสร็จ" (ต่างจากค่าสุดท้ายไม่ถึง 1%)\n\n**หาเวลาจากสัดส่วน:** ใช้ลอการิทึม เช่น เหลือครึ่งหนึ่งเมื่อ `e^(−t/τ) = 0.5` → `t = τ ln2 = 0.693τ` และอัดถึง 90% เมื่อ `e^(−t/τ) = 0.1` → `t = τ ln10 = 2.30τ`\n\nค่าที่ t ใด ๆ: คำนวณ t/τ แล้วหา e^(−t/τ) เช่น t/τ = 2 → `e^(−2) = 0.135`',
+        en: 'All the curves above are exponential functions (e = 2.718, the base of natural logarithms):\n\n- Capacitor current (charging and discharging): `i = i₀ e^(−t/(RC))`\n- Charge while charging: `q = q∞(1 − e^(−t/(RC)))`\n- Charge while discharging: `q = q₀ e^(−t/(RC))` (and the voltage too, since v = q/C)\n- Inductor current building up: `i = i∞(1 − e^(−t/(L/R)))`\n\nAt t = τ: `e^(−1) = 0.368` and `1 − e^(−1) = 0.632`.\n\n**A property for quick work:** every τ, a decaying quantity is multiplied by 0.368 again. After n time constants, `i = i₀(0.368)ⁿ` and `q = q₀(0.368)ⁿ`.\n\n- Left (decaying quantity) after 1, 2, 3, 4, 5 τ: 36.8%, 13.5%, 5.0%, 1.8%, 0.67%\n- Reached (charging / RL rise): 63.2%, 86.5%, 95.0%, 98.2%, 99.3%\n\nAfter 5τ it is effectively "done" (within 1% of the final value).\n\n**Time from a fraction:** use logarithms. Half left when `e^(−t/τ) = 0.5` → `t = τ ln2 = 0.693τ`; charged to 90% when `e^(−t/τ) = 0.1` → `t = τ ln10 = 2.30τ`.\n\nValue at any t: work out t/τ, then e^(−t/τ); e.g. t/τ = 2 → `e^(−2) = 0.135`.',
       },
     },
     {
       kind: 'formula',
       label: { th: 'ฟังก์ชันเอกซ์โพเนนเชียลของวงจร', en: 'Circuit exponentials' },
-      expr: 'i = i₀ e^(−t/RC)      q = q∞(1 − e^(−t/RC))      q = q₀ e^(−t/RC)\ni = i∞(1 − e^(−tR/L))      after n τ: × (0.368)ⁿ      t½ = 0.693 τ',
+      expr: 'i = i₀ e^(−t/(RC))      q = q∞(1 − e^(−t/(RC)))      q = q₀ e^(−t/(RC))\ni = i∞(1 − e^(−tR/L))      after n τ: × (0.368)ⁿ      t½ = 0.693 τ',
       vars: [
         { sym: 'e', meaning: { th: '2.718', en: '2.718' } },
         { sym: 'n', meaning: { th: 'จำนวนค่าคงตัวเวลาที่ผ่านไป (t/τ)', en: 'number of time constants elapsed (t/τ)' } },
@@ -2042,11 +2042,11 @@ const rcRl: Lesson = {
     },
     {
       kind: 'example',
-      q: { th: 'โซลีนอยด์แกนอากาศยาว 25 cm พัน 800 รอบ พื้นที่หน้าตัด 2.0 cm² ความเหนี่ยวนำตัวเองเท่าใด (μ0 = 4π × 10⁻⁷ T·m/A)', en: 'An air-core solenoid 25 cm long has 800 turns and a cross-section of 2.0 cm². What is its self-inductance? (μ0 = 4π × 10⁻⁷ T·m/A)' },
+      q: { th: 'โซลีนอยด์แกนอากาศยาว 25 cm พัน 800 รอบ พื้นที่หน้าตัด 2.0 cm² ความเหนี่ยวนำตัวเองเท่าใด (μ₀ = 4π × 10⁻⁷ T·m/A)', en: 'An air-core solenoid 25 cm long has 800 turns and a cross-section of 2.0 cm². What is its self-inductance? (μ₀ = 4π × 10⁻⁷ T·m/A)' },
       choices: ['8.0 × 10⁻⁷ H', '6.43 × 10⁻² H', '0.643 mH', NONE],
       answer: 2,
       steps: [
-        { th: '`L = μ0N²A/d = 4π × 10⁻⁷ × 800² × 2.0 × 10⁻⁴ / 0.25`', en: '`L = μ0N²A/d = 4π × 10⁻⁷ × 800² × 2.0 × 10⁻⁴ / 0.25`.' },
+        { th: '`L = μ₀N²A/d = 4π × 10⁻⁷ × 800² × 2.0 × 10⁻⁴ / 0.25`', en: '`L = μ₀N²A/d = 4π × 10⁻⁷ × 800² × 2.0 × 10⁻⁴ / 0.25`.' },
         { th: '`= 4π × 10⁻⁷ × 640,000 × 8.0 × 10⁻⁴ = 6.43 × 10⁻⁴ H = 0.643 mH` ตอบ C', en: '`= 4π × 10⁻⁷ × 640,000 × 8.0 × 10⁻⁴ = 6.43 × 10⁻⁴ H = 0.643 mH`. Answer C.' },
         { th: '8.0 × 10⁻⁷ H คือใช้ N แทน N² และ 6.43 × 10⁻² H คือแปลง 2.0 cm² เป็น 2.0 × 10⁻² m² ผิด (ต้อง × 10⁻⁴)', en: '8.0 × 10⁻⁷ H uses N instead of N²; 6.43 × 10⁻² H converts 2.0 cm² to 2.0 × 10⁻² m² by mistake (it is × 10⁻⁴).' },
       ],
@@ -2095,7 +2095,7 @@ const rcRl: Lesson = {
       q: { th: 'ผลคูณ R × C (โอห์ม × ฟารัด) มีหน่วยเป็นอะไร', en: 'What is the unit of R × C (ohms × farads)?' },
       choices: [{ th: 'โอห์ม', en: 'Ohm' }, { th: 'ฟารัด', en: 'Farad' }, { th: 'วินาที', en: 'Second' }, { th: 'แอมแปร์', en: 'Ampere' }],
       answer: 2,
-      why: { th: '`Ω × F = (V/A)(C/V) = C/A = s` ค่าคงตัวเวลาจึงเป็นเวลา เช่นเดียวกับ `L/R`: `H/Ω = (V·s/A)/(V/A) = s`', en: '`Ω × F = (V/A)(C/V) = C/A = s`, so a time constant is a time. Likewise `L/R`: `H/Ω = (V·s/A)/(V/A) = s`.' },
+      why: { th: '`{Ω × F = (V/A)(C/V) = C/A = s}` ค่าคงตัวเวลาจึงเป็นเวลา เช่นเดียวกับ `L/R`: `{H/Ω = (V·s/A)/(V/A) = s}`', en: '`{Ω × F = (V/A)(C/V) = C/A = s}`, so a time constant is a time. Likewise `L/R`: `{H/Ω = (V·s/A)/(V/A) = s}`.' },
     },
     {
       kind: 'check',
@@ -2162,7 +2162,7 @@ const rcRl: Lesson = {
       q: { th: 'หน่วยเฮนรี (H) เท่ากับข้อใด', en: 'Which is equal to one henry (H)?' },
       choices: ['V/A', 'V·s/A', 'A·s/V', 'Wb·A', NONE],
       answer: 1,
-      explain: { th: 'จาก `emf = LΔi/Δt` → `L = emf × Δt/Δi` หน่วย `V·s/A` (เท่ากับ Wb/A) ส่วน V/A คือโอห์ม', en: 'From `emf = LΔi/Δt`, `L = emf × Δt/Δi`, in `V·s/A` (= Wb/A). V/A is the ohm.' },
+      explain: { th: 'จาก `emf = LΔi/Δt` → `L = emf × Δt/Δi` หน่วย `{V·s/A}` (เท่ากับ Wb/A) ส่วน V/A คือโอห์ม', en: 'From `emf = LΔi/Δt`, `L = emf × Δt/Δi`, in `{V·s/A}` (= Wb/A). V/A is the ohm.' },
       lesson: 'tang/physics/rc-rl',
     },
     {
@@ -2188,7 +2188,7 @@ const rcRl: Lesson = {
       q: { th: 'เปลี่ยนแกนอากาศของโซลีนอยด์เป็นแกนเหล็กที่มีสภาพให้ซึมผ่านได้สัมพัทธ์ 500 (อย่างอื่นเท่าเดิม) ความเหนี่ยวนำเปลี่ยนอย่างไร', en: 'A solenoid’s air core is replaced by iron of relative permeability 500 (all else unchanged). What happens to its inductance?' },
       choices: [{ th: 'เท่าเดิม', en: 'Unchanged' }, { th: 'เพิ่ม √500 เท่า', en: '√500 times larger' }, { th: 'ลดเหลือ 1/500', en: '1/500 as large' }, { th: 'เพิ่ม 500 เท่า', en: '500 times larger' }, NONE],
       answer: 3,
-      explain: { th: '`L = μN²A/d` กับ `μ = k_M μ0` L จึงแปรตาม k_M ตรง ๆ: มากขึ้น 500 เท่า', en: '`L = μN²A/d` with `μ = k_M μ0`, so L is directly proportional to k_M: 500 times larger.' },
+      explain: { th: '`L = μN²A/d` กับ `μ = k_M μ₀` L จึงแปรตาม k_M ตรง ๆ: มากขึ้น 500 เท่า', en: '`L = μN²A/d` with `μ = k_M μ₀`, so L is directly proportional to k_M: 500 times larger.' },
       lesson: 'tang/physics/rc-rl',
     },
     {
@@ -2430,7 +2430,7 @@ const ac: Lesson = {
     {
       kind: 'text',
       body: {
-        th: 'วงจรอนุกรมที่มี R, L, C ความต้านรวม (อิมพีแดนซ์) **ไม่ใช่** การบวกตรง ๆ `R + X_L + X_C` เพราะแรงดันแต่ละส่วนต่างเฟสกัน แต่เป็น:\n\n`Z = √(R² + (X_L − X_C)²)`  หน่วยโอห์ม\n\nสังเกตว่า X_L กับ X_C หักล้างกัน (แรงดันคร่อม L กับ C ต่างเฟสกัน 180°) กรณีพิเศษ: มีแค่ R กับ L → `Z = √(R² + X_L²)` มีแค่ R กับ C → `Z = √(R² + X_C²)`\n\nตัวประกอบกำลัง `cos φ = R/Z` และ `tan φ = (X_L − X_C)/R`\n\nตัวอย่าง R = 30 Ω, X_L = 80 Ω, X_C = 40 Ω: `Z = √(30² + 40²) = 50 Ω` (ไม่ใช่ 150 Ω)\n\n**ขดลวดจริงมีความต้านทานในตัว:** มองเป็น R_ขด อนุกรมกับ L ในอุดมคติ ดังนั้น\n\n- ความต้านทานทั้งหมดของวงจร = R ภายนอก + R_ขด (ใส่ผลรวมนี้แทน R ในสูตร Z และใน cos φ = R_รวม/Z)\n- อิมพีแดนซ์ของตัวขดเอง `Z_ขด = √(R_ขด² + X_L²)` โวลต์มิเตอร์คร่อมขดอ่านได้ `I × Z_ขด`\n- ขดนี้ใช้กำลัง `I²R_ขด` ด้วย ไม่ใช่ศูนย์',
+        th: 'วงจรอนุกรมที่มี R, L, C ความต้านรวม (อิมพีแดนซ์) **ไม่ใช่** การบวกตรง ๆ `R + X_L + X_C` เพราะแรงดันแต่ละส่วนต่างเฟสกัน แต่เป็น:\n\n`Z = √(R² + (X_L − X_C)²)`  หน่วยโอห์ม\n\nสังเกตว่า X_L กับ X_C หักล้างกัน (แรงดันคร่อม L กับ C ต่างเฟสกัน 180°) กรณีพิเศษ: มีแค่ R กับ L → `Z = √(R² + X_L²)` มีแค่ R กับ C → `Z = √(R² + X_C²)`\n\nตัวประกอบกำลัง `cos φ = R/Z` และ `tan φ = (X_L − X_C)/R`\n\nตัวอย่าง R = 30 Ω, X_L = 80 Ω, X_C = 40 Ω: `Z = √(30² + 40²) = 50 Ω` (ไม่ใช่ 150 Ω)\n\n**ขดลวดจริงมีความต้านทานในตัว:** มองเป็น `R_{ขด}` อนุกรมกับ L ในอุดมคติ ดังนั้น\n\n- ความต้านทานทั้งหมดของวงจร = R ภายนอก + `R_{ขด}` (ใส่ผลรวมนี้แทน R ในสูตร Z และใน `cos φ = R_{รวม}/Z`)\n- อิมพีแดนซ์ของตัวขดเอง `Z_{ขด} = √(R_{ขด}² + X_L²)` โวลต์มิเตอร์คร่อมขดอ่านได้ `I × Z_{ขด}`\n- ขดนี้ใช้กำลัง `I²R_{ขด}` ด้วย ไม่ใช่ศูนย์',
         en: 'In a series circuit with R, L and C, the total opposition (impedance) is **not** the plain sum `R + X_L + X_C`, because the separate voltages are out of phase. Instead:\n\n`Z = √(R² + (X_L − X_C)²)`, in ohms.\n\nNote that X_L and X_C cancel (the voltages across L and C are 180° apart). Special cases: R and L only → `Z = √(R² + X_L²)`; R and C only → `Z = √(R² + X_C²)`.\n\nPower factor `cos φ = R/Z`, and `tan φ = (X_L − X_C)/R`.\n\nExample: R = 30 Ω, X_L = 80 Ω, X_C = 40 Ω gives `Z = √(30² + 40²) = 50 Ω` (not 150 Ω).\n\n**A real coil has resistance of its own.** Treat it as R_coil in series with an ideal L, so:\n\n- the circuit’s total resistance = outside R + R_coil (use this sum for R in Z and in cos φ = R_total/Z);\n- the coil’s own impedance is `Z_coil = √(R_coil² + X_L²)`, and a voltmeter across the coil reads `I × Z_coil`;\n- the coil uses power `I²R_coil`, not zero.',
       },
     },
@@ -2476,7 +2476,7 @@ const ac: Lesson = {
         en: 'X_L grows with f and X_C shrinks with f, so at one frequency they are exactly equal, `X_L = X_C`. That is the **resonance frequency**:\n\n`2πf₀L = 1/(2πf₀C)` → `f₀ = 1/(2π√(LC))`\n\nAt resonance:\n\n- `Z = R`, its smallest, so the current `I = V/R` is largest;\n- φ = 0: voltage in phase with current, power factor 1;\n- V_L = V_C and they cancel, but each one can be many times the supply voltage.\n\nThis is how radios and VOR/ADF receivers are tuned: adjust C until f₀ matches the wanted frequency.',
       },
     },
-    { kind: 'formula', label: { th: 'ความถี่เรโซแนนซ์', en: 'Resonance frequency' }, expr: 'f₀ = 1 / (2π √(LC))      at f₀: X_L = X_C, Z = R, φ = 0', vars: [{ sym: 'f₀', meaning: { th: 'ความถี่เรโซแนนซ์ (Hz)', en: 'resonance frequency (Hz)' } }] },
+    { kind: 'formula', label: { th: 'ความถี่เรโซแนนซ์', en: 'Resonance frequency' }, expr: 'f₀ = 1 / (2π √(LC))      {at} f₀: X_L = X_C, Z = R, φ = 0', vars: [{ sym: 'f₀', meaning: { th: 'ความถี่เรโซแนนซ์ (Hz)', en: 'resonance frequency (Hz)' } }] },
 
     { kind: 'heading', text: { th: '9. กำลังที่สูญเสีย (Power loss)', en: '9. Power loss' } },
     {
@@ -2811,7 +2811,7 @@ const ac: Lesson = {
       q: { th: 'ขดลวดที่มีความต้านทานในตัว 16 Ω และรีแอกแตนซ์ 30 Ω ต่ออนุกรมกับตัวต้านทาน 24 Ω และแหล่งจ่าย 100 V (rms) กระแสยังผลเท่าใด', en: 'A coil with 16 Ω of resistance and 30 Ω of reactance is in series with a 24 Ω resistor on a 100 V (rms) supply. What is the effective current?' },
       choices: ['2.60 A', '1.43 A', '1.72 A', '2.00 A', NONE],
       answer: 3,
-      explain: { th: 'ความต้านทานรวม `= 24 + 16 = 40 Ω` → `Z = √(40² + 30²) = 50 Ω` → `I = 100/50 = 2.00 A` ตัวประกอบกำลัง `= 40/50 = 0.80` และโวลต์มิเตอร์คร่อมขดอ่าน `2.00 × √(16² + 30²) = 2.00 × 34 = 68 V` (2.60 A ลืมความต้านทานของขด, 1.43 A บวก 16 + 30 + 24 ตรง ๆ, 1.72 A บวก Z_ขด = 34 Ω กับ 24 Ω ตรง ๆ)', en: 'Total resistance `= 24 + 16 = 40 Ω` → `Z = √(40² + 30²) = 50 Ω` → `I = 100/50 = 2.00 A`. The power factor is `40/50 = 0.80`, and a voltmeter across the coil reads `2.00 × √(16² + 30²) = 2.00 × 34 = 68 V`. (2.60 A forgets the coil’s resistance; 1.43 A adds 16 + 30 + 24 directly; 1.72 A adds Z_coil = 34 Ω to 24 Ω directly.)' },
+      explain: { th: 'ความต้านทานรวม `= 24 + 16 = 40 Ω` → `Z = √(40² + 30²) = 50 Ω` → `I = 100/50 = 2.00 A` ตัวประกอบกำลัง `= 40/50 = 0.80` และโวลต์มิเตอร์คร่อมขดอ่าน `2.00 × √(16² + 30²) = 2.00 × 34 = 68 V` (2.60 A ลืมความต้านทานของขด, 1.43 A บวก 16 + 30 + 24 ตรง ๆ, 1.72 A บวก `Z_{ขด} = 34 Ω` กับ 24 Ω ตรง ๆ)', en: 'Total resistance `= 24 + 16 = 40 Ω` → `Z = √(40² + 30²) = 50 Ω` → `I = 100/50 = 2.00 A`. The power factor is `40/50 = 0.80`, and a voltmeter across the coil reads `2.00 × √(16² + 30²) = 2.00 × 34 = 68 V`. (2.60 A forgets the coil’s resistance; 1.43 A adds 16 + 30 + 24 directly; 1.72 A adds Z_coil = 34 Ω to 24 Ω directly.)' },
       lesson: 'tang/physics/ac',
       calc: { got: () => 100 / Math.hypot(24 + 16, 30), want: 2, tol: 1e-9 },
     },

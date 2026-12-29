@@ -1,6 +1,7 @@
 import { useEffect, useState } from 'react';
 import type { ComponentType } from 'react';
 import type { FigureProps } from '../types';
+import { htmlText } from '../math';
 import { Axes, C, FigureFrame, Label, Readout, Slider, Stage, Toggle, Vec, fmt, useAnim } from './kit';
 
 // Figures for Tang Modern physics (Schaum's ch. 41–46, App. A–H); ids start with pmd-.
@@ -173,8 +174,8 @@ function PhotoelectricFigure({ lang, params }: FigureProps) {
           rows={[
             { label: 'E = hc/λ = 1240/λ', value: `${fmt(E, 2)} eV` },
             { label: 'φ', value: `${fmt(m.phi, 1)} eV` },
-            { label: 'KEmax = E − φ', value: emits ? `${fmt(KE, 2)} eV` : th ? 'ไม่หลุด (E < φ)' : 'none (E < φ)', strong: true, color: emits ? C.green : C.red },
-            { label: 'Vs = KEmax/e', value: emits ? `${fmt(KE, 2)} V` : '—' },
+            { label: 'KE_max = E − φ', value: emits ? `${fmt(KE, 2)} eV` : th ? 'ไม่หลุด (E < φ)' : 'none (E < φ)', strong: true, color: emits ? C.green : C.red },
+            { label: 'V_s = KE_max/e', value: emits ? `${fmt(KE, 2)} V` : '—' },
             { label: 'λ₀ = 1240/φ', value: `${fmt(lam0, 0)} nm` },
           ]}
         />
@@ -271,7 +272,7 @@ function BoxFigure({ lang, params }: FigureProps) {
           {th ? 'จุดแดง = บัพ (node) ไม่พบอนุภาค · แถบฟ้า = โอกาสพบ (มากสุดที่ปฏิบัพ)' : 'red dots = nodes (never found there) · shading = where it is likely (most at antinodes)'}
         </Label>
         <Label x={280} y={250} anchor="middle" size={12}>
-          L = {fmt(L, 2)} nm = {n} × λ/2
+          {`L = ${fmt(L, 2)} nm = ${n} × λ/2`}
         </Label>
       </Stage>
     </FigureFrame>
@@ -335,7 +336,7 @@ function BohrFigure({ lang, params }: FigureProps) {
             { label: 'ΔE', value: `${fmt(dE, 2)} eV` },
             { label: 'λ = 1240/ΔE', value: `${fmt(lam, 1)} nm`, strong: true, color: col },
             { label: th ? 'ช่วงคลื่น' : 'region', value: region(lam, th) },
-            { label: th ? 'อนุกรม' : 'series', value: z === 1 ? SERIES[lower] : `n_f = ${lower}` },
+            { label: th ? 'อนุกรม' : 'series', value: z === 1 ? SERIES[lower] : htmlText(`n_f = ${lower}`) },
           ]}
         />
       }
@@ -350,7 +351,7 @@ function BohrFigure({ lang, params }: FigureProps) {
             <line x1={70} y1={y(n)} x2={200} y2={y(n)} stroke={n === nu || n === lower ? C.ink : C.faint} strokeWidth={n === nu || n === lower ? 2.5 : 1.5} />
             {n <= 4 && (
               <Label x={62} y={y(n) + 4} anchor="end" size={11} color={C.dim}>
-                n={n}
+                {`n = ${n}`}
               </Label>
             )}
             {n <= 3 && (
@@ -425,7 +426,7 @@ function ShellsFigure({ lang, params }: FigureProps) {
           rows={[
             { label: th ? 'ธาตุ' : 'element', value: `${ELEMENTS[Z - 1]} (Z = ${Z})`, strong: true },
             { label: th ? 'การจัดเรียง' : 'configuration', value: config.join(' ') },
-            { label: th ? 'ตัวล่าสุด (n, ℓ, mℓ, ms)' : 'last electron (n, ℓ, mℓ, ms)', value: `${last.n}, ${last.l}, ${last.ml}, ${last.ms > 0 ? '+½' : '−½'}`, color: C.accent },
+            { label: th ? 'ตัวล่าสุด (n, ℓ, m_{ℓ}, m_s)' : 'last electron (n, ℓ, m_{ℓ}, m_s)', value: `${last.n}, ${last.l}, ${last.ml}, ${last.ms > 0 ? '+½' : '−½'}`, color: C.accent },
             { label: th ? 'ต่อเปลือก n=1/2/3' : 'per shell n=1/2/3', value: `${counts[1]}/${counts[2]}/${counts[3]}` },
           ]}
         />
@@ -466,10 +467,10 @@ function ShellsFigure({ lang, params }: FigureProps) {
           {note}
         </Label>
         <Label x={290} y={170} size={11} color={C.dim}>
-          {th ? '↑ ms = +½   ↓ ms = −½' : '↑ ms = +½   ↓ ms = −½'}
+          {th ? '↑ m_s = +½   ↓ m_s = −½' : '↑ m_s = +½   ↓ m_s = −½'}
         </Label>
         <Label x={290} y={240} size={11} color={C.dim}>
-          {th ? 'แบบจำลองนี้ถึง Z = 18 (Ar) เท่านั้น' : 'This model runs to Z = 18 (Ar) only'}
+          {th ? 'แบบจำลองนี้ถึง Z = 18 (Ar) เท่านั้น' : '{This model runs to} Z = 18 {(Ar) only}'}
         </Label>
       </Stage>
     </FigureFrame>

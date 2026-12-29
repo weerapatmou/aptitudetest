@@ -89,7 +89,7 @@ export const tutorGK: Subject = {
           answer: 1,
           steps: [
             { th: 'ราคา × 1.15 และปริมาณ × 0.90 ต้องคูณกัน: `200,000 × 1.15 × 0.90`', en: 'Price × 1.15 and quantity × 0.90 multiply: `200,000 × 1.15 × 0.90`.' },
-            { th: '`= 207,000 USD` ตอบ B (กับดัก: 15% − 10% = 5% ได้ 210,000 ซึ่งผิด)', en: '`= USD 207,000`. Answer B. (Trap: 15% − 10% = 5% gives 210,000, which is wrong.)' },
+            { th: '`= 207,000 {USD}` ตอบ B (กับดัก: 15% − 10% = 5% ได้ 210,000 ซึ่งผิด)', en: '`= {USD} 207,000`. Answer B. (Trap: 15% − 10% = 5% gives 210,000, which is wrong.)' },
           ],
           calc: { got: () => 200000 * 1.15 * 0.9, want: 207000 },
         },
@@ -269,7 +269,7 @@ export const tutorGK: Subject = {
             en: 'These terms come in pairs: understand one picture (rising air) and you can answer several questions. Rising air expands and **cools without exchanging heat with its surroundings**: an **adiabatic** process. Dry air cools about **3 °C per 1,000 ft**, while the dew point falls only about 0.5 °C per 1,000 ft. Where they meet, the air saturates and water vapour condenses: the **cloud base**.\n\nISA at sea level: 15 °C, 1013.25 hPa, with temperature falling 2 °C per 1,000 ft (up to about 36,000 ft).',
           },
         },
-        { kind: 'figure', id: 'tut2-lapse', params: { temp: 30, dew: 20 }, caption: { th: 'ลองให้ T กับ Td ใกล้กัน: ฐานเมฆต่ำลง (ชื้นมาก) ห่างกัน: ฐานเมฆสูง', en: 'Bring T and Td together: the cloud base drops (humid air). Spread them: the base rises.' } },
+        { kind: 'figure', id: 'tut2-lapse', params: { temp: 30, dew: 20 }, caption: { th: 'ลองให้ `T` กับ `T_d` ใกล้กัน: ฐานเมฆต่ำลง (ชื้นมาก) ห่างกัน: ฐานเมฆสูง', en: 'Bring `T` and `T_d` together: the cloud base drops (humid air). Spread them: the base rises.' } },
         {
           kind: 'flashcards',
           cards: [
@@ -508,7 +508,7 @@ export const tutorGK: Subject = {
           answer: 1,
           steps: [
             { th: 'แรงเท่ากันสองแรง: `R = 2F cos(θ/2)`', en: 'Two equal forces: `R = 2F cos(θ/2)`.' },
-            { th: '`= 2 × 30 × cos60° = 60 × 0.5 = 30 N` ตอบ B (ที่ 120° แรงลัพธ์เท่ากับแรงเดี่ยวพอดี)', en: '`= 2 × 30 × cos60° = 60 × 0.5 = 30 N`. Answer B. (At 120° the resultant equals one force.)' },
+            { th: '`= 2 × 30 × cos 60° = 60 × 0.5 = 30 N` ตอบ B (ที่ 120° แรงลัพธ์เท่ากับแรงเดี่ยวพอดี)', en: '`= 2 × 30 × cos 60° = 60 × 0.5 = 30 N`. Answer B. (At 120° the resultant equals one force.)' },
           ],
           calc: { got: () => 2 * 30 * Math.cos(Math.PI / 3), want: 30, tol: 1e-9 },
         },

@@ -488,7 +488,7 @@ const wordProblems: Lesson = {
     {
       kind: 'formula',
       label: { th: 'จำนวนเต็มเรียงกัน', en: 'Consecutive integers' },
-      expr: 'x, x + 1, x + 2, …      even or odd: x, x + 2, x + 4, …',
+      expr: 'x, x + 1, x + 2, …      even or {odd}: x, x + 2, x + 4, …',
       vars: [{ sym: 'x', meaning: { th: 'จำนวนที่น้อยที่สุด', en: 'the smallest number' } }],
     },
     {
@@ -514,7 +514,7 @@ const wordProblems: Lesson = {
     {
       kind: 'formula',
       label: { th: 'เงินเกิน / ขาด', en: 'Surplus / shortage' },
-      expr: 'cost = a·n − (too much)      cost = b·n + (too little)',
+      expr: 'cost = a·n − ({too} much)      cost = b·n + ({too} little)',
       vars: [
         { sym: 'n', meaning: { th: 'จำนวนคน', en: 'number of people' } },
         { sym: 'a, b', meaning: { th: 'เงินที่แต่ละคนจ่ายในแต่ละสถานการณ์', en: 'what each person pays in each scenario' } },
@@ -680,7 +680,7 @@ const wordProblems: Lesson = {
       q: { th: 'หูฟังราคาน้อยกว่า 3 เท่าของราคาหมวกอยู่ k บาท ถ้าหมวกราคา 450 บาท และหูฟังราคา 1,150 บาท k เท่ากับเท่าใด', en: 'A headset costs k baht less than three times the price of a cap. If the cap costs 450 baht and the headset 1,150 baht, what is k?' },
       choices: ['2,500', '−200', '200', '700'],
       answer: 2,
-      explain: { th: '`หูฟัง = 3(หมวก) − k` → `1,150 = 1,350 − k` → `k = 200` (2,500 คือบวกแทนลบ, −200 คือลบกลับข้าง, 700 คือ 1,150 − 450)', en: '`headset = 3(cap) − k` → `1,150 = 1,350 − k` → `k = 200`. (2,500 adds instead; −200 subtracts the wrong way round; 700 is 1,150 − 450.)' },
+      explain: { th: '`หูฟัง = 3(หมวก) − k` → `1,150 = 1,350 − k` → `k = 200` (2,500 คือบวกแทนลบ, −200 คือลบกลับข้าง, 700 คือ 1,150 − 450)', en: '`headset = 3({cap}) − k` → `1,150 = 1,350 − k` → `k = 200`. (2,500 adds instead; −200 subtracts the wrong way round; 700 is 1,150 − 450.)' },
       lesson: L('word-problems'),
       calc: { got: () => 3 * 450 - 1150, want: 200 },
     },
@@ -845,20 +845,20 @@ const lines: Lesson = {
     {
       kind: 'text',
       body: {
-        th: '**ความชัน (slope)** บอกว่าเส้นชันแค่ไหน คือ "x เพิ่ม 1 แล้ว y เปลี่ยนเท่าไร" จากสองจุดบนเส้น\n\n`m = rise/run = (y₂ − y₁)/(x₂ − x₁)`\n\n- m = 3: ไปขวา 1 ขึ้น 3 (หรือไปซ้าย 1 ลง 3)\n- m = −3/4: ไปขวา 4 ลง 3 (หรือไปซ้าย 4 ขึ้น 3)\n- **m > 0** เส้นขึ้นไปทางขวา · **m < 0** ลงไปทางขวา · **m = 0** เส้นนอน · เส้นตั้ง **ความชันไม่นิยาม** (run = 0 หารไม่ได้)\n- |m| ยิ่งมากยิ่งชัน\n- ต้องลบ **ตามลำดับเดียวกัน** ทั้งบนและล่าง (y₂ คู่กับ x₂) ถ้าสลับแค่ข้างเดียว เครื่องหมายจะผิด\n\n**ใช้ความชันหาจุดอื่นบนเส้น:** ความชัน 2/5 ผ่าน (−1, 3) → เดินขวา 5 ขึ้น 2 ได้ (4, 5) หรือซ้าย 5 ลง 2 ได้ (−6, 1) ใช้ตรวจตัวเลือกได้เร็วมาก\n\n**เส้นผ่านจุดกำเนิดและ (a, b):** ความชัน = b/a ถ้า a > b > 0 ความชันอยู่ระหว่าง 0 กับ 1\n\n**ค่าที่ไม่รู้ในพิกัด:** ตั้งสูตรความชันเท่ากับค่าที่ให้ แล้วแก้ เช่น ผ่าน (k, 3) และ (5, k + 1) ความชัน 2 → `((k + 1) − 3)/(5 − k) = 2` → `k − 2 = 10 − 2k` → `k = 4`\n\n**จุดตัดแกน (intercepts):** จุดตัดแกน x → แทน **y = 0** · จุดตัดแกน y → แทน **x = 0** เช่น `3x + 4y = 24`: x = 0 ได้ y = 6 และ y = 0 ได้ x = 8',
-        en: '**Slope** measures steepness: "when x goes up by 1, how much does y change?" From two points on the line:\n\n`m = rise/run = (y₂ − y₁)/(x₂ − x₁)`\n\n- m = 3: right 1, up 3 (or left 1, down 3).\n- m = −3/4: right 4, down 3 (or left 4, up 3).\n- **m > 0** rises to the right · **m < 0** falls to the right · **m = 0** horizontal · a vertical line has an **undefined slope** (run = 0, no division).\n- The bigger |m|, the steeper.\n- Subtract **in the same order** top and bottom (y₂ goes with x₂). Swapping only one of them flips the sign.\n\n**Walking along the slope:** slope 2/5 through (−1, 3) → right 5, up 2 gives (4, 5); left 5, down 2 gives (−6, 1). A very fast way to test answer choices.\n\n**A line through the origin and (a, b)** has slope b/a; if a > b > 0 the slope is between 0 and 1.\n\n**An unknown coordinate:** set the slope formula equal to the given slope and solve. Through (k, 3) and (5, k + 1) with slope 2: `((k + 1) − 3)/(5 − k) = 2` → `k − 2 = 10 − 2k` → `k = 4`.\n\n**Intercepts:** x-intercept → put **y = 0** · y-intercept → put **x = 0**. For `3x + 4y = 24`: x = 0 gives y = 6, and y = 0 gives x = 8.',
+        th: '**ความชัน (slope)** บอกว่าเส้นชันแค่ไหน คือ "x เพิ่ม 1 แล้ว y เปลี่ยนเท่าไร" จากสองจุดบนเส้น\n\n`m = rise/{run} = (y₂ − y₁)/(x₂ − x₁)`\n\n- m = 3: ไปขวา 1 ขึ้น 3 (หรือไปซ้าย 1 ลง 3)\n- m = −3/4: ไปขวา 4 ลง 3 (หรือไปซ้าย 4 ขึ้น 3)\n- **m > 0** เส้นขึ้นไปทางขวา · **m < 0** ลงไปทางขวา · **m = 0** เส้นนอน · เส้นตั้ง **ความชันไม่นิยาม** (run = 0 หารไม่ได้)\n- |m| ยิ่งมากยิ่งชัน\n- ต้องลบ **ตามลำดับเดียวกัน** ทั้งบนและล่าง (y₂ คู่กับ x₂) ถ้าสลับแค่ข้างเดียว เครื่องหมายจะผิด\n\n**ใช้ความชันหาจุดอื่นบนเส้น:** ความชัน 2/5 ผ่าน (−1, 3) → เดินขวา 5 ขึ้น 2 ได้ (4, 5) หรือซ้าย 5 ลง 2 ได้ (−6, 1) ใช้ตรวจตัวเลือกได้เร็วมาก\n\n**เส้นผ่านจุดกำเนิดและ (a, b):** ความชัน = b/a ถ้า a > b > 0 ความชันอยู่ระหว่าง 0 กับ 1\n\n**ค่าที่ไม่รู้ในพิกัด:** ตั้งสูตรความชันเท่ากับค่าที่ให้ แล้วแก้ เช่น ผ่าน (k, 3) และ (5, k + 1) ความชัน 2 → `((k + 1) − 3)/(5 − k) = 2` → `k − 2 = 10 − 2k` → `k = 4`\n\n**จุดตัดแกน (intercepts):** จุดตัดแกน x → แทน **y = 0** · จุดตัดแกน y → แทน **x = 0** เช่น `3x + 4y = 24`: x = 0 ได้ y = 6 และ y = 0 ได้ x = 8',
+        en: '**Slope** measures steepness: "when x goes up by 1, how much does y change?" From two points on the line:\n\n`m = rise/{run} = (y₂ − y₁)/(x₂ − x₁)`\n\n- m = 3: right 1, up 3 (or left 1, down 3).\n- m = −3/4: right 4, down 3 (or left 4, up 3).\n- **m > 0** rises to the right · **m < 0** falls to the right · **m = 0** horizontal · a vertical line has an **undefined slope** (run = 0, no division).\n- The bigger |m|, the steeper.\n- Subtract **in the same order** top and bottom (y₂ goes with x₂). Swapping only one of them flips the sign.\n\n**Walking along the slope:** slope 2/5 through (−1, 3) → right 5, up 2 gives (4, 5); left 5, down 2 gives (−6, 1). A very fast way to test answer choices.\n\n**A line through the origin and (a, b)** has slope b/a; if a > b > 0 the slope is between 0 and 1.\n\n**An unknown coordinate:** set the slope formula equal to the given slope and solve. Through (k, 3) and (5, k + 1) with slope 2: `((k + 1) − 3)/(5 − k) = 2` → `k − 2 = 10 − 2k` → `k = 4`.\n\n**Intercepts:** x-intercept → put **y = 0** · y-intercept → put **x = 0**. For `3x + 4y = 24`: x = 0 gives y = 6, and y = 0 gives x = 8.',
       },
     },
     {
       kind: 'formula',
       label: { th: 'ความชันจากสองจุด', en: 'Slope from two points' },
-      expr: 'm = rise / run = (y₂ − y₁) / (x₂ − x₁)',
+      expr: 'm = rise / {run} = (y₂ − y₁) / (x₂ − x₁)',
       vars: [
         { sym: '(x₁, y₁), (x₂, y₂)', meaning: { th: 'สองจุดใดก็ได้บนเส้น', en: 'any two points on the line' } },
         { sym: 'm', meaning: { th: 'y เปลี่ยนเท่าไรเมื่อ x เพิ่ม 1', en: 'change in y for each +1 in x' } },
       ],
     },
-    { kind: 'formula', label: { th: 'จุดตัดแกน', en: 'Intercepts' }, expr: 'x-intercept: put y = 0      y-intercept: put x = 0' },
+    { kind: 'formula', label: { th: 'จุดตัดแกน', en: 'Intercepts' }, expr: 'x-intercept: {put} y = 0      y-intercept: {put} x = 0' },
     {
       kind: 'figure',
       id: 'ma2-slope',
@@ -1732,7 +1732,7 @@ const functions: Lesson = {
         en: '**Zeros = roots = x-intercepts = solutions of f(x) = 0**: all the same thing. On the graph they are where it **crosses the x-axis**; the number of crossings is the number of distinct zeros.\n\n**Solutions of f(x) = k** are where the graph meets **the horizontal line y = k** (a constant is a function that always gives the same output, so its graph is horizontal). The number of crossings is the number of solutions, and the solutions are their x-coordinates. Finding zeros (k = 0) is just the case where that line is the x-axis.\n\n**Solutions of f(x) = g(x)** are the x-values where the two graphs **meet** (there both y-values are equal).\n\n**Choosing k for exactly one solution:** place the horizontal line **above the local peak** or **below the local dip** of a cubic. `f(x) = x³ − 3x` peaks at y = 2 and dips to y = −2, so k > 2 or k < −2 gives one solution and −2 < k < 2 gives three.\n\n**Zeros and factors:** a zero at x = r ⇔ a factor `(x − r)`. If the graph crosses the x-axis at 1 and −3, the formula needs (x − 1) and (x + 3); then use the **y-intercept** (put x = 0) to separate the remaining choices: `(x − 1)(x + 3)²` gives (−1) × 9 = −9 at x = 0, while `(x − 1)²(x + 3)` gives 1 × 3 = 3.\n\n**Shifting up or down:** `g(x) = f(x) + c` lifts the graph c units (down if c < 0). If f(x) = 3x + 3 and g(x) = f(x) − 6, then g(x) = 3x − 3, and the x-intercept moves from −1 to 1. Find g\'s x-intercept by setting g(x) = 0.',
       },
     },
-    { kind: 'formula', label: { th: 'ราก จุดตัดแกน x และตัวประกอบ', en: 'Zeros, x-intercepts and factors' }, expr: 'zero at x = r  ⇔  f(r) = 0  ⇔  (x − r) is a factor' },
+    { kind: 'formula', label: { th: 'ราก จุดตัดแกน x และตัวประกอบ', en: 'Zeros, x-intercepts and factors' }, expr: 'zero {at} x = r  ⇔  f(r) = 0  ⇔  (x − r) is {a} factor' },
     { kind: 'formula', label: { th: 'จำนวนคำตอบจากกราฟ', en: 'Counting solutions on a graph' }, expr: 'f(x) = k : crossings with the line y = k\nf(x) = g(x) : crossings of the two graphs' },
     {
       kind: 'figure',

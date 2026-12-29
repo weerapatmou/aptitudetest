@@ -115,7 +115,7 @@ export const tutorAboutTG: Subject = {
             en: 'THAI publishes **operating statistics** monthly and quarterly. The key measures:\n\n- **ASK** (available seat-kilometres) = seats × distance → capacity\n- **RPK** (revenue passenger-kilometres) = paying passengers × distance → traffic sold\n- **Cabin factor** (load factor) = RPK ÷ ASK × 100%\n- **Yield** = passenger revenue ÷ RPK (baht per passenger-kilometre)',
           },
         },
-        { kind: 'formula', expr: 'Cabin factor = RPK ÷ ASK × 100%', label: { th: 'อัตราส่วนการขนส่งผู้โดยสาร', en: 'Passenger load (cabin) factor' } },
+        { kind: 'formula', expr: 'Cabin factor = {RPK} ÷ {ASK} × 100%', label: { th: 'อัตราส่วนการขนส่งผู้โดยสาร', en: 'Passenger load (cabin) factor' } },
         { kind: 'figure', id: 'tut2-load', params: { seats: 300, pax: 240, km: 2000 }, caption: { th: 'เลื่อนจำนวนที่นั่ง ผู้โดยสาร และระยะทาง: Cabin factor ไม่ขึ้นกับระยะทางในเที่ยวบินเดียว', en: 'Move seats, passengers and distance: for a single flight the cabin factor does not depend on distance.' } },
         {
           kind: 'example',

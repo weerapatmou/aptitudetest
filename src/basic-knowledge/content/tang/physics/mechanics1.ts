@@ -104,8 +104,8 @@ const vectors: Lesson = {
       kind: 'figure',
       id: 'pm1-vector-add',
       caption: b(
-        'กดเล่น: B เลื่อนไปต่อที่หัวของ A แล้ว R (สีส้ม) ลากจากจุดเริ่มถึงหัวสุดท้าย เส้นประคือ Rx กับ Ry ลองตั้ง A กับ B ให้ทิศตรงข้ามกัน แล้วสลับไปโหมดลบ A − B',
-        'Press play: B slides to the head of A, then R (orange) runs from the start to the last head. The dashed lines are Rx and Ry. Try pointing A and B in opposite directions, then switch to A − B.',
+        'กดเล่น: B เลื่อนไปต่อที่หัวของ A แล้ว R (สีส้ม) ลากจากจุดเริ่มถึงหัวสุดท้าย เส้นประคือ R_x กับ R_y ลองตั้ง A กับ B ให้ทิศตรงข้ามกัน แล้วสลับไปโหมดลบ A − B',
+        'Press play: B slides to the head of A, then R (orange) runs from the start to the last head. The dashed lines are R_x and R_y. Try pointing A and B in opposite directions, then switch to A − B.',
       ),
     },
 
@@ -189,7 +189,7 @@ const vectors: Lesson = {
     {
       kind: 'table',
       caption: b('มุมพิเศษ (37° กับ 53° มาจากสามเหลี่ยม 3-4-5 เป็นค่าประมาณที่ข้อสอบนิยม)', 'Special angles (37° and 53° come from the 3-4-5 triangle; the exam likes these approximations)'),
-      head: ['θ', 'sinθ', 'cosθ', 'tanθ'],
+      head: ['`θ`', '`sinθ`', '`cosθ`', '`tanθ`'],
       rows: [
         ['0°', '0', '1', '0'],
         ['30°', '1/2', '√3/2 ≈ 0.866', '1/√3 ≈ 0.577'],
@@ -205,24 +205,24 @@ const vectors: Lesson = {
     {
       kind: 'text',
       body: b(
-        '**องค์ประกอบ (component)** ของเวกเตอร์ในทิศใด คือ **ผลจริงของเวกเตอร์ในทิศนั้น** เช่น เครื่องลากจูงดึงเครื่องบินด้วยเชือกที่เอียงขึ้น ส่วนที่ลากไปข้างหน้าจริง ๆ คือองค์ประกอบแนวราบ ส่วนแนวดิ่งแค่ยกหัวเชือก\n\nใน 2 มิติ เวกเตอร์ใด ๆ แตกได้เป็นสองส่วนที่ **ตั้งฉากกัน** (ใน 3 มิติแตกได้สามส่วนที่ตั้งฉากกันทั้งหมด) เมื่อ θ วัดจากแกน +x ทวนเข็มนาฬิกา:\n\n- `Rx = R cosθ` (ด้านประชิดมุม)\n- `Ry = R sinθ` (ด้านตรงข้ามมุม)\n\n**เครื่องหมายบอกทิศ:** องค์ประกอบที่ชี้ไปทาง −x หรือ −y เป็นลบ ถ้าใช้ θ จากแกน +x ครบ 0–360° เครื่องหมายจะออกมาเองจาก cos กับ sin แต่ถ้าใช้มุมเล็กกับแกนที่ใกล้ที่สุด ต้องใส่เครื่องหมายเองตามจตุภาค\n\n**ระวัง:** ถ้าโจทย์ให้มุมกับ **แนวดิ่ง** ส่วนแนวดิ่งจะเป็น cos และแนวราบเป็น sin สลับกัน กฎจริงคือ **ด้านที่ติดมุมใช้ cos เสมอ**',
-        'The **component** of a vector in some direction is **its effective value in that direction**. When a tug pulls an aircraft with a rope that slopes upwards, only the horizontal component actually tows it forwards; the vertical part just lifts the rope.\n\nIn 2-D any vector splits into two **perpendicular** parts (in 3-D into three mutually perpendicular parts). With θ measured counterclockwise from the +x axis:\n\n- `Rx = R cosθ` (the side next to the angle)\n- `Ry = R sinθ` (the side opposite the angle)\n\n**Signs give direction:** a component pointing along −x or −y is negative. If θ is measured from +x all the way round (0–360°), cos and sin produce the signs for you. If you use the small angle to the nearest axis, add the signs yourself from the quadrant.\n\n**Watch out:** if the question gives the angle from the **vertical**, the vertical part becomes the cos and the horizontal part the sin. The real rule is: **the side touching the angle always takes cos**.',
+        '**องค์ประกอบ (component)** ของเวกเตอร์ในทิศใด คือ **ผลจริงของเวกเตอร์ในทิศนั้น** เช่น เครื่องลากจูงดึงเครื่องบินด้วยเชือกที่เอียงขึ้น ส่วนที่ลากไปข้างหน้าจริง ๆ คือองค์ประกอบแนวราบ ส่วนแนวดิ่งแค่ยกหัวเชือก\n\nใน 2 มิติ เวกเตอร์ใด ๆ แตกได้เป็นสองส่วนที่ **ตั้งฉากกัน** (ใน 3 มิติแตกได้สามส่วนที่ตั้งฉากกันทั้งหมด) เมื่อ θ วัดจากแกน +x ทวนเข็มนาฬิกา:\n\n- `R_x = R cosθ` (ด้านประชิดมุม)\n- `R_y = R sinθ` (ด้านตรงข้ามมุม)\n\n**เครื่องหมายบอกทิศ:** องค์ประกอบที่ชี้ไปทาง −x หรือ −y เป็นลบ ถ้าใช้ θ จากแกน +x ครบ 0–360° เครื่องหมายจะออกมาเองจาก cos กับ sin แต่ถ้าใช้มุมเล็กกับแกนที่ใกล้ที่สุด ต้องใส่เครื่องหมายเองตามจตุภาค\n\n**ระวัง:** ถ้าโจทย์ให้มุมกับ **แนวดิ่ง** ส่วนแนวดิ่งจะเป็น cos และแนวราบเป็น sin สลับกัน กฎจริงคือ **ด้านที่ติดมุมใช้ cos เสมอ**',
+        'The **component** of a vector in some direction is **its effective value in that direction**. When a tug pulls an aircraft with a rope that slopes upwards, only the horizontal component actually tows it forwards; the vertical part just lifts the rope.\n\nIn 2-D any vector splits into two **perpendicular** parts (in 3-D into three mutually perpendicular parts). With θ measured counterclockwise from the +x axis:\n\n- `R_x = R cosθ` (the side next to the angle)\n- `R_y = R sinθ` (the side opposite the angle)\n\n**Signs give direction:** a component pointing along −x or −y is negative. If θ is measured from +x all the way round (0–360°), cos and sin produce the signs for you. If you use the small angle to the nearest axis, add the signs yourself from the quadrant.\n\n**Watch out:** if the question gives the angle from the **vertical**, the vertical part becomes the cos and the horizontal part the sin. The real rule is: **the side touching the angle always takes cos**.',
       ),
     },
     {
       kind: 'formula',
       label: b('แตกเวกเตอร์ (θ วัดจากแกน +x)', 'Resolving a vector (θ measured from +x)'),
-      expr: 'Rx = R cosθ   ·   Ry = R sinθ',
+      expr: 'R_x = R cosθ   ·   R_y = R sinθ',
       vars: [
         { sym: 'R', meaning: b('ขนาดของเวกเตอร์', 'size of the vector') },
         { sym: 'θ', meaning: b('มุมจากแกน +x ทวนเข็มนาฬิกา', 'angle counterclockwise from +x') },
-        { sym: 'Rx, Ry', meaning: b('องค์ประกอบ (มีเครื่องหมาย หน่วยเดียวกับ R)', 'components, signed, same unit as R') },
+        { sym: 'R_x, R_y', meaning: b('องค์ประกอบ (มีเครื่องหมาย หน่วยเดียวกับ R)', 'components, signed, same unit as R') },
       ],
     },
     {
       kind: 'table',
       caption: b('เครื่องหมายขององค์ประกอบในแต่ละจตุภาค', 'Signs of the components in each quadrant'),
-      head: [b('จตุภาค (มุมจาก +x)', 'Quadrant (angle from +x)'), 'Rx', 'Ry'],
+      head: [b('จตุภาค (มุมจาก +x)', 'Quadrant (angle from +x)'), 'R_x', 'R_y'],
       rows: [
         [b('ที่ 1 (0°–90°)', 'I (0°–90°)'), '+', '+'],
         [b('ที่ 2 (90°–180°)', 'II (90°–180°)'), '−', '+'],
@@ -235,16 +235,16 @@ const vectors: Lesson = {
     {
       kind: 'text',
       body: b(
-        'วิธีที่แม่นและเร็วที่สุดเมื่อมีเวกเตอร์หลายตัวในหลายทิศ ทำตามลำดับนี้ทุกครั้ง\n\n- แตกเวกเตอร์ทุกตัวเป็น x และ y (ใส่เครื่องหมาย ลบเมื่อชี้ทาง −x หรือ −y)\n- รวมทุก x ได้ `Rx = ΣFx` รวมทุก y ได้ `Ry = ΣFy` (บวกกันแบบตัวเลขได้แล้ว เพราะอยู่บนแกนเดียวกัน)\n- ขนาด `R = √(Rx² + Ry²)` (สามมิติเพิ่ม Rz²)\n- มุม `tanφ = |Ry| / |Rx|` แล้ว **ดูเครื่องหมายของ Rx, Ry เพื่อวางมุมให้ถูกจตุภาค** เช่น Rx < 0, Ry > 0 อยู่จตุภาคที่ 2 มุมจาก +x คือ `180° − φ`\n\nเครื่องคิดเลขให้ tan⁻¹ ได้แค่ −90° ถึง 90° ถ้า Rx ติดลบต้องบวก 180° เอง นี่คือจุดที่คนผิดบ่อยที่สุด\n\nตารางช่วยได้มาก: เขียนแถวละหนึ่งเวกเตอร์ คอลัมน์ x กับ y แล้วรวมคอลัมน์',
-        'This is the fastest and most accurate method when there are several vectors in different directions. Follow the same steps every time:\n\n- Resolve every vector into x and y (with signs: negative when pointing along −x or −y).\n- Add all the x parts: `Rx = ΣFx`; add all the y parts: `Ry = ΣFy`. (Now they add like numbers, because they lie on one axis.)\n- Size: `R = √(Rx² + Ry²)` (in 3-D add Rz²).\n- Angle: `tanφ = |Ry| / |Rx|`, then **use the signs of Rx and Ry to put the angle in the right quadrant**. Rx < 0 and Ry > 0 is quadrant II, so the angle from +x is `180° − φ`.\n\nA calculator gives tan⁻¹ only between −90° and 90°. If Rx is negative you must add 180° yourself; this is the most common mistake.\n\nA table helps: one row per vector, columns x and y, then add the columns.',
+        'วิธีที่แม่นและเร็วที่สุดเมื่อมีเวกเตอร์หลายตัวในหลายทิศ ทำตามลำดับนี้ทุกครั้ง\n\n- แตกเวกเตอร์ทุกตัวเป็น x และ y (ใส่เครื่องหมาย ลบเมื่อชี้ทาง −x หรือ −y)\n- รวมทุก x ได้ `R_x = ΣF_x` รวมทุก y ได้ `R_y = ΣF_y` (บวกกันแบบตัวเลขได้แล้ว เพราะอยู่บนแกนเดียวกัน)\n- ขนาด `R = √(R_x² + R_y²)` (สามมิติเพิ่ม R_z²)\n- มุม `tanφ = |R_y| / |R_x|` แล้ว **ดูเครื่องหมายของ R_x, R_y เพื่อวางมุมให้ถูกจตุภาค** เช่น R_x < 0, R_y > 0 อยู่จตุภาคที่ 2 มุมจาก +x คือ `180° − φ`\n\nเครื่องคิดเลขให้ tan⁻¹ ได้แค่ −90° ถึง 90° ถ้า R_x ติดลบต้องบวก 180° เอง นี่คือจุดที่คนผิดบ่อยที่สุด\n\nตารางช่วยได้มาก: เขียนแถวละหนึ่งเวกเตอร์ คอลัมน์ x กับ y แล้วรวมคอลัมน์',
+        'This is the fastest and most accurate method when there are several vectors in different directions. Follow the same steps every time:\n\n- Resolve every vector into x and y (with signs: negative when pointing along −x or −y).\n- Add all the x parts: `R_x = ΣF_x`; add all the y parts: `R_y = ΣF_y`. (Now they add like numbers, because they lie on one axis.)\n- Size: `R = √(R_x² + R_y²)` (in 3-D add R_z²).\n- Angle: `tanφ = |R_y| / |R_x|`, then **use the signs of R_x and R_y to put the angle in the right quadrant**. R_x < 0 and R_y > 0 is quadrant II, so the angle from +x is `180° − φ`.\n\nA calculator gives tan⁻¹ only between −90° and 90°. If R_x is negative you must add 180° yourself; this is the most common mistake.\n\nA table helps: one row per vector, columns x and y, then add the columns.',
       ),
     },
     {
       kind: 'formula',
       label: b('ผลลัพธ์จากองค์ประกอบ', 'Resultant from components'),
-      expr: 'Rx = ΣFx   ·   Ry = ΣFy   ·   R = √(Rx² + Ry² + Rz²)   ·   tanθ = Ry / Rx',
+      expr: 'R_x = ΣF_x   ·   R_y = ΣF_y   ·   R = √(R_x² + R_y² + R_z²)   ·   tanθ = R_y / R_x',
       vars: [
-        { sym: 'ΣFx', meaning: b('ผลรวมองค์ประกอบ x ทั้งหมด (มีเครื่องหมาย)', 'sum of all x components, with signs') },
+        { sym: 'ΣF_x', meaning: b('ผลรวมองค์ประกอบ x ทั้งหมด (มีเครื่องหมาย)', 'sum of all x components, with signs') },
         { sym: 'θ', meaning: b('มุมของผลลัพธ์จาก +x (ตรวจจตุภาคจากเครื่องหมาย)', 'angle of the resultant from +x (check the quadrant from the signs)') },
       ],
     },
@@ -253,17 +253,17 @@ const vectors: Lesson = {
     {
       kind: 'text',
       body: b(
-        '**เวกเตอร์หนึ่งหน่วย (unit vector)** มีขนาด 1 ใช้บอกทิศอย่างเดียว เขียนตัวหนามีหมวก: **î** ชี้แกน +x, **ĵ** ชี้ +y, **k̂** ชี้ +z\n\nเวกเตอร์ใด ๆ เขียนได้เป็น `R = Rx î + Ry ĵ + Rz k̂` เช่น `3î` คือ 3 หน่วยไปทาง +x และ `−5k̂` คือ 5 หน่วยไปทาง −z\n\nข้อดีคือการบวกลบกลายเป็นการบวกลบ **ตัวเลขหน้า î, ĵ, k̂ แยกกัน** เช่น `(7î − 2ĵ) + (−3î + 5ĵ) = 4î + 3ĵ` ขนาด `√(4² + 3²) = 5` ส่วน `B − A` คือกลับเครื่องหมายทุกตัวของ A แล้วบวกกับ B',
-        'A **unit vector** has size 1 and only shows a direction. It is printed bold with a hat: **î** along +x, **ĵ** along +y, **k̂** along +z.\n\nAny vector can be written `R = Rx î + Ry ĵ + Rz k̂`. For example `3î` is 3 units towards +x, and `−5k̂` is 5 units towards −z.\n\nThe pay-off: adding and subtracting becomes adding and subtracting **the numbers in front of î, ĵ and k̂ separately**. `(7î − 2ĵ) + (−3î + 5ĵ) = 4î + 3ĵ`, of size `√(4² + 3²) = 5`. And `B − A` means flipping every sign in A and adding it to B.',
+        '**เวกเตอร์หนึ่งหน่วย (unit vector)** มีขนาด 1 ใช้บอกทิศอย่างเดียว เขียนตัวหนามีหมวก: **î** ชี้แกน +x, **ĵ** ชี้ +y, **k̂** ชี้ +z\n\nเวกเตอร์ใด ๆ เขียนได้เป็น `R = R_x î + R_y ĵ + R_z k̂` เช่น `3î` คือ 3 หน่วยไปทาง +x และ `−5k̂` คือ 5 หน่วยไปทาง −z\n\nข้อดีคือการบวกลบกลายเป็นการบวกลบ **ตัวเลขหน้า î, ĵ, k̂ แยกกัน** เช่น `(7î − 2ĵ) + (−3î + 5ĵ) = 4î + 3ĵ` ขนาด `√(4² + 3²) = 5` ส่วน `B − A` คือกลับเครื่องหมายทุกตัวของ A แล้วบวกกับ B',
+        'A **unit vector** has size 1 and only shows a direction. It is printed bold with a hat: **î** along +x, **ĵ** along +y, **k̂** along +z.\n\nAny vector can be written `R = R_x î + R_y ĵ + R_z k̂`. For example `3î` is 3 units towards +x, and `−5k̂` is 5 units towards −z.\n\nThe pay-off: adding and subtracting becomes adding and subtracting **the numbers in front of î, ĵ and k̂ separately**. `(7î − 2ĵ) + (−3î + 5ĵ) = 4î + 3ĵ`, of size `√(4² + 3²) = 5`. And `B − A` means flipping every sign in A and adding it to B.',
       ),
     },
     {
       kind: 'formula',
       label: b('เวกเตอร์ในรูปเวกเตอร์หนึ่งหน่วย', 'A vector in unit-vector form'),
-      expr: 'R = Rx î + Ry ĵ + Rz k̂   ·   |R| = √(Rx² + Ry² + Rz²)',
+      expr: 'R = R_x î + R_y ĵ + R_z k̂   ·   |R| = √(R_x² + R_y² + R_z²)',
       vars: [
         { sym: 'î, ĵ, k̂', meaning: b('เวกเตอร์ขนาด 1 ตามแกน x, y, z', 'size-1 vectors along x, y, z') },
-        { sym: 'Rx, Ry, Rz', meaning: b('องค์ประกอบสเกลาร์ (มีเครื่องหมาย)', 'scalar components, signed') },
+        { sym: 'R_x, R_y, R_z', meaning: b('องค์ประกอบสเกลาร์ (มีเครื่องหมาย)', 'scalar components, signed') },
       ],
     },
 
@@ -271,7 +271,7 @@ const vectors: Lesson = {
     {
       kind: 'text',
       body: b(
-        '**การกระจัด (displacement)** คือเวกเตอร์จากตำแหน่งเริ่มต้นไปตำแหน่งสุดท้าย **ไม่ขึ้นกับเส้นทางที่ไปจริง** ส่วน **ระยะทาง (distance)** เป็นสเกลาร์ที่นับทุกเมตรที่เดินทาง วิ่งรอบสนาม 400 m ครบหนึ่งรอบ ระยะทาง 400 m แต่การกระจัดเป็นศูนย์ บินออกไป 300 km ทิศตะวันออกแล้วต่ออีก 400 km ทิศเหนือ ระยะทาง 700 km แต่การกระจัด 500 km\n\n**ความเร็วก็บวกแบบเวกเตอร์** ใช้มากในการบิน:\n\n- ความเร็วเทียบพื้น = ความเร็วเทียบอากาศ + ความเร็วลม `v_ground = v_air + v_wind`\n- เรือในแม่น้ำ: ความเร็วเทียบฝั่ง = ความเร็วเทียบน้ำ + ความเร็วกระแสน้ำ ทวนน้ำลบกัน ตามน้ำบวกกัน\n- เรือข้ามแม่น้ำ: หันหัวตั้งฉากฝั่ง ใช้เวลา `กว้าง ÷ v_เรือ` แต่ถูกพัดไปตามน้ำ ถ้าอยากขึ้นฝั่งตรงข้ามพอดี ต้องหันหัวทวนน้ำเป็นมุม `sinθ = v_น้ำ / v_เรือ` แล้วเวลาข้ามเป็น `กว้าง ÷ (v_เรือ cosθ)`\n- ลมขวางตั้งฉาก: อัตราเร็วเทียบพื้น `√(v_air² + v_wind²)` และมุมเบี่ยง (drift) `tanα = v_wind / v_air`\n- อยากให้แนวเคลื่อนที่จริง (track) ตรงทิศที่ต้องการ ต้องหันหัวเครื่องเข้าหาลมเป็นมุม `sinθ = v_wind / v_air` แล้วอัตราเร็วเทียบพื้นเหลือ `v_air cosθ`',
+        '**การกระจัด (displacement)** คือเวกเตอร์จากตำแหน่งเริ่มต้นไปตำแหน่งสุดท้าย **ไม่ขึ้นกับเส้นทางที่ไปจริง** ส่วน **ระยะทาง (distance)** เป็นสเกลาร์ที่นับทุกเมตรที่เดินทาง วิ่งรอบสนาม 400 m ครบหนึ่งรอบ ระยะทาง 400 m แต่การกระจัดเป็นศูนย์ บินออกไป 300 km ทิศตะวันออกแล้วต่ออีก 400 km ทิศเหนือ ระยะทาง 700 km แต่การกระจัด 500 km\n\n**ความเร็วก็บวกแบบเวกเตอร์** ใช้มากในการบิน:\n\n- ความเร็วเทียบพื้น = ความเร็วเทียบอากาศ + ความเร็วลม `v_ground = v_air + v_wind`\n- เรือในแม่น้ำ: ความเร็วเทียบฝั่ง = ความเร็วเทียบน้ำ + ความเร็วกระแสน้ำ ทวนน้ำลบกัน ตามน้ำบวกกัน\n- เรือข้ามแม่น้ำ: หันหัวตั้งฉากฝั่ง ใช้เวลา `กว้าง ÷ v_{เรือ}` แต่ถูกพัดไปตามน้ำ ถ้าอยากขึ้นฝั่งตรงข้ามพอดี ต้องหันหัวทวนน้ำเป็นมุม `sinθ = v_{น้ำ} / v_{เรือ}` แล้วเวลาข้ามเป็น `กว้าง ÷ (v_{เรือ} cosθ)`\n- ลมขวางตั้งฉาก: อัตราเร็วเทียบพื้น `√(v_air² + v_wind²)` และมุมเบี่ยง (drift) `tanα = v_wind / v_air`\n- อยากให้แนวเคลื่อนที่จริง (track) ตรงทิศที่ต้องการ ต้องหันหัวเครื่องเข้าหาลมเป็นมุม `sinθ = v_wind / v_air` แล้วอัตราเร็วเทียบพื้นเหลือ `v_air cosθ`',
         '**Displacement** is the vector from the starting position to the final position, **whatever path was actually taken**. **Distance** is a scalar that counts every metre travelled. One full lap of a 400 m track is 400 m of distance but zero displacement. Flying 300 km east and then 400 km north is 700 km of distance but a 500 km displacement.\n\n**Velocities also add as vectors**, which matters a lot in flying:\n\n- velocity over the ground = velocity through the air + wind velocity: `v_ground = v_air + v_wind`\n- a boat on a river: velocity relative to the bank = velocity relative to the water + current. Upstream the speeds subtract; downstream they add.\n- crossing a river: point straight across and the crossing takes `width ÷ v_boat`, but the current carries the boat downstream. To land directly opposite, aim upstream by `sinθ = v_current / v_boat`; the crossing then takes `width ÷ (v_boat cosθ)`.\n- a crosswind at right angles: ground speed `√(v_air² + v_wind²)` and drift angle `tanα = v_wind / v_air`\n- to make the track point where you want, turn the nose into the wind by `sinθ = v_wind / v_air`; the ground speed is then `v_air cosθ`',
       ),
     },
@@ -328,8 +328,8 @@ const vectors: Lesson = {
       answer: 0,
       steps: [
         b('ทำตาราง: 40 N → x = 40, y = 0 · 30 N → x = 0, y = 30 · 20 N ที่ 210° → x = 20 cos210° = −17.3, y = 20 sin210° = −10.0 (จตุภาคที่ 3 ลบทั้งคู่)', 'Make a table: 40 N → x = 40, y = 0 · 30 N → x = 0, y = 30 · 20 N at 210° → x = 20 cos210° = −17.3, y = 20 sin210° = −10.0 (quadrant III, both negative).'),
-        b('`Rx = 40 + 0 − 17.3 = 22.7 N` และ `Ry = 0 + 30 − 10.0 = 20.0 N`', '`Rx = 40 + 0 − 17.3 = 22.7 N` and `Ry = 0 + 30 − 10.0 = 20.0 N`.'),
-        b('`R = √(22.7² + 20.0²) = √(514 + 400) = √914 ≈ 30.2 N` ทิศ `tanθ = 20.0/22.7` ได้ θ ≈ 41° จาก +x ตอบ A (90 N คือบวกขนาดตรง ๆ ซึ่งผิด, 50.0 N คือลืมแรง 20 N, 22.7 N คือแค่ Rx)', '`R = √(22.7² + 20.0²) = √(514 + 400) = √914 ≈ 30.2 N`, at `tanθ = 20.0/22.7`, θ ≈ 41° from +x. Answer A. (90 N just adds the sizes, which is wrong; 50.0 N forgets the 20 N force; 22.7 N is only Rx.)'),
+        b('`R_x = 40 + 0 − 17.3 = 22.7 N` และ `R_y = 0 + 30 − 10.0 = 20.0 N`', '`R_x = 40 + 0 − 17.3 = 22.7 N` and `R_y = 0 + 30 − 10.0 = 20.0 N`.'),
+        b('`R = √(22.7² + 20.0²) = √(514 + 400) = √914 ≈ 30.2 N` ทิศ `tanθ = 20.0/22.7` ได้ θ ≈ 41° จาก +x ตอบ A (90 N คือบวกขนาดตรง ๆ ซึ่งผิด, 50.0 N คือลืมแรง 20 N, 22.7 N คือแค่ R_x)', '`R = √(22.7² + 20.0²) = √(514 + 400) = √914 ≈ 30.2 N`, at `tanθ = 20.0/22.7`, θ ≈ 41° from +x. Answer A. (90 N just adds the sizes, which is wrong; 50.0 N forgets the 20 N force; 22.7 N is only R_x.)'),
       ],
       calc: {
         got: () => Math.hypot(40 + 20 * Math.cos(rad(210)), 30 + 20 * Math.sin(rad(210))),
@@ -412,12 +412,12 @@ const vectors: Lesson = {
     },
     {
       kind: 'check',
-      q: b('เวกเตอร์มีองค์ประกอบ Rx = −6 และ Ry = 8 ทำมุมกับแกน +x (ทวนเข็มนาฬิกา) เท่าใด', 'A vector has components Rx = −6 and Ry = 8. What angle does it make with the +x axis (counterclockwise)?'),
+      q: b('เวกเตอร์มีองค์ประกอบ R_x = −6 และ R_y = 8 ทำมุมกับแกน +x (ทวนเข็มนาฬิกา) เท่าใด', 'A vector has components R_x = −6 and R_y = 8. What angle does it make with the +x axis (counterclockwise)?'),
       choices: ['126.9°', '53.1°', '233.1°', '306.9°'],
       answer: 0,
       why: b(
-        '`tanφ = 8/6` ได้ φ ≈ 53.1° แต่ Rx ลบ Ry บวก อยู่จตุภาคที่ 2 มุมจาก +x คือ `180° − 53.1° = 126.9°` (53.1° คือลืมดูจตุภาค)',
-        '`tanφ = 8/6` gives φ ≈ 53.1°, but Rx is negative and Ry positive: quadrant II. The angle from +x is `180° − 53.1° = 126.9°`. (53.1° forgets the quadrant.)',
+        '`tanφ = 8/6` ได้ φ ≈ 53.1° แต่ R_x ลบ R_y บวก อยู่จตุภาคที่ 2 มุมจาก +x คือ `180° − 53.1° = 126.9°` (53.1° คือลืมดูจตุภาค)',
+        '`tanφ = 8/6` gives φ ≈ 53.1°, but R_x is negative and R_y positive: quadrant II. The angle from +x is `180° − 53.1° = 126.9°`. (53.1° forgets the quadrant.)',
       ),
       calc: { got: () => deg(Math.atan2(8, -6)), want: 126.9, tol: 0.05 },
     },
@@ -462,8 +462,8 @@ const vectors: Lesson = {
       kind: 'tip',
       pose: 'think',
       body: b(
-        '**กับดักที่เจอบ่อยในบทเวกเตอร์**\n\n- บวกขนาดของเวกเตอร์ที่ไม่ได้ชี้ทางเดียวกันตรง ๆ (3 N + 4 N ไม่จำเป็นต้องได้ 7 N)\n- ลืมเครื่องหมายลบขององค์ประกอบที่ชี้ไปทาง −x หรือ −y\n- tan⁻¹ ให้มุมผิดจตุภาค: ดูเครื่องหมาย Rx, Ry ทุกครั้ง\n- มุมวัดจากแนวดิ่ง แต่ยังใช้ cos กับแนวราบ: ด้านที่ติดมุมใช้ cos เสมอ\n- สับสนระยะทาง (สเกลาร์) กับการกระจัด (เวกเตอร์)\n- โจทย์ลม: ลมบอกว่า "พัดจาก" หรือ "พัดไป" ภาษาการบินบอกทิศที่ลม **มาจาก** (wind from 270° คือพัดไปทางตะวันออก)\n- มุมแก้ลมใช้ sin (`sinθ = v_wind/v_air`) แต่มุมเบี่ยงเมื่อไม่แก้ใช้ tan',
-        '**Common traps in the vectors chapter**\n\n- Adding the sizes of vectors that do not point the same way (3 N + 4 N need not be 7 N).\n- Dropping the minus sign of a component along −x or −y.\n- tan⁻¹ landing in the wrong quadrant: check the signs of Rx and Ry every time.\n- The angle is given from the vertical, but cos is still used for the horizontal: the side touching the angle always takes cos.\n- Mixing up distance (scalar) and displacement (vector).\n- Wind questions: does the wind blow "from" or "to"? Aviation states where the wind comes **from** (wind from 270° blows towards the east).\n- The wind correction angle uses sin (`sinθ = v_wind/v_air`); the drift angle without correction uses tan.',
+        '**กับดักที่เจอบ่อยในบทเวกเตอร์**\n\n- บวกขนาดของเวกเตอร์ที่ไม่ได้ชี้ทางเดียวกันตรง ๆ (3 N + 4 N ไม่จำเป็นต้องได้ 7 N)\n- ลืมเครื่องหมายลบขององค์ประกอบที่ชี้ไปทาง −x หรือ −y\n- tan⁻¹ ให้มุมผิดจตุภาค: ดูเครื่องหมาย R_x, R_y ทุกครั้ง\n- มุมวัดจากแนวดิ่ง แต่ยังใช้ cos กับแนวราบ: ด้านที่ติดมุมใช้ cos เสมอ\n- สับสนระยะทาง (สเกลาร์) กับการกระจัด (เวกเตอร์)\n- โจทย์ลม: ลมบอกว่า "พัดจาก" หรือ "พัดไป" ภาษาการบินบอกทิศที่ลม **มาจาก** (wind from 270° คือพัดไปทางตะวันออก)\n- มุมแก้ลมใช้ sin (`sinθ = v_wind/v_air`) แต่มุมเบี่ยงเมื่อไม่แก้ใช้ tan',
+        '**Common traps in the vectors chapter**\n\n- Adding the sizes of vectors that do not point the same way (3 N + 4 N need not be 7 N).\n- Dropping the minus sign of a component along −x or −y.\n- tan⁻¹ landing in the wrong quadrant: check the signs of R_x and R_y every time.\n- The angle is given from the vertical, but cos is still used for the horizontal: the side touching the angle always takes cos.\n- Mixing up distance (scalar) and displacement (vector).\n- Wind questions: does the wind blow "from" or "to"? Aviation states where the wind comes **from** (wind from 270° blows towards the east).\n- The wind correction angle uses sin (`sinθ = v_wind/v_air`); the drift angle without correction uses tan.',
       ),
     },
     { kind: 'see', to: L('kinematics'), label: b('ต่อด้วย: การเคลื่อนที่ด้วยความเร่งคงที่และโพรเจกไทล์', 'Next: uniformly accelerated motion and projectiles') },
@@ -502,8 +502,8 @@ const vectors: Lesson = {
       choices: ['25 m', '−25 m', '−43.3 m', '43.3 m', NONE],
       answer: 1,
       explain: b(
-        '`Rx = 50 cos240° = 50 × (−0.5) = −25 m` (240° อยู่จตุภาคที่ 3 จึงลบ) ส่วน −43.3 m คือองค์ประกอบ y: `50 sin240° = −43.3 m`',
-        '`Rx = 50 cos240° = 50 × (−0.5) = −25 m` (240° is in quadrant III, so negative). −43.3 m is the y component: `50 sin240° = −43.3 m`.',
+        '`R_x = 50 cos240° = 50 × (−0.5) = −25 m` (240° อยู่จตุภาคที่ 3 จึงลบ) ส่วน −43.3 m คือองค์ประกอบ y: `50 sin240° = −43.3 m`',
+        '`R_x = 50 cos240° = 50 × (−0.5) = −25 m` (240° is in quadrant III, so negative). −43.3 m is the y component: `50 sin240° = −43.3 m`.',
       ),
       lesson: L('vectors'),
       calc: { got: () => 50 * Math.cos(rad(240)), want: -25 },
@@ -513,7 +513,7 @@ const vectors: Lesson = {
       q: b('แรง 80 N มีองค์ประกอบ y เท่ากับ 40 N แรงนี้ทำมุมกับแกน x เท่าใด', 'An 80 N force has a y component of 40 N. What angle does it make with the x axis?'),
       choices: ['30°', '60°', '26.6°', '45°'],
       answer: 0,
-      explain: b('`Fy = F sinθ` ได้ `sinθ = 40/80 = 0.5` ดังนั้น θ = 30° (และ `Fx = 80 cos30° ≈ 69.3 N`)', '`Fy = F sinθ`, so `sinθ = 40/80 = 0.5` and θ = 30° (and `Fx = 80 cos30° ≈ 69.3 N`).'),
+      explain: b('`F_y = F sinθ` ได้ `sinθ = 40/80 = 0.5` ดังนั้น θ = 30° (และ `F_x = 80 cos30° ≈ 69.3 N`)', '`F_y = F sinθ`, so `sinθ = 40/80 = 0.5` and θ = 30° (and `F_x = 80 cos30° ≈ 69.3 N`).'),
       lesson: L('vectors'),
       calc: { got: () => deg(Math.asin(40 / 80)), want: 30 },
     },
@@ -794,7 +794,7 @@ const kinematics: Lesson = {
     {
       kind: 'formula',
       label: b('การตกอิสระ (แทน a = g ในสมการชุดเดิม)', 'Free fall (a = g in the same equations)'),
-      expr: 't = √(2h/g)   ·   v = √(2gh)   ·   H = u²/2g   ·   t_up = u/g',
+      expr: 't = √(2h/g)   ·   v = √(2gh)   ·   H = u²/(2g)   ·   t_up = u/g',
       vars: [
         { sym: 'g', meaning: b('ความเร่งโน้มถ่วง 9.8 m/s² (หรือตามที่โจทย์กำหนด)', 'acceleration due to gravity, 9.8 m/s² (or as the question says)') },
         { sym: 'h, H', meaning: b('ความสูงที่ปล่อย / ความสูงสูงสุด (m)', 'drop height / maximum height (m)') },
@@ -814,14 +814,14 @@ const kinematics: Lesson = {
     {
       kind: 'text',
       body: b(
-        'ถ้าวัตถุเคลื่อนด้วยความเร็ว v ทำมุม θ ขึ้นจากแนวราบ (เช่น ลูกบอลที่ถูกโยน) แตกได้เหมือนเวกเตอร์ทั่วไป: `vx = v cosθ`, `vy = v sinθ` เครื่องหมายบอกทิศตามจตุภาค (จตุภาคที่ 2: vx < 0, vy > 0 เป็นต้น)\n\nหนังสือแยกคำให้ชัด: **velocity** คือเวกเตอร์ที่ต้องบอกทิศ เช่น 100 m/s ทิศตะวันตก ส่วน **vx = −100 m/s** คือองค์ประกอบสเกลาร์ตามแกน x และ **speed = 100 m/s** เป็นบวกเสมอ',
-        'If an object moves at velocity v at angle θ above the horizontal (a thrown ball, say), split it like any vector: `vx = v cosθ`, `vy = v sinθ`. The signs follow the quadrant (quadrant II: vx < 0, vy > 0, and so on).\n\nThe book keeps the words apart: the **velocity** is a vector with a stated direction, such as 100 m/s west; **vx = −100 m/s** is its scalar component along x; and the **speed**, 100 m/s, is always positive.',
+        'ถ้าวัตถุเคลื่อนด้วยความเร็ว v ทำมุม θ ขึ้นจากแนวราบ (เช่น ลูกบอลที่ถูกโยน) แตกได้เหมือนเวกเตอร์ทั่วไป: `v_x = v cosθ`, `v_y = v sinθ` เครื่องหมายบอกทิศตามจตุภาค (จตุภาคที่ 2: v_x < 0, v_y > 0 เป็นต้น)\n\nหนังสือแยกคำให้ชัด: **velocity** คือเวกเตอร์ที่ต้องบอกทิศ เช่น 100 m/s ทิศตะวันตก ส่วน **v_x = −100 m/s** คือองค์ประกอบสเกลาร์ตามแกน x และ **speed = 100 m/s** เป็นบวกเสมอ',
+        'If an object moves at velocity v at angle θ above the horizontal (a thrown ball, say), split it like any vector: `v_x = v cosθ`, `v_y = v sinθ`. The signs follow the quadrant (quadrant II: v_x < 0, v_y > 0, and so on).\n\nThe book keeps the words apart: the **velocity** is a vector with a stated direction, such as 100 m/s west; **v_x = −100 m/s** is its scalar component along x; and the **speed**, 100 m/s, is always positive.',
       ),
     },
     {
       kind: 'formula',
       label: b('แตกความเร็วเป็นสองแกน', 'Splitting a velocity'),
-      expr: 'vx = v cosθ   ·   vy = v sinθ   ·   v = √(vx² + vy²)',
+      expr: 'v_x = v cosθ   ·   v_y = v sinθ   ·   v = √(v_x² + v_y²)',
       vars: [{ sym: 'θ', meaning: b('มุมเหนือแนวราบ (จากแกน +x)', 'angle above the horizontal (from +x)') }],
     },
 
@@ -829,14 +829,14 @@ const kinematics: Lesson = {
     {
       kind: 'text',
       body: b(
-        'เมื่อไม่คิดแรงต้านอากาศ โพรเจกไทล์คือ **การเคลื่อนที่สองแบบที่เป็นอิสระต่อกัน** ซึ่งใช้ **เวลา t ร่วมกัน**\n\n- **แนวราบ:** ไม่มีแรง a = 0 ความเร็ว `vx = u cosθ` คงที่ตลอด ระยะ `x = vx·t`\n- **แนวดิ่ง:** เหมือนการโยนขึ้นตรง ๆ ด้วย `u sinθ` และ a = g ลง\n\nวิธีทำ: แตกความเร็วต้น → ใช้แนวดิ่งหาเวลา (เพราะความสูงมักบอกเวลา) → เอาเวลาไปคูณ vx หาระยะ → ถ้าถามความเร็วตอนกระทบ รวม vx กับ vy ด้วยพีทาโกรัส\n\nสิ่งที่ควรรู้:\n\n- ยิงแนวราบจากที่สูง h: เวลาตกเท่ากับปล่อยตกเฉย ๆ `t = √(2h/g)` ลูกที่ยิงแนวราบกับลูกที่ปล่อยพร้อมกันถึงพื้นพร้อมกัน\n- ที่จุดสูงสุด vy = 0 ความเร็วเหลือแค่ vx (ไม่ใช่ศูนย์) ความเร่งยังเป็น g ลง\n- ยิงและตกที่ระดับเดียวกัน: เวลาลอย `T = 2u sinθ / g` สูงสุด `H = (u sinθ)²/2g` ระยะตก `R = u² sin2θ / g`\n- ระยะไกลสุดเมื่อ θ = 45° และมุมที่รวมกันได้ 90° (เช่น 30° กับ 60°) ให้ระยะเท่ากัน แต่ 60° ขึ้นสูงกว่าเป็น 3 เท่า\n- สูตร R ใช้ได้เฉพาะเมื่อจุดยิงกับจุดตกอยู่ระดับเดียวกัน ถ้าไม่ใช่ ให้กลับไปใช้สองแกนแยกกัน',
-        'Ignoring air resistance, a projectile is **two independent motions** that share **the same time t**.\n\n- **Horizontal:** no force, a = 0, so `vx = u cosθ` stays constant and `x = vx·t`.\n- **Vertical:** exactly like a straight-up throw at `u sinθ`, with a = g downwards.\n\nMethod: split the launch velocity → use the vertical motion to find the time (heights usually fix the time) → multiply that time by vx for the distance → for the impact velocity, combine vx and vy with Pythagoras.\n\nWorth knowing:\n\n- Fired horizontally from height h: it takes as long to land as a dropped object, `t = √(2h/g)`. A ball fired sideways and one dropped at the same moment land together.\n- At the top vy = 0, so the velocity is just vx (not zero); the acceleration is still g down.\n- Launch and landing at the same level: time of flight `T = 2u sinθ / g`, maximum height `H = (u sinθ)²/2g`, range `R = u² sin2θ / g`.\n- Maximum range at θ = 45°, and angles adding to 90° (such as 30° and 60°) give the same range, though 60° goes three times as high.\n- The R formula holds only when launch and landing are at the same level; otherwise go back to the two separate motions.',
+        'เมื่อไม่คิดแรงต้านอากาศ โพรเจกไทล์คือ **การเคลื่อนที่สองแบบที่เป็นอิสระต่อกัน** ซึ่งใช้ **เวลา t ร่วมกัน**\n\n- **แนวราบ:** ไม่มีแรง a = 0 ความเร็ว `v_x = u cosθ` คงที่ตลอด ระยะ `x = v_x·t`\n- **แนวดิ่ง:** เหมือนการโยนขึ้นตรง ๆ ด้วย `u sinθ` และ a = g ลง\n\nวิธีทำ: แตกความเร็วต้น → ใช้แนวดิ่งหาเวลา (เพราะความสูงมักบอกเวลา) → เอาเวลาไปคูณ v_x หาระยะ → ถ้าถามความเร็วตอนกระทบ รวม v_x กับ v_y ด้วยพีทาโกรัส\n\nสิ่งที่ควรรู้:\n\n- ยิงแนวราบจากที่สูง h: เวลาตกเท่ากับปล่อยตกเฉย ๆ `t = √(2h/g)` ลูกที่ยิงแนวราบกับลูกที่ปล่อยพร้อมกันถึงพื้นพร้อมกัน\n- ที่จุดสูงสุด v_y = 0 ความเร็วเหลือแค่ v_x (ไม่ใช่ศูนย์) ความเร่งยังเป็น g ลง\n- ยิงและตกที่ระดับเดียวกัน: เวลาลอย `T = 2u sinθ / g` สูงสุด `H = (u sinθ)²/2g` ระยะตก `R = u² sin2θ / g`\n- ระยะไกลสุดเมื่อ θ = 45° และมุมที่รวมกันได้ 90° (เช่น 30° กับ 60°) ให้ระยะเท่ากัน แต่ 60° ขึ้นสูงกว่าเป็น 3 เท่า\n- สูตร R ใช้ได้เฉพาะเมื่อจุดยิงกับจุดตกอยู่ระดับเดียวกัน ถ้าไม่ใช่ ให้กลับไปใช้สองแกนแยกกัน',
+        'Ignoring air resistance, a projectile is **two independent motions** that share **the same time t**.\n\n- **Horizontal:** no force, a = 0, so `v_x = u cosθ` stays constant and `x = v_x·t`.\n- **Vertical:** exactly like a straight-up throw at `u sinθ`, with a = g downwards.\n\nMethod: split the launch velocity → use the vertical motion to find the time (heights usually fix the time) → multiply that time by v_x for the distance → for the impact velocity, combine v_x and v_y with Pythagoras.\n\nWorth knowing:\n\n- Fired horizontally from height h: it takes as long to land as a dropped object, `t = √(2h/g)`. A ball fired sideways and one dropped at the same moment land together.\n- At the top v_y = 0, so the velocity is just v_x (not zero); the acceleration is still g down.\n- Launch and landing at the same level: time of flight `T = 2u sinθ / g`, maximum height `H = (u sinθ)²/2g`, range `R = u² sin2θ / g`.\n- Maximum range at θ = 45°, and angles adding to 90° (such as 30° and 60°) give the same range, though 60° goes three times as high.\n- The R formula holds only when launch and landing are at the same level; otherwise go back to the two separate motions.',
       ),
     },
     {
       kind: 'formula',
       label: b('สมการโพรเจกไทล์ (ขึ้นเป็นบวก)', 'Projectile equations (up positive)'),
-      expr: 'x = (u cosθ)t   ·   y = (u sinθ)t − ½gt²   ·   vy = u sinθ − gt',
+      expr: 'x = (u cosθ)t   ·   y = (u sinθ)t − ½gt²   ·   v_y = u sinθ − gt',
       vars: [
         { sym: 'u, θ', meaning: b('อัตราเร็วต้นและมุมยิงเหนือแนวราบ', 'launch speed and angle above the horizontal') },
         { sym: 'x, y', meaning: b('ตำแหน่งแนวราบและแนวดิ่งจากจุดยิง (m)', 'horizontal and vertical position from the launch point (m)') },
@@ -856,8 +856,8 @@ const kinematics: Lesson = {
       kind: 'figure',
       id: 'pm1-projectile',
       caption: b(
-        'ลูกศรเขียว vx ยาวเท่าเดิมตลอดทาง ลูกศรแดง vy หดจนเป็นศูนย์ที่จุดสูงสุดแล้วกลับทิศ ลองยิง 30° กับ 60° ด้วยความเร็วเท่ากัน ระยะตกเท่ากัน และลองเพิ่มความสูงจุดยิงแล้วตั้งมุม 0° (ยิงแนวราบจากหน้าผา)',
-        'The green vx arrow keeps its length the whole way; the red vy arrow shrinks to zero at the top and then flips. Try 30° and 60° at the same speed: same range. Then raise the launch height and set 0° (fired horizontally off a cliff).',
+        'ลูกศรเขียว v_x ยาวเท่าเดิมตลอดทาง ลูกศรแดง v_y หดจนเป็นศูนย์ที่จุดสูงสุดแล้วกลับทิศ ลองยิง 30° กับ 60° ด้วยความเร็วเท่ากัน ระยะตกเท่ากัน และลองเพิ่มความสูงจุดยิงแล้วตั้งมุม 0° (ยิงแนวราบจากหน้าผา)',
+        'The green v_x arrow keeps its length the whole way; the red v_y arrow shrinks to zero at the top and then flips. Try 30° and 60° at the same speed: same range. Then raise the launch height and set 0° (fired horizontally off a cliff).',
       ),
     },
 
@@ -889,7 +889,7 @@ const kinematics: Lesson = {
       answer: 1,
       steps: [
         b('ที่จุดสูงสุด v = 0: `0 = u² − 2gH` จึงได้ `u = √(2gH)` ความเร็วต้นแปรตาม √H (g เท่ากันจึงตัดกัน)', 'At the top v = 0: `0 = u² − 2gH`, so `u = √(2gH)`. Launch speed goes as √H (g is the same, so it cancels).'),
-        b('`uA/uB = √(50/200) = √(1/4) = 1/2` ตอบ B (1/4 คือลืมถอดราก)', '`uA/uB = √(50/200) = √(1/4) = 1/2`. Answer B. (1/4 forgets the square root.)'),
+        b('`u_A/u_B = √(50/200) = √(1/4) = 1/2` ตอบ B (1/4 คือลืมถอดราก)', '`u_A/u_B = √(50/200) = √(1/4) = 1/2`. Answer B. (1/4 forgets the square root.)'),
       ],
       calc: { got: () => Math.sqrt((2 * g * 50) / (2 * g * 200)), want: 0.5 },
     },
@@ -905,7 +905,7 @@ const kinematics: Lesson = {
       steps: [
         b('ความเร็วตอนกระทบทราย `v = √(2gh)` (ตกอิสระจากหยุดนิ่ง) แล้วลดเป็น 0 ด้วยความหน่วงคงที่', 'It reaches the sand at `v = √(2gh)` (free fall from rest), then slows to 0 at a constant rate.'),
         b('ความเร่งคงที่ ความเร็วเฉลี่ยในทราย = `(v + 0)/2` ดังนั้น `t = L ÷ (v/2) = 2L/√(2gh)`', 'With constant deceleration the average speed in the sand is `(v + 0)/2`, so `t = L ÷ (v/2) = 2L/√(2gh)`.'),
-        b('จัดรูป: `2L/√(2gh) = L·√4/√(2gh) = L√(2/gh)` ตอบ D (ข้อ A ผิดเพราะคิดว่าความเร็วในทรายคงที่ และมวล m ไม่ได้ใช้เลย เป็นข้อมูลหลอก)', 'Tidy up: `2L/√(2gh) = L·√4/√(2gh) = L√(2/gh)`. Answer D. (A wrongly assumes the speed in the sand stays constant. The mass m is never needed; it is a distractor.)'),
+        b('จัดรูป: `2L/√(2gh) = L·√4/√(2gh) = L√(2/(gh))` ตอบ D (ข้อ A ผิดเพราะคิดว่าความเร็วในทรายคงที่ และมวล m ไม่ได้ใช้เลย เป็นข้อมูลหลอก)', 'Tidy up: `2L/√(2gh) = L·√4/√(2gh) = L√(2/(gh))`. Answer D. (A wrongly assumes the speed in the sand stays constant. The mass m is never needed; it is a distractor.)'),
       ],
       // Check the algebra with sample numbers: h = 5 m, L = 0.1 m.
       calc: { got: () => (2 * 0.1) / Math.sqrt(2 * g * 5), want: 0.1 * Math.sqrt(2 / (g * 5)), tol: 1e-9 },
@@ -919,9 +919,9 @@ const kinematics: Lesson = {
       choices: ['800 m', '400 m', '490 m', '1,600 m', NONE],
       answer: 0,
       steps: [
-        b('กล่องหลุดออกมามีความเร็วเท่าเครื่องบิน: vx = 80 m/s แนวราบ และ vy เริ่มต้น = 0', 'The crate leaves with the aircraft\'s velocity: vx = 80 m/s horizontally and an initial vy of 0.'),
+        b('กล่องหลุดออกมามีความเร็วเท่าเครื่องบิน: v_x = 80 m/s แนวราบ และ v_y เริ่มต้น = 0', 'The crate leaves with the aircraft\'s velocity: v_x = 80 m/s horizontally and an initial v_y of 0.'),
         b('แนวดิ่งหาเวลา: `490 = ½ × 9.8 × t²` ได้ `t² = 100` ดังนั้น `t = 10 s`', 'Vertical motion gives the time: `490 = ½ × 9.8 × t²`, so `t² = 100` and `t = 10 s`.'),
-        b('แนวราบ: `x = vx·t = 80 × 10 = 800 m` ตอบ A (ระหว่างที่ตก กล่องอยู่ใต้เครื่องบินตลอด)', 'Horizontal: `x = vx·t = 80 × 10 = 800 m`. Answer A. (All the way down, the crate stays directly below the aircraft.)'),
+        b('แนวราบ: `x = v_x·t = 80 × 10 = 800 m` ตอบ A (ระหว่างที่ตก กล่องอยู่ใต้เครื่องบินตลอด)', 'Horizontal: `x = v_x·t = 80 × 10 = 800 m`. Answer A. (All the way down, the crate stays directly below the aircraft.)'),
       ],
       calc: { got: () => 80 * Math.sqrt((2 * 490) / g), want: 800, tol: 1e-6 },
     },
@@ -934,9 +934,9 @@ const kinematics: Lesson = {
       choices: ['20.4 m', '40.8 m', '17.7 m', '35.3 m', NONE],
       answer: 3,
       steps: [
-        b('แตกความเร็ว: `vx = 20 cos30° = 17.3 m/s`, `vy = 20 sin30° = 10.0 m/s`', 'Split the velocity: `vx = 20 cos30° = 17.3 m/s`, `vy = 20 sin30° = 10.0 m/s`.'),
-        b('เวลาลอย (ขึ้นและลงระดับเดิม): `T = 2vy/g = 2 × 10.0 / 9.8 = 2.04 s`', 'Time of flight (back to the same level): `T = 2vy/g = 2 × 10.0 / 9.8 = 2.04 s`.'),
-        b('ระยะ: `R = vx·T = 17.3 × 2.04 ≈ 35.3 m` (หรือ `R = u² sin60°/g = 400 × 0.866/9.8 ≈ 35.3 m`) ตอบ D (20.4 m คือใช้ sin30° แทน sin2θ, 40.8 m คือใช้ sin90° ซึ่งเป็นระยะไกลสุดที่ 45°, 17.7 m คือคูณ vx ด้วยเวลาขึ้นอย่างเดียว)', 'Range: `R = vx·T = 17.3 × 2.04 ≈ 35.3 m` (or `R = u² sin60°/g = 400 × 0.866/9.8 ≈ 35.3 m`). Answer D. (20.4 m uses sin30° instead of sin2θ; 40.8 m uses sin90°, the 45° maximum; 17.7 m multiplies vx by the time up only.)'),
+        b('แตกความเร็ว: `v_x = 20 cos30° = 17.3 m/s`, `v_y = 20 sin30° = 10.0 m/s`', 'Split the velocity: `v_x = 20 cos30° = 17.3 m/s`, `v_y = 20 sin30° = 10.0 m/s`.'),
+        b('เวลาลอย (ขึ้นและลงระดับเดิม): `T = 2v_y/g = 2 × 10.0 / 9.8 = 2.04 s`', 'Time of flight (back to the same level): `T = 2v_y/g = 2 × 10.0 / 9.8 = 2.04 s`.'),
+        b('ระยะ: `R = v_x·T = 17.3 × 2.04 ≈ 35.3 m` (หรือ `R = u² sin60°/g = 400 × 0.866/9.8 ≈ 35.3 m`) ตอบ D (20.4 m คือใช้ sin30° แทน sin2θ, 40.8 m คือใช้ sin90° ซึ่งเป็นระยะไกลสุดที่ 45°, 17.7 m คือคูณ v_x ด้วยเวลาขึ้นอย่างเดียว)', 'Range: `R = v_x·T = 17.3 × 2.04 ≈ 35.3 m` (or `R = u² sin60°/g = 400 × 0.866/9.8 ≈ 35.3 m`). Answer D. (20.4 m uses sin30° instead of sin2θ; 40.8 m uses sin90°, the 45° maximum; 17.7 m multiplies v_x by the time up only.)'),
       ],
       calc: { got: () => (20 ** 2 * Math.sin(rad(60))) / g, want: 35.3, tol: 0.05 },
     },
@@ -999,7 +999,7 @@ const kinematics: Lesson = {
         b('ความเร็วเท่ากับ u และความเร่งเป็นศูนย์', 'Velocity equals u and acceleration is zero'),
       ],
       answer: 2,
-      why: b('ที่ยอดมีแค่ vy = 0 แต่ vx = u cosθ ยังอยู่ (แนวราบไม่มีแรง) และแรงโน้มถ่วงยังกระทำ ความเร่งจึงเป็น g ลงตลอดการเคลื่อนที่', 'At the top only vy = 0; vx = u cosθ is still there (no horizontal force), and gravity still acts, so the acceleration is g downwards the whole time.'),
+      why: b('ที่ยอดมีแค่ v_y = 0 แต่ v_x = u cosθ ยังอยู่ (แนวราบไม่มีแรง) และแรงโน้มถ่วงยังกระทำ ความเร่งจึงเป็น g ลงตลอดการเคลื่อนที่', 'At the top only v_y = 0; v_x = u cosθ is still there (no horizontal force), and gravity still acts, so the acceleration is g downwards the whole time.'),
     },
     {
       kind: 'check',
@@ -1022,7 +1022,7 @@ const kinematics: Lesson = {
       q: b('ขว้างลูกบอลในแนวราบด้วย 15 m/s เข้าหากำแพงที่อยู่ห่าง 12 m เมื่อถึงกำแพง ลูกบอลตกต่ำลงจากระดับที่ขว้างเท่าใด (g = 10 m/s²)', 'A ball is thrown horizontally at 15 m/s towards a wall 12 m away. By the time it reaches the wall, how far has it dropped below the throwing height? (g = 10 m/s²)'),
       choices: ['6.4 m', '0.8 m', '3.2 m', '4.0 m'],
       answer: 2,
-      why: b('แนวราบความเร็วคงที่ หาเวลาก่อน: `t = 12/15 = 0.8 s` แล้วแนวดิ่งเริ่มจาก vy = 0: `y = ½gt² = ½ × 10 × 0.8² = 3.2 m` (6.4 m คือลืม ½, 0.8 คือเวลาไม่ใช่ระยะ)', 'Horizontally the speed is constant, so find the time first: `t = 12/15 = 0.8 s`. Vertically it starts with vy = 0: `y = ½gt² = ½ × 10 × 0.8² = 3.2 m`. (6.4 m forgets the ½; 0.8 is the time, not a distance.)'),
+      why: b('แนวราบความเร็วคงที่ หาเวลาก่อน: `t = 12/15 = 0.8 s` แล้วแนวดิ่งเริ่มจาก v_y = 0: `y = ½gt² = ½ × 10 × 0.8² = 3.2 m` (6.4 m คือลืม ½, 0.8 คือเวลาไม่ใช่ระยะ)', 'Horizontally the speed is constant, so find the time first: `t = 12/15 = 0.8 s`. Vertically it starts with v_y = 0: `y = ½gt² = ½ × 10 × 0.8² = 3.2 m`. (6.4 m forgets the ½; 0.8 is the time, not a distance.)'),
       calc: { got: () => 0.5 * 10 * (12 / 15) ** 2, want: 3.2 },
     },
     {
@@ -1030,7 +1030,7 @@ const kinematics: Lesson = {
       q: b('ขว้างวัตถุออกในแนวราบด้วย 40 m/s จากหน้าผาสูง 45 m วัตถุกระทบพื้นด้วยอัตราเร็วเท่าใด (g = 10 m/s²)', 'An object is thrown horizontally at 40 m/s from a 45 m cliff. At what speed does it hit the ground? (g = 10 m/s²)'),
       choices: ['40 m/s', '30 m/s', '70 m/s', '50 m/s'],
       answer: 3,
-      why: b('เวลาตก `t = √(2h/g) = √(90/10) = 3 s` ความเร็วแนวดิ่ง `vy = gt = 30 m/s` ส่วนแนวราบยังเป็น 40 m/s รวมแบบเวกเตอร์ `v = √(40² + 30²) = 50 m/s` ทำมุม `tan⁻¹(30/40) ≈ 37°` ใต้แนวราบ (70 m/s คือบวกตัวเลขตรง ๆ ซึ่งใช้กับเวกเตอร์ตั้งฉากไม่ได้)', 'Fall time `t = √(2h/g) = √(90/10) = 3 s`, vertical speed `vy = gt = 30 m/s`, horizontal still 40 m/s. Add as vectors: `v = √(40² + 30²) = 50 m/s`, at `tan⁻¹(30/40) ≈ 37°` below the horizontal. (70 m/s adds the numbers, which does not work for perpendicular vectors.)'),
+      why: b('เวลาตก `t = √(2h/g) = √(90/10) = 3 s` ความเร็วแนวดิ่ง `v_y = gt = 30 m/s` ส่วนแนวราบยังเป็น 40 m/s รวมแบบเวกเตอร์ `v = √(40² + 30²) = 50 m/s` ทำมุม `tan⁻¹(30/40) ≈ 37°` ใต้แนวราบ (70 m/s คือบวกตัวเลขตรง ๆ ซึ่งใช้กับเวกเตอร์ตั้งฉากไม่ได้)', 'Fall time `t = √(2h/g) = √(90/10) = 3 s`, vertical speed `v_y = gt = 30 m/s`, horizontal still 40 m/s. Add as vectors: `v = √(40² + 30²) = 50 m/s`, at `tan⁻¹(30/40) ≈ 37°` below the horizontal. (70 m/s adds the numbers, which does not work for perpendicular vectors.)'),
       calc: { got: () => Math.hypot(40, 10 * Math.sqrt((2 * 45) / 10)), want: 50 },
     },
 
@@ -1218,9 +1218,9 @@ const incline: Lesson = {
         { en: 'Weight (F_W = mg)', th: 'น้ำหนัก', note: b('เป็นแรง หน่วย N ไม่ใช่ kg', 'a force, in N, not kg') },
         { en: 'Universal gravitation', th: 'แรงโน้มถ่วงสากล' },
         { en: 'Tension (F_T)', th: 'แรงตึงเชือก' },
-        { en: 'Normal force (F_N)', th: 'แรงตั้งฉาก (แรงที่พื้นดัน)', note: b('ตั้งฉากกับผิว ไม่จำเป็นต้องเท่ากับ mg', 'perpendicular to the surface, not always mg') },
+        { en: 'Normal force (N, also written F_N)', th: 'แรงตั้งฉาก (แรงที่พื้นดัน)', note: b('ตั้งฉากกับผิว ไม่จำเป็นต้องเท่ากับ mg', 'perpendicular to the surface, not always mg') },
         { en: 'Static / kinetic friction', th: 'แรงเสียดทานสถิต / จลน์' },
-        { en: 'Coefficient of friction (μs, μk)', th: 'สัมประสิทธิ์ความเสียดทาน' },
+        { en: 'Coefficient of friction (μ_s, μ_k)', th: 'สัมประสิทธิ์ความเสียดทาน' },
         { en: 'Inclined plane', th: 'พื้นเอียง' },
         { en: 'Free-body diagram', th: 'แผนภาพแรงอิสระ' },
         { en: 'Dimensions [M], [L], [T]', th: 'มิติ มวล ความยาว เวลา' },
@@ -1258,14 +1258,14 @@ const incline: Lesson = {
     {
       kind: 'text',
       body: b(
-        'ถ้าแรงลัพธ์ F ที่กระทำต่อมวล m ไม่เป็นศูนย์ วัตถุจะเร่ง **ในทิศของแรงลัพธ์** ด้วย `a = F/m` หรือ `F = ma` (F เป็น N, m เป็น kg, a เป็น m/s²)\n\nเขียนแยกแกนได้ `ΣFx = max`, `ΣFy = may` ซึ่งเป็นวิธีที่ใช้จริงทุกข้อ:\n\n- วาด **แผนภาพแรงอิสระ (free-body diagram)** ของวัตถุก้อนเดียว ใส่ทุกแรงที่ "กระทำต่อมัน"\n- เลือกแกน ให้แกนหนึ่งชี้ไปทางที่วัตถุเร่ง (บนพื้นเอียงให้ x ขนานพื้นเอียง)\n- ตั้ง ΣF = ma ในแกนที่เคลื่อนที่ และ ΣF = 0 ในแกนที่ไม่เคลื่อนที่\n\nถ้าโจทย์ให้ **น้ำหนัก** (N) ต้องหามวลก่อน: `m = W/g` เช่น วัตถุหนัก 600 N มีมวล `600/9.8 ≈ 61 kg`\n\nกฎข้อ 2 ฉบับเต็มเขียนด้วยโมเมนตัม จะเรียนในบทโมเมนตัม',
-        'If the net force F on a mass m is not zero, the object accelerates **in the direction of the net force** with `a = F/m`, or `F = ma` (F in N, m in kg, a in m/s²).\n\nIn components, `ΣFx = max` and `ΣFy = may`, which is how every problem is actually solved:\n\n- Draw a **free-body diagram** of one object, with every force acting **on it**.\n- Choose axes with one axis along the acceleration (on an incline, x along the slope).\n- Write ΣF = ma along the motion and ΣF = 0 along the axis with no motion.\n\nIf the question gives a **weight** (in N), find the mass first: `m = W/g`. An object weighing 600 N has a mass of `600/9.8 ≈ 61 kg`.\n\nThe full form of the second law uses momentum; it comes in the momentum chapter.',
+        'ถ้าแรงลัพธ์ F ที่กระทำต่อมวล m ไม่เป็นศูนย์ วัตถุจะเร่ง **ในทิศของแรงลัพธ์** ด้วย `a = F/m` หรือ `F = ma` (F เป็น N, m เป็น kg, a เป็น m/s²)\n\nเขียนแยกแกนได้ `ΣF_x = ma_x`, `ΣF_y = ma_y` ซึ่งเป็นวิธีที่ใช้จริงทุกข้อ:\n\n- วาด **แผนภาพแรงอิสระ (free-body diagram)** ของวัตถุก้อนเดียว ใส่ทุกแรงที่ "กระทำต่อมัน"\n- เลือกแกน ให้แกนหนึ่งชี้ไปทางที่วัตถุเร่ง (บนพื้นเอียงให้ x ขนานพื้นเอียง)\n- ตั้ง ΣF = ma ในแกนที่เคลื่อนที่ และ ΣF = 0 ในแกนที่ไม่เคลื่อนที่\n\nถ้าโจทย์ให้ **น้ำหนัก** (N) ต้องหามวลก่อน: `m = F_W/g` เช่น วัตถุหนัก 600 N มีมวล `600/9.8 ≈ 61 kg`\n\nกฎข้อ 2 ฉบับเต็มเขียนด้วยโมเมนตัม จะเรียนในบทโมเมนตัม',
+        'If the net force F on a mass m is not zero, the object accelerates **in the direction of the net force** with `a = F/m`, or `F = ma` (F in N, m in kg, a in m/s²).\n\nIn components, `ΣF_x = ma_x` and `ΣF_y = ma_y`, which is how every problem is actually solved:\n\n- Draw a **free-body diagram** of one object, with every force acting **on it**.\n- Choose axes with one axis along the acceleration (on an incline, x along the slope).\n- Write ΣF = ma along the motion and ΣF = 0 along the axis with no motion.\n\nIf the question gives a **weight** (in N), find the mass first: `m = F_W/g`. An object weighing 600 N has a mass of `600/9.8 ≈ 61 kg`.\n\nThe full form of the second law uses momentum; it comes in the momentum chapter.',
       ),
     },
     {
       kind: 'formula',
       label: b("กฎข้อ 2 ของนิวตัน", "Newton's second law"),
-      expr: 'ΣF = ma   ·   ΣFx = max   ·   ΣFy = may',
+      expr: 'ΣF = ma   ·   ΣF_x = ma_x   ·   ΣF_y = ma_y',
       vars: [
         { sym: 'ΣF', meaning: b('แรงลัพธ์ภายนอก (N)', 'net external force (N)') },
         { sym: 'm', meaning: b('มวล (kg)', 'mass (kg)') },
@@ -1312,7 +1312,7 @@ const incline: Lesson = {
     {
       kind: 'formula',
       label: b('น้ำหนัก', 'Weight'),
-      expr: 'F_W = mg   (N = kg × m/s²)',
+      expr: 'F_W = mg   {(N = kg × m/s²)}',
       vars: [
         { sym: 'm', meaning: b('มวล (kg) เท่าเดิมทุกที่', 'mass (kg), the same everywhere') },
         { sym: 'g', meaning: b('ความเร่งโน้มถ่วงของสถานที่นั้น (โลก 9.8, ดวงจันทร์ 1.6 m/s²)', 'local gravitational acceleration (Earth 9.8, Moon 1.6 m/s²)') },
@@ -1332,8 +1332,8 @@ const incline: Lesson = {
     {
       kind: 'text',
       body: b(
-        '**แรงตั้งฉาก (normal force, F_N)** คือองค์ประกอบของแรงที่พื้นผิวดันวัตถุ **ในทิศตั้งฉากกับผิว** พื้นดันกลับเท่าที่จำเป็นเพื่อไม่ให้วัตถุจมลงไป ดังนั้น **N ไม่ได้เท่ากับ mg เสมอ** หาได้จาก ΣF = 0 ในแนวตั้งฉากผิว:\n\n- พื้นราบ ไม่มีแรงอื่นแนวดิ่ง: `N = mg`\n- ดึงขึ้นทำมุม α เหนือแนวราบ: `N = mg − F sinα` (แรงดึงช่วยยก พื้นดันน้อยลง)\n- ดันกดลงทำมุม α ใต้แนวราบ: `N = mg + F sinα`\n- พื้นเอียงมุม θ: `N = mg cosθ`\n- ในลิฟต์ที่เร่งขึ้น: `N = m(g + a)`\n\nN สำคัญเพราะ **แรงเสียดทานขึ้นกับ N ไม่ใช่ mg**',
-        'The **normal force (F_N)** is the component of a surface\'s push on an object **perpendicular to the surface**. The surface pushes back exactly as hard as needed to stop the object sinking in, so **N is not always mg**. Find it from ΣF = 0 perpendicular to the surface:\n\n- level floor, no other vertical forces: `N = mg`\n- pulled at angle α above the horizontal: `N = mg − F sinα` (the pull helps lift, so the floor pushes less)\n- pushed down at angle α below the horizontal: `N = mg + F sinα`\n- incline at angle θ: `N = mg cosθ`\n- in a lift accelerating up: `N = m(g + a)`\n\nN matters because **friction depends on N, not on mg**.',
+        '**แรงตั้งฉาก (normal force, N หรือเขียน F_N)** คือองค์ประกอบของแรงที่พื้นผิวดันวัตถุ **ในทิศตั้งฉากกับผิว** พื้นดันกลับเท่าที่จำเป็นเพื่อไม่ให้วัตถุจมลงไป ดังนั้น **N ไม่ได้เท่ากับ mg เสมอ** หาได้จาก ΣF = 0 ในแนวตั้งฉากผิว:\n\n- พื้นราบ ไม่มีแรงอื่นแนวดิ่ง: `N = mg`\n- ดึงขึ้นทำมุม α เหนือแนวราบ: `N = mg − F sinα` (แรงดึงช่วยยก พื้นดันน้อยลง)\n- ดันกดลงทำมุม α ใต้แนวราบ: `N = mg + F sinα`\n- พื้นเอียงมุม θ: `N = mg cosθ`\n- ในลิฟต์ที่เร่งขึ้น: `N = m(g + a)`\n\nN สำคัญเพราะ **แรงเสียดทานขึ้นกับ N ไม่ใช่ mg**',
+        'The **normal force (N, also written F_N)** is the component of a surface\'s push on an object **perpendicular to the surface**. The surface pushes back exactly as hard as needed to stop the object sinking in, so **N is not always mg**. Find it from ΣF = 0 perpendicular to the surface:\n\n- level floor, no other vertical forces: `N = mg`\n- pulled at angle α above the horizontal: `N = mg − F sinα` (the pull helps lift, so the floor pushes less)\n- pushed down at angle α below the horizontal: `N = mg + F sinα`\n- incline at angle θ: `N = mg cosθ`\n- in a lift accelerating up: `N = m(g + a)`\n\nN matters because **friction depends on N, not on mg**.',
       ),
     },
 
@@ -1341,26 +1341,26 @@ const incline: Lesson = {
     {
       kind: 'text',
       body: b(
-        '**แรงเสียดทาน (friction force, F_f)** เป็นแรงที่ขนานกับผิวสัมผัส ต้านการไถล โดยชี้ **สวนทางกับการเคลื่อนที่ หรือการเคลื่อนที่ที่กำลังจะเกิด** วัตถุจะเริ่มไถลก็ต่อเมื่อแรงที่ใช้มากกว่าแรงเสียดทานสถิตสูงสุด\n\n**แรงเสียดทานสถิต (static friction)** เกิดตอนวัตถุยังไม่ไถล มัน **ปรับขนาดเองได้** ตั้งแต่ 0 ถึงค่าสูงสุด `μsN` เพื่อให้วัตถุนิ่ง ดันกล่องเบา ๆ 30 N แล้วกล่องไม่ขยับ แรงเสียดทานก็เป็น 30 N พอดี ไม่ใช่ μsN\n\n**สัมประสิทธิ์ความเสียดทานสถิต (μs)** นิยามตอนที่วัตถุ **กำลังจะไถลพอดี**: `μs = F_f(max)/F_N`\n\n**สัมประสิทธิ์ความเสียดทานจลน์ (μk)** นิยามตอนที่ผิวหนึ่ง **ไถลบนอีกผิวด้วยอัตราเร็วคงที่**: `μk = F_f/F_N` ระหว่างไถล แรงเสียดทานจลน์ `= μkN` คงที่ (ประมาณว่าไม่ขึ้นกับอัตราเร็วและพื้นที่สัมผัส)\n\nโดยทั่วไป **μs > μk** เริ่มดันให้ขยับยากกว่าดันให้ไถลต่อ μ ไม่มีหน่วย\n\nเคล็ดลับ: วางนิ่งบนพื้นเอียงแล้วค่อย ๆ เพิ่มมุมจนเริ่มไถลที่มุม θc จะได้ `μs = tanθc` และถ้าไถลลงด้วยความเร็วคงที่ที่มุม θ ได้ `μk = tanθ`',
-        'The **friction force (F_f)** acts parallel to the surface and resists sliding, pointing **against the motion, or against the motion that is about to happen**. An object starts to slide only when the applied force exceeds the maximum static friction.\n\n**Static friction** acts while nothing slides. It **adjusts itself** anywhere from 0 up to a maximum of `μsN` to keep the object still. Push a box gently with 30 N and it does not move: friction is exactly 30 N, not μsN.\n\nThe **coefficient of static friction (μs)** is defined when the object is **just on the verge of sliding**: `μs = F_f(max)/F_N`.\n\nThe **coefficient of kinetic friction (μk)** is defined when one surface **slides across another at constant speed**: `μk = F_f/F_N`. While sliding, kinetic friction `= μkN` stays constant (roughly independent of speed and contact area).\n\nUsually **μs > μk**: it is harder to start something moving than to keep it sliding. μ has no unit.\n\nTrick: tilt an incline until a resting block just starts to slide at θc, and `μs = tanθc`; if a block slides down at constant speed at angle θ, `μk = tanθ`.',
+        '**แรงเสียดทาน (friction force, f หรือเขียน F_f)** เป็นแรงที่ขนานกับผิวสัมผัส ต้านการไถล โดยชี้ **สวนทางกับการเคลื่อนที่ หรือการเคลื่อนที่ที่กำลังจะเกิด** วัตถุจะเริ่มไถลก็ต่อเมื่อแรงที่ใช้มากกว่าแรงเสียดทานสถิตสูงสุด\n\n**แรงเสียดทานสถิต (static friction)** เกิดตอนวัตถุยังไม่ไถล มัน **ปรับขนาดเองได้** ตั้งแต่ 0 ถึงค่าสูงสุด `μ_s N` เพื่อให้วัตถุนิ่ง ดันกล่องเบา ๆ 30 N แล้วกล่องไม่ขยับ แรงเสียดทานก็เป็น 30 N พอดี ไม่ใช่ μ_s N\n\n**สัมประสิทธิ์ความเสียดทานสถิต (μ_s)** นิยามตอนที่วัตถุ **กำลังจะไถลพอดี**: `μ_s = f_s,max/N`\n\n**สัมประสิทธิ์ความเสียดทานจลน์ (μ_k)** นิยามตอนที่ผิวหนึ่ง **ไถลบนอีกผิวด้วยอัตราเร็วคงที่**: `μ_k = f_k/N` ระหว่างไถล แรงเสียดทานจลน์ `= μ_k N` คงที่ (ประมาณว่าไม่ขึ้นกับอัตราเร็วและพื้นที่สัมผัส)\n\nโดยทั่วไป **μ_s > μ_k** เริ่มดันให้ขยับยากกว่าดันให้ไถลต่อ μ ไม่มีหน่วย\n\nเคล็ดลับ: วางนิ่งบนพื้นเอียงแล้วค่อย ๆ เพิ่มมุมจนเริ่มไถลที่มุม θ_c จะได้ `μ_s = tan θ_c` และถ้าไถลลงด้วยความเร็วคงที่ที่มุม θ ได้ `μ_k = tanθ`',
+        'The **friction force (f, also written F_f)** acts parallel to the surface and resists sliding, pointing **against the motion, or against the motion that is about to happen**. An object starts to slide only when the applied force exceeds the maximum static friction.\n\n**Static friction** acts while nothing slides. It **adjusts itself** anywhere from 0 up to a maximum of `μ_s N` to keep the object still. Push a box gently with 30 N and it does not move: friction is exactly 30 N, not μ_s N.\n\nThe **coefficient of static friction (μ_s)** is defined when the object is **just on the verge of sliding**: `μ_s = f_s,max/N`.\n\nThe **coefficient of kinetic friction (μ_k)** is defined when one surface **slides across another at constant speed**: `μ_k = f_k/N`. While sliding, kinetic friction `= μ_k N` stays constant (roughly independent of speed and contact area).\n\nUsually **μ_s > μ_k**: it is harder to start something moving than to keep it sliding. μ has no unit.\n\nTrick: tilt an incline until a resting block just starts to slide at θ_c, and `μ_s = tan θ_c`; if a block slides down at constant speed at angle θ, `μ_k = tanθ`.',
       ),
     },
     {
       kind: 'formula',
       label: b('แรงเสียดทาน', 'Friction'),
-      expr: 'fs ≤ μsN   ·   fs,max = μsN   ·   fk = μkN   ·   μs = tanθc',
+      expr: 'f_s ≤ μ_s N   ·   f_s,max = μ_s N   ·   f_k = μ_k N   ·   μ_s = tan θ_c',
       vars: [
         { sym: 'N', meaning: b('แรงตั้งฉาก (N) หาจาก ΣF = 0 แนวตั้งฉากผิว', 'normal force (N), from ΣF = 0 perpendicular to the surface') },
-        { sym: 'μs, μk', meaning: b('สัมประสิทธิ์ความเสียดทานสถิตและจลน์ (ไม่มีหน่วย)', 'static and kinetic coefficients (no unit)') },
-        { sym: 'θc', meaning: b('มุมพื้นเอียงที่วัตถุเริ่มไถล', 'incline angle at which sliding begins') },
+        { sym: 'μ_s, μ_k', meaning: b('สัมประสิทธิ์ความเสียดทานสถิตและจลน์ (ไม่มีหน่วย)', 'static and kinetic coefficients (no unit)') },
+        { sym: 'θ_c', meaning: b('มุมพื้นเอียงที่วัตถุเริ่มไถล', 'incline angle at which sliding begins') },
       ],
     },
     {
       kind: 'figure',
       id: 'pm1-friction',
       caption: b(
-        'ค่อย ๆ เพิ่มแรงดึง F: จุดสีน้ำเงินบนกราฟไต่ขึ้นตามเส้นสถิต (แรงเสียดทานเท่ากับแรงดึง) จนถึง μsN แล้วตกลงมาเป็น μkN กล่องเริ่มไถล ลองดึงเฉียงขึ้น (α บวก) N ลดลง แรงเสียดทานลดลงด้วย',
-        'Raise the pull F slowly: the blue dot climbs the static line (friction equals the pull) up to μsN, then drops to μkN and the box slides. Try pulling upwards (positive α): N falls, and so does friction.',
+        'ค่อย ๆ เพิ่มแรงดึง F: จุดสีน้ำเงินบนกราฟไต่ขึ้นตามเส้นสถิต (แรงเสียดทานเท่ากับแรงดึง) จนถึง μ_s N แล้วตกลงมาเป็น μ_k N กล่องเริ่มไถล ลองดึงเฉียงขึ้น (α บวก) N ลดลง แรงเสียดทานลดลงด้วย',
+        'Raise the pull F slowly: the blue dot climbs the static line (friction equals the pull) up to μ_s N, then drops to μ_k N and the box slides. Try pulling upwards (positive α): N falls, and so does friction.',
       ),
     },
 
@@ -1368,14 +1368,14 @@ const incline: Lesson = {
     {
       kind: 'text',
       body: b(
-        'น้ำหนัก `mg` ชี้ลงตรง ๆ แต่วัตถุเคลื่อนได้แค่ตามพื้นเอียง เราจึงหมุนแกนให้ x ขนานพื้นเอียง แล้วแตก mg เป็นสองส่วน (มุมระหว่าง mg กับแนวตั้งฉากพื้นเอียงเท่ากับ θ):\n\n- ตามพื้นเอียง (ดึงลง): `mg sinθ`\n- ตั้งฉากพื้น (กดลงพื้น): `mg cosθ` พื้นดันกลับ `N = mg cosθ`\n\nกรณีที่ต้องรู้:\n\n- ลื่น ไถลลง: `a = g sinθ` (มวลตัดกันหมด)\n- มีแรงเสียดทาน ไถลลง: `a = g(sinθ − μk cosθ)`\n- ดึงขึ้นด้วยแรง P ขนานพื้นเอียง และกำลังเคลื่อนขึ้น: `P − mg sinθ − μk mg cosθ = ma`\n- ดันขึ้นด้วยความเร็วคงที่ (a = 0): `P = mg(sinθ + μk cosθ)` แรงเสียดทานชี้ลงตามพื้นเอียง\n- แรงขนานพื้นเอียงที่ **น้อยที่สุด** ที่กันไม่ให้วัตถุไถลลง: วัตถุจวนไถลลง แรงเสียดทานสถิตสูงสุดชี้ขึ้นช่วยรับ `P = mg(sinθ − μs cosθ)` (ถ้าค่านี้ติดลบ แปลว่าแรงเสียดทานอย่างเดียวก็ถือไว้ได้ ไม่ต้องดันเลย)\n- ดันด้วยแรงแนวราบ F: แตก F เป็น `F cosθ` ตามพื้นเอียง และ `F sinθ` กดเข้าพื้น (N เพิ่มเป็น `mg cosθ + F sinθ`)\n\nก่อนใส่ทิศแรงเสียดทาน ให้ถามว่า **ถ้าไม่มีแรงเสียดทาน วัตถุจะไปทางไหน** แล้วให้ f ชี้สวนทางนั้น',
-        'Weight `mg` points straight down, but the block can only move along the slope. So turn the axes, x along the slope, and split mg in two (the angle between mg and the perpendicular to the slope equals θ):\n\n- along the slope (pulling down): `mg sinθ`\n- into the surface: `mg cosθ`, so the surface pushes back with `N = mg cosθ`\n\nCases to know:\n\n- frictionless, sliding down: `a = g sinθ` (mass cancels)\n- with friction, sliding down: `a = g(sinθ − μk cosθ)`\n- pulled up the slope by P parallel to it, while moving up: `P − mg sinθ − μk mg cosθ = ma`\n- pushed up at constant speed (a = 0): `P = mg(sinθ + μk cosθ)`, with friction pointing down the slope\n- the **smallest** force parallel to the slope that stops the block sliding down: the block is on the verge of sliding down, so maximum static friction points up and helps, `P = mg(sinθ − μs cosθ)` (if this comes out negative, friction alone holds the block and no push is needed)\n- pushed by a horizontal force F: split F into `F cosθ` along the slope and `F sinθ` into it (N grows to `mg cosθ + F sinθ`)\n\nBefore drawing friction, ask **which way the block would go without friction**, then point f the other way.',
+        'น้ำหนัก `mg` ชี้ลงตรง ๆ แต่วัตถุเคลื่อนได้แค่ตามพื้นเอียง เราจึงหมุนแกนให้ x ขนานพื้นเอียง แล้วแตก mg เป็นสองส่วน (มุมระหว่าง mg กับแนวตั้งฉากพื้นเอียงเท่ากับ θ):\n\n- ตามพื้นเอียง (ดึงลง): `mg sinθ`\n- ตั้งฉากพื้น (กดลงพื้น): `mg cosθ` พื้นดันกลับ `N = mg cosθ`\n\nกรณีที่ต้องรู้:\n\n- ลื่น ไถลลง: `a = g sinθ` (มวลตัดกันหมด)\n- มีแรงเสียดทาน ไถลลง: `a = g(sinθ − μ_k cosθ)`\n- ดึงขึ้นด้วยแรง P ขนานพื้นเอียง และกำลังเคลื่อนขึ้น: `P − mg sinθ − μ_k mg cosθ = ma`\n- ดันขึ้นด้วยความเร็วคงที่ (a = 0): `P = mg(sinθ + μ_k cosθ)` แรงเสียดทานชี้ลงตามพื้นเอียง\n- แรงขนานพื้นเอียงที่ **น้อยที่สุด** ที่กันไม่ให้วัตถุไถลลง: วัตถุจวนไถลลง แรงเสียดทานสถิตสูงสุดชี้ขึ้นช่วยรับ `P = mg(sinθ − μ_s cosθ)` (ถ้าค่านี้ติดลบ แปลว่าแรงเสียดทานอย่างเดียวก็ถือไว้ได้ ไม่ต้องดันเลย)\n- ดันด้วยแรงแนวราบ F: แตก F เป็น `F cosθ` ตามพื้นเอียง และ `F sinθ` กดเข้าพื้น (N เพิ่มเป็น `mg cosθ + F sinθ`)\n\nก่อนใส่ทิศแรงเสียดทาน ให้ถามว่า **ถ้าไม่มีแรงเสียดทาน วัตถุจะไปทางไหน** แล้วให้ f ชี้สวนทางนั้น',
+        'Weight `mg` points straight down, but the block can only move along the slope. So turn the axes, x along the slope, and split mg in two (the angle between mg and the perpendicular to the slope equals θ):\n\n- along the slope (pulling down): `mg sinθ`\n- into the surface: `mg cosθ`, so the surface pushes back with `N = mg cosθ`\n\nCases to know:\n\n- frictionless, sliding down: `a = g sinθ` (mass cancels)\n- with friction, sliding down: `a = g(sinθ − μ_k cosθ)`\n- pulled up the slope by P parallel to it, while moving up: `P − mg sinθ − μ_k mg cosθ = ma`\n- pushed up at constant speed (a = 0): `P = mg(sinθ + μ_k cosθ)`, with friction pointing down the slope\n- the **smallest** force parallel to the slope that stops the block sliding down: the block is on the verge of sliding down, so maximum static friction points up and helps, `P = mg(sinθ − μ_s cosθ)` (if this comes out negative, friction alone holds the block and no push is needed)\n- pushed by a horizontal force F: split F into `F cosθ` along the slope and `F sinθ` into it (N grows to `mg cosθ + F sinθ`)\n\nBefore drawing friction, ask **which way the block would go without friction**, then point f the other way.',
       ),
     },
     {
       kind: 'formula',
       label: b('สูตรหลักบนพื้นเอียง (x ขนานพื้นเอียง)', 'The incline formulas (x along the slope)'),
-      expr: 'N = mg cosθ   ·   ΣFx = P − mg sinθ − f = ma   ·   a(frictionless) = g sinθ',
+      expr: 'N = mg cosθ   ·   ΣF_x = P − mg sinθ − f = ma   ·   a(frictionless) = g sinθ',
       vars: [
         { sym: 'P', meaning: b('แรงดึงขึ้นตามพื้นเอียง (N)', 'pull up the slope (N)') },
         { sym: 'mg sinθ', meaning: b('แรงโน้มถ่วงตามแนวพื้นเอียง', 'gravity along the slope') },
@@ -1396,17 +1396,17 @@ const incline: Lesson = {
     {
       kind: 'text',
       body: b(
-        'วัตถุหลายก้อนที่ผูกด้วยเชือกที่ไม่ยืด มี **ความเร่งขนาดเท่ากัน** และเชือกเบาผ่านรอกลื่นมี **แรงตึงเท่ากันทั้งเส้น** วิธีทำ: ให้ทิศที่ระบบเคลื่อนเป็นบวกสำหรับทุกก้อน แล้วเขียน ΣF = ma ทีละก้อน จากนั้นบวกสมการ แรงตึงจะตัดกัน\n\nทางลัด: มองทั้งระบบเป็นก้อนเดียว `a = (แรงที่ขับเคลื่อน − แรงต้าน) / (มวลรวม)` แล้วแยกก้อนเดียวออกมาหาแรงตึงหรือแรงที่ก้อนดันกัน\n\n- **เครื่องแอตวูด (Atwood machine):** m₁ กับ m₂ ห้อยสองข้างรอก `a = (m₂ − m₁)g/(m₁ + m₂)` และ `T = 2m₁m₂g/(m₁ + m₂)`\n- **ก้อนบนโต๊ะ (มีแรงเสียดทาน) + ก้อนห้อย:** `a = (mB − μmA)g/(mA + mB)` ถ้า mB·g ไม่เกินแรงเสียดทานสถิตสูงสุด ระบบไม่ขยับ\n- **กล่องสองใบติดกันถูกดัน:** หา a จากทั้งระบบ แล้วแรงที่ใบหน้าดันใบหลังคือแรงที่ทำให้ใบหลัง **ใบเดียว** เร่งได้\n- **ก้อนซ้อนกัน:** ก้อนบน m₁ วางบนก้อนล่าง m₂ ก้อนบนกดก้อนล่างด้วย m₁g (กฎข้อ 3) พื้นจึงดันก้อนล่างด้วย `N = (m₁ + m₂)g` และแรงเสียดทานระหว่างก้อนล่างกับพื้นคือ `μ(m₁ + m₂)g` ไม่ใช่ μm₂g\n- **รอกเคลื่อนที่:** ก้อนที่แขวนรอกเคลื่อนที่ได้แรงขึ้น 2T และเคลื่อนที่ได้ครึ่งหนึ่งของปลายเชือก ถ้านิ่ง ดึงปลายเชือกด้วยแรงเพียงครึ่งหนึ่งของน้ำหนักก้อน (T = W/2)',
-        'Bodies tied by a rope that does not stretch share **the same size of acceleration**, and a light rope over a smooth pulley has **the same tension everywhere**. Method: take the direction the system moves as positive for every body, write ΣF = ma for each, then add the equations so the tension cancels.\n\nShortcut: treat the whole system as one body, `a = (driving force − resisting force) / (total mass)`, then isolate one body to get a tension or contact force.\n\n- **Atwood machine:** m₁ and m₂ hang either side of a pulley: `a = (m₂ − m₁)g/(m₁ + m₂)` and `T = 2m₁m₂g/(m₁ + m₂)`.\n- **Block on a table (with friction) + hanging block:** `a = (mB − μmA)g/(mA + mB)`. If mB·g does not exceed the maximum static friction, nothing moves.\n- **Two touching boxes pushed together:** get a from the whole system; the push of the front box on the back box is the force that accelerates the back box **alone**.\n- **Stacked blocks:** block m₁ sits on block m₂. The top block presses on the bottom one with m₁g (third law), so the floor pushes the bottom block with `N = (m₁ + m₂)g`, and the floor friction on the bottom block is `μ(m₁ + m₂)g`, not μm₂g.\n- **Movable pulley:** a load hung from a movable pulley gets 2T upwards and moves half as far as the free end of the rope. At rest, you pull the free end with only half the load\'s weight (T = W/2).',
+        'วัตถุหลายก้อนที่ผูกด้วยเชือกที่ไม่ยืด มี **ความเร่งขนาดเท่ากัน** และเชือกเบาผ่านรอกลื่นมี **แรงตึงเท่ากันทั้งเส้น** วิธีทำ: ให้ทิศที่ระบบเคลื่อนเป็นบวกสำหรับทุกก้อน แล้วเขียน ΣF = ma ทีละก้อน จากนั้นบวกสมการ แรงตึงจะตัดกัน\n\nทางลัด: มองทั้งระบบเป็นก้อนเดียว `a = (แรงที่ขับเคลื่อน − แรงต้าน) / (มวลรวม)` แล้วแยกก้อนเดียวออกมาหาแรงตึงหรือแรงที่ก้อนดันกัน\n\n- **เครื่องแอตวูด (Atwood machine):** m₁ กับ m₂ ห้อยสองข้างรอก `a = (m₂ − m₁)g/(m₁ + m₂)` และ `F_T = 2m₁m₂g/(m₁ + m₂)`\n- **ก้อนบนโต๊ะ (มีแรงเสียดทาน) + ก้อนห้อย:** `a = (m_B − μm_A)g/(m_A + m_B)` ถ้า m_B·g ไม่เกินแรงเสียดทานสถิตสูงสุด ระบบไม่ขยับ\n- **กล่องสองใบติดกันถูกดัน:** หา a จากทั้งระบบ แล้วแรงที่ใบหน้าดันใบหลังคือแรงที่ทำให้ใบหลัง **ใบเดียว** เร่งได้\n- **ก้อนซ้อนกัน:** ก้อนบน m₁ วางบนก้อนล่าง m₂ ก้อนบนกดก้อนล่างด้วย m₁g (กฎข้อ 3) พื้นจึงดันก้อนล่างด้วย `N = (m₁ + m₂)g` และแรงเสียดทานระหว่างก้อนล่างกับพื้นคือ `μ(m₁ + m₂)g` ไม่ใช่ μm₂g\n- **รอกเคลื่อนที่:** ก้อนที่แขวนรอกเคลื่อนที่ได้แรงขึ้น 2F_T และเคลื่อนที่ได้ครึ่งหนึ่งของปลายเชือก ถ้านิ่ง ดึงปลายเชือกด้วยแรงเพียงครึ่งหนึ่งของน้ำหนักก้อน (F_T = F_W/2)',
+        'Bodies tied by a rope that does not stretch share **the same size of acceleration**, and a light rope over a smooth pulley has **the same tension everywhere**. Method: take the direction the system moves as positive for every body, write ΣF = ma for each, then add the equations so the tension cancels.\n\nShortcut: treat the whole system as one body, `a = (driving force − resisting force) / (total mass)`, then isolate one body to get a tension or contact force.\n\n- **Atwood machine:** m₁ and m₂ hang either side of a pulley: `a = (m₂ − m₁)g/(m₁ + m₂)` and `F_T = 2m₁m₂g/(m₁ + m₂)`.\n- **Block on a table (with friction) + hanging block:** `a = (m_B − μm_A)g/(m_A + m_B)`. If m_B·g does not exceed the maximum static friction, nothing moves.\n- **Two touching boxes pushed together:** get a from the whole system; the push of the front box on the back box is the force that accelerates the back box **alone**.\n- **Stacked blocks:** block m₁ sits on block m₂. The top block presses on the bottom one with m₁g (third law), so the floor pushes the bottom block with `N = (m₁ + m₂)g`, and the floor friction on the bottom block is `μ(m₁ + m₂)g`, not μm₂g.\n- **Movable pulley:** a load hung from a movable pulley gets 2F_T upwards and moves half as far as the free end of the rope. At rest, you pull the free end with only half the load\'s weight (F_T = F_W/2).',
       ),
     },
     {
       kind: 'formula',
       label: b('ระบบที่ผูกเชือกเดียวกัน', 'Connected systems'),
-      expr: 'Atwood: a = (m₂ − m₁)g/(m₁ + m₂), T = 2m₁m₂g/(m₁ + m₂)   ·   table: a = (mB − μmA)g/(mA + mB)',
+      expr: 'Atwood: a = (m₂ − m₁)g/(m₁ + m₂), F_T = 2m₁m₂g/(m₁ + m₂)   ·   table: a = (m_B − μm_A)g/(m_A + m_B)',
       vars: [
         { sym: 'm₁, m₂', meaning: b('มวลสองข้างรอก (m₂ หนักกว่า)', 'masses either side of the pulley (m₂ heavier)') },
-        { sym: 'mA, mB', meaning: b('มวลบนโต๊ะ / มวลที่ห้อย', 'mass on the table / hanging mass') },
+        { sym: 'm_A, m_B', meaning: b('มวลบนโต๊ะ / มวลที่ห้อย', 'mass on the table / hanging mass') },
       ],
     },
     {
@@ -1422,15 +1422,15 @@ const incline: Lesson = {
     {
       kind: 'text',
       body: b(
-        'ปริมาณทางกลทุกตัวเขียนได้ด้วย **มิติพื้นฐานสามตัว: ความยาว [L] มวล [M] และเวลา [T]**\n\n- ความเร็ว = ความยาว/เวลา → `[LT⁻¹]`\n- ความเร่ง → `[LT⁻²]`\n- ปริมาตร → `[L³]`\n- แรง = มวล × ความเร่ง → `[MLT⁻²]`\n\nกฎทอง: **ทุกพจน์ในสมการต้องมีมิติเดียวกัน** เช่น `s = ut + ½at²`: `[L] = [LT⁻¹][T] + [LT⁻²][T²] = [L] + [L]` ถูกต้อง ตัวเลข ½ ไม่มีมิติ ใช้ตรวจสูตรที่จำมาได้ว่าผิดหรือไม่ บวกปริมาตร [L³] กับพื้นที่ [L²] ไม่ได้ หรือลบแรงด้วยความเร็วไม่ได้ (แต่ระวัง: มิติถูกไม่ได้รับประกันว่าตัวเลขคงที่ถูก)',
-        'Every mechanical quantity can be written with **three fundamental dimensions: length [L], mass [M] and time [T]**.\n\n- velocity = length/time → `[LT⁻¹]`\n- acceleration → `[LT⁻²]`\n- volume → `[L³]`\n- force = mass × acceleration → `[MLT⁻²]`\n\nThe golden rule: **every term in an equation must have the same dimensions**. For `s = ut + ½at²`: `[L] = [LT⁻¹][T] + [LT⁻²][T²] = [L] + [L]`, so it checks out; the ½ has no dimension. Use this to test a half-remembered formula. You cannot add a volume [L³] to an area [L²], or subtract a velocity from a force. (Careful: correct dimensions do not guarantee the numerical constants are right.)',
+        'ปริมาณทางกลทุกตัวเขียนได้ด้วย **มิติพื้นฐานสามตัว: ความยาว [L] มวล [M] และเวลา [T]**\n\n- ความเร็ว = ความยาว/เวลา → `{[LT⁻¹]}`\n- ความเร่ง → `{[LT⁻²]}`\n- ปริมาตร → `{[L³]}`\n- แรง = มวล × ความเร่ง → `{[MLT⁻²]}`\n\nกฎทอง: **ทุกพจน์ในสมการต้องมีมิติเดียวกัน** เช่น `s = ut + ½at²`: `{[L]} = {[LT⁻¹][T]} + {[LT⁻²][T²]} = {[L]} + {[L]}` ถูกต้อง ตัวเลข ½ ไม่มีมิติ ใช้ตรวจสูตรที่จำมาได้ว่าผิดหรือไม่ บวกปริมาตร [L³] กับพื้นที่ [L²] ไม่ได้ หรือลบแรงด้วยความเร็วไม่ได้ (แต่ระวัง: มิติถูกไม่ได้รับประกันว่าตัวเลขคงที่ถูก)',
+        'Every mechanical quantity can be written with **three fundamental dimensions: length [L], mass [M] and time [T]**.\n\n- velocity = length/time → `{[LT⁻¹]}`\n- acceleration → `{[LT⁻²]}`\n- volume → `{[L³]}`\n- force = mass × acceleration → `{[MLT⁻²]}`\n\nThe golden rule: **every term in an equation must have the same dimensions**. For `s = ut + ½at²`: `{[L]} = {[LT⁻¹][T]} + {[LT⁻²][T²]} = {[L]} + {[L]}`, so it checks out; the ½ has no dimension. Use this to test a half-remembered formula. You cannot add a volume [L³] to an area [L²], or subtract a velocity from a force. (Careful: correct dimensions do not guarantee the numerical constants are right.)',
       ),
     },
     {
       kind: 'formula',
       label: b('มิติที่ใช้บ่อย', 'Common dimensions'),
-      expr: 'v → [LT⁻¹]   ·   a → [LT⁻²]   ·   F → [MLT⁻²]   ·   V → [L³]',
-      vars: [{ sym: '[M], [L], [T]', meaning: b('มวล ความยาว เวลา', 'mass, length, time') }],
+      expr: 'v → {[LT⁻¹]}   ·   a → {[LT⁻²]}   ·   F → {[MLT⁻²]}   ·   V → {[L³]}',
+      vars: [{ sym: '{[M], [L], [T]}', meaning: b('มวล ความยาว เวลา', 'mass, length, time') }],
     },
 
     { kind: 'heading', text: b('การคำนวณที่มีหน่วย (Mathematical operations with units)', 'Mathematical operations with units') },
@@ -1493,7 +1493,7 @@ const incline: Lesson = {
       kind: 'example',
       q: b(
         'ลากลังสินค้ามวล 40 kg บนพื้นราบด้วยเชือกแรง 200 N ทำมุม 30° เหนือแนวราบ สัมประสิทธิ์ความเสียดทานจลน์ 0.25 ความเร่งของลังเท่าใด (g = 9.8 m/s²)',
-        'A 40 kg cargo crate is dragged across a level floor by a rope pulling with 200 N at 30° above the horizontal. μk = 0.25. What is the crate\'s acceleration? (g = 9.8 m/s²)',
+        'A 40 kg cargo crate is dragged across a level floor by a rope pulling with 200 N at 30° above the horizontal. μ_k = 0.25. What is the crate\'s acceleration? (g = 9.8 m/s²)',
       ),
       choices: ['2.51 m/s²', '1.88 m/s²', '4.33 m/s²', '5.00 m/s²', NONE],
       answer: 0,
@@ -1511,15 +1511,15 @@ const incline: Lesson = {
     {
       kind: 'example',
       q: b(
-        'รถเข็นสินค้ามวล 6.0 kg อยู่บนโต๊ะ (μk = 0.20) ผูกเชือกผ่านรอกลื่นที่ขอบโต๊ะไปยังก้อนน้ำหนักมวล 4.0 kg ที่ห้อยอยู่ ความเร่งของระบบเท่าใด (g = 9.8 m/s²)',
-        'A 6.0 kg cart on a table (μk = 0.20) is tied by a rope over a smooth pulley at the table edge to a hanging 4.0 kg mass. What is the acceleration of the system? (g = 9.8 m/s²)',
+        'รถเข็นสินค้ามวล 6.0 kg อยู่บนโต๊ะ (μ_k = 0.20) ผูกเชือกผ่านรอกลื่นที่ขอบโต๊ะไปยังก้อนน้ำหนักมวล 4.0 kg ที่ห้อยอยู่ ความเร่งของระบบเท่าใด (g = 9.8 m/s²)',
+        'A 6.0 kg cart on a table (μ_k = 0.20) is tied by a rope over a smooth pulley at the table edge to a hanging 4.0 kg mass. What is the acceleration of the system? (g = 9.8 m/s²)',
       ),
       choices: ['3.92 m/s²', '6.86 m/s²', '9.80 m/s²', '2.74 m/s²', NONE],
       answer: 3,
       steps: [
         b('แรงขับเคลื่อน = น้ำหนักก้อนห้อย `4.0 × 9.8 = 39.2 N` แรงต้าน = แรงเสียดทานบนรถเข็น `0.20 × 6.0 × 9.8 = 11.76 N`', 'Driving force = weight of the hanging mass `4.0 × 9.8 = 39.2 N`; resisting force = friction on the cart `0.20 × 6.0 × 9.8 = 11.76 N`.'),
         b('ทั้งระบบเร่งด้วยกัน มวลรวม 10.0 kg: `a = (39.2 − 11.76)/10.0 = 2.744 ≈ 2.74 m/s²`', 'The whole system accelerates together, total mass 10.0 kg: `a = (39.2 − 11.76)/10.0 = 2.744 ≈ 2.74 m/s²`.'),
-        b('แรงตึง (จากก้อนห้อย): `T = 4.0 × (9.8 − 2.744) ≈ 28.2 N` น้อยกว่าน้ำหนักก้อนห้อย ถูกต้อง ตอบ D (3.92 m/s² คือลืมแรงเสียดทาน, 6.86 m/s² คือหารด้วยมวลก้อนห้อยอย่างเดียว)', 'Tension (from the hanging mass): `T = 4.0 × (9.8 − 2.744) ≈ 28.2 N`, less than its weight, as it must be. Answer D. (3.92 m/s² forgets friction; 6.86 m/s² divides by the hanging mass only.)'),
+        b('แรงตึง (จากก้อนห้อย): `F_T = 4.0 × (9.8 − 2.744) ≈ 28.2 N` น้อยกว่าน้ำหนักก้อนห้อย ถูกต้อง ตอบ D (3.92 m/s² คือลืมแรงเสียดทาน, 6.86 m/s² คือหารด้วยมวลก้อนห้อยอย่างเดียว)', 'Tension (from the hanging mass): `F_T = 4.0 × (9.8 − 2.744) ≈ 28.2 N`, less than its weight, as it must be. Answer D. (3.92 m/s² forgets friction; 6.86 m/s² divides by the hanging mass only.)'),
       ],
       calc: { got: () => (4 * g - 0.2 * 6 * g) / (6 + 4), want: 2.74, tol: 0.005 },
     },
@@ -1542,13 +1542,13 @@ const incline: Lesson = {
       kind: 'example',
       q: b(
         'กล่องไถลลงพื้นเอียง 37° สัมประสิทธิ์ความเสียดทานจลน์ 0.25 ความเร่งของกล่องเท่าใด (g = 9.8 m/s²)',
-        'A box slides down a 37° incline with μk = 0.25. What is its acceleration? (g = 9.8 m/s²)',
+        'A box slides down a 37° incline with μ_k = 0.25. What is its acceleration? (g = 9.8 m/s²)',
       ),
       choices: ['5.90 m/s²', '3.94 m/s²', '7.85 m/s²', '2.45 m/s²', NONE],
       answer: 1,
       steps: [
-        b('กล่องไถลลง แรงเสียดทานจึงชี้ขึ้นตามพื้นเอียง ตั้งฉากพื้นไม่เคลื่อนที่: `N = mg cos37°` แรงเสียดทาน `f = μk mg cos37°`', 'The box slides down, so friction points up the slope. Nothing moves perpendicular to the slope: `N = mg cos37°`, and friction `f = μk mg cos37°`.'),
-        b('ตามพื้นเอียง (ลงเป็นบวก): `mg sin37° − μk mg cos37° = ma` มวลตัดกัน ได้ `a = g(sinθ − μk cosθ)`', 'Along the slope (down positive): `mg sin37° − μk mg cos37° = ma`. The mass cancels: `a = g(sinθ − μk cosθ)`.'),
+        b('กล่องไถลลง แรงเสียดทานจึงชี้ขึ้นตามพื้นเอียง ตั้งฉากพื้นไม่เคลื่อนที่: `N = mg cos37°` แรงเสียดทาน `f = μ_k mg cos37°`', 'The box slides down, so friction points up the slope. Nothing moves perpendicular to the slope: `N = mg cos37°`, and friction `f = μ_k mg cos37°`.'),
+        b('ตามพื้นเอียง (ลงเป็นบวก): `mg sin37° − μ_k mg cos37° = ma` มวลตัดกัน ได้ `a = g(sinθ − μ_k cosθ)`', 'Along the slope (down positive): `mg sin37° − μ_k mg cos37° = ma`. The mass cancels: `a = g(sinθ − μ_k cosθ)`.'),
         b('`a = 9.8 × (0.602 − 0.25 × 0.799) = 9.8 × 0.402 ≈ 3.94 m/s²` ตอบ B (5.90 m/s² คือลืมแรงเสียดทาน, 7.85 m/s² คือใส่แรงเสียดทานผิดทางเป็นลง)', '`a = 9.8 × (0.602 − 0.25 × 0.799) = 9.8 × 0.402 ≈ 3.94 m/s²`. Answer B. (5.90 m/s² forgets friction; 7.85 m/s² points friction the wrong way, down the slope.)'),
       ],
       calc: { got: () => g * (Math.sin(rad(37)) - 0.25 * Math.cos(rad(37))), want: 3.94, tol: 0.005 },
@@ -1595,7 +1595,7 @@ const incline: Lesson = {
       q: b('นักบินอวกาศมวล 60 kg บนดวงจันทร์ (g = 1.6 m/s²) มีมวลและน้ำหนักเท่าใด', 'A 60 kg astronaut is on the Moon (g = 1.6 m/s²). What are her mass and weight there?'),
       choices: [b('มวล 60 kg น้ำหนัก 96 N', 'Mass 60 kg, weight 96 N'), b('มวล 10 kg น้ำหนัก 96 N', 'Mass 10 kg, weight 96 N'), b('มวล 60 kg น้ำหนัก 588 N', 'Mass 60 kg, weight 588 N'), b('มวล 9.6 kg น้ำหนัก 60 N', 'Mass 9.6 kg, weight 60 N')],
       answer: 0,
-      why: b('มวลไม่เปลี่ยนตามสถานที่ = 60 kg ส่วนน้ำหนัก `W = mg = 60 × 1.6 = 96 N` (588 N คือน้ำหนักบนโลก)', 'Mass does not change with place: 60 kg. Weight is `W = mg = 60 × 1.6 = 96 N`. (588 N is her weight on Earth.)'),
+      why: b('มวลไม่เปลี่ยนตามสถานที่ = 60 kg ส่วนน้ำหนัก `F_W = mg = 60 × 1.6 = 96 N` (588 N คือน้ำหนักบนโลก)', 'Mass does not change with place: 60 kg. Weight is `F_W = mg = 60 × 1.6 = 96 N`. (588 N is her weight on Earth.)'),
       calc: { got: () => 60 * 1.6, want: 96, tol: 1e-9 },
     },
     {
@@ -1603,7 +1603,7 @@ const incline: Lesson = {
       q: b('ค่อย ๆ ยกพื้นเอียงขึ้น กล่องเริ่มไถลเมื่อมุมถึง 31° สัมประสิทธิ์ความเสียดทานสถิตเท่าใด', 'An incline is tilted up slowly and a box starts to slide at 31°. What is the coefficient of static friction?'),
       choices: ['0.52', '0.60', '0.86', '1.66'],
       answer: 1,
-      why: b('ตอนกำลังจะไถล `mg sinθ = μs mg cosθ` ได้ `μs = tanθ = tan31° ≈ 0.60` (0.52 คือ sin31°, 0.86 คือ cos31°)', 'On the verge of sliding `mg sinθ = μs mg cosθ`, so `μs = tanθ = tan31° ≈ 0.60`. (0.52 is sin31°; 0.86 is cos31°.)'),
+      why: b('ตอนกำลังจะไถล `mg sinθ = μ_s mg cosθ` ได้ `μ_s = tanθ = tan31° ≈ 0.60` (0.52 คือ sin31°, 0.86 คือ cos31°)', 'On the verge of sliding `mg sinθ = μ_s mg cosθ`, so `μ_s = tanθ = tan31° ≈ 0.60`. (0.52 is sin31°; 0.86 is cos31°.)'),
       calc: { got: () => Math.tan(rad(31)), want: 0.6, tol: 0.005 },
     },
     {
@@ -1611,7 +1611,7 @@ const incline: Lesson = {
       q: b('สมการใดผิดในทางมิติ (u, v ความเร็ว · a ความเร่ง · s การกระจัด · t เวลา)', 'Which equation is dimensionally wrong? (u, v velocity · a acceleration · s displacement · t time)'),
       choices: ['v = u + at', 's = ut + ½at²', 'v² = u² + 2as', 's = vt²'],
       answer: 3,
-      why: b('`vt²` มีมิติ `[LT⁻¹][T²] = [LT]` ไม่ใช่ความยาว [L] จึงผิด ข้ออื่นทุกพจน์มีมิติตรงกัน', '`vt²` has dimensions `[LT⁻¹][T²] = [LT]`, not a length [L], so it is wrong. In the others every term matches.'),
+      why: b('`vt²` มีมิติ `{[LT⁻¹][T²]} = {[LT]}` ไม่ใช่ความยาว [L] จึงผิด ข้ออื่นทุกพจน์มีมิติตรงกัน', '`vt²` has dimensions `{[LT⁻¹][T²]} = {[LT]}`, not a length [L], so it is wrong. In the others every term matches.'),
     },
     {
       kind: 'check',
@@ -1631,10 +1631,10 @@ const incline: Lesson = {
     },
     {
       kind: 'check',
-      q: b('ลังสินค้าวางบนกระบะรถบรรทุก μs ระหว่างลังกับกระบะ = 0.40 รถเร่งได้มากที่สุดเท่าใดโดยลังไม่ไถล (g = 9.8 m/s²)', 'A crate sits on the flat bed of a truck, with μs = 0.40 between them. What is the largest acceleration the truck can have without the crate sliding? (g = 9.8 m/s²)'),
+      q: b('ลังสินค้าวางบนกระบะรถบรรทุก μ_s ระหว่างลังกับกระบะ = 0.40 รถเร่งได้มากที่สุดเท่าใดโดยลังไม่ไถล (g = 9.8 m/s²)', 'A crate sits on the flat bed of a truck, with μ_s = 0.40 between them. What is the largest acceleration the truck can have without the crate sliding? (g = 9.8 m/s²)'),
       choices: ['3.92 m/s²', '0.40 m/s²', '9.8 m/s²', '24.5 m/s²'],
       answer: 0,
-      why: b('แรงเดียวที่พาลังเร่งไปกับรถคือแรงเสียดทานสถิต ซึ่งมีค่าสูงสุด `μs mg` ดังนั้น `μs mg = m a_max` ได้ `a_max = μs g = 0.40 × 9.8 = 3.92 m/s²` มวลตัดกัน (24.5 คือ g/μs ซึ่งกลับหัว)', 'The only force that can accelerate the crate with the truck is static friction, at most `μs mg`. So `μs mg = m a_max`, giving `a_max = μs g = 0.40 × 9.8 = 3.92 m/s²`; the mass cancels. (24.5 is g/μs, upside down.)'),
+      why: b('แรงเดียวที่พาลังเร่งไปกับรถคือแรงเสียดทานสถิต ซึ่งมีค่าสูงสุด `μ_s mg` ดังนั้น `μ_s mg = m a_max` ได้ `a_max = μ_s g = 0.40 × 9.8 = 3.92 m/s²` มวลตัดกัน (24.5 คือ g/μ_s ซึ่งกลับหัว)', 'The only force that can accelerate the crate with the truck is static friction, at most `μ_s mg`. So `μ_s mg = m a_max`, giving `a_max = μ_s g = 0.40 × 9.8 = 3.92 m/s²`; the mass cancels. (24.5 is g/μ_s, upside down.)'),
       calc: { got: () => 0.4 * g, want: 3.92, tol: 1e-9 },
     },
 
@@ -1642,8 +1642,8 @@ const incline: Lesson = {
       kind: 'tip',
       pose: 'think',
       body: b(
-        '**กับดักที่เจอบ่อยในบทนี้**\n\n- โจทย์ให้น้ำหนัก (N) แล้วเอาไปใช้เป็นมวล: หาร g ก่อนเสมอ\n- ใช้ N = mg ทั้งที่มีแรงเฉียงหรืออยู่บนพื้นเอียง\n- แรงเสียดทานสถิตไม่ได้เท่ากับ μsN เสมอ มันเท่าที่จำเป็น สูงสุดได้แค่ μsN\n- ใส่ทิศแรงเสียดทานผิด: ถามก่อนว่าถ้าไม่มี f วัตถุจะไปทางไหน\n- คิดว่าแรงกิริยา–ปฏิกิริยาหักล้างกัน (กระทำต่อวัตถุคนละก้อน)\n- คิดว่าบนดวงจันทร์มวลลดลง (มวลเท่าเดิม น้ำหนักลด)\n- ใส่มวลเป็นกรัมในสูตร F = ma\n- ลืมว่าเครื่องชั่งในลิฟต์อ่าน N ไม่ใช่ mg\n- **จำมุมพิเศษ:** sin30° = 0.5, cos30° ≈ 0.87, sin37° ≈ 0.6, cos37° ≈ 0.8, sin45° ≈ 0.71',
-        '**Common traps in this chapter**\n\n- Using a weight (N) as a mass: always divide by g first.\n- Using N = mg when there is an angled force or a slope.\n- Static friction is not always μsN; it is only as big as needed, up to μsN.\n- Friction drawn the wrong way: first ask where the object would go without it.\n- Thinking action and reaction cancel (they act on different bodies).\n- Thinking mass shrinks on the Moon (mass stays, weight drops).\n- Putting grams into F = ma.\n- Forgetting that a lift scale reads N, not mg.\n- **Know the special angles:** sin30° = 0.5, cos30° ≈ 0.87, sin37° ≈ 0.6, cos37° ≈ 0.8, sin45° ≈ 0.71.',
+        '**กับดักที่เจอบ่อยในบทนี้**\n\n- โจทย์ให้น้ำหนัก (N) แล้วเอาไปใช้เป็นมวล: หาร g ก่อนเสมอ\n- ใช้ N = mg ทั้งที่มีแรงเฉียงหรืออยู่บนพื้นเอียง\n- แรงเสียดทานสถิตไม่ได้เท่ากับ μ_s N เสมอ มันเท่าที่จำเป็น สูงสุดได้แค่ μ_s N\n- ใส่ทิศแรงเสียดทานผิด: ถามก่อนว่าถ้าไม่มี f วัตถุจะไปทางไหน\n- คิดว่าแรงกิริยา–ปฏิกิริยาหักล้างกัน (กระทำต่อวัตถุคนละก้อน)\n- คิดว่าบนดวงจันทร์มวลลดลง (มวลเท่าเดิม น้ำหนักลด)\n- ใส่มวลเป็นกรัมในสูตร F = ma\n- ลืมว่าเครื่องชั่งในลิฟต์อ่าน N ไม่ใช่ mg\n- **จำมุมพิเศษ:** sin30° = 0.5, cos30° ≈ 0.87, sin37° ≈ 0.6, cos37° ≈ 0.8, sin45° ≈ 0.71',
+        '**Common traps in this chapter**\n\n- Using a weight (N) as a mass: always divide by g first.\n- Using N = mg when there is an angled force or a slope.\n- Static friction is not always μ_s N; it is only as big as needed, up to μ_s N.\n- Friction drawn the wrong way: first ask where the object would go without it.\n- Thinking action and reaction cancel (they act on different bodies).\n- Thinking mass shrinks on the Moon (mass stays, weight drops).\n- Putting grams into F = ma.\n- Forgetting that a lift scale reads N, not mg.\n- **Know the special angles:** sin30° = 0.5, cos30° ≈ 0.87, sin37° ≈ 0.6, cos37° ≈ 0.8, sin45° ≈ 0.71.',
       ),
     },
     { kind: 'see', to: L('kinematics'), label: b('ทบทวน: สมการการเคลื่อนที่ (ใช้ต่อหลังได้ a)', 'Review: the motion equations (use them once you have a)') },
@@ -1656,7 +1656,7 @@ const incline: Lesson = {
       q: b('มิติของแรงคือข้อใด', 'What are the dimensions of force?'),
       choices: ['[MLT⁻²]', '[MLT⁻¹]', '[ML²T⁻²]', '[LT⁻²]'],
       answer: 0,
-      explain: b('แรง = มวล × ความเร่ง = `[M][LT⁻²] = [MLT⁻²]` ซึ่งตรงกับ `1 N = 1 kg·m/s²` ([MLT⁻¹] คือโมเมนตัม, [ML²T⁻²] คือพลังงาน, [LT⁻²] คือความเร่ง)', 'Force = mass × acceleration = `[M][LT⁻²] = [MLT⁻²]`, matching `1 N = 1 kg·m/s²`. ([MLT⁻¹] is momentum, [ML²T⁻²] energy, [LT⁻²] acceleration.)'),
+      explain: b('แรง = มวล × ความเร่ง = `{[M][LT⁻²]} = {[MLT⁻²]}` ซึ่งตรงกับ `1 N = 1 kg·m/s²` ([MLT⁻¹] คือโมเมนตัม, [ML²T⁻²] คือพลังงาน, [LT⁻²] คือความเร่ง)', 'Force = mass × acceleration = `{[M][LT⁻²]} = {[MLT⁻²]}`, matching `1 N = 1 kg·m/s²`. ([MLT⁻¹] is momentum, [ML²T⁻²] energy, [LT⁻²] acceleration.)'),
       lesson: L('incline'),
     },
     {
@@ -1664,7 +1664,7 @@ const incline: Lesson = {
       q: b('วัตถุหนัก 600 N บนผิวโลก มีมวลเท่าใด (g = 9.8 m/s²)', 'An object weighs 600 N at Earth\'s surface. What is its mass? (g = 9.8 m/s²)'),
       choices: ['600 kg', '61.2 kg', '5,880 kg', '60.0 kg', NONE],
       answer: 1,
-      explain: b('`m = W/g = 600/9.8 ≈ 61.2 kg` น้ำหนักเป็นแรง (N) มวลเป็น kg ห้ามใช้ปนกัน', '`m = W/g = 600/9.8 ≈ 61.2 kg`. Weight is a force (N), mass is in kg; never mix them.'),
+      explain: b('`m = F_W/g = 600/9.8 ≈ 61.2 kg` น้ำหนักเป็นแรง (N) มวลเป็น kg ห้ามใช้ปนกัน', '`m = F_W/g = 600/9.8 ≈ 61.2 kg`. Weight is a force (N), mass is in kg; never mix them.'),
       lesson: L('incline'),
       calc: { got: () => 600 / g, want: 61.2, tol: 0.05 },
     },
@@ -1696,10 +1696,10 @@ const incline: Lesson = {
     },
     {
       id: 'i6',
-      q: b('ต้องใช้แรงแนวราบ 147 N ดันลังมวล 50 kg ให้เคลื่อนที่ด้วยความเร็วคงที่บนพื้นราบ สัมประสิทธิ์ความเสียดทานจลน์เท่าใด (g = 9.8 m/s²)', 'A horizontal force of 147 N pushes a 50 kg crate across a level floor at constant velocity. What is μk? (g = 9.8 m/s²)'),
+      q: b('ต้องใช้แรงแนวราบ 147 N ดันลังมวล 50 kg ให้เคลื่อนที่ด้วยความเร็วคงที่บนพื้นราบ สัมประสิทธิ์ความเสียดทานจลน์เท่าใด (g = 9.8 m/s²)', 'A horizontal force of 147 N pushes a 50 kg crate across a level floor at constant velocity. What is μ_k? (g = 9.8 m/s²)'),
       choices: ['0.30', '2.94', '0.34', '0.15'],
       answer: 0,
-      explain: b('ความเร็วคงที่ → แรงลัพธ์ศูนย์ แรงเสียดทาน = 147 N และ `N = mg = 490 N` ดังนั้น `μk = 147/490 = 0.30` (2.94 คือ 147/50 ลืมคูณ g)', 'Constant velocity → zero net force, so friction = 147 N, and `N = mg = 490 N`: `μk = 147/490 = 0.30`. (2.94 is 147/50, forgetting g.)'),
+      explain: b('ความเร็วคงที่ → แรงลัพธ์ศูนย์ แรงเสียดทาน = 147 N และ `N = mg = 490 N` ดังนั้น `μ_k = 147/490 = 0.30` (2.94 คือ 147/50 ลืมคูณ g)', 'Constant velocity → zero net force, so friction = 147 N, and `N = mg = 490 N`: `μ_k = 147/490 = 0.30`. (2.94 is 147/50, forgetting g.)'),
       lesson: L('incline'),
       calc: { got: () => 147 / (50 * g), want: 0.3, tol: 1e-9 },
     },
@@ -1708,7 +1708,7 @@ const incline: Lesson = {
       q: b('รถวิ่ง 25 m/s บนถนนราบ เบรกเต็มที่โดยล้อไม่ล็อก สัมประสิทธิ์ความเสียดทานระหว่างยางกับถนน 0.70 ระยะหยุดสั้นที่สุดเท่าใด (g = 9.8 m/s²)', 'A car at 25 m/s on a level road brakes as hard as possible without locking the wheels. The tyre–road friction coefficient is 0.70. What is the shortest stopping distance? (g = 9.8 m/s²)'),
       choices: ['45.6 m', '22.8 m', '91.1 m', '63.8 m', NONE],
       answer: 0,
-      explain: b('แรงเสียดทานเป็นแรงเดียวแนวราบ: `μmg = ma` ได้ `a = μg = 0.70 × 9.8 = 6.86 m/s²` (มวลตัดกัน) แล้ว `s = v²/2a = 625/13.72 ≈ 45.6 m` (91.1 m คือลืมคูณ 2 ที่ตัวส่วน, 63.8 m คือ v²/g ซึ่งลืมทั้ง μ และ 2)', 'Friction is the only horizontal force: `μmg = ma`, so `a = μg = 0.70 × 9.8 = 6.86 m/s²` (mass cancels). Then `s = v²/2a = 625/13.72 ≈ 45.6 m`. (91.1 m forgets the 2; 63.8 m is v²/g, forgetting both μ and the 2.)'),
+      explain: b('แรงเสียดทานเป็นแรงเดียวแนวราบ: `μmg = ma` ได้ `a = μg = 0.70 × 9.8 = 6.86 m/s²` (มวลตัดกัน) แล้ว `s = v²/(2a) = 625/13.72 ≈ 45.6 m` (91.1 m คือลืมคูณ 2 ที่ตัวส่วน, 63.8 m คือ v²/g ซึ่งลืมทั้ง μ และ 2)', 'Friction is the only horizontal force: `μmg = ma`, so `a = μg = 0.70 × 9.8 = 6.86 m/s²` (mass cancels). Then `s = v²/(2a) = 625/13.72 ≈ 45.6 m`. (91.1 m forgets the 2; 63.8 m is v²/g, forgetting both μ and the 2.)'),
       lesson: L('incline'),
       calc: { got: () => 25 ** 2 / (2 * 0.7 * g), want: 45.6, tol: 0.05 },
     },
@@ -1732,7 +1732,7 @@ const incline: Lesson = {
     },
     {
       id: 'i10',
-      q: b('กล่องมวล 10 kg วางบนพื้น (μs = 0.50) ดันแนวราบด้วยแรง 30 N แล้วกล่องไม่ขยับ แรงเสียดทานที่กระทำต่อกล่องเท่าใด (g = 9.8 m/s²)', 'A 10 kg box on a floor (μs = 0.50) is pushed horizontally with 30 N and does not move. What is the friction force on it? (g = 9.8 m/s²)'),
+      q: b('กล่องมวล 10 kg วางบนพื้น (μ_s = 0.50) ดันแนวราบด้วยแรง 30 N แล้วกล่องไม่ขยับ แรงเสียดทานที่กระทำต่อกล่องเท่าใด (g = 9.8 m/s²)', 'A 10 kg box on a floor (μ_s = 0.50) is pushed horizontally with 30 N and does not move. What is the friction force on it? (g = 9.8 m/s²)'),
       choices: ['49 N', '30 N', '0 N', '98 N'],
       answer: 1,
       explain: b('แรงเสียดทานสถิตสูงสุดคือ `0.50 × 98 = 49 N` แต่กล่องนิ่ง แรงเสียดทานจึงเท่าที่จำเป็นเพื่อหักล้างแรงดัน คือ 30 N (49 N เกิดเฉพาะตอนกำลังจะไถล)', 'Maximum static friction is `0.50 × 98 = 49 N`, but the box is at rest, so friction is only what is needed to cancel the push: 30 N. (49 N happens only on the verge of sliding.)'),
@@ -1744,7 +1744,7 @@ const incline: Lesson = {
       q: b('เชือกเส้นหนึ่งรับแรงตึงได้ไม่เกิน 600 N ใช้ยกของมวล 50 kg ขึ้นในแนวดิ่ง ยกด้วยความเร่งขึ้นได้มากที่สุดเท่าใดโดยเชือกไม่ขาด (g = 9.8 m/s²)', 'A rope can take at most 600 N of tension. It lifts a 50 kg load vertically. What is the largest upward acceleration possible without the rope breaking? (g = 9.8 m/s²)'),
       choices: ['12 m/s²', '9.8 m/s²', '21.8 m/s²', '2.2 m/s²', NONE],
       answer: 3,
-      explain: b('ขึ้นเป็นบวก: `T − mg = ma` ที่แรงตึงสูงสุด `600 − 50 × 9.8 = 50a` ได้ `a = (600 − 490)/50 = 2.2 m/s²` (12 m/s² คือ 600/50 ลืมว่าเชือกต้องรับน้ำหนักก่อน, 21.8 m/s² คือบวก g แทนลบ)', 'Up positive: `T − mg = ma`. At maximum tension `600 − 50 × 9.8 = 50a`, so `a = (600 − 490)/50 = 2.2 m/s²`. (12 m/s² is 600/50, forgetting the rope must first hold the weight; 21.8 m/s² adds g instead of subtracting.)'),
+      explain: b('ขึ้นเป็นบวก: `F_T − mg = ma` ที่แรงตึงสูงสุด `600 − 50 × 9.8 = 50a` ได้ `a = (600 − 490)/50 = 2.2 m/s²` (12 m/s² คือ 600/50 ลืมว่าเชือกต้องรับน้ำหนักก่อน, 21.8 m/s² คือบวก g แทนลบ)', 'Up positive: `F_T − mg = ma`. At maximum tension `600 − 50 × 9.8 = 50a`, so `a = (600 − 490)/50 = 2.2 m/s²`. (12 m/s² is 600/50, forgetting the rope must first hold the weight; 21.8 m/s² adds g instead of subtracting.)'),
       lesson: L('incline'),
       calc: { got: () => (600 - 50 * g) / 50, want: 2.2, tol: 1e-9 },
     },
@@ -1771,16 +1771,16 @@ const incline: Lesson = {
       q: b('แขวนของหนัก 400 N ไว้กับรอกเคลื่อนที่ (รอกเบาและลื่น) ปลายเชือกข้างหนึ่งผูกกับเพดาน อีกข้างดึงขึ้นในแนวดิ่ง ต้องดึงด้วยแรงเท่าใดจึงถือของไว้นิ่ง', 'A 400 N load hangs from a light, frictionless movable pulley. One end of the rope is tied to the ceiling and the other is pulled straight up. What pull holds the load still?'),
       choices: ['400 N', '200 N', '800 N', '100 N'],
       answer: 1,
-      explain: b('เชือกสองเส้นขึ้นไปจากรอกเคลื่อนที่ แต่ละเส้นตึง T เท่ากัน ก้อนนิ่ง: `2T = 400 N` ได้ `T = 200 N` (แลกกับต้องดึงเชือกยาวเป็น 2 เท่าของระยะที่ของขึ้น)', 'Two rope segments rise from the movable pulley, each with the same tension T. At rest: `2T = 400 N`, so `T = 200 N`. (The price: you pull twice as much rope as the distance the load rises.)'),
+      explain: b('เชือกสองเส้นขึ้นไปจากรอกเคลื่อนที่ แต่ละเส้นตึง F_T เท่ากัน ก้อนนิ่ง: `2F_T = 400 N` ได้ `F_T = 200 N` (แลกกับต้องดึงเชือกยาวเป็น 2 เท่าของระยะที่ของขึ้น)', 'Two rope segments rise from the movable pulley, each with the same tension F_T. At rest: `2F_T = 400 N`, so `F_T = 200 N`. (The price: you pull twice as much rope as the distance the load rises.)'),
       lesson: L('incline'),
       calc: { got: () => 400 / 2, want: 200 },
     },
     {
       id: 'i15',
-      q: b('กล่องมวล 10 kg อยู่บนพื้นเอียง 37° (μs = 0.30) ซึ่งชันพอที่กล่องจะไถลลงเอง ต้องดันด้วยแรงขนานพื้นเอียงน้อยที่สุดเท่าใดจึงกันไม่ให้ไถลลง (g = 9.8 m/s²)', 'A 10 kg box is on a 37° incline (μs = 0.30), steep enough that it would slide down by itself. What is the smallest push parallel to the slope that keeps it from sliding down? (g = 9.8 m/s²)'),
+      q: b('กล่องมวล 10 kg อยู่บนพื้นเอียง 37° (μ_s = 0.30) ซึ่งชันพอที่กล่องจะไถลลงเอง ต้องดันด้วยแรงขนานพื้นเอียงน้อยที่สุดเท่าใดจึงกันไม่ให้ไถลลง (g = 9.8 m/s²)', 'A 10 kg box is on a 37° incline (μ_s = 0.30), steep enough that it would slide down by itself. What is the smallest push parallel to the slope that keeps it from sliding down? (g = 9.8 m/s²)'),
       choices: ['59.0 N', '82.5 N', '35.5 N', '23.5 N', NONE],
       answer: 2,
-      explain: b('แรงตามพื้นเอียง `mg sin37° = 98 × 0.602 = 59.0 N` ลง แรงเสียดทานสถิตสูงสุด `μs mg cos37° = 0.30 × 98 × 0.799 = 23.5 N` และเมื่อกล่องจวนไถลลง มันชี้ขึ้นช่วยรับ ดังนั้น `P = 59.0 − 23.5 = 35.5 N` (59.0 N คือลืมแรงเสียดทาน, 82.5 N คือแรงที่ต้องใช้เพื่อเริ่มดันกล่องขึ้น ซึ่งแรงเสียดทานกลับทิศ)', 'Gravity along the slope `mg sin37° = 98 × 0.602 = 59.0 N` down. Maximum static friction `μs mg cos37° = 0.30 × 98 × 0.799 = 23.5 N`, and with the box about to slide down it points up and helps. So `P = 59.0 − 23.5 = 35.5 N`. (59.0 N ignores friction; 82.5 N is what it takes to start pushing the box up, when friction flips direction.)'),
+      explain: b('แรงตามพื้นเอียง `mg sin37° = 98 × 0.602 = 59.0 N` ลง แรงเสียดทานสถิตสูงสุด `μ_s mg cos37° = 0.30 × 98 × 0.799 = 23.5 N` และเมื่อกล่องจวนไถลลง มันชี้ขึ้นช่วยรับ ดังนั้น `P = 59.0 − 23.5 = 35.5 N` (59.0 N คือลืมแรงเสียดทาน, 82.5 N คือแรงที่ต้องใช้เพื่อเริ่มดันกล่องขึ้น ซึ่งแรงเสียดทานกลับทิศ)', 'Gravity along the slope `mg sin37° = 98 × 0.602 = 59.0 N` down. Maximum static friction `μ_s mg cos37° = 0.30 × 98 × 0.799 = 23.5 N`, and with the box about to slide down it points up and helps. So `P = 59.0 − 23.5 = 35.5 N`. (59.0 N ignores friction; 82.5 N is what it takes to start pushing the box up, when friction flips direction.)'),
       lesson: L('incline'),
       calc: { got: () => 10 * g * (Math.sin(rad(37)) - 0.3 * Math.cos(rad(37))), want: 35.5, tol: 0.05 },
     },
@@ -1849,15 +1849,15 @@ const equilibrium: Lesson = {
     {
       kind: 'text',
       body: b(
-        '**ผลรวมเวกเตอร์ของแรงภายนอกทั้งหมดต้องเป็นศูนย์:** `ΣF = 0` เขียนแยกแกนได้ `ΣFx = 0`, `ΣFy = 0` (และ `ΣFz = 0` ใน 3 มิติ) สำหรับแรงที่ตัดกันที่จุดเดียว เงื่อนไขนี้ **เพียงพอ** สำหรับสมดุล\n\nมองแบบรูปภาพ: ถ้านำแรงทั้งหมดมาต่อหัวต่อหาง จะได้ **รูปหลายเหลี่ยมปิด** (แรงสามแรงได้สามเหลี่ยมปิด) ถ้ายังไม่ปิด ช่องว่างที่เหลือคือ **แรงที่ทำให้สมดุล (equilibrant)** ซึ่งมีขนาดเท่าผลลัพธ์ของแรงที่เหลือแต่ทิศตรงข้าม\n\nข้อสังเกตที่ใช้ตัดช้อยส์ได้: ถ้าแรงสามแรงสมดุล **แรงใดแรงหนึ่งจะเท่ากับผลลัพธ์ของอีกสองแรง แต่ทิศตรงข้าม** และสำหรับสามแรง มีสูตรลัดชื่อ **ทฤษฎีของลามี (Lami\'s theorem)**: แต่ละแรงหารด้วย sin ของมุมระหว่างอีกสองแรงที่เหลือได้ค่าเท่ากัน',
-        '**The vector sum of all the external forces must be zero:** `ΣF = 0`, or in components `ΣFx = 0`, `ΣFy = 0` (and `ΣFz = 0` in 3-D). For concurrent forces this condition is **sufficient** for equilibrium.\n\nIn pictures: put all the forces head to tail and you get a **closed polygon** (three forces make a closed triangle). If it does not close, the gap is the **equilibrant**: the same size as the resultant of the others, in the opposite direction.\n\nA quick way to drop choices: if three forces balance, **any one of them equals the resultant of the other two, reversed**. For three forces there is also a shortcut, **Lami\'s theorem**: each force divided by the sine of the angle between the other two gives the same number.',
+        '**ผลรวมเวกเตอร์ของแรงภายนอกทั้งหมดต้องเป็นศูนย์:** `ΣF = 0` เขียนแยกแกนได้ `ΣF_x = 0`, `ΣF_y = 0` (และ `ΣF_z = 0` ใน 3 มิติ) สำหรับแรงที่ตัดกันที่จุดเดียว เงื่อนไขนี้ **เพียงพอ** สำหรับสมดุล\n\nมองแบบรูปภาพ: ถ้านำแรงทั้งหมดมาต่อหัวต่อหาง จะได้ **รูปหลายเหลี่ยมปิด** (แรงสามแรงได้สามเหลี่ยมปิด) ถ้ายังไม่ปิด ช่องว่างที่เหลือคือ **แรงที่ทำให้สมดุล (equilibrant)** ซึ่งมีขนาดเท่าผลลัพธ์ของแรงที่เหลือแต่ทิศตรงข้าม\n\nข้อสังเกตที่ใช้ตัดช้อยส์ได้: ถ้าแรงสามแรงสมดุล **แรงใดแรงหนึ่งจะเท่ากับผลลัพธ์ของอีกสองแรง แต่ทิศตรงข้าม** และสำหรับสามแรง มีสูตรลัดชื่อ **ทฤษฎีของลามี (Lami\'s theorem)**: แต่ละแรงหารด้วย sin ของมุมระหว่างอีกสองแรงที่เหลือได้ค่าเท่ากัน',
+        '**The vector sum of all the external forces must be zero:** `ΣF = 0`, or in components `ΣF_x = 0`, `ΣF_y = 0` (and `ΣF_z = 0` in 3-D). For concurrent forces this condition is **sufficient** for equilibrium.\n\nIn pictures: put all the forces head to tail and you get a **closed polygon** (three forces make a closed triangle). If it does not close, the gap is the **equilibrant**: the same size as the resultant of the others, in the opposite direction.\n\nA quick way to drop choices: if three forces balance, **any one of them equals the resultant of the other two, reversed**. For three forces there is also a shortcut, **Lami\'s theorem**: each force divided by the sine of the angle between the other two gives the same number.',
       ),
     },
     {
       kind: 'formula',
       label: b('เงื่อนไขแรกของสมดุล', 'First condition for equilibrium'),
-      expr: 'ΣF = 0   ⇔   ΣFx = 0  and  ΣFy = 0  (and ΣFz = 0)',
-      vars: [{ sym: 'ΣFx', meaning: b('ผลรวมองค์ประกอบ x ของแรงภายนอกทุกแรง (มีเครื่องหมาย)', 'sum of the x components of every external force, signed') }],
+      expr: 'ΣF = 0   ⇔   ΣF_x = 0  and  ΣF_y = 0  (and ΣF_z = 0)',
+      vars: [{ sym: 'ΣF_x', meaning: b('ผลรวมองค์ประกอบ x ของแรงภายนอกทุกแรง (มีเครื่องหมาย)', 'sum of the x components of every external force, signed') }],
     },
     {
       kind: 'formula',
@@ -1884,7 +1884,7 @@ const equilibrium: Lesson = {
         b('**แยกวัตถุ (isolate)** ที่จะพิจารณาออกมาหนึ่งชิ้น ถ้าเป็นระบบเชือก มักเลือก **ปมเชือก** ที่มีแรงที่รู้ค่าอย่างน้อยหนึ่งแรง (เช่น น้ำหนักที่แขวน)', '**Isolate** one object to study. In rope systems this is usually **the knot** that has at least one known force on it (such as the hanging weight).'),
         b('วาด **แผนภาพแรงอิสระ (free-body diagram)** ใส่เฉพาะแรงที่กระทำ **ต่อ** วัตถุนั้น: น้ำหนัก แรงตึงเชือก (ตามแนวเชือก ออกจากวัตถุ) แรงตั้งฉาก แรงเสียดทาน แรงที่ใช้', 'Draw the **free-body diagram** with only the forces acting **on** that object: weight, rope tensions (along the rope, away from the object), normal force, friction, applied forces.'),
         b('หา **องค์ประกอบตั้งฉาก** ของทุกแรง (เลือกแกนให้แรงส่วนใหญ่อยู่บนแกน บนพื้นเอียงให้ x ขนานพื้นเอียง)', 'Find the **rectangular components** of every force (choose axes that line up with most forces; on an incline put x along the slope).'),
-        b('เขียนเงื่อนไขแรก: `ΣFx = 0` และ `ΣFy = 0`', 'Write the first condition: `ΣFx = 0` and `ΣFy = 0`.'),
+        b('เขียนเงื่อนไขแรก: `ΣF_x = 0` และ `ΣF_y = 0`', 'Write the first condition: `ΣF_x = 0` and `ΣF_y = 0`.'),
         b('**แก้สมการ** หาค่าที่ต้องการ แล้วตรวจความสมเหตุสมผล (เช่น เชือกที่ชันกว่าต้องตึงกว่า)', '**Solve** for the unknowns, then sanity-check (the steeper rope must be the tighter one).'),
       ],
     },
@@ -1928,8 +1928,8 @@ const equilibrium: Lesson = {
     {
       kind: 'text',
       body: b(
-        '**แรงเสียดทาน (friction force)** ขนานกับผิวสัมผัส ต้านการไถลหรือการไถลที่กำลังจะเกิด ในโจทย์สมดุลมีสองสถานการณ์\n\n- **วัตถุนิ่ง:** แรงเสียดทานสถิตเท่ากับแรงที่พยายามทำให้ไถลพอดี (หาจาก ΣF = 0) และต้องไม่เกิน μsN ถ้า **กำลังจะไถลพอดี** ได้ `f = μsN`\n- **ไถลด้วยความเร็วคงที่:** ยังเป็นสมดุล แรงเสียดทานจลน์ `μkN` เท่ากับองค์ประกอบของแรงที่ขับเคลื่อนพอดี จึงหา μk ได้จาก `μk = f/N`\n\nกรณีที่เจอบ่อย:\n\n- ไถลลงพื้นเอียงด้วยความเร็วคงที่: `mg sinθ = μk mg cosθ` ⇒ `μk = tanθ`\n- เริ่มไถลที่มุม θc: `μs = tanθc`\n- ก้อนบนโต๊ะถูกก้อนห้อยดึงด้วยความเร็วคงที่: แรงเสียดทาน = น้ำหนักก้อนห้อย\n- ก้อนบนพื้นเอียงที่มีเชือกดึงขึ้น: ถ้าแรงดึงน้อยกว่า mg sinθ แรงเสียดทานชี้ขึ้น ถ้ามากกว่าชี้ลง ขนาดคือผลต่าง',
-        'The **friction force** acts along the surface and resists sliding, or sliding that is about to happen. Equilibrium problems have two situations:\n\n- **At rest:** static friction exactly equals the force trying to slide the object (from ΣF = 0) and cannot exceed μsN. **On the verge of sliding**, `f = μsN`.\n- **Sliding at constant velocity:** still equilibrium. Kinetic friction `μkN` exactly balances the driving component, so `μk = f/N`.\n\nCommon cases:\n\n- sliding down an incline at constant speed: `mg sinθ = μk mg cosθ` ⇒ `μk = tanθ`\n- starting to slide at angle θc: `μs = tanθc`\n- a block on a table pulled at constant speed by a hanging weight: friction = the hanging weight\n- a block on an incline held by a rope up the slope: if the pull is less than mg sinθ friction points up the slope, if more it points down; its size is the difference',
+        '**แรงเสียดทาน (friction force)** ขนานกับผิวสัมผัส ต้านการไถลหรือการไถลที่กำลังจะเกิด ในโจทย์สมดุลมีสองสถานการณ์\n\n- **วัตถุนิ่ง:** แรงเสียดทานสถิตเท่ากับแรงที่พยายามทำให้ไถลพอดี (หาจาก ΣF = 0) และต้องไม่เกิน μ_s N ถ้า **กำลังจะไถลพอดี** ได้ `f = μ_s N`\n- **ไถลด้วยความเร็วคงที่:** ยังเป็นสมดุล แรงเสียดทานจลน์ `μ_k N` เท่ากับองค์ประกอบของแรงที่ขับเคลื่อนพอดี จึงหา μ_k ได้จาก `μ_k = f/N`\n\nกรณีที่เจอบ่อย:\n\n- ไถลลงพื้นเอียงด้วยความเร็วคงที่: `mg sinθ = μ_k mg cosθ` ⇒ `μ_k = tanθ`\n- เริ่มไถลที่มุม θ_c: `μ_s = tan θ_c`\n- ก้อนบนโต๊ะถูกก้อนห้อยดึงด้วยความเร็วคงที่: แรงเสียดทาน = น้ำหนักก้อนห้อย\n- ก้อนบนพื้นเอียงที่มีเชือกดึงขึ้น: ถ้าแรงดึงน้อยกว่า mg sinθ แรงเสียดทานชี้ขึ้น ถ้ามากกว่าชี้ลง ขนาดคือผลต่าง',
+        'The **friction force** acts along the surface and resists sliding, or sliding that is about to happen. Equilibrium problems have two situations:\n\n- **At rest:** static friction exactly equals the force trying to slide the object (from ΣF = 0) and cannot exceed μ_s N. **On the verge of sliding**, `f = μ_s N`.\n- **Sliding at constant velocity:** still equilibrium. Kinetic friction `μ_k N` exactly balances the driving component, so `μ_k = f/N`.\n\nCommon cases:\n\n- sliding down an incline at constant speed: `mg sinθ = μ_k mg cosθ` ⇒ `μ_k = tanθ`\n- starting to slide at angle θ_c: `μ_s = tan θ_c`\n- a block on a table pulled at constant speed by a hanging weight: friction = the hanging weight\n- a block on an incline held by a rope up the slope: if the pull is less than mg sinθ friction points up the slope, if more it points down; its size is the difference',
       ),
     },
 
@@ -1937,20 +1937,20 @@ const equilibrium: Lesson = {
     {
       kind: 'text',
       body: b(
-        '**แรงตั้งฉาก (F_N)** คือองค์ประกอบของแรงที่พื้นรองรับดันวัตถุ ในทิศตั้งฉากกับผิว หาจาก ΣF = 0 ในแนวตั้งฉากผิวทุกครั้ง อย่าเดาว่าเท่ากับน้ำหนัก',
-        'The **normal force (F_N)** is the component of the supporting surface\'s push perpendicular to the surface. Always get it from ΣF = 0 perpendicular to the surface; never assume it equals the weight.',
+        '**แรงตั้งฉาก (N หรือเขียน F_N)** คือองค์ประกอบของแรงที่พื้นรองรับดันวัตถุ ในทิศตั้งฉากกับผิว หาจาก ΣF = 0 ในแนวตั้งฉากผิวทุกครั้ง อย่าเดาว่าเท่ากับน้ำหนัก',
+        'The **normal force (N, also written F_N)** is the component of the supporting surface\'s push perpendicular to the surface. Always get it from ΣF = 0 perpendicular to the surface; never assume it equals the weight.',
       ),
     },
     {
       kind: 'table',
       caption: b('แรงตั้งฉากในกรณีที่พบบ่อย (วัตถุไม่เคลื่อนที่ในแนวตั้งฉากผิว)', 'The normal force in common cases (no motion perpendicular to the surface)'),
-      head: [b('สถานการณ์', 'Situation'), 'F_N'],
+      head: [b('สถานการณ์', 'Situation'), '`N`'],
       rows: [
-        [b('พื้นราบ ไม่มีแรงอื่นแนวดิ่ง', 'Level floor, no other vertical force'), 'W'],
-        [b('ดึงด้วยแรง F ทำมุม α เหนือแนวราบ', 'Pulled by F at α above the horizontal'), 'W − F sinα'],
-        [b('ดันด้วยแรง F ทำมุม α ใต้แนวราบ', 'Pushed by F at α below the horizontal'), 'W + F sinα'],
-        [b('บนพื้นเอียงมุม θ', 'On an incline at θ'), 'W cosθ'],
-        [b('บนพื้นเอียง มีแรงแนวราบ F ดันเข้าหาพื้นเอียง', 'On an incline, with a horizontal force F pushing into it'), 'W cosθ + F sinθ'],
+        [b('พื้นราบ ไม่มีแรงอื่นแนวดิ่ง', 'Level floor, no other vertical force'), '`W`'],
+        [b('ดึงด้วยแรง F ทำมุม α เหนือแนวราบ', 'Pulled by F at α above the horizontal'), '`W − F sinα`'],
+        [b('ดันด้วยแรง F ทำมุม α ใต้แนวราบ', 'Pushed by F at α below the horizontal'), '`W + F sinα`'],
+        [b('บนพื้นเอียงมุม θ', 'On an incline at θ'), '`W cosθ`'],
+        [b('บนพื้นเอียง มีแรงแนวราบ F ดันเข้าหาพื้นเอียง', 'On an incline, with a horizontal force F pushing into it'), '`W cosθ + F sinθ`'],
       ],
     },
 
@@ -1965,7 +1965,7 @@ const equilibrium: Lesson = {
       choices: ['T₁ = 30, T₂ = 40', 'T₁ = 40, T₂ = 30', b('เท่ากันที่ 30', 'Both 30'), b('เท่ากันที่ 40', 'Both 40'), NONE],
       answer: 0,
       steps: [
-        b('ปมเชือกมีสามแรง: T₁ (ซ้ายขึ้น) T₂ (ขวาขึ้น) และ W = 50 (ลง) ตั้ง ΣFx = 0: `T₁cos37° = T₂cos53°` และ ΣFy = 0: `T₁sin37° + T₂sin53° = 50`', 'The knot has three forces: T₁ (up-left), T₂ (up-right) and W = 50 (down). ΣFx = 0: `T₁cos37° = T₂cos53°`; ΣFy = 0: `T₁sin37° + T₂sin53° = 50`.'),
+        b('ปมเชือกมีสามแรง: T₁ (ซ้ายขึ้น) T₂ (ขวาขึ้น) และ W = 50 (ลง) ตั้ง ΣF_x = 0: `T₁cos37° = T₂cos53°` และ ΣF_y = 0: `T₁sin37° + T₂sin53° = 50`', 'The knot has three forces: T₁ (up-left), T₂ (up-right) and W = 50 (down). ΣF_x = 0: `T₁cos37° = T₂cos53°`; ΣF_y = 0: `T₁sin37° + T₂sin53° = 50`.'),
         b('37° + 53° = 90° ใช้สูตรลัดได้ และ cos37° ≈ 0.8, cos53° ≈ 0.6 (สามเหลี่ยม 3-4-5): `T₁ = 50 × cos53° / sin90° = 50 × 0.6 = 30` และ `T₂ = 50 × 0.8 = 40`', '37° + 53° = 90°, so the shortcut applies, with cos37° ≈ 0.8 and cos53° ≈ 0.6 (the 3-4-5 triangle): `T₁ = 50 × cos53° / sin90° = 50 × 0.6 = 30` and `T₂ = 50 × 0.8 = 40`.'),
         b('ตรวจ: เชือกขวาชันกว่าจึงตึงกว่า 40 > 30 ถูกต้อง ตอบ A', 'Check: the right rope is steeper, so it should be tighter: 40 > 30. Answer A.'),
       ],
@@ -1992,8 +1992,8 @@ const equilibrium: Lesson = {
       answer: 1,
       steps: [
         b('แยกปมเชือกเป็นวัตถุ แรงที่กระทำ: 60 N ไปขวา, T ที่ 35° ขึ้นซ้าย, W ลง', 'Isolate the knot. Forces on it: 60 N to the right, T at 35° up-left, W down.'),
-        b('ΣFx = 0: `T cos35° = 60` ได้ `T = 60/0.819 ≈ 73.2 N`', 'ΣFx = 0: `T cos35° = 60`, so `T = 60/0.819 ≈ 73.2 N`.'),
-        b('ΣFy = 0: `W = T sin35° = 73.2 × 0.574 ≈ 42.0 N` (หรือรวบเป็น `W = 60 tan35°`) ตอบ B (34.4 N คือ 60 sin35° ซึ่งลืมว่า T ไม่ใช่ 60 N, 49.1 N คือ 60 cos35°, 85.7 N คือ 60/tan35° ซึ่งสลับ sin กับ cos)', 'ΣFy = 0: `W = T sin35° = 73.2 × 0.574 ≈ 42.0 N` (in one line, `W = 60 tan35°`). Answer B. (34.4 N is 60 sin35°, wrongly taking T as 60 N; 49.1 N is 60 cos35°; 85.7 N is 60/tan35°, with sin and cos swapped.)'),
+        b('ΣF_x = 0: `T cos35° = 60` ได้ `T = 60/0.819 ≈ 73.2 N`', 'ΣF_x = 0: `T cos35° = 60`, so `T = 60/0.819 ≈ 73.2 N`.'),
+        b('ΣF_y = 0: `W = T sin35° = 73.2 × 0.574 ≈ 42.0 N` (หรือรวบเป็น `W = 60 tan35°`) ตอบ B (34.4 N คือ 60 sin35° ซึ่งลืมว่า T ไม่ใช่ 60 N, 49.1 N คือ 60 cos35°, 85.7 N คือ 60/tan35° ซึ่งสลับ sin กับ cos)', 'ΣF_y = 0: `W = T sin35° = 73.2 × 0.574 ≈ 42.0 N` (in one line, `W = 60 tan35°`). Answer B. (34.4 N is 60 sin35°, wrongly taking T as 60 N; 49.1 N is 60 cos35°; 85.7 N is 60/tan35°, with sin and cos swapped.)'),
       ],
       calc: { got: () => 60 * Math.tan(rad(35)), want: 42.0, tol: 0.05 },
     },
@@ -2006,8 +2006,8 @@ const equilibrium: Lesson = {
       choices: ['92.4 N', '80 N', '46.2 N', '160 N', NONE],
       answer: 1,
       steps: [
-        b('เริ่มที่ปม B เพราะมีแรงที่รู้ค่า (80 N ลง) ΣFy = 0: `T_AB sin60° = 80` ได้ `T_AB = 80/0.866 ≈ 92.4 N` ΣFx = 0: เชือกแนวราบขวา `= T_AB cos60° ≈ 46.2 N`', 'Start at knot B, which has a known force (80 N down). ΣFy = 0: `T_AB sin60° = 80`, so `T_AB = 80/0.866 ≈ 92.4 N`. ΣFx = 0: the right-hand horizontal cord `= T_AB cos60° ≈ 46.2 N`.'),
-        b('ย้ายไปปม A: เชือก AB ดึงปม A ลงไปทางขวาด้วย 92.4 N ที่ 60° ใต้แนวราบ (กฎข้อ 3: เชือกดึงทั้งสองปลายเข้าหากัน) ΣFx = 0: เชือกแนวราบซ้าย `= 92.4 cos60° ≈ 46.2 N` ΣFy = 0: เชือกเพดาน `= 92.4 sin60° = 80 N`', 'Move to knot A. Cord AB pulls A down and to the right with 92.4 N at 60° below the horizontal (the cord pulls both its ends towards each other). ΣFx = 0: the left-hand horizontal cord `= 92.4 cos60° ≈ 46.2 N`. ΣFy = 0: the ceiling cord `= 92.4 sin60° = 80 N`.'),
+        b('เริ่มที่ปม B เพราะมีแรงที่รู้ค่า (80 N ลง) ΣF_y = 0: `T_AB sin60° = 80` ได้ `T_AB = 80/0.866 ≈ 92.4 N` ΣF_x = 0: เชือกแนวราบขวา `= T_AB cos60° ≈ 46.2 N`', 'Start at knot B, which has a known force (80 N down). ΣF_y = 0: `T_AB sin60° = 80`, so `T_AB = 80/0.866 ≈ 92.4 N`. ΣF_x = 0: the right-hand horizontal cord `= T_AB cos60° ≈ 46.2 N`.'),
+        b('ย้ายไปปม A: เชือก AB ดึงปม A ลงไปทางขวาด้วย 92.4 N ที่ 60° ใต้แนวราบ (กฎข้อ 3: เชือกดึงทั้งสองปลายเข้าหากัน) ΣF_x = 0: เชือกแนวราบซ้าย `= 92.4 cos60° ≈ 46.2 N` ΣF_y = 0: เชือกเพดาน `= 92.4 sin60° = 80 N`', 'Move to knot A. Cord AB pulls A down and to the right with 92.4 N at 60° below the horizontal (the cord pulls both its ends towards each other). ΣF_x = 0: the left-hand horizontal cord `= 92.4 cos60° ≈ 46.2 N`. ΣF_y = 0: the ceiling cord `= 92.4 sin60° = 80 N`.'),
         b('ตรวจด้วยทั้งระบบ: แรงภายนอกแนวดิ่งมีแค่เชือกเพดานขึ้นกับน้ำหนัก 80 N ลง จึงต้องเท่ากัน ส่วนเชือกแนวราบสองเส้นดึงสวนกันด้วย 46.2 N เท่ากัน ตอบ B (92.4 N คือแรงตึงในเชือก AB)', 'Check with the whole system: the only vertical external forces are the ceiling cord up and the 80 N weight down, so they must be equal; the two horizontal cords pull opposite ways with the same 46.2 N. Answer B. (92.4 N is the tension in AB.)'),
       ],
       calc: { got: () => (80 / Math.sin(rad(60))) * Math.sin(rad(60)), want: 80, tol: 1e-9 },
@@ -2016,14 +2016,14 @@ const equilibrium: Lesson = {
       kind: 'example',
       q: b(
         'ลากลังหนัก 300 N บนพื้นราบด้วยความเร็วคงที่ ด้วยเชือกแรง 100 N ทำมุม 30° เหนือแนวราบ สัมประสิทธิ์ความเสียดทานจลน์เท่าใด',
-        'A 300 N crate is pulled across a level floor at constant velocity by a rope pulling with 100 N at 30° above the horizontal. What is μk?',
+        'A 300 N crate is pulled across a level floor at constant velocity by a rope pulling with 100 N at 30° above the horizontal. What is μ_k?',
       ),
       choices: ['0.29', '0.33', '0.35', '0.40', NONE],
       answer: 2,
       steps: [
         b('ความเร็วคงที่ = สมดุล แนวราบ: `f = 100 cos30° = 86.6 N`', 'Constant velocity = equilibrium. Horizontally: `f = 100 cos30° = 86.6 N`.'),
         b('แนวดิ่ง: `N + 100 sin30° − 300 = 0` ได้ `N = 300 − 50 = 250 N` (เชือกช่วยยก พื้นจึงดันน้อยกว่าน้ำหนัก)', 'Vertically: `N + 100 sin30° − 300 = 0`, so `N = 300 − 50 = 250 N` (the rope helps lift, so the floor pushes less than the weight).'),
-        b('`μk = f/N = 86.6/250 ≈ 0.35` ตอบ C (0.29 คือใช้ N = 300 N ซึ่งผิด)', '`μk = f/N = 86.6/250 ≈ 0.35`. Answer C. (0.29 uses N = 300 N, which is wrong.)'),
+        b('`μ_k = f/N = 86.6/250 ≈ 0.35` ตอบ C (0.29 คือใช้ N = 300 N ซึ่งผิด)', '`μ_k = f/N = 86.6/250 ≈ 0.35`. Answer C. (0.29 uses N = 300 N, which is wrong.)'),
       ],
       calc: { got: () => (100 * Math.cos(rad(30))) / (300 - 100 * Math.sin(rad(30))), want: 0.35, tol: 0.005 },
     },
@@ -2064,15 +2064,15 @@ const equilibrium: Lesson = {
       q: b('ดันกล่องหนัก 150 N บนพื้นราบด้วยแรง 100 N ทำมุม 30° ใต้แนวราบ (ดันกดลง) แรงตั้งฉากจากพื้นเท่าใด', 'A 150 N box on a level floor is pushed with 100 N directed 30° below the horizontal. What is the normal force from the floor?'),
       choices: ['150 N', '100 N', '200 N', '237 N'],
       answer: 2,
-      why: b('แรงดันมีองค์ประกอบกดลง `100 sin30° = 50 N` ΣFy = 0: `N = 150 + 50 = 200 N` (100 N คือหักออกแทนการบวก ซึ่งเป็นกรณีดึงขึ้น)', 'The push has a downward part `100 sin30° = 50 N`. ΣFy = 0: `N = 150 + 50 = 200 N`. (100 N subtracts instead of adding, which is the pulling-up case.)'),
+      why: b('แรงดันมีองค์ประกอบกดลง `100 sin30° = 50 N` ΣF_y = 0: `N = 150 + 50 = 200 N` (100 N คือหักออกแทนการบวก ซึ่งเป็นกรณีดึงขึ้น)', 'The push has a downward part `100 sin30° = 50 N`. ΣF_y = 0: `N = 150 + 50 = 200 N`. (100 N subtracts instead of adding, which is the pulling-up case.)'),
       calc: { got: () => 150 + 100 * Math.sin(rad(30)), want: 200, tol: 1e-9 },
     },
     {
       kind: 'check',
-      q: b('กล่องไถลลงพื้นเอียง 20° ด้วยความเร็วคงที่ สัมประสิทธิ์ความเสียดทานจลน์เท่าใด', 'A box slides down a 20° incline at constant speed. What is μk?'),
+      q: b('กล่องไถลลงพื้นเอียง 20° ด้วยความเร็วคงที่ สัมประสิทธิ์ความเสียดทานจลน์เท่าใด', 'A box slides down a 20° incline at constant speed. What is μ_k?'),
       choices: ['0.34', '0.36', '0.94', '2.75'],
       answer: 1,
-      why: b('ความเร็วคงที่ = สมดุล: `mg sin20° = μk mg cos20°` ได้ `μk = tan20° ≈ 0.36` (0.34 คือ sin20°, 0.94 คือ cos20°)', 'Constant speed = equilibrium: `mg sin20° = μk mg cos20°`, so `μk = tan20° ≈ 0.36`. (0.34 is sin20°; 0.94 is cos20°.)'),
+      why: b('ความเร็วคงที่ = สมดุล: `mg sin20° = μ_k mg cos20°` ได้ `μ_k = tan20° ≈ 0.36` (0.34 คือ sin20°, 0.94 คือ cos20°)', 'Constant speed = equilibrium: `mg sin20° = μ_k mg cos20°`, so `μ_k = tan20° ≈ 0.36`. (0.34 is sin20°; 0.94 is cos20°.)'),
       calc: { got: () => Math.tan(rad(20)), want: 0.36, tol: 0.005 },
     },
     {
@@ -2130,7 +2130,7 @@ const equilibrium: Lesson = {
       q: b('เชือกเส้นเดียวแขวนวัตถุมวล 25 kg ให้นิ่งในแนวดิ่ง แรงตึงเชือกเท่าใด (g = 9.8 m/s²)', 'A single vertical cord holds a 25 kg mass at rest. What is the tension? (g = 9.8 m/s²)'),
       choices: ['25 N', '2.55 N', '122.5 N', '245 N', NONE],
       answer: 3,
-      explain: b('ΣFy = 0: `T = mg = 25 × 9.8 = 245 N` (25 N คือใช้มวลเป็นแรง)', 'ΣFy = 0: `T = mg = 25 × 9.8 = 245 N`. (25 N uses the mass as a force.)'),
+      explain: b('ΣF_y = 0: `T = mg = 25 × 9.8 = 245 N` (25 N คือใช้มวลเป็นแรง)', 'ΣF_y = 0: `T = mg = 25 × 9.8 = 245 N`. (25 N uses the mass as a force.)'),
       lesson: L('equilibrium'),
       calc: { got: () => 25 * g, want: 245, tol: 1e-9 },
     },
@@ -2148,7 +2148,7 @@ const equilibrium: Lesson = {
       q: b('ปมเชือกมีเชือกแนวราบ เชือกเอียง 45° เหนือแนวราบ และวัตถุหนัก 50 N ห้อยอยู่ ระบบนิ่ง แรงตึงในเชือกแนวราบเท่าใด', 'A knot has a horizontal cord, a cord at 45° above the horizontal, and a 50 N weight hanging from it, all at rest. What is the tension in the horizontal cord?'),
       choices: ['50 N', '70.7 N', '35.4 N', '25 N', NONE],
       answer: 0,
-      explain: b('ΣFy = 0: `T sin45° = 50` และ ΣFx = 0: `T_h = T cos45°` ดังนั้น `T_h = 50/tan45° = 50 N` (70.7 N คือแรงตึงในเชือกเอียง)', 'ΣFy = 0: `T sin45° = 50`; ΣFx = 0: `T_h = T cos45°`. So `T_h = 50/tan45° = 50 N`. (70.7 N is the tension in the slanted cord.)'),
+      explain: b('ΣF_y = 0: `T sin45° = 50` และ ΣF_x = 0: `T_h = T cos45°` ดังนั้น `T_h = 50/tan45° = 50 N` (70.7 N คือแรงตึงในเชือกเอียง)', 'ΣF_y = 0: `T sin45° = 50`; ΣF_x = 0: `T_h = T cos45°`. So `T_h = 50/tan45° = 50 N`. (70.7 N is the tension in the slanted cord.)'),
       lesson: L('equilibrium'),
       calc: { got: () => 50 / Math.tan(rad(45)), want: 50 },
     },
@@ -2166,7 +2166,7 @@ const equilibrium: Lesson = {
       q: b('กล่องหนัก 80 N ถูกดึงด้วยแรง 40 N ทำมุม 30° เหนือแนวราบ กล่องไม่ลอยขึ้น แรงตั้งฉากจากพื้นเท่าใด', 'An 80 N box is pulled by a 40 N force at 30° above the horizontal and stays on the floor. What is the normal force?'),
       choices: ['80 N', '60 N', '100 N', '45.4 N'],
       answer: 1,
-      explain: b('แรงดึงยกขึ้น `40 sin30° = 20 N` ΣFy = 0: `N = 80 − 20 = 60 N` (100 N คือบวกแทนการลบ)', 'The pull lifts with `40 sin30° = 20 N`. ΣFy = 0: `N = 80 − 20 = 60 N`. (100 N adds instead of subtracting.)'),
+      explain: b('แรงดึงยกขึ้น `40 sin30° = 20 N` ΣF_y = 0: `N = 80 − 20 = 60 N` (100 N คือบวกแทนการลบ)', 'The pull lifts with `40 sin30° = 20 N`. ΣF_y = 0: `N = 80 − 20 = 60 N`. (100 N adds instead of subtracting.)'),
       lesson: L('equilibrium'),
       calc: { got: () => 80 - 40 * Math.sin(rad(30)), want: 60, tol: 1e-9 },
     },
@@ -2181,19 +2181,19 @@ const equilibrium: Lesson = {
     },
     {
       id: 'e8',
-      q: b('ค่อย ๆ เพิ่มมุมพื้นเอียง ก้อนไม้เริ่มไถลเมื่อมุมถึง 35° สัมประสิทธิ์ความเสียดทานสถิตเท่าใด', 'An incline is raised slowly and a wooden block starts to slide at 35°. What is μs?'),
+      q: b('ค่อย ๆ เพิ่มมุมพื้นเอียง ก้อนไม้เริ่มไถลเมื่อมุมถึง 35° สัมประสิทธิ์ความเสียดทานสถิตเท่าใด', 'An incline is raised slowly and a wooden block starts to slide at 35°. What is μ_s?'),
       choices: ['0.57', '0.70', '0.82', '1.43', NONE],
       answer: 1,
-      explain: b('ตอนจวนไถล `mg sin35° = μs mg cos35°` ได้ `μs = tan35° ≈ 0.70` (0.57 คือ sin35°, 0.82 คือ cos35°)', 'On the verge of sliding `mg sin35° = μs mg cos35°`, so `μs = tan35° ≈ 0.70`. (0.57 is sin35°; 0.82 is cos35°.)'),
+      explain: b('ตอนจวนไถล `mg sin35° = μ_s mg cos35°` ได้ `μ_s = tan35° ≈ 0.70` (0.57 คือ sin35°, 0.82 คือ cos35°)', 'On the verge of sliding `mg sin35° = μ_s mg cos35°`, so `μ_s = tan35° ≈ 0.70`. (0.57 is sin35°; 0.82 is cos35°.)'),
       lesson: L('equilibrium'),
       calc: { got: () => Math.tan(rad(35)), want: 0.7, tol: 0.005 },
     },
     {
       id: 'e9',
-      q: b('ก้อนไม้หนัก 50 N บนโต๊ะ ผูกเชือกผ่านรอกลื่นไปยังวัตถุหนัก 15 N ที่ห้อยอยู่ ก้อนไม้เลื่อนไปด้วยความเร็วคงที่ สัมประสิทธิ์ความเสียดทานจลน์เท่าใด', 'A 50 N block on a table is tied over a smooth pulley to a hanging 15 N weight. The block slides at constant velocity. What is μk?'),
+      q: b('ก้อนไม้หนัก 50 N บนโต๊ะ ผูกเชือกผ่านรอกลื่นไปยังวัตถุหนัก 15 N ที่ห้อยอยู่ ก้อนไม้เลื่อนไปด้วยความเร็วคงที่ สัมประสิทธิ์ความเสียดทานจลน์เท่าใด', 'A 50 N block on a table is tied over a smooth pulley to a hanging 15 N weight. The block slides at constant velocity. What is μ_k?'),
       choices: ['0.30', '3.33', '0.23', '0.15'],
       answer: 0,
-      explain: b('ความเร็วคงที่ = สมดุล: แรงตึง = 15 N (ก้อนห้อยสมดุล) = แรงเสียดทาน และ N = 50 N ดังนั้น `μk = 15/50 = 0.30`', 'Constant velocity = equilibrium: tension = 15 N (the hanging weight balances) = friction, and N = 50 N. So `μk = 15/50 = 0.30`.'),
+      explain: b('ความเร็วคงที่ = สมดุล: แรงตึง = 15 N (ก้อนห้อยสมดุล) = แรงเสียดทาน และ N = 50 N ดังนั้น `μ_k = 15/50 = 0.30`', 'Constant velocity = equilibrium: tension = 15 N (the hanging weight balances) = friction, and N = 50 N. So `μ_k = 15/50 = 0.30`.'),
       lesson: L('equilibrium'),
       calc: { got: () => 15 / 50, want: 0.3, tol: 1e-9 },
     },
@@ -2281,14 +2281,14 @@ const torque: Lesson = {
     {
       kind: 'text',
       body: b(
-        'วัตถุแข็งเกร็ง (rigid body) ที่มีแรงหลายแรงในระนาบเดียวกัน (coplanar) แต่แนวแรงไม่ตัดกันที่จุดเดียว อาจไม่เลื่อนที่แต่ยัง **หมุน** ได้ จึงต้องมีสองเงื่อนไขพร้อมกัน\n\n- **เงื่อนไขที่ 1 (เงื่อนไขแรง):** ผลรวมเวกเตอร์ของแรงเป็นศูนย์ `ΣFx = 0`, `ΣFy = 0` → ไม่เลื่อนที่ (ไม่มีความเร่งเชิงเส้น)\n- **เงื่อนไขที่ 2 (เงื่อนไขทอร์ก):** รอบแกนใดก็ได้ที่ตั้งฉากกับระนาบของแรง ผลรวมทอร์กเป็นศูนย์ `Στ = 0` → ไม่เริ่มหมุน (ไม่มีความเร่งเชิงมุม)\n\nเงื่อนไขที่ 2 พูดอีกแบบคือ **หลักของโมเมนต์ (principle of moments): ผลรวมโมเมนต์ตามเข็ม = ผลรวมโมเมนต์ทวนเข็ม** ซึ่งเป็นวิธีคิดที่เร็วที่สุดในโจทย์กระดานหกและคาน\n\nทำไมเงื่อนไขแรกไม่พอ? ดู **แรงคู่ควบ (couple)**: หมุนพวงมาลัยด้วยสองมือ แรงสองแรงเท่ากันทิศตรงข้าม ΣF = 0 แต่พวงมาลัยหมุน เพราะ Στ ≠ 0',
-        'A rigid body acted on by forces in one plane (coplanar) whose lines do not meet at one point may not shift but can still **rotate**. So two conditions must hold together:\n\n- **First (force) condition:** the vector sum of the forces is zero, `ΣFx = 0`, `ΣFy = 0` → no shifting (no linear acceleration).\n- **Second (torque) condition:** about any axis perpendicular to the plane of the forces, the torques add to zero, `Στ = 0` → no starting to turn (no angular acceleration).\n\nThe second condition is the **principle of moments: total clockwise moment = total counterclockwise moment**, the quickest way to think about seesaws and beams.\n\nWhy is the first condition not enough? Think of a **couple**: turning a steering wheel with two hands applies two equal, opposite forces. ΣF = 0, yet the wheel turns, because Στ ≠ 0.',
+        'วัตถุแข็งเกร็ง (rigid body) ที่มีแรงหลายแรงในระนาบเดียวกัน (coplanar) แต่แนวแรงไม่ตัดกันที่จุดเดียว อาจไม่เลื่อนที่แต่ยัง **หมุน** ได้ จึงต้องมีสองเงื่อนไขพร้อมกัน\n\n- **เงื่อนไขที่ 1 (เงื่อนไขแรง):** ผลรวมเวกเตอร์ของแรงเป็นศูนย์ `ΣF_x = 0`, `ΣF_y = 0` → ไม่เลื่อนที่ (ไม่มีความเร่งเชิงเส้น)\n- **เงื่อนไขที่ 2 (เงื่อนไขทอร์ก):** รอบแกนใดก็ได้ที่ตั้งฉากกับระนาบของแรง ผลรวมทอร์กเป็นศูนย์ `Στ = 0` → ไม่เริ่มหมุน (ไม่มีความเร่งเชิงมุม)\n\nเงื่อนไขที่ 2 พูดอีกแบบคือ **หลักของโมเมนต์ (principle of moments): ผลรวมโมเมนต์ตามเข็ม = ผลรวมโมเมนต์ทวนเข็ม** ซึ่งเป็นวิธีคิดที่เร็วที่สุดในโจทย์กระดานหกและคาน\n\nทำไมเงื่อนไขแรกไม่พอ? ดู **แรงคู่ควบ (couple)**: หมุนพวงมาลัยด้วยสองมือ แรงสองแรงเท่ากันทิศตรงข้าม ΣF = 0 แต่พวงมาลัยหมุน เพราะ Στ ≠ 0',
+        'A rigid body acted on by forces in one plane (coplanar) whose lines do not meet at one point may not shift but can still **rotate**. So two conditions must hold together:\n\n- **First (force) condition:** the vector sum of the forces is zero, `ΣF_x = 0`, `ΣF_y = 0` → no shifting (no linear acceleration).\n- **Second (torque) condition:** about any axis perpendicular to the plane of the forces, the torques add to zero, `Στ = 0` → no starting to turn (no angular acceleration).\n\nThe second condition is the **principle of moments: total clockwise moment = total counterclockwise moment**, the quickest way to think about seesaws and beams.\n\nWhy is the first condition not enough? Think of a **couple**: turning a steering wheel with two hands applies two equal, opposite forces. ΣF = 0, yet the wheel turns, because Στ ≠ 0.',
       ),
     },
     {
       kind: 'formula',
       label: b('สมดุลของวัตถุแข็งเกร็ง', 'Equilibrium of a rigid body'),
-      expr: 'ΣFx = 0   ·   ΣFy = 0   ·   Στ = 0   (Σ τ_clockwise = Σ τ_counterclockwise)',
+      expr: 'ΣF_x = 0   ·   ΣF_y = 0   ·   Στ = 0   (Σ τ_clockwise = Σ τ_counterclockwise)',
       vars: [{ sym: 'Στ', meaning: b('ผลรวมทอร์กรอบแกนที่เลือก (ทวนเข็ม +, ตามเข็ม −)', 'sum of torques about the chosen axis (counterclockwise +, clockwise −)') }],
     },
 
@@ -2333,7 +2333,7 @@ const torque: Lesson = {
         b('วาดแผนภาพแรงของวัตถุ ใส่น้ำหนักของวัตถุเองที่จุดศูนย์ถ่วง และแรงที่จุดรองรับ บานพับ หรือเชือกทุกแรง', 'Draw the free-body diagram, with the object\'s own weight at its CG and every support, hinge and rope force.'),
         b('เลือกแกนที่แรงไม่รู้ค่ากระทำ (ถ้ามีหลายตัว เลือกจุดที่ตัดได้มากที่สุด)', 'Choose the axis where an unknown force acts (if there are several, the point that removes the most).'),
         b('เขียน Στ = 0 รอบแกนนั้น ใช้แขนโมเมนต์ที่ตั้งฉากกับแนวแรง และเครื่องหมายทวนเข็ม +, ตามเข็ม −', 'Write Στ = 0 about that axis, using perpendicular lever arms and the sign rule counterclockwise +, clockwise −.'),
-        b('เขียน ΣFx = 0 และ ΣFy = 0 หาแรงที่เหลือ (เช่น องค์ประกอบของแรงบานพับ)', 'Write ΣFx = 0 and ΣFy = 0 for the remaining forces (such as the hinge components).'),
+        b('เขียน ΣF_x = 0 และ ΣF_y = 0 หาแรงที่เหลือ (เช่น องค์ประกอบของแรงบานพับ)', 'Write ΣF_x = 0 and ΣF_y = 0 for the remaining forces (such as the hinge components).'),
         b('ตรวจ: ผลรวมแรงขึ้นต้องเท่ากับน้ำหนักรวม และคำตอบต้องสมเหตุสมผล', 'Check: the upward forces must add up to the total weight, and the answers must make sense.'),
       ],
     },
@@ -2387,7 +2387,7 @@ const torque: Lesson = {
       steps: [
         b('น้ำหนักคาน 400 N กระทำที่กึ่งกลาง (3.0 m) เลือกแกนที่ **ปลายขวา** เพื่อให้ R₂ หายไปและได้ R₁ โดยตรง', 'The beam\'s 400 N acts at its centre (3.0 m). Take the axis at the **right end** so R₂ drops out and R₁ comes straight out.'),
         b('รอบปลายขวา: R₁ อยู่ห่าง 6.0 m (ทวนเข็ม) คานห่าง 3.0 m และกล่องห่าง 6.0 − 2.0 = 4.0 m (ตามเข็ม): `R₁ × 6.0 = 400 × 3.0 + 1,000 × 4.0 = 5,200` ได้ `R₁ ≈ 867 N`', 'About the right end: R₁ is 6.0 m away (counterclockwise); the beam is 3.0 m away and the crate 6.0 − 2.0 = 4.0 m away (clockwise): `R₁ × 6.0 = 400 × 3.0 + 1,000 × 4.0 = 5,200`, so `R₁ ≈ 867 N`.'),
-        b('ตรวจด้วย ΣFy = 0: `R₂ = 1,400 − 867 = 533 N` จุดรองรับซ้ายใกล้กล่องกว่าจึงรับมากกว่า ถูกต้อง ตอบ D (533 N คือแรงที่จุดรองรับขวา, 700 N คือแบ่งครึ่งเฉย ๆ)', 'Check with ΣFy = 0: `R₂ = 1,400 − 867 = 533 N`. The left support is nearer the crate, so it should take more, and it does. Answer D. (533 N is the right support; 700 N just halves the total.)'),
+        b('ตรวจด้วย ΣF_y = 0: `R₂ = 1,400 − 867 = 533 N` จุดรองรับซ้ายใกล้กล่องกว่าจึงรับมากกว่า ถูกต้อง ตอบ D (533 N คือแรงที่จุดรองรับขวา, 700 N คือแบ่งครึ่งเฉย ๆ)', 'Check with ΣF_y = 0: `R₂ = 1,400 − 867 = 533 N`. The left support is nearer the crate, so it should take more, and it does. Answer D. (533 N is the right support; 700 N just halves the total.)'),
       ],
       calc: { got: () => (400 * 3.0 + 1000 * (6.0 - 2.0)) / 6.0, want: 867, tol: 0.5 },
     },
@@ -2433,7 +2433,7 @@ const torque: Lesson = {
       steps: [
         b('ให้จุดค้ำอยู่ห่างปลายซ้าย x และเลือกแกนที่จุดค้ำ แรงที่จุดค้ำ (ไม่รู้ค่า) จะหายไป น้ำหนักคาน 100 N อยู่ที่กึ่งกลาง 2.0 m', 'Put the fulcrum x from the left end and take the axis there, so the unknown fulcrum force drops out. The beam\'s 100 N acts at its middle, 2.0 m.'),
         b('ทวนเข็ม: 400 N ที่แขน x · ตามเข็ม: คาน 100 N ที่แขน `(2.0 − x)` และ 100 N ที่แขน `(4.0 − x)`: `400x = 100(2.0 − x) + 100(4.0 − x)` ได้ `600x = 600` ดังนั้น `x = 1.0 m`', 'Counterclockwise: 400 N at arm x. Clockwise: the beam\'s 100 N at arm `(2.0 − x)` and 100 N at arm `(4.0 − x)`: `400x = 100(2.0 − x) + 100(4.0 − x)`, so `600x = 600` and `x = 1.0 m`.'),
-        b('อีกมุมหนึ่ง: จุดค้ำต้องอยู่ใต้จุดศูนย์ถ่วงของทั้งหมด `x_cg = (400 × 0 + 100 × 2.0 + 100 × 4.0)/600 = 1.0 m` ได้ค่าเดียวกัน และ ΣFy = 0 ให้แรงที่จุดค้ำ `= 400 + 100 + 100 = 600 N` ตอบ D (0.80 m คือลืมน้ำหนักคาน, 0.40 m คือลืมของ 100 N ที่ปลายขวา)', 'Another view: the fulcrum must sit under the CG of everything, `x_cg = (400 × 0 + 100 × 2.0 + 100 × 4.0)/600 = 1.0 m`, the same answer. ΣFy = 0 gives the fulcrum force `= 400 + 100 + 100 = 600 N`. Answer D. (0.80 m forgets the beam\'s weight; 0.40 m forgets the 100 N load at the right end.)'),
+        b('อีกมุมหนึ่ง: จุดค้ำต้องอยู่ใต้จุดศูนย์ถ่วงของทั้งหมด `x_cg = (400 × 0 + 100 × 2.0 + 100 × 4.0)/600 = 1.0 m` ได้ค่าเดียวกัน และ ΣF_y = 0 ให้แรงที่จุดค้ำ `= 400 + 100 + 100 = 600 N` ตอบ D (0.80 m คือลืมน้ำหนักคาน, 0.40 m คือลืมของ 100 N ที่ปลายขวา)', 'Another view: the fulcrum must sit under the CG of everything, `x_cg = (400 × 0 + 100 × 2.0 + 100 × 4.0)/600 = 1.0 m`, the same answer. ΣF_y = 0 gives the fulcrum force `= 400 + 100 + 100 = 600 N`. Answer D. (0.80 m forgets the beam\'s weight; 0.40 m forgets the 100 N load at the right end.)'),
       ],
       calc: { got: () => (100 * 2 + 100 * 4) / (400 + 100 + 100), want: 1 },
     },
@@ -2587,8 +2587,8 @@ const torque: Lesson = {
       choices: ['100 N', '115 N', '173 N', '57.7 N', NONE],
       answer: 3,
       explain: b(
-        'ทอร์กรอบเท้าบันได (ตัดแรงที่พื้นทั้งสองแรง) ให้ยาว L: น้ำหนักที่กึ่งกลางมีแขน `(L/2)cos60°` แรงผนัง P (แนวราบ) มีแขน `L sin60°`: `200 × (L/2)(0.5) = P × L(0.866)` ได้ `P = 50/0.866 ≈ 57.7 N` และ ΣFx = 0 ทำให้แรงเสียดทานที่พื้น = P = 57.7 N',
-        'Take torques about the foot (removing both floor forces), ladder length L: the weight at the middle has arm `(L/2)cos60°`, the wall\'s horizontal push P has arm `L sin60°`: `200 × (L/2)(0.5) = P × L(0.866)`, so `P = 50/0.866 ≈ 57.7 N`. ΣFx = 0 then makes the floor friction equal P = 57.7 N.',
+        'ทอร์กรอบเท้าบันได (ตัดแรงที่พื้นทั้งสองแรง) ให้ยาว L: น้ำหนักที่กึ่งกลางมีแขน `(L/2)cos60°` แรงผนัง P (แนวราบ) มีแขน `L sin60°`: `200 × (L/2)(0.5) = P × L(0.866)` ได้ `P = 50/0.866 ≈ 57.7 N` และ ΣF_x = 0 ทำให้แรงเสียดทานที่พื้น = P = 57.7 N',
+        'Take torques about the foot (removing both floor forces), ladder length L: the weight at the middle has arm `(L/2)cos60°`, the wall\'s horizontal push P has arm `L sin60°`: `200 × (L/2)(0.5) = P × L(0.866)`, so `P = 50/0.866 ≈ 57.7 N`. ΣF_x = 0 then makes the floor friction equal P = 57.7 N.',
       ),
       lesson: L('torque'),
       calc: { got: () => (200 * 0.5 * Math.cos(rad(60))) / Math.sin(rad(60)), want: 57.7, tol: 0.05 },
@@ -2607,7 +2607,7 @@ const torque: Lesson = {
       q: b('ประตูหนัก 300 N กว้าง 0.80 m จุดศูนย์ถ่วงอยู่กึ่งกลาง แขวนด้วยบานพับสองตัวที่ขอบประตู ห่างกันในแนวดิ่ง 2.0 m ถ้าบานพับล่างรับน้ำหนักทั้งหมด บานพับบนออกแรงแนวราบต่อประตูเท่าใด', 'A 300 N door, 0.80 m wide with its CG at the centre, hangs on two hinges on one edge, 2.0 m apart vertically. If the bottom hinge carries all the weight, what horizontal force does the top hinge exert on the door?'),
       choices: ['60 N', '150 N', '120 N', '300 N', NONE],
       answer: 0,
-      explain: b('ทอร์กรอบบานพับล่าง (ตัดแรงทั้งหมดที่บานพับล่าง): น้ำหนัก 300 N มีแขนแนวราบ 0.40 m (ครึ่งความกว้าง) แรงแนวราบ H ที่บานพับบนมีแขนแนวดิ่ง 2.0 m: `H × 2.0 = 300 × 0.40` ได้ `H = 60 N` บานพับบนดึงประตูเข้าหาวงกบ ส่วนบานพับล่างดันออก 60 N เท่ากัน (ΣFx = 0) (120 N คือใช้ความกว้างเต็ม 0.80 m เป็นแขน)', 'Torques about the bottom hinge (removing every force there): the 300 N weight has a horizontal arm of 0.40 m (half the width), and the top hinge\'s horizontal force H has a vertical arm of 2.0 m: `H × 2.0 = 300 × 0.40`, so `H = 60 N`. The top hinge pulls the door in towards the frame; the bottom hinge pushes out with the same 60 N (ΣFx = 0). (120 N uses the full 0.80 m width as the arm.)'),
+      explain: b('ทอร์กรอบบานพับล่าง (ตัดแรงทั้งหมดที่บานพับล่าง): น้ำหนัก 300 N มีแขนแนวราบ 0.40 m (ครึ่งความกว้าง) แรงแนวราบ H ที่บานพับบนมีแขนแนวดิ่ง 2.0 m: `H × 2.0 = 300 × 0.40` ได้ `H = 60 N` บานพับบนดึงประตูเข้าหาวงกบ ส่วนบานพับล่างดันออก 60 N เท่ากัน (ΣF_x = 0) (120 N คือใช้ความกว้างเต็ม 0.80 m เป็นแขน)', 'Torques about the bottom hinge (removing every force there): the 300 N weight has a horizontal arm of 0.40 m (half the width), and the top hinge\'s horizontal force H has a vertical arm of 2.0 m: `H × 2.0 = 300 × 0.40`, so `H = 60 N`. The top hinge pulls the door in towards the frame; the bottom hinge pushes out with the same 60 N (ΣF_x = 0). (120 N uses the full 0.80 m width as the arm.)'),
       lesson: L('torque'),
       calc: { got: () => (300 * 0.4) / 2.0, want: 60 },
     },

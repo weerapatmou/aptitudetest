@@ -420,7 +420,7 @@ function DepthFigure({ lang, params }: FigureProps) {
         <circle cx={130} cy={gy} r={9} fill={C.paper} stroke={C.ink} strokeWidth={1.5} />
         <line x1={130} y1={gy} x2={130 + 6 * Math.cos(-1 + (gauge / (L.rho * G * 20)) * 4)} y2={gy + 6 * Math.sin(-1 + (gauge / (L.rho * G * 20)) * 4)} stroke={C.red} strokeWidth={2} />
         <Label x={146} y={gy + 4} size={11} color={C.ink}>
-          h = {fmt(h, 2)} m
+          {`h = ${fmt(h, 2)} m`}
         </Label>
         <Axes x={gx} y={top} w={gw} h={180} xLabel={th ? 'ความดันสัมบูรณ์' : 'absolute pressure'} />
         <Label x={gx + 4} y={top - 8} size={11} color={C.dim}>
@@ -837,7 +837,7 @@ function TorricelliFigure({ lang, params }: FigureProps) {
         )}
         <line x1={tankR + 6} y1={Y(surfaceM)} x2={tankR + 6} y2={Y(yHole)} stroke={C.accent} />
         <Label x={tankR + 10} y={(Y(surfaceM) + Y(yHole)) / 2} size={11} color={C.accent}>
-          h = {fmt(h, 1)} m
+          {`h = ${fmt(h, 1)} m`}
         </Label>
         <circle cx={tankR - 1} cy={Y(yHole)} r={3} fill={C.ink} />
         <path d={linePath(pts)} fill="none" stroke={WATER_EDGE} strokeWidth={4} opacity={0.6} />

@@ -286,7 +286,7 @@ function GasLawFigure({ lang, params }: FigureProps) {
             { label: 'P', value: `${fmt(P, 1)} kPa`, strong: mode !== 'charles', color: mode !== 'charles' ? C.warm : undefined },
             { label: 'V', value: `${fmt(vol, 2)} L`, strong: mode === 'charles', color: mode === 'charles' ? C.accent : undefined },
             { label: 'PV/T', value: `${fmt((P * vol) / TK, 3)} kPa·L/K` },
-            { label: 'n = PV/RT', value: `${fmt(N_MOL, 4)} mol` },
+            { label: 'n = PV/(RT)', value: `${fmt(N_MOL, 4)} mol` },
           ]}
         />
       }
@@ -371,7 +371,7 @@ function MoleculesFigure({ lang, params }: FigureProps) {
         <Readout
           rows={[
             { label: 'm₀ = M/N_A', value: `${sci(m0, 2)} kg` },
-            { label: 'KE = (3/2)k_BT', value: `${sci(ke, 2)} J`, color: C.warm },
+            { label: 'KE = (3/2)k_B T', value: `${sci(ke, 2)} J`, color: C.warm },
             { label: 'v_rms = √(3RT/M)', value: `${fmt(vrms, 0)} m/s`, strong: true, color: C.accent },
             { label: 'T', value: `${fmt(T, 0)} K = ${fmt(T - K0, 0)} °C` },
           ]}
@@ -572,8 +572,8 @@ function ConductionFigure({ lang, params }: FigureProps) {
           <Slider label={th ? 'ผลต่างอุณหภูมิ ΔT' : 'Temperature difference ΔT'} value={dT} min={1} max={60} step={1} unit="°C" onChange={setDT} />
           {mode === 'two' && (
             <>
-              <Slider label={th ? 'k ชั้นร้อน (k₁)' : 'k of hot-side layer (k₁)'} value={k1} min={0.02} max={2} step={0.02} unit="W/m·K" onChange={setK1} />
-              <Slider label={th ? 'k ชั้นเย็น (k₂)' : 'k of cold-side layer (k₂)'} value={k2} min={0.02} max={2} step={0.02} unit="W/m·K" onChange={setK2} />
+              <Slider label={th ? 'k ชั้นร้อน (k₁)' : 'k of hot-side layer (k₁)'} value={k1} min={0.02} max={2} step={0.02} unit="W/(m·K)" onChange={setK1} />
+              <Slider label={th ? 'k ชั้นเย็น (k₂)' : 'k of cold-side layer (k₂)'} value={k2} min={0.02} max={2} step={0.02} unit="W/(m·K)" onChange={setK2} />
             </>
           )}
         </>

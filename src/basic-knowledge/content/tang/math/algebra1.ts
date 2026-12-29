@@ -74,7 +74,7 @@ const exponents: Lesson = {
         en: '**Order of operations (PEMDAS):** parentheses → exponents → multiply/divide → add/subtract. The classic slip is the minus sign.\n\n- `(−3)² = (−3)(−3) = 9`: the brackets say "square all of −3".\n- `−3² = −(3 · 3) = −9`: no brackets, so the power goes first and the minus after.\n- A negative base to an **even** power is positive, to an **odd** power negative: `(−2)⁴ = 16`, `(−2)³ = −8`. So `(−2)³` and `−2³` happen to agree (both −8), but `(−2)⁴ ≠ −2⁴`.\n- `(−1)` to an even power is 1, to an odd power −1.\n\n**Positive exponents only:** multiply the numbers, add the exponents of each variable, then move anything with a negative exponent across the fraction bar. `4a³ · (−2a⁻⁵) = −8a⁻² = −8/a²` and `(3x²)⁻² = 1/(3x²)² = 1/(9x⁴)`.\n\n**Worth knowing:** `10⁻³ = 1/1,000 = 0.001`, `(2/3)⁻² = (3/2)² = 9/4`.',
       },
     },
-    { kind: 'formula', label: { th: 'ฐานติดลบ', en: 'Negative base' }, expr: '(−a)ⁿ = aⁿ  (n even)      (−a)ⁿ = −aⁿ  (n odd)      −aⁿ = −(aⁿ)' },
+    { kind: 'formula', label: { th: 'ฐานติดลบ', en: 'Negative base' }, expr: '(−a)ⁿ = aⁿ  (n even)      (−a)ⁿ = −aⁿ  (n {odd})      −aⁿ = −(aⁿ)' },
 
     { kind: 'heading', text: { th: '3. เลขชี้กำลังเศษส่วนคือราก และการแก้สมการเลขยกกำลัง (Solving equations with exponents)', en: '3. Fractional exponents are roots; solving equations with exponents' } },
     {
@@ -1236,7 +1236,7 @@ const proportion: Lesson = {
       },
     },
     { kind: 'formula', label: { th: 'กฎการเปลี่ยนมาตราส่วน', en: 'Scaling rule' }, expr: 'y = k·xⁿ,  x → c·x   ⇒   y → cⁿ·y' },
-    { kind: 'formula', label: { th: 'หลายตัวเปลี่ยนพร้อมกัน', en: 'Several changes at once' }, expr: 'factor = c₁^n₁ × c₂^n₂ × …      % change = (factor − 1) × 100' },
+    { kind: 'formula', label: { th: 'หลายตัวเปลี่ยนพร้อมกัน', en: 'Several changes at once' }, expr: 'factor = c₁^(n₁) × c₂^(n₂) × …      % change = (factor − 1) × 100' },
     {
       kind: 'table',
       caption: { th: 'ความยาวคูณ k แล้วอะไรเปลี่ยนเท่าไร', en: 'Multiply every length by k' },
@@ -1532,13 +1532,13 @@ const rates: Lesson = {
       kind: 'text',
       body: {
         th: '**อัตรา (rate)** คือปริมาณหนึ่ง "ต่อ" อีกปริมาณหนึ่ง เช่น 20 ชิ้นต่อชั่วโมง, 2,500 kg ต่อชั่วโมง, 450 knots ทุกโจทย์อัตราใช้ความสัมพันธ์เดียว\n\n`ปริมาณ = อัตรา × เวลา` จึงได้ `เวลา = ปริมาณ ÷ อัตรา` และ `อัตรา = ปริมาณ ÷ เวลา` สำหรับการเดินทางคือ `D = S × T`\n\n- **หาอัตราจากค่าสองค่า:** อัตรา = ปริมาณที่เปลี่ยน ÷ เวลาที่เปลี่ยน (ก็คือความชัน) เช่น ชั่วโมงที่ 1 เหลือน้ำมัน 7,000 kg ชั่วโมงที่ 4 เหลือ 2,800 kg → `(7,000 − 2,800)/(4 − 1) = 1,400 kg/h`\n- **อัตราในรูปตัวแปร:** ปั๊มน้ำ p ลิตรต่อนาทีนาน q นาที = `pq` ลิตร ถ้าปั๊มช้าลงครึ่งหนึ่งแต่นานขึ้น 3 เท่า = `(p/2)(3q) = 1.5pq` ลิตร ค่าแรกเข้า 2,000 บาทต่อคน บวกเดือนละ 500 บาทต่อคน สำหรับ c คน m เดือน = `c(2,000 + 500m) = 2,000c + 500cm`\n- **เทียบเวลา:** หาเวลาของแต่ละแบบด้วย `เวลา = ระยะทาง ÷ ความเร็ว` แล้วค่อยลบกัน อย่าลบความเร็วหรือระยะทางก่อน\n- **ความเร็วสัมพัทธ์ (relative speed):** บินเข้าหากันให้ **บวก** ความเร็ว บินไล่ตามกันให้ **ลบ** แล้วใช้ `เวลา = ระยะห่าง ÷ ความเร็วสัมพัทธ์` โจทย์ไล่ทัน (head start) ก็คือระยะที่ออกก่อน ÷ ผลต่างความเร็ว\n- **ความเร็วเฉลี่ย:** = ระยะทางรวม ÷ เวลารวม **ห้าม** เอาความเร็วมาเฉลี่ยกัน ไป 90 km/h กลับ 60 km/h ทางเดียวกัน (สมมติทางละ 180 km: 2 + 3 = 5 ชม.) เฉลี่ย `360/5 = 72 km/h` ไม่ใช่ 75 เพราะใช้เวลาที่ความเร็วต่ำนานกว่า\n- **ปัดเศษตามความหมาย:** "เต็มกี่กล่อง" หรือ "รับได้มากที่สุดกี่คน" → ปัด **ลง** (83.33 → 83) "ต้องใช้อย่างน้อยกี่ถัง" → ปัด **ขึ้น**',
-        en: 'A **rate** is one quantity "per" another: 20 parts per hour, 2,500 kg per hour, 450 knots. Every rate problem uses one relationship:\n\n`amount = rate × time`, so `time = amount ÷ rate` and `rate = amount ÷ time`. For travel it is `D = S × T`.\n\n- **A rate from two readings:** rate = change in amount ÷ change in time (that is a slope). 7,000 kg of fuel left at hour 1 and 2,800 kg at hour 4 → `(7,000 − 2,800)/(4 − 1) = 1,400 kg/h`.\n- **Rates with variables:** a pump moving p litres a minute for q minutes moves `pq` litres; at half the rate for three times as long it moves `(p/2)(3q) = 1.5pq`. A 2,000-baht joining fee plus 500 baht a month per person, for c people over m months = `c(2,000 + 500m) = 2,000c + 500cm`.\n- **Comparing times:** find each time with `time = distance ÷ speed`, then subtract. Do not subtract speeds or distances first.\n- **Relative speed:** closing head-on → **add** the speeds; chasing → **subtract**. Then `time = gap ÷ relative speed`. A head-start problem is the head start ÷ the difference in speeds.\n- **Average speed** = total distance ÷ total time, **never** the average of the speeds. Out at 90 km/h and back the same way at 60 km/h (say 180 km each way: 2 + 3 = 5 h) averages `360/5 = 72 km/h`, not 75, because more time is spent at the slower speed.\n- **Round by meaning:** "how many full boxes" or "the most people" → round **down** (83.33 → 83); "at least how many tanks" → round **up**.',
+        en: 'A **rate** is one quantity "per" another: 20 parts per hour, 2,500 kg per hour, 450 knots. Every rate problem uses one relationship:\n\n`amount = rate × time`, so `time = amount ÷ rate` and `rate = amount ÷ time`. For travel it is `D = S × T`.\n\n- **A rate from two readings:** rate = change in amount ÷ change in time (that is a slope). 7,000 kg of fuel left at hour 1 and 2,800 kg at hour 4 → `(7,000 − 2,800)/(4 − 1) = 1,400 kg/h`.\n- **Rates with variables:** a pump moving p litres a minute for q minutes moves `pq` litres; at half the rate for three times as long it moves `(p/2)(3q) = 1.5pq`. A 2,000-baht joining fee plus 500 baht a month per person, for c people over m months = `c(2,000 + 500m) = 2,000c + 500cm`.\n- **Comparing times:** find each time with `time = distance ÷ speed`, then subtract. Do not subtract speeds or distances first.\n- **Relative speed:** closing head-on → **add** the speeds; chasing → **subtract**. Then `time = {gap} ÷ relative speed`. A head-start problem is the head start ÷ the difference in speeds.\n- **Average speed** = total distance ÷ total time, **never** the average of the speeds. Out at 90 km/h and back the same way at 60 km/h (say 180 km each way: 2 + 3 = 5 h) averages `360/5 = 72 km/h`, not 75, because more time is spent at the slower speed.\n- **Round by meaning:** "how many full boxes" or "the most people" → round **down** (83.33 → 83); "at least how many tanks" → round **up**.',
       },
     },
     { kind: 'formula', label: { th: 'สามเหลี่ยมอัตรา', en: 'The rate triangle' }, expr: 'amount = rate × time      D = S × T' },
     { kind: 'formula', label: { th: 'อัตราจากสองค่า', en: 'Rate from two readings' }, expr: 'rate = (amount₂ − amount₁) / (time₂ − time₁)' },
     { kind: 'formula', label: { th: 'ความเร็วเฉลี่ย', en: 'Average speed' }, expr: 'average speed = total distance / total time' },
-    { kind: 'formula', label: { th: 'ความเร็วสัมพัทธ์', en: 'Relative speed' }, expr: 'head-on: v₁ + v₂      chasing: v₁ − v₂      t = gap / relative speed' },
+    { kind: 'formula', label: { th: 'ความเร็วสัมพัทธ์', en: 'Relative speed' }, expr: '{head-on}: v₁ + v₂      chasing: v₁ − v₂      t = {gap} / relative speed' },
     {
       kind: 'figure',
       id: 'math-planes',
@@ -1553,8 +1553,8 @@ const rates: Lesson = {
     {
       kind: 'text',
       body: {
-        th: '**ตัวคูณแปลงหน่วย (conversion factor)** คือเศษส่วนที่บนกับล่างมีค่าเท่ากัน เช่น `1.852 km / 1 NM` หรือ `60 min / 1 h` จึงมีค่าเท่ากับ 1 คูณเข้าไปกี่ตัวค่าจริงก็ไม่เปลี่ยน เปลี่ยนแค่หน่วย\n\nวิธีทำ (dimensional analysis):\n- เริ่มจากค่าที่โจทย์ให้ (หรือสิ่งที่โจทย์ถาม)\n- เลือกตัวคูณที่หน่วยที่ไม่ต้องการอยู่ **ฝั่งตรงข้าม** เพื่อให้ตัดกันทแยง\n- ต่อไปเรื่อย ๆ จนเหลือหน่วยที่ต้องการ ถ้าหน่วยตัดกันไม่ลงตัว แปลว่ากลับเศษส่วนผิด\n\nตัวอย่าง: ไต่ระดับ 1,500 ft/min เป็น m/s → `1,500 ft/min × 0.3048 m/1 ft × 1 min/60 s = 7.62 m/s`\n\nใช้กับตัวแปรได้ด้วย: เครื่องบินเผาน้ำมัน f kg ทุก m นาที ราคา d บาทต่อ kg บิน h ชั่วโมง → `h ชม. × 60 นาที/ชม. × f kg/m นาที × d บาท/kg = 60hfd/m` บาท\n\n**หน่วยกำลังสองและกำลังสาม ต้องยกกำลังตัวคูณด้วย:** `1 m = 100 cm` จึงได้ `1 m² = 100² = 10,000 cm²` และ `1 m³ = 100³ = 1,000,000 cm³` ส่วน `1 L = 1,000 cm³` และ `1 m³ = 1,000 L`\n\n**จำไว้จากโน้ตของตัวเอง:** 1 nautical mile = 1.852 km (ไม่ใช่ไมล์บก 1.609 km)',
-        en: 'A **conversion factor** is a fraction whose top and bottom are equal, such as `1.852 km / 1 NM` or `60 min / 1 h`, so it equals 1. Multiplying by any number of them changes the units, never the actual amount.\n\nThe method (dimensional analysis):\n- Start from the value you are given (or what the question asks for).\n- Pick the factor that puts the unwanted unit on the **opposite** side, so it cancels diagonally.\n- Keep going until only the wanted unit remains. If the units do not cancel, a fraction is upside down.\n\nExample: a climb of 1,500 ft/min in m/s → `1,500 ft/min × 0.3048 m/1 ft × 1 min/60 s = 7.62 m/s`.\n\nIt works with letters too: an aircraft burns f kg every m minutes, fuel costs d baht per kg, and the flight lasts h hours → `h h × 60 min/h × f kg/m min × d baht/kg = 60hfd/m` baht.\n\n**Squared and cubed units need the factor squared or cubed:** `1 m = 100 cm`, so `1 m² = 100² = 10,000 cm²` and `1 m³ = 100³ = 1,000,000 cm³`. Also `1 L = 1,000 cm³` and `1 m³ = 1,000 L`.\n\n**From your own notes:** 1 nautical mile = 1.852 km (not the statute mile, 1.609 km).',
+        th: '**ตัวคูณแปลงหน่วย (conversion factor)** คือเศษส่วนที่บนกับล่างมีค่าเท่ากัน เช่น `1.852 km / 1 NM` หรือ `60 min / 1 h` จึงมีค่าเท่ากับ 1 คูณเข้าไปกี่ตัวค่าจริงก็ไม่เปลี่ยน เปลี่ยนแค่หน่วย\n\nวิธีทำ (dimensional analysis):\n- เริ่มจากค่าที่โจทย์ให้ (หรือสิ่งที่โจทย์ถาม)\n- เลือกตัวคูณที่หน่วยที่ไม่ต้องการอยู่ **ฝั่งตรงข้าม** เพื่อให้ตัดกันทแยง\n- ต่อไปเรื่อย ๆ จนเหลือหน่วยที่ต้องการ ถ้าหน่วยตัดกันไม่ลงตัว แปลว่ากลับเศษส่วนผิด\n\nตัวอย่าง: ไต่ระดับ 1,500 ft/min เป็น m/s → `1,500 ft/min × 0.3048 m / 1 ft × 1 min / 60 s = 7.62 m/s`\n\nใช้กับตัวแปรได้ด้วย: เครื่องบินเผาน้ำมัน f kg ทุก m นาที ราคา d บาทต่อ kg บิน h ชั่วโมง → `h ชม. × 60 นาที/ชม. × f {kg}/m นาที × d บาท/kg = 60hfd/m` บาท\n\n**หน่วยกำลังสองและกำลังสาม ต้องยกกำลังตัวคูณด้วย:** `1 m = 100 cm` จึงได้ `1 m² = 100² = 10,000 cm²` และ `1 m³ = 100³ = 1,000,000 cm³` ส่วน `1 L = 1,000 cm³` และ `1 m³ = 1,000 L`\n\n**จำไว้จากโน้ตของตัวเอง:** 1 nautical mile = 1.852 km (ไม่ใช่ไมล์บก 1.609 km)',
+        en: 'A **conversion factor** is a fraction whose top and bottom are equal, such as `1.852 km / 1 NM` or `60 min / 1 h`, so it equals 1. Multiplying by any number of them changes the units, never the actual amount.\n\nThe method (dimensional analysis):\n- Start from the value you are given (or what the question asks for).\n- Pick the factor that puts the unwanted unit on the **opposite** side, so it cancels diagonally.\n- Keep going until only the wanted unit remains. If the units do not cancel, a fraction is upside down.\n\nExample: a climb of 1,500 ft/min in m/s → `1,500 ft/min × 0.3048 m / 1 ft × 1 min / 60 s = 7.62 m/s`.\n\nIt works with letters too: an aircraft burns f kg every m minutes, fuel costs d baht per kg, and the flight lasts h hours → `h {h} × 60 min/h × f {kg}/m {min} × d baht/kg = 60hfd/m` baht.\n\n**Squared and cubed units need the factor squared or cubed:** `1 m = 100 cm`, so `1 m² = 100² = 10,000 cm²` and `1 m³ = 100³ = 1,000,000 cm³`. Also `1 L = 1,000 cm³` and `1 m³ = 1,000 L`.\n\n**From your own notes:** 1 nautical mile = 1.852 km (not the statute mile, 1.609 km).',
       },
     },
     { kind: 'formula', label: { th: 'สายตัวคูณแปลงหน่วย', en: 'A conversion chain' }, expr: 'value × (new unit / old unit) × (newer unit / new unit) × … = value in the wanted unit' },
@@ -1594,7 +1594,7 @@ const rates: Lesson = {
       choices: ['108 km', '120 km', '96 km', '144 km', NONE],
       answer: 0,
       steps: [
-        { th: 'แปลงความเร็ว: `12 m/s × 3,600 s/h × 1 km/1,000 m = 43.2 km/h` (คือ × 3.6)', en: 'Convert the speed: `12 m/s × 3,600 s/h × 1 km/1,000 m = 43.2 km/h` (that is × 3.6).' },
+        { th: 'แปลงความเร็ว: `12 m/s × 3,600 s/h × 1 km / 1,000 m = 43.2 km/h` (คือ × 3.6)', en: 'Convert the speed: `12 m/s × 3,600 s/h × 1 km / 1,000 m = 43.2 km/h` (that is × 3.6).' },
         { th: '`D = S × T = 43.2 × 2.5 = 108 km` ตอบ A', en: '`D = S × T = 43.2 × 2.5 = 108 km`. Answer A.' },
       ],
       calc: { got: () => 12 * 3.6 * 2.5, want: 108, tol: 1e-9 },
@@ -1647,8 +1647,8 @@ const rates: Lesson = {
       choices: ['60hfd/m', 'hfd/(60m)', '60hm/(fd)', 'hfdm/60'],
       answer: 0,
       steps: [
-        { th: 'เริ่มจากชั่วโมง แล้วต่อตัวคูณให้หน่วยตัดกัน: `h ชม. × (60 นาที / 1 ชม.)`', en: 'Start with the hours and chain factors so units cancel: `h h × (60 min / 1 h)`.' },
-        { th: '`× (f kg / m นาที)` นาทีตัดกัน `× (d บาท / 1 kg)` kg ตัดกัน', en: '`× (f kg / m min)` cancels minutes, `× (d baht / 1 kg)` cancels kg.' },
+        { th: 'เริ่มจากชั่วโมง แล้วต่อตัวคูณให้หน่วยตัดกัน: `h ชม. × (60 นาที / 1 ชม.)`', en: 'Start with the hours and chain factors so units cancel: `h {h} × (60 min / 1 h)`.' },
+        { th: '`× (f kg / m นาที)` นาทีตัดกัน `× (d บาท / 1 kg)` kg ตัดกัน', en: '`× (f kg / m {min})` cancels minutes, `× (d baht / 1 kg)` cancels kg.' },
         { th: 'เหลือบาท: `60hfd/m` ตอบ A เช็กด้วยตัวเลข: เผา 50 kg ทุก 1 นาที, 30 บาท/kg, 2 ชม. → 120 × 50 × 30 = 180,000 = 60(2)(50)(30)/1 ✓', en: 'Baht remain: `60hfd/m`. Answer A. Check with numbers: 50 kg every minute, 30 baht/kg, 2 h → 120 × 50 × 30 = 180,000 = 60(2)(50)(30)/1 ✓.' },
       ],
       // Substitution check: h = 2 h, f = 50 kg, m = 1 min, d = 30 baht/kg, chained unit by unit.
@@ -1731,7 +1731,7 @@ const rates: Lesson = {
       q: { th: '90 km/h เท่ากับกี่ m/s', en: 'What is 90 km/h in m/s?' },
       choices: ['324 m/s', '25 m/s', '15 m/s', '1.5 m/s'],
       answer: 1,
-      explain: { th: '`90 km/h × 1,000 m/km × 1 h/3,600 s = 25 m/s` (คือ ÷ 3.6)', en: '`90 km/h × 1,000 m/km × 1 h/3,600 s = 25 m/s` (that is ÷ 3.6).' },
+      explain: { th: '`90 km/h × 1,000 m/km × 1 h / 3,600 s = 25 m/s` (คือ ÷ 3.6)', en: '`90 km/h × 1,000 m/km × 1 h / 3,600 s = 25 m/s` (that is ÷ 3.6).' },
       lesson: L('speed-units'),
       calc: { got: () => (90 * 1000) / 3600, want: 25, tol: 1e-9 },
     },
@@ -2237,7 +2237,7 @@ const solving: Lesson = {
       },
     },
     { kind: 'formula', label: { th: 'ถอดรากเพื่อแก้สมการ', en: 'Taking a root to solve' }, expr: 'x² = k (k > 0)  ⇒  x = ±√k' },
-    { kind: 'formula', label: { th: 'ยกกำลังสองทั้งข้าง', en: 'Square the whole side' }, expr: '√A = B  ⇒  A = B²  (then check, B must be ≥ 0)' },
+    { kind: 'formula', label: { th: 'ยกกำลังสองทั้งข้าง', en: 'Square the whole side' }, expr: '√A = B  ⇒  A = B²  (then check, B must {be} ≥ 0)' },
     {
       kind: 'figure',
       id: 'ma1-balance',
@@ -2267,7 +2267,7 @@ const solving: Lesson = {
         en: '**Treat big blocks as one unknown.** Do not panic at long expressions. Name each block (P, Q, R), solve the simple version, then put the blocks back: `P = kQ/R` → `k = PR/Q`, however long P, Q and R are.\n\n**Substitute a new variable.** A repeated block is the hint. `(x − 2)² + 3(x − 2) − 10 = 0`: let `u = x − 2` → `u² + 3u − 10 = 0` → `(u + 5)(u − 2) = 0` → `u = −5` or `2` → `x = −3` or `4`. The condition x > 0 picks `x = 4`.\n\n**Solve for the expression, not each variable.** Look at what is asked **before** you start.\n- `4x + 10y = 14`, find `2x + 5y`: divide by 2, it is 7 at once.\n- `m/n = 5`, find `n/(4m)`: flip to `n/m = 1/5`, then divide by 4: `1/20`.\n- `x² − 4 = 30`, find `x² + 6`: `x² = 34`, so 40 (no need for x).\n- `(a + b)/(a − b) = 4`, find `a/b`: cross-multiply `a + b = 4a − 4b` → `5b = 3a` → `a/b = 5/3`.\n- `xʸ = 5`, find `x³ʸ`: `(xʸ)³ = 125`.\n\n**Guess and check** when nothing else works and there are no choices: try small integers 0, 1, 2, −1. In `2ˣ + x = 11`, try x = 3: `8 + 3 = 11` ✓ (the left side only ever increases, so this is the only solution). With answer choices, just plug them in (backsolving).',
       },
     },
-    { kind: 'formula', label: { th: 'แทนค่าก้อนที่ซ้ำ', en: 'Substitute the repeated block' }, expr: 'let u = (repeated block)  →  solve in u  →  put the block back' },
+    { kind: 'formula', label: { th: 'แทนค่าก้อนที่ซ้ำ', en: 'Substitute the repeated block' }, expr: '{let} u = (repeated block)  →  solve in u  →  {put} the block back' },
     { kind: 'formula', label: { th: 'กลับเศษส่วนทั้งสองข้าง', en: 'Flip both sides' }, expr: 'x/y = k   ⇒   y/x = 1/k   (x, y, k ≠ 0)' },
 
     {
@@ -2916,7 +2916,7 @@ const systems: Lesson = {
         en: 'A **solution of a system** is a pair (x, y) that makes **every** equation true at once. Substitution suits a system where one variable is already alone (`y = …` or `x = …`) or has coefficient 1.\n\n**Steps:** (1) rewrite one equation as `y = …`; (2) substitute it into the other equation, leaving one variable; (3) solve for x; (4) put x back to find y.\n\nExample: `x = 2y + 1` and `3x − 4y = 9` → `3(2y + 1) − 4y = 9` → `2y + 3 = 9` → `y = 3` → `x = 7`. Check in the second equation: `21 − 12 = 9` ✓.',
       },
     },
-    { kind: 'formula', label: { th: 'แทนค่า', en: 'Substitution' }, expr: 'y = mx + b  →  put (mx + b) in place of y in the other equation' },
+    { kind: 'formula', label: { th: 'แทนค่า', en: 'Substitution' }, expr: 'y = mx + b  →  {put} (mx + b) in place of y in the other equation' },
 
     { kind: 'heading', text: { th: '2. การกำจัดตัวแปร (Elimination)', en: '2. Elimination' } },
     {

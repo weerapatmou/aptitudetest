@@ -335,9 +335,9 @@ export const tutorMath: Subject = {
         {
           kind: 'formula',
           label: { th: 'สองสูตรของแนวร่อน 3°', en: 'Two 3° glide-path rules' },
-          expr: 'TOD (NM) ≈ Δft ÷ 1000 × 3   ·   ROD (ft/min) ≈ GS × 5',
+          expr: '{TOD (NM)} ≈ {Δft} ÷ 1000 × 3   ·   {ROD (ft/min)} ≈ GS × 5',
           vars: [
-            { sym: 'Δft', meaning: { th: 'ความสูงที่ต้องลด', en: 'height to lose' } },
+            { sym: '{Δft}', meaning: { th: 'ความสูงที่ต้องลด', en: 'height to lose' } },
             { sym: 'GS', meaning: { th: 'ความเร็วเทียบพื้น (kt)', en: 'groundspeed in knots' } },
             { sym: '300', meaning: { th: 'แนว 3° ลดราว 300 ft ต่อ 1 NM', en: 'a 3° path loses about 300 ft per NM' } },
           ],
@@ -393,7 +393,7 @@ export const tutorMath: Subject = {
           answer: 1,
           steps: [
             { th: 'มุมระหว่างลมกับทางวิ่ง `120° − 090° = 30°`', en: 'Angle between wind and runway: `120° − 090° = 30°`.' },
-            { th: 'ลมขวาง `= 20 × sin30° = 20 × 0.5 = 10 kt` ตอบ B (17.3 kt คือลมปะทะหน้า = 20 cos30°)', en: 'Crosswind `= 20 × sin30° = 20 × 0.5 = 10 kt`. Answer B. (17.3 kt is the headwind, 20 cos30°.)' },
+            { th: 'ลมขวาง `= 20 × sin 30° = 20 × 0.5 = 10 kt` ตอบ B (17.3 kt คือลมปะทะหน้า = 20 cos 30°)', en: 'Crosswind `= 20 × sin 30° = 20 × 0.5 = 10 kt`. Answer B. (17.3 kt is the headwind, 20 cos 30°.)' },
           ],
           calc: { got: () => 20 * Math.sin(Math.PI / 6), want: 10 },
         },
@@ -447,7 +447,7 @@ export const tutorMath: Subject = {
         { kind: 'heading', text: { th: '1. เวลา ความเร็ว ระยะทาง', en: '1. Time, speed, distance' } },
         {
           kind: 'formula',
-          expr: 'D = S × T   ·   S_rel = S₁ + S₂ (toward)   ·   S_rel = |S₁ − S₂| (same way)',
+          expr: 'D = S × T   ·   S_rel = S₁ + S₂ (toward)   ·   S_rel = |S₁ − S₂| {(same way)}',
           vars: [
             { sym: 'D', meaning: { th: 'ระยะทาง', en: 'distance' } },
             { sym: 'S', meaning: { th: 'ความเร็ว', en: 'speed' } },

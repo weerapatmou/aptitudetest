@@ -51,9 +51,9 @@ const thermalExpansion: Lesson = {
     {
       kind: 'formula',
       label: { th: 'การแปลงสเกลอุณหภูมิ', en: 'Converting temperature scales' },
-      expr: 'T(K) = T(°C) + 273.15\nT(°F) = (9/5)·T(°C) + 32\nΔT(K) = ΔT(°C)      ΔT(°F) = 1.8·ΔT(°C)',
+      expr: 'T({K}) = T({°C}) + 273.15\nT({°F}) = (9/5)·T({°C}) + 32\nΔT({K}) = ΔT({°C})      ΔT({°F}) = 1.8·ΔT({°C})',
       vars: [
-        { sym: 'T(K)', meaning: { th: 'อุณหภูมิสัมบูรณ์ (เคลวิน) ใช้ในกฎของแก๊สและสูตรที่มี T ตัวเดียว', en: 'absolute temperature (kelvin); needed in gas laws and any formula with T on its own' } },
+        { sym: 'T({K})', meaning: { th: 'อุณหภูมิสัมบูรณ์ (เคลวิน) ใช้ในกฎของแก๊สและสูตรที่มี T ตัวเดียว', en: 'absolute temperature (kelvin); needed in gas laws and any formula with T on its own' } },
         { sym: 'ΔT', meaning: { th: 'ผลต่างอุณหภูมิ: เป็น °C หรือ K ก็ได้ ตัวเลขเท่ากัน', en: 'a temperature difference: °C or K give the same number' } },
         { sym: '−40', meaning: { th: 'จุดเดียวที่ °C กับ °F อ่านค่าเท่ากัน (−40 °C = −40 °F)', en: 'the one reading where °C and °F agree (−40 °C = −40 °F)' } },
       ],
@@ -90,7 +90,7 @@ const thermalExpansion: Lesson = {
     {
       kind: 'text',
       body: {
-        th: '**การประยุกต์และโจทย์แบบต่าง ๆ ของการขยายตัวเชิงเส้น:**\n\n- **ช่องว่างขยายตัว (expansion joints):** สะพาน รางรถไฟ และท่อยาวต้องเว้นช่องให้ขยายตัวในวันร้อน\n- **แผ่นโลหะคู่ (bimetallic strip):** โลหะสองชนิดที่ α ต่างกันยึดติดกัน เมื่อร้อนขึ้นแผ่นจะโค้ง โดย **โลหะที่ α มากกว่าอยู่ด้านนอกของส่วนโค้ง** (เพราะยืดมากกว่า) ใช้ในเทอร์โมสตัทและสวิตช์ตัดไฟ\n- **เทปวัดเหล็กที่สอบเทียบไว้ที่อุณหภูมิหนึ่ง:** ถ้าใช้วัดในวันที่ร้อนกว่า ขีดบนเทปห่างกันมากขึ้น เทปจะ **อ่านค่าน้อยกว่าความจริง** ถ้าวันเย็นกว่า เทปหด อ่านค่า **มากกว่าความจริง** ความคลาดเคลื่อนแบบเศษส่วน = αΔT\n- **แท่งสองแท่งที่ผลต่างความยาวคงที่ทุกอุณหภูมิ:** ต้องยืดเท่ากัน `α₁L₁ΔT = α₂L₂ΔT` จึงได้ `α₁L₁ = α₂L₂` (แท่งที่ α น้อยต้องยาวกว่า)\n- **ลูกบอลกับรูคนละวัสดุ:** หาอุณหภูมิที่เส้นผ่านศูนย์กลางเท่ากัน `d₁(1 + α₁ΔT) = d₂(1 + α₂ΔT)`\n- **ความเค้นเนื่องจากความร้อน (thermal stress):** ถ้ายึดปลายแท่งไว้แน่นไม่ให้ยืดหด แรงที่ปลายต้อง "บีบกลับ" เท่ากับที่แท่งอยากยืด จากมอดุลัสของยัง (บทที่ 12) `F/A = Y·(ΔL/L₀) = YαΔT` ร้อนขึ้นเกิดแรงอัด (compression) เย็นลงเกิดแรงดึง (tension) และ **ไม่ขึ้นกับความยาวแท่ง**\n- **เทปเหล็กวัดแท่งวัสดุอื่นที่อุณหภูมิอื่น:** ทั้งแท่งและขีดบนเทปขยายพร้อมกัน ค่าที่อ่านได้ = `L₀(1 + α_แท่งΔT)/(1 + α_เทปΔT) ≈ L₀[1 + (α_แท่ง − α_เทป)ΔT]` (ใช้ค่าประมาณ `1/(1 + x) ≈ 1 − x` เมื่อ x เล็กมาก) ถ้าวัสดุเดียวกัน ค่าที่อ่านไม่เปลี่ยน\n- **ทรงกลมที่หมุนอิสระแล้วร้อนขึ้น:** รัศมีโตขึ้น `(1 + αΔT)` เท่า โมเมนต์ความเฉื่อย `I ∝ r²` จึงโต `(1 + αΔT)²` เท่า โมเมนตัมเชิงมุม Iω คงตัว ทรงกลมจึงหมุนช้าลง `ω₀/ω = (1 + αΔT)² ≈ 1 + 2αΔT`',
+        th: '**การประยุกต์และโจทย์แบบต่าง ๆ ของการขยายตัวเชิงเส้น:**\n\n- **ช่องว่างขยายตัว (expansion joints):** สะพาน รางรถไฟ และท่อยาวต้องเว้นช่องให้ขยายตัวในวันร้อน\n- **แผ่นโลหะคู่ (bimetallic strip):** โลหะสองชนิดที่ α ต่างกันยึดติดกัน เมื่อร้อนขึ้นแผ่นจะโค้ง โดย **โลหะที่ α มากกว่าอยู่ด้านนอกของส่วนโค้ง** (เพราะยืดมากกว่า) ใช้ในเทอร์โมสตัทและสวิตช์ตัดไฟ\n- **เทปวัดเหล็กที่สอบเทียบไว้ที่อุณหภูมิหนึ่ง:** ถ้าใช้วัดในวันที่ร้อนกว่า ขีดบนเทปห่างกันมากขึ้น เทปจะ **อ่านค่าน้อยกว่าความจริง** ถ้าวันเย็นกว่า เทปหด อ่านค่า **มากกว่าความจริง** ความคลาดเคลื่อนแบบเศษส่วน = αΔT\n- **แท่งสองแท่งที่ผลต่างความยาวคงที่ทุกอุณหภูมิ:** ต้องยืดเท่ากัน `α₁L₁ΔT = α₂L₂ΔT` จึงได้ `α₁L₁ = α₂L₂` (แท่งที่ α น้อยต้องยาวกว่า)\n- **ลูกบอลกับรูคนละวัสดุ:** หาอุณหภูมิที่เส้นผ่านศูนย์กลางเท่ากัน `d₁(1 + α₁ΔT) = d₂(1 + α₂ΔT)`\n- **ความเค้นเนื่องจากความร้อน (thermal stress):** ถ้ายึดปลายแท่งไว้แน่นไม่ให้ยืดหด แรงที่ปลายต้อง "บีบกลับ" เท่ากับที่แท่งอยากยืด จากมอดุลัสของยัง (บทที่ 12) `F/A = Y·(ΔL/L₀) = YαΔT` ร้อนขึ้นเกิดแรงอัด (compression) เย็นลงเกิดแรงดึง (tension) และ **ไม่ขึ้นกับความยาวแท่ง**\n- **เทปเหล็กวัดแท่งวัสดุอื่นที่อุณหภูมิอื่น:** ทั้งแท่งและขีดบนเทปขยายพร้อมกัน ค่าที่อ่านได้ = `L₀(1 + α_{แท่ง}ΔT)/(1 + α_{เทป}ΔT) ≈ L₀[1 + (α_{แท่ง} − α_{เทป})ΔT]` (ใช้ค่าประมาณ `1/(1 + x) ≈ 1 − x` เมื่อ x เล็กมาก) ถ้าวัสดุเดียวกัน ค่าที่อ่านไม่เปลี่ยน\n- **ทรงกลมที่หมุนอิสระแล้วร้อนขึ้น:** รัศมีโตขึ้น `(1 + αΔT)` เท่า โมเมนต์ความเฉื่อย `I ∝ r²` จึงโต `(1 + αΔT)²` เท่า โมเมนตัมเชิงมุม Iω คงตัว ทรงกลมจึงหมุนช้าลง `ω₀/ω = (1 + αΔT)² ≈ 1 + 2αΔT`',
         en: '**Applications and problem types for linear expansion:**\n\n- **Expansion joints:** bridges, rails and long pipes need gaps to grow into on hot days.\n- **Bimetallic strip:** two metals with different α bonded together bend when heated, with **the higher-α metal on the outside of the curve** (it grows more). Used in thermostats and cut-out switches.\n- **A steel tape calibrated at one temperature:** used on a hotter day, its marks are farther apart, so it **reads less than the true length**; on a colder day it has shrunk and **reads more**. The fractional error is αΔT.\n- **Two rods whose length difference never changes:** they must grow by the same amount, `α₁L₁ΔT = α₂L₂ΔT`, so `α₁L₁ = α₂L₂` (the lower-α rod must be the longer one).\n- **A ball and a hole of different materials:** find the temperature where the diameters match, `d₁(1 + α₁ΔT) = d₂(1 + α₂ΔT)`.\n- **Thermal stress:** clamp the ends of a rod so it cannot change length, and the ends must push or pull it back by exactly the amount it wants to change. From Young’s modulus (chapter 12), `F/A = Y·(ΔL/L₀) = YαΔT`. Heating gives compression, cooling gives tension, and the result **does not depend on the rod’s length**.\n- **A steel tape measuring a rod of another material at another temperature:** the rod and the marks on the tape both expand, so the reading = `L₀(1 + α_rodΔT)/(1 + α_tapeΔT) ≈ L₀[1 + (α_rod − α_tape)ΔT]` (using `1/(1 + x) ≈ 1 − x` for small x). If both are the same material, the reading does not change.\n- **A freely spinning sphere that is heated:** its radius grows by the factor `(1 + αΔT)`, so its moment of inertia `I ∝ r²` grows by `(1 + αΔT)²`. Angular momentum Iω is conserved, so it spins more slowly: `ω₀/ω = (1 + αΔT)² ≈ 1 + 2αΔT`.',
       },
     },
@@ -127,7 +127,7 @@ const thermalExpansion: Lesson = {
     {
       kind: 'text',
       body: {
-        th: 'ปริมาตร V₀ เปลี่ยนไป `ΔV = βV₀ΔT` สำหรับของแข็งไอโซทรอปิก **β ≈ 3α** (เหตุผลเดียวกับพื้นที่ คือ (1 + αΔT)³ ≈ 1 + 3αΔT) ส่วน **ของเหลวไม่มีรูปร่างของตัวเอง จึงมีแค่ β** และของเหลวส่วนใหญ่ขยายตัวมากกว่าของแข็งหลายสิบเท่า\n\nβ เป็นลบได้: **น้ำระหว่าง 0 °C ถึง 4 °C หดตัวเมื่อร้อนขึ้น** น้ำจึงมีความหนาแน่นมากที่สุดที่ประมาณ 4 °C (บ่อน้ำจึงแข็งตัวจากผิวบนลงล่าง ปลาอยู่รอดใต้น้ำแข็งได้)\n\n**ของเหลวในภาชนะ:** ภาชนะก็ขยายด้วย ช่องว่างข้างในขยายเหมือนเป็นแก้ว (หรือโลหะ) ตันทั้งก้อน ปริมาณของเหลวที่ล้นออก = ส่วนที่ของเหลวขยาย − ส่วนที่ภาชนะขยาย `ΔV_ล้น = (β_ของเหลว − β_ภาชนะ)V₀ΔT` โดย `β_ภาชนะ = 3α_ภาชนะ`\n\n**ความหนาแน่นเปลี่ยนตามอุณหภูมิ:** มวลคงที่ แต่ปริมาตรโตขึ้น ความหนาแน่นจึงลดลง `ρ = ρ₀/(1 + βΔT)` หรือโดยประมาณ `Δρ ≈ −ρ₀βΔT` ถ้าโจทย์ให้ α ของของแข็ง ต้องใช้ β = 3α\n\n**การบิน:** น้ำมันเชื้อเพลิงขยายตัวราว 0.1% ต่อ °C ปริมาตรจึงไม่บอกปริมาณพลังงานที่แน่นอน เครื่องบินจึงคำนวณน้ำมันเป็น **มวล (kg)** และถังต้องมีช่องว่างเผื่อการขยายตัว',
+        th: 'ปริมาตร V₀ เปลี่ยนไป `ΔV = βV₀ΔT` สำหรับของแข็งไอโซทรอปิก **β ≈ 3α** (เหตุผลเดียวกับพื้นที่ คือ (1 + αΔT)³ ≈ 1 + 3αΔT) ส่วน **ของเหลวไม่มีรูปร่างของตัวเอง จึงมีแค่ β** และของเหลวส่วนใหญ่ขยายตัวมากกว่าของแข็งหลายสิบเท่า\n\nβ เป็นลบได้: **น้ำระหว่าง 0 °C ถึง 4 °C หดตัวเมื่อร้อนขึ้น** น้ำจึงมีความหนาแน่นมากที่สุดที่ประมาณ 4 °C (บ่อน้ำจึงแข็งตัวจากผิวบนลงล่าง ปลาอยู่รอดใต้น้ำแข็งได้)\n\n**ของเหลวในภาชนะ:** ภาชนะก็ขยายด้วย ช่องว่างข้างในขยายเหมือนเป็นแก้ว (หรือโลหะ) ตันทั้งก้อน ปริมาณของเหลวที่ล้นออก = ส่วนที่ของเหลวขยาย − ส่วนที่ภาชนะขยาย `ΔV_{ล้น} = (β_{ของเหลว} − β_{ภาชนะ})V₀ΔT` โดย `β_{ภาชนะ} = 3α_{ภาชนะ}`\n\n**ความหนาแน่นเปลี่ยนตามอุณหภูมิ:** มวลคงที่ แต่ปริมาตรโตขึ้น ความหนาแน่นจึงลดลง `ρ = ρ₀/(1 + βΔT)` หรือโดยประมาณ `Δρ ≈ −ρ₀βΔT` ถ้าโจทย์ให้ α ของของแข็ง ต้องใช้ β = 3α\n\n**การบิน:** น้ำมันเชื้อเพลิงขยายตัวราว 0.1% ต่อ °C ปริมาตรจึงไม่บอกปริมาณพลังงานที่แน่นอน เครื่องบินจึงคำนวณน้ำมันเป็น **มวล (kg)** และถังต้องมีช่องว่างเผื่อการขยายตัว',
         en: 'A volume V₀ changes by `ΔV = βV₀ΔT`. For an isotropic solid **β ≈ 3α** (same reason as before: (1 + αΔT)³ ≈ 1 + 3αΔT). **A liquid has no shape of its own, so it has only β**, and most liquids expand tens of times more than solids.\n\nβ can be negative: **water between 0 °C and 4 °C contracts as it warms**, so water is densest at about 4 °C. (That is why ponds freeze from the top down and fish survive under the ice.)\n\n**A liquid in a container:** the container expands too; its inside grows as if it were solid glass (or metal). The overflow = the liquid’s expansion − the container’s expansion: `ΔV_over = (β_liquid − β_container)V₀ΔT`, with `β_container = 3α_container`.\n\n**Density changes with temperature:** the mass stays the same while the volume grows, so the density falls: `ρ = ρ₀/(1 + βΔT)`, or approximately `Δρ ≈ −ρ₀βΔT`. If a problem gives α for a solid, use β = 3α.\n\n**Aviation:** jet fuel expands by roughly 0.1% per °C, so a volume does not pin down the energy on board. Aircraft fuel is planned by **mass (kg)**, and tanks keep space for expansion.',
       },
     },
@@ -158,7 +158,7 @@ const thermalExpansion: Lesson = {
       answer: 1,
       steps: [
         { th: 'ผลต่าง: `ΔT = 15 − (−35) = 50 °C` ช่องของเคลวินเท่าเซลเซียส จึงลดลง **50 K** (ไม่ต้องบวก 273 เพราะเป็นผลต่าง)', en: 'The difference: `ΔT = 15 − (−35) = 50 °C`. A kelvin is the same size as a Celsius degree, so the drop is **50 K** (no 273 for a difference).' },
-        { th: 'ผลต่างในฟาเรนไฮต์: `ΔT(°F) = 1.8 × 50 = 90 °F` ไม่บวก 32 ตอบ B', en: 'In Fahrenheit: `ΔT(°F) = 1.8 × 50 = 90 °F`, with no +32. Answer B.' },
+        { th: 'ผลต่างในฟาเรนไฮต์: `ΔT({°F}) = 1.8 × 50 = 90 °F` ไม่บวก 32 ตอบ B', en: 'In Fahrenheit: `ΔT({°F}) = 1.8 × 50 = 90 °F`, with no +32. Answer B.' },
         { th: 'ตรวจ: 15 °C = 59 °F และ −35 °C = −31 °F ผลต่าง 59 − (−31) = 90 °F ตรงกัน ข้อ D (122) คือ 1.8 × 50 + 32 ซึ่งบวก 32 ผิดที่ ข้อ C บวก 273 กับผลต่าง', en: 'Check: 15 °C = 59 °F and −35 °C = −31 °F; 59 − (−31) = 90 °F. Choice D (122) is 1.8 × 50 + 32, adding the 32 where it does not belong; C adds 273 to a difference.' },
       ],
     },
@@ -201,8 +201,8 @@ const thermalExpansion: Lesson = {
       choices: ['4.75 L', '0.35 L', '4.41 L', '4.64 L', NONE],
       answer: 2,
       steps: [
-        { th: 'ถังขยายด้วย: `β_ถัง = 3α = 3 × 2.3×10⁻⁵ = 6.9×10⁻⁵ /°C`, `ΔT = 25 °C`', en: 'The tank expands too: `β_tank = 3α = 3 × 2.3×10⁻⁵ = 6.9×10⁻⁵ /°C`, `ΔT = 25 °C`.' },
-        { th: '`ΔV_ล้น = (β_น้ำมัน − β_ถัง)V₀ΔT = (9.5×10⁻⁴ − 0.69×10⁻⁴) × 200 × 25 = 8.81×10⁻⁴ × 5000 ≈ 4.41 L` ตอบ C', en: '`ΔV_over = (β_fuel − β_tank)V₀ΔT = (9.5×10⁻⁴ − 0.69×10⁻⁴) × 200 × 25 = 8.81×10⁻⁴ × 5000 ≈ 4.41 L`. Answer C.' },
+        { th: 'ถังขยายด้วย: `β_{ถัง} = 3α = 3 × 2.3×10⁻⁵ = 6.9×10⁻⁵ {/°C}`, `ΔT = 25 °C`', en: 'The tank expands too: `β_tank = 3α = 3 × 2.3×10⁻⁵ = 6.9×10⁻⁵ {/°C}`, `ΔT = 25 °C`.' },
+        { th: '`ΔV_{ล้น} = (β_{น้ำมัน} − β_{ถัง})V₀ΔT = (9.5×10⁻⁴ − 0.69×10⁻⁴) × 200 × 25 = 8.81×10⁻⁴ × 5000 ≈ 4.41 L` ตอบ C', en: '`ΔV_over = (β_fuel − β_tank)V₀ΔT = (9.5×10⁻⁴ − 0.69×10⁻⁴) × 200 × 25 = 8.81×10⁻⁴ × 5000 ≈ 4.41 L`. Answer C.' },
         { th: '4.75 L ลืมว่าถังขยาย, 4.64 L ใช้ α ของถังแทน 3α และ 0.35 L คือการขยายของถังอย่างเดียว', en: '4.75 L forgets the tank expands, 4.64 L uses α instead of 3α for the tank, and 0.35 L is the tank’s expansion alone.' },
       ],
       calc: { got: () => (9.5e-4 - 3 * 2.3e-5) * 200 * 25, want: 4.41, tol: 0.005 },
@@ -309,7 +309,7 @@ const thermalExpansion: Lesson = {
       q: { th: 'อุณหภูมิ 30 °C เท่ากับกี่องศาฟาเรนไฮต์', en: 'What is 30 °C in degrees Fahrenheit?' },
       choices: ['54 °F', '86 °F', '−1.1 °F', '303 °F', NONE],
       answer: 1,
-      explain: { th: '`T(°F) = (9/5) × 30 + 32 = 54 + 32 = 86 °F` (54 °F ลืมบวก 32, −1.1 คือใช้สูตรกลับด้าน)', en: '`T(°F) = (9/5) × 30 + 32 = 54 + 32 = 86 °F`. (54 °F forgets the +32; −1.1 uses the formula backwards.)' },
+      explain: { th: '`T({°F}) = (9/5) × 30 + 32 = 54 + 32 = 86 °F` (54 °F ลืมบวก 32, −1.1 คือใช้สูตรกลับด้าน)', en: '`T({°F}) = (9/5) × 30 + 32 = 54 + 32 = 86 °F`. (54 °F forgets the +32; −1.1 uses the formula backwards.)' },
       lesson: 'tang/physics/thermal-expansion',
       calc: { got: () => (9 / 5) * 30 + 32, want: 86 },
     },
@@ -336,7 +336,7 @@ const thermalExpansion: Lesson = {
       q: { th: 'แท่งยาว 2.5 m ยืดออก 1.5 mm เมื่ออุณหภูมิเพิ่ม 50 °C สัมประสิทธิ์การขยายตัวเชิงเส้นเท่าใด', en: 'A 2.5 m rod grows 1.5 mm when its temperature rises by 50 °C. What is its coefficient of linear expansion?' },
       choices: ['1.2×10⁻² /°C', '3.0×10⁻⁵ /°C', '1.2×10⁻⁵ /°C', '6.0×10⁻⁴ /°C', NONE],
       answer: 2,
-      explain: { th: '`α = ΔL/(L₀ΔT) = 0.0015/(2.5 × 50) = 1.2×10⁻⁵ /°C` (ต้องแปลง mm เป็น m ก่อน ถ้าลืมได้ 1.2×10⁻² และ 6.0×10⁻⁴ ลืมหารด้วย ΔT)', en: '`α = ΔL/(L₀ΔT) = 0.0015/(2.5 × 50) = 1.2×10⁻⁵ /°C`. (Convert mm to m first; forgetting gives 1.2×10⁻². 6.0×10⁻⁴ forgets to divide by ΔT.)' },
+      explain: { th: '`α = ΔL/(L₀ΔT) = 0.0015/(2.5 × 50) = 1.2×10⁻⁵ {/°C}` (ต้องแปลง mm เป็น m ก่อน ถ้าลืมได้ 1.2×10⁻² และ 6.0×10⁻⁴ ลืมหารด้วย ΔT)', en: '`α = ΔL/(L₀ΔT) = 0.0015/(2.5 × 50) = 1.2×10⁻⁵ {/°C}`. (Convert mm to m first; forgetting gives 1.2×10⁻². 6.0×10⁻⁴ forgets to divide by ΔT.)' },
       lesson: 'tang/physics/thermal-expansion',
       calc: { got: () => 1.5e-3 / (2.5 * 50), want: 1.2e-5, tol: 1e-12 },
     },
@@ -381,7 +381,7 @@ const thermalExpansion: Lesson = {
       q: { th: 'แกลลอนเหล็กกล้าจุ 20 L เติมน้ำมันเต็มที่ 15 °C แล้ววางกลางแดดจน 40 °C น้ำมันล้นออกเท่าใด (β น้ำมัน = 9.5×10⁻⁴ /°C, α เหล็กกล้า = 1.2×10⁻⁵ /°C)', en: 'A 20 L steel can is filled with fuel at 15 °C and left in the sun until it reaches 40 °C. How much fuel overflows? (β of fuel = 9.5×10⁻⁴ /°C; α of steel = 1.2×10⁻⁵ /°C)' },
       choices: ['0.457 L', '0.475 L', '0.469 L', '0.018 L', NONE],
       answer: 0,
-      explain: { th: '`β_แกลลอน = 3 × 1.2×10⁻⁵ = 3.6×10⁻⁵` → `ΔV = (9.5×10⁻⁴ − 0.36×10⁻⁴) × 20 × 25 = 0.457 L` (0.475 ไม่คิดการขยายของแกลลอน, 0.469 ใช้ α แทน 3α, 0.018 คือการขยายของแกลลอนเอง)', en: '`β_can = 3 × 1.2×10⁻⁵ = 3.6×10⁻⁵` → `ΔV = (9.5×10⁻⁴ − 0.36×10⁻⁴) × 20 × 25 = 0.457 L`. (0.475 ignores the can; 0.469 uses α instead of 3α; 0.018 is the can’s own expansion.)' },
+      explain: { th: '`β_{แกลลอน} = 3 × 1.2×10⁻⁵ = 3.6×10⁻⁵` → `ΔV = (9.5×10⁻⁴ − 0.36×10⁻⁴) × 20 × 25 = 0.457 L` (0.475 ไม่คิดการขยายของแกลลอน, 0.469 ใช้ α แทน 3α, 0.018 คือการขยายของแกลลอนเอง)', en: '`β_can = 3 × 1.2×10⁻⁵ = 3.6×10⁻⁵` → `ΔV = (9.5×10⁻⁴ − 0.36×10⁻⁴) × 20 × 25 = 0.457 L`. (0.475 ignores the can; 0.469 uses α instead of 3α; 0.018 is the can’s own expansion.)' },
       lesson: 'tang/physics/thermal-expansion',
       calc: { got: () => (9.5e-4 - 3 * 1.2e-5) * 20 * 25, want: 0.457, tol: 1e-6 },
     },
@@ -510,7 +510,7 @@ const gasLaws: Lesson = {
     {
       kind: 'text',
       body: {
-        th: 'ความดัน **สัมบูรณ์** P ของแก๊ส n โมลในปริมาตร V ที่อุณหภูมิ **สัมบูรณ์** T สัมพันธ์กันตาม `PV = nRT` เงื่อนไขสำคัญสองข้อที่ข้อสอบชอบหลอก:\n\n- **T ต้องเป็นเคลวิน** เสมอ (K = °C + 273) ใช้ °C จะได้คำตอบผิด หรือหารด้วยศูนย์ที่ 0 °C\n- **P ต้องเป็นความดันสัมบูรณ์** ไม่ใช่ความดันเกจ (gauge pressure) เกจวัดลมยางหรือถังแก๊สอ่าน "ส่วนที่เกินบรรยากาศ" `P_สัมบูรณ์ = P_เกจ + P_บรรยากาศ` ยางแบนที่เกจอ่าน 0 ยังมีอากาศข้างในที่ความดัน 1 atm\n\nจัดรูปได้อีกสองแบบที่ใช้บ่อย: แทน n = m/M ได้ `PV = (m/M)RT` และหารด้วย V ได้ **ความหนาแน่น** `ρ = m/V = PM/(RT)` ซึ่งบอกว่าอากาศร้อนหรือความดันต่ำ (ที่สูง) มีความหนาแน่นต่ำ นี่คือที่มาของ **density altitude**: วันร้อนบนสนามบินสูง อากาศบาง ปีกสร้างแรงยกและเครื่องยนต์สร้างแรงขับได้น้อยลง ต้องใช้ทางวิ่งยาวขึ้น',
+        th: 'ความดัน **สัมบูรณ์** P ของแก๊ส n โมลในปริมาตร V ที่อุณหภูมิ **สัมบูรณ์** T สัมพันธ์กันตาม `PV = nRT` เงื่อนไขสำคัญสองข้อที่ข้อสอบชอบหลอก:\n\n- **T ต้องเป็นเคลวิน** เสมอ (K = °C + 273) ใช้ °C จะได้คำตอบผิด หรือหารด้วยศูนย์ที่ 0 °C\n- **P ต้องเป็นความดันสัมบูรณ์** ไม่ใช่ความดันเกจ (gauge pressure) เกจวัดลมยางหรือถังแก๊สอ่าน "ส่วนที่เกินบรรยากาศ" `P_{สัมบูรณ์} = P_{เกจ} + P_{บรรยากาศ}` ยางแบนที่เกจอ่าน 0 ยังมีอากาศข้างในที่ความดัน 1 atm\n\nจัดรูปได้อีกสองแบบที่ใช้บ่อย: แทน n = m/M ได้ `PV = (m/M)RT` และหารด้วย V ได้ **ความหนาแน่น** `ρ = m/V = PM/(RT)` ซึ่งบอกว่าอากาศร้อนหรือความดันต่ำ (ที่สูง) มีความหนาแน่นต่ำ นี่คือที่มาของ **density altitude**: วันร้อนบนสนามบินสูง อากาศบาง ปีกสร้างแรงยกและเครื่องยนต์สร้างแรงขับได้น้อยลง ต้องใช้ทางวิ่งยาวขึ้น',
         en: 'The **absolute** pressure P of n moles in a volume V at **absolute** temperature T obeys `PV = nRT`. Two conditions the exam loves to test:\n\n- **T must be in kelvin**, always (K = °C + 273). Using °C gives a wrong answer, or a division by zero at 0 °C.\n- **P must be absolute pressure**, not gauge pressure. A tyre or cylinder gauge reads the excess over the atmosphere: `P_abs = P_gauge + P_atm`. A flat tyre reading 0 still holds air at 1 atm.\n\nTwo rearrangements you will use often: with n = m/M, `PV = (m/M)RT`; dividing by V gives the **density** `ρ = m/V = PM/(RT)`. Hot air, or low pressure (altitude), means low density. That is the idea behind **density altitude**: on a hot day at a high airport the air is thin, the wing makes less lift and the engines less thrust, and the take-off run gets longer.',
       },
     },
@@ -585,8 +585,8 @@ const gasLaws: Lesson = {
     {
       kind: 'text',
       body: {
-        th: '**ความดันย่อย (partial pressure)** ของแก๊สหนึ่งในของผสม คือความดันที่แก๊สนั้นจะสร้างถ้าอยู่ในภาชนะทั้งใบเพียงลำพัง **กฎของดาลตัน:** ความดันรวมของแก๊สอุดมคติที่ไม่ทำปฏิกิริยากัน = ผลรวมความดันย่อย `P = P₁ + P₂ + …`\n\nเพราะ P ∝ n (ที่ V, T เดียวกัน) ความดันย่อยจึงเป็นสัดส่วนตามจำนวนโมล: `Pᵢ = (nᵢ/n_รวม) × P` อากาศมี O₂ ราว 21% โดยโมล ที่ระดับน้ำทะเล `P_O₂ ≈ 0.21 × 101 ≈ 21 kPa` ขึ้นที่สูง สัดส่วน 21% เท่าเดิม แต่ความดันรวมลด P_O₂ จึงลด ร่างกายได้ออกซิเจนน้อยลง **(ภาวะขาดออกซิเจน, hypoxia)** นี่คือเหตุผลที่ห้องโดยสารต้องอัดความดันและต้องมีหน้ากากออกซิเจน\n\n**โจทย์ผสมแก๊สสองถัง:** เปิดวาล์วเชื่อมถัง แก๊สแต่ละชนิดขยายเต็มปริมาตรรวม (อุณหภูมิคงที่ ใช้บอยล์กับแก๊สแต่ละชนิด) ความดันย่อยใหม่ `P′ᵢ = PᵢVᵢ/V_รวม` แล้วบวกกัน\n\n**มวลของแต่ละแก๊สในของผสม:** `mᵢ = MᵢPᵢV/(RT)` จึงแปรตาม MᵢPᵢ',
-        en: 'The **partial pressure** of one gas in a mixture is the pressure it would exert if it alone filled the whole container. **Dalton’s law:** the total pressure of a mixture of non-reacting ideal gases is the sum of the partial pressures, `P = P₁ + P₂ + …`.\n\nBecause P ∝ n (same V and T), each partial pressure is in proportion to the moles: `Pᵢ = (nᵢ/n_total) × P`. Air is about 21% O₂ by moles, so at sea level `P_O₂ ≈ 0.21 × 101 ≈ 21 kPa`. Higher up the 21% stays the same but the total pressure falls, so P_O₂ falls and the body gets less oxygen **(hypoxia)**. That is why cabins are pressurised and oxygen masks are carried.\n\n**Mixing two flasks:** open the valve and each gas spreads through the total volume (constant temperature: Boyle for each gas), new partial pressure `P′ᵢ = PᵢVᵢ/V_total`, then add.\n\n**The mass of each gas in a mixture:** `mᵢ = MᵢPᵢV/(RT)`, so it goes as MᵢPᵢ.',
+        th: '**ความดันย่อย (partial pressure)** ของแก๊สหนึ่งในของผสม คือความดันที่แก๊สนั้นจะสร้างถ้าอยู่ในภาชนะทั้งใบเพียงลำพัง **กฎของดาลตัน:** ความดันรวมของแก๊สอุดมคติที่ไม่ทำปฏิกิริยากัน = ผลรวมความดันย่อย `P = P₁ + P₂ + …`\n\nเพราะ P ∝ n (ที่ V, T เดียวกัน) ความดันย่อยจึงเป็นสัดส่วนตามจำนวนโมล: `Pᵢ = (nᵢ/n_{รวม}) × P` อากาศมี O₂ ราว 21% โดยโมล ที่ระดับน้ำทะเล `P_{O₂} ≈ 0.21 × 101 ≈ 21 kPa` ขึ้นที่สูง สัดส่วน 21% เท่าเดิม แต่ความดันรวมลด P_{O₂} จึงลด ร่างกายได้ออกซิเจนน้อยลง **(ภาวะขาดออกซิเจน, hypoxia)** นี่คือเหตุผลที่ห้องโดยสารต้องอัดความดันและต้องมีหน้ากากออกซิเจน\n\n**โจทย์ผสมแก๊สสองถัง:** เปิดวาล์วเชื่อมถัง แก๊สแต่ละชนิดขยายเต็มปริมาตรรวม (อุณหภูมิคงที่ ใช้บอยล์กับแก๊สแต่ละชนิด) ความดันย่อยใหม่ `P′ᵢ = PᵢVᵢ/V_{รวม}` แล้วบวกกัน\n\n**มวลของแต่ละแก๊สในของผสม:** `mᵢ = MᵢPᵢV/(RT)` จึงแปรตาม MᵢPᵢ',
+        en: 'The **partial pressure** of one gas in a mixture is the pressure it would exert if it alone filled the whole container. **Dalton’s law:** the total pressure of a mixture of non-reacting ideal gases is the sum of the partial pressures, `P = P₁ + P₂ + …`.\n\nBecause P ∝ n (same V and T), each partial pressure is in proportion to the moles: `Pᵢ = (nᵢ/n_total) × P`. Air is about 21% O₂ by moles, so at sea level `P_{O₂} ≈ 0.21 × 101 ≈ 21 kPa`. Higher up the 21% stays the same but the total pressure falls, so P_{O₂} falls and the body gets less oxygen **(hypoxia)**. That is why cabins are pressurised and oxygen masks are carried.\n\n**Mixing two flasks:** open the valve and each gas spreads through the total volume (constant temperature: Boyle for each gas), new partial pressure `P′ᵢ = PᵢVᵢ/V_total`, then add.\n\n**The mass of each gas in a mixture:** `mᵢ = MᵢPᵢV/(RT)`, so it goes as MᵢPᵢ.',
       },
     },
     {
@@ -603,7 +603,7 @@ const gasLaws: Lesson = {
     {
       kind: 'text',
       body: {
-        th: 'เมื่อแก๊สปริมาณคงที่เปลี่ยนจากสภาวะ (P₁, V₁, T₁) ไปเป็น (P₂, V₂, T₂) ใช้ **กฎรวมของแก๊ส** `P₁V₁/T₁ = P₂V₂/T₂` แล้วตัดตัวแปรที่คงที่ออก ขั้นตอนที่ไม่พลาด:\n\n1. เขียนตาราง สภาวะ 1 กับ 2\n2. **แปลงทุกอุณหภูมิเป็นเคลวิน**\n3. **แปลงความดันเกจเป็นสัมบูรณ์** (บวกความดันบรรยากาศ) ถ้าโจทย์ถามความดันเกจ ให้ลบบรรยากาศกลับตอนจบ\n4. จัดสมการเป็นอัตราส่วน เช่น `V₂ = V₁ × (P₁/P₂) × (T₂/T₁)` แล้วตรวจสามัญสำนึก: ความดันเพิ่ม ปริมาตรต้องลด ร้อนขึ้น ปริมาตรต้องเพิ่ม\n\nโจทย์แบบอื่นที่เจอ: ความหนาแน่นที่ P, T ใหม่ `P₁/(ρ₁T₁) = P₂/(ρ₂T₂)` · ฟองอากาศจากใต้น้ำ (`P = P_atm + ρgh`) · ถังทนความดันได้จำกัด หาอุณหภูมิสูงสุด · แก๊สสองชนิดในถังเดียวกันที่ V, T เท่ากัน `n₁/n₂ = P₁/P₂` แล้วแปลงเป็นมวลด้วย `m = nM`\n\n**อากาศที่ถูกขังใต้น้ำหรือใต้ปรอท (ใช้บอยล์ T คงที่):**\n\n- **หลอดทดลองหรือระฆังดำน้ำ (diving bell) คว่ำกดลงในน้ำ:** อากาศข้างในถูกบีบจนความดันเท่ากับความดันน้ำที่ระดับผิวน้ำในหลอด `P₂ = P_atm + ρgh` (h วัดจากผิวทะเลสาบถึงผิวน้ำในหลอด) และ `P_atm·V₁ = P₂·V₂` ถ้าหลอดหน้าตัดสม่ำเสมอ ปริมาตรแปรตามความยาวคอลัมน์อากาศ เช่น น้ำเข้า 1/4 ของหลอด อากาศเหลือ 3/4 → `P₂ = (4/3)P_atm`\n- **อากาศที่ถูกขังใต้คอลัมน์ปรอทยาว h ในหลอดแคบปลายบนเปิด:** `P_อากาศ = P_atm + h` (คิดเป็น cmHg หรือ mmHg ได้เลย) ถ้าเอียงหลอดทำมุม θ กับแนวดิ่ง ความสูงแนวดิ่งของปรอทเหลือ `h cos θ` ความดันอากาศจึงลดลง คอลัมน์อากาศยาวขึ้นตามบอยล์',
+        th: 'เมื่อแก๊สปริมาณคงที่เปลี่ยนจากสภาวะ (P₁, V₁, T₁) ไปเป็น (P₂, V₂, T₂) ใช้ **กฎรวมของแก๊ส** `P₁V₁/T₁ = P₂V₂/T₂` แล้วตัดตัวแปรที่คงที่ออก ขั้นตอนที่ไม่พลาด:\n\n1. เขียนตาราง สภาวะ 1 กับ 2\n2. **แปลงทุกอุณหภูมิเป็นเคลวิน**\n3. **แปลงความดันเกจเป็นสัมบูรณ์** (บวกความดันบรรยากาศ) ถ้าโจทย์ถามความดันเกจ ให้ลบบรรยากาศกลับตอนจบ\n4. จัดสมการเป็นอัตราส่วน เช่น `V₂ = V₁ × (P₁/P₂) × (T₂/T₁)` แล้วตรวจสามัญสำนึก: ความดันเพิ่ม ปริมาตรต้องลด ร้อนขึ้น ปริมาตรต้องเพิ่ม\n\nโจทย์แบบอื่นที่เจอ: ความหนาแน่นที่ P, T ใหม่ `P₁/(ρ₁T₁) = P₂/(ρ₂T₂)` · ฟองอากาศจากใต้น้ำ (`P = P_atm + ρgh`) · ถังทนความดันได้จำกัด หาอุณหภูมิสูงสุด · แก๊สสองชนิดในถังเดียวกันที่ V, T เท่ากัน `n₁/n₂ = P₁/P₂` แล้วแปลงเป็นมวลด้วย `m = nM`\n\n**อากาศที่ถูกขังใต้น้ำหรือใต้ปรอท (ใช้บอยล์ T คงที่):**\n\n- **หลอดทดลองหรือระฆังดำน้ำ (diving bell) คว่ำกดลงในน้ำ:** อากาศข้างในถูกบีบจนความดันเท่ากับความดันน้ำที่ระดับผิวน้ำในหลอด `P₂ = P_atm + ρgh` (h วัดจากผิวทะเลสาบถึงผิวน้ำในหลอด) และ `P_atm·V₁ = P₂·V₂` ถ้าหลอดหน้าตัดสม่ำเสมอ ปริมาตรแปรตามความยาวคอลัมน์อากาศ เช่น น้ำเข้า 1/4 ของหลอด อากาศเหลือ 3/4 → `P₂ = (4/3)P_atm`\n- **อากาศที่ถูกขังใต้คอลัมน์ปรอทยาว h ในหลอดแคบปลายบนเปิด:** `P_{อากาศ} = P_atm + h` (คิดเป็น cmHg หรือ mmHg ได้เลย) ถ้าเอียงหลอดทำมุม θ กับแนวดิ่ง ความสูงแนวดิ่งของปรอทเหลือ `h cos θ` ความดันอากาศจึงลดลง คอลัมน์อากาศยาวขึ้นตามบอยล์',
         en: 'When a fixed amount of gas goes from (P₁, V₁, T₁) to (P₂, V₂, T₂), use the **combined gas law** `P₁V₁/T₁ = P₂V₂/T₂` and cancel whatever stays constant. A routine that does not slip:\n\n1. Make a table of state 1 and state 2.\n2. **Convert every temperature to kelvin.**\n3. **Convert gauge pressure to absolute** (add the atmosphere); if a gauge reading is asked for, subtract the atmosphere at the end.\n4. Write it as ratios, e.g. `V₂ = V₁ × (P₁/P₂) × (T₂/T₁)`, and sanity-check: more pressure must mean less volume; hotter must mean more volume.\n\nOther types you will meet: density at a new P and T, `P₁/(ρ₁T₁) = P₂/(ρ₂T₂)` · a bubble rising through water (`P = P_atm + ρgh`) · a tank with a pressure limit, find the highest safe temperature · two gases in the same tank at the same V and T, `n₁/n₂ = P₁/P₂`, then masses from `m = nM`.\n\n**Air trapped under water or under mercury (Boyle, constant T):**\n\n- **A test tube or diving bell pushed open end down into water:** the trapped air is squeezed until its pressure equals the water pressure at the water level inside, `P₂ = P_atm + ρgh` (h measured from the lake surface down to the water level in the tube), and `P_atm·V₁ = P₂·V₂`. For a uniform tube the volume goes as the length of the air column: if water fills 1/4 of the tube, the air has 3/4 left → `P₂ = (4/3)P_atm`.\n- **Air trapped below a mercury column of length h in a narrow tube open at the top:** `P_air = P_atm + h` (work in cmHg or mmHg directly). Tilt the tube at θ to the vertical and the mercury’s vertical height becomes `h cos θ`, so the air pressure falls and, by Boyle, the air column gets longer.',
       },
     },
@@ -686,7 +686,7 @@ const gasLaws: Lesson = {
       choices: ['21.21 kPa', '59.25 kPa', '15.75 kPa', '75.00 kPa', NONE],
       answer: 2,
       steps: [
-        { th: 'กฎของดาลตัน: ความดันย่อย = เศษส่วนโมล × ความดันรวม `P_O₂ = 0.21 × 75 = 15.75 kPa` ตอบ C', en: 'Dalton: partial pressure = mole fraction × total pressure, `P_O₂ = 0.21 × 75 = 15.75 kPa`. Answer C.' },
+        { th: 'กฎของดาลตัน: ความดันย่อย = เศษส่วนโมล × ความดันรวม `P_{O₂} = 0.21 × 75 = 15.75 kPa` ตอบ C', en: 'Dalton: partial pressure = mole fraction × total pressure, `P_{O₂} = 0.21 × 75 = 15.75 kPa`. Answer C.' },
         { th: '21.21 kPa คือค่าที่ระดับน้ำทะเล (0.21 × 101) 59.25 kPa คือความดันย่อยของแก๊สส่วนที่เหลือ (0.79 × 75) และ 75.00 kPa คือความดันรวม สัดส่วน 21% ไม่เปลี่ยนตามความสูง แต่ความดันย่อยลด นี่คือสาเหตุของภาวะขาดออกซิเจน', en: '21.21 kPa is the sea-level value (0.21 × 101); 59.25 kPa is the partial pressure of the rest (0.79 × 75); 75.00 kPa is the total. The 21% does not change with height, but the partial pressure does: the cause of hypoxia.' },
       ],
       calc: { got: () => 0.21 * 75, want: 15.75, tol: 1e-6 },
@@ -734,7 +734,7 @@ const gasLaws: Lesson = {
         { th: '2 atm', en: '2 atm' },
       ],
       answer: 2,
-      why: { th: 'เกจอ่านส่วนที่เกินบรรยากาศ `P_สัมบูรณ์ = P_เกจ + P_บรรยากาศ = 0 + 101 kPa` ในกฎของแก๊สต้องใช้ค่าสัมบูรณ์นี้', en: 'A gauge reads the excess over the atmosphere: `P_abs = P_gauge + P_atm = 0 + 101 kPa`. Gas laws need this absolute value.' },
+      why: { th: 'เกจอ่านส่วนที่เกินบรรยากาศ `P_{สัมบูรณ์} = P_{เกจ} + P_{บรรยากาศ} = 0 + 101 kPa` ในกฎของแก๊สต้องใช้ค่าสัมบูรณ์นี้', en: 'A gauge reads the excess over the atmosphere: `P_abs = P_gauge + P_atm = 0 + 101 kPa`. Gas laws need this absolute value.' },
     },
     {
       kind: 'check',
@@ -927,8 +927,8 @@ const kineticTheory: Lesson = {
   id: 'kinetic-theory',
   title: { th: 'ทฤษฎีจลน์ของแก๊ส', en: 'Kinetic theory of gases' },
   summary: {
-    th: 'แก๊สคืออนุภาคเล็ก ๆ ที่วิ่งชนกันแบบสุ่ม เลขอาโวกาโดร มวลของหนึ่งโมเลกุล m₀ = M/N_A พลังงานจลน์เฉลี่ย (3/2)k_BT อัตราเร็ว rms √(3RT/M) ความหมายของอุณหภูมิสัมบูรณ์ ความดันจากการชนผนัง P = ⅓ρv²_rms และระยะเสรีเฉลี่ย',
-    en: 'A gas as tiny particles in random motion, Avogadro’s number, the mass of one molecule m₀ = M/N_A, the average kinetic energy (3/2)k_BT, the rms speed √(3RT/M), what absolute temperature means, pressure from wall collisions P = ⅓ρv²_rms, and the mean free path.',
+    th: 'แก๊สคืออนุภาคเล็ก ๆ ที่วิ่งชนกันแบบสุ่ม เลขอาโวกาโดร มวลของหนึ่งโมเลกุล m₀ = M/N_A พลังงานจลน์เฉลี่ย (3/2)k_{B}T อัตราเร็ว rms √(3RT/M) ความหมายของอุณหภูมิสัมบูรณ์ ความดันจากการชนผนัง P = ⅓ρv²_rms และระยะเสรีเฉลี่ย',
+    en: 'A gas as tiny particles in random motion, Avogadro’s number, the mass of one molecule m₀ = M/N_A, the average kinetic energy (3/2)k_{B}T, the rms speed √(3RT/M), what absolute temperature means, pressure from wall collisions P = ⅓ρv²_rms, and the mean free path.',
   },
   minutes: 30,
   group: PHY.heat,
@@ -984,8 +984,8 @@ const kineticTheory: Lesson = {
     {
       kind: 'text',
       body: {
-        th: 'ผลลัพธ์สำคัญที่สุดของบท: พลังงานจลน์เฉลี่ยของการเลื่อนที่ต่อโมเลกุลหนึ่งตัว `(½m₀v²)เฉลี่ย = (3/2)k_BT` โดย `k_B = R/N_A = 1.38×10⁻²³ J/K` คือ **ค่าคงที่ของโบลต์ซมันน์** (บางตำราเขียน k เฉย ๆ)\n\nสังเกตว่าสูตร **ไม่มีมวล** ที่อุณหภูมิเดียวกัน โมเลกุลของแก๊สทุกชนิด (H₂ ตัวเบา หรือ CO₂ ตัวหนัก) มีพลังงานจลน์เฉลี่ยเท่ากันพอดี ตัวเบาจึงต้องวิ่งเร็วกว่า\n\nพลังงานจลน์รวมของแก๊ส n โมล = `(3/2)nRT` (คูณด้วยจำนวนโมเลกุล nN_A และ k_BN_A = R) เช่น แก๊สอุดมคติ 1 mol ที่ 300 K มีพลังงานจลน์การเลื่อนที่รวมราว 3.74 kJ',
-        en: 'The key result of the chapter: the average translational kinetic energy of one molecule is `(½m₀v²)avg = (3/2)k_BT`, where `k_B = R/N_A = 1.38×10⁻²³ J/K` is **Boltzmann’s constant** (often written plain k).\n\nNotice **no mass** in the formula. At the same temperature, molecules of every gas (light H₂ or heavy CO₂) have exactly the same average KE, so the light ones must move faster.\n\nThe total translational KE of n moles is `(3/2)nRT` (multiply by the nN_A molecules, and k_BN_A = R). One mole of ideal gas at 300 K has about 3.74 kJ of translational KE.',
+        th: 'ผลลัพธ์สำคัญที่สุดของบท: พลังงานจลน์เฉลี่ยของการเลื่อนที่ต่อโมเลกุลหนึ่งตัว `(½m₀v²)_{เฉลี่ย} = (3/2)k_B T` โดย `k_B = R/N_A = 1.38×10⁻²³ J/K` คือ **ค่าคงที่ของโบลต์ซมันน์** (บางตำราเขียน k เฉย ๆ)\n\nสังเกตว่าสูตร **ไม่มีมวล** ที่อุณหภูมิเดียวกัน โมเลกุลของแก๊สทุกชนิด (H₂ ตัวเบา หรือ CO₂ ตัวหนัก) มีพลังงานจลน์เฉลี่ยเท่ากันพอดี ตัวเบาจึงต้องวิ่งเร็วกว่า\n\nพลังงานจลน์รวมของแก๊ส n โมล = `(3/2)nRT` (คูณด้วยจำนวนโมเลกุล nN_A และ k_{B}N_A = R) เช่น แก๊สอุดมคติ 1 mol ที่ 300 K มีพลังงานจลน์การเลื่อนที่รวมราว 3.74 kJ',
+        en: 'The key result of the chapter: the average translational kinetic energy of one molecule is `(½m₀v²)_avg = (3/2)k_B T`, where `k_B = R/N_A = 1.38×10⁻²³ J/K` is **Boltzmann’s constant** (often written plain k).\n\nNotice **no mass** in the formula. At the same temperature, molecules of every gas (light H₂ or heavy CO₂) have exactly the same average KE, so the light ones must move faster.\n\nThe total translational KE of n moles is `(3/2)nRT` (multiply by the nN_A molecules, and k_{B}N_A = R). One mole of ideal gas at 300 K has about 3.74 kJ of translational KE.',
       },
     },
     {
@@ -1002,14 +1002,14 @@ const kineticTheory: Lesson = {
     {
       kind: 'text',
       body: {
-        th: '**อัตราเร็ว rms** คือรากที่สองของค่าเฉลี่ยของ v² (หาค่าเฉลี่ยของ v² ก่อน แล้วค่อยถอดราก) จาก `½m₀v²_rms = (3/2)k_BT` ได้ `v_rms = √(3k_BT/m₀) = √(3RT/M)`\n\nข้อควรจำสำหรับข้อสอบ:\n\n- `v_rms ∝ √T`: อุณหภูมิ (เคลวิน) เป็น 4 เท่า อัตราเร็วเป็น 2 เท่า\n- `v_rms ∝ 1/√M`: ที่อุณหภูมิเดียวกัน H₂ (M = 2) เร็วกว่า O₂ (M = 32) อยู่ `√16 = 4` เท่า แต่พลังงานจลน์เท่ากัน\n- ในสูตร `√(3RT/M)` ใช้ R = 8.314 คู่กับ **M เป็น kg/mol** (ไม่ใช่ g/mol)\n- อากาศที่อุณหภูมิห้อง v_rms ≈ 500 m/s อยู่ในระดับเดียวกับอัตราเร็วเสียง (≈ 340 m/s) ไม่บังเอิญ เพราะเสียงส่งต่อด้วยการชนของโมเลกุล\n\nแก๊สเบาอย่าง H₂ และ He มีโมเลกุลส่วนหนึ่งเร็วถึงอัตราเร็วหลุดพ้น จึงค่อย ๆ หลุดออกจากบรรยากาศโลกไปได้',
-        en: 'The **rms speed** is the square root of the average of v² (average v² first, then take the root). From `½m₀v²_rms = (3/2)k_BT`: `v_rms = √(3k_BT/m₀) = √(3RT/M)`.\n\nFor the exam:\n\n- `v_rms ∝ √T`: four times the (kelvin) temperature gives twice the speed.\n- `v_rms ∝ 1/√M`: at the same temperature H₂ (M = 2) is `√16 = 4` times faster than O₂ (M = 32), yet their KE is equal.\n- In `√(3RT/M)` use R = 8.314 with **M in kg/mol** (not g/mol).\n- Air at room temperature has v_rms ≈ 500 m/s, the same order as the speed of sound (≈ 340 m/s); no coincidence, since sound is passed on by molecular collisions.\n\nSome molecules of light gases such as H₂ and He reach escape speed, which is why they slowly leak out of Earth’s atmosphere.',
+        th: '**อัตราเร็ว rms** คือรากที่สองของค่าเฉลี่ยของ v² (หาค่าเฉลี่ยของ v² ก่อน แล้วค่อยถอดราก) จาก `½m₀v²_rms = (3/2)k_B T` ได้ `v_rms = √(3k_B T/m₀) = √(3RT/M)`\n\nข้อควรจำสำหรับข้อสอบ:\n\n- `v_rms ∝ √T`: อุณหภูมิ (เคลวิน) เป็น 4 เท่า อัตราเร็วเป็น 2 เท่า\n- `v_rms ∝ 1/√M`: ที่อุณหภูมิเดียวกัน H₂ (M = 2) เร็วกว่า O₂ (M = 32) อยู่ `√16 = 4` เท่า แต่พลังงานจลน์เท่ากัน\n- ในสูตร `√(3RT/M)` ใช้ R = 8.314 คู่กับ **M เป็น kg/mol** (ไม่ใช่ g/mol)\n- อากาศที่อุณหภูมิห้อง v_rms ≈ 500 m/s อยู่ในระดับเดียวกับอัตราเร็วเสียง (≈ 340 m/s) ไม่บังเอิญ เพราะเสียงส่งต่อด้วยการชนของโมเลกุล\n\nแก๊สเบาอย่าง H₂ และ He มีโมเลกุลส่วนหนึ่งเร็วถึงอัตราเร็วหลุดพ้น จึงค่อย ๆ หลุดออกจากบรรยากาศโลกไปได้',
+        en: 'The **rms speed** is the square root of the average of v² (average v² first, then take the root). From `½m₀v²_rms = (3/2)k_B T`: `v_rms = √(3k_B T/m₀) = √(3RT/M)`.\n\nFor the exam:\n\n- `v_rms ∝ √T`: four times the (kelvin) temperature gives twice the speed.\n- `v_rms ∝ 1/√M`: at the same temperature H₂ (M = 2) is `√16 = 4` times faster than O₂ (M = 32), yet their KE is equal.\n- In `√(3RT/M)` use R = 8.314 with **M in kg/mol** (not g/mol).\n- Air at room temperature has v_rms ≈ 500 m/s, the same order as the speed of sound (≈ 340 m/s); no coincidence, since sound is passed on by molecular collisions.\n\nSome molecules of light gases such as H₂ and He reach escape speed, which is why they slowly leak out of Earth’s atmosphere.',
       },
     },
     {
       kind: 'formula',
       label: { th: 'อัตราเร็ว rms', en: 'rms speed' },
-      expr: 'v_rms = √(3 k_B T / m₀) = √(3 R T / M)\nv₁/v₂ = √(T₁/T₂) (same gas)      v₁/v₂ = √(M₂/M₁) (same T)',
+      expr: 'v_rms = √(3 k_B T / m₀) = √(3 R T / M)\nv₁/v₂ = √(T₁/T₂) ({same gas})      v₁/v₂ = √(M₂/M₁) (same T)',
       vars: [
         { sym: 'R', meaning: { th: '8.314 J/(mol·K)', en: '8.314 J/(mol·K)' } },
         { sym: 'M', meaning: { th: 'มวลโมเลกุลเป็น kg/mol', en: 'molecular mass in kg/mol' } },
@@ -1034,14 +1034,14 @@ const kineticTheory: Lesson = {
         en: 'Rearranged: `T = (2/(3k_B)) × (½m₀v²_rms)`. The absolute temperature of an ideal gas **is a direct measure of the average translational KE per molecule**.\n\n- Double the kelvin temperature = double the average KE (not °C).\n- At 0 K (in this model) translational motion stops: the molecular reason there is nothing colder than absolute zero.\n- When a hot and a cold object touch, collisions pass energy from the fast molecules to the slow ones until the average KE (the temperature) is equal: the molecular picture of heat flow.',
       },
     },
-    { kind: 'formula', label: { th: 'อุณหภูมิจากพลังงานจลน์', en: 'Temperature from kinetic energy' }, expr: 'T = (2 / 3k_B) · (½ m₀ v²_rms)', vars: [{ sym: '½m₀v²_rms', meaning: { th: 'พลังงานจลน์เฉลี่ยต่อโมเลกุล (J)', en: 'average KE per molecule (J)' } }] },
+    { kind: 'formula', label: { th: 'อุณหภูมิจากพลังงานจลน์', en: 'Temperature from kinetic energy' }, expr: 'T = (2 / (3k_B)) · (½ m₀ v²_rms)', vars: [{ sym: '½m₀v²_rms', meaning: { th: 'พลังงานจลน์เฉลี่ยต่อโมเลกุล (J)', en: 'average KE per molecule (J)' } }] },
 
     { kind: 'heading', text: { th: '7. ความดัน (Pressure) จากการชนผนัง', en: '7. Pressure from wall collisions' } },
     {
       kind: 'text',
       body: {
-        th: 'โมเลกุลที่ชนผนังแล้วสะท้อนกลับ เปลี่ยนโมเมนตัม ผนังจึงได้รับแรง (การดล) ต่อเนื่องจำนวนมหาศาล แรงเฉลี่ยต่อพื้นที่คือความดัน เมื่อนำ `PV = (m/M)RT` มาแทน m = Nm₀ และ T จากหัวข้อที่แล้ว ได้ `PV = ⅓Nm₀v²_rms` และเพราะ `Nm₀/V = ρ` (ความหนาแน่น) จึงได้ `P = ⅓ρv²_rms`\n\nอีกรูปที่ใช้บ่อย: `PV = Nk_BT` → `N/V = P/(k_BT)` ใช้หาจำนวนโมเลกุลต่อลูกบาศก์เมตร เช่น ที่ STP `N/V = 2.69×10²⁵ m⁻³`\n\nความหมายเชิงฟิสิกส์: ความดันเพิ่มเมื่อโมเลกุลมากขึ้น (ρ มากขึ้น) หรือวิ่งเร็วขึ้น (ร้อนขึ้น) ตรงกับกฎของบอยล์และเกย์-ลูสแซก',
-        en: 'A molecule that hits a wall and bounces back changes its momentum, so the wall feels a stream of tiny impulses; the average force per area is the pressure. Putting m = Nm₀ and the T of the previous section into `PV = (m/M)RT` gives `PV = ⅓Nm₀v²_rms`, and because `Nm₀/V = ρ` (density), `P = ⅓ρv²_rms`.\n\nAnother handy form: `PV = Nk_BT` → `N/V = P/(k_BT)`, the number of molecules per cubic metre. At STP `N/V = 2.69×10²⁵ m⁻³`.\n\nThe physics: pressure rises with more molecules (bigger ρ) or faster ones (hotter), just as Boyle’s and Gay-Lussac’s laws say.',
+        th: 'โมเลกุลที่ชนผนังแล้วสะท้อนกลับ เปลี่ยนโมเมนตัม ผนังจึงได้รับแรง (การดล) ต่อเนื่องจำนวนมหาศาล แรงเฉลี่ยต่อพื้นที่คือความดัน เมื่อนำ `PV = (m/M)RT` มาแทน m = Nm₀ และ T จากหัวข้อที่แล้ว ได้ `PV = ⅓Nm₀v²_rms` และเพราะ `Nm₀/V = ρ` (ความหนาแน่น) จึงได้ `P = ⅓ρv²_rms`\n\nอีกรูปที่ใช้บ่อย: `PV = Nk_B T` → `N/V = P/(k_B T)` ใช้หาจำนวนโมเลกุลต่อลูกบาศก์เมตร เช่น ที่ STP `N/V = 2.69×10²⁵ m⁻³`\n\nความหมายเชิงฟิสิกส์: ความดันเพิ่มเมื่อโมเลกุลมากขึ้น (ρ มากขึ้น) หรือวิ่งเร็วขึ้น (ร้อนขึ้น) ตรงกับกฎของบอยล์และเกย์-ลูสแซก',
+        en: 'A molecule that hits a wall and bounces back changes its momentum, so the wall feels a stream of tiny impulses; the average force per area is the pressure. Putting m = Nm₀ and the T of the previous section into `PV = (m/M)RT` gives `PV = ⅓Nm₀v²_rms`, and because `Nm₀/V = ρ` (density), `P = ⅓ρv²_rms`.\n\nAnother handy form: `PV = Nk_B T` → `N/V = P/(k_B T)`, the number of molecules per cubic metre. At STP `N/V = 2.69×10²⁵ m⁻³`.\n\nThe physics: pressure rises with more molecules (bigger ρ) or faster ones (hotter), just as Boyle’s and Gay-Lussac’s laws say.',
       },
     },
     {
@@ -1068,7 +1068,7 @@ const kineticTheory: Lesson = {
       expr: 'λ = 1 / (4π√2 · b² · N/V)',
       vars: [
         { sym: 'b', meaning: { th: 'รัศมีของโมเลกุล (m)', en: 'molecular radius (m)' } },
-        { sym: 'N/V', meaning: { th: 'จำนวนโมเลกุลต่อ m³ = P/(k_BT)', en: 'molecules per m³ = P/(k_BT)' } },
+        { sym: 'N/V', meaning: { th: 'จำนวนโมเลกุลต่อ m³ = P/(k_{B}T)', en: 'molecules per m³ = P/(k_{B}T)' } },
       ],
     },
 
@@ -1108,7 +1108,7 @@ const kineticTheory: Lesson = {
       ],
       answer: 0,
       steps: [
-        { th: '`KE_avg = (3/2)k_BT` ไม่มีมวล → อุณหภูมิเดียวกัน KE เท่ากันเสมอ', en: '`KE_avg = (3/2)k_BT` has no mass → same temperature, same KE, always.' },
+        { th: '`KE_avg = (3/2)k_B T` ไม่มีมวล → อุณหภูมิเดียวกัน KE เท่ากันเสมอ', en: '`KE_avg = (3/2)k_B T` has no mass → same temperature, same KE, always.' },
         { th: '`v_H/v_O = √(M_O/M_H) = √(32/2) = √16 = 4` ตอบ A (16 คือลืมถอดราก)', en: '`v_H/v_O = √(M_O/M_H) = √(32/2) = √16 = 4`. Answer A. (16 forgets the square root.)' },
       ],
     },
@@ -1146,7 +1146,7 @@ const kineticTheory: Lesson = {
         { th: 'มวลต่อโมเลกุล', en: 'mass per molecule' },
       ],
       answer: 2,
-      why: { th: '`KE_avg = (3/2)k_BT` ขึ้นกับ T อย่างเดียว ฮีเลียมเบากว่าจึงวิ่งเร็วกว่า (v_rms ต่างกัน)', en: '`KE_avg = (3/2)k_BT` depends on T alone. Helium is lighter, so it moves faster (different v_rms).' },
+      why: { th: '`KE_avg = (3/2)k_B T` ขึ้นกับ T อย่างเดียว ฮีเลียมเบากว่าจึงวิ่งเร็วกว่า (v_rms ต่างกัน)', en: '`KE_avg = (3/2)k_B T` depends on T alone. Helium is lighter, so it moves faster (different v_rms).' },
     },
     {
       kind: 'check',
@@ -1173,7 +1173,7 @@ const kineticTheory: Lesson = {
       q: { th: 'โมเลกุลแก๊สที่ 300 K มีพลังงานจลน์เฉลี่ยของการเลื่อนที่เท่าใด (k_B = 1.38×10⁻²³ J/K)', en: 'What is the average translational KE of a gas molecule at 300 K? (k_B = 1.38×10⁻²³ J/K)' },
       choices: ['4.14×10⁻²¹ J', '1.24×10⁻²⁰ J', '6.21×10⁻²¹ J', '3.74 kJ'],
       answer: 2,
-      why: { th: '`KE = (3/2)k_BT = 1.5 × 1.38×10⁻²³ × 300 = 6.21×10⁻²¹ J` (4.14×10⁻²¹ ลืม 3/2, 3.74 kJ คือ (3/2)RT ต่อโมล ไม่ใช่ต่อโมเลกุล)', en: '`KE = (3/2)k_BT = 1.5 × 1.38×10⁻²³ × 300 = 6.21×10⁻²¹ J`. (4.14×10⁻²¹ forgets the 3/2; 3.74 kJ is (3/2)RT per mole, not per molecule.)' },
+      why: { th: '`KE = (3/2)k_B T = 1.5 × 1.38×10⁻²³ × 300 = 6.21×10⁻²¹ J` (4.14×10⁻²¹ ลืม 3/2, 3.74 kJ คือ (3/2)RT ต่อโมล ไม่ใช่ต่อโมเลกุล)', en: '`KE = (3/2)k_B T = 1.5 × 1.38×10⁻²³ × 300 = 6.21×10⁻²¹ J`. (4.14×10⁻²¹ forgets the 3/2; 3.74 kJ is (3/2)RT per mole, not per molecule.)' },
       calc: { got: () => 1.5 * 1.38e-23 * 300, want: 6.21e-21, tol: 1e-24 },
     },
     {
@@ -1187,8 +1187,8 @@ const kineticTheory: Lesson = {
     {
       kind: 'tip',
       body: {
-        th: 'กัปตันฮูกจำง่าย ๆ:\n\n- **KE ขึ้นกับ T อย่างเดียว** (3/2 k_BT) ไม่สนว่าแก๊สหนักหรือเบา\n- **v_rms = √(3RT/M)** ใช้ M เป็น kg/mol และ T เป็นเคลวิน\n- อัตราส่วนแบบเร็ว: v ∝ √(T/M) → T × 4 ทำให้ v × 2, M × 16 ทำให้ v ÷ 4\n- `P = ⅓ρv²` และ `PV = Nk_BT` คือกฎของแก๊สในภาษาโมเลกุล\n- ระยะเสรีเฉลี่ยแปรผกผันกับความหนาแน่นจำนวนโมเลกุล (ความดันลด → ระยะยาวขึ้น)',
-        en: 'Captain Hoot’s memory hooks:\n\n- **KE depends on T only** ((3/2)k_BT), heavy gas or light.\n- **v_rms = √(3RT/M)**, with M in kg/mol and T in kelvin.\n- Quick ratios: v ∝ √(T/M) → T × 4 makes v × 2; M × 16 makes v ÷ 4.\n- `P = ⅓ρv²` and `PV = Nk_BT` are the gas law in molecular language.\n- The mean free path is inversely proportional to the number density (lower pressure → longer path).',
+        th: 'กัปตันฮูกจำง่าย ๆ:\n\n- **KE ขึ้นกับ T อย่างเดียว** (3/2 k_{B}T) ไม่สนว่าแก๊สหนักหรือเบา\n- **v_rms = √(3RT/M)** ใช้ M เป็น kg/mol และ T เป็นเคลวิน\n- อัตราส่วนแบบเร็ว: v ∝ √(T/M) → T × 4 ทำให้ v × 2, M × 16 ทำให้ v ÷ 4\n- `P = ⅓ρv²` และ `PV = Nk_B T` คือกฎของแก๊สในภาษาโมเลกุล\n- ระยะเสรีเฉลี่ยแปรผกผันกับความหนาแน่นจำนวนโมเลกุล (ความดันลด → ระยะยาวขึ้น)',
+        en: 'Captain Hoot’s memory hooks:\n\n- **KE depends on T only** ((3/2)k_{B}T), heavy gas or light.\n- **v_rms = √(3RT/M)**, with M in kg/mol and T in kelvin.\n- Quick ratios: v ∝ √(T/M) → T × 4 makes v × 2; M × 16 makes v ÷ 4.\n- `P = ⅓ρv²` and `PV = Nk_B T` are the gas law in molecular language.\n- The mean free path is inversely proportional to the number density (lower pressure → longer path).',
       },
     },
     { kind: 'see', to: 'tang/physics/gas-laws', label: { th: 'ทบทวน: กฎแก๊สอุดมคติ', en: 'Review: the ideal gas law' } },
@@ -1283,7 +1283,7 @@ const kineticTheory: Lesson = {
       q: { th: 'ห้องสุญญากาศมีความดัน 1.0×10⁻³ Pa ที่ 300 K มีโมเลกุลกี่ตัวต่อลูกบาศก์เมตร (k_B = 1.381×10⁻²³ J/K)', en: 'A vacuum chamber is at 1.0×10⁻³ Pa and 300 K. How many molecules are there per cubic metre? (k_B = 1.381×10⁻²³ J/K)' },
       choices: ['2.4×10²³', '4.1×10⁻²⁴', '2.4×10¹⁷', '2.7×10²⁵', NONE],
       answer: 2,
-      explain: { th: '`N/V = P/(k_BT) = 1.0×10⁻³/(1.381×10⁻²³ × 300) ≈ 2.4×10¹⁷ m⁻³` แม้เป็น "สุญญากาศ" ยังมีโมเลกุลมหาศาล (2.7×10²⁵ คือค่าที่ STP)', en: '`N/V = P/(k_BT) = 1.0×10⁻³/(1.381×10⁻²³ × 300) ≈ 2.4×10¹⁷ m⁻³`; even a "vacuum" holds a vast number of molecules. (2.7×10²⁵ is the STP value.)' },
+      explain: { th: '`N/V = P/(k_B T) = 1.0×10⁻³/(1.381×10⁻²³ × 300) ≈ 2.4×10¹⁷ m⁻³` แม้เป็น "สุญญากาศ" ยังมีโมเลกุลมหาศาล (2.7×10²⁵ คือค่าที่ STP)', en: '`N/V = P/(k_B T) = 1.0×10⁻³/(1.381×10⁻²³ × 300) ≈ 2.4×10¹⁷ m⁻³`; even a "vacuum" holds a vast number of molecules. (2.7×10²⁵ is the STP value.)' },
       lesson: 'tang/physics/kinetic-theory',
       calc: { got: () => 1e-3 / (1.381e-23 * 300), want: 2.4e17, tol: 0.05e17 },
     },
@@ -1298,7 +1298,7 @@ const kineticTheory: Lesson = {
         NONE,
       ],
       answer: 3,
-      explain: { th: '`N/V = P/(k_BT)` ลดครึ่ง และ `λ ∝ 1/(N/V)` ระยะเสรีเฉลี่ยจึงเพิ่มเป็น 2 เท่า', en: '`N/V = P/(k_BT)` halves, and `λ ∝ 1/(N/V)`, so the mean free path doubles.' },
+      explain: { th: '`N/V = P/(k_B T)` ลดครึ่ง และ `λ ∝ 1/(N/V)` ระยะเสรีเฉลี่ยจึงเพิ่มเป็น 2 เท่า', en: '`N/V = P/(k_B T)` halves, and `λ ∝ 1/(N/V)`, so the mean free path doubles.' },
       lesson: 'tang/physics/kinetic-theory',
     },
     {
@@ -1343,8 +1343,8 @@ const kineticTheory: Lesson = {
       choices: ['191 km', '95.4 m', '63.6 km', '95.4 km', NONE],
       answer: 3,
       explain: {
-        th: 'พลังงานจลน์กลายเป็นพลังงานศักย์: `(3/2)k_BT = m₀gh` → `h = 3k_BT/(2m₀g) = 3RT/(2Mg) = (3 × 8.314 × 300)/(2 × 0.0040 × 9.8) ≈ 9.54×10⁴ m = 95.4 km` ความสูงแปรผกผันกับมวลโมเลกุล (191 km ลืมหารด้วย 2, 95.4 m ใช้ M = 4 แทน 0.0040 kg/mol, 63.6 km ใช้ k_BT แทน (3/2)k_BT)',
-        en: 'Kinetic energy becomes potential energy: `(3/2)k_BT = m₀gh` → `h = 3k_BT/(2m₀g) = 3RT/(2Mg) = (3 × 8.314 × 300)/(2 × 0.0040 × 9.8) ≈ 9.54×10⁴ m = 95.4 km`; the height goes inversely with the molecular mass. (191 km forgets to divide by 2; 95.4 m uses M = 4 instead of 0.0040 kg/mol; 63.6 km uses k_BT instead of (3/2)k_BT.)',
+        th: 'พลังงานจลน์กลายเป็นพลังงานศักย์: `(3/2)k_B T = m₀gh` → `h = 3k_B T/(2m₀g) = 3RT/(2Mg) = (3 × 8.314 × 300)/(2 × 0.0040 × 9.8) ≈ 9.54×10⁴ m = 95.4 km` ความสูงแปรผกผันกับมวลโมเลกุล (191 km ลืมหารด้วย 2, 95.4 m ใช้ M = 4 แทน 0.0040 kg/mol, 63.6 km ใช้ k_{B}T แทน (3/2)k_{B}T)',
+        en: 'Kinetic energy becomes potential energy: `(3/2)k_B T = m₀gh` → `h = 3k_B T/(2m₀g) = 3RT/(2Mg) = (3 × 8.314 × 300)/(2 × 0.0040 × 9.8) ≈ 9.54×10⁴ m = 95.4 km`; the height goes inversely with the molecular mass. (191 km forgets to divide by 2; 95.4 m uses M = 4 instead of 0.0040 kg/mol; 63.6 km uses k_{B}T instead of (3/2)k_{B}T.)',
       },
       lesson: 'tang/physics/kinetic-theory',
       calc: { got: () => (3 * 8.314 * 300) / (2 * 0.004 * 9.8) / 1000, want: 95.4, tol: 0.05 },
@@ -1400,11 +1400,11 @@ const heatQuantities: Lesson = {
     {
       kind: 'text',
       body: {
-        th: '**ความร้อน (heat)** คือพลังงานความร้อนที่ **กำลังถ่ายโอน** จากระบบที่อุณหภูมิสูงกว่าไปยังระบบที่สัมผัสกันและอุณหภูมิต่ำกว่า วัตถุ "มี" พลังงานความร้อน แต่ไม่ได้ "มี" ความร้อน ความร้อนคือพลังงานที่เคลื่อนย้าย เหมือนงานคือพลังงานที่ส่งด้วยแรง\n\nหน่วย SI ของความร้อนคือ **จูล (J)** หน่วยอื่นที่ต้องแปลงได้:\n\n- **แคลอรี (cal):** `1 cal = 4.184 J` (เดิมนิยามเป็นความร้อนที่ทำให้น้ำ 1 g ร้อนขึ้น 1 °C)\n- **Calorie ของนักโภชนาการ (Cal ตัว C ใหญ่):** คือกิโลแคลอรี `1 Cal = 1 kcal = 1000 cal = 4184 J`\n- **Btu:** `1 Btu = 1054 J` (ใช้กับเครื่องปรับอากาศ)',
-        en: '**Heat** is thermal energy **in transit** from a system at a higher temperature to a system in contact with it at a lower temperature. An object "has" thermal energy but does not "have" heat; heat is energy on the move, just as work is energy passed on by a force.\n\nThe SI unit of heat is the **joule (J)**. Other units to convert:\n\n- **calorie (cal):** `1 cal = 4.184 J` (originally the heat to warm 1 g of water by 1 °C).\n- **the nutritionist’s Calorie (capital C):** a kilocalorie, `1 Cal = 1 kcal = 1000 cal = 4184 J`.\n- **Btu:** `1 Btu = 1054 J` (used for air conditioners).',
+        th: '**ความร้อน (heat)** คือพลังงานความร้อนที่ **กำลังถ่ายโอน** จากระบบที่อุณหภูมิสูงกว่าไปยังระบบที่สัมผัสกันและอุณหภูมิต่ำกว่า วัตถุ "มี" พลังงานความร้อน แต่ไม่ได้ "มี" ความร้อน ความร้อนคือพลังงานที่เคลื่อนย้าย เหมือนงานคือพลังงานที่ส่งด้วยแรง\n\nหน่วย SI ของความร้อนคือ **จูล (J)** หน่วยอื่นที่ต้องแปลงได้:\n\n- **แคลอรี (cal):** `1 cal = 4.184 J` (เดิมนิยามเป็นความร้อนที่ทำให้น้ำ 1 g ร้อนขึ้น 1 °C)\n- **Calorie ของนักโภชนาการ (Cal ตัว C ใหญ่):** คือกิโลแคลอรี `1 {Cal} = 1 kcal = 1000 cal = 4184 J`\n- **Btu:** `1 {Btu} = 1054 J` (ใช้กับเครื่องปรับอากาศ)',
+        en: '**Heat** is thermal energy **in transit** from a system at a higher temperature to a system in contact with it at a lower temperature. An object "has" thermal energy but does not "have" heat; heat is energy on the move, just as work is energy passed on by a force.\n\nThe SI unit of heat is the **joule (J)**. Other units to convert:\n\n- **calorie (cal):** `1 cal = 4.184 J` (originally the heat to warm 1 g of water by 1 °C).\n- **the nutritionist’s Calorie (capital C):** a kilocalorie, `1 {Cal} = 1 kcal = 1000 cal = 4184 J`.\n- **Btu:** `1 {Btu} = 1054 J` (used for air conditioners).',
       },
     },
-    { kind: 'formula', label: { th: 'การแปลงหน่วยพลังงานความร้อน', en: 'Heat unit conversions' }, expr: '1 cal = 4.184 J      1 kcal = 1 Cal = 4184 J      1 Btu = 1054 J', vars: [{ sym: 'Cal', meaning: { th: 'แคลอรีบนฉลากอาหาร = kcal', en: 'food-label Calorie = kcal' } }] },
+    { kind: 'formula', label: { th: 'การแปลงหน่วยพลังงานความร้อน', en: 'Heat unit conversions' }, expr: '1 cal = 4.184 J      1 kcal = 1 {Cal} = 4184 J      1 {Btu} = 1054 J', vars: [{ sym: '{Cal}', meaning: { th: 'แคลอรีบนฉลากอาหาร = kcal', en: 'food-label Calorie = kcal' } }] },
 
     { kind: 'heading', text: { th: '3. ความจุความร้อนจำเพาะ (Specific heat)', en: '3. Specific heat' } },
     {
@@ -1419,8 +1419,8 @@ const heatQuantities: Lesson = {
     {
       kind: 'text',
       body: {
-        th: 'เมื่อวัตถุ **ไม่เปลี่ยนสถานะ** และอุณหภูมิเปลี่ยน ΔT ความร้อนที่เกี่ยวข้องคือ `ΔQ = mcΔT`\n\n**เครื่องหมายสำคัญมาก:** `ΔT = T_สุดท้าย − T_เริ่มต้น` ร้อนขึ้น ΔT บวก ΔQ บวก (ได้รับความร้อน) เย็นลง ΔT ลบ ΔQ ลบ (สูญเสียความร้อน) ถ้าใช้ค่า c เป็น J/(kg·K) ต้องใช้ m เป็น kg ถ้าใช้ cal/(g·°C) ต้องใช้ m เป็น g\n\nโจทย์พลังงานแบบอื่นที่ลงท้ายด้วย mcΔT: เครื่องทำความร้อนกำลัง P ทำงานนาน t ให้ความร้อน `Q = Pt` · กระสุนหยุดในเป้า พลังงานจลน์ ½mv² กลายเป็นความร้อนในกระสุน (มวลตัดกัน `ΔT = v²/(2c)` ใช้ c เป็น J/(kg·K)) · น้ำตกสูง h `ΔT = gh/c` · พลังงานจากอาหารเป็น Calorie\n\n**เมื่อความร้อนเข้าเป้าหมายไม่หมด (ประสิทธิภาพ η):** เชื้อเพลิงมวล m_f ที่มีความร้อนจากการเผาไหม้ H (J/kg) ให้ความร้อน m_fH แต่ถ้ามีเพียงสัดส่วน η ที่เข้าไปในน้ำ ต้องเขียน `η·m_f·H = mcΔT` เช่นเดียวกับสว่านหรือมอเตอร์ที่พลังงานเพียง 75% กลายเป็นความร้อนในชิ้นงาน `η·P·t = mcΔT` ลืม η จะได้เชื้อเพลิงน้อยเกินจริง',
-        en: 'When an object **does not change phase** and its temperature changes by ΔT, the heat involved is `ΔQ = mcΔT`.\n\n**The sign matters:** `ΔT = T_final − T_initial`. Warming gives a positive ΔT and ΔQ (heat gained); cooling gives a negative ΔT and ΔQ (heat lost). With c in J/(kg·K) use m in kg; with c in cal/(g·°C) use m in g.\n\nOther energy problems that end in mcΔT: a heater of power P running for time t gives `Q = Pt` · a bullet stopping in a target turns ½mv² into heat in the bullet (mass cancels: `ΔT = v²/(2c)`, with c in J/(kg·K)) · water falling a height h, `ΔT = gh/c` · food energy in Calories.\n\n**When not all the heat reaches its target (efficiency η):** a fuel mass m_f with heat of combustion H (J/kg) releases m_fH, but if only a fraction η goes into the water, write `η·m_f·H = mcΔT`. Likewise a drill or motor that turns only 75% of its energy into heat in the work piece: `η·P·t = mcΔT`. Forget η and you underestimate the fuel needed.',
+        th: 'เมื่อวัตถุ **ไม่เปลี่ยนสถานะ** และอุณหภูมิเปลี่ยน ΔT ความร้อนที่เกี่ยวข้องคือ `ΔQ = mcΔT`\n\n**เครื่องหมายสำคัญมาก:** `ΔT = T_{สุดท้าย} − T_{เริ่มต้น}` ร้อนขึ้น ΔT บวก ΔQ บวก (ได้รับความร้อน) เย็นลง ΔT ลบ ΔQ ลบ (สูญเสียความร้อน) ถ้าใช้ค่า c เป็น J/(kg·K) ต้องใช้ m เป็น kg ถ้าใช้ cal/(g·°C) ต้องใช้ m เป็น g\n\nโจทย์พลังงานแบบอื่นที่ลงท้ายด้วย mcΔT: เครื่องทำความร้อนกำลัง P ทำงานนาน t ให้ความร้อน `Q = Pt` · กระสุนหยุดในเป้า พลังงานจลน์ ½mv² กลายเป็นความร้อนในกระสุน (มวลตัดกัน `ΔT = v²/(2c)` ใช้ c เป็น J/(kg·K)) · น้ำตกสูง h `ΔT = gh/c` · พลังงานจากอาหารเป็น Calorie\n\n**เมื่อความร้อนเข้าเป้าหมายไม่หมด (ประสิทธิภาพ η):** เชื้อเพลิงมวล m_f ที่มีความร้อนจากการเผาไหม้ H (J/kg) ให้ความร้อน m_{f}H แต่ถ้ามีเพียงสัดส่วน η ที่เข้าไปในน้ำ ต้องเขียน `η·m_f·H = mcΔT` เช่นเดียวกับสว่านหรือมอเตอร์ที่พลังงานเพียง 75% กลายเป็นความร้อนในชิ้นงาน `η·P·t = mcΔT` ลืม η จะได้เชื้อเพลิงน้อยเกินจริง',
+        en: 'When an object **does not change phase** and its temperature changes by ΔT, the heat involved is `ΔQ = mcΔT`.\n\n**The sign matters:** `ΔT = T_final − T_initial`. Warming gives a positive ΔT and ΔQ (heat gained); cooling gives a negative ΔT and ΔQ (heat lost). With c in J/(kg·K) use m in kg; with c in cal/(g·°C) use m in g.\n\nOther energy problems that end in mcΔT: a heater of power P running for time t gives `Q = Pt` · a bullet stopping in a target turns ½mv² into heat in the bullet (mass cancels: `ΔT = v²/(2c)`, with c in J/(kg·K)) · water falling a height h, `ΔT = gh/c` · food energy in Calories.\n\n**When not all the heat reaches its target (efficiency η):** a fuel mass m_f with heat of combustion H (J/kg) releases m_{f}H, but if only a fraction η goes into the water, write `η·m_f·H = mcΔT`. Likewise a drill or motor that turns only 75% of its energy into heat in the work piece: `η·P·t = mcΔT`. Forget η and you underestimate the fuel needed.',
       },
     },
     {
@@ -1430,7 +1430,7 @@ const heatQuantities: Lesson = {
       vars: [
         { sym: 'm', meaning: { th: 'มวล (kg)', en: 'mass (kg)' } },
         { sym: 'c', meaning: { th: 'ความจุความร้อนจำเพาะ J/(kg·K) เช่น น้ำ 4180, น้ำแข็ง ~2100, ไอน้ำ ~2010, อะลูมิเนียม ~900, เหล็ก ~450, ทองแดง ~385', en: 'specific heat in J/(kg·K), e.g. water 4180, ice ~2100, steam ~2010, aluminium ~900, iron ~450, copper ~385' } },
-        { sym: 'ΔT', meaning: { th: 'T_สุดท้าย − T_เริ่มต้น (มีเครื่องหมาย)', en: 'T_final − T_initial (signed)' } },
+        { sym: 'ΔT', meaning: { th: '`T_{สุดท้าย} − T_{เริ่มต้น}` (มีเครื่องหมาย)', en: '`T_final − T_initial` (signed)' } },
         { sym: 'P, t', meaning: { th: 'กำลังของเครื่องทำความร้อน (W) และเวลา (s)', en: 'heater power (W) and time (s)' } },
       ],
     },
@@ -1464,7 +1464,7 @@ const heatQuantities: Lesson = {
     {
       kind: 'formula',
       label: { th: 'ความร้อนแฝง (อุณหภูมิคงที่ระหว่างเปลี่ยนสถานะ)', en: 'Latent heat (temperature constant during a phase change)' },
-      expr: 'Q = m · L\nL_f (ice, 0 °C) = 335 kJ/kg = 80 cal/g\nL_v (water, 100 °C) = 2.26 MJ/kg = 540 cal/g',
+      expr: 'Q = m · L\nL_f ({ice}, 0 °C) = 335 kJ/kg = 80 cal/g\nL_v (water, 100 °C) = 2.26 MJ/kg = 540 cal/g',
       vars: [
         { sym: 'L', meaning: { th: 'ความร้อนแฝงที่ใช้กับการเปลี่ยนสถานะนั้น (J/kg)', en: 'the latent heat for that change of phase (J/kg)' } },
         { sym: 'm', meaning: { th: 'มวลที่เปลี่ยนสถานะจริง (อาจไม่ใช่มวลทั้งหมด)', en: 'the mass that actually changes phase (not always all of it)' } },
@@ -1484,7 +1484,7 @@ const heatQuantities: Lesson = {
     {
       kind: 'text',
       body: {
-        th: 'โจทย์แคลอริมิเตอร์คือการแบ่งพลังงานความร้อนระหว่างของร้อนกับของเย็นในภาชนะที่ไม่มีความร้อนรั่ว พลังงานอนุรักษ์ จึงเขียนได้ว่า **ผลรวมความร้อนที่เปลี่ยนของทุกวัตถุ = 0** (ของร้อนเสียความร้อน ΔQ < 0 เท่ากับที่ของเย็นได้รับ ΔQ > 0)\n\nวิธีทำที่ไม่สับสนเครื่องหมาย: ใช้ `ΔT = T_f − T_i` ของทุกวัตถุ แล้วบวกทุกเทอมให้เท่ากับศูนย์ `Σ m c (T_f − T_i) + Σ (±mL) = 0` (หลอมเหลว/กลายเป็นไอ ใส่ +mL, แข็งตัว/ควบแน่น ใส่ −mL) จากนั้นแก้หา T_f\n\nกรณีพิเศษที่ต้องรู้:\n\n- วัตถุเหมือนกันสองชิ้น (m, c เท่ากัน): T_f = ค่าเฉลี่ยของอุณหภูมิ\n- ของเหลวเป็นน้ำทั้งหมด (กาแฟ นม): c ตัดกัน เหลือ `T_f = Σ mT / Σ m`\n- หา c ของโลหะ: ใส่โลหะร้อนในน้ำ วัดอุณหภูมิสุดท้าย แล้วแก้หา c\n- หาความร้อนจากการเผาไหม้ต่อกรัม: ความร้อนที่น้ำและแคลอริมิเตอร์ได้รับ ÷ มวลเชื้อเพลิง\n\n**กับดักน้ำแข็ง:** เมื่อผสมน้ำแข็งกับน้ำ ให้ **ตรวจก่อนว่าความร้อนพอหลอมน้ำแข็งหมดหรือไม่** เทียบความร้อนที่น้ำอุ่นปล่อยได้เมื่อเย็นลงถึง 0 °C กับ `m_น้ำแข็ง × L_f` ถ้าไม่พอ อุณหภูมิสุดท้ายคือ **0 °C** และมีน้ำแข็งเหลือ หามวลที่ละลายจาก `m = Q_ที่มี/L_f` ถ้าคำนวณแบบปกติแล้วได้ T_f ต่ำกว่า 0 °C แปลว่าสมมติผิด (ทำนองเดียวกันกับไอน้ำที่ผ่านเข้าไปในน้ำเย็น ถ้าได้ T_f เกิน 100 °C แปลว่าไอน้ำควบแน่นไม่หมด T_f = 100 °C)',
+        th: 'โจทย์แคลอริมิเตอร์คือการแบ่งพลังงานความร้อนระหว่างของร้อนกับของเย็นในภาชนะที่ไม่มีความร้อนรั่ว พลังงานอนุรักษ์ จึงเขียนได้ว่า **ผลรวมความร้อนที่เปลี่ยนของทุกวัตถุ = 0** (ของร้อนเสียความร้อน ΔQ < 0 เท่ากับที่ของเย็นได้รับ ΔQ > 0)\n\nวิธีทำที่ไม่สับสนเครื่องหมาย: ใช้ `ΔT = T_f − T_i` ของทุกวัตถุ แล้วบวกทุกเทอมให้เท่ากับศูนย์ `Σ m c (T_f − T_i) + Σ (±mL) = 0` (หลอมเหลว/กลายเป็นไอ ใส่ +mL, แข็งตัว/ควบแน่น ใส่ −mL) จากนั้นแก้หา T_f\n\nกรณีพิเศษที่ต้องรู้:\n\n- วัตถุเหมือนกันสองชิ้น (m, c เท่ากัน): T_f = ค่าเฉลี่ยของอุณหภูมิ\n- ของเหลวเป็นน้ำทั้งหมด (กาแฟ นม): c ตัดกัน เหลือ `T_f = Σ mT / Σ m`\n- หา c ของโลหะ: ใส่โลหะร้อนในน้ำ วัดอุณหภูมิสุดท้าย แล้วแก้หา c\n- หาความร้อนจากการเผาไหม้ต่อกรัม: ความร้อนที่น้ำและแคลอริมิเตอร์ได้รับ ÷ มวลเชื้อเพลิง\n\n**กับดักน้ำแข็ง:** เมื่อผสมน้ำแข็งกับน้ำ ให้ **ตรวจก่อนว่าความร้อนพอหลอมน้ำแข็งหมดหรือไม่** เทียบความร้อนที่น้ำอุ่นปล่อยได้เมื่อเย็นลงถึง 0 °C กับ `m_{น้ำแข็ง} × L_f` ถ้าไม่พอ อุณหภูมิสุดท้ายคือ **0 °C** และมีน้ำแข็งเหลือ หามวลที่ละลายจาก `m = Q_{ที่มี}/L_f` ถ้าคำนวณแบบปกติแล้วได้ T_f ต่ำกว่า 0 °C แปลว่าสมมติผิด (ทำนองเดียวกันกับไอน้ำที่ผ่านเข้าไปในน้ำเย็น ถ้าได้ T_f เกิน 100 °C แปลว่าไอน้ำควบแน่นไม่หมด T_f = 100 °C)',
         en: 'Calorimetry shares thermal energy between hot and cold objects in a container that loses no heat. Energy is conserved, so **the sum of the heat changes of all objects = 0** (the heat lost by the hot ones, ΔQ < 0, equals the heat gained by the cold ones, ΔQ > 0).\n\nA routine with no sign confusion: use `ΔT = T_f − T_i` for every object and set the sum of all terms to zero, `Σ m c (T_f − T_i) + Σ (±mL) = 0` (+mL for melting/boiling, −mL for freezing/condensing), then solve for T_f.\n\nSpecial cases to know:\n\n- Two identical objects (same m and c): T_f is the average of their temperatures.\n- All liquids are water (coffee, milk): c cancels, leaving `T_f = Σ mT / Σ m`.\n- Finding a metal’s c: drop the hot metal in water, measure the final temperature, solve for c.\n- Heat of combustion per gram: heat gained by the water and calorimeter ÷ mass of fuel.\n\n**The ice trap:** when ice is mixed with water, **first check whether there is enough heat to melt all the ice**. Compare the heat the warm water can give up cooling to 0 °C with `m_ice × L_f`. If it is not enough, the final temperature is **0 °C** with ice left over, and the mass melted is `m = Q_available/L_f`. If the ordinary calculation gives T_f below 0 °C, the assumption was wrong. (Likewise for steam bubbled into cold water: a T_f above 100 °C means not all the steam condenses, and T_f = 100 °C.)',
       },
     },
@@ -1518,7 +1518,7 @@ const heatQuantities: Lesson = {
     {
       kind: 'formula',
       label: { th: 'ความชื้นสัมพัทธ์', en: 'Relative humidity' },
-      expr: 'RH = (vapour density present) / (saturated vapour density at same T) × 100%\nRH = ρ_sat(T_dew) / ρ_sat(T_air) × 100%',
+      expr: 'RH = (vapour density present) / (saturated vapour density {at same} T) × 100%\nRH = ρ_sat(T_dew) / ρ_sat(T_air) × 100%',
       vars: [
         { sym: 'ρ_sat(T)', meaning: { th: 'มวลไอน้ำต่อ m³ ของอากาศอิ่มตัวที่อุณหภูมิ T (ดูจากตาราง)', en: 'vapour mass per m³ of saturated air at temperature T (from a table)' } },
         { sym: 'T_dew', meaning: { th: 'จุดน้ำค้าง', en: 'dew point' } },
@@ -1529,7 +1529,7 @@ const heatQuantities: Lesson = {
     {
       kind: 'text',
       body: {
-        th: 'อากาศเย็นที่อิ่มตัวมีไอน้ำน้อยกว่าอากาศร้อนที่อิ่มตัว เมื่อทำให้อากาศเย็นลง (โดยไอน้ำเท่าเดิม) จะถึงอุณหภูมิหนึ่งที่อากาศอิ่มตัวพอดี อุณหภูมินี้คือ **จุดน้ำค้าง (dew point)** ถ้าเย็นต่ำกว่านี้ ไอน้ำจะควบแน่นออกมาเป็นน้ำค้าง หมอก หรือเมฆ (ถ้าต่ำกว่า 0 °C เป็นน้ำค้างแข็ง)\n\n- จุดน้ำค้าง **ไม่เคยสูงกว่า** อุณหภูมิอากาศ และ **เท่ากันได้** เมื่ออากาศอิ่มตัว (RH = 100%) ข้อนี้ออกในข้อสอบ 2025\n- แก้วน้ำเย็นที่มีหยดน้ำเกาะด้านนอก: ผิวแก้วเย็นกว่าจุดน้ำค้างของอากาศรอบ ๆ\n- เพราะที่จุดน้ำค้างอากาศอิ่มตัว ไอน้ำที่มีอยู่จริง = ρ_sat(T_dew) จึงได้ `RH = ρ_sat(T_dew)/ρ_sat(T_อากาศ)`\n\n**ในการบิน:** METAR รายงานอุณหภูมิ/จุดน้ำค้างคู่กัน เช่น 28/20 **ช่องห่าง (spread)** ยิ่งแคบ ยิ่งเสี่ยงหมอกและเมฆต่ำ ฐานเมฆคิวมูลัสเหนือพื้น (AGL) ประมาณได้ด้วยกฎง่าย ๆ (rule of thumb เป็นค่าประมาณเท่านั้น): **ความสูงฐานเมฆ ≈ ช่องห่าง (°C) × 400 ft** หรือ ≈ ช่องห่าง × 125 m (เหตุผล: อากาศที่ยกตัวขณะยังไม่อิ่มตัวเย็นลงราว 3 °C ต่อ 1000 ft ส่วนจุดน้ำค้างของมันลดเพียงราว 0.5 °C ต่อ 1000 ft ทั้งสองจึงเข้าใกล้กันราว 2.5 °C ต่อ 1000 ft และเมฆเริ่มก่อตัวตรงที่ทั้งสองเท่ากัน) อากาศชื้นยังเสี่ยงต่อ **การเกิดน้ำแข็งในคาร์บูเรเตอร์** ของเครื่องยนต์ลูกสูบ เพราะอากาศเย็นลงเมื่อผ่านคอคอดจนต่ำกว่าจุดน้ำค้างและจุดเยือกแข็ง',
+        th: 'อากาศเย็นที่อิ่มตัวมีไอน้ำน้อยกว่าอากาศร้อนที่อิ่มตัว เมื่อทำให้อากาศเย็นลง (โดยไอน้ำเท่าเดิม) จะถึงอุณหภูมิหนึ่งที่อากาศอิ่มตัวพอดี อุณหภูมินี้คือ **จุดน้ำค้าง (dew point)** ถ้าเย็นต่ำกว่านี้ ไอน้ำจะควบแน่นออกมาเป็นน้ำค้าง หมอก หรือเมฆ (ถ้าต่ำกว่า 0 °C เป็นน้ำค้างแข็ง)\n\n- จุดน้ำค้าง **ไม่เคยสูงกว่า** อุณหภูมิอากาศ และ **เท่ากันได้** เมื่ออากาศอิ่มตัว (RH = 100%) ข้อนี้ออกในข้อสอบ 2025\n- แก้วน้ำเย็นที่มีหยดน้ำเกาะด้านนอก: ผิวแก้วเย็นกว่าจุดน้ำค้างของอากาศรอบ ๆ\n- เพราะที่จุดน้ำค้างอากาศอิ่มตัว ไอน้ำที่มีอยู่จริง = ρ_sat(T_dew) จึงได้ `RH = ρ_sat(T_dew)/ρ_sat(T_{อากาศ})`\n\n**ในการบิน:** METAR รายงานอุณหภูมิ/จุดน้ำค้างคู่กัน เช่น 28/20 **ช่องห่าง (spread)** ยิ่งแคบ ยิ่งเสี่ยงหมอกและเมฆต่ำ ฐานเมฆคิวมูลัสเหนือพื้น (AGL) ประมาณได้ด้วยกฎง่าย ๆ (rule of thumb เป็นค่าประมาณเท่านั้น): **ความสูงฐานเมฆ ≈ ช่องห่าง (°C) × 400 ft** หรือ ≈ ช่องห่าง × 125 m (เหตุผล: อากาศที่ยกตัวขณะยังไม่อิ่มตัวเย็นลงราว 3 °C ต่อ 1000 ft ส่วนจุดน้ำค้างของมันลดเพียงราว 0.5 °C ต่อ 1000 ft ทั้งสองจึงเข้าใกล้กันราว 2.5 °C ต่อ 1000 ft และเมฆเริ่มก่อตัวตรงที่ทั้งสองเท่ากัน) อากาศชื้นยังเสี่ยงต่อ **การเกิดน้ำแข็งในคาร์บูเรเตอร์** ของเครื่องยนต์ลูกสูบ เพราะอากาศเย็นลงเมื่อผ่านคอคอดจนต่ำกว่าจุดน้ำค้างและจุดเยือกแข็ง',
         en: 'Cold saturated air holds less vapour than warm saturated air. Cool some air (keeping its vapour) and at some temperature it becomes exactly saturated: the **dew point**. Cool it further and vapour condenses out as dew, fog or cloud (as frost below 0 °C).\n\n- The dew point is **never above** the air temperature, and **can equal it** when the air is saturated (RH = 100%). This was on the 2025 paper.\n- A cold glass beading with water outside: its surface is below the dew point of the surrounding air.\n- At the dew point the air is saturated, so the vapour actually present = ρ_sat(T_dew), giving `RH = ρ_sat(T_dew)/ρ_sat(T_air)`.\n\n**In aviation:** a METAR gives temperature/dew point together, e.g. 28/20. The narrower the **spread**, the higher the risk of fog and low cloud. The cumulus base above ground (AGL) can be estimated with a rule of thumb (an approximation only): **cloud base ≈ spread (°C) × 400 ft**, or ≈ spread × 125 m. (Why: rising unsaturated air cools by about 3 °C per 1000 ft while its dew point falls only about 0.5 °C per 1000 ft, so the two close up at about 2.5 °C per 1000 ft, and cloud forms where they meet.) Humid air also brings **carburettor icing** in piston engines, because air cooling through the venturi drops below its dew point and below freezing.',
       },
     },
@@ -2357,7 +2357,7 @@ const firstLaw: Lesson = {
         en: 'The work done by a system ΔW is **positive when the system loses energy to its surroundings** (a gas expanding and pushing a piston out) and **negative when the surroundings do work on the system**, giving it energy (a piston compressing the gas).\n\nWhen a fluid at constant pressure P expands by ΔV, the force PA moves the piston a distance Δx, so the work is `PA·Δx = PΔV`. Expansion (ΔV > 0): positive work; compression (ΔV < 0): negative; no volume change: no work.\n\nSolids and liquids barely expand, so their PΔV work against the atmosphere is negligible next to the heat supplied (ΔU ≈ Q). But boiling water expands about 1700 times, so the expansion work takes about 7–8% of the latent heat.',
       },
     },
-    { kind: 'formula', label: { th: 'งานที่ของไหลทำที่ความดันคงที่', en: 'Work done by a fluid at constant pressure' }, expr: 'ΔW = P · ΔV', vars: [{ sym: 'P', meaning: { th: 'ความดัน (Pa)', en: 'pressure (Pa)' } }, { sym: 'ΔV', meaning: { th: 'V_สุดท้าย − V_เริ่มต้น (m³) 1 L = 10⁻³ m³', en: 'V_final − V_initial (m³); 1 L = 10⁻³ m³' } }] },
+    { kind: 'formula', label: { th: 'งานที่ของไหลทำที่ความดันคงที่', en: 'Work done by a fluid at constant pressure' }, expr: 'ΔW = P · ΔV', vars: [{ sym: 'P', meaning: { th: 'ความดัน (Pa)', en: 'pressure (Pa)' } }, { sym: 'ΔV', meaning: { th: '`V_{สุดท้าย} − V_{เริ่มต้น}` (m³) 1 L = 10⁻³ m³', en: 'V_final − V_initial (m³); 1 L = 10⁻³ m³' } }] },
 
     { kind: 'heading', text: { th: '4. กฎข้อที่หนึ่งของอุณหพลศาสตร์ (First law)', en: '4. The first law of thermodynamics' } },
     {
@@ -2464,7 +2464,7 @@ const firstLaw: Lesson = {
     {
       kind: 'text',
       body: {
-        th: '**เครื่องยนต์จริงเทียบกับคาร์โนต์:** โจทย์มักบอกว่าเครื่องจริงมีประสิทธิภาพเป็นเศษส่วนหนึ่งของคาร์โนต์ เช่น 30% ของคาร์โนต์ → `e = 0.30 × (1 − T_c/T_h)` แล้วหาความร้อนที่ต้องให้ต่อวินาที `Q_h = W/e` และความร้อนที่ทิ้ง `Q_c = Q_h − W` (ระวัง: "30% ของคาร์โนต์" ไม่ใช่ "ประสิทธิภาพ 30%")\n\n**ตู้เย็นและปั๊มความร้อน (เครื่องยนต์ทำงานกลับทาง):** ใส่งาน W เพื่อดึงความร้อน Q_c จากที่เย็นแล้วทิ้ง `Q_h = Q_c + W` ให้ที่ร้อน ความคุ้มค่าวัดด้วย **สัมประสิทธิ์สมรรถนะ (coefficient of performance, COP)** ซึ่งมากกว่า 1 ได้ (ไม่ใช่ประสิทธิภาพ):\n\n- **ตู้เย็น/เครื่องปรับอากาศ** (สิ่งที่ต้องการคือความร้อนที่ดึงออก): `COP = Q_c/W` สูงสุด (คาร์โนต์) `T_c/(T_h − T_c)`\n- **ปั๊มความร้อน** (สิ่งที่ต้องการคือความร้อนที่ส่งเข้าบ้าน): `COP = Q_h/W` สูงสุด `T_h/(T_h − T_c)` และ `COP_ปั๊ม = COP_ตู้เย็น + 1`\n\nใช้เคลวินเสมอ ยิ่งอุณหภูมิสองฝั่งต่างกันมาก COP ยิ่งต่ำ (ช่องฟรีซกินไฟมากกว่าช่องธรรมดา)',
+        th: '**เครื่องยนต์จริงเทียบกับคาร์โนต์:** โจทย์มักบอกว่าเครื่องจริงมีประสิทธิภาพเป็นเศษส่วนหนึ่งของคาร์โนต์ เช่น 30% ของคาร์โนต์ → `e = 0.30 × (1 − T_c/T_h)` แล้วหาความร้อนที่ต้องให้ต่อวินาที `Q_h = W/e` และความร้อนที่ทิ้ง `Q_c = Q_h − W` (ระวัง: "30% ของคาร์โนต์" ไม่ใช่ "ประสิทธิภาพ 30%")\n\n**ตู้เย็นและปั๊มความร้อน (เครื่องยนต์ทำงานกลับทาง):** ใส่งาน W เพื่อดึงความร้อน Q_c จากที่เย็นแล้วทิ้ง `Q_h = Q_c + W` ให้ที่ร้อน ความคุ้มค่าวัดด้วย **สัมประสิทธิ์สมรรถนะ (coefficient of performance, COP)** ซึ่งมากกว่า 1 ได้ (ไม่ใช่ประสิทธิภาพ):\n\n- **ตู้เย็น/เครื่องปรับอากาศ** (สิ่งที่ต้องการคือความร้อนที่ดึงออก): `COP = Q_c/W` สูงสุด (คาร์โนต์) `T_c/(T_h − T_c)`\n- **ปั๊มความร้อน** (สิ่งที่ต้องการคือความร้อนที่ส่งเข้าบ้าน): `COP = Q_h/W` สูงสุด `T_h/(T_h − T_c)` และ `COP_{ปั๊ม} = COP_{ตู้เย็น} + 1`\n\nใช้เคลวินเสมอ ยิ่งอุณหภูมิสองฝั่งต่างกันมาก COP ยิ่งต่ำ (ช่องฟรีซกินไฟมากกว่าช่องธรรมดา)',
         en: '**Real engines against Carnot:** problems often give a real engine’s efficiency as a fraction of Carnot, e.g. 30% of Carnot → `e = 0.30 × (1 − T_c/T_h)`. Then the heat needed per second is `Q_h = W/e` and the heat rejected is `Q_c = Q_h − W`. (Careful: “30% of Carnot” is not “30% efficient”.)\n\n**Refrigerators and heat pumps (an engine run backwards):** work W is put in to draw heat Q_c from the cold side and dump `Q_h = Q_c + W` on the hot side. Their value is measured by the **coefficient of performance (COP)**, which can exceed 1 (it is not an efficiency):\n\n- **Refrigerator / air conditioner** (what you want is the heat removed): `COP = Q_c/W`, at most (Carnot) `T_c/(T_h − T_c)`.\n- **Heat pump** (what you want is the heat delivered to the house): `COP = Q_h/W`, at most `T_h/(T_h − T_c)`, and `COP_pump = COP_fridge + 1`.\n\nAlways in kelvin. The bigger the temperature gap, the lower the COP (a freezer uses more power than a fridge compartment).',
       },
     },
@@ -2775,7 +2775,7 @@ const firstLaw: Lesson = {
         NONE,
       ],
       answer: 0,
-      explain: { th: 'กลับสภาวะเดิม U เป็นตัวแปรสถานะ ΔU = 0 กฎข้อที่หนึ่งให้ `Q_สุทธิ = W_สุทธิ` = พื้นที่ในวง ทั้งคู่ไม่จำเป็นต้องเป็นศูนย์', en: 'Back at the starting state, and U is a state variable, so ΔU = 0, and the first law gives `Q_net = W_net` = the enclosed area. Neither needs to be zero.' },
+      explain: { th: 'กลับสภาวะเดิม U เป็นตัวแปรสถานะ ΔU = 0 กฎข้อที่หนึ่งให้ `Q_{สุทธิ} = W_{สุทธิ}` = พื้นที่ในวง ทั้งคู่ไม่จำเป็นต้องเป็นศูนย์', en: 'Back at the starting state, and U is a state variable, so ΔU = 0, and the first law gives `Q_net = W_net` = the enclosed area. Neither needs to be zero.' },
       lesson: 'tang/physics/thermo-first-law',
     },
     {
@@ -2866,14 +2866,14 @@ const entropy: Lesson = {
     {
       kind: 'text',
       body: {
-        th: '**เอนโทรปี S** เป็น **ตัวแปรสถานะ** เหมือน P, V, T และ U: ระบบที่อยู่ในสภาวะสมดุลหนึ่ง ๆ มีเอนโทรปีค่าเดียว ไม่ขึ้นกับว่ามาถึงสภาวะนั้นอย่างไร\n\nเมื่อระบบที่อุณหภูมิสัมบูรณ์ T ได้รับความร้อน ΔQ ในกระบวนการ **ผันกลับได้ (reversible)** เอนโทรปีของระบบเปลี่ยน `ΔS = ΔQ/T` หน่วย **J/K** · ความร้อนเข้า (ΔQ > 0) เอนโทรปีเพิ่ม · ความร้อนออก เอนโทรปีลด\n\n**กระบวนการผันกลับได้** คือกระบวนการที่ตัวแปร P, V, T, U มีค่าแน่นอนตลอดทาง (ระบบอยู่ใกล้สมดุลทุกขณะ เปลี่ยนแปลงช้ามาก) และถ้าย้อนกระบวนการ ระบบกับสิ่งแวดล้อมกลับสู่สภาพเดิมทุกอย่าง กระบวนการจริงทุกอย่างผันกลับไม่ได้ เช่น แก๊สพุ่งเข้าที่ว่างเปล่า ความร้อนไหลผ่านผลต่างอุณหภูมิมาก ๆ แรงเสียดทาน แต่เพราะ S เป็นตัวแปรสถานะ เราหา ΔS ของกระบวนการจริงได้โดยคิดผ่านเส้นทางผันกลับได้ที่เชื่อมสองสภาวะเดียวกัน\n\n**การใช้สูตรในกรณีต่าง ๆ:**\n\n- **อุณหภูมิคงที่** (เช่น หลอมเหลว เดือด หรือแก๊สอุดมคติขยายตัวอุณหภูมิคงที่): `ΔS = Q/T` ตรง ๆ เช่น หลอมน้ำแข็ง `ΔS = mL_f/T` และแก๊สอุดมคติ `ΔS = nR ln(V₂/V₁) = (m/M)R ln(V₂/V₁)` (เพราะ Q = W = nRT ln(V₂/V₁)) ขยายตัว ΔS บวก ถูกอัด ΔS ลบ\n- **อุณหภูมิเปลี่ยนเล็กน้อย:** ใช้อุณหภูมิเฉลี่ย `ΔS ≈ mcΔT / T_avg` (วิธีของ Schaum)\n- **อุณหภูมิเปลี่ยนมาก:** แบ่งเป็นช่วงเล็ก ๆ แล้วรวม ได้สูตรที่แม่นยำ `ΔS = mc ln(T₂/T₁)` (สองวิธีให้ค่าใกล้กันมากเมื่อ ΔT เล็กเทียบกับ T)\n- **ความร้อน Q ไหลจากแหล่งร้อน T_h ไปแหล่งเย็น T_c:** `ΔS_รวม = −Q/T_h + Q/T_c > 0` เสมอเพราะ T_c < T_h แหล่งเย็นได้เอนโทรปีมากกว่าที่แหล่งร้อนเสีย',
+        th: '**เอนโทรปี S** เป็น **ตัวแปรสถานะ** เหมือน P, V, T และ U: ระบบที่อยู่ในสภาวะสมดุลหนึ่ง ๆ มีเอนโทรปีค่าเดียว ไม่ขึ้นกับว่ามาถึงสภาวะนั้นอย่างไร\n\nเมื่อระบบที่อุณหภูมิสัมบูรณ์ T ได้รับความร้อน ΔQ ในกระบวนการ **ผันกลับได้ (reversible)** เอนโทรปีของระบบเปลี่ยน `ΔS = ΔQ/T` หน่วย **J/K** · ความร้อนเข้า (ΔQ > 0) เอนโทรปีเพิ่ม · ความร้อนออก เอนโทรปีลด\n\n**กระบวนการผันกลับได้** คือกระบวนการที่ตัวแปร P, V, T, U มีค่าแน่นอนตลอดทาง (ระบบอยู่ใกล้สมดุลทุกขณะ เปลี่ยนแปลงช้ามาก) และถ้าย้อนกระบวนการ ระบบกับสิ่งแวดล้อมกลับสู่สภาพเดิมทุกอย่าง กระบวนการจริงทุกอย่างผันกลับไม่ได้ เช่น แก๊สพุ่งเข้าที่ว่างเปล่า ความร้อนไหลผ่านผลต่างอุณหภูมิมาก ๆ แรงเสียดทาน แต่เพราะ S เป็นตัวแปรสถานะ เราหา ΔS ของกระบวนการจริงได้โดยคิดผ่านเส้นทางผันกลับได้ที่เชื่อมสองสภาวะเดียวกัน\n\n**การใช้สูตรในกรณีต่าง ๆ:**\n\n- **อุณหภูมิคงที่** (เช่น หลอมเหลว เดือด หรือแก๊สอุดมคติขยายตัวอุณหภูมิคงที่): `ΔS = Q/T` ตรง ๆ เช่น หลอมน้ำแข็ง `ΔS = mL_f/T` และแก๊สอุดมคติ `ΔS = nR ln(V₂/V₁) = (m/M)R ln(V₂/V₁)` (เพราะ Q = W = nRT ln(V₂/V₁)) ขยายตัว ΔS บวก ถูกอัด ΔS ลบ\n- **อุณหภูมิเปลี่ยนเล็กน้อย:** ใช้อุณหภูมิเฉลี่ย `ΔS ≈ mcΔT / T_avg` (วิธีของ Schaum)\n- **อุณหภูมิเปลี่ยนมาก:** แบ่งเป็นช่วงเล็ก ๆ แล้วรวม ได้สูตรที่แม่นยำ `ΔS = mc ln(T₂/T₁)` (สองวิธีให้ค่าใกล้กันมากเมื่อ ΔT เล็กเทียบกับ T)\n- **ความร้อน Q ไหลจากแหล่งร้อน T_h ไปแหล่งเย็น T_c:** `ΔS_{รวม} = −Q/T_h + Q/T_c > 0` เสมอเพราะ T_c < T_h แหล่งเย็นได้เอนโทรปีมากกว่าที่แหล่งร้อนเสีย',
         en: '**Entropy S** is a **state variable**, like P, V, T and U: a system in a given equilibrium state has one value of entropy, however it got there.\n\nWhen a system at absolute temperature T takes in heat ΔQ in a **reversible** process, its entropy changes by `ΔS = ΔQ/T`, in **J/K**. Heat in (ΔQ > 0): entropy rises. Heat out: entropy falls.\n\nA **reversible process** is one in which P, V, T and U are well defined all the way (the system is always close to equilibrium, changing very slowly), and reversing it returns the system and its surroundings exactly to how they were. Every real process is irreversible: gas rushing into a vacuum, heat flowing across a large temperature difference, friction. But since S is a state variable, we can find ΔS for a real process by working along any reversible path between the same two states.\n\n**Using the formula in different cases:**\n\n- **Constant temperature** (melting, boiling, or isothermal expansion of an ideal gas): `ΔS = Q/T` directly. Melting ice: `ΔS = mL_f/T`. Ideal gas: `ΔS = nR ln(V₂/V₁) = (m/M)R ln(V₂/V₁)` (because Q = W = nRT ln(V₂/V₁)); positive on expansion, negative on compression.\n- **Small temperature change:** use the average temperature, `ΔS ≈ mcΔT / T_avg` (Schaum’s method).\n- **Large temperature change:** add up small steps to get the exact `ΔS = mc ln(T₂/T₁)`. (The two agree closely when ΔT is small compared with T.)\n- **Heat Q flowing from a hot reservoir T_h to a cold one T_c:** `ΔS_total = −Q/T_h + Q/T_c > 0`, always, because T_c < T_h: the cold side gains more entropy than the hot side loses.',
       },
     },
     {
       kind: 'formula',
       label: { th: 'การเปลี่ยนเอนโทรปี', en: 'Entropy change' },
-      expr: 'ΔS = ΔQ / T   (reversible, T in kelvin)\nmelting/boiling: ΔS = mL / T      ideal gas, isothermal: ΔS = nR ln(V₂/V₁)\nheating: ΔS = mc ln(T₂/T₁) ≈ mcΔT / T_avg',
+      expr: 'ΔS = ΔQ / T   (reversible, T in kelvin)\nmelting/boiling: ΔS = mL / T      {ideal gas}, isothermal: ΔS = nR ln(V₂/V₁)\nheating: ΔS = mc ln(T₂/T₁) ≈ mcΔT / T_avg',
       vars: [
         { sym: 'ΔS', meaning: { th: 'การเปลี่ยนเอนโทรปี (J/K)', en: 'entropy change (J/K)' } },
         { sym: 'ΔQ', meaning: { th: 'ความร้อนที่ระบบได้รับ (J) เข้า + ออก −', en: 'heat taken in by the system (J); in +, out −' } },
@@ -2951,7 +2951,7 @@ const entropy: Lesson = {
       answer: 0,
       steps: [
         { th: 'แหล่งร้อนเสียความร้อน: `ΔS_h = −1200/500 = −2.4 J/K` · แหล่งเย็นได้ความร้อน: `ΔS_c = +1200/300 = +4.0 J/K`', en: 'Hot reservoir loses heat: `ΔS_h = −1200/500 = −2.4 J/K` · cold reservoir gains it: `ΔS_c = +1200/300 = +4.0 J/K`.' },
-        { th: '`ΔS_รวม = −2.4 + 4.0 = +1.6 J/K` ตอบ A เป็นบวกตามกฎข้อที่สอง (ถ้าความร้อนไหลกลับจากเย็นไปร้อนเอง จะได้ −1.6 J/K ซึ่งเป็นไปไม่ได้)', en: '`ΔS_total = −2.4 + 4.0 = +1.6 J/K`. Answer A: positive, as the second law requires. (Heat flowing back from cold to hot by itself would give −1.6 J/K, which is impossible.)' },
+        { th: '`ΔS_{รวม} = −2.4 + 4.0 = +1.6 J/K` ตอบ A เป็นบวกตามกฎข้อที่สอง (ถ้าความร้อนไหลกลับจากเย็นไปร้อนเอง จะได้ −1.6 J/K ซึ่งเป็นไปไม่ได้)', en: '`ΔS_total = −2.4 + 4.0 = +1.6 J/K`. Answer A: positive, as the second law requires. (Heat flowing back from cold to hot by itself would give −1.6 J/K, which is impossible.)' },
         { th: '0 J/K คิดว่าพลังงานอนุรักษ์จึงเอนโทรปีอนุรักษ์ด้วย (ไม่จริง) 6.4 J/K บวกขนาดทั้งสองโดยไม่สนเครื่องหมาย', en: '0 J/K assumes that since energy is conserved, entropy must be too (it is not); 6.4 J/K adds the sizes, ignoring signs.' },
       ],
       calc: { got: () => -1200 / 500 + 1200 / 300, want: 1.6, tol: 1e-9 },
@@ -3211,7 +3211,7 @@ const entropy: Lesson = {
         NONE,
       ],
       answer: 1,
-      explain: { th: 'ผันกลับได้ = ช้า ใกล้สมดุล ไม่มีการสูญเสีย ย้อนแล้วทุกอย่าง (รวมสิ่งแวดล้อม) คืนเดิม ΔS_รวม = 0 กระบวนการเร็วมากคืออะเดียแบติก (ซึ่งโดยทั่วไปผันกลับไม่ได้) วัฏจักรจริงกลับสภาวะเดิมได้แต่สิ่งแวดล้อมเปลี่ยน แรงเสียดทานทำให้ผันกลับไม่ได้', en: 'Reversible = slow, near equilibrium, no losses; reversing it restores everything, surroundings included, and total ΔS = 0. A very fast process is adiabatic (and generally irreversible); a real cycle returns the system but changes the surroundings; friction makes a process irreversible.' },
+      explain: { th: 'ผันกลับได้ = ช้า ใกล้สมดุล ไม่มีการสูญเสีย ย้อนแล้วทุกอย่าง (รวมสิ่งแวดล้อม) คืนเดิม `ΔS_{รวม} = 0` กระบวนการเร็วมากคืออะเดียแบติก (ซึ่งโดยทั่วไปผันกลับไม่ได้) วัฏจักรจริงกลับสภาวะเดิมได้แต่สิ่งแวดล้อมเปลี่ยน แรงเสียดทานทำให้ผันกลับไม่ได้', en: 'Reversible = slow, near equilibrium, no losses; reversing it restores everything, surroundings included, and total ΔS = 0. A very fast process is adiabatic (and generally irreversible); a real cycle returns the system but changes the surroundings; friction makes a process irreversible.' },
       lesson: 'tang/physics/entropy',
     },
     {

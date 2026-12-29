@@ -136,8 +136,8 @@ function CircleFigure({ lang, params }: FigureProps) {
         <Readout
           rows={[
             { label: 'F = |q|vB', value: `${sci(F)} N`, color: C.warm },
-            { label: 'r = mv / |q|B', value: `${sci(r)} m`, strong: true, color: C.accent },
-            { label: 'T = 2πm / |q|B', value: `${sci(T)} s` },
+            { label: 'r = mv/(|q|B)', value: `${sci(r)} m`, strong: true, color: C.accent },
+            { label: 'T = 2πm/(|q|B)', value: `${sci(T)} s` },
             { label: 'f = 1 / T', value: `${sci(1 / T)} Hz` },
           ]}
         />
@@ -458,13 +458,13 @@ function FieldSourceFigure({ lang, params }: FigureProps) {
         <Readout
           rows={[
             {
-              label: src === 'wire' ? 'B = μ0 I / 2πr' : src === 'loop' ? 'B = μ0 N I / 2a' : 'B = μ0 n I',
+              label: src === 'wire' ? 'B = μ₀I/(2πr)' : src === 'loop' ? 'B = μ₀NI/(2a)' : 'B = μ₀ n I',
               value: `${sci(B)} T`,
               strong: true,
               color: C.green,
             },
             { label: 'B (gauss)', value: `${sci(B * 1e4)} G` },
-            { label: 'μ0', value: '4π × 10⁻⁷ T·m/A' },
+            { label: 'μ₀', value: '4π × 10⁻⁷ T·m/A' },
           ]}
         />
       }
@@ -654,7 +654,7 @@ function GeneratorFigure({ lang, params }: FigureProps) {
         <Readout
           rows={[
             { label: 'ω = 2πf', value: `${fmt(w, 1)} rad/s` },
-            { label: 'Φmax = BA', value: `${sci(phiMax)} Wb` },
+            { label: 'Φ_max = BA', value: `${sci(phiMax)} Wb` },
             { label: 'emf₀ = NBAω', value: `${fmt(emf0, 1)} V`, strong: true, color: C.accent },
             { label: dc ? (th ? 'ค่าเฉลี่ย = 0.637 emf₀' : 'average = 0.637 emf₀') : 'emf_rms = 0.707 emf₀', value: `${fmt(dc ? (2 / Math.PI) * emf0 : emf0 / Math.SQRT2, 1)} V` },
           ]}
@@ -830,7 +830,7 @@ function TimeConstantFigure({ lang, params }: FigureProps) {
               { value: 'rl', label: th ? 'RL กระแสเพิ่ม' : 'RL build-up' },
             ]}
           />
-          <Slider label={th ? 'แรงเคลื่อน E (หรือแรงดันเริ่ม)' : 'emf E (or starting voltage)'} value={emf} min={1} max={24} step={1} unit="V" onChange={setEmf} />
+          <Slider label={th ? 'แรงเคลื่อน ℰ (หรือแรงดันเริ่ม)' : 'emf ℰ (or starting voltage)'} value={emf} min={1} max={24} step={1} unit="V" onChange={setEmf} />
           {rc && <Slider label="R" value={Rk} min={10} max={500} step={10} unit="kΩ" onChange={setRk} />}
           {rc && <Slider label="C" value={Cu} min={5} max={200} step={5} unit="μF" onChange={setCu} />}
           {!rc && <Slider label="L" value={Lh} min={0.05} max={2} step={0.05} unit="H" onChange={setLh} />}
@@ -844,10 +844,10 @@ function TimeConstantFigure({ lang, params }: FigureProps) {
             { label: 't', value: `${sci(tNow)} s (= ${fmt(x, 2)}τ)` },
             ...(rc
               ? [
-                  { label: mode === 'rc-charge' ? 'q = CE(1 − e^(−t/τ))' : 'q = q₀e^(−t/τ)', value: `${sci((mode === 'rc-charge' ? 1 - ex : ex) * q0)} C`, color: C.violet },
+                  { label: mode === 'rc-charge' ? 'q = Cℰ(1 − e^(−t/τ))' : 'q = q₀e^(−t/τ)', value: `${sci((mode === 'rc-charge' ? 1 - ex : ex) * q0)} C`, color: C.violet },
                   { label: 'i = i₀e^(−t/τ)', value: `${sci(i0 * ex)} A`, color: C.warm },
                 ]
-              : [{ label: 'i = (E/R)(1 − e^(−t/τ))', value: `${sci(i0 * (1 - ex))} A`, color: C.warm }]),
+              : [{ label: 'i = (ℰ/R)(1 − e^(−t/τ))', value: `${sci(i0 * (1 - ex))} A`, color: C.warm }]),
           ]}
         />
       }
@@ -869,7 +869,7 @@ function TimeConstantFigure({ lang, params }: FigureProps) {
         <circle cx={px(x)} cy={py(curveFn(x))} r={5} fill={rc ? C.violet : C.warm} />
         {rc && <circle cx={px(x)} cy={py(curFn(x))} r={4} fill={C.warm} />}
         <Label x={px(5)} y={gy - 8} anchor="end" size={11} color={C.dim}>
-          {mainLabel === 'q' ? (mode === 'rc-charge' ? (th ? 'q → CE เมื่อ t ยาว' : 'q → CE after a long time') : th ? 'q และ i ลดลง 37% ทุก τ' : 'q and i drop to 37% each τ') : th ? 'i → E/R เมื่อ t ยาว' : 'i → E/R after a long time'}
+          {mainLabel === 'q' ? (mode === 'rc-charge' ? (th ? 'q → Cℰ เมื่อ t ยาว' : 'q → Cℰ after a long time') : th ? 'q และ i ลดลง 37% ทุก τ' : 'q and i drop to 37% each τ') : th ? 'i → ℰ/R เมื่อ t ยาว' : 'i → ℰ/R after a long time'}
         </Label>
       </Stage>
     </FigureFrame>
@@ -943,13 +943,13 @@ function RlcFigure({ lang, params }: FigureProps) {
         <Readout
           rows={[
             { label: 'X_L = 2πfL', value: `${fmt(XL, 1)} Ω`, color: C.green },
-            { label: 'X_C = 1/2πfC', value: `${fmt(XC, 1)} Ω`, color: C.violet },
+            { label: 'X_C = 1/(2πfC)', value: `${fmt(XC, 1)} Ω`, color: C.violet },
             { label: 'Z', value: `${fmt(Z, 1)} Ω`, strong: true },
             { label: 'I = V/Z', value: `${fmt(I, 3)} A`, color: C.warm },
             { label: 'φ', value: `${fmt((phi * 180) / Math.PI, 1)}° ${X > 0.05 ? (th ? '(V นำ I)' : '(V leads)') : X < -0.05 ? (th ? '(V ตาม I)' : '(V lags)') : ''}` },
             { label: 'cosφ', value: fmt(pf, 3) },
             { label: 'P = VI cosφ', value: `${fmt(P, 1)} W` },
-            { label: 'f₀ = 1/2π√LC', value: `${fmt(f0, 1)} Hz`, color: C.accent },
+            { label: 'f₀ = 1/(2π√(LC))', value: `${fmt(f0, 1)} Hz`, color: C.accent },
           ]}
         />
       }
@@ -1044,7 +1044,7 @@ function TransformerFigure({ lang, params }: FigureProps) {
           {fmt(V1, 0)} V
         </Label>
         <Label x={100} y={170} anchor="middle" size={11} color={C.dim}>
-          N₁ = {N1}
+          {`N₁ = ${N1}`}
         </Label>
         <Label x={470} y={40} anchor="middle" size={12} weight={600} color={C.green}>
           {th ? 'ทุติยภูมิ' : 'Secondary'}
@@ -1053,7 +1053,7 @@ function TransformerFigure({ lang, params }: FigureProps) {
           {fmt(V2, 1)} V
         </Label>
         <Label x={480} y={170} anchor="middle" size={11} color={C.dim}>
-          N₂ = {N2}
+          {`N₂ = ${N2}`}
         </Label>
         <Label x={280} y={285} anchor="middle" size={12} weight={600} color={C.ink}>
           {N1 === N2 ? (th ? 'อัตราส่วน 1:1 แรงดันเท่าเดิม' : '1:1, voltage unchanged') : up ? (th ? 'แปลงขึ้น (step-up): V เพิ่ม I ลด' : 'Step-up: V rises, I falls') : th ? 'แปลงลง (step-down): V ลด I เพิ่ม' : 'Step-down: V falls, I rises'}

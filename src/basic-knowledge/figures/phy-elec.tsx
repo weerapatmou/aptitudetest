@@ -320,7 +320,7 @@ function CoulombFigure({ lang, params }: FigureProps) {
         })}
         <line x1={x1} y1={cy + 34} x2={x2} y2={cy + 34} stroke={C.dim} strokeDasharray="4 4" />
         <Label x={W / 2} y={cy + 50} anchor="middle" size={12} color={C.dim}>
-          r = {r} cm
+          {`r = ${r} cm`}
         </Label>
         {F > 0 && (
           <>
@@ -347,7 +347,7 @@ function CoulombFigure({ lang, params }: FigureProps) {
               {c.q > 0 ? '+' : c.q < 0 ? '−' : '0'}
             </Label>
             <Label x={c.x} y={cy - 22} anchor="middle" size={12} weight={600} color={chargeFill(c.q)}>
-              {c.name} = {c.q < 0 ? `−${Math.abs(c.q)}` : c.q} µC
+              {`${c.name} = ${c.q < 0 ? `−${Math.abs(c.q)}` : c.q} μC`}
             </Label>
           </g>
         ))}
@@ -458,7 +458,7 @@ function AccelFigure({ lang, params }: FigureProps) {
         </Label>
         <line x1={left} y1={226} x2={right} y2={226} stroke={C.dim} />
         <Label x={(left + right) / 2} y={242} anchor="middle" size={12} color={C.dim}>
-          d = {d} mm · V = {V} V
+          {`d = ${d} mm · V = ${V} V`}
         </Label>
         <Label x={548} y={110} anchor="end" size={12} color={C.dim}>
           {kind === 'e' ? (th ? 'ประจุลบวิ่ง' : 'Negative charge') : th ? 'ประจุบวกวิ่ง' : 'Positive charge'}
@@ -594,7 +594,7 @@ function CapacitorFigure({ lang, params }: FigureProps) {
           <>
             <rect x={cx - pw / 2} y={yt + 3} width={pw} height={yb - yt - 6} fill={C.amber} opacity={clamp(0.06 + 0.035 * Kd, 0, 0.35)} />
             <Label x={cx + pw / 2} y={yb + 18} anchor="end" size={12} color={C.amber}>
-              K = {fmt(Kd, 1)}
+              {`K = ${fmt(Kd, 1)}`}
             </Label>
           </>
         )}
@@ -624,7 +624,7 @@ function CapacitorFigure({ lang, params }: FigureProps) {
           −Q
         </Label>
         <Label x={cx - pw / 2} y={yb + 18} size={12} color={C.dim}>
-          d = {fmt(d, 1)} mm
+          {`d = ${fmt(d, 1)} mm`}
         </Label>
         <Label x={548} y={276} anchor="end" size={11} color={C.dim}>
           {mode === 'on' ? (th ? 'ต่อแบตไว้: V คงที่ Q เปลี่ยนตาม C' : 'Connected: V fixed, Q follows C') : th ? 'ถอดแบต: Q คงที่ V = Q/C เปลี่ยน' : 'Isolated: Q fixed, V = Q/C changes'}
@@ -875,7 +875,7 @@ function PowerFigure({ lang, params }: FigureProps) {
       readout={
         <Readout
           rows={[
-            { label: 'R = V²rated/Prated', value: `${fmt(R, 1)} Ω` },
+            { label: 'R = V_rated²/P_rated', value: `${fmt(R, 1)} Ω` },
             { label: 'I = V/R', value: `${fmt(I, 3)} A` },
             { label: 'P = V²/R', value: `${fmt(P, 1)} W`, strong: true, color: over ? C.red : C.green },
             { label: th ? 'เทียบพิกัด' : 'vs rated', value: `${fmt(ratio * 100, 0)} %` },
@@ -919,7 +919,7 @@ function PowerFigure({ lang, params }: FigureProps) {
           {fmt(Wh / 1000, 3)} kW·h
         </Label>
         <Label x={430} y={140} anchor="middle" size={12} color={C.dim}>
-          t = {fmt(hours, 1)} h
+          {`t = ${fmt(hours, 1)} h`}
         </Label>
         <Label x={430} y={166} anchor="middle" size={12} color={C.dim}>
           {th ? 'พลังงาน = P × t' : 'Energy = P × t'}
@@ -988,8 +988,8 @@ function NetworkFigure({ lang, params }: FigureProps) {
         <Readout
           rows={[
             { label: 'R∥ = R₂R₃/(R₂+R₃)', value: `${fmt(Rp, 2)} Ω` },
-            { label: 'Req = R₁ + R∥ + r', value: `${fmt(Rext + r, 2)} Ω`, strong: true },
-            { label: 'I = ℰ/Req', value: `${fmt(I, 2)} A`, strong: true, color: C.red },
+            { label: 'R_eq = R₁ + R∥ + r', value: `${fmt(Rext + r, 2)} Ω`, strong: true },
+            { label: 'I = ℰ/R_eq', value: `${fmt(I, 2)} A`, strong: true, color: C.red },
             { label: th ? 'แรงดันที่ขั้ว' : 'Terminal V', value: `${fmt(Vt, 2)} V` },
             { label: 'V₁ = IR₁', value: `${fmt(V1, 2)} V` },
             { label: 'V∥ = IR∥', value: `${fmt(Vp, 2)} V` },
@@ -1015,10 +1015,10 @@ function NetworkFigure({ lang, params }: FigureProps) {
         <Dots pts={b2} shift={ph2} color={C.accent} gap={32} />
         <Dots pts={b3} shift={ph3} color={C.teal} gap={32} />
         <Label x={220} y={92} anchor="middle" size={11} color={C.dim}>
-          V₁ = {fmt(V1, 2)} V
+          {`V₁ = ${fmt(V1, 2)} V`}
         </Label>
         <Label x={430} y={244} anchor="middle" size={11} color={C.dim}>
-          V∥ = {fmt(Vp, 2)} V
+          {`V∥ = ${fmt(Vp, 2)} V`}
         </Label>
         <Label x={220} y={244} anchor="middle" size={11} color={C.dim}>
           {th ? `โหนด: I = I₂ + I₃ = ${fmt(I2 + I3, 2)} A` : `Node: I = I₂ + I₃ = ${fmt(I2 + I3, 2)} A`}

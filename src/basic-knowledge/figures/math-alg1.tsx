@@ -2,6 +2,7 @@ import { useEffect, useId, useState } from 'react';
 import type { ComponentType, ReactElement } from 'react';
 import type { FigureProps } from '../types';
 import { Axes, C, FigureFrame, Label, Readout, Slider, Stage, Toggle, fmt, useAnim } from './kit';
+import { htmlText } from '../math';
 
 // Figures for Tang Algebra I (College Panda ch. 1–9), ids start with ma1-.
 // Every figure: sliders change the inputs, the readout shows the rule with the
@@ -385,7 +386,7 @@ function ScaleFigure({ lang, params }: FigureProps) {
       readout={
         <Readout
           rows={[
-            { label: th ? 'สูตร' : 'formula', value: shape === 'inverse' ? 'F_new = F/k²' : shape === 'cube' ? 'V_new = k³V' : 'A_new = k²A' },
+            { label: th ? 'สูตร' : 'formula', value: htmlText(shape === 'inverse' ? 'F_new = F/k²' : shape === 'cube' ? 'V_new = k³V' : 'A_new = k²A') },
             { label: power === -2 ? `1/${fmt(k, 2)}²` : `${fmt(k, 2)}${sup(power)}`, value: fmt(factor, 4), strong: true, color: C.accent },
             { label: th ? 'เปลี่ยน' : 'change', value: `${change >= 0 ? '+' : ''}${fmt(change, 2)}%`, strong: true, color: change >= 0 ? C.green : C.red },
           ]}
@@ -592,7 +593,7 @@ function AreaModelFigure({ lang, params }: FigureProps) {
         <Label x={420} y={70} size={12} color={C.dim}>{th ? '1) หน้า × หน้า' : '1) first × first'}</Label>
         <Label x={420} y={92} size={12} color={C.dim}>{th ? '2) นอก + ใน = พจน์กลาง' : '2) outer + inner = middle'}</Label>
         <Label x={420} y={114} size={12} color={C.dim}>{th ? '3) หลัง × หลัง' : '3) last × last'}</Label>
-        <Label x={420} y={150} size={12} color={C.red} weight={700}>{th ? 'สีแดง = ค่าลบ' : 'red = negative'}</Label>
+        <Label x={420} y={150} size={12} color={C.red} weight={700}>{th ? 'สีแดง = ค่าลบ' : '{red} = negative'}</Label>
       </Stage>
     </FigureFrame>
   );

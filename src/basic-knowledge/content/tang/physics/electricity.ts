@@ -88,7 +88,7 @@ const electricField: Lesson = {
     {
       kind: 'formula',
       label: { th: 'แรงในตัวกลางที่มีค่าคงที่ไดอิเล็กทริก K', en: 'Force in a medium of dielectric constant K' },
-      expr: 'F = (1/4πε) |q₁q₂| / r² = (k/K) |q₁q₂| / r²      ε = Kε₀',
+      expr: 'F = (1/(4πε)) |q₁q₂| / r² = (k/K) |q₁q₂| / r²      ε = Kε₀',
       vars: [
         { sym: 'K', meaning: { th: 'ค่าคงที่ไดอิเล็กทริก (ไม่มีหน่วย) แรงลดลง K เท่า', en: 'dielectric constant (no unit); the force is K times smaller' } },
         { sym: 'ε', meaning: { th: 'สภาพยอมของวัสดุ', en: 'permittivity of the material' } },
@@ -185,7 +185,7 @@ const electricField: Lesson = {
     {
       kind: 'formula',
       label: { th: 'สนามไฟฟ้าของจุดประจุ', en: 'Field of a point charge' },
-      expr: 'E = k |q| / r² = (1/4πε₀) |q| / r²',
+      expr: 'E = k |q| / r² = (1/(4πε₀)) |q| / r²',
       vars: [
         { sym: 'r', meaning: { th: 'ระยะจากประจุถึงจุดที่สนใจ (m)', en: 'distance from the charge to the point (m)' } },
         { sym: 'ทิศ / direction', meaning: { th: 'ออกจากประจุบวก เข้าหาประจุลบ', en: 'away from a positive charge, toward a negative one' } },
@@ -196,14 +196,14 @@ const electricField: Lesson = {
     {
       kind: 'text',
       body: {
-        th: 'แรงที่ประจุตัวหนึ่งได้รับจากประจุหลายตัว = **ผลรวมแบบเวกเตอร์** ของแรงจากแต่ละตัว (คิดทีละคู่เหมือนตัวอื่นไม่มีอยู่) สนามไฟฟ้าที่จุดหนึ่งจากหลายประจุก็รวมแบบเวกเตอร์เช่นกัน\n\nขั้นตอนที่ใช้ได้ทุกข้อ:\n\n- หาขนาดแรง/สนามจากแต่ละประจุด้วย |q| (ไม่ใส่เครื่องหมาย)\n- วาดลูกศรทิศของแต่ละตัวจากรูป (ดูด/ผลัก หรือ ออก/เข้า)\n- ถ้าอยู่ในแนวเดียวกัน บวกหรือลบกันตามทิศ ถ้าทำมุมกัน แตกเป็นองค์ประกอบ x, y แล้วรวม: `R = √(Rx² + Ry²)` และ `tanθ = Ry/Rx`\n\n**จุดที่สนามหรือแรงสุทธิเป็นศูนย์** (บนเส้นที่ผ่านประจุสองตัว):\n\n- ประจุ **ชนิดเดียวกัน**: จุดนั้นอยู่ **ระหว่าง** ประจุ ค่อนไปทาง **ประจุที่เล็กกว่า**\n- ประจุ **ต่างชนิด**: จุดนั้นอยู่ **นอก** ช่วงระหว่างประจุ ด้านของ **ประจุที่ขนาดเล็กกว่า** (ระหว่างประจุต่างชนิด สนามสองตัวชี้ทางเดียวกันจึงบวกกัน ไม่มีทางเป็นศูนย์)\n- ตั้งสมการ `k|q₁|/x² = k|q₂|/(d ± x)²` แล้วถอดรากทั้งสองข้างจะง่ายกว่าแก้สมการกำลังสอง ถ้าแก้ได้สองคำตอบ ต้องเช็กว่าคำตอบไหนสนามหักล้างกันจริง\n\n**ความสมมาตร:** ประจุเท่ากันที่มุมทั้งสี่ของสี่เหลี่ยมจัตุรัส สนามที่จุดศูนย์กลางเป็นศูนย์ แต่ประจุ + + − − เรียงกัน สนามที่ศูนย์กลางไม่เป็นศูนย์',
-        en: 'The force on a charge from several others is the **vector sum** of the forces from each one (take each pair as if the others were not there). The field at a point due to several charges also adds as vectors.\n\nA method that works every time:\n\n- Find the size of each force/field using |q| (no signs).\n- Draw each arrow’s direction from the diagram (attract/repel, or away/toward).\n- If they lie on one line, add or subtract by direction; if they are at angles, split into x and y components and add: `R = √(Rx² + Ry²)`, `tanθ = Ry/Rx`.\n\n**Where the net field or force is zero** (on the line through two charges):\n\n- **Same-sign** charges: the point is **between** them, closer to the **smaller** charge.\n- **Opposite-sign** charges: the point is **outside** the gap, on the side of the **smaller-magnitude** charge. (Between opposite charges the two fields point the same way and add, so they can never cancel there.)\n- Set `k|q₁|/x² = k|q₂|/(d ± x)²`; taking square roots of both sides is easier than solving a quadratic. If you get two roots, check which one really cancels.\n\n**Symmetry:** equal charges on all four corners of a square give zero field at the centre, but a + + − − arrangement does not.',
+        th: 'แรงที่ประจุตัวหนึ่งได้รับจากประจุหลายตัว = **ผลรวมแบบเวกเตอร์** ของแรงจากแต่ละตัว (คิดทีละคู่เหมือนตัวอื่นไม่มีอยู่) สนามไฟฟ้าที่จุดหนึ่งจากหลายประจุก็รวมแบบเวกเตอร์เช่นกัน\n\nขั้นตอนที่ใช้ได้ทุกข้อ:\n\n- หาขนาดแรง/สนามจากแต่ละประจุด้วย |q| (ไม่ใส่เครื่องหมาย)\n- วาดลูกศรทิศของแต่ละตัวจากรูป (ดูด/ผลัก หรือ ออก/เข้า)\n- ถ้าอยู่ในแนวเดียวกัน บวกหรือลบกันตามทิศ ถ้าทำมุมกัน แตกเป็นองค์ประกอบ x, y แล้วรวม: `R = √(R_x² + R_y²)` และ `tanθ = R_y/R_x`\n\n**จุดที่สนามหรือแรงสุทธิเป็นศูนย์** (บนเส้นที่ผ่านประจุสองตัว):\n\n- ประจุ **ชนิดเดียวกัน**: จุดนั้นอยู่ **ระหว่าง** ประจุ ค่อนไปทาง **ประจุที่เล็กกว่า**\n- ประจุ **ต่างชนิด**: จุดนั้นอยู่ **นอก** ช่วงระหว่างประจุ ด้านของ **ประจุที่ขนาดเล็กกว่า** (ระหว่างประจุต่างชนิด สนามสองตัวชี้ทางเดียวกันจึงบวกกัน ไม่มีทางเป็นศูนย์)\n- ตั้งสมการ `k|q₁|/x² = k|q₂|/(d ± x)²` แล้วถอดรากทั้งสองข้างจะง่ายกว่าแก้สมการกำลังสอง ถ้าแก้ได้สองคำตอบ ต้องเช็กว่าคำตอบไหนสนามหักล้างกันจริง\n\n**ความสมมาตร:** ประจุเท่ากันที่มุมทั้งสี่ของสี่เหลี่ยมจัตุรัส สนามที่จุดศูนย์กลางเป็นศูนย์ แต่ประจุ + + − − เรียงกัน สนามที่ศูนย์กลางไม่เป็นศูนย์',
+        en: 'The force on a charge from several others is the **vector sum** of the forces from each one (take each pair as if the others were not there). The field at a point due to several charges also adds as vectors.\n\nA method that works every time:\n\n- Find the size of each force/field using |q| (no signs).\n- Draw each arrow’s direction from the diagram (attract/repel, or away/toward).\n- If they lie on one line, add or subtract by direction; if they are at angles, split into x and y components and add: `R = √(R_x² + R_y²)`, `tanθ = R_y/R_x`.\n\n**Where the net field or force is zero** (on the line through two charges):\n\n- **Same-sign** charges: the point is **between** them, closer to the **smaller** charge.\n- **Opposite-sign** charges: the point is **outside** the gap, on the side of the **smaller-magnitude** charge. (Between opposite charges the two fields point the same way and add, so they can never cancel there.)\n- Set `k|q₁|/x² = k|q₂|/(d ± x)²`; taking square roots of both sides is easier than solving a quadratic. If you get two roots, check which one really cancels.\n\n**Symmetry:** equal charges on all four corners of a square give zero field at the centre, but a + + − − arrangement does not.',
       },
     },
     {
       kind: 'formula',
       label: { th: 'รวมเวกเตอร์ด้วยองค์ประกอบ', en: 'Adding vectors by components' },
-      expr: 'Rx = ΣFx   Ry = ΣFy      R = √(Rx² + Ry²)      tanθ = Ry / Rx',
+      expr: 'R_x = ΣF_x   R_y = ΣF_y      R = √(R_x² + R_y²)      tanθ = R_y / R_x',
       vars: [{ sym: 'F', meaning: { th: 'แรงหรือสนามจากแต่ละประจุ (คิดทีละตัว)', en: 'force or field from each charge (one at a time)' } }],
     },
 
@@ -321,7 +321,7 @@ const electricField: Lesson = {
       steps: [
         { th: 'ขนาดแรงจากแต่ละตัว (ระยะ 0.30 m เท่ากัน): `F = 8.99 × 10⁹ × (3.0 × 10⁻⁶)(2.0 × 10⁻⁶)/0.30² = 0.599 N`', en: 'Size of each force (both 0.30 m away): `F = 8.99 × 10⁹ × (3.0 × 10⁻⁶)(2.0 × 10⁻⁶)/0.30² = 0.599 N`.' },
         { th: 'ทิศ: +2.0 μC **ผลัก** ประจุบนออกไปตามแนวด้านซ้าย คือชี้ขึ้นขวาทำมุม 60° กับแนวราบ ส่วน −2.0 μC **ดูด** ประจุบนเข้าหาตัว คือชี้ลงขวาทำมุม 60° ใต้แนวราบ', en: 'Directions: the +2.0 μC **repels** the top charge along the left side, up and to the right at 60° above the horizontal; the −2.0 μC **attracts** it, down and to the right at 60° below the horizontal.' },
-        { th: 'แตกองค์ประกอบ: `Fx = 0.599 cos60° + 0.599 cos60° = 0.599 N` และ `Fy = 0.599 sin60° − 0.599 sin60° = 0`', en: 'Components: `Fx = 0.599 cos60° + 0.599 cos60° = 0.599 N` and `Fy = 0.599 sin60° − 0.599 sin60° = 0`.' },
+        { th: 'แตกองค์ประกอบ: `F_x = 0.599 cos60° + 0.599 cos60° = 0.599 N` และ `F_y = 0.599 sin60° − 0.599 sin60° = 0`', en: 'Components: `F_x = 0.599 cos60° + 0.599 cos60° = 0.599 N` and `F_y = 0.599 sin60° − 0.599 sin60° = 0`.' },
         { th: 'แรงลัพธ์ 0.599 N ขนานกับฐาน ชี้จากด้านประจุบวกไปด้านประจุลบ ตอบ D (1.20 N คือบวกขนาดแรงตรง ๆ แบบสเกลาร์ 1.04 N ชี้ขึ้นคือคิดว่า −2.0 μC ผลักเหมือนกัน ลืมเครื่องหมาย ส่วน "ศูนย์" คือเข้าใจผิดว่าสมมาตรแล้วหักล้างกัน)', en: 'Net force 0.599 N parallel to the base, from the positive side toward the negative side. Answer D. (1.20 N adds the sizes as scalars; 1.04 N straight up treats the −2.0 μC as repelling too, ignoring its sign; "zero" wrongly assumes the symmetry cancels everything.)' },
       ],
       calc: {
@@ -377,7 +377,7 @@ const electricField: Lesson = {
       },
       choices: ['25 N', '10 N', '1.6 N', '4.0 N'],
       answer: 3,
-      why: { th: 'ในตัวกลาง `F = F_อากาศ / K = 10/2.5 = 4.0 N` (25 N คือคูณ K แทนหาร 1.6 N คือหารด้วย K²)', en: 'In a medium `F = F_air / K = 10/2.5 = 4.0 N`. (25 N multiplies by K; 1.6 N divides by K².)' },
+      why: { th: 'ในตัวกลาง `F = F_{อากาศ} / K = 10/2.5 = 4.0 N` (25 N คือคูณ K แทนหาร 1.6 N คือหารด้วย K²)', en: 'In a medium `F = F_air / K = 10/2.5 = 4.0 N`. (25 N multiplies by K; 1.6 N divides by K².)' },
       calc: { got: () => 10 / 2.5, want: 4 },
     },
     {
@@ -710,7 +710,7 @@ const capacitance: Lesson = {
     {
       kind: 'formula',
       label: { th: 'สนามสม่ำเสมอระหว่างแผ่นขนาน', en: 'Uniform field between parallel plates' },
-      expr: 'V = E d      E = V / d      (lifting a drop: qE = mg)',
+      expr: 'V = E d      E = V / d      ({lifting a drop}: qE = mg)',
       vars: [
         { sym: 'd', meaning: { th: 'ระยะห่างระหว่างแผ่น (m)', en: 'plate separation (m)' } },
         { sym: 'E', meaning: { th: 'สนาม (V/m = N/C) ชี้จากแผ่นบวกไปแผ่นลบ', en: 'field (V/m = N/C), from the + plate to the − plate' } },
@@ -737,7 +737,7 @@ const capacitance: Lesson = {
     {
       kind: 'formula',
       label: { th: 'อิเล็กตรอนโวลต์', en: 'The electron volt' },
-      expr: '1 eV = 1.60 × 10⁻¹⁹ J      energy (eV) = energy (J) / e      KE = N·V eV',
+      expr: '1 eV = 1.60 × 10⁻¹⁹ J      energy {(eV)} = energy {(J)} / e      KE = N·V {eV}',
       vars: [{ sym: 'N', meaning: { th: 'ประจุของอนุภาคเป็นจำนวนเท่าของ e (อิเล็กตรอน/โปรตอน 1, แอลฟา 2)', en: 'charge of the particle in units of e (electron/proton 1, alpha 2)' } }],
     },
 
@@ -764,8 +764,8 @@ const capacitance: Lesson = {
     {
       kind: 'text',
       body: {
-        th: 'แผ่นตัวนำสองแผ่น พื้นที่ด้านที่หันเข้าหากันแผ่นละ A ห่างกันระยะเล็ก ๆ d มีความจุ `C = Kε₀A/d`\n\n- พื้นที่ **มากขึ้น** → เก็บประจุได้มากขึ้น → C มากขึ้น\n- ระยะห่าง **น้อยลง** → C มากขึ้น (A ×2 และ d ×½ ทำให้ C ×4)\n- ใส่ **ไดอิเล็กทริก** ค่าคงที่ K เต็มช่อง → C มากขึ้น K เท่า (จริงสำหรับตัวเก็บประจุทุกรูปทรง)\n\n**ใส่ไดอิเล็กทริกแล้วเกิดอะไรขึ้น ขึ้นกับว่ายังต่อแบตเตอรี่อยู่หรือไม่:**\n\n- **ยังต่อแบตเตอรี่:** V คงที่ ประจุ `Q = CV` เพิ่ม K เท่า (ประจุเพิ่มไหลมาจากแบตเตอรี่) พลังงาน ½CV² เพิ่ม K เท่า\n- **ถอดแบตเตอรี่แล้ว (แยกโดดเดี่ยว):** Q คงที่ V = Q/C ลดลง K เท่า พลังงาน Q²/2C ลดลง K เท่า\n\nระวังหน่วย: `1 cm² = 10⁻⁴ m²`, `1 mm = 10⁻³ m` และ `ε₀ = 8.85 × 10⁻¹² F/m`',
-        en: 'Two conducting plates, each facing the other with area A, a small distance d apart, have capacitance `C = Kε₀A/d`:\n\n- **larger** area → more room for charge → larger C;\n- **smaller** gap → larger C (A ×2 and d ×½ give C ×4);\n- filling the gap with a **dielectric** of constant K → C becomes K times larger (true for a capacitor of any shape).\n\n**What inserting a dielectric does depends on whether the battery is still connected:**\n\n- **Battery connected:** V is fixed, so `Q = CV` grows K times (the extra charge flows from the battery), and the energy ½CV² grows K times.\n- **Battery removed (isolated):** Q is fixed, so V = Q/C drops K times, and the energy Q²/2C drops K times.\n\nWatch the units: `1 cm² = 10⁻⁴ m²`, `1 mm = 10⁻³ m`, and `ε₀ = 8.85 × 10⁻¹² F/m`.',
+        th: 'แผ่นตัวนำสองแผ่น พื้นที่ด้านที่หันเข้าหากันแผ่นละ A ห่างกันระยะเล็ก ๆ d มีความจุ `C = Kε₀A/d`\n\n- พื้นที่ **มากขึ้น** → เก็บประจุได้มากขึ้น → C มากขึ้น\n- ระยะห่าง **น้อยลง** → C มากขึ้น (A ×2 และ d ×½ ทำให้ C ×4)\n- ใส่ **ไดอิเล็กทริก** ค่าคงที่ K เต็มช่อง → C มากขึ้น K เท่า (จริงสำหรับตัวเก็บประจุทุกรูปทรง)\n\n**ใส่ไดอิเล็กทริกแล้วเกิดอะไรขึ้น ขึ้นกับว่ายังต่อแบตเตอรี่อยู่หรือไม่:**\n\n- **ยังต่อแบตเตอรี่:** V คงที่ ประจุ `Q = CV` เพิ่ม K เท่า (ประจุเพิ่มไหลมาจากแบตเตอรี่) พลังงาน ½CV² เพิ่ม K เท่า\n- **ถอดแบตเตอรี่แล้ว (แยกโดดเดี่ยว):** Q คงที่ V = Q/C ลดลง K เท่า พลังงาน Q²/(2C) ลดลง K เท่า\n\nระวังหน่วย: `1 cm² = 10⁻⁴ m²`, `1 mm = 10⁻³ m` และ `ε₀ = 8.85 × 10⁻¹² F/m`',
+        en: 'Two conducting plates, each facing the other with area A, a small distance d apart, have capacitance `C = Kε₀A/d`:\n\n- **larger** area → more room for charge → larger C;\n- **smaller** gap → larger C (A ×2 and d ×½ give C ×4);\n- filling the gap with a **dielectric** of constant K → C becomes K times larger (true for a capacitor of any shape).\n\n**What inserting a dielectric does depends on whether the battery is still connected:**\n\n- **Battery connected:** V is fixed, so `Q = CV` grows K times (the extra charge flows from the battery), and the energy ½CV² grows K times.\n- **Battery removed (isolated):** Q is fixed, so V = Q/C drops K times, and the energy Q²/(2C) drops K times.\n\nWatch the units: `1 cm² = 10⁻⁴ m²`, `1 mm = 10⁻³ m`, and `ε₀ = 8.85 × 10⁻¹² F/m`.',
       },
     },
     {
@@ -1647,7 +1647,7 @@ const ohmsLaw: Lesson = {
       choices: ['2.6 mA', '2.5 × 10¹⁵ A', '1.6 × 10⁻¹⁹ A', '0.41 mA', NONE],
       answer: 3,
       explain: {
-        th: 'จำนวนรอบต่อวินาที `f = v/(2πr) = 1.6 × 10⁶ / (2π × 1.0 × 10⁻¹⁰) = 2.55 × 10¹⁵ รอบ/s` แต่ละรอบประจุ e ผ่านจุดหนึ่งครั้งหนึ่ง: `I = ef = 1.60 × 10⁻¹⁹ × 2.55 × 10¹⁵ = 4.1 × 10⁻⁴ A = 0.41 mA` (2.6 mA คือลืม 2π, 2.5 × 10¹⁵ A คือหยุดที่ f, 1.6 × 10⁻¹⁹ A คือใช้แค่ e)',
+        th: 'จำนวนรอบต่อวินาที `f = v/(2πr) = 1.6 × 10⁶ / (2π × 1.0 × 10⁻¹⁰) = 2.55 × 10¹⁵ {รอบ/s}` แต่ละรอบประจุ e ผ่านจุดหนึ่งครั้งหนึ่ง: `I = ef = 1.60 × 10⁻¹⁹ × 2.55 × 10¹⁵ = 4.1 × 10⁻⁴ A = 0.41 mA` (2.6 mA คือลืม 2π, 2.5 × 10¹⁵ A คือหยุดที่ f, 1.6 × 10⁻¹⁹ A คือใช้แค่ e)',
         en: 'Turns per second `f = v/(2πr) = 1.6 × 10⁶ / (2π × 1.0 × 10⁻¹⁰) = 2.55 × 10¹⁵ rev/s`. Each turn carries charge e past a point once: `I = ef = 1.60 × 10⁻¹⁹ × 2.55 × 10¹⁵ = 4.1 × 10⁻⁴ A = 0.41 mA`. (2.6 mA forgets the 2π; 2.5 × 10¹⁵ A stops at f; 1.6 × 10⁻¹⁹ A is just e.)',
       },
       lesson: 'tang/physics/ohms-law',
@@ -1710,7 +1710,7 @@ const electricPower: Lesson = {
     {
       kind: 'text',
       body: {
-        th: '**กำลัง** คืออัตราการทำงาน (งานต่อเวลา) แหล่งพลังงานที่พาประจุ q ผ่านศักย์ที่เพิ่มขึ้น V ในเวลา t ให้กำลัง `P = W/t = Vq/t` และเพราะ `q/t = I` จึงได้สูตรสำคัญที่สุดของบท: `P = VI` หน่วยวัตต์ (W) = จูลต่อวินาที = โวลต์ × แอมแปร์\n\nสูตรนี้ใช้ได้กับอุปกรณ์ทุกชนิด ทั้งตัวต้านทาน มอเตอร์ แบตเตอรี่ที่กำลังชาร์จ: กำลังที่อุปกรณ์รับ = แรงดันคร่อมมัน × กระแสที่ผ่านมัน\n\n**ค่าบนอุปกรณ์ (rating):** หลอดไฟที่เขียนว่า "60 W, 120 V" แปลว่า **ถ้า** ต่อที่ 120 V จะใช้กำลัง 60 W จากค่านี้หาได้ทันที: กระแสขณะทำงาน `I = P/V` และความต้านทาน `R = V²/P` ถ้าต่อที่แรงดันอื่น ให้ถือว่า R คงที่ (ถ้าโจทย์บอกให้ละเลยการเปลี่ยน R) แล้วคำนวณใหม่ด้วย `P = V²/R` กำลังจึงแปรตาม **V²** ไม่ใช่ V: แรงดันเหลือครึ่ง กำลังเหลือ 1/4\n\n**ไส้หลอดเย็นกับไส้หลอดร้อน (cold vs hot resistance):** R ที่หาจากค่าระบุคือความต้านทานขณะไส้หลอด **ร้อน** (กำลังทำงาน) ไส้หลอดทังสเตนตอนเย็นมีความต้านทานน้อยกว่านั้นมาก (บ่อยครั้งราว 1/10) ขณะกดสวิตช์เปิด กระแสชั่วขณะ `I = V/R_เย็น` จึงสูงกว่ากระแสขณะทำงาน `P/V` หลายเท่า หลอดไฟจึงมักขาดตอนเปิดสวิตช์',
+        th: '**กำลัง** คืออัตราการทำงาน (งานต่อเวลา) แหล่งพลังงานที่พาประจุ q ผ่านศักย์ที่เพิ่มขึ้น V ในเวลา t ให้กำลัง `P = W/t = Vq/t` และเพราะ `q/t = I` จึงได้สูตรสำคัญที่สุดของบท: `P = VI` หน่วยวัตต์ (W) = จูลต่อวินาที = โวลต์ × แอมแปร์\n\nสูตรนี้ใช้ได้กับอุปกรณ์ทุกชนิด ทั้งตัวต้านทาน มอเตอร์ แบตเตอรี่ที่กำลังชาร์จ: กำลังที่อุปกรณ์รับ = แรงดันคร่อมมัน × กระแสที่ผ่านมัน\n\n**ค่าบนอุปกรณ์ (rating):** หลอดไฟที่เขียนว่า "60 W, 120 V" แปลว่า **ถ้า** ต่อที่ 120 V จะใช้กำลัง 60 W จากค่านี้หาได้ทันที: กระแสขณะทำงาน `I = P/V` และความต้านทาน `R = V²/P` ถ้าต่อที่แรงดันอื่น ให้ถือว่า R คงที่ (ถ้าโจทย์บอกให้ละเลยการเปลี่ยน R) แล้วคำนวณใหม่ด้วย `P = V²/R` กำลังจึงแปรตาม **V²** ไม่ใช่ V: แรงดันเหลือครึ่ง กำลังเหลือ 1/4\n\n**ไส้หลอดเย็นกับไส้หลอดร้อน (cold vs hot resistance):** R ที่หาจากค่าระบุคือความต้านทานขณะไส้หลอด **ร้อน** (กำลังทำงาน) ไส้หลอดทังสเตนตอนเย็นมีความต้านทานน้อยกว่านั้นมาก (บ่อยครั้งราว 1/10) ขณะกดสวิตช์เปิด กระแสชั่วขณะ `I = V/R_{เย็น}` จึงสูงกว่ากระแสขณะทำงาน `P/V` หลายเท่า หลอดไฟจึงมักขาดตอนเปิดสวิตช์',
         en: '**Power** is the rate of doing work (work per time). A source that carries charge q through a potential rise V in time t delivers `P = W/t = Vq/t`, and since `q/t = I`, we get the key formula of the chapter: `P = VI`, in watts (W) = joules per second = volts × amperes.\n\nIt works for any device, whether resistor, motor or a battery being charged: the power a device takes = the voltage across it × the current through it.\n\n**Ratings:** a bulb marked "60 W, 120 V" uses 60 W **if** connected to 120 V. From that you get at once its operating current `I = P/V` and its resistance `R = V²/P`. On a different voltage, treat R as fixed (if told to ignore its change) and recompute with `P = V²/R`. The power goes as **V²**, not V: half the voltage, a quarter of the power.\n\n**Cold vs hot resistance:** the R found from the rating is the resistance of the **hot** (working) filament. A cold tungsten filament has a much lower resistance (often about 1/10 of it), so at the moment of switch-on the current `I = V/R_cold` is several times the running current `P/V`. That is why bulbs usually fail at switch-on.',
       },
     },
@@ -1729,7 +1729,7 @@ const electricPower: Lesson = {
     {
       kind: 'text',
       body: {
-        th: 'สำหรับตัวต้านทาน แทน `V = IR` ลงใน `P = VI` ได้ `P = I²R` หรือแทน `I = V/R` ได้ `P = V²/R` ทั้งสามแบบให้คำตอบเดียวกัน เลือกตามข้อมูลที่มี\n\nเลือกสูตรให้ถูกเมื่อเปรียบเทียบตัวต้านทาน:\n\n- **ต่ออนุกรม** (กระแสเท่ากัน): ใช้ `P = I²R` ตัวที่ **R มาก** ร้อน/สว่างกว่า\n- **ต่อขนาน** (แรงดันเท่ากัน): ใช้ `P = V²/R` ตัวที่ **R น้อย** ร้อน/สว่างกว่า\n\nตัวอย่างคลาสสิก: หลอด 100 W และ 25 W (ระบุแรงดันเท่ากัน) หลอด 25 W มี R มากกว่า 4 เท่า ถ้าต่อขนานกับแหล่งจ่ายตามค่าระบุ หลอด 100 W สว่างกว่า แต่ถ้าต่ออนุกรม หลอด **25 W กลับสว่างกว่า**\n\n**การสูญเสียในสายส่ง:** สายมีความต้านทาน R_สาย กำลังสูญเสียคือ `I²R_สาย` โดย I คือกระแสในสาย ส่งกำลัง P เท่าเดิมด้วยแรงดันสูงขึ้น กระแส `I = P/V` ลดลง การสูญเสียจึงลดลงตาม 1/V² นี่คือเหตุผลที่ส่งไฟด้วยไฟแรงสูง (อีกมุมหนึ่ง: ถ้าใช้สายเดิมที่กระแสเท่าเดิม แต่เพิ่มแรงดันเป็น 2 เท่า จะส่งกำลังได้ 2 เท่า โดยการสูญเสีย I²R ในสายเท่าเดิม เพราะการสูญเสียขึ้นกับกระแสเท่านั้น) ประสิทธิภาพของการส่ง `η = P_ที่ถึงปลายทาง / (P_ที่ถึงปลายทาง + I²R_สาย)`\n\n**ในการบิน:** ระบบ AC ของเครื่องบินใช้ 115 V และระบบ DC ใช้ 28 V แทน 14 V เพราะที่กำลังเท่ากัน แรงดันเป็น 2 เท่า กระแสเหลือครึ่ง การสูญเสีย I²R เหลือ 1/4 และใช้สายไฟเล็กลง น้ำหนักลดลง',
+        th: 'สำหรับตัวต้านทาน แทน `V = IR` ลงใน `P = VI` ได้ `P = I²R` หรือแทน `I = V/R` ได้ `P = V²/R` ทั้งสามแบบให้คำตอบเดียวกัน เลือกตามข้อมูลที่มี\n\nเลือกสูตรให้ถูกเมื่อเปรียบเทียบตัวต้านทาน:\n\n- **ต่ออนุกรม** (กระแสเท่ากัน): ใช้ `P = I²R` ตัวที่ **R มาก** ร้อน/สว่างกว่า\n- **ต่อขนาน** (แรงดันเท่ากัน): ใช้ `P = V²/R` ตัวที่ **R น้อย** ร้อน/สว่างกว่า\n\nตัวอย่างคลาสสิก: หลอด 100 W และ 25 W (ระบุแรงดันเท่ากัน) หลอด 25 W มี R มากกว่า 4 เท่า ถ้าต่อขนานกับแหล่งจ่ายตามค่าระบุ หลอด 100 W สว่างกว่า แต่ถ้าต่ออนุกรม หลอด **25 W กลับสว่างกว่า**\n\n**การสูญเสียในสายส่ง:** สายมีความต้านทาน R_{สาย} กำลังสูญเสียคือ `I²R_{สาย}` โดย I คือกระแสในสาย ส่งกำลัง P เท่าเดิมด้วยแรงดันสูงขึ้น กระแส `I = P/V` ลดลง การสูญเสียจึงลดลงตาม 1/V² นี่คือเหตุผลที่ส่งไฟด้วยไฟแรงสูง (อีกมุมหนึ่ง: ถ้าใช้สายเดิมที่กระแสเท่าเดิม แต่เพิ่มแรงดันเป็น 2 เท่า จะส่งกำลังได้ 2 เท่า โดยการสูญเสีย I²R ในสายเท่าเดิม เพราะการสูญเสียขึ้นกับกระแสเท่านั้น) ประสิทธิภาพของการส่ง `η = P_{ที่ถึงปลายทาง} / (P_{ที่ถึงปลายทาง} + I²R_{สาย})`\n\n**ในการบิน:** ระบบ AC ของเครื่องบินใช้ 115 V และระบบ DC ใช้ 28 V แทน 14 V เพราะที่กำลังเท่ากัน แรงดันเป็น 2 เท่า กระแสเหลือครึ่ง การสูญเสีย I²R เหลือ 1/4 และใช้สายไฟเล็กลง น้ำหนักลดลง',
         en: 'For a resistor, put `V = IR` into `P = VI` to get `P = I²R`, or `I = V/R` to get `P = V²/R`. All three give the same answer; pick the one that fits your data.\n\nPick the right form when comparing resistors:\n\n- **Series** (same current): use `P = I²R`; the **larger R** runs hotter/brighter.\n- **Parallel** (same voltage): use `P = V²/R`; the **smaller R** runs hotter/brighter.\n\nThe classic case: a 100 W and a 25 W bulb (same rated voltage). The 25 W bulb has 4 times the resistance. In parallel on the rated supply the 100 W bulb is brighter, but in series the **25 W bulb is brighter**.\n\n**Line losses:** a cable of resistance R_line wastes `I²R_line`, where I is the line current. Send the same power P at a higher voltage and the current `I = P/V` drops, so the loss falls as 1/V². That is why power is transmitted at high voltage. (Seen the other way: keep the same cable and the same current but double the voltage, and you send twice the power with the same I²R loss, because the loss depends only on the current.) Transmission efficiency `η = P_delivered / (P_delivered + I²R_line)`.\n\n**In aviation:** aircraft use 115 V for AC and 28 V rather than 14 V for DC because, for the same power, double the voltage means half the current, a quarter of the I²R loss, and thinner, lighter wiring.',
       },
     },
@@ -1775,17 +1775,17 @@ const electricPower: Lesson = {
     {
       kind: 'text',
       body: {
-        th: '- `1 W = 1 J/s = 0.239 cal/s = 0.738 ft·lb/s`\n- `1 kW = 1.341 hp = 56.9 Btu/min`  และ  `1 hp = 746 W = 33,000 ft·lb/min = 42.4 Btu/min`\n- `1 cal = 4.184 J`\n- `1 kW·h = 1000 W × 3600 s = 3.6 × 10⁶ J = 3.6 MJ`\n\n(ft·lb/s และ Btu/min เป็นหน่วยอเมริกัน แค่จำให้รู้จักก็พอ ที่ใช้บ่อยคือ W, kW, hp, cal และ kW·h)\n\n**kW·h เป็นหน่วยพลังงาน** (กำลัง × เวลา) ใช้คิดค่าไฟ: `ค่าไฟ = P(kW) × t(h) × ราคาต่อหน่วย` แปลงกำลังเป็น kW และเวลาเป็นชั่วโมงก่อนคูณ\n\n**ความจุแบตเตอรี่ (A·h):** แบตเตอรี่ 24 V ขนาด 40 A·h จ่ายได้เทียบเท่ากระแส 40 A นาน 1 ชั่วโมง (หรือ 10 A นาน 4 ชั่วโมง) พลังงาน ≈ `V × (A·h) × 3600 J` ถือว่าแรงดันคงที่จนแบตหมด เวลาที่ใช้ได้กับโหลด P คือ พลังงาน ÷ P หรือง่ายกว่า: `t(h) = A·h ÷ กระแสโหลด` (นี่คือหลักของการคำนวณเวลาสำรองไฟฉุกเฉินบนเครื่องบินเมื่อ generator ดับหมด)\n\n**ประสิทธิภาพ:** `η = P_out/P_in` เช่น มอเตอร์ยกของ `P_out = mgv` (ยกด้วยความเร็วคงที่ v) และ `P_in = VI` ส่วนที่หายไปกลายเป็นความร้อน',
-        en: '- `1 W = 1 J/s = 0.239 cal/s = 0.738 ft·lb/s`\n- `1 kW = 1.341 hp = 56.9 Btu/min`, and `1 hp = 746 W = 33,000 ft·lb/min = 42.4 Btu/min`\n- `1 cal = 4.184 J`\n- `1 kW·h = 1000 W × 3600 s = 3.6 × 10⁶ J = 3.6 MJ`\n\n(ft·lb/s and Btu/min are US units: just recognise them. The ones you will use are W, kW, hp, cal and kW·h.)\n\n**The kW·h is a unit of energy** (power × time) and is what the electricity bill counts: `cost = P(kW) × t(h) × price per unit`. Convert power to kW and time to hours before multiplying.\n\n**Battery capacity (A·h):** a 24 V, 40 A·h battery can supply the equivalent of 40 A for 1 hour (or 10 A for 4 hours). Its energy ≈ `V × (A·h) × 3600 J`, taking the voltage as constant until it goes flat. Run time on a load P = energy ÷ P, or more simply `t(h) = A·h ÷ load current`. (This is how the battery endurance for emergency loads is worked out on an aircraft after all generators fail.)\n\n**Efficiency:** `η = P_out/P_in`; e.g. a hoist motor has `P_out = mgv` (lifting at constant speed v) and `P_in = VI`; the rest becomes heat.',
+        th: '- `1 W = 1 J/s = 0.239 cal/s = 0.738 ft·lb/s`\n- `1 kW = 1.341 hp = 56.9 {Btu/min}`  และ  `1 hp = 746 W = 33,000 ft·lb/min = 42.4 {Btu/min}`\n- `1 cal = 4.184 J`\n- `1 kW·h = 1000 W × 3600 s = 3.6 × 10⁶ J = 3.6 MJ`\n\n(ft·lb/s และ Btu/min เป็นหน่วยอเมริกัน แค่จำให้รู้จักก็พอ ที่ใช้บ่อยคือ W, kW, hp, cal และ kW·h)\n\n**kW·h เป็นหน่วยพลังงาน** (กำลัง × เวลา) ใช้คิดค่าไฟ: `ค่าไฟ = P(kW) × t{(h)} × ราคาต่อหน่วย` แปลงกำลังเป็น kW และเวลาเป็นชั่วโมงก่อนคูณ\n\n**ความจุแบตเตอรี่ (A·h):** แบตเตอรี่ 24 V ขนาด 40 A·h จ่ายได้เทียบเท่ากระแส 40 A นาน 1 ชั่วโมง (หรือ 10 A นาน 4 ชั่วโมง) พลังงาน ≈ `V × {(A·h)} × 3600 J` ถือว่าแรงดันคงที่จนแบตหมด เวลาที่ใช้ได้กับโหลด P คือ พลังงาน ÷ P หรือง่ายกว่า: `t{(h)} = {A·h} ÷ กระแสโหลด` (นี่คือหลักของการคำนวณเวลาสำรองไฟฉุกเฉินบนเครื่องบินเมื่อ generator ดับหมด)\n\n**ประสิทธิภาพ:** `η = P_out/P_in` เช่น มอเตอร์ยกของ `P_out = mgv` (ยกด้วยความเร็วคงที่ v) และ `P_in = VI` ส่วนที่หายไปกลายเป็นความร้อน',
+        en: '- `1 W = 1 J/s = 0.239 cal/s = 0.738 ft·lb/s`\n- `1 kW = 1.341 hp = 56.9 {Btu/min}`, and `1 hp = 746 W = 33,000 ft·lb/min = 42.4 {Btu/min}`\n- `1 cal = 4.184 J`\n- `1 kW·h = 1000 W × 3600 s = 3.6 × 10⁶ J = 3.6 MJ`\n\n(ft·lb/s and Btu/min are US units: just recognise them. The ones you will use are W, kW, hp, cal and kW·h.)\n\n**The kW·h is a unit of energy** (power × time) and is what the electricity bill counts: `cost = P(kW) × t{(h)} × price per unit`. Convert power to kW and time to hours before multiplying.\n\n**Battery capacity (A·h):** a 24 V, 40 A·h battery can supply the equivalent of 40 A for 1 hour (or 10 A for 4 hours). Its energy ≈ `V × {(A·h)} × 3600 J`, taking the voltage as constant until it goes flat. Run time on a load P = energy ÷ P, or more simply `t{(h)} = {A·h} ÷ load current`. (This is how the battery endurance for emergency loads is worked out on an aircraft after all generators fail.)\n\n**Efficiency:** `η = P_out/P_in`; e.g. a hoist motor has `P_out = mgv` (lifting at constant speed v) and `P_in = VI`; the rest becomes heat.',
       },
     },
     {
       kind: 'formula',
       label: { th: 'การแปลงหน่วยและประสิทธิภาพ', en: 'Conversions and efficiency' },
-      expr: '1 kW·h = 3.6 × 10⁶ J      1 hp = 746 W      1 cal = 4.184 J\nη = P_out / P_in      battery energy = V × (A·h) × 3600 J',
+      expr: '1 kW·h = 3.6 × 10⁶ J      1 hp = 746 W      1 cal = 4.184 J\nη = P_out / P_in      battery energy = V × {(A·h)} × 3600 J',
       vars: [
         { sym: 'E (kW·h)', meaning: { th: '= P (kW) × t (h)', en: '= P (kW) × t (h)' } },
-        { sym: 'A·h', meaning: { th: 'แอมแปร์-ชั่วโมง: กระแส × เวลาที่จ่ายได้', en: 'ampere-hours: current × time it can supply' } },
+        { sym: '{A·h}', meaning: { th: 'แอมแปร์-ชั่วโมง: กระแส × เวลาที่จ่ายได้', en: 'ampere-hours: current × time it can supply' } },
       ],
     },
 
@@ -1917,7 +1917,7 @@ const electricPower: Lesson = {
         { th: 'เพราะไฟแรงสูงเดินทางเร็วกว่า', en: 'Because high voltage travels faster' },
       ],
       answer: 1,
-      why: { th: '`I = P/V` แรงดันสูงขึ้น n เท่า กระแสลดลง n เท่า การสูญเสีย `I²R_สาย` ลดลง n² เท่า ความต้านทานของสายไม่ได้เปลี่ยน', en: '`I = P/V`: n times the voltage gives 1/n the current and 1/n² the loss `I²R_line`. The line resistance itself is unchanged.' },
+      why: { th: '`I = P/V` แรงดันสูงขึ้น n เท่า กระแสลดลง n เท่า การสูญเสีย `I²R_{สาย}` ลดลง n² เท่า ความต้านทานของสายไม่ได้เปลี่ยน', en: '`I = P/V`: n times the voltage gives 1/n the current and 1/n² the loss `I²R_line`. The line resistance itself is unchanged.' },
     },
     {
       kind: 'tip',
@@ -2021,7 +2021,7 @@ const electricPower: Lesson = {
       q: { th: 'แบตเตอรี่ 24 V ความจุ 25 A·h เก็บพลังงานได้ประมาณเท่าใด', en: 'Roughly how much energy does a 24 V, 25 A·h battery hold?' },
       choices: ['600 J', '2.16 MJ', '36 kJ', '0.96 MJ', NONE],
       answer: 1,
-      explain: { th: '`E = V × (A·h) × 3600 = 24 × 25 × 3600 = 2.16 × 10⁶ J = 2.16 MJ` (600 J คือลืมคูณ 3600 วินาที 36 kJ คือคูณ 60 แทน 3600)', en: '`E = V × (A·h) × 3600 = 24 × 25 × 3600 = 2.16 × 10⁶ J = 2.16 MJ`. (600 J forgets the 3600 s; 36 kJ multiplies by 60 instead of 3600.)' },
+      explain: { th: '`E = V × {(A·h)} × 3600 = 24 × 25 × 3600 = 2.16 × 10⁶ J = 2.16 MJ` (600 J คือลืมคูณ 3600 วินาที 36 kJ คือคูณ 60 แทน 3600)', en: '`E = V × {(A·h)} × 3600 = 24 × 25 × 3600 = 2.16 × 10⁶ J = 2.16 MJ`. (600 J forgets the 3600 s; 36 kJ multiplies by 60 instead of 3600.)' },
       lesson: 'tang/physics/electric-power',
       calc: { got: () => (24 * 25 * 3600) / 1e6, want: 2.16, tol: 1e-9 },
     },
@@ -2050,7 +2050,7 @@ const electricPower: Lesson = {
         NONE,
       ],
       answer: 0,
-      explain: { th: 'พลังงาน `1.5 kW × (40/60) h × 30 = 30 kW·h` ค่าไฟ `30 × 4.0 = 120 บาท` (180 คือคิดวันละ 1 ชั่วโมง 7,200 คือใช้เวลาเป็นนาที 30 คือจำนวนหน่วยยังไม่คูณราคา)', en: 'Energy `1.5 kW × (40/60) h × 30 = 30 kW·h`; cost `30 × 4.0 = 120 baht`. (180 assumes 1 hour a day; 7,200 uses minutes; 30 is the units before pricing.)' },
+      explain: { th: 'พลังงาน `1.5 kW × (40/60) {h} × 30 = 30 kW·h` ค่าไฟ `30 × 4.0 = 120 บาท` (180 คือคิดวันละ 1 ชั่วโมง 7,200 คือใช้เวลาเป็นนาที 30 คือจำนวนหน่วยยังไม่คูณราคา)', en: 'Energy `1.5 kW × (40/60) {h} × 30 = 30 kW·h`; cost `30 × 4.0 = 120 baht`. (180 assumes 1 hour a day; 7,200 uses minutes; 30 is the units before pricing.)' },
       lesson: 'tang/physics/electric-power',
       calc: { got: () => 1.5 * (40 / 60) * 30 * 4, want: 120, tol: 1e-9 },
     },
@@ -2177,7 +2177,7 @@ const circuits: Lesson = {
     {
       kind: 'text',
       body: {
-        th: 'วงจรผสมแก้ได้ด้วยการ **ลดรูปทีละขั้น**:\n\n- หากลุ่มที่เป็นอนุกรมหรือขนาน "ล้วน ๆ" ที่อยู่ลึกที่สุด รวมเป็นตัวเดียว แล้ววาดวงจรใหม่\n- ทำซ้ำจนเหลือตัวต้านทานตัวเดียว (อย่าลืม **ความต้านทานภายใน r** ของแบตเตอรี่ ซึ่งอนุกรมอยู่กับวงจรภายนอก)\n- กระแสจากแบตเตอรี่ `I = ℰ/(R_eq + r)`\n- แล้ว **ย้อนกลับ** ทีละขั้น: กระแสนี้ผ่านกลุ่มอนุกรม หาแรงดันคร่อมกลุ่มขนานด้วย `V = IR_กลุ่ม` แล้วหากระแสแต่ละกิ่งด้วย `V/R`\n\nตรวจคำตอบ: กระแสที่แยกเข้ากิ่งต้องรวมกันได้กระแสก่อนแยก และแรงดันที่ขั้วแบตเตอรี่ `ℰ − Ir` ต้องเท่ากับผลรวมแรงดันตกคร่อมภายนอก\n\n**มิเตอร์อุดมคติในวงจร:** โวลต์มิเตอร์อุดมคติ (R = ∞) เอาออกจากวงจรได้เลยโดยไม่เปลี่ยนอะไร แอมมิเตอร์อุดมคติ (R = 0) แทนด้วยลวดเปล่า แบตเตอรี่หลายก้อนอนุกรมกันในวงเดียว emf บวกกันถ้าหันทางเดียวกัน หักลบกันถ้าหันสวนกัน\n\n**ตัวเก็บประจุในวงจร DC ที่สภาวะคงตัว:** เมื่อชาร์จเต็มแล้ว **ไม่มีกระแสไหลผ่านกิ่งที่มีตัวเก็บประจุ** ให้ตัดกิ่งนั้นออก แก้วงจรที่เหลือ แล้วหาแรงดันคร่อมตัวเก็บประจุ (ไล่ศักย์ตามทางที่สะดวก) จึงได้ `Q = CV` ตัวต้านทานที่อยู่อนุกรมกับตัวเก็บประจุไม่มีกระแสจึงไม่มีแรงดันตก',
+        th: 'วงจรผสมแก้ได้ด้วยการ **ลดรูปทีละขั้น**:\n\n- หากลุ่มที่เป็นอนุกรมหรือขนาน "ล้วน ๆ" ที่อยู่ลึกที่สุด รวมเป็นตัวเดียว แล้ววาดวงจรใหม่\n- ทำซ้ำจนเหลือตัวต้านทานตัวเดียว (อย่าลืม **ความต้านทานภายใน r** ของแบตเตอรี่ ซึ่งอนุกรมอยู่กับวงจรภายนอก)\n- กระแสจากแบตเตอรี่ `I = ℰ/(R_eq + r)`\n- แล้ว **ย้อนกลับ** ทีละขั้น: กระแสนี้ผ่านกลุ่มอนุกรม หาแรงดันคร่อมกลุ่มขนานด้วย `V = IR_{กลุ่ม}` แล้วหากระแสแต่ละกิ่งด้วย `V/R`\n\nตรวจคำตอบ: กระแสที่แยกเข้ากิ่งต้องรวมกันได้กระแสก่อนแยก และแรงดันที่ขั้วแบตเตอรี่ `ℰ − Ir` ต้องเท่ากับผลรวมแรงดันตกคร่อมภายนอก\n\n**มิเตอร์อุดมคติในวงจร:** โวลต์มิเตอร์อุดมคติ (R = ∞) เอาออกจากวงจรได้เลยโดยไม่เปลี่ยนอะไร แอมมิเตอร์อุดมคติ (R = 0) แทนด้วยลวดเปล่า แบตเตอรี่หลายก้อนอนุกรมกันในวงเดียว emf บวกกันถ้าหันทางเดียวกัน หักลบกันถ้าหันสวนกัน\n\n**ตัวเก็บประจุในวงจร DC ที่สภาวะคงตัว:** เมื่อชาร์จเต็มแล้ว **ไม่มีกระแสไหลผ่านกิ่งที่มีตัวเก็บประจุ** ให้ตัดกิ่งนั้นออก แก้วงจรที่เหลือ แล้วหาแรงดันคร่อมตัวเก็บประจุ (ไล่ศักย์ตามทางที่สะดวก) จึงได้ `Q = CV` ตัวต้านทานที่อยู่อนุกรมกับตัวเก็บประจุไม่มีกระแสจึงไม่มีแรงดันตก',
         en: 'Solve a mixed circuit by **reducing it step by step**:\n\n- Find the innermost group that is purely series or purely parallel, combine it into one resistor, and redraw.\n- Repeat until one resistor is left (don’t forget the battery’s **internal resistance r**, in series with the outside circuit).\n- The battery current is `I = ℰ/(R_eq + r)`.\n- Then work **back out**: this current flows through the series parts; find the voltage across each parallel group with `V = IR_group`, and each branch current with `V/R`.\n\nChecks: branch currents must add up to the current before the split, and the terminal voltage `ℰ − Ir` must equal the sum of the external drops.\n\n**Ideal meters in a circuit:** an ideal voltmeter (R = ∞) can be removed without changing anything; an ideal ammeter (R = 0) is just a wire. Several batteries in series in one loop: their emfs add if they face the same way and subtract if they oppose.\n\n**A capacitor in a DC circuit at steady state:** once charged, **no current flows in the capacitor’s branch**. Remove that branch, solve the rest, then find the voltage across the capacitor (walk the potential along a convenient path) and `Q = CV`. A resistor in series with the capacitor carries no current, so it has no voltage drop.',
       },
     },
@@ -2438,7 +2438,7 @@ const circuits: Lesson = {
       q: { th: 'หลอด 6 V, 3 W และหลอด 6 V, 6 W ต่ออนุกรมกันกับแหล่งจ่าย 12 V แรงดันคร่อมหลอด 3 W เท่าใด (ถือว่าความต้านทานหลอดคงที่)', en: 'A 6 V, 3 W bulb and a 6 V, 6 W bulb are wired in series to 12 V. What voltage does the 3 W bulb get? (Take the bulb resistances as constant.)' },
       choices: ['8.0 V', '4.0 V', '12 V', '6.0 V', NONE],
       answer: 0,
-      explain: { th: '`R₃W = 6²/3 = 12 Ω`, `R₆W = 6²/6 = 6 Ω` อนุกรม 18 Ω: `I = 12/18 = 0.667 A` หลอด 3 W ได้ `0.667 × 12 = 8.0 V` เกินค่าระบุ อาจขาด (6.0 V คือคิดว่าแบ่งเท่ากัน)', en: '`R₃W = 6²/3 = 12 Ω`, `R₆W = 6²/6 = 6 Ω`; in series 18 Ω: `I = 12/18 = 0.667 A`. The 3 W bulb gets `0.667 × 12 = 8.0 V`, over its rating, so it may burn out. (6.0 V assumes an equal split.)' },
+      explain: { th: '`R_{3 W} = 6²/3 = 12 Ω`, `R_{6 W} = 6²/6 = 6 Ω` อนุกรม 18 Ω: `I = 12/18 = 0.667 A` หลอด 3 W ได้ `0.667 × 12 = 8.0 V` เกินค่าระบุ อาจขาด (6.0 V คือคิดว่าแบ่งเท่ากัน)', en: '`R_{3 W} = 6²/3 = 12 Ω`, `R_{6 W} = 6²/6 = 6 Ω`; in series 18 Ω: `I = 12/18 = 0.667 A`. The 3 W bulb gets `0.667 × 12 = 8.0 V`, over its rating, so it may burn out. (6.0 V assumes an equal split.)' },
       lesson: 'tang/physics/circuits',
       calc: { got: () => (12 / (12 + 6)) * 12, want: 8, tol: 1e-9 },
     },
@@ -2480,7 +2480,7 @@ const circuits: Lesson = {
       ],
       answer: 3,
       explain: {
-        th: 'กิ่งซ้ายรวม 12 Ω กิ่งขวารวม 8.0 Ω แบ่งกระแส: `I_ซ้าย = 6.0 × 8.0/20 = 2.4 A`, `I_ขวา = 6.0 × 12/20 = 3.6 A` ศักย์ตกจาก A ถึง P `= 2.4 × 4.0 = 9.6 V` และจาก A ถึง Q `= 3.6 × 2.0 = 7.2 V` ตกน้อยกว่า Q จึงสูงกว่า P อยู่ `9.6 − 7.2 = 2.4 V` (16.8 V คือเอาศักย์ตกสองค่ามาบวกกัน)',
+        th: 'กิ่งซ้ายรวม 12 Ω กิ่งขวารวม 8.0 Ω แบ่งกระแส: `I_{ซ้าย} = 6.0 × 8.0/20 = 2.4 A`, `I_{ขวา} = 6.0 × 12/20 = 3.6 A` ศักย์ตกจาก A ถึง P `= 2.4 × 4.0 = 9.6 V` และจาก A ถึง Q `= 3.6 × 2.0 = 7.2 V` ตกน้อยกว่า Q จึงสูงกว่า P อยู่ `9.6 − 7.2 = 2.4 V` (16.8 V คือเอาศักย์ตกสองค่ามาบวกกัน)',
         en: 'Left branch 12 Ω, right branch 8.0 Ω. Current divider: `I_left = 6.0 × 8.0/20 = 2.4 A`, `I_right = 6.0 × 12/20 = 3.6 A`. Drop from A to P `= 2.4 × 4.0 = 9.6 V`; from A to Q `= 3.6 × 2.0 = 7.2 V`. Q has dropped less, so it is higher than P by `9.6 − 7.2 = 2.4 V`. (16.8 V adds the two drops.)',
       },
       lesson: 'tang/physics/circuits',

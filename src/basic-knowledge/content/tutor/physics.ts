@@ -187,8 +187,8 @@ export const tutorPhysics: Subject = {
         {
           kind: 'text',
           body: {
-            th: 'แก๊สในภาชนะมีสามค่าที่ผูกกันอยู่: ความดัน P ปริมาตร V และอุณหภูมิ T เมื่อแก๊สจำนวนเท่าเดิม `PV/T` คงที่เสมอ\n\n**กฎเหล็ก:** T ต้องเป็นเคลวิน `K = °C + 273` ถ้าใช้ °C จะผิดทันที เช่น 20°C → 40°C ไม่ได้ร้อนขึ้น "2 เท่า" (293 K → 313 K เพิ่มแค่ราว 7%)',
-            en: 'A trapped gas has three linked quantities: pressure P, volume V and temperature T. For a fixed amount of gas, `PV/T` stays constant.\n\n**Iron rule:** T must be in kelvin, `K = °C + 273`. Using °C goes wrong straight away: 20°C → 40°C is not "twice as hot" (293 K → 313 K is only about 7% more).',
+            th: 'แก๊สในภาชนะมีสามค่าที่ผูกกันอยู่: ความดัน P ปริมาตร V และอุณหภูมิ T เมื่อแก๊สจำนวนเท่าเดิม `PV/T` คงที่เสมอ\n\n**กฎเหล็ก:** T ต้องเป็นเคลวิน `{K = °C + 273}` ถ้าใช้ °C จะผิดทันที เช่น 20°C → 40°C ไม่ได้ร้อนขึ้น "2 เท่า" (293 K → 313 K เพิ่มแค่ราว 7%)',
+            en: 'A trapped gas has three linked quantities: pressure P, volume V and temperature T. For a fixed amount of gas, `PV/T` stays constant.\n\n**Iron rule:** T must be in kelvin, `{K = °C + 273}`. Using °C goes wrong straight away: 20°C → 40°C is not "twice as hot" (293 K → 313 K is only about 7% more).',
           },
         },
         {
@@ -350,7 +350,7 @@ export const tutorPhysics: Subject = {
           q: { th: 'สัญญาณวิทยุ VHF ความถี่ 125 MHz มีความยาวคลื่นเท่าใด (c = 3 × 10⁸ m/s)', en: 'A VHF radio signal has a frequency of 125 MHz. What is its wavelength? (c = 3 × 10⁸ m/s)' },
           choices: ['0.24 m', '2.4 m', '24 m', '240 m', none],
           answer: 1,
-          steps: [{ th: '`λ = c/f = 3 × 10⁸ ÷ 1.25 × 10⁸ = 2.4 m` ตอบ B', en: '`λ = c/f = 3 × 10⁸ ÷ 1.25 × 10⁸ = 2.4 m`. Answer B.' }],
+          steps: [{ th: '`λ = c/f = 3 × 10⁸ ÷ (1.25 × 10⁸) = 2.4 m` ตอบ B', en: '`λ = c/f = 3 × 10⁸ ÷ (1.25 × 10⁸) = 2.4 m`. Answer B.' }],
           calc: { got: () => 3e8 / 125e6, want: 2.4, tol: 1e-9 },
         },
         {

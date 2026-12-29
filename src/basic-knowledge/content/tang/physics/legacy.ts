@@ -136,7 +136,7 @@ const kinematics: Lesson = {
       answer: 1,
       steps: [
         { th: 'ที่จุดสูงสุด v = 0: `0 = u² − 2gH` จึงได้ `u = √(2gH)` ความเร็วต้นแปรตาม √H', en: 'At the top v = 0: `0 = u² − 2gH`, so `u = √(2gH)`. Launch speed goes as √H.' },
-        { th: '`uA/uB = √(50/200) = √(1/4) = 1/2` ตอบ B', en: '`uA/uB = √(50/200) = √(1/4) = 1/2`. Answer B.' },
+        { th: '`u_A/u_B = √(50/200) = √(1/4) = 1/2` ตอบ B', en: '`u_A/u_B = √(50/200) = √(1/4) = 1/2`. Answer B.' },
       ],
       calc: { got: () => Math.sqrt(50 / 200), want: 0.5 },
     },
@@ -152,7 +152,7 @@ const kinematics: Lesson = {
       steps: [
         { th: 'ความเร็วตอนกระทบทราย `v = √(2gh)` แล้วลดเป็น 0 ด้วยความหน่วงคงที่', en: 'It hits the sand at `v = √(2gh)` and slows to 0 at a constant rate.' },
         { th: 'ความเร่งคงที่ ความเร็วเฉลี่ย = `(v + 0)/2` ดังนั้น `t = L ÷ (v/2) = 2L/√(2gh)`', en: 'With constant deceleration the average speed is `(v + 0)/2`, so `t = L ÷ (v/2) = 2L/√(2gh)`.' },
-        { th: 'จัดรูป: `2L/√(2gh) = L·√4/√(2gh) = L√(2/gh)` ตอบ C (ข้อ A ผิดเพราะคิดว่าความเร็วคงที่)', en: 'Tidy up: `2L/√(2gh) = L·√4/√(2gh) = L√(2/gh)`. Answer C. (A assumes the speed stays constant.)' },
+        { th: 'จัดรูป: `2L/√(2gh) = L·√4/√(2gh) = L√(2/(gh))` ตอบ C (ข้อ A ผิดเพราะคิดว่าความเร็วคงที่)', en: 'Tidy up: `2L/√(2gh) = L·√4/√(2gh) = L√(2/(gh))`. Answer C. (A assumes the speed stays constant.)' },
       ],
       calc: { got: () => (2 * 0.1) / Math.sqrt(2 * 10 * 5), want: 0.1 * Math.sqrt(2 / (10 * 5)), tol: 1e-9 },
     },
@@ -191,8 +191,8 @@ const equilibrium: Lesson = {
     {
       kind: 'text',
       body: {
-        th: '**สมดุล (Equilibrium)** คือแรงลัพธ์เป็นศูนย์: วัตถุอยู่นิ่ง หรือเคลื่อนที่ด้วยความเร็วคงที่ (กฎข้อ 1 ของนิวตัน)\n\nวิธีทำทุกโจทย์แบบนี้มี 3 ขั้น\n\n- วาด **แผนภาพแรงอิสระ (Free-body diagram)** ใส่ทุกแรงที่กระทำต่อวัตถุ\n- แตกแรงที่เอียงเป็นแกน x และ y\n- ตั้ง `ΣFx = 0` และ `ΣFy = 0` แล้วแก้สมการ',
-        en: '**Equilibrium** means zero net force: the object stays at rest or moves at constant velocity (Newton\'s first law).\n\nEvery question of this type takes three steps:\n\n- Draw a **free-body diagram** with every force on the object.\n- Resolve slanted forces into x and y parts.\n- Set `ΣFx = 0` and `ΣFy = 0` and solve.',
+        th: '**สมดุล (Equilibrium)** คือแรงลัพธ์เป็นศูนย์: วัตถุอยู่นิ่ง หรือเคลื่อนที่ด้วยความเร็วคงที่ (กฎข้อ 1 ของนิวตัน)\n\nวิธีทำทุกโจทย์แบบนี้มี 3 ขั้น\n\n- วาด **แผนภาพแรงอิสระ (Free-body diagram)** ใส่ทุกแรงที่กระทำต่อวัตถุ\n- แตกแรงที่เอียงเป็นแกน x และ y\n- ตั้ง `ΣF_x = 0` และ `ΣF_y = 0` แล้วแก้สมการ',
+        en: '**Equilibrium** means zero net force: the object stays at rest or moves at constant velocity (Newton\'s first law).\n\nEvery question of this type takes three steps:\n\n- Draw a **free-body diagram** with every force on the object.\n- Resolve slanted forces into x and y parts.\n- Set `ΣF_x = 0` and `ΣF_y = 0` and solve.',
       },
     },
     {
@@ -1034,7 +1034,7 @@ const flightPhysics: Lesson = {
         en: '- **Boyle:** at constant temperature, `PV` is constant; more pressure, less volume.\n- **Charles:** at constant pressure, `V/T` is constant; warmer means bigger.\n- Combined: `P₁V₁/T₁ = P₂V₂/T₂`, with **temperature in kelvin** (K = °C + 273).\n\nHigher up, pressure and density fall, so the wing makes less lift and the engine less thrust. Hot days and high airports need longer runways. The ISA at sea level is 15°C and 1013.25 hPa, cooling about 2°C per 1000 ft.',
       },
     },
-    { kind: 'formula', label: { th: 'กฎรวมของแก๊ส', en: 'Combined gas law' }, expr: 'P₁V₁ / T₁ = P₂V₂ / T₂   (K = °C + 273)' },
+    { kind: 'formula', label: { th: 'กฎรวมของแก๊ส', en: 'Combined gas law' }, expr: 'P₁V₁ / T₁ = P₂V₂ / T₂   {(K = °C + 273)}' },
     {
       kind: 'example',
       q: {
