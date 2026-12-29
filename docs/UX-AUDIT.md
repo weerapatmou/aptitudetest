@@ -18,6 +18,9 @@
 | A9 | หน้าแรก: ตัวนับ "ลองแล้ว" ใช้จำนวนรวม archive + Drill กัปตัน ไม่ตรงกับจำนวนใน hero; หน้ายาวไม่มีทางลัดไปหมวด; `INTERVIEW_TOOLS` ไม่มีที่ใช้ | `demo/home/HomePage.tsx`, `catalog.tsx` | 2 | แก้แล้ว: ตัวนับใช้ชุดเดียวกับ hero, ลบ dead code (ทางลัดหมวดใช้ชิปกรองที่มีอยู่) |
 | A10 | หน้า SIAP มี header ของตัวเอง ไม่มีแท็บส่วน | `demo/about/SiapPage.tsx` | 2 | แก้แล้ว: ใช้ `AppHeader` + `ReadingPage` พร้อมสารบัญ |
 | A11 | เนื้อหาอ่านยาวใช้ตัว 14–16px ความกว้างบรรทัดไม่คุม | interview/*, about | 1 | แก้แล้วในหน้าอ่าน (`.reading` 17px/1.75); Basic Knowledge ยังไม่ได้แตะ |
+| A12 | เพิ่มส่วนที่ 4 (English) แล้ว แท็บบนสุด 4 อันล้นแถวบนมือถือ/จอ md | `shared/AppHeader.tsx` | 2 | แก้แล้ว: ต่ำกว่า lg ใช้ชื่อสั้น (Aptitude · Interview · BK · English) ชื่อเต็มอยู่ใน `title`/`aria-label` |
+| A13 | Picture Grammar เดิม: Watch / Shadowing / Daily Mix ซ่อนเป็นการ์ดในหน้าแผนที่ (ต้องจำเองว่ามี) | `english/` | 2 | แก้แล้ว: แท็บย่อย 4 อันใต้ header แบบเดียวกับ Interview + ปุ่มหลักเดียว "เรียนต่อ" ในหน้าแผนที่ |
+| A14 | บทเรียน English ยาว 5 ขั้น ไม่มีสารบัญ/ความคืบหน้าบนมือถือ | `english/LessonPage.tsx` | 2 | แก้แล้ว: `ReadingPage` + สารบัญ 5 ขั้น (ติ๊กเมื่ออ่านผ่าน) + การ์ด "บทต่อไป" |
 
 แพทเทิร์นที่ดีอยู่แล้ว: บทเรียน Basic Knowledge (`basic-knowledge/LessonPage.tsx`) มีลิงก์กลับ แถบความคืบหน้าบนมือถือ และปุ่มก่อน/ถัดไป ใช้เป็นต้นแบบของหน้าอ่านอื่น
 
