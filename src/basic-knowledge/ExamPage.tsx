@@ -7,14 +7,14 @@ import { FIGURES } from './figures';
 import { UI, tr, useLang } from './i18n';
 import { Inline, Rich } from './Rich';
 import { recordExam, useProgress } from './store';
-import type { Course, ExamQuestion, ExamSet, Lang } from './types';
+import type { Bi, Course, ExamQuestion, ExamSet, Lang } from './types';
 
 type Item = ExamQuestion & { section: string };
 type Phase = 'setup' | 'run' | 'review';
 
 const mmss = (s: number) => `${Math.floor(s / 60)}:${String(Math.floor(s % 60)).padStart(2, '0')}`;
 
-export function ExamPage({ course, exam, nav }: { course: Course; exam: ExamSet; nav: BkNav }) {
+export function ExamPage({ course, exam, nav, back }: { course: Course; exam: ExamSet; nav: BkNav; back?: { to: string; label: Bi } }) {
   const { lang } = useLang();
   const [progress, update] = useProgress();
   const [phase, setPhase] = useState<Phase>('setup');
@@ -65,8 +65,8 @@ export function ExamPage({ course, exam, nav }: { course: Course; exam: ExamSet;
   if (phase === 'setup')
     return (
       <main className="max-w-3xl mx-auto px-4 md:px-8 pt-8 pb-20 space-y-6">
-        <button onClick={() => nav.go(course.id)} className="text-sm text-text-dim hover:text-accent">
-          ← {tr(UI.backToCourse, lang)}
+        <button onClick={() => nav.go(back?.to ?? course.id)} className="text-sm text-text-dim hover:text-accent">
+          ← {tr(back?.label ?? UI.backToCourse, lang)}
         </button>
         <div className="flex items-start gap-4">
           <div className="flex-1">
@@ -78,7 +78,9 @@ export function ExamPage({ course, exam, nav }: { course: Course; exam: ExamSet;
               </p>
             )}
           </div>
-          <Mascot pose="think" size={84} className="hidden sm:inline-block shrink-0" />
+          <span className="hidden sm:block shrink-0">
+            <Mascot pose="think" size={84} />
+          </span>
         </div>
 
         <div className="rounded-2xl bg-bg-card border border-border p-5 space-y-5">
@@ -86,10 +88,10 @@ export function ExamPage({ course, exam, nav }: { course: Course; exam: ExamSet;
             <legend className="text-sm font-medium mb-2">{tr({ th: 'เลือกส่วนที่จะทำ', en: 'Sections' }, lang)}</legend>
             <div className="space-y-1.5">
               {exam.sections.map((s) => (
-                <label key={s.id} className="flex items-center gap-2 text-sm">
+                <label key={s.id} className="flex items-start gap-2 text-sm">
                   <input
                     type="checkbox"
-                    className="accent-[var(--accent)]"
+                    className="mt-[3px] shrink-0 accent-[var(--accent)]"
                     checked={picked.has(s.id)}
                     onChange={() =>
                       setPicked((p) => {
@@ -100,7 +102,9 @@ export function ExamPage({ course, exam, nav }: { course: Course; exam: ExamSet;
                       })
                     }
                   />
-                  {tr(s.title, lang)} <span className="text-text-dim tabular-nums">· {s.questions.length}</span>
+                  <span>
+                    {tr(s.title, lang)} <span className="text-text-dim tabular-nums whitespace-nowrap">· {s.questions.length}</span>
+                  </span>
                 </label>
               ))}
             </div>

@@ -12,6 +12,8 @@ export type Progress = {
   /** Quick-check results by "lessonKey#blockIndex": true = answered right first time. */
   checks: Record<string, boolean>;
   exams: Record<string, ExamScore>;
+  /** The lesson key opened most recently, for the course page's "continue" button. */
+  last?: string;
 };
 
 const empty = (): Progress => ({ done: [], checks: {}, exams: {} });
@@ -28,7 +30,7 @@ export function parseProgress(raw: unknown): Progress {
     for (const [k, v] of Object.entries(raw.exams))
       if (isObj(v) && typeof v.best === 'number' && typeof v.last === 'number' && typeof v.total === 'number')
         exams[k] = { best: v.best, last: v.last, total: v.total, at: typeof v.at === 'number' ? v.at : 0 };
-  return { done, checks, exams };
+  return typeof raw.last === 'string' ? { done, checks, exams, last: raw.last } : { done, checks, exams };
 }
 
 function read(): Progress {
@@ -52,6 +54,7 @@ export function useProgress(): [Progress, (f: (p: Progress) => Progress) => void
   const update = useCallback((f: (p: Progress) => Progress) => {
     setP((prev) => {
       const next = f(prev);
+      if (next === prev) return prev;
       try {
         window.localStorage.setItem(PROGRESS_KEY, JSON.stringify(next));
       } catch {
@@ -75,3 +78,5 @@ export const recordExam = (p: Progress, id: string, score: number, total: number
   const prev = p.exams[id];
   return { ...p, exams: { ...p.exams, [id]: { best: Math.max(prev?.best ?? 0, score), last: score, total, at: Date.now() } } };
 };
+
+export const setLast = (p: Progress, key: string): Progress => (p.last === key ? p : { ...p, last: key });

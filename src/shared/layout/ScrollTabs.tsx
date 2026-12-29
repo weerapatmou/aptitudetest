@@ -12,7 +12,8 @@ export function ScrollTabs<T extends string>({
   label,
   className,
 }: {
-  tabs: { id: T; label: string }[];
+  /** `hint` is extra context shown after the label from sm up. */
+  tabs: { id: T; label: string; hint?: string }[];
   current: T;
   onSelect: (id: T) => void;
   label: string;
@@ -63,6 +64,7 @@ export function ScrollTabs<T extends string>({
           )}
         >
           {t.label}
+          {t.hint && <span className="hidden sm:inline text-text-dim font-normal">{` · ${t.hint}`}</span>}
         </button>
       ))}
     </nav>

@@ -1,13 +1,15 @@
 import clsx from 'clsx';
+import { useEffect, useReducer, useState, type ReactNode } from 'react';
 import type { Mode } from '@/demo/home/catalog';
 import { AppHeader } from '@/shared/AppHeader';
+import { ScrollTabs } from '@/shared/layout';
 import { COURSES } from './content';
 import { CourseHome, SubjectPage } from './CourseHome';
 import { ExamPage } from './ExamPage';
 import { LangProvider, tr, useLang } from './i18n';
 import { LessonPage } from './LessonPage';
-import { resolveBk } from './route';
-import type { CourseId } from './types';
+import { quizExam, resolveBk } from './route';
+import type { CourseId, Lesson, SubjectEntry } from './types';
 
 export type BkNav = {
   /** Go to a sub path inside Basic Knowledge, e.g. "tang/physics/incline". */
@@ -31,30 +33,81 @@ function BkInner({ sub, nav }: { sub: string; nav: BkNav }) {
   return (
     <div className="min-h-full bg-bg text-text">
       <AppHeader section="bk" onNav={nav.site} subtitle={lang === 'th' ? 'ข้อเขียนความรู้พื้นฐาน' : 'Written knowledge round'} right={<LangSwitch />}>
-        <nav className="max-w-6xl mx-auto px-4 md:px-8 flex gap-1 overflow-x-auto -mb-px" aria-label="Basic Knowledge">
-          {(Object.keys(COURSES) as CourseId[]).map((id) => (
-            <button
-              key={id}
-              onClick={() => nav.go(id)}
-              aria-current={id === course ? 'page' : undefined}
-              className={clsx(
-                'shrink-0 px-3 py-2 text-sm border-b-2 transition-colors',
-                id === course ? 'border-accent text-text font-medium' : 'border-transparent text-text-dim hover:text-text',
-              )}
-            >
-              {id === 'tang' ? 'Basic Knowledge Tang' : 'Basic Knowledge Tutor'}
-              <span className="hidden sm:inline text-text-dim font-normal">
-                {' · '}
-                {tr(id === 'tang' ? { th: 'ที่เตรียม + ข้อสอบเก่า', en: 'my prep + past papers' } : { th: 'จากสถาบันติว', en: 'tutoring school pack' }, lang)}
-              </span>
-            </button>
-          ))}
-        </nav>
+        <div className="max-w-6xl mx-auto px-4 md:px-8">
+          <ScrollTabs
+            label="Basic Knowledge"
+            current={course}
+            onSelect={nav.go}
+            tabs={(Object.keys(COURSES) as CourseId[]).map((id) => ({
+              id,
+              label: id === 'tang' ? 'Basic Knowledge Tang' : 'Basic Knowledge Tutor',
+              hint: tr(id === 'tang' ? { th: 'ที่เตรียม + ข้อสอบเก่า', en: 'my prep + past papers' } : { th: 'จากสถาบันติว', en: 'tutoring school pack' }, lang),
+            }))}
+          />
+        </div>
       </AppHeader>
       {v.view === 'course' && <CourseHome course={v.course} nav={nav} />}
       {v.view === 'subject' && <SubjectPage course={v.course} subject={v.subject} nav={nav} />}
-      {v.view === 'lesson' && <LessonPage key={`${course}/${v.subject.id}/${v.lesson.id}`} course={v.course} subject={v.subject} lesson={v.lesson} index={v.index} nav={nav} />}
+      {v.view === 'lesson' && (
+        <WithLesson key={`${course}/${v.subject.id}/${v.lesson.id}`} subject={v.subject} id={v.lesson.id} next={v.subject.lessons[v.index + 1]?.id}>
+          {(lesson) => <LessonPage course={v.course} subject={v.subject} lesson={lesson} index={v.index} nav={nav} />}
+        </WithLesson>
+      )}
       {v.view === 'exam' && <ExamPage key={v.exam.id} course={v.course} exam={v.exam} nav={nav} />}
+      {v.view === 'quiz' && (
+        <WithLesson key={`${course}/${v.subject.id}/${v.lesson.id}/quiz`} subject={v.subject} id={v.lesson.id}>
+          {(lesson) => (
+            <ExamPage course={v.course} exam={quizExam(v.subject, lesson)} nav={nav} back={{ to: `${course}/${v.subject.id}/${v.lesson.id}`, label: v.lesson.title }} />
+          )}
+        </WithLesson>
+      )}
+    </div>
+  );
+}
+
+/**
+ * Renders a full lesson, loading its chapter group first when the subject
+ * loads on demand. Then fetches the next lesson's group in the background so
+ * "Next" opens at once.
+ */
+function WithLesson({ subject, id, next, children }: { subject: SubjectEntry; id: string; next?: string; children: (lesson: Lesson) => ReactNode }) {
+  const { lang } = useLang();
+  const [, refresh] = useReducer((n: number) => n + 1, 0);
+  const [failed, setFailed] = useState(false);
+  const got = failed ? undefined : subject.lesson(id);
+  const ready = got && !(got instanceof Promise) ? got : undefined;
+
+  useEffect(() => {
+    if (!(got instanceof Promise)) return;
+    let live = true;
+    got.then(
+      () => live && refresh(),
+      () => live && setFailed(true),
+    );
+    return () => {
+      live = false;
+    };
+  }, [got]);
+
+  useEffect(() => {
+    if (!ready || !next) return;
+    const after = subject.lesson(next);
+    if (after instanceof Promise) after.catch(() => {}); // only a head start; the real open retries
+  }, [ready, next, subject]);
+
+  if (ready) return <>{children(ready)}</>;
+  return (
+    <div className="max-w-6xl mx-auto px-4 md:px-8 py-16 text-center text-text-dim" role="status">
+      {failed ? (
+        <div className="space-y-3">
+          <p>{tr({ th: 'โหลดบทเรียนไม่สำเร็จ ตรวจการเชื่อมต่ออินเทอร์เน็ตแล้วลองอีกครั้ง', en: 'The lesson didn’t load. Check your connection and try again.' }, lang)}</p>
+          <button onClick={() => setFailed(false)} className="rounded-lg border border-border bg-bg-card px-4 h-10 text-sm text-text hover:border-accent">
+            {tr({ th: 'ลองอีกครั้ง', en: 'Try again' }, lang)}
+          </button>
+        </div>
+      ) : (
+        <p>{tr({ th: 'กำลังโหลดบทเรียน…', en: 'Loading the lesson…' }, lang)}</p>
+      )}
     </div>
   );
 }

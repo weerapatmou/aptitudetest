@@ -48,11 +48,18 @@ export function BlockView({ block, ctx }: { block: Block; ctx: Ctx }) {
           <div className="px-4 py-2 text-xs font-medium text-text-dim border-b border-border bg-bg/50">{tr(UI.keyTerms, lang)}</div>
           <dl className="divide-y divide-border">
             {block.items.map((t) => (
-              <div key={t.en} className="grid grid-cols-[minmax(8rem,auto)_1fr] gap-x-4 px-4 py-2 text-sm">
-                <dt className="font-medium text-accent">{t.en}</dt>
+              /* A fixed first column so every row lines up; on phones the term sits above its meaning. */
+              <div key={t.en} className="grid sm:grid-cols-[13rem_1fr] gap-x-4 gap-y-0.5 px-4 py-2 text-sm">
+                <dt className="font-medium text-accent">
+                  <Inline text={t.en} />
+                </dt>
                 <dd className="text-text">
-                  {t.th}
-                  {t.note && <span className="block text-text-dim text-xs mt-0.5">{tr(t.note, lang)}</span>}
+                  <Inline text={t.th} />
+                  {t.note && (
+                    <span className="block text-text-dim text-xs mt-0.5">
+                      <Inline text={tr(t.note, lang)} />
+                    </span>
+                  )}
                 </dd>
               </div>
             ))}
@@ -62,14 +69,22 @@ export function BlockView({ block, ctx }: { block: Block; ctx: Ctx }) {
     case 'formula':
       return (
         <div className="rounded-2xl border border-accent/25 bg-bg-card-hover px-5 py-4">
-          {block.label && <div className="text-xs font-medium text-accent mb-1">{tr(block.label, lang)}</div>}
-          <div className="font-display text-2xl md:text-[1.7rem] text-text tracking-wide">{block.expr}</div>
+          {block.label && <div className="text-xs font-medium text-accent mb-1"><Inline text={tr(block.label, lang)} /></div>}
+          {/* Several formulas in one card are separated by a newline or a run of 2+ spaces. */}
+          <div className="font-display text-2xl md:text-[1.7rem] text-text tracking-wide flex flex-wrap gap-x-10 gap-y-1">
+            {block.expr
+              .split(/\n|\s{2,}/)
+              .filter((p) => p.trim())
+              .map((p, i) => (
+                <span key={i}>{p.trim()}</span>
+              ))}
+          </div>
           {block.vars && (
             <dl className="mt-3 grid sm:grid-cols-2 gap-x-6 gap-y-1 text-sm">
               {block.vars.map((v) => (
                 <div key={v.sym} className="flex gap-2">
                   <dt className="font-mono font-medium text-text w-10 shrink-0">{v.sym}</dt>
-                  <dd className="text-text-dim">{tr(v.meaning, lang)}</dd>
+                  <dd className="text-text-dim"><Inline text={tr(v.meaning, lang)} /></dd>
                 </div>
               ))}
             </dl>
@@ -82,7 +97,7 @@ export function BlockView({ block, ctx }: { block: Block; ctx: Ctx }) {
       return (
         <figure className="space-y-2">
           <Fig lang={lang} params={block.params} />
-          {block.caption && <figcaption className="text-sm text-text-dim px-1">{tr(block.caption, lang)}</figcaption>}
+          {block.caption && <figcaption className="text-sm text-text-dim px-1"><Inline text={tr(block.caption, lang)} /></figcaption>}
         </figure>
       );
     }
@@ -103,7 +118,7 @@ export function BlockView({ block, ctx }: { block: Block; ctx: Ctx }) {
       return (
         <div className="overflow-x-auto rounded-2xl border border-border bg-bg-card">
           <table className="w-full text-sm">
-            {block.caption && <caption className="text-left px-4 pt-3 text-xs text-text-dim">{tr(block.caption, lang)}</caption>}
+            {block.caption && <caption className="text-left px-4 pt-3 text-xs text-text-dim"><Inline text={tr(block.caption, lang)} /></caption>}
             <thead>
               <tr className="border-b border-border">
                 {block.head.map((h, i) => (
