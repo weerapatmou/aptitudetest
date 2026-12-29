@@ -1,5 +1,5 @@
 import clsx from 'clsx';
-import type { ReactNode } from 'react';
+import { useEffect, useRef, type ReactNode } from 'react';
 import { LogoMark } from '@/shared/LogoMark';
 import type { Mode } from '@/demo/home/catalog';
 
@@ -56,8 +56,21 @@ export function AppHeader({
   /** Second row, e.g. sub-tabs. */
   children?: ReactNode;
 }) {
+  const ref = useRef<HTMLElement>(null);
+  // Publish the header height so in-page jumps and sticky bars sit under it.
+  useEffect(() => {
+    const el = ref.current;
+    if (!el) return;
+    const set = () => document.documentElement.style.setProperty('--header-h', `${el.offsetHeight}px`);
+    set();
+    if (typeof ResizeObserver === 'undefined') return;
+    const ro = new ResizeObserver(set);
+    ro.observe(el);
+    return () => ro.disconnect();
+  }, []);
+
   return (
-    <header className="sticky top-0 z-20 border-b border-border bg-bg">
+    <header ref={ref} className="sticky top-0 z-20 border-b border-border bg-bg">
       <div className="max-w-6xl mx-auto px-4 md:px-8 h-16 flex items-center gap-3">
         <button onClick={() => onNav('home')} aria-label="หน้าแรก" className="shrink-0">
           <LogoMark />
