@@ -56,6 +56,8 @@ import { TABS as INTERVIEW_TABS } from '@/interview/ui';
 
 // Basic Knowledge is large (lessons, figures, past papers): load it on first visit only.
 const BasicKnowledge = lazy(() => import('@/basic-knowledge').then((m) => ({ default: m.BasicKnowledge })));
+// English (Picture Grammar): same, and its lessons load per language on top.
+const English = lazy(() => import('@/english').then((m) => ({ default: m.English })));
 
 const STORAGE_KEY = 'puzzle:active';
 const SUB_KEY = 'puzzle:active-sub';
@@ -88,6 +90,7 @@ const SHELL_PAGES = new Set<Mode>([
   'interview-avmed',
   'captain-drill',
   'bk',
+  'english',
 ]);
 const RETURN_KEY = 'puzzle:return';
 
@@ -95,6 +98,7 @@ const RETURN_KEY = 'puzzle:return';
 function backLabelFor(m: Mode): string {
   if (m === 'about-siap') return 'เกี่ยวกับ SIAP';
   if (m === 'bk') return 'Basic Knowledge';
+  if (m === 'english') return 'English';
   return INTERVIEW_TABS.find((t) => t.id === m)?.label ?? 'Aptitude Test';
 }
 
@@ -184,6 +188,7 @@ export function App() {
   const nav = useCallback((m: Mode) => navigate(m), [navigate]);
   const home = useCallback(() => navigate('home'), [navigate]);
   const bkNav = useCallback((s: string) => navigate('bk', s), [navigate]);
+  const enNav = useCallback((s: string) => navigate('english', s), [navigate]);
   const back = useCallback(() => navigate(returnRef.current), [navigate]);
 
   if (mode === 'home') return <HomePage onSelect={nav} onOpenSiap={() => nav('about-siap')} onOpenPage={nav} />;
@@ -200,6 +205,12 @@ export function App() {
     return (
       <Suspense fallback={<div className="min-h-full bg-bg flex items-center justify-center text-text-dim">กำลังโหลด Basic Knowledge…</div>}>
         <BasicKnowledge sub={sub} onSub={bkNav} onNav={nav} />
+      </Suspense>
+    );
+  if (mode === 'english')
+    return (
+      <Suspense fallback={<div className="min-h-full bg-bg flex items-center justify-center text-text-dim">กำลังโหลด English…</div>}>
+        <English sub={sub} onSub={enNav} onNav={nav} />
       </Suspense>
     );
 

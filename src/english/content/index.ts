@@ -1,3 +1,4 @@
+/// <reference types="vite/client" />
 import type { CatalogStage, Lang, Lesson, Staging } from '../types';
 import catalogJson from './catalog.json';
 import stagingJson from './staging.json';

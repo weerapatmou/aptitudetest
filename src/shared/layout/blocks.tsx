@@ -8,6 +8,7 @@ export function NextStep({
   text,
   onClick,
   secondary,
+  cta = 'ไปต่อ →',
 }: {
   kicker?: string;
   title: string;
@@ -15,6 +16,8 @@ export function NextStep({
   onClick: () => void;
   /** Smaller links beside the main one. */
   secondary?: { label: string; onClick: () => void }[];
+  /** Button text (default Thai "ไปต่อ →"). */
+  cta?: string;
 }) {
   return (
     <div className="rounded-2xl border border-border bg-bg-card p-5 md:p-6 flex flex-col sm:flex-row sm:items-center gap-4">
@@ -36,7 +39,7 @@ export function NextStep({
         onClick={onClick}
         className="shrink-0 inline-flex items-center justify-center gap-2 rounded-xl bg-accent text-white px-5 h-11 font-medium hover:bg-[#0b4fbf] active:scale-[0.98] transition-[background-color,transform]"
       >
-        ไปต่อ →
+        {cta}
       </button>
     </div>
   );

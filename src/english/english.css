@@ -1,0 +1,90 @@
+/* English (Picture Grammar) in the Sky palette. The original's red pen becomes
+   the site accent; its blue "ink" for reference points becomes a dashed
+   text-dim (one accent only). Fonts are the site's body and display faces. */
+.gg {
+  --gg-pen: var(--color-accent);
+  --gg-pen-soft: rgba(22, 103, 217, 0.1);
+  --gg-ink: var(--color-text-dim);
+  --gg-ink-soft: rgba(74, 88, 120, 0.12);
+  --gg-raised: var(--color-bg-card-hover);
+  --gg-ease: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+/* English example sentence + the signature underline under the key form */
+.gg-en { font-size: 19px; line-height: 1.55; color: var(--color-text); }
+.gg-en mark { background: none; color: inherit; position: relative; white-space: nowrap; padding: 0 1px; }
+.gg-en mark::after {
+  content: ""; position: absolute; left: -2px; right: -2px; bottom: -3px; height: 7px;
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 8' preserveAspectRatio='none'%3E%3Cpath d='M1 5.5 C 18 2.5, 34 6.5, 52 4 S 84 2.6, 99 4.6' fill='none' stroke='%231667d9' stroke-width='2.2' stroke-linecap='round'/%3E%3C/svg%3E") no-repeat center / 100% 100%;
+  transform-origin: left center; transform: scaleX(0); transition: transform 500ms var(--gg-ease);
+}
+.gg-en.gg-drawn mark::after { transform: scaleX(1); }
+/* marks in narration, notes and Thai text: accent ink, no fill */
+.gg-text mark, .gg mark { background: none; color: var(--gg-pen); }
+.gg-en mark, .gg-tok mark { color: inherit; }
+
+/* diagrams */
+.gg svg .d { opacity: 0; transition: opacity 450ms var(--gg-ease), transform 450ms var(--gg-ease); }
+.gg svg .d.in { opacity: 1; }
+.gg svg .draw { stroke-dasharray: 1; stroke-dashoffset: 1; transition: stroke-dashoffset 900ms var(--gg-ease), opacity 300ms var(--gg-ease); }
+.gg svg .d.in .draw { stroke-dashoffset: 0; }
+.gg svg .lbl { font-size: 14px; fill: var(--color-text); }
+.gg svg .lbl-en { font-size: 16px; font-weight: 500; fill: var(--color-text); }
+.gg svg .lbl-s { font-size: 12px; fill: var(--color-text-dim); }
+.gg svg .axis-l { font-size: 12px; fill: var(--color-text-dim); }
+.gg svg .lbl, .gg svg .lbl-en, .gg svg .lbl-s { paint-order: stroke; stroke: #fff; stroke-width: 5px; stroke-linejoin: round; }
+.gg-reveal { opacity: 0; transform: translateY(8px); transition: opacity 400ms var(--gg-ease), transform 400ms var(--gg-ease); }
+.gg-reveal.in { opacity: 1; transform: none; }
+.gg-tok-new { animation: ggTokIn 450ms var(--gg-ease) both; }
+@keyframes ggTokIn { from { opacity: 0; transform: translateY(-10px); } }
+
+/* chibi characters */
+.gg-chibi { display: block; width: 100%; height: auto; overflow: visible; }
+.gg-chibi .chibi-head { transform-box: view-box; transform-origin: 60px 86px; }
+.gg-chibi .chibi-eyes { transform-box: fill-box; transform-origin: center; transition: transform 70ms linear; }
+.gg-chibi .chibi-eyes.shut { transform: scaleY(0.12); }
+.gg-chibi .nod { animation: ggNod 420ms var(--gg-ease); }
+.gg-chibi .lean { animation: ggLean 700ms var(--gg-ease); }
+@keyframes ggNod { 40% { transform: translateY(3px) rotate(-2deg); } }
+@keyframes ggLean { 50% { transform: translateX(2px) rotate(3deg); } }
+.gg-chibi .chibi-extras { animation: ggFade 250ms ease both; }
+@keyframes ggFade { from { opacity: 0; } }
+
+/* scene stage */
+.gg-slot { position: absolute; bottom: 4%; width: 19%; transition: transform 300ms var(--gg-ease); }
+.gg-slot.s0 { left: 14%; }
+.gg-slot.s1 { right: 14%; }
+.gg-slot.s2 { left: 50%; width: 15%; transform: translateX(-50%); bottom: 10%; }
+.gg-split .gg-slot.s0 { left: 16%; }
+.gg-split .gg-slot.s1 { right: 16%; }
+.gg-slot.on { transform: translateY(-4px); }
+.gg-slot.s2.on { transform: translate(-50%, -4px); }
+.gg-bubble {
+  position: absolute; top: 5%; max-width: 54%; padding: 10px 14px 12px; background: #fff;
+  border: 1.5px solid var(--color-text); border-radius: 16px;
+  animation: ggBubble 260ms var(--gg-ease) both;
+}
+@keyframes ggBubble { from { opacity: 0; transform: translateY(6px) scale(0.98); } }
+.gg-bubble.side0 { left: 6%; }
+.gg-bubble.side1 { right: 6%; }
+.gg-bubble.side2 { left: 50%; translate: -50% 0; }
+.gg-bubble::after { content: ""; position: absolute; bottom: -9px; width: 14px; height: 14px; background: #fff; border-right: 1.5px solid var(--color-text); border-bottom: 1.5px solid var(--color-text); transform: rotate(45deg); }
+.gg-bubble.side0::after { left: 22%; }
+.gg-bubble.side1::after { right: 22%; }
+.gg-bubble.side2::after { left: calc(50% - 7px); }
+@media (max-width: 860px) {
+  .gg-stage { aspect-ratio: 4 / 3 !important; }
+  .gg-slot { width: 26%; }
+  .gg-bubble { max-width: 76%; }
+  .gg-bubble .gg-en { font-size: 16px; }
+}
+
+/* the Native Check / practice result */
+.gg-recdot { width: 10px; height: 10px; border-radius: 50%; background: var(--color-wrong); }
+.gg-recording .gg-recdot { animation: ggRec 1s steps(2) infinite; }
+@keyframes ggRec { 50% { opacity: 0.3; } }
+
+@media (prefers-reduced-motion: reduce) {
+  .gg *, .gg *::after { animation: none !important; transition: none !important; }
+  .gg svg .draw { stroke-dashoffset: 0; }
+}

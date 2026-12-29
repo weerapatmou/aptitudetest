@@ -49,7 +49,8 @@ export type Mode =
   | 'interview-prep'
   | 'interview-tech'
   | 'interview-avmed'
-  | 'bk';
+  | 'bk'
+  | 'english';
 
 /** Content pages that are not tests. */
 export type PageId =
@@ -62,7 +63,8 @@ export type PageId =
   | 'interview-prep'
   | 'interview-tech'
   | 'interview-avmed'
-  | 'bk';
+  | 'bk'
+  | 'english';
 
 export const PAGE_IDS: readonly PageId[] = [
   'home',
@@ -75,6 +77,7 @@ export const PAGE_IDS: readonly PageId[] = [
   'interview-tech',
   'interview-avmed',
   'bk',
+  'english',
 ];
 export type TestId = Exclude<Mode, PageId>;
 

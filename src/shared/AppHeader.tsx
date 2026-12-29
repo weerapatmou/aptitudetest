@@ -3,13 +3,15 @@ import { useEffect, useRef, type ReactNode } from 'react';
 import { LogoMark } from '@/shared/LogoMark';
 import type { Mode } from '@/demo/home/catalog';
 
-/** The three top-level parts of the site. */
-export type Section = 'aptitude' | 'interview' | 'bk';
+/** The four top-level parts of the site. */
+export type Section = 'aptitude' | 'interview' | 'bk' | 'english';
 
-export const SECTIONS: { id: Section; mode: Mode; label: string; thai: string }[] = [
-  { id: 'aptitude', mode: 'home', label: 'Aptitude Test', thai: 'แบบทดสอบความถนัด' },
-  { id: 'interview', mode: 'interview-prep', label: 'Interview', thai: 'เตรียมสัมภาษณ์' },
-  { id: 'bk', mode: 'bk', label: 'Basic Knowledge', thai: 'ข้อเขียนความรู้พื้นฐาน' },
+/** `short` is shown below lg, where four full labels crowd the header row. */
+export const SECTIONS: { id: Section; mode: Mode; label: string; short: string; thai: string }[] = [
+  { id: 'aptitude', mode: 'home', label: 'Aptitude Test', short: 'Aptitude', thai: 'แบบทดสอบความถนัด' },
+  { id: 'interview', mode: 'interview-prep', label: 'Interview', short: 'Interview', thai: 'เตรียมสัมภาษณ์' },
+  { id: 'bk', mode: 'bk', label: 'Basic Knowledge', short: 'BK', thai: 'ข้อเขียนความรู้พื้นฐาน' },
+  { id: 'english', mode: 'english', label: 'English', short: 'English', thai: 'ภาษาอังกฤษ (Picture Grammar)' },
 ];
 
 /** Section tabs: a segmented control at the top of every main page. `className` sets its display (e.g. "flex", "hidden md:flex"). */
@@ -24,12 +26,14 @@ export function TopNav({ current, onNav, className = 'flex' }: { current: Sectio
             onClick={() => onNav(s.mode)}
             aria-current={active ? 'page' : undefined}
             title={s.thai}
+            aria-label={s.label}
             className={clsx(
-              'rounded-[10px] px-3 sm:px-4 h-9 text-sm whitespace-nowrap transition-colors',
+              'rounded-[10px] px-3 lg:px-4 h-9 text-sm whitespace-nowrap transition-colors',
               active ? 'bg-accent text-white font-medium' : 'text-text-dim hover:text-text hover:bg-bg-card-hover',
             )}
           >
-            {s.label}
+            <span className="lg:hidden">{s.short}</span>
+            <span className="hidden lg:inline">{s.label}</span>
           </button>
         );
       })}
