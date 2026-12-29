@@ -1,0 +1,36 @@
+/* Formula typesetting for Basic Knowledge (loaded with the lazy BK chunk).
+   STIX Two is a math text face: true italics for variables, upright digits
+   and units. Thai inside a formula falls back to Anuphan. */
+@import url('https://fonts.googleapis.com/css2?family=STIX+Two+Text:ital,wght@0,400;0,500;0,600;1,400;1,500;1,600&display=swap');
+
+.bk-math {
+  font-family: 'STIX Two Text', 'Anuphan', 'Times New Roman', serif;
+  font-size: 1.1em; /* STIX has a smaller x-height than Nunito */
+  font-variant-numeric: lining-nums;
+  letter-spacing: 0;
+}
+.bk-math i {
+  font-style: italic;
+  padding-right: 0.04em; /* italic letters lean into the next glyph */
+}
+.bk-math sub,
+.bk-math sup {
+  font-size: 0.72em;
+  line-height: 0; /* keep the line height even */
+  font-style: normal;
+  /* Tailwind's preflight also shifts sub/sup with position + top/bottom;
+     vertical-align below does the whole shift, so cancel that one. */
+  position: static;
+}
+.bk-math sub {
+  vertical-align: -0.28em;
+}
+.bk-math sup {
+  vertical-align: 0.5em;
+}
+.bk-math sub sub,
+.bk-math sup sup,
+.bk-math sub sup,
+.bk-math sup sub {
+  font-size: 0.85em;
+}

@@ -9,6 +9,7 @@ import { UI, tr, useLang } from './i18n';
 import { groupRuns, lessonKey } from './route';
 import { useProgress } from './store';
 import type { Course, LessonInfo, SubjectEntry } from './types';
+import { Inline } from './Rich';
 
 /** Subjects longer than this show their first lessons and a button for the rest. */
 const PREVIEW = 6;
@@ -212,7 +213,7 @@ function SubjectBlock({ course, subject, nav, done }: { course: Course; subject:
           <button onClick={() => nav.go(`${course.id}/${subject.id}`)} className="font-display text-2xl font-medium text-left hover:text-accent">
             {tr(subject.title, lang)}
           </button>
-          <p className="text-sm text-text-dim mt-1 max-w-2xl">{tr(subject.blurb, lang)}</p>
+          <p className="text-sm text-text-dim mt-1 max-w-2xl"><Inline text={tr(subject.blurb, lang)} /></p>
         </div>
         <button
           onClick={() => nav.go(`${course.id}/${subject.id}/${next.id}`)}
@@ -272,7 +273,7 @@ export function SubjectPage({ course, subject, nav }: { course: Course; subject:
       </button>
       <div>
         <h1 className="font-display text-3xl md:text-4xl font-medium">{tr(subject.title, lang)}</h1>
-        <p className="mt-2 text-text-dim max-w-2xl">{tr(subject.blurb, lang)}</p>
+        <p className="mt-2 text-text-dim max-w-2xl"><Inline text={tr(subject.blurb, lang)} /></p>
       </div>
       {groupRuns(subject.lessons).map((run, r) => (
       <section key={r} className="space-y-3">
@@ -294,14 +295,14 @@ export function SubjectPage({ course, subject, nav }: { course: Course; subject:
                     <span className="font-medium text-text text-lg">{tr(l.title, lang)}</span>
                     {isDone && <span className="text-xs text-correct">✓ {tr(UI.done, lang)}</span>}
                   </span>
-                  <span className="block text-sm text-text-dim mt-1 leading-relaxed">{tr(l.summary, lang)}</span>
+                  <span className="block text-sm text-text-dim mt-1 leading-relaxed"><Inline text={tr(l.summary, lang)} /></span>
                   <span className="mt-2 flex gap-3 text-xs text-text-dim">
                     {l.minutes && (
                       <span>
                         ~{l.minutes} {tr(UI.minutes, lang)}
                       </span>
                     )}
-                    {l.weight && <span>{tr(l.weight, lang)}</span>}
+                    {l.weight && <span><Inline text={tr(l.weight, lang)} /></span>}
                     {l.ref && <span>{l.ref}</span>}
                     {l.quizCount ? <span>{tr({ th: `แบบทดสอบ ${l.quizCount} ข้อ`, en: `${l.quizCount}-question quiz` }, lang)}</span> : null}
                   </span>

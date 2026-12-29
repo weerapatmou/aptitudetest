@@ -3,6 +3,7 @@ import { useCallback, useEffect, useId, useRef, useState, type ReactNode, type R
 import { useReducedMotion } from 'framer-motion';
 import { UI, tr } from '../i18n';
 import type { Bi, Lang } from '../types';
+import { htmlText, svgText } from '../math';
 
 // Building blocks for animated, interactive figures. A figure is an SVG plus
 // sliders that change its inputs and a readout that shows the formula with the
@@ -147,7 +148,7 @@ export function FigureFrame({
     <div ref={anim?.ref} className={clsx('rounded-2xl border border-border bg-bg-card overflow-hidden', className)}>
       {(title || anim) && (
         <div className="flex items-center gap-2 px-4 pt-3">
-          {title && <div className="text-sm font-medium text-text">{tr(title, lang)}</div>}
+          {title && <div className="text-sm font-medium text-text">{htmlText(tr(title, lang))}</div>}
           {anim && (
             <div className="ml-auto flex items-center gap-1">
               <button
@@ -213,7 +214,7 @@ export function Slider({
   return (
     <label htmlFor={id} className="block">
       <span className="flex items-baseline justify-between text-xs text-text-dim">
-        <span>{label}</span>
+        <span>{htmlText(label)}</span>
         <span className="tabular-nums text-text font-medium">
           {fmt(value, digits ?? (step < 1 ? 2 : 0))}
           {unit && ` ${unit}`}
@@ -258,7 +259,7 @@ export function Readout({ rows }: { rows: { label: ReactNode; value: ReactNode; 
     <dl className="min-w-[13rem] rounded-xl border border-border bg-bg-card px-3 py-2 text-sm space-y-1">
       {rows.map((r, i) => (
         <div key={i} className="flex items-baseline justify-between gap-4">
-          <dt className="text-text-dim font-mono text-xs">{r.label}</dt>
+          <dt className="text-text-dim text-xs">{typeof r.label === 'string' ? htmlText(r.label) : r.label}</dt>
           <dd className={clsx('tabular-nums', r.strong ? 'font-medium text-text' : 'text-text')} style={r.color ? { color: r.color } : undefined}>
             {r.value}
           </dd>
@@ -307,7 +308,7 @@ export function Vec({
       <path d={`M ${x2} ${y2} L ${bx + px} ${by + py} L ${bx - px} ${by - py} Z`} fill={color} />
       {label && (
         <text x={x2 + labelDx} y={y2 + labelDy} fontSize={13} fill={color} fontWeight={600} fontFamily="Nunito, Anuphan, sans-serif">
-          {label}
+          {svgText(label, 13)}
         </text>
       )}
     </g>
@@ -334,7 +335,7 @@ export function Label({
 }) {
   return (
     <text x={x} y={y} fontSize={size} fill={color} textAnchor={anchor} fontWeight={weight} fontFamily="Nunito, Anuphan, sans-serif">
-      {children}
+      {typeof children === 'string' ? svgText(children, size) : children}
     </text>
   );
 }

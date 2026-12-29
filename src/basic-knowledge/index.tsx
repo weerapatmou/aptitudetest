@@ -8,6 +8,7 @@ import { CourseHome, SubjectPage } from './CourseHome';
 import { ExamPage } from './ExamPage';
 import { LangProvider, tr, useLang } from './i18n';
 import { LessonPage } from './LessonPage';
+import './math.css';
 import { quizExam, resolveBk } from './route';
 import type { CourseId, Lesson, SubjectEntry } from './types';
 

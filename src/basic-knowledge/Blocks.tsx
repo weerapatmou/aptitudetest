@@ -5,6 +5,7 @@ import { Mascot } from '@/shared/brand/Mascot';
 import type { Mode } from '@/demo/home/catalog';
 import { FIGURES } from './figures';
 import { UI, tr } from './i18n';
+import { MathText } from './math';
 import { Inline, Rich } from './Rich';
 import type { Bi, Block, Choice, Lang } from './types';
 
@@ -24,14 +25,14 @@ export function BlockView({ block, ctx }: { block: Block; ctx: Ctx }) {
   const { lang } = ctx;
   switch (block.kind) {
     case 'heading':
-      return <h2 className="font-display text-2xl font-medium text-text pt-4">{tr(block.text, lang)}</h2>;
+      return <h2 className="font-display text-2xl font-medium text-text pt-4"><Inline text={tr(block.text, lang)} /></h2>;
     case 'text':
       return <Rich text={tr(block.body, lang)} className="text-text leading-relaxed" />;
     case 'list': {
       const Tag = block.ordered ? 'ol' : 'ul';
       return (
         <div>
-          {block.title && <div className="font-medium text-text mb-1">{tr(block.title, lang)}</div>}
+          {block.title && <div className="font-medium text-text mb-1"><Inline text={tr(block.title, lang)} /></div>}
           <Tag className={clsx('pl-5 space-y-1.5 text-text leading-relaxed', block.ordered ? 'list-decimal' : 'list-disc')}>
             {block.items.map((it, i) => (
               <li key={i}>
@@ -71,19 +72,21 @@ export function BlockView({ block, ctx }: { block: Block; ctx: Ctx }) {
         <div className="rounded-2xl border border-accent/25 bg-bg-card-hover px-5 py-4">
           {block.label && <div className="text-xs font-medium text-accent mb-1"><Inline text={tr(block.label, lang)} /></div>}
           {/* Several formulas in one card are separated by a newline or a run of 2+ spaces. */}
-          <div className="font-display text-2xl md:text-[1.7rem] text-text tracking-wide flex flex-wrap gap-x-10 gap-y-1">
+          <div className="text-2xl md:text-[1.7rem] text-text flex flex-wrap gap-x-10 gap-y-1">
             {block.expr
               .split(/\n|\s{2,}/)
               .filter((p) => p.trim())
               .map((p, i) => (
-                <span key={i}>{p.trim()}</span>
+                <MathText key={i} text={p.trim()} />
               ))}
           </div>
           {block.vars && (
             <dl className="mt-3 grid sm:grid-cols-2 gap-x-6 gap-y-1 text-sm">
               {block.vars.map((v) => (
                 <div key={v.sym} className="flex gap-2">
-                  <dt className="font-mono font-medium text-text w-10 shrink-0">{v.sym}</dt>
+                  <dt className="font-medium text-text min-w-10 shrink-0">
+                    <MathText text={v.sym} />
+                  </dt>
                   <dd className="text-text-dim"><Inline text={tr(v.meaning, lang)} /></dd>
                 </div>
               ))}
@@ -123,7 +126,7 @@ export function BlockView({ block, ctx }: { block: Block; ctx: Ctx }) {
               <tr className="border-b border-border">
                 {block.head.map((h, i) => (
                   <th key={i} className="text-left font-medium text-text px-4 py-2 whitespace-nowrap">
-                    {tr(h, lang)}
+                    <Inline text={tr(h, lang)} />
                   </th>
                 ))}
               </tr>
@@ -164,7 +167,7 @@ export function BlockView({ block, ctx }: { block: Block; ctx: Ctx }) {
           </span>
           <span className="flex-1 text-text">
             <span className="text-xs text-text-dim block">{tr(UI.practise, lang)}</span>
-            {tr(block.label, lang)}
+            <Inline text={tr(block.label, lang)} />
           </span>
           <span className="text-accent">→</span>
         </button>
@@ -172,7 +175,7 @@ export function BlockView({ block, ctx }: { block: Block; ctx: Ctx }) {
     case 'see':
       return (
         <button onClick={() => ctx.onSee(block.to)} className="text-sm font-medium text-accent hover:underline underline-offset-4">
-          {tr(block.label, lang)} →
+          <Inline text={tr(block.label, lang)} /> →
         </button>
       );
   }
@@ -366,10 +369,10 @@ function Flashcards({ cards, lang }: { cards: { front: Bi; back: Bi }[]; lang: L
                 transition={reduced ? { duration: 0 } : { duration: 0.45, ease: [0.22, 1, 0.36, 1] }}
               >
                 <span className="absolute inset-0 rounded-2xl border border-border bg-bg-card p-3 flex items-center justify-center text-center font-medium text-text [backface-visibility:hidden]">
-                  {tr(c.front, lang)}
+                  <Inline text={tr(c.front, lang)} />
                 </span>
                 <span className="absolute inset-0 rounded-2xl border border-accent/40 bg-bg-card-hover p-3 flex items-center justify-center text-center text-sm text-text [backface-visibility:hidden] [transform:rotateY(180deg)] overflow-auto">
-                  {tr(c.back, lang)}
+                  <Inline text={tr(c.back, lang)} />
                 </span>
               </motion.span>
             </button>

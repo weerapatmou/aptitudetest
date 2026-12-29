@@ -7,6 +7,7 @@ import { UI, tr, useLang } from './i18n';
 import { groupRuns, lessonKey, quizId } from './route';
 import { recordCheck, setLast, toggleDone, useProgress } from './store';
 import type { Course, Lesson, LessonInfo, SubjectEntry } from './types';
+import { Inline } from './Rich';
 
 export function LessonPage({ course, subject, lesson, index, nav }: { course: Course; subject: SubjectEntry; lesson: Lesson; index: number; nav: BkNav }) {
   const { lang } = useLang();
@@ -90,14 +91,14 @@ export function LessonPage({ course, subject, lesson, index, nav }: { course: Co
         >
           {lesson.group && <div className="text-sm font-medium" style={{ color: subject.color }}>{tr(lesson.group, lang)}</div>}
           <h1 className="font-display text-3xl md:text-4xl font-medium leading-tight">{tr(lesson.title, lang)}</h1>
-          <p className="mt-2 text-text-dim leading-relaxed">{tr(lesson.summary, lang)}</p>
+          <p className="mt-2 text-text-dim leading-relaxed"><Inline text={tr(lesson.summary, lang)} /></p>
           <div className="mt-3 flex flex-wrap gap-2 text-xs">
             {lesson.minutes && (
               <span className="rounded-lg border border-border px-2.5 py-0.5 text-text-dim">
                 ~{lesson.minutes} {tr(UI.minutes, lang)}
               </span>
             )}
-            {lesson.weight && <span className="rounded-lg border border-accent/40 px-2.5 py-0.5 text-accent">{tr(lesson.weight, lang)}</span>}
+            {lesson.weight && <span className="rounded-lg border border-accent/40 px-2.5 py-0.5 text-accent"><Inline text={tr(lesson.weight, lang)} /></span>}
             {lesson.ref && (
               <span className="rounded-lg border border-border px-2.5 py-0.5 text-text-dim">
                 {tr({ th: 'อ้างอิงหัวข้อ', en: 'Follows' }, lang)}: {lesson.ref}

@@ -8,7 +8,9 @@ describe('inline lesson markup', () => {
   it('renders a formula inside bold text', () => {
     const out = html('**uses `ΔU = Q − W` throughout**');
     expect(out).toContain('<strong');
-    expect(out).toContain('ΔU = Q − W</code>');
+    // The formula is typeset (bk-math) inside the bold run.
+    const math = render(<Inline text="**uses `ΔU = Q − W` throughout**" />).container.querySelector('strong .bk-math');
+    expect(math?.textContent).toBe('ΔU = Q − W');
     expect(out).not.toContain('`');
   });
 

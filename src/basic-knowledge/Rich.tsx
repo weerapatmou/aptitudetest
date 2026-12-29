@@ -1,7 +1,8 @@
 import { Fragment, type ReactNode } from 'react';
+import { MathText, proseNodes } from './math';
 
 // Tiny inline markup for lesson text: **bold** (may hold `formulas`),
-// `formula`, *emphasis*, blank line = new paragraph, and lines starting with
+// `formula` (typeset by ./math: v_av, x^2), *emphasis*, blank line = new paragraph, and lines starting with
 // "- " become a bullet list.
 
 // *emphasis* only when the asterisks hug a word on both sides and are not part
@@ -15,7 +16,7 @@ function inline(s: string, keyBase: string): ReactNode[] {
   let m: RegExpExecArray | null;
   let i = 0;
   while ((m = re.exec(s))) {
-    if (m.index > last) out.push(s.slice(last, m.index));
+    if (m.index > last) out.push(...proseNodes(s.slice(last, m.index), `${keyBase}-p${i}`));
     const tok = m[0];
     const key = `${keyBase}-${i++}`;
     if (tok.startsWith('**'))
@@ -27,13 +28,11 @@ function inline(s: string, keyBase: string): ReactNode[] {
     else if (tok.startsWith('*')) out.push(<em key={key}>{tok.slice(1, -1)}</em>);
     else
       out.push(
-        <code key={key} className="rounded bg-bg-card-hover px-1.5 py-0.5 font-mono text-[0.95em] text-accent whitespace-nowrap">
-          {tok.slice(1, -1)}
-        </code>,
+        <MathText key={key} text={tok.slice(1, -1)} className="rounded bg-bg-card-hover px-1.5 py-0.5 text-text whitespace-nowrap" />,
       );
     last = m.index + tok.length;
   }
-  if (last < s.length) out.push(s.slice(last));
+  if (last < s.length) out.push(...proseNodes(s.slice(last), `${keyBase}-pe`));
   return out;
 }
 
