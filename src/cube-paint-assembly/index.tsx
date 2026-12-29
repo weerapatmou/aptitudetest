@@ -8,6 +8,7 @@
 // generate.ts / verify.ts for the proof that exactly one option fits.
 
 import { useCallback, useEffect, useRef, useState, type ReactNode } from 'react';
+import { BackBrand } from '@/shared/layout';
 import clsx from 'clsx';
 import { useReducedMotion } from 'framer-motion';
 import { PartShell, PartSummary, Pro1Setup, makePartResult, type ItemOutcome, type PartId, type PartResult, type Pro1Start } from '@/pro1';
@@ -511,20 +512,7 @@ export function CubePaintAssemblyTest({ onHome }: { onHome?: () => void }) {
       <HowToPlay open={help} onClose={() => setHelp(false)} />
       <header className="sticky top-0 z-30 border-b border-border bg-bg">
         <div className="max-w-6xl mx-auto px-3 md:px-8 py-3 flex items-center gap-3">
-          <button
-            onClick={onHome}
-            disabled={!onHome}
-            aria-label="Back to home"
-            className="group flex min-w-0 items-center gap-3 rounded-md px-1 -mx-1 hover:bg-bg-card-hover transition disabled:cursor-default"
-          >
-            <LogoMark />
-            <div className="min-w-0 font-mono text-xs text-text-dim leading-tight text-left">
-              <div className="truncate group-hover:text-text">
-                {TITLE} · {THAI}
-              </div>
-              {onHome && <div className="text-[11px] text-text-dim/70 group-hover:text-accent">← Aptitude Practice</div>}
-            </div>
-          </button>
+          <BackBrand onHome={onHome} title={<>{TITLE} · {THAI}</>} />
           <div className="ml-auto flex items-center gap-2">
             <button
               onClick={pdf}

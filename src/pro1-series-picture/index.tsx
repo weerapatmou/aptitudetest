@@ -3,7 +3,7 @@
 // and the `Part` used by the full Pro 1 simulation.
 
 import { useCallback, useMemo, useState } from 'react';
-import { LogoMark } from '@/shared/LogoMark';
+import { BackBrand } from '@/shared/layout';
 import { SeedBar, useSeed } from '@/shared/seed';
 import { reportResult } from '@/shared/progress';
 import { PartSummary, Pro1Setup, LEVEL_LABEL, pro1Part, type PartProps, type Pro1Level, type Pro1Start } from '@/pro1';
@@ -63,18 +63,7 @@ export function Pro1SeriesPictureTest({ onHome }: { onHome?: () => void }) {
     <div className="min-h-screen bg-bg text-text">
       <header className="sticky top-0 z-30 border-b border-border bg-bg">
         <div className="max-w-6xl mx-auto px-3 md:px-8 py-3 flex items-center gap-3">
-          <button
-            onClick={onHome}
-            disabled={!onHome}
-            aria-label="Back to home"
-            className="group flex items-center gap-3 rounded-md px-1 -mx-1 hover:bg-bg-card-hover transition disabled:cursor-default"
-          >
-            <LogoMark />
-            <div className="font-mono text-xs text-text-dim leading-tight text-left">
-              <div className="group-hover:text-text">Pro 1 · Series Picture · อนุกรมภาพ</div>
-              {onHome && <div className="text-[11px] text-text-dim/70 group-hover:text-accent">← Aptitude Practice</div>}
-            </div>
-          </button>
+          <BackBrand onHome={onHome} title="Pro 1 · Series Picture · อนุกรมภาพ" />
         </div>
       </header>
       <main className="max-w-6xl mx-auto px-3 md:px-8 py-6 md:py-10">

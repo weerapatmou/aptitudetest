@@ -1,4 +1,5 @@
 import { useCallback, useMemo, useState } from 'react';
+import { BackBrand } from '@/shared/layout';
 import { useReducedMotion } from 'framer-motion';
 import clsx from 'clsx';
 import type { Difficulty, DifficultyOrMixed, JigsawPuzzle as Puzzle, Settings, SheetResult } from './types';
@@ -12,7 +13,6 @@ import { useLocalStorage } from '../rotation-puzzle/hooks/useLocalStorage';
 import { formatDuration, useTimer } from '../rotation-puzzle/hooks/useTimer';
 import { SeedBar, useSeed, type UseSeed } from '@/shared/seed';
 import { pickFreshSeed, useSignatureHistory } from '@/shared/coverage';
-import { LogoMark } from '@/shared/LogoMark';
 import { ResultBadge, ResultHeader } from '@/shared/ResultMascot';
 import { useTestScore } from '@/shared/progress';
 import { ExamModeToggle, ExamResult, tallyAnswers, type ExamTally } from '@/shared/exam';
@@ -175,27 +175,7 @@ export function JigsawPuzzle({ onHome }: Props = {}) {
 
       <header className="sticky top-0 z-30 border-b border-border bg-bg">
         <div className="max-w-5xl mx-auto px-4 md:px-8 py-3 flex items-center gap-4">
-          {onHome ? (
-            <button
-              onClick={onHome}
-              aria-label="Back to home"
-              className="group flex items-center gap-3 rounded-md px-1 -mx-1 hover:bg-bg-card-hover transition"
-            >
-              <LogoMark />
-              <div className="font-mono text-xs first-letter:uppercase text-text-dim leading-tight text-left">
-                <div className="group-hover:text-text">Jigsaw Puzzle</div>
-                <div className="text-[11px] text-text-dim/70 group-hover:text-accent">← Aptitude Practice</div>
-              </div>
-            </button>
-          ) : (
-            <div className="flex items-center gap-3">
-              <LogoMark />
-              <div className="font-mono text-xs first-letter:uppercase text-text-dim leading-tight">
-                <div>Jigsaw Puzzle</div>
-                <div className="text-[11px] text-text-dim/70">Aptitude Practice</div>
-              </div>
-            </div>
-          )}
+          <BackBrand onHome={onHome} title="Jigsaw Puzzle" />
           <div className="ml-auto flex items-center gap-3 md:gap-5 font-mono text-xs">
             <div className="hidden sm:flex items-center gap-2 px-2.5 py-1.5 rounded-md border border-border bg-bg-card">
               <span className="text-text-dim/70">Score</span>

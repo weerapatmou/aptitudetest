@@ -9,8 +9,8 @@
 // render their own review, per the `Part` contract in `src/pro1/types.ts`.
 
 import { useCallback, useEffect, useMemo, useState, type ComponentType } from 'react';
+import { BackBrand } from '@/shared/layout';
 import clsx from 'clsx';
-import { LogoMark } from '@/shared/LogoMark';
 import { ResultHeader } from '@/shared/ResultMascot';
 import { fmtClock } from '@/shared/exam';
 import { reportResult } from '@/shared/progress';
@@ -202,13 +202,7 @@ export function Pro1Simulation({ onHome, onSelect }: { onHome?: () => void; onSe
         <div className="min-h-screen bg-bg text-text">
           <header className="sticky top-0 z-30 border-b border-border bg-bg">
             <div className="max-w-5xl mx-auto px-3 md:px-8 py-3 flex items-center gap-3">
-              <button onClick={onHome} className="group flex items-center gap-3 rounded-md px-1 -mx-1 hover:bg-bg-card-hover">
-                <LogoMark />
-                <div className="font-mono text-xs text-text-dim leading-tight text-left">
-                  <div className="group-hover:text-text">Pro 1 · จำลองสอบทั้งชุด</div>
-                  <div className="text-[11px] text-text-dim/70 group-hover:text-accent">← Aptitude Practice</div>
-                </div>
-              </button>
+              <BackBrand onHome={onHome} title="Pro 1 · จำลองสอบทั้งชุด" />
               {run.phase !== 'intro' && run.phase !== 'report' && (
                 <span className="ml-auto text-xs text-text-dim tabular-nums">
                   พาร์ท {Math.min(run.idx + 1, PRO1_PARTS.length)} / {PRO1_PARTS.length}

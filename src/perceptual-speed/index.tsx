@@ -1,4 +1,5 @@
 import { useCallback, useEffect, useMemo, useRef, useState, type KeyboardEvent, type ReactNode } from 'react';
+import { BackBrand } from '@/shared/layout';
 import clsx from 'clsx';
 import { DECOY_LABEL, DECOY_TYPES, DIFFICULTIES, DIFFICULTY_LABEL, type Page, type Settings } from './types';
 import { DIFFICULTY_HINT, LEVELS } from './difficulty';
@@ -9,7 +10,6 @@ import { HowToPlay } from './HowToPlay';
 import { useLocalStorage } from '@/rotation-puzzle/hooks/useLocalStorage';
 import { SeedBar, useSeed, type UseSeed } from '@/shared/seed';
 import { pickFreshSeed, useSignatureHistory } from '@/shared/coverage';
-import { LogoMark } from '@/shared/LogoMark';
 import { ResultHeader } from '@/shared/ResultMascot';
 import { useTestScore } from '@/shared/progress';
 import { ExamModeToggle, ExamResult, fmtClock, useExamClock } from '@/shared/exam';
@@ -152,13 +152,7 @@ export function PerceptualSpeedTest({ onHome }: { onHome?: () => void }) {
       {showHelp && <HowToPlay onClose={() => setShowHelp(false)} />}
       <header className="sticky top-0 z-30 border-b border-border bg-bg">
         <div className="max-w-6xl mx-auto px-3 md:px-8 py-3 flex items-center gap-3">
-          <button onClick={onHome} aria-label="Back to home" className="group flex items-center gap-3 rounded-md px-1 -mx-1 hover:bg-bg-card-hover transition">
-            <LogoMark />
-            <div className="font-mono text-xs text-text-dim leading-tight text-left">
-              <div className="group-hover:text-text">Perceptual Speed</div>
-              <div className="text-[11px] text-text-dim/70 group-hover:text-accent">← Aptitude Practice</div>
-            </div>
-          </button>
+          <BackBrand onHome={onHome} title="Perceptual Speed" />
           {page && phase !== 'setup' && (
             <div className="hidden md:block ml-2 font-mono text-xs text-text-dim/70">
               {DIFFICULTY_LABEL[page.difficulty]} · #{page.seed}

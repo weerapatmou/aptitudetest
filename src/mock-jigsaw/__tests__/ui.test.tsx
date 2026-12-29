@@ -118,7 +118,7 @@ describe('JigsawPart (simulation)', () => {
     const onFinish = vi.fn();
     render(<JigsawPart seed={4242} mode="simulation" onFinish={onFinish} />);
     const ans = answers('normal', 4242, 1);
-    expect(screen.queryByText('← Aptitude Practice')).toBeNull();
+    expect(screen.queryByText('← Aptitude Test')).toBeNull();
     key(LETTERS[ans[0]!]!);
     act(() => {
       vi.advanceTimersByTime(360_500);

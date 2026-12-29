@@ -124,7 +124,7 @@ describe('Solid Nets — Part (simulation)', () => {
     const onFinish = vi.fn<(r: PartResult) => void>();
     const { container } = render(<SolidNetsPart seed={777} mode="simulation" onFinish={onFinish} />);
     const items = generateSession('normal', 777, 25);
-    expect(within(container).getByLabelText('Back to home').hasAttribute('disabled')).toBe(true);
+    expect(within(container).getByLabelText(/^Back to/).hasAttribute('disabled')).toBe(true);
     expect(within(container).getByLabelText('เวลาที่เหลือ').textContent).toBe('8:00');
     key(String(items[0]!.correctIndex + 1));
     key(String(((items[1]!.correctIndex + 2) % 5) + 1));

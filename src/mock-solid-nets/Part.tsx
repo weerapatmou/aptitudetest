@@ -201,7 +201,6 @@ export function SolidRun({
     done: answered,
     total,
     onHome,
-    homeLabel: '← Aptitude Practice',
   };
 
   if (result) {

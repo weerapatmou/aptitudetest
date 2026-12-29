@@ -4,7 +4,7 @@
 // item is generated from scratch and proven to have exactly one answer.
 
 import { useCallback, useState } from 'react';
-import { LogoMark } from '@/shared/LogoMark';
+import { BackBrand } from '@/shared/layout';
 import { SeedBar, useSeed } from '@/shared/seed';
 import { reportResult } from '@/shared/progress';
 import { useLocalStorage } from '@/rotation-puzzle/hooks/useLocalStorage';
@@ -73,18 +73,7 @@ export function MockSolidNetsTest({ onHome }: { onHome?: () => void }) {
     <div className="min-h-screen bg-bg text-text">
       <header className="sticky top-0 z-30 border-b border-border bg-bg">
         <div className="max-w-6xl mx-auto px-3 md:px-8 py-3 flex items-center gap-3">
-          <button
-            onClick={onHome}
-            disabled={!onHome}
-            aria-label="Back to home"
-            className="group flex items-center gap-3 rounded-md px-1 -mx-1 hover:bg-bg-card-hover transition disabled:cursor-default"
-          >
-            <LogoMark />
-            <div className="font-mono text-xs text-text-dim leading-tight text-left">
-              <div className="group-hover:text-text">ข้อสอบเก่า · Solid Nets · {SPEC.thai}</div>
-              {onHome && <div className="text-[11px] text-text-dim/70 group-hover:text-accent">← Aptitude Practice</div>}
-            </div>
-          </button>
+          <BackBrand onHome={onHome} title={<>ข้อสอบเก่า · Solid Nets · {SPEC.thai}</>} />
         </div>
       </header>
       <main className="max-w-6xl mx-auto px-3 md:px-8 py-6 md:py-10">

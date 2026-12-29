@@ -1,4 +1,5 @@
 import { useCallback, useMemo, useRef, useState, type ReactNode } from 'react';
+import { BackBrand } from '@/shared/layout';
 import clsx from 'clsx';
 import { DIFFICULTIES, DIFFICULTY_LABEL, OPTION_LABELS, type MatrixItem, type RuleKind, type Settings } from './types';
 import { DIFFICULTY_HINT, LEVELS } from './difficulty';
@@ -10,7 +11,6 @@ import { useLocalStorage } from '@/rotation-puzzle/hooks/useLocalStorage';
 import { formatDuration, useTimer } from '@/rotation-puzzle/hooks/useTimer';
 import { SeedBar, useSeed, type UseSeed } from '@/shared/seed';
 import { pickFreshSeed, useSignatureHistory } from '@/shared/coverage';
-import { LogoMark } from '@/shared/LogoMark';
 import { ResultHeader } from '@/shared/ResultMascot';
 import { useTestScore } from '@/shared/progress';
 import { ExamModeToggle, ExamResult, fmtClock, tallyAnswers, useExamClock } from '@/shared/exam';
@@ -307,17 +307,7 @@ function Header({
   return (
     <header className="sticky top-0 z-30 border-b border-border bg-bg">
       <div className="max-w-6xl mx-auto px-3 md:px-8 py-3 flex items-center gap-3 md:gap-4">
-        <button
-          onClick={onHome}
-          aria-label="Back to home"
-          className="group flex items-center gap-3 rounded-md px-1 -mx-1 hover:bg-bg-card-hover transition"
-        >
-          <LogoMark />
-          <div className="font-mono text-xs text-text-dim leading-tight text-left">
-            <div className="group-hover:text-text">{title}</div>
-            <div className="text-[11px] text-text-dim/70 group-hover:text-accent">← Aptitude Practice</div>
-          </div>
-        </button>
+        <BackBrand onHome={onHome} title={<>{title}</>} />
         {meta && <div className="hidden md:block ml-2 font-mono text-xs text-text-dim/70">{meta}</div>}
         <div className="ml-auto flex items-center gap-2 md:gap-4 font-mono text-xs">
           <div className="hidden sm:flex items-center gap-2 px-2.5 py-1.5 rounded-md border border-border bg-bg-card">

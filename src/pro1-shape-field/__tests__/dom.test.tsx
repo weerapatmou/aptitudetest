@@ -165,7 +165,7 @@ describe('Shape Field — Part (simulation), choice layout', () => {
     build();
     const s = generateSession(777, 'normal');
     expect(container.textContent).toMatch(/0\/50/);
-    expect(within(container).queryByLabelText('Back to home')!.hasAttribute('disabled')).toBe(true);
+    expect(within(container).queryByLabelText(/^Back to/)!.hasAttribute('disabled')).toBe(true);
     key(String(s.items[0]!.answer + 1));
     key(String(wrongIndex(s.items[1]!) + 1));
     act(() => {

@@ -182,7 +182,7 @@ describe('Part (simulation)', () => {
     const sheet = examSheet(99, 'cbt');
     expect(rows(container)).toHaveLength(EXAM_ITEMS);
     expect(within(container.querySelector('[data-row="0"]') as HTMLElement).getAllByRole('button')).toHaveLength(5);
-    expect(container.querySelector('[aria-label="Back to home"]')?.hasAttribute('disabled')).toBe(true);
+    expect(container.querySelector('[aria-label^="Back to"]')?.hasAttribute('disabled')).toBe(true);
     key(rightLetter(sheet, 0));
     key(wrongLetter(sheet, 1));
     act(() => {

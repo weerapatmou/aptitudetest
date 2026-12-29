@@ -167,7 +167,7 @@ describe('Similarity — Part', () => {
     const onFinish = vi.fn();
     vi.spyOn(window, 'confirm').mockReturnValue(true);
     const { container } = render(<SimilarityPart seed={31337} mode="simulation" onFinish={onFinish} />);
-    expect(within(container).getAllByLabelText('Back to home')[0]).toHaveProperty('disabled', true);
+    expect(within(container).getAllByLabelText(/^Back to/)[0]).toHaveProperty('disabled', true);
     expect(within(container).getByLabelText('เวลาที่เหลือ').textContent).toMatch(/5:00/);
     fireEvent.click(cell(container, 0, sheet.items[0]!.answer));
     fireEvent.click(cell(container, 1, (sheet.items[1]!.answer + 2) % 5));

@@ -110,7 +110,7 @@ describe('NumberSeriesPart (simulation)', () => {
     const onFinish = vi.fn();
     render(<NumberSeriesPart seed={4242} mode="simulation" onFinish={onFinish} />);
     const items = generateSession('normal', 4242);
-    expect(screen.queryByText('← Aptitude Practice')).toBeNull();
+    expect(screen.queryByText('← Aptitude Test')).toBeNull();
     key(String(items[0]!.answer + 1));
     act(() => {
       vi.advanceTimersByTime(360_500);

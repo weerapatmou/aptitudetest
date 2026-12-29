@@ -1,4 +1,5 @@
 import { useEffect, useRef, useState } from 'react';
+import { BackBrand } from '@/shared/layout';
 import clsx from 'clsx';
 import type { IntervalMode, Page, QCategory, QuestionConfig, Settings, Side } from './types';
 import { MAX_CIRCLES, MIN_CIRCLES, clampCircleCount, generatePage } from './generate';
@@ -21,7 +22,6 @@ import { SummaryPanel } from './Summary';
 import { summarize, type QuestionRecord, type SessionReport, type TapKind, type TapRecord } from './stats';
 import { useLocalStorage } from '../rotation-puzzle/hooks/useLocalStorage';
 import { formatDuration, useTimer } from '../rotation-puzzle/hooks/useTimer';
-import { LogoMark } from '@/shared/LogoMark';
 
 import { Icon } from '@/shared/Icon';
 import { reportResult } from '@/shared/progress';
@@ -520,17 +520,7 @@ export function DotWalkingTest({ onHome }: Props = {}) {
       {/* Header */}
       <header className="shrink-0 border-b border-border bg-bg">
         <div className="max-w-7xl mx-auto px-4 md:px-8 py-3 flex items-center gap-4">
-          <button
-            onClick={handleHome}
-            aria-label="Back to home"
-            className="group flex items-center gap-3 rounded-md px-1 -mx-1 hover:bg-bg-card-hover transition"
-          >
-            <LogoMark />
-            <div className="font-mono text-xs first-letter:uppercase text-text-dim leading-tight text-left">
-              <div className="group-hover:text-text">เดินจุด · Dot Walking</div>
-              <div className="text-[11px] text-text-dim/70 group-hover:text-accent">← Aptitude Practice</div>
-            </div>
-          </button>
+          <BackBrand onHome={handleHome} title="เดินจุด · Dot Walking" />
 
           <div className="ml-auto flex items-center gap-3 md:gap-4 font-mono text-xs">
             <div className="flex items-center gap-2 px-2.5 py-1.5 rounded-md border border-border bg-bg-card">

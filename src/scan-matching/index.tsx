@@ -6,9 +6,9 @@
 // sent; every shape is generated here.
 
 import { useCallback, useEffect, useMemo, useState, type ReactNode } from 'react';
+import { BackBrand } from '@/shared/layout';
 import clsx from 'clsx';
 import { PartSummary, Pro1Setup, makePartResult, type ItemOutcome, type PartId, type PartResult, type Pro1Start } from '@/pro1';
-import { LogoMark } from '@/shared/LogoMark';
 import { reportResult } from '@/shared/progress';
 import { useLocalStorage } from '@/rotation-puzzle/hooks/useLocalStorage';
 import { DEFAULT_SECONDS, ITEMS, LEVELS, TIME_CHOICES } from './difficulty';
@@ -79,20 +79,7 @@ function PlainHeader({ onHome }: { onHome?: () => void }) {
   return (
     <header className="sticky top-0 z-30 border-b border-border bg-bg">
       <div className="mx-auto flex max-w-6xl items-center gap-3 px-3 py-3 md:px-8">
-        <button
-          onClick={onHome}
-          disabled={!onHome}
-          aria-label="Back to home"
-          className="group -mx-1 flex items-center gap-3 rounded-md px-1 transition hover:bg-bg-card-hover disabled:cursor-default"
-        >
-          <LogoMark />
-          <div className="text-left font-mono text-xs leading-tight text-text-dim">
-            <div className="group-hover:text-text">
-              {TITLE} · {THAI}
-            </div>
-            {onHome && <div className="text-[11px] text-text-dim/70 group-hover:text-accent">← Aptitude Practice</div>}
-          </div>
-        </button>
+        <BackBrand onHome={onHome} title={<>{TITLE} · {THAI}</>} />
       </div>
     </header>
   );

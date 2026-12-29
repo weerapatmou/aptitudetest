@@ -3,8 +3,8 @@
 // same time. Fixed-step physics (physics.ts) driven by requestAnimationFrame.
 
 import clsx from 'clsx';
+import { BackBrand } from '@/shared/layout';
 import { useCallback, useEffect, useRef, useState, type PointerEvent as ReactPointerEvent, type ReactNode } from 'react';
-import { LogoMark } from '@/shared/LogoMark';
 import { Icon } from '@/shared/Icon';
 import { useLocalStorage } from '@/rotation-puzzle/hooks/useLocalStorage';
 import { SeedBar, useSeed } from '@/shared/seed';
@@ -426,17 +426,7 @@ export function TargetTrackingTest({ onHome }: { onHome?: () => void }) {
       {showHelp && <HowToPlay onClose={() => setShowHelp(false)} />}
       <header className="shrink-0 border-b border-border bg-bg">
         <div className="max-w-[1360px] mx-auto px-4 py-2.5 flex items-center gap-3">
-          <button
-            onClick={goHome}
-            aria-label="Back to home"
-            className="group flex items-center gap-3 rounded-md px-1 -mx-1 hover:bg-bg-card-hover transition"
-          >
-            <LogoMark />
-            <div className="hidden sm:block font-mono text-xs text-text-dim leading-tight text-left">
-              <div className="group-hover:text-text">บังคับเป้า · Target Tracking</div>
-              <div className="text-[11px] text-text-dim/70 group-hover:text-accent">← Aptitude Practice</div>
-            </div>
-          </button>
+          <BackBrand onHome={goHome} title="บังคับเป้า · Target Tracking" />
           <div className="ml-auto flex items-center gap-2 font-mono text-xs">
             {phase === 'running' && hud && g && (
               <span className="px-3 py-1.5 rounded-md border border-border bg-bg-card text-text tabular-nums text-sm" aria-label="เวลาที่เหลือ">

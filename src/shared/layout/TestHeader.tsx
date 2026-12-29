@@ -14,7 +14,18 @@ export const useBackLabel = () => useContext(BackLabelContext);
  * Left end of every test header: logo, where Back goes, and the test name.
  * Disabled (no `onHome`) during a timed exam.
  */
-export function BackBrand({ title, onHome, className }: { title: ReactNode; onHome?: () => void; className?: string }) {
+export function BackBrand({
+  title,
+  onHome,
+  backText,
+  className,
+}: {
+  title: ReactNode;
+  onHome?: () => void;
+  /** Replaces "← {destination}", e.g. "← ออกจากการสอบ" inside a timed sitting. */
+  backText?: string;
+  className?: string;
+}) {
   const label = useBackLabel();
   return (
     <button
@@ -29,7 +40,7 @@ export function BackBrand({ title, onHome, className }: { title: ReactNode; onHo
     >
       <LogoMark />
       <span className="min-w-0 leading-tight">
-        <span className="block text-[11px] text-text-dim group-enabled:group-hover:text-accent">{onHome ? `← ${label}` : label}</span>
+        <span className="block text-[11px] text-text-dim group-enabled:group-hover:text-accent">{onHome ? (backText ?? `← ${label}`) : label}</span>
         <span className="block truncate text-sm font-medium text-text">{title}</span>
       </span>
     </button>

@@ -150,7 +150,7 @@ describe('3D Spatial (cube assembly) — Part (Pro 1 simulation)', () => {
     vi.spyOn(window, 'confirm').mockReturnValue(true);
     const { container } = render(<CubeAssemblyPart seed={77} mode="simulation" onFinish={onFinish} />);
     const items = generateSession(77, 14, 'pro1');
-    expect(within(container).queryByLabelText('Back to home')).toHaveProperty('disabled', true);
+    expect(within(container).queryByLabelText(/^Back to/)).toHaveProperty('disabled', true);
     expect(within(container).getByLabelText('เวลาที่เหลือ').textContent).toMatch(/15:00/);
     fireEvent.click(choice(container, LETTERS[items[0]!.correctIndex]!));
     act(() => {

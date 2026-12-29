@@ -1,4 +1,5 @@
 import { useCallback, useMemo, useRef, useState } from 'react';
+import { BackBrand } from '@/shared/layout';
 import { useReducedMotion } from 'framer-motion';
 import clsx from 'clsx';
 import type { Difficulty, Puzzle, Settings } from './types';
@@ -16,7 +17,6 @@ import { DifficultyChips } from '@/rotation-puzzle/DifficultyChips';
 import { useLocalStorage } from '@/rotation-puzzle/hooks/useLocalStorage';
 import { formatDuration, useTimer } from '@/rotation-puzzle/hooks/useTimer';
 import { SeedBar, useSeed, type UseSeed } from '@/shared/seed';
-import { LogoMark } from '@/shared/LogoMark';
 import { ResultHeader } from '@/shared/ResultMascot';
 import { reportResult } from '@/shared/progress';
 import { ExamModeToggle, fmtClock, type PracticeMode } from '@/shared/exam';
@@ -161,20 +161,7 @@ export function FindingRotatedShapesPuzzle({ onHome }: Props = {}) {
 
       <header className="sticky top-0 z-30 border-b border-border bg-bg">
         <div className="max-w-6xl mx-auto px-4 md:px-8 py-3 flex items-center gap-4">
-          <button
-            onClick={onHome}
-            disabled={!onHome}
-            aria-label="Back to home"
-            className="group flex items-center gap-3 rounded-md px-1 -mx-1 enabled:hover:bg-bg-card-hover transition"
-          >
-            <LogoMark />
-            <div className="font-mono text-xs text-text-dim leading-tight text-left">
-              <div className="group-enabled:group-hover:text-text">Finding Rotated Shapes · หารูปที่หมุน</div>
-              <div className="text-[11px] text-text-dim/70 group-enabled:group-hover:text-accent">
-                {onHome ? '← Aptitude Practice' : 'Aptitude Practice'}
-              </div>
-            </div>
-          </button>
+          <BackBrand onHome={onHome} title="Finding Rotated Shapes · หารูปที่หมุน" />
           <div className="ml-auto flex items-center gap-3 font-mono text-xs">
             {phase !== 'setup' && isExam && (
               <ExamClockChip key={runId} limitSec={run.limitSec} running={running} onExpire={submitExam} finalSec={examElapsed} />

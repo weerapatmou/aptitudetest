@@ -51,6 +51,8 @@ import { isMode, isTestId, type Mode } from './home/catalog';
 import { hashFor, parseHash, type Route } from './route';
 import { recordVisit } from './home/store';
 import { isAnchorHash, scrollToId } from '@/shared/inPage';
+import { BackLabelContext } from '@/shared/layout';
+import { TABS as INTERVIEW_TABS } from '@/interview/ui';
 
 // Basic Knowledge is large (lessons, figures, past papers): load it on first visit only.
 const BasicKnowledge = lazy(() => import('@/basic-knowledge').then((m) => ({ default: m.BasicKnowledge })));
@@ -73,6 +75,38 @@ function readRoute(): Route {
   return { mode: raw, sub: window.localStorage.getItem(SUB_KEY) ?? '' };
 }
 
+/** Pages with their own section header; every other mode is a test module. */
+const SHELL_PAGES = new Set<Mode>([
+  'home',
+  'about-siap',
+  'interview-prep',
+  'interview',
+  'interview-guide',
+  'interview-mock',
+  'interview-form',
+  'interview-tech',
+  'interview-avmed',
+  'captain-drill',
+  'bk',
+]);
+const RETURN_KEY = 'puzzle:return';
+
+/** Name of the page a test module's Back button returns to. */
+function backLabelFor(m: Mode): string {
+  if (m === 'about-siap') return 'เกี่ยวกับ SIAP';
+  if (m === 'bk') return 'Basic Knowledge';
+  return INTERVIEW_TABS.find((t) => t.id === m)?.label ?? 'Aptitude Test';
+}
+
+function readReturn(): Mode {
+  try {
+    const v = window.sessionStorage.getItem(RETURN_KEY);
+    return isMode(v) && SHELL_PAGES.has(v) ? v : 'home';
+  } catch {
+    return 'home';
+  }
+}
+
 const urlFor = (m: Mode, sub = '') => (m === 'home' ? window.location.pathname + window.location.search : hashFor(m, sub));
 
 export function App() {
@@ -80,6 +114,11 @@ export function App() {
   const { mode, sub } = route;
   const routeRef = useRef(route);
   routeRef.current = route;
+  // Where a test module's Back goes: the page it was opened from (e.g. the
+  // captain drill), not always the Aptitude list.
+  const [returnTo, setReturnTo] = useState<Mode>(() => (typeof window === 'undefined' ? 'home' : readReturn()));
+  const returnRef = useRef(returnTo);
+  returnRef.current = returnTo;
 
   // Keep localStorage + URL in step with the active mode.
   useEffect(() => {
@@ -121,6 +160,15 @@ export function App() {
   const navigate = useCallback((next: Mode, nextSub = '') => {
     const cur = routeRef.current;
     if (cur.mode === next && cur.sub === nextSub) return;
+    if (!SHELL_PAGES.has(next) && SHELL_PAGES.has(cur.mode)) {
+      returnRef.current = cur.mode;
+      setReturnTo(cur.mode);
+      try {
+        window.sessionStorage.setItem(RETURN_KEY, cur.mode);
+      } catch {
+        /* ignore */
+      }
+    }
     if (next === 'home' && window.history.state?.fromHome) {
       // We came from home — step back so Back/Forward stay natural.
       window.history.back();
@@ -136,6 +184,7 @@ export function App() {
   const nav = useCallback((m: Mode) => navigate(m), [navigate]);
   const home = useCallback(() => navigate('home'), [navigate]);
   const bkNav = useCallback((s: string) => navigate('bk', s), [navigate]);
+  const back = useCallback(() => navigate(returnRef.current), [navigate]);
 
   if (mode === 'home') return <HomePage onSelect={nav} onOpenSiap={() => nav('about-siap')} onOpenPage={nav} />;
   if (mode === 'about-siap') return <SiapPage onHome={home} onSelect={nav} onNav={nav} />;
@@ -155,46 +204,48 @@ export function App() {
     );
 
   return (
+    <BackLabelContext.Provider value={backLabelFor(returnTo)}>
     <div className="relative">
-      {mode === 'rotation' && <RotationPuzzle difficulty="medium" onHome={home} />}
-      {mode === 'matching' && <MatchingPartsPuzzle difficulty="medium" onHome={home} />}
-      {mode === 'polygon-assembly' && <PolygonAssemblyPuzzle difficulty="medium" onHome={home} />}
-      {mode === 'number-series' && <NumberSeriesPuzzle onHome={home} />}
-      {mode === 'two-d-puzzle' && <TwoDPuzzle onHome={home} />}
-      {mode === 'approximate-calculation' && <ApproximateCalculationPuzzle onHome={home} />}
-      {mode === 'block-touching' && <BlockTouchingPuzzle onHome={home} />}
-      {mode === 'cube-counting' && <CubeCountingPuzzle onHome={home} />}
-      {mode === 'rotated-block' && <RotatedBlockPuzzle onHome={home} />}
-      {mode === 'flip-box' && <FlipBoxPuzzle onHome={home} />}
-      {mode === 'finding-rotated-shapes' && <FindingRotatedShapesPuzzle onHome={home} />}
-      {mode === 'jigsaw-puzzle' && <JigsawPuzzle onHome={home} />}
-      {mode === 'hidden-figures' && <HiddenFiguresPuzzle onHome={home} />}
-      {mode === 'dot-walking' && <DotWalkingTest onHome={home} />}
-      {mode === 'read-back' && <ReadBackDrill onHome={home} />}
-      {mode === 'perceptual-speed' && <PerceptualSpeedTest onHome={home} />}
-      {mode === 'flight-memory' && <FlightMemoryTest onHome={home} />}
-      {mode === 'net-folding' && <NetFoldingPuzzle onHome={home} />}
-      {mode === 'abstract-matrices' && <AbstractMatricesPuzzle onHome={home} />}
-      {mode === 'instrument-reading' && <InstrumentReadingTest onHome={home} />}
-      {mode === 'siap-multitask' && <SiapMultitaskTest onHome={home} />}
-      {mode === 'target-tracking' && <TargetTrackingTest onHome={home} />}
-      {mode === 'pro1-sim' && <Pro1Simulation onHome={home} onSelect={nav} />}
-      {mode === 'pro1-series-picture' && <Pro1SeriesPictureTest onHome={home} />}
-      {mode === 'pro1-box-folding' && <Pro1BoxFoldingTest onHome={home} />}
-      {mode === 'pro1-shape-scanning' && <Pro1ShapeScanningTest onHome={home} />}
-      {mode === 'pro1-memory-passage' && <Pro1MemoryPassageTest onHome={home} />}
-      {mode === 'pro1-approximation' && <Pro1ApproximationTest onHome={home} />}
-      {mode === 'pro1-deviation' && <Pro1DeviationTest onHome={home} />}
-      {mode === 'pro1-cube-3d' && <Pro1Cube3dTest onHome={home} />}
-      {mode === 'pro1-number-series' && <Pro1NumberSeriesTest onHome={home} />}
-      {mode === 'pro1-shape-field' && <Pro1ShapeFieldTest onHome={home} />}
-      {mode === 'mock-solid-nets' && <MockSolidNetsTest onHome={home} />}
-      {mode === 'mock-cube-assembly' && <MockCubeAssemblyTest onHome={home} />}
-      {mode === 'mock-jigsaw' && <MockJigsawTest onHome={home} />}
-      {mode === 'mock-similarity' && <MockSimilarityTest onHome={home} />}
-      {mode === 'cube-paint-assembly' && <CubePaintAssemblyTest onHome={home} />}
-      {mode === 'scan-matching' && <ScanMatchingTest onHome={home} />}
+      {mode === 'rotation' && <RotationPuzzle difficulty="medium" onHome={back} />}
+      {mode === 'matching' && <MatchingPartsPuzzle difficulty="medium" onHome={back} />}
+      {mode === 'polygon-assembly' && <PolygonAssemblyPuzzle difficulty="medium" onHome={back} />}
+      {mode === 'number-series' && <NumberSeriesPuzzle onHome={back} />}
+      {mode === 'two-d-puzzle' && <TwoDPuzzle onHome={back} />}
+      {mode === 'approximate-calculation' && <ApproximateCalculationPuzzle onHome={back} />}
+      {mode === 'block-touching' && <BlockTouchingPuzzle onHome={back} />}
+      {mode === 'cube-counting' && <CubeCountingPuzzle onHome={back} />}
+      {mode === 'rotated-block' && <RotatedBlockPuzzle onHome={back} />}
+      {mode === 'flip-box' && <FlipBoxPuzzle onHome={back} />}
+      {mode === 'finding-rotated-shapes' && <FindingRotatedShapesPuzzle onHome={back} />}
+      {mode === 'jigsaw-puzzle' && <JigsawPuzzle onHome={back} />}
+      {mode === 'hidden-figures' && <HiddenFiguresPuzzle onHome={back} />}
+      {mode === 'dot-walking' && <DotWalkingTest onHome={back} />}
+      {mode === 'read-back' && <ReadBackDrill onHome={back} />}
+      {mode === 'perceptual-speed' && <PerceptualSpeedTest onHome={back} />}
+      {mode === 'flight-memory' && <FlightMemoryTest onHome={back} />}
+      {mode === 'net-folding' && <NetFoldingPuzzle onHome={back} />}
+      {mode === 'abstract-matrices' && <AbstractMatricesPuzzle onHome={back} />}
+      {mode === 'instrument-reading' && <InstrumentReadingTest onHome={back} />}
+      {mode === 'siap-multitask' && <SiapMultitaskTest onHome={back} />}
+      {mode === 'target-tracking' && <TargetTrackingTest onHome={back} />}
+      {mode === 'pro1-sim' && <Pro1Simulation onHome={back} onSelect={nav} />}
+      {mode === 'pro1-series-picture' && <Pro1SeriesPictureTest onHome={back} />}
+      {mode === 'pro1-box-folding' && <Pro1BoxFoldingTest onHome={back} />}
+      {mode === 'pro1-shape-scanning' && <Pro1ShapeScanningTest onHome={back} />}
+      {mode === 'pro1-memory-passage' && <Pro1MemoryPassageTest onHome={back} />}
+      {mode === 'pro1-approximation' && <Pro1ApproximationTest onHome={back} />}
+      {mode === 'pro1-deviation' && <Pro1DeviationTest onHome={back} />}
+      {mode === 'pro1-cube-3d' && <Pro1Cube3dTest onHome={back} />}
+      {mode === 'pro1-number-series' && <Pro1NumberSeriesTest onHome={back} />}
+      {mode === 'pro1-shape-field' && <Pro1ShapeFieldTest onHome={back} />}
+      {mode === 'mock-solid-nets' && <MockSolidNetsTest onHome={back} />}
+      {mode === 'mock-cube-assembly' && <MockCubeAssemblyTest onHome={back} />}
+      {mode === 'mock-jigsaw' && <MockJigsawTest onHome={back} />}
+      {mode === 'mock-similarity' && <MockSimilarityTest onHome={back} />}
+      {mode === 'cube-paint-assembly' && <CubePaintAssemblyTest onHome={back} />}
+      {mode === 'scan-matching' && <ScanMatchingTest onHome={back} />}
     </div>
+    </BackLabelContext.Provider>
   );
 }
 

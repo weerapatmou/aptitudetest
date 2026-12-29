@@ -120,7 +120,7 @@ describe('Box Folding — Part (simulation)', () => {
     const onFinish = vi.fn<(r: PartResult) => void>();
     const { container } = render(<BoxFoldingPart seed={777} mode="simulation" onFinish={onFinish} />);
     const items = generateSession('normal', 777, 24);
-    expect(within(container).getByLabelText('Back to home').hasAttribute('disabled')).toBe(true);
+    expect(within(container).getByLabelText(/^Back to/).hasAttribute('disabled')).toBe(true);
     expect(within(container).getByLabelText('เวลาที่เหลือ').textContent).toBe('6:00');
     key(String(items[0]!.correctIndex + 1));
     key(String(((items[1]!.correctIndex + 2) % 4) + 1));

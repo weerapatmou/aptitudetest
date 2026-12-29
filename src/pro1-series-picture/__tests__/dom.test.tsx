@@ -114,7 +114,7 @@ describe('Series Picture — Part (simulation)', () => {
     const onFinish = vi.fn();
     render(<SeriesPicturePart seed={77} mode="simulation" onFinish={onFinish} />);
     const items = generateSession(77, SPEC.items, 'normal');
-    expect(screen.getByLabelText('Back to home')).toBeDisabled();
+    expect(screen.getByLabelText(/^Back to/)).toBeDisabled();
     fireEvent.click(option(LETTERS[items[0]!.answer[0]]));
     fireEvent.click(option(LETTERS[items[0]!.answer[1]]));
     fireEvent.click(screen.getAllByText('ส่งคำตอบ')[0]!);

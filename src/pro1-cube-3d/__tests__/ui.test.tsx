@@ -116,7 +116,7 @@ describe('Pro 1 · 3D Cube — Part (simulation)', () => {
     vi.spyOn(window, 'confirm').mockReturnValue(true);
     const { container } = render(<Cube3dPart seed={77} mode="simulation" onFinish={onFinish} />);
     const items = generateSession(77, 14, 'normal');
-    expect(within(container).queryByLabelText('Back to home')).toHaveProperty('disabled', true);
+    expect(within(container).queryByLabelText(/^Back to/)).toHaveProperty('disabled', true);
     fireEvent.click(choice(container, LETTERS[items[0]!.correctIndex]!));
     act(() => {
       vi.advanceTimersByTime(30_000);

@@ -5,6 +5,7 @@
 // part, as one candidate reported. No skipping, no going back, in every mode.
 
 import { useCallback, useMemo, useRef, useState, type ReactNode } from 'react';
+import { BackBrand } from '@/shared/layout';
 import clsx from 'clsx';
 import {
   LEVEL_LABEL,
@@ -20,7 +21,6 @@ import {
   type Pro1Level,
   type Pro1Start,
 } from '@/pro1';
-import { LogoMark } from '@/shared/LogoMark';
 import { reportResult } from '@/shared/progress';
 import { useLocalStorage } from '@/rotation-puzzle/hooks/useLocalStorage';
 import { EXAM_ITEMS, EXAM_SECONDS, LEVELS, LEVEL_HINT } from './difficulty';
@@ -406,13 +406,7 @@ function SetupHeader({ onHome }: { onHome?: () => void }) {
   return (
     <header className="sticky top-0 z-30 border-b border-border bg-bg">
       <div className="mx-auto flex max-w-6xl items-center gap-3 px-3 py-3 md:px-8">
-        <button onClick={onHome} aria-label="Back to home" className="group -mx-1 flex items-center gap-3 rounded-md px-1 transition hover:bg-bg-card-hover">
-          <LogoMark />
-          <div className="text-left font-mono text-xs leading-tight text-text-dim">
-            <div className="group-hover:text-text">Pro 1 · Deviation · {SPEC.thai}</div>
-            <div className="text-[11px] text-text-dim/70 group-hover:text-accent">← Aptitude Practice</div>
-          </div>
-        </button>
+        <BackBrand onHome={onHome} title={<>Pro 1 · Deviation · {SPEC.thai}</>} />
       </div>
     </header>
   );

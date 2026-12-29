@@ -1,6 +1,6 @@
 import { useCallback, useState, type ReactNode } from 'react';
 import clsx from 'clsx';
-import { LogoMark } from '@/shared/LogoMark';
+import { BackBrand } from '@/shared/layout';
 import { fmtClock, useExamClock } from '@/shared/exam';
 
 /**
@@ -20,7 +20,7 @@ export function PartShell({
   onSubmit,
   submitLabel = 'ส่งคำตอบ',
   onHome,
-  homeLabel = '← Aptitude Practice',
+  homeLabel,
   noSkip,
   prefix = 'Pro 1 · ',
   children,
@@ -50,22 +50,17 @@ export function PartShell({
     <div className="min-h-screen bg-bg text-text">
       <header className="sticky top-0 z-30 border-b border-border bg-bg">
         <div className="max-w-6xl mx-auto px-3 md:px-8 py-3 flex items-center gap-3 md:gap-4">
-          <button
-            onClick={onHome}
-            disabled={!onHome}
-            aria-label="Back to home"
-            className="group flex min-w-0 items-center gap-3 rounded-md px-1 -mx-1 hover:bg-bg-card-hover transition disabled:cursor-default"
-          >
-            <LogoMark />
-            <div className="min-w-0 font-mono text-xs text-text-dim leading-tight text-left">
-              <div className="truncate group-hover:text-text">
+          <BackBrand
+            onHome={onHome}
+            backText={homeLabel}
+            title={
+              <>
                 {prefix}
                 {title}
                 {thai && <span className="hidden text-text-dim sm:inline"> · {thai}</span>}
-              </div>
-              {onHome && <div className="text-[11px] text-text-dim/70 group-hover:text-accent">{homeLabel}</div>}
-            </div>
-          </button>
+              </>
+            }
+          />
           {badge && (
             <span className="hidden sm:inline rounded-full border border-border px-2 py-px text-[11px] text-text-dim">
               {badge}

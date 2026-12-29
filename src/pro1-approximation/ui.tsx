@@ -3,8 +3,8 @@
 // keyboard hook (A–E / 1–5 answer, ← → move, Enter next) and a dwell timer.
 
 import { useCallback, useEffect, useRef, type ReactNode } from 'react';
+import { BackBrand } from '@/shared/layout';
 import clsx from 'clsx';
-import { LogoMark } from '@/shared/LogoMark';
 
 export const LETTERS = ['A', 'B', 'C', 'D', 'E', 'F'] as const;
 
@@ -214,20 +214,7 @@ export function PageFrame({
     <div className="min-h-screen bg-bg text-text">
       <header className="sticky top-0 z-30 border-b border-border bg-bg">
         <div className="max-w-6xl mx-auto px-3 md:px-8 py-3 flex items-center gap-3">
-          <button
-            onClick={onHome}
-            disabled={!onHome}
-            aria-label="Back to home"
-            className="group flex items-center gap-3 rounded-md px-1 -mx-1 enabled:hover:bg-bg-card-hover transition"
-          >
-            <LogoMark />
-            <div className="font-mono text-xs text-text-dim leading-tight text-left">
-              <div className="group-enabled:group-hover:text-text">
-                Pro 1 · {title} <span className="text-text-dim">· {thai}</span>
-              </div>
-              {onHome && <div className="text-[11px] text-text-dim/70 group-hover:text-accent">← Aptitude Practice</div>}
-            </div>
-          </button>
+          <BackBrand onHome={onHome} title={<>Pro 1 · {title} <span className="text-text-dim">· {thai}</span></>} />
           {onHelp && (
             <button
               onClick={onHelp}

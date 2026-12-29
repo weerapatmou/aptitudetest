@@ -1,8 +1,8 @@
 import { useCallback, useEffect, useRef, useState, type ReactNode } from 'react';
+import { BackBrand } from '@/shared/layout';
 import clsx from 'clsx';
 import { useLocalStorage } from '@/rotation-puzzle/hooks/useLocalStorage';
 import { Icon } from '@/shared/Icon';
-import { LogoMark } from '@/shared/LogoMark';
 import { createSpeech } from '@/dot-walking-test/speech';
 import { RECALL_WORDS } from '@/dot-walking-test/questions/wordlists';
 import {
@@ -393,18 +393,7 @@ export function ReadBackDrill({ onHome }: Props = {}) {
       {/* Header */}
       <header className="shrink-0 border-b border-border bg-bg">
         <div className="max-w-5xl mx-auto px-4 md:px-8 py-3 flex items-center gap-4">
-          <button
-            onClick={handleHome}
-            aria-label="Back to home"
-            className="group flex items-center gap-3 rounded-md px-1 -mx-1 hover:bg-bg-card-hover transition"
-          >
-            <LogoMark />
-            {/* Title hidden on phones: the header also carries score, mute, help and Stop. */}
-            <div className="hidden sm:block font-mono text-xs first-letter:uppercase text-text-dim leading-tight text-left">
-              <div className="group-hover:text-text">ทวนคำ/ตัวเลข · Read Back</div>
-              <div className="text-[11px] text-text-dim/70 group-hover:text-accent">← Aptitude Practice</div>
-            </div>
-          </button>
+          <BackBrand onHome={handleHome} title="ทวนคำ/ตัวเลข · Read Back" />
 
           <div className="ml-auto flex items-center gap-2 sm:gap-3 font-mono text-xs">
             <div className="flex items-center gap-2 px-2.5 py-1.5 rounded-md border border-border bg-bg-card">

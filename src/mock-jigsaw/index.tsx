@@ -4,10 +4,10 @@
 // page (practice / exam) and the `JigsawPart` for a full simulation run.
 
 import { useCallback, useState } from 'react';
+import { BackBrand } from '@/shared/layout';
 import { MOCK_LEVEL_LABEL, PartSummary, Pro1Setup, type PartProps, type Pro1Level, type Pro1Start } from '@/pro1';
 import { MOCK_SOURCE, mockPart } from '@/mock';
 import { reportResult } from '@/shared/progress';
-import { LogoMark } from '@/shared/LogoMark';
 import { SeedBar, useSeed } from '@/shared/seed';
 import { useLocalStorage } from '@/rotation-puzzle/hooks/useLocalStorage';
 import { LEVEL_NAME, TEST_ID } from './types';
@@ -80,20 +80,7 @@ export function MockJigsawTest({ onHome }: { onHome?: () => void }) {
     <div className="min-h-screen bg-bg text-text">
       <header className="sticky top-0 z-30 border-b border-border bg-bg">
         <div className="mx-auto flex max-w-6xl items-center gap-3 px-3 py-3 md:px-8">
-          <button
-            onClick={onHome}
-            disabled={!onHome}
-            aria-label="Back to home"
-            className="group -mx-1 flex items-center gap-3 rounded-md px-1 transition hover:bg-bg-card-hover disabled:cursor-default"
-          >
-            <LogoMark />
-            <div className="text-left font-mono text-xs leading-tight text-text-dim">
-              <div className="group-hover:text-text">
-                ข้อสอบเก่า · {SPEC.title} · {SPEC.thai}
-              </div>
-              {onHome && <div className="text-[11px] text-text-dim/70 group-hover:text-accent">← Aptitude Practice</div>}
-            </div>
-          </button>
+          <BackBrand onHome={onHome} title={<>ข้อสอบเก่า · {SPEC.title} · {SPEC.thai}</>} />
         </div>
       </header>
       <main className="mx-auto max-w-6xl px-3 py-5 md:px-8 md:py-8">

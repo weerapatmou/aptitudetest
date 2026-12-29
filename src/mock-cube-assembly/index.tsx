@@ -9,6 +9,7 @@
 // that exactly one option fits.
 
 import { useCallback, useEffect, useMemo, useRef, useState, type ReactNode } from 'react';
+import { BackBrand } from '@/shared/layout';
 import clsx from 'clsx';
 import { useReducedMotion } from 'framer-motion';
 import {
@@ -26,7 +27,6 @@ import {
   type Pro1Start,
 } from '@/pro1';
 import { MOCK_SOURCE } from '@/mock';
-import { LogoMark } from '@/shared/LogoMark';
 import { reportResult } from '@/shared/progress';
 import { EXAM_CLOCKS, K, LEVEL_HINT, LEVEL_SPEC, PART_ID, TEST_ID, type ExamClock, type SpecId } from './difficulty';
 import { generateSession, type AsmItem } from './generate';
@@ -510,20 +510,7 @@ export function MockCubeAssemblyTest({ onHome }: { onHome?: () => void }) {
       <HowToPlay open={help} onClose={() => setHelp(false)} />
       <header className="sticky top-0 z-30 border-b border-border bg-bg">
         <div className="max-w-6xl mx-auto px-3 md:px-8 py-3 flex items-center gap-3">
-          <button
-            onClick={onHome}
-            disabled={!onHome}
-            aria-label="Back to home"
-            className="group flex min-w-0 items-center gap-3 rounded-md px-1 -mx-1 hover:bg-bg-card-hover transition disabled:cursor-default"
-          >
-            <LogoMark />
-            <div className="min-w-0 font-mono text-xs text-text-dim leading-tight text-left">
-              <div className="truncate group-hover:text-text">
-                Pro 1 · {SPEC.title} · {SPEC.thai}
-              </div>
-              {onHome && <div className="text-[11px] text-text-dim/70 group-hover:text-accent">← Aptitude Practice</div>}
-            </div>
-          </button>
+          <BackBrand onHome={onHome} title={<>Pro 1 · {SPEC.title} · {SPEC.thai}</>} />
           <div className="ml-auto flex items-center gap-2">
             <button
               onClick={() => exportAsmPdf(generateSession(freshSeed(), SPEC.items, LEVEL_SPEC[settings.level]))}
