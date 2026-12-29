@@ -15,6 +15,8 @@ export const KEYS = {
   prep: 'interview:prep',
   techqa: 'interview:techqa',
   avmed: 'interview:avmed',
+  guideRead: 'interview:guide-read',
+  guideTarget: 'interview:guide-target',
 } as const;
 
 export type Answer = { text: string; updated: number };
@@ -199,6 +201,26 @@ export const useRatings = () => useStored(KEYS.ratings, parseRatings);
 export const usePrepChecks = () => useStored(KEYS.prep, parseIdList);
 export const useTechBoxes = () => useStored(KEYS.techqa, parseLeitner);
 export const useAvmedChecks = () => useStored(KEYS.avmed, parseIdList);
+export const useGuideRead = () => useStored(KEYS.guideRead, parseIdList);
+
+/** Open the guide at a chapter from another page (read once by the guide). */
+export function setGuideTarget(id: string) {
+  try {
+    window.sessionStorage.setItem(KEYS.guideTarget, id);
+  } catch {
+    /* ignore */
+  }
+}
+
+export function takeGuideTarget(): string | null {
+  try {
+    const id = window.sessionStorage.getItem(KEYS.guideTarget);
+    window.sessionStorage.removeItem(KEYS.guideTarget);
+    return id;
+  } catch {
+    return null;
+  }
+}
 
 // ── launching a mock session from another page ───────────────────────────────
 

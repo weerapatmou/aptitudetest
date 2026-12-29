@@ -1,21 +1,23 @@
 import clsx from 'clsx';
 import type { ReactNode } from 'react';
 import { AppHeader } from '@/shared/AppHeader';
+import { NextStep, ScrollTabs } from '@/shared/layout';
 import type { Mode } from '@/demo/home/catalog';
 import type { CompetencyId } from './types';
 import { COMPETENCY_BY_ID } from './data/competencies';
 
 export type Nav = (m: Mode) => void;
 
-const TABS: { id: Mode; label: string }[] = [
-  { id: 'interview-prep', label: 'แผนเตรียมตัว' },
-  { id: 'interview', label: 'คลังคำถาม' },
-  { id: 'interview-mock', label: 'จำลองสัมภาษณ์' },
-  { id: 'interview-form', label: 'ฟอร์ม Pro 2' },
-  { id: 'captain-drill', label: 'Drill กัปตัน' },
-  { id: 'interview-tech', label: 'Technical Q&A' },
-  { id: 'interview-avmed', label: 'เวชศาสตร์การบิน' },
-  { id: 'interview-guide', label: 'คู่มือ: เขาวัดอะไร' },
+/** Interview pages in the order you prepare: understand, then write, then practise out loud. */
+export const TABS: { id: Mode; label: string; text: string }[] = [
+  { id: 'interview-prep', label: 'แผนเตรียมตัว', text: 'ภาพรวมทุกรอบ และแผนรายสัปดาห์ให้ติ๊กตาม' },
+  { id: 'interview-guide', label: 'คู่มือ: เขาวัดอะไร', text: 'แต่ละรอบเขาดูอะไร และคำตอบแบบไหนผ่าน' },
+  { id: 'interview', label: 'คลังคำถาม', text: 'คำถามที่ผู้สอบเจอจริง เขียนคำตอบของคุณเก็บไว้ทีละข้อ' },
+  { id: 'interview-form', label: 'ฟอร์ม Pro 2', text: 'กรอกฟอร์มประวัติ แล้วให้ระบบซักต่อแบบนักจิต' },
+  { id: 'interview-mock', label: 'จำลองสัมภาษณ์', text: 'ฟังคำถามเป็นเสียง ตอบออกเสียง และอัดเสียงไว้ฟังย้อน' },
+  { id: 'captain-drill', label: 'Drill กัปตัน', text: 'คูณเลข ย้อนเวลา สะกดย้อนหลัง จำตาราง หันทิศ บรรยายภาพ' },
+  { id: 'interview-tech', label: 'Technical Q&A', text: 'การ์ดความรู้การบินแบบพลิกทวน' },
+  { id: 'interview-avmed', label: 'เวชศาสตร์การบิน', text: 'ความรู้และการเตรียมตัวก่อนตรวจร่างกาย' },
 ];
 
 export function InterviewShell({
@@ -24,6 +26,7 @@ export function InterviewShell({
   onNav,
   children,
   wide = false,
+  next = true,
 }: {
   current: Mode;
   title: string;
@@ -32,27 +35,31 @@ export function InterviewShell({
   onNav: Nav;
   children: ReactNode;
   wide?: boolean;
+  /** Show the "next step" card for the following tab at the bottom. */
+  next?: boolean;
 }) {
+  const at = TABS.findIndex((t) => t.id === current);
+  const following = at >= 0 ? TABS[at + 1] : undefined;
   return (
     <div className="min-h-full bg-bg text-text">
       <AppHeader section="interview" onNav={onNav} subtitle={title}>
-        <nav className="max-w-6xl mx-auto px-4 md:px-8 flex gap-1 overflow-x-auto -mb-px" aria-label="เตรียมสัมภาษณ์">
-          {TABS.map((t) => (
-            <button
-              key={t.id}
-              onClick={() => onNav(t.id)}
-              aria-current={t.id === current ? 'page' : undefined}
-              className={clsx(
-                'shrink-0 px-3 py-2 text-sm border-b-2 transition-colors',
-                t.id === current ? 'border-accent text-text font-medium' : 'border-transparent text-text-dim hover:text-text',
-              )}
-            >
-              {t.label}
-            </button>
-          ))}
-        </nav>
+        <div className="max-w-6xl mx-auto px-4 md:px-8">
+          <ScrollTabs tabs={TABS} current={current} onSelect={onNav} label="เตรียมสัมภาษณ์" />
+        </div>
       </AppHeader>
-      <main className={clsx('mx-auto px-4 md:px-8 pt-6 md:pt-10 pb-20', wide ? 'max-w-6xl' : 'max-w-3xl')}>{children}</main>
+      <main className={clsx('mx-auto px-4 md:px-8 pt-6 md:pt-10 pb-20', wide ? 'max-w-6xl' : 'max-w-3xl')}>
+        {children}
+        {next && following && (
+          <div className={clsx('mt-16', wide && 'max-w-[46rem]')}>
+            <NextStep
+              kicker={`ขั้นต่อไป · ${at + 2}/${TABS.length}`}
+              title={following.label}
+              text={following.text}
+              onClick={() => onNav(following.id)}
+            />
+          </div>
+        )}
+      </main>
     </div>
   );
 }
@@ -63,7 +70,7 @@ export function Card({ children, className = '' }: { children: ReactNode; classN
 
 export function Section({ title, kicker, children, id }: { title: string; kicker?: ReactNode; children: ReactNode; id?: string }) {
   return (
-    <section className="space-y-4 scroll-mt-28" id={id}>
+    <section className="space-y-4" id={id}>
       <div>
         <h2 className="font-display text-2xl font-medium text-text">{title}</h2>
         {kicker && <p className="text-sm text-text-dim mt-1">{kicker}</p>}

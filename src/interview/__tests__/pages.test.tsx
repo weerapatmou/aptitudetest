@@ -29,9 +29,32 @@ describe('interview pages render', () => {
     expect(window.localStorage.getItem(KEYS.answers)).toContain('My honest answer');
   });
 
-  it('guide renders every section', () => {
+  it('guide renders the journey in round order', () => {
     render(<InterviewGuide onHome={noop} onNav={noop} />);
-    for (const id of ['summary', 'competencies', 'group', 'captain', 'sources']) expect(document.getElementById(id)).not.toBeNull();
+    const ids = ['overview', 'principles', 'pro2', 'pro3', 'captain', 'toolkit', 'competencies', 'tg', 'sources'];
+    for (const id of ids) expect(document.getElementById(id)).not.toBeNull();
+    // Rounds follow the prep page: Pro 2 → Pro 3 → captain.
+    const pos = (id: string) => Array.from(document.querySelectorAll('section[id]')).findIndex((s) => s.id === id);
+    expect(pos('pro2')).toBeLessThan(pos('pro3'));
+    expect(pos('pro3')).toBeLessThan(pos('captain'));
+    // Every source chip points at an entry in the source list.
+    for (const a of Array.from(document.querySelectorAll<HTMLAnchorElement>('a[href^="#src-"]'))) {
+      expect(document.getElementById(a.getAttribute('href')!.slice(1))).not.toBeNull();
+    }
+  });
+
+  it('guide remembers chapters marked as read', () => {
+    render(<InterviewGuide onHome={noop} onNav={noop} />);
+    fireEvent.click(screen.getAllByRole('button', { name: /ทำเครื่องหมายว่าอ่านแล้ว/ })[0]!);
+    expect(window.localStorage.getItem(KEYS.guideRead)).toContain('overview');
+    expect(screen.getByText(/อ่านแล้ว 1\/6 บท/)).toBeInTheDocument();
+  });
+
+  it('guide practice buttons go to the right tools', () => {
+    const nav = vi.fn();
+    render(<InterviewGuide onHome={noop} onNav={nav} />);
+    fireEvent.click(screen.getByRole('button', { name: 'Drill กัปตัน →' }));
+    expect(nav).toHaveBeenCalledWith('captain-drill');
   });
 
   it('form autosaves and launches Pro 3', () => {

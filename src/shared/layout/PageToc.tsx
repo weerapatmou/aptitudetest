@@ -8,7 +8,7 @@ export type TocGroup = { label?: string; items: TocItem[] };
 
 type Props = {
   groups: TocGroup[];
-  /** Ids the reader has ticked as read; shows a tick and a count when given. */
+  /** Ids the reader has ticked as read; shows a tick beside each. */
   read?: string[];
 };
 
@@ -18,7 +18,6 @@ const allItems = (groups: TocGroup[]) => groups.flatMap((g) => g.items);
 export function PageToc({ groups, read }: Props) {
   const items = allItems(groups);
   const active = useActiveSection(items.map((i) => i.id));
-  const readable = read ? items.filter((i) => read.includes(i.id)).length : 0;
 
   return (
     <nav aria-label="สารบัญ" className="sticky top-[calc(var(--header-h,112px)+24px)] text-sm">
@@ -37,11 +36,6 @@ export function PageToc({ groups, read }: Props) {
           </div>
         ))}
       </div>
-      {read && (
-        <div className="mt-5 text-xs text-text-dim tabular-nums">
-          อ่านแล้ว {readable}/{items.length}
-        </div>
-      )}
     </nav>
   );
 }

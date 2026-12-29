@@ -58,7 +58,12 @@ export function PageTitle({ title, lead, meta, mascot }: { title: ReactNode; lea
         {lead && <p className="mt-3 text-text-dim leading-relaxed max-w-2xl">{lead}</p>}
         {meta && <div className="mt-3 text-sm text-text-dim">{meta}</div>}
       </div>
-      {mascot && <Mascot pose={mascot} size={88} className="hidden md:inline-block shrink-0 ml-auto" />}
+      {/* Wrapped: Mascot sets inline-block itself, which would beat `hidden`. */}
+      {mascot && (
+        <div className="hidden md:block shrink-0 ml-auto">
+          <Mascot pose={mascot} size={88} />
+        </div>
+      )}
     </div>
   );
 }
