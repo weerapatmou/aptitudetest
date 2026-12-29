@@ -1,0 +1,2891 @@
+[
+ {
+  "id": "s4-01",
+  "title": "The passive",
+  "th": "ย้ายกล้องไปที่ของที่โดนกระทำ",
+  "core": "**Passive คือการย้ายกล้อง** จากคนที่ทำ ไปจับที่**สิ่งที่โดนกระทำ** ให้มันขึ้นมายืนหน้าประโยค ส่วนคนทำจะถอยไปข้างหลัง (by ...) หรือหายไปเลยก็ได้",
+  "scene": {
+   "where": "พนักงานใหม่ถามเพื่อนร่วมงานเรื่องระบบในออฟฟิศ",
+   "lines": [
+    {
+     "who": "Mint",
+     "en": "Who cleans the meeting rooms?",
+     "th": "ใครทำความสะอาดห้องประชุมเหรอ"
+    },
+    {
+     "who": "Jay",
+     "en": "No idea. They['re cleaned] every night, though.",
+     "th": "ไม่รู้เหมือนกัน แต่ห้องถูกทำความสะอาดทุกคืนนะ"
+    },
+    {
+     "who": "Mint",
+     "en": "And the coffee machine? It's always full.",
+     "th": "แล้วเครื่องกาแฟล่ะ เต็มตลอดเลย"
+    },
+    {
+     "who": "Jay",
+     "en": "It['s refilled] at seven. And the beans [are roasted] in Chiang Rai.",
+     "th": "มีคนเติมตอนเจ็ดโมง เมล็ดก็คั่วที่เชียงราย"
+    },
+    {
+     "who": "Mint",
+     "en": "Fancy. Is lunch [included] too?",
+     "th": "หรูนะ แล้วรวมข้าวเที่ยงด้วยไหม"
+    }
+   ]
+  },
+  "picture": {
+   "diagram": {
+    "type": "morph",
+    "rows": [
+     {
+      "s": "Someone cleans the_rooms every_night .",
+      "note": "กล้องจับที่คนทำ (active)"
+     },
+     {
+      "s": "*The_rooms *are *cleaned every_night by someone .",
+      "note": "ห้องเลื่อนขึ้นหน้า คนทำถอยไปท้าย"
+     },
+     {
+      "s": "*The_rooms are cleaned every_night .",
+      "note": "ไม่รู้/ไม่สำคัญว่าใคร ตัด by ทิ้ง"
+     },
+     {
+      "s": "*Are the_rooms cleaned every_night ?",
+      "note": "ถาม: be กระโดดไปหน้า"
+     }
+    ]
+   },
+   "steps": [
+    "ประโยคปกติ กล้องจับที่ 'someone' คนทำ แต่ Jay ไม่รู้ด้วยซ้ำว่าใครทำ และไม่สนใจด้วย",
+    "เลยย้ายกล้องไปที่ 'the rooms' ของที่โดนกระทำขึ้นมายืนหน้า กริยากลายเป็น [are cleaned] (be + past participle) ส่วนคนทำถอยไปอยู่หลัง by",
+    "ในชีวิตจริง by someone แทบไม่มีใครพูด ถ้าไม่สำคัญก็ตัดทิ้ง นี่คือเหตุผลหลักที่คนใช้ passive",
+    "อยากถาม ก็ทำแบบเดียวกับ be ทั่วไป คือย้าย are ไปไว้หน้าประโยค"
+   ]
+  },
+  "contrast": [
+   {
+    "a": "Thai farmers [grow] this rice.",
+    "af": "**เล่าเรื่องชาวนา** ว่าเขาทำอะไร",
+    "b": "This rice [is grown] in Thailand.",
+    "bf": "**เล่าเรื่องข้าว** ว่ามันมาจากไหน ใครปลูกไม่ใช่ประเด็น",
+    "tip": "เลือกตามว่าประโยคนี้ 'เป็นเรื่องของใคร'"
+   },
+   {
+    "a": "We [include] breakfast.",
+    "af": "**โรงแรมพูดถึงตัวเอง** ว่าเราให้อะไร",
+    "b": "Breakfast [is included].",
+    "bf": "**โฟกัสที่อาหารเช้า** ฟังเป็นข้อมูลกลางๆ เหมือนป้ายประกาศ"
+   },
+   {
+    "a": "My boss [checks] every report.",
+    "af": "**เน้นหัวหน้า** ว่าเขาตรวจเองทุกฉบับ",
+    "b": "Every report [is checked] by my boss.",
+    "bf": "**เน้นรายงาน** และวาง 'my boss' ไว้ท้ายให้เป็นข้อมูลใหม่ที่เด่น",
+    "tip": "ใส่ by เมื่อคนทำเป็นข้อมูลที่น่าสนใจจริงๆ"
+   }
+  ],
+  "notice": {
+   "examples": [
+    {
+     "en": "English [is spoken] almost everywhere in the office.",
+     "th": "ในออฟฟิศพูดภาษาอังกฤษกันแทบทุกที่"
+    },
+    {
+     "en": "Your password [is stored] safely.",
+     "th": "รหัสผ่านของคุณถูกเก็บไว้อย่างปลอดภัย"
+    },
+    {
+     "en": "These bags [are made] from recycled plastic.",
+     "th": "กระเป๋าพวกนี้ทำจากพลาสติกรีไซเคิล"
+    },
+    {
+     "en": "Tips [aren't expected] here.",
+     "th": "ที่นี่ไม่ต้องให้ทิปก็ได้"
+    },
+    {
+     "en": "How [is] this word [pronounced]?",
+     "th": "คำนี้ออกเสียงยังไง"
+    }
+   ],
+   "form": [
+    {
+     "label": "ภาพ: ของที่โดนกระทำขึ้นหน้า",
+     "pattern": "thing + [am / is / are] + [past participle]"
+    },
+    {
+     "label": "ถ้าอยากบอกคนทำ",
+     "pattern": "... [by] + คนทำ"
+    },
+    {
+     "label": "ปฏิเสธ / คำถาม",
+     "pattern": "is[n't] made · [Is] it made ...?"
+    }
+   ],
+   "tip": "be บอกเวลา (is/are = ปัจจุบัน) ส่วน past participle บอกว่า 'โดนทำแล้ว อยู่ในสภาพนั้น' แยกสองชิ้นนี้ได้ passive ทุก tense ก็แค่เปลี่ยน be"
+  },
+  "traps": [
+   {
+    "wrong": "This phone is make in China.",
+    "right": "This phone [is made] in China.",
+    "why": "หลัง be ต้องเป็น past participle (made) ไม่ใช่กริยาช่องหนึ่ง คนไทยมักลืมเพราะภาษาไทยไม่เปลี่ยนรูป"
+   },
+   {
+    "wrong": "The problem was happened yesterday.",
+    "right": "The problem [happened] yesterday.",
+    "why": "happen ไม่มีกรรม ไม่มีใคร 'ทำให้เกิด' จึงทำเป็น passive ไม่ได้ ไม่ต้องแปลคำว่า 'ถูก/โดน' ทุกครั้ง"
+   },
+   {
+    "wrong": "The office cleans every night.",
+    "right": "The office [is cleaned] every night.",
+    "why": "ไม่มี is ฟังเหมือนออฟฟิศทำความสะอาดตัวเอง ภาษาไทยพูด 'ออฟฟิศทำความสะอาดทุกคืน' ได้ แต่อังกฤษต้องบอกว่าโดนกระทำ"
+   }
+  ],
+  "practice": [
+   {
+    "type": "choose",
+    "q": "อธิบายให้ลูกค้าต่างชาติฟังว่าค่าส่งรวมในราคาแล้ว",
+    "options": [
+     "Shipping includes in the price.",
+     "Shipping is include in the price.",
+     "Shipping is included in the price."
+    ],
+    "answer": 2,
+    "why": "ค่าส่งเป็นสิ่งที่ถูกรวม จึงใช้ is + included"
+   },
+   {
+    "type": "feel",
+    "en": "Mistakes were made.",
+    "options": [
+     "บอกว่ามีความผิดพลาด แต่เลี่ยงไม่บอกว่าใครทำ",
+     "ยอมรับตรงๆ ว่าฉันทำผิด",
+     "บอกว่าจะทำผิดอีก"
+    ],
+    "answer": 0,
+    "why": "passive ตัดคนทำออก นักการเมืองชอบใช้ประโยคนี้เพื่อเลี่ยงความรับผิดชอบ"
+   },
+   {
+    "type": "build",
+    "q": "กาแฟนี้ปลูกในน่าน",
+    "words": [
+     "this",
+     "coffee",
+     "is",
+     "grown",
+     "in",
+     "Nan"
+    ],
+    "answer": "This coffee is grown in Nan.",
+    "why": "เรื่องของกาแฟ ใครปลูกไม่สำคัญ จึงใช้ passive"
+   },
+   {
+    "type": "choose",
+    "q": "ถามเพื่อนว่าคำนี้สะกดยังไง",
+    "options": [
+     "How does this word spell?",
+     "How is this word spelled?",
+     "How this word is spelled?"
+    ],
+    "answer": 1,
+    "why": "คำไม่ได้สะกดตัวเอง ต้องเป็น passive และคำถามต้องย้าย is ไปหน้า subject"
+   },
+   {
+    "type": "feel",
+    "en": "The report is checked by the CEO herself.",
+    "options": [
+     "ไม่รู้ว่าใครตรวจ",
+     "รายงานยังไม่ได้ตรวจ",
+     "เน้นว่า CEO ตรวจเองกับมือ เป็นเรื่องน่าทึ่ง"
+    ],
+    "answer": 2,
+    "why": "เมื่อใส่ by + คนทำไว้ท้าย คนทำกลายเป็นข้อมูลเด่นของประโยค"
+   },
+   {
+    "type": "choose",
+    "q": "บอกว่าห้องนี้ห้ามสูบบุหรี่ (เหมือนป้ายประกาศ)",
+    "options": [
+     "Smoking doesn't allow here.",
+     "Smoking isn't allowed here.",
+     "We aren't allowed smoking here."
+    ],
+    "answer": 1,
+    "why": "การสูบบุหรี่คือสิ่งที่ถูกอนุญาตหรือไม่ จึงใช้ isn't allowed"
+   },
+   {
+    "type": "feel",
+    "en": "Our sofas are made by hand in Lampang.",
+    "options": [
+     "โฟกัสที่โซฟา และบอกว่าผลิตด้วยมือ",
+     "บอกว่าคนลำปางชอบโซฟา",
+     "บอกว่าโซฟากำลังถูกทำอยู่ตอนนี้"
+    ],
+    "answer": 0,
+    "why": "กล้องจับที่โซฟา present simple passive บอกวิธีผลิตที่เป็นปกติ"
+   },
+   {
+    "type": "build",
+    "q": "ที่นี่ไม่รับบัตรเครดิต",
+    "words": [
+     "credit",
+     "cards",
+     "aren't",
+     "accepted",
+     "here"
+    ],
+    "answer": "Credit cards aren't accepted here.",
+    "why": "บัตรคือสิ่งที่ถูกรับ จึงใช้ aren't + accepted"
+   }
+  ]
+ },
+ {
+  "id": "s4-02",
+  "title": "The passive in the past",
+  "th": "ย้ายกล้องไปที่ของที่โดนกระทำ ในเรื่องที่เกิดไปแล้ว",
+  "core": "**ภาพเดิมของ passive แค่ย้อนเวลา** ของที่โดนกระทำยังยืนหน้า เปลี่ยนแค่ be ให้บอกเวลา: [was/were] จบแล้ว, [was being] กำลังโดน, [has been] โดนแล้วผลยังอยู่, [had been] โดนก่อนอีกจุดหนึ่ง",
+  "scene": {
+   "where": "Ploy กลับจากเที่ยว เจอเพื่อนบ้านหน้าคอนโด",
+   "lines": [
+    {
+     "who": "Ploy",
+     "en": "Why is the lobby so quiet?",
+     "th": "ทำไมล็อบบี้เงียบจัง"
+    },
+    {
+     "who": "Mr. Lee",
+     "en": "The lifts [were being repaired] all morning.",
+     "th": "ลิฟต์โดนซ่อมทั้งเช้าเลย"
+    },
+    {
+     "who": "Ploy",
+     "en": "Oh no. And my parcel?",
+     "th": "แย่จัง แล้วพัสดุฉันล่ะ"
+    },
+    {
+     "who": "Mr. Lee",
+     "en": "It [was left] at the front desk yesterday.",
+     "th": "เมื่อวานมีคนเอามาวางไว้ที่เคาน์เตอร์"
+    },
+    {
+     "who": "Ploy",
+     "en": "Great. Oh, the hallway [has been painted].",
+     "th": "ดีเลย อ้าว ทางเดินทาสีใหม่แล้วนี่"
+    },
+    {
+     "who": "Mr. Lee",
+     "en": "Yes, but the old carpet [had been removed] before they started.",
+     "th": "ใช่ แต่เขารื้อพรมเก่าออกก่อนเริ่มทาสีแล้ว"
+    }
+   ]
+  },
+  "picture": {
+   "diagram": {
+    "type": "timeline",
+    "axis": {
+     "left": "อดีต",
+     "right": "อนาคต",
+     "now": "ตอนนี้"
+    },
+    "items": [
+     {
+      "k": "point",
+      "t": -0.55,
+      "label": "was left",
+      "note": "จบแล้ว จุดเดียว",
+      "row": 0,
+      "at": 0
+     },
+     {
+      "k": "span",
+      "from": -0.45,
+      "to": -0.2,
+      "label": "were being repaired",
+      "tone": "ink",
+      "row": 1,
+      "at": 1
+     },
+     {
+      "k": "arrow",
+      "from": -0.3,
+      "to": 0,
+      "label": "has been painted",
+      "row": 2,
+      "at": 2
+     },
+     {
+      "k": "ref",
+      "t": -0.7,
+      "label": "they started",
+      "at": 3
+     },
+     {
+      "k": "point",
+      "t": -0.85,
+      "label": "had been removed",
+      "tone": "muted",
+      "row": 0,
+      "at": 3
+     }
+    ]
+   },
+   "steps": [
+    "พัสดุ [was left] คือจุดเดียวในอดีตที่จบไปแล้ว ใครวางไม่สำคัญ เราสนพัสดุ",
+    "ลิฟต์ [were being repaired] เส้นหยักบอกว่ากำลังโดนซ่อมอยู่ตลอดช่วงเช้า be ถูกยืดเป็น was/were being",
+    "ทางเดิน [has been painted] เกิดในอดีตแต่ผลยังเห็นอยู่ตอนนี้ ลูกศรจึงลากมาถึง 'ตอนนี้'",
+    "พรม [had been removed] เกิดก่อนอีกจุดหนึ่งในอดีต (ตอนเริ่มทาสี) had been คืออดีตซ้อนอดีต"
+   ]
+  },
+  "contrast": [
+   {
+    "a": "My bike [was stolen].",
+    "af": "**เล่าเหตุการณ์** ที่เกิดในอดีต จบแล้ว",
+    "b": "My bike [has been stolen].",
+    "bf": "**ข่าวสด** ตอนนี้จักรยานหายอยู่ เพิ่งรู้",
+    "tip": "has been = ผลยังอยู่ตรงหน้า was = เรื่องเล่า"
+   },
+   {
+    "a": "The road [was repaired] last week.",
+    "af": "**ซ่อมเสร็จแล้ว** มองเป็นก้อนเดียว",
+    "b": "The road [was being repaired] last week.",
+    "bf": "**ตอนนั้นกำลังซ่อมอยู่** มักใช้เป็นฉากหลังของเรื่องอื่น"
+   },
+   {
+    "a": "The tickets [were sold] out when I arrived.",
+    "af": "**ขายหมดตอนฉันมาถึงพอดี** ฟังเหมือนเกิดพร้อมกัน",
+    "b": "The tickets [had been sold] out when I arrived.",
+    "bf": "**หมดไปก่อนแล้ว** ฉันมาช้าเกินไป"
+   }
+  ],
+  "notice": {
+   "examples": [
+    {
+     "en": "This temple [was built] in the 1700s.",
+     "th": "วัดนี้สร้างในช่วงคริสต์ศตวรรษที่ 18"
+    },
+    {
+     "en": "We [were told] to wait outside.",
+     "th": "เราถูกบอกให้รอข้างนอก"
+    },
+    {
+     "en": "I felt like I [was being watched].",
+     "th": "รู้สึกเหมือนมีคนจ้องอยู่"
+    },
+    {
+     "en": "Your order [has been shipped].",
+     "th": "คำสั่งซื้อของคุณจัดส่งแล้ว"
+    },
+    {
+     "en": "By noon, all the food [had been eaten].",
+     "th": "พอเที่ยง อาหารถูกกินหมดแล้ว"
+    }
+   ],
+   "form": [
+    {
+     "label": "จบแล้ว",
+     "pattern": "[was / were] + past participle"
+    },
+    {
+     "label": "กำลังโดน (ตอนนั้น)",
+     "pattern": "[was / were being] + past participle"
+    },
+    {
+     "label": "โดนแล้ว ผลยังอยู่",
+     "pattern": "[has / have been] + past participle"
+    },
+    {
+     "label": "โดนก่อนอีกจุดในอดีต",
+     "pattern": "[had been] + past participle"
+    }
+   ],
+   "tip": "past participle ไม่เปลี่ยนเลย ตัวที่เปลี่ยนคือ be ล้วนๆ ให้คิดว่า be เป็น 'นาฬิกา' ของประโยค แล้วเลือกนาฬิกาตาม tense ที่รู้แล้ว"
+  },
+  "traps": [
+   {
+    "wrong": "I was born at 1990.",
+    "right": "I [was born] in 1990.",
+    "why": "was born เป็น passive ที่ถูกแล้ว แต่ปีใช้ in และอย่าพูด 'I born' เพราะขาด was"
+   },
+   {
+    "wrong": "The email has sent.",
+    "right": "The email [has been sent].",
+    "why": "อีเมลไม่ได้ส่งตัวเอง ต้องมี been ระหว่าง has กับ sent"
+   },
+   {
+    "wrong": "The house was building when we moved in.",
+    "right": "The house [was being built] when we moved in.",
+    "why": "บ้านไม่ได้สร้างอะไร มันโดนสร้าง ต้องเป็น was being built"
+   }
+  ],
+  "practice": [
+   {
+    "type": "choose",
+    "q": "เพิ่งเห็นว่ากระเป๋าตังค์หาย บอกตำรวจ",
+    "options": [
+     "My wallet has been stolen.",
+     "My wallet has stolen.",
+     "My wallet was stealing."
+    ],
+    "answer": 0,
+    "why": "ข่าวสด ผลยังอยู่ตอนนี้ ใช้ has been + past participle"
+   },
+   {
+    "type": "feel",
+    "en": "The bridge was being repaired when the storm hit.",
+    "options": [
+     "ซ่อมเสร็จก่อนพายุมา",
+     "จะซ่อมหลังพายุ",
+     "พายุมาตอนที่สะพานกำลังซ่อมอยู่"
+    ],
+    "answer": 2,
+    "why": "was being = กำลังโดนทำอยู่ เป็นฉากหลังของเหตุการณ์พายุ"
+   },
+   {
+    "type": "build",
+    "q": "ฉันได้รับเชิญไปงานแต่งงานของเขา",
+    "words": [
+     "I",
+     "was",
+     "invited",
+     "to",
+     "his",
+     "wedding"
+    ],
+    "answer": "I was invited to his wedding.",
+    "why": "ฉันคือคนที่ถูกเชิญ จบในอดีต ใช้ was + invited"
+   },
+   {
+    "type": "choose",
+    "q": "เล่าว่าตอนไปถึง เค้กถูกตัดแบ่งไปหมดแล้ว",
+    "options": [
+     "The cake was cut when we got there.",
+     "The cake had been cut when we got there.",
+     "The cake has been cut when we got there."
+    ],
+    "answer": 1,
+    "why": "ตัดก่อนจุดที่เราไปถึง ใช้ had been"
+   },
+   {
+    "type": "feel",
+    "en": "Your package has been delivered.",
+    "options": [
+     "พัสดุกำลังส่ง",
+     "พัสดุเคยส่งเมื่อนานมาแล้ว",
+     "พัสดุถึงแล้ว ตอนนี้อยู่ที่หน้าบ้าน"
+    ],
+    "answer": 2,
+    "why": "has been = ผลยังอยู่ตอนนี้ ข้อความแจ้งเตือนจึงใช้แบบนี้"
+   },
+   {
+    "type": "choose",
+    "q": "เล่าประวัติว่าภาพนี้ถูกวาดเมื่อปี 1889",
+    "options": [
+     "This painting was painted in 1889.",
+     "This painting has been painted in 1889.",
+     "This painting painted in 1889."
+    ],
+    "answer": 0,
+    "why": "มีปีในอดีตชัดเจน เป็นเรื่องเล่าที่จบแล้ว ใช้ was"
+   },
+   {
+    "type": "build",
+    "q": "เที่ยวบินถูกยกเลิกเมื่อคืน",
+    "words": [
+     "the",
+     "flight",
+     "was",
+     "canceled",
+     "last",
+     "night"
+    ],
+    "answer": "The flight was canceled last night.",
+    "why": "เที่ยวบินโดนยกเลิก มีเวลาในอดีตชัด ใช้ was + canceled"
+   }
+  ]
+ },
+ {
+  "id": "s4-03",
+  "title": "The passive in the future",
+  "th": "ของที่จะโดนกระทำในอนาคต",
+  "core": "**ภาพ passive เดิม แค่ชี้ไปข้างหน้า** [will be] + past participle = ของนั้นจะโดนทำ, [will have been] + past participle = ถึงจุดหนึ่งในอนาคต มันจะโดนทำ**เสร็จไปแล้ว**",
+  "scene": {
+   "where": "หัวหน้าทีมอัปเดตแผนย้ายออฟฟิศ",
+   "lines": [
+    {
+     "who": "Anan",
+     "en": "The new desks [will be delivered] on Monday.",
+     "th": "โต๊ะใหม่จะมาส่งวันจันทร์"
+    },
+    {
+     "who": "Sara",
+     "en": "And our laptops?",
+     "th": "แล้วแล็ปท็อปพวกเราล่ะ"
+    },
+    {
+     "who": "Anan",
+     "en": "They['ll be set up] by IT on Tuesday.",
+     "th": "ทีมไอทีจะติดตั้งให้วันอังคาร"
+    },
+    {
+     "who": "Sara",
+     "en": "Will everything [be finished] before the client visit?",
+     "th": "ทุกอย่างจะเสร็จทันก่อนลูกค้ามาไหม"
+    },
+    {
+     "who": "Anan",
+     "en": "Yes. By Friday, the whole floor [will have been cleaned].",
+     "th": "ทัน พอถึงศุกร์ ทั้งชั้นจะทำความสะอาดเสร็จหมดแล้ว"
+    }
+   ]
+  },
+  "picture": {
+   "diagram": {
+    "type": "timeline",
+    "axis": {
+     "left": "อดีต",
+     "right": "อนาคต",
+     "now": "ตอนนี้"
+    },
+    "items": [
+     {
+      "k": "point",
+      "t": 0.3,
+      "label": "will be delivered",
+      "row": 0,
+      "at": 0
+     },
+     {
+      "k": "point",
+      "t": 0.45,
+      "label": "will be set up",
+      "tone": "ink",
+      "row": 1,
+      "at": 1
+     },
+     {
+      "k": "ref",
+      "t": 0.8,
+      "label": "by Friday",
+      "at": 2
+     },
+     {
+      "k": "arrow",
+      "from": 0.5,
+      "to": 0.8,
+      "label": "will have been cleaned",
+      "row": 2,
+      "at": 2
+     },
+     {
+      "k": "point",
+      "t": 0.6,
+      "label": "is going to be",
+      "tone": "muted",
+      "row": 0,
+      "at": 3
+     }
+    ]
+   },
+   "steps": [
+    "โต๊ะ [will be delivered] จุดหนึ่งในอนาคต ใครส่งไม่สำคัญ โฟกัสที่โต๊ะ",
+    "แล็ปท็อป [will be set up] by IT ใส่คนทำได้ถ้าอยากบอก แต่ของยังเป็นพระเอก",
+    "มองจากวันศุกร์ย้อนกลับมา: ตอนนั้นชั้นนี้ [will have been cleaned] คือเสร็จไปแล้วก่อนจุดนั้น",
+    "จะใช้ is going to be + past participle ก็ได้ เวลามีแผนหรือเห็นสัญญาณแล้ว แต่ในข่าวและประกาศ will be เจอบ่อยกว่า"
+   ]
+  },
+  "contrast": [
+   {
+    "a": "The results [will be announced] on Friday.",
+    "af": "**จะประกาศวันศุกร์** เหตุการณ์ในวันนั้น",
+    "b": "The results [will have been announced] by Friday.",
+    "bf": "**ก่อนศุกร์จะประกาศไปแล้ว** มองจากวันศุกร์ย้อนกลับ",
+    "tip": "by + เวลา มักคู่กับ will have been"
+   },
+   {
+    "a": "We [will fix] the bug tomorrow.",
+    "af": "**ทีมเราเป็นพระเอก** เราจะลงมือ",
+    "b": "The bug [will be fixed] tomorrow.",
+    "bf": "**บั๊กเป็นพระเอก** ลูกค้าสนแค่ว่าจะหาย ใครแก้ไม่สำคัญ"
+   }
+  ],
+  "notice": {
+   "examples": [
+    {
+     "en": "You['ll be picked up] at the airport.",
+     "th": "จะมีคนไปรับคุณที่สนามบิน"
+    },
+    {
+     "en": "The road [will be closed] all weekend.",
+     "th": "ถนนจะปิดทั้งสุดสัปดาห์"
+    },
+    {
+     "en": "Your data [won't be shared] with anyone.",
+     "th": "ข้อมูลของคุณจะไม่ถูกแชร์ให้ใคร"
+    },
+    {
+     "en": "The old mall [is going to be turned] into condos.",
+     "th": "ห้างเก่าจะถูกเปลี่ยนเป็นคอนโด"
+    },
+    {
+     "en": "By 2030, most cars [will have been replaced] by EVs.",
+     "th": "ภายในปี 2030 รถส่วนใหญ่จะถูกแทนที่ด้วยรถไฟฟ้าไปแล้ว"
+    }
+   ],
+   "form": [
+    {
+     "label": "จะโดนทำ",
+     "pattern": "[will be] + past participle"
+    },
+    {
+     "label": "มีแผนแล้ว",
+     "pattern": "[am / is / are going to be] + past participle"
+    },
+    {
+     "label": "เสร็จก่อนจุดในอนาคต",
+     "pattern": "[will have been] + past participle"
+    }
+   ],
+   "tip": "will กับ be ไม่เปลี่ยนตามประธาน ใครก็ will be หมด สิ่งเดียวที่ต้องคิดคือ past participle ของกริยา"
+  },
+  "traps": [
+   {
+    "wrong": "You will pick up at 8.",
+    "right": "You['ll be picked up] at 8.",
+    "why": "ไม่มี be ฟังเป็นว่าคุณจะไปรับคนอื่น คนไทยมักตัด be เพราะไทยพูด 'คุณจะรับตอนแปดโมง' ได้"
+   },
+   {
+    "wrong": "The report will be finish by Friday.",
+    "right": "The report [will be finished] by Friday.",
+    "why": "หลัง be ต้องเป็น past participle เสมอ"
+   }
+  ],
+  "practice": [
+   {
+    "type": "choose",
+    "q": "แจ้งแขกว่าจะมีรถไปรับที่โรงแรม",
+    "options": [
+     "You'll pick up at the hotel.",
+     "You'll be picked up at the hotel.",
+     "You'll be pick up at the hotel."
+    ],
+    "answer": 1,
+    "why": "แขกเป็นคนที่ถูกรับ ใช้ will be + picked up"
+   },
+   {
+    "type": "feel",
+    "en": "The building will have been demolished by next year.",
+    "options": [
+     "ปีหน้าจะเริ่มรื้อ",
+     "ตึกเพิ่งถูกรื้อไป",
+     "ก่อนปีหน้า ตึกจะถูกรื้อไปเรียบร้อยแล้ว"
+    ],
+    "answer": 2,
+    "why": "will have been มองจากจุดในอนาคตย้อนมา ว่าเสร็จไปแล้ว"
+   },
+   {
+    "type": "build",
+    "q": "ผลจะถูกส่งทางอีเมล",
+    "words": [
+     "the",
+     "results",
+     "will",
+     "be",
+     "sent",
+     "by",
+     "email"
+    ],
+    "answer": "The results will be sent by email.",
+    "why": "ผลคือสิ่งที่ถูกส่ง ใช้ will be + sent"
+   },
+   {
+    "type": "choose",
+    "q": "รับรองลูกค้าว่าข้อมูลจะไม่ถูกเปิดเผย",
+    "options": [
+     "Your details won't share.",
+     "Your details won't be shared.",
+     "Your details aren't going to share."
+    ],
+    "answer": 1,
+    "why": "ข้อมูลไม่ได้แชร์ตัวเอง ต้องเป็น passive"
+   },
+   {
+    "type": "feel",
+    "en": "The bug will be fixed in the next update.",
+    "options": [
+     "เน้นว่าบั๊กจะหาย ใครแก้ไม่สำคัญ",
+     "เน้นว่าใครเป็นคนแก้",
+     "บั๊กถูกแก้ไปแล้ว"
+    ],
+    "answer": 0,
+    "why": "passive ย้ายกล้องไปที่บั๊ก ซึ่งเป็นสิ่งที่ผู้ใช้สนใจ"
+   },
+   {
+    "type": "choose",
+    "q": "บอกว่าก่อนคุณมาถึง ห้องจะเตรียมไว้เสร็จแล้ว",
+    "options": [
+     "The room will have been prepared before you arrive.",
+     "The room will prepare before you arrive.",
+     "The room will be preparing before you arrive."
+    ],
+    "answer": 0,
+    "why": "เสร็จก่อนจุดในอนาคต ใช้ will have been + past participle"
+   },
+   {
+    "type": "build",
+    "q": "ถนนจะปิดพรุ่งนี้",
+    "words": [
+     "the",
+     "road",
+     "will",
+     "be",
+     "closed",
+     "tomorrow"
+    ],
+    "answer": "The road will be closed tomorrow.",
+    "why": "ถนนโดนปิด ใช้ will be closed"
+   }
+  ]
+ },
+ {
+  "id": "s4-04",
+  "title": "The passive with modals",
+  "th": "ของที่ 'ต้อง / ควร / อาจ' โดนกระทำ",
+  "core": "**Modal ใส่ความรู้สึก ส่วน passive ย้ายกล้อง** วางต่อกันง่ายๆ: modal + [be] + past participle เช่น must be signed = 'ต้องโดนเซ็น' ถ้าพูดถึงอดีตใช้ modal + [have been] + past participle",
+  "scene": {
+   "where": "HR อธิบายขั้นตอนเริ่มงานให้พนักงานใหม่",
+   "lines": [
+    {
+     "who": "HR",
+     "en": "This form [must be signed] by Friday.",
+     "th": "แบบฟอร์มนี้ต้องเซ็นภายในวันศุกร์"
+    },
+    {
+     "who": "Ken",
+     "en": "Can it [be sent] by email?",
+     "th": "ส่งทางอีเมลได้ไหมครับ"
+    },
+    {
+     "who": "HR",
+     "en": "Yes, but the original [should be kept] somewhere safe.",
+     "th": "ได้ แต่ตัวจริงควรเก็บไว้ในที่ปลอดภัย"
+    },
+    {
+     "who": "Ken",
+     "en": "And my ID card? It [should have been printed] yesterday.",
+     "th": "แล้วบัตรพนักงานผมล่ะ น่าจะพิมพ์ตั้งแต่เมื่อวาน"
+    },
+    {
+     "who": "HR",
+     "en": "Sorry, it [might have been sent] to the wrong floor.",
+     "th": "ขอโทษนะ อาจโดนส่งไปผิดชั้น"
+    }
+   ]
+  },
+  "picture": {
+   "diagram": {
+    "type": "morph",
+    "rows": [
+     {
+      "s": "You must sign the_form .",
+      "note": "active: คุณต้องเซ็น"
+     },
+     {
+      "s": "*The_form must *be *signed .",
+      "note": "ฟอร์มขึ้นหน้า แทรก be + past participle"
+     },
+     {
+      "s": "The_form *can be signed online .",
+      "note": "เปลี่ยน modal ได้ตามความรู้สึก"
+     },
+     {
+      "s": "The_form *should *have *been signed .",
+      "note": "มองย้อนอดีต: ควรโดนเซ็น แต่ยังไม่ได้"
+     }
+    ]
+   },
+   "steps": [
+    "ประโยค active กล้องจับที่ 'you' คนเซ็น",
+    "ย้ายกล้องไปที่ฟอร์ม must อยู่ที่เดิม แค่แทรก [be] กับ past participle เข้าไป เพราะหลัง modal ต้องเป็นกริยาช่องหนึ่งเสมอ จึงเป็น be ไม่ใช่ is",
+    "modal ตัวไหนก็ได้ can, should, might, has to โครงเหมือนเดิมเป๊ะ",
+    "อยากพูดถึงอดีต ใช้ [have been] แทน be: should have been signed = ควรเซ็นไปแล้ว แต่ไม่ได้เซ็น"
+   ]
+  },
+  "contrast": [
+   {
+    "a": "The form [must be signed].",
+    "af": "**กฎ** ตอนนี้หรือต่อไปต้องเซ็น",
+    "b": "The form [must have been signed].",
+    "bf": "**เดา** ว่าน่าจะเซ็นไปแล้วแน่ๆ",
+    "tip": "have been ดึงภาพกลับไปอดีต"
+   },
+   {
+    "a": "It [should be fixed] soon.",
+    "af": "**คาดว่า/ควร** จะซ่อมเร็วๆ นี้",
+    "b": "It [should have been fixed] last week.",
+    "bf": "**บ่น** ว่าควรซ่อมตั้งแต่อาทิตย์ก่อน แต่ยังไม่ได้ซ่อม"
+   },
+   {
+    "a": "This [can be done] online.",
+    "af": "**ทำได้** มีช่องทางออนไลน์",
+    "b": "This [could have been done] online.",
+    "bf": "**เสียดาย** จริงๆ ทำออนไลน์ได้ แต่ดันมาต่อคิว"
+   }
+  ],
+  "notice": {
+   "examples": [
+    {
+     "en": "Phones [must be switched] off during the exam.",
+     "th": "ต้องปิดมือถือระหว่างสอบ"
+    },
+    {
+     "en": "This dish [can be made] without meat.",
+     "th": "เมนูนี้ทำแบบไม่ใส่เนื้อได้"
+    },
+    {
+     "en": "The meeting [might be moved] to Thursday.",
+     "th": "ประชุมอาจย้ายไปวันพฤหัส"
+    },
+    {
+     "en": "Your bag [has to be checked] at the door.",
+     "th": "กระเป๋าต้องโดนตรวจที่ประตู"
+    },
+    {
+     "en": "The mistake [could have been avoided].",
+     "th": "ความผิดพลาดนี้เลี่ยงได้แท้ๆ"
+    }
+   ],
+   "form": [
+    {
+     "label": "ตอนนี้ / อนาคต",
+     "pattern": "modal + [be] + past participle"
+    },
+    {
+     "label": "มองย้อนอดีต",
+     "pattern": "modal + [have been] + past participle"
+    },
+    {
+     "label": "ปฏิเสธ",
+     "pattern": "must[n't] be · should[n't] be · can['t] be"
+    }
+   ],
+   "tip": "หลัง modal ต้องเป็นกริยาช่องหนึ่งเสมอ be กับ have คือช่องหนึ่ง จึงไม่มี is/are/has ตามหลัง modal เลย"
+  },
+  "traps": [
+   {
+    "wrong": "It must is finished today.",
+    "right": "It [must be finished] today.",
+    "why": "หลัง modal ใช้ be เสมอ ไม่ใช้ is/are"
+   },
+   {
+    "wrong": "The car can repair tomorrow.",
+    "right": "The car [can be repaired] tomorrow.",
+    "why": "รถไม่ได้ซ่อมตัวเอง ภาษาไทย 'รถซ่อมได้พรุ่งนี้' ไม่มีคำว่าโดน แต่อังกฤษต้องมี be + repaired"
+   },
+   {
+    "wrong": "It should been done.",
+    "right": "It [should have been] done.",
+    "why": "ขาด have ไม่ได้ เพราะ been ต้องมี have นำหน้าเสมอ"
+   }
+  ],
+  "practice": [
+   {
+    "type": "choose",
+    "q": "บอกว่าแบบฟอร์มนี้กรอกออนไลน์ได้",
+    "options": [
+     "This form can fill out online.",
+     "This form can is filled out online.",
+     "This form can be filled out online."
+    ],
+    "answer": 2,
+    "why": "ฟอร์มโดนกรอก ใช้ can + be + past participle"
+   },
+   {
+    "type": "feel",
+    "en": "This should have been sent yesterday.",
+    "options": [
+     "ส่งไปแล้วเมื่อวาน เรียบร้อย",
+     "ควรส่งตั้งแต่เมื่อวาน แต่ยังไม่ได้ส่ง",
+     "พรุ่งนี้ควรส่ง"
+    ],
+    "answer": 1,
+    "why": "should have been = ควรเกิดแต่ไม่เกิด มักมีน้ำเสียงบ่น"
+   },
+   {
+    "type": "build",
+    "q": "ต้องปิดมือถือในห้องนี้",
+    "words": [
+     "phones",
+     "must",
+     "be",
+     "turned",
+     "off",
+     "in",
+     "here"
+    ],
+    "answer": "Phones must be turned off in here.",
+    "why": "มือถือคือสิ่งที่โดนปิด must + be + turned off"
+   },
+   {
+    "type": "choose",
+    "q": "เดาว่ากุญแจน่าจะโดนเอาไปผิดที่",
+    "options": [
+     "The keys might be taken by mistake yesterday.",
+     "The keys might have taken by mistake.",
+     "The keys might have been taken by mistake."
+    ],
+    "answer": 2,
+    "why": "เดาเรื่องอดีต + โดนกระทำ ใช้ might have been + past participle"
+   },
+   {
+    "type": "feel",
+    "en": "The accident could have been prevented.",
+    "options": [
+     "เสียดาย จริงๆ ป้องกันได้แต่ไม่ได้ป้องกัน",
+     "อุบัติเหตุถูกป้องกันไว้แล้ว",
+     "อุบัติเหตุจะเกิดในอนาคต"
+    ],
+    "answer": 0,
+    "why": "could have been = มีทางทำได้ในอดีต แต่ไม่ได้เกิดขึ้น"
+   },
+   {
+    "type": "choose",
+    "q": "ป้ายเขียนว่าห้ามนำอาหารเข้า",
+    "options": [
+     "Food mustn't bring inside.",
+     "Food mustn't be brought inside.",
+     "Food mustn't been brought inside."
+    ],
+    "answer": 1,
+    "why": "อาหารคือสิ่งที่โดนนำเข้า ใช้ mustn't + be + brought"
+   },
+   {
+    "type": "build",
+    "q": "ประชุมอาจจะถูกยกเลิก",
+    "words": [
+     "the",
+     "meeting",
+     "might",
+     "be",
+     "canceled"
+    ],
+    "answer": "The meeting might be canceled.",
+    "why": "might + be + canceled"
+   }
+  ]
+ },
+ {
+  "id": "s4-05",
+  "title": "Other passive constructions",
+  "th": "พูดถึงข่าวลือแบบถอยตัวเองออกมา และ passive ด้วย get",
+  "core": "**'It is said that...' คือการถอยออกมายืนห่างจากข่าว** ไม่บอกว่าใครพูด ไม่รับเป็นของตัวเอง เหมาะกับข่าวและงานเขียน ส่วน **get + past participle** คือ passive ภาษาพูด ที่มักมีความรู้สึก**เปลี่ยนสภาพ/ไม่ได้ตั้งใจ**",
+  "scene": {
+   "where": "เพื่อนสองคนคุยกันเรื่องร้านเก่าในซอย",
+   "lines": [
+    {
+     "who": "Fah",
+     "en": "That old shophouse [is said to be] haunted.",
+     "th": "เขาว่าตึกแถวเก่านั่นมีผีนะ"
+    },
+    {
+     "who": "Joe",
+     "en": "Really? [It's believed that] someone lived there for 80 years.",
+     "th": "จริงดิ ได้ยินว่ามีคนอยู่ที่นั่นมา 80 ปี"
+    },
+    {
+     "who": "Fah",
+     "en": "And the owner [is thought to have left] everything to a cat.",
+     "th": "แล้วเจ้าของน่าจะยกมรดกทั้งหมดให้แมวด้วย"
+    },
+    {
+     "who": "Joe",
+     "en": "Ha. I went in once and [got locked] in the bathroom.",
+     "th": "ฮา ฉันเคยเข้าไปครั้งนึง แล้วโดนขังในห้องน้ำ"
+    },
+    {
+     "who": "Fah",
+     "en": "Did you [get hurt]?",
+     "th": "เจ็บตัวไหม"
+    }
+   ]
+  },
+  "picture": {
+   "diagram": {
+    "type": "morph",
+    "rows": [
+     {
+      "s": "People say that the_shophouse is haunted .",
+      "note": "มีคน (ใครก็ไม่รู้) พูดกัน"
+     },
+     {
+      "s": "*It *is *said that the_shophouse is haunted .",
+      "note": "ลบคนพูดออก ใช้ It ยืนแทน"
+     },
+     {
+      "s": "The_shophouse *is *said *to *be haunted .",
+      "note": "ให้ตัวตึกขึ้นหน้า ตามด้วย to be"
+     },
+     {
+      "s": "The_shophouse is said *to *have *been haunted .",
+      "note": "เรื่องในอดีต ใช้ to have + past participle"
+     }
+    ]
+   },
+   "steps": [
+    "ข่าวลือมักเริ่มจาก 'people say' แต่ไม่รู้ว่า people คือใคร และผู้พูดไม่อยากรับรองเอง",
+    "แบบแรก: ใช้ [It is said that] ยืนข้างหน้า ฟังเป็นทางการ เหมือนสำนักข่าว",
+    "แบบที่สอง: ดึงหัวเรื่อง (ตึก) ขึ้นหน้าเลย แล้วต่อด้วย [is said to be] สั้นกว่าและเป็นธรรมชาติกว่าในข่าว",
+    "ถ้าข่าวลือเป็นเรื่องในอดีต ใช้ [to have been] หรือ to have + past participle ภาพเดิมแค่ถอยเวลา"
+   ]
+  },
+  "contrast": [
+   {
+    "a": "People say he's a millionaire.",
+    "af": "**คุยเล่นทั่วไป** แบบชาวบ้าน",
+    "b": "He [is said to be] a millionaire.",
+    "bf": "**ถอยออกมา** เป็นทางการ ผู้พูดไม่รับรองว่าจริง",
+    "tip": "ข่าวชอบใช้ is said / is believed / is thought"
+   },
+   {
+    "a": "My phone [was stolen].",
+    "af": "**เรียบๆ** ข้อเท็จจริง",
+    "b": "My phone [got stolen].",
+    "bf": "**ภาษาพูด** มีความรู้สึก 'ซวย ไม่ได้ตั้งใจ' มากกว่า"
+   },
+   {
+    "a": "They [were married] for 20 years.",
+    "af": "**สภาพ** แต่งงานกันอยู่ 20 ปี",
+    "b": "They [got married] in 2019.",
+    "bf": "**จุดเปลี่ยน** วันที่เปลี่ยนสถานะเป็นแต่งงาน",
+    "tip": "get เน้นการเปลี่ยนสภาพ be เน้นสภาพที่เป็นอยู่"
+   }
+  ],
+  "notice": {
+   "examples": [
+    {
+     "en": "[It is expected that] prices will rise.",
+     "th": "คาดกันว่าราคาจะขึ้น"
+    },
+    {
+     "en": "The CEO [is believed to be] stepping down.",
+     "th": "เชื่อกันว่า CEO กำลังจะลาออก"
+    },
+    {
+     "en": "[There are thought to be] about 200 tigers left.",
+     "th": "คาดว่าเหลือเสือราว 200 ตัว"
+    },
+    {
+     "en": "The painting [is said to have been] stolen twice.",
+     "th": "ว่ากันว่าภาพนี้เคยโดนขโมยสองครั้ง"
+    },
+    {
+     "en": "I [got stuck] in traffic for two hours.",
+     "th": "ติดรถอยู่สองชั่วโมง"
+    },
+    {
+     "en": "He [got promoted] last month.",
+     "th": "เขาได้เลื่อนตำแหน่งเดือนที่แล้ว"
+    }
+   ],
+   "form": [
+    {
+     "label": "ถอยออกมาทั้งประโยค",
+     "pattern": "[It is said / believed / thought that] + clause"
+    },
+    {
+     "label": "หัวเรื่องขึ้นหน้า",
+     "pattern": "subject + [is said to be / to have been] ..."
+    },
+    {
+     "label": "มีอยู่ (ตามข่าว)",
+     "pattern": "[There is / are thought to be] ..."
+    },
+    {
+     "label": "passive ภาษาพูด",
+     "pattern": "[get / got] + past participle"
+    }
+   ],
+   "tip": "ทุกแบบมาจากเหตุผลเดียว: ตัดคนพูดออกเพื่อไม่ต้องรับผิดชอบว่าจริงไหม ส่วน get มาจากความหมาย 'กลายเป็น' จึงให้ภาพการเปลี่ยนสภาพ"
+  },
+  "traps": [
+   {
+    "wrong": "He is said that he is rich.",
+    "right": "He [is said to be] rich.",
+    "why": "ถ้าคนขึ้นหน้าแล้ว ต่อด้วย to be ไม่ใช่ that ถ้าอยากใช้ that ต้องเริ่มด้วย It is said that"
+   },
+   {
+    "wrong": "I got hurted.",
+    "right": "I [got hurt].",
+    "why": "hurt เป็น past participle แบบไม่เปลี่ยนรูป ไม่มี hurted"
+   },
+   {
+    "wrong": "The president got elected by the parliament.",
+    "right": "The president [was elected] by the parliament.",
+    "why": "get ฟังเป็นภาษาพูดเกินไปสำหรับเรื่องทางการ ใช้ be ในข่าว รายงาน และงานเขียน"
+   }
+  ],
+  "practice": [
+   {
+    "type": "choose",
+    "q": "เขียนข่าวแบบไม่ยืนยันว่าบริษัทกำลังจะขายกิจการ",
+    "options": [
+     "The company is believed that it sells.",
+     "The company believes to be selling.",
+     "The company is believed to be selling."
+    ],
+    "answer": 2,
+    "why": "หัวเรื่องขึ้นหน้า + is believed to be"
+   },
+   {
+    "type": "feel",
+    "en": "I got lost on the way.",
+    "options": [
+     "มีคนทำให้ฉันหลงโดยตั้งใจ",
+     "หลงทาง สภาพเปลี่ยนแบบไม่ได้ตั้งใจ",
+     "ฉันชอบหลงทาง"
+    ],
+    "answer": 1,
+    "why": "get + past participle บอกการเปลี่ยนสภาพที่เกิดกับเรา"
+   },
+   {
+    "type": "build",
+    "q": "ว่ากันว่าเขาเป็นเชฟที่เก่งที่สุดในเมือง",
+    "words": [
+     "he",
+     "is",
+     "said",
+     "to",
+     "be",
+     "the",
+     "best",
+     "chef"
+    ],
+    "answer": "He is said to be the best chef.",
+    "why": "คนขึ้นหน้า + is said to be"
+   },
+   {
+    "type": "choose",
+    "q": "เล่าเพื่อนว่าเมื่อวานโดนใบสั่ง (ภาษาพูด)",
+    "options": [
+     "I got fined yesterday.",
+     "I got a ticket fined.",
+     "I was got fined yesterday."
+    ],
+    "answer": 0,
+    "why": "get + past participle คือ passive ภาษาพูด ไม่ต้องมี was"
+   },
+   {
+    "type": "feel",
+    "en": "It is thought that the fire started in the kitchen.",
+    "options": [
+     "เป็นข้อสันนิษฐานที่รายงานไว้ ผู้พูดถอยห่าง",
+     "ผู้พูดเห็นกับตา ยืนยันได้",
+     "ไฟจะเริ่มในครัว"
+    ],
+    "answer": 0,
+    "why": "It is thought that = ตัดผู้พูดออก เป็นภาษาข่าวที่ยังไม่ยืนยัน"
+   },
+   {
+    "type": "choose",
+    "q": "บอกว่าว่ากันว่ามีทองซ่อนอยู่ในถ้ำ",
+    "options": [
+     "There says to be gold in the cave.",
+     "It is said to be gold in the cave.",
+     "There is said to be gold in the cave."
+    ],
+    "answer": 2,
+    "why": "เรื่องการมีอยู่ ใช้ There is said to be"
+   },
+   {
+    "type": "feel",
+    "en": "They got engaged last weekend.",
+    "options": [
+     "หมั้นกันมานานแล้ว",
+     "เพิ่งหมั้นเมื่อสุดสัปดาห์ก่อน เป็นจุดเปลี่ยน",
+     "ถูกบังคับให้หมั้น"
+    ],
+    "answer": 1,
+    "why": "got เน้นจุดที่สถานะเปลี่ยน"
+   },
+   {
+    "type": "build",
+    "q": "ฉันได้รับเชิญไปงานปาร์ตี้ (ภาษาพูด)",
+    "words": [
+     "I",
+     "got",
+     "invited",
+     "to",
+     "the",
+     "party"
+    ],
+    "answer": "I got invited to the party.",
+    "why": "get + past participle เป็นภาษาพูดสบายๆ"
+   }
+  ]
+ },
+ {
+  "id": "s4-06",
+  "title": "Types of verbs",
+  "th": "กริยาหลัก ตัวช่วย ตัวเชื่อม และกริยาที่ต้องมีเป้า",
+  "core": "**กริยาหลักคือเครื่องยนต์** บอกว่าเกิดอะไร ส่วน**กริยาช่วย (do, be, have, modal) คือคนขับ** ที่คุมเวลา คำถาม ปฏิเสธ และความรู้สึก ส่วน linking verb เป็น**เครื่องหมายเท่ากับ** และบางกริยา**ต้องมีเป้า** (กรรม) บางกริยาไม่ต้อง",
+  "scene": {
+   "where": "เพื่อนสองคนคุยเรื่องเพื่อนร่วมงานคนใหม่",
+   "lines": [
+    {
+     "who": "Bee",
+     "en": "[Does] Nina [play] tennis?",
+     "th": "นีน่าเล่นเทนนิสไหม"
+    },
+    {
+     "who": "Tor",
+     "en": "She [doesn't], but she [has played] badminton for years.",
+     "th": "ไม่เล่น แต่เล่นแบดมาหลายปีแล้ว"
+    },
+    {
+     "who": "Bee",
+     "en": "She [seems] really friendly.",
+     "th": "ดูเป็นคนเฟรนด์ลี่มากนะ"
+    },
+    {
+     "who": "Tor",
+     "en": "She is. She [gave] me a ride home yesterday.",
+     "th": "ใช่ เมื่อวานเขาขับรถไปส่งฉันที่บ้าน"
+    },
+    {
+     "who": "Bee",
+     "en": "Nice. I [can] ask her to join our team, then.",
+     "th": "ดีเลย งั้นชวนเข้าทีมได้เลย"
+    }
+   ]
+  },
+  "picture": {
+   "diagram": {
+    "type": "morph",
+    "rows": [
+     {
+      "s": "She plays tennis .",
+      "note": "กริยาหลักตัวเดียว ทำทุกหน้าที่เอง"
+     },
+     {
+      "s": "She *doesn't play tennis .",
+      "note": "ปฏิเสธ: do มาช่วย และรับ -s ไป"
+     },
+     {
+      "s": "*Does she play tennis ?",
+      "note": "คำถาม: ตัวช่วยกระโดดไปหน้า"
+     },
+     {
+      "s": "She *has played tennis .",
+      "note": "have ช่วยสร้าง present perfect"
+     },
+     {
+      "s": "She *can play tennis .",
+      "note": "modal ใส่ความสามารถ/ความรู้สึก"
+     }
+    ]
+   },
+   "steps": [
+    "ประโยคพื้นฐาน plays ทำงานคนเดียว ทั้งบอกการกระทำ และบอกเวลา (-s = ปัจจุบัน)",
+    "พอจะปฏิเสธ ต้องมีคนขับมาช่วย do เข้ามาถือ not และรับ -s ไป ทำให้ play กลับเป็นรูปเปล่า",
+    "พอจะถาม ตัวช่วยกระโดดไปอยู่หน้า ส่วนเครื่องยนต์ play อยู่ที่เดิม",
+    "have ก็เป็นคนขับอีกคน มันคุมมุมมองเวลา (perfect) ส่วนกริยาหลักเปลี่ยนเป็น played",
+    "modal อย่าง can, should, must ก็เป็นคนขับ ใส่ความสามารถหรือหน้าที่ แล้วตามด้วยกริยาเปล่าเสมอ"
+   ]
+  },
+  "contrast": [
+   {
+    "a": "She [is] a nurse.",
+    "af": "**be = เท่ากับ** เธอ = พยาบาล",
+    "b": "She [seems] tired.",
+    "bf": "**seems = ดูเหมือนเท่ากับ** เชื่อมคนกับลักษณะ แต่ใส่ความไม่แน่ใจ",
+    "tip": "linking verbs (be, seem, look, feel, become, get) ตามด้วยคำคุณศัพท์ ไม่ใช่ adverb"
+   },
+   {
+    "a": "The baby [is sleeping].",
+    "af": "**intransitive** การกระทำจบในตัว ไม่มีเป้า",
+    "b": "The baby [broke] my glasses.",
+    "bf": "**transitive** การกระทำพุ่งไปที่เป้า (my glasses)"
+   },
+   {
+    "a": "The door [opened].",
+    "af": "**ประตูเปิดเอง** ไม่บอกว่าใครทำ",
+    "b": "She [opened] the door.",
+    "bf": "**มีคนเปิด** และประตูเป็นเป้า",
+    "tip": "บางกริยาใช้ได้ทั้งสองแบบ: open, close, break, start, change"
+   },
+   {
+    "a": "I [sent] the file to Tom.",
+    "af": "**เน้นไฟล์** แล้วบอกปลายทางด้วย to",
+    "b": "I [sent] Tom the file.",
+    "bf": "**เน้นว่าใครได้รับ** วางคนรับไว้ก่อนของ"
+   }
+  ],
+  "notice": {
+   "examples": [
+    {
+     "en": "We [don't] [need] a meeting for this.",
+     "th": "เรื่องนี้ไม่ต้องประชุมก็ได้"
+    },
+    {
+     "en": "This soup [tastes] amazing.",
+     "th": "ซุปนี้อร่อยมาก"
+    },
+    {
+     "en": "Prices [went] up again.",
+     "th": "ราคาขึ้นอีกแล้ว"
+    },
+    {
+     "en": "Can you [lend] me your charger?",
+     "th": "ขอยืมที่ชาร์จหน่อยได้ไหม"
+    },
+    {
+     "en": "It [got] dark really fast.",
+     "th": "มืดเร็วมาก"
+    }
+   ],
+   "form": [
+    {
+     "label": "ตัวช่วย + กริยาหลัก",
+     "pattern": "[do / be / have / modal] + main verb"
+    },
+    {
+     "label": "linking verb + คำบรรยาย",
+     "pattern": "look [tired] · feel [great] · become [famous]"
+    },
+    {
+     "label": "ต้องมีเป้า (transitive)",
+     "pattern": "make [something] · buy [something]"
+    },
+    {
+     "label": "สองกรรม",
+     "pattern": "give [someone] [something] · give something [to] someone"
+    }
+   ],
+   "tip": "ประโยคอังกฤษมีกริยาที่บอกเวลาได้แค่ตัวเดียว ถ้ามีตัวช่วย ตัวช่วยรับเวลาไป กริยาหลักจึงกลับเป็นรูปเปล่าหรือ participle"
+  },
+  "traps": [
+   {
+    "wrong": "She doesn't plays tennis.",
+    "right": "She [doesn't play] tennis.",
+    "why": "-s ย้ายไปอยู่ที่ does แล้ว กริยาหลักจึงเป็นรูปเปล่า"
+   },
+   {
+    "wrong": "You look tiredly.",
+    "right": "You [look tired].",
+    "why": "look เป็นตัวเชื่อม ตามด้วยคุณศัพท์ (great, tired, happy) ไม่ใช่ adverb"
+   },
+   {
+    "wrong": "I explained him the problem.",
+    "right": "I [explained] the problem [to] him.",
+    "why": "explain ไม่รับสองกรรมแบบ give ต้องใช้ explain something to someone"
+   }
+  ],
+  "practice": [
+   {
+    "type": "choose",
+    "q": "ถามเพื่อนว่าพี่ชายเขาทำงานที่นี่ไหม",
+    "options": [
+     "Does your brother works here?",
+     "Is your brother work here?",
+     "Does your brother work here?"
+    ],
+    "answer": 2,
+    "why": "does รับ -s และเวลาไป กริยาหลักเป็นรูปเปล่า"
+   },
+   {
+    "type": "feel",
+    "en": "The meeting started late.",
+    "options": [
+     "ประชุมเริ่มสาย ไม่ได้บอกว่าใครทำ",
+     "มีคนเริ่มประชุมโดยตั้งใจให้สาย",
+     "ประชุมยังไม่เริ่ม"
+    ],
+    "answer": 0,
+    "why": "start ใช้แบบไม่มีกรรมได้ ภาพคือเหตุการณ์เกิดขึ้นเอง"
+   },
+   {
+    "type": "choose",
+    "q": "ชมว่าอาหารกลิ่นหอมมาก",
+    "options": [
+     "This smells nicely.",
+     "This smells amazing.",
+     "This is smell amazing."
+    ],
+    "answer": 1,
+    "why": "smell เป็นตัวเชื่อม ตามด้วยคุณศัพท์ amazing"
+   },
+   {
+    "type": "build",
+    "q": "ส่งลิงก์ให้ฉันหน่อยได้ไหม",
+    "words": [
+     "can",
+     "you",
+     "send",
+     "me",
+     "the",
+     "link"
+    ],
+    "answer": "Can you send me the link?",
+    "why": "send รับสองกรรม คนรับมาก่อนของ"
+   },
+   {
+    "type": "feel",
+    "en": "She seems nervous.",
+    "options": [
+     "เธอประหม่าแน่นอน ฉันรู้",
+     "เธอทำให้คนอื่นประหม่า",
+     "จากที่เห็น เธอดูประหม่า"
+    ],
+    "answer": 2,
+    "why": "seem เชื่อมคนกับลักษณะ แบบที่ผู้พูดสังเกตเห็น ไม่ยืนยัน 100%"
+   },
+   {
+    "type": "choose",
+    "q": "อธิบายว่าคุณอธิบายแผนให้ลูกค้าฟังแล้ว",
+    "options": [
+     "I explained the client the plan.",
+     "I explained the plan to the client.",
+     "I explained to the plan the client."
+    ],
+    "answer": 1,
+    "why": "explain ใช้รูป something to someone"
+   },
+   {
+    "type": "build",
+    "q": "เขาไม่ได้กินเนื้อสัตว์",
+    "words": [
+     "he",
+     "doesn't",
+     "eat",
+     "meat"
+    ],
+    "answer": "He doesn't eat meat.",
+    "why": "does รับ -s ไป eat เป็นรูปเปล่า"
+   }
+  ]
+ },
+ {
+  "id": "s4-07",
+  "title": "Infinitives and participles",
+  "th": "ร่างต่างๆ ของกริยา: to ชี้ไปข้างหน้า, -ing คือตัวกิจกรรม, -ed คือผลที่โดน",
+  "core": "**กริยาเปลี่ยนร่างได้ และแต่ละร่างมีภาพของมัน** [to] + verb = ชี้ไปข้างหน้า สิ่งที่ยังไม่เกิด/เป้าหมาย, verb-[ing] = ตัวกิจกรรมเอง หรือกำลังเกิด, past participle = ผลที่โดนทำแล้ว, ส่วนรูปเปล่าคือกริยาดิบๆ ที่ตามหลัง modal",
+  "scene": {
+   "where": "Pim คุยกับเพื่อนเรื่องเป้าหมายปีใหม่",
+   "lines": [
+    {
+     "who": "Pim",
+     "en": "I want [to get] fit this year.",
+     "th": "ปีนี้อยากฟิตหุ่น"
+    },
+    {
+     "who": "Max",
+     "en": "[Running] is the easiest way to start.",
+     "th": "วิ่งเป็นวิธีเริ่มที่ง่ายที่สุด"
+    },
+    {
+     "who": "Pim",
+     "en": "I hate running. I['m thinking] about yoga.",
+     "th": "เกลียดการวิ่ง กำลังคิดเรื่องโยคะอยู่"
+    },
+    {
+     "who": "Max",
+     "en": "Good idea. You can [join] my class.",
+     "th": "ดีเลย มาเข้าคลาสฉันได้นะ"
+    },
+    {
+     "who": "Pim",
+     "en": "Is it full? I don't want to feel [left] out.",
+     "th": "คนเต็มไหม ไม่อยากรู้สึกเป็นส่วนเกิน"
+    }
+   ]
+  },
+  "picture": {
+   "diagram": {
+    "type": "timeline",
+    "axis": {
+     "left": "อดีต",
+     "right": "อนาคต",
+     "now": "ตอนนี้"
+    },
+    "items": [
+     {
+      "k": "arrow",
+      "from": 0,
+      "to": 0.7,
+      "label": "want to get fit",
+      "note": "ยังไม่เกิด",
+      "row": 0,
+      "at": 0
+     },
+     {
+      "k": "span",
+      "from": -0.35,
+      "to": 0.35,
+      "label": "running / thinking",
+      "tone": "ink",
+      "row": 1,
+      "at": 1
+     },
+     {
+      "k": "point",
+      "t": -0.5,
+      "label": "left out",
+      "note": "โดนทำแล้ว",
+      "tone": "muted",
+      "row": 2,
+      "at": 2
+     },
+     {
+      "k": "point",
+      "t": 0.5,
+      "label": "can join",
+      "note": "กริยาดิบ",
+      "tone": "text",
+      "row": 2,
+      "at": 3
+     }
+    ]
+   },
+   "steps": [
+    "[to get] fit: to คือลูกศรชี้ไปข้างหน้า สิ่งที่อยากได้แต่ยังไม่ถึง คิดถึงคำบุพบท to ที่แปลว่า 'ไปยัง'",
+    "-ing มีสองบทบาทแต่ภาพเดียวกัน คือ 'ตัวกิจกรรมนั้นเอง': [Running] is easy ใช้เป็นคำนาม ส่วน I'm [thinking] คือกำลังอยู่ในกิจกรรม",
+    "past participle อย่าง [left] out คือสภาพหลังโดนกระทำ เป็นชิ้นที่ใช้สร้าง passive และ perfect",
+    "รูปเปล่าไม่มีทิศทาง เป็นกริยาดิบที่ตามหลัง modal (can join) และหลัง make / let"
+   ]
+  },
+  "contrast": [
+   {
+    "a": "I came here [to study].",
+    "af": "**เป้าหมาย** มาเพื่อเรียน ชี้ไปข้างหน้า",
+    "b": "I like [studying] here.",
+    "bf": "**ตัวกิจกรรม** ที่ทำอยู่และรู้สึกกับมัน",
+    "tip": "to = เพื่อ/จะไปทำ, -ing = ตัวกิจกรรม"
+   },
+   {
+    "a": "The movie was [boring].",
+    "af": "**หนังเป็นต้นเหตุ** ปล่อยความน่าเบื่อออกมา",
+    "b": "I was [bored].",
+    "bf": "**ฉันโดนผลกระทบ** รู้สึกเบื่อ",
+    "tip": "-ing = ผู้ส่ง, -ed = ผู้รับ"
+   },
+   {
+    "a": "I saw a man [crossing] the road.",
+    "af": "**เห็นตอนกำลังข้าม** เห็นแค่ส่วนกลาง",
+    "b": "I saw a car [parked] on the road.",
+    "bf": "**เห็นสภาพ** รถที่ถูกจอดทิ้งไว้"
+   }
+  ],
+  "notice": {
+   "examples": [
+    {
+     "en": "I need [to call] my mom.",
+     "th": "ต้องโทรหาแม่"
+    },
+    {
+     "en": "[Cooking] at home saves a lot of money.",
+     "th": "ทำอาหารกินเองประหยัดเงินได้เยอะ"
+    },
+    {
+     "en": "We should [leave] now.",
+     "th": "เราควรไปได้แล้ว"
+    },
+    {
+     "en": "The news was [shocking].",
+     "th": "ข่าวนั้นน่าตกใจ"
+    },
+    {
+     "en": "Everyone looked [confused].",
+     "th": "ทุกคนดูงงๆ"
+    },
+    {
+     "en": "She's [getting] [stressed] about the deadline.",
+     "th": "เธอเริ่มเครียดเรื่องเดดไลน์"
+    }
+   ],
+   "form": [
+    {
+     "label": "ชี้ไปข้างหน้า / เป้าหมาย",
+     "pattern": "[to] + base verb"
+    },
+    {
+     "label": "กริยาดิบ",
+     "pattern": "modal / make / let + [base verb]"
+    },
+    {
+     "label": "ตัวกิจกรรม / กำลังเกิด",
+     "pattern": "verb-[ing]"
+    },
+    {
+     "label": "ผลที่โดน",
+     "pattern": "past participle: work[ed] · [written] · [made]"
+    }
+   ],
+   "tip": "อย่าท่องว่ากริยาไหนตามด้วยอะไร ให้ถามว่า 'กำลังชี้ไปข้างหน้า หรือพูดถึงตัวกิจกรรม' ร่างของกริยาจะตามมาเอง"
+  },
+  "traps": [
+   {
+    "wrong": "I'm boring in this meeting.",
+    "right": "I['m bored] in this meeting.",
+    "why": "I'm boring แปลว่า 'ฉันเป็นคนน่าเบื่อ' ถ้ารู้สึกเบื่อต้องใช้ -ed เพราะเราเป็นผู้รับ"
+   },
+   {
+    "wrong": "I can to swim.",
+    "right": "I [can swim].",
+    "why": "หลัง modal ใช้กริยาเปล่า ไม่มี to"
+   },
+   {
+    "wrong": "Swim is good for you.",
+    "right": "[Swimming] is good for you.",
+    "why": "กริยาเปล่าเป็นประธานไม่ได้ ต้องเปลี่ยนเป็น -ing ให้เป็นตัวกิจกรรม (คำนาม)"
+   }
+  ],
+  "practice": [
+   {
+    "type": "choose",
+    "q": "บอกว่ามาที่ร้านนี้เพื่อซื้อของขวัญ",
+    "options": [
+     "I came here to buy a gift.",
+     "I came here buying a gift.",
+     "I came here for buy a gift."
+    ],
+    "answer": 0,
+    "why": "เป้าหมาย ชี้ไปข้างหน้า ใช้ to + verb"
+   },
+   {
+    "type": "feel",
+    "en": "The lecture was so confusing.",
+    "options": [
+     "การบรรยายเป็นต้นเหตุทำให้คนฟังงง",
+     "ผู้พูดสับสนเอง",
+     "ไม่มีใครงงเลย"
+    ],
+    "answer": 0,
+    "why": "-ing = ตัวที่ส่งความรู้สึกออกไป"
+   },
+   {
+    "type": "build",
+    "q": "การเรียนภาษาต้องใช้เวลา",
+    "words": [
+     "learning",
+     "a",
+     "language",
+     "takes",
+     "time"
+    ],
+    "answer": "Learning a language takes time.",
+    "why": "-ing ทำหน้าที่เป็นประธาน (ตัวกิจกรรม)"
+   },
+   {
+    "type": "choose",
+    "q": "บอกเพื่อนว่าตอนนี้คุณรู้สึกเหนื่อยมาก",
+    "options": [
+     "I'm so exhausting.",
+     "I'm so exhaust.",
+     "I'm so exhausted."
+    ],
+    "answer": 2,
+    "why": "เราเป็นผู้รับความเหนื่อย ใช้ -ed"
+   },
+   {
+    "type": "feel",
+    "en": "I saw her leaving the office.",
+    "options": [
+     "เห็นเธอออกไปครบตั้งแต่ต้นจนจบ",
+     "เห็นตอนเธอกำลังเดินออก",
+     "เธอจะออกจากออฟฟิศ"
+    ],
+    "answer": 1,
+    "why": "-ing = เห็นตอนกิจกรรมกำลังดำเนินอยู่"
+   },
+   {
+    "type": "choose",
+    "q": "บอกว่าเราน่าจะออกเดินทางตอนนี้",
+    "options": [
+     "We should leaving now.",
+     "We should to leave now.",
+     "We should leave now."
+    ],
+    "answer": 2,
+    "why": "หลัง modal ใช้กริยาเปล่า"
+   },
+   {
+    "type": "build",
+    "q": "ฉันออมเงินเพื่อซื้อรถ",
+    "words": [
+     "I'm",
+     "saving",
+     "money",
+     "to",
+     "buy",
+     "a",
+     "car"
+    ],
+    "answer": "I'm saving money to buy a car.",
+    "why": "to buy = เป้าหมายข้างหน้า"
+   }
+  ]
+ },
+ {
+  "id": "s4-08",
+  "title": "Verb patterns",
+  "th": "to ชี้ไปข้างหน้า, -ing คือสิ่งที่ทำอยู่หรือเคยทำแล้ว",
+  "core": "**to + verb คือการชี้ไปข้างหน้า** ไปยังสิ่งที่ยังไม่ทำ (อยาก วางแผน ตัดสินใจ สัญญา) **-ing คือตัวกิจกรรมที่จับต้องได้แล้ว** ทำอยู่ ทำมาแล้ว หรือรู้สึกกับมัน (ชอบ เลี่ยง เลิก ยอมรับ) จับภาพนี้ได้ ไม่ต้องท่องลิสต์",
+  "scene": {
+   "where": "Arm กับ Jenny คุยกันหลังเลิกงาน",
+   "lines": [
+    {
+     "who": "Jenny",
+     "en": "I've decided [to quit] sugar.",
+     "th": "ฉันตัดสินใจเลิกน้ำตาลแล้ว"
+    },
+    {
+     "who": "Arm",
+     "en": "Again? You [stopped eating] sweets last year too.",
+     "th": "อีกแล้วเหรอ ปีที่แล้วก็เลิกกินขนมไปทีนึง"
+    },
+    {
+     "who": "Jenny",
+     "en": "I know. I can't [avoid buying] bubble tea.",
+     "th": "รู้ ฉันเลี่ยงการซื้อชานมไข่มุกไม่ได้"
+    },
+    {
+     "who": "Arm",
+     "en": "Did you [remember to bring] my charger, by the way?",
+     "th": "ว่าแต่ จำได้ไหมว่าต้องเอาที่ชาร์จมาคืน"
+    },
+    {
+     "who": "Jenny",
+     "en": "Oh no. I [remember putting] it in my bag, though.",
+     "th": "แย่แล้ว แต่จำได้ว่าใส่กระเป๋าไว้นะ"
+    }
+   ]
+  },
+  "picture": {
+   "diagram": {
+    "type": "timeline",
+    "axis": {
+     "left": "อดีต",
+     "right": "อนาคต",
+     "now": "ตอนนี้"
+    },
+    "items": [
+     {
+      "k": "ref",
+      "t": 0,
+      "label": "remember",
+      "at": 0
+     },
+     {
+      "k": "point",
+      "t": 0.5,
+      "label": "to bring it",
+      "note": "ยังไม่ได้ทำ",
+      "row": 0,
+      "at": 1
+     },
+     {
+      "k": "point",
+      "t": -0.5,
+      "label": "putting it",
+      "note": "ทำไปแล้ว",
+      "tone": "ink",
+      "row": 0,
+      "at": 2
+     },
+     {
+      "k": "span",
+      "from": -0.8,
+      "to": -0.1,
+      "label": "stop eating sweets",
+      "tone": "muted",
+      "row": 1,
+      "at": 3
+     },
+     {
+      "k": "arrow",
+      "from": 0,
+      "to": 0.6,
+      "label": "decide to quit",
+      "row": 2,
+      "at": 4
+     }
+    ]
+   },
+   "steps": [
+    "ยืนอยู่ที่จุด 'remember' แล้วดูว่ากิจกรรมอยู่ทางไหน",
+    "[remember to bring] กิจกรรมอยู่ข้างหน้า ยังไม่ได้ทำ ต้องจำไว้เพื่อจะไปทำ to จึงชี้ไปข้างหน้า",
+    "[remember putting] กิจกรรมอยู่ข้างหลัง ทำไปแล้ว เป็นความทรงจำ -ing คือตัวกิจกรรมที่เกิดแล้ว",
+    "stop + -ing: กิจกรรมที่ทำอยู่แล้วถูกตัดจบ ส่วน stop + to คือหยุด (สิ่งที่ทำอยู่) เพื่อไปทำอีกอย่างข้างหน้า",
+    "decide, plan, hope, promise, want ล้วนชี้ไปข้างหน้า จึงตามด้วย to ส่วน enjoy, avoid, finish, keep, mind พูดถึงกิจกรรมที่จับต้องได้ จึงตามด้วย -ing"
+   ]
+  },
+  "contrast": [
+   {
+    "a": "I stopped [to talk] to her.",
+    "af": "**หยุดเดินเพื่อไปคุย** to ชี้ไปที่การคุยข้างหน้า",
+    "b": "I stopped [talking] to her.",
+    "bf": "**เลิกคุยกับเธอ** การคุยที่มีอยู่ถูกตัดจบ",
+    "tip": "ความหมายตรงข้ามกันเลย ดูทิศทางให้ดี"
+   },
+   {
+    "a": "Don't forget [to lock] the door.",
+    "af": "**อย่าลืมไปล็อก** ยังไม่ได้ทำ",
+    "b": "I'll never forget [seeing] the ocean for the first time.",
+    "bf": "**ไม่มีวันลืมประสบการณ์** ที่เกิดขึ้นแล้ว"
+   },
+   {
+    "a": "Try [to open] the window.",
+    "af": "**พยายามเปิด** อาจเปิดไม่ออก ยาก",
+    "b": "Try [opening] the window.",
+    "bf": "**ลองเปิดดู** เป็นวิธีหนึ่ง ดูว่าช่วยไหม"
+   },
+   {
+    "a": "I like [to get] up early.",
+    "af": "**ชอบในฐานะทางเลือก** คิดว่าเป็นเรื่องดีที่ควรทำ",
+    "b": "I like [getting] up early.",
+    "bf": "**ชอบตัวกิจกรรม** สนุกกับมันจริงๆ",
+    "tip": "like/love/hate/start/begin ใช้ได้ทั้งคู่ ความหมายแทบไม่ต่าง"
+   }
+  ],
+  "notice": {
+   "examples": [
+    {
+     "en": "We're planning [to move] next year.",
+     "th": "เรากำลังวางแผนจะย้ายบ้านปีหน้า"
+    },
+    {
+     "en": "He promised [to call] back.",
+     "th": "เขาสัญญาว่าจะโทรกลับ"
+    },
+    {
+     "en": "Would you mind [closing] the door?",
+     "th": "ช่วยปิดประตูให้หน่อยได้ไหม"
+    },
+    {
+     "en": "I've finished [writing] the report.",
+     "th": "เขียนรายงานเสร็จแล้ว"
+    },
+    {
+     "en": "She kept [checking] her phone.",
+     "th": "เธอเช็กมือถือไม่หยุด"
+    },
+    {
+     "en": "I regret [saying] that.",
+     "th": "เสียใจที่พูดแบบนั้นไป"
+    }
+   ],
+   "form": [
+    {
+     "label": "ชี้ไปข้างหน้า (ยังไม่ทำ)",
+     "pattern": "want · plan · decide · hope · promise + [to] verb"
+    },
+    {
+     "label": "ตัวกิจกรรม (ทำอยู่/ทำแล้ว)",
+     "pattern": "enjoy · avoid · finish · keep · mind + verb-[ing]"
+    },
+    {
+     "label": "เปลี่ยนความหมายตามทิศ",
+     "pattern": "remember · forget · stop · try · regret"
+    },
+    {
+     "label": "แทบไม่ต่าง",
+     "pattern": "like · love · hate · start · begin + to / -ing"
+    }
+   ],
+   "tip": "ถามตัวเองแค่ข้อเดียว: กิจกรรมนี้อยู่ข้างหน้า (ยังไม่เกิด) หรือเป็นของที่มีอยู่แล้ว ถ้าข้างหน้าใช้ to ถ้ามีอยู่แล้วใช้ -ing ใช้ได้กับคำส่วนใหญ่"
+  },
+  "traps": [
+   {
+    "wrong": "I enjoy to cook.",
+    "right": "I [enjoy cooking].",
+    "why": "enjoy คือสนุกกับกิจกรรมที่ทำอยู่ ไม่ได้ชี้ไปข้างหน้า ต้องใช้ -ing"
+   },
+   {
+    "wrong": "I want going home.",
+    "right": "I [want to go] home.",
+    "why": "want ชี้ไปที่สิ่งที่ยังไม่ได้ ต้องใช้ to"
+   },
+   {
+    "wrong": "I stopped to smoke last year.",
+    "right": "I [stopped smoking] last year.",
+    "why": "ถ้าหมายถึงเลิกบุหรี่ ต้องใช้ -ing ถ้าใช้ to แปลว่าหยุดเพื่อไปสูบ"
+   }
+  ],
+  "practice": [
+   {
+    "type": "choose",
+    "q": "บอกว่าคุณเลิกดื่มกาแฟแล้ว",
+    "options": [
+     "I've stopped drinking coffee.",
+     "I've stopped to drink coffee.",
+     "I've stopped drink coffee."
+    ],
+    "answer": 0,
+    "why": "การดื่มที่มีอยู่ถูกตัดจบ ใช้ -ing"
+   },
+   {
+    "type": "feel",
+    "en": "I remember meeting him at a conference.",
+    "options": [
+     "ต้องจำไว้ว่าจะไปเจอเขา",
+     "จำได้ว่าเคยเจอเขา (เกิดแล้ว)",
+     "ลืมไปแล้วว่าเจอเขา"
+    ],
+    "answer": 1,
+    "why": "-ing = เหตุการณ์ที่เกิดขึ้นแล้ว เป็นความทรงจำ"
+   },
+   {
+    "type": "choose",
+    "q": "เตือนเพื่อนว่าอย่าลืมจองตั๋ว",
+    "options": [
+     "Don't forget booking the tickets.",
+     "Don't forget book the tickets.",
+     "Don't forget to book the tickets."
+    ],
+    "answer": 2,
+    "why": "ยังไม่ได้จอง ชี้ไปข้างหน้า ใช้ to"
+   },
+   {
+    "type": "feel",
+    "en": "Try restarting your laptop.",
+    "options": [
+     "พยายามอย่างหนักเพื่อรีสตาร์ท",
+     "ลองรีสตาร์ทดู เผื่อแก้ปัญหาได้",
+     "ห้ามรีสตาร์ท"
+    ],
+    "answer": 1,
+    "why": "try + -ing = ลองเป็นวิธีแก้ ดูว่าได้ผลไหม"
+   },
+   {
+    "type": "build",
+    "q": "เขาตัดสินใจรับงานนั้น",
+    "words": [
+     "he",
+     "decided",
+     "to",
+     "take",
+     "the",
+     "job"
+    ],
+    "answer": "He decided to take the job.",
+    "why": "decide ชี้ไปข้างหน้า ใช้ to"
+   },
+   {
+    "type": "choose",
+    "q": "ถามอย่างสุภาพว่ารอสักครู่ได้ไหม",
+    "options": [
+     "Would you mind waiting a moment?",
+     "Would you mind to wait a moment?",
+     "Would you mind wait a moment?"
+    ],
+    "answer": 0,
+    "why": "mind พูดถึงตัวกิจกรรม ใช้ -ing"
+   },
+   {
+    "type": "feel",
+    "en": "On the way home, I stopped to buy some fruit.",
+    "options": [
+     "หยุดระหว่างทางเพื่อไปซื้อผลไม้",
+     "เลิกซื้อผลไม้",
+     "ซื้อผลไม้ทุกวัน"
+    ],
+    "answer": 0,
+    "why": "stop + to = หยุดเพื่อไปทำอีกอย่างข้างหน้า"
+   },
+   {
+    "type": "build",
+    "q": "ฉันเลี่ยงการขับรถตอนชั่วโมงเร่งด่วน",
+    "words": [
+     "I",
+     "avoid",
+     "driving",
+     "during",
+     "rush",
+     "hour"
+    ],
+    "answer": "I avoid driving during rush hour.",
+    "why": "avoid พูดถึงตัวกิจกรรม ใช้ -ing"
+   }
+  ]
+ },
+ {
+  "id": "s4-09",
+  "title": "Verb patterns with objects",
+  "th": "ดึงคนอื่นเข้ามาในประโยค: ฉันอยากให้ 'เธอ' ทำ",
+  "core": "**ใส่คนอื่นเข้าไประหว่างกริยากับการกระทำ** I want [you to] come = ความอยากเป็นของฉัน แต่คนที่จะทำคือเธอ ส่วน make / let คือการ**คุมตรง** จึงตามด้วยกริยาดิบไม่มี to",
+  "scene": {
+   "where": "พ่อแม่คุยกันเรื่องลูกวัยรุ่น",
+   "lines": [
+    {
+     "who": "Mom",
+     "en": "I [want him to] study abroad.",
+     "th": "แม่อยากให้เขาไปเรียนต่างประเทศ"
+    },
+    {
+     "who": "Dad",
+     "en": "Don't [make him go] if he's not ready.",
+     "th": "อย่าบังคับให้ไปถ้าเขายังไม่พร้อม"
+    },
+    {
+     "who": "Mom",
+     "en": "I'm not. I just [asked him to] think about it.",
+     "th": "ไม่ได้บังคับ แค่ขอให้เขาลองคิดดู"
+    },
+    {
+     "who": "Dad",
+     "en": "OK. Let's [let him decide].",
+     "th": "โอเค ให้เขาตัดสินใจเองเถอะ"
+    },
+    {
+     "who": "Mom",
+     "en": "Fine. But I can't [imagine him living] alone.",
+     "th": "ก็ได้ แต่นึกภาพเขาอยู่คนเดียวไม่ออกเลย"
+    }
+   ]
+  },
+  "picture": {
+   "diagram": {
+    "type": "morph",
+    "rows": [
+     {
+      "s": "I want to leave .",
+      "note": "ฉันอยาก และฉันจะไปเอง"
+     },
+     {
+      "s": "I want *you to leave .",
+      "note": "แทรกคนอื่น: ฉันอยาก แต่เธอเป็นคนไป"
+     },
+     {
+      "s": "I *told you to leave .",
+      "note": "ask / tell / remind ใช้โครงเดียวกัน"
+     },
+     {
+      "s": "I *made you leave .",
+      "note": "make = คุมตรง ตัด to ทิ้ง"
+     },
+     {
+      "s": "I *let you leave .",
+      "note": "let = ปล่อยให้ ไม่มี to เช่นกัน"
+     }
+    ]
+   },
+   "steps": [
+    "ประโยคเดิม คนอยากกับคนไปคือคนเดียวกัน",
+    "แทรก [you] เข้าไป ตอนนี้ความอยากเป็นของฉัน แต่ลูกศร to ชี้ไปที่การกระทำของเธอ ห้ามใช้ that แบบภาษาไทย 'อยากให้ว่า'",
+    "กริยาที่ 'ส่งงาน' ให้คนอื่น เช่น ask, tell, remind, encourage, expect ใช้โครงเดียวกันหมด",
+    "make กับ let ต่างออกไป เพราะเป็นการคุมตรง ไม่มีระยะห่างให้ลูกศรชี้ to จึงหายไป เหลือกริยาดิบ",
+    "let = ปล่อยให้ทำ ส่วน make = บังคับให้ทำ ทั้งคู่ไม่มี to ภาพเดียวกัน แค่ทิศของอำนาจต่างกัน"
+   ]
+  },
+  "contrast": [
+   {
+    "a": "I asked [her to] stay.",
+    "af": "**ขอ** เธอเลือกเองได้",
+    "b": "I made [her stay].",
+    "bf": "**บังคับ** เธอไม่มีทางเลือก"
+   },
+   {
+    "a": "My boss let [me leave] early.",
+    "af": "**อนุญาต** ฉันอยากกลับอยู่แล้ว",
+    "b": "My boss made [me leave] early.",
+    "bf": "**บังคับ** ฉันไม่ได้อยากกลับ"
+   },
+   {
+    "a": "I saw him [cross] the street.",
+    "af": "**เห็นครบทั้งเหตุการณ์** ตั้งแต่ต้นจนถึงอีกฝั่ง",
+    "b": "I saw him [crossing] the street.",
+    "bf": "**เห็นตอนกำลังข้าม** ช่วงกลางๆ",
+    "tip": "see / hear / watch + คน + กริยาดิบ หรือ -ing"
+   }
+  ],
+  "notice": {
+   "examples": [
+    {
+     "en": "Can you remind [me to] call the bank?",
+     "th": "ช่วยเตือนให้ฉันโทรหาธนาคารหน่อย"
+    },
+    {
+     "en": "They expect [us to] finish by Friday.",
+     "th": "เขาคาดหวังให้เราเสร็จภายในศุกร์"
+    },
+    {
+     "en": "This song always makes [me cry].",
+     "th": "เพลงนี้ทำให้ฉันร้องไห้ทุกที"
+    },
+    {
+     "en": "Let [me know] if you need anything.",
+     "th": "ต้องการอะไรบอกได้เลย"
+    },
+    {
+     "en": "I heard [someone knocking] on the door.",
+     "th": "ได้ยินเสียงใครเคาะประตูอยู่"
+    },
+    {
+     "en": "I can't stand [people talking] in movies.",
+     "th": "ทนไม่ได้กับคนที่คุยในโรงหนัง"
+    }
+   ],
+   "form": [
+    {
+     "label": "ส่งงานให้คนอื่น",
+     "pattern": "want / ask / tell / remind + [someone] + [to] verb"
+    },
+    {
+     "label": "คุมตรง",
+     "pattern": "make / let + [someone] + base verb"
+    },
+    {
+     "label": "เห็น/ได้ยิน",
+     "pattern": "see / hear / watch + someone + base / -ing"
+    },
+    {
+     "label": "รู้สึกกับกิจกรรมของคนอื่น",
+     "pattern": "imagine / mind / can't stand + someone + verb-[ing]"
+    }
+   ],
+   "tip": "คนที่แทรกเข้ามาต้องเป็นรูปกรรม (me, him, her, us, them) เพราะเขาเป็นเป้าของกริยาแรก และเป็นคนทำกริยาที่สองไปพร้อมกัน"
+  },
+  "traps": [
+   {
+    "wrong": "I want that you come.",
+    "right": "I [want you to] come.",
+    "why": "คนไทยแปลตรง 'อยากให้ว่า' แต่ want ไม่รับ that ต้องเป็น want + คน + to"
+   },
+   {
+    "wrong": "She made me to wait.",
+    "right": "She [made me wait].",
+    "why": "make คุมตรง ไม่มี to"
+   },
+   {
+    "wrong": "Let he go.",
+    "right": "Let [him] go.",
+    "why": "คนที่แทรกต้องเป็นรูปกรรม him ไม่ใช่ he"
+   }
+  ],
+  "practice": [
+   {
+    "type": "choose",
+    "q": "บอกเพื่อนร่วมงานว่าหัวหน้าอยากให้เราส่งงานพรุ่งนี้",
+    "options": [
+     "The boss wants that we submit it tomorrow.",
+     "The boss wants us submit it tomorrow.",
+     "The boss wants us to submit it tomorrow."
+    ],
+    "answer": 2,
+    "why": "want + คน + to verb"
+   },
+   {
+    "type": "feel",
+    "en": "My parents made me study medicine.",
+    "options": [
+     "พ่อแม่อนุญาตให้เรียนหมอ",
+     "พ่อแม่บังคับให้เรียนหมอ",
+     "พ่อแม่เรียนหมอเอง"
+    ],
+    "answer": 1,
+    "why": "make = บังคับ ผู้พูดไม่ได้เลือกเอง"
+   },
+   {
+    "type": "build",
+    "q": "บอกฉันด้วยนะถ้าเธอมาไม่ได้",
+    "words": [
+     "let",
+     "me",
+     "know",
+     "if",
+     "you",
+     "can't",
+     "come"
+    ],
+    "answer": "Let me know if you can't come.",
+    "why": "let + me + กริยาดิบ"
+   },
+   {
+    "type": "choose",
+    "q": "ขอให้พนักงานเช็กห้องอีกรอบ",
+    "options": [
+     "I asked the staff check the room again.",
+     "I asked to the staff checking the room again.",
+     "I asked the staff to check the room again."
+    ],
+    "answer": 2,
+    "why": "ask + คน + to verb"
+   },
+   {
+    "type": "feel",
+    "en": "I heard her singing in the shower.",
+    "options": [
+     "ได้ยินช่วงที่เธอกำลังร้อง",
+     "ได้ยินเธอร้องครบทั้งเพลงตั้งแต่ต้นจนจบ",
+     "เธอจะร้องเพลง"
+    ],
+    "answer": 0,
+    "why": "-ing = ได้ยินช่วงที่กิจกรรมกำลังเกิด"
+   },
+   {
+    "type": "choose",
+    "q": "บอกว่าพ่อแม่ไม่ยอมให้ออกไปข้างนอกดึกๆ",
+    "options": [
+     "My parents don't let me to stay out late.",
+     "My parents don't let me stay out late.",
+     "My parents don't let I stay out late."
+    ],
+    "answer": 1,
+    "why": "let + me + กริยาดิบ"
+   },
+   {
+    "type": "build",
+    "q": "เตือนฉันให้ซื้อนมด้วยนะ",
+    "words": [
+     "remind",
+     "me",
+     "to",
+     "buy",
+     "milk"
+    ],
+    "answer": "Remind me to buy milk.",
+    "why": "remind + คน + to verb"
+   }
+  ]
+ },
+ {
+  "id": "s4-10",
+  "title": "Verb patterns with prepositions",
+  "th": "หลัง preposition กริยาต้องกลายร่างเป็น -ing",
+  "core": "**Preposition ต้องการคำนามตามหลังเสมอ** ถ้าอยากใส่กริยา ก็ต้องให้กริยาใส่ชุดคำนาม คือ [-ing] เช่น think about [moving], thank you for [coming] ไม่มีวันเป็น to + verb หลัง preposition",
+  "scene": {
+   "where": "เพื่อนสองคนคุยกันเรื่องงาน",
+   "lines": [
+    {
+     "who": "Nan",
+     "en": "I'm thinking [about quitting] my job.",
+     "th": "กำลังคิดเรื่องลาออกอยู่"
+    },
+    {
+     "who": "Ice",
+     "en": "Seriously? You [talked about getting] promoted last month.",
+     "th": "จริงดิ เดือนก่อนยังพูดเรื่องได้เลื่อนตำแหน่งอยู่เลย"
+    },
+    {
+     "who": "Nan",
+     "en": "My manager keeps [blaming me for missing] deadlines that aren't mine.",
+     "th": "หัวหน้าโทษฉันว่าทำงานไม่ทันเดดไลน์ ทั้งที่ไม่ใช่งานฉัน"
+    },
+    {
+     "who": "Ice",
+     "en": "Ugh. Don't let anyone [stop you from leaving], then.",
+     "th": "แย่จัง งั้นอย่าให้ใครมาห้ามเลย"
+    },
+    {
+     "who": "Nan",
+     "en": "Thanks [for listening].",
+     "th": "ขอบคุณที่ฟังนะ"
+    }
+   ]
+  },
+  "picture": {
+   "diagram": {
+    "type": "morph",
+    "rows": [
+     {
+      "s": "We talked about the_trip .",
+      "note": "หลัง about เป็นคำนาม"
+     },
+     {
+      "s": "We talked about *moving .",
+      "note": "กริยาใส่ชุดคำนาม = -ing"
+     },
+     {
+      "s": "We *thought about moving .",
+      "note": "เปลี่ยนกริยาได้ โครงเดิม"
+     },
+     {
+      "s": "She talked *us *out_of moving .",
+      "note": "กริยา + คน + preposition + -ing"
+     }
+    ]
+   },
+   "steps": [
+    "about เป็น preposition มันต้องการคำนามตามหลัง เช่น the trip",
+    "ถ้าอยากพูดถึงการกระทำ ก็เปลี่ยนกริยาให้เป็นคำนามด้วย -ing ภาพคือ 'ตัวกิจกรรม' แบบเดียวกับ enjoy + -ing",
+    "think about, dream of, worry about, insist on, look forward to ใช้หลักเดียวกันหมด หลัง preposition เป็น -ing",
+    "ถ้ามีคนเข้ามาเกี่ยว คนจะแทรกระหว่างกริยากับ preposition: talk [someone] out of, stop [someone] from, thank [someone] for"
+   ]
+  },
+  "contrast": [
+   {
+    "a": "I want [to work] abroad.",
+    "af": "**want + to** ไม่มี preposition ลูกศร to ชี้ไปข้างหน้า",
+    "b": "I'm thinking [about working] abroad.",
+    "bf": "**about + -ing** มี preposition ต้องใช้คำนาม",
+    "tip": "ดูว่ามี preposition อยู่หน้ากริยาไหม ถ้ามี ต้อง -ing"
+   },
+   {
+    "a": "I'm used [to working] late.",
+    "af": "**ชินกับ** to ตรงนี้คือ preposition จึงตามด้วย -ing",
+    "b": "I used [to work] late.",
+    "bf": "**เคยทำ (ตอนนี้ไม่ทำแล้ว)** to ตรงนี้คือ to + verb",
+    "tip": "to ที่เป็น preposition: look forward to, be used to, object to"
+   },
+   {
+    "a": "She apologized [for being] late.",
+    "af": "**เธอขอโทษเอง** ที่มาสาย",
+    "b": "She thanked us [for waiting].",
+    "bf": "**แทรกคน** ขอบคุณเรา สำหรับการรอ"
+   }
+  ],
+  "notice": {
+   "examples": [
+    {
+     "en": "I'm looking forward [to seeing] you.",
+     "th": "รอเจอเธออยู่นะ"
+    },
+    {
+     "en": "He insisted [on paying] for dinner.",
+     "th": "เขายืนยันจะจ่ายค่าข้าวเอง"
+    },
+    {
+     "en": "Don't worry [about cleaning] up.",
+     "th": "ไม่ต้องห่วงเรื่องเก็บกวาด"
+    },
+    {
+     "en": "She succeeded [in getting] the visa.",
+     "th": "เธอขอวีซ่าผ่านจนได้"
+    },
+    {
+     "en": "The rain prevented us [from going] out.",
+     "th": "ฝนทำให้เราออกไปไหนไม่ได้"
+    },
+    {
+     "en": "They accused him [of lying].",
+     "th": "พวกเขากล่าวหาว่าเขาโกหก"
+    }
+   ],
+   "form": [
+    {
+     "label": "กริยา + preposition + -ing",
+     "pattern": "think about · insist on · succeed in + verb-[ing]"
+    },
+    {
+     "label": "กริยา + คน + preposition + -ing",
+     "pattern": "thank / stop / accuse + [someone] + for / from / of + verb-[ing]"
+    },
+    {
+     "label": "to ที่เป็น preposition",
+     "pattern": "look forward [to] · be used [to] + verb-[ing]"
+    }
+   ],
+   "tip": "ทุกอย่างมาจากกฎเดียว: preposition จับคำนามเท่านั้น -ing คือวิธีทำให้กริยาเป็นคำนาม ไม่ต้องท่องเป็นคู่ๆ"
+  },
+  "traps": [
+   {
+    "wrong": "I'm looking forward to meet you.",
+    "right": "I'm looking forward [to meeting] you.",
+    "why": "to ในที่นี้คือ preposition (ไปยัง) ไม่ใช่ to + verb จึงต้องตามด้วย -ing"
+   },
+   {
+    "wrong": "Thank you for help me.",
+    "right": "Thank you [for helping] me.",
+    "why": "หลัง for ต้องเป็น -ing คนไทยมักใส่กริยาเปล่าตามภาษาไทย 'ขอบคุณที่ช่วย'"
+   },
+   {
+    "wrong": "She is good in cook.",
+    "right": "She's good [at cooking].",
+    "why": "good ใช้กับ at และหลัง preposition ต้องเป็น -ing"
+   }
+  ],
+  "practice": [
+   {
+    "type": "choose",
+    "q": "ปิดอีเมลว่ารอฟังข่าวจากคุณ",
+    "options": [
+     "I look forward to hear from you.",
+     "I look forward hearing from you.",
+     "I look forward to hearing from you."
+    ],
+    "answer": 2,
+    "why": "to เป็น preposition ต้องตามด้วย -ing"
+   },
+   {
+    "type": "feel",
+    "en": "I'm used to waking up early.",
+    "options": [
+     "เมื่อก่อนเคยตื่นเช้า ตอนนี้ไม่แล้ว",
+     "ฉันชินกับการตื่นเช้า ไม่ลำบาก",
+     "ฉันจะตื่นเช้าพรุ่งนี้"
+    ],
+    "answer": 1,
+    "why": "be used to + -ing = ชิน"
+   },
+   {
+    "type": "build",
+    "q": "ขอบคุณที่มานะ",
+    "words": [
+     "thanks",
+     "for",
+     "coming"
+    ],
+    "answer": "Thanks for coming.",
+    "why": "หลัง for เป็น -ing"
+   },
+   {
+    "type": "choose",
+    "q": "บอกว่าเขากำลังคิดเรื่องซื้อคอนโด",
+    "options": [
+     "He's thinking about buying a condo.",
+     "He's thinking to buy a condo.",
+     "He's thinking about buy a condo."
+    ],
+    "answer": 0,
+    "why": "about + -ing"
+   },
+   {
+    "type": "feel",
+    "en": "My friend talked me out of quitting.",
+    "options": [
+     "เพื่อนเกลี้ยกล่อมจนฉันไม่ลาออก",
+     "เพื่อนบอกให้ฉันลาออก",
+     "เพื่อนลาออกเอง"
+    ],
+    "answer": 0,
+    "why": "talk someone out of + -ing = พูดจนเขาเลิกคิดจะทำ"
+   },
+   {
+    "type": "choose",
+    "q": "บอกว่าเสียงดังทำให้คุณนอนไม่หลับ",
+    "options": [
+     "The noise stopped me to sleep.",
+     "The noise stopped from me sleeping.",
+     "The noise stopped me from sleeping."
+    ],
+    "answer": 2,
+    "why": "stop + คน + from + -ing"
+   },
+   {
+    "type": "build",
+    "q": "เธอขอโทษที่มาสาย",
+    "words": [
+     "she",
+     "apologized",
+     "for",
+     "being",
+     "late"
+    ],
+    "answer": "She apologized for being late.",
+    "why": "for + -ing (be กลายเป็น being)"
+   }
+  ]
+ },
+ {
+  "id": "s4-11",
+  "title": "Phrasal verbs",
+  "th": "กริยา + คำบอกทิศ: เข้าใจจากภาพของ up, down, out, off, on, back",
+  "core": "**Phrasal verb ไม่ใช่คำศัพท์ใหม่ที่ต้องท่อง** มันคือกริยาธรรมดา + **คำบอกทิศ (particle)** ที่มีภาพของมันเอง: [up] = ขึ้นจนเต็ม/จนจบ, [down] = ลดลง/ลงหลัก, [out] = ออกมาให้เห็น/หมดจนสุด, [off] = แยกออก, [on] = ติดอยู่/ต่อไป, [back] = กลับที่เดิม",
+  "scene": {
+   "where": "รูมเมทสองคนคุยกันตอนเช้าวันเสาร์",
+   "lines": [
+    {
+     "who": "Tee",
+     "en": "Can you [turn] the music [down]? I just [woke up].",
+     "th": "เบาเพลงหน่อยได้ไหม เพิ่งตื่น"
+    },
+    {
+     "who": "Lily",
+     "en": "Sorry. Also, we've [run out] of milk.",
+     "th": "โทษที อีกอย่าง นมหมดแล้วนะ"
+    },
+    {
+     "who": "Tee",
+     "en": "Again? Who [used] it all [up]?",
+     "th": "อีกแล้วเหรอ ใครใช้หมดเนี่ย"
+    },
+    {
+     "who": "Lily",
+     "en": "Your friend. He [showed up] at midnight and drank it.",
+     "th": "เพื่อนแกไง โผล่มาตอนเที่ยงคืนแล้วกินหมดเลย"
+    },
+    {
+     "who": "Tee",
+     "en": "Ugh. I'll [call] him [back] later and [find out].",
+     "th": "เฮ้อ เดี๋ยวโทรกลับไปถามเขาเอง"
+    },
+    {
+     "who": "Lily",
+     "en": "Just don't [put] it [off] like last time.",
+     "th": "อย่าผลัดไปเรื่อยแบบคราวก่อนละกัน"
+    }
+   ]
+  },
+  "picture": {
+   "diagram": {
+    "type": "cards",
+    "items": [
+     {
+      "h": "[up]",
+      "p": "ขึ้นจนเต็ม หรือทำจนจบ: use up (ใช้จนหมด), fill up, eat up, turn up (เพิ่มเสียง), show up (โผล่ขึ้นมา), give up (ยอมแพ้ จบ)",
+      "at": 0
+     },
+     {
+      "h": "[down]",
+      "p": "ลดลง หรือลงไปอยู่กับที่: turn down (ลดเสียง/ปฏิเสธ), slow down, calm down, write down (จดลงกระดาษ), break down (พังลง)",
+      "at": 1
+     },
+     {
+      "h": "[out]",
+      "p": "ออกมาให้เห็น หรือหมดจนสุด: find out (รู้ความจริง), figure out, work out (คิดออก/ออกกำลัง), run out (หมด), sold out",
+      "at": 2
+     },
+     {
+      "h": "[off]",
+      "p": "แยกออกจากกัน: turn off (ตัดไฟ), take off (ถอด/เครื่องขึ้น), log off, day off (วันหยุด), put off (ผลักให้ห่าง = เลื่อน), call off (ยกเลิก)",
+      "at": 3
+     },
+     {
+      "h": "[on]",
+      "p": "ติดอยู่ หรือต่อไปเรื่อยๆ: turn on, put on (สวมติดตัว), hold on (รอก่อน), keep on, go on, carry on",
+      "at": 4
+     },
+     {
+      "h": "[back]",
+      "p": "กลับที่เดิม: call back, pay back, give back, get back (กลับมา), look back (มองย้อน)",
+      "at": 5
+     }
+    ]
+   },
+   "steps": [
+    "[up] ภาพคือของที่ถูกเติมขึ้นจนเต็มขอบ จึงแปลว่า 'จนหมด/จนเสร็จ' ได้ด้วย ใช้นมจนหมด = use [up] ส่วนอะไรที่ขึ้นมาให้เห็นก็ up เหมือนกัน เช่น show [up]",
+    "[down] ภาพคือลดระดับลง เสียงเบาลง ความเร็วลดลง หรือเอาคำพูดลงไปบนกระดาษ (write [down])",
+    "[out] ภาพคือออกมาจากข้างใน ความจริงโผล่ออกมา = find [out] หรือของในกล่องออกไปจนหมด = run [out]",
+    "[off] ภาพคือแยกออกจากกัน ปิดไฟคือตัดไฟออก เลื่อนนัดคือผลักนัดออกไปให้ห่าง (put [off])",
+    "[on] ภาพคือติดอยู่กับบางอย่าง เปิดไฟคือไฟติด สวมเสื้อคือเสื้อติดตัว และติดต่อไปเรื่อยๆ (go [on], hold [on])",
+    "[back] ภาพคือกลับไปที่เดิม โทรกลับ คืนเงิน กลับบ้าน ถ้าเห็นภาพเหล่านี้ เจอ phrasal verb ใหม่ก็เดาได้เกือบทุกครั้ง"
+   ]
+  },
+  "contrast": [
+   {
+    "a": "Turn [on] the lights.",
+    "af": "**ติด** ไฟเชื่อมเข้าวงจร",
+    "b": "Turn [off] the lights.",
+    "bf": "**แยก** ไฟถูกตัดออก"
+   },
+   {
+    "a": "Turn the music [up].",
+    "af": "**เพิ่มขึ้น** เสียงดังขึ้น",
+    "b": "Turn the music [down].",
+    "bf": "**ลดลง** เสียงเบาลง",
+    "tip": "turn down an offer = 'ลดข้อเสนอลง' จนปัดตก ภาพเดิม"
+   },
+   {
+    "a": "I looked [for] my keys.",
+    "af": "**กำลังหา** ยังไม่เจอ",
+    "b": "I found [out] the truth.",
+    "bf": "**ความจริงโผล่ออกมา** รู้แล้ว",
+    "tip": "find = เจอของ, find out = รู้ข้อมูลที่ซ่อนอยู่"
+   },
+   {
+    "a": "She gave the book [back].",
+    "af": "**คืน** หนังสือกลับไปที่เจ้าของ",
+    "b": "She gave [up] smoking.",
+    "bf": "**จบ** เลิกจนสุด ไม่กลับไปอีก"
+   }
+  ],
+  "notice": {
+   "examples": [
+    {
+     "en": "Can you [pick] me [up] at eight?",
+     "th": "มารับตอนแปดโมงได้ไหม"
+    },
+    {
+     "en": "We [ran out of] time.",
+     "th": "เวลาหมดแล้ว"
+    },
+    {
+     "en": "The meeting got [called off].",
+     "th": "ประชุมโดนยกเลิก"
+    },
+    {
+     "en": "I can't [figure out] this app.",
+     "th": "ใช้แอปนี้ไม่เป็นเลย งงมาก"
+    },
+    {
+     "en": "[Hold on], I'll check.",
+     "th": "รอแป๊บนะ เดี๋ยวเช็กให้"
+    },
+    {
+     "en": "I'll [pay] you [back] tomorrow.",
+     "th": "พรุ่งนี้คืนเงินนะ"
+    }
+   ],
+   "form": [
+    {
+     "label": "กริยา + particle (particle ไม่เปลี่ยน)",
+     "pattern": "she pick[s] up · he [picked] up · they'll pick up"
+    },
+    {
+     "label": "แยกได้: ของอยู่กลางหรือท้ายก็ได้",
+     "pattern": "turn off the TV · turn the TV off"
+    },
+    {
+     "label": "ถ้าเป็นสรรพนาม ต้องอยู่กลาง",
+     "pattern": "turn [it] off · pick [her] up"
+    },
+    {
+     "label": "สามคำ (มัก ไม่แยก)",
+     "pattern": "run out [of] · look forward [to] · get along [with]"
+    }
+   ],
+   "tip": "ไม่ต้องท่องทีละคำ ให้แยกเป็นกริยา + ทิศ แล้วถามว่าภาพของทิศนั้นทำอะไรกับกริยา ส่วนคำนามจาก phrasal verb ก็ใช้ภาพเดียวกัน เช่น a [breakdown], a [workout], a [takeoff]"
+  },
+  "traps": [
+   {
+    "wrong": "Turn off it, please.",
+    "right": "Turn [it] off, please.",
+    "why": "ถ้ากรรมเป็นสรรพนามสั้นๆ (it, them, him) ต้องอยู่ระหว่างกริยากับ particle"
+   },
+   {
+    "wrong": "We run out milk.",
+    "right": "We['ve run out of] milk.",
+    "why": "run out ถ้ามีของตามหลังต้องมี of และพูดถึงสภาพตอนนี้ใช้ present perfect เป็นธรรมชาติกว่า"
+   },
+   {
+    "wrong": "She picks ups the kids.",
+    "right": "She [picks up] the kids.",
+    "why": "ผันแค่กริยา particle ไม่เปลี่ยนรูปเลย"
+   }
+  ],
+  "practice": [
+   {
+    "type": "choose",
+    "q": "ขอให้เพื่อนเบาเสียงทีวีลงหน่อย",
+    "options": [
+     "Can you turn the TV up?",
+     "Can you turn the TV down?",
+     "Can you turn the TV off up?"
+    ],
+    "answer": 1,
+    "why": "down = ลดระดับ ทำให้เสียงเบาลง"
+   },
+   {
+    "type": "feel",
+    "en": "The concert sold out in five minutes.",
+    "options": [
+     "คอนเสิร์ตจบใน 5 นาที",
+     "คอนเสิร์ตเริ่มขายบัตร",
+     "บัตรขายหมดเกลี้ยงใน 5 นาที"
+    ],
+    "answer": 2,
+    "why": "out = หมดจนสุด บัตรออกไปจนไม่เหลือ"
+   },
+   {
+    "type": "build",
+    "q": "ปิดมันซะ (มือถือ)",
+    "words": [
+     "turn",
+     "it",
+     "off"
+    ],
+    "answer": "Turn it off.",
+    "why": "สรรพนาม it ต้องอยู่ระหว่าง turn กับ off"
+   },
+   {
+    "type": "choose",
+    "q": "บอกว่าเพิ่งรู้ความจริงว่าเขาย้ายงาน",
+    "options": [
+     "I just found out that he changed jobs.",
+     "I just found that he changed jobs out.",
+     "I just found up that he changed jobs."
+    ],
+    "answer": 0,
+    "why": "find out = ข้อมูลโผล่ออกมาให้รู้"
+   },
+   {
+    "type": "feel",
+    "en": "We had to put off the trip.",
+    "options": [
+     "ยกเลิกทริปไปเลย",
+     "เลื่อนทริปออกไปก่อน",
+     "ไปทริปเรียบร้อยแล้ว"
+    ],
+    "answer": 1,
+    "why": "off = ผลักออกไปให้ห่าง คือเลื่อน ไม่ได้ยกเลิก (ยกเลิกคือ call off)"
+   },
+   {
+    "type": "choose",
+    "q": "บอกคนในสายว่าให้รอสักครู่",
+    "options": [
+     "Hold off a second.",
+     "Hold up on a second.",
+     "Hold on a second."
+    ],
+    "answer": 2,
+    "why": "on = ติดอยู่ อยู่ในสายต่อไป"
+   },
+   {
+    "type": "feel",
+    "en": "He finally gave up.",
+    "options": [
+     "เขาคืนของ",
+     "เขายอมแพ้ จบแล้ว ไม่สู้ต่อ",
+     "เขาให้ของขวัญ"
+    ],
+    "answer": 1,
+    "why": "up = จนสุด จบ give up คือยอมปล่อยจนจบ"
+   },
+   {
+    "type": "build",
+    "q": "เดี๋ยวโทรกลับนะ",
+    "words": [
+     "I'll",
+     "call",
+     "you",
+     "back"
+    ],
+    "answer": "I'll call you back.",
+    "why": "back = กลับที่เดิม และสรรพนาม you อยู่ตรงกลาง"
+   }
+  ]
+ },
+ {
+  "id": "s4-check",
+  "kind": "check",
+  "title": "Native Check: Verb Engine",
+  "th": "เช็กว่าเห็นภาพกริยาแบบเจ้าของภาษาหรือยัง",
+  "core": "ทุกข้อให้ถามตัวเองก่อนตอบ: **กล้องจับที่ใคร** (คนทำหรือของที่โดน) **กิจกรรมอยู่ทางไหน** (ข้างหน้าหรือมีอยู่แล้ว) และ **particle มีภาพอะไร** อย่าเดาจากความคุ้นหู",
+  "practice": [
+   {
+    "type": "choose",
+    "q": "เขียนเมนูว่าขนมปังอบสดทุกเช้า",
+    "options": [
+     "Our bread is baked fresh every morning.",
+     "Our bread bakes fresh every morning.",
+     "Our bread is bake fresh every morning."
+    ],
+    "answer": 0,
+    "why": "ขนมปังเป็นสิ่งที่โดนอบ ใช้ is + baked"
+   },
+   {
+    "type": "feel",
+    "en": "My laptop has been stolen.",
+    "options": [
+     "ข่าวสด ตอนนี้แล็ปท็อปหายอยู่",
+     "เล่าเรื่องเก่าที่จบไปแล้ว",
+     "แล็ปท็อปจะโดนขโมย"
+    ],
+    "answer": 0,
+    "why": "has been = ผลยังอยู่ตอนนี้"
+   },
+   {
+    "type": "choose",
+    "q": "บอกว่ารายงานควรส่งตั้งแต่เมื่อวาน (แต่ไม่ได้ส่ง)",
+    "options": [
+     "The report should be sent yesterday.",
+     "The report should have sent yesterday.",
+     "The report should have been sent yesterday."
+    ],
+    "answer": 2,
+    "why": "should have been + past participle = ควรเกิดแต่ไม่เกิด"
+   },
+   {
+    "type": "feel",
+    "en": "The minister is said to be resigning.",
+    "options": [
+     "รัฐมนตรีประกาศลาออกเองแล้ว",
+     "เป็นข่าวลือที่ผู้พูดไม่ยืนยัน",
+     "รัฐมนตรีลาออกไปนานแล้ว"
+    ],
+    "answer": 1,
+    "why": "is said to be = ถอยออกมา ไม่รับรองข่าว"
+   },
+   {
+    "type": "choose",
+    "q": "บอกว่าคุณเลิกกินเนื้อแล้ว",
+    "options": [
+     "I've stopped to eat meat.",
+     "I've stopped eat meat.",
+     "I've stopped eating meat."
+    ],
+    "answer": 2,
+    "why": "การกินที่มีอยู่ถูกตัดจบ ใช้ -ing"
+   },
+   {
+    "type": "feel",
+    "en": "Don't forget to water the plants.",
+    "options": [
+     "ยังไม่ได้รด อย่าลืมไปรด",
+     "รดน้ำไปแล้ว อย่าลืมความทรงจำนี้",
+     "ห้ามรดน้ำต้นไม้"
+    ],
+    "answer": 0,
+    "why": "to ชี้ไปข้างหน้า กิจกรรมยังไม่เกิด"
+   },
+   {
+    "type": "build",
+    "q": "หัวหน้าอยากให้ฉันนำเสนอ",
+    "words": [
+     "my",
+     "boss",
+     "wants",
+     "me",
+     "to",
+     "present"
+    ],
+    "answer": "My boss wants me to present.",
+    "why": "want + คน + to verb"
+   },
+   {
+    "type": "choose",
+    "q": "บอกว่าหัวหน้าให้คุณกลับบ้านเร็ว (อนุญาต)",
+    "options": [
+     "My boss let me to go home early.",
+     "My boss let me go home early.",
+     "My boss made me going home early."
+    ],
+    "answer": 1,
+    "why": "let + คน + กริยาดิบ"
+   },
+   {
+    "type": "choose",
+    "q": "เขียนอีเมลว่ารอคุยกับคุณอยู่",
+    "options": [
+     "I'm looking forward to talk with you.",
+     "I'm looking forward talk with you.",
+     "I'm looking forward to talking with you."
+    ],
+    "answer": 2,
+    "why": "to ใน look forward to คือ preposition ต้องตามด้วย -ing"
+   },
+   {
+    "type": "feel",
+    "en": "The meeting was called off.",
+    "options": [
+     "ประชุมถูกเลื่อน",
+     "ประชุมถูกยกเลิก",
+     "ประชุมเริ่มแล้ว"
+    ],
+    "answer": 1,
+    "why": "off = แยกออก call off คือตัดนัดนั้นทิ้ง"
+   },
+   {
+    "type": "feel",
+    "en": "I was so bored in that class.",
+    "options": [
+     "ฉันรู้สึกเบื่อในคลาสนั้น",
+     "ฉันเป็นคนน่าเบื่อ",
+     "คลาสนั้นสนุก"
+    ],
+    "answer": 0,
+    "why": "-ed = ผู้รับความรู้สึก"
+   },
+   {
+    "type": "build",
+    "q": "เราน้ำมันหมดแล้ว",
+    "words": [
+     "we've",
+     "run",
+     "out",
+     "of",
+     "gas"
+    ],
+    "answer": "We've run out of gas.",
+    "why": "out = หมดจนสุด มีของตามหลังจึงต้องมี of"
+   }
+  ]
+ }
+]

@@ -1,0 +1,3026 @@
+[
+ {
+  "id": "s7-01",
+  "title": "Defining relative clauses",
+  "th": "A clause that points to the one you mean",
+  "core": "**A defining relative clause is a pointing finger.** There are many similar things, and it picks out **the one we mean**. Take it away and the listener asks, 'Which one?'",
+  "scene": {
+   "where": "Mint's first day at a new office. A teammate shows her around.",
+   "lines": [
+    {
+     "who": "Mint",
+     "en": "Sorry, which one is Jake?"
+    },
+    {
+     "who": "Arm",
+     "en": "The guy [who's wearing] the gray hoodie."
+    },
+    {
+     "who": "Mint",
+     "en": "Got it. And is that the laptop [that I'm using]?",
+     "th": "Got it = I understand."
+    },
+    {
+     "who": "Arm",
+     "en": "No, yours is the one [that's still in the box]."
+    },
+    {
+     "who": "Mint",
+     "en": "Perfect. Everything [I need] is here, then."
+    }
+   ]
+  },
+  "picture": {
+   "diagram": {
+    "type": "sets",
+    "groups": [
+     {
+      "label": "[the guy]",
+      "n": 6,
+      "note": "Many men. Which one?",
+      "at": 0
+     },
+     {
+      "label": "the guy [who's wearing a hoodie]",
+      "n": 6,
+      "pick": [
+       3
+      ],
+      "ring": true,
+      "note": "The clause picks one",
+      "at": 1
+     },
+     {
+      "label": "the laptop [that's in the box]",
+      "n": 4,
+      "pick": [
+       1
+      ],
+      "ring": true,
+      "note": "Things: that / which",
+      "at": 2
+     },
+     {
+      "label": "everything [I need]",
+      "n": 5,
+      "pick": [
+       0,
+       2,
+       4
+      ],
+      "note": "Drop that: new subject",
+      "at": 3
+     }
+    ]
+   },
+   "steps": [
+    "Say only 'the guy', and the listener sees six men. They don't know who to look at. There isn't enough information yet.",
+    "Add [who's wearing a hoodie], and their eyes lock onto one person. That is the whole job of a defining clause.",
+    "For things, use that most of the time (which is fine too, but it sounds more formal). The picture is the same: pick out the one you mean.",
+    "If a new subject comes after that (I need), native speakers often drop that. The sentence still picks clearly."
+   ]
+  },
+  "contrast": [
+   {
+    "a": "The guy [who called] was really nice.",
+    "af": "**The one who called.** It picks him out from all the men.",
+    "b": "The guy was really nice.",
+    "bf": "**Which guy?** If the context isn't clear, the listener will ask right away.",
+    "tip": "Try removing the clause. If the meaning is lost or unclear, it's a defining clause."
+   },
+   {
+    "a": "The song [that] I like is on the radio.",
+    "af": "**With that.** Clear and neat.",
+    "b": "The song I like is on the radio.",
+    "bf": "**Without that.** Same meaning, more casual.",
+    "tip": "You can drop that when it's the object, which means a new subject follows (I like)."
+   },
+   {
+    "a": "The app [that crashed] was the old one.",
+    "af": "**that is the subject** of crashed, so you can't drop it.",
+    "b": "The app [I downloaded] was the old one.",
+    "bf": "**that is the object** of downloaded, so you can drop it."
+   }
+  ],
+  "notice": {
+   "examples": [
+    {
+     "en": "I lost the charger [that came with] my phone."
+    },
+    {
+     "en": "She's the one [who helped] me with the report."
+    },
+    {
+     "en": "Is this the place [you were talking] about?"
+    },
+    {
+     "en": "People [who work] nights need more sleep."
+    },
+    {
+     "en": "The movie [we watched] last night was so slow."
+    }
+   ],
+   "form": [
+    {
+     "label": "People",
+     "pattern": "the woman [who / that] + verb"
+    },
+    {
+     "label": "Things / animals",
+     "pattern": "the phone [that / which] + verb"
+    },
+    {
+     "label": "Drop who/that (new subject)",
+     "pattern": "the book (that) [I bought]"
+    },
+    {
+     "label": "No commas",
+     "pattern": "The man [who lives next door] is a chef."
+    }
+   ],
+   "tip": "There are no commas because the clause is part of the noun itself. It's the 'full name' of the thing you mean, so you can't split them."
+  },
+  "traps": [
+   {
+    "wrong": "The man who I met him was friendly.",
+    "right": "The man [who I met] was friendly.",
+    "why": "who already replaces him, so don't say him again. Thai speakers often add it because Thai allows 'the man that I met him'."
+   },
+   {
+    "wrong": "The girl which sits next to me is new.",
+    "right": "The girl [who sits] next to me is new.",
+    "why": "which is for things. For people, use who or that."
+   },
+   {
+    "wrong": "The guy works here is my cousin.",
+    "right": "The guy [who works] here is my cousin.",
+    "why": "who is the subject of works, so you can't drop it. Without it, two verbs crash into each other."
+   }
+  ],
+  "practice": [
+   {
+    "type": "choose",
+    "q": "Tell a friend the new restaurant on the corner is great.",
+    "options": [
+     "The restaurant, that opened on the corner, is great.",
+     "The restaurant opened on the corner is great it.",
+     "The restaurant that opened on the corner is great."
+    ],
+    "answer": 2,
+    "why": "It picks one restaurant out of many, so no commas. You need that because it's the subject of opened."
+   },
+   {
+    "type": "feel",
+    "en": "The colleague I trust most is leaving.",
+    "q": "Is anything missing from this sentence?",
+    "options": [
+     "No. You can drop who/that because I is the subject.",
+     "Yes, it needs who. The sentence is wrong.",
+     "Yes, it needs commas."
+    ],
+    "answer": 0,
+    "why": "who would be the object of trust, so you can drop it. This sounds very natural."
+   },
+   {
+    "type": "build",
+    "q": "Say this is the photo you took in Kyoto.",
+    "words": [
+     "this",
+     "is",
+     "the",
+     "photo",
+     "I",
+     "took",
+     "in",
+     "Kyoto"
+    ],
+    "answer": "This is the photo I took in Kyoto.",
+    "why": "You can drop that because the subject I comes next."
+   },
+   {
+    "type": "choose",
+    "q": "Ask who broke your mug.",
+    "options": [
+     "Who's the person broke my mug?",
+     "Who's the person who broke my mug?",
+     "Who's the person which broke my mug?"
+    ],
+    "answer": 1,
+    "why": "For a person, use who. It's the subject of broke, so you can't drop it."
+   },
+   {
+    "type": "feel",
+    "en": "Students who finish early can leave.",
+    "options": [
+     "All students can leave.",
+     "All the students finished early.",
+     "Only the students who finish early can leave."
+    ],
+    "answer": 2,
+    "why": "A defining clause picks a group: only the ones who finish early."
+   },
+   {
+    "type": "choose",
+    "q": "Say you need an app that edits photos well.",
+    "options": [
+     "I need an app that edits photos well.",
+     "I need an app who edits photos well.",
+     "I need an app, which edits photos well."
+    ],
+    "answer": 0,
+    "why": "For things, use that. It tells which kind of app you want, so no comma."
+   },
+   {
+    "type": "build",
+    "q": "Say the woman next door is a doctor.",
+    "words": [
+     "the",
+     "woman",
+     "who",
+     "lives",
+     "next",
+     "door",
+     "is",
+     "a",
+     "doctor"
+    ],
+    "answer": "The woman who lives next door is a doctor.",
+    "why": "who is the subject of lives, so it must stay."
+   }
+  ]
+ },
+ {
+  "id": "s7-02",
+  "title": "Non-defining relative clauses",
+  "th": "Extra information in brackets you can remove",
+  "core": "**A non-defining clause is a side whisper.** We already know who we mean. We just add extra information. The two commas work like **brackets**. Remove the clause and the main sentence is still complete.",
+  "scene": {
+   "where": "Ploy tells a foreign friend about her family.",
+   "lines": [
+    {
+     "who": "Ploy",
+     "en": "My dad, [who's 70 now], still goes jogging every morning."
+    },
+    {
+     "who": "Sam",
+     "en": "Wow. Where does he run?"
+    },
+    {
+     "who": "Ploy",
+     "en": "Lumpini Park, [which is] about ten minutes from our house."
+    },
+    {
+     "who": "Sam",
+     "en": "And your mom?"
+    },
+    {
+     "who": "Ploy",
+     "en": "She sleeps in, [which] I totally get.",
+     "th": "= She wakes up late, and I really understand that."
+    }
+   ]
+  },
+  "picture": {
+   "diagram": {
+    "type": "morph",
+    "rows": [
+     {
+      "s": "My dad still goes jogging .",
+      "note": "Complete: only one dad"
+     },
+     {
+      "s": "My dad *,_who's_70_now_, still goes jogging .",
+      "note": "Extra info in commas"
+     },
+     {
+      "s": "My dad still goes jogging .",
+      "note": "Remove it: still fine"
+     },
+     {
+      "s": "She sleeps in *,_which_I_totally_get .",
+      "note": "which = the whole idea"
+     }
+    ]
+   },
+   "steps": [
+    "Ploy has only one dad. We don't need to pick which dad, so the main sentence is complete from the start.",
+    "The fact 'he's 70 now' slips in like a whisper. The commas before and after work as brackets. In speech, you pause a little.",
+    "Pull out the part in brackets, and the sentence still stands. This is how you check that a clause is non-defining.",
+    "which after a comma can also point back to the whole event. It's like saying 'and that...' to add a comment at the end."
+   ]
+  },
+  "contrast": [
+   {
+    "a": "My sister [who lives in Phuket] is a nurse.",
+    "af": "**It picks which sister.** So I have more than one sister.",
+    "b": "My sister, [who lives in Phuket], is a nurse.",
+    "bf": "**I have one sister.** Living in Phuket is just extra info.",
+    "tip": "Two commas can change how many sisters you have."
+   },
+   {
+    "a": "The staff [who worked late] got a bonus.",
+    "af": "**Only the ones who stayed late** got a bonus.",
+    "b": "The staff, [who worked late], got a bonus.",
+    "bf": "**Everyone got a bonus**, and everyone stayed late."
+   },
+   {
+    "a": "He passed the test, [which] surprised everyone.",
+    "af": "**which points to the whole event.** The fact that he passed surprised everyone.",
+    "b": "He passed the test [that] surprised everyone.",
+    "bf": "**that picks a test:** the test that surprised everyone."
+   }
+  ],
+  "notice": {
+   "examples": [
+    {
+     "en": "Our CEO, [who] rarely gives interviews, spoke on TV last night."
+    },
+    {
+     "en": "I finally read Atomic Habits, [which] everyone kept recommending."
+    },
+    {
+     "en": "We stayed in Nan, [where] it was surprisingly cool."
+    },
+    {
+     "en": "The meeting ran two hours over, [which] was a nightmare.",
+     "th": "= The meeting lasted two hours longer than planned."
+    },
+    {
+     "en": "Ken, [whose] dog I'm looking after, is in Japan.",
+     "th": "= I'm taking care of Ken's dog."
+    }
+   ],
+   "form": [
+    {
+     "label": "People",
+     "pattern": "Name, [who] ..., verb"
+    },
+    {
+     "label": "Things / whole event",
+     "pattern": "..., [which] ..."
+    },
+    {
+     "label": "No that / don't drop who",
+     "pattern": "My boss, [who] is from Lyon, ..."
+    }
+   ],
+   "tip": "It's extra information, not the name of the thing, so commas separate it. Native speakers don't use that here. You see this more in writing. In speech, people often use two sentences instead."
+  },
+  "traps": [
+   {
+    "wrong": "My mother, that is a teacher, loves gardening.",
+    "right": "My mother, [who] is a teacher, loves gardening.",
+    "why": "After a comma, don't use that. Use who for people and which for things."
+   },
+   {
+    "wrong": "Bangkok which is very hot is my hometown.",
+    "right": "Bangkok, [which] is very hot, is my hometown.",
+    "why": "There's only one Bangkok, so nothing to pick. You need commas, or it sounds like there are many Bangkoks."
+   },
+   {
+    "wrong": "I missed the bus, it made me late.",
+    "right": "I missed the bus, [which] made me late.",
+    "why": "You can't join two sentences with just a comma. Use which to point back to the whole event."
+   }
+  ],
+  "practice": [
+   {
+    "type": "feel",
+    "en": "My brother, who works in Dubai, is visiting next week.",
+    "options": [
+     "I have several brothers. The one in Dubai is coming.",
+     "I have one brother, and I'm adding that he works in Dubai.",
+     "My brother is going to Dubai next week."
+    ],
+    "answer": 1,
+    "why": "Two commas mean extra info, so I have only one brother."
+   },
+   {
+    "type": "choose",
+    "q": "Say the train was late, and that made you miss the meeting.",
+    "options": [
+     "The train was late, which made me miss the meeting.",
+     "The train was late, that made me miss the meeting.",
+     "The train was late which it made me miss the meeting."
+    ],
+    "answer": 0,
+    "why": "which points back to the whole event, and it comes after a comma."
+   },
+   {
+    "type": "choose",
+    "q": "Talk about Chiang Rai and add that your wife was born there.",
+    "options": [
+     "We went to Chiang Rai where my wife was born.",
+     "We went to Chiang Rai, that my wife was born.",
+     "We went to Chiang Rai, where my wife was born."
+    ],
+    "answer": 2,
+    "why": "There's only one Chiang Rai. Where she was born is extra info, so use a comma + where."
+   },
+   {
+    "type": "feel",
+    "en": "The players who were injured missed the final.",
+    "options": [
+     "All the players were injured.",
+     "Only the injured players missed the final.",
+     "Nobody missed the final."
+    ],
+    "answer": 1,
+    "why": "No commas means it picks a group: only the injured ones."
+   },
+   {
+    "type": "build",
+    "q": "Say your boss, who is Japanese, speaks great Thai.",
+    "words": [
+     "my",
+     "boss",
+     "who's",
+     "Japanese",
+     "speaks",
+     "great",
+     "Thai"
+    ],
+    "answer": "My boss, who's Japanese, speaks great Thai.",
+    "why": "You have one boss. Their nationality is extra info inside commas."
+   },
+   {
+    "type": "choose",
+    "q": "Say you forgot your password, and that was so embarrassing.",
+    "options": [
+     "I forgot my password, which was so embarrassing.",
+     "I forgot my password which was so embarrassing it.",
+     "I forgot my password, what was so embarrassing."
+    ],
+    "answer": 0,
+    "why": "which points to the whole event: forgetting the password."
+   },
+   {
+    "type": "build",
+    "q": "Say he didn't reply, and that's really weird.",
+    "words": [
+     "he",
+     "didn't",
+     "reply",
+     "which",
+     "is",
+     "really",
+     "weird"
+    ],
+    "answer": "He didn't reply, which is really weird.",
+    "why": "which after a comma comments on the whole event."
+   }
+  ]
+ },
+ {
+  "id": "s7-03",
+  "title": "Other relative structures",
+  "th": "where, when, whose, what: place, time, owner, 'the thing'",
+  "core": "**Each linking word points in a different way.** where points to a place, when to a time, whose to an owner. what means **'the thing that'** wrapped into one word. After these words, use normal word order, not question order.",
+  "scene": {
+   "where": "A couple walks past an old café near Siam.",
+   "lines": [
+    {
+     "who": "Tee",
+     "en": "That's the café [where we met]."
+    },
+    {
+     "who": "Fon",
+     "en": "I remember the day [when you spilled] latte on my laptop."
+    },
+    {
+     "who": "Tee",
+     "en": "Hey, I'm the guy [whose] clumsiness got us together.",
+     "th": "= My clumsiness is the reason we started dating."
+    },
+    {
+     "who": "Fon",
+     "en": "True. [What I don't get] is why I still let you hold my coffee.",
+     "th": "= The thing I don't understand is..."
+    }
+   ]
+  },
+  "picture": {
+   "diagram": {
+    "type": "cards",
+    "items": [
+     {
+      "h": "the café [where] we met",
+      "p": "where = at which place. It points to a place (= in which).",
+      "at": 0
+     },
+     {
+      "h": "the day [when] you spilled it",
+      "p": "when = at which time. It points to a time.",
+      "at": 1
+     },
+     {
+      "h": "the guy [whose] laptop broke",
+      "p": "whose = his / her. It shows who owns something.",
+      "at": 2
+     },
+     {
+      "h": "[what] I need = the thing that I need",
+      "p": "what wraps 'the thing that' into one word. No noun before it.",
+      "at": 3
+     }
+    ]
+   },
+   "steps": [
+    "where opens a door to a place. The noun before it is a place, like café, city or office. Then you say what happened there.",
+    "when does the same for time: the day, the year, the moment. Then a normal event follows.",
+    "whose is like his/her/its, but it links. 'That guy, his laptop broke' becomes the guy whose laptop broke.",
+    "what has no noun before it, because it already contains 'the thing that'. It's great at the start of a sentence for emphasis."
+   ]
+  },
+  "contrast": [
+   {
+    "a": "This is the hotel [where] we stayed.",
+    "af": "**where sounds natural** and smooth in speech.",
+    "b": "This is the hotel [that] we stayed in.",
+    "bf": "**that + in at the end.** Same meaning, but you need the preposition at the end."
+   },
+   {
+    "a": "[What] she said made sense.",
+    "af": "**The thing she said.** There's no noun before it, so what does the job.",
+    "b": "The thing [that] she said made sense.",
+    "bf": "**Same meaning**, but longer. Use it to stress 'that one thing'."
+   },
+   {
+    "a": "I know [where she lives].",
+    "af": "**Normal order:** subject before verb. It's information inside a sentence.",
+    "b": "Where [does she live]?",
+    "bf": "**A direct question.** Only here do you swap the order and add does."
+   }
+  ],
+  "notice": {
+   "examples": [
+    {
+     "en": "Do you remember the year [when] everyone worked from home?"
+    },
+    {
+     "en": "I need a job [where] I can grow."
+    },
+    {
+     "en": "That's the client [whose] email I forgot to answer."
+    },
+    {
+     "en": "[What] really matters is the deadline."
+    },
+    {
+     "en": "Just tell me [what] you want."
+    }
+   ],
+   "form": [
+    {
+     "label": "Place",
+     "pattern": "the place [where] + subject + verb"
+    },
+    {
+     "label": "Time",
+     "pattern": "the time [when] + subject + verb"
+    },
+    {
+     "label": "Owner",
+     "pattern": "the person [whose] + noun + verb"
+    },
+    {
+     "label": "'The thing that' (no noun)",
+     "pattern": "[What] + subject + verb + is ..."
+    }
+   ],
+   "tip": "All of these are followed by normal 'subject + verb' order, because we aren't asking. We're describing. Only real questions swap the order."
+  },
+  "traps": [
+   {
+    "wrong": "I don't know where does he work.",
+    "right": "I don't know [where he works].",
+    "why": "It isn't a question, so no does and no swapped order."
+   },
+   {
+    "wrong": "The thing what I want is a break.",
+    "right": "[What] I want is a break.",
+    "why": "what already includes 'the thing', so you can't use both. Choose one: The thing that... or What..."
+   },
+   {
+    "wrong": "The man who his car was stolen called the police.",
+    "right": "The man [whose] car was stolen called the police.",
+    "why": "who + his must become one word: whose."
+   }
+  ],
+  "practice": [
+   {
+    "type": "choose",
+    "q": "Say this is the shop where you bought your shoes.",
+    "options": [
+     "This is the shop when I bought my shoes.",
+     "This is the shop where did I buy my shoes.",
+     "This is the shop where I bought my shoes."
+    ],
+    "answer": 2,
+    "why": "For a place, use where, with normal word order."
+   },
+   {
+    "type": "choose",
+    "q": "Ask a friend if they know what time the meeting starts.",
+    "options": [
+     "Do you know what time does the meeting start?",
+     "Do you know what time starts the meeting?",
+     "Do you know what time the meeting starts?"
+    ],
+    "answer": 2,
+    "why": "It's a question inside a sentence. After what time, use normal order."
+   },
+   {
+    "type": "feel",
+    "en": "What I love about this city is the food.",
+    "options": [
+     "Asking what you like about the city",
+     "Stressing that the food is the thing you love most",
+     "Saying you don't like the food"
+    ],
+    "answer": 1,
+    "why": "What ... is ... is a structure for emphasis. It sets up the point before you say it."
+   },
+   {
+    "type": "choose",
+    "q": "Talk about a colleague whose baby was just born.",
+    "options": [
+     "She's the one whose baby was just born.",
+     "She's the one who baby was just born.",
+     "She's the one which baby was just born."
+    ],
+    "answer": 0,
+    "why": "For an owner, use whose + noun."
+   },
+   {
+    "type": "feel",
+    "en": "I'll never forget the moment when they called my name.",
+    "options": [
+     "Asking when they called your name",
+     "The place where your name was called",
+     "The time your name was called is a moment you remember clearly"
+    ],
+    "answer": 2,
+    "why": "when after the moment points to that point in time."
+   },
+   {
+    "type": "build",
+    "q": "Ask someone to tell you what happened.",
+    "words": [
+     "tell",
+     "me",
+     "what",
+     "happened"
+    ],
+    "answer": "Tell me what happened.",
+    "why": "what = the thing that, and it's the subject of happened."
+   },
+   {
+    "type": "build",
+    "q": "Say this is the office where you started your career.",
+    "words": [
+     "this",
+     "is",
+     "the",
+     "office",
+     "where",
+     "I",
+     "started",
+     "my",
+     "career"
+    ],
+    "answer": "This is the office where I started my career.",
+    "why": "where points to a place, then subject + verb."
+   }
+  ]
+ },
+ {
+  "id": "s7-04",
+  "title": "Question words with '-ever'",
+  "th": "whatever, whoever, wherever: any one is fine",
+  "core": "**-ever opens every door.** what points to one thing, but whatever means **'anything, it doesn't matter which'**. The choices have no limit.",
+  "scene": {
+   "where": "Two friends plan Friday evening. One of them is very tired.",
+   "lines": [
+    {
+     "who": "Joe",
+     "en": "What do you want for dinner?"
+    },
+    {
+     "who": "Nam",
+     "en": "[Whatever]. I'm too tired to choose."
+    },
+    {
+     "who": "Joe",
+     "en": "OK, we can go [wherever] has parking."
+    },
+    {
+     "who": "Nam",
+     "en": "Sure. And [whoever] gets there first orders."
+    },
+    {
+     "who": "Joe",
+     "en": "Deal. Call me [whenever] you're ready.",
+     "th": "Deal = OK, agreed."
+    }
+   ]
+  },
+  "picture": {
+   "diagram": {
+    "type": "sets",
+    "groups": [
+     {
+      "label": "[what] you want",
+      "n": 6,
+      "pick": [
+       2
+      ],
+      "ring": true,
+      "note": "The one thing you want",
+      "at": 0
+     },
+     {
+      "label": "[whatever] you want",
+      "n": 6,
+      "pick": [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5
+      ],
+      "note": "Any of them is OK",
+      "at": 1
+     },
+     {
+      "label": "[whoever] gets there first",
+      "n": 4,
+      "pick": [
+       0,
+       1,
+       2,
+       3
+      ],
+      "note": "Anyone, not known yet",
+      "at": 2
+     },
+     {
+      "label": "[whenever] you're ready",
+      "n": 5,
+      "pick": [
+       0,
+       1,
+       2,
+       3,
+       4
+      ],
+      "note": "Any time",
+      "at": 3
+     }
+    ]
+   },
+   "steps": [
+    "what you want points to one thing: the thing you really want. We just don't know what it is yet.",
+    "Add -ever and every item lights up at once. It means 'I don't care which one'. Anything you choose is OK.",
+    "whoever is for a person we don't know yet: 'any person who...'. It can be a subject or an object.",
+    "whenever and wherever do the same for time and place. whenever can also mean 'every time that'."
+   ]
+  },
+  "contrast": [
+   {
+    "a": "Eat [what] you want.",
+    "af": "**Eat the thing you want.** It points to what you've already chosen in your head.",
+    "b": "Eat [whatever] you want.",
+    "bf": "**Eat anything at all.** No limits, fully open.",
+    "tip": "-ever adds the feeling of 'no limits'."
+   },
+   {
+    "a": "Call me [when] you land.",
+    "af": "**Call when the plane lands.** One clear moment.",
+    "b": "Call me [whenever] you need help.",
+    "bf": "**Call any time you need help.** Every time, no time limit."
+   },
+   {
+    "a": "[Whatever].",
+    "af": "**A one-word reply.** With a bored tone it sounds like 'I don't care' and can be rude.",
+    "b": "[Whatever] works for you.",
+    "bf": "**Polite.** Whatever is easy for you is fine.",
+    "tip": "Saying just 'Whatever' to your boss or a client sounds like you don't care. Use the full sentence."
+   }
+  ],
+  "notice": {
+   "examples": [
+    {
+     "en": "Sit [wherever] you like."
+    },
+    {
+     "en": "[Whoever] took my charger, please bring it back."
+    },
+    {
+     "en": "Pick [whichever] date works best."
+    },
+    {
+     "en": "[Whenever] I fly, I get a headache."
+    },
+    {
+     "en": "[However] hard it gets, don't quit."
+    }
+   ],
+   "form": [
+    {
+     "label": "Anything / anyone",
+     "pattern": "[whatever] · [whoever] + subject + verb"
+    },
+    {
+     "label": "Any place / any time",
+     "pattern": "[wherever] · [whenever] + subject + verb"
+    },
+    {
+     "label": "Any one (from a set)",
+     "pattern": "[whichever] + noun"
+    },
+    {
+     "label": "No matter how...",
+     "pattern": "[however] + adjective + subject + verb"
+    }
+   ],
+   "tip": "-ever comes from 'ever', meaning at any time, in any case. Add it to a question word and it means 'every answer to this question is OK'. So it's no longer a question, and you don't swap the word order."
+  },
+  "traps": [
+   {
+    "wrong": "Whatever do you want is fine.",
+    "right": "[Whatever you want] is fine.",
+    "why": "It isn't a question, so no do and no swapped order."
+   },
+   {
+    "wrong": "No matter you say, I'll go.",
+    "right": "[Whatever] you say, I'll go.",
+    "why": "No matter needs what after it (No matter what you say), or just use Whatever."
+   },
+   {
+    "wrong": "However the weather, we'll play.",
+    "right": "[Whatever] the weather, we'll play.",
+    "why": "However goes with an adjective (however hot). Before a noun, use Whatever."
+   }
+  ],
+  "practice": [
+   {
+    "type": "choose",
+    "q": "Tell a guest they can sit anywhere.",
+    "options": [
+     "Sit wherever you like.",
+     "Sit where you like it.",
+     "Sit wherever do you like."
+    ],
+    "answer": 0,
+    "why": "Any place, no limit: wherever + normal word order."
+   },
+   {
+    "type": "feel",
+    "en": "Whenever I hear this song, I think of college.",
+    "options": [
+     "One time I heard this song",
+     "Every time I hear this song",
+     "Asking when you heard this song"
+    ],
+    "answer": 1,
+    "why": "whenever = every time that."
+   },
+   {
+    "type": "choose",
+    "q": "Announce that whoever parked in front of the gate should move.",
+    "options": [
+     "Who parked in front of the gate, please move.",
+     "Whatever parked in front of the gate, please move.",
+     "Whoever parked in front of the gate, please move."
+    ],
+    "answer": 2,
+    "why": "You don't know who it is, so use whoever."
+   },
+   {
+    "type": "feel",
+    "en": "Order whatever you want. It's on me.",
+    "options": [
+     "Order anything, no limit. I'm paying.",
+     "You can order only one thing.",
+     "Asking what you want to order"
+    ],
+    "answer": 0,
+    "why": "whatever opens every choice. 'It's on me' means I'll pay."
+   },
+   {
+    "type": "choose",
+    "q": "Say that no matter how busy you are, you work out every day.",
+    "options": [
+     "Whatever busy I am, I work out every day.",
+     "However busy I am, I work out every day.",
+     "However busy am I, I work out every day."
+    ],
+    "answer": 1,
+    "why": "however + adjective + subject + verb (no swap)."
+   },
+   {
+    "type": "build",
+    "q": "Tell someone to take any one they like.",
+    "words": [
+     "take",
+     "whichever",
+     "one",
+     "you",
+     "like"
+    ],
+    "answer": "Take whichever one you like.",
+    "why": "Use whichever when choosing from the options in front of you."
+   },
+   {
+    "type": "build",
+    "q": "Invite someone to come over any time that's convenient.",
+    "words": [
+     "come",
+     "over",
+     "whenever",
+     "it's",
+     "convenient"
+    ],
+    "answer": "Come over whenever it's convenient.",
+    "why": "whenever = any time."
+   }
+  ]
+ },
+ {
+  "id": "s7-05",
+  "title": "Adjectives",
+  "th": "Adjectives go before the noun, ordered by how permanent they are",
+  "core": "**The more a word describes what the thing really is, the closer it stands to the noun.** Opinions can change, so they go farthest away. Material or type is the thing's true nature, so it **sits right next to the noun**.",
+  "scene": {
+   "where": "Pim lost her bag at the airport. She's reporting it to a staff member.",
+   "lines": [
+    {
+     "who": "Staff",
+     "en": "Can you describe the bag?"
+    },
+    {
+     "who": "Pim",
+     "en": "It's a [small black leather] backpack."
+    },
+    {
+     "who": "Staff",
+     "en": "Anything inside that stands out?",
+     "th": "= Is there anything special or easy to notice inside?"
+    },
+    {
+     "who": "Pim",
+     "en": "A [lovely old Japanese] camera. It was my grandpa's."
+    },
+    {
+     "who": "Staff",
+     "en": "Got it. I'm sure it's [safe]."
+    }
+   ]
+  },
+  "picture": {
+   "diagram": {
+    "type": "morph",
+    "rows": [
+     {
+      "s": "a backpack",
+      "note": "Start with the noun"
+     },
+     {
+      "s": "a *leather backpack",
+      "note": "Material: closest"
+     },
+     {
+      "s": "a *black leather backpack",
+      "note": "Color: fixed, not core"
+     },
+     {
+      "s": "a *small black leather backpack",
+      "note": "Size: compared to what?"
+     },
+     {
+      "s": "a *cute small black leather backpack",
+      "note": "Opinion: farthest away"
+     }
+    ]
+   },
+   "steps": [
+    "Start with just backpack. It's the center. Every adjective attaches to it from the front.",
+    "leather is what it is made of. Change the material and it's a different bag, so it sits closest to the noun.",
+    "black is a fact you can see, but it's less basic than the material, so it moves one place out.",
+    "small is a comparison. Small for one person may be big for another. The more relative a word is, the farther it goes.",
+    "cute is pure opinion. Others may not agree, so it goes first. In real life, two or three adjectives are enough."
+   ]
+  },
+  "contrast": [
+   {
+    "a": "a [beautiful old] house",
+    "af": "**Natural order.** Opinion first, fact after.",
+    "b": "an old beautiful house",
+    "bf": "**Sounds odd.** Native speakers feel it's wrong, even if they don't know the rule.",
+    "tip": "Opinion words (nice, beautiful, awful) always come before fact words."
+   },
+   {
+    "a": "a [cotton] shirt",
+    "af": "**Type / material.** It tells what kind of shirt.",
+    "b": "The shirt is [soft].",
+    "bf": "**Adjective after be.** It describes something we already know."
+   },
+   {
+    "a": "two [Italian] chefs",
+    "af": "**Adjectives don't take -s**, even when the noun is plural.",
+    "b": "two Italians chefs",
+    "bf": "**Wrong.** Adjectives don't change for number."
+   }
+  ],
+  "notice": {
+   "examples": [
+    {
+     "en": "We stayed in a [tiny wooden] cabin."
+    },
+    {
+     "en": "She bought a [gorgeous red] dress."
+    },
+    {
+     "en": "It's a [nice quiet] neighborhood."
+    },
+    {
+     "en": "The soup smells [amazing]."
+    },
+    {
+     "en": "I need a [long plastic] container."
+    }
+   ],
+   "form": [
+    {
+     "label": "Normal position",
+     "pattern": "a [big] room · [old] friends"
+    },
+    {
+     "label": "After linking verbs",
+     "pattern": "It [is / looks / smells / feels] + adjective"
+    },
+    {
+     "label": "Order (far → close)",
+     "pattern": "opinion · size · age · shape · color · origin · material + noun"
+    }
+   ],
+   "tip": "Don't memorize the whole list. Just ask yourself: 'Which word is an opinion, and which is the thing's true nature?' Opinion goes first, true nature goes next to the noun. That works almost every time."
+  },
+  "traps": [
+   {
+    "wrong": "a bag black",
+    "right": "a [black] bag",
+    "why": "Thai puts the adjective after the noun (bag black), but English puts it before the noun."
+   },
+   {
+    "wrong": "They are beautifuls.",
+    "right": "They are [beautiful].",
+    "why": "Adjectives have no plural form, no matter how many things there are."
+   },
+   {
+    "wrong": "a leather small bag",
+    "right": "a [small leather] bag",
+    "why": "Material is the bag's true nature, so it sits next to the noun. Size moves further forward."
+   }
+  ],
+  "practice": [
+   {
+    "type": "choose",
+    "q": "Describe the table you just bought.",
+    "options": [
+     "a lovely round wooden table",
+     "a wooden round lovely table",
+     "a round lovely wooden table"
+    ],
+    "answer": 0,
+    "why": "Opinion (lovely) → shape (round) → material (wooden) next to the noun."
+   },
+   {
+    "type": "feel",
+    "en": "a Thai silk scarf",
+    "q": "Why does silk come after Thai?",
+    "options": [
+     "It's in alphabetical order.",
+     "Any order is fine.",
+     "silk is the material, its true nature, so it sits closest to the noun."
+    ],
+    "answer": 2,
+    "why": "Origin (Thai) comes before material (silk), because material is more permanent."
+   },
+   {
+    "type": "choose",
+    "q": "Say the food looks tasty.",
+    "options": [
+     "The food looks deliciously.",
+     "The food looks delicious.",
+     "The food delicious looks."
+    ],
+    "answer": 1,
+    "why": "After look (meaning 'seem'), use an adjective."
+   },
+   {
+    "type": "feel",
+    "en": "an ugly new sofa",
+    "options": [
+     "The speaker thinks the new sofa is ugly.",
+     "A beautiful old sofa",
+     "A new sofa everyone likes"
+    ],
+    "answer": 0,
+    "why": "ugly is the speaker's opinion, so it comes first."
+   },
+   {
+    "type": "build",
+    "q": "Say she has a small white cat.",
+    "words": [
+     "she",
+     "has",
+     "a",
+     "small",
+     "white",
+     "cat"
+    ],
+    "answer": "She has a small white cat.",
+    "why": "Size comes before color."
+   },
+   {
+    "type": "choose",
+    "q": "Say you have two Korean friends.",
+    "options": [
+     "I have two Koreans friends.",
+     "I have two friends Korean.",
+     "I have two Korean friends."
+    ],
+    "answer": 2,
+    "why": "The adjective goes before the noun and takes no -s."
+   },
+   {
+    "type": "build",
+    "q": "Say you rented a beautiful new apartment.",
+    "words": [
+     "we",
+     "rented",
+     "a",
+     "beautiful",
+     "new",
+     "apartment"
+    ],
+    "answer": "We rented a beautiful new apartment.",
+    "why": "Opinion comes before age."
+   }
+  ]
+ },
+ {
+  "id": "s7-06",
+  "title": "Gradable and non-gradable adjectives",
+  "th": "Words you can turn up or down, and words already at the end",
+  "core": "**Some adjectives are points on a line you can move** (cold, tired), so you can add very. Others **are already at the end of the line** (freezing, exhausted). You can't go further, so very doesn't work. Use absolutely.",
+  "scene": {
+   "where": "Two friends leave a cinema where the air conditioning was very strong.",
+   "lines": [
+    {
+     "who": "Ice",
+     "en": "Was it just me, or was it [really cold] in there?",
+     "th": "= Did only I feel it, or was it really cold?"
+    },
+    {
+     "who": "Ton",
+     "en": "Cold? It was [absolutely freezing]."
+    },
+    {
+     "who": "Ice",
+     "en": "The movie was [pretty good], though."
+    },
+    {
+     "who": "Ton",
+     "en": "Good? The ending was [amazing]."
+    }
+   ]
+  },
+  "picture": {
+   "diagram": {
+    "type": "scale",
+    "left": "a little cold",
+    "right": "extreme",
+    "title": "cold → freezing",
+    "items": [
+     {
+      "v": 0.25,
+      "label": "a bit cold",
+      "note": "can turn down",
+      "at": 0
+     },
+     {
+      "v": 0.5,
+      "label": "cold",
+      "note": "middle of the line",
+      "at": 0
+     },
+     {
+      "v": 0.75,
+      "label": "very cold",
+      "note": "can turn up",
+      "at": 1
+     },
+     {
+      "v": 0.98,
+      "label": "freezing",
+      "note": "the very end",
+      "at": 2
+     },
+     {
+      "v": 0.98,
+      "label": "absolutely freezing",
+      "note": "really the end",
+      "at": 3
+     }
+    ]
+   },
+   "steps": [
+    "cold is a point in the middle of the line. It can move. You can turn it down (a bit cold).",
+    "Or you can turn it up (very cold, really cold). Words like this are called gradable.",
+    "freezing is already at the end of the line. It already means very cold, so you can't add very on top.",
+    "To stress an end word, use a word that means 'really, completely', like absolutely, totally or completely."
+   ]
+  },
+  "contrast": [
+   {
+    "a": "I'm [very tired].",
+    "af": "**Very tired.** Still on the line, can go higher.",
+    "b": "I'm [absolutely exhausted].",
+    "bf": "**Totally out of energy.** The end of the line, much stronger.",
+    "tip": "Common pairs: tired/exhausted, hungry/starving, good/amazing, bad/awful, big/huge."
+   },
+   {
+    "a": "The view was [very nice].",
+    "af": "**Nice.** Plain and polite.",
+    "b": "The view was [stunning].",
+    "bf": "**So beautiful it shocks you.** Native speakers love end words when they're excited."
+   },
+   {
+    "a": "This is [really] important.",
+    "af": "**really works with both types.** important is gradable.",
+    "b": "This is [really] essential.",
+    "bf": "**really also works with end words.** It's the one word that's always safe."
+   }
+  ],
+  "notice": {
+   "examples": [
+    {
+     "en": "The hotel room was [tiny]."
+    },
+    {
+     "en": "I'm [starving]. Let's eat."
+    },
+    {
+     "en": "That's [completely impossible] by Friday."
+    },
+    {
+     "en": "His speech was [a little long]."
+    },
+    {
+     "en": "Your idea is [absolutely brilliant]."
+    }
+   ],
+   "form": [
+    {
+     "label": "gradable (point on line)",
+     "pattern": "[very / a bit / extremely] + cold, tired, big"
+    },
+    {
+     "label": "non-gradable (the end)",
+     "pattern": "[absolutely / totally / completely] + freezing, perfect"
+    },
+    {
+     "label": "Works with both",
+     "pattern": "[really] + cold / freezing"
+    }
+   ],
+   "tip": "very means 'push further along the line'. If the word is already at the end, you can't push it. absolutely doesn't push. It confirms 'yes, it's really at the end'."
+  },
+  "traps": [
+   {
+    "wrong": "The food was very delicious.",
+    "right": "The food was [absolutely delicious].",
+    "why": "delicious already means very tasty. Native speakers use absolutely or really more than very."
+   },
+   {
+    "wrong": "It's very impossible.",
+    "right": "It's [completely impossible].",
+    "why": "impossible means 0%. It has no levels. Use completely or totally."
+   },
+   {
+    "wrong": "I'm absolutely tired.",
+    "right": "I'm [really tired]. / I'm [absolutely exhausted].",
+    "why": "absolutely goes with end words, not middle words."
+   }
+  ],
+  "practice": [
+   {
+    "type": "choose",
+    "q": "Say you're extremely hungry, as strongly as possible.",
+    "options": [
+     "I'm very starving.",
+     "I'm absolutely hungry.",
+     "I'm absolutely starving."
+    ],
+    "answer": 2,
+    "why": "starving is an end word, so use absolutely."
+   },
+   {
+    "type": "feel",
+    "en": "The test was absolutely impossible.",
+    "options": [
+     "The test was a little hard.",
+     "The test was so hard nobody could do it (exaggerating for effect).",
+     "The test was easy."
+    ],
+    "answer": 1,
+    "why": "impossible + absolutely = the very end of 'difficult'."
+   },
+   {
+    "type": "choose",
+    "q": "Say the meeting room is a little hot.",
+    "options": [
+     "It's a bit hot in here.",
+     "It's a bit boiling in here.",
+     "It's absolutely hot in here."
+    ],
+    "answer": 0,
+    "why": "hot is in the middle of the line, so you can turn it down with a bit."
+   },
+   {
+    "type": "feel",
+    "en": "Wow, your apartment is huge.",
+    "options": [
+     "A little big",
+     "Too small",
+     "So big that I'm impressed"
+    ],
+    "answer": 2,
+    "why": "huge is the end of the line for big."
+   },
+   {
+    "type": "choose",
+    "q": "Say last night's concert was fantastic.",
+    "options": [
+     "The concert was absolutely fantastic.",
+     "The concert was very fantastic.",
+     "The concert was fairly fantastic."
+    ],
+    "answer": 0,
+    "why": "fantastic is an end word. Stress it with absolutely."
+   },
+   {
+    "type": "build",
+    "q": "Say you're really exhausted after today.",
+    "words": [
+     "I'm",
+     "really",
+     "exhausted",
+     "after",
+     "today"
+    ],
+    "answer": "I'm really exhausted after today.",
+    "why": "really works with end words."
+   },
+   {
+    "type": "build",
+    "q": "Say that movie was terrible.",
+    "words": [
+     "that",
+     "movie",
+     "was",
+     "absolutely",
+     "awful"
+    ],
+    "answer": "That movie was absolutely awful.",
+    "why": "awful = bad at the end of the line, so use absolutely."
+   }
+  ]
+ },
+ {
+  "id": "s7-07",
+  "title": "Comparative adjectives",
+  "th": "Put two things on one line and see which is higher",
+  "core": "**A comparative puts two things on the same ruler** and says one is **further along** that line. You can also say if the gap is big (much) or small (a bit).",
+  "scene": {
+   "where": "Beam is choosing between two condos.",
+   "lines": [
+    {
+     "who": "Beam",
+     "en": "The one in Ari is [nicer], but it's [more expensive]."
+    },
+    {
+     "who": "Gift",
+     "en": "How much [more expensive]?"
+    },
+    {
+     "who": "Beam",
+     "en": "[Much more]. Like 5,000 a month."
+    },
+    {
+     "who": "Gift",
+     "en": "But it's [closer] to your office, right?"
+    },
+    {
+     "who": "Beam",
+     "en": "Only [a bit closer]. Honestly, the other one is [better] value.",
+     "th": "better value = you get more for your money"
+    }
+   ]
+  },
+  "picture": {
+   "diagram": {
+    "type": "scale",
+    "left": "cheap",
+    "right": "expensive",
+    "title": "Monthly rent",
+    "items": [
+     {
+      "v": 0.35,
+      "label": "Bang Sue condo",
+      "note": "starting point",
+      "at": 0
+     },
+     {
+      "v": 0.45,
+      "label": "a bit more expensive",
+      "note": "small gap",
+      "tone": "ink",
+      "at": 1
+     },
+     {
+      "v": 0.85,
+      "label": "Ari condo: much more expensive",
+      "note": "big gap",
+      "at": 2
+     }
+    ]
+   },
+   "steps": [
+    "First, put the first condo on the price line. This is the point we compare with. It isn't good or bad by itself.",
+    "If the other place is just a little to the right, we say a bit / slightly more expensive.",
+    "The Ari condo is much further away, so it's much / a lot more expensive. English can show the size of the gap, not just who wins."
+   ]
+  },
+  "contrast": [
+   {
+    "a": "This one is [cheaper].",
+    "af": "**Cheaper.** It doesn't say by how much.",
+    "b": "This one is [way cheaper].",
+    "bf": "**A lot cheaper.** way is casual and sounds very natural.",
+    "tip": "Gap words: slightly / a bit / a little < much / a lot / way / far"
+   },
+   {
+    "a": "My new job is [better].",
+    "af": "**Better** than the old job we both know about.",
+    "b": "My new job is [better than] my old one.",
+    "bf": "**Name what you compare with** using than."
+   },
+   {
+    "a": "She's [taller than me].",
+    "af": "**Normal speech.** Use me after than.",
+    "b": "She's [taller than I am].",
+    "bf": "**Full form.** Sounds neater. Just 'than I' sounds stiff."
+   }
+  ],
+  "notice": {
+   "examples": [
+    {
+     "en": "Traffic is [worse] on Fridays."
+    },
+    {
+     "en": "The new update is [a lot faster]."
+    },
+    {
+     "en": "Can you make it [a bit shorter]?"
+    },
+    {
+     "en": "Online courses are [more flexible than] classes."
+    },
+    {
+     "en": "I feel [healthier] since I quit sugar."
+    }
+   ],
+   "form": [
+    {
+     "label": "Short words (1 syllable / -y)",
+     "pattern": "cheap → cheap[er] · busy → bus[ier] · big → big[ger]"
+    },
+    {
+     "label": "Long words",
+     "pattern": "[more] expensive · [more] comfortable"
+    },
+    {
+     "label": "Irregular",
+     "pattern": "good → [better] · bad → [worse] · far → [farther]"
+    },
+    {
+     "label": "Size of the gap",
+     "pattern": "[much / a bit] + comparative + than"
+    }
+   ],
+   "tip": "Short words take -er because it's easy to say. Long words with -er get too long and hard to say (expensiver), so we put more in front instead. Your ear will tell you."
+  },
+  "traps": [
+   {
+    "wrong": "This phone is more cheaper.",
+    "right": "This phone is [cheaper].",
+    "why": "-er and more mean the same thing. Don't use both."
+   },
+   {
+    "wrong": "Bangkok is hotter Chiang Mai.",
+    "right": "Bangkok is [hotter than] Chiang Mai.",
+    "why": "You need than to name what you compare with. Thai uses one word for this, but English splits it into -er + than."
+   },
+   {
+    "wrong": "It's very better now.",
+    "right": "It's [much better] now.",
+    "why": "With comparatives, use much / a lot / far for the gap, not very."
+   }
+  ],
+  "practice": [
+   {
+    "type": "choose",
+    "q": "Say the new app is a lot easier to use.",
+    "options": [
+     "The new app is very easier.",
+     "The new app is much easier.",
+     "The new app is more easier."
+    ],
+    "answer": 1,
+    "why": "much shows the size of the gap with a comparative."
+   },
+   {
+    "type": "feel",
+    "en": "This route is slightly longer.",
+    "options": [
+     "A lot longer",
+     "Shorter",
+     "A little longer"
+    ],
+    "answer": 2,
+    "why": "slightly = a small gap on the line."
+   },
+   {
+    "type": "choose",
+    "q": "Say today's weather is worse than yesterday's.",
+    "options": [
+     "The weather is worse than yesterday.",
+     "The weather is badder than yesterday.",
+     "The weather is more bad than yesterday."
+    ],
+    "answer": 0,
+    "why": "bad → worse is irregular."
+   },
+   {
+    "type": "feel",
+    "en": "Her presentation was way better than mine.",
+    "options": [
+     "A little better",
+     "Much, much better (casual)",
+     "About the same"
+    ],
+    "answer": 1,
+    "why": "way + comparative = a big gap."
+   },
+   {
+    "type": "choose",
+    "q": "Say this sofa is more comfortable.",
+    "options": [
+     "This sofa is more comfortable.",
+     "This sofa is comfortabler.",
+     "This sofa is most comfortable."
+    ],
+    "answer": 0,
+    "why": "Long words use more."
+   },
+   {
+    "type": "build",
+    "q": "Say your brother is a lot taller than you.",
+    "words": [
+     "my",
+     "brother",
+     "is",
+     "much",
+     "taller",
+     "than",
+     "me"
+    ],
+    "answer": "My brother is much taller than me.",
+    "why": "much shows the gap. In speech, use than me."
+   },
+   {
+    "type": "build",
+    "q": "Ask someone to speak a little slower.",
+    "words": [
+     "can",
+     "you",
+     "speak",
+     "a",
+     "bit",
+     "slower"
+    ],
+    "answer": "Can you speak a bit slower?",
+    "why": "a bit + comparative = move just a little."
+   }
+  ]
+ },
+ {
+  "id": "s7-08",
+  "title": "Two comparatives together",
+  "th": "the more..., the more...: two lines that move together",
+  "core": "**Two sets of 'the + comparative' are two needles tied together.** When the first moves, the second follows. **bigger and bigger** is one needle that keeps moving.",
+  "scene": {
+   "where": "Two friends talk about learning Japanese.",
+   "lines": [
+    {
+     "who": "Mild",
+     "en": "I'm scared to speak Japanese in class."
+    },
+    {
+     "who": "Kai",
+     "en": "[The more] you speak, [the easier] it gets."
+    },
+    {
+     "who": "Mild",
+     "en": "But the lessons are getting [harder and harder]."
+    },
+    {
+     "who": "Kai",
+     "en": "Join our study group. [The more, the merrier].",
+     "th": "= More people make it more fun."
+    }
+   ]
+  },
+  "picture": {
+   "diagram": [
+    {
+     "type": "scale",
+     "left": "speak a little",
+     "right": "speak a lot",
+     "title": "the more you speak",
+     "items": [
+      {
+       "v": 0.2,
+       "label": "speak",
+       "at": 0
+      },
+      {
+       "v": 0.55,
+       "label": "more",
+       "at": 1
+      },
+      {
+       "v": 0.9,
+       "label": "even more",
+       "at": 2
+      }
+     ]
+    },
+    {
+     "type": "scale",
+     "left": "hard",
+     "right": "easy",
+     "title": "the easier it gets",
+     "items": [
+      {
+       "v": 0.2,
+       "label": "hard",
+       "tone": "ink",
+       "at": 0
+      },
+      {
+       "v": 0.55,
+       "label": "easier",
+       "tone": "ink",
+       "at": 1
+      },
+      {
+       "v": 0.9,
+       "label": "much easier",
+       "tone": "ink",
+       "at": 2
+      }
+     ]
+    }
+   ],
+   "steps": [
+    "There are two lines. The top one is how much you speak. The bottom one is how easy it is. At first, both are on the left.",
+    "The top needle moves (the more you speak), and the bottom one follows right away (the easier it gets). This structure shows cause and effect tied together.",
+    "Push the first needle further and the second goes further too. harder and harder is one needle that keeps moving. It shows a change that's happening now."
+   ]
+  },
+  "contrast": [
+   {
+    "a": "[The sooner], [the better].",
+    "af": "**The sooner, the better.** You can drop the subject and verb because they're clear.",
+    "b": "[The sooner] you send it, [the better] it is.",
+    "bf": "**Full form.** Same meaning, but longer and less common."
+   },
+   {
+    "a": "Prices are getting [higher].",
+    "af": "**Going up.** A change.",
+    "b": "Prices are getting [higher and higher].",
+    "bf": "**Going up and not stopping.** It stresses the ongoing change, often with worry."
+   },
+   {
+    "a": "It's getting [more and more expensive].",
+    "af": "**Long word.** Repeat more, use the adjective once.",
+    "b": "It's getting more expensive and more expensive.",
+    "bf": "**Nobody says this.** It's too long."
+   }
+  ],
+  "notice": {
+   "examples": [
+    {
+     "en": "[The longer] you wait, [the harder] it gets."
+    },
+    {
+     "en": "[The more] I learn, [the less] I know."
+    },
+    {
+     "en": "My cat is getting [fatter and fatter]."
+    },
+    {
+     "en": "Rents are [more and more] crazy in this area."
+    },
+    {
+     "en": "Send it over. [The sooner, the better].",
+     "th": "Send it over = send it to me"
+    }
+   ],
+   "form": [
+    {
+     "label": "Cause → effect",
+     "pattern": "[The] + comparative + S + V, [the] + comparative + S + V"
+    },
+    {
+     "label": "Short (set phrases)",
+     "pattern": "[The more, the merrier] · [The sooner, the better]"
+    },
+    {
+     "label": "Ongoing change (short)",
+     "pattern": "[colder and colder]"
+    },
+    {
+     "label": "Ongoing change (long)",
+     "pattern": "[more and more] + adjective"
+    }
+   ],
+   "tip": "Here, the doesn't point to anything. It means something like 'to that degree'. Thai has the exact same pattern: 'ying... ying...'. Match the with ying and you've got it."
+  },
+  "traps": [
+   {
+    "wrong": "More you practice, better you get.",
+    "right": "[The more] you practice, [the better] you get.",
+    "why": "You need the in both halves. Don't leave it out."
+   },
+   {
+    "wrong": "The more you practice, you get better.",
+    "right": "The more you practice, [the better you get].",
+    "why": "The second half must also start with the + comparative, so both halves match."
+   },
+   {
+    "wrong": "It's getting more and more difficulter.",
+    "right": "It's getting [more and more difficult].",
+    "why": "Long words repeat more. Don't add -er."
+   }
+  ],
+  "practice": [
+   {
+    "type": "choose",
+    "q": "Say the later you go to bed, the more tired you feel in the morning.",
+    "options": [
+     "Later I go to bed, more tired I feel.",
+     "The later I go to bed, I feel more tired.",
+     "The later I go to bed, the more tired I feel."
+    ],
+    "answer": 2,
+    "why": "the + comparative in both halves."
+   },
+   {
+    "type": "feel",
+    "en": "The bigger the team, the slower the decisions.",
+    "options": [
+     "Big teams decide faster.",
+     "The bigger the team, the slower it decides.",
+     "Small teams decide slowly."
+    ],
+    "answer": 1,
+    "why": "Two needles tied together: team size goes up, speed goes down."
+   },
+   {
+    "type": "choose",
+    "q": "Complain that the city is getting more and more crowded.",
+    "options": [
+     "The city is getting more and more crowded.",
+     "The city is getting crowdeder and crowdeder.",
+     "The city is getting more crowded and more crowded."
+    ],
+    "answer": 0,
+    "why": "Long words use more and more + the adjective once."
+   },
+   {
+    "type": "feel",
+    "en": "Bring your friends. The more, the merrier.",
+    "options": [
+     "Don't bring too many friends.",
+     "You can bring only one friend.",
+     "More people make it more fun. Everyone's welcome."
+    ],
+    "answer": 2,
+    "why": "A short set phrase: the more people, the better."
+   },
+   {
+    "type": "choose",
+    "q": "Tell a client: the sooner they send the documents, the better.",
+    "options": [
+     "Sooner is better.",
+     "The soon, the good.",
+     "The sooner, the better."
+    ],
+    "answer": 2,
+    "why": "A short set phrase with the + comparative."
+   },
+   {
+    "type": "build",
+    "q": "Say the days are getting longer all the time.",
+    "words": [
+     "the",
+     "days",
+     "are",
+     "getting",
+     "longer",
+     "and",
+     "longer"
+    ],
+    "answer": "The days are getting longer and longer.",
+    "why": "Short words repeat -er and -er to show ongoing change."
+   },
+   {
+    "type": "build",
+    "q": "Say the longer we wait, the more it costs.",
+    "words": [
+     "the",
+     "longer",
+     "we",
+     "wait",
+     "the",
+     "more",
+     "it",
+     "costs"
+    ],
+    "answer": "The longer we wait, the more it costs.",
+    "why": "The first needle is waiting time. The second is the price."
+   }
+  ]
+ },
+ {
+  "id": "s7-09",
+  "title": "'As... as' comparisons",
+  "th": "as...as: two things at the same point on the line",
+  "core": "**as ... as says two things stand at** the same point **on the ruler.** Add not and the other one **doesn't reach** that point. It's a soft way to say 'less than'.",
+  "scene": {
+   "where": "Fah just tried a new restaurant and tells her friend about it.",
+   "lines": [
+    {
+     "who": "Fah",
+     "en": "The new place is [as good as] Jay Fai's, honestly."
+    },
+    {
+     "who": "Ou",
+     "en": "Really? Is it [as expensive]?"
+    },
+    {
+     "who": "Fah",
+     "en": "No, it's [not as expensive as] I expected."
+    },
+    {
+     "who": "Ou",
+     "en": "Then let's go [as soon as] possible."
+    }
+   ]
+  },
+  "picture": {
+   "diagram": {
+    "type": "scale",
+    "left": "not tasty",
+    "right": "the tastiest",
+    "title": "How good is the food?",
+    "items": [
+     {
+      "v": 0.8,
+      "label": "Jay Fai's",
+      "note": "starting point",
+      "at": 0
+     },
+     {
+      "v": 0.8,
+      "label": "new place: as good as",
+      "note": "same point",
+      "tone": "ink",
+      "at": 1
+     },
+     {
+      "v": 0.5,
+      "label": "my cooking: not as good as",
+      "note": "doesn't reach it",
+      "tone": "muted",
+      "at": 2
+     }
+    ]
+   },
+   "steps": [
+    "First, put the first restaurant on the 'how good' line. It's the point we compare with.",
+    "The new place stands on the exact same point. So as good as means equal. Nobody wins.",
+    "My cooking is lower. not as good as means 'doesn't reach that level'. It sounds softer than saying worse than."
+   ]
+  },
+  "contrast": [
+   {
+    "a": "My Thai cooking is [worse than] yours.",
+    "af": "**Direct.** Sounds stronger.",
+    "b": "My Thai cooking is [not as good as] yours.",
+    "bf": "**Softer.** It just says it doesn't reach that level.",
+    "tip": "Native speakers like not as ... as for weak points, because it sounds polite."
+   },
+   {
+    "a": "This bag is [as big as] that one.",
+    "af": "**The same size.**",
+    "b": "This bag is [twice as big as] that one.",
+    "bf": "**Two times bigger.** Put the multiplier before as."
+   },
+   {
+    "a": "Come [as early as] you can.",
+    "af": "**As early as you're able to.** It depends on the listener.",
+    "b": "Come [as early as possible].",
+    "bf": "**Same meaning**, a bit more formal. Common in emails."
+   }
+  ],
+  "notice": {
+   "examples": [
+    {
+     "en": "The sequel wasn't [as funny as] the first movie.",
+     "th": "sequel = the next movie in a series"
+    },
+    {
+     "en": "He's [just as stubborn as] his dad."
+    },
+    {
+     "en": "Please reply [as soon as] you can."
+    },
+    {
+     "en": "It's [nearly as hot as] last April."
+    },
+    {
+     "en": "Flights cost [three times as much as] last year."
+    }
+   ],
+   "form": [
+    {
+     "label": "Equal",
+     "pattern": "[as] + adjective + [as]"
+    },
+    {
+     "label": "Doesn't reach",
+     "pattern": "[not as] + adjective + [as]"
+    },
+    {
+     "label": "Adjust the gap",
+     "pattern": "[just / nearly / twice] as + adj + as"
+    },
+    {
+     "label": "As fast as possible",
+     "pattern": "as soon as [possible / I can]"
+    }
+   ],
+   "tip": "The first as means 'this level'. The second as means 'compared with'. The adjective in the middle always stays in its normal form, with no -er, because nobody is higher."
+  },
+  "traps": [
+   {
+    "wrong": "She is as taller as her mom.",
+    "right": "She is [as tall as] her mom.",
+    "why": "Between as and as, use the normal adjective, not the comparative."
+   },
+   {
+    "wrong": "This one is as cheap than that one.",
+    "right": "This one is [as cheap as] that one.",
+    "why": "as goes with as. than goes with -er / more."
+   },
+   {
+    "wrong": "He's not as same as his brother.",
+    "right": "He's not [the same as] his brother.",
+    "why": "same uses the pattern the same as. Don't put it in as...as."
+   }
+  ],
+  "practice": [
+   {
+    "type": "choose",
+    "q": "Say Korean isn't as hard as you thought.",
+    "options": [
+     "Korean isn't as harder as I thought.",
+     "Korean isn't as hard as I thought.",
+     "Korean isn't as hard than I thought."
+    ],
+    "answer": 1,
+    "why": "not as + normal form + as."
+   },
+   {
+    "type": "feel",
+    "en": "The hotel wasn't as clean as the photos.",
+    "options": [
+     "The hotel was less clean than in the photos (a little disappointing).",
+     "The hotel was cleaner than in the photos.",
+     "It was about as clean."
+    ],
+    "answer": 0,
+    "why": "not as ... as = doesn't reach the level you expected."
+   },
+   {
+    "type": "choose",
+    "q": "Say your new house is two times bigger than the old one.",
+    "options": [
+     "Our new house is as twice big as the old one.",
+     "Our new house is twice bigger as the old one.",
+     "Our new house is twice as big as the old one."
+    ],
+    "answer": 2,
+    "why": "The multiplier goes before the first as."
+   },
+   {
+    "type": "feel",
+    "en": "She's just as smart as her sister.",
+    "options": [
+     "Exactly as smart. Neither one is behind.",
+     "Less smart than her sister",
+     "Much smarter than her sister"
+    ],
+    "answer": 0,
+    "why": "just as ... as stresses that they're really equal."
+   },
+   {
+    "type": "choose",
+    "q": "Write an email asking a client to reply as soon as they can.",
+    "options": [
+     "Please reply as sooner as possible.",
+     "Please reply as soon as possible.",
+     "Please reply soon as possible as."
+    ],
+    "answer": 1,
+    "why": "as soon as possible is a fixed phrase."
+   },
+   {
+    "type": "build",
+    "q": "Say this book isn't as interesting as the first one.",
+    "words": [
+     "this",
+     "book",
+     "isn't",
+     "as",
+     "interesting",
+     "as",
+     "the",
+     "first",
+     "one"
+    ],
+    "answer": "This book isn't as interesting as the first one.",
+    "why": "not as + adj + as says it doesn't reach that level."
+   },
+   {
+    "type": "build",
+    "q": "Say you'll call the moment you land.",
+    "words": [
+     "I'll",
+     "call",
+     "you",
+     "as",
+     "soon",
+     "as",
+     "I",
+     "land"
+    ],
+    "answer": "I'll call you as soon as I land.",
+    "why": "as soon as = right after, the moment that."
+   }
+  ]
+ },
+ {
+  "id": "s7-10",
+  "title": "Superlative adjectives",
+  "th": "Point to the one at the very end of the group",
+  "core": "**A superlative puts the whole group on a line, then points to the one at the very end.** There can be only one, so it always needs **the**.",
+  "scene": {
+   "where": "Nat takes a foreign friend around Chatuchak weekend market.",
+   "lines": [
+    {
+     "who": "Lena",
+     "en": "This is [the biggest] market I've ever seen."
+    },
+    {
+     "who": "Nat",
+     "en": "And it's not even [the busiest] day."
+    },
+    {
+     "who": "Lena",
+     "en": "Where's [the best] mango sticky rice?"
+    },
+    {
+     "who": "Nat",
+     "en": "Section 8. It's not [the cheapest], but it's [the most famous]."
+    }
+   ]
+  },
+  "picture": {
+   "diagram": {
+    "type": "scale",
+    "left": "cheap",
+    "right": "expensive",
+    "title": "Mango sticky rice stalls",
+    "items": [
+     {
+      "v": 0.3,
+      "label": "stall A",
+      "tone": "muted",
+      "at": 0
+     },
+     {
+      "v": 0.5,
+      "label": "stall B",
+      "tone": "muted",
+      "at": 0
+     },
+     {
+      "v": 0.65,
+      "label": "stall C",
+      "tone": "muted",
+      "at": 0
+     },
+     {
+      "v": 0.1,
+      "label": "the cheapest",
+      "note": "far left end",
+      "tone": "ink",
+      "at": 1
+     },
+     {
+      "v": 0.92,
+      "label": "the most expensive",
+      "note": "far right end",
+      "at": 2
+     }
+    ]
+   },
+   "steps": [
+    "Start with the whole group. All the stalls are spread along the price line. A superlative always needs a group to compare.",
+    "The stall at the far left of the group is the cheapest. There's only one, so the points to it clearly.",
+    "The stall at the far right is the most expensive. Long words use most instead of -est, just like more in comparatives."
+   ]
+  },
+  "contrast": [
+   {
+    "a": "This is [cheaper].",
+    "af": "**Comparing two.** This one is lower than the other.",
+    "b": "This is [the cheapest].",
+    "bf": "**Comparing the whole group.** This one is at the very end.",
+    "tip": "Two things = -er / more. Three or more = the -est / the most."
+   },
+   {
+    "a": "It's [the best] pad thai in town.",
+    "af": "**The best in town.** The group is the whole town, so use in.",
+    "b": "It's [the best] pad thai I've ever had.",
+    "bf": "**The best in my life.** The group is all my experience, so use I've ever."
+   },
+   {
+    "a": "She's [the least] experienced on the team.",
+    "af": "**The bottom end.** She has the least experience.",
+    "b": "She's [the most] experienced on the team.",
+    "bf": "**The top end.** She has the most experience."
+   }
+  ],
+  "notice": {
+   "examples": [
+    {
+     "en": "That was [the worst] flight of my life."
+    },
+    {
+     "en": "Who's [the funniest] person in your office?"
+    },
+    {
+     "en": "This is [the most useful] app I've ever downloaded."
+    },
+    {
+     "en": "December is [the busiest] month for us."
+    },
+    {
+     "en": "It's one of [the nicest] hotels in Hua Hin."
+    }
+   ],
+   "form": [
+    {
+     "label": "Short words",
+     "pattern": "[the] cheap[est] · [the] bus[iest] · [the] big[gest]"
+    },
+    {
+     "label": "Long words",
+     "pattern": "[the most] / [the least] + adjective"
+    },
+    {
+     "label": "Irregular",
+     "pattern": "good → [the best] · bad → [the worst]"
+    },
+    {
+     "label": "Name the group",
+     "pattern": "the -est + in Bangkok / of all / I've ever + V3"
+    }
+   ],
+   "tip": "We use the because there's only one thing at the very end. The listener knows right away which one. This matches the basic rule of the: use it for something we can point to clearly."
+  },
+  "traps": [
+   {
+    "wrong": "He is tallest in the class.",
+    "right": "He is [the tallest] in the class.",
+    "why": "Thai has no articles, so Thai speakers often forget the. But a superlative always needs it."
+   },
+   {
+    "wrong": "It's the most cheapest option.",
+    "right": "It's [the cheapest] option.",
+    "why": "-est and most mean the same thing. Don't use both."
+   },
+   {
+    "wrong": "She's the best student of the school.",
+    "right": "She's [the best] student [in] the school.",
+    "why": "For places or organizations, use in. Use of with numbers (of all, of the three)."
+   }
+  ],
+  "practice": [
+   {
+    "type": "choose",
+    "q": "Say this is the hottest day of the year.",
+    "options": [
+     "It's hottest day of the year.",
+     "It's the most hot day of the year.",
+     "It's the hottest day of the year."
+    ],
+    "answer": 2,
+    "why": "the + short word with -est."
+   },
+   {
+    "type": "feel",
+    "en": "That's the least helpful answer I've ever heard.",
+    "options": [
+     "Being sarcastic: the answer was completely useless.",
+     "Praising a very helpful answer",
+     "The answer was OK."
+    ],
+    "answer": 0,
+    "why": "the least = the very bottom end."
+   },
+   {
+    "type": "choose",
+    "q": "Compare two phones and say this one is better.",
+    "options": [
+     "This one is the best.",
+     "This one is better.",
+     "This one is the better than."
+    ],
+    "answer": 1,
+    "why": "When you compare only two things, use the comparative."
+   },
+   {
+    "type": "choose",
+    "q": "Say this is the most important decision of your career.",
+    "options": [
+     "It's the most important decision of my career.",
+     "It's the importantest decision of my career.",
+     "It's most important decision of my career."
+    ],
+    "answer": 0,
+    "why": "Long words use the most."
+   },
+   {
+    "type": "feel",
+    "en": "It's one of the best places to work in Thailand.",
+    "options": [
+     "Definitely number one",
+     "An ordinary workplace",
+     "In the top group, but not saying it's number one"
+    ],
+    "answer": 2,
+    "why": "one of the + superlative + plural noun = in the top group."
+   },
+   {
+    "type": "build",
+    "q": "Say this is the best cake you've ever had.",
+    "words": [
+     "this",
+     "is",
+     "the",
+     "best",
+     "cake",
+     "I've",
+     "ever",
+     "had"
+    ],
+    "answer": "This is the best cake I've ever had.",
+    "why": "good → the best, and I've ever names the group."
+   },
+   {
+    "type": "build",
+    "q": "Say she's the kindest person on the team.",
+    "words": [
+     "she's",
+     "the",
+     "kindest",
+     "person",
+     "on",
+     "the",
+     "team"
+    ],
+    "answer": "She's the kindest person on the team.",
+    "why": "the + kind + est, and on the team names the group."
+   }
+  ]
+ },
+ {
+  "id": "s7-11",
+  "title": "Adverbs of manner",
+  "th": "Words that say how an action is done",
+  "core": "**Adjectives attach to nouns. Adverbs of manner attach to verbs.** They answer the question **'how?'** Most are adjective + -ly, and they go after the verb or after the object.",
+  "scene": {
+   "where": "Toey is driving her mom to another province. Mom is in the passenger seat.",
+   "lines": [
+    {
+     "who": "Mom",
+     "en": "Drive [slowly], it's raining."
+    },
+    {
+     "who": "Toey",
+     "en": "I'm driving [carefully], Mom."
+    },
+    {
+     "who": "Mom",
+     "en": "That truck is going really [fast]."
+    },
+    {
+     "who": "Toey",
+     "en": "Don't worry. I know this road [well]."
+    }
+   ]
+  },
+  "picture": {
+   "diagram": {
+    "type": "morph",
+    "rows": [
+     {
+      "s": "She's a *careful driver .",
+      "note": "careful goes with driver"
+     },
+     {
+      "s": "She drives *carefully .",
+      "note": "+ly: now goes with drives"
+     },
+     {
+      "s": "She drives *fast .",
+      "note": "fast: no -ly"
+     },
+     {
+      "s": "She drives *well .",
+      "note": "good becomes well"
+     }
+    ]
+   },
+   "steps": [
+    "careful tells what kind of driver she is. It attaches to the noun driver and sits before it.",
+    "When we say how she drives, the same word gets -ly. It becomes carefully and moves after the verb.",
+    "Some words look the same in both jobs, like fast, hard and late. Add nothing.",
+    "good is special. To say how something is done, change it to well."
+   ]
+  },
+  "contrast": [
+   {
+    "a": "He's a [quiet] person.",
+    "af": "**He's a quiet type.** It goes with the noun person.",
+    "b": "He closed the door [quietly].",
+    "bf": "**He closed the door softly.** It says how he did it."
+   },
+   {
+    "a": "I work [hard].",
+    "af": "**I work a lot.** hard is an adverb in its normal form.",
+    "b": "I [hardly] work.",
+    "bf": "**I almost don't work.** hardly is a different word with the opposite feeling.",
+    "tip": "Tricky pairs to watch: hard/hardly, late/lately."
+   },
+   {
+    "a": "You speak English [well].",
+    "af": "**Praising the speaking.** well goes with the verb speak.",
+    "b": "Your English is [good].",
+    "bf": "**Praising the English.** good goes with the noun English."
+   }
+  ],
+  "notice": {
+   "examples": [
+    {
+     "en": "Please read the contract [carefully]."
+    },
+    {
+     "en": "She answered [calmly], even under pressure."
+    },
+    {
+     "en": "The kids are playing [happily] in the garden."
+    },
+    {
+     "en": "He got home [late] again."
+    },
+    {
+     "en": "Our team handled the crisis really [well]."
+    }
+   ],
+   "form": [
+    {
+     "label": "Normal",
+     "pattern": "slow → slow[ly] · careful → careful[ly]"
+    },
+    {
+     "label": "Ending in -y",
+     "pattern": "easy → eas[ily] · happy → happ[ily]"
+    },
+    {
+     "label": "Same form",
+     "pattern": "[fast] · [hard] · [late] · [early]"
+    },
+    {
+     "label": "Irregular / position",
+     "pattern": "good → [well] · verb + object + adverb"
+    }
+   ],
+   "tip": "-ly comes from an old word meaning 'in the way of'. slowly is 'in a slow way'. Think like this and you won't get confused: if it says how something is done, add -ly."
+  },
+  "traps": [
+   {
+    "wrong": "She sings very good.",
+    "right": "She sings very [well].",
+    "why": "It says how she sings, so use well, not good."
+   },
+   {
+    "wrong": "He drives very carefully his car.",
+    "right": "He drives his car very [carefully].",
+    "why": "Don't put an adverb between the verb and its object. Put it after the object."
+   },
+   {
+    "wrong": "I'm working hardly these days.",
+    "right": "I'm working [hard] these days.",
+    "why": "hardly means almost not, so it would mean you almost don't work."
+   }
+  ],
+  "practice": [
+   {
+    "type": "choose",
+    "q": "Ask a friend to speak slowly.",
+    "options": [
+     "Can you speak more slow?",
+     "Can you speak slowly?",
+     "Can you slowly speak it?"
+    ],
+    "answer": 1,
+    "why": "It says how to speak, so use slowly."
+   },
+   {
+    "type": "feel",
+    "en": "I hardly slept last night.",
+    "options": [
+     "I almost didn't sleep last night.",
+     "I slept deeply last night.",
+     "I went to bed late last night."
+    ],
+    "answer": 0,
+    "why": "hardly = almost not."
+   },
+   {
+    "type": "choose",
+    "q": "Tell a friend their presentation went well.",
+    "options": [
+     "You presented really good.",
+     "You presented really goodly.",
+     "You presented really well."
+    ],
+    "answer": 2,
+    "why": "It says how they did it: good → well."
+   },
+   {
+    "type": "feel",
+    "en": "She smiled nervously.",
+    "options": [
+     "She's a nervous person.",
+     "She smiled with confidence.",
+     "She smiled in a nervous way."
+    ],
+    "answer": 2,
+    "why": "nervously goes with the verb smiled. It describes how she smiled at that moment."
+   },
+   {
+    "type": "choose",
+    "q": "Say he works really hard.",
+    "options": [
+     "He works very hardly.",
+     "He works very hard.",
+     "He very hard works."
+    ],
+    "answer": 1,
+    "why": "hard is an adverb in its normal form."
+   },
+   {
+    "type": "build",
+    "q": "Ask someone to close the door quietly.",
+    "words": [
+     "please",
+     "close",
+     "the",
+     "door",
+     "quietly"
+    ],
+    "answer": "Please close the door quietly.",
+    "why": "The adverb goes after the object the door."
+   },
+   {
+    "type": "build",
+    "q": "Say she solved the problem easily.",
+    "words": [
+     "she",
+     "solved",
+     "the",
+     "problem",
+     "easily"
+    ],
+    "answer": "She solved the problem easily.",
+    "why": "easy → easily, after the object."
+   }
+  ]
+ },
+ {
+  "id": "s7-12",
+  "title": "Comparative and superlative adverbs",
+  "th": "Compare who does something faster, better, or best",
+  "core": "**Same picture as comparing adjectives, but now we put 'the way someone does something' on the line.** Who runs faster? Who speaks most clearly? Adverbs ending in -ly use **more / most**. Short words like fast and hard take -er / -est.",
+  "scene": {
+   "where": "Coworkers chat after the company charity run.",
+   "lines": [
+    {
+     "who": "Pond",
+     "en": "You ran [faster] than last year."
+    },
+    {
+     "who": "June",
+     "en": "I trained [harder]. But Ken ran [the fastest]."
+    },
+    {
+     "who": "Pond",
+     "en": "He always plans [more carefully] than us."
+    },
+    {
+     "who": "June",
+     "en": "And he complains [the least]. That helps."
+    }
+   ]
+  },
+  "picture": {
+   "diagram": {
+    "type": "scale",
+    "left": "slow",
+    "right": "fast",
+    "title": "How fast they run",
+    "items": [
+     {
+      "v": 0.35,
+      "label": "Pond runs fast",
+      "tone": "muted",
+      "at": 0
+     },
+     {
+      "v": 0.6,
+      "label": "June runs faster",
+      "tone": "ink",
+      "at": 1
+     },
+     {
+      "v": 0.92,
+      "label": "Ken runs the fastest",
+      "note": "end of the group",
+      "at": 2
+     }
+    ]
+   },
+   "steps": [
+    "What we put on the line isn't the person. It's each person's running. Pond is here.",
+    "June is further along the line, so she runs faster. You can add than and what you compare with, as before.",
+    "Ken is at the very end of the group: he runs the fastest. For -ly words, just change to more carefully / the most carefully."
+   ]
+  },
+  "contrast": [
+   {
+    "a": "She speaks [more clearly] now.",
+    "af": "**Clearer than before.** -ly words use more.",
+    "b": "She speaks clearer now.",
+    "bf": "**You hear this in casual speech**, but in formal writing more clearly is safer."
+   },
+   {
+    "a": "He works [harder] than anyone.",
+    "af": "**Short word, normal form.** Just add -er.",
+    "b": "He works more hardly than anyone.",
+    "bf": "**Wrong.** hard is already an adverb, and hardly has a different meaning."
+   },
+   {
+    "a": "Ken did [better] this time.",
+    "af": "**well → better.** He did better.",
+    "b": "Ken did [worse] this time.",
+    "bf": "**badly → worse.** He did worse."
+   }
+  ],
+  "notice": {
+   "examples": [
+    {
+     "en": "Can you get here any [earlier]?"
+    },
+    {
+     "en": "She handles stress [better than] I do."
+    },
+    {
+     "en": "This printer works [more quietly] than the old one."
+    },
+    {
+     "en": "Who sings [the best] in your family?"
+    },
+    {
+     "en": "The new intern learns [the most quickly]."
+    }
+   ],
+   "form": [
+    {
+     "label": "Short (fast, hard, late, early)",
+     "pattern": "fast[er] · [the] fast[est]"
+    },
+    {
+     "label": "-ly words",
+     "pattern": "[more] carefully · [the most] carefully"
+    },
+    {
+     "label": "Irregular",
+     "pattern": "well → [better] → [the best] · badly → [worse] → [the worst]"
+    },
+    {
+     "label": "Less",
+     "pattern": "[less] often · [the least] often"
+    }
+   ],
+   "tip": "Same rule as adjectives: short words take -er easily. Long words (including -ly words) put more / most in front. No need to learn it as a new lesson."
+  },
+  "traps": [
+   {
+    "wrong": "She drives more careful than me.",
+    "right": "She drives [more carefully] than me.",
+    "why": "It says how she drives, so you need the -ly adverb, even after more."
+   },
+   {
+    "wrong": "He plays gooder than his brother.",
+    "right": "He plays [better] than his brother.",
+    "why": "well changes to better. Don't add -er."
+   },
+   {
+    "wrong": "I can run more fast now.",
+    "right": "I can run [faster] now.",
+    "why": "fast is a short word, so add -er."
+   }
+  ],
+  "practice": [
+   {
+    "type": "choose",
+    "q": "Say she speaks English more fluently than before.",
+    "options": [
+     "She speaks English more fluently now.",
+     "She speaks English more fluent now.",
+     "She speaks English fluentlier now."
+    ],
+    "answer": 0,
+    "why": "-ly words use more in front."
+   },
+   {
+    "type": "feel",
+    "en": "Of all of us, Mai cooks the best.",
+    "options": [
+     "Mai is the worst cook.",
+     "Mai cooks about as well as the others.",
+     "Mai is the best cook in the group."
+    ],
+    "answer": 2,
+    "why": "the best = the very end of the group."
+   },
+   {
+    "type": "choose",
+    "q": "Say you get up earlier than everyone else at home.",
+    "options": [
+     "I get up earlier than everyone at home.",
+     "I get up more early than everyone at home.",
+     "I get up the earlier than everyone at home."
+    ],
+    "answer": 0,
+    "why": "early is a short word: early → earlier."
+   },
+   {
+    "type": "feel",
+    "en": "I visit my parents less often than I should.",
+    "options": [
+     "I visit my parents too often.",
+     "I visit my parents less than I should (and feel a bit guilty).",
+     "I visit them just enough."
+    ],
+    "answer": 1,
+    "why": "less often = doesn't reach the level it should."
+   },
+   {
+    "type": "choose",
+    "q": "Say your team performed worse this quarter.",
+    "options": [
+     "We performed badlier this quarter.",
+     "We performed more bad this quarter.",
+     "We performed worse this quarter."
+    ],
+    "answer": 2,
+    "why": "badly → worse."
+   },
+   {
+    "type": "build",
+    "q": "Ask someone to explain it more clearly.",
+    "words": [
+     "could",
+     "you",
+     "explain",
+     "it",
+     "more",
+     "clearly"
+    ],
+    "answer": "Could you explain it more clearly?",
+    "why": "more + -ly adverb, after the object."
+   },
+   {
+    "type": "build",
+    "q": "Ask who works the hardest on the team.",
+    "words": [
+     "who",
+     "works",
+     "the",
+     "hardest",
+     "on",
+     "the",
+     "team"
+    ],
+    "answer": "Who works the hardest on the team?",
+    "why": "hard → the hardest."
+   }
+  ]
+ },
+ {
+  "id": "s7-13",
+  "title": "Adverbs of degree",
+  "th": "The volume knob: a bit, fairly, very, absolutely",
+  "core": "**An adverb of degree is a volume knob.** Turn it down (a bit, fairly) or up (very, extremely) for middle words. For words already at the end, use the **'really, completely'** knob (absolutely, completely).",
+  "scene": {
+   "where": "Ning comes back from a job interview. Her boyfriend asks how it went.",
+   "lines": [
+    {
+     "who": "Pete",
+     "en": "So how did it go?"
+    },
+    {
+     "who": "Ning",
+     "en": "[Pretty well], I think. I was [a bit nervous] at first."
+    },
+    {
+     "who": "Pete",
+     "en": "Were the questions hard?"
+    },
+    {
+     "who": "Ning",
+     "en": "[Fairly easy]. But the last one was [extremely tricky].",
+     "th": "tricky = hard, easy to get wrong"
+    },
+    {
+     "who": "Pete",
+     "en": "Well, I'm [absolutely sure] you got it.",
+     "th": "you got it = you got the job"
+    }
+   ]
+  },
+  "picture": {
+   "diagram": {
+    "type": "scale",
+    "left": "just a little",
+    "right": "extreme",
+    "title": "nervous",
+    "items": [
+     {
+      "v": 0.18,
+      "label": "a bit nervous",
+      "at": 0
+     },
+     {
+      "v": 0.38,
+      "label": "fairly nervous",
+      "at": 0
+     },
+     {
+      "v": 0.55,
+      "label": "pretty nervous",
+      "at": 1
+     },
+     {
+      "v": 0.72,
+      "label": "very nervous",
+      "at": 1
+     },
+     {
+      "v": 0.88,
+      "label": "extremely nervous",
+      "at": 2
+     },
+     {
+      "v": 0.99,
+      "label": "absolutely terrified",
+      "note": "an end word",
+      "tone": "ink",
+      "at": 3
+     }
+    ]
+   },
+   "steps": [
+    "a bit and fairly turn it down. They sound soft. The feeling is there, but not much.",
+    "pretty is a little higher than fairly and very casual. very is the standard way to turn it up.",
+    "extremely pushes almost to the end of the line. It sounds serious and works in speech and writing.",
+    "At the very end of the line, change the word to terrified and use absolutely to confirm it. Don't say very terrified."
+   ]
+  },
+  "contrast": [
+   {
+    "a": "The food was [fairly good].",
+    "af": "**OK, but not wow.** fairly sounds flat.",
+    "b": "The food was [really good].",
+    "bf": "**Really tasty.** Full praise.",
+    "tip": "fairly sounds like half praise. If you really mean it, use really."
+   },
+   {
+    "a": "I [really] like this song.",
+    "af": "**I like it a lot.** really can go before a verb.",
+    "b": "I like this song [very much].",
+    "bf": "**Similar meaning.** very can't go before a verb. Use very much at the end."
+   },
+   {
+    "a": "It's [quite] good.",
+    "af": "**American English.** Fairly good, leaning toward very good.",
+    "b": "It's [quite] good.",
+    "bf": "**British English.** Often means OK, not really good.",
+    "tip": "Same sentence, different tone. If you're not sure, pretty or really is clearer."
+   }
+  ],
+  "notice": {
+   "examples": [
+    {
+     "en": "I'm [a little] worried about the budget."
+    },
+    {
+     "en": "The traffic was [pretty] bad this morning."
+    },
+    {
+     "en": "This report is [extremely] important."
+    },
+    {
+     "en": "You're [totally] right."
+    },
+    {
+     "en": "I [completely] forgot about the meeting."
+    }
+   ],
+   "form": [
+    {
+     "label": "Turn down",
+     "pattern": "[a bit / a little / slightly / fairly] + adjective"
+    },
+    {
+     "label": "Turn up",
+     "pattern": "[pretty / very / really / extremely] + adjective"
+    },
+    {
+     "label": "End of the line",
+     "pattern": "[absolutely / totally / completely] + extreme adjective"
+    },
+    {
+     "label": "With verbs",
+     "pattern": "I [really / totally / completely] + verb"
+    }
+   ],
+   "tip": "Position follows meaning: a knob goes right before what it controls, so before the adjective or before the main verb. To choose the knob, first ask: is the word in the middle of the line or at the end?"
+  },
+  "traps": [
+   {
+    "wrong": "I very like Thai food.",
+    "right": "I [really] like Thai food.",
+    "why": "very can't go before a verb. Use really, or say I like it very much."
+   },
+   {
+    "wrong": "She's very exhausted.",
+    "right": "She's [completely exhausted].",
+    "why": "exhausted is already at the end of the line. Use completely / absolutely / really."
+   },
+   {
+    "wrong": "It's a bit beautiful.",
+    "right": "It's [really] beautiful.",
+    "why": "a bit usually goes with negative or neutral words (a bit cold, a bit late). With praise, it sounds strange."
+   }
+  ],
+  "practice": [
+   {
+    "type": "choose",
+    "q": "Say you're a little late.",
+    "options": [
+     "Sorry, I'm a bit late.",
+     "Sorry, I'm absolutely late.",
+     "Sorry, I'm a bit lately."
+    ],
+    "answer": 0,
+    "why": "a bit turns it down and works well with small negative things."
+   },
+   {
+    "type": "feel",
+    "en": "The hotel was fairly nice.",
+    "options": [
+     "The hotel was amazing.",
+     "The hotel was OK, but not very impressive.",
+     "The hotel was terrible."
+    ],
+    "answer": 1,
+    "why": "fairly = somewhat. It sounds flat, not full praise."
+   },
+   {
+    "type": "choose",
+    "q": "Say you like this idea a lot.",
+    "options": [
+     "I really like this idea.",
+     "I very like this idea.",
+     "I like very this idea."
+    ],
+    "answer": 0,
+    "why": "really can go before a verb. very can't."
+   },
+   {
+    "type": "feel",
+    "en": "I'm absolutely sure.",
+    "options": [
+     "Not very sure",
+     "A little sure",
+     "100% sure"
+    ],
+    "answer": 2,
+    "why": "absolutely confirms the very end of the line."
+   },
+   {
+    "type": "choose",
+    "q": "Say the trip was very long and you were totally exhausted.",
+    "options": [
+     "The trip was very long and I was very exhausted.",
+     "The trip was very long and I was absolutely exhausted.",
+     "The trip was absolutely long and I was very exhausted."
+    ],
+    "answer": 1,
+    "why": "long is a middle word, so use very. exhausted is an end word, so use absolutely."
+   },
+   {
+    "type": "build",
+    "q": "Say you completely forgot her birthday.",
+    "words": [
+     "I",
+     "completely",
+     "forgot",
+     "her",
+     "birthday"
+    ],
+    "answer": "I completely forgot her birthday.",
+    "why": "completely goes before the main verb."
+   },
+   {
+    "type": "build",
+    "q": "Say the last question was very, very difficult.",
+    "words": [
+     "the",
+     "last",
+     "question",
+     "was",
+     "extremely",
+     "difficult"
+    ],
+    "answer": "The last question was extremely difficult.",
+    "why": "extremely turns a middle word up almost to the end."
+   }
+  ]
+ }
+]

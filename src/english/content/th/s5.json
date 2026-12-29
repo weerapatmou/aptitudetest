@@ -1,0 +1,2151 @@
+[
+ {
+  "id": "s5-01",
+  "title": "Modal verbs",
+  "th": "ท่าทีของผู้พูดที่แปะลงบนข้อเท็จจริง",
+  "core": "**Modal คือ 'ท่าที' ของผู้พูดที่แปะลงบนข้อเท็จจริง** เรื่องเดิม แต่พอเติม can, must, might, should เราไม่ได้บอกแค่เรื่อง เราบอกว่า**มั่นใจแค่ไหน กดดันแค่ไหน หรือสุภาพแค่ไหน**",
+  "scene": {
+   "where": "สิบโมงเช้า ประชุมกำลังจะเริ่ม แต่ Jake ยังไม่มา",
+   "lines": [
+    {
+     "who": "Mai",
+     "en": "Where's Jake? He [should] be here by now.",
+     "th": "Jake ไปไหน ป่านนี้น่าจะถึงแล้วนะ"
+    },
+    {
+     "who": "Leo",
+     "en": "He [might] be stuck in traffic. It's pouring out there.",
+     "th": "อาจติดรถอยู่ก็ได้ ข้างนอกฝนตกหนักมาก"
+    },
+    {
+     "who": "Mai",
+     "en": "Or he [could] be in the other meeting room.",
+     "th": "หรืออาจไปนั่งรอผิดห้อง"
+    },
+    {
+     "who": "Leo",
+     "en": "No, he [can't] be. They're cleaning that room.",
+     "th": "ไม่หรอก เป็นไปไม่ได้ ห้องนั้นเขาทำความสะอาดอยู่"
+    },
+    {
+     "who": "Mai",
+     "en": "OK. We [have to] start anyway. The client's waiting.",
+     "th": "โอเค ยังไงก็ต้องเริ่ม ลูกค้ารออยู่"
+    }
+   ]
+  },
+  "picture": {
+   "diagram": {
+    "type": "scale",
+    "left": "0% ไม่มีทาง",
+    "right": "100% แน่นอน",
+    "title": "Jake ___ in traffic.",
+    "items": [
+     {
+      "v": 1,
+      "label": "He's",
+      "note": "ข้อเท็จจริง",
+      "at": 0
+     },
+     {
+      "v": 0.9,
+      "label": "He must be",
+      "note": "สรุปจากหลักฐาน",
+      "at": 1
+     },
+     {
+      "v": 0.72,
+      "label": "He should be",
+      "note": "คาดตามปกติ",
+      "at": 2
+     },
+     {
+      "v": 0.42,
+      "label": "might / could be",
+      "note": "แค่เป็นไปได้",
+      "at": 2
+     },
+     {
+      "v": 0.03,
+      "label": "He can't be",
+      "note": "ตัดทิ้งเลย",
+      "at": 3
+     }
+    ]
+   },
+   "steps": [
+    "ถ้าพูดว่า He's in traffic คือยืนยันข้อเท็จจริง ไม่มีท่าทีอะไรเลย เหมือนเห็นกับตา",
+    "พอเติม [must] be ผู้พูดไม่ได้เห็นเอง แต่ปะติดปะต่อหลักฐานแล้วมั่นใจมาก",
+    "[should] คือ 'ตามปกติน่าจะ' ส่วน [might] กับ [could] คือแค่เปิดความเป็นไปได้ไว้ ยังไม่เอียงไปทางไหน",
+    "[can't] be อยู่ปลายซ้ายสุด ผู้พูดมั่นใจว่าไม่ใช่แน่ๆ",
+    "เห็นไหมว่าข้อเท็จจริงเหมือนกันทั้งหมด สิ่งที่เปลี่ยนคือ 'ท่าทีของคนพูด' นี่คือหน้าที่ของ modal ทุกตัว"
+   ]
+  },
+  "contrast": [
+   {
+    "a": "She [is] at home.",
+    "af": "**ฉันรู้แน่** เป็นข้อเท็จจริง",
+    "b": "She [must] be at home.",
+    "bf": "**ฉันเดาจากหลักฐาน** เช่น ไฟบ้านเปิดอยู่",
+    "tip": "แปลกแต่จริง: must be มั่นใจน้อยกว่า is เพราะมันคือการเดา"
+   },
+   {
+    "a": "You [can] leave early today.",
+    "af": "**อนุญาต** ไปได้นะ ไม่เป็นไร",
+    "b": "You [should] leave early today.",
+    "bf": "**แนะนำ** ฉันว่าไปเร็วดีกว่า"
+   },
+   {
+    "a": "[Can] you check this for me?",
+    "af": "**ขอแบบเพื่อน** ตรงๆ สบายๆ",
+    "b": "[Could] you check this for me?",
+    "bf": "**นุ่มลงหนึ่งระดับ** เว้นระยะให้อีกฝ่าย",
+    "tip": "could คือรูปอดีตของ can อดีต = ระยะห่าง จึงฟังสุภาพกว่า"
+   },
+   {
+    "a": "It['ll] rain this afternoon.",
+    "af": "**ฟันธง** แทบแน่นอน",
+    "b": "It [might] rain this afternoon.",
+    "bf": "**เผื่อไว้** อาจตกหรือไม่ตกก็ได้"
+   }
+  ],
+  "notice": {
+   "examples": [
+    {
+     "en": "I [can] meet you after lunch.",
+     "th": "ฉันเจอเธอหลังมื้อเที่ยงได้"
+    },
+    {
+     "en": "You [shouldn't] reply to that email yet.",
+     "th": "ยังไม่ควรตอบอีเมลนั้นนะ"
+    },
+    {
+     "en": "[Could] we move the call to Friday?",
+     "th": "ขอเลื่อนคอลไปวันศุกร์ได้ไหม"
+    },
+    {
+     "en": "That [must] be the delivery guy.",
+     "th": "นั่นต้องเป็นคนส่งของแน่ๆ"
+    },
+    {
+     "en": "She [might] join us later.",
+     "th": "เดี๋ยวเธออาจมาสมทบ"
+    }
+   ],
+   "form": [
+    {
+     "label": "ประโยคบอกเล่า",
+     "pattern": "subject + [modal] + verb ช่องหนึ่ง: she [can] swim"
+    },
+    {
+     "label": "ปฏิเสธ: not ตามหลัง modal",
+     "pattern": "[can't] · [shouldn't] · [might not] · [must not]"
+    },
+    {
+     "label": "คำถาม: modal กระโดดไปหน้า",
+     "pattern": "[Can] she swim? · [Should] I call?"
+    },
+    {
+     "label": "ข้อยกเว้นที่มี to",
+     "pattern": "[have to] · [ought to] (have to ใช้ do/does ได้)"
+    }
+   ],
+   "tip": "modal เป็นตัวแบกท่าทีไว้ทั้งก้อน มันจึงไม่ผันตามประธาน ไม่มี -s ไม่ต้องใช้ do และกริยาหลังมันเป็นรูปเปล่าเสมอ เพราะท่าทีไม่ได้ขึ้นกับว่าใครทำ"
+  },
+  "traps": [
+   {
+    "wrong": "She cans speak French.",
+    "right": "She [can] speak French.",
+    "why": "modal ไม่เติม -s แม้ประธานเป็น she/he/it"
+   },
+   {
+    "wrong": "You must to sign here.",
+    "right": "You [must] sign here.",
+    "why": "หลัง modal เป็นกริยาเปล่า ไม่มี to (ยกเว้น have to, ought to)"
+   },
+   {
+    "wrong": "Do you can help me?",
+    "right": "[Can] you help me?",
+    "why": "modal ตั้งคำถามเองได้ ย้ายไปไว้หน้าประธาน ไม่ต้องพึ่ง do"
+   }
+  ],
+  "practice": [
+   {
+    "type": "choose",
+    "q": "เห็นรถเพื่อนจอดอยู่หน้าบ้าน แต่ไม่ได้เห็นตัวเพื่อน อยากบอกว่าเขาน่าจะอยู่บ้านแน่ๆ",
+    "options": [
+     "He's at home.",
+     "He must be at home.",
+     "He can be at home."
+    ],
+    "answer": 1,
+    "why": "เดาจากหลักฐานและมั่นใจมาก ใช้ must be"
+   },
+   {
+    "type": "feel",
+    "en": "You should try the green curry here.",
+    "options": [
+     "บังคับให้สั่ง",
+     "อนุญาตให้สั่งได้",
+     "แนะนำด้วยความหวังดี"
+    ],
+    "answer": 2,
+    "why": "should คือคำแนะนำ ไม่ใช่คำสั่ง"
+   },
+   {
+    "type": "choose",
+    "q": "ถามว่าเธอขับรถเป็นไหม",
+    "options": [
+     "Does she can drive?",
+     "Can she drives?",
+     "Can she drive?"
+    ],
+    "answer": 2,
+    "why": "can ย้ายไปหน้า และกริยาตามหลังเป็นรูปเปล่า"
+   },
+   {
+    "type": "feel",
+    "en": "It might be a good idea.",
+    "options": [
+     "มั่นใจเต็มร้อยว่าดี",
+     "เปิดไว้ว่าอาจดี ยังไม่ฟันธง",
+     "คิดว่าไม่ดีแน่ๆ"
+    ],
+    "answer": 1,
+    "why": "might อยู่กลางสเกล แค่เป็นไปได้"
+   },
+   {
+    "type": "build",
+    "q": "เขาพูดภาษาญี่ปุ่นไม่ได้",
+    "words": [
+     "he",
+     "can't",
+     "speak",
+     "Japanese"
+    ],
+    "answer": "He can't speak Japanese.",
+    "why": "can't + กริยาเปล่า ไม่ต้องมี does"
+   },
+   {
+    "type": "choose",
+    "q": "ขอให้หัวหน้าเซ็นเอกสารแบบสุภาพ",
+    "options": [
+     "Could you sign this, please?",
+     "You must sign this.",
+     "Do you sign this?"
+    ],
+    "answer": 0,
+    "why": "could นุ่มกว่า can เพราะเว้นระยะ เหมาะกับหัวหน้า"
+   },
+   {
+    "type": "feel",
+    "en": "That can't be true.",
+    "options": [
+     "อาจจะจริงก็ได้",
+     "จริงแน่นอน",
+     "ไม่มีทางจริง"
+    ],
+    "answer": 2,
+    "why": "can't be อยู่ปลายซ้ายสุดของสเกล ตัดความเป็นไปได้ทิ้ง"
+   },
+   {
+    "type": "build",
+    "q": "เราควรออกเดินทางเร็วหน่อยไหม",
+    "words": [
+     "should",
+     "we",
+     "leave",
+     "early"
+    ],
+    "answer": "Should we leave early?",
+    "why": "คำถาม modal: ย้าย should ไปหน้า we"
+   }
+  ]
+ },
+ {
+  "id": "s5-02",
+  "title": "Ability",
+  "th": "ทำได้หรือไม่ได้ ในอดีต ปัจจุบัน และอนาคต",
+  "core": "**Can คือความสามารถที่ติดตัวอยู่ตอนนี้** ถ้าย้อนอดีตใช้ could (ความสามารถทั่วไปในช่วงนั้น) แต่ถ้าพูดถึง**ครั้งเดียวที่ทำสำเร็จ** หรือ**อนาคต** ต้องยืม be able to มาช่วย",
+  "scene": {
+   "where": "Fon กับ Mark คุยกันตอนพักกลางวัน เรื่องว่ายน้ำ",
+   "lines": [
+    {
+     "who": "Mark",
+     "en": "[Can] you swim? We're thinking of a beach trip.",
+     "th": "ว่ายน้ำเป็นไหม พวกเรากำลังคิดจะไปทะเล"
+    },
+    {
+     "who": "Fon",
+     "en": "Sort of. I [could] swim really well as a kid, but I stopped.",
+     "th": "พอได้ ตอนเด็กว่ายเก่งมาก แต่เลิกไปแล้ว"
+    },
+    {
+     "who": "Mark",
+     "en": "You'll be fine. Last month I [was able to] swim a whole kilometer.",
+     "th": "ไม่เป็นไรหรอก เดือนที่แล้วผมว่ายได้ตั้งหนึ่งกิโล"
+    },
+    {
+     "who": "Fon",
+     "en": "Show-off. Give me a few lessons and I['ll be able to] keep up.",
+     "th": "ขี้อวด ขอเรียนสักหน่อยแล้วจะตามทัน"
+    }
+   ]
+  },
+  "picture": {
+   "diagram": {
+    "type": "timeline",
+    "axis": {
+     "left": "อดีต",
+     "right": "อนาคต",
+     "now": "ตอนนี้"
+    },
+    "items": [
+     {
+      "k": "state",
+      "from": -0.3,
+      "to": 0.3,
+      "label": "I can swim",
+      "row": 0,
+      "at": 0
+     },
+     {
+      "k": "state",
+      "from": -1,
+      "to": -0.55,
+      "label": "I could swim (as a kid)",
+      "tone": "ink",
+      "row": 1,
+      "at": 1
+     },
+     {
+      "k": "point",
+      "t": -0.25,
+      "label": "was able to swim 1 km",
+      "note": "ครั้งนั้นทำสำเร็จ",
+      "row": 2,
+      "at": 2
+     },
+     {
+      "k": "point",
+      "t": 0.6,
+      "label": "will be able to",
+      "note": "ยังไม่เกิด",
+      "tone": "ink",
+      "row": 2,
+      "at": 3
+     }
+    ]
+   },
+   "steps": [
+    "can คือแถบความสามารถที่ติดตัวอยู่รอบๆ ตอนนี้ ไม่ใช่การกระทำ แต่เป็นสิ่งที่ 'มีอยู่ในตัว'",
+    "ย้อนไปตอนเด็ก ใช้ [could] เป็นแถบความสามารถทั่วไปในช่วงนั้น ไม่ได้ชี้ครั้งใดครั้งหนึ่ง",
+    "ถ้าชี้ไปที่ 'ครั้งนั้น ทำได้สำเร็จ' เจ้าของภาษาใช้ [was able to] หรือ managed to เพราะ could ฟังเป็นแค่ศักยภาพ",
+    "อนาคตใช้ can ไม่ได้ เพราะ modal ซ้อน modal ไม่ได้ (will can) จึงต้องใช้ [will be able to] แทน"
+   ]
+  },
+  "contrast": [
+   {
+    "a": "I [could] open the jar.",
+    "af": "**ฟังเหมือนศักยภาพ** หรือ 'ถ้าจะเปิดก็เปิดได้'",
+    "b": "I [was able to] open the jar.",
+    "bf": "**ครั้งนั้นทำสำเร็จจริง** หลังจากพยายาม",
+    "tip": "เล่าความสำเร็จครั้งเดียวในอดีต ใช้ was able to หรือ managed to"
+   },
+   {
+    "a": "She [can] speak Korean.",
+    "af": "**มีทักษะติดตัว** พูดได้",
+    "b": "She [knows how to] speak Korean.",
+    "bf": "**เน้นว่ารู้วิธี** ใกล้กันมาก แต่ can พูดบ่อยกว่า"
+   },
+   {
+    "a": "I [couldn't] sleep last night.",
+    "af": "**พยายามแล้วแต่นอนไม่หลับ** ใช้ได้ปกติ",
+    "b": "I [wasn't able to] sleep last night.",
+    "bf": "**ความหมายเท่ากัน** แต่ทางการกว่าเล็กน้อย",
+    "tip": "ฝั่งปฏิเสธ couldn't ใช้ได้ทั้งครั้งเดียวและทั่วไป"
+   }
+  ],
+  "notice": {
+   "examples": [
+    {
+     "en": "My dad [can] fix almost anything.",
+     "th": "พ่อฉันซ่อมได้แทบทุกอย่าง"
+    },
+    {
+     "en": "I [can't] hear you. The signal's bad.",
+     "th": "ไม่ได้ยินเลย สัญญาณไม่ดี"
+    },
+    {
+     "en": "She [could] read before she started school.",
+     "th": "เธออ่านหนังสือออกก่อนเข้าโรงเรียน"
+    },
+    {
+     "en": "We [managed to] catch the last train.",
+     "th": "เราทันรถไฟเที่ยวสุดท้ายพอดี"
+    },
+    {
+     "en": "You['ll be able to] work remotely after March.",
+     "th": "หลังเดือนมีนาคมจะทำงานทางไกลได้"
+    }
+   ],
+   "form": [
+    {
+     "label": "ปัจจุบัน",
+     "pattern": "[can] / [can't] + verb"
+    },
+    {
+     "label": "อดีต (ทั่วไป)",
+     "pattern": "[could] / [couldn't] + verb"
+    },
+    {
+     "label": "อดีต (ครั้งเดียวที่สำเร็จ)",
+     "pattern": "[was able to] · [managed to] + verb"
+    },
+    {
+     "label": "อนาคต",
+     "pattern": "[will be able to] + verb"
+    }
+   ],
+   "tip": "be able to เป็นกริยาธรรมดา จึงผันได้ทุก tense ส่วน can เป็น modal ผันไม่ได้ เวลาต้องการ tense ที่ can ไปไม่ถึง ก็ยืม be able to มาใช้"
+  },
+  "traps": [
+   {
+    "wrong": "I will can come tomorrow.",
+    "right": "I['ll be able to] come tomorrow.",
+    "why": "modal สองตัวติดกันไม่ได้ อนาคตจึงใช้ will be able to"
+   },
+   {
+    "wrong": "After two hours, I could find the hotel.",
+    "right": "After two hours, I [managed to] find the hotel.",
+    "why": "ความสำเร็จครั้งเดียวในอดีต could ฟังแปลก ใช้ managed to หรือ was able to"
+   },
+   {
+    "wrong": "He can to play the piano.",
+    "right": "He [can] play the piano.",
+    "why": "can ตามด้วยกริยาเปล่า ไม่มี to"
+   }
+  ],
+  "practice": [
+   {
+    "type": "choose",
+    "q": "เล่าว่าเมื่อวานรถติดมาก แต่สุดท้ายก็ไปถึงสนามบินทัน",
+    "options": [
+     "I could get to the airport in time.",
+     "I can get to the airport in time.",
+     "I managed to get to the airport in time."
+    ],
+    "answer": 2,
+    "why": "ความสำเร็จครั้งเดียวในอดีต ใช้ managed to"
+   },
+   {
+    "type": "feel",
+    "en": "I could ride a bike when I was four.",
+    "options": [
+     "ตอนสี่ขวบปั่นจักรยานเป็นแล้ว",
+     "ตอนสี่ขวบเคยปั่นสำเร็จหนึ่งครั้ง",
+     "อยากปั่นจักรยานตอนสี่ขวบ"
+    ],
+    "answer": 0,
+    "why": "could = ความสามารถทั่วไปในช่วงอดีต"
+   },
+   {
+    "type": "choose",
+    "q": "บอกว่าหลังเรียนคอร์สนี้ คุณจะเขียนโค้ดเองได้",
+    "options": [
+     "You will can code on your own.",
+     "You can coding on your own.",
+     "You'll be able to code on your own."
+    ],
+    "answer": 2,
+    "why": "อนาคตใช้ will be able to"
+   },
+   {
+    "type": "build",
+    "q": "ฉันไม่ได้ยินที่คุณพูด",
+    "words": [
+     "I",
+     "can't",
+     "hear",
+     "what",
+     "you're",
+     "saying"
+    ],
+    "answer": "I can't hear what you're saying.",
+    "why": "can't + กริยาเปล่า บอกว่าทำไม่ได้ตอนนี้"
+   },
+   {
+    "type": "feel",
+    "en": "She was able to fix the bug before the demo.",
+    "options": [
+     "เธอมีความสามารถแก้บั๊กโดยทั่วไป",
+     "เธอแก้บั๊กสำเร็จจริงก่อนเดโม",
+     "เธออาจจะแก้บั๊กได้"
+    ],
+    "answer": 1,
+    "why": "was able to ชี้ความสำเร็จครั้งนั้น"
+   },
+   {
+    "type": "choose",
+    "q": "บอกว่าเมื่อคืนนอนไม่หลับเลย",
+    "options": [
+     "I couldn't sleep last night.",
+     "I can't sleep last night.",
+     "I didn't can sleep last night."
+    ],
+    "answer": 0,
+    "why": "อดีต ปฏิเสธ ใช้ couldn't"
+   },
+   {
+    "type": "feel",
+    "en": "Can you read this without glasses?",
+    "options": [
+     "ขอให้อ่านให้ฟัง",
+     "ห้ามใส่แว่น",
+     "ถามว่าสายตามองเห็นตัวหนังสือไหม"
+    ],
+    "answer": 2,
+    "why": "ถามถึงความสามารถตอนนี้"
+   },
+   {
+    "type": "build",
+    "q": "เราจะทำงานที่บ้านได้ตั้งแต่เดือนหน้า",
+    "words": [
+     "we'll",
+     "be",
+     "able",
+     "to",
+     "work",
+     "from",
+     "home",
+     "next",
+     "month"
+    ],
+    "answer": "We'll be able to work from home next month.",
+    "why": "อนาคต ต้องยืม be able to"
+   }
+  ]
+ },
+ {
+  "id": "s5-03",
+  "title": "Permission, requests, and offers",
+  "th": "ขอ ขออนุญาต และเสนอช่วย ด้วยระยะห่างที่พอดี",
+  "core": "**ยิ่งถอยห่าง ยิ่งสุภาพ** can คือยืนใกล้ พูดตรง could กับ may คือก้าวถอยออกมาหนึ่งก้าว (could เป็นรูปอดีต และ**อดีต = ระยะห่าง**) เลือกตามว่าเราสนิทกับอีกฝ่ายแค่ไหน",
+  "scene": {
+   "where": "Ann เพิ่งย้ายมาทีมใหม่ วันแรกที่ออฟฟิศ",
+   "lines": [
+    {
+     "who": "Ann",
+     "en": "Hi, sorry. [Could] I use this desk today?",
+     "th": "สวัสดีค่ะ ขอโทษนะคะ วันนี้ขอใช้โต๊ะนี้ได้ไหมคะ"
+    },
+    {
+     "who": "Kris",
+     "en": "Sure, go ahead. [Can] I get you a coffee?",
+     "th": "ได้เลยครับ เอากาแฟไหม เดี๋ยวไปเอาให้"
+    },
+    {
+     "who": "Ann",
+     "en": "That'd be lovely, thanks. [Would] you show me how the printer works later?",
+     "th": "ดีเลยค่ะ ขอบคุณ เดี๋ยวช่วยสอนใช้ปริ้นเตอร์หน่อยได้ไหมคะ"
+    },
+    {
+     "who": "Kris",
+     "en": "No problem. [Shall] I send you the Wi-Fi password too?",
+     "th": "ได้ครับ ส่งรหัสไวไฟให้ด้วยเลยไหม"
+    },
+    {
+     "who": "Ann",
+     "en": "Yes, please. You're a lifesaver.",
+     "th": "ได้ค่ะ ช่วยชีวิตไว้เลย"
+    }
+   ]
+  },
+  "picture": {
+   "diagram": [
+    {
+     "type": "scale",
+     "left": "ใกล้ชิด ตรงๆ",
+     "right": "สุภาพ มีระยะ",
+     "title": "ขออนุญาต / ขอให้ช่วย",
+     "items": [
+      {
+       "v": 0.15,
+       "label": "Can I...?",
+       "note": "เพื่อน คนสนิท",
+       "at": 0
+      },
+      {
+       "v": 0.5,
+       "label": "Could I / you...?",
+       "note": "ที่ทำงาน คนแปลกหน้า",
+       "at": 1
+      },
+      {
+       "v": 0.78,
+       "label": "May I...?",
+       "note": "ทางการ งานบริการ",
+       "at": 2
+      },
+      {
+       "v": 0.95,
+       "label": "Would you mind...?",
+       "note": "เกรงใจมาก",
+       "at": 2
+      }
+     ]
+    },
+    {
+     "type": "scale",
+     "left": "เสนอแบบสบายๆ",
+     "right": "เสนอแบบทางการ",
+     "title": "เสนอช่วย",
+     "items": [
+      {
+       "v": 0.2,
+       "label": "Can I get you...?",
+       "at": 3
+      },
+      {
+       "v": 0.5,
+       "label": "Shall I...?",
+       "note": "ถามว่าอยากให้ทำไหม",
+       "at": 3
+      },
+      {
+       "v": 0.8,
+       "label": "May I help you?",
+       "note": "พนักงานร้าน",
+       "at": 3
+      }
+     ]
+    }
+   ],
+   "steps": [
+    "[Can] I...? ยืนใกล้อีกฝ่าย พูดตรงๆ ใช้กับคนสนิทหรือเรื่องเล็ก ไม่หยาบ แค่ไม่มีระยะ",
+    "[Could] เป็นรูปอดีต แต่ในที่นี้ไม่ได้หมายถึงอดีต มันคือการถอยออกมาหนึ่งก้าว ให้อีกฝ่ายปฏิเสธได้ง่ายขึ้น",
+    "[May] I...? ทางการสุด มักได้ยินจากพนักงานหรือในงานพิธี ส่วน Would you mind...? คือเกรงใจมาก ใช้ตอนขอเรื่องที่รบกวนจริง",
+    "ตอนเสนอช่วยก็ใช้ภาพเดียวกัน [Shall] I...? คือถามความเห็นว่า 'อยากให้ฉันทำไหม' ได้ยินในอังกฤษมากกว่าอเมริกา"
+   ]
+  },
+  "contrast": [
+   {
+    "a": "[Can] I borrow your pen?",
+    "af": "**ขอเพื่อนแบบสบายๆ** ไม่คิดมาก",
+    "b": "[Could] I borrow your pen?",
+    "bf": "**เว้นระยะนิดหนึ่ง** เหมาะกับคนที่ไม่สนิท",
+    "tip": "ไม่แน่ใจว่าสนิทแค่ไหน เลือก could ไว้ก่อน ปลอดภัยเสมอ"
+   },
+   {
+    "a": "[Can] you close the door?",
+    "af": "**ขอให้ทำ** ตรงๆ อาจฟังห้วนถ้าไม่มี please",
+    "b": "[Would] you mind closing the door?",
+    "bf": "**ขอด้วยความเกรงใจ** ให้อีกฝ่ายตัดสินใจเอง",
+    "tip": "หลัง would you mind ใช้กริยา -ing"
+   },
+   {
+    "a": "[Shall] I open the window?",
+    "af": "**เสนอทำให้** ถามว่าอยากให้เปิดไหม",
+    "b": "[Will] I open the window?",
+    "bf": "**ฟังผิด** เหมือนถามว่าในอนาคตฉันจะเปิดหรือเปล่า"
+   }
+  ],
+  "notice": {
+   "examples": [
+    {
+     "en": "[Can] I sit here?",
+     "th": "นั่งตรงนี้ได้ไหม"
+    },
+    {
+     "en": "[Could] you send me the slides after the call?",
+     "th": "หลังคอลช่วยส่งสไลด์ให้หน่อยได้ไหม"
+    },
+    {
+     "en": "[May] I ask who's calling?",
+     "th": "ขออนุญาตทราบว่าใครโทรมาคะ"
+    },
+    {
+     "en": "[Would] you mind waiting a few minutes?",
+     "th": "รบกวนรอสักครู่ได้ไหม"
+    },
+    {
+     "en": "[Shall] I book a table for six?",
+     "th": "ให้จองโต๊ะหกคนไหม"
+    },
+    {
+     "en": "I'm afraid you [can't] park here.",
+     "th": "ขอโทษนะ จอดตรงนี้ไม่ได้"
+    }
+   ],
+   "form": [
+    {
+     "label": "ขออนุญาต (ฉันทำ)",
+     "pattern": "[Can / Could / May] I + verb?"
+    },
+    {
+     "label": "ขอให้ช่วย (คุณทำ)",
+     "pattern": "[Can / Could / Would] you + verb?"
+    },
+    {
+     "label": "เกรงใจมาก",
+     "pattern": "[Would you mind] + verb-ing?"
+    },
+    {
+     "label": "เสนอช่วย",
+     "pattern": "[Can I / Shall I] + verb? · Would you like...?"
+    }
+   ],
+   "tip": "ไม่ต้องจำว่าตัวไหนสุภาพกว่า ให้นึกภาพระยะห่าง can อยู่ปัจจุบัน ใกล้ตัว could/would ถอยไปอดีต ห่างออกไป ระยะนั้นคือความเกรงใจ"
+  },
+  "traps": [
+   {
+    "wrong": "May you help me?",
+    "right": "[Could] you help me?",
+    "why": "may ใช้ขออนุญาตให้ตัวเองทำ (May I) ไม่ใช้ขอให้คนอื่นทำ"
+   },
+   {
+    "wrong": "Would you mind to wait?",
+    "right": "[Would you mind] waiting?",
+    "why": "mind ตามด้วยกริยา -ing เสมอ"
+   },
+   {
+    "wrong": "Give me the menu.",
+    "right": "[Could] I have the menu, please?",
+    "why": "คนไทยแปลตรงจาก 'ขอเมนู' จะฟังเหมือนสั่ง ใส่ could I have ... please จะนุ่มทันที"
+   }
+  ],
+  "practice": [
+   {
+    "type": "choose",
+    "q": "ขอให้ผู้บริหารลูกค้าช่วยส่งข้อมูลเพิ่ม",
+    "options": [
+     "Send me more data.",
+     "Could you send me a bit more data?",
+     "May you send me more data?"
+    ],
+    "answer": 1,
+    "why": "could you เว้นระยะสุภาพ ส่วน may you ไม่ใช้ขอให้คนอื่นทำ"
+   },
+   {
+    "type": "feel",
+    "en": "Shall I carry that for you?",
+    "options": [
+     "ขอให้อีกฝ่ายถือให้",
+     "บอกว่าพรุ่งนี้จะถือ",
+     "เสนอว่าจะถือให้ ถามว่าอยากให้ช่วยไหม"
+    ],
+    "answer": 2,
+    "why": "Shall I...? คือเสนอทำให้"
+   },
+   {
+    "type": "choose",
+    "q": "ถามเพื่อนสนิทว่าขอชิมของในจานหน่อย",
+    "options": [
+     "May I possibly try some?",
+     "Would you mind me to try?",
+     "Can I try some?"
+    ],
+    "answer": 2,
+    "why": "เพื่อนสนิท เรื่องเล็ก can ฟังเป็นธรรมชาติที่สุด"
+   },
+   {
+    "type": "feel",
+    "en": "Would you mind turning the music down?",
+    "options": [
+     "ขอแบบเกรงใจ ให้อีกฝ่ายตัดสินใจ",
+     "ถามว่าเขาชอบเพลงไหม",
+     "สั่งให้ปิดเพลงทันที"
+    ],
+    "answer": 0,
+    "why": "would you mind คือระดับเกรงใจสูง"
+   },
+   {
+    "type": "build",
+    "q": "ขอใช้ห้องน้ำได้ไหมคะ (สุภาพ)",
+    "words": [
+     "could",
+     "I",
+     "use",
+     "your",
+     "bathroom"
+    ],
+    "answer": "Could I use your bathroom?",
+    "also": [
+     "May I use your bathroom?"
+    ],
+    "why": "could I ขออนุญาตแบบเว้นระยะ"
+   },
+   {
+    "type": "choose",
+    "q": "พนักงานโรงแรมทักแขกที่ดูหลงทาง",
+    "options": [
+     "May I help you?",
+     "Shall you need help?",
+     "Do you can need help?"
+    ],
+    "answer": 0,
+    "why": "งานบริการ ใช้ may ทางการสุด"
+   },
+   {
+    "type": "feel",
+    "en": "Can I get you anything?",
+    "options": [
+     "ขอยืมของ",
+     "เสนอหาอะไรมาให้ เช่น น้ำ",
+     "ถามว่าทำได้ไหม"
+    ],
+    "answer": 1,
+    "why": "Can I get you...? คือข้อเสนอแบบสบายๆ"
+   },
+   {
+    "type": "build",
+    "q": "รบกวนรอสักห้านาทีได้ไหม",
+    "words": [
+     "would",
+     "you",
+     "mind",
+     "waiting",
+     "five",
+     "minutes"
+    ],
+    "answer": "Would you mind waiting five minutes?",
+    "why": "would you mind + -ing"
+   }
+  ]
+ },
+ {
+  "id": "s5-04",
+  "title": "Suggestions and advice",
+  "th": "เสนอไอเดียเบาๆ จนถึงเตือนแรงๆ",
+  "core": "**คำแนะนำมีความแรงเป็นสเกล** could คือวางไอเดียบนโต๊ะให้เลือก should คือบอกว่าฉันคิดว่าทางนี้ถูก had better คือเตือนว่า**ถ้าไม่ทำ จะมีผลเสีย**",
+  "scene": {
+   "where": "Beam ปรึกษา Joe เพราะแล็ปท็อปช้ามากก่อนพรีเซนต์บ่ายนี้",
+   "lines": [
+    {
+     "who": "Beam",
+     "en": "My laptop keeps freezing. What [should] I do?",
+     "th": "แล็ปท็อปค้างตลอดเลย ควรทำไงดี"
+    },
+    {
+     "who": "Joe",
+     "en": "You [could] restart it, or close some of those tabs.",
+     "th": "ลองรีสตาร์ต หรือปิดแท็บบ้างก็ได้"
+    },
+    {
+     "who": "Beam",
+     "en": "I've tried that. It's still really slow.",
+     "th": "ลองแล้ว ยังช้ามากอยู่ดี"
+    },
+    {
+     "who": "Joe",
+     "en": "Then you [should] call IT. And you['d better] back up your slides now.",
+     "th": "งั้นควรโทรหาไอที แล้วรีบแบ็กอัปสไลด์ไว้เลยนะ"
+    },
+    {
+     "who": "Joe",
+     "en": "If I were you, I['d] bring a USB stick too.",
+     "th": "ถ้าเป็นผม จะพกแฟลชไดรฟ์ไปด้วย"
+    }
+   ]
+  },
+  "picture": {
+   "diagram": {
+    "type": "scale",
+    "left": "แค่ไอเดีย",
+    "right": "เตือนแรง",
+    "title": "You ___ call IT.",
+    "items": [
+     {
+      "v": 0.15,
+      "label": "You could",
+      "note": "ทางเลือกหนึ่ง",
+      "at": 0
+     },
+     {
+      "v": 0.3,
+      "label": "Why don't you...?",
+      "note": "ชวนลอง",
+      "at": 0
+     },
+     {
+      "v": 0.58,
+      "label": "You should",
+      "note": "ฉันว่าควร",
+      "at": 1
+     },
+     {
+      "v": 0.66,
+      "label": "If I were you, I'd",
+      "note": "ยืนข้างเธอ",
+      "at": 2
+     },
+     {
+      "v": 0.92,
+      "label": "You'd better",
+      "note": "ไม่งั้นแย่",
+      "at": 3
+     }
+    ]
+   },
+   "steps": [
+    "[could] กับ Why don't you...? วางไอเดียไว้บนโต๊ะ ผู้ฟังจะเลือกหรือไม่เลือกก็ได้ ไม่มีแรงกด",
+    "[should] คือบอกความเห็นของเราว่าทางนี้ถูก ยังสุภาพ แต่มีน้ำหนักกว่า ought to ความหมายเดียวกันแต่ทางการและพบน้อยกว่า",
+    "If I were you, I['d]... คือสมมติว่ายืนอยู่ในรองเท้าของอีกฝ่าย (were เพราะเป็นเรื่องสมมติ) ฟังนุ่มแต่ชัด",
+    "[had better] อยู่ปลายขวา มีกลิ่นของคำเตือน ถ้าไม่ทำจะเกิดเรื่อง จึงไม่ควรใช้กับหัวหน้าหรือลูกค้า"
+   ]
+  },
+  "contrast": [
+   {
+    "a": "You [could] take a taxi.",
+    "af": "**เสนอทางเลือก** ไม่ได้บอกว่าดีที่สุด",
+    "b": "You [should] take a taxi.",
+    "bf": "**ฉันแนะนำ** คิดว่าทางนี้ดีกว่า"
+   },
+   {
+    "a": "You [should] leave now.",
+    "af": "**คำแนะนำ** ตอนนี้ออกน่าจะดี",
+    "b": "You['d better] leave now.",
+    "bf": "**คำเตือน** ไม่ออกตอนนี้ตกเครื่องแน่",
+    "tip": "had better ไม่ใช่อดีต แม้มี had ความหมายคือ 'ตอนนี้หรืออนาคต'"
+   },
+   {
+    "a": "You [should] apply for it.",
+    "af": "**ฉันว่าเธอควรสมัคร** ตรงๆ",
+    "b": "If I were you, I['d] apply for it.",
+    "bf": "**ถ้าเป็นฉันจะสมัคร** นุ่มกว่า ให้เกียรติการตัดสินใจของอีกฝ่าย"
+   },
+   {
+    "a": "[Why don't] you ask Lisa?",
+    "af": "**ชวนลองแบบเป็นมิตร** ไม่ได้ถามเหตุผลจริงๆ",
+    "b": "[Why didn't] you ask Lisa?",
+    "bf": "**ถามหาเหตุผล** หรือแอบตำหนิว่าทำไมไม่ถาม"
+   }
+  ],
+  "notice": {
+   "examples": [
+    {
+     "en": "You [should] try sleeping without your phone.",
+     "th": "ลองนอนโดยไม่เอามือถือเข้าห้องดู"
+    },
+    {
+     "en": "We [could] split the task in two.",
+     "th": "เราอาจแบ่งงานเป็นสองส่วนก็ได้"
+    },
+    {
+     "en": "[Why don't] we grab lunch first?",
+     "th": "ไปหาข้าวกินก่อนไหม"
+    },
+    {
+     "en": "You['d better] not tell Mom about this.",
+     "th": "อย่าบอกแม่เรื่องนี้เลยนะ ไม่งั้นแย่"
+    },
+    {
+     "en": "If I were you, I['d] ask for a raise.",
+     "th": "ถ้าเป็นฉัน จะขอขึ้นเงินเดือน"
+    },
+    {
+     "en": "You [ought to] see a doctor about that cough.",
+     "th": "ไอแบบนั้นควรไปหาหมอนะ"
+    }
+   ],
+   "form": [
+    {
+     "label": "ไอเดียเบาๆ",
+     "pattern": "You [could] + verb · [Why don't] you + verb?"
+    },
+    {
+     "label": "คำแนะนำ",
+     "pattern": "You [should / ought to] + verb"
+    },
+    {
+     "label": "สวมบทเป็นอีกฝ่าย",
+     "pattern": "If I [were] you, I['d] + verb"
+    },
+    {
+     "label": "คำเตือน",
+     "pattern": "You['d better] (not) + verb"
+    }
+   ],
+   "tip": "could ใช้รูปอดีตเพื่อถอยห่าง จึงเบา เหมาะกับการเสนอ ส่วน had better มีภาพของ 'ทางเลือกที่ดีกว่า ไม่งั้นเสียหาย' จึงแรง ใช้กับคนสนิทหรือเรื่องเร่งด่วน"
+  },
+  "traps": [
+   {
+    "wrong": "You had better to go.",
+    "right": "You['d better] go.",
+    "why": "had better ตามด้วยกริยาเปล่า ไม่มี to"
+   },
+   {
+    "wrong": "If I was you, I will call him.",
+    "right": "If I [were] you, I['d] call him.",
+    "why": "เป็นเรื่องสมมติ ใช้ were และ would"
+   },
+   {
+    "wrong": "You'd better send me the report. (พูดกับหัวหน้า)",
+    "right": "[Could] you send me the report when you get a chance?",
+    "why": "had better แฝงคำขู่ ใช้กับผู้ใหญ่จะฟังหยาบ"
+   }
+  ],
+  "practice": [
+   {
+    "type": "choose",
+    "q": "เพื่อนบอกว่าเบื่อ ไม่รู้จะทำอะไรวันหยุด อยากเสนอไอเดียเบาๆ",
+    "options": [
+     "You'd better go to the beach.",
+     "You must go to the beach.",
+     "You could go to the beach."
+    ],
+    "answer": 2,
+    "why": "แค่เสนอทางเลือก ใช้ could"
+   },
+   {
+    "type": "feel",
+    "en": "You'd better charge your phone.",
+    "options": [
+     "แค่เสนอเฉยๆ",
+     "ถามว่าชาร์จแล้วหรือยัง",
+     "เตือนว่าไม่ชาร์จจะเดือดร้อน"
+    ],
+    "answer": 2,
+    "why": "had better = คำเตือน มีผลเสียถ้าไม่ทำ"
+   },
+   {
+    "type": "choose",
+    "q": "น้องในทีมถามว่าควรรับงานใหม่ไหม อยากแนะนำแบบนุ่มๆ",
+    "options": [
+     "If I were you, I'd take it.",
+     "If I was you, I take it.",
+     "You'd better take it."
+    ],
+    "answer": 0,
+    "why": "สวมบทเป็นอีกฝ่าย นุ่มแต่ชัด"
+   },
+   {
+    "type": "feel",
+    "en": "Why don't you ask Ploy? She knows Excel.",
+    "options": [
+     "ถามว่าทำไมไม่ถาม Ploy เมื่อวาน",
+     "ชวนให้ลองถาม Ploy",
+     "ห้ามถาม Ploy"
+    ],
+    "answer": 1,
+    "why": "Why don't you...? เป็นการชวนลอง ไม่ใช่ถามเหตุผล"
+   },
+   {
+    "type": "build",
+    "q": "เธอควรไปหาหมอนะ",
+    "words": [
+     "you",
+     "should",
+     "see",
+     "a",
+     "doctor"
+    ],
+    "answer": "You should see a doctor.",
+    "why": "should + กริยาเปล่า คือคำแนะนำ"
+   },
+   {
+    "type": "choose",
+    "q": "แนะนำเพื่อนว่าควรจองตั๋วล่วงหน้า (คำแนะนำทั่วไป)",
+    "options": [
+     "You should to book early.",
+     "You better booking early.",
+     "You should book early."
+    ],
+    "answer": 2,
+    "why": "should + กริยาเปล่า"
+   },
+   {
+    "type": "feel",
+    "en": "You could ask for an extension.",
+    "options": [
+     "เสนอทางเลือกหนึ่ง",
+     "บอกว่าเคยขอได้ในอดีต",
+     "สั่งให้ขอเลื่อน"
+    ],
+    "answer": 0,
+    "why": "could แบบนี้คือเสนอไอเดีย ไม่ใช่อดีต"
+   },
+   {
+    "type": "build",
+    "q": "อย่าไปสายนะ ไม่งั้นแย่แน่",
+    "words": [
+     "you'd",
+     "better",
+     "not",
+     "be",
+     "late"
+    ],
+    "answer": "You'd better not be late.",
+    "why": "had better not = เตือนไม่ให้ทำ"
+   }
+  ]
+ },
+ {
+  "id": "s5-05",
+  "title": "Obligations",
+  "th": "ต้องทำ ไม่ต้องทำ และห้ามทำ",
+  "core": "**ความจำเป็นคือแรงกดที่มาจากที่ใดที่หนึ่ง** must คือแรงจากตัวผู้พูดหรือกฎที่เขียนไว้ have to คือแรงจากสถานการณ์ภายนอก และระวัง: **don't have to = ไม่มีแรงกด** แต่ **mustn't = ห้าม**",
+  "scene": {
+   "where": "Ning พนักงานใหม่ ถาม Dan เรื่องกฎที่ออฟฟิศ",
+   "lines": [
+    {
+     "who": "Ning",
+     "en": "Do I [have to] wear a suit every day?",
+     "th": "ต้องใส่สูททุกวันไหมคะ"
+    },
+    {
+     "who": "Dan",
+     "en": "No, you [don't have to]. Smart casual is fine.",
+     "th": "ไม่ต้องหรอก แต่งสุภาพลำลองก็พอ"
+    },
+    {
+     "who": "Dan",
+     "en": "But you [must] wear your badge. Security's strict.",
+     "th": "แต่ต้องติดบัตรนะ รปภ. เข้มมาก"
+    },
+    {
+     "who": "Ning",
+     "en": "Got it. Anything else?",
+     "th": "รับทราบค่ะ มีอะไรอีกไหม"
+    },
+    {
+     "who": "Dan",
+     "en": "You [mustn't] share client files on your personal email. Ever.",
+     "th": "ห้ามส่งไฟล์ลูกค้าเข้าอีเมลส่วนตัวเด็ดขาด"
+    }
+   ]
+  },
+  "picture": {
+   "diagram": [
+    {
+     "type": "scale",
+     "left": "ไม่มีแรงกด",
+     "right": "แรงกดเต็มที่",
+     "title": "ความจำเป็น",
+     "items": [
+      {
+       "v": 0.05,
+       "label": "don't have to",
+       "note": "ทำก็ได้ ไม่ทำก็ได้",
+       "at": 0
+      },
+      {
+       "v": 0.45,
+       "label": "should",
+       "note": "ควร แต่เลือกได้",
+       "at": 0
+      },
+      {
+       "v": 0.85,
+       "label": "have to",
+       "note": "สถานการณ์บังคับ",
+       "at": 1
+      },
+      {
+       "v": 0.95,
+       "label": "must",
+       "note": "ฉัน/กฎ สั่งเอง",
+       "at": 1
+      },
+      {
+       "v": 1,
+       "label": "mustn't",
+       "note": "ห้ามทำ",
+       "tone": "ink",
+       "at": 2
+      }
+     ]
+    },
+    {
+     "type": "timeline",
+     "axis": {
+      "left": "อดีต",
+      "right": "อนาคต",
+      "now": "ตอนนี้"
+     },
+     "items": [
+      {
+       "k": "point",
+       "t": -0.55,
+       "label": "had to work late",
+       "note": "อดีตใช้ had to",
+       "row": 0,
+       "at": 3
+      },
+      {
+       "k": "state",
+       "from": -0.2,
+       "to": 0.2,
+       "label": "must / have to",
+       "tone": "ink",
+       "row": 1,
+       "at": 3
+      },
+      {
+       "k": "point",
+       "t": 0.6,
+       "label": "will have to",
+       "note": "อนาคต",
+       "row": 0,
+       "at": 3
+      }
+     ]
+    }
+   ],
+   "steps": [
+    "ฝั่งซ้ายคือไม่มีแรงกด [don't have to] แปลว่า 'ไม่จำเป็น' ไม่ได้แปลว่าห้าม จะทำก็ไม่ผิด",
+    "[have to] กับ [must] แรงพอกัน แต่ have to รู้สึกว่ากฎหรือสถานการณ์บังคับเรา ส่วน must รู้สึกว่าผู้พูดเป็นคนตัดสินเองหรือเป็นกฎที่เขียนไว้",
+    "[mustn't] ไม่ใช่ 'ไม่ต้อง' แต่คือแรงกดเต็มที่ในทิศตรงข้าม คือ 'ต้องไม่ทำ' หรือห้าม",
+    "must ไม่มีรูปอดีตหรืออนาคต เวลาย้ายเวลาจึงใช้ have to แทน: [had to] สำหรับอดีต [will have to] สำหรับอนาคต"
+   ]
+  },
+  "contrast": [
+   {
+    "a": "You [don't have to] come.",
+    "af": "**ไม่จำเป็นต้องมา** มาก็ได้ ไม่มาก็ได้",
+    "b": "You [mustn't] come.",
+    "bf": "**ห้ามมา** เด็ดขาด",
+    "tip": "นี่คือคู่ที่คนไทยสลับบ่อยที่สุด เพราะ 'ไม่ต้อง' ภาษาไทยใช้ได้ทั้งสองความหมาย"
+   },
+   {
+    "a": "I [must] call my mom.",
+    "af": "**ฉันรู้สึกเองว่าต้องโทร** เช่น นานแล้วไม่ได้โทร",
+    "b": "I [have to] call my mom.",
+    "bf": "**มีเหตุภายนอกบังคับ** เช่น แม่สั่งให้โทรกลับ",
+    "tip": "ในอเมริกันพูดคุยทั่วไป have to ได้ยินบ่อยกว่า must มาก"
+   },
+   {
+    "a": "We [have to] finish this today.",
+    "af": "**ต้องเสร็จวันนี้** แรงกดจริงจัง",
+    "b": "We['ve got to] finish this today.",
+    "bf": "**ความหมายเดียวกัน** แต่เป็นภาษาพูดสบายๆ มากกว่า"
+   }
+  ],
+  "notice": {
+   "examples": [
+    {
+     "en": "I [have to] be at the airport by six.",
+     "th": "ต้องไปถึงสนามบินก่อนหกโมง"
+    },
+    {
+     "en": "Passengers [must] keep their seatbelts fastened.",
+     "th": "ผู้โดยสารต้องคาดเข็มขัดนิรภัยตลอด"
+    },
+    {
+     "en": "You [don't have to] reply tonight.",
+     "th": "ไม่ต้องตอบคืนนี้ก็ได้"
+    },
+    {
+     "en": "You [mustn't] touch that wire.",
+     "th": "ห้ามแตะสายไฟเส้นนั้น"
+    },
+    {
+     "en": "We [had to] cancel the trip because of the storm.",
+     "th": "เราต้องยกเลิกทริปเพราะพายุ"
+    },
+    {
+     "en": "She['ll have to] renew her visa next year.",
+     "th": "ปีหน้าเธอต้องต่อวีซ่า"
+    }
+   ],
+   "form": [
+    {
+     "label": "ต้อง (ปัจจุบัน)",
+     "pattern": "[must] + verb · [have / has to] + verb"
+    },
+    {
+     "label": "ไม่จำเป็น",
+     "pattern": "[don't / doesn't have to] + verb"
+    },
+    {
+     "label": "ห้าม",
+     "pattern": "[mustn't] + verb · [can't] + verb"
+    },
+    {
+     "label": "อดีต / อนาคต",
+     "pattern": "[had to] + verb · [will have to] + verb"
+    }
+   ],
+   "tip": "have to เป็นกริยาธรรมดา (have) จึงผันได้ทุก tense และใช้ do/does/did ทำคำถามกับปฏิเสธ ส่วน must เป็น modal ติดอยู่กับปัจจุบัน"
+  },
+  "traps": [
+   {
+    "wrong": "You mustn't bring food. We have plenty. (หมายถึงไม่ต้องเอามา)",
+    "right": "You [don't have to] bring food.",
+    "why": "mustn't = ห้าม ถ้าอยากบอกว่าไม่จำเป็น ใช้ don't have to"
+   },
+   {
+    "wrong": "Yesterday I must work late.",
+    "right": "Yesterday I [had to] work late.",
+    "why": "must ไม่มีรูปอดีต ใช้ had to"
+   },
+   {
+    "wrong": "She have to leave early.",
+    "right": "She [has to] leave early.",
+    "why": "have to ผันตามประธาน she จึงเป็น has to"
+   }
+  ],
+  "practice": [
+   {
+    "type": "choose",
+    "q": "บอกแขกว่าไม่ต้องถอดรองเท้าก็ได้",
+    "options": [
+     "You mustn't take off your shoes.",
+     "You don't have to take off your shoes.",
+     "You must take off your shoes."
+    ],
+    "answer": 1,
+    "why": "ไม่จำเป็น ใช้ don't have to"
+   },
+   {
+    "type": "feel",
+    "en": "You mustn't park in front of the gate.",
+    "options": [
+     "ไม่จำเป็นต้องจอดหน้าประตู",
+     "แนะนำให้จอดที่อื่น",
+     "ห้ามจอดหน้าประตู"
+    ],
+    "answer": 2,
+    "why": "mustn't = ห้าม"
+   },
+   {
+    "type": "choose",
+    "q": "เล่าว่าเมื่อวานต้องอยู่ทำงานถึงสี่ทุ่ม",
+    "options": [
+     "I must stay until ten.",
+     "I've to stay until ten.",
+     "I had to stay until ten."
+    ],
+    "answer": 2,
+    "why": "อดีตใช้ had to"
+   },
+   {
+    "type": "feel",
+    "en": "I really must get some sleep.",
+    "options": [
+     "ผู้พูดรู้สึกเองว่าต้องนอนแล้ว",
+     "หมอสั่งให้นอน",
+     "ห้ามนอน"
+    ],
+    "answer": 0,
+    "why": "must มักเป็นแรงกดจากใจผู้พูดเอง"
+   },
+   {
+    "type": "build",
+    "q": "เขาไม่ต้องทำงานวันเสาร์",
+    "words": [
+     "he",
+     "doesn't",
+     "have",
+     "to",
+     "work",
+     "on",
+     "Saturdays"
+    ],
+    "answer": "He doesn't have to work on Saturdays.",
+    "why": "have to ใช้ doesn't ทำปฏิเสธ = ไม่จำเป็น"
+   },
+   {
+    "type": "choose",
+    "q": "บอกว่าปีหน้าคุณต้องย้ายไปสิงคโปร์",
+    "options": [
+     "I'll have to move to Singapore.",
+     "I will must move to Singapore.",
+     "I must to move to Singapore."
+    ],
+    "answer": 0,
+    "why": "อนาคตใช้ will have to"
+   },
+   {
+    "type": "feel",
+    "en": "You don't have to pay now.",
+    "options": [
+     "ห้ามจ่ายตอนนี้",
+     "จ่ายตอนนี้ก็ได้ ไม่จ่ายก็ได้",
+     "ต้องจ่ายตอนนี้"
+    ],
+    "answer": 1,
+    "why": "don't have to = ไม่มีแรงกด"
+   },
+   {
+    "type": "build",
+    "q": "เราต้องส่งรายงานภายในวันศุกร์",
+    "words": [
+     "we",
+     "have",
+     "to",
+     "submit",
+     "the",
+     "report",
+     "by",
+     "Friday"
+    ],
+    "answer": "We have to submit the report by Friday.",
+    "also": [
+     "We must submit the report by Friday."
+    ],
+    "why": "เดดไลน์เป็นแรงกดภายนอก have to เป็นธรรมชาติ"
+   }
+  ]
+ },
+ {
+  "id": "s5-06",
+  "title": "Making deductions",
+  "th": "นักสืบปะติดปะต่อหลักฐาน ทั้งตอนนี้และที่ผ่านมา",
+  "core": "**ตอนเดา เราวางตัวเองไว้บนสเกลความมั่นใจ** must = หลักฐานชี้ชัด might/could = ยังเปิดไว้ can't = ตัดทิ้ง ถ้าเดาเรื่องที่**เกิดไปแล้ว** แค่เติม **have + V3** ต่อท้าย modal ตัวเดิม",
+  "scene": {
+   "where": "Pim กลับถึงคอนโด เห็นห้องรกผิดปกติ โทรหา Nat รูมเมต",
+   "lines": [
+    {
+     "who": "Pim",
+     "en": "The window's open and there's water everywhere.",
+     "th": "หน้าต่างเปิด แล้วน้ำเต็มพื้นเลย"
+    },
+    {
+     "who": "Nat",
+     "en": "Oh no. It [must have rained] while we were out.",
+     "th": "แย่แล้ว ฝนต้องตกตอนเราไม่อยู่แน่ๆ"
+    },
+    {
+     "who": "Pim",
+     "en": "And my plant's on the floor. The wind [might have knocked] it over.",
+     "th": "แล้วต้นไม้ฉันตกพื้น ลมอาจพัดล้ม"
+    },
+    {
+     "who": "Nat",
+     "en": "Or the cat. She [can't have done] it, though. She was at the vet.",
+     "th": "หรือแมว แต่ไม่ใช่หรอก แมวอยู่ที่คลินิก"
+    },
+    {
+     "who": "Pim",
+     "en": "Right. You [must] be so tired from the trip. I'll clean up.",
+     "th": "จริงด้วย เธอคงเหนื่อยจากเดินทางมาก เดี๋ยวฉันเก็บเอง"
+    }
+   ]
+  },
+  "picture": {
+   "diagram": [
+    {
+     "type": "scale",
+     "left": "0% ไม่ใช่แน่",
+     "right": "100% ใช่แน่",
+     "title": "เดาจากหลักฐาน",
+     "items": [
+      {
+       "v": 0.93,
+       "label": "must",
+       "note": "หลักฐานชี้ชัด",
+       "at": 0
+      },
+      {
+       "v": 0.45,
+       "label": "might / may / could",
+       "note": "เป็นไปได้",
+       "at": 1
+      },
+      {
+       "v": 0.05,
+       "label": "can't / couldn't",
+       "note": "เป็นไปไม่ได้",
+       "at": 2
+      }
+     ]
+    },
+    {
+     "type": "timeline",
+     "axis": {
+      "left": "อดีต",
+      "right": "อนาคต",
+      "now": "ตอนนี้ (เห็นหลักฐาน)"
+     },
+     "items": [
+      {
+       "k": "ref",
+       "t": 0,
+       "label": "เห็นน้ำบนพื้น",
+       "at": 3
+      },
+      {
+       "k": "point",
+       "t": -0.5,
+       "label": "must have rained",
+       "note": "เดาย้อนหลัง",
+       "row": 0,
+       "at": 3
+      },
+      {
+       "k": "point",
+       "t": -0.35,
+       "label": "might have knocked",
+       "tone": "ink",
+       "row": 1,
+       "at": 4
+      },
+      {
+       "k": "state",
+       "from": -0.15,
+       "to": 0.15,
+       "label": "must be tired",
+       "tone": "muted",
+       "row": 2,
+       "at": 4
+      }
+     ]
+    }
+   ],
+   "steps": [
+    "[must] ในบทนี้ไม่ใช่ 'ต้อง' แต่คือ 'ต้องเป็นอย่างนั้นแน่' หลักฐานชี้ชัดจนแทบไม่มีคำอธิบายอื่น",
+    "[might], [may], [could] อยู่กลางสเกล เรายังมีหลายคำอธิบายในหัว เลือกไม่ได้",
+    "[can't] คือฝั่งตรงข้ามของ must ใช้ตอนมั่นใจว่าไม่ใช่ (ไม่ใช้ mustn't สำหรับการเดา)",
+    "การเดาเกิดตอนนี้ แต่เรื่องที่เดาอยู่ในอดีต เราจึงเก็บ modal ไว้ตามเดิม แล้วส่งเหตุการณ์ย้อนไปด้วย [have] + V3: must [have rained]",
+    "ใช้หลักเดียวกันกับทุกระดับ: might [have knocked] คือเดาย้อนหลังแบบไม่ชัวร์ ส่วน must be tired คือเดาเรื่องตอนนี้"
+   ]
+  },
+  "contrast": [
+   {
+    "a": "He [must] be at the gym.",
+    "af": "**เดาว่าตอนนี้อยู่ยิม** มั่นใจมาก",
+    "b": "He [must have been] at the gym.",
+    "bf": "**เดาว่าตอนนั้นอยู่ยิม** เรื่องผ่านไปแล้ว"
+   },
+   {
+    "a": "She [might have] missed the bus.",
+    "af": "**อาจพลาดรถ** ยังไม่รู้",
+    "b": "She [must have] missed the bus.",
+    "bf": "**ต้องพลาดรถแน่ๆ** เพราะรถออกไปแล้วและเธอยังไม่มา"
+   },
+   {
+    "a": "That [can't] be Tom.",
+    "af": "**ไม่มีทางเป็น Tom** เขาอยู่ต่างประเทศ",
+    "b": "That [mustn't] be Tom.",
+    "bf": "**ผิดความหมาย** mustn't แปลว่าห้าม ไม่ใช้กับการเดา",
+    "tip": "ด้านลบของ must (เดา) คือ can't เสมอ"
+   },
+   {
+    "a": "You [must] be joking.",
+    "af": "**ล้อเล่นแน่ๆ** ไม่น่าเชื่อ",
+    "b": "You [might] be right.",
+    "bf": "**อาจจะถูกก็ได้** ยอมรับแบบเปิดใจ"
+   }
+  ],
+  "notice": {
+   "examples": [
+    {
+     "en": "The lights are off. They [must] be asleep.",
+     "th": "ไฟปิดหมด คงหลับกันแล้ว"
+    },
+    {
+     "en": "This [can't] be the right address.",
+     "th": "นี่ไม่น่าใช่ที่อยู่ที่ถูก"
+    },
+    {
+     "en": "He [could] be in a meeting. Try again later.",
+     "th": "เขาอาจติดประชุม ลองโทรใหม่ทีหลัง"
+    },
+    {
+     "en": "You [must have been] exhausted after the flight.",
+     "th": "หลังบินมาคงเหนื่อยมากเลย"
+    },
+    {
+     "en": "I [may have left] my wallet in the taxi.",
+     "th": "ฉันอาจลืมกระเป๋าตังค์ไว้ในแท็กซี่"
+    },
+    {
+     "en": "She [couldn't have seen] us. It was too dark.",
+     "th": "เธอไม่น่าเห็นเราได้ มืดเกินไป"
+    }
+   ],
+   "form": [
+    {
+     "label": "เดาเรื่องตอนนี้",
+     "pattern": "[must / might / could / can't] + verb"
+    },
+    {
+     "label": "เดาเรื่องที่ผ่านมา",
+     "pattern": "[must / might / may / could] + [have] + V3"
+    },
+    {
+     "label": "มั่นใจว่าไม่ได้เกิด",
+     "pattern": "[can't / couldn't] + [have] + V3"
+    },
+    {
+     "label": "กำลังเกิดอยู่ตอนนี้",
+     "pattern": "[must] be + verb-ing: He must be sleeping."
+    }
+   ],
+   "tip": "modal ไม่มีรูปอดีตจริงๆ จึงต้องให้ have + V3 เป็นตัวพาเรื่องถอยหลัง ส่วน modal ยังอยู่ตอนนี้ เพราะความมั่นใจของเราเกิดตอนนี้"
+  },
+  "traps": [
+   {
+    "wrong": "He must went home.",
+    "right": "He [must have gone] home.",
+    "why": "หลัง modal ใช้กริยาเปล่า เดาอดีตต้องเป็น have + V3"
+   },
+   {
+    "wrong": "She mustn't be hungry. She just ate.",
+    "right": "She [can't] be hungry. She just ate.",
+    "why": "เดาฝั่งลบใช้ can't ไม่ใช้ mustn't"
+   },
+   {
+    "wrong": "It must have rain last night.",
+    "right": "It [must have rained] last night.",
+    "why": "หลัง have ต้องเป็น V3 (rained) คนไทยมักลืมเพราะเสียงท้ายเบา"
+   }
+  ],
+  "practice": [
+   {
+    "type": "choose",
+    "q": "เพื่อนเพิ่งวิ่งมาราธอนเสร็จ อยากบอกว่าเขาคงเหนื่อยมาก",
+    "options": [
+     "You might be tired.",
+     "You can't be tired.",
+     "You must be exhausted."
+    ],
+    "answer": 2,
+    "why": "หลักฐานชัด ใช้ must be"
+   },
+   {
+    "type": "feel",
+    "en": "She must have forgotten about the meeting.",
+    "options": [
+     "เธอต้องจำการประชุมให้ได้",
+     "เดาว่าเธอลืมแน่ๆ เรื่องผ่านไปแล้ว",
+     "เธออาจจะลืมในอนาคต"
+    ],
+    "answer": 1,
+    "why": "must have + V3 = เดาเรื่องอดีตแบบมั่นใจ"
+   },
+   {
+    "type": "choose",
+    "q": "เห็นคนเหมือน Ben ในห้าง แต่รู้ว่า Ben อยู่ญี่ปุ่น",
+    "options": [
+     "That mustn't be Ben.",
+     "That might be Ben.",
+     "That can't be Ben."
+    ],
+    "answer": 2,
+    "why": "มั่นใจว่าไม่ใช่ ใช้ can't"
+   },
+   {
+    "type": "feel",
+    "en": "I might have left the stove on.",
+    "options": [
+     "ไม่แน่ใจ อาจลืมปิดเตา",
+     "มั่นใจว่าลืมปิดเตา",
+     "ตั้งใจเปิดเตาทิ้งไว้"
+    ],
+    "answer": 0,
+    "why": "might have = เดาอดีตแบบไม่ชัวร์"
+   },
+   {
+    "type": "build",
+    "q": "เขาคงพลาดเที่ยวบินแน่ๆ",
+    "words": [
+     "he",
+     "must",
+     "have",
+     "missed",
+     "his",
+     "flight"
+    ],
+    "answer": "He must have missed his flight.",
+    "why": "must have + V3 เดาย้อนหลังแบบมั่นใจ"
+   },
+   {
+    "type": "choose",
+    "q": "แฟนไม่รับสาย คุณคิดว่าอาจกำลังขับรถอยู่",
+    "options": [
+     "She could be driving.",
+     "She must drive.",
+     "She can't be driving."
+    ],
+    "answer": 0,
+    "why": "เป็นไปได้ และกำลังเกิดตอนนี้ ใช้ could be + -ing"
+   },
+   {
+    "type": "feel",
+    "en": "They couldn't have heard us.",
+    "options": [
+     "พวกเขาไม่ยอมฟังเรา",
+     "พวกเขาอาจได้ยิน",
+     "มั่นใจว่าพวกเขาไม่ได้ยินเราแน่"
+    ],
+    "answer": 2,
+    "why": "couldn't have + V3 = มั่นใจว่าไม่ได้เกิด"
+   },
+   {
+    "type": "build",
+    "q": "ที่นี่ไม่น่าใช่ร้านที่ถูก",
+    "words": [
+     "this",
+     "can't",
+     "be",
+     "the",
+     "right",
+     "place"
+    ],
+    "answer": "This can't be the right place.",
+    "why": "can't be = มั่นใจว่าไม่ใช่"
+   }
+  ]
+ },
+ {
+  "id": "s5-07",
+  "title": "Possibility",
+  "th": "ประตูที่เปิดแง้มไว้ อดีต ปัจจุบัน อนาคต",
+  "core": "**Might คือการเปิดประตูแง้มไว้** เราไม่ฟันธง แค่บอกว่ามีทางเป็นไปได้ ใช้ได้ทั้งตอนนี้ อนาคต และถ้าเติม **have + V3** ก็คือ**อดีตที่เราไม่รู้แน่**",
+  "scene": {
+   "where": "Toon กับ Mew วางแผนเที่ยววันเสาร์",
+   "lines": [
+    {
+     "who": "Mew",
+     "en": "Are you coming to Khao Yai on Saturday?",
+     "th": "เสาร์นี้ไปเขาใหญ่ด้วยกันไหม"
+    },
+    {
+     "who": "Toon",
+     "en": "I [might]. I [may] have to work, though.",
+     "th": "อาจไปนะ แต่อาจต้องทำงาน"
+    },
+    {
+     "who": "Mew",
+     "en": "Bring a jacket. It [could] get cold at night.",
+     "th": "เอาเสื้อแจ็กเก็ตไปด้วย กลางคืนอาจหนาว"
+    },
+    {
+     "who": "Toon",
+     "en": "Where's the map you sent? I [might have deleted] it.",
+     "th": "แผนที่ที่ส่งมาอยู่ไหน ฉันอาจเผลอลบไปแล้ว"
+    },
+    {
+     "who": "Mew",
+     "en": "No worries. I [might not] need it anyway. I'll just drive.",
+     "th": "ไม่เป็นไร อาจไม่ต้องใช้ด้วยซ้ำ ฉันขับเอง"
+    }
+   ]
+  },
+  "picture": {
+   "diagram": [
+    {
+     "type": "scale",
+     "left": "แทบไม่มีทาง",
+     "right": "แน่นอน",
+     "title": "Toon ___ come.",
+     "items": [
+      {
+       "v": 0.98,
+       "label": "will",
+       "note": "ฟันธง",
+       "at": 0
+      },
+      {
+       "v": 0.5,
+       "label": "may",
+       "note": "เป็นไปได้",
+       "at": 1
+      },
+      {
+       "v": 0.42,
+       "label": "might / could",
+       "note": "เป็นไปได้ เบากว่า",
+       "at": 1
+      },
+      {
+       "v": 0.28,
+       "label": "might not",
+       "note": "อาจไม่",
+       "at": 2
+      },
+      {
+       "v": 0.02,
+       "label": "won't",
+       "note": "ไม่แน่นอน",
+       "at": 0
+      }
+     ]
+    },
+    {
+     "type": "timeline",
+     "axis": {
+      "left": "อดีต",
+      "right": "อนาคต",
+      "now": "ตอนนี้"
+     },
+     "items": [
+      {
+       "k": "point",
+       "t": -0.5,
+       "label": "might have deleted",
+       "note": "อดีตที่ไม่รู้แน่",
+       "tone": "ink",
+       "row": 0,
+       "at": 3
+      },
+      {
+       "k": "state",
+       "from": -0.15,
+       "to": 0.15,
+       "label": "might be busy",
+       "row": 1,
+       "at": 3
+      },
+      {
+       "k": "point",
+       "t": 0.55,
+       "label": "might come Saturday",
+       "row": 0,
+       "at": 3
+      }
+     ]
+    }
+   ],
+   "steps": [
+    "สองขั้วคือ will (จะแน่) กับ won't (ไม่แน่นอน) เมื่อไม่กล้าฟันธงทั้งสองทาง เราจะถอยมาอยู่ตรงกลาง",
+    "[may], [might], [could] ใกล้กันมาก might ได้ยินบ่อยที่สุดในภาษาพูด may ทางการขึ้นเล็กน้อย",
+    "[might not] คือเปิดประตูไปทางลบ อาจไม่เกิด สังเกตว่า could not ไม่ได้แปลแบบนี้ มันแปลว่า 'เป็นไปไม่ได้'",
+    "ภาพเดียวกันใช้ได้ทุกเวลา: อนาคต (might come) ตอนนี้ (might be busy) และอดีตด้วย [might have] + V3"
+   ]
+  },
+  "contrast": [
+   {
+    "a": "I['ll] call you tonight.",
+    "af": "**สัญญา** โทรแน่",
+    "b": "I [might] call you tonight.",
+    "bf": "**ไม่สัญญา** อาจโทร อาจไม่โทร",
+    "tip": "ถ้าไม่อยากผูกมัด might คือคำที่เจ้าของภาษาใช้บ่อยมาก"
+   },
+   {
+    "a": "It [might not] be true.",
+    "af": "**อาจไม่จริง** ยังเปิดไว้",
+    "b": "It [couldn't] be true.",
+    "bf": "**เป็นไปไม่ได้เลย** ปิดประตูสนิท",
+    "tip": "might not = อาจไม่ / couldn't = ไม่มีทาง"
+   },
+   {
+    "a": "He [might] know the answer.",
+    "af": "**ตอนนี้เขาอาจรู้** ลองถามดู",
+    "b": "He [might have known] the answer.",
+    "bf": "**ตอนนั้นเขาอาจรู้** แต่เราไม่รู้แน่"
+   },
+   {
+    "a": "Maybe she's [busy].",
+    "af": "**maybe อยู่หน้า** เป็นคำวิเศษณ์ ไม่ใช่ modal",
+    "b": "She [may be] busy.",
+    "bf": "**may be สองคำ** modal + be ความหมายเดียวกัน"
+   }
+  ],
+  "notice": {
+   "examples": [
+    {
+     "en": "We [might] move to Chiang Mai next year.",
+     "th": "ปีหน้าเราอาจย้ายไปเชียงใหม่"
+    },
+    {
+     "en": "Take an umbrella. It [could] rain later.",
+     "th": "เอาร่มไปด้วย เดี๋ยวอาจตก"
+    },
+    {
+     "en": "I [might not] make it to the party.",
+     "th": "ฉันอาจไปงานปาร์ตี้ไม่ทัน"
+    },
+    {
+     "en": "The package [may] arrive on Monday.",
+     "th": "พัสดุอาจมาถึงวันจันทร์"
+    },
+    {
+     "en": "She [might have taken] the earlier train.",
+     "th": "เธออาจขึ้นรถไฟเที่ยวก่อนหน้าไปแล้ว"
+    },
+    {
+     "en": "I'm not sure, but he [might] be on vacation.",
+     "th": "ไม่แน่ใจนะ แต่เขาอาจลาพักร้อนอยู่"
+    }
+   ],
+   "form": [
+    {
+     "label": "ตอนนี้ / อนาคต",
+     "pattern": "[might / may / could] + verb"
+    },
+    {
+     "label": "อาจไม่",
+     "pattern": "[might not / may not] + verb"
+    },
+    {
+     "label": "อดีตที่ไม่รู้แน่",
+     "pattern": "[might / may / could] + [have] + V3"
+    },
+    {
+     "label": "เน้นความไม่แน่ใจ",
+     "pattern": "I'm not sure, but... · I think... + [might]"
+    }
+   ],
+   "tip": "might เป็นรูปอดีตของ may แต่ไม่ได้หมายถึงอดีต มันคือ may ที่ถอยห่างออกไปอีกนิด จึงฟังไม่ผูกมัดกว่า เวลาจะพูดถึงอดีตจริงๆ ต้องเติม have + V3"
+  },
+  "traps": [
+   {
+    "wrong": "Maybe I might go.",
+    "right": "I [might] go.",
+    "why": "maybe กับ might ความหมายซ้ำกัน ใช้ตัวเดียวพอ"
+   },
+   {
+    "wrong": "He couldn't come. (หมายถึงอาจไม่มา)",
+    "right": "He [might not] come.",
+    "why": "couldn't ปิดประตูสนิท ถ้าแค่อาจไม่ใช้ might not"
+   },
+   {
+    "wrong": "She might has called.",
+    "right": "She [might have called].",
+    "why": "หลัง modal ใช้ have เสมอ ไม่ใช่ has"
+   }
+  ],
+  "practice": [
+   {
+    "type": "choose",
+    "q": "เพื่อนชวนไปงาน คุณยังไม่แน่ใจ ไม่อยากรับปาก",
+    "options": [
+     "I'll come.",
+     "I might come.",
+     "I couldn't come."
+    ],
+    "answer": 1,
+    "why": "might เปิดไว้ ไม่ผูกมัด"
+   },
+   {
+    "type": "feel",
+    "en": "The meeting might not happen today.",
+    "options": [
+     "ประชุมยกเลิกแน่นอน",
+     "ห้ามประชุมวันนี้",
+     "ประชุมอาจไม่เกิดขึ้น ยังไม่แน่"
+    ],
+    "answer": 2,
+    "why": "might not = อาจไม่"
+   },
+   {
+    "type": "choose",
+    "q": "หากุญแจไม่เจอ เดาว่าอาจทิ้งไว้ที่ออฟฟิศ",
+    "options": [
+     "I might leave them at the office.",
+     "I might left them at the office.",
+     "I might have left them at the office."
+    ],
+    "answer": 2,
+    "why": "อดีตที่ไม่แน่ใจ ใช้ might have + V3"
+   },
+   {
+    "type": "feel",
+    "en": "It could snow in the mountains tonight.",
+    "options": [
+     "คืนนี้บนเขาอาจมีหิมะ",
+     "เมื่อก่อนบนเขาเคยมีหิมะ",
+     "บนเขาไม่มีทางมีหิมะ"
+    ],
+    "answer": 0,
+    "why": "could ในที่นี้คือความเป็นไปได้ในอนาคต"
+   },
+   {
+    "type": "build",
+    "q": "ฉันอาจจะทำงานดึกคืนนี้",
+    "words": [
+     "I",
+     "might",
+     "work",
+     "late",
+     "tonight"
+    ],
+    "answer": "I might work late tonight.",
+    "also": [
+     "I may work late tonight."
+    ],
+    "why": "might + กริยาเปล่า = อาจ"
+   },
+   {
+    "type": "choose",
+    "q": "บอกว่าพัสดุอาจมาถึงพรุ่งนี้ (ภาษาทางการเล็กน้อย เช่น อีเมลลูกค้า)",
+    "options": [
+     "Your order may arrive tomorrow.",
+     "Your order maybe arrive tomorrow.",
+     "Your order may arrives tomorrow."
+    ],
+    "answer": 0,
+    "why": "may + กริยาเปล่า ฟังสุภาพเป็นทางการ"
+   },
+   {
+    "type": "feel",
+    "en": "He might have been asleep when you called.",
+    "options": [
+     "เขาหลับแน่นอนตอนคุณโทร",
+     "ตอนคุณโทร เขาอาจหลับอยู่",
+     "เขาอาจหลับคืนนี้"
+    ],
+    "answer": 1,
+    "why": "might have been = อดีตที่ไม่รู้แน่"
+   },
+   {
+    "type": "build",
+    "q": "เธออาจไม่ชอบไอเดียนี้",
+    "words": [
+     "she",
+     "might",
+     "not",
+     "like",
+     "this",
+     "idea"
+    ],
+    "answer": "She might not like this idea.",
+    "why": "might not = อาจไม่"
+   }
+  ]
+ },
+ {
+  "id": "s5-check",
+  "kind": "check",
+  "title": "Native Check: Modal Attitude",
+  "th": "เช็กว่ารู้สึกถึงท่าทีของ modal ได้แบบเจ้าของภาษาหรือยัง",
+  "core": "ก่อนตอบ ถามตัวเองว่า**ผู้พูดอยู่ตรงไหนบนสเกล**: มั่นใจแค่ไหน กดดันแค่ไหน อยากเว้นระยะแค่ไหน แล้วเรื่องนั้นเกิดตอนนี้หรือผ่านไปแล้ว",
+  "practice": [
+   {
+    "type": "choose",
+    "q": "ขอให้ลูกค้าช่วยยืนยันวันประชุมในอีเมล",
+    "options": [
+     "Confirm the date.",
+     "You'd better confirm the date.",
+     "Could you confirm the date?"
+    ],
+    "answer": 2,
+    "why": "could you เว้นระยะสุภาพ had better แฝงคำเตือน"
+   },
+   {
+    "type": "feel",
+    "en": "You don't have to finish it today.",
+    "options": [
+     "ห้ามทำให้เสร็จวันนี้",
+     "ไม่จำเป็นต้องเสร็จวันนี้",
+     "ควรทำให้เสร็จวันนี้"
+    ],
+    "answer": 1,
+    "why": "don't have to = ไม่มีแรงกด"
+   },
+   {
+    "type": "choose",
+    "q": "รถเพื่อนจอดอยู่ แต่บ้านมืด ไม่รู้ว่าอยู่หรือเปล่า",
+    "options": [
+     "He might be at home.",
+     "He must be at home.",
+     "He mustn't be at home."
+    ],
+    "answer": 0,
+    "why": "หลักฐานไม่ชัด ยังเปิดไว้ ใช้ might"
+   },
+   {
+    "type": "feel",
+    "en": "She was able to get a refund.",
+    "options": [
+     "เธอมีสิทธิ์ขอเงินคืน",
+     "เธออาจได้เงินคืน",
+     "เธอได้เงินคืนสำเร็จ"
+    ],
+    "answer": 2,
+    "why": "was able to = ทำสำเร็จครั้งนั้น"
+   },
+   {
+    "type": "choose",
+    "q": "เตือนน้องว่าถ้าไม่เซฟงานตอนนี้ อาจหายหมด",
+    "options": [
+     "You could save it.",
+     "You might save it.",
+     "You'd better save it now."
+    ],
+    "answer": 2,
+    "why": "มีผลเสียถ้าไม่ทำ ใช้ had better"
+   },
+   {
+    "type": "feel",
+    "en": "You must have been so nervous.",
+    "options": [
+     "เดาว่าตอนนั้นเธอคงตื่นเต้นมาก",
+     "สั่งให้ตื่นเต้น",
+     "เธออาจตื่นเต้นพรุ่งนี้"
+    ],
+    "answer": 0,
+    "why": "must have been = เดาอดีตแบบมั่นใจ"
+   },
+   {
+    "type": "build",
+    "q": "พรุ่งนี้ฉันจะช่วยคุณได้",
+    "words": [
+     "I'll",
+     "be",
+     "able",
+     "to",
+     "help",
+     "you",
+     "tomorrow"
+    ],
+    "answer": "I'll be able to help you tomorrow.",
+    "why": "อนาคตของ can คือ will be able to"
+   },
+   {
+    "type": "choose",
+    "q": "ป้ายในห้องแล็บ บอกว่าห้ามกินอาหาร",
+    "options": [
+     "You don't have to eat here.",
+     "You mustn't eat here.",
+     "You might not eat here."
+    ],
+    "answer": 1,
+    "why": "mustn't = ห้าม"
+   },
+   {
+    "type": "feel",
+    "en": "Shall I order for both of us?",
+    "options": [
+     "เสนอว่าจะสั่งให้ทั้งสองคน",
+     "บอกว่าจะสั่งในอนาคตแน่นอน",
+     "ขอให้อีกฝ่ายสั่งให้"
+    ],
+    "answer": 0,
+    "why": "Shall I...? = เสนอทำให้"
+   },
+   {
+    "type": "choose",
+    "q": "เพื่อนบอกว่าเห็น Lisa ที่ห้างเมื่อวาน แต่คุณรู้ว่า Lisa อยู่ลอนดอนทั้งเดือน",
+    "options": [
+     "It might have been Lisa.",
+     "It must have been Lisa.",
+     "It can't have been Lisa."
+    ],
+    "answer": 2,
+    "why": "มั่นใจว่าไม่ใช่ เรื่องผ่านไปแล้ว ใช้ can't have been"
+   },
+   {
+    "type": "feel",
+    "en": "If I were you, I'd talk to HR.",
+    "options": [
+     "บังคับให้ไปคุยกับ HR",
+     "แนะนำนุ่มๆ โดยสวมบทเป็นอีกฝ่าย",
+     "เล่าว่าเคยคุยกับ HR"
+    ],
+    "answer": 1,
+    "why": "If I were you, I'd = คำแนะนำที่ให้เกียรติอีกฝ่าย"
+   },
+   {
+    "type": "build",
+    "q": "ฉันอาจลืมโทรศัพท์ไว้ในรถ",
+    "words": [
+     "I",
+     "might",
+     "have",
+     "left",
+     "my",
+     "phone",
+     "in",
+     "the",
+     "car"
+    ],
+    "answer": "I might have left my phone in the car.",
+    "why": "อดีตที่ไม่แน่ใจ might have + V3"
+   }
+  ]
+ }
+]

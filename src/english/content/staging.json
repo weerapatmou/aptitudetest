@@ -1,0 +1,1685 @@
+{
+ "s1-01": {
+  "place": "party",
+  "cast": {
+   "Ploy": "f2",
+   "Ben": "m2"
+  },
+  "moods": [
+   "curious",
+   "neutral",
+   "curious",
+   "thinking"
+  ]
+ },
+ "s1-04": {
+  "place": "phone",
+  "cast": {
+   "Nok": "f4",
+   "Tom": "m4"
+  },
+  "moods": [
+   "excited",
+   "sorry",
+   "annoyed",
+   "worried"
+  ]
+ },
+ "s1-02": {
+  "place": "office",
+  "cast": {
+   "Mint": "f1",
+   "Leo": "m4"
+  },
+  "moods": [
+   "happy",
+   "worried",
+   "happy",
+   "curious",
+   "neutral"
+  ]
+ },
+ "s1-03": {
+  "place": "office",
+  "cast": {
+   "Fah": "f5",
+   "Sam": "m3"
+  },
+  "moods": [
+   "curious",
+   "neutral",
+   "curious",
+   "thinking",
+   "happy"
+  ]
+ },
+ "s1-05": {
+  "place": "kitchen",
+  "cast": {
+   "Pete": "m2",
+   "Ann": "f4"
+  },
+  "moods": [
+   "excited",
+   "thinking",
+   "happy",
+   "neutral"
+  ]
+ },
+ "s1-06": {
+  "place": "phone",
+  "cast": {
+   "Mom": "om",
+   "Joy": "f5"
+  },
+  "moods": [
+   "curious",
+   "annoyed",
+   "worried",
+   "neutral",
+   "curious"
+  ]
+ },
+ "s1-07": {
+  "place": "living",
+  "cast": {
+   "Pim": "f3",
+   "Kate": "f4"
+  },
+  "moods": [
+   "happy",
+   "surprised",
+   "happy",
+   "excited",
+   "worried"
+  ]
+ },
+ "s1-08": {
+  "place": "office",
+  "cast": {
+   "Nan": "f4",
+   "Mark": "m5"
+  },
+  "moods": [
+   "curious",
+   "excited",
+   "curious",
+   "happy",
+   "laugh"
+  ]
+ },
+ "s1-09": {
+  "place": "meeting",
+  "cast": {
+   "Bee": "f5",
+   "Ton": "m3"
+  },
+  "moods": [
+   "curious",
+   "sorry",
+   "curious",
+   "worried",
+   "neutral"
+  ]
+ },
+ "s1-10": {
+  "place": "office",
+  "cast": {
+   "Aom": "f4",
+   "Ken": "m5"
+  },
+  "moods": [
+   "happy",
+   "neutral",
+   "curious",
+   "excited",
+   "curious"
+  ]
+ },
+ "s1-11": {
+  "place": "cafe",
+  "cast": {
+   "Ning": "f5",
+   "Max": "m4"
+  },
+  "moods": [
+   "excited",
+   "surprised",
+   "curious",
+   "laugh",
+   "laugh"
+  ]
+ },
+ "s1-12": {
+  "place": "street",
+  "cast": {
+   "Gift": "f1",
+   "Paul": "m3"
+  },
+  "moods": [
+   "annoyed",
+   "curious",
+   "worried",
+   "thinking",
+   "curious"
+  ]
+ },
+ "s1-13": {
+  "place": "meeting",
+  "cast": {
+   "Dao": "f3",
+   "Ice": "f5"
+  },
+  "moods": [
+   "worried",
+   "annoyed",
+   "curious",
+   "annoyed",
+   "curious",
+   "sorry"
+  ]
+ },
+ "s1-14": {
+  "place": "cafe",
+  "cast": {
+   "Kwan": "f4",
+   "Lin": "f5"
+  },
+  "moods": [
+   "sorry",
+   "curious",
+   "thinking",
+   "curious",
+   "excited"
+  ]
+ },
+ "s1-15": {
+  "place": "car",
+  "cast": {
+   "Arm": "m1",
+   "Mai": "f3"
+  },
+  "moods": [
+   "thinking",
+   "curious",
+   "annoyed",
+   "curious",
+   "laugh"
+  ]
+ },
+ "s1-16": {
+  "place": "living",
+  "cast": {
+   "Ploy": "f2",
+   "Dad": "od"
+  },
+  "moods": [
+   "surprised",
+   "laugh",
+   "happy",
+   "curious",
+   "thinking"
+  ]
+ },
+ "s1-17": {
+  "place": "travel",
+  "cast": {
+   "Bow": "f4",
+   "Joe": "m2"
+  },
+  "moods": [
+   "thinking",
+   "worried",
+   "surprised",
+   "surprised",
+   "laugh"
+  ]
+ },
+ "s2-01": {
+  "place": "cafe",
+  "cast": {
+   "Mint": "f1",
+   "Jay": "m5"
+  },
+  "moods": [
+   "curious",
+   "happy",
+   "laugh",
+   "worried",
+   "annoyed"
+  ]
+ },
+ "s2-02": {
+  "place": "office",
+  "cast": {
+   "Ann": "f4",
+   "Mark": "m5"
+  },
+  "moods": [
+   "thinking",
+   "happy",
+   "curious",
+   "worried",
+   "thinking"
+  ]
+ },
+ "s2-03": {
+  "place": "phone",
+  "cast": {
+   "Fon": "f3",
+   "Nick": "m5"
+  },
+  "moods": [
+   "curious",
+   "neutral",
+   "annoyed",
+   "happy"
+  ]
+ },
+ "s2-04": {
+  "place": "meeting",
+  "cast": {
+   "Leo": "m4",
+   "Pim": "f3"
+  },
+  "moods": [
+   "curious",
+   "sorry",
+   "thinking",
+   "happy",
+   "curious"
+  ]
+ },
+ "s2-05": {
+  "place": "office",
+  "cast": {
+   "Boss": "od",
+   "Kim": "f3"
+  },
+  "moods": [
+   "worried",
+   "happy",
+   "curious",
+   "neutral",
+   "happy"
+  ]
+ },
+ "s2-06": {
+  "place": "cafe",
+  "cast": {
+   "Pam": "f4",
+   "Ice": "f5"
+  },
+  "moods": [
+   "curious",
+   "sorry",
+   "curious",
+   "annoyed",
+   "curious",
+   "annoyed"
+  ]
+ },
+ "s2-07": {
+  "place": "office",
+  "cast": {
+   "Nat": "m1",
+   "Sue": "f5"
+  },
+  "moods": [
+   "neutral",
+   "curious",
+   "excited",
+   "happy",
+   "laugh"
+  ]
+ },
+ "s2-08": {
+  "place": "cafe",
+  "cast": {
+   "Joe": "m2",
+   "May": "f3"
+  },
+  "moods": [
+   "thinking",
+   "laugh",
+   "excited",
+   "laugh",
+   "annoyed"
+  ]
+ },
+ "s2-09": {
+  "place": "meeting",
+  "cast": {
+   "Lin": "f5",
+   "Ray": "m4"
+  },
+  "moods": [
+   "worried",
+   "thinking",
+   "worried",
+   "sorry"
+  ]
+ },
+ "s2-10": {
+  "place": "office",
+  "cast": {
+   "Toon": "m2",
+   "Intern": "m4"
+  },
+  "moods": [
+   "neutral",
+   "worried",
+   "happy",
+   "laugh",
+   "surprised"
+  ]
+ },
+ "s2-11": {
+  "place": "travel",
+  "cast": {
+   "Bee": "f5",
+   "Art": "m3"
+  },
+  "moods": [
+   "worried",
+   "happy",
+   "worried",
+   "laugh",
+   "thinking"
+  ]
+ },
+ "s2-12": {
+  "place": "car",
+  "cast": {
+   "Ploy": "f2",
+   "Tee": "m5"
+  },
+  "moods": [
+   "thinking",
+   "sorry",
+   "annoyed",
+   "laugh",
+   "annoyed"
+  ]
+ },
+ "s3-01": {
+  "place": "office",
+  "cast": {
+   "Jake": "m3",
+   "Ploy": "f2"
+  },
+  "moods": [
+   "curious",
+   "happy",
+   "curious",
+   "worried",
+   "curious"
+  ]
+ },
+ "s3-02": {
+  "place": "phone",
+  "cast": {
+   "Mint": "f1",
+   "Arm": "m1"
+  },
+  "moods": [
+   "excited",
+   "happy",
+   "curious",
+   "curious",
+   "thinking"
+  ]
+ },
+ "s3-03": {
+  "place": "cafe",
+  "cast": {
+   "Nok": "f4",
+   "Leo": "m4"
+  },
+  "moods": [
+   "curious",
+   "happy",
+   "curious",
+   "curious",
+   "thinking"
+  ]
+ },
+ "s3-04": {
+  "place": "meeting",
+  "cast": {
+   "Fah": "f5",
+   "Mike": "m2"
+  },
+  "moods": [
+   "annoyed",
+   "worried",
+   "curious",
+   "thinking",
+   "curious"
+  ]
+ },
+ "s3-05": {
+  "place": "travel",
+  "cast": {
+   "Ploy": "f2",
+   "Staff": "m3"
+  },
+  "moods": [
+   "curious",
+   "happy",
+   "curious",
+   "thinking"
+  ]
+ },
+ "s3-06": {
+  "place": "travel",
+  "cast": {
+   "Nok": "f4",
+   "Ben": "m2"
+  },
+  "moods": [
+   "curious",
+   "curious",
+   "surprised",
+   "worried"
+  ]
+ },
+ "s3-07": {
+  "place": "cafe",
+  "cast": {
+   "Pim": "f3",
+   "Oat": "m2"
+  },
+  "moods": [
+   "neutral",
+   "surprised",
+   "excited",
+   "excited",
+   "laugh"
+  ]
+ },
+ "s3-08": {
+  "place": "office",
+  "cast": {
+   "Boss": "od",
+   "Mint": "f1"
+  },
+  "moods": [
+   "curious",
+   "happy",
+   "curious",
+   "neutral",
+   "curious",
+   "happy"
+  ]
+ },
+ "s3-09": {
+  "place": "cafe",
+  "cast": {
+   "Arm": "m1",
+   "Joy": "f5"
+  },
+  "moods": [
+   "curious",
+   "curious",
+   "thinking",
+   "annoyed",
+   "surprised"
+  ]
+ },
+ "s3-10": {
+  "place": "living",
+  "cast": {
+   "Fah": "f5",
+   "Ton": "m3"
+  },
+  "moods": [
+   "worried",
+   "worried",
+   "thinking",
+   "curious",
+   "neutral"
+  ]
+ },
+ "s3-11": {
+  "place": "cafe",
+  "cast": {
+   "Ploy": "f2",
+   "Gun": "m4"
+  },
+  "moods": [
+   "excited",
+   "happy",
+   "curious",
+   "thinking",
+   "happy"
+  ]
+ },
+ "s3-12": {
+  "place": "office",
+  "cast": {
+   "Arm": "m1",
+   "Mint": "f1"
+  },
+  "moods": [
+   "curious",
+   "sorry",
+   "annoyed",
+   "worried",
+   "neutral"
+  ]
+ },
+ "s3-13": {
+  "place": "cafe",
+  "cast": {
+   "Pim": "f3",
+   "Ice": "f5"
+  },
+  "moods": [
+   "worried",
+   "annoyed",
+   "surprised",
+   "worried",
+   "sorry"
+  ]
+ },
+ "s3-14": {
+  "place": "cafe",
+  "cast": {
+   "Arm": "m1",
+   "Bee": "f5"
+  },
+  "moods": [
+   "thinking",
+   "excited",
+   "curious",
+   "worried",
+   "neutral"
+  ]
+ },
+ "s3-15": {
+  "place": "shop",
+  "cast": {
+   "Nok": "f4",
+   "Bow": "f5"
+  },
+  "moods": [
+   "annoyed",
+   "annoyed",
+   "surprised",
+   "thinking",
+   "happy"
+  ]
+ },
+ "s4-01": {
+  "place": "office",
+  "cast": {
+   "Mint": "f1",
+   "Jay": "m5"
+  },
+  "moods": [
+   "curious",
+   "thinking",
+   "surprised",
+   "neutral",
+   "excited"
+  ]
+ },
+ "s4-02": {
+  "place": "living",
+  "cast": {
+   "Ploy": "f2",
+   "Mr. Lee": "od"
+  },
+  "moods": [
+   "curious",
+   "annoyed",
+   "worried",
+   "neutral",
+   "happy",
+   "thinking"
+  ]
+ },
+ "s4-03": {
+  "place": "meeting",
+  "cast": {
+   "Anan": "m3",
+   "Sara": "f3"
+  },
+  "moods": [
+   "neutral",
+   "curious",
+   "happy",
+   "worried",
+   "happy"
+  ]
+ },
+ "s4-04": {
+  "place": "office",
+  "cast": {
+   "HR": "om",
+   "Ken": "m5"
+  },
+  "moods": [
+   "neutral",
+   "curious",
+   "thinking",
+   "annoyed",
+   "sorry"
+  ]
+ },
+ "s4-05": {
+  "place": "street",
+  "cast": {
+   "Fah": "f5",
+   "Joe": "m2"
+  },
+  "moods": [
+   "excited",
+   "surprised",
+   "thinking",
+   "laugh",
+   "worried"
+  ]
+ },
+ "s4-06": {
+  "place": "cafe",
+  "cast": {
+   "Bee": "f5",
+   "Tor": "m2"
+  },
+  "moods": [
+   "curious",
+   "neutral",
+   "happy",
+   "happy",
+   "excited"
+  ]
+ },
+ "s4-07": {
+  "place": "cafe",
+  "cast": {
+   "Pim": "f3",
+   "Max": "m4"
+  },
+  "moods": [
+   "excited",
+   "happy",
+   "annoyed",
+   "happy",
+   "worried"
+  ]
+ },
+ "s4-08": {
+  "place": "street",
+  "cast": {
+   "Jenny": "f4",
+   "Arm": "m1"
+  },
+  "moods": [
+   "excited",
+   "laugh",
+   "sorry",
+   "curious",
+   "sorry"
+  ]
+ },
+ "s4-09": {
+  "place": "living",
+  "cast": {
+   "Mom": "om",
+   "Dad": "od"
+  },
+  "moods": [
+   "thinking",
+   "worried",
+   "annoyed",
+   "happy",
+   "worried"
+  ]
+ },
+ "s4-10": {
+  "place": "cafe",
+  "cast": {
+   "Nan": "f4",
+   "Ice": "f5"
+  },
+  "moods": [
+   "thinking",
+   "surprised",
+   "annoyed",
+   "annoyed",
+   "happy"
+  ]
+ },
+ "s4-11": {
+  "place": "living",
+  "cast": {
+   "Tee": "m5",
+   "Lily": "f5"
+  },
+  "moods": [
+   "annoyed",
+   "sorry",
+   "annoyed",
+   "laugh",
+   "annoyed",
+   "laugh"
+  ]
+ },
+ "s5-01": {
+  "place": "meeting",
+  "cast": {
+   "Mai": "f3",
+   "Leo": "m4"
+  },
+  "moods": [
+   "annoyed",
+   "thinking",
+   "curious",
+   "neutral",
+   "worried"
+  ]
+ },
+ "s5-02": {
+  "place": "cafe",
+  "cast": {
+   "Mark": "m1",
+   "Fon": "f5"
+  },
+  "moods": [
+   "curious",
+   "thinking",
+   "excited",
+   "laugh"
+  ]
+ },
+ "s5-03": {
+  "place": "office",
+  "cast": {
+   "Ann": "f4",
+   "Kris": "m3"
+  },
+  "moods": [
+   "sorry",
+   "happy",
+   "curious",
+   "neutral",
+   "happy"
+  ]
+ },
+ "s5-04": {
+  "place": "office",
+  "cast": {
+   "Beam": "m1",
+   "Joe": "m2"
+  },
+  "moods": [
+   "worried",
+   "thinking",
+   "annoyed",
+   "neutral",
+   "thinking"
+  ]
+ },
+ "s5-05": {
+  "place": "office",
+  "cast": {
+   "Ning": "f5",
+   "Dan": "m1"
+  },
+  "moods": [
+   "curious",
+   "happy",
+   "neutral",
+   "curious",
+   "worried"
+  ]
+ },
+ "s5-06": {
+  "place": "phone",
+  "cast": {
+   "Pim": "f3",
+   "Nat": "f4"
+  },
+  "moods": [
+   "surprised",
+   "worried",
+   "annoyed",
+   "thinking",
+   "neutral"
+  ]
+ },
+ "s5-07": {
+  "place": "phone",
+  "cast": {
+   "Mew": "f1",
+   "Toon": "m4"
+  },
+  "moods": [
+   "curious",
+   "thinking",
+   "neutral",
+   "sorry",
+   "happy"
+  ]
+ },
+ "s6-01": {
+  "place": "cafe",
+  "cast": {
+   "Mint": "f1",
+   "Joe": "m2"
+  },
+  "moods": [
+   "happy",
+   "curious",
+   "annoyed",
+   "thinking",
+   "happy"
+  ]
+ },
+ "s6-02": {
+  "place": "shop",
+  "cast": {
+   "Ann": "f4",
+   "Pete": "m2"
+  },
+  "moods": [
+   "neutral",
+   "curious",
+   "thinking",
+   "laugh",
+   "annoyed"
+  ]
+ },
+ "s6-03": {
+  "place": "shop",
+  "cast": {
+   "Fah": "f5",
+   "Leo": "m4"
+  },
+  "moods": [
+   "curious",
+   "thinking",
+   "excited",
+   "happy",
+   "annoyed"
+  ]
+ },
+ "s6-04": {
+  "place": "living",
+  "cast": {
+   "Kim": "f2",
+   "Dan": "m1"
+  },
+  "moods": [
+   "sorry",
+   "annoyed",
+   "curious",
+   "surprised",
+   "worried"
+  ]
+ },
+ "s6-05": {
+  "place": "office",
+  "cast": {
+   "Mai": "f3",
+   "Sam": "m5"
+  },
+  "moods": [
+   "happy",
+   "curious",
+   "neutral",
+   "worried"
+  ]
+ },
+ "s6-06": {
+  "place": "street",
+  "cast": {
+   "Ploy": "f2",
+   "Ken": "m5"
+  },
+  "moods": [
+   "curious",
+   "happy",
+   "thinking",
+   "excited"
+  ]
+ },
+ "s6-07": {
+  "place": "cafe",
+  "cast": {
+   "Bee": "f3",
+   "Max": "m3"
+  },
+  "moods": [
+   "curious",
+   "happy",
+   "sorry",
+   "laugh"
+  ]
+ },
+ "s6-08": {
+  "place": "kitchen",
+  "cast": {
+   "Joy": "f4",
+   "Ton": "m3"
+  },
+  "moods": [
+   "curious",
+   "thinking",
+   "worried",
+   "laugh"
+  ]
+ },
+ "s6-09": {
+  "place": "office",
+  "cast": {
+   "Nina": "f1",
+   "Ray": "m2"
+  },
+  "moods": [
+   "worried",
+   "annoyed",
+   "happy",
+   "thinking"
+  ]
+ },
+ "s6-10": {
+  "place": "street",
+  "cast": {
+   "Pim": "f3",
+   "Ben": "m4"
+  },
+  "moods": [
+   "sorry",
+   "laugh",
+   "thinking",
+   "happy"
+  ]
+ },
+ "s6-11": {
+  "place": "shop",
+  "cast": {
+   "Gus": "m4",
+   "Lin": "f2"
+  },
+  "moods": [
+   "neutral",
+   "thinking",
+   "excited",
+   "happy"
+  ]
+ },
+ "s6-12": {
+  "place": "phone",
+  "cast": {
+   "Ja": "f1",
+   "Mike": "m5"
+  },
+  "moods": [
+   "curious",
+   "happy",
+   "curious",
+   "thinking"
+  ]
+ },
+ "s6-13": {
+  "place": "kitchen",
+  "cast": {
+   "Oat": "m1",
+   "Fern": "f5"
+  },
+  "moods": [
+   "curious",
+   "thinking",
+   "neutral",
+   "thinking",
+   "happy"
+  ]
+ },
+ "s6-14": {
+  "place": "cafe",
+  "cast": {
+   "Tan": "m2",
+   "Ice": "f1"
+  },
+  "moods": [
+   "curious",
+   "excited",
+   "curious",
+   "surprised",
+   "laugh"
+  ]
+ },
+ "s6-15": {
+  "place": "cafe",
+  "cast": {
+   "Nok": "f1",
+   "Tom": "m4"
+  },
+  "moods": [
+   "curious",
+   "happy",
+   "excited",
+   "happy",
+   "neutral"
+  ]
+ },
+ "s6-16": {
+  "place": "kitchen",
+  "cast": {
+   "Gift": "f2",
+   "Ton": "m3"
+  },
+  "moods": [
+   "surprised",
+   "worried",
+   "happy",
+   "laugh"
+  ]
+ },
+ "s6-17": {
+  "place": "office",
+  "cast": {
+   "Pam": "f1",
+   "Jay": "m5"
+  },
+  "moods": [
+   "surprised",
+   "curious",
+   "thinking",
+   "laugh"
+  ]
+ },
+ "s6-18": {
+  "place": "meeting",
+  "cast": {
+   "Ann": "f4",
+   "Bo": "m1"
+  },
+  "moods": [
+   "curious",
+   "thinking",
+   "curious",
+   "neutral",
+   "excited"
+  ]
+ },
+ "s7-01": {
+  "place": "office",
+  "cast": {
+   "Mint": "f1",
+   "Arm": "m1"
+  },
+  "moods": [
+   "curious",
+   "neutral",
+   "curious",
+   "laugh",
+   "happy"
+  ]
+ },
+ "s7-02": {
+  "place": "cafe",
+  "cast": {
+   "Ploy": "f2",
+   "Sam": "m5"
+  },
+  "moods": [
+   "happy",
+   "surprised",
+   "neutral",
+   "curious",
+   "laugh"
+  ]
+ },
+ "s7-03": {
+  "place": "street",
+  "cast": {
+   "Tee": "m2",
+   "Fon": "f5"
+  },
+  "moods": [
+   "happy",
+   "laugh",
+   "excited",
+   "laugh"
+  ]
+ },
+ "s7-04": {
+  "place": "phone",
+  "cast": {
+   "Joe": "m2",
+   "Nam": "f2"
+  },
+  "moods": [
+   "curious",
+   "annoyed",
+   "thinking",
+   "neutral",
+   "happy"
+  ]
+ },
+ "s7-05": {
+  "place": "travel",
+  "cast": {
+   "Staff": "f2",
+   "Pim": "f3"
+  },
+  "moods": [
+   "curious",
+   "worried",
+   "curious",
+   "worried",
+   "happy"
+  ]
+ },
+ "s7-06": {
+  "place": "street",
+  "cast": {
+   "Ice": "f1",
+   "Ton": "m3"
+  },
+  "moods": [
+   "curious",
+   "annoyed",
+   "happy",
+   "excited"
+  ]
+ },
+ "s7-07": {
+  "place": "cafe",
+  "cast": {
+   "Beam": "m1",
+   "Gift": "f2"
+  },
+  "moods": [
+   "thinking",
+   "curious",
+   "worried",
+   "curious",
+   "thinking"
+  ]
+ },
+ "s7-08": {
+  "place": "cafe",
+  "cast": {
+   "Mild": "f4",
+   "Kai": "m4"
+  },
+  "moods": [
+   "worried",
+   "happy",
+   "annoyed",
+   "excited"
+  ]
+ },
+ "s7-09": {
+  "place": "cafe",
+  "cast": {
+   "Fah": "f5",
+   "Ou": "f3"
+  },
+  "moods": [
+   "excited",
+   "surprised",
+   "happy",
+   "excited"
+  ]
+ },
+ "s7-10": {
+  "place": "shop",
+  "cast": {
+   "Lena": "f1",
+   "Nat": "f4"
+  },
+  "moods": [
+   "surprised",
+   "laugh",
+   "curious",
+   "happy"
+  ]
+ },
+ "s7-11": {
+  "place": "car",
+  "cast": {
+   "Mom": "om",
+   "Toey": "f2"
+  },
+  "moods": [
+   "worried",
+   "annoyed",
+   "worried",
+   "neutral"
+  ]
+ },
+ "s7-12": {
+  "place": "street",
+  "cast": {
+   "Pond": "m4",
+   "June": "f3"
+  },
+  "moods": [
+   "surprised",
+   "happy",
+   "thinking",
+   "laugh"
+  ]
+ },
+ "s7-13": {
+  "place": "living",
+  "cast": {
+   "Pete": "m2",
+   "Ning": "f5"
+  },
+  "moods": [
+   "curious",
+   "thinking",
+   "curious",
+   "worried",
+   "happy"
+  ]
+ },
+ "s7-14": {
+  "place": "meeting",
+  "cast": {
+   "Mai": "f3",
+   "Jay": "m5"
+  },
+  "moods": [
+   "worried",
+   "neutral",
+   "curious",
+   "thinking"
+  ]
+ },
+ "s7-15": {
+  "place": "cafe",
+  "cast": {
+   "Ann": "f4",
+   "Pete": "m2"
+  },
+  "moods": [
+   "curious",
+   "neutral",
+   "sorry",
+   "laugh"
+  ]
+ },
+ "s7-16": {
+  "place": "cafe",
+  "cast": {
+   "Lin": "f2",
+   "Max": "m3"
+  },
+  "moods": [
+   "curious",
+   "excited",
+   "happy",
+   "excited",
+   "laugh"
+  ]
+ },
+ "s7-17": {
+  "place": "living",
+  "cast": {
+   "Agent": "m2",
+   "Fern": "f5"
+  },
+  "moods": [
+   "curious",
+   "thinking",
+   "happy",
+   "curious",
+   "happy"
+  ]
+ },
+ "s7-18": {
+  "place": "office",
+  "cast": {
+   "Ken": "m5",
+   "Ying": "f4"
+  },
+  "moods": [
+   "curious",
+   "neutral",
+   "curious",
+   "happy",
+   "excited"
+  ]
+ },
+ "s7-19": {
+  "place": "phone",
+  "cast": {
+   "Bee": "f3",
+   "Tan": "m2"
+  },
+  "moods": [
+   "curious",
+   "neutral",
+   "thinking",
+   "neutral",
+   "happy"
+  ]
+ },
+ "s7-20": {
+  "place": "phone",
+  "cast": {
+   "Ploy": "f2",
+   "Sam": "m5"
+  },
+  "moods": [
+   "curious",
+   "happy",
+   "thinking",
+   "neutral",
+   "happy"
+  ]
+ },
+ "s7-21": {
+  "place": "cafe",
+  "cast": {
+   "Nan": "f5",
+   "Joe": "m2"
+  },
+  "moods": [
+   "curious",
+   "excited",
+   "curious",
+   "happy",
+   "laugh"
+  ]
+ },
+ "s7-22": {
+  "place": "meeting",
+  "cast": {
+   "Interviewer": "om",
+   "Kit": "m1"
+  },
+  "moods": [
+   "curious",
+   "happy",
+   "curious",
+   "thinking",
+   "happy"
+  ]
+ },
+ "s7-23": {
+  "place": "living",
+  "cast": {
+   "Mint": "f1",
+   "Ben": "m4"
+  },
+  "moods": [
+   "curious",
+   "annoyed",
+   "thinking",
+   "happy",
+   "laugh"
+  ]
+ },
+ "s7-24": {
+  "place": "office",
+  "cast": {
+   "Aom": "f2",
+   "Nick": "m4"
+  },
+  "moods": [
+   "curious",
+   "happy",
+   "annoyed",
+   "surprised",
+   "sorry"
+  ]
+ },
+ "s7-25": {
+  "place": "office",
+  "cast": {
+   "Pim (email)": "f3",
+   "Pim (chat)": "f3",
+   "Jo": "f5"
+  },
+  "moods": [
+   "neutral",
+   "neutral",
+   "thinking",
+   "annoyed",
+   "sorry"
+  ]
+ },
+ "s7-26": {
+  "place": "office",
+  "cast": {
+   "Tae": "m3",
+   "Ally": "f1"
+  },
+  "moods": [
+   "curious",
+   "neutral",
+   "curious",
+   "happy",
+   "curious",
+   "neutral"
+  ]
+ },
+ "s8-01": {
+  "place": "office",
+  "cast": {
+   "Mai": "f3",
+   "Jake": "m1"
+  },
+  "moods": [
+   "curious",
+   "neutral",
+   "curious",
+   "excited",
+   "curious",
+   "laugh"
+  ]
+ },
+ "s8-02": {
+  "place": "cafe",
+  "cast": {
+   "Ann": "f4",
+   "Leo": "m4"
+  },
+  "moods": [
+   "annoyed",
+   "sorry",
+   "thinking",
+   "happy",
+   "laugh"
+  ]
+ },
+ "s8-03": {
+  "place": "office",
+  "cast": {
+   "Kate": "f1",
+   "Ton": "m3"
+  },
+  "moods": [
+   "curious",
+   "sorry",
+   "worried",
+   "worried",
+   "thinking"
+  ]
+ },
+ "s8-04": {
+  "place": "cafe",
+  "cast": {
+   "Mint": "f1",
+   "Sam": "m5"
+  },
+  "moods": [
+   "sorry",
+   "annoyed",
+   "surprised",
+   "annoyed",
+   "laugh"
+  ]
+ },
+ "s8-05": {
+  "place": "office",
+  "cast": {
+   "Pim": "f3",
+   "Dan": "m1"
+  },
+  "moods": [
+   "curious",
+   "sorry",
+   "curious",
+   "happy",
+   "happy"
+  ]
+ },
+ "s8-06": {
+  "place": "office",
+  "cast": {
+   "Gun": "m2",
+   "Fern": "f5"
+  },
+  "moods": [
+   "curious",
+   "sorry",
+   "happy",
+   "surprised",
+   "happy",
+   "thinking"
+  ]
+ },
+ "s8-07": {
+  "place": "office",
+  "cast": {
+   "Jane": "f5",
+   "Ton": "m3"
+  },
+  "moods": [
+   "worried",
+   "happy",
+   "curious",
+   "thinking",
+   "worried",
+   "neutral"
+  ]
+ },
+ "s8-08": {
+  "place": "office",
+  "cast": {
+   "Lead": "od",
+   "Nat": "f4"
+  },
+  "moods": [
+   "sorry",
+   "curious",
+   "sorry",
+   "thinking",
+   "happy"
+  ]
+ },
+ "s8-09": {
+  "place": "office",
+  "cast": {
+   "Mai": "f3",
+   "Jo": "f5"
+  },
+  "moods": [
+   "curious",
+   "happy",
+   "curious",
+   "thinking",
+   "laugh"
+  ]
+ },
+ "s8-10": {
+  "place": "cafe",
+  "cast": {
+   "Fah": "f5",
+   "Ken": "m5"
+  },
+  "moods": [
+   "curious",
+   "happy",
+   "curious",
+   "thinking",
+   "surprised",
+   "laugh"
+  ]
+ },
+ "s8-11": {
+  "place": "office",
+  "cast": {
+   "Tim": "m4",
+   "Ann": "f4"
+  },
+  "moods": [
+   "curious",
+   "neutral",
+   "curious",
+   "neutral",
+   "curious",
+   "laugh"
+  ]
+ },
+ "s8-12": {
+  "place": "meeting",
+  "cast": {
+   "Joe": "m2",
+   "Ying": "f4"
+  },
+  "moods": [
+   "worried",
+   "happy",
+   "excited",
+   "thinking",
+   "surprised",
+   "neutral"
+  ]
+ },
+ "s8-13": {
+  "place": "meeting",
+  "cast": {
+   "Manager": "om",
+   "Ploy": "f2"
+  },
+  "moods": [
+   "curious",
+   "thinking",
+   "curious",
+   "thinking",
+   "neutral",
+   "curious"
+  ]
+ },
+ "s8-14": {
+  "place": "office",
+  "cast": {
+   "Liz": "f1",
+   "Bank": "m1"
+  },
+  "moods": [
+   "curious",
+   "happy",
+   "curious",
+   "thinking",
+   "laugh",
+   "surprised"
+  ]
+ },
+ "s8-15": {
+  "place": "office",
+  "cast": {
+   "Ou": "f3",
+   "Max": "m3"
+  },
+  "moods": [
+   "curious",
+   "neutral",
+   "excited",
+   "surprised",
+   "laugh",
+   "laugh"
+  ]
+ }
+}

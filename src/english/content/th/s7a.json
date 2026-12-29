@@ -1,0 +1,3134 @@
+[
+ {
+  "id": "s7-01",
+  "title": "Defining relative clauses",
+  "th": "ใช้ประโยคย่อยชี้ว่า 'อันไหน' จากหลายอันให้เหลืออันเดียว",
+  "core": "**Defining relative clause คือนิ้วที่ชี้** จากของหลายชิ้นที่หน้าตาคล้ายกัน ให้เหลือ**ชิ้นเดียวที่เราหมายถึง** ถ้าตัดออก คนฟังจะงงทันทีว่า 'อันไหนนะ'",
+  "scene": {
+   "where": "วันแรกของ Mint ที่ออฟฟิศใหม่ เพื่อนร่วมทีมพาเดินดู",
+   "lines": [
+    {
+     "who": "Mint",
+     "en": "Sorry, which one is Jake?",
+     "th": "ขอโทษนะ เจคคือคนไหนเหรอ"
+    },
+    {
+     "who": "Arm",
+     "en": "The guy [who's wearing] the gray hoodie.",
+     "th": "คนที่ใส่ฮู้ดสีเทาน่ะ"
+    },
+    {
+     "who": "Mint",
+     "en": "Got it. And is that the laptop [that I'm using]?",
+     "th": "โอเค แล้วนั่นโน้ตบุ๊กที่ฉันจะใช้ใช่ไหม"
+    },
+    {
+     "who": "Arm",
+     "en": "No, yours is the one [that's still in the box].",
+     "th": "ไม่ใช่ ของเธอคือเครื่องที่ยังอยู่ในกล่อง"
+    },
+    {
+     "who": "Mint",
+     "en": "Perfect. Everything [I need] is here, then.",
+     "th": "เยี่ยม งั้นของที่ต้องใช้ก็ครบแล้ว"
+    }
+   ]
+  },
+  "picture": {
+   "diagram": {
+    "type": "sets",
+    "groups": [
+     {
+      "label": "[the guy]",
+      "n": 6,
+      "note": "ผู้ชายในออฟฟิศมีหลายคน ยังไม่รู้ว่าคนไหน",
+      "at": 0
+     },
+     {
+      "label": "the guy [who's wearing a hoodie]",
+      "n": 6,
+      "pick": [
+       3
+      ],
+      "ring": true,
+      "note": "ประโยคย่อยชี้ลงไปคนเดียว",
+      "at": 1
+     },
+     {
+      "label": "the laptop [that's in the box]",
+      "n": 4,
+      "pick": [
+       1
+      ],
+      "ring": true,
+      "note": "สิ่งของใช้ that (หรือ which)",
+      "at": 2
+     },
+     {
+      "label": "everything [I need]",
+      "n": 5,
+      "pick": [
+       0,
+       2,
+       4
+      ],
+      "note": "ตัด that ได้ ถ้าตามด้วยประธานใหม่",
+      "at": 3
+     }
+    ]
+   },
+   "steps": [
+    "พูดแค่ 'the guy' คนฟังมองไปเห็นผู้ชายหกคน ยังไม่รู้จะมองใคร ข้อมูลยังไม่พอ",
+    "เติม [who's wearing a hoodie] ทันทีที่ได้ยิน สายตาก็ล็อกได้คนเดียว นี่คือหน้าที่ทั้งหมดของ defining clause",
+    "กับสิ่งของ ใช้ that เป็นหลัก (which ก็ได้แต่ฟังทางการกว่า) ภาพเหมือนเดิม คือคัดให้เหลือชิ้นที่หมายถึง",
+    "ถ้าหลัง that มีประธานใหม่ (I need) native มักตัด that ทิ้ง เพราะประโยคยังคัดได้ชัดอยู่แล้ว"
+   ]
+  },
+  "contrast": [
+   {
+    "a": "The guy [who called] was really nice.",
+    "af": "**คนที่โทรมา** คัดออกจากผู้ชายทั้งหมดว่าคนนี้",
+    "b": "The guy was really nice.",
+    "bf": "**ผู้ชายคนไหน** ถ้าบริบทไม่ชัด คนฟังจะถามกลับทันที",
+    "tip": "ลองตัดประโยคย่อยออก ถ้าความหมายหายหรือกำกวม แปลว่ามันเป็น defining"
+   },
+   {
+    "a": "The song [that] I like is on the radio.",
+    "af": "**ใส่ that** ชัด ฟังเรียบร้อย",
+    "b": "The song I like is on the radio.",
+    "bf": "**ตัด that** ความหมายเท่ากัน ฟังเป็นภาษาพูดกว่า",
+    "tip": "ตัดได้เมื่อ that เป็นกรรม คือมีประธานใหม่ตามมา (I like)"
+   },
+   {
+    "a": "The app [that crashed] was the old one.",
+    "af": "**that เป็นประธาน** ของ crashed ตัดไม่ได้",
+    "b": "The app [I downloaded] was the old one.",
+    "bf": "**that เป็นกรรม** ของ downloaded ตัดได้"
+   }
+  ],
+  "notice": {
+   "examples": [
+    {
+     "en": "I lost the charger [that came with] my phone.",
+     "th": "ฉันทำสายชาร์จที่มากับมือถือหาย"
+    },
+    {
+     "en": "She's the one [who helped] me with the report.",
+     "th": "เธอคือคนที่ช่วยฉันทำรายงาน"
+    },
+    {
+     "en": "Is this the place [you were talking] about?",
+     "th": "นี่ใช่ร้านที่เธอพูดถึงหรือเปล่า"
+    },
+    {
+     "en": "People [who work] nights need more sleep.",
+     "th": "คนที่ทำงานกะดึกต้องนอนมากกว่า"
+    },
+    {
+     "en": "The movie [we watched] last night was so slow.",
+     "th": "หนังที่เราดูเมื่อคืนช้ามาก"
+    }
+   ],
+   "form": [
+    {
+     "label": "คน",
+     "pattern": "the woman [who / that] + verb"
+    },
+    {
+     "label": "สิ่งของ / สัตว์",
+     "pattern": "the phone [that / which] + verb"
+    },
+    {
+     "label": "ตัด who/that ได้ (มีประธานใหม่)",
+     "pattern": "the book (that) [I bought]"
+    },
+    {
+     "label": "ไม่มีคอมมา",
+     "pattern": "The man [who lives next door] is a chef."
+    }
+   ],
+   "tip": "ไม่มีคอมมาเพราะประโยคย่อยเป็นส่วนหนึ่งของคำนามนั้นเลย มันคือ 'ชื่อเต็ม' ของสิ่งที่เราหมายถึง แยกออกจากกันไม่ได้"
+  },
+  "traps": [
+   {
+    "wrong": "The man who I met him was friendly.",
+    "right": "The man [who I met] was friendly.",
+    "why": "who แทน him ไปแล้ว ไม่ต้องพูดซ้ำ คนไทยชอบเติมเพราะภาษาไทยพูด 'ผู้ชายที่ฉันเจอเขา' ได้"
+   },
+   {
+    "wrong": "The girl which sits next to me is new.",
+    "right": "The girl [who sits] next to me is new.",
+    "why": "which ใช้กับสิ่งของ คนใช้ who หรือ that"
+   },
+   {
+    "wrong": "The guy works here is my cousin.",
+    "right": "The guy [who works] here is my cousin.",
+    "why": "who เป็นประธานของ works ตัดไม่ได้ ไม่งั้นประโยคจะมีกริยาสองตัวชนกัน"
+   }
+  ],
+  "practice": [
+   {
+    "type": "choose",
+    "q": "บอกเพื่อนว่าร้านที่เปิดใหม่หัวมุมอร่อยมาก",
+    "options": [
+     "The restaurant, that opened on the corner, is great.",
+     "The restaurant opened on the corner is great it.",
+     "The restaurant that opened on the corner is great."
+    ],
+    "answer": 2,
+    "why": "คัดร้านเดียวจากหลายร้าน ไม่มีคอมมา และต้องมี that เพราะเป็นประธานของ opened"
+   },
+   {
+    "type": "feel",
+    "en": "The colleague I trust most is leaving.",
+    "q": "ประโยคนี้ขาดอะไรไปหรือเปล่า",
+    "options": [
+     "ไม่ขาด ตัด who/that ได้เพราะมีประธาน I",
+     "ขาด who ประโยคผิด",
+     "ขาดคอมมา"
+    ],
+    "answer": 0,
+    "why": "who เป็นกรรมของ trust จึงตัดได้ ฟังเป็นธรรมชาติมาก"
+   },
+   {
+    "type": "build",
+    "q": "นี่คือรูปที่ฉันถ่ายที่เกียวโต",
+    "words": [
+     "this",
+     "is",
+     "the",
+     "photo",
+     "I",
+     "took",
+     "in",
+     "Kyoto"
+    ],
+    "answer": "This is the photo I took in Kyoto.",
+    "why": "ตัด that ได้ เพราะมีประธาน I ตามมา"
+   },
+   {
+    "type": "choose",
+    "q": "ถามหาคนที่ทำแก้วกาแฟคุณแตก",
+    "options": [
+     "Who's the person broke my mug?",
+     "Who's the person who broke my mug?",
+     "Who's the person which broke my mug?"
+    ],
+    "answer": 1,
+    "why": "คน ใช้ who และเป็นประธานของ broke จึงตัดไม่ได้"
+   },
+   {
+    "type": "feel",
+    "en": "Students who finish early can leave.",
+    "options": [
+     "นักเรียนทุกคนกลับได้",
+     "นักเรียนทำเสร็จก่อนทุกคน",
+     "เฉพาะนักเรียนที่ทำเสร็จก่อนเท่านั้นที่กลับได้"
+    ],
+    "answer": 2,
+    "why": "defining clause คัดกลุ่ม เหลือเฉพาะคนที่เสร็จก่อน"
+   },
+   {
+    "type": "choose",
+    "q": "บอกว่าคุณหาแอปที่ใช้แก้รูปได้ดี",
+    "options": [
+     "I need an app that edits photos well.",
+     "I need an app who edits photos well.",
+     "I need an app, which edits photos well."
+    ],
+    "answer": 0,
+    "why": "สิ่งของใช้ that และเป็นการคัดว่าต้องการแอปแบบไหน จึงไม่มีคอมมา"
+   },
+   {
+    "type": "build",
+    "q": "คนที่อยู่ข้างบ้านฉันเป็นหมอ",
+    "words": [
+     "the",
+     "woman",
+     "who",
+     "lives",
+     "next",
+     "door",
+     "is",
+     "a",
+     "doctor"
+    ],
+    "answer": "The woman who lives next door is a doctor.",
+    "why": "who เป็นประธานของ lives จึงต้องอยู่"
+   }
+  ]
+ },
+ {
+  "id": "s7-02",
+  "title": "Non-defining relative clauses",
+  "th": "ข้อมูลเสริมที่แทรกไว้ในวงเล็บ ตัดออกก็ไม่เสียความหมาย",
+  "core": "**Non-defining clause คือการกระซิบข้างๆ** เรารู้แล้วว่าพูดถึงใคร แค่แถมข้อมูลเพิ่ม คอมมาสองตัวเหมือน**วงเล็บ** ตัดทิ้งได้ ประโยคหลักยังครบ",
+  "scene": {
+   "where": "Ploy เล่าเรื่องครอบครัวให้เพื่อนต่างชาติฟัง",
+   "lines": [
+    {
+     "who": "Ploy",
+     "en": "My dad, [who's 70 now], still goes jogging every morning.",
+     "th": "พ่อฉันอายุเจ็ดสิบแล้ว ยังวิ่งทุกเช้าอยู่เลย"
+    },
+    {
+     "who": "Sam",
+     "en": "Wow. Where does he run?",
+     "th": "ว้าว วิ่งที่ไหนอะ"
+    },
+    {
+     "who": "Ploy",
+     "en": "Lumpini Park, [which is] about ten minutes from our house.",
+     "th": "สวนลุม ห่างจากบ้านประมาณสิบนาที"
+    },
+    {
+     "who": "Sam",
+     "en": "And your mom?",
+     "th": "แล้วแม่เธอล่ะ"
+    },
+    {
+     "who": "Ploy",
+     "en": "She sleeps in, [which] I totally get.",
+     "th": "แม่นอนตื่นสาย ซึ่งฉันเข้าใจมาก"
+    }
+   ]
+  },
+  "picture": {
+   "diagram": {
+    "type": "morph",
+    "rows": [
+     {
+      "s": "My dad still goes jogging .",
+      "note": "ประโยคหลักครบอยู่แล้ว รู้ว่าพ่อคนไหน"
+     },
+     {
+      "s": "My dad *,_who's_70_now_, still goes jogging .",
+      "note": "แทรกข้อมูลเสริมไว้ในคอมมา"
+     },
+     {
+      "s": "My dad still goes jogging .",
+      "note": "ดึงออก ความหมายหลักไม่หาย"
+     },
+     {
+      "s": "She sleeps in *,_which_I_totally_get .",
+      "note": "which ชี้กลับไปที่ทั้งประโยคก่อนหน้า"
+     }
+    ]
+   },
+   "steps": [
+    "พ่อของ Ploy มีคนเดียว ไม่ต้องคัดว่าพ่อคนไหน ประโยคหลักจึงสมบูรณ์ตั้งแต่แรก",
+    "ข้อมูล 'อายุเจ็ดสิบแล้ว' ถูกสอดเข้ามาเหมือนเสียงกระซิบ คอมมาหน้าหลังทำหน้าที่เป็นวงเล็บ เวลาพูดจะเว้นจังหวะนิดหนึ่ง",
+    "ดึงส่วนในวงเล็บออก ประโยคยังยืนได้ นี่คือวิธีเช็กว่าเป็น non-defining",
+    "which หลังคอมมาชี้กลับไปที่ทั้งเหตุการณ์ได้ด้วย เหมือนพูดว่า 'ซึ่งเรื่องนี้...' เป็นการให้ความเห็นต่อท้าย"
+   ]
+  },
+  "contrast": [
+   {
+    "a": "My sister [who lives in Phuket] is a nurse.",
+    "af": "**คัดว่าพี่สาวคนไหน** แปลว่ามีพี่สาวมากกว่าหนึ่งคน",
+    "b": "My sister, [who lives in Phuket], is a nurse.",
+    "bf": "**มีพี่สาวคนเดียว** อยู่ภูเก็ตเป็นแค่ข้อมูลแถม",
+    "tip": "คอมมาสองตัวเปลี่ยนจำนวนพี่สาวได้เลย"
+   },
+   {
+    "a": "The staff [who worked late] got a bonus.",
+    "af": "**เฉพาะคนที่อยู่ดึก** ได้โบนัส",
+    "b": "The staff, [who worked late], got a bonus.",
+    "bf": "**ทุกคนได้โบนัส** และทุกคนอยู่ดึก"
+   },
+   {
+    "a": "He passed the test, [which] surprised everyone.",
+    "af": "**which ชี้ทั้งเหตุการณ์** การที่เขาสอบผ่านทำให้ทุกคนแปลกใจ",
+    "b": "He passed the test [that] surprised everyone.",
+    "bf": "**that คัดข้อสอบ** ข้อสอบที่ทำให้ทุกคนแปลกใจ"
+   }
+  ],
+  "notice": {
+   "examples": [
+    {
+     "en": "Our CEO, [who] rarely gives interviews, spoke on TV last night.",
+     "th": "ซีอีโอเราซึ่งไม่ค่อยให้สัมภาษณ์ ออกทีวีเมื่อคืน"
+    },
+    {
+     "en": "I finally read Atomic Habits, [which] everyone kept recommending.",
+     "th": "ในที่สุดก็ได้อ่าน Atomic Habits ที่ใครๆ ก็แนะนำ"
+    },
+    {
+     "en": "We stayed in Nan, [where] it was surprisingly cool.",
+     "th": "เราพักที่น่าน ซึ่งอากาศเย็นกว่าที่คิด"
+    },
+    {
+     "en": "The meeting ran two hours over, [which] was a nightmare.",
+     "th": "ประชุมเกินไปสองชั่วโมง ซึ่งแย่มาก"
+    },
+    {
+     "en": "Ken, [whose] dog I'm looking after, is in Japan.",
+     "th": "เคนซึ่งฉันกำลังเลี้ยงหมาให้ อยู่ญี่ปุ่น"
+    }
+   ],
+   "form": [
+    {
+     "label": "คน",
+     "pattern": "Name, [who] ..., verb"
+    },
+    {
+     "label": "สิ่งของ / ทั้งเหตุการณ์",
+     "pattern": "..., [which] ..."
+    },
+    {
+     "label": "ห้ามใช้ that / ห้ามตัด who",
+     "pattern": "My boss, [who] is from Lyon, ..."
+    }
+   ],
+   "tip": "เพราะมันเป็นข้อมูลแถม ไม่ใช่ชื่อของสิ่งนั้น จึงต้องมีคอมมาคั่นแยก และ native ไม่ใช้ that ในตำแหน่งนี้ ในงานเขียนจะเห็นบ่อยกว่าภาษาพูด เวลาพูดมักแยกเป็นสองประโยคแทน"
+  },
+  "traps": [
+   {
+    "wrong": "My mother, that is a teacher, loves gardening.",
+    "right": "My mother, [who] is a teacher, loves gardening.",
+    "why": "หลังคอมมาไม่ใช้ that ใช้ who กับคน which กับของ"
+   },
+   {
+    "wrong": "Bangkok which is very hot is my hometown.",
+    "right": "Bangkok, [which] is very hot, is my hometown.",
+    "why": "Bangkok มีที่เดียว ไม่ต้องคัด จึงต้องมีคอมมา ไม่งั้นฟังเหมือนมีหลายกรุงเทพฯ"
+   },
+   {
+    "wrong": "I missed the bus, it made me late.",
+    "right": "I missed the bus, [which] made me late.",
+    "why": "สองประโยคต่อกันด้วยคอมมาเฉยๆ ไม่ได้ ใช้ which ชี้กลับไปทั้งเหตุการณ์"
+   }
+  ],
+  "practice": [
+   {
+    "type": "feel",
+    "en": "My brother, who works in Dubai, is visiting next week.",
+    "options": [
+     "ฉันมีพี่ชายหลายคน คนที่อยู่ดูไบจะมา",
+     "ฉันมีพี่ชายคนเดียว และบอกเพิ่มว่าเขาทำงานที่ดูไบ",
+     "พี่ชายจะไปดูไบอาทิตย์หน้า"
+    ],
+    "answer": 1,
+    "why": "คอมมาสองตัว = ข้อมูลแถม จึงหมายถึงมีพี่ชายคนเดียว"
+   },
+   {
+    "type": "choose",
+    "q": "เล่าว่ารถไฟดีเลย์ แล้วต่อด้วยว่ามันทำให้พลาดประชุม",
+    "options": [
+     "The train was late, which made me miss the meeting.",
+     "The train was late, that made me miss the meeting.",
+     "The train was late which it made me miss the meeting."
+    ],
+    "answer": 0,
+    "why": "which ชี้กลับไปทั้งเหตุการณ์ และต้องอยู่หลังคอมมา"
+   },
+   {
+    "type": "choose",
+    "q": "แนะนำเชียงราย พร้อมแถมว่าภรรยาคุณเกิดที่นั่น",
+    "options": [
+     "We went to Chiang Rai where my wife was born.",
+     "We went to Chiang Rai, that my wife was born.",
+     "We went to Chiang Rai, where my wife was born."
+    ],
+    "answer": 2,
+    "why": "เชียงรายมีที่เดียว ข้อมูลที่เกิดเป็นของแถม จึงใช้คอมมา + where"
+   },
+   {
+    "type": "feel",
+    "en": "The players who were injured missed the final.",
+    "options": [
+     "ผู้เล่นทุกคนบาดเจ็บ",
+     "เฉพาะผู้เล่นที่บาดเจ็บพลาดนัดชิง",
+     "ไม่มีใครพลาดนัดชิง"
+    ],
+    "answer": 1,
+    "why": "ไม่มีคอมมา = คัดกลุ่ม เฉพาะคนที่เจ็บ"
+   },
+   {
+    "type": "build",
+    "q": "หัวหน้าฉัน ซึ่งเป็นคนญี่ปุ่น พูดไทยเก่งมาก",
+    "words": [
+     "my",
+     "boss",
+     "who's",
+     "Japanese",
+     "speaks",
+     "great",
+     "Thai"
+    ],
+    "answer": "My boss, who's Japanese, speaks great Thai.",
+    "why": "หัวหน้ามีคนเดียว ข้อมูลสัญชาติเป็นของแถมในคอมมา"
+   },
+   {
+    "type": "choose",
+    "q": "บอกว่าคุณลืมรหัส ซึ่งน่าอายมาก",
+    "options": [
+     "I forgot my password, which was so embarrassing.",
+     "I forgot my password which was so embarrassing it.",
+     "I forgot my password, what was so embarrassing."
+    ],
+    "answer": 0,
+    "why": "which ชี้ทั้งเหตุการณ์ 'การลืมรหัส'"
+   },
+   {
+    "type": "build",
+    "q": "เขาไม่ตอบข้อความ ซึ่งแปลกมาก",
+    "words": [
+     "he",
+     "didn't",
+     "reply",
+     "which",
+     "is",
+     "really",
+     "weird"
+    ],
+    "answer": "He didn't reply, which is really weird.",
+    "why": "which หลังคอมมาให้ความเห็นต่อเหตุการณ์ทั้งหมด"
+   }
+  ]
+ },
+ {
+  "id": "s7-03",
+  "title": "Other relative structures",
+  "th": "where, when, whose, what: ชี้สถานที่ เวลา เจ้าของ และ 'สิ่งที่'",
+  "core": "**คำเชื่อมแต่ละตัวเป็นนิ้วชี้คนละแบบ** where ชี้สถานที่ when ชี้เวลา whose ชี้ความเป็นเจ้าของ ส่วน what คือ**'สิ่งที่' ที่ห่อทั้งก้อน**ไว้ในคำเดียว และหลังคำพวกนี้เรียงประโยคแบบปกติ ไม่ใช่แบบคำถาม",
+  "scene": {
+   "where": "คู่รักเดินผ่านร้านกาแฟเก่าแถวสยาม",
+   "lines": [
+    {
+     "who": "Tee",
+     "en": "That's the café [where we met].",
+     "th": "นั่นร้านกาแฟที่เราเจอกันครั้งแรก"
+    },
+    {
+     "who": "Fon",
+     "en": "I remember the day [when you spilled] latte on my laptop.",
+     "th": "จำวันที่เธอทำลาเต้หกใส่โน้ตบุ๊กฉันได้"
+    },
+    {
+     "who": "Tee",
+     "en": "Hey, I'm the guy [whose] clumsiness got us together.",
+     "th": "เฮ้ ฉันคือคนที่ความซุ่มซ่ามทำให้เราได้คบกันนะ"
+    },
+    {
+     "who": "Fon",
+     "en": "True. [What I don't get] is why I still let you hold my coffee.",
+     "th": "จริง ที่ฉันไม่เข้าใจคือทำไมยังให้เธอถือกาแฟให้อีก"
+    }
+   ]
+  },
+  "picture": {
+   "diagram": {
+    "type": "cards",
+    "items": [
+     {
+      "h": "the café [where] we met",
+      "p": "where = ที่ซึ่ง ชี้สถานที่ (แทน in which)",
+      "at": 0
+     },
+     {
+      "h": "the day [when] you spilled it",
+      "p": "when = ตอนที่ ชี้ช่วงเวลา",
+      "at": 1
+     },
+     {
+      "h": "the guy [whose] laptop broke",
+      "p": "whose = ของคนนั้น ชี้ว่าเป็นของใคร",
+      "at": 2
+     },
+     {
+      "h": "[what] I need = the thing that I need",
+      "p": "what ห่อ 'สิ่งที่' ไว้ในคำเดียว ไม่มีคำนามข้างหน้า",
+      "at": 3
+     }
+    ]
+   },
+   "steps": [
+    "where เปิดประตูไปที่สถานที่ คำนามหน้ามันเป็นที่ เช่น café, city, office แล้วเล่าว่าเกิดอะไรที่นั่น",
+    "when ทำแบบเดียวกันกับเวลา the day, the year, the moment แล้วตามด้วยเหตุการณ์ปกติ",
+    "whose เหมือน his/her/its แต่ใช้เชื่อม คือ 'ผู้ชายคนนั้น โน้ตบุ๊กของเขาพัง' รวบเป็น the guy whose laptop broke",
+    "what ไม่มีคำนามข้างหน้า เพราะมันกินคำว่า the thing that ไปแล้ว ใช้ขึ้นต้นประโยคเพื่อเน้นได้ดีมาก"
+   ]
+  },
+  "contrast": [
+   {
+    "a": "This is the hotel [where] we stayed.",
+    "af": "**where เป็นธรรมชาติ** ฟังลื่นแบบภาษาพูด",
+    "b": "This is the hotel [that] we stayed in.",
+    "bf": "**that + in ท้ายประโยค** ความหมายเท่ากัน ต้องมีบุพบทปิดท้าย"
+   },
+   {
+    "a": "[What] she said made sense.",
+    "af": "**สิ่งที่เธอพูด** ไม่มีคำนามนำหน้า what จึงทำหน้าที่แทน",
+    "b": "The thing [that] she said made sense.",
+    "bf": "**ความหมายเดียวกัน** แต่ยาวกว่า ใช้เมื่ออยากเน้นว่า 'เรื่องนั้นเรื่องเดียว'"
+   },
+   {
+    "a": "I know [where she lives].",
+    "af": "**เรียงแบบปกติ** ประธานก่อนกริยา เป็นข้อมูลในประโยค",
+    "b": "Where [does she live]?",
+    "bf": "**เป็นคำถามตรง** ถึงจะสลับคำและมี does"
+   }
+  ],
+  "notice": {
+   "examples": [
+    {
+     "en": "Do you remember the year [when] everyone worked from home?",
+     "th": "จำปีที่ทุกคนทำงานจากบ้านได้ไหม"
+    },
+    {
+     "en": "I need a job [where] I can grow.",
+     "th": "ฉันอยากได้งานที่ได้เติบโต"
+    },
+    {
+     "en": "That's the client [whose] email I forgot to answer.",
+     "th": "นั่นลูกค้าคนที่ฉันลืมตอบอีเมล"
+    },
+    {
+     "en": "[What] really matters is the deadline.",
+     "th": "สิ่งที่สำคัญจริงๆ คือเดดไลน์"
+    },
+    {
+     "en": "Just tell me [what] you want.",
+     "th": "บอกมาเลยว่าเธออยากได้อะไร"
+    }
+   ],
+   "form": [
+    {
+     "label": "สถานที่",
+     "pattern": "the place [where] + subject + verb"
+    },
+    {
+     "label": "เวลา",
+     "pattern": "the time [when] + subject + verb"
+    },
+    {
+     "label": "ของใคร",
+     "pattern": "the person [whose] + noun + verb"
+    },
+    {
+     "label": "'สิ่งที่' (ไม่มีคำนามนำ)",
+     "pattern": "[What] + subject + verb + is ..."
+    }
+   ],
+   "tip": "ทุกตัวในบทนี้ตามด้วยลำดับ 'ประธาน + กริยา' ธรรมดา เพราะเราไม่ได้ถาม เรากำลังอธิบาย คำถามจริงเท่านั้นที่สลับคำ"
+  },
+  "traps": [
+   {
+    "wrong": "I don't know where does he work.",
+    "right": "I don't know [where he works].",
+    "why": "ไม่ใช่คำถาม จึงไม่ต้องมี does และไม่สลับคำ"
+   },
+   {
+    "wrong": "The thing what I want is a break.",
+    "right": "[What] I want is a break.",
+    "why": "what รวม the thing ไว้แล้ว ใช้คู่กันไม่ได้ เลือกอย่างใดอย่างหนึ่ง: The thing that... หรือ What..."
+   },
+   {
+    "wrong": "The man who his car was stolen called the police.",
+    "right": "The man [whose] car was stolen called the police.",
+    "why": "who + his ต้องรวมเป็น whose คำเดียว"
+   }
+  ],
+  "practice": [
+   {
+    "type": "choose",
+    "q": "บอกว่านี่คือร้านที่คุณซื้อรองเท้า",
+    "options": [
+     "This is the shop when I bought my shoes.",
+     "This is the shop where did I buy my shoes.",
+     "This is the shop where I bought my shoes."
+    ],
+    "answer": 2,
+    "why": "สถานที่ใช้ where และเรียงประโยคปกติ"
+   },
+   {
+    "type": "choose",
+    "q": "ถามเพื่อนว่ารู้ไหมว่าประชุมเริ่มกี่โมง",
+    "options": [
+     "Do you know what time does the meeting start?",
+     "Do you know what time starts the meeting?",
+     "Do you know what time the meeting starts?"
+    ],
+    "answer": 2,
+    "why": "คำถามซ้อนในประโยค หลัง what time เรียงปกติ"
+   },
+   {
+    "type": "feel",
+    "en": "What I love about this city is the food.",
+    "options": [
+     "ถามว่าชอบอะไรในเมืองนี้",
+     "เน้นว่าสิ่งที่ชอบที่สุดคืออาหาร",
+     "บอกว่าไม่ชอบอาหาร"
+    ],
+    "answer": 1,
+    "why": "What ... is ... เป็นโครงเน้น ยกสิ่งที่จะพูดขึ้นก่อน"
+   },
+   {
+    "type": "choose",
+    "q": "พูดถึงเพื่อนร่วมงานคนที่ลูกเพิ่งเกิด",
+    "options": [
+     "She's the one whose baby was just born.",
+     "She's the one who baby was just born.",
+     "She's the one which baby was just born."
+    ],
+    "answer": 0,
+    "why": "ความเป็นเจ้าของใช้ whose + คำนาม"
+   },
+   {
+    "type": "feel",
+    "en": "I'll never forget the moment when they called my name.",
+    "options": [
+     "ถามว่าเขาเรียกชื่อเมื่อไร",
+     "สถานที่ที่ถูกเรียกชื่อ",
+     "เวลาที่ถูกเรียกชื่อเป็นช่วงที่จำได้แม่น"
+    ],
+    "answer": 2,
+    "why": "when หลัง the moment ชี้ไปที่จุดเวลานั้น"
+   },
+   {
+    "type": "build",
+    "q": "บอกฉันหน่อยว่าเกิดอะไรขึ้น",
+    "words": [
+     "tell",
+     "me",
+     "what",
+     "happened"
+    ],
+    "answer": "Tell me what happened.",
+    "why": "what = สิ่งที่ และเป็นประธานของ happened"
+   },
+   {
+    "type": "build",
+    "q": "นี่คือออฟฟิศที่ฉันเริ่มงานแรก",
+    "words": [
+     "this",
+     "is",
+     "the",
+     "office",
+     "where",
+     "I",
+     "started",
+     "my",
+     "career"
+    ],
+    "answer": "This is the office where I started my career.",
+    "why": "where ชี้สถานที่ ตามด้วยประธาน + กริยา"
+   }
+  ]
+ },
+ {
+  "id": "s7-04",
+  "title": "Question words with '-ever'",
+  "th": "whatever, whoever, wherever: ไม่สนว่าอันไหน ได้หมด",
+  "core": "**-ever คือการเปิดประตูทุกบาน** what ชี้ของชิ้นเดียว แต่ whatever แปลว่า**'อะไรก็ได้ ไม่สำคัญว่าอันไหน'** ตัวเลือกไม่ถูกจำกัด",
+  "scene": {
+   "where": "เพื่อนสองคนวางแผนเย็นวันศุกร์ คนหนึ่งเหนื่อยมาก",
+   "lines": [
+    {
+     "who": "Joe",
+     "en": "What do you want for dinner?",
+     "th": "เย็นนี้อยากกินอะไร"
+    },
+    {
+     "who": "Nam",
+     "en": "[Whatever]. I'm too tired to choose.",
+     "th": "อะไรก็ได้ เหนื่อยเกินจะเลือกแล้ว"
+    },
+    {
+     "who": "Joe",
+     "en": "OK, we can go [wherever] has parking.",
+     "th": "โอเค ไปร้านไหนก็ได้ที่มีที่จอดรถ"
+    },
+    {
+     "who": "Nam",
+     "en": "Sure. And [whoever] gets there first orders.",
+     "th": "ได้ ใครถึงก่อนสั่งเลย"
+    },
+    {
+     "who": "Joe",
+     "en": "Deal. Call me [whenever] you're ready.",
+     "th": "ตกลง พร้อมเมื่อไหร่โทรมานะ"
+    }
+   ]
+  },
+  "picture": {
+   "diagram": {
+    "type": "sets",
+    "groups": [
+     {
+      "label": "[what] you want",
+      "n": 6,
+      "pick": [
+       2
+      ],
+      "ring": true,
+      "note": "ชิ้นเดียวที่เธออยากได้",
+      "at": 0
+     },
+     {
+      "label": "[whatever] you want",
+      "n": 6,
+      "pick": [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5
+      ],
+      "note": "ชิ้นไหนก็ได้ ทุกชิ้นผ่าน",
+      "at": 1
+     },
+     {
+      "label": "[whoever] gets there first",
+      "n": 4,
+      "pick": [
+       0,
+       1,
+       2,
+       3
+      ],
+      "note": "คนไหนก็ได้ ยังไม่รู้ว่าใคร",
+      "at": 2
+     },
+     {
+      "label": "[whenever] you're ready",
+      "n": 5,
+      "pick": [
+       0,
+       1,
+       2,
+       3,
+       4
+      ],
+      "note": "เวลาไหนก็ได้",
+      "at": 3
+     }
+    ]
+   },
+   "steps": [
+    "what you want ชี้ของชิ้นเดียว คือสิ่งที่เธออยากได้จริงๆ เราแค่ยังไม่รู้ว่าคืออะไร",
+    "เติม -ever ทุกชิ้นสว่างพร้อมกัน แปลว่าไม่สนว่าชิ้นไหน เลือกอะไรมาก็โอเค",
+    "whoever ใช้กับคนที่ยังไม่รู้ตัว 'คนไหนก็ตามที่...' ได้ทั้งเป็นประธานและกรรม",
+    "whenever / wherever ทำแบบเดียวกันกับเวลาและสถานที่ whenever ยังแปลว่า 'ทุกครั้งที่' ได้ด้วย"
+   ]
+  },
+  "contrast": [
+   {
+    "a": "Eat [what] you want.",
+    "af": "**กินสิ่งที่อยากกิน** ชี้สิ่งที่เธอเลือกไว้ในใจ",
+    "b": "Eat [whatever] you want.",
+    "bf": "**กินอะไรก็ได้เลย** ไม่จำกัด เปิดกว้างเต็มที่",
+    "tip": "-ever เพิ่มความรู้สึก 'ไม่มีข้อจำกัด'"
+   },
+   {
+    "a": "Call me [when] you land.",
+    "af": "**โทรตอนเครื่องลง** มีจังหวะเดียวชัดเจน",
+    "b": "Call me [whenever] you need help.",
+    "bf": "**ต้องการเมื่อไรโทรได้หมด** ทุกครั้ง ไม่จำกัดเวลา"
+   },
+   {
+    "a": "[Whatever].",
+    "af": "**ตอบสั้นๆ ลำพัง** ถ้าน้ำเสียงเบื่อ ฟังเหมือน 'ช่างมันเถอะ' อาจหยาบได้",
+    "b": "[Whatever] works for you.",
+    "bf": "**สุภาพ** แบบไหนสะดวกสำหรับคุณก็ได้",
+    "tip": "ตอบ Whatever คำเดียวกับหัวหน้าหรือลูกค้า ฟังไม่แคร์ ใช้ประโยคเต็มดีกว่า"
+   }
+  ],
+  "notice": {
+   "examples": [
+    {
+     "en": "Sit [wherever] you like.",
+     "th": "นั่งตรงไหนก็ได้ตามสบาย"
+    },
+    {
+     "en": "[Whoever] took my charger, please bring it back.",
+     "th": "ใครก็ตามที่เอาสายชาร์จฉันไป เอามาคืนด้วย"
+    },
+    {
+     "en": "Pick [whichever] date works best.",
+     "th": "เลือกวันไหนก็ได้ที่สะดวกที่สุด"
+    },
+    {
+     "en": "[Whenever] I fly, I get a headache.",
+     "th": "ทุกครั้งที่ขึ้นเครื่อง ฉันปวดหัว"
+    },
+    {
+     "en": "[However] hard it gets, don't quit.",
+     "th": "ไม่ว่าจะยากแค่ไหน อย่าเลิก"
+    }
+   ],
+   "form": [
+    {
+     "label": "อะไรก็ได้ / ใครก็ได้",
+     "pattern": "[whatever] · [whoever] + subject + verb"
+    },
+    {
+     "label": "ที่ไหน / เมื่อไร ก็ได้",
+     "pattern": "[wherever] · [whenever] + subject + verb"
+    },
+    {
+     "label": "อันไหน (จากตัวเลือกที่มี)",
+     "pattern": "[whichever] + noun"
+    },
+    {
+     "label": "ไม่ว่าจะ...แค่ไหน",
+     "pattern": "[however] + adjective + subject + verb"
+    }
+   ],
+   "tip": "-ever มาจาก 'ever' ที่แปลว่าเมื่อไรก็ได้ ทุกกรณี เอามาต่อท้ายคำถามก็คือ 'ทุกคำตอบของคำถามนี้ผ่านหมด' จึงไม่ใช่คำถามอีกแล้ว ไม่ต้องสลับคำ"
+  },
+  "traps": [
+   {
+    "wrong": "Whatever do you want is fine.",
+    "right": "[Whatever you want] is fine.",
+    "why": "ไม่ใช่คำถาม จึงไม่มี do และไม่สลับคำ"
+   },
+   {
+    "wrong": "No matter you say, I'll go.",
+    "right": "[Whatever] you say, I'll go.",
+    "why": "No matter ต้องตามด้วย what (No matter what you say) หรือใช้ Whatever คำเดียว"
+   },
+   {
+    "wrong": "However the weather, we'll play.",
+    "right": "[Whatever] the weather, we'll play.",
+    "why": "However ใช้กับคุณศัพท์ (however hot) ถ้าตามด้วยคำนามใช้ Whatever"
+   }
+  ],
+  "practice": [
+   {
+    "type": "choose",
+    "q": "บอกแขกว่าจะนั่งตรงไหนก็ได้",
+    "options": [
+     "Sit wherever you like.",
+     "Sit where you like it.",
+     "Sit wherever do you like."
+    ],
+    "answer": 0,
+    "why": "ที่ไหนก็ได้ ไม่จำกัด ใช้ wherever + ประโยคปกติ"
+   },
+   {
+    "type": "feel",
+    "en": "Whenever I hear this song, I think of college.",
+    "options": [
+     "ครั้งหนึ่งที่ได้ยินเพลงนี้",
+     "ทุกครั้งที่ได้ยินเพลงนี้",
+     "ถามว่าได้ยินเพลงนี้เมื่อไร"
+    ],
+    "answer": 1,
+    "why": "whenever = ทุกครั้งที่"
+   },
+   {
+    "type": "choose",
+    "q": "ประกาศว่าใครก็ตามที่จอดรถขวางทาง ช่วยย้ายด้วย",
+    "options": [
+     "Who parked in front of the gate, please move.",
+     "Whatever parked in front of the gate, please move.",
+     "Whoever parked in front of the gate, please move."
+    ],
+    "answer": 2,
+    "why": "ไม่รู้ว่าเป็นใคร ใช้ whoever"
+   },
+   {
+    "type": "feel",
+    "en": "Order whatever you want. It's on me.",
+    "options": [
+     "สั่งอะไรก็ได้ ไม่จำกัด ฉันเลี้ยง",
+     "ให้สั่งได้แค่อย่างเดียว",
+     "ถามว่าจะสั่งอะไร"
+    ],
+    "answer": 0,
+    "why": "whatever เปิดทุกตัวเลือก"
+   },
+   {
+    "type": "choose",
+    "q": "บอกว่าไม่ว่าจะยุ่งแค่ไหน คุณออกกำลังกายทุกวัน",
+    "options": [
+     "Whatever busy I am, I work out every day.",
+     "However busy I am, I work out every day.",
+     "However busy am I, I work out every day."
+    ],
+    "answer": 1,
+    "why": "however + adjective + ประธาน + กริยา (ไม่สลับ)"
+   },
+   {
+    "type": "build",
+    "q": "เลือกอันไหนก็ได้ที่คุณชอบ",
+    "words": [
+     "take",
+     "whichever",
+     "one",
+     "you",
+     "like"
+    ],
+    "answer": "Take whichever one you like.",
+    "why": "whichever ใช้เมื่อเลือกจากตัวเลือกที่มีอยู่ตรงหน้า"
+   },
+   {
+    "type": "build",
+    "q": "มาได้เลยเมื่อไรก็ได้ที่สะดวก",
+    "words": [
+     "come",
+     "over",
+     "whenever",
+     "it's",
+     "convenient"
+    ],
+    "answer": "Come over whenever it's convenient.",
+    "why": "whenever = เวลาไหนก็ได้"
+   }
+  ]
+ },
+ {
+  "id": "s7-05",
+  "title": "Adjectives",
+  "th": "คุณศัพท์วางหน้าคำนาม และเรียงตามความถาวร",
+  "core": "**ยิ่งเป็นตัวตนถาวรของสิ่งนั้น ยิ่งยืนชิดคำนาม** ความเห็นส่วนตัวเปลี่ยนได้ จึงอยู่ไกลสุด ส่วนวัสดุหรือประเภทคือเนื้อแท้ของมัน จึง**ติดกับคำนาม**",
+  "scene": {
+   "where": "Pim ทำกระเป๋าหายที่สนามบิน กำลังแจ้งเจ้าหน้าที่",
+   "lines": [
+    {
+     "who": "Staff",
+     "en": "Can you describe the bag?",
+     "th": "ช่วยอธิบายลักษณะกระเป๋าหน่อยครับ"
+    },
+    {
+     "who": "Pim",
+     "en": "It's a [small black leather] backpack.",
+     "th": "เป็นเป้หนังสีดำใบเล็ก"
+    },
+    {
+     "who": "Staff",
+     "en": "Anything inside that stands out?",
+     "th": "ข้างในมีอะไรเด่นๆ ไหมครับ"
+    },
+    {
+     "who": "Pim",
+     "en": "A [lovely old Japanese] camera. It was my grandpa's.",
+     "th": "กล้องญี่ปุ่นเก่าตัวสวย ของคุณตาค่ะ"
+    },
+    {
+     "who": "Staff",
+     "en": "Got it. I'm sure it's [safe].",
+     "th": "รับทราบครับ ผมว่าปลอดภัยแน่นอน"
+    }
+   ]
+  },
+  "picture": {
+   "diagram": {
+    "type": "morph",
+    "rows": [
+     {
+      "s": "a backpack",
+      "note": "เริ่มจากคำนามเปล่า"
+     },
+     {
+      "s": "a *leather backpack",
+      "note": "วัสดุ เนื้อแท้ของมัน ชิดที่สุด"
+     },
+     {
+      "s": "a *black leather backpack",
+      "note": "สี เปลี่ยนยาก แต่ไม่ใช่เนื้อแท้"
+     },
+     {
+      "s": "a *small black leather backpack",
+      "note": "ขนาด ขึ้นกับว่าเทียบกับอะไร"
+     },
+     {
+      "s": "a *cute small black leather backpack",
+      "note": "ความเห็น เปลี่ยนตามคนมอง อยู่ไกลสุด"
+     }
+    ]
+   },
+   "steps": [
+    "เริ่มจาก backpack เฉยๆ เป็นแกนกลาง คุณศัพท์ทุกตัวจะมาเกาะจากด้านหน้า",
+    "leather คือสิ่งที่มันเป็น ถ้าเปลี่ยนวัสดุก็เป็นอีกใบไปเลย จึงชิดคำนามที่สุด",
+    "black เป็นข้อเท็จจริงที่มองเห็น แต่ไม่ได้เป็นเนื้อแท้เท่าวัสดุ จึงขยับออกมาหนึ่งช่อง",
+    "small เป็นการเทียบ ใบเล็กของคนหนึ่งอาจใหญ่สำหรับอีกคน ยิ่งเป็นเรื่องสัมพัทธ์ยิ่งอยู่ไกล",
+    "cute เป็นความเห็นล้วนๆ อาจไม่มีใครเห็นด้วย จึงอยู่หน้าสุด ในชีวิตจริงใช้ 2-3 ตัวก็พอ"
+   ]
+  },
+  "contrast": [
+   {
+    "a": "a [beautiful old] house",
+    "af": "**ลำดับเป็นธรรมชาติ** ความเห็นก่อน ข้อเท็จจริงทีหลัง",
+    "b": "an old beautiful house",
+    "bf": "**ฟังสะดุดหู** native จะรู้สึกว่าแปลก แม้ไม่รู้กฎ",
+    "tip": "ความเห็น (nice, beautiful, awful) อยู่หน้าข้อเท็จจริงเสมอ"
+   },
+   {
+    "a": "a [cotton] shirt",
+    "af": "**ประเภท/วัสดุ** บอกว่าเป็นเสื้อแบบไหน",
+    "b": "The shirt is [soft].",
+    "bf": "**คุณศัพท์หลัง be** บอกลักษณะของสิ่งที่รู้แล้วว่าคืออะไร"
+   },
+   {
+    "a": "two [Italian] chefs",
+    "af": "**คุณศัพท์ไม่เติม s** แม้คำนามเป็นพหูพจน์",
+    "b": "two Italians chefs",
+    "bf": "**ผิด** คุณศัพท์ไม่เปลี่ยนรูปตามจำนวน"
+   }
+  ],
+  "notice": {
+   "examples": [
+    {
+     "en": "We stayed in a [tiny wooden] cabin.",
+     "th": "เราพักในกระท่อมไม้หลังเล็กๆ"
+    },
+    {
+     "en": "She bought a [gorgeous red] dress.",
+     "th": "เธอซื้อชุดสีแดงสวยมาก"
+    },
+    {
+     "en": "It's a [nice quiet] neighborhood.",
+     "th": "เป็นย่านที่เงียบดี"
+    },
+    {
+     "en": "The soup smells [amazing].",
+     "th": "ซุปกลิ่นหอมมาก"
+    },
+    {
+     "en": "I need a [long plastic] container.",
+     "th": "ฉันต้องการกล่องพลาสติกยาวๆ"
+    }
+   ],
+   "form": [
+    {
+     "label": "ตำแหน่งปกติ",
+     "pattern": "a [big] room · [old] friends"
+    },
+    {
+     "label": "หลังกริยาเชื่อม",
+     "pattern": "It [is / looks / smells / feels] + adjective"
+    },
+    {
+     "label": "ลำดับ (ไกล → ชิด)",
+     "pattern": "opinion · size · age · shape · color · origin · material + noun"
+    }
+   ],
+   "tip": "ไม่ต้องท่องลำดับทั้งแถว ถามตัวเองแค่ว่า 'คำไหนเป็นความเห็น คำไหนเป็นเนื้อแท้ของมัน' ความเห็นไปหน้า เนื้อแท้มาชิดคำนาม แค่นี้ถูกเกือบทุกครั้ง"
+  },
+  "traps": [
+   {
+    "wrong": "a bag black",
+    "right": "a [black] bag",
+    "why": "ภาษาไทยวางคุณศัพท์หลังคำนาม (กระเป๋าสีดำ) แต่อังกฤษวางหน้าคำนาม"
+   },
+   {
+    "wrong": "They are beautifuls.",
+    "right": "They are [beautiful].",
+    "why": "คุณศัพท์ไม่มีรูปพหูพจน์ ไม่ว่าคำนามจะกี่ชิ้น"
+   },
+   {
+    "wrong": "a leather small bag",
+    "right": "a [small leather] bag",
+    "why": "วัสดุเป็นเนื้อแท้ของกระเป๋า ต้องชิดคำนาม ขนาดขยับออกไปข้างหน้า"
+   }
+  ],
+  "practice": [
+   {
+    "type": "choose",
+    "q": "อธิบายโต๊ะที่เพิ่งซื้อ",
+    "options": [
+     "a lovely round wooden table",
+     "a wooden round lovely table",
+     "a round lovely wooden table"
+    ],
+    "answer": 0,
+    "why": "ความเห็น (lovely) → รูปทรง (round) → วัสดุ (wooden) ชิดคำนาม"
+   },
+   {
+    "type": "feel",
+    "en": "a Thai silk scarf",
+    "q": "ทำไม silk อยู่หลัง Thai",
+    "options": [
+     "เรียงตามตัวอักษร",
+     "เรียงอย่างไรก็ได้",
+     "silk คือวัสดุ เป็นเนื้อแท้ จึงชิดคำนามที่สุด"
+    ],
+    "answer": 2,
+    "why": "แหล่งที่มา (Thai) มาก่อนวัสดุ (silk) เพราะวัสดุถาวรกว่า"
+   },
+   {
+    "type": "choose",
+    "q": "ชมว่าอาหารหน้าตาน่ากิน",
+    "options": [
+     "The food looks deliciously.",
+     "The food looks delicious.",
+     "The food delicious looks."
+    ],
+    "answer": 1,
+    "why": "หลัง look (ในความหมาย 'ดูเหมือน') ใช้คุณศัพท์"
+   },
+   {
+    "type": "feel",
+    "en": "an ugly new sofa",
+    "options": [
+     "คนพูดคิดว่าโซฟาใหม่น่าเกลียด",
+     "โซฟาเก่าที่สวย",
+     "โซฟาใหม่ที่ทุกคนชอบ"
+    ],
+    "answer": 0,
+    "why": "ugly เป็นความเห็นของผู้พูด จึงอยู่หน้าสุด"
+   },
+   {
+    "type": "build",
+    "q": "เธอมีแมวสีขาวตัวเล็ก",
+    "words": [
+     "she",
+     "has",
+     "a",
+     "small",
+     "white",
+     "cat"
+    ],
+    "answer": "She has a small white cat.",
+    "why": "ขนาดมาก่อนสี"
+   },
+   {
+    "type": "choose",
+    "q": "บอกว่ามีเพื่อนชาวเกาหลีสองคน",
+    "options": [
+     "I have two Koreans friends.",
+     "I have two friends Korean.",
+     "I have two Korean friends."
+    ],
+    "answer": 2,
+    "why": "คุณศัพท์อยู่หน้าคำนามและไม่เติม s"
+   },
+   {
+    "type": "build",
+    "q": "เราเช่าอพาร์ตเมนต์ใหม่ที่สวยมาก",
+    "words": [
+     "we",
+     "rented",
+     "a",
+     "beautiful",
+     "new",
+     "apartment"
+    ],
+    "answer": "We rented a beautiful new apartment.",
+    "why": "ความเห็นก่อนอายุ"
+   }
+  ]
+ },
+ {
+  "id": "s7-06",
+  "title": "Gradable and non-gradable adjectives",
+  "th": "คำที่หรี่ขึ้นลงได้ กับคำที่อยู่สุดปลายเส้นแล้ว",
+  "core": "**คุณศัพท์บางตัวเป็นจุดบนเส้นที่เลื่อนได้** (cold, tired) จึงใส่ very ได้ แต่บางตัว**คือปลายสุดของเส้นแล้ว** (freezing, exhausted) ไปต่อไม่ได้ ใช้ very ไม่ได้ ต้องใช้ absolutely",
+  "scene": {
+   "where": "เพื่อนสองคนออกจากโรงหนังที่แอร์เย็นจัด",
+   "lines": [
+    {
+     "who": "Ice",
+     "en": "Was it just me, or was it [really cold] in there?",
+     "th": "ฉันคนเดียวหรือเปล่าที่รู้สึกว่าข้างในหนาวมาก"
+    },
+    {
+     "who": "Ton",
+     "en": "Cold? It was [absolutely freezing].",
+     "th": "หนาวเหรอ มันเย็นจนจะแข็งแล้วต่างหาก"
+    },
+    {
+     "who": "Ice",
+     "en": "The movie was [pretty good], though.",
+     "th": "แต่หนังก็ดีอยู่นะ"
+    },
+    {
+     "who": "Ton",
+     "en": "Good? The ending was [amazing].",
+     "th": "ดีเหรอ ตอนจบมันสุดยอดเลย"
+    }
+   ]
+  },
+  "picture": {
+   "diagram": {
+    "type": "scale",
+    "left": "เย็นนิดๆ",
+    "right": "สุดขั้ว",
+    "title": "cold → freezing",
+    "items": [
+     {
+      "v": 0.25,
+      "label": "a bit cold",
+      "note": "หรี่ลงได้",
+      "at": 0
+     },
+     {
+      "v": 0.5,
+      "label": "cold",
+      "note": "จุดกลางเส้น",
+      "at": 0
+     },
+     {
+      "v": 0.75,
+      "label": "very cold",
+      "note": "ดันขึ้นได้",
+      "at": 1
+     },
+     {
+      "v": 0.98,
+      "label": "freezing",
+      "note": "ปลายสุด",
+      "at": 2
+     },
+     {
+      "v": 0.98,
+      "label": "absolutely freezing",
+      "note": "เน้นว่าสุดจริง",
+      "at": 3
+     }
+    ]
+   },
+   "steps": [
+    "cold เป็นจุดที่อยู่กลางเส้น เลื่อนได้ จะหรี่ให้เบาลง (a bit cold) ก็ได้",
+    "หรือดันให้แรงขึ้น (very cold, really cold) คำแบบนี้เรียกว่า gradable",
+    "freezing อยู่ปลายสุดของเส้นแล้ว ตัวมันแปลว่า very cold อยู่ในตัว จึงใส่ very ซ้อนไม่ได้",
+    "ถ้าอยากเน้นคำปลายสุด ใช้คำที่แปลว่า 'สุดจริงๆ' อย่าง absolutely, totally, completely"
+   ]
+  },
+  "contrast": [
+   {
+    "a": "I'm [very tired].",
+    "af": "**เหนื่อยมาก** อยู่บนเส้นที่ยังดันได้",
+    "b": "I'm [absolutely exhausted].",
+    "bf": "**หมดแรงสุดๆ** ปลายสุดของเส้น ฟังแรงกว่ามาก",
+    "tip": "คู่ที่เจอบ่อย: tired/exhausted, hungry/starving, good/amazing, bad/awful, big/huge"
+   },
+   {
+    "a": "The view was [very nice].",
+    "af": "**สวยดี** เรียบๆ สุภาพ",
+    "b": "The view was [stunning].",
+    "bf": "**สวยจนตะลึง** native ชอบใช้คำปลายสุดเวลาตื่นเต้น"
+   },
+   {
+    "a": "This is [really] important.",
+    "af": "**really ใช้ได้ทั้งสองแบบ** important เป็น gradable",
+    "b": "This is [really] essential.",
+    "bf": "**really ใช้กับคำปลายสุดได้ด้วย** เป็นตัวเดียวที่ปลอดภัยเสมอ"
+   }
+  ],
+  "notice": {
+   "examples": [
+    {
+     "en": "The hotel room was [tiny].",
+     "th": "ห้องโรงแรมเล็กจิ๋ว"
+    },
+    {
+     "en": "I'm [starving]. Let's eat.",
+     "th": "หิวจะตายแล้ว ไปกินกัน"
+    },
+    {
+     "en": "That's [completely impossible] by Friday.",
+     "th": "เสร็จภายในศุกร์เป็นไปไม่ได้เลย"
+    },
+    {
+     "en": "His speech was [a little long].",
+     "th": "สุนทรพจน์เขายาวไปหน่อย"
+    },
+    {
+     "en": "Your idea is [absolutely brilliant].",
+     "th": "ไอเดียเธอเจ๋งสุดๆ"
+    }
+   ],
+   "form": [
+    {
+     "label": "gradable (จุดบนเส้น)",
+     "pattern": "[very / a bit / extremely] + cold, tired, big"
+    },
+    {
+     "label": "non-gradable (ปลายสุด)",
+     "pattern": "[absolutely / totally / completely] + freezing, perfect"
+    },
+    {
+     "label": "ใช้ได้ทั้งคู่",
+     "pattern": "[really] + cold / freezing"
+    }
+   ],
+   "tip": "very แปลว่า 'ดันให้ไกลขึ้นบนเส้น' ถ้าคำนั้นอยู่สุดเส้นแล้วก็ดันต่อไม่ได้ absolutely ไม่ได้ดัน แต่ยืนยันว่า 'สุดจริงๆ นะ'"
+  },
+  "traps": [
+   {
+    "wrong": "The food was very delicious.",
+    "right": "The food was [absolutely delicious].",
+    "why": "delicious แปลว่าอร่อยมากอยู่แล้ว native ใช้ absolutely หรือ really มากกว่า very"
+   },
+   {
+    "wrong": "It's very impossible.",
+    "right": "It's [completely impossible].",
+    "why": "impossible คือ 0% ไม่มีระดับ ใช้ completely หรือ totally"
+   },
+   {
+    "wrong": "I'm absolutely tired.",
+    "right": "I'm [really tired]. / I'm [absolutely exhausted].",
+    "why": "absolutely จับคู่กับคำปลายสุด ไม่ใช่คำกลางเส้น"
+   }
+  ],
+  "practice": [
+   {
+    "type": "choose",
+    "q": "บอกว่าหิวมากๆ แบบแรงสุด",
+    "options": [
+     "I'm very starving.",
+     "I'm absolutely hungry.",
+     "I'm absolutely starving."
+    ],
+    "answer": 2,
+    "why": "starving เป็นปลายสุด ใช้ absolutely"
+   },
+   {
+    "type": "feel",
+    "en": "The test was absolutely impossible.",
+    "options": [
+     "ข้อสอบยากนิดหน่อย",
+     "ข้อสอบยากจนทำไม่ได้เลย (พูดเกินจริงเพื่อเน้น)",
+     "ข้อสอบง่าย"
+    ],
+    "answer": 1,
+    "why": "impossible + absolutely = ปลายสุดของความยาก"
+   },
+   {
+    "type": "choose",
+    "q": "บอกว่าห้องประชุมร้อนนิดหน่อย",
+    "options": [
+     "It's a bit hot in here.",
+     "It's a bit boiling in here.",
+     "It's absolutely hot in here."
+    ],
+    "answer": 0,
+    "why": "hot อยู่กลางเส้น หรี่ลงด้วย a bit ได้"
+   },
+   {
+    "type": "feel",
+    "en": "Wow, your apartment is huge.",
+    "options": [
+     "ใหญ่นิดหน่อย",
+     "เล็กเกินไป",
+     "ใหญ่มากจนประทับใจ"
+    ],
+    "answer": 2,
+    "why": "huge เป็นปลายสุดของ big"
+   },
+   {
+    "type": "choose",
+    "q": "ชมว่าคอนเสิร์ตเมื่อคืนสุดยอด",
+    "options": [
+     "The concert was absolutely fantastic.",
+     "The concert was very fantastic.",
+     "The concert was fairly fantastic."
+    ],
+    "answer": 0,
+    "why": "fantastic เป็นคำปลายสุด เน้นด้วย absolutely"
+   },
+   {
+    "type": "build",
+    "q": "ฉันเหนื่อยมากหลังวันนี้",
+    "words": [
+     "I'm",
+     "really",
+     "exhausted",
+     "after",
+     "today"
+    ],
+    "answer": "I'm really exhausted after today.",
+    "why": "really ใช้กับคำปลายสุดได้"
+   },
+   {
+    "type": "build",
+    "q": "หนังเรื่องนั้นแย่มากเลย",
+    "words": [
+     "that",
+     "movie",
+     "was",
+     "absolutely",
+     "awful"
+    ],
+    "answer": "That movie was absolutely awful.",
+    "why": "awful = bad สุดเส้น ใช้ absolutely"
+   }
+  ]
+ },
+ {
+  "id": "s7-07",
+  "title": "Comparative adjectives",
+  "th": "วางสองสิ่งบนเส้นเดียวกัน แล้วดูว่าอันไหนอยู่สูงกว่า",
+  "core": "**Comparative คือการวางสองสิ่งไว้บนไม้บรรทัดเดียวกัน** แล้วบอกว่าอันหนึ่ง**อยู่ไกลกว่า**บนเส้นนั้น และบอกได้ด้วยว่าห่างกันมาก (much) หรือนิดเดียว (a bit)",
+  "scene": {
+   "where": "Beam กำลังเลือกระหว่างคอนโดสองที่",
+   "lines": [
+    {
+     "who": "Beam",
+     "en": "The one in Ari is [nicer], but it's [more expensive].",
+     "th": "ที่อารีย์ดีกว่า แต่แพงกว่า"
+    },
+    {
+     "who": "Gift",
+     "en": "How much [more expensive]?",
+     "th": "แพงกว่าเท่าไหร่"
+    },
+    {
+     "who": "Beam",
+     "en": "[Much more]. Like 5,000 a month.",
+     "th": "แพงกว่าเยอะ ประมาณห้าพันต่อเดือน"
+    },
+    {
+     "who": "Gift",
+     "en": "But it's [closer] to your office, right?",
+     "th": "แต่ใกล้ออฟฟิศกว่าใช่ไหม"
+    },
+    {
+     "who": "Beam",
+     "en": "Only [a bit closer]. Honestly, the other one is [better] value.",
+     "th": "ใกล้กว่านิดเดียว พูดตรงๆ อีกที่คุ้มกว่า"
+    }
+   ]
+  },
+  "picture": {
+   "diagram": {
+    "type": "scale",
+    "left": "ถูก",
+    "right": "แพง",
+    "title": "ค่าเช่าต่อเดือน",
+    "items": [
+     {
+      "v": 0.35,
+      "label": "Bang Sue condo",
+      "note": "จุดอ้างอิง",
+      "at": 0
+     },
+     {
+      "v": 0.45,
+      "label": "a bit more expensive",
+      "note": "ห่างนิดเดียว",
+      "tone": "ink",
+      "at": 1
+     },
+     {
+      "v": 0.85,
+      "label": "Ari condo: much more expensive",
+      "note": "ห่างมาก",
+      "at": 2
+     }
+    ]
+   },
+   "steps": [
+    "เริ่มจากวางคอนโดแรกบนเส้นราคา นี่คือจุดเทียบ ไม่มีอะไรดีหรือแย่ในตัวเอง",
+    "ถ้าอีกที่ขยับไปทางขวานิดเดียว เราพูดว่า a bit / slightly more expensive",
+    "ที่อารีย์อยู่ไกลออกไปมาก จึงเป็น much / a lot more expensive ภาษาอังกฤษบอกระยะห่างได้ด้วย ไม่ได้บอกแค่ว่าใครชนะ"
+   ]
+  },
+  "contrast": [
+   {
+    "a": "This one is [cheaper].",
+    "af": "**ถูกกว่า** ไม่บอกว่าห่างแค่ไหน",
+    "b": "This one is [way cheaper].",
+    "bf": "**ถูกกว่าเยอะ** way เป็นภาษาพูดที่ฟังธรรมชาติมาก",
+    "tip": "ตัวบอกระยะ: slightly / a bit / a little < much / a lot / way / far"
+   },
+   {
+    "a": "My new job is [better].",
+    "af": "**ดีกว่า** เทียบกับงานเก่าที่เข้าใจกันอยู่",
+    "b": "My new job is [better than] my old one.",
+    "bf": "**ระบุสิ่งที่เทียบ** ด้วย than"
+   },
+   {
+    "a": "She's [taller than me].",
+    "af": "**ภาษาพูดปกติ** ใช้ me หลัง than",
+    "b": "She's [taller than I am].",
+    "bf": "**เต็มรูป** ฟังเรียบร้อยกว่า ส่วน than I เฉยๆ ฟังแข็ง"
+   }
+  ],
+  "notice": {
+   "examples": [
+    {
+     "en": "Traffic is [worse] on Fridays.",
+     "th": "รถติดหนักกว่าวันศุกร์"
+    },
+    {
+     "en": "The new update is [a lot faster].",
+     "th": "อัปเดตใหม่เร็วกว่าเยอะ"
+    },
+    {
+     "en": "Can you make it [a bit shorter]?",
+     "th": "ทำให้สั้นลงอีกหน่อยได้ไหม"
+    },
+    {
+     "en": "Online courses are [more flexible than] classes.",
+     "th": "คอร์สออนไลน์ยืดหยุ่นกว่าเรียนในห้อง"
+    },
+    {
+     "en": "I feel [healthier] since I quit sugar.",
+     "th": "รู้สึกสุขภาพดีขึ้นตั้งแต่เลิกน้ำตาล"
+    }
+   ],
+   "form": [
+    {
+     "label": "คำสั้น (1 พยางค์ / ลงท้าย -y)",
+     "pattern": "cheap → cheap[er] · busy → bus[ier] · big → big[ger]"
+    },
+    {
+     "label": "คำยาว",
+     "pattern": "[more] expensive · [more] comfortable"
+    },
+    {
+     "label": "ผิดรูป",
+     "pattern": "good → [better] · bad → [worse] · far → [farther]"
+    },
+    {
+     "label": "บอกระยะห่าง",
+     "pattern": "[much / a bit] + comparative + than"
+    }
+   ],
+   "tip": "คำสั้นเติม -er เพราะพูดสะดวก ส่วนคำยาวถ้าเติม -er จะยาวยืดจนออกเสียงยาก (expensiver) จึงยกคำว่า more มาไว้ข้างหน้าแทน ฟังด้วยหูแล้วจะรู้เอง"
+  },
+  "traps": [
+   {
+    "wrong": "This phone is more cheaper.",
+    "right": "This phone is [cheaper].",
+    "why": "-er กับ more แปลว่าเดียวกัน ใช้ซ้อนกันไม่ได้"
+   },
+   {
+    "wrong": "Bangkok is hotter Chiang Mai.",
+    "right": "Bangkok is [hotter than] Chiang Mai.",
+    "why": "ต้องมี than บอกสิ่งที่เทียบ ภาษาไทยใช้ 'กว่า' คำเดียวแต่อังกฤษแยกเป็น -er + than"
+   },
+   {
+    "wrong": "It's very better now.",
+    "right": "It's [much better] now.",
+    "why": "comparative ใช้ much / a lot / far บอกระยะ ไม่ใช้ very"
+   }
+  ],
+  "practice": [
+   {
+    "type": "choose",
+    "q": "บอกว่าแอปใหม่ใช้ง่ายกว่าเดิมเยอะ",
+    "options": [
+     "The new app is very easier.",
+     "The new app is much easier.",
+     "The new app is more easier."
+    ],
+    "answer": 1,
+    "why": "much บอกระยะห่างของ comparative"
+   },
+   {
+    "type": "feel",
+    "en": "This route is slightly longer.",
+    "options": [
+     "ยาวกว่าเยอะ",
+     "สั้นกว่า",
+     "ยาวกว่านิดหน่อย"
+    ],
+    "answer": 2,
+    "why": "slightly = ห่างกันนิดเดียวบนเส้น"
+   },
+   {
+    "type": "choose",
+    "q": "เทียบว่าวันนี้อากาศแย่กว่าเมื่อวาน",
+    "options": [
+     "The weather is worse than yesterday.",
+     "The weather is badder than yesterday.",
+     "The weather is more bad than yesterday."
+    ],
+    "answer": 0,
+    "why": "bad → worse เป็นรูปผิดปกติ"
+   },
+   {
+    "type": "feel",
+    "en": "Her presentation was way better than mine.",
+    "options": [
+     "ดีกว่านิดหน่อย",
+     "ดีกว่าเยอะมาก (ภาษาพูด)",
+     "พอๆ กัน"
+    ],
+    "answer": 1,
+    "why": "way + comparative = ห่างกันมาก"
+   },
+   {
+    "type": "choose",
+    "q": "บอกว่าโซฟาตัวนี้นั่งสบายกว่า",
+    "options": [
+     "This sofa is more comfortable.",
+     "This sofa is comfortabler.",
+     "This sofa is most comfortable."
+    ],
+    "answer": 0,
+    "why": "คำยาวใช้ more"
+   },
+   {
+    "type": "build",
+    "q": "พี่ชายฉันสูงกว่าฉันเยอะ",
+    "words": [
+     "my",
+     "brother",
+     "is",
+     "much",
+     "taller",
+     "than",
+     "me"
+    ],
+    "answer": "My brother is much taller than me.",
+    "why": "much บอกระยะ ภาษาพูดใช้ than me"
+   },
+   {
+    "type": "build",
+    "q": "ช่วยพูดช้าลงอีกนิดได้ไหม",
+    "words": [
+     "can",
+     "you",
+     "speak",
+     "a",
+     "bit",
+     "slower"
+    ],
+    "answer": "Can you speak a bit slower?",
+    "why": "a bit + comparative = ขยับนิดเดียว"
+   }
+  ]
+ },
+ {
+  "id": "s7-08",
+  "title": "Two comparatives together",
+  "th": "the more..., the more...: สองเส้นที่ขยับไปพร้อมกัน",
+  "core": "**The + comparative สองชุดคือเข็มสองอันที่ผูกกันไว้** เข็มแรกขยับ เข็มที่สองขยับตาม ส่วน **bigger and bigger** คือเข็มอันเดียวที่ค่อยๆ เลื่อนไม่หยุด",
+  "scene": {
+   "where": "เพื่อนสองคนคุยเรื่องเรียนภาษาญี่ปุ่น",
+   "lines": [
+    {
+     "who": "Mild",
+     "en": "I'm scared to speak Japanese in class.",
+     "th": "ฉันกลัวพูดญี่ปุ่นในห้อง"
+    },
+    {
+     "who": "Kai",
+     "en": "[The more] you speak, [the easier] it gets.",
+     "th": "ยิ่งพูดมาก ก็ยิ่งง่ายขึ้น"
+    },
+    {
+     "who": "Mild",
+     "en": "But the lessons are getting [harder and harder].",
+     "th": "แต่บทเรียนยากขึ้นเรื่อยๆ เลย"
+    },
+    {
+     "who": "Kai",
+     "en": "Join our study group. [The more, the merrier].",
+     "th": "มาเข้ากลุ่มติวสิ ยิ่งคนเยอะยิ่งสนุก"
+    }
+   ]
+  },
+  "picture": {
+   "diagram": [
+    {
+     "type": "scale",
+     "left": "พูดน้อย",
+     "right": "พูดเยอะ",
+     "title": "the more you speak",
+     "items": [
+      {
+       "v": 0.2,
+       "label": "speak",
+       "at": 0
+      },
+      {
+       "v": 0.55,
+       "label": "more",
+       "at": 1
+      },
+      {
+       "v": 0.9,
+       "label": "even more",
+       "at": 2
+      }
+     ]
+    },
+    {
+     "type": "scale",
+     "left": "ยาก",
+     "right": "ง่าย",
+     "title": "the easier it gets",
+     "items": [
+      {
+       "v": 0.2,
+       "label": "hard",
+       "tone": "ink",
+       "at": 0
+      },
+      {
+       "v": 0.55,
+       "label": "easier",
+       "tone": "ink",
+       "at": 1
+      },
+      {
+       "v": 0.9,
+       "label": "much easier",
+       "tone": "ink",
+       "at": 2
+      }
+     ]
+    }
+   ],
+   "steps": [
+    "มีสองเส้น เส้นบนคือปริมาณที่พูด เส้นล่างคือความง่าย ตอนเริ่มทั้งคู่อยู่ทางซ้าย",
+    "เข็มบนขยับ (the more you speak) เข็มล่างขยับตามทันที (the easier it gets) โครงนี้คือการบอกเหตุและผลแบบผูกกัน",
+    "ยิ่งดันเข็มแรก เข็มที่สองยิ่งไปไกล ส่วน harder and harder คือเข็มเดียวที่เลื่อนต่อเนื่องไม่หยุด บอกการเปลี่ยนแปลงที่กำลังเกิด"
+   ]
+  },
+  "contrast": [
+   {
+    "a": "[The sooner], [the better].",
+    "af": "**ยิ่งเร็วยิ่งดี** ตัดประธานกริยาออกได้เพราะเข้าใจกันอยู่",
+    "b": "[The sooner] you send it, [the better] it is.",
+    "bf": "**เต็มรูป** ความหมายเท่ากัน แต่ยาวกว่า ใช้น้อยกว่า"
+   },
+   {
+    "a": "Prices are getting [higher].",
+    "af": "**สูงขึ้น** เปลี่ยนไปครั้งหนึ่ง",
+    "b": "Prices are getting [higher and higher].",
+    "bf": "**สูงขึ้นเรื่อยๆ ไม่หยุด** เน้นว่ายังเลื่อนต่อ มักแฝงความกังวล"
+   },
+   {
+    "a": "It's getting [more and more expensive].",
+    "af": "**คำยาว** ซ้ำ more แล้วใส่คุณศัพท์ครั้งเดียว",
+    "b": "It's getting more expensive and more expensive.",
+    "bf": "**ไม่มีใครพูดแบบนี้** ยืดเยื้อเกินไป"
+   }
+  ],
+  "notice": {
+   "examples": [
+    {
+     "en": "[The longer] you wait, [the harder] it gets.",
+     "th": "ยิ่งรอนาน ยิ่งยาก"
+    },
+    {
+     "en": "[The more] I learn, [the less] I know.",
+     "th": "ยิ่งเรียนรู้ ยิ่งรู้ว่าตัวเองไม่รู้"
+    },
+    {
+     "en": "My cat is getting [fatter and fatter].",
+     "th": "แมวฉันอ้วนขึ้นเรื่อยๆ"
+    },
+    {
+     "en": "Rents are [more and more] crazy in this area.",
+     "th": "ค่าเช่าแถวนี้บ้าขึ้นเรื่อยๆ"
+    },
+    {
+     "en": "Send it over. [The sooner, the better].",
+     "th": "ส่งมาเลย ยิ่งเร็วยิ่งดี"
+    }
+   ],
+   "form": [
+    {
+     "label": "เหตุ → ผล",
+     "pattern": "[The] + comparative + S + V, [the] + comparative + S + V"
+    },
+    {
+     "label": "ย่อ (สำนวน)",
+     "pattern": "[The more, the merrier] · [The sooner, the better]"
+    },
+    {
+     "label": "เปลี่ยนต่อเนื่อง (คำสั้น)",
+     "pattern": "[colder and colder]"
+    },
+    {
+     "label": "เปลี่ยนต่อเนื่อง (คำยาว)",
+     "pattern": "[more and more] + adjective"
+    }
+   ],
+   "tip": "the ตรงนี้ไม่ได้ชี้ของชิ้นไหน มันแปลประมาณ 'ยิ่ง' ภาษาไทยมีโครงเดียวกันพอดีคือ 'ยิ่ง...ยิ่ง...' จับคู่ the กับ ยิ่ง ได้เลย"
+  },
+  "traps": [
+   {
+    "wrong": "More you practice, better you get.",
+    "right": "[The more] you practice, [the better] you get.",
+    "why": "ต้องมี the ทั้งสองครึ่ง ขาดไม่ได้"
+   },
+   {
+    "wrong": "The more you practice, you get better.",
+    "right": "The more you practice, [the better you get].",
+    "why": "ครึ่งหลังต้องขึ้นด้วย the + comparative เหมือนครึ่งแรก ให้สมดุลกัน"
+   },
+   {
+    "wrong": "It's getting more and more difficulter.",
+    "right": "It's getting [more and more difficult].",
+    "why": "คำยาวใช้ more ซ้ำ ไม่เติม -er"
+   }
+  ],
+  "practice": [
+   {
+    "type": "choose",
+    "q": "บอกว่ายิ่งนอนดึก ยิ่งเหนื่อยตอนเช้า",
+    "options": [
+     "Later I go to bed, more tired I feel.",
+     "The later I go to bed, I feel more tired.",
+     "The later I go to bed, the more tired I feel."
+    ],
+    "answer": 2,
+    "why": "the + comparative ทั้งสองครึ่ง"
+   },
+   {
+    "type": "feel",
+    "en": "The bigger the team, the slower the decisions.",
+    "options": [
+     "ทีมใหญ่ตัดสินใจเร็วกว่า",
+     "ยิ่งทีมใหญ่ ยิ่งตัดสินใจช้า",
+     "ทีมเล็กตัดสินใจช้า"
+    ],
+    "answer": 1,
+    "why": "สองเข็มผูกกัน ขนาดทีมขึ้น ความเร็วลง"
+   },
+   {
+    "type": "choose",
+    "q": "บ่นว่าเมืองนี้แออัดขึ้นเรื่อยๆ",
+    "options": [
+     "The city is getting more and more crowded.",
+     "The city is getting crowdeder and crowdeder.",
+     "The city is getting more crowded and more crowded."
+    ],
+    "answer": 0,
+    "why": "คำยาวใช้ more and more + คุณศัพท์ครั้งเดียว"
+   },
+   {
+    "type": "feel",
+    "en": "Bring your friends. The more, the merrier.",
+    "options": [
+     "ห้ามพาเพื่อนมาเยอะ",
+     "พามาได้คนเดียว",
+     "ยิ่งคนเยอะยิ่งสนุก ยินดีต้อนรับ"
+    ],
+    "answer": 2,
+    "why": "สำนวนย่อ แปลว่ายิ่งเยอะยิ่งดี"
+   },
+   {
+    "type": "choose",
+    "q": "ตอบลูกค้าว่าส่งเอกสารมาเร็วเท่าไรยิ่งดี",
+    "options": [
+     "Sooner is better.",
+     "The soon, the good.",
+     "The sooner, the better."
+    ],
+    "answer": 2,
+    "why": "สำนวน the + comparative ย่อ"
+   },
+   {
+    "type": "build",
+    "q": "วันเริ่มยาวขึ้นเรื่อยๆ",
+    "words": [
+     "the",
+     "days",
+     "are",
+     "getting",
+     "longer",
+     "and",
+     "longer"
+    ],
+    "answer": "The days are getting longer and longer.",
+    "why": "คำสั้นซ้ำ -er and -er บอกการเปลี่ยนต่อเนื่อง"
+   },
+   {
+    "type": "build",
+    "q": "ยิ่งเรารอนาน มันยิ่งแพง",
+    "words": [
+     "the",
+     "longer",
+     "we",
+     "wait",
+     "the",
+     "more",
+     "it",
+     "costs"
+    ],
+    "answer": "The longer we wait, the more it costs.",
+    "why": "เข็มแรกคือเวลารอ เข็มที่สองคือราคา"
+   }
+  ]
+ },
+ {
+  "id": "s7-09",
+  "title": "'As... as' comparisons",
+  "th": "as...as: สองสิ่งยืนจุดเดียวกันบนเส้น",
+  "core": "**as ... as คือการบอกว่าสองสิ่ง**ยืนอยู่จุดเดียวกัน**บนไม้บรรทัด** ใส่ not เข้าไปก็แปลว่าอีกฝ่าย**ไปไม่ถึง**จุดนั้น ซึ่งเป็นวิธีพูดว่า 'น้อยกว่า' แบบนุ่มนวล",
+  "scene": {
+   "where": "Fah เพิ่งลองร้านส้มตำใหม่ เล่าให้เพื่อนฟัง",
+   "lines": [
+    {
+     "who": "Fah",
+     "en": "The new place is [as good as] Jay Fai's, honestly.",
+     "th": "ร้านใหม่อร่อยพอๆ กับร้านเจ๊ไฝเลยนะ"
+    },
+    {
+     "who": "Ou",
+     "en": "Really? Is it [as expensive]?",
+     "th": "จริงเหรอ แพงเท่ากันไหม"
+    },
+    {
+     "who": "Fah",
+     "en": "No, it's [not as expensive as] I expected.",
+     "th": "ไม่ ไม่แพงอย่างที่คิด"
+    },
+    {
+     "who": "Ou",
+     "en": "Then let's go [as soon as] possible.",
+     "th": "งั้นไปกันให้เร็วที่สุดเลย"
+    }
+   ]
+  },
+  "picture": {
+   "diagram": {
+    "type": "scale",
+    "left": "ไม่อร่อย",
+    "right": "อร่อยสุด",
+    "title": "ระดับความอร่อย",
+    "items": [
+     {
+      "v": 0.8,
+      "label": "Jay Fai's",
+      "note": "จุดอ้างอิง",
+      "at": 0
+     },
+     {
+      "v": 0.8,
+      "label": "new place: as good as",
+      "note": "ยืนจุดเดียวกัน",
+      "tone": "ink",
+      "at": 1
+     },
+     {
+      "v": 0.5,
+      "label": "my cooking: not as good as",
+      "note": "ไปไม่ถึง",
+      "tone": "muted",
+      "at": 2
+     }
+    ]
+   },
+   "steps": [
+    "วางร้านแรกบนเส้นความอร่อยก่อน เป็นจุดอ้างอิง",
+    "ร้านใหม่มายืนทับจุดเดียวกัน as good as จึงแปลว่าเท่ากัน ไม่มีใครชนะ",
+    "ฝีมือทำอาหารของฉันอยู่ต่ำกว่า not as good as คือ 'ไปไม่ถึงระดับนั้น' ฟังนุ่มกว่าพูดว่า worse than ตรงๆ"
+   ]
+  },
+  "contrast": [
+   {
+    "a": "My Thai cooking is [worse than] yours.",
+    "af": "**ตรงไปตรงมา** ฟังแรงกว่า",
+    "b": "My Thai cooking is [not as good as] yours.",
+    "bf": "**นุ่มนวลกว่า** แค่บอกว่ายังไปไม่ถึง",
+    "tip": "native ชอบใช้ not as ... as เวลาพูดถึงข้อด้อย เพราะฟังสุภาพ"
+   },
+   {
+    "a": "This bag is [as big as] that one.",
+    "af": "**ขนาดเท่ากัน**",
+    "b": "This bag is [twice as big as] that one.",
+    "bf": "**ใหญ่เป็นสองเท่า** วางตัวคูณไว้หน้า as"
+   },
+   {
+    "a": "Come [as early as] you can.",
+    "af": "**เร็วที่สุดเท่าที่ทำได้** ขึ้นกับคนฟัง",
+    "b": "Come [as early as possible].",
+    "bf": "**ความหมายเดียวกัน** ฟังทางการกว่าเล็กน้อย ใช้ในอีเมลบ่อย"
+   }
+  ],
+  "notice": {
+   "examples": [
+    {
+     "en": "The sequel wasn't [as funny as] the first movie.",
+     "th": "ภาคต่อไม่ตลกเท่าภาคแรก"
+    },
+    {
+     "en": "He's [just as stubborn as] his dad.",
+     "th": "เขาดื้อพอๆ กับพ่อเลย"
+    },
+    {
+     "en": "Please reply [as soon as] you can.",
+     "th": "ช่วยตอบเร็วที่สุดเท่าที่ทำได้"
+    },
+    {
+     "en": "It's [nearly as hot as] last April.",
+     "th": "ร้อนเกือบเท่าเมษาปีที่แล้ว"
+    },
+    {
+     "en": "Flights cost [three times as much as] last year.",
+     "th": "ตั๋วเครื่องบินแพงกว่าปีที่แล้วสามเท่า"
+    }
+   ],
+   "form": [
+    {
+     "label": "เท่ากัน",
+     "pattern": "[as] + adjective + [as]"
+    },
+    {
+     "label": "ไปไม่ถึง",
+     "pattern": "[not as] + adjective + [as]"
+    },
+    {
+     "label": "ปรับระยะ",
+     "pattern": "[just / nearly / twice] as + adj + as"
+    },
+    {
+     "label": "เร็วที่สุดเท่าที่ทำได้",
+     "pattern": "as soon as [possible / I can]"
+    }
+   ],
+   "tip": "as ตัวแรกบอกว่า 'ระดับเท่านี้' as ตัวที่สองบอกว่า 'เทียบกับ' คุณศัพท์อยู่ตรงกลางในรูปปกติเสมอ ไม่เติม -er เพราะไม่ได้บอกว่าใครเหนือกว่า"
+  },
+  "traps": [
+   {
+    "wrong": "She is as taller as her mom.",
+    "right": "She is [as tall as] her mom.",
+    "why": "ระหว่าง as กับ as ใช้คุณศัพท์รูปปกติ ไม่ใช่ comparative"
+   },
+   {
+    "wrong": "This one is as cheap than that one.",
+    "right": "This one is [as cheap as] that one.",
+    "why": "as คู่กับ as ส่วน than คู่กับ -er/more"
+   },
+   {
+    "wrong": "He's not as same as his brother.",
+    "right": "He's not [the same as] his brother.",
+    "why": "same ใช้โครง the same as ไม่ใส่ในโครง as...as"
+   }
+  ],
+  "practice": [
+   {
+    "type": "choose",
+    "q": "บอกว่าภาษาเกาหลีไม่ยากอย่างที่คิด",
+    "options": [
+     "Korean isn't as harder as I thought.",
+     "Korean isn't as hard as I thought.",
+     "Korean isn't as hard than I thought."
+    ],
+    "answer": 1,
+    "why": "not as + รูปปกติ + as"
+   },
+   {
+    "type": "feel",
+    "en": "The hotel wasn't as clean as the photos.",
+    "options": [
+     "โรงแรมไม่สะอาดเท่าในรูป (ผิดหวังเบาๆ)",
+     "โรงแรมสะอาดกว่าในรูป",
+     "สะอาดพอๆ กัน"
+    ],
+    "answer": 0,
+    "why": "not as ... as = ไปไม่ถึงระดับที่คาด"
+   },
+   {
+    "type": "choose",
+    "q": "บอกว่าบ้านใหม่ใหญ่กว่าบ้านเก่าสองเท่า",
+    "options": [
+     "Our new house is as twice big as the old one.",
+     "Our new house is twice bigger as the old one.",
+     "Our new house is twice as big as the old one."
+    ],
+    "answer": 2,
+    "why": "ตัวคูณวางหน้า as ตัวแรก"
+   },
+   {
+    "type": "feel",
+    "en": "She's just as smart as her sister.",
+    "options": [
+     "ฉลาดเท่ากันเป๊ะ เน้นว่าไม่แพ้กัน",
+     "ฉลาดน้อยกว่าพี่สาว",
+     "ฉลาดกว่าพี่สาวเยอะ"
+    ],
+    "answer": 0,
+    "why": "just as ... as เน้นว่าเท่ากันจริงๆ"
+   },
+   {
+    "type": "choose",
+    "q": "อีเมลขอให้ลูกค้าตอบกลับเร็วที่สุด",
+    "options": [
+     "Please reply as sooner as possible.",
+     "Please reply as soon as possible.",
+     "Please reply soon as possible as."
+    ],
+    "answer": 1,
+    "why": "as soon as possible เป็นโครงตายตัว"
+   },
+   {
+    "type": "build",
+    "q": "หนังสือเล่มนี้ไม่น่าสนใจเท่าเล่มแรก",
+    "words": [
+     "this",
+     "book",
+     "isn't",
+     "as",
+     "interesting",
+     "as",
+     "the",
+     "first",
+     "one"
+    ],
+    "answer": "This book isn't as interesting as the first one.",
+    "why": "not as + adj + as บอกว่าไปไม่ถึง"
+   },
+   {
+    "type": "build",
+    "q": "ฉันจะโทรหาทันทีที่ถึง",
+    "words": [
+     "I'll",
+     "call",
+     "you",
+     "as",
+     "soon",
+     "as",
+     "I",
+     "land"
+    ],
+    "answer": "I'll call you as soon as I land.",
+    "why": "as soon as = ทันทีที่"
+   }
+  ]
+ },
+ {
+  "id": "s7-10",
+  "title": "Superlative adjectives",
+  "th": "ชี้ไปที่ตัวที่อยู่สุดปลายเส้นของกลุ่ม",
+  "core": "**Superlative คือการเรียงทั้งกลุ่มบนเส้น แล้วชี้ตัวที่อยู่ปลายสุด** มีได้ตัวเดียว จึงต้องมี **the** นำหน้าเสมอ",
+  "scene": {
+   "where": "Nat พาเพื่อนต่างชาติเดินตลาดนัดจตุจักร",
+   "lines": [
+    {
+     "who": "Lena",
+     "en": "This is [the biggest] market I've ever seen.",
+     "th": "นี่ตลาดที่ใหญ่ที่สุดที่ฉันเคยเห็นเลย"
+    },
+    {
+     "who": "Nat",
+     "en": "And it's not even [the busiest] day.",
+     "th": "แล้ววันนี้ยังไม่ใช่วันที่คนเยอะที่สุดด้วยนะ"
+    },
+    {
+     "who": "Lena",
+     "en": "Where's [the best] mango sticky rice?",
+     "th": "ข้าวเหนียวมะม่วงที่อร่อยที่สุดอยู่ไหน"
+    },
+    {
+     "who": "Nat",
+     "en": "Section 8. It's not [the cheapest], but it's [the most famous].",
+     "th": "โซน 8 ไม่ได้ถูกที่สุด แต่ดังที่สุด"
+    }
+   ]
+  },
+  "picture": {
+   "diagram": {
+    "type": "scale",
+    "left": "ถูก",
+    "right": "แพง",
+    "title": "ข้าวเหนียวมะม่วงในตลาด",
+    "items": [
+     {
+      "v": 0.3,
+      "label": "stall A",
+      "tone": "muted",
+      "at": 0
+     },
+     {
+      "v": 0.5,
+      "label": "stall B",
+      "tone": "muted",
+      "at": 0
+     },
+     {
+      "v": 0.65,
+      "label": "stall C",
+      "tone": "muted",
+      "at": 0
+     },
+     {
+      "v": 0.1,
+      "label": "the cheapest",
+      "note": "ปลายซ้ายสุด",
+      "tone": "ink",
+      "at": 1
+     },
+     {
+      "v": 0.92,
+      "label": "the most expensive",
+      "note": "ปลายขวาสุด",
+      "at": 2
+     }
+    ]
+   },
+   "steps": [
+    "เริ่มจากทั้งกลุ่ม ทุกร้านกระจายอยู่บนเส้นราคา superlative ต้องมีกลุ่มให้เทียบเสมอ",
+    "ร้านที่อยู่ซ้ายสุดของทั้งกลุ่มคือ the cheapest มีได้ร้านเดียว จึงมี the ชี้ชัดๆ",
+    "ร้านขวาสุดคือ the most expensive คำยาวใช้ most แทน -est เหมือน more ใน comparative"
+   ]
+  },
+  "contrast": [
+   {
+    "a": "This is [cheaper].",
+    "af": "**เทียบสองอัน** อันนี้อยู่ต่ำกว่าอีกอัน",
+    "b": "This is [the cheapest].",
+    "bf": "**เทียบทั้งกลุ่ม** อันนี้อยู่ปลายสุด",
+    "tip": "สองสิ่ง = -er / more, สามสิ่งขึ้นไป = the -est / the most"
+   },
+   {
+    "a": "It's [the best] pad thai in town.",
+    "af": "**ดีที่สุดในเมือง** กลุ่มคือทั้งเมือง ใช้ in",
+    "b": "It's [the best] pad thai I've ever had.",
+    "bf": "**ดีที่สุดในชีวิต** กลุ่มคือประสบการณ์ทั้งหมด ใช้ I've ever"
+   },
+   {
+    "a": "She's [the least] experienced on the team.",
+    "af": "**ปลายล่างสุด** ประสบการณ์น้อยที่สุด",
+    "b": "She's [the most] experienced on the team.",
+    "bf": "**ปลายบนสุด** ประสบการณ์มากที่สุด"
+   }
+  ],
+  "notice": {
+   "examples": [
+    {
+     "en": "That was [the worst] flight of my life.",
+     "th": "นั่นเป็นไฟลต์ที่แย่ที่สุดในชีวิต"
+    },
+    {
+     "en": "Who's [the funniest] person in your office?",
+     "th": "ใครตลกที่สุดในออฟฟิศเธอ"
+    },
+    {
+     "en": "This is [the most useful] app I've ever downloaded.",
+     "th": "นี่คือแอปที่มีประโยชน์ที่สุดที่เคยโหลดมา"
+    },
+    {
+     "en": "December is [the busiest] month for us.",
+     "th": "ธันวาคมคือเดือนที่ยุ่งที่สุดของเรา"
+    },
+    {
+     "en": "It's one of [the nicest] hotels in Hua Hin.",
+     "th": "เป็นหนึ่งในโรงแรมที่ดีที่สุดในหัวหิน"
+    }
+   ],
+   "form": [
+    {
+     "label": "คำสั้น",
+     "pattern": "[the] cheap[est] · [the] bus[iest] · [the] big[gest]"
+    },
+    {
+     "label": "คำยาว",
+     "pattern": "[the most] / [the least] + adjective"
+    },
+    {
+     "label": "ผิดรูป",
+     "pattern": "good → [the best] · bad → [the worst]"
+    },
+    {
+     "label": "บอกกลุ่ม",
+     "pattern": "the -est + in Bangkok / of all / I've ever + V3"
+    }
+   ],
+   "tip": "the มาเพราะสิ่งที่อยู่ปลายสุดมีอันเดียว คนฟังรู้ทันทีว่าอันไหน ตรงกับหลักของ the ที่ใช้กับสิ่งที่ชี้ได้ชัด"
+  },
+  "traps": [
+   {
+    "wrong": "He is tallest in the class.",
+    "right": "He is [the tallest] in the class.",
+    "why": "ภาษาไทยไม่มีคำนำหน้า คนไทยจึงลืม the แต่ superlative ต้องมีเสมอ"
+   },
+   {
+    "wrong": "It's the most cheapest option.",
+    "right": "It's [the cheapest] option.",
+    "why": "-est กับ most แปลว่าเดียวกัน ใช้ซ้อนไม่ได้"
+   },
+   {
+    "wrong": "She's the best student of the school.",
+    "right": "She's [the best] student [in] the school.",
+    "why": "สถานที่หรือกลุ่มองค์กรใช้ in ส่วน of ใช้กับจำนวน (of all, of the three)"
+   }
+  ],
+  "practice": [
+   {
+    "type": "choose",
+    "q": "บอกว่านี่คือวันที่ร้อนที่สุดของปี",
+    "options": [
+     "It's hottest day of the year.",
+     "It's the most hot day of the year.",
+     "It's the hottest day of the year."
+    ],
+    "answer": 2,
+    "why": "the + คำสั้นเติม -est"
+   },
+   {
+    "type": "feel",
+    "en": "That's the least helpful answer I've ever heard.",
+    "options": [
+     "ประชดว่าคำตอบไร้ประโยชน์ที่สุด",
+     "ชมว่าคำตอบมีประโยชน์มาก",
+     "คำตอบพอใช้ได้"
+    ],
+    "answer": 0,
+    "why": "the least = ปลายล่างสุด"
+   },
+   {
+    "type": "choose",
+    "q": "เทียบโทรศัพท์สองเครื่อง แล้วบอกว่าเครื่องนี้ดีกว่า",
+    "options": [
+     "This one is the best.",
+     "This one is better.",
+     "This one is the better than."
+    ],
+    "answer": 1,
+    "why": "เทียบแค่สองสิ่งใช้ comparative"
+   },
+   {
+    "type": "choose",
+    "q": "บอกว่านี่คือการตัดสินใจที่สำคัญที่สุดในอาชีพคุณ",
+    "options": [
+     "It's the most important decision of my career.",
+     "It's the importantest decision of my career.",
+     "It's most important decision of my career."
+    ],
+    "answer": 0,
+    "why": "คำยาวใช้ the most"
+   },
+   {
+    "type": "feel",
+    "en": "It's one of the best places to work in Thailand.",
+    "options": [
+     "ดีที่สุดเป็นอันดับหนึ่งแน่นอน",
+     "ที่ทำงานธรรมดา",
+     "อยู่ในกลุ่มบนสุด แต่ไม่ได้บอกว่าอันดับหนึ่ง"
+    ],
+    "answer": 2,
+    "why": "one of the + superlative + คำนามพหูพจน์ = อยู่ในกลุ่มหัวแถว"
+   },
+   {
+    "type": "build",
+    "q": "นี่คือเค้กที่อร่อยที่สุดที่ฉันเคยกิน",
+    "words": [
+     "this",
+     "is",
+     "the",
+     "best",
+     "cake",
+     "I've",
+     "ever",
+     "had"
+    ],
+    "answer": "This is the best cake I've ever had.",
+    "why": "good → the best + I've ever บอกกลุ่ม"
+   },
+   {
+    "type": "build",
+    "q": "เธอเป็นคนที่ใจดีที่สุดในทีม",
+    "words": [
+     "she's",
+     "the",
+     "kindest",
+     "person",
+     "on",
+     "the",
+     "team"
+    ],
+    "answer": "She's the kindest person on the team.",
+    "why": "the + kind + est และ on the team บอกกลุ่ม"
+   }
+  ]
+ },
+ {
+  "id": "s7-11",
+  "title": "Adverbs of manner",
+  "th": "คำที่บอกว่าการกระทำ 'ทำอย่างไร'",
+  "core": "**คุณศัพท์เกาะกับคำนาม ส่วน adverb of manner เกาะกับกริยา** มันตอบคำถามว่า**'ทำอย่างไร'** ส่วนใหญ่คือคุณศัพท์ + -ly แล้ววางหลังกริยาหรือหลังกรรม",
+  "scene": {
+   "where": "Toey ขับรถพาแม่ไปต่างจังหวัด แม่นั่งข้างๆ",
+   "lines": [
+    {
+     "who": "Mom",
+     "en": "Drive [slowly], it's raining.",
+     "th": "ขับช้าๆ นะ ฝนตก"
+    },
+    {
+     "who": "Toey",
+     "en": "I'm driving [carefully], Mom.",
+     "th": "หนูขับระวังอยู่แล้วแม่"
+    },
+    {
+     "who": "Mom",
+     "en": "That truck is going really [fast].",
+     "th": "รถบรรทุกคันนั้นวิ่งเร็วมาก"
+    },
+    {
+     "who": "Toey",
+     "en": "Don't worry. I know this road [well].",
+     "th": "ไม่ต้องห่วง หนูรู้จักถนนเส้นนี้ดี"
+    }
+   ]
+  },
+  "picture": {
+   "diagram": {
+    "type": "morph",
+    "rows": [
+     {
+      "s": "She's a *careful driver .",
+      "note": "careful เกาะคำนาม driver"
+     },
+     {
+      "s": "She drives *carefully .",
+      "note": "เติม -ly ย้ายไปเกาะกริยา drives"
+     },
+     {
+      "s": "She drives *fast .",
+      "note": "fast ใช้รูปเดิม ไม่เติม -ly"
+     },
+     {
+      "s": "She drives *well .",
+      "note": "good เปลี่ยนเป็น well"
+     }
+    ]
+   },
+   "steps": [
+    "careful บอกว่าคนขับเป็นแบบไหน มันเกาะกับคำนาม driver อยู่หน้าคำนาม",
+    "พอเปลี่ยนมาบอกว่า 'ขับอย่างไร' คำเดียวกันได้ -ly กลายเป็น carefully แล้วไปอยู่หลังกริยา",
+    "บางคำหน้าตาเหมือนเดิมทั้งสองหน้าที่ เช่น fast, hard, late ไม่ต้องเติมอะไร",
+    "good เป็นตัวพิเศษ เวลาบอกว่าทำอย่างไรต้องเปลี่ยนเป็น well"
+   ]
+  },
+  "contrast": [
+   {
+    "a": "He's a [quiet] person.",
+    "af": "**นิสัยเขาเงียบ** เกาะคำนาม person",
+    "b": "He closed the door [quietly].",
+    "bf": "**ปิดประตูเบาๆ** บอกว่าทำอย่างไร"
+   },
+   {
+    "a": "I work [hard].",
+    "af": "**ทำงานหนัก** hard เป็น adverb รูปเดิม",
+    "b": "I [hardly] work.",
+    "bf": "**แทบไม่ทำงานเลย** hardly เป็นคนละคำ ความหมายตรงข้าม",
+    "tip": "คู่หลอกที่ต้องระวัง: hard/hardly, late/lately"
+   },
+   {
+    "a": "You speak English [well].",
+    "af": "**ชมการพูด** well เกาะกริยา speak",
+    "b": "Your English is [good].",
+    "bf": "**ชมตัวภาษา** good เกาะคำนาม English"
+   }
+  ],
+  "notice": {
+   "examples": [
+    {
+     "en": "Please read the contract [carefully].",
+     "th": "อ่านสัญญาให้ละเอียดนะ"
+    },
+    {
+     "en": "She answered [calmly], even under pressure.",
+     "th": "เธอตอบอย่างใจเย็น แม้จะโดนกดดัน"
+    },
+    {
+     "en": "The kids are playing [happily] in the garden.",
+     "th": "เด็กๆ เล่นกันอย่างมีความสุขในสวน"
+    },
+    {
+     "en": "He got home [late] again.",
+     "th": "เขากลับบ้านดึกอีกแล้ว"
+    },
+    {
+     "en": "Our team handled the crisis really [well].",
+     "th": "ทีมเรารับมือวิกฤตได้ดีมาก"
+    }
+   ],
+   "form": [
+    {
+     "label": "ปกติ",
+     "pattern": "slow → slow[ly] · careful → careful[ly]"
+    },
+    {
+     "label": "ลงท้าย -y",
+     "pattern": "easy → eas[ily] · happy → happ[ily]"
+    },
+    {
+     "label": "รูปเดิม",
+     "pattern": "[fast] · [hard] · [late] · [early]"
+    },
+    {
+     "label": "ผิดรูป / ตำแหน่ง",
+     "pattern": "good → [well] · verb + object + adverb"
+    }
+   ],
+   "tip": "-ly มาจากคำเก่าที่แปลว่า 'ในลักษณะ' slowly ก็คือ 'ในลักษณะช้า' ถ้าคิดแบบนี้จะไม่สับสนว่าเมื่อไรต้องเติม: ถ้าบอกว่าทำอย่างไร เติม -ly"
+  },
+  "traps": [
+   {
+    "wrong": "She sings very good.",
+    "right": "She sings very [well].",
+    "why": "บอกว่าร้องอย่างไร ต้องใช้ well ไม่ใช่ good"
+   },
+   {
+    "wrong": "He drives very carefully his car.",
+    "right": "He drives his car very [carefully].",
+    "why": "adverb ไม่แทรกระหว่างกริยากับกรรม วางหลังกรรม"
+   },
+   {
+    "wrong": "I'm working hardly these days.",
+    "right": "I'm working [hard] these days.",
+    "why": "hardly แปลว่าแทบไม่ จะกลายเป็นว่าแทบไม่ทำงาน"
+   }
+  ],
+  "practice": [
+   {
+    "type": "choose",
+    "q": "บอกเพื่อนว่าพูดช้าๆ หน่อย",
+    "options": [
+     "Can you speak more slow?",
+     "Can you speak slowly?",
+     "Can you slowly speak it?"
+    ],
+    "answer": 1,
+    "why": "บอกว่าพูดอย่างไร ใช้ slowly"
+   },
+   {
+    "type": "feel",
+    "en": "I hardly slept last night.",
+    "options": [
+     "เมื่อคืนแทบไม่ได้นอน",
+     "เมื่อคืนนอนหลับลึก",
+     "เมื่อคืนนอนดึก"
+    ],
+    "answer": 0,
+    "why": "hardly = แทบไม่"
+   },
+   {
+    "type": "choose",
+    "q": "ชมว่าเพื่อนทำพรีเซนต์ได้ดี",
+    "options": [
+     "You presented really good.",
+     "You presented really goodly.",
+     "You presented really well."
+    ],
+    "answer": 2,
+    "why": "บอกว่าทำอย่างไร good → well"
+   },
+   {
+    "type": "feel",
+    "en": "She smiled nervously.",
+    "options": [
+     "เธอเป็นคนขี้กังวล",
+     "เธอยิ้มอย่างมั่นใจ",
+     "เธอยิ้มแบบประหม่า"
+    ],
+    "answer": 2,
+    "why": "nervously เกาะกริยา smiled บอกลักษณะการยิ้มตอนนั้น"
+   },
+   {
+    "type": "choose",
+    "q": "บอกว่าเขาทำงานหนักมาก",
+    "options": [
+     "He works very hardly.",
+     "He works very hard.",
+     "He very hard works."
+    ],
+    "answer": 1,
+    "why": "hard เป็น adverb รูปเดิม"
+   },
+   {
+    "type": "build",
+    "q": "กรุณาปิดประตูเบาๆ",
+    "words": [
+     "please",
+     "close",
+     "the",
+     "door",
+     "quietly"
+    ],
+    "answer": "Please close the door quietly.",
+    "why": "adverb วางหลังกรรม the door"
+   },
+   {
+    "type": "build",
+    "q": "เธอแก้ปัญหาได้ง่ายมาก",
+    "words": [
+     "she",
+     "solved",
+     "the",
+     "problem",
+     "easily"
+    ],
+    "answer": "She solved the problem easily.",
+    "why": "easy → easily วางหลังกรรม"
+   }
+  ]
+ },
+ {
+  "id": "s7-12",
+  "title": "Comparative and superlative adverbs",
+  "th": "เทียบว่าใคร 'ทำ' ได้เร็วกว่า ดีกว่า หรือดีที่สุด",
+  "core": "**ภาพเดียวกับการเทียบคุณศัพท์ แต่สิ่งที่วางบนเส้นคือ'วิธีทำ'** ใครวิ่งเร็วกว่า ใครพูดชัดที่สุด adverb ที่ลงท้าย -ly ใช้ **more / most** ส่วนคำสั้นอย่าง fast, hard เติม -er / -est",
+  "scene": {
+   "where": "เพื่อนร่วมงานคุยกันหลังงานวิ่งการกุศลของบริษัท",
+   "lines": [
+    {
+     "who": "Pond",
+     "en": "You ran [faster] than last year.",
+     "th": "ปีนี้เธอวิ่งเร็วกว่าปีที่แล้วนะ"
+    },
+    {
+     "who": "June",
+     "en": "I trained [harder]. But Ken ran [the fastest].",
+     "th": "ซ้อมหนักกว่า แต่เคนวิ่งเร็วที่สุด"
+    },
+    {
+     "who": "Pond",
+     "en": "He always plans [more carefully] than us.",
+     "th": "เขาวางแผนรอบคอบกว่าพวกเราตลอด"
+    },
+    {
+     "who": "June",
+     "en": "And he complains [the least]. That helps.",
+     "th": "แล้วก็บ่นน้อยที่สุดด้วย ช่วยได้เยอะ"
+    }
+   ]
+  },
+  "picture": {
+   "diagram": {
+    "type": "scale",
+    "left": "ช้า",
+    "right": "เร็ว",
+    "title": "วิ่งเร็วแค่ไหน",
+    "items": [
+     {
+      "v": 0.35,
+      "label": "Pond runs fast",
+      "tone": "muted",
+      "at": 0
+     },
+     {
+      "v": 0.6,
+      "label": "June runs faster",
+      "tone": "ink",
+      "at": 1
+     },
+     {
+      "v": 0.92,
+      "label": "Ken runs the fastest",
+      "note": "ปลายสุดของกลุ่ม",
+      "at": 2
+     }
+    ]
+   },
+   "steps": [
+    "สิ่งที่วางบนเส้นไม่ใช่ตัวคน แต่เป็น 'การวิ่ง' ของแต่ละคน Pond อยู่ตรงนี้",
+    "June วิ่งไกลกว่าบนเส้น จึงเป็น runs faster ใช้ than ตามด้วยสิ่งที่เทียบได้เหมือนเดิม",
+    "Ken อยู่ปลายสุดของทั้งกลุ่ม runs the fastest ถ้าเป็นคำ -ly ก็แค่เปลี่ยนเป็น more carefully / the most carefully"
+   ]
+  },
+  "contrast": [
+   {
+    "a": "She speaks [more clearly] now.",
+    "af": "**ชัดขึ้นกว่าเดิม** คำ -ly ใช้ more",
+    "b": "She speaks clearer now.",
+    "bf": "**ได้ยินในภาษาพูดบ้าง** แต่เขียนทางการใช้ more clearly ปลอดภัยกว่า"
+   },
+   {
+    "a": "He works [harder] than anyone.",
+    "af": "**คำสั้นรูปเดิม** เติม -er ได้เลย",
+    "b": "He works more hardly than anyone.",
+    "bf": "**ผิด** hard เป็น adverb อยู่แล้ว และ hardly เป็นคนละความหมาย"
+   },
+   {
+    "a": "Ken did [better] this time.",
+    "af": "**well → better** ทำได้ดีขึ้น",
+    "b": "Ken did [worse] this time.",
+    "bf": "**badly → worse** ทำได้แย่ลง"
+   }
+  ],
+  "notice": {
+   "examples": [
+    {
+     "en": "Can you get here any [earlier]?",
+     "th": "มาเร็วกว่านี้ได้ไหม"
+    },
+    {
+     "en": "She handles stress [better than] I do.",
+     "th": "เธอรับมือกับความเครียดได้ดีกว่าฉัน"
+    },
+    {
+     "en": "This printer works [more quietly] than the old one.",
+     "th": "เครื่องพิมพ์นี้ทำงานเงียบกว่าเครื่องเก่า"
+    },
+    {
+     "en": "Who sings [the best] in your family?",
+     "th": "ในบ้านใครร้องเพลงเพราะที่สุด"
+    },
+    {
+     "en": "The new intern learns [the most quickly].",
+     "th": "เด็กฝึกงานคนใหม่เรียนรู้เร็วที่สุด"
+    }
+   ],
+   "form": [
+    {
+     "label": "คำสั้น (fast, hard, late, early)",
+     "pattern": "fast[er] · [the] fast[est]"
+    },
+    {
+     "label": "คำ -ly",
+     "pattern": "[more] carefully · [the most] carefully"
+    },
+    {
+     "label": "ผิดรูป",
+     "pattern": "well → [better] → [the best] · badly → [worse] → [the worst]"
+    },
+    {
+     "label": "น้อยกว่า",
+     "pattern": "[less] often · [the least] often"
+    }
+   ],
+   "tip": "หลักเดียวกับคุณศัพท์: คำสั้นติด -er ได้สะดวก คำยาว (รวมทั้งคำที่มี -ly) ยกคำ more / most ไปไว้ข้างหน้า ไม่ต้องจำแยกเป็นบทใหม่"
+  },
+  "traps": [
+   {
+    "wrong": "She drives more careful than me.",
+    "right": "She drives [more carefully] than me.",
+    "why": "บอกว่าขับอย่างไร ต้องเป็น adverb -ly แม้จะอยู่หลัง more"
+   },
+   {
+    "wrong": "He plays gooder than his brother.",
+    "right": "He plays [better] than his brother.",
+    "why": "well เปลี่ยนรูปเป็น better ไม่ใช่เติม -er"
+   },
+   {
+    "wrong": "I can run more fast now.",
+    "right": "I can run [faster] now.",
+    "why": "fast เป็นคำสั้น เติม -er"
+   }
+  ],
+  "practice": [
+   {
+    "type": "choose",
+    "q": "บอกว่าเธอพูดภาษาอังกฤษคล่องกว่าเมื่อก่อน",
+    "options": [
+     "She speaks English more fluently now.",
+     "She speaks English more fluent now.",
+     "She speaks English fluentlier now."
+    ],
+    "answer": 0,
+    "why": "คำ -ly ใช้ more นำหน้า"
+   },
+   {
+    "type": "feel",
+    "en": "Of all of us, Mai cooks the best.",
+    "options": [
+     "มายทำอาหารแย่ที่สุด",
+     "มายทำอาหารพอๆ กับคนอื่น",
+     "มายทำอาหารอร่อยที่สุดในกลุ่ม"
+    ],
+    "answer": 2,
+    "why": "the best = ปลายสุดของกลุ่ม"
+   },
+   {
+    "type": "choose",
+    "q": "บอกว่าคุณตื่นเช้ากว่าคนอื่นในบ้าน",
+    "options": [
+     "I get up earlier than everyone at home.",
+     "I get up more early than everyone at home.",
+     "I get up the earlier than everyone at home."
+    ],
+    "answer": 0,
+    "why": "early เป็นคำสั้น early → earlier"
+   },
+   {
+    "type": "feel",
+    "en": "I visit my parents less often than I should.",
+    "options": [
+     "ไปเยี่ยมพ่อแม่บ่อยเกินไป",
+     "ไปเยี่ยมพ่อแม่น้อยกว่าที่ควร (รู้สึกผิดนิดๆ)",
+     "ไปเยี่ยมพอดี"
+    ],
+    "answer": 1,
+    "why": "less often = ไปไม่ถึงระดับที่ควร"
+   },
+   {
+    "type": "choose",
+    "q": "บอกว่าทีมเราทำงานได้แย่ลงในไตรมาสนี้",
+    "options": [
+     "We performed badlier this quarter.",
+     "We performed more bad this quarter.",
+     "We performed worse this quarter."
+    ],
+    "answer": 2,
+    "why": "badly → worse"
+   },
+   {
+    "type": "build",
+    "q": "ช่วยอธิบายให้ชัดกว่านี้ได้ไหม",
+    "words": [
+     "could",
+     "you",
+     "explain",
+     "it",
+     "more",
+     "clearly"
+    ],
+    "answer": "Could you explain it more clearly?",
+    "why": "more + adverb -ly วางหลังกรรม"
+   },
+   {
+    "type": "build",
+    "q": "ใครทำงานหนักที่สุดในทีม",
+    "words": [
+     "who",
+     "works",
+     "the",
+     "hardest",
+     "on",
+     "the",
+     "team"
+    ],
+    "answer": "Who works the hardest on the team?",
+    "why": "hard → the hardest"
+   }
+  ]
+ },
+ {
+  "id": "s7-13",
+  "title": "Adverbs of degree",
+  "th": "ปุ่มหรี่ระดับ: a bit, fairly, very, absolutely",
+  "core": "**Adverb of degree คือปุ่มหมุนความแรง** หมุนลง (a bit, fairly) หรือหมุนขึ้น (very, extremely) กับคำกลางเส้น ส่วนคำที่อยู่ปลายสุดแล้วใช้ปุ่ม**'สุดจริงๆ'** (absolutely, completely)",
+  "scene": {
+   "where": "Ning กลับจากสัมภาษณ์งาน แฟนถามว่าเป็นไง",
+   "lines": [
+    {
+     "who": "Pete",
+     "en": "So how did it go?",
+     "th": "เป็นไงบ้าง"
+    },
+    {
+     "who": "Ning",
+     "en": "[Pretty well], I think. I was [a bit nervous] at first.",
+     "th": "ค่อนข้างดีนะ ตอนแรกตื่นเต้นนิดหน่อย"
+    },
+    {
+     "who": "Pete",
+     "en": "Were the questions hard?",
+     "th": "คำถามยากไหม"
+    },
+    {
+     "who": "Ning",
+     "en": "[Fairly easy]. But the last one was [extremely tricky].",
+     "th": "ค่อนข้างง่าย แต่ข้อสุดท้ายหลอกมาก"
+    },
+    {
+     "who": "Pete",
+     "en": "Well, I'm [absolutely sure] you got it.",
+     "th": "ฉันมั่นใจเต็มร้อยว่าเธอได้แน่"
+    }
+   ]
+  },
+  "picture": {
+   "diagram": {
+    "type": "scale",
+    "left": "นิดเดียว",
+    "right": "สุดๆ",
+    "title": "nervous",
+    "items": [
+     {
+      "v": 0.18,
+      "label": "a bit nervous",
+      "at": 0
+     },
+     {
+      "v": 0.38,
+      "label": "fairly nervous",
+      "at": 0
+     },
+     {
+      "v": 0.55,
+      "label": "pretty nervous",
+      "at": 1
+     },
+     {
+      "v": 0.72,
+      "label": "very nervous",
+      "at": 1
+     },
+     {
+      "v": 0.88,
+      "label": "extremely nervous",
+      "at": 2
+     },
+     {
+      "v": 0.99,
+      "label": "absolutely terrified",
+      "note": "คำปลายสุด",
+      "tone": "ink",
+      "at": 3
+     }
+    ]
+   },
+   "steps": [
+    "a bit และ fairly หมุนลง ฟังเบาๆ บอกว่ามีอยู่ แต่ไม่มาก",
+    "pretty อยู่สูงกว่า fairly นิดหน่อยและเป็นภาษาพูดมาก ส่วน very คือการดันขึ้นแบบมาตรฐาน",
+    "extremely ดันไปเกือบสุดเส้น ฟังจริงจัง ใช้ได้ทั้งพูดและเขียน",
+    "ปลายสุดของเส้นต้องเปลี่ยนคำเป็น terrified แล้วใช้ absolutely ยืนยัน ไม่ใช้ very terrified"
+   ]
+  },
+  "contrast": [
+   {
+    "a": "The food was [fairly good].",
+    "af": "**โอเคนะ ไม่ได้ว้าว** fairly ฟังเฉยๆ",
+    "b": "The food was [really good].",
+    "bf": "**อร่อยจริงๆ** ชมเต็มปาก",
+    "tip": "fairly ฟังเหมือนชมแบบไม่สุด ถ้าอยากชมจริงใช้ really"
+   },
+   {
+    "a": "I [really] like this song.",
+    "af": "**ชอบมาก** really วางหน้ากริยาได้",
+    "b": "I like this song [very much].",
+    "bf": "**ความหมายใกล้กัน** very ใช้หน้ากริยาไม่ได้ ต้องเป็น very much ท้ายประโยค"
+   },
+   {
+    "a": "It's [quite] good.",
+    "af": "**สำเนียงอเมริกัน** ค่อนข้างดี ไปทางดีมาก",
+    "b": "It's [quite] good.",
+    "bf": "**สำเนียงอังกฤษ** มักแปลว่าพอใช้ได้ ไม่ถึงกับดี",
+    "tip": "ประโยคเดียวกันแต่น้ำเสียงต่าง ถ้าไม่แน่ใจใช้ pretty หรือ really ชัดกว่า"
+   }
+  ],
+  "notice": {
+   "examples": [
+    {
+     "en": "I'm [a little] worried about the budget.",
+     "th": "ฉันกังวลเรื่องงบนิดหน่อย"
+    },
+    {
+     "en": "The traffic was [pretty] bad this morning.",
+     "th": "เช้านี้รถติดหนักพอสมควร"
+    },
+    {
+     "en": "This report is [extremely] important.",
+     "th": "รายงานนี้สำคัญมากๆ"
+    },
+    {
+     "en": "You're [totally] right.",
+     "th": "เธอพูดถูกเต็มๆ"
+    },
+    {
+     "en": "I [completely] forgot about the meeting.",
+     "th": "ฉันลืมเรื่องประชุมไปสนิทเลย"
+    }
+   ],
+   "form": [
+    {
+     "label": "หมุนลง",
+     "pattern": "[a bit / a little / slightly / fairly] + adjective"
+    },
+    {
+     "label": "หมุนขึ้น",
+     "pattern": "[pretty / very / really / extremely] + adjective"
+    },
+    {
+     "label": "สุดเส้น",
+     "pattern": "[absolutely / totally / completely] + extreme adjective"
+    },
+    {
+     "label": "กับกริยา",
+     "pattern": "I [really / totally / completely] + verb"
+    }
+   ],
+   "tip": "ตำแหน่งตามความหมาย: ปุ่มหมุนต้องอยู่หน้าสิ่งที่มันหมุน วางหน้าคุณศัพท์ หรือหน้ากริยาหลัก ส่วนจะใช้ปุ่มไหนให้ถามก่อนว่าคำนั้นอยู่กลางเส้นหรือปลายเส้น"
+  },
+  "traps": [
+   {
+    "wrong": "I very like Thai food.",
+    "right": "I [really] like Thai food.",
+    "why": "very วางหน้ากริยาไม่ได้ ใช้ really แทน หรือ I like it very much"
+   },
+   {
+    "wrong": "She's very exhausted.",
+    "right": "She's [completely exhausted].",
+    "why": "exhausted อยู่ปลายเส้นแล้ว ใช้ completely / absolutely / really"
+   },
+   {
+    "wrong": "It's a bit beautiful.",
+    "right": "It's [really] beautiful.",
+    "why": "a bit มักใช้กับเรื่องลบหรือกลางๆ (a bit cold, a bit late) กับคำชมฟังแปลก"
+   }
+  ],
+  "practice": [
+   {
+    "type": "choose",
+    "q": "บอกว่าคุณมาสายนิดหน่อย",
+    "options": [
+     "Sorry, I'm a bit late.",
+     "Sorry, I'm absolutely late.",
+     "Sorry, I'm a bit lately."
+    ],
+    "answer": 0,
+    "why": "a bit หมุนลง ใช้กับเรื่องลบเล็กๆ ได้ดี"
+   },
+   {
+    "type": "feel",
+    "en": "The hotel was fairly nice.",
+    "options": [
+     "โรงแรมสุดยอดมาก",
+     "โรงแรมโอเค แต่ไม่ได้ประทับใจมาก",
+     "โรงแรมแย่มาก"
+    ],
+    "answer": 1,
+    "why": "fairly = ค่อนข้าง ฟังเฉยๆ ไม่ใช่คำชมเต็มที่"
+   },
+   {
+    "type": "choose",
+    "q": "บอกว่าคุณชอบไอเดียนี้มาก",
+    "options": [
+     "I really like this idea.",
+     "I very like this idea.",
+     "I like very this idea."
+    ],
+    "answer": 0,
+    "why": "really วางหน้ากริยาได้ very ไม่ได้"
+   },
+   {
+    "type": "feel",
+    "en": "I'm absolutely sure.",
+    "options": [
+     "ไม่ค่อยมั่นใจ",
+     "มั่นใจนิดหน่อย",
+     "มั่นใจเต็มร้อย"
+    ],
+    "answer": 2,
+    "why": "absolutely ยืนยันว่าสุดเส้น"
+   },
+   {
+    "type": "choose",
+    "q": "บอกว่าการเดินทางยาวมากและเหนื่อยสุดๆ",
+    "options": [
+     "The trip was very long and I was very exhausted.",
+     "The trip was very long and I was absolutely exhausted.",
+     "The trip was absolutely long and I was very exhausted."
+    ],
+    "answer": 1,
+    "why": "long อยู่กลางเส้นใช้ very ส่วน exhausted ปลายเส้นใช้ absolutely"
+   },
+   {
+    "type": "build",
+    "q": "ฉันลืมวันเกิดเธอไปสนิทเลย",
+    "words": [
+     "I",
+     "completely",
+     "forgot",
+     "her",
+     "birthday"
+    ],
+    "answer": "I completely forgot her birthday.",
+    "why": "completely วางหน้ากริยาหลัก"
+   },
+   {
+    "type": "build",
+    "q": "คำถามสุดท้ายยากมากๆ",
+    "words": [
+     "the",
+     "last",
+     "question",
+     "was",
+     "extremely",
+     "difficult"
+    ],
+    "answer": "The last question was extremely difficult.",
+    "why": "extremely หมุนขึ้นเกือบสุดกับคำกลางเส้น"
+   }
+  ]
+ }
+]

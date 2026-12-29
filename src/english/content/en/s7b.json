@@ -1,0 +1,3309 @@
+[
+ {
+  "id": "s7-14",
+  "title": "Adverbs of time",
+  "th": "Small pins around 'now': just, about to, already, yet, still",
+  "core": "**These words are pins placed close to the 'now' line.** [just] = a moment ago, [about to] = a moment from now, already = it has happened (sooner than expected), yet = not there yet (but we're waiting), still = it keeps going up to now",
+  "scene": {
+   "where": "An online meeting room. A client call starts in five minutes.",
+   "lines": [
+    {
+     "who": "Mai",
+     "en": "Has the client [already] joined the call?"
+    },
+    {
+     "who": "Jay",
+     "en": "Not [yet]. I['ve just] sent them the link."
+    },
+    {
+     "who": "Mai",
+     "en": "Are you [still] fixing the slides?"
+    },
+    {
+     "who": "Jay",
+     "en": "Almost done. I'm [about to] share my screen."
+    }
+   ]
+  },
+  "picture": {
+   "diagram": {
+    "type": "timeline",
+    "axis": {
+     "left": "past",
+     "right": "future",
+     "now": "now"
+    },
+    "items": [
+     {
+      "k": "point",
+      "t": -0.08,
+      "label": "just sent the link",
+      "row": 0,
+      "at": 0
+     },
+     {
+      "k": "point",
+      "t": 0.1,
+      "label": "about to share",
+      "tone": "ink",
+      "row": 1,
+      "at": 1
+     },
+     {
+      "k": "point",
+      "t": -0.4,
+      "label": "already joined?",
+      "note": "sooner than expected",
+      "row": 2,
+      "at": 2
+     },
+     {
+      "k": "arrow",
+      "from": -0.7,
+      "to": 0,
+      "label": "not yet",
+      "tone": "muted",
+      "row": 0,
+      "at": 3
+     },
+     {
+      "k": "state",
+      "from": -0.6,
+      "to": 0.3,
+      "label": "still fixing",
+      "tone": "ink",
+      "row": 1,
+      "at": 4
+     }
+    ]
+   },
+   "steps": [
+    "[just] is a pin right next to 'now', on the past side. It only just happened. It's still warm.",
+    "[about to] is a pin right next to 'now', on the future side. It will happen any second. Your finger is already on the button.",
+    "[already] means it has happened, often with a feeling of 'sooner than I expected'. That's why Mai sounds surprised.",
+    "[yet] is an arrow that reaches 'now' but hasn't met the event. We expect it, it just hasn't come. So it lives in negatives and questions.",
+    "[still] is a band that started in the past and hasn't let go of now. It often carries a feeling of 'Really? Still?'"
+   ]
+  },
+  "contrast": [
+   {
+    "a": "I['ve just] eaten.",
+    "af": "**Finished a moment ago.** I'm still full.",
+    "b": "I['m about to] eat.",
+    "bf": "**Eating in a second.** The plate is right in front of me."
+   },
+   {
+    "a": "Have you finished [yet]?",
+    "af": "**A simple check.** Have you reached that point?",
+    "b": "Have you [already] finished?",
+    "bf": "**Surprise.** You finished sooner than I thought.",
+    "tip": "In questions, already sounds surprised. Yet just checks the status."
+   },
+   {
+    "a": "She hasn't replied [yet].",
+    "af": "**Neutral.** No reply so far. It will probably come.",
+    "b": "She [still] hasn't replied.",
+    "bf": "**I've waited a long time.** I'm getting annoyed or worried.",
+    "tip": "still + negative = waiting longer than you should"
+   }
+  ],
+  "notice": {
+   "examples": [
+    {
+     "en": "The movie['s just] started."
+    },
+    {
+     "en": "We're [about to] board. I'll text you later."
+    },
+    {
+     "en": "I've [already] paid for lunch."
+    },
+    {
+     "en": "Has the package arrived [yet]?"
+    },
+    {
+     "en": "Is it [still] raining?"
+    }
+   ],
+   "form": [
+    {
+     "label": "just / already: after have",
+     "pattern": "I've [just] / [already] + past participle"
+    },
+    {
+     "label": "yet: end of negatives/questions",
+     "pattern": "Not [yet]. · Have you eaten [yet]?"
+    },
+    {
+     "label": "still: before main verb / after be",
+     "pattern": "She [still] lives here · He's [still] asleep"
+    },
+    {
+     "label": "about to: needs be before it",
+     "pattern": "I'm [about to] + base verb"
+    }
+   ],
+   "tip": "Most of these words go with the present perfect, because they talk about a past that still connects to now. In casual American English, the past simple is fine too, as in I just ate."
+  },
+  "traps": [
+   {
+    "wrong": "I didn't finish already.",
+    "right": "I haven't finished [yet].",
+    "why": "For 'not ... yet' in a negative sentence, use yet, not already. Thai speakers often mix them up because one Thai word covers both ideas."
+   },
+   {
+    "wrong": "He doesn't come yet.",
+    "right": "He hasn't come [yet].",
+    "why": "'Hasn't come yet' runs from the past up to now, so it needs the present perfect, not the present simple."
+   },
+   {
+    "wrong": "I about to leave.",
+    "right": "I['m about to] leave.",
+    "why": "about to always needs am/is/are in front of it."
+   }
+  ],
+  "practice": [
+   {
+    "type": "choose",
+    "q": "A friend asks if you've eaten. You haven't.",
+    "options": [
+     "Not already.",
+     "Not yet.",
+     "Not still."
+    ],
+    "answer": 1,
+    "why": "You haven't reached that point, but you expect to. Use yet."
+   },
+   {
+    "type": "feel",
+    "en": "Are you still at the office?",
+    "options": [
+     "Just asking where you are",
+     "Surprised or worried that you're there so late",
+     "Asking if you're going to the office"
+    ],
+    "answer": 1,
+    "why": "still stretches from earlier up to now. It hints at 'You're still there?'"
+   },
+   {
+    "type": "build",
+    "q": "Say the train will leave any second now.",
+    "words": [
+     "the",
+     "train",
+     "is",
+     "about",
+     "to",
+     "leave"
+    ],
+    "answer": "The train is about to leave.",
+    "why": "about to = a moment from happening. It needs be in front."
+   },
+   {
+    "type": "choose",
+    "q": "Your friend says they'll book a table, but you booked it yesterday.",
+    "options": [
+     "I'll book it yet.",
+     "I've still booked it.",
+     "I've already booked it."
+    ],
+    "answer": 2,
+    "why": "It has happened, sooner than your friend thought. Use already."
+   },
+   {
+    "type": "feel",
+    "en": "I've just got home.",
+    "options": [
+     "I got home a moment ago",
+     "I got home a long time ago",
+     "I'm about to go home"
+    ],
+    "answer": 0,
+    "why": "just = a pin right next to now, on the past side"
+   },
+   {
+    "type": "choose",
+    "q": "It started raining this morning and it hasn't stopped.",
+    "options": [
+     "It's still raining.",
+     "It's already raining.",
+     "It's raining yet."
+    ],
+    "answer": 0,
+    "why": "Something that started earlier and hasn't ended: use still."
+   },
+   {
+    "type": "build",
+    "q": "Say you haven't watched that movie so far.",
+    "words": [
+     "I",
+     "haven't",
+     "seen",
+     "that",
+     "movie",
+     "yet"
+    ],
+    "answer": "I haven't seen that movie yet.",
+    "why": "Negative + yet at the end of the sentence"
+   }
+  ]
+ },
+ {
+  "id": "s7-15",
+  "title": "Adverbs of frequency",
+  "th": "A ruler for how often: from never to always",
+  "core": "**Frequency words are positions on a ruler from 0% to 100%.** Don't memorize a list. Just picture where each word sits on the line, then put it **before the main verb**.",
+  "scene": {
+   "where": "Two coworkers talk about exercise over lunch.",
+   "lines": [
+    {
+     "who": "Ann",
+     "en": "[How often] do you go to the gym?"
+    },
+    {
+     "who": "Pete",
+     "en": "I [usually] go three times a week."
+    },
+    {
+     "who": "Ann",
+     "en": "Wow. I [hardly ever] go. I'm [always] too tired after work."
+    },
+    {
+     "who": "Pete",
+     "en": "Same, I [sometimes] skip it. But I [never] miss Saturdays.",
+     "th": "skip it = don't go"
+    }
+   ]
+  },
+  "picture": {
+   "diagram": {
+    "type": "scale",
+    "left": "0% not at all",
+    "right": "100% every time",
+    "title": "how often",
+    "items": [
+     {
+      "v": 1,
+      "label": "always",
+      "note": "every time",
+      "at": 0
+     },
+     {
+      "v": 0,
+      "label": "never",
+      "note": "not once",
+      "at": 0
+     },
+     {
+      "v": 0.85,
+      "label": "usually",
+      "at": 1
+     },
+     {
+      "v": 0.7,
+      "label": "often",
+      "at": 1
+     },
+     {
+      "v": 0.45,
+      "label": "sometimes",
+      "at": 2
+     },
+     {
+      "v": 0.15,
+      "label": "rarely / hardly ever",
+      "at": 3
+     },
+     {
+      "v": 0.6,
+      "label": "twice a week",
+      "note": "exact phrase: at end",
+      "at": 4
+     }
+    ]
+   },
+   "steps": [
+    "Start with the two ends: always is every time, never is zero.",
+    "usually means 'normally'. It's close to full but not quite. often is a bit lower.",
+    "sometimes is in the middle. It happens, and it doesn't.",
+    "rarely and hardly ever are close to zero. It almost never happens. In real speech, people say hardly ever more than rarely.",
+    "Word order: words on this ruler go before the main verb (I [often] cook). Exact phrases like twice a week go at the end."
+   ]
+  },
+  "contrast": [
+   {
+    "a": "I [often] cook at home.",
+    "af": "**A lot.** It's my habit.",
+    "b": "I [sometimes] cook at home.",
+    "bf": "**Now and then.** It's not the normal thing."
+   },
+   {
+    "a": "She [never] calls me.",
+    "af": "**Zero.** Not once. It sounds strong.",
+    "b": "She [hardly ever] calls me.",
+    "bf": "**Almost never.** Once in a long while.",
+    "tip": "hardly ever is softer than never, and often closer to the truth."
+   },
+   {
+    "a": "I [usually] work from home.",
+    "af": "**Normally.** Most days, but it doesn't say which.",
+    "b": "I work from home [on Fridays].",
+    "bf": "**Exact.** It says which day. Phrases like this go at the end."
+   }
+  ],
+  "notice": {
+   "examples": [
+    {
+     "en": "I [always] check my email first thing.",
+     "th": "first thing = as soon as I wake up"
+    },
+    {
+     "en": "He's [usually] the last one to leave."
+    },
+    {
+     "en": "We [rarely] eat out during the week.",
+     "th": "eat out = eat at a restaurant"
+    },
+    {
+     "en": "My cat [never] sleeps on her own bed."
+    },
+    {
+     "en": "I call my mom [twice a week]."
+    }
+   ],
+   "form": [
+    {
+     "label": "before the main verb",
+     "pattern": "I [often] eat out · She [never] drives"
+    },
+    {
+     "label": "after be",
+     "pattern": "He's [always] late · They're [usually] busy"
+    },
+    {
+     "label": "exact phrases at the end",
+     "pattern": "I run [twice a week] · We meet [every Monday]"
+    },
+    {
+     "label": "asking about frequency",
+     "pattern": "[How often] do you...?"
+    }
+   ],
+   "tip": "A frequency word sticks to the action it describes, so it goes before the verb. But be is not an action. It's just a link, so the frequency word moves after be."
+  },
+  "traps": [
+   {
+    "wrong": "I go always to work by bus.",
+    "right": "I [always] go to work by bus.",
+    "why": "In Thai, the frequency word comes after the verb, so it slips there in English too. In English, put it before the main verb."
+   },
+   {
+    "wrong": "She always is late.",
+    "right": "She's [always] late.",
+    "why": "With be, the frequency word goes after be."
+   },
+   {
+    "wrong": "I don't never drink.",
+    "right": "I [never] drink.",
+    "why": "never is already negative. Adding don't makes it wrong."
+   }
+  ],
+  "practice": [
+   {
+    "type": "choose",
+    "q": "Say you almost never watch TV.",
+    "options": [
+     "I hardly ever watch TV.",
+     "I watch hardly ever TV.",
+     "I don't hardly ever watch TV."
+    ],
+    "answer": 0,
+    "why": "hardly ever goes before the main verb, and it's already negative."
+   },
+   {
+    "type": "feel",
+    "en": "I rarely eat breakfast.",
+    "options": [
+     "I eat breakfast every day",
+     "I eat breakfast once in a while",
+     "I have never eaten breakfast"
+    ],
+    "answer": 1,
+    "why": "rarely is close to zero, but it's not zero."
+   },
+   {
+    "type": "choose",
+    "q": "Ask a friend how often they go swimming.",
+    "options": [
+     "When do you swim?",
+     "How long do you swim?",
+     "How often do you swim?"
+    ],
+    "answer": 2,
+    "why": "How often asks about frequency. How long asks about length of time. When asks about the time."
+   },
+   {
+    "type": "build",
+    "q": "Say you visit Grandma one time every month.",
+    "words": [
+     "we",
+     "visit",
+     "Grandma",
+     "once",
+     "a",
+     "month"
+    ],
+    "answer": "We visit Grandma once a month.",
+    "why": "Exact frequency phrases go at the end."
+   },
+   {
+    "type": "feel",
+    "en": "I sometimes work late.",
+    "options": [
+     "I work late now and then, not often",
+     "I work late every day",
+     "I never work late"
+    ],
+    "answer": 0,
+    "why": "sometimes sits in the middle of the ruler."
+   },
+   {
+    "type": "choose",
+    "q": "Say this coworker is not late, ever.",
+    "options": [
+     "She never is late.",
+     "She is never late.",
+     "She is late never."
+    ],
+    "answer": 1,
+    "why": "With be, the frequency word goes after be."
+   },
+   {
+    "type": "build",
+    "q": "Say he normally walks to work.",
+    "words": [
+     "he",
+     "usually",
+     "walks",
+     "to",
+     "work"
+    ],
+    "answer": "He usually walks to work.",
+    "why": "usually goes before the main verb walks."
+   }
+  ]
+ },
+ {
+  "id": "s7-16",
+  "title": "'So' and 'such'",
+  "th": "Volume knobs: so boosts one word, such boosts a whole noun chunk",
+  "core": "**so and such are volume knobs for feeling.** so boosts **one adjective or adverb** (so hot). such boosts **a whole noun chunk** (such a hot day). Add that, and you can say **what happened because of it**.",
+  "scene": {
+   "where": "Lin meets Max after his trip to Japan.",
+   "lines": [
+    {
+     "who": "Lin",
+     "en": "How was Japan?"
+    },
+    {
+     "who": "Max",
+     "en": "Amazing. The food was [so] good."
+    },
+    {
+     "who": "Lin",
+     "en": "I heard Kyoto is [such] a beautiful city."
+    },
+    {
+     "who": "Max",
+     "en": "It is. We had [such] a great time [that] we're planning the next trip."
+    },
+    {
+     "who": "Lin",
+     "en": "Lucky you. It's [so much] cheaper than Europe, too.",
+     "th": "Lucky you = I'm a bit jealous"
+    }
+   ]
+  },
+  "picture": {
+   "diagram": {
+    "type": "morph",
+    "rows": [
+     {
+      "s": "The day was hot .",
+      "note": "plain sentence: just hot"
+     },
+     {
+      "s": "The day was *so hot .",
+      "note": "so boosts one adjective"
+     },
+     {
+      "s": "It was *such a hot day .",
+      "note": "such covers 'a hot day'"
+     },
+     {
+      "s": "It was *so hot *that we stayed inside .",
+      "note": "that gives the result"
+     },
+     {
+      "s": "Today is *so_much hotter than yesterday .",
+      "note": "so much before -er words"
+     }
+    ]
+   },
+   "steps": [
+    "Start with a plain sentence. It's hot, but there's no feeling yet.",
+    "Put [so] before hot. It's like turning up the volume. so sticks to one word.",
+    "When there's a noun (day), use [such] to cover the whole chunk a hot day. Notice that a comes after such.",
+    "Add [that] + a sentence to say what happened because of it. It was so hot that we stayed inside.",
+    "With comparatives (hotter, better), so alone doesn't work. Use [so much]."
+   ]
+  },
+  "contrast": [
+   {
+    "a": "She's [so] smart.",
+    "af": "**Focus on 'smart'.** One adjective.",
+    "b": "She's [such] a smart kid.",
+    "bf": "**Focus on the whole person.** One chunk: 'a smart kid'.",
+    "tip": "If a noun follows, use such."
+   },
+   {
+    "a": "It was [so] cold.",
+    "af": "**Just a reaction.** It was really cold.",
+    "b": "It was [so] cold [that] my phone died.",
+    "bf": "**With a result.** So cold that my phone turned off."
+   },
+   {
+    "a": "This version is [much] better.",
+    "af": "**Clearly better.** Neutral tone.",
+    "b": "This version is [so much] better.",
+    "bf": "**A lot better.** With feeling."
+   }
+  ],
+  "notice": {
+   "examples": [
+    {
+     "en": "I'm [so] done with this week.",
+     "th": "= I'm tired of this week and want it to end"
+    },
+    {
+     "en": "That was [such] a waste of time."
+    },
+    {
+     "en": "They're [such] nice people."
+    },
+    {
+     "en": "She speaks [so] fast [that] I can't keep up.",
+     "th": "keep up = follow at the same speed"
+    },
+    {
+     "en": "The new phone is [so much] lighter."
+    }
+   ],
+   "form": [
+    {
+     "label": "so + adjective / adverb",
+     "pattern": "[so] tired · [so] quickly"
+    },
+    {
+     "label": "such + (a/an) + (adj) + noun",
+     "pattern": "[such] a mess · [such] good friends"
+    },
+    {
+     "label": "so much + comparative",
+     "pattern": "[so much] easier · [so much] faster"
+    },
+    {
+     "label": "+ that + result",
+     "pattern": "[so] tired [that] I fell asleep"
+    }
+   ],
+   "tip": "Think of it simply: so sticks to one word, such sticks to a whole noun chunk. That's why a/an comes after such: such has to cover the a too."
+  },
+  "traps": [
+   {
+    "wrong": "It was so a good movie.",
+    "right": "It was [such] a good movie.",
+    "why": "There's a noun (movie) in the chunk, so use such, not so."
+   },
+   {
+    "wrong": "This app is so better.",
+    "right": "This app is [so much] better.",
+    "why": "Before a comparative, use so much (or much, way). so alone doesn't work."
+   },
+   {
+    "wrong": "She is such kind.",
+    "right": "She is [so] kind.",
+    "why": "No noun follows, only an adjective, so use so."
+   }
+  ],
+  "practice": [
+   {
+    "type": "choose",
+    "q": "Say today has been a really nice day.",
+    "options": [
+     "It's been so a nice day.",
+     "It's been such nice day.",
+     "It's been such a nice day."
+    ],
+    "answer": 2,
+    "why": "such + a + adjective + noun. A singular countable noun needs a."
+   },
+   {
+    "type": "feel",
+    "en": "I was so tired that I fell asleep on the bus.",
+    "options": [
+     "I was a little tired",
+     "I was very tired, and the result was falling asleep on the bus",
+     "I fell asleep on the bus, so I was tired"
+    ],
+    "answer": 1,
+    "why": "so ... that says it was strong enough to cause a result."
+   },
+   {
+    "type": "build",
+    "q": "Say they are really nice people.",
+    "words": [
+     "they're",
+     "such",
+     "nice",
+     "people"
+    ],
+    "answer": "They're such nice people.",
+    "why": "With a plural noun, use such with no a."
+   },
+   {
+    "type": "choose",
+    "q": "Say the new app is a lot easier to use than before.",
+    "options": [
+     "The new app is so much easier.",
+     "The new app is so easier.",
+     "The new app is such easier."
+    ],
+    "answer": 0,
+    "why": "Before easier (a comparative), use so much."
+   },
+   {
+    "type": "feel",
+    "en": "You're such a lifesaver.",
+    "options": [
+     "You're a lifeguard",
+     "Thanks a lot, you helped me just in time",
+     "Sarcasm: you didn't help at all"
+    ],
+    "answer": 1,
+    "why": "such + noun is a strong, warm compliment. This is a very common way to say thank you."
+   },
+   {
+    "type": "choose",
+    "q": "Say he talks very fast and you can't follow him.",
+    "options": [
+     "He talks such fast that I can't follow.",
+     "He talks so fast that I can't follow.",
+     "He talks so much fast that I can't follow."
+    ],
+    "answer": 1,
+    "why": "fast is an adverb and there's no noun, so use so."
+   },
+   {
+    "type": "build",
+    "q": "Say it was very hot, so you all stayed inside.",
+    "words": [
+     "it",
+     "was",
+     "so",
+     "hot",
+     "that",
+     "we",
+     "stayed",
+     "inside"
+    ],
+    "answer": "It was so hot that we stayed inside.",
+    "why": "so + adjective + that + result"
+   }
+  ]
+ },
+ {
+  "id": "s7-17",
+  "title": "'Enough' and 'too'",
+  "th": "One line: below it, right at it, or past it and causing a problem",
+  "core": "**Every situation has one line you need to reach.** [enough] = you reached the line, it works. not enough = below the line. [too] = **past the line, and now it's a problem**. So too does not mean 'very'. It is always negative.",
+  "scene": {
+   "where": "Fern is looking at a condo with an agent.",
+   "lines": [
+    {
+     "who": "Agent",
+     "en": "So, what do you think of the living room?"
+    },
+    {
+     "who": "Fern",
+     "en": "It's nice, but it's [too] small for my desk."
+    },
+    {
+     "who": "Agent",
+     "en": "The bedroom is big [enough] for a queen bed."
+    },
+    {
+     "who": "Fern",
+     "en": "True. Is there [enough] storage?"
+    },
+    {
+     "who": "Agent",
+     "en": "Plenty. And the rent isn't [too] high."
+    }
+   ]
+  },
+  "picture": {
+   "diagram": {
+    "type": "scale",
+    "left": "too little",
+    "right": "too much",
+    "title": "the line is in the middle",
+    "items": [
+     {
+      "v": 0.5,
+      "label": "the line you need",
+      "note": "what the task needs",
+      "at": 0
+     },
+     {
+      "v": 0.22,
+      "label": "not big enough",
+      "note": "below the line",
+      "at": 1
+     },
+     {
+      "v": 0.6,
+      "label": "big enough",
+      "note": "at the line: OK",
+      "at": 2
+     },
+     {
+      "v": 0.85,
+      "label": "too big",
+      "note": "past it: a problem",
+      "at": 3
+     },
+     {
+      "v": 0.97,
+      "label": "far too big",
+      "at": 4
+     }
+    ]
+   },
+   "steps": [
+    "Before you say enough or too, you need a line in your head. For example: the desk must fit, or I must be able to pay.",
+    "Below the line is [not enough]. It's not there yet.",
+    "Touching or crossing the line is [enough]. It's fine. You don't need more.",
+    "Going past the line until it causes a problem is [too]. The room is so small the desk won't fit. It's not just 'very small'.",
+    "To say it's way past the line, put far or much before too. To say what the line is, add to + verb: too small [to] work in."
+   ]
+  },
+  "contrast": [
+   {
+    "a": "The bag is [too] heavy.",
+    "af": "**Past the line.** I can't lift it.",
+    "b": "The bag is [very] heavy.",
+    "bf": "**Really heavy,** but I might still lift it.",
+    "tip": "too doesn't mean 'very'. It means 'so much that it's a problem'."
+   },
+   {
+    "a": "He's old [enough] to drive.",
+    "af": "**He reached the line.** He can drive.",
+    "b": "He's [too] young to drive.",
+    "bf": "**He's not there yet.** He can't drive."
+   },
+   {
+    "a": "We have [enough] chairs.",
+    "af": "**That's enough.** No need for more.",
+    "b": "We don't have [enough] chairs.",
+    "bf": "**We're short.** We need to find more."
+   }
+  ],
+  "notice": {
+   "examples": [
+    {
+     "en": "Is the font big [enough]?"
+    },
+    {
+     "en": "I didn't get [enough] sleep last night."
+    },
+    {
+     "en": "It's [too] late to call him now."
+    },
+    {
+     "en": "You're driving [too] fast. Slow down."
+    },
+    {
+     "en": "This laptop is [far too] expensive for me."
+    }
+   ],
+   "form": [
+    {
+     "label": "adj/adverb + enough",
+     "pattern": "old [enough] · fast [enough]"
+    },
+    {
+     "label": "enough + noun",
+     "pattern": "[enough] time · [enough] chairs"
+    },
+    {
+     "label": "too + adj/adverb",
+     "pattern": "[too] expensive · [too] slowly"
+    },
+    {
+     "label": "+ to + verb (what the line is)",
+     "pattern": "[too] tired to cook · warm [enough] to swim"
+    }
+   ],
+   "tip": "enough comes after an adjective: you measure first, then decide 'it reached the line'. With a noun, enough comes first, because it tells you the amount, like some or a lot of."
+  },
+  "traps": [
+   {
+    "wrong": "This coffee is too good. I love it.",
+    "right": "This coffee is [really] good. I love it.",
+    "why": "Thai speakers often use too to mean 'very', but too means 'so much that it's not OK'. To praise something, use really, so or very."
+   },
+   {
+    "wrong": "She's enough old to vote.",
+    "right": "She's old [enough] to vote.",
+    "why": "enough goes after the adjective."
+   },
+   {
+    "wrong": "It's too late for go out.",
+    "right": "It's [too] late to go out.",
+    "why": "After too/enough, use to + verb. Use for with a person or thing (too late for me)."
+   }
+  ],
+  "practice": [
+   {
+    "type": "choose",
+    "q": "The shoes are so small you can't wear them.",
+    "options": [
+     "These shoes are very small.",
+     "These shoes are too small.",
+     "These shoes are small enough."
+    ],
+    "answer": 1,
+    "why": "Past the line, so you can't wear them: that's too."
+   },
+   {
+    "type": "feel",
+    "en": "The soup is too salty.",
+    "options": [
+     "So salty it doesn't taste good",
+     "Just the right amount of salt",
+     "A little salty"
+    ],
+    "answer": 0,
+    "why": "too = past the line, and it's a problem"
+   },
+   {
+    "type": "build",
+    "q": "Say you are short of time.",
+    "words": [
+     "we",
+     "don't",
+     "have",
+     "enough",
+     "time"
+    ],
+    "answer": "We don't have enough time.",
+    "why": "enough goes before a noun."
+   },
+   {
+    "type": "choose",
+    "q": "Say the water is warm enough to go swimming.",
+    "options": [
+     "The water is enough warm to swim in.",
+     "The water is too warm to swim in.",
+     "The water is warm enough to swim in."
+    ],
+    "answer": 2,
+    "why": "adjective + enough + to + verb"
+   },
+   {
+    "type": "feel",
+    "en": "He's too smart to fall for that.",
+    "options": [
+     "He's so smart it's a problem",
+     "He's smart enough not to be tricked by that",
+     "He's so silly he got tricked"
+    ],
+    "answer": 1,
+    "why": "too ... to = too much to do that thing. Here: too smart to be tricked."
+   },
+   {
+    "type": "choose",
+    "q": "Say you are so tired you can't cook.",
+    "options": [
+     "I'm too tired to cook.",
+     "I'm too tired for cook.",
+     "I'm tired enough to cook."
+    ],
+    "answer": 0,
+    "why": "too + adjective + to + verb"
+   },
+   {
+    "type": "build",
+    "q": "Say her Thai has reached a good level now.",
+    "words": [
+     "her",
+     "Thai",
+     "is",
+     "good",
+     "enough",
+     "now"
+    ],
+    "answer": "Her Thai is good enough now.",
+    "why": "good enough = it has reached the line"
+   }
+  ]
+ },
+ {
+  "id": "s7-18",
+  "title": "Prepositions",
+  "th": "Glue that shows how two things relate, and it always needs a noun",
+  "core": "**A preposition is glue that shows how two things connect** (where, when, why). It always needs **a noun after it**. If you want to use a verb, turn the verb into a noun first: **verb-ing**.",
+  "scene": {
+   "where": "Ken asks Ying about the new person on the team.",
+   "lines": [
+    {
+     "who": "Ken",
+     "en": "Who's the new guy [by] the window?"
+    },
+    {
+     "who": "Ying",
+     "en": "That's Leo. He's in charge [of] the app project.",
+     "th": "in charge of = responsible for"
+    },
+    {
+     "who": "Ken",
+     "en": "What's he good [at]?"
+    },
+    {
+     "who": "Ying",
+     "en": "Design, mostly. He's really into [making] things simple.",
+     "th": "really into = really likes"
+    },
+    {
+     "who": "Ken",
+     "en": "Cool. I'm looking forward [to working] with him.",
+     "th": "looking forward to = happy and excited about"
+    }
+   ]
+  },
+  "picture": {
+   "diagram": {
+    "type": "morph",
+    "rows": [
+     {
+      "s": "You are talking *to someone .",
+      "note": "preposition + noun = one chunk"
+     },
+     {
+      "s": "*Who are you talking *to ?",
+      "note": "ask about the noun: to stays"
+     },
+     {
+      "s": "He is good at *design .",
+      "note": "a noun after the preposition"
+     },
+     {
+      "s": "He is good at *designing apps .",
+      "note": "a verb must be -ing"
+     },
+     {
+      "s": "I look forward to *seeing you .",
+      "note": "this to is a preposition"
+     }
+    ]
+   },
+   "steps": [
+    "The preposition to sticks to the noun someone as one chunk. It shows where your words are going.",
+    "When the noun becomes a question, Who jumps to the front, but to stays where it was. Real spoken English works like this. It's not wrong.",
+    "After at comes the thing you're good at. It must be a noun, like design.",
+    "To use an action, turn the verb into a noun with -ing: [designing]. Prepositions only take nouns.",
+    "In look forward to and be used to, this to is a preposition, not a to-infinitive, so -ing follows. Test it with a noun: look forward to the trip works, so it's a preposition."
+   ]
+  },
+  "contrast": [
+   {
+    "a": "I want [to see] you.",
+    "af": "**to-infinitive.** I want to meet you.",
+    "b": "I look forward [to seeing] you.",
+    "bf": "**to is a preposition.** Waiting happily for 'the seeing'.",
+    "tip": "Can you put a noun there instead? If yes, that to is a preposition and needs -ing."
+   },
+   {
+    "a": "Who are you waiting [for]?",
+    "af": "**Normal spoken English.** The preposition stays at the end.",
+    "b": "[For whom] are you waiting?",
+    "bf": "**Very formal.** Stiff. You almost never hear it in real life."
+   },
+   {
+    "a": "She left [because of] the rain.",
+    "af": "**because of + noun**",
+    "b": "She left [because] it was raining.",
+    "bf": "**because + sentence** with a subject and a verb"
+   }
+  ],
+  "notice": {
+   "examples": [
+    {
+     "en": "Thanks [for coming] on such short notice.",
+     "th": "on short notice = with very little warning"
+    },
+    {
+     "en": "She's the one I told you [about]."
+    },
+    {
+     "en": "There's a pharmacy [next to] the 7-Eleven."
+    },
+    {
+     "en": "I'm not used [to waking] up this early.",
+     "th": "not used to = it still feels strange to me"
+    },
+    {
+     "en": "[Instead of] driving, let's take the train."
+    }
+   ],
+   "form": [
+    {
+     "label": "preposition + noun/pronoun",
+     "pattern": "[with] my team · [for] her"
+    },
+    {
+     "label": "preposition + verb-ing",
+     "pattern": "good [at] cooking · [before] leaving"
+    },
+    {
+     "label": "multi-word prepositions",
+     "pattern": "[next to] · [because of] · [in front of]"
+    },
+    {
+     "label": "left at the end of questions",
+     "pattern": "What are you looking [at]?"
+    }
+   ],
+   "tip": "A preposition is a bridge, and the other end must always be a 'thing'. A verb is an action, not a thing, so you add -ing to turn it into a thing first."
+  },
+  "traps": [
+   {
+    "wrong": "I'm interested in learn English.",
+    "right": "I'm interested in [learning] English.",
+    "why": "After the preposition in, the verb must be -ing."
+   },
+   {
+    "wrong": "I look forward to see you.",
+    "right": "I look forward to [seeing] you.",
+    "why": "The to in look forward to is a preposition, not a to-infinitive."
+   },
+   {
+    "wrong": "Thank you for help me.",
+    "right": "Thank you for [helping] me.",
+    "why": "for is a preposition, so -ing follows."
+   }
+  ],
+  "practice": [
+   {
+    "type": "choose",
+    "q": "Ask a friend who they are talking to.",
+    "options": [
+     "Who are you talking?",
+     "Who are you talking to?",
+     "To who you are talking?"
+    ],
+    "answer": 1,
+    "why": "It's talk to someone. In a question, to stays at the end."
+   },
+   {
+    "type": "build",
+    "q": "Say you have a talent for remembering people's names.",
+    "words": [
+     "I'm",
+     "good",
+     "at",
+     "remembering",
+     "names"
+    ],
+    "answer": "I'm good at remembering names.",
+    "why": "After at, use -ing."
+   },
+   {
+    "type": "feel",
+    "en": "I'm used to working late.",
+    "options": [
+     "I worked late in the past, but not now",
+     "Working late feels normal to me now",
+     "I have to work late"
+    ],
+    "answer": 1,
+    "why": "be used to + -ing = it feels normal (to is a preposition). It's different from used to + verb, which means 'did in the past'."
+   },
+   {
+    "type": "choose",
+    "q": "Thank someone for waiting.",
+    "options": [
+     "Thanks for wait.",
+     "Thanks to wait.",
+     "Thanks for waiting."
+    ],
+    "answer": 2,
+    "why": "for is a preposition, so -ing follows."
+   },
+   {
+    "type": "feel",
+    "en": "What are you so worried about?",
+    "options": [
+     "A natural way to ask what's worrying you",
+     "Wrong: a preposition can't go at the end",
+     "A very formal question"
+    ],
+    "answer": 0,
+    "why": "Ending a question with a preposition is normal spoken English."
+   },
+   {
+    "type": "choose",
+    "q": "Say the flight was late because there was a storm.",
+    "options": [
+     "The flight was delayed because the storm.",
+     "The flight was delayed because of the storm.",
+     "The flight was delayed of the storm."
+    ],
+    "answer": 1,
+    "why": "the storm is a noun, so use because of."
+   },
+   {
+    "type": "build",
+    "q": "Remind someone to switch off the lights when they go out.",
+    "words": [
+     "turn",
+     "off",
+     "the",
+     "lights",
+     "before",
+     "leaving"
+    ],
+    "answer": "Turn off the lights before leaving.",
+    "why": "before can be a preposition, so -ing follows."
+   }
+  ]
+ },
+ {
+  "id": "s7-19",
+  "title": "Prepositions of place",
+  "th": "at = a point, on = a surface or line, in = inside a box",
+  "core": "**Thai uses one word for 'at', but English makes you choose a picture.** [at] = you see it as **a point** on a map. [on] = touching **a surface or a line**. [in] = **inside a space with edges around it**.",
+  "scene": {
+   "where": "Bee calls Tan to meet up in a mall.",
+   "lines": [
+    {
+     "who": "Bee",
+     "en": "Where are you? I'm [at] the main entrance."
+    },
+    {
+     "who": "Tan",
+     "en": "I'm [in] the café [on] the second floor."
+    },
+    {
+     "who": "Bee",
+     "en": "Which one? There are two."
+    },
+    {
+     "who": "Tan",
+     "en": "The one [next to] the bookstore, [opposite] the escalator."
+    },
+    {
+     "who": "Bee",
+     "en": "Got it. Be there in two minutes."
+    }
+   ]
+  },
+  "picture": {
+   "diagram": [
+    {
+     "type": "sets",
+     "groups": [
+      {
+       "label": "[at] the entrance",
+       "n": 1,
+       "pick": [
+        0
+       ],
+       "note": "one point only",
+       "at": 0
+      },
+      {
+       "label": "[on] the second floor",
+       "n": 5,
+       "pick": [
+        2
+       ],
+       "note": "on a surface or line",
+       "at": 1
+      },
+      {
+       "label": "[in] the café",
+       "n": 3,
+       "pick": [
+        1
+       ],
+       "ring": true,
+       "note": "inside, edges around",
+       "at": 2
+      }
+     ]
+    },
+    {
+     "type": "cards",
+     "items": [
+      {
+       "h": "[next to] · [between]",
+       "p": "beside one thing / in the middle of two things",
+       "at": 3
+      },
+      {
+       "h": "[opposite] · [in front of]",
+       "p": "on the other side, with something between / at the front",
+       "at": 3
+      },
+      {
+       "h": "[behind] · [under] · [above]",
+       "p": "at the back / below / higher than",
+       "at": 4
+      }
+     ]
+    }
+   ],
+   "steps": [
+    "Bee sees herself as one point on the mall map. What's inside doesn't matter, so she uses [at].",
+    "The second floor is a flat surface you stand on, so it's [on]. Same picture as on the table, or on Sukhumvit Road (a road is a line).",
+    "The café is a space with walls around it, and Tan is inside, so it's [in]. Same picture as in the car, in Bangkok.",
+    "To be more exact, use prepositions that compare with another thing: [next to] the bookstore, [opposite] the escalator.",
+    "The same place can change picture, depending on what you want to say: at the hospital (a place you go to) vs in the hospital (inside the building)."
+   ]
+  },
+  "contrast": [
+   {
+    "a": "I'm [at] the hospital.",
+    "af": "**At that point on the map.** Maybe visiting, maybe waiting outside.",
+    "b": "I'm [in] the hospital.",
+    "bf": "**Inside.** Usually means you're a patient there.",
+    "tip": "at sees it from the map. in sees it from the inside."
+   },
+   {
+    "a": "She's [at] the office.",
+    "af": "**At work,** not at home.",
+    "b": "She's [in] her office.",
+    "bf": "**Inside her own office room.**"
+   },
+   {
+    "a": "There's a picture [on] the wall.",
+    "af": "**Hanging on the wall's surface.**",
+    "b": "There's a crack [in] the wall.",
+    "bf": "**The crack is inside the wall itself.**"
+   }
+  ],
+  "notice": {
+   "examples": [
+    {
+     "en": "I'll meet you [at] the station."
+    },
+    {
+     "en": "Your phone is [on] the sofa."
+    },
+    {
+     "en": "He grew up [in] a small town [in] Isaan."
+    },
+    {
+     "en": "There's a 7-Eleven [between] my condo and the BTS."
+    },
+    {
+     "en": "Someone's waiting [outside] your door."
+    }
+   ],
+   "form": [
+    {
+     "label": "at = a point",
+     "pattern": "[at] the door · [at] the airport · [at] home"
+    },
+    {
+     "label": "on = a surface / a line",
+     "pattern": "[on] the floor · [on] the 5th floor · [on] Silom Road"
+    },
+    {
+     "label": "in = inside a space",
+     "pattern": "[in] the room · [in] Bangkok · [in] the car"
+    },
+    {
+     "label": "exact position",
+     "pattern": "[next to] · [between] A and B · [opposite] · [behind]"
+    }
+   ],
+   "tip": "Don't memorize which place takes which word. Ask yourself: 'Do I see it as a point, a surface or a box?' The answer will come by itself."
+  },
+  "traps": [
+   {
+    "wrong": "I'm in home.",
+    "right": "I'm [at] home.",
+    "why": "home takes at (you see it as a place you go to). And don't use to: go home, not go to home."
+   },
+   {
+    "wrong": "My office is at the 10th floor.",
+    "right": "My office is [on] the 10th floor.",
+    "why": "A floor of a building is a flat surface, so use on."
+   },
+   {
+    "wrong": "He lives at Bangkok.",
+    "right": "He lives [in] Bangkok.",
+    "why": "Cities and countries are areas with borders, so use in."
+   }
+  ],
+  "practice": [
+   {
+    "type": "choose",
+    "q": "Say you are waiting at the bus stop.",
+    "options": [
+     "I'm waiting in the bus stop.",
+     "I'm waiting at the bus stop.",
+     "I'm waiting on the bus stop."
+    ],
+    "answer": 1,
+    "why": "A bus stop is one point on the map."
+   },
+   {
+    "type": "feel",
+    "en": "We're in the restaurant.",
+    "options": [
+     "We're inside the restaurant now",
+     "We're near the restaurant, maybe not inside yet",
+     "We're walking to the restaurant"
+    ],
+    "answer": 0,
+    "why": "in = inside a space with walls around it"
+   },
+   {
+    "type": "build",
+    "q": "Say the keys are lying on the kitchen table.",
+    "words": [
+     "the",
+     "keys",
+     "are",
+     "on",
+     "the",
+     "kitchen",
+     "table"
+    ],
+    "answer": "The keys are on the kitchen table.",
+    "why": "They're on the table's surface, so use on."
+   },
+   {
+    "type": "choose",
+    "q": "The shop is in the middle, with the bank on one side and the pharmacy on the other.",
+    "options": [
+     "It's among the bank and the pharmacy.",
+     "It's opposite the bank and the pharmacy.",
+     "It's between the bank and the pharmacy."
+    ],
+    "answer": 2,
+    "why": "In the middle of two things: use between ... and."
+   },
+   {
+    "type": "feel",
+    "en": "I'm at the airport.",
+    "options": [
+     "I'm already on the plane",
+     "I'm at the airport, seen as one point on the map",
+     "My home is near the airport"
+    ],
+    "answer": 1,
+    "why": "at = a place you go to. It doesn't stress being inside the building."
+   },
+   {
+    "type": "choose",
+    "q": "Say your room is on level three.",
+    "options": [
+     "My room is on the third floor.",
+     "My room is in the third floor.",
+     "My room is at the third floor."
+    ],
+    "answer": 0,
+    "why": "A floor is a flat surface, so use on."
+   },
+   {
+    "type": "build",
+    "q": "Say the café is across from the station.",
+    "words": [
+     "the",
+     "café",
+     "is",
+     "opposite",
+     "the",
+     "station"
+    ],
+    "answer": "The café is opposite the station.",
+    "why": "opposite = on the other side. No of needed."
+   }
+  ]
+ },
+ {
+  "id": "s7-20",
+  "title": "Prepositions of time",
+  "th": "Same pictures as place: clock time is a point, a day is a page, a month or year is a box",
+  "core": "**Time uses the same pictures as place.** [at] 5 p.m. = a point on the clock. [on] Monday = one page of the calendar. [in] July = a big box with many days inside. The longer the period, the more likely it's in. for, since, until and by show **how a period stretches or where it ends**.",
+  "scene": {
+   "where": "Ploy and Sam set up a meeting time in a chat.",
+   "lines": [
+    {
+     "who": "Ploy",
+     "en": "Can we meet [on] Thursday?"
+    },
+    {
+     "who": "Sam",
+     "en": "Sure. I'm free [in] the afternoon."
+    },
+    {
+     "who": "Ploy",
+     "en": "How about [at] 2?"
+    },
+    {
+     "who": "Sam",
+     "en": "Works for me. I need your numbers [by] Friday, though.",
+     "th": "Works for me = that time is fine for me"
+    },
+    {
+     "who": "Ploy",
+     "en": "No problem. I've been on it [since] Monday.",
+     "th": "on it = working on it"
+    }
+   ]
+  },
+  "picture": {
+   "diagram": {
+    "type": "timeline",
+    "axis": {
+     "left": "past",
+     "right": "future",
+     "now": "now"
+    },
+    "items": [
+     {
+      "k": "point",
+      "t": 0.15,
+      "label": "at 2 p.m.",
+      "row": 0,
+      "at": 0
+     },
+     {
+      "k": "state",
+      "from": 0.25,
+      "to": 0.4,
+      "label": "on Thursday",
+      "tone": "ink",
+      "row": 1,
+      "at": 1
+     },
+     {
+      "k": "state",
+      "from": -0.3,
+      "to": 0.9,
+      "label": "in July",
+      "tone": "muted",
+      "row": 2,
+      "at": 2
+     },
+     {
+      "k": "arrow",
+      "from": -0.7,
+      "to": 0,
+      "label": "since Monday",
+      "note": "for four days",
+      "row": 0,
+      "at": 3
+     },
+     {
+      "k": "span",
+      "from": 0,
+      "to": 0.55,
+      "label": "work until Friday",
+      "tone": "ink",
+      "row": 1,
+      "at": 4
+     },
+     {
+      "k": "ref",
+      "t": 0.55,
+      "label": "by Friday",
+      "at": 5
+     }
+    ]
+   },
+   "steps": [
+    "A clock time is a tiny point, like a point on a map, so it's [at]: at 2, at noon, at midnight.",
+    "A day is one page of the calendar. You 'put' a meeting on that page, so it's [on]: on Thursday, on May 3.",
+    "Months, years, seasons, and the morning or afternoon are big boxes with lots of time inside, so they take [in].",
+    "[since] points to a start in the past and stretches up to now. [for] gives the length of that arrow (how many days, how many years).",
+    "[until] is an action that keeps going up to a line, then stops.",
+    "[by] is a deadline. It can happen any time, as long as it's not after that line."
+   ]
+  },
+  "contrast": [
+   {
+    "a": "Send it [by] Friday.",
+    "af": "**A deadline.** Any time up to Friday is fine.",
+    "b": "Keep it [until] Friday.",
+    "bf": "**Keep it the whole time** up to Friday.",
+    "tip": "by = not after the line. until = all the way up to the line."
+   },
+   {
+    "a": "I've lived here [for] five years.",
+    "af": "**The length.** How many years.",
+    "b": "I've lived here [since] 2021.",
+    "bf": "**The starting point.** Which year."
+   },
+   {
+    "a": "I fell asleep [during] the movie.",
+    "af": "**At some point** in the movie.",
+    "b": "I slept [for] two hours.",
+    "bf": "**How long** it lasted."
+   }
+  ],
+  "notice": {
+   "examples": [
+    {
+     "en": "The meeting starts [at] 9:30."
+    },
+    {
+     "en": "We usually go out [on] Friday nights.",
+     "th": "go out = go out for fun"
+    },
+    {
+     "en": "I always feel sleepy [in] the afternoon."
+    },
+    {
+     "en": "The shop is open [from] 10 [to] 10."
+    },
+    {
+     "en": "What are you doing [on] the weekend?",
+     "th": "American English. British English says at the weekend."
+    }
+   ],
+   "form": [
+    {
+     "label": "at = a point in time",
+     "pattern": "[at] 7:30 · [at] noon · [at] night"
+    },
+    {
+     "label": "on = a day / a date",
+     "pattern": "[on] Monday · [on] May 3 · [on] my birthday"
+    },
+    {
+     "label": "in = a longer period",
+     "pattern": "[in] July · [in] 2026 · [in] the morning"
+    },
+    {
+     "label": "stretching / ending",
+     "pattern": "[for] 3 hours · [since] 9 a.m. · [until] 6 · [by] Friday"
+    }
+   ],
+   "tip": "since points to a start in the past and stretches up to now, so it always goes with the present perfect (I've worked here since...), not the present simple."
+  },
+  "traps": [
+   {
+    "wrong": "I'll see you in Monday.",
+    "right": "I'll see you [on] Monday.",
+    "why": "A day is a page of the calendar, so use on."
+   },
+   {
+    "wrong": "I've worked here since three years.",
+    "right": "I've worked here [for] three years.",
+    "why": "three years is a length, so use for. since needs a starting point, like since 2023."
+   },
+   {
+    "wrong": "I live here since 2020.",
+    "right": "I['ve lived] here since 2020.",
+    "why": "since stretches from the past up to now, so you need the present perfect."
+   }
+  ],
+  "practice": [
+   {
+    "type": "choose",
+    "q": "Tell a friend you'll meet on Saturday.",
+    "options": [
+     "See you on Saturday.",
+     "See you in Saturday.",
+     "See you at Saturday."
+    ],
+    "answer": 0,
+    "why": "A day is a page of the calendar, so use on."
+   },
+   {
+    "type": "choose",
+    "q": "Ask someone to finish the work no later than Wednesday.",
+    "options": [
+     "Please finish it until Wednesday.",
+     "Please finish it by Wednesday.",
+     "Please finish it since Wednesday."
+    ],
+    "answer": 1,
+    "why": "A deadline, not after Wednesday: use by."
+   },
+   {
+    "type": "feel",
+    "en": "The store is open until 10.",
+    "options": [
+     "The store opens at 10 p.m.",
+     "The store must open before 10 p.m.",
+     "The store stays open up to 10 p.m., then closes"
+    ],
+    "answer": 2,
+    "why": "until = keeps going up to the line, then stops"
+   },
+   {
+    "type": "build",
+    "q": "Say you started waiting two hours ago and you're still waiting.",
+    "words": [
+     "I've",
+     "been",
+     "waiting",
+     "for",
+     "two",
+     "hours"
+    ],
+    "answer": "I've been waiting for two hours.",
+    "why": "for + a length of time"
+   },
+   {
+    "type": "feel",
+    "en": "I'll be done by 6.",
+    "options": [
+     "Finished at 6 or earlier, not later",
+     "Working all the way until 6",
+     "Starting at 6"
+    ],
+    "answer": 0,
+    "why": "by = a deadline"
+   },
+   {
+    "type": "choose",
+    "q": "Say your birthday is in November.",
+    "options": [
+     "I was born on November.",
+     "I was born in November.",
+     "I was born at November."
+    ],
+    "answer": 1,
+    "why": "A month is a big box, so use in. (With a date, it's on: on November 5.)"
+   },
+   {
+    "type": "build",
+    "q": "Say your team meets every Monday at nine o'clock.",
+    "words": [
+     "we",
+     "meet",
+     "on",
+     "Mondays",
+     "at",
+     "nine"
+    ],
+    "answer": "We meet on Mondays at nine.",
+    "why": "Mondays with s = every Monday. Clock times use at."
+   }
+  ]
+ },
+ {
+  "id": "s7-21",
+  "title": "Other prepositions",
+  "th": "with = together, without = an empty spot, by = the way or the doer, about = circling a topic",
+  "core": "**These prepositions still carry a picture.** [with] = together, attached, or held in your hand. [without] = a spot that should be filled but is empty. [by] = the route or method that gets you there, and the person who does it. [about] = circling around a topic.",
+  "scene": {
+   "where": "Nan and Joe talk about plans for a long weekend.",
+   "lines": [
+    {
+     "who": "Nan",
+     "en": "How are you getting to Hua Hin?"
+    },
+    {
+     "who": "Joe",
+     "en": "[By] train. I'm going [with] my sister."
+    },
+    {
+     "who": "Nan",
+     "en": "Nice. What's that book you're reading?"
+    },
+    {
+     "who": "Joe",
+     "en": "A novel [by] a Thai author. It's [about] a family in the 70s."
+    },
+    {
+     "who": "Nan",
+     "en": "Don't go [without] sunscreen."
+    }
+   ]
+  },
+  "picture": {
+   "diagram": [
+    {
+     "type": "sets",
+     "groups": [
+      {
+       "label": "[with] my sister",
+       "n": 2,
+       "pick": [
+        0,
+        1
+       ],
+       "ring": true,
+       "note": "together",
+       "at": 0
+      },
+      {
+       "label": "[without] sunscreen",
+       "n": 2,
+       "pick": [
+        0
+       ],
+       "ghost": [
+        1
+       ],
+       "note": "an empty spot",
+       "at": 1
+      }
+     ]
+    },
+    {
+     "type": "cards",
+     "items": [
+      {
+       "h": "cut it [with] a knife",
+       "p": "with = something in your hand, used as a tool",
+       "at": 2
+      },
+      {
+       "h": "[by] train · [by] email",
+       "p": "by = the route or channel that gets you there. No a/the.",
+       "at": 3
+      },
+      {
+       "h": "a novel [by] Joe · save [by] cooking",
+       "p": "by = who did it / what method gave the result",
+       "at": 4
+      },
+      {
+       "h": "a book [about] a family",
+       "p": "about = circling around that topic",
+       "at": 5
+      }
+     ]
+    }
+   ],
+   "steps": [
+    "[with] is two things together. Joe and his sister go together. Same picture as coffee with milk, or a girl with long hair (the hair comes with her).",
+    "[without] is the same picture, but one spot is empty. Something that should be there isn't.",
+    "with is also used for tools: the thing that is 'together with your hand' while you work.",
+    "[by] train is the channel that gets you there. Use it for travel and communication, with no a/the (except on foot).",
+    "by also points to the person who did it (a novel by..., passive) and the method that gives a result (by + -ing).",
+    "[about] circles around a topic. Books, movies and conversations all circle around one subject."
+   ]
+  },
+  "contrast": [
+   {
+    "a": "I go to work [by] car.",
+    "af": "**How you travel,** in general. No a/the.",
+    "b": "I go to work [in] my car.",
+    "bf": "**My specific car.** With my, it changes to in.",
+    "tip": "by + a bare method / in or on + a specific vehicle"
+   },
+   {
+    "a": "She cut it [with] scissors.",
+    "af": "**with = the tool** she used",
+    "b": "It was cut [by] the chef.",
+    "bf": "**by = the person** who did it (passive)"
+   },
+   {
+    "a": "a book [about] Japan",
+    "af": "**The content** is about Japan.",
+    "b": "a book [by] a Japanese writer",
+    "bf": "**The writer** is Japanese."
+   }
+  ],
+  "notice": {
+   "examples": [
+    {
+     "en": "I'll send the contract [by] email."
+    },
+    {
+     "en": "You can save a lot [by] cooking at home."
+    },
+    {
+     "en": "Who's the guy [with] the beard?"
+    },
+    {
+     "en": "I can't work [without] coffee."
+    },
+    {
+     "en": "We need to talk [about] the budget."
+    }
+   ],
+   "form": [
+    {
+     "label": "by + method (no a/the)",
+     "pattern": "[by] bus · [by] email · (but [on] foot)"
+    },
+    {
+     "label": "by + doer / by + -ing",
+     "pattern": "a song [by] Taylor Swift · save money [by] cooking"
+    },
+    {
+     "label": "with / without",
+     "pattern": "[with] friends · a girl [with] red hair · [without] sugar"
+    },
+    {
+     "label": "about = topic",
+     "pattern": "talk [about] work · a movie [about] AI"
+    }
+   ],
+   "tip": "Not sure between with and by? Ask: 'Is it in my hand?' If yes, it's with (a tool). If it's the person who did it, or the route, it's by."
+  },
+  "traps": [
+   {
+    "wrong": "I came here by foot.",
+    "right": "I came here [on] foot.",
+    "why": "Walking is the exception: on foot."
+   },
+   {
+    "wrong": "I go to school by the bus.",
+    "right": "I go to school [by] bus.",
+    "why": "by + a way of travel. No the."
+   },
+   {
+    "wrong": "We discussed about the plan.",
+    "right": "We [discussed] the plan.",
+    "why": "discuss already means 'talk about', so no about. (But talk about does need about.)"
+   }
+  ],
+  "practice": [
+   {
+    "type": "choose",
+    "q": "Say you'll send the file through email.",
+    "options": [
+     "I'll send it with email.",
+     "I'll send it by email.",
+     "I'll send it by the email."
+    ],
+    "answer": 1,
+    "why": "by + a channel, with no the"
+   },
+   {
+    "type": "feel",
+    "en": "a girl with long hair",
+    "options": [
+     "A girl who has long hair",
+     "A girl holding long hair in her hand",
+     "A girl who came with a long-haired person"
+    ],
+    "answer": 0,
+    "why": "with = something that comes with you, part of you"
+   },
+   {
+    "type": "build",
+    "q": "Say you take your coffee with no sugar.",
+    "words": [
+     "I",
+     "drink",
+     "my",
+     "coffee",
+     "without",
+     "sugar"
+    ],
+    "answer": "I drink my coffee without sugar.",
+    "why": "without = an empty spot: no sugar"
+   },
+   {
+    "type": "choose",
+    "q": "He used a spoon to open the bottle.",
+    "options": [
+     "He opened the bottle by a spoon.",
+     "He opened the bottle about a spoon.",
+     "He opened the bottle with a spoon."
+    ],
+    "answer": 2,
+    "why": "A spoon is a tool in your hand, so use with."
+   },
+   {
+    "type": "feel",
+    "en": "You can improve by reading every day.",
+    "options": [
+     "You can improve next to reading",
+     "The way to improve is reading every day",
+     "You can improve before you read"
+    ],
+    "answer": 1,
+    "why": "by + -ing = the method that gives the result"
+   },
+   {
+    "type": "choose",
+    "q": "Ask what the story of that movie is.",
+    "options": [
+     "What's the movie about?",
+     "What's the movie by?",
+     "What's the movie for?"
+    ],
+    "answer": 0,
+    "why": "about = the topic the movie circles around"
+   },
+   {
+    "type": "build",
+    "q": "Say a band from Korea made this song.",
+    "words": [
+     "this",
+     "song",
+     "is",
+     "by",
+     "a",
+     "Korean",
+     "band"
+    ],
+    "answer": "This song is by a Korean band.",
+    "why": "by = who made it"
+   }
+  ]
+ },
+ {
+  "id": "s7-22",
+  "title": "Dependent prepositions",
+  "th": "Some words have a partner preposition, and its picture often helps you guess",
+  "core": "**Some words come with a partner preposition** (interested in, depend on, listen to). Learn them **as one chunk**. But most prepositions still bring their usual picture: to = moving toward, on = resting your weight on, in = going inside, for = for someone's benefit.",
+  "scene": {
+   "where": "Kit has a job interview with a new company.",
+   "lines": [
+    {
+     "who": "Interviewer",
+     "en": "So what are you most interested [in]?"
+    },
+    {
+     "who": "Kit",
+     "en": "Data, really. I'm good [at] spotting patterns.",
+     "th": "spotting = noticing"
+    },
+    {
+     "who": "Interviewer",
+     "en": "And what's your reason [for] leaving your current job?"
+    },
+    {
+     "who": "Kit",
+     "en": "I'm looking [for] more room to grow.",
+     "th": "room to grow = chances to develop"
+    },
+    {
+     "who": "Interviewer",
+     "en": "That makes sense. We care a lot [about] growth here."
+    }
+   ]
+  },
+  "picture": {
+   "diagram": {
+    "type": "cards",
+    "items": [
+     {
+      "h": "listen [to] · talk [to]",
+      "p": "to = an arrow toward someone. The sound goes to that person.",
+      "at": 0
+     },
+     {
+      "h": "depend [on] · rely [on]",
+      "p": "on = resting your weight on the floor. If the floor goes, you fall.",
+      "at": 1
+     },
+     {
+      "h": "interested [in] · good [at]",
+      "p": "in = deep inside that topic / at = aiming at one exact point",
+      "at": 2
+     },
+     {
+      "h": "give it [to] her · buy it [for] her",
+      "p": "to = it reaches her hand / for = done for her benefit",
+      "at": 3
+     },
+     {
+      "h": "good [at] · good [for]",
+      "p": "Change the preposition, change the meaning: skilled vs healthy for",
+      "at": 4
+     }
+    ]
+   },
+   "steps": [
+    "listen [to] music: the sound moves into your ears. The direction is to. Same picture as go to, talk to.",
+    "depend [on] the weather: our plan 'rests on' the weather. If it rains, the plan falls down.",
+    "interested [in]: your mind goes deep inside that topic. good [at] means skilled at that exact point.",
+    "Verbs that send something use [to] (send, give, lend). Doing something for someone uses [for] (buy, make, cook).",
+    "Some words change meaning when the preposition changes. The picture helps you guess often, but not always. For the rest, hear them often until the chunk sticks."
+   ]
+  },
+  "contrast": [
+   {
+    "a": "She's good [at] math.",
+    "af": "**Skilled** at math",
+    "b": "Walking is good [for] you.",
+    "bf": "**Healthy** for you"
+   },
+   {
+    "a": "I made coffee [for] you.",
+    "af": "**Done for you.** You get the benefit.",
+    "b": "I sent the file [to] you.",
+    "bf": "**It reached you.** Something moved."
+   },
+   {
+    "a": "I'm angry [with] him.",
+    "af": "**Angry at the person**",
+    "b": "I'm angry [about] the delay.",
+    "bf": "**Angry about what happened**"
+   },
+   {
+    "a": "I'm thinking [about] it.",
+    "af": "**Still thinking it over.** No decision yet.",
+    "b": "What do you think [of] it?",
+    "bf": "**Asking for an opinion.** Do you like it?"
+   }
+  ],
+  "notice": {
+   "examples": [
+    {
+     "en": "I'm really proud [of] you."
+    },
+    {
+     "en": "It all depends [on] the price."
+    },
+    {
+     "en": "Can you lend your charger [to] me?"
+    },
+    {
+     "en": "There's a problem [with] the printer again."
+    },
+    {
+     "en": "She's married [to] a pilot."
+    }
+   ],
+   "form": [
+    {
+     "label": "adjective + preposition",
+     "pattern": "afraid [of] · proud [of] · interested [in]"
+    },
+    {
+     "label": "verb + preposition",
+     "pattern": "depend [on] · listen [to] · wait [for]"
+    },
+    {
+     "label": "noun + preposition",
+     "pattern": "reason [for] · interest [in] · problem [with]"
+    },
+    {
+     "label": "new preposition = new meaning",
+     "pattern": "good [at] / good [for] · think [about] / think [of]"
+    }
+   ],
+   "tip": "Learn chunks, not single words. Say 'interested-in' together until it feels like one word. When you meet a new word, always write it down with its preposition."
+  },
+  "traps": [
+   {
+    "wrong": "It depends of the weather.",
+    "right": "It depends [on] the weather.",
+    "why": "depend always takes on. Picture the plan resting on the weather."
+   },
+   {
+    "wrong": "I'm married with a doctor.",
+    "right": "I'm married [to] a doctor.",
+    "why": "Translating straight from Thai gives with, but English says married to."
+   },
+   {
+    "wrong": "Listen me.",
+    "right": "Listen [to] me.",
+    "why": "listen needs to before the thing you hear. hear doesn't need it."
+   }
+  ],
+  "practice": [
+   {
+    "type": "choose",
+    "q": "Say snakes scare you.",
+    "options": [
+     "I'm afraid from snakes.",
+     "I'm afraid of snakes.",
+     "I'm afraid with snakes."
+    ],
+    "answer": 1,
+    "why": "afraid of is a fixed chunk."
+   },
+   {
+    "type": "build",
+    "q": "Say the answer changes with the budget.",
+    "words": [
+     "it",
+     "depends",
+     "on",
+     "the",
+     "budget"
+    ],
+    "answer": "It depends on the budget.",
+    "why": "depend on = resting your weight on"
+   },
+   {
+    "type": "feel",
+    "en": "I bought this for you.",
+    "options": [
+     "I bought it to give you, for you",
+     "I bought it from you",
+     "I'm passing it to you to hold for now"
+    ],
+    "answer": 0,
+    "why": "for = done for that person's benefit"
+   },
+   {
+    "type": "choose",
+    "q": "Ask your friend's opinion of the new restaurant.",
+    "options": [
+     "What do you think on the new place?",
+     "What do you think for the new place?",
+     "What do you think of the new place?"
+    ],
+    "answer": 2,
+    "why": "To ask for an opinion, use think of (or think about)."
+   },
+   {
+    "type": "feel",
+    "en": "She's good with kids.",
+    "options": [
+     "She's good at a school subject about kids",
+     "She gets along well with kids and handles them well",
+     "She's healthy for kids"
+    ],
+    "answer": 1,
+    "why": "good with + people/things = you handle them well or get along with them"
+   },
+   {
+    "type": "choose",
+    "q": "Say marketing is the kind of work you're interested in.",
+    "options": [
+     "I'm interested in marketing.",
+     "I'm interesting in marketing.",
+     "I'm interested about marketing."
+    ],
+    "answer": 0,
+    "why": "interested (how a person feels) + in"
+   },
+   {
+    "type": "build",
+    "q": "Say you're waiting for a taxi right now.",
+    "words": [
+     "we're",
+     "waiting",
+     "for",
+     "a",
+     "taxi"
+    ],
+    "answer": "We're waiting for a taxi.",
+    "why": "wait for = wait to get that thing"
+   }
+  ]
+ },
+ {
+  "id": "s7-23",
+  "title": "Coordinating conjunctions",
+  "th": "Two equal ideas: the linker only says if they go the same way or clash",
+  "core": "**and, but, or, so, yet and nor sit between two sides of equal weight,** like a balanced scale. The linker doesn't make either side less important. It only shows **the relationship**: adding, a twist, a choice, or a result.",
+  "scene": {
+   "where": "Mint and Ben are deciding what to eat tonight.",
+   "lines": [
+    {
+     "who": "Mint",
+     "en": "Thai [or] Japanese tonight?"
+    },
+    {
+     "who": "Ben",
+     "en": "Either. I'm starving, [so] anywhere close is fine.",
+     "th": "starving = very hungry"
+    },
+    {
+     "who": "Mint",
+     "en": "The ramen place is good, [but] the line is crazy.",
+     "th": "the line is crazy = there's a very long line"
+    },
+    {
+     "who": "Ben",
+     "en": "Let's just order Thai [and] eat at home."
+    },
+    {
+     "who": "Mint",
+     "en": "Deal. I had a huge lunch, [yet] I'm starving too.",
+     "th": "Deal = OK, agreed"
+    }
+   ]
+  },
+  "picture": {
+   "diagram": {
+    "type": "cards",
+    "items": [
+     {
+      "h": "A [and] B",
+      "p": "Add one more thing, in the same direction",
+      "at": 0
+     },
+     {
+      "h": "A [but] B · A [yet] B",
+      "p": "A twist, going the other way / yet = even so, still",
+      "at": 1
+     },
+     {
+      "h": "A [or] B",
+      "p": "Choose one, or 'if not, then...'",
+      "at": 2
+     },
+     {
+      "h": "A, [so] B",
+      "p": "A is the cause, B is the result",
+      "at": 3
+     },
+     {
+      "h": "not A, [nor] B",
+      "p": "One more negative. The helping verb jumps forward, like a question.",
+      "at": 4
+     },
+     {
+      "h": "A, + linker + B",
+      "p": "Two full sentences: put a comma before the linker",
+      "at": 5
+     }
+    ]
+   },
+   "steps": [
+    "[and] adds the second idea after the first. Same direction.",
+    "[but] turns the wheel. The two sides go opposite ways. [yet] is a surprised twist: even though A, still B. It sounds more written.",
+    "[or] is a fork in the road. Pick one. It can also warn about a bad result: Hurry, or we'll be late.",
+    "[so] means the first side is the cause and the second is the result. I'm starving, so anywhere is fine.",
+    "[nor] continues a negative sentence, and the helping verb jumps in front of the subject. You see it mostly in writing.",
+    "If both sides are full sentences, put a comma before the linker. If it joins just two words (tea and coffee), no comma."
+   ]
+  },
+  "contrast": [
+   {
+    "a": "It was raining, [so] we stayed in.",
+    "af": "**Cause, then result.** It rained, so we stayed home.",
+    "b": "It was raining, [but] we went out.",
+    "bf": "**A twist.** It rained, and we still went out."
+   },
+   {
+    "a": "Hurry up, [or] we'll miss the train.",
+    "af": "**If not...** a bad result if you don't",
+    "b": "Hurry up, [and] we'll catch the train.",
+    "bf": "**If you do,** a good result follows"
+   },
+   {
+    "a": "It's cheap, [but] it works well.",
+    "af": "**Normal spoken English**",
+    "b": "It's cheap, [yet] it works well.",
+    "bf": "**A surprised twist.** Sounds more written."
+   }
+  ],
+  "notice": {
+   "examples": [
+    {
+     "en": "I tried calling, [but] nobody picked up.",
+     "th": "picked up = answered the phone"
+    },
+    {
+     "en": "Do you want to walk [or] grab a taxi?",
+     "th": "grab a taxi = take a taxi"
+    },
+    {
+     "en": "The Wi-Fi was down, [so] I worked from a café.",
+     "th": "was down = wasn't working"
+    },
+    {
+     "en": "We need milk, eggs, [and] bread."
+    },
+    {
+     "en": "He didn't apologize, [nor] did he explain."
+    }
+   ],
+   "form": [
+    {
+     "label": "two words: no comma",
+     "pattern": "tea [and] coffee · now [or] later"
+    },
+    {
+     "label": "two sentences: comma first",
+     "pattern": "I called, [but] she didn't answer."
+    },
+    {
+     "label": "a list of three or more",
+     "pattern": "bread, eggs, [and] milk"
+    },
+    {
+     "label": "nor + helping verb + subject",
+     "pattern": "I can't swim, [nor] can he."
+    }
+   ],
+   "tip": "Because both sides weigh the same, these linkers always stay in the middle. You can't move them to the front of the first sentence the way you can with because or although."
+  },
+  "traps": [
+   {
+    "wrong": "Although it was late, but we kept working.",
+    "right": "It was late, [but] we kept working.",
+    "why": "Thai can say 'although ... but ...', but English uses only one: although or but."
+   },
+   {
+    "wrong": "Because I was tired, so I went home.",
+    "right": "I was tired, [so] I went home.",
+    "why": "Thai says 'because ... so ...'. In English, use only because or so, not both."
+   },
+   {
+    "wrong": "I don't like coffee, nor I like tea.",
+    "right": "I don't like coffee, [nor do I] like tea.",
+    "why": "After nor, the helping verb must jump in front of the subject, like a question."
+   }
+  ],
+  "practice": [
+   {
+    "type": "choose",
+    "q": "Say the shop was closed, and that's why you went home.",
+    "options": [
+     "The shop was closed, but we went home.",
+     "The shop was closed, so we went home.",
+     "The shop was closed, or we went home."
+    ],
+    "answer": 1,
+    "why": "The closed shop is the cause, going home is the result. Use so."
+   },
+   {
+    "type": "feel",
+    "en": "Leave now, or you'll be late.",
+    "options": [
+     "Leave now. If you don't, you'll be late.",
+     "Leave now or be late, your choice",
+     "Leave now and you'll still be late"
+    ],
+    "answer": 0,
+    "why": "or after a command = if not, something bad will happen"
+   },
+   {
+    "type": "build",
+    "q": "Say you phoned him, but he didn't pick up.",
+    "words": [
+     "I",
+     "called",
+     "but",
+     "he",
+     "didn't",
+     "answer"
+    ],
+    "answer": "I called, but he didn't answer.",
+    "why": "Two sentences with a twist: use but, with a comma before it."
+   },
+   {
+    "type": "choose",
+    "q": "Let a guest pick one: tea or coffee.",
+    "options": [
+     "Would you like tea and coffee?",
+     "Would you like tea so coffee?",
+     "Would you like tea or coffee?"
+    ],
+    "answer": 2,
+    "why": "Choose one: use or. (and means both.)"
+   },
+   {
+    "type": "feel",
+    "en": "He's rich, yet he lives very simply.",
+    "options": [
+     "He's rich, so he lives simply",
+     "He's rich, but surprisingly he lives simply",
+     "He's either rich or he lives simply"
+    ],
+    "answer": 1,
+    "why": "yet = a surprised twist. Even though he's rich, he lives simply."
+   },
+   {
+    "type": "choose",
+    "q": "Say, in a fairly formal way, that you didn't like the movie and your friend didn't either.",
+    "options": [
+     "I didn't like the movie, nor did my friend.",
+     "I didn't like the movie, nor my friend did.",
+     "I didn't like the movie, or did my friend."
+    ],
+    "answer": 0,
+    "why": "nor + helping verb + subject"
+   },
+   {
+    "type": "build",
+    "q": "List what you bought: bread, eggs and milk.",
+    "words": [
+     "we",
+     "bought",
+     "bread",
+     "eggs",
+     "and",
+     "milk"
+    ],
+    "answer": "We bought bread, eggs, and milk.",
+    "why": "A list of three: commas, and and before the last item."
+   }
+  ]
+ },
+ {
+  "id": "s7-24",
+  "title": "Subordinating conjunctions",
+  "th": "The main clause stands alone; the other clause hangs on it to give a reason, a time or a purpose",
+  "core": "**A subordinate clause hangs on the main clause.** It can't stand alone ('Because I was tired.' feels unfinished). The linker shows why it's hanging there: a reason (because), a twist (although), a purpose (so that), or a time (when, while, as soon as).",
+  "scene": {
+   "where": "Friday evening at the office. Aom and Nick haven't gone home yet.",
+   "lines": [
+    {
+     "who": "Aom",
+     "en": "Are you staying late?"
+    },
+    {
+     "who": "Nick",
+     "en": "No, I'm leaving [as soon as] I finish this email."
+    },
+    {
+     "who": "Aom",
+     "en": "Lucky you. I'm stuck here [because] the client moved the deadline.",
+     "th": "stuck here = I can't leave"
+    },
+    {
+     "who": "Nick",
+     "en": "Seriously? [Even though] it's Friday?"
+    },
+    {
+     "who": "Aom",
+     "en": "Yep. I'm making coffee [so that] I can stay awake."
+    }
+   ]
+  },
+  "picture": {
+   "diagram": {
+    "type": "morph",
+    "rows": [
+     {
+      "s": "I left early .",
+      "note": "main clause: stands alone"
+     },
+     {
+      "s": "I left early *because the traffic was bad .",
+      "note": "because adds a reason"
+     },
+     {
+      "s": "*Because the traffic was bad , I left early .",
+      "note": "moved to the front: comma"
+     },
+     {
+      "s": "I left early *so_that I could catch the train .",
+      "note": "so that = in order to"
+     },
+     {
+      "s": "*Although I left early , I was still late .",
+      "note": "although = a twist"
+     },
+     {
+      "s": "I'll call you *when I *get home .",
+      "note": "when + present for future"
+     }
+    ]
+   },
+   "steps": [
+    "Start with a main clause that can stand on its own.",
+    "[because] hangs a reason at the end. No comma, because it's an extra part that flows on smoothly.",
+    "The subordinate clause can move to the front. The whole chunk moves together, then a comma shows where the hanging part ends.",
+    "[so that] hangs a purpose. It's often followed by can/could. If the subject is the same, you can use to + verb instead: to catch the train.",
+    "[although] hangs something that makes you expect a different result, but the result twists.",
+    "[when] and as soon as set a future time, but the main clause already shows the future. So the subordinate clause uses the present simple, with no extra will."
+   ]
+  },
+  "contrast": [
+   {
+    "a": "I'll call you [when] I get home.",
+    "af": "**I'm sure I'll get home.** It just gives the timing.",
+    "b": "I'll call you [if] I get home early.",
+    "bf": "**Not sure** I'll be early. It's a condition."
+   },
+   {
+    "a": "Call me [when] you land.",
+    "af": "**At the time** you land",
+    "b": "Call me [as soon as] you land.",
+    "bf": "**Right after** you land. Don't wait."
+   },
+   {
+    "a": "I went [because] I wanted to see her.",
+    "af": "**The reason** I went",
+    "b": "I went [although] I was exhausted.",
+    "bf": "**I went anyway,** even though I was very tired. A twist."
+   },
+   {
+    "a": "I saved money [so that] I could travel.",
+    "af": "**A full clause follows,** with a subject and a verb",
+    "b": "I saved money [to] travel.",
+    "bf": "**Shorter.** Use it when the subject is the same person."
+   }
+  ],
+  "notice": {
+   "examples": [
+    {
+     "en": "I'll send it [as soon as] I'm done."
+    },
+    {
+     "en": "She listens to podcasts [while] she cooks."
+    },
+    {
+     "en": "[Even though] he's the boss, he's really easygoing.",
+     "th": "easygoing = relaxed and easy to work with"
+    },
+    {
+     "en": "Speak up [so that] everyone can hear you.",
+     "th": "Speak up = speak louder"
+    },
+    {
+     "en": "I took a cab [because] it was pouring.",
+     "th": "pouring = raining very hard"
+    }
+   ],
+   "form": [
+    {
+     "label": "purpose",
+     "pattern": "[so that] + clause · (in order) [to] + verb"
+    },
+    {
+     "label": "reason / twist",
+     "pattern": "[because] · [although] · [even though]"
+    },
+    {
+     "label": "time (+ present for future)",
+     "pattern": "[when] · [while] · [as soon as] I get there"
+    },
+    {
+     "label": "at the start = add a comma",
+     "pattern": "[When] I get home, I'll call."
+    }
+   ],
+   "tip": "Why when + present? The main clause (I'll call) already shows the future. The subordinate clause only points to a time. English doesn't mark the future twice."
+  },
+  "traps": [
+   {
+    "wrong": "I'll call you when I will arrive.",
+    "right": "I'll call you when I [arrive].",
+    "why": "After when and as soon as, use the present simple, even for the future."
+   },
+   {
+    "wrong": "Although it rained, but we played.",
+    "right": "[Although] it rained, we played.",
+    "why": "You can't use although and but together. Pick one."
+   },
+   {
+    "wrong": "I study hard for pass the exam.",
+    "right": "I study hard [to pass] the exam.",
+    "why": "For a purpose, use to + verb, not for + verb."
+   }
+  ],
+  "practice": [
+   {
+    "type": "choose",
+    "q": "Say you'll send a message when you arrive.",
+    "options": [
+     "I'll text you when I'll get there.",
+     "I'll text you when I get there.",
+     "I'll text you when I got there."
+    ],
+    "answer": 1,
+    "why": "After when, use the present simple, even for the future."
+   },
+   {
+    "type": "feel",
+    "en": "Even though it was expensive, we bought it.",
+    "options": [
+     "It was expensive, so we bought it",
+     "It was expensive, so we didn't buy it",
+     "We bought it even though it was expensive"
+    ],
+    "answer": 2,
+    "why": "even though = a twist. The result goes against what you'd expect."
+   },
+   {
+    "type": "build",
+    "q": "Say she left early to avoid the traffic.",
+    "words": [
+     "she",
+     "left",
+     "early",
+     "to",
+     "avoid",
+     "traffic"
+    ],
+    "answer": "She left early to avoid traffic.",
+    "why": "Same subject: use to + verb for the purpose."
+   },
+   {
+    "type": "choose",
+    "q": "Say you used your phone during the time you were waiting.",
+    "options": [
+     "I played on my phone while I waited.",
+     "I played on my phone as soon as I waited.",
+     "I played on my phone although I waited."
+    ],
+    "answer": 0,
+    "why": "while = two things happening at the same time"
+   },
+   {
+    "type": "feel",
+    "en": "I'll start as soon as you send the files.",
+    "options": [
+     "I'll start some day after I get the files",
+     "The moment I get the files, I'll start",
+     "I'll start before I get the files"
+    ],
+    "answer": 1,
+    "why": "as soon as = right at the moment that"
+   },
+   {
+    "type": "choose",
+    "q": "Say you set an alarm so you won't sleep too long.",
+    "options": [
+     "I set an alarm because I don't oversleep.",
+     "I set an alarm so that I don't oversleep.",
+     "I set an alarm although I don't oversleep."
+    ],
+    "answer": 1,
+    "why": "so that = in order to. It shows the purpose."
+   },
+   {
+    "type": "build",
+    "q": "Say you stayed home because of the rain.",
+    "words": [
+     "we",
+     "stayed",
+     "home",
+     "because",
+     "it",
+     "was",
+     "raining"
+    ],
+    "answer": "We stayed home because it was raining.",
+    "why": "because + a reason clause, hanging at the end with no comma"
+   }
+  ]
+ },
+ {
+  "id": "s7-25",
+  "title": "More linking words",
+  "th": "The same relationship comes in a formal set and a casual set",
+  "core": "**There are only a few ways two ideas can relate** (a twist, a result, adding more, a reason, a comparison). Each one has **a formal set** for emails and reports and **a casual set** for talking and chatting. Choose based on who you're talking to.",
+  "scene": {
+   "where": "Pim writes an email to a client, then chats about the same thing with Jo, a teammate.",
+   "lines": [
+    {
+     "who": "Pim (email)",
+     "en": "The system is stable. [However], we found two minor issues."
+    },
+    {
+     "who": "Pim (email)",
+     "en": "[As a result], the launch will move to May 12."
+    },
+    {
+     "who": "Pim (chat)",
+     "en": "System's fine. Two small bugs, [though]."
+    },
+    {
+     "who": "Pim (chat)",
+     "en": "[So] launch is pushed to the 12th. [Plus] they want a demo.",
+     "th": "pushed to = moved later to"
+    },
+    {
+     "who": "Jo",
+     "en": "Ugh. [Still], better than launching something broken."
+    }
+   ]
+  },
+  "picture": {
+   "diagram": {
+    "type": "cards",
+    "items": [
+     {
+      "h": "Twist: [however] / [though]",
+      "p": "Formal: however, nevertheless · Casual: though, still",
+      "at": 0
+     },
+     {
+      "h": "Result: [therefore] / [so]",
+      "p": "Formal: therefore, as a result · Casual: so",
+      "at": 1
+     },
+     {
+      "h": "Adding: [furthermore] / [plus]",
+      "p": "Formal: furthermore, in addition · Casual: plus, also",
+      "at": 2
+     },
+     {
+      "h": "Reason: [due to] / [because of]",
+      "p": "Formal: due to, owing to + noun · Casual: because of, since",
+      "at": 3
+     },
+     {
+      "h": "Comparing: [whereas] / [same with]",
+      "p": "Formal: whereas, similarly, likewise · Casual: same with, it's like",
+      "at": 4
+     }
+    ]
+   },
+   "steps": [
+    "Twist: in the email, Pim starts a new sentence with [However]. In the chat, she uses [though] at the end. Same meaning, different level of language.",
+    "Result: [therefore] and as a result sound like a report. In real life, people say [so] almost every time.",
+    "Adding: [furthermore] is for serious writing. [plus] is the friendly way to say 'and also'.",
+    "Reason: [due to] is followed by a noun (due to the rain), not a sentence.",
+    "Comparing: [whereas] puts two different things side by side. similarly says they're alike. The rule: one relationship, and you pick the word for your listener."
+   ]
+  },
+  "contrast": [
+   {
+    "a": "The plan is good. [However], it's expensive.",
+    "af": "**Formal.** For emails or reports.",
+    "b": "The plan is good. It's expensive, [though].",
+    "bf": "**Spoken.** though can go at the end."
+   },
+   {
+    "a": "Sales dropped. [Therefore], we cut costs.",
+    "af": "**Formal.** Stiff, like a report.",
+    "b": "Sales dropped, [so] we cut costs.",
+    "bf": "**General.** Works almost anywhere."
+   },
+   {
+    "a": "[Furthermore], the price is lower.",
+    "af": "**Formal.** Adds a point in writing.",
+    "b": "[Plus], it's cheaper.",
+    "bf": "**Friendly.** 'And it's cheaper, too.'"
+   }
+  ],
+  "notice": {
+   "examples": [
+    {
+     "en": "The results were positive. [Nevertheless], we need more data."
+    },
+    {
+     "en": "The event was canceled [due to] the storm."
+    },
+    {
+     "en": "I liked the hotel. The location wasn't great, [though]."
+    },
+    {
+     "en": "Team A works remotely, [whereas] Team B is in the office."
+    },
+    {
+     "en": "The place is cozy. [Plus], the coffee's great."
+    }
+   ],
+   "form": [
+    {
+     "label": "twist",
+     "pattern": "[however] · nevertheless / [though] · still"
+    },
+    {
+     "label": "result",
+     "pattern": "[therefore] · as a result / [so]"
+    },
+    {
+     "label": "adding",
+     "pattern": "[furthermore] · in addition / [plus] · also"
+    },
+    {
+     "label": "reason / comparing",
+     "pattern": "[due to] + noun · [whereas] + clause"
+    }
+   ],
+   "tip": "however and therefore link 'between sentences', not inside one. So they start a new sentence and take a comma after them. so and but stay inside one sentence, with a comma before them."
+  },
+  "traps": [
+   {
+    "wrong": "I was tired, however I finished it.",
+    "right": "I was tired. [However], I finished it.",
+    "why": "however can't join two sentences with just a comma. Start a new sentence, or put ; before it."
+   },
+   {
+    "wrong": "Due to it rained, we stayed in.",
+    "right": "[Due to] the rain, we stayed in.",
+    "why": "due to is followed by a noun. For a full clause, use because."
+   },
+   {
+    "wrong": "Hey, furthermore, I'm bringing snacks.",
+    "right": "Oh, [and] I'm bringing snacks.",
+    "why": "furthermore is too stiff for a chat or casual talk. It sounds like reading a report."
+   }
+  ],
+  "practice": [
+   {
+    "type": "choose",
+    "q": "In a report: sales went down, and because of that the budget was cut.",
+    "options": [
+     "Sales fell. Therefore, we reduced the budget.",
+     "Sales fell. Plus, we reduced the budget.",
+     "Sales fell. Though, we reduced the budget."
+    ],
+    "answer": 0,
+    "why": "A result in formal writing: use therefore."
+   },
+   {
+    "type": "feel",
+    "en": "Nice place. A bit noisy, though.",
+    "options": [
+     "A formal complaint",
+     "Praise with one small complaint, in casual speech",
+     "Full praise, no complaints"
+    ],
+    "answer": 1,
+    "why": "though at the end = a soft, casual twist"
+   },
+   {
+    "type": "choose",
+    "q": "Chatting with a friend: this place is cheap, and it's tasty too.",
+    "options": [
+     "It's cheap. Furthermore, it's tasty.",
+     "It's cheap. Nevertheless, it's tasty.",
+     "It's cheap, plus it's tasty."
+    ],
+    "answer": 2,
+    "why": "plus = and also. It's friendly, good for a chat."
+   },
+   {
+    "type": "build",
+    "q": "Say that even so, you had a lot of fun.",
+    "words": [
+     "still",
+     "we",
+     "had",
+     "a",
+     "great",
+     "time"
+    ],
+    "answer": "Still, we had a great time.",
+    "why": "Still at the start = even so. A casual twist."
+   },
+   {
+    "type": "feel",
+    "en": "The first option is cheaper, whereas the second is faster.",
+    "options": [
+     "The two options are the same",
+     "It puts the differences side by side: the first is cheap, the second is fast",
+     "The second is a result of the first"
+    ],
+    "answer": 1,
+    "why": "whereas = compares to show a difference"
+   },
+   {
+    "type": "choose",
+    "q": "An email saying the flight was canceled because of the weather.",
+    "options": [
+     "The flight was canceled due to the weather was bad.",
+     "The flight was canceled due to bad weather.",
+     "The flight was canceled plus bad weather."
+    ],
+    "answer": 1,
+    "why": "due to + noun (bad weather)"
+   },
+   {
+    "type": "build",
+    "q": "Say formally that the cost is still high anyway.",
+    "words": [
+     "however",
+     "the",
+     "cost",
+     "is",
+     "still",
+     "high"
+    ],
+    "answer": "However, the cost is still high.",
+    "why": "However starts a new sentence and takes a comma."
+   }
+  ]
+ },
+ {
+  "id": "s7-26",
+  "title": "Linking words overview",
+  "th": "Ask yourself one question: do these two ideas weigh the same?",
+  "core": "**Linkers come in two families.** If the two ideas **weigh the same**, use a coordinating one (and, but, so, or) in the middle. If one side **only explains the other** (why, when, even though), use a subordinating one (because, when, although), which can move to the front.",
+  "scene": {
+   "where": "Tae asks Ally to check a sentence in an email before sending it.",
+   "lines": [
+    {
+     "who": "Tae",
+     "en": "Can you check this? 'I missed the meeting, because I was sick.'"
+    },
+    {
+     "who": "Ally",
+     "en": "Drop the comma. When [because] comes second, you don't need one.",
+     "th": "Drop = remove"
+    },
+    {
+     "who": "Tae",
+     "en": "What if I start with it?"
+    },
+    {
+     "who": "Ally",
+     "en": "Then add one. '[Because] I was sick, I missed the meeting.'"
+    },
+    {
+     "who": "Tae",
+     "en": "And with but?"
+    },
+    {
+     "who": "Ally",
+     "en": "Comma before it. 'I tried, [but] I couldn't join.'"
+    }
+   ]
+  },
+  "picture": {
+   "diagram": {
+    "type": "morph",
+    "rows": [
+     {
+      "s": "She was sick . She stayed home .",
+      "note": "two separate sentences"
+     },
+     {
+      "s": "She was sick , *so she stayed home .",
+      "note": "equal sides: comma before so"
+     },
+     {
+      "s": "She stayed home *because she was sick .",
+      "note": "hanging at the end: no comma"
+     },
+     {
+      "s": "*Because she was sick , she stayed home .",
+      "note": "moved to the front: comma"
+     },
+     {
+      "s": "She was sick *and stayed home .",
+      "note": "same subject: no comma"
+     }
+    ]
+   },
+   "steps": [
+    "Two ideas stand apart. We don't know yet how they connect.",
+    "[so] sits in the middle. Both sides weigh the same: cause, then result. Put a comma before so, because both sides are full sentences.",
+    "[because] turns 'she was sick' into just a reason hanging on. The main idea is 'she stayed home'. Hanging at the end, it needs no comma.",
+    "The subordinate clause can move to the front as one chunk, then a comma shows where it ends. The and/but/so group can't do this.",
+    "If the subject is the same person, you can drop the second subject, and then you don't need a comma."
+   ]
+  },
+  "contrast": [
+   {
+    "a": "I was tired, [so] I left.",
+    "af": "**Equal sides.** Telling cause, then result.",
+    "b": "I left [because] I was tired.",
+    "bf": "**The main idea is 'I left'.** The reason hangs on."
+   },
+   {
+    "a": "[Although] it's small, I love it.",
+    "af": "**Set up the condition first,** then give the main point.",
+    "b": "It's small, [but] I love it.",
+    "bf": "**Say it straight,** like normal talk."
+   },
+   {
+    "a": "He called [and] left a message.",
+    "af": "**One subject.** No comma.",
+    "b": "He called, [and] I picked up.",
+    "bf": "**Different subjects.** Comma before and."
+   }
+  ],
+  "notice": {
+   "examples": [
+    {
+     "en": "It's getting late, [so] let's wrap up.",
+     "th": "wrap up = finish"
+    },
+    {
+     "en": "Let's leave [before] the traffic gets bad."
+    },
+    {
+     "en": "[If] you need anything, just ask."
+    },
+    {
+     "en": "She's new, [but] she already knows everyone."
+    },
+    {
+     "en": "[While] you were out, your mom called.",
+     "th": "out = not at home"
+    }
+   ],
+   "form": [
+    {
+     "label": "coordinating (FANBOYS)",
+     "pattern": "for · [and] · nor · [but] · or · yet · so"
+    },
+    {
+     "label": "clause, + coordinating + clause",
+     "pattern": "It's late, [so] let's go."
+    },
+    {
+     "label": "main + subordinate (no comma)",
+     "pattern": "Let's go [before] it rains."
+    },
+    {
+     "label": "subordinate, + main",
+     "pattern": "[Before] it rains, let's go."
+    }
+   ],
+   "tip": "A simple test: move the linker to the front of the first idea. If it still works and makes sense (Because..., When..., Although...), it's subordinating. If it doesn't (a hanging So... or But... at the front), it's coordinating."
+  },
+  "traps": [
+   {
+    "wrong": "Because I was late.",
+    "right": "I took a taxi [because] I was late.",
+    "why": "In writing, a subordinate clause can't stand alone. It needs a main clause. (As a spoken answer to a question, it's fine.)"
+   },
+   {
+    "wrong": "I was hungry so, I ate.",
+    "right": "I was hungry, [so] I ate.",
+    "why": "The comma goes before the linker, not after it."
+   },
+   {
+    "wrong": "She is smart, she is kind.",
+    "right": "She's smart, [and] she's kind.",
+    "why": "You can't join two full sentences with only a comma. Add a linker, or use a period."
+   }
+  ],
+  "practice": [
+   {
+    "type": "choose",
+    "q": "Pick the sentence with the comma in the right place.",
+    "options": [
+     "I studied hard, so I passed.",
+     "I studied hard so, I passed.",
+     "I studied, hard so I passed."
+    ],
+    "answer": 0,
+    "why": "The comma goes before so when it joins two full sentences."
+   },
+   {
+    "type": "feel",
+    "en": "Although the hotel was old, the staff were great.",
+    "options": [
+     "The hotel was old, so the staff were great",
+     "The hotel was old and the staff were bad too",
+     "The main point is that the staff were great. The old hotel is just a side note."
+    ],
+    "answer": 2,
+    "why": "The main clause is the staff were great. although hangs the side condition on it."
+   },
+   {
+    "type": "choose",
+    "q": "Pick the correct sentence for an email.",
+    "options": [
+     "We left early. Because it was raining.",
+     "We left early because it was raining.",
+     "We left early, because, it was raining."
+    ],
+    "answer": 1,
+    "why": "because can hang at the end of the main clause, with no comma."
+   },
+   {
+    "type": "build",
+    "q": "Ask someone to phone you if they have time.",
+    "words": [
+     "if",
+     "you're",
+     "free",
+     "give",
+     "me",
+     "a",
+     "call"
+    ],
+    "answer": "If you're free, give me a call.",
+    "why": "The if clause is at the front, so a comma follows it."
+   },
+   {
+    "type": "feel",
+    "en": "I'm tired, but I'll come.",
+    "options": [
+     "Tired, but coming. Both ideas weigh the same.",
+     "Tired, so not coming",
+     "Coming because I'm tired"
+    ],
+    "answer": 0,
+    "why": "but puts two equal sides together with a twist."
+   },
+   {
+    "type": "choose",
+    "q": "Join with a twist: he doesn't like spicy food / he ordered tom yum.",
+    "options": [
+     "He doesn't like spicy food, so he ordered tom yum.",
+     "He doesn't like spicy food, yet he ordered tom yum.",
+     "He doesn't like spicy food, or he ordered tom yum."
+    ],
+    "answer": 1,
+    "why": "yet = a surprised twist"
+   },
+   {
+    "type": "build",
+    "q": "Say the meeting began once the boss got there.",
+    "words": [
+     "when",
+     "the",
+     "boss",
+     "arrived",
+     "we",
+     "started",
+     "the",
+     "meeting"
+    ],
+    "answer": "When the boss arrived, we started the meeting.",
+    "why": "The when clause is at the front, so put a comma before the main clause."
+   }
+  ]
+ },
+ {
+  "id": "s7-check",
+  "kind": "check",
+  "title": "Native Check: Describing & Connecting",
+  "th": "Check if you see describing and linking words the way native speakers do",
+  "core": "Don't guess from rules. Picture it first: are you saying which one, or just adding extra info? Where is the level on the line? Is it a point, a surface or a box? And do the two ideas weigh the same?",
+  "practice": [
+   {
+    "type": "choose",
+    "q": "You have many friends. You're talking about the one who works at a bank.",
+    "options": [
+     "My friend, who works at a bank, is coming.",
+     "The friend who works at a bank is coming.",
+     "The friend which works at a bank is coming."
+    ],
+    "answer": 1,
+    "why": "To say which one, use a defining clause with no commas. For people, use who."
+   },
+   {
+    "type": "feel",
+    "en": "My brother, who lives in Osaka, is visiting next week.",
+    "options": [
+     "I have several brothers. The one in Osaka is coming.",
+     "I have one brother. Osaka is just extra info.",
+     "My brother is moving to Osaka."
+    ],
+    "answer": 1,
+    "why": "Commas around it = extra info. It doesn't say which one."
+   },
+   {
+    "type": "choose",
+    "q": "Tell a guest they can sit in any seat.",
+    "options": [
+     "Sit wherever you like.",
+     "Sit whatever you like.",
+     "Sit however you like."
+    ],
+    "answer": 0,
+    "why": "wherever = any place"
+   },
+   {
+    "type": "feel",
+    "en": "The movie was absolutely terrible.",
+    "options": [
+     "The movie wasn't very good",
+     "The movie was really good",
+     "The movie was extremely bad. absolutely boosts a word that is already strong."
+    ],
+    "answer": 2,
+    "why": "terrible is an extreme word, so you boost it with absolutely, not very."
+   },
+   {
+    "type": "choose",
+    "q": "Say that practicing more makes you better.",
+    "options": [
+     "More you practice, better you get.",
+     "The more you practice, the better you get.",
+     "The most you practice, the best you get."
+    ],
+    "answer": 1,
+    "why": "the + comparative, the + comparative = the more..., the more..."
+   },
+   {
+    "type": "choose",
+    "q": "Say this room is smaller than your old one.",
+    "options": [
+     "This room isn't as big as my old one.",
+     "This room isn't so big than my old one.",
+     "This room isn't as bigger as my old one."
+    ],
+    "answer": 0,
+    "why": "as + plain adjective + as"
+   },
+   {
+    "type": "build",
+    "q": "Say no café around here is better than this one.",
+    "words": [
+     "this",
+     "is",
+     "the",
+     "best",
+     "café",
+     "in",
+     "the",
+     "area"
+    ],
+    "answer": "This is the best café in the area.",
+    "why": "the best + an area uses in."
+   },
+   {
+    "type": "feel",
+    "en": "It was such a long day.",
+    "options": [
+     "It was a really long day, and I'm very tired",
+     "It was a little long",
+     "The day went by fast"
+    ],
+    "answer": 0,
+    "why": "such + a + adjective + noun = boosts the feeling of the whole chunk"
+   },
+   {
+    "type": "choose",
+    "q": "Say he's not old enough to watch this movie.",
+    "options": [
+     "He's young enough to watch this.",
+     "He's very young for watch this.",
+     "He's too young to watch this."
+    ],
+    "answer": 2,
+    "why": "too + adjective + to = past the line, so he can't"
+   },
+   {
+    "type": "choose",
+    "q": "Meet a friend at the cinema, on Friday, at 7 p.m.",
+    "options": [
+     "Meet me in the cinema at Friday on 7.",
+     "Meet me at the cinema on Friday at 7.",
+     "Meet me on the cinema in Friday at 7."
+    ],
+    "answer": 1,
+    "why": "at = meeting point / on = day / at = clock time"
+   },
+   {
+    "type": "feel",
+    "en": "I haven't finished yet.",
+    "options": [
+     "Not finished, but I expect to finish",
+     "Already finished",
+     "I won't finish it"
+    ],
+    "answer": 0,
+    "why": "yet = not at that point, but waiting for it"
+   },
+   {
+    "type": "build",
+    "q": "Promise to call the moment you get home.",
+    "words": [
+     "I'll",
+     "call",
+     "you",
+     "as",
+     "soon",
+     "as",
+     "I",
+     "get",
+     "home"
+    ],
+    "answer": "I'll call you as soon as I get home.",
+    "why": "as soon as + present simple, even for the future"
+   }
+  ]
+ }
+]

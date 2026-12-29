@@ -1,0 +1,3407 @@
+[
+ {
+  "id": "s7-14",
+  "title": "Adverbs of time",
+  "th": "หมุดเล็กๆ รอบเส้น 'ตอนนี้': just, about to, already, yet, still",
+  "core": "**คำพวกนี้คือหมุดที่ปักใกล้เส้น 'ตอนนี้'** [just] = เพิ่งผ่านไปนิดเดียว, [about to] = อีกนิดเดียวจะเกิด, already = เกิดแล้ว (เร็วกว่าที่คิด), yet = ยังไม่ถึง (แต่รออยู่), still = ลากต่อมาถึงตอนนี้",
+  "scene": {
+   "where": "ห้องประชุมออนไลน์ อีกห้านาทีจะเริ่มคุยกับลูกค้า",
+   "lines": [
+    {
+     "who": "Mai",
+     "en": "Has the client [already] joined the call?",
+     "th": "ลูกค้าเข้าคอลแล้วเหรอ"
+    },
+    {
+     "who": "Jay",
+     "en": "Not [yet]. I['ve just] sent them the link.",
+     "th": "ยัง เพิ่งส่งลิงก์ไปเมื่อกี้"
+    },
+    {
+     "who": "Mai",
+     "en": "Are you [still] fixing the slides?",
+     "th": "ยังแก้สไลด์อยู่อีกเหรอ"
+    },
+    {
+     "who": "Jay",
+     "en": "Almost done. I'm [about to] share my screen.",
+     "th": "ใกล้เสร็จแล้ว กำลังจะแชร์จอ"
+    }
+   ]
+  },
+  "picture": {
+   "diagram": {
+    "type": "timeline",
+    "axis": {
+     "left": "อดีต",
+     "right": "อนาคต",
+     "now": "ตอนนี้"
+    },
+    "items": [
+     {
+      "k": "point",
+      "t": -0.08,
+      "label": "just sent the link",
+      "row": 0,
+      "at": 0
+     },
+     {
+      "k": "point",
+      "t": 0.1,
+      "label": "about to share",
+      "tone": "ink",
+      "row": 1,
+      "at": 1
+     },
+     {
+      "k": "point",
+      "t": -0.4,
+      "label": "already joined?",
+      "note": "เร็วกว่าที่คิด",
+      "row": 2,
+      "at": 2
+     },
+     {
+      "k": "arrow",
+      "from": -0.7,
+      "to": 0,
+      "label": "not yet",
+      "tone": "muted",
+      "row": 0,
+      "at": 3
+     },
+     {
+      "k": "state",
+      "from": -0.6,
+      "to": 0.3,
+      "label": "still fixing",
+      "tone": "ink",
+      "row": 1,
+      "at": 4
+     }
+    ]
+   },
+   "steps": [
+    "[just] คือหมุดที่อยู่ติดเส้น 'ตอนนี้' ด้านอดีต เพิ่งเกิด ยังอุ่นๆ อยู่",
+    "[about to] คือหมุดติดเส้น 'ตอนนี้' ด้านอนาคต อีกแป๊บเดียวจะเกิด มือจ่ออยู่ที่ปุ่มแล้ว",
+    "[already] คือเกิดไปแล้ว และมักมีความรู้สึกว่า 'เร็วกว่าที่คิด' แฝงอยู่ Mai จึงถามด้วยความแปลกใจ",
+    "[yet] คือลูกศรที่วิ่งมาถึง 'ตอนนี้' แต่ยังไม่เจอเหตุการณ์ คาดว่าจะเกิด แค่ยังไม่ถึง จึงอยู่ในประโยคปฏิเสธและคำถาม",
+    "[still] คือแถบที่เริ่มในอดีตแล้วยังไม่หลุดจากตอนนี้ มักมีความรู้สึก 'ยังอยู่อีกเหรอ' ปนอยู่"
+   ]
+  },
+  "contrast": [
+   {
+    "a": "I['ve just] eaten.",
+    "af": "**เพิ่งกินเสร็จเมื่อกี้** ยังอิ่มอยู่",
+    "b": "I['m about to] eat.",
+    "bf": "**อีกแป๊บเดียวจะกิน** จานวางอยู่ตรงหน้าแล้ว"
+   },
+   {
+    "a": "Have you finished [yet]?",
+    "af": "**ถามเฉยๆ** ว่าถึงจุดนั้นหรือยัง",
+    "b": "Have you [already] finished?",
+    "bf": "**แปลกใจ** เสร็จเร็วกว่าที่คิดไว้",
+    "tip": "already ในคำถามคือเสียงแปลกใจ yet คือแค่เช็กสถานะ"
+   },
+   {
+    "a": "She hasn't replied [yet].",
+    "af": "**กลางๆ** ยังไม่ตอบ เดี๋ยวคงตอบ",
+    "b": "She [still] hasn't replied.",
+    "bf": "**รอนานแล้ว** เริ่มหงุดหงิดหรือกังวล",
+    "tip": "still + ปฏิเสธ = รอนานเกินที่ควร"
+   }
+  ],
+  "notice": {
+   "examples": [
+    {
+     "en": "The movie['s just] started.",
+     "th": "หนังเพิ่งเริ่ม"
+    },
+    {
+     "en": "We're [about to] board. I'll text you later.",
+     "th": "กำลังจะขึ้นเครื่องแล้ว เดี๋ยวทักไปนะ"
+    },
+    {
+     "en": "I've [already] paid for lunch.",
+     "th": "จ่ายค่าข้าวไปแล้ว (ไม่ต้องจ่าย)"
+    },
+    {
+     "en": "Has the package arrived [yet]?",
+     "th": "พัสดุมาถึงหรือยัง"
+    },
+    {
+     "en": "Is it [still] raining?",
+     "th": "ฝนยังตกอยู่อีกไหม"
+    }
+   ],
+   "form": [
+    {
+     "label": "just / already: แทรกหลัง have",
+     "pattern": "I've [just] / [already] + verb ช่อง 3"
+    },
+    {
+     "label": "yet: ท้ายประโยคปฏิเสธ/คำถาม",
+     "pattern": "Not [yet]. · Have you eaten [yet]?"
+    },
+    {
+     "label": "still: ก่อนกริยาหลัก / หลัง be",
+     "pattern": "She [still] lives here · He's [still] asleep"
+    },
+    {
+     "label": "about to: มี be นำหน้า",
+     "pattern": "I'm [about to] + verb ช่อง 1"
+    }
+   ],
+   "tip": "คำพวกนี้ส่วนใหญ่ไปคู่กับ present perfect เพราะมันพูดถึงอดีตที่ยังโยงมาถึงตอนนี้ ภาษาพูดแบบอเมริกันใช้ past simple ก็ได้ เช่น I just ate"
+  },
+  "traps": [
+   {
+    "wrong": "I didn't finish already.",
+    "right": "I haven't finished [yet].",
+    "why": "'ยังไม่' ในประโยคปฏิเสธใช้ yet ไม่ใช่ already คนไทยแปลตรงจากคำว่า 'ยัง' จนสับสนบ่อย"
+   },
+   {
+    "wrong": "He doesn't come yet.",
+    "right": "He hasn't come [yet].",
+    "why": "'ยังไม่มา' คือเรื่องที่ลากจากอดีตมาถึงตอนนี้ ใช้ present perfect ไม่ใช่ present simple"
+   },
+   {
+    "wrong": "I about to leave.",
+    "right": "I['m about to] leave.",
+    "why": "about to ต้องมี am/is/are นำหน้าเสมอ"
+   }
+  ],
+  "practice": [
+   {
+    "type": "choose",
+    "q": "เพื่อนถามว่ากินข้าวหรือยัง คุณยังไม่ได้กิน",
+    "options": [
+     "Not already.",
+     "Not yet.",
+     "Not still."
+    ],
+    "answer": 1,
+    "why": "ยังไม่ถึงจุดนั้นแต่คาดว่าจะเกิด ใช้ yet"
+   },
+   {
+    "type": "feel",
+    "en": "Are you still at the office?",
+    "options": [
+     "ถามเฉยๆ ว่าอยู่ที่ไหน",
+     "แปลกใจหรือห่วงว่าดึกแล้วยังอยู่อีกเหรอ",
+     "ถามว่าจะไปออฟฟิศไหม"
+    ],
+    "answer": 1,
+    "why": "still ลากจากก่อนหน้ามาถึงตอนนี้ แฝงความรู้สึก 'ยังอยู่อีกเหรอ'"
+   },
+   {
+    "type": "build",
+    "q": "รถไฟกำลังจะออกแล้ว",
+    "words": [
+     "the",
+     "train",
+     "is",
+     "about",
+     "to",
+     "leave"
+    ],
+    "answer": "The train is about to leave.",
+    "why": "about to = อีกนิดเดียวจะเกิด ต้องมี be นำหน้า"
+   },
+   {
+    "type": "choose",
+    "q": "เพื่อนบอกว่าจะจองโต๊ะ แต่คุณจองไปตั้งแต่เมื่อวาน",
+    "options": [
+     "I'll book it yet.",
+     "I've still booked it.",
+     "I've already booked it."
+    ],
+    "answer": 2,
+    "why": "เกิดขึ้นแล้ว เร็วกว่าที่เพื่อนคิด ใช้ already"
+   },
+   {
+    "type": "feel",
+    "en": "I've just got home.",
+    "options": [
+     "ถึงบ้านเมื่อกี้นี้เอง",
+     "ถึงบ้านนานแล้ว",
+     "กำลังจะกลับบ้าน"
+    ],
+    "answer": 0,
+    "why": "just = หมุดติดเส้นตอนนี้ด้านอดีต"
+   },
+   {
+    "type": "choose",
+    "q": "ฝนตกตั้งแต่เช้า ตอนนี้ก็ยังไม่หยุด",
+    "options": [
+     "It's still raining.",
+     "It's already raining.",
+     "It's raining yet."
+    ],
+    "answer": 0,
+    "why": "เรื่องที่เริ่มก่อนและยังไม่จบ ใช้ still"
+   },
+   {
+    "type": "build",
+    "q": "ฉันยังไม่ได้ดูหนังเรื่องนั้นเลย",
+    "words": [
+     "I",
+     "haven't",
+     "seen",
+     "that",
+     "movie",
+     "yet"
+    ],
+    "answer": "I haven't seen that movie yet.",
+    "why": "ปฏิเสธ + yet ท้ายประโยค"
+   }
+  ]
+ },
+ {
+  "id": "s7-15",
+  "title": "Adverbs of frequency",
+  "th": "ไม้บรรทัดวัดความบ่อย จาก never ถึง always",
+  "core": "**คำบอกความถี่คือตำแหน่งบนไม้บรรทัด 0% ถึง 100%** ไม่ต้องจำเป็นรายการ แค่นึกภาพว่าคำนั้นอยู่ตรงไหนของเส้น แล้ววางไว้**หน้ากริยาหลัก**",
+  "scene": {
+   "where": "เพื่อนร่วมงานสองคนคุยกันตอนพักเที่ยงเรื่องออกกำลังกาย",
+   "lines": [
+    {
+     "who": "Ann",
+     "en": "[How often] do you go to the gym?",
+     "th": "ไปยิมบ่อยแค่ไหน"
+    },
+    {
+     "who": "Pete",
+     "en": "I [usually] go three times a week.",
+     "th": "ปกติไปอาทิตย์ละสามครั้ง"
+    },
+    {
+     "who": "Ann",
+     "en": "Wow. I [hardly ever] go. I'm [always] too tired after work.",
+     "th": "ว้าว ฉันแทบไม่เคยไปเลย เลิกงานทีไรเหนื่อยทุกที"
+    },
+    {
+     "who": "Pete",
+     "en": "Same, I [sometimes] skip it. But I [never] miss Saturdays.",
+     "th": "เหมือนกัน บางทีก็โดด แต่วันเสาร์ไม่เคยพลาด"
+    }
+   ]
+  },
+  "picture": {
+   "diagram": {
+    "type": "scale",
+    "left": "0% ไม่เลย",
+    "right": "100% ทุกครั้ง",
+    "title": "ความบ่อย",
+    "items": [
+     {
+      "v": 1,
+      "label": "always",
+      "note": "ทุกครั้ง",
+      "at": 0
+     },
+     {
+      "v": 0,
+      "label": "never",
+      "note": "ไม่เคยเลย",
+      "at": 0
+     },
+     {
+      "v": 0.85,
+      "label": "usually",
+      "at": 1
+     },
+     {
+      "v": 0.7,
+      "label": "often",
+      "at": 1
+     },
+     {
+      "v": 0.45,
+      "label": "sometimes",
+      "at": 2
+     },
+     {
+      "v": 0.15,
+      "label": "rarely / hardly ever",
+      "at": 3
+     },
+     {
+      "v": 0.6,
+      "label": "twice a week",
+      "note": "วลีชัดๆ ไว้ท้ายประโยค",
+      "at": 4
+     }
+    ]
+   },
+   "steps": [
+    "ปลายสองข้างก่อน: always คือทุกครั้ง never คือศูนย์",
+    "usually คือ 'ปกติจะ' ใกล้เต็มแต่ไม่ครบ ส่วน often คือบ่อย ต่ำลงมาอีกนิด",
+    "sometimes อยู่กลางๆ เกิดบ้างไม่เกิดบ้าง",
+    "rarely กับ hardly ever อยู่ใกล้ศูนย์ แทบไม่เกิด คนพูดจริงใช้ hardly ever บ่อยกว่า rarely",
+    "ตำแหน่งในประโยค: คำบนไม้บรรทัดนี้วางหน้ากริยาหลัก (I [often] cook) แต่ถ้าเป็นวลีชัดๆ อย่าง twice a week ให้ไว้ท้ายประโยค"
+   ]
+  },
+  "contrast": [
+   {
+    "a": "I [often] cook at home.",
+    "af": "**ทำบ่อย** เป็นนิสัยของฉัน",
+    "b": "I [sometimes] cook at home.",
+    "bf": "**บางครั้ง** ไม่ใช่เรื่องปกติ"
+   },
+   {
+    "a": "She [never] calls me.",
+    "af": "**ศูนย์** ไม่เคยเลย ฟังแรง",
+    "b": "She [hardly ever] calls me.",
+    "bf": "**แทบไม่เคย** มีบ้างนานๆ ครั้ง",
+    "tip": "hardly ever นุ่มกว่า never และตรงกับความจริงมากกว่า"
+   },
+   {
+    "a": "I [usually] work from home.",
+    "af": "**ปกติ** ส่วนใหญ่ แต่ไม่บอกว่าวันไหน",
+    "b": "I work from home [on Fridays].",
+    "bf": "**บอกชัด** ว่าวันไหน วลีแบบนี้ไว้ท้ายประโยค"
+   }
+  ],
+  "notice": {
+   "examples": [
+    {
+     "en": "I [always] check my email first thing.",
+     "th": "ตื่นมาเช็กอีเมลก่อนเสมอ"
+    },
+    {
+     "en": "He's [usually] the last one to leave.",
+     "th": "ปกติเขาเป็นคนสุดท้ายที่กลับ"
+    },
+    {
+     "en": "We [rarely] eat out during the week.",
+     "th": "วันธรรมดาเราแทบไม่กินข้าวนอกบ้าน"
+    },
+    {
+     "en": "My cat [never] sleeps on her own bed.",
+     "th": "แมวฉันไม่เคยนอนบนที่นอนของตัวเองเลย"
+    },
+    {
+     "en": "I call my mom [twice a week].",
+     "th": "ฉันโทรหาแม่อาทิตย์ละสองครั้ง"
+    }
+   ],
+   "form": [
+    {
+     "label": "หน้ากริยาหลัก",
+     "pattern": "I [often] eat out · She [never] drives"
+    },
+    {
+     "label": "หลัง be",
+     "pattern": "He's [always] late · They're [usually] busy"
+    },
+    {
+     "label": "วลีความถี่ชัดๆ ไว้ท้าย",
+     "pattern": "I run [twice a week] · We meet [every Monday]"
+    },
+    {
+     "label": "ถามความถี่",
+     "pattern": "[How often] do you...?"
+    }
+   ],
+   "tip": "คำความถี่เกาะติดการกระทำที่มันขยาย จึงอยู่หน้ากริยา แต่ be ไม่ใช่การกระทำ มันเป็นแค่ตัวเชื่อม คำความถี่จึงขยับไปอยู่หลัง be"
+  },
+  "traps": [
+   {
+    "wrong": "I go always to work by bus.",
+    "right": "I [always] go to work by bus.",
+    "why": "ภาษาไทยพูด 'ไปเสมอ' คำความถี่เลยหลุดไปอยู่หลังกริยา ภาษาอังกฤษวางหน้ากริยาหลัก"
+   },
+   {
+    "wrong": "She always is late.",
+    "right": "She's [always] late.",
+    "why": "ถ้ามี be คำความถี่วางหลัง be"
+   },
+   {
+    "wrong": "I don't never drink.",
+    "right": "I [never] drink.",
+    "why": "never ปฏิเสธในตัวแล้ว ใส่ don't ซ้อนจะกลายเป็นผิด"
+   }
+  ],
+  "practice": [
+   {
+    "type": "choose",
+    "q": "บอกว่าคุณแทบไม่เคยดูทีวี",
+    "options": [
+     "I hardly ever watch TV.",
+     "I watch hardly ever TV.",
+     "I don't hardly ever watch TV."
+    ],
+    "answer": 0,
+    "why": "hardly ever วางหน้ากริยาหลัก และปฏิเสธในตัวแล้ว"
+   },
+   {
+    "type": "feel",
+    "en": "I rarely eat breakfast.",
+    "options": [
+     "กินข้าวเช้าทุกวัน",
+     "นานๆ ทีถึงจะกินข้าวเช้า",
+     "ไม่เคยกินเลยสักครั้ง"
+    ],
+    "answer": 1,
+    "why": "rarely อยู่ใกล้ศูนย์ แต่ไม่ใช่ศูนย์"
+   },
+   {
+    "type": "choose",
+    "q": "ถามเพื่อนว่าไปว่ายน้ำบ่อยแค่ไหน",
+    "options": [
+     "When do you swim?",
+     "How long do you swim?",
+     "How often do you swim?"
+    ],
+    "answer": 2,
+    "why": "How often ถามความถี่ How long ถามระยะเวลา When ถามว่าเมื่อไร"
+   },
+   {
+    "type": "build",
+    "q": "เราไปเยี่ยมยายเดือนละครั้ง",
+    "words": [
+     "we",
+     "visit",
+     "Grandma",
+     "once",
+     "a",
+     "month"
+    ],
+    "answer": "We visit Grandma once a month.",
+    "why": "วลีความถี่ชัดๆ วางท้ายประโยค"
+   },
+   {
+    "type": "feel",
+    "en": "I sometimes work late.",
+    "options": [
+     "ทำงานดึกบางครั้ง ไม่บ่อย",
+     "ทำงานดึกทุกวัน",
+     "ไม่เคยทำงานดึก"
+    ],
+    "answer": 0,
+    "why": "sometimes อยู่กลางไม้บรรทัด"
+   },
+   {
+    "type": "choose",
+    "q": "บอกว่าเพื่อนร่วมงานคนนี้ไม่เคยมาสายเลย",
+    "options": [
+     "She never is late.",
+     "She is never late.",
+     "She is late never."
+    ],
+    "answer": 1,
+    "why": "กับ be คำความถี่วางหลัง be"
+   },
+   {
+    "type": "build",
+    "q": "ปกติเขาเดินไปทำงาน",
+    "words": [
+     "he",
+     "usually",
+     "walks",
+     "to",
+     "work"
+    ],
+    "answer": "He usually walks to work.",
+    "why": "usually วางหน้ากริยาหลัก walks"
+   }
+  ]
+ },
+ {
+  "id": "s7-16",
+  "title": "'So' and 'such'",
+  "th": "ปุ่มเร่งความแรง: so เร่งคำเดียว, such เร่งทั้งก้อนคำนาม",
+  "core": "**so กับ such คือปุ่มเร่งเสียงความรู้สึก** so เร่ง**คำคุณศัพท์หรือกริยาวิเศษณ์**ตัวเดียว (so hot) ส่วน such เร่ง**ทั้งก้อนคำนาม** (such a hot day) และถ้าต่อด้วย that ก็บอกได้ว่ามันแรงจน**เกิดผลอะไร**",
+  "scene": {
+   "where": "Lin เจอ Max หลังกลับจากเที่ยวญี่ปุ่น",
+   "lines": [
+    {
+     "who": "Lin",
+     "en": "How was Japan?",
+     "th": "ญี่ปุ่นเป็นไงบ้าง"
+    },
+    {
+     "who": "Max",
+     "en": "Amazing. The food was [so] good.",
+     "th": "สุดยอด อาหารอร่อยมาก"
+    },
+    {
+     "who": "Lin",
+     "en": "I heard Kyoto is [such] a beautiful city.",
+     "th": "ได้ยินว่าเกียวโตสวยมาก"
+    },
+    {
+     "who": "Max",
+     "en": "It is. We had [such] a great time [that] we're planning the next trip.",
+     "th": "ใช่ สนุกมากจนเริ่มวางแผนทริปหน้าแล้ว"
+    },
+    {
+     "who": "Lin",
+     "en": "Lucky you. It's [so much] cheaper than Europe, too.",
+     "th": "ดีจัง ถูกกว่ายุโรปเยอะด้วย"
+    }
+   ]
+  },
+  "picture": {
+   "diagram": {
+    "type": "morph",
+    "rows": [
+     {
+      "s": "The day was hot .",
+      "note": "ประโยคปกติ ร้อนเฉยๆ"
+     },
+     {
+      "s": "The day was *so hot .",
+      "note": "so เร่งคำคุณศัพท์ตัวเดียว"
+     },
+     {
+      "s": "It was *such a hot day .",
+      "note": "such คลุมทั้งก้อน 'a hot day'"
+     },
+     {
+      "s": "It was *so hot *that we stayed inside .",
+      "note": "that บอกผลที่ตามมา"
+     },
+     {
+      "s": "Today is *so_much hotter than yesterday .",
+      "note": "หน้าคำเปรียบเทียบใช้ so much"
+     }
+    ]
+   },
+   "steps": [
+    "เริ่มจากประโยคธรรมดา ร้อน แต่ยังไม่มีอารมณ์",
+    "ใส่ [so] หน้า hot เหมือนหมุนปุ่มเสียงให้ดังขึ้น so เกาะคำเดียว",
+    "พอมีคำนาม day อยู่ด้วย เราใช้ [such] ครอบทั้งก้อน a hot day สังเกตว่า a ตามหลัง such",
+    "เติม [that] + ประโยค เพื่อบอกว่าแรงจนเกิดอะไรขึ้น ร้อนจนต้องอยู่ในบ้าน",
+    "ถ้าเป็นคำเปรียบเทียบ (hotter, better) so เดี่ยวๆ ใช้ไม่ได้ ต้องเป็น [so much]"
+   ]
+  },
+  "contrast": [
+   {
+    "a": "She's [so] smart.",
+    "af": "**เน้นที่ความฉลาด** คำคุณศัพท์ตัวเดียว",
+    "b": "She's [such] a smart kid.",
+    "bf": "**เน้นทั้งตัวคน** เป็นก้อน 'เด็กฉลาด'",
+    "tip": "เห็นคำนามตามหลังเมื่อไร ใช้ such"
+   },
+   {
+    "a": "It was [so] cold.",
+    "af": "**อุทาน** เน้นความหนาวเฉยๆ",
+    "b": "It was [so] cold [that] my phone died.",
+    "bf": "**บอกผลด้วย** หนาวจนมือถือดับ"
+   },
+   {
+    "a": "This version is [much] better.",
+    "af": "**ดีกว่าชัดเจน** น้ำเสียงกลางๆ",
+    "b": "This version is [so much] better.",
+    "bf": "**ดีกว่าเยอะมาก** มีอารมณ์ปน"
+   }
+  ],
+  "notice": {
+   "examples": [
+    {
+     "en": "I'm [so] done with this week.",
+     "th": "เหนื่อยกับอาทิตย์นี้สุดๆ"
+    },
+    {
+     "en": "That was [such] a waste of time.",
+     "th": "เสียเวลาสุดๆ เลย"
+    },
+    {
+     "en": "They're [such] nice people.",
+     "th": "พวกเขาเป็นคนดีมากๆ"
+    },
+    {
+     "en": "She speaks [so] fast [that] I can't keep up.",
+     "th": "เธอพูดเร็วมากจนตามไม่ทัน"
+    },
+    {
+     "en": "The new phone is [so much] lighter.",
+     "th": "มือถือรุ่นใหม่เบากว่าเยอะเลย"
+    }
+   ],
+   "form": [
+    {
+     "label": "so + คุณศัพท์ / กริยาวิเศษณ์",
+     "pattern": "[so] tired · [so] quickly"
+    },
+    {
+     "label": "such + (a/an) + (คุณศัพท์) + คำนาม",
+     "pattern": "[such] a mess · [such] good friends"
+    },
+    {
+     "label": "so much + คำเปรียบเทียบ",
+     "pattern": "[so much] easier · [so much] faster"
+    },
+    {
+     "label": "+ that + ผลลัพธ์",
+     "pattern": "[so] tired [that] I fell asleep"
+    }
+   ],
+   "tip": "คิดง่ายๆ ว่า so เกาะคำเดียว ส่วน such เกาะทั้งก้อนคำนาม a/an จึงไปอยู่หลัง such เพราะ such ต้องคลุม a ไว้ด้วย"
+  },
+  "traps": [
+   {
+    "wrong": "It was so a good movie.",
+    "right": "It was [such] a good movie.",
+    "why": "มีคำนาม movie อยู่ในก้อน ใช้ such ไม่ใช่ so"
+   },
+   {
+    "wrong": "This app is so better.",
+    "right": "This app is [so much] better.",
+    "why": "หน้าคำเปรียบเทียบใช้ so much (หรือ much, way) so เดี่ยวๆ ใช้ไม่ได้"
+   },
+   {
+    "wrong": "She is such kind.",
+    "right": "She is [so] kind.",
+    "why": "ไม่มีคำนามตามหลัง มีแค่คุณศัพท์ จึงใช้ so"
+   }
+  ],
+  "practice": [
+   {
+    "type": "choose",
+    "q": "ชมว่าวันนี้เป็นวันที่ดีมาก",
+    "options": [
+     "It's been so a nice day.",
+     "It's been such nice day.",
+     "It's been such a nice day."
+    ],
+    "answer": 2,
+    "why": "such + a + คุณศัพท์ + คำนาม นับได้เอกพจน์ต้องมี a"
+   },
+   {
+    "type": "feel",
+    "en": "I was so tired that I fell asleep on the bus.",
+    "options": [
+     "เหนื่อยนิดหน่อย",
+     "เหนื่อยมากจนผลคือหลับบนรถเมล์",
+     "หลับบนรถเมล์ก็เลยเหนื่อย"
+    ],
+    "answer": 1,
+    "why": "so ... that บอกว่าแรงจนเกิดผลตามมา"
+   },
+   {
+    "type": "build",
+    "q": "พวกเขาเป็นคนดีมากๆ",
+    "words": [
+     "they're",
+     "such",
+     "nice",
+     "people"
+    ],
+    "answer": "They're such nice people.",
+    "why": "คำนามพหูพจน์ ใช้ such ได้เลยโดยไม่ต้องมี a"
+   },
+   {
+    "type": "choose",
+    "q": "บอกว่าแอปใหม่ใช้ง่ายกว่าเดิมเยอะ",
+    "options": [
+     "The new app is so much easier.",
+     "The new app is so easier.",
+     "The new app is such easier."
+    ],
+    "answer": 0,
+    "why": "หน้า easier (คำเปรียบเทียบ) ใช้ so much"
+   },
+   {
+    "type": "feel",
+    "en": "You're such a lifesaver.",
+    "options": [
+     "คุณเป็นหมอกู้ชีพ",
+     "ขอบคุณมาก ช่วยได้ทันพอดีเลย",
+     "ประชดว่าไม่ได้ช่วยอะไร"
+    ],
+    "answer": 1,
+    "why": "such + คำนาม ใช้ชมแรงๆ แบบซาบซึ้ง เป็นสำนวนขอบคุณที่ใช้บ่อย"
+   },
+   {
+    "type": "choose",
+    "q": "บอกว่าเขาพูดเร็วมากจนฟังไม่ทัน",
+    "options": [
+     "He talks such fast that I can't follow.",
+     "He talks so fast that I can't follow.",
+     "He talks so much fast that I can't follow."
+    ],
+    "answer": 1,
+    "why": "fast เป็นกริยาวิเศษณ์ ไม่มีคำนาม ใช้ so"
+   },
+   {
+    "type": "build",
+    "q": "อากาศร้อนมากจนเราอยู่แต่ในบ้าน",
+    "words": [
+     "it",
+     "was",
+     "so",
+     "hot",
+     "that",
+     "we",
+     "stayed",
+     "inside"
+    ],
+    "answer": "It was so hot that we stayed inside.",
+    "why": "so + คุณศัพท์ + that + ผลลัพธ์"
+   }
+  ]
+ },
+ {
+  "id": "s7-17",
+  "title": "'Enough' and 'too'",
+  "th": "มีเส้นหนึ่งเส้น: ยังไม่ถึง, ถึงพอดี, หรือเลยจนเป็นปัญหา",
+  "core": "**ทุกสถานการณ์มีเส้นที่ต้องการอยู่หนึ่งเส้น** [enough] = ถึงเส้นแล้ว ใช้ได้, not enough = ยังไม่ถึง, [too] = **เลยเส้นจนเป็นปัญหา** too จึงไม่ได้แปลว่า 'มาก' มันมีความหมายลบเสมอ",
+  "scene": {
+   "where": "Fern ไปดูคอนโดกับเอเจนต์",
+   "lines": [
+    {
+     "who": "Agent",
+     "en": "So, what do you think of the living room?",
+     "th": "ห้องนั่งเล่นเป็นไงบ้างครับ"
+    },
+    {
+     "who": "Fern",
+     "en": "It's nice, but it's [too] small for my desk.",
+     "th": "สวยดีค่ะ แต่เล็กเกินจนวางโต๊ะทำงานไม่ได้"
+    },
+    {
+     "who": "Agent",
+     "en": "The bedroom is big [enough] for a queen bed.",
+     "th": "ห้องนอนใหญ่พอวางเตียงควีนนะครับ"
+    },
+    {
+     "who": "Fern",
+     "en": "True. Is there [enough] storage?",
+     "th": "จริง แล้วที่เก็บของพอไหมคะ"
+    },
+    {
+     "who": "Agent",
+     "en": "Plenty. And the rent isn't [too] high.",
+     "th": "เยอะเลยครับ ค่าเช่าก็ไม่แพงเกินไป"
+    }
+   ]
+  },
+  "picture": {
+   "diagram": {
+    "type": "scale",
+    "left": "น้อยไป",
+    "right": "มากไป",
+    "title": "เส้นที่ต้องการอยู่ตรงกลาง",
+    "items": [
+     {
+      "v": 0.5,
+      "label": "เส้นที่ต้องการ",
+      "note": "เกณฑ์ของสถานการณ์",
+      "at": 0
+     },
+     {
+      "v": 0.22,
+      "label": "not big enough",
+      "note": "ยังไม่ถึงเส้น",
+      "at": 1
+     },
+     {
+      "v": 0.6,
+      "label": "big enough",
+      "note": "ถึงเส้น ใช้ได้",
+      "at": 2
+     },
+     {
+      "v": 0.85,
+      "label": "too big",
+      "note": "เลยเส้นจนเป็นปัญหา",
+      "at": 3
+     },
+     {
+      "v": 0.97,
+      "label": "far too big",
+      "at": 4
+     }
+    ]
+   },
+   "steps": [
+    "ก่อนจะพูด enough หรือ too ต้องมีเส้นในใจก่อน เช่น ต้องวางโต๊ะได้ ต้องจ่ายไหว",
+    "ต่ำกว่าเส้นคือ [not enough] ยังไม่พอ",
+    "แตะหรือข้ามเส้นคือ [enough] พอแล้ว ใช้ได้ ไม่ต้องเพิ่ม",
+    "เลยเส้นไปจนทำให้เกิดปัญหาคือ [too] ห้องเล็กไปจนวางโต๊ะไม่ได้ ไม่ใช่แค่ 'เล็กมาก'",
+    "อยากเน้นว่าเลยไปไกล ใส่ far หรือ much หน้า too และถ้าอยากบอกว่าเส้นนั้นคืออะไร ต่อด้วย to + verb: too small [to] work in"
+   ]
+  },
+  "contrast": [
+   {
+    "a": "The bag is [too] heavy.",
+    "af": "**เลยเส้น** ยกไม่ไหว",
+    "b": "The bag is [very] heavy.",
+    "bf": "**หนักมาก** แต่อาจยังยกได้",
+    "tip": "too ไม่ได้แปลว่า 'มาก' แต่แปลว่า 'เกินจนเป็นปัญหา'"
+   },
+   {
+    "a": "He's old [enough] to drive.",
+    "af": "**ถึงเกณฑ์แล้ว** ขับได้",
+    "b": "He's [too] young to drive.",
+    "bf": "**ยังไม่ถึงเกณฑ์** ขับไม่ได้"
+   },
+   {
+    "a": "We have [enough] chairs.",
+    "af": "**พอ** ไม่ต้องหาเพิ่ม",
+    "b": "We don't have [enough] chairs.",
+    "bf": "**ขาด** ต้องไปหามาเพิ่ม"
+   }
+  ],
+  "notice": {
+   "examples": [
+    {
+     "en": "Is the font big [enough]?",
+     "th": "ตัวหนังสือใหญ่พอไหม"
+    },
+    {
+     "en": "I didn't get [enough] sleep last night.",
+     "th": "เมื่อคืนนอนไม่พอ"
+    },
+    {
+     "en": "It's [too] late to call him now.",
+     "th": "ดึกเกินกว่าจะโทรหาเขาแล้ว"
+    },
+    {
+     "en": "You're driving [too] fast. Slow down.",
+     "th": "ขับเร็วเกินไปแล้ว ช้าลงหน่อย"
+    },
+    {
+     "en": "This laptop is [far too] expensive for me.",
+     "th": "แล็ปท็อปเครื่องนี้แพงเกินไปมากสำหรับฉัน"
+    }
+   ],
+   "form": [
+    {
+     "label": "คุณศัพท์/กริยาวิเศษณ์ + enough",
+     "pattern": "old [enough] · fast [enough]"
+    },
+    {
+     "label": "enough + คำนาม",
+     "pattern": "[enough] time · [enough] chairs"
+    },
+    {
+     "label": "too + คุณศัพท์/กริยาวิเศษณ์",
+     "pattern": "[too] expensive · [too] slowly"
+    },
+    {
+     "label": "+ to + verb (บอกว่าเส้นคืออะไร)",
+     "pattern": "[too] tired to cook · warm [enough] to swim"
+    }
+   ],
+   "tip": "enough ตามหลังคุณศัพท์ เหมือนวัดก่อนแล้วค่อยตัดสินว่า 'ถึงเส้น' ส่วนกับคำนาม enough มาก่อน เพราะทำหน้าที่บอกปริมาณ เหมือน some หรือ a lot of"
+  },
+  "traps": [
+   {
+    "wrong": "This coffee is too good. I love it.",
+    "right": "This coffee is [really] good. I love it.",
+    "why": "คนไทยใช้ too แทน 'มาก' แต่ too แปลว่าเกินจนไม่โอเค ถ้าชมให้ใช้ really, so, very"
+   },
+   {
+    "wrong": "She's enough old to vote.",
+    "right": "She's old [enough] to vote.",
+    "why": "enough วางหลังคุณศัพท์"
+   },
+   {
+    "wrong": "It's too late for go out.",
+    "right": "It's [too] late to go out.",
+    "why": "หลัง too/enough ใช้ to + verb ส่วน for ใช้กับคนหรือสิ่งของ (too late for me)"
+   }
+  ],
+  "practice": [
+   {
+    "type": "choose",
+    "q": "รองเท้าเล็กเกินจนใส่ไม่ได้",
+    "options": [
+     "These shoes are very small.",
+     "These shoes are too small.",
+     "These shoes are small enough."
+    ],
+    "answer": 1,
+    "why": "เลยเส้นจนใส่ไม่ได้ คือ too"
+   },
+   {
+    "type": "feel",
+    "en": "The soup is too salty.",
+    "options": [
+     "เค็มเกินจนกินไม่อร่อย",
+     "เค็มกำลังดี",
+     "เค็มนิดหน่อย"
+    ],
+    "answer": 0,
+    "why": "too = เลยเส้นจนเป็นปัญหา"
+   },
+   {
+    "type": "build",
+    "q": "เรามีเวลาไม่พอ",
+    "words": [
+     "we",
+     "don't",
+     "have",
+     "enough",
+     "time"
+    ],
+    "answer": "We don't have enough time.",
+    "why": "enough วางหน้าคำนาม"
+   },
+   {
+    "type": "choose",
+    "q": "บอกว่าน้ำอุ่นพอจะลงว่ายได้",
+    "options": [
+     "The water is enough warm to swim in.",
+     "The water is too warm to swim in.",
+     "The water is warm enough to swim in."
+    ],
+    "answer": 2,
+    "why": "คุณศัพท์ + enough + to + verb"
+   },
+   {
+    "type": "feel",
+    "en": "He's too smart to fall for that.",
+    "options": [
+     "เขาฉลาดเกินไปจนเป็นปัญหา",
+     "เขาฉลาดพอที่จะไม่หลงกลแบบนั้น",
+     "เขาโง่จนหลงกล"
+    ],
+    "answer": 1,
+    "why": "too ... to = เกินกว่าที่จะทำสิ่งนั้น ในที่นี้ฉลาดเกินกว่าจะหลงกล"
+   },
+   {
+    "type": "choose",
+    "q": "บอกว่าเหนื่อยเกินกว่าจะทำอาหาร",
+    "options": [
+     "I'm too tired to cook.",
+     "I'm too tired for cook.",
+     "I'm tired enough to cook."
+    ],
+    "answer": 0,
+    "why": "too + คุณศัพท์ + to + verb"
+   },
+   {
+    "type": "build",
+    "q": "ภาษาไทยของเธอดีพอแล้ว",
+    "words": [
+     "her",
+     "Thai",
+     "is",
+     "good",
+     "enough",
+     "now"
+    ],
+    "answer": "Her Thai is good enough now.",
+    "why": "good enough = ถึงเส้นแล้ว"
+   }
+  ]
+ },
+ {
+  "id": "s7-18",
+  "title": "Prepositions",
+  "th": "กาวที่บอกความสัมพันธ์ของสองสิ่ง และต้องมีคำนามมาเกาะเสมอ",
+  "core": "**บุพบทคือกาวที่บอกว่าสองสิ่งเกี่ยวกันยังไง** (ที่ไหน เมื่อไร เพราะอะไร) และมันต้องมี**คำนามเกาะอยู่ข้างหลัง**เสมอ ถ้าอยากใส่กริยา ต้องแปลงกริยาเป็นคำนามก่อน คือ **verb-ing**",
+  "scene": {
+   "where": "Ken ถาม Ying เรื่องพนักงานใหม่ในทีม",
+   "lines": [
+    {
+     "who": "Ken",
+     "en": "Who's the new guy [by] the window?",
+     "th": "คนใหม่ที่นั่งริมหน้าต่างคือใคร"
+    },
+    {
+     "who": "Ying",
+     "en": "That's Leo. He's in charge [of] the app project.",
+     "th": "นั่นลีโอ ดูแลโปรเจกต์แอป"
+    },
+    {
+     "who": "Ken",
+     "en": "What's he good [at]?",
+     "th": "เขาเก่งด้านไหน"
+    },
+    {
+     "who": "Ying",
+     "en": "Design, mostly. He's really into [making] things simple.",
+     "th": "ส่วนใหญ่เป็นงานดีไซน์ เขาชอบทำให้อะไรๆ ดูง่าย"
+    },
+    {
+     "who": "Ken",
+     "en": "Cool. I'm looking forward [to working] with him.",
+     "th": "เจ๋ง รอทำงานด้วยเลย"
+    }
+   ]
+  },
+  "picture": {
+   "diagram": {
+    "type": "morph",
+    "rows": [
+     {
+      "s": "You are talking *to someone .",
+      "note": "บุพบท + คำนาม เป็นก้อนเดียวกัน"
+     },
+     {
+      "s": "*Who are you talking *to ?",
+      "note": "ถามถึงคำนาม บุพบทค้างอยู่ท้าย"
+     },
+     {
+      "s": "He is good at *design .",
+      "note": "หลังบุพบทเป็นคำนาม"
+     },
+     {
+      "s": "He is good at *designing apps .",
+      "note": "อยากใส่กริยา ต้องเป็น -ing"
+     },
+     {
+      "s": "I look forward to *seeing you .",
+      "note": "to ตัวนี้คือบุพบท ตามด้วย -ing"
+     }
+    ]
+   },
+   "steps": [
+    "บุพบท to เกาะกับคำนาม someone เป็นก้อนเดียว บอกว่าเสียงพูดวิ่งไปหาใคร",
+    "พอเปลี่ยนคำนามเป็นคำถาม Who วิ่งไปหน้าประโยค แต่ to ยังค้างอยู่ที่เดิม ภาษาพูดจริงเป็นแบบนี้ ไม่ผิด",
+    "หลัง at คือสิ่งที่เก่ง ต้องเป็นคำนาม เช่น design",
+    "ถ้าอยากใส่การกระทำ แปลงกริยาเป็นคำนามด้วย -ing: [designing] เพราะบุพบทรับคำนามเท่านั้น",
+    "look forward to, be used to: to ตัวนี้เป็นบุพบท ไม่ใช่ to-infinitive จึงตามด้วย -ing ลองทดสอบด้วยการใส่คำนามแทน: look forward to the trip ได้ แปลว่าเป็นบุพบท"
+   ]
+  },
+  "contrast": [
+   {
+    "a": "I want [to see] you.",
+    "af": "**to-infinitive** อยากเจอ",
+    "b": "I look forward [to seeing] you.",
+    "bf": "**to เป็นบุพบท** รอคอย 'การได้เจอ'",
+    "tip": "ใส่คำนามแทนได้ไหม ถ้าได้ to ตัวนั้นคือบุพบท ต้องตามด้วย -ing"
+   },
+   {
+    "a": "Who are you waiting [for]?",
+    "af": "**ภาษาพูดปกติ** บุพบทค้างท้ายประโยค",
+    "b": "[For whom] are you waiting?",
+    "bf": "**ทางการจัด** แข็ง แทบไม่ได้ยินในชีวิตจริง"
+   },
+   {
+    "a": "She left [because of] the rain.",
+    "af": "**because of + คำนาม**",
+    "b": "She left [because] it was raining.",
+    "bf": "**because + ประโยค** มีประธานกับกริยา"
+   }
+  ],
+  "notice": {
+   "examples": [
+    {
+     "en": "Thanks [for coming] on such short notice.",
+     "th": "ขอบคุณที่มาทั้งที่บอกกะทันหัน"
+    },
+    {
+     "en": "She's the one I told you [about].",
+     "th": "เธอคือคนที่ฉันเล่าให้ฟัง"
+    },
+    {
+     "en": "There's a pharmacy [next to] the 7-Eleven.",
+     "th": "มีร้านขายยาอยู่ข้างเซเว่น"
+    },
+    {
+     "en": "I'm not used [to waking] up this early.",
+     "th": "ฉันไม่ชินกับการตื่นเช้าขนาดนี้"
+    },
+    {
+     "en": "[Instead of] driving, let's take the train.",
+     "th": "แทนที่จะขับรถ นั่งรถไฟกันเถอะ"
+    }
+   ],
+   "form": [
+    {
+     "label": "บุพบท + คำนาม/สรรพนาม",
+     "pattern": "[with] my team · [for] her"
+    },
+    {
+     "label": "บุพบท + verb-ing",
+     "pattern": "good [at] cooking · [before] leaving"
+    },
+    {
+     "label": "บุพบทหลายคำ ใช้เหมือนคำเดียว",
+     "pattern": "[next to] · [because of] · [in front of]"
+    },
+    {
+     "label": "ค้างท้ายคำถาม/ประโยคขยาย",
+     "pattern": "What are you looking [at]?"
+    }
+   ],
+   "tip": "บุพบทเป็นสะพานที่ต้องมีปลายทางเป็น 'สิ่ง' เสมอ กริยาเป็นการกระทำ ไม่ใช่สิ่ง จึงต้องใส่ -ing ให้กลายเป็นสิ่งก่อน"
+  },
+  "traps": [
+   {
+    "wrong": "I'm interested in learn English.",
+    "right": "I'm interested in [learning] English.",
+    "why": "หลังบุพบท in กริยาต้องเป็น -ing"
+   },
+   {
+    "wrong": "I look forward to see you.",
+    "right": "I look forward to [seeing] you.",
+    "why": "to ใน look forward to เป็นบุพบท ไม่ใช่ to-infinitive"
+   },
+   {
+    "wrong": "Thank you for help me.",
+    "right": "Thank you for [helping] me.",
+    "why": "for เป็นบุพบท ตามด้วย -ing"
+   }
+  ],
+  "practice": [
+   {
+    "type": "choose",
+    "q": "ถามเพื่อนว่ากำลังคุยกับใครอยู่",
+    "options": [
+     "Who are you talking?",
+     "Who are you talking to?",
+     "To who you are talking?"
+    ],
+    "answer": 1,
+    "why": "talk to someone เมื่อถาม to ค้างอยู่ท้าย"
+   },
+   {
+    "type": "build",
+    "q": "ฉันเก่งเรื่องจำชื่อคน",
+    "words": [
+     "I'm",
+     "good",
+     "at",
+     "remembering",
+     "names"
+    ],
+    "answer": "I'm good at remembering names.",
+    "why": "หลัง at ใช้ -ing"
+   },
+   {
+    "type": "feel",
+    "en": "I'm used to working late.",
+    "options": [
+     "ฉันเคยทำงานดึก แต่ตอนนี้ไม่แล้ว",
+     "ฉันชินกับการทำงานดึกแล้ว",
+     "ฉันจำเป็นต้องทำงานดึก"
+    ],
+    "answer": 1,
+    "why": "be used to + -ing = ชินกับ (to เป็นบุพบท) ต่างจาก used to + verb ที่แปลว่าเคย"
+   },
+   {
+    "type": "choose",
+    "q": "ขอบคุณที่รอ",
+    "options": [
+     "Thanks for wait.",
+     "Thanks to wait.",
+     "Thanks for waiting."
+    ],
+    "answer": 2,
+    "why": "for เป็นบุพบท ตามด้วย -ing"
+   },
+   {
+    "type": "feel",
+    "en": "What are you so worried about?",
+    "options": [
+     "ถามแบบเป็นธรรมชาติว่ากังวลเรื่องอะไร",
+     "ประโยคผิด บุพบทห้ามอยู่ท้าย",
+     "ถามแบบทางการมาก"
+    ],
+    "answer": 0,
+    "why": "บุพบทค้างท้ายคำถามเป็นภาษาพูดปกติ"
+   },
+   {
+    "type": "choose",
+    "q": "บอกว่าเที่ยวบินดีเลย์เพราะพายุ",
+    "options": [
+     "The flight was delayed because the storm.",
+     "The flight was delayed because of the storm.",
+     "The flight was delayed of the storm."
+    ],
+    "answer": 1,
+    "why": "the storm เป็นคำนาม ใช้ because of"
+   },
+   {
+    "type": "build",
+    "q": "ปิดไฟก่อนออกจากบ้านด้วย",
+    "words": [
+     "turn",
+     "off",
+     "the",
+     "lights",
+     "before",
+     "leaving"
+    ],
+    "answer": "Turn off the lights before leaving.",
+    "why": "before เป็นบุพบทได้ ตามด้วย -ing"
+   }
+  ]
+ },
+ {
+  "id": "s7-19",
+  "title": "Prepositions of place",
+  "th": "at = จุด, on = พื้นผิว/เส้น, in = ข้างในกล่อง",
+  "core": "**ภาษาไทยใช้ 'ที่' คำเดียว แต่ภาษาอังกฤษบังคับให้เลือกภาพ** [at] = มองเป็น**จุด**บนแผนที่, [on] = แตะอยู่บน**พื้นผิวหรือเส้น**, [in] = อยู่**ข้างในพื้นที่ที่มีขอบล้อม**",
+  "scene": {
+   "where": "Bee โทรหา Tan เพื่อนัดเจอในห้าง",
+   "lines": [
+    {
+     "who": "Bee",
+     "en": "Where are you? I'm [at] the main entrance.",
+     "th": "อยู่ไหน ฉันอยู่ที่ทางเข้าหลักแล้ว"
+    },
+    {
+     "who": "Tan",
+     "en": "I'm [in] the café [on] the second floor.",
+     "th": "ฉันอยู่ในร้านกาแฟชั้นสอง"
+    },
+    {
+     "who": "Bee",
+     "en": "Which one? There are two.",
+     "th": "ร้านไหน มีสองร้าน"
+    },
+    {
+     "who": "Tan",
+     "en": "The one [next to] the bookstore, [opposite] the escalator.",
+     "th": "ร้านที่อยู่ข้างร้านหนังสือ ตรงข้ามบันไดเลื่อน"
+    },
+    {
+     "who": "Bee",
+     "en": "Got it. Be there in two minutes.",
+     "th": "โอเค อีกสองนาทีถึง"
+    }
+   ]
+  },
+  "picture": {
+   "diagram": [
+    {
+     "type": "sets",
+     "groups": [
+      {
+       "label": "[at] the entrance",
+       "n": 1,
+       "pick": [
+        0
+       ],
+       "note": "จุดหนึ่งจุด ไม่สนข้างใน",
+       "at": 0
+      },
+      {
+       "label": "[on] the second floor",
+       "n": 5,
+       "pick": [
+        2
+       ],
+       "note": "แตะอยู่บนพื้นผิว หรือบนเส้น",
+       "at": 1
+      },
+      {
+       "label": "[in] the café",
+       "n": 3,
+       "pick": [
+        1
+       ],
+       "ring": true,
+       "note": "อยู่ข้างใน มีขอบล้อม",
+       "at": 2
+      }
+     ]
+    },
+    {
+     "type": "cards",
+     "items": [
+      {
+       "h": "[next to] · [between]",
+       "p": "ข้างๆ หนึ่งสิ่ง / ตรงกลางระหว่างสองสิ่ง",
+       "at": 3
+      },
+      {
+       "h": "[opposite] · [in front of]",
+       "p": "อยู่ฝั่งตรงข้าม มีอะไรคั่นกลาง / อยู่ด้านหน้า",
+       "at": 3
+      },
+      {
+       "h": "[behind] · [under] · [above]",
+       "p": "ด้านหลัง / ใต้ / เหนือ",
+       "at": 4
+      }
+     ]
+    }
+   ],
+   "steps": [
+    "Bee มองตัวเองเป็นจุดหนึ่งบนแผนที่ห้าง ไม่สนว่าข้างในเป็นยังไง จึงใช้ [at]",
+    "ชั้นสองเป็นพื้นราบที่เรายืนอยู่ข้างบน จึงใช้ [on] ภาพเดียวกับ on the table, on Sukhumvit Road (ถนนคือเส้น)",
+    "ร้านกาแฟเป็นพื้นที่มีผนังล้อม Tan อยู่ข้างใน จึงใช้ [in] ภาพเดียวกับ in the car, in Bangkok",
+    "ถ้าอยากบอกตำแหน่งละเอียดขึ้น ใช้บุพบทที่เทียบกับอีกสิ่ง เช่น [next to] ร้านหนังสือ [opposite] บันไดเลื่อน",
+    "ที่เดียวกันเปลี่ยนภาพได้ตามสิ่งที่อยากบอก: at the hospital (จุดหมาย) vs in the hospital (อยู่ข้างในตึก)"
+   ]
+  },
+  "contrast": [
+   {
+    "a": "I'm [at] the hospital.",
+    "af": "**อยู่ที่จุดนั้น** อาจมาเยี่ยม อาจรอหน้าตึก",
+    "b": "I'm [in] the hospital.",
+    "bf": "**อยู่ข้างใน** มักแปลว่านอนโรงพยาบาล",
+    "tip": "at มองจากแผนที่ in มองจากข้างใน"
+   },
+   {
+    "a": "She's [at] the office.",
+    "af": "**อยู่ที่ทำงาน** ไม่ได้อยู่บ้าน",
+    "b": "She's [in] her office.",
+    "bf": "**อยู่ในห้องทำงาน**ของเธอ"
+   },
+   {
+    "a": "There's a picture [on] the wall.",
+    "af": "**แปะอยู่บนผิวผนัง**",
+    "b": "There's a crack [in] the wall.",
+    "bf": "**รอยร้าวอยู่ในเนื้อผนัง**"
+   }
+  ],
+  "notice": {
+   "examples": [
+    {
+     "en": "I'll meet you [at] the station.",
+     "th": "เดี๋ยวเจอกันที่สถานี"
+    },
+    {
+     "en": "Your phone is [on] the sofa.",
+     "th": "มือถือเธออยู่บนโซฟา"
+    },
+    {
+     "en": "He grew up [in] a small town [in] Isaan.",
+     "th": "เขาโตมาในเมืองเล็กๆ ในภาคอีสาน"
+    },
+    {
+     "en": "There's a 7-Eleven [between] my condo and the BTS.",
+     "th": "มีเซเว่นอยู่ระหว่างคอนโดกับบีทีเอส"
+    },
+    {
+     "en": "Someone's waiting [outside] your door.",
+     "th": "มีคนรออยู่หน้าประตูห้องเธอ"
+    }
+   ],
+   "form": [
+    {
+     "label": "at = จุด",
+     "pattern": "[at] the door · [at] the airport · [at] home"
+    },
+    {
+     "label": "on = พื้นผิว / เส้น",
+     "pattern": "[on] the floor · [on] the 5th floor · [on] Silom Road"
+    },
+    {
+     "label": "in = ข้างในพื้นที่",
+     "pattern": "[in] the room · [in] Bangkok · [in] the car"
+    },
+    {
+     "label": "ตำแหน่งละเอียด",
+     "pattern": "[next to] · [between] A and B · [opposite] · [behind]"
+    }
+   ],
+   "tip": "ไม่ต้องท่องว่าสถานที่ไหนใช้อะไร ถามตัวเองว่า 'ฉันมองมันเป็นจุด แผ่น หรือกล่อง' คำตอบจะออกมาเอง"
+  },
+  "traps": [
+   {
+    "wrong": "I'm in home.",
+    "right": "I'm [at] home.",
+    "why": "home ใช้ at (มองเป็นจุดหมาย) และห้ามใส่ to: go home ไม่ใช่ go to home"
+   },
+   {
+    "wrong": "My office is at the 10th floor.",
+    "right": "My office is [on] the 10th floor.",
+    "why": "ชั้นของตึกเป็นพื้นราบ ใช้ on"
+   },
+   {
+    "wrong": "He lives at Bangkok.",
+    "right": "He lives [in] Bangkok.",
+    "why": "เมืองและประเทศเป็นพื้นที่มีขอบเขต ใช้ in"
+   }
+  ],
+  "practice": [
+   {
+    "type": "choose",
+    "q": "บอกว่าคุณรออยู่ที่ป้ายรถเมล์",
+    "options": [
+     "I'm waiting in the bus stop.",
+     "I'm waiting at the bus stop.",
+     "I'm waiting on the bus stop."
+    ],
+    "answer": 1,
+    "why": "ป้ายรถเมล์คือจุดหนึ่งบนแผนที่"
+   },
+   {
+    "type": "feel",
+    "en": "We're in the restaurant.",
+    "options": [
+     "อยู่ข้างในร้านแล้ว",
+     "อยู่แถวๆ ร้าน อาจยังไม่ได้เข้า",
+     "กำลังเดินไปร้าน"
+    ],
+    "answer": 0,
+    "why": "in = อยู่ข้างในพื้นที่ที่มีผนังล้อม"
+   },
+   {
+    "type": "build",
+    "q": "กุญแจอยู่บนโต๊ะในครัว",
+    "words": [
+     "the",
+     "keys",
+     "are",
+     "on",
+     "the",
+     "kitchen",
+     "table"
+    ],
+    "answer": "The keys are on the kitchen table.",
+    "why": "วางอยู่บนพื้นผิวโต๊ะ ใช้ on"
+   },
+   {
+    "type": "choose",
+    "q": "ร้านอยู่ระหว่างธนาคารกับร้านขายยา",
+    "options": [
+     "It's among the bank and the pharmacy.",
+     "It's opposite the bank and the pharmacy.",
+     "It's between the bank and the pharmacy."
+    ],
+    "answer": 2,
+    "why": "ตรงกลางระหว่างสองสิ่ง ใช้ between ... and"
+   },
+   {
+    "type": "feel",
+    "en": "I'm at the airport.",
+    "options": [
+     "บอกว่าอยู่บนเครื่องบินแล้ว",
+     "บอกว่าอยู่ที่สนามบิน มองเป็นจุดหนึ่งบนแผนที่",
+     "บอกว่าบ้านอยู่ใกล้สนามบิน"
+    ],
+    "answer": 1,
+    "why": "at = จุดหมาย ไม่ได้เน้นว่าอยู่ข้างในตึก"
+   },
+   {
+    "type": "choose",
+    "q": "บอกว่าห้องคุณอยู่ชั้นสาม",
+    "options": [
+     "My room is on the third floor.",
+     "My room is in the third floor.",
+     "My room is at the third floor."
+    ],
+    "answer": 0,
+    "why": "ชั้นเป็นพื้นราบ ใช้ on"
+   },
+   {
+    "type": "build",
+    "q": "ร้านกาแฟอยู่ตรงข้ามสถานี",
+    "words": [
+     "the",
+     "café",
+     "is",
+     "opposite",
+     "the",
+     "station"
+    ],
+    "answer": "The café is opposite the station.",
+    "why": "opposite = ฝั่งตรงข้าม ไม่ต้องมี of"
+   }
+  ]
+ },
+ {
+  "id": "s7-20",
+  "title": "Prepositions of time",
+  "th": "ภาพเดียวกับสถานที่: นาฬิกาคือจุด, วันคือแผ่น, เดือน/ปีคือกล่อง",
+  "core": "**เวลาใช้ภาพเดียวกับสถานที่** [at] 5 p.m. = จุดบนนาฬิกา, [on] Monday = แผ่นหนึ่งบนปฏิทิน, [in] July = กล่องใหญ่ที่มีหลายวันอยู่ข้างใน ยิ่งช่วงยาว ยิ่งเป็น in ส่วน for, since, until, by บอกว่า**ช่วงนั้นยืดหรือจบตรงไหน**",
+  "scene": {
+   "where": "Ploy กับ Sam นัดเวลาประชุมกันในแชท",
+   "lines": [
+    {
+     "who": "Ploy",
+     "en": "Can we meet [on] Thursday?",
+     "th": "ประชุมวันพฤหัสได้ไหม"
+    },
+    {
+     "who": "Sam",
+     "en": "Sure. I'm free [in] the afternoon.",
+     "th": "ได้ ช่วงบ่ายว่าง"
+    },
+    {
+     "who": "Ploy",
+     "en": "How about [at] 2?",
+     "th": "บ่ายสองดีไหม"
+    },
+    {
+     "who": "Sam",
+     "en": "Works for me. I need your numbers [by] Friday, though.",
+     "th": "ได้เลย แต่ขอตัวเลขภายในวันศุกร์นะ"
+    },
+    {
+     "who": "Ploy",
+     "en": "No problem. I've been on it [since] Monday.",
+     "th": "ไม่มีปัญหา ทำมาตั้งแต่วันจันทร์แล้ว"
+    }
+   ]
+  },
+  "picture": {
+   "diagram": {
+    "type": "timeline",
+    "axis": {
+     "left": "อดีต",
+     "right": "อนาคต",
+     "now": "ตอนนี้"
+    },
+    "items": [
+     {
+      "k": "point",
+      "t": 0.15,
+      "label": "at 2 p.m.",
+      "row": 0,
+      "at": 0
+     },
+     {
+      "k": "state",
+      "from": 0.25,
+      "to": 0.4,
+      "label": "on Thursday",
+      "tone": "ink",
+      "row": 1,
+      "at": 1
+     },
+     {
+      "k": "state",
+      "from": -0.3,
+      "to": 0.9,
+      "label": "in July",
+      "tone": "muted",
+      "row": 2,
+      "at": 2
+     },
+     {
+      "k": "arrow",
+      "from": -0.7,
+      "to": 0,
+      "label": "since Monday",
+      "note": "for four days",
+      "row": 0,
+      "at": 3
+     },
+     {
+      "k": "span",
+      "from": 0,
+      "to": 0.55,
+      "label": "work until Friday",
+      "tone": "ink",
+      "row": 1,
+      "at": 4
+     },
+     {
+      "k": "ref",
+      "t": 0.55,
+      "label": "by Friday",
+      "at": 5
+     }
+    ]
+   },
+   "steps": [
+    "เวลาบนนาฬิกาคือจุดเล็กๆ เหมือนจุดบนแผนที่ จึงใช้ [at] เช่น at 2, at noon, at midnight",
+    "หนึ่งวันคือแผ่นหนึ่งบนปฏิทิน เรา 'วาง' นัดลงบนแผ่นนั้น จึงใช้ [on] เช่น on Thursday, on May 3",
+    "เดือน ปี ฤดู ช่วงเช้า/บ่าย คือกล่องใหญ่ที่มีเวลาหลายจุดอยู่ข้างใน จึงใช้ [in]",
+    "[since] ชี้จุดเริ่มในอดีตแล้วลากมาถึงตอนนี้ ส่วน [for] บอกความยาวของลูกศรนั้น (กี่วัน กี่ปี)",
+    "[until] คือการกระทำที่ยืดต่อเนื่องไปจนถึงเส้นหนึ่งแล้วหยุด",
+    "[by] คือเส้นตาย เกิดเมื่อไรก็ได้ ขอแค่ไม่เลยเส้นนั้น"
+   ]
+  },
+  "contrast": [
+   {
+    "a": "Send it [by] Friday.",
+    "af": "**เส้นตาย** ส่งก่อนหรือภายในศุกร์ก็ได้",
+    "b": "Keep it [until] Friday.",
+    "bf": "**เก็บไว้ต่อเนื่อง**จนถึงศุกร์",
+    "tip": "by = ไม่เกินเส้น until = ยืดยาวไปจนถึงเส้น"
+   },
+   {
+    "a": "I've lived here [for] five years.",
+    "af": "**บอกความยาว** กี่ปี",
+    "b": "I've lived here [since] 2021.",
+    "bf": "**บอกจุดเริ่ม** ปีไหน"
+   },
+   {
+    "a": "I fell asleep [during] the movie.",
+    "af": "**เกิดขึ้นตอนไหนสักช่วง**ระหว่างหนัง",
+    "b": "I slept [for] two hours.",
+    "bf": "**บอกว่านานเท่าไร**"
+   }
+  ],
+  "notice": {
+   "examples": [
+    {
+     "en": "The meeting starts [at] 9:30.",
+     "th": "ประชุมเริ่มเก้าโมงครึ่ง"
+    },
+    {
+     "en": "We usually go out [on] Friday nights.",
+     "th": "ปกติเราออกไปเที่ยวคืนวันศุกร์"
+    },
+    {
+     "en": "I always feel sleepy [in] the afternoon.",
+     "th": "ช่วงบ่ายง่วงตลอด"
+    },
+    {
+     "en": "The shop is open [from] 10 [to] 10.",
+     "th": "ร้านเปิดสิบโมงเช้าถึงสี่ทุ่ม"
+    },
+    {
+     "en": "What are you doing [on] the weekend?",
+     "th": "เสาร์อาทิตย์นี้ทำอะไร (แบบอเมริกัน ส่วนแบบอังกฤษใช้ at the weekend)"
+    }
+   ],
+   "form": [
+    {
+     "label": "at = จุดเวลา",
+     "pattern": "[at] 7:30 · [at] noon · [at] night"
+    },
+    {
+     "label": "on = วัน / วันที่",
+     "pattern": "[on] Monday · [on] May 3 · [on] my birthday"
+    },
+    {
+     "label": "in = ช่วงยาว",
+     "pattern": "[in] July · [in] 2026 · [in] the morning"
+    },
+    {
+     "label": "ช่วงยืด / จบ",
+     "pattern": "[for] 3 hours · [since] 9 a.m. · [until] 6 · [by] Friday"
+    }
+   ],
+   "tip": "since ชี้ไปที่จุดเริ่มในอดีตแล้วลากมาถึงตอนนี้ จึงมากับ present perfect เสมอ (I've worked here since...) ไม่ใช่ present simple"
+  },
+  "traps": [
+   {
+    "wrong": "I'll see you in Monday.",
+    "right": "I'll see you [on] Monday.",
+    "why": "วันคือแผ่นบนปฏิทิน ใช้ on"
+   },
+   {
+    "wrong": "I've worked here since three years.",
+    "right": "I've worked here [for] three years.",
+    "why": "three years คือความยาว ใช้ for ส่วน since ตามด้วยจุดเริ่ม เช่น since 2023"
+   },
+   {
+    "wrong": "I live here since 2020.",
+    "right": "I['ve lived] here since 2020.",
+    "why": "since ลากจากอดีตถึงตอนนี้ ต้องใช้ present perfect"
+   }
+  ],
+  "practice": [
+   {
+    "type": "choose",
+    "q": "นัดเพื่อนว่าเจอกันวันเสาร์",
+    "options": [
+     "See you on Saturday.",
+     "See you in Saturday.",
+     "See you at Saturday."
+    ],
+    "answer": 0,
+    "why": "วันคือแผ่นบนปฏิทิน ใช้ on"
+   },
+   {
+    "type": "choose",
+    "q": "ขอให้ทำงานให้เสร็จไม่เกินวันพุธ",
+    "options": [
+     "Please finish it until Wednesday.",
+     "Please finish it by Wednesday.",
+     "Please finish it since Wednesday."
+    ],
+    "answer": 1,
+    "why": "เส้นตาย ไม่เกินวันพุธ ใช้ by"
+   },
+   {
+    "type": "feel",
+    "en": "The store is open until 10.",
+    "options": [
+     "ร้านเปิดตอนสี่ทุ่ม",
+     "ร้านต้องเปิดก่อนสี่ทุ่ม",
+     "ร้านเปิดยาวไปจนสี่ทุ่มแล้วปิด"
+    ],
+    "answer": 2,
+    "why": "until = ยืดต่อเนื่องไปจนถึงเส้นแล้วหยุด"
+   },
+   {
+    "type": "build",
+    "q": "ฉันรอมาสองชั่วโมงแล้ว",
+    "words": [
+     "I've",
+     "been",
+     "waiting",
+     "for",
+     "two",
+     "hours"
+    ],
+    "answer": "I've been waiting for two hours.",
+    "why": "for + ความยาวของเวลา"
+   },
+   {
+    "type": "feel",
+    "en": "I'll be done by 6.",
+    "options": [
+     "เสร็จก่อนหรือทันหกโมง ไม่เกินนั้น",
+     "ทำต่อเนื่องไปจนถึงหกโมง",
+     "เริ่มทำตอนหกโมง"
+    ],
+    "answer": 0,
+    "why": "by = เส้นตาย"
+   },
+   {
+    "type": "choose",
+    "q": "บอกว่าคุณเกิดเดือนพฤศจิกายน",
+    "options": [
+     "I was born on November.",
+     "I was born in November.",
+     "I was born at November."
+    ],
+    "answer": 1,
+    "why": "เดือนเป็นกล่องใหญ่ ใช้ in (แต่ถ้ามีวันที่ด้วยจะเป็น on November 5)"
+   },
+   {
+    "type": "build",
+    "q": "เราประชุมทุกวันจันทร์ตอนเก้าโมง",
+    "words": [
+     "we",
+     "meet",
+     "on",
+     "Mondays",
+     "at",
+     "nine"
+    ],
+    "answer": "We meet on Mondays at nine.",
+    "why": "Mondays เติม s = ทุกวันจันทร์ และนาฬิกาใช้ at"
+   }
+  ]
+ },
+ {
+  "id": "s7-21",
+  "title": "Other prepositions",
+  "th": "with = ติดกันมา, without = ช่องที่ว่าง, by = ทาง/คนทำ, about = วนรอบหัวข้อ",
+  "core": "**บุพบทพวกนี้ยังมีภาพอยู่** [with] = มาด้วยกัน ติดกัน ถือไว้ในมือ, [without] = ช่องที่ควรมีแต่ว่าง, [by] = เส้นทางหรือวิธีที่พาไปถึง และคนที่ลงมือทำ, [about] = วนอยู่รอบหัวข้อ",
+  "scene": {
+   "where": "Nan คุยกับ Joe เรื่องแผนวันหยุดยาว",
+   "lines": [
+    {
+     "who": "Nan",
+     "en": "How are you getting to Hua Hin?",
+     "th": "จะไปหัวหินยังไง"
+    },
+    {
+     "who": "Joe",
+     "en": "[By] train. I'm going [with] my sister.",
+     "th": "นั่งรถไฟ ไปกับพี่สาว"
+    },
+    {
+     "who": "Nan",
+     "en": "Nice. What's that book you're reading?",
+     "th": "ดีจัง หนังสือที่อ่านอยู่เล่มอะไร"
+    },
+    {
+     "who": "Joe",
+     "en": "A novel [by] a Thai author. It's [about] a family in the 70s.",
+     "th": "นิยายของนักเขียนไทย เกี่ยวกับครอบครัวหนึ่งในยุค 70"
+    },
+    {
+     "who": "Nan",
+     "en": "Don't go [without] sunscreen.",
+     "th": "อย่าลืมเอาครีมกันแดดไปนะ"
+    }
+   ]
+  },
+  "picture": {
+   "diagram": [
+    {
+     "type": "sets",
+     "groups": [
+      {
+       "label": "[with] my sister",
+       "n": 2,
+       "pick": [
+        0,
+        1
+       ],
+       "ring": true,
+       "note": "อยู่ด้วยกัน ไปด้วยกัน",
+       "at": 0
+      },
+      {
+       "label": "[without] sunscreen",
+       "n": 2,
+       "pick": [
+        0
+       ],
+       "ghost": [
+        1
+       ],
+       "note": "ช่องที่ควรมี แต่ว่าง",
+       "at": 1
+      }
+     ]
+    },
+    {
+     "type": "cards",
+     "items": [
+      {
+       "h": "cut it [with] a knife",
+       "p": "with = สิ่งที่ถือไว้ในมือ ใช้เป็นเครื่องมือ",
+       "at": 2
+      },
+      {
+       "h": "[by] train · [by] email",
+       "p": "by = เส้นทางหรือช่องทางที่พาไปถึง ไม่มี a/the",
+       "at": 3
+      },
+      {
+       "h": "a novel [by] Joe · save [by] cooking",
+       "p": "by = ใครเป็นคนทำ / ทำวิธีไหนจึงได้ผล",
+       "at": 4
+      },
+      {
+       "h": "a book [about] a family",
+       "p": "about = วนอยู่รอบหัวข้อนั้น",
+       "at": 5
+      }
+     ]
+    }
+   ],
+   "steps": [
+    "[with] คือสองสิ่งที่อยู่ด้วยกัน Joe กับพี่สาวไปด้วยกัน ภาพเดียวกับ coffee with milk, a girl with long hair (ผมติดมากับตัว)",
+    "[without] คือภาพเดียวกันแต่มีช่องหนึ่งว่าง สิ่งที่ควรมีกลับไม่มี",
+    "with ยังใช้กับเครื่องมือ: สิ่งที่ 'อยู่ด้วยกันกับมือ' ตอนทำ",
+    "[by] train คือช่องทางที่พาไปถึง ใช้กับวิธีเดินทางและการสื่อสาร โดยไม่ใส่ a/the (ยกเว้น on foot)",
+    "by ยังชี้ไปที่คนลงมือทำ (a novel by..., passive) และวิธีที่ทำให้ได้ผล (by + -ing)",
+    "[about] คือการวนอยู่รอบหัวข้อ หนังสือ หนัง การคุย ล้วนวนรอบเรื่องหนึ่ง"
+   ]
+  },
+  "contrast": [
+   {
+    "a": "I go to work [by] car.",
+    "af": "**บอกวิธีเดินทาง**แบบทั่วไป ไม่มี a/the",
+    "b": "I go to work [in] my car.",
+    "bf": "**เจาะจงรถของฉัน** มี my จึงเปลี่ยนเป็น in",
+    "tip": "by + วิธีเปล่าๆ / in, on + รถคันที่ระบุ"
+   },
+   {
+    "a": "She cut it [with] scissors.",
+    "af": "**with = เครื่องมือ**ที่ใช้",
+    "b": "It was cut [by] the chef.",
+    "bf": "**by = คนที่ลงมือ** (passive)"
+   },
+   {
+    "a": "a book [about] Japan",
+    "af": "**เนื้อหา**เกี่ยวกับญี่ปุ่น",
+    "b": "a book [by] a Japanese writer",
+    "bf": "**คนเขียน**เป็นคนญี่ปุ่น"
+   }
+  ],
+  "notice": {
+   "examples": [
+    {
+     "en": "I'll send the contract [by] email.",
+     "th": "เดี๋ยวส่งสัญญาทางอีเมล"
+    },
+    {
+     "en": "You can save a lot [by] cooking at home.",
+     "th": "ทำกับข้าวกินเองประหยัดได้เยอะ"
+    },
+    {
+     "en": "Who's the guy [with] the beard?",
+     "th": "ผู้ชายที่ไว้หนวดเคราคือใคร"
+    },
+    {
+     "en": "I can't work [without] coffee.",
+     "th": "ไม่มีกาแฟ ทำงานไม่ได้"
+    },
+    {
+     "en": "We need to talk [about] the budget.",
+     "th": "เราต้องคุยเรื่องงบกัน"
+    }
+   ],
+   "form": [
+    {
+     "label": "by + วิธี (ไม่มี a/the)",
+     "pattern": "[by] bus · [by] email · (แต่ [on] foot)"
+    },
+    {
+     "label": "by + คนทำ / by + -ing",
+     "pattern": "a song [by] Taylor Swift · save money [by] cooking"
+    },
+    {
+     "label": "with / without",
+     "pattern": "[with] friends · a girl [with] red hair · [without] sugar"
+    },
+    {
+     "label": "about = หัวข้อ",
+     "pattern": "talk [about] work · a movie [about] AI"
+    }
+   ],
+   "tip": "ถ้าลังเลระหว่าง with กับ by ให้ถามว่า 'ถืออยู่ในมือไหม' ถ้าใช่คือ with (เครื่องมือ) ถ้าเป็นคนทำหรือเป็นเส้นทาง คือ by"
+  },
+  "traps": [
+   {
+    "wrong": "I came here by foot.",
+    "right": "I came here [on] foot.",
+    "why": "เดินเท้าเป็นข้อยกเว้น ใช้ on foot"
+   },
+   {
+    "wrong": "I go to school by the bus.",
+    "right": "I go to school [by] bus.",
+    "why": "by + วิธีเดินทาง ไม่ต้องมี the"
+   },
+   {
+    "wrong": "We discussed about the plan.",
+    "right": "We [discussed] the plan.",
+    "why": "discuss แปลว่า 'คุยเรื่อง' อยู่แล้ว ไม่ต้องมี about (แต่ talk about ต้องมี)"
+   }
+  ],
+  "practice": [
+   {
+    "type": "choose",
+    "q": "บอกว่าจะส่งไฟล์ทางอีเมล",
+    "options": [
+     "I'll send it with email.",
+     "I'll send it by email.",
+     "I'll send it by the email."
+    ],
+    "answer": 1,
+    "why": "by + ช่องทาง ไม่มี the"
+   },
+   {
+    "type": "feel",
+    "en": "a girl with long hair",
+    "options": [
+     "ผู้หญิงที่มีผมยาว",
+     "ผู้หญิงที่ถือผมยาวไว้ในมือ",
+     "ผู้หญิงที่มากับคนผมยาว"
+    ],
+    "answer": 0,
+    "why": "with = มีติดมากับตัว"
+   },
+   {
+    "type": "build",
+    "q": "ฉันกินกาแฟแบบไม่ใส่น้ำตาล",
+    "words": [
+     "I",
+     "drink",
+     "my",
+     "coffee",
+     "without",
+     "sugar"
+    ],
+    "answer": "I drink my coffee without sugar.",
+    "why": "without = ช่องที่ว่าง ไม่มีน้ำตาล"
+   },
+   {
+    "type": "choose",
+    "q": "เขาเปิดขวดด้วยช้อน",
+    "options": [
+     "He opened the bottle by a spoon.",
+     "He opened the bottle about a spoon.",
+     "He opened the bottle with a spoon."
+    ],
+    "answer": 2,
+    "why": "ช้อนเป็นเครื่องมือที่ถือในมือ ใช้ with"
+   },
+   {
+    "type": "feel",
+    "en": "You can improve by reading every day.",
+    "options": [
+     "คุณพัฒนาได้ข้างๆ การอ่าน",
+     "วิธีที่ทำให้พัฒนาคืออ่านทุกวัน",
+     "คุณพัฒนาได้ก่อนจะอ่าน"
+    ],
+    "answer": 1,
+    "why": "by + -ing = วิธีที่ทำให้ได้ผล"
+   },
+   {
+    "type": "choose",
+    "q": "ถามว่าหนังเรื่องนั้นเกี่ยวกับอะไร",
+    "options": [
+     "What's the movie about?",
+     "What's the movie by?",
+     "What's the movie for?"
+    ],
+    "answer": 0,
+    "why": "about = หัวข้อที่หนังวนอยู่รอบๆ"
+   },
+   {
+    "type": "build",
+    "q": "เพลงนี้เป็นของวงจากเกาหลี",
+    "words": [
+     "this",
+     "song",
+     "is",
+     "by",
+     "a",
+     "Korean",
+     "band"
+    ],
+    "answer": "This song is by a Korean band.",
+    "why": "by = ใครเป็นคนทำ"
+   }
+  ]
+ },
+ {
+  "id": "s7-22",
+  "title": "Dependent prepositions",
+  "th": "คำบางคำมีบุพบทคู่ใจ และภาพของบุพบทช่วยเดาได้บ่อย",
+  "core": "**คำบางคำมาพร้อมบุพบทคู่ใจ** (interested in, depend on, listen to) ให้จำเป็น**ก้อนเดียว** แต่ส่วนใหญ่บุพบทยังพาภาพเดิมมาด้วย: to = พุ่งไปหา, on = วางน้ำหนักลง, in = เข้าไปข้างใน, for = เพื่อประโยชน์ของ",
+  "scene": {
+   "where": "Kit สัมภาษณ์งานกับบริษัทใหม่",
+   "lines": [
+    {
+     "who": "Interviewer",
+     "en": "So what are you most interested [in]?",
+     "th": "คุณสนใจด้านไหนมากที่สุด"
+    },
+    {
+     "who": "Kit",
+     "en": "Data, really. I'm good [at] spotting patterns.",
+     "th": "ข้อมูลครับ ผมถนัดมองหาแพทเทิร์น"
+    },
+    {
+     "who": "Interviewer",
+     "en": "And what's your reason [for] leaving your current job?",
+     "th": "แล้วเหตุผลที่ออกจากงานปัจจุบันคืออะไร"
+    },
+    {
+     "who": "Kit",
+     "en": "I'm looking [for] more room to grow.",
+     "th": "ผมอยากได้พื้นที่ให้เติบโตมากกว่านี้"
+    },
+    {
+     "who": "Interviewer",
+     "en": "That makes sense. We care a lot [about] growth here.",
+     "th": "เข้าใจเลย ที่นี่ให้ความสำคัญกับการเติบโตมาก"
+    }
+   ]
+  },
+  "picture": {
+   "diagram": {
+    "type": "cards",
+    "items": [
+     {
+      "h": "listen [to] · talk [to]",
+      "p": "to = ลูกศรพุ่งไปหา เสียงวิ่งไปที่คนนั้น",
+      "at": 0
+     },
+     {
+      "h": "depend [on] · rely [on]",
+      "p": "on = วางน้ำหนักลงบนพื้น ถ้าพื้นหายเราก็ล้ม",
+      "at": 1
+     },
+     {
+      "h": "interested [in] · good [at]",
+      "p": "in = จมเข้าไปข้างในเรื่องนั้น / at = เล็งไปที่จุดเดียว",
+      "at": 2
+     },
+     {
+      "h": "give it [to] her · buy it [for] her",
+      "p": "to = ส่งถึงมือ / for = ทำเพื่อประโยชน์ของเขา",
+      "at": 3
+     },
+     {
+      "h": "good [at] · good [for]",
+      "p": "เปลี่ยนบุพบท ความหมายเปลี่ยน: เก่ง vs ดีต่อ",
+      "at": 4
+     }
+    ]
+   },
+   "steps": [
+    "listen [to] music: เสียงพุ่งเข้าหูเรา ทิศทางคือ to ภาพเดียวกับ go to, talk to",
+    "depend [on] the weather: แผนของเรา 'วางอยู่บน' สภาพอากาศ ถ้าฝนตก แผนก็ล้ม",
+    "interested [in]: ใจจมเข้าไปข้างในเรื่องนั้น ส่วน good [at] คือเก่งตรงจุดนั้นเป๊ะๆ",
+    "กริยาที่มีการส่งของใช้ [to] (send, give, lend) ส่วนการทำอะไรเพื่อใครใช้ [for] (buy, make, cook)",
+    "บางคำเปลี่ยนบุพบทแล้วความหมายเปลี่ยน ภาพของบุพบทช่วยเดาได้บ่อย แต่ไม่ทุกครั้ง ที่เหลือฟังบ่อยๆ จนติดหูเป็นก้อน"
+   ]
+  },
+  "contrast": [
+   {
+    "a": "She's good [at] math.",
+    "af": "**เก่ง**คณิต",
+    "b": "Walking is good [for] you.",
+    "bf": "**ดีต่อ**สุขภาพคุณ"
+   },
+   {
+    "a": "I made coffee [for] you.",
+    "af": "**ทำเพื่อคุณ** คุณได้ประโยชน์",
+    "b": "I sent the file [to] you.",
+    "bf": "**ส่งไปถึงมือคุณ** มีการเคลื่อนย้าย"
+   },
+   {
+    "a": "I'm angry [with] him.",
+    "af": "**โกรธตัวคน**",
+    "b": "I'm angry [about] the delay.",
+    "bf": "**โกรธเรื่อง**ที่เกิดขึ้น"
+   },
+   {
+    "a": "I'm thinking [about] it.",
+    "af": "**กำลังคิดเรื่องนี้** ยังไม่ตัดสินใจ",
+    "b": "What do you think [of] it?",
+    "bf": "**ถามความเห็น** ชอบไหม"
+   }
+  ],
+  "notice": {
+   "examples": [
+    {
+     "en": "I'm really proud [of] you.",
+     "th": "ภูมิใจในตัวเธอมาก"
+    },
+    {
+     "en": "It all depends [on] the price.",
+     "th": "ทุกอย่างขึ้นอยู่กับราคา"
+    },
+    {
+     "en": "Can you lend your charger [to] me?",
+     "th": "ขอยืมที่ชาร์จหน่อยได้ไหม"
+    },
+    {
+     "en": "There's a problem [with] the printer again.",
+     "th": "ปริ้นเตอร์มีปัญหาอีกแล้ว"
+    },
+    {
+     "en": "She's married [to] a pilot.",
+     "th": "เธอแต่งงานกับนักบิน"
+    }
+   ],
+   "form": [
+    {
+     "label": "คุณศัพท์ + บุพบท",
+     "pattern": "afraid [of] · proud [of] · interested [in]"
+    },
+    {
+     "label": "กริยา + บุพบท",
+     "pattern": "depend [on] · listen [to] · wait [for]"
+    },
+    {
+     "label": "คำนาม + บุพบท",
+     "pattern": "reason [for] · interest [in] · problem [with]"
+    },
+    {
+     "label": "เปลี่ยนบุพบท = เปลี่ยนความหมาย",
+     "pattern": "good [at] / good [for] · think [about] / think [of]"
+    }
+   ],
+   "tip": "จำเป็นก้อน ไม่ใช่คำเดี่ยว พูด 'interested-in' ติดกันจนเหมือนคำเดียว เวลาเจอคำใหม่ ให้จดพร้อมบุพบทเสมอ"
+  },
+  "traps": [
+   {
+    "wrong": "It depends of the weather.",
+    "right": "It depends [on] the weather.",
+    "why": "depend ใช้ on เสมอ นึกภาพแผนที่วางอยู่บนสภาพอากาศ"
+   },
+   {
+    "wrong": "I'm married with a doctor.",
+    "right": "I'm married [to] a doctor.",
+    "why": "แปลตรงจาก 'แต่งงานกับ' ทำให้ใช้ with แต่ภาษาอังกฤษใช้ married to"
+   },
+   {
+    "wrong": "Listen me.",
+    "right": "Listen [to] me.",
+    "why": "listen ต้องมี to ก่อนสิ่งที่ฟัง ต่างจาก hear ที่ไม่ต้องมี"
+   }
+  ],
+  "practice": [
+   {
+    "type": "choose",
+    "q": "บอกว่าคุณกลัวงู",
+    "options": [
+     "I'm afraid from snakes.",
+     "I'm afraid of snakes.",
+     "I'm afraid with snakes."
+    ],
+    "answer": 1,
+    "why": "afraid of เป็นก้อนคู่กัน"
+   },
+   {
+    "type": "build",
+    "q": "มันขึ้นอยู่กับงบประมาณ",
+    "words": [
+     "it",
+     "depends",
+     "on",
+     "the",
+     "budget"
+    ],
+    "answer": "It depends on the budget.",
+    "why": "depend on = วางน้ำหนักอยู่บน"
+   },
+   {
+    "type": "feel",
+    "en": "I bought this for you.",
+    "options": [
+     "ซื้อมาให้คุณ เพื่อคุณ",
+     "ซื้อมาจากคุณ",
+     "ส่งต่อให้คุณถือไว้ก่อน"
+    ],
+    "answer": 0,
+    "why": "for = ทำเพื่อประโยชน์ของคนนั้น"
+   },
+   {
+    "type": "choose",
+    "q": "ถามความเห็นเพื่อนเรื่องร้านใหม่",
+    "options": [
+     "What do you think on the new place?",
+     "What do you think for the new place?",
+     "What do you think of the new place?"
+    ],
+    "answer": 2,
+    "why": "ถามความเห็นใช้ think of (หรือ think about)"
+   },
+   {
+    "type": "feel",
+    "en": "She's good with kids.",
+    "options": [
+     "เธอเก่งวิชาเกี่ยวกับเด็ก",
+     "เธอเข้ากับเด็กได้ดี รับมือเด็กเก่ง",
+     "เธอดีต่อสุขภาพเด็ก"
+    ],
+    "answer": 1,
+    "why": "good with + คน/สิ่ง = จัดการหรือเข้ากับสิ่งนั้นได้ดี"
+   },
+   {
+    "type": "choose",
+    "q": "บอกว่าคุณสนใจงานด้านการตลาด",
+    "options": [
+     "I'm interested in marketing.",
+     "I'm interesting in marketing.",
+     "I'm interested about marketing."
+    ],
+    "answer": 0,
+    "why": "interested (ความรู้สึกของคน) + in"
+   },
+   {
+    "type": "build",
+    "q": "เรากำลังรอแท็กซี่อยู่",
+    "words": [
+     "we're",
+     "waiting",
+     "for",
+     "a",
+     "taxi"
+    ],
+    "answer": "We're waiting for a taxi.",
+    "why": "wait for = รอเพื่อสิ่งนั้น"
+   }
+  ]
+ },
+ {
+  "id": "s7-23",
+  "title": "Coordinating conjunctions",
+  "th": "สองความคิดน้ำหนักเท่ากัน คำเชื่อมบอกแค่ว่ามันไปทางเดียวกันหรือสวนกัน",
+  "core": "**and, but, or, so, yet, nor วางอยู่ระหว่างสองข้างที่หนักเท่ากัน** เหมือนตาชั่งที่สมดุล คำเชื่อมไม่ได้ทำให้ข้างไหนเป็นรอง มันแค่บอก**ความสัมพันธ์**: เพิ่ม หักมุม เลือก หรือเป็นผลกัน",
+  "scene": {
+   "where": "Mint กับ Ben คิดว่าเย็นนี้จะกินอะไร",
+   "lines": [
+    {
+     "who": "Mint",
+     "en": "Thai [or] Japanese tonight?",
+     "th": "เย็นนี้ไทยหรือญี่ปุ่นดี"
+    },
+    {
+     "who": "Ben",
+     "en": "Either. I'm starving, [so] anywhere close is fine.",
+     "th": "อะไรก็ได้ หิวมาก ร้านไหนใกล้ก็โอเค"
+    },
+    {
+     "who": "Mint",
+     "en": "The ramen place is good, [but] the line is crazy.",
+     "th": "ร้านราเมนอร่อยนะ แต่คิวยาวมาก"
+    },
+    {
+     "who": "Ben",
+     "en": "Let's just order Thai [and] eat at home.",
+     "th": "สั่งอาหารไทยมากินที่บ้านดีกว่า"
+    },
+    {
+     "who": "Mint",
+     "en": "Deal. I had a huge lunch, [yet] I'm starving too.",
+     "th": "ตกลง มื้อเที่ยงกินไปเยอะแท้ๆ แต่ก็หิวเหมือนกัน"
+    }
+   ]
+  },
+  "picture": {
+   "diagram": {
+    "type": "cards",
+    "items": [
+     {
+      "h": "A [and] B",
+      "p": "เพิ่มอีกเรื่อง ไปทางเดียวกัน",
+      "at": 0
+     },
+     {
+      "h": "A [but] B · A [yet] B",
+      "p": "หักมุม ไปคนละทาง / yet = ทั้งที่... ก็ยัง",
+      "at": 1
+     },
+     {
+      "h": "A [or] B",
+      "p": "เลือกทางใดทางหนึ่ง หรือ 'ไม่งั้นจะ...'",
+      "at": 2
+     },
+     {
+      "h": "A, [so] B",
+      "p": "A เป็นเหตุ B เป็นผลที่ตามมา",
+      "at": 3
+     },
+     {
+      "h": "not A, [nor] B",
+      "p": "ปฏิเสธต่ออีกเรื่อง กริยาช่วยสลับขึ้นหน้าเหมือนคำถาม",
+      "at": 4
+     },
+     {
+      "h": "A, + คำเชื่อม + B",
+      "p": "สองประโยคเต็ม ใส่ comma ก่อนคำเชื่อม",
+      "at": 5
+     }
+    ]
+   },
+   "steps": [
+    "[and] คือวางเรื่องที่สองต่อท้ายเรื่องแรก ไปทิศเดียวกัน",
+    "[but] หักพวงมาลัย สองข้างสวนกัน ส่วน [yet] หักมุมแบบแปลกใจ ทั้งที่ A ก็ยัง B ฟังเป็นภาษาเขียนกว่า",
+    "[or] คือทางแยก เลือกอย่างใดอย่างหนึ่ง ใช้บอกผลเสียได้ด้วย: Hurry, or we'll be late",
+    "[so] คือข้างแรกเป็นเหตุ ข้างหลังเป็นผล หิวมาก ก็เลยร้านไหนก็ได้",
+    "[nor] ใช้ต่อประโยคปฏิเสธ แล้วกริยาช่วยกระโดดขึ้นหน้าประธาน พบบ่อยในภาษาเขียน",
+    "ถ้าทั้งสองข้างเป็นประโยคเต็ม ใส่ comma ก่อนคำเชื่อม ถ้าเชื่อมแค่สองคำ (tea and coffee) ไม่ต้องมี comma"
+   ]
+  },
+  "contrast": [
+   {
+    "a": "It was raining, [so] we stayed in.",
+    "af": "**เหตุแล้วผล** ฝนตก เลยอยู่บ้าน",
+    "b": "It was raining, [but] we went out.",
+    "bf": "**หักมุม** ฝนตกก็ยังออกไป"
+   },
+   {
+    "a": "Hurry up, [or] we'll miss the train.",
+    "af": "**ไม่งั้น...** ผลเสียถ้าไม่ทำ",
+    "b": "Hurry up, [and] we'll catch the train.",
+    "bf": "**ถ้าทำ** ผลดีตามมา"
+   },
+   {
+    "a": "It's cheap, [but] it works well.",
+    "af": "**ภาษาพูดปกติ**",
+    "b": "It's cheap, [yet] it works well.",
+    "bf": "**หักมุมแบบแปลกใจ** ฟังเป็นภาษาเขียนกว่า"
+   }
+  ],
+  "notice": {
+   "examples": [
+    {
+     "en": "I tried calling, [but] nobody picked up.",
+     "th": "ลองโทรแล้ว แต่ไม่มีใครรับ"
+    },
+    {
+     "en": "Do you want to walk [or] grab a taxi?",
+     "th": "จะเดินหรือเรียกแท็กซี่"
+    },
+    {
+     "en": "The Wi-Fi was down, [so] I worked from a café.",
+     "th": "เน็ตล่ม เลยไปทำงานที่ร้านกาแฟ"
+    },
+    {
+     "en": "We need milk, eggs, [and] bread.",
+     "th": "ต้องซื้อนม ไข่ และขนมปัง"
+    },
+    {
+     "en": "He didn't apologize, [nor] did he explain.",
+     "th": "เขาไม่ขอโทษ และก็ไม่อธิบายอะไรเลย"
+    }
+   ],
+   "form": [
+    {
+     "label": "เชื่อมสองคำ ไม่ต้องมี comma",
+     "pattern": "tea [and] coffee · now [or] later"
+    },
+    {
+     "label": "เชื่อมสองประโยค: comma ก่อนคำเชื่อม",
+     "pattern": "I called, [but] she didn't answer."
+    },
+    {
+     "label": "list สามอย่างขึ้นไป",
+     "pattern": "bread, eggs, [and] milk"
+    },
+    {
+     "label": "nor + กริยาช่วย + ประธาน",
+     "pattern": "I can't swim, [nor] can he."
+    }
+   ],
+   "tip": "เพราะสองข้างหนักเท่ากัน คำเชื่อมพวกนี้จึงต้องอยู่ตรงกลางเสมอ ย้ายไปไว้หน้าประโยคแรกแบบ because หรือ although ไม่ได้"
+  },
+  "traps": [
+   {
+    "wrong": "Although it was late, but we kept working.",
+    "right": "It was late, [but] we kept working.",
+    "why": "ภาษาไทยพูด 'ถึงแม้...แต่...' ได้ ภาษาอังกฤษเลือกคำเดียวพอ: although หรือ but"
+   },
+   {
+    "wrong": "Because I was tired, so I went home.",
+    "right": "I was tired, [so] I went home.",
+    "why": "'เพราะ...ก็เลย...' ในภาษาอังกฤษใช้แค่ because หรือ so อย่างใดอย่างหนึ่ง"
+   },
+   {
+    "wrong": "I don't like coffee, nor I like tea.",
+    "right": "I don't like coffee, [nor do I] like tea.",
+    "why": "หลัง nor กริยาช่วยต้องสลับขึ้นหน้าประธาน เหมือนคำถาม"
+   }
+  ],
+  "practice": [
+   {
+    "type": "choose",
+    "q": "บอกว่าร้านปิดแล้ว เราก็เลยกลับบ้าน",
+    "options": [
+     "The shop was closed, but we went home.",
+     "The shop was closed, so we went home.",
+     "The shop was closed, or we went home."
+    ],
+    "answer": 1,
+    "why": "ร้านปิดเป็นเหตุ กลับบ้านเป็นผล ใช้ so"
+   },
+   {
+    "type": "feel",
+    "en": "Leave now, or you'll be late.",
+    "options": [
+     "ออกตอนนี้ ไม่งั้นจะสาย",
+     "จะออกตอนนี้หรือจะสายก็ได้ เลือกเอา",
+     "ออกตอนนี้แล้วก็จะสายอยู่ดี"
+    ],
+    "answer": 0,
+    "why": "or หลังคำสั่ง = ไม่งั้นจะเกิดผลเสีย"
+   },
+   {
+    "type": "build",
+    "q": "ฉันโทรไปแต่เขาไม่รับ",
+    "words": [
+     "I",
+     "called",
+     "but",
+     "he",
+     "didn't",
+     "answer"
+    ],
+    "answer": "I called, but he didn't answer.",
+    "why": "สองประโยคหักมุมกัน ใช้ but และใส่ comma ข้างหน้า"
+   },
+   {
+    "type": "choose",
+    "q": "ให้แขกเลือกระหว่างชากับกาแฟ",
+    "options": [
+     "Would you like tea and coffee?",
+     "Would you like tea so coffee?",
+     "Would you like tea or coffee?"
+    ],
+    "answer": 2,
+    "why": "เลือกอย่างใดอย่างหนึ่ง ใช้ or (and แปลว่าเอาทั้งสองอย่าง)"
+   },
+   {
+    "type": "feel",
+    "en": "He's rich, yet he lives very simply.",
+    "options": [
+     "เขารวย ก็เลยใช้ชีวิตเรียบง่าย",
+     "เขารวย แต่น่าแปลกที่ใช้ชีวิตเรียบง่าย",
+     "เขารวยหรือไม่ก็ใช้ชีวิตเรียบง่าย"
+    ],
+    "answer": 1,
+    "why": "yet = หักมุมแบบแปลกใจ ทั้งที่รวยก็ยังอยู่แบบเรียบง่าย"
+   },
+   {
+    "type": "choose",
+    "q": "บอกแบบค่อนข้างทางการว่าคุณไม่ชอบหนังเรื่องนั้น และเพื่อนก็ไม่ชอบ",
+    "options": [
+     "I didn't like the movie, nor did my friend.",
+     "I didn't like the movie, nor my friend did.",
+     "I didn't like the movie, or did my friend."
+    ],
+    "answer": 0,
+    "why": "nor + กริยาช่วย + ประธาน"
+   },
+   {
+    "type": "build",
+    "q": "เราซื้อขนมปัง ไข่ และนม",
+    "words": [
+     "we",
+     "bought",
+     "bread",
+     "eggs",
+     "and",
+     "milk"
+    ],
+    "answer": "We bought bread, eggs, and milk.",
+    "why": "list สามอย่าง ใช้ comma และ and ก่อนตัวสุดท้าย"
+   }
+  ]
+ },
+ {
+  "id": "s7-24",
+  "title": "Subordinating conjunctions",
+  "th": "ประโยคหลักยืนได้เอง ประโยคลูกห้อยอยู่เพื่อบอกเหตุ เวลา หรือจุดประสงค์",
+  "core": "**ประโยคลูกคือส่วนที่ห้อยอยู่กับประโยคหลัก** ยืนเองไม่ได้ ('Because I was tired.' ฟังค้าง) คำเชื่อมบอกว่าห้อยเพื่ออะไร: เหตุผล (because), หักมุม (although), จุดประสงค์ (so that), หรือเวลา (when, while, as soon as)",
+  "scene": {
+   "where": "เย็นวันศุกร์ที่ออฟฟิศ Aom กับ Nick ยังไม่ได้กลับบ้าน",
+   "lines": [
+    {
+     "who": "Aom",
+     "en": "Are you staying late?",
+     "th": "อยู่ดึกเหรอ"
+    },
+    {
+     "who": "Nick",
+     "en": "No, I'm leaving [as soon as] I finish this email.",
+     "th": "ไม่ ส่งเมลนี้เสร็จปุ๊บกลับเลย"
+    },
+    {
+     "who": "Aom",
+     "en": "Lucky you. I'm stuck here [because] the client moved the deadline.",
+     "th": "ดีจัง ฉันติดอยู่นี่เพราะลูกค้าเลื่อนเดดไลน์"
+    },
+    {
+     "who": "Nick",
+     "en": "Seriously? [Even though] it's Friday?",
+     "th": "จริงดิ ทั้งที่วันศุกร์เนี่ยนะ"
+    },
+    {
+     "who": "Aom",
+     "en": "Yep. I'm making coffee [so that] I can stay awake.",
+     "th": "ใช่ เลยชงกาแฟจะได้ไม่หลับ"
+    }
+   ]
+  },
+  "picture": {
+   "diagram": {
+    "type": "morph",
+    "rows": [
+     {
+      "s": "I left early .",
+      "note": "ประโยคหลัก ยืนได้เอง"
+     },
+     {
+      "s": "I left early *because the traffic was bad .",
+      "note": "because ห้อยเหตุผลไว้ท้าย"
+     },
+     {
+      "s": "*Because the traffic was bad , I left early .",
+      "note": "ย้ายประโยคลูกขึ้นหน้า ใส่ comma"
+     },
+     {
+      "s": "I left early *so_that I could catch the train .",
+      "note": "so that = เพื่อจะได้"
+     },
+     {
+      "s": "*Although I left early , I was still late .",
+      "note": "although = ทั้งที่ หักมุม"
+     },
+     {
+      "s": "I'll call you *when I *get home .",
+      "note": "when + present simple แม้เป็นอนาคต"
+     }
+    ]
+   },
+   "steps": [
+    "เริ่มจากประโยคหลักที่ยืนได้ด้วยตัวเอง",
+    "[because] ห้อยเหตุผลไว้ข้างหลัง ไม่ต้องมี comma เพราะเป็นส่วนเสริมที่ต่อกันลื่นๆ",
+    "ประโยคลูกย้ายขึ้นหน้าได้ คำเดิมเลื่อนไปทั้งก้อน แล้วใส่ comma บอกว่าส่วนห้อยจบตรงนี้",
+    "[so that] ห้อยจุดประสงค์ไว้ มักตามด้วย can/could ถ้าประธานเดียวกัน ใช้ to + verb แทนได้: to catch the train",
+    "[although] ห้อยเรื่องที่ทำให้คาดว่าจะออกมาอีกแบบ แต่ผลกลับหักมุม",
+    "[when] กับ as soon as ตั้งเวลาในอนาคตไว้ให้แล้ว ประโยคลูกจึงใช้ present simple ไม่ต้องมี will ซ้ำ"
+   ]
+  },
+  "contrast": [
+   {
+    "a": "I'll call you [when] I get home.",
+    "af": "**แน่ใจว่าจะถึงบ้าน** แค่บอกจังหวะ",
+    "b": "I'll call you [if] I get home early.",
+    "bf": "**ไม่แน่ใจ** ว่าจะถึงเร็วไหม เป็นเงื่อนไข"
+   },
+   {
+    "a": "Call me [when] you land.",
+    "af": "**ตอนที่**ลงเครื่อง",
+    "b": "Call me [as soon as] you land.",
+    "bf": "**ทันทีที่**ลง ห้ามรอ"
+   },
+   {
+    "a": "I went [because] I wanted to see her.",
+    "af": "**เหตุผล**ที่ไป",
+    "b": "I went [although] I was exhausted.",
+    "bf": "**ไปทั้งที่**เหนื่อยมาก หักมุม"
+   },
+   {
+    "a": "I saved money [so that] I could travel.",
+    "af": "**ตามด้วยประโยคเต็ม** มีประธานกับกริยา",
+    "b": "I saved money [to] travel.",
+    "bf": "**สั้นกว่า** ใช้เมื่อประธานเป็นคนเดียวกัน"
+   }
+  ],
+  "notice": {
+   "examples": [
+    {
+     "en": "I'll send it [as soon as] I'm done.",
+     "th": "เสร็จปุ๊บจะส่งให้ทันที"
+    },
+    {
+     "en": "She listens to podcasts [while] she cooks.",
+     "th": "เธอฟังพอดแคสต์ระหว่างทำกับข้าว"
+    },
+    {
+     "en": "[Even though] he's the boss, he's really easygoing.",
+     "th": "ถึงจะเป็นหัวหน้า แต่เขาสบายๆ มาก"
+    },
+    {
+     "en": "Speak up [so that] everyone can hear you.",
+     "th": "พูดดังๆ หน่อย ทุกคนจะได้ได้ยิน"
+    },
+    {
+     "en": "I took a cab [because] it was pouring.",
+     "th": "นั่งแท็กซี่เพราะฝนตกหนัก"
+    }
+   ],
+   "form": [
+    {
+     "label": "จุดประสงค์",
+     "pattern": "[so that] + ประโยค · (in order) [to] + verb"
+    },
+    {
+     "label": "เหตุผล / หักมุม",
+     "pattern": "[because] · [although] · [even though]"
+    },
+    {
+     "label": "เวลา (+ present แม้เป็นอนาคต)",
+     "pattern": "[when] · [while] · [as soon as] I get there"
+    },
+    {
+     "label": "ขึ้นต้นประโยค = ใส่ comma",
+     "pattern": "[When] I get home, I'll call."
+    }
+   ],
+   "tip": "ทำไม when + present: เพราะประโยคหลัก (I'll call) บอกอนาคตไปแล้ว ประโยคลูกแค่ชี้จุดเวลา ภาษาอังกฤษไม่บอกอนาคตซ้ำสองครั้ง"
+  },
+  "traps": [
+   {
+    "wrong": "I'll call you when I will arrive.",
+    "right": "I'll call you when I [arrive].",
+    "why": "หลัง when, as soon as ใช้ present simple แม้พูดถึงอนาคต"
+   },
+   {
+    "wrong": "Although it rained, but we played.",
+    "right": "[Although] it rained, we played.",
+    "why": "although กับ but ใช้คู่กันไม่ได้ เลือกอย่างเดียว"
+   },
+   {
+    "wrong": "I study hard for pass the exam.",
+    "right": "I study hard [to pass] the exam.",
+    "why": "จุดประสงค์ใช้ to + verb ไม่ใช่ for + verb"
+   }
+  ],
+  "practice": [
+   {
+    "type": "choose",
+    "q": "บอกว่าจะส่งข้อความหาเมื่อถึงที่หมาย",
+    "options": [
+     "I'll text you when I'll get there.",
+     "I'll text you when I get there.",
+     "I'll text you when I got there."
+    ],
+    "answer": 1,
+    "why": "หลัง when ใช้ present simple แม้เป็นอนาคต"
+   },
+   {
+    "type": "feel",
+    "en": "Even though it was expensive, we bought it.",
+    "options": [
+     "แพงก็เลยซื้อ",
+     "แพงจึงไม่ซื้อ",
+     "ซื้อทั้งๆ ที่แพง"
+    ],
+    "answer": 2,
+    "why": "even though = ทั้งที่ ผลหักมุมจากที่คาด"
+   },
+   {
+    "type": "build",
+    "q": "เธอออกเร็วเพื่อเลี่ยงรถติด",
+    "words": [
+     "she",
+     "left",
+     "early",
+     "to",
+     "avoid",
+     "traffic"
+    ],
+    "answer": "She left early to avoid traffic.",
+    "why": "ประธานเดียวกัน ใช้ to + verb บอกจุดประสงค์"
+   },
+   {
+    "type": "choose",
+    "q": "บอกว่าเล่นมือถือระหว่างรอ",
+    "options": [
+     "I played on my phone while I waited.",
+     "I played on my phone as soon as I waited.",
+     "I played on my phone although I waited."
+    ],
+    "answer": 0,
+    "why": "while = สองเรื่องเกิดในช่วงเดียวกัน"
+   },
+   {
+    "type": "feel",
+    "en": "I'll start as soon as you send the files.",
+    "options": [
+     "จะเริ่มสักวันหลังได้ไฟล์",
+     "ได้ไฟล์ปุ๊บ เริ่มปั๊บ",
+     "จะเริ่มก่อนได้ไฟล์"
+    ],
+    "answer": 1,
+    "why": "as soon as = ทันทีที่"
+   },
+   {
+    "type": "choose",
+    "q": "ตั้งปลุกไว้เพื่อจะได้ไม่ตื่นสาย",
+    "options": [
+     "I set an alarm because I don't oversleep.",
+     "I set an alarm so that I don't oversleep.",
+     "I set an alarm although I don't oversleep."
+    ],
+    "answer": 1,
+    "why": "so that = เพื่อจะได้ บอกจุดประสงค์"
+   },
+   {
+    "type": "build",
+    "q": "เราอยู่บ้านเพราะฝนตก",
+    "words": [
+     "we",
+     "stayed",
+     "home",
+     "because",
+     "it",
+     "was",
+     "raining"
+    ],
+    "answer": "We stayed home because it was raining.",
+    "why": "because + ประโยคเหตุผล ห้อยท้ายไม่ต้องมี comma"
+   }
+  ]
+ },
+ {
+  "id": "s7-25",
+  "title": "More linking words",
+  "th": "ความสัมพันธ์เดียวกัน มีชุดคำทางการกับชุดคำพูดเล่น",
+  "core": "**ความสัมพันธ์ระหว่างสองความคิดมีไม่กี่แบบ** (หักมุม ผลลัพธ์ เพิ่มเติม เหตุผล เทียบ) แต่ละแบบมี**ชุดคำทางการ**ไว้ใช้ในอีเมลและรายงาน กับ**ชุดคำสบายๆ**ไว้ใช้พูดและแชท เลือกจากว่าคุยกับใคร",
+  "scene": {
+   "where": "Pim เขียนอีเมลถึงลูกค้า แล้วไปแชทเรื่องเดียวกันกับ Jo เพื่อนในทีม",
+   "lines": [
+    {
+     "who": "Pim (email)",
+     "en": "The system is stable. [However], we found two minor issues.",
+     "th": "ระบบเสถียรแล้ว อย่างไรก็ตาม เราพบปัญหาเล็กน้อยสองจุด"
+    },
+    {
+     "who": "Pim (email)",
+     "en": "[As a result], the launch will move to May 12.",
+     "th": "ด้วยเหตุนี้ จึงขอเลื่อนวันเปิดตัวเป็น 12 พฤษภาคม"
+    },
+    {
+     "who": "Pim (chat)",
+     "en": "System's fine. Two small bugs, [though].",
+     "th": "ระบบโอเค แต่มีบั๊กเล็กๆ สองตัว"
+    },
+    {
+     "who": "Pim (chat)",
+     "en": "[So] launch is pushed to the 12th. [Plus] they want a demo.",
+     "th": "เลยต้องเลื่อนเปิดตัวไปวันที่ 12 แถมลูกค้าอยากดูเดโมอีก"
+    },
+    {
+     "who": "Jo",
+     "en": "Ugh. [Still], better than launching something broken.",
+     "th": "เฮ้อ แต่ก็ยังดีกว่าปล่อยของพังออกไป"
+    }
+   ]
+  },
+  "picture": {
+   "diagram": {
+    "type": "cards",
+    "items": [
+     {
+      "h": "หักมุม: [however] / [though]",
+      "p": "ทางการ: however, nevertheless · พูด: though, still",
+      "at": 0
+     },
+     {
+      "h": "ผลลัพธ์: [therefore] / [so]",
+      "p": "ทางการ: therefore, as a result · พูด: so",
+      "at": 1
+     },
+     {
+      "h": "เพิ่มเติม: [furthermore] / [plus]",
+      "p": "ทางการ: furthermore, in addition · พูด: plus, also",
+      "at": 2
+     },
+     {
+      "h": "เหตุผล: [due to] / [because of]",
+      "p": "ทางการ: due to, owing to + คำนาม · พูด: because of, since",
+      "at": 3
+     },
+     {
+      "h": "เทียบ: [whereas] / [same with]",
+      "p": "ทางการ: whereas, similarly, likewise · พูด: same with, it's like",
+      "at": 4
+     }
+    ]
+   },
+   "steps": [
+    "หักมุม: ในอีเมล Pim ขึ้นประโยคใหม่ด้วย [However] พอแชทเธอเปลี่ยนเป็น [though] ไว้ท้ายประโยค ความหมายเดียวกัน แต่ระดับภาษาต่างกัน",
+    "ผลลัพธ์: [therefore] และ as a result ฟังเป็นรายงาน ส่วนในชีวิตจริงคนพูด [so] แทบทั้งหมด",
+    "เพิ่มเติม: [furthermore] ใช้ในงานเขียนจริงจัง ส่วน [plus] คือ 'แถม' แบบเพื่อนคุยกัน",
+    "เหตุผล: [due to] ตามด้วยคำนาม (due to the rain) ไม่ใช่ประโยค",
+    "เทียบ: [whereas] วางสองอย่างที่ต่างกันไว้ข้างกัน similarly บอกว่าเหมือนกัน หลักการคือ ความสัมพันธ์เดียว เลือกคำตามคนฟัง"
+   ]
+  },
+  "contrast": [
+   {
+    "a": "The plan is good. [However], it's expensive.",
+    "af": "**ทางการ** ใช้ในอีเมลหรือรายงาน",
+    "b": "The plan is good. It's expensive, [though].",
+    "bf": "**ภาษาพูด** though ไว้ท้ายประโยคได้"
+   },
+   {
+    "a": "Sales dropped. [Therefore], we cut costs.",
+    "af": "**ทางการ** แข็ง เหมือนรายงาน",
+    "b": "Sales dropped, [so] we cut costs.",
+    "bf": "**ทั่วไป** ใช้ได้แทบทุกที่"
+   },
+   {
+    "a": "[Furthermore], the price is lower.",
+    "af": "**ทางการ** เพิ่มเหตุผลในงานเขียน",
+    "b": "[Plus], it's cheaper.",
+    "bf": "**เป็นกันเอง** 'แถมยังถูกกว่าอีก'"
+   }
+  ],
+  "notice": {
+   "examples": [
+    {
+     "en": "The results were positive. [Nevertheless], we need more data.",
+     "th": "ผลออกมาดี ถึงอย่างนั้นก็ยังต้องการข้อมูลเพิ่ม"
+    },
+    {
+     "en": "The event was canceled [due to] the storm.",
+     "th": "งานถูกยกเลิกเนื่องจากพายุ"
+    },
+    {
+     "en": "I liked the hotel. The location wasn't great, [though].",
+     "th": "ชอบโรงแรมนะ แต่ทำเลไม่ค่อยดี"
+    },
+    {
+     "en": "Team A works remotely, [whereas] Team B is in the office.",
+     "th": "ทีม A ทำงานรีโมต ส่วนทีม B เข้าออฟฟิศ"
+    },
+    {
+     "en": "The place is cozy. [Plus], the coffee's great.",
+     "th": "ร้านบรรยากาศดี แถมกาแฟอร่อยอีก"
+    }
+   ],
+   "form": [
+    {
+     "label": "หักมุม",
+     "pattern": "[however] · nevertheless / [though] · still"
+    },
+    {
+     "label": "ผลลัพธ์",
+     "pattern": "[therefore] · as a result / [so]"
+    },
+    {
+     "label": "เพิ่มเติม",
+     "pattern": "[furthermore] · in addition / [plus] · also"
+    },
+    {
+     "label": "เหตุผล / เทียบ",
+     "pattern": "[due to] + คำนาม · [whereas] + ประโยค"
+    }
+   ],
+   "tip": "however, therefore เชื่อม 'ระหว่างประโยค' ไม่ใช่ในประโยค จึงขึ้นต้นประโยคใหม่แล้วตามด้วย comma ส่วน so, but อยู่ในประโยคเดียว มี comma ข้างหน้า"
+  },
+  "traps": [
+   {
+    "wrong": "I was tired, however I finished it.",
+    "right": "I was tired. [However], I finished it.",
+    "why": "however ไม่ใช่คำเชื่อมประโยค ใช้ comma เปล่าๆ ต่อไม่ได้ ต้องขึ้นประโยคใหม่ หรือใช้ ; ข้างหน้า"
+   },
+   {
+    "wrong": "Due to it rained, we stayed in.",
+    "right": "[Due to] the rain, we stayed in.",
+    "why": "due to ตามด้วยคำนาม ถ้าเป็นประโยคใช้ because"
+   },
+   {
+    "wrong": "Hey, furthermore, I'm bringing snacks.",
+    "right": "Oh, [and] I'm bringing snacks.",
+    "why": "furthermore แข็งเกินไปสำหรับแชทหรือคุยเล่น ฟังเหมือนอ่านรายงาน"
+   }
+  ],
+  "practice": [
+   {
+    "type": "choose",
+    "q": "เขียนรายงาน: ยอดขายลดลง ผลคือต้องลดงบ",
+    "options": [
+     "Sales fell. Therefore, we reduced the budget.",
+     "Sales fell. Plus, we reduced the budget.",
+     "Sales fell. Though, we reduced the budget."
+    ],
+    "answer": 0,
+    "why": "ผลลัพธ์ในงานเขียนทางการ ใช้ therefore"
+   },
+   {
+    "type": "feel",
+    "en": "Nice place. A bit noisy, though.",
+    "options": [
+     "ตำหนิแบบทางการ",
+     "ชมแต่มีติดนิดหน่อย แบบภาษาพูด",
+     "ชมเต็มที่ ไม่มีติเลย"
+    ],
+    "answer": 1,
+    "why": "though ท้ายประโยค = หักมุมเบาๆ แบบพูดคุย"
+   },
+   {
+    "type": "choose",
+    "q": "แชทกับเพื่อน: ร้านนี้ถูก แถมอร่อยด้วย",
+    "options": [
+     "It's cheap. Furthermore, it's tasty.",
+     "It's cheap. Nevertheless, it's tasty.",
+     "It's cheap, plus it's tasty."
+    ],
+    "answer": 2,
+    "why": "plus = แถม เป็นกันเองเหมาะกับแชท"
+   },
+   {
+    "type": "build",
+    "q": "ถึงอย่างนั้น เราก็สนุกมาก",
+    "words": [
+     "still",
+     "we",
+     "had",
+     "a",
+     "great",
+     "time"
+    ],
+    "answer": "Still, we had a great time.",
+    "why": "Still ขึ้นต้นประโยค = ถึงอย่างนั้น หักมุมแบบภาษาพูด"
+   },
+   {
+    "type": "feel",
+    "en": "The first option is cheaper, whereas the second is faster.",
+    "options": [
+     "สองตัวเลือกเหมือนกัน",
+     "วางความต่างไว้ข้างกัน: ตัวแรกถูก ตัวที่สองเร็ว",
+     "ตัวที่สองเป็นผลของตัวแรก"
+    ],
+    "answer": 1,
+    "why": "whereas = เทียบให้เห็นความต่าง"
+   },
+   {
+    "type": "choose",
+    "q": "อีเมลแจ้งว่าเที่ยวบินยกเลิกเพราะสภาพอากาศ",
+    "options": [
+     "The flight was canceled due to the weather was bad.",
+     "The flight was canceled due to bad weather.",
+     "The flight was canceled plus bad weather."
+    ],
+    "answer": 1,
+    "why": "due to + คำนาม (bad weather)"
+   },
+   {
+    "type": "build",
+    "q": "อย่างไรก็ตาม ต้นทุนยังสูงอยู่",
+    "words": [
+     "however",
+     "the",
+     "cost",
+     "is",
+     "still",
+     "high"
+    ],
+    "answer": "However, the cost is still high.",
+    "why": "However ขึ้นต้นประโยคใหม่ ตามด้วย comma"
+   }
+  ]
+ },
+ {
+  "id": "s7-26",
+  "title": "Linking words overview",
+  "th": "ถามตัวเองข้อเดียว: สองความคิดนี้หนักเท่ากันไหม",
+  "core": "**คำเชื่อมมีสองตระกูล** ถ้าสองความคิด**หนักเท่ากัน** ใช้ coordinating (and, but, so, or) วางไว้ตรงกลาง ถ้าข้างหนึ่ง**แค่อธิบายอีกข้าง** (เพราะ เมื่อ ทั้งที่) ใช้ subordinating (because, when, although) ซึ่งย้ายไปไว้หน้าประโยคได้",
+  "scene": {
+   "where": "Tae ขอให้ Ally ช่วยดูประโยคในอีเมลก่อนส่ง",
+   "lines": [
+    {
+     "who": "Tae",
+     "en": "Can you check this? 'I missed the meeting, because I was sick.'",
+     "th": "ช่วยดูหน่อย ประโยคนี้โอเคไหม"
+    },
+    {
+     "who": "Ally",
+     "en": "Drop the comma. When [because] comes second, you don't need one.",
+     "th": "เอา comma ออก ถ้า because อยู่ข้างหลัง ไม่ต้องมี"
+    },
+    {
+     "who": "Tae",
+     "en": "What if I start with it?",
+     "th": "แล้วถ้าขึ้นต้นด้วย because ล่ะ"
+    },
+    {
+     "who": "Ally",
+     "en": "Then add one. '[Because] I was sick, I missed the meeting.'",
+     "th": "แบบนั้นค่อยใส่ comma"
+    },
+    {
+     "who": "Tae",
+     "en": "And with but?",
+     "th": "แล้วกับ but ล่ะ"
+    },
+    {
+     "who": "Ally",
+     "en": "Comma before it. 'I tried, [but] I couldn't join.'",
+     "th": "ใส่ comma ข้างหน้า but"
+    }
+   ]
+  },
+  "picture": {
+   "diagram": {
+    "type": "morph",
+    "rows": [
+     {
+      "s": "She was sick . She stayed home .",
+      "note": "สองประโยคแยกกัน"
+     },
+     {
+      "s": "She was sick , *so she stayed home .",
+      "note": "coordinating: สองข้างเท่ากัน comma ก่อน so"
+     },
+     {
+      "s": "She stayed home *because she was sick .",
+      "note": "subordinating: ประโยคลูกห้อยท้าย ไม่มี comma"
+     },
+     {
+      "s": "*Because she was sick , she stayed home .",
+      "note": "ย้ายประโยคลูกขึ้นหน้า ใส่ comma"
+     },
+     {
+      "s": "She was sick *and stayed home .",
+      "note": "ประธานเดียวกัน ตัดประธานซ้ำ ไม่ต้องมี comma"
+     }
+    ]
+   },
+   "steps": [
+    "สองความคิดยืนแยกกัน ยังไม่รู้ว่าเกี่ยวกันยังไง",
+    "[so] วางตรงกลาง สองข้างหนักเท่ากัน เหตุแล้วผล ใส่ comma ก่อน so เพราะทั้งสองข้างเป็นประโยคเต็ม",
+    "[because] ทำให้ 'ป่วย' กลายเป็นแค่เหตุผลที่ห้อยอยู่ ประโยคหลักคือ 'อยู่บ้าน' ห้อยท้ายไม่ต้องมี comma",
+    "ประโยคลูกย้ายขึ้นหน้าได้ทั้งก้อน แล้วใส่ comma บอกว่าส่วนห้อยจบตรงนี้ คำเชื่อมกลุ่ม and/but/so ทำแบบนี้ไม่ได้",
+    "ถ้าประธานเป็นคนเดียวกัน ตัดประธานตัวที่สองทิ้งได้ แล้วไม่ต้องมี comma"
+   ]
+  },
+  "contrast": [
+   {
+    "a": "I was tired, [so] I left.",
+    "af": "**สองข้างเท่ากัน** เล่าเหตุแล้วผล",
+    "b": "I left [because] I was tired.",
+    "bf": "**ประโยคหลักคือ 'ออกไป'** เหตุผลห้อยตาม"
+   },
+   {
+    "a": "[Although] it's small, I love it.",
+    "af": "**ตั้งข้อแม้ไว้ก่อน** แล้วค่อยบอกเรื่องหลัก",
+    "b": "It's small, [but] I love it.",
+    "bf": "**เล่าตรงๆ** แบบพูดทั่วไป"
+   },
+   {
+    "a": "He called [and] left a message.",
+    "af": "**ประธานเดียว** ไม่มี comma",
+    "b": "He called, [and] I picked up.",
+    "bf": "**ประธานต่างกัน** ใส่ comma ก่อน and"
+   }
+  ],
+  "notice": {
+   "examples": [
+    {
+     "en": "It's getting late, [so] let's wrap up.",
+     "th": "เริ่มดึกแล้ว ปิดประชุมกันเถอะ"
+    },
+    {
+     "en": "Let's leave [before] the traffic gets bad.",
+     "th": "ออกก่อนรถจะติดกันเถอะ"
+    },
+    {
+     "en": "[If] you need anything, just ask.",
+     "th": "ถ้าต้องการอะไร บอกได้เลย"
+    },
+    {
+     "en": "She's new, [but] she already knows everyone.",
+     "th": "เธอเพิ่งมาใหม่ แต่รู้จักทุกคนแล้ว"
+    },
+    {
+     "en": "[While] you were out, your mom called.",
+     "th": "ตอนเธอไม่อยู่ แม่โทรมา"
+    }
+   ],
+   "form": [
+    {
+     "label": "coordinating (FANBOYS)",
+     "pattern": "for · [and] · nor · [but] · or · yet · so"
+    },
+    {
+     "label": "ประโยค, + coordinating + ประโยค",
+     "pattern": "It's late, [so] let's go."
+    },
+    {
+     "label": "main + subordinate (ไม่มี comma)",
+     "pattern": "Let's go [before] it rains."
+    },
+    {
+     "label": "subordinate, + main",
+     "pattern": "[Before] it rains, let's go."
+    }
+   ],
+   "tip": "ทดสอบง่ายๆ: ลองย้ายคำเชื่อมไปไว้หน้าประโยคแรก ถ้าย้ายได้และยังฟังรู้เรื่อง (Because..., When..., Although...) คือ subordinating ถ้าย้ายไม่ได้ (So..., But... แบบห้อยข้างหน้า) คือ coordinating"
+  },
+  "traps": [
+   {
+    "wrong": "Because I was late.",
+    "right": "I took a taxi [because] I was late.",
+    "why": "ประโยคลูกยืนคนเดียวไม่ได้ในงานเขียน ต้องห้อยกับประโยคหลัก (ในการตอบคำถามแบบพูดใช้ได้)"
+   },
+   {
+    "wrong": "I was hungry so, I ate.",
+    "right": "I was hungry, [so] I ate.",
+    "why": "comma อยู่หน้าคำเชื่อม ไม่ใช่หลัง"
+   },
+   {
+    "wrong": "She is smart, she is kind.",
+    "right": "She's smart, [and] she's kind.",
+    "why": "สองประโยคเต็มต่อกันด้วย comma เปล่าๆ ไม่ได้ ต้องมีคำเชื่อม หรือใช้จุด"
+   }
+  ],
+  "practice": [
+   {
+    "type": "choose",
+    "q": "เลือกประโยคที่ใส่ comma ถูกที่",
+    "options": [
+     "I studied hard, so I passed.",
+     "I studied hard so, I passed.",
+     "I studied, hard so I passed."
+    ],
+    "answer": 0,
+    "why": "comma อยู่หน้า so ที่เชื่อมสองประโยคเต็ม"
+   },
+   {
+    "type": "feel",
+    "en": "Although the hotel was old, the staff were great.",
+    "options": [
+     "โรงแรมเก่า ผลคือพนักงานดี",
+     "โรงแรมเก่าและพนักงานก็แย่",
+     "ประเด็นหลักคือพนักงานดี ส่วนความเก่าเป็นแค่ข้อแม้"
+    ],
+    "answer": 2,
+    "why": "ประโยคหลักคือ the staff were great ส่วน although ห้อยข้อแม้ไว้"
+   },
+   {
+    "type": "choose",
+    "q": "เลือกประโยคที่ถูกต้องสำหรับอีเมล",
+    "options": [
+     "We left early. Because it was raining.",
+     "We left early because it was raining.",
+     "We left early, because, it was raining."
+    ],
+    "answer": 1,
+    "why": "because ห้อยท้ายประโยคหลักได้เลย ไม่ต้องมี comma"
+   },
+   {
+    "type": "build",
+    "q": "ถ้าว่าง โทรหาฉันนะ",
+    "words": [
+     "if",
+     "you're",
+     "free",
+     "give",
+     "me",
+     "a",
+     "call"
+    ],
+    "answer": "If you're free, give me a call.",
+    "why": "ประโยคลูก if ขึ้นหน้า ตามด้วย comma"
+   },
+   {
+    "type": "feel",
+    "en": "I'm tired, but I'll come.",
+    "options": [
+     "เหนื่อย แต่จะมา สองเรื่องหนักเท่ากัน",
+     "เหนื่อยเลยไม่มา",
+     "จะมาเพราะเหนื่อย"
+    ],
+    "answer": 0,
+    "why": "but วางสองข้างเท่ากันแบบหักมุม"
+   },
+   {
+    "type": "choose",
+    "q": "เชื่อมแบบหักมุม: เขาไม่ชอบเผ็ด / เขาสั่งต้มยำ",
+    "options": [
+     "He doesn't like spicy food, so he ordered tom yum.",
+     "He doesn't like spicy food, yet he ordered tom yum.",
+     "He doesn't like spicy food, or he ordered tom yum."
+    ],
+    "answer": 1,
+    "why": "yet = หักมุมแบบแปลกใจ"
+   },
+   {
+    "type": "build",
+    "q": "พอหัวหน้ามาถึง เราก็เริ่มประชุม",
+    "words": [
+     "when",
+     "the",
+     "boss",
+     "arrived",
+     "we",
+     "started",
+     "the",
+     "meeting"
+    ],
+    "answer": "When the boss arrived, we started the meeting.",
+    "why": "ประโยคลูก when ขึ้นหน้า ใส่ comma ก่อนประโยคหลัก"
+   }
+  ]
+ },
+ {
+  "id": "s7-check",
+  "kind": "check",
+  "title": "Native Check: Describing & Connecting",
+  "th": "เช็กว่าคุณเห็นภาพของคำขยายและคำเชื่อมแบบเจ้าของภาษาหรือยัง",
+  "core": "อย่าเดาจากกฎ ให้นึกภาพก่อน: กำลังระบุว่าคนไหน หรือแค่เสริมข้อมูล, ระดับอยู่ตรงไหนบนเส้น, มองเป็นจุด แผ่น หรือกล่อง, และสองความคิดหนักเท่ากันไหม",
+  "practice": [
+   {
+    "type": "choose",
+    "q": "พูดถึงเพื่อนคนที่ทำงานธนาคาร (มีเพื่อนหลายคน กำลังระบุว่าคนนี้)",
+    "options": [
+     "My friend, who works at a bank, is coming.",
+     "The friend who works at a bank is coming.",
+     "The friend which works at a bank is coming."
+    ],
+    "answer": 1,
+    "why": "ระบุว่าคนไหน ใช้ defining clause ไม่มี comma และคนใช้ who"
+   },
+   {
+    "type": "feel",
+    "en": "My brother, who lives in Osaka, is visiting next week.",
+    "options": [
+     "มีพี่ชายหลายคน คนที่อยู่โอซาก้าจะมา",
+     "มีพี่ชายคนเดียว ส่วนเรื่องโอซาก้าเป็นข้อมูลเสริม",
+     "พี่ชายกำลังจะย้ายไปโอซาก้า"
+    ],
+    "answer": 1,
+    "why": "comma ล้อม = ข้อมูลเสริม ไม่ได้ใช้ระบุว่าคนไหน"
+   },
+   {
+    "type": "choose",
+    "q": "บอกแขกว่านั่งตรงไหนก็ได้",
+    "options": [
+     "Sit wherever you like.",
+     "Sit whatever you like.",
+     "Sit however you like."
+    ],
+    "answer": 0,
+    "why": "wherever = ที่ไหนก็ได้"
+   },
+   {
+    "type": "feel",
+    "en": "The movie was absolutely terrible.",
+    "options": [
+     "หนังไม่ค่อยดี",
+     "หนังดีมาก",
+     "หนังแย่สุดๆ absolutely ใช้เน้นคำที่แรงอยู่แล้ว"
+    ],
+    "answer": 2,
+    "why": "terrible เป็นคำสุดขั้ว จึงเน้นด้วย absolutely ไม่ใช่ very"
+   },
+   {
+    "type": "choose",
+    "q": "ยิ่งฝึก ยิ่งเก่ง",
+    "options": [
+     "More you practice, better you get.",
+     "The more you practice, the better you get.",
+     "The most you practice, the best you get."
+    ],
+    "answer": 1,
+    "why": "the + comparative, the + comparative = ยิ่ง... ยิ่ง..."
+   },
+   {
+    "type": "choose",
+    "q": "บอกว่าห้องนี้ไม่ใหญ่เท่าห้องเก่า",
+    "options": [
+     "This room isn't as big as my old one.",
+     "This room isn't so big than my old one.",
+     "This room isn't as bigger as my old one."
+    ],
+    "answer": 0,
+    "why": "as + คุณศัพท์รูปปกติ + as"
+   },
+   {
+    "type": "build",
+    "q": "นี่คือร้านกาแฟที่ดีที่สุดในย่านนี้",
+    "words": [
+     "this",
+     "is",
+     "the",
+     "best",
+     "café",
+     "in",
+     "the",
+     "area"
+    ],
+    "answer": "This is the best café in the area.",
+    "why": "the best + ขอบเขตใช้ in"
+   },
+   {
+    "type": "feel",
+    "en": "It was such a long day.",
+    "options": [
+     "วันนี้ยาวนานจริงๆ เหนื่อยมาก",
+     "วันนี้ยาวนิดหน่อย",
+     "วันนี้ผ่านไปเร็ว"
+    ],
+    "answer": 0,
+    "why": "such + a + คุณศัพท์ + คำนาม = เร่งความรู้สึกทั้งก้อน"
+   },
+   {
+    "type": "choose",
+    "q": "บอกว่าเขายังเด็กเกินกว่าจะดูหนังเรื่องนี้",
+    "options": [
+     "He's young enough to watch this.",
+     "He's very young for watch this.",
+     "He's too young to watch this."
+    ],
+    "answer": 2,
+    "why": "too + คุณศัพท์ + to = เลยเส้นจนทำไม่ได้"
+   },
+   {
+    "type": "choose",
+    "q": "นัดเพื่อนเจอที่โรงหนัง วันศุกร์ ตอนหนึ่งทุ่ม",
+    "options": [
+     "Meet me in the cinema at Friday on 7.",
+     "Meet me at the cinema on Friday at 7.",
+     "Meet me on the cinema in Friday at 7."
+    ],
+    "answer": 1,
+    "why": "at = จุดนัด / on = วัน / at = เวลาบนนาฬิกา"
+   },
+   {
+    "type": "feel",
+    "en": "I haven't finished yet.",
+    "options": [
+     "ยังไม่เสร็จ แต่คาดว่าจะเสร็จ",
+     "เสร็จไปแล้ว",
+     "จะไม่ทำให้เสร็จ"
+    ],
+    "answer": 0,
+    "why": "yet = ยังไม่ถึงจุดนั้น แต่รออยู่"
+   },
+   {
+    "type": "build",
+    "q": "ฉันจะโทรหาเธอทันทีที่ถึงบ้าน",
+    "words": [
+     "I'll",
+     "call",
+     "you",
+     "as",
+     "soon",
+     "as",
+     "I",
+     "get",
+     "home"
+    ],
+    "answer": "I'll call you as soon as I get home.",
+    "why": "as soon as + present simple แม้เป็นอนาคต"
+   }
+  ]
+ }
+]

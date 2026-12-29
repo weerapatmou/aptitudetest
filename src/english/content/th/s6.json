@@ -1,0 +1,4576 @@
+[
+ {
+  "id": "s6-01",
+  "title": "Articles",
+  "th": "a กับ the คือคำถามเดียว: คนฟังรู้ไหมว่าอันไหน",
+  "core": "**a/an กับ the ไม่ได้เกี่ยวกับจำนวน แต่เกี่ยวกับ 'หัวคนฟัง'** ถ้าคนฟังยังไม่รู้ว่าอันไหน ใช้ [a] (แนะนำของใหม่เข้ามา) ถ้าคนฟังชี้ได้ว่าอันไหน ใช้ [the] (ของที่เรารู้ร่วมกันแล้ว)",
+  "scene": {
+   "where": "Mint เล่าให้เพื่อนร่วมงานฟังตอนพักเที่ยง",
+   "lines": [
+    {
+     "who": "Mint",
+     "en": "I bought [a] new lamp last weekend.",
+     "th": "เสาร์อาทิตย์ที่แล้วฉันซื้อโคมไฟใหม่มาอันนึง"
+    },
+    {
+     "who": "Joe",
+     "en": "Nice. Where did you put [the] lamp?",
+     "th": "ดีจัง แล้วเอาโคมนั้นไปวางไว้ไหน"
+    },
+    {
+     "who": "Mint",
+     "en": "Next to [the] sofa. But [the] bulb is way too bright.",
+     "th": "ข้างโซฟา แต่หลอดไฟสว่างเกินไปมาก"
+    },
+    {
+     "who": "Joe",
+     "en": "Just get [a] warmer bulb. [The] hardware store downstairs has them.",
+     "th": "ซื้อหลอดแสงวอร์มมาเปลี่ยนสิ ร้านฮาร์ดแวร์ข้างล่างมีขาย"
+    },
+    {
+     "who": "Mint",
+     "en": "Good idea. I'll go after work.",
+     "th": "เข้าท่า เลิกงานจะแวะไป"
+    }
+   ]
+  },
+  "picture": {
+   "diagram": {
+    "type": "sets",
+    "groups": [
+     {
+      "label": "[a] new lamp",
+      "n": 5,
+      "pick": [
+       3
+      ],
+      "note": "คนฟังยังไม่รู้จัก แค่ 'โคมไฟอันนึง'",
+      "at": 0
+     },
+     {
+      "label": "[the] lamp",
+      "n": 1,
+      "pick": [
+       0
+      ],
+      "ring": true,
+      "note": "พูดถึงไปแล้ว ตอนนี้รู้ว่าอันไหน",
+      "at": 1
+     },
+     {
+      "label": "[the] bulb",
+      "n": 1,
+      "pick": [
+       0
+      ],
+      "ring": true,
+      "note": "โคมมีหลอดเดียว ชี้ได้เลย",
+      "at": 2
+     },
+     {
+      "label": "[a] warmer bulb",
+      "n": 6,
+      "pick": [
+       1
+      ],
+      "note": "หลอดไหนก็ได้ที่เป็นแบบนี้",
+      "at": 3
+     },
+     {
+      "label": "[the] store downstairs",
+      "n": 1,
+      "pick": [
+       0
+      ],
+      "ring": true,
+      "note": "แถวนี้มีร้านเดียว ทั้งคู่รู้",
+      "at": 4
+     }
+    ]
+   },
+   "steps": [
+    "ตอนแรก Mint หยิบโคมไฟ 'หนึ่งอันจากโคมไฟทั้งโลก' มาวางบนโต๊ะในหัวของ Joe เขายังไม่เคยเห็นมัน จึงใช้ [a]",
+    "พอพูดครั้งที่สอง โคมนั้นมีอยู่ในหัว Joe แล้ว วงกลมรอบมันคือ 'อันนั้นที่เราเพิ่งพูดถึง' จึงเปลี่ยนเป็น [the]",
+    "หลอดไฟไม่เคยถูกพูดถึงเลย แต่โคมไฟหนึ่งอันมีหลอดเดียว Joe ชี้ได้ทันที นี่คือ [the] จากความรู้ร่วมกัน ไม่ใช่จากการพูดซ้ำ",
+    "หลอดแสงวอร์มที่ Joe แนะนำยังไม่มีตัวตน หลอดไหนก็ได้ที่เป็นแบบนี้ จึงกลับมาเป็น [a]",
+    "ร้านข้างล่างมีร้านเดียวที่ทั้งคู่รู้จัก จึงเป็น [the] ตั้งแต่ครั้งแรก กฎทั้งหมดย่อเหลือคำถามเดียว: 'คนฟังชี้ได้ไหมว่าอันไหน'"
+   ]
+  },
+  "contrast": [
+   {
+    "a": "Can you pass me [a] pen?",
+    "af": "**ปากกาด้ามไหนก็ได้** ขอสักด้าม",
+    "b": "Can you pass me [the] pen?",
+    "bf": "**ด้ามนั้น** ที่เราทั้งคู่เห็นอยู่ หรือที่เพิ่งพูดถึง",
+    "tip": "เปลี่ยนแค่คำเดียว ความหมายเปลี่ยนจาก 'อะไรก็ได้' เป็น 'อันนั้นเลย'"
+   },
+   {
+    "a": "I saw [a] doctor yesterday.",
+    "af": "**ไปหาหมอมา** หมอคนไหนไม่สำคัญ",
+    "b": "I saw [the] doctor yesterday.",
+    "bf": "**หมอคนที่เรารู้กัน** เช่น หมอประจำตัว หรือหมอที่คุยกันอยู่"
+   },
+   {
+    "a": "She works in [a] hotel.",
+    "af": "**ทำงานโรงแรมแห่งหนึ่ง** บอกประเภทงาน",
+    "b": "She works in [the] hotel.",
+    "bf": "**โรงแรมนั้น** ที่เราเพิ่งพูดถึงหรือเห็นอยู่ตรงหน้า"
+   },
+   {
+    "a": "He's [a] manager.",
+    "af": "**อาชีพ/ตำแหน่งของเขา** หนึ่งในผู้จัดการทั้งหลาย",
+    "b": "He's [the] manager.",
+    "bf": "**ผู้จัดการคนนั้นของที่นี่** มีคนเดียว",
+    "tip": "บอกอาชีพใช้ a เสมอ ภาษาไทยพูดแค่ 'เขาเป็นผู้จัดการ' แต่อังกฤษต้องมีป้าย"
+   }
+  ],
+  "notice": {
+   "examples": [
+    {
+     "en": "There's [a] cat on our roof. [The] cat looks hungry.",
+     "th": "มีแมวตัวนึงอยู่บนหลังคา แมวตัวนั้นดูหิว"
+    },
+    {
+     "en": "Could you close [the] window?",
+     "th": "ช่วยปิดหน้าต่างหน่อย (บานที่เห็นอยู่)"
+    },
+    {
+     "en": "I need [an] umbrella. It's pouring.",
+     "th": "ต้องหาร่มสักคัน ฝนตกหนักมาก"
+    },
+    {
+     "en": "[The] sun is brutal today.",
+     "th": "แดดวันนี้แรงมาก (ดวงอาทิตย์มีดวงเดียว)"
+    },
+    {
+     "en": "We stayed at [an] old hotel near [the] beach.",
+     "th": "เราพักโรงแรมเก่าๆ แห่งนึงใกล้ชายหาด"
+    }
+   ],
+   "form": [
+    {
+     "label": "คนฟังยังไม่รู้ว่าอันไหน",
+     "pattern": "[a] + เสียงพยัญชนะ · [an] + เสียงสระ"
+    },
+    {
+     "label": "คนฟังชี้ได้ว่าอันไหน",
+     "pattern": "[the] + คำนามอะไรก็ได้"
+    },
+    {
+     "label": "a หรือ an ดูที่เสียง ไม่ใช่ตัวสะกด",
+     "pattern": "[an] hour · [a] university · [an] MBA"
+    }
+   ],
+   "tip": "a มาจากคำว่า one จึงใช้ได้กับของชิ้นเดียวที่นับได้เท่านั้น ส่วน the มาจากคำว่า that คือการชี้ ถ้าจำได้ว่า a = 'หนึ่ง (อันไหนก็ได้)' และ the = 'อันนั้น' จะเลือกถูกเองโดยไม่ต้องท่อง"
+  },
+  "traps": [
+   {
+    "wrong": "I have meeting at 3.",
+    "right": "I have [a] meeting at 3.",
+    "why": "ภาษาไทยไม่มีคำนำหน้านาม คนไทยจึงตัดทิ้ง แต่คำนามนับได้เอกพจน์ห้ามยืนลำพัง ต้องมี a/the/my/this อย่างใดอย่างหนึ่ง"
+   },
+   {
+    "wrong": "She is teacher.",
+    "right": "She's [a] teacher.",
+    "why": "บอกอาชีพต้องมี a เพราะเธอคือ 'หนึ่งคนในกลุ่มครู'"
+   },
+   {
+    "wrong": "I bought a shirt. A shirt is blue.",
+    "right": "I bought a shirt. [The] shirt is blue.",
+    "why": "พอแนะนำไปแล้ว คนฟังรู้แล้วว่าตัวไหน ต้องเปลี่ยนเป็น the (หรือ it)"
+   }
+  ],
+  "practice": [
+   {
+    "type": "choose",
+    "q": "คุณเล่าว่าเมื่อวานเจอหมาจรตัวหนึ่ง (เพื่อนไม่เคยรู้มาก่อน)",
+    "options": [
+     "I found the dog near my condo.",
+     "I found dog near my condo.",
+     "I found a dog near my condo."
+    ],
+    "answer": 2,
+    "why": "เพื่อนยังไม่รู้ว่าหมาตัวไหน เป็นของใหม่ จึงใช้ a"
+   },
+   {
+    "type": "choose",
+    "q": "ในห้องประชุมมีโปรเจกเตอร์เครื่องเดียว คุณขอให้เพื่อนเปิด",
+    "options": [
+     "Can you turn on the projector?",
+     "Can you turn on a projector?",
+     "Can you turn on projector?"
+    ],
+    "answer": 0,
+    "why": "ทั้งคู่รู้ว่าเครื่องไหน เพราะมีเครื่องเดียวในห้อง"
+   },
+   {
+    "type": "feel",
+    "en": "Did you lock the door?",
+    "options": [
+     "ถามถึงประตูบ้านที่ทั้งคู่รู้ว่าบานไหน",
+     "ถามถึงประตูบานไหนก็ได้",
+     "ถามว่ามีประตูไหม"
+    ],
+    "answer": 0,
+    "why": "the = บานที่ชี้ได้ เช่น ประตูหน้าบ้านของเรา"
+   },
+   {
+    "type": "feel",
+    "en": "I'm looking for a job.",
+    "options": [
+     "มีงานที่เล็งไว้แล้วหนึ่งงาน",
+     "กำลังหางานอะไรสักงาน ยังไม่เจาะจง",
+     "หางานเดิมที่เคยทำ"
+    ],
+    "answer": 1,
+    "why": "a job = งานไหนก็ได้ที่เหมาะ ยังไม่มีตัวตน"
+   },
+   {
+    "type": "choose",
+    "q": "บอกว่าคุณรอเพื่อนมาหนึ่งชั่วโมง",
+    "options": [
+     "I waited for a hour.",
+     "I waited for the hour.",
+     "I waited for an hour."
+    ],
+    "answer": 2,
+    "why": "hour ออกเสียงขึ้นต้นด้วยสระ (ไม่ออกเสียง h) จึงใช้ an"
+   },
+   {
+    "type": "build",
+    "q": "พี่ชายฉันเป็นวิศวกร",
+    "words": [
+     "my",
+     "brother",
+     "is",
+     "an",
+     "engineer"
+    ],
+    "answer": "My brother is an engineer.",
+    "why": "บอกอาชีพต้องมี a/an และ engineer ขึ้นต้นด้วยเสียงสระ"
+   },
+   {
+    "type": "build",
+    "q": "ช่วยส่งเกลือให้หน่อย (บนโต๊ะอาหาร)",
+    "words": [
+     "could",
+     "you",
+     "pass",
+     "the",
+     "salt"
+    ],
+    "answer": "Could you pass the salt?",
+    "why": "เกลือบนโต๊ะที่ทั้งคู่เห็น จึงใช้ the"
+   },
+   {
+    "type": "feel",
+    "en": "We need a new manager.",
+    "options": [
+     "มีคนที่เล็งไว้แล้ว",
+     "พูดถึงผู้จัดการคนปัจจุบัน",
+     "ต้องการผู้จัดการใหม่สักคน ยังไม่รู้ว่าใคร"
+    ],
+    "answer": 2,
+    "why": "a = ยังไม่มีตัวตนชัด ใครก็ได้ที่ใช่"
+   }
+  ]
+ },
+ {
+  "id": "s6-02",
+  "title": "Articles overview",
+  "th": "a, the, some หรือไม่มีอะไรเลย เลือกจากสองคำถาม",
+  "core": "**ทุกครั้งที่ใช้คำนาม ถามสองข้อ: (1) เจาะจงไหม คนฟังรู้ไหมว่าอันไหน (2) นับเป็นชิ้นหรือเป็นก้อน** เจาะจง = [the] เสมอ ไม่เจาะจง: ชิ้นเดียว = [a] หลายชิ้นหรือเป็นก้อน = [some] หรือไม่ใส่อะไรเลยเมื่อพูดแบบทั่วไป",
+  "scene": {
+   "where": "สองคนเดินซูเปอร์มาร์เก็ตด้วยกัน",
+   "lines": [
+    {
+     "who": "Ann",
+     "en": "We need [some] eggs and [a] bag of rice.",
+     "th": "เราต้องซื้อไข่หน่อย กับข้าวสารหนึ่งถุง"
+    },
+    {
+     "who": "Pete",
+     "en": "Got it. Do you want [the] eggs from the farm brand?",
+     "th": "โอเค เอาไข่ของแบรนด์ฟาร์มนั้นไหม"
+    },
+    {
+     "who": "Ann",
+     "en": "Sure. Oh, and [coffee]. We're out.",
+     "th": "ได้ แล้วก็กาแฟ หมดแล้ว"
+    },
+    {
+     "who": "Pete",
+     "en": "I thought you quit [coffee].",
+     "th": "นึกว่าเลิกกาแฟแล้ว"
+    },
+    {
+     "who": "Ann",
+     "en": "I tried. [The] coffee at work is just terrible.",
+     "th": "พยายามแล้ว แต่กาแฟที่ออฟฟิศมันแย่มาก"
+    }
+   ]
+  },
+  "picture": {
+   "diagram": {
+    "type": "sets",
+    "groups": [
+     {
+      "label": "[a] bag",
+      "n": 5,
+      "pick": [
+       1
+      ],
+      "note": "ชิ้นเดียว ไม่เจาะจง",
+      "at": 0
+     },
+     {
+      "label": "[some] eggs",
+      "n": 8,
+      "pick": [
+       0,
+       2,
+       5
+      ],
+      "note": "หลายชิ้น ไม่บอกจำนวน",
+      "at": 1
+     },
+     {
+      "label": "[the] eggs",
+      "n": 6,
+      "pick": [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5
+      ],
+      "ring": true,
+      "note": "ชุดนั้นที่รู้กัน",
+      "at": 2
+     },
+     {
+      "label": "coffee",
+      "fluid": true,
+      "note": "ก้อน พูดแบบทั่วไป ไม่มีคำนำหน้า",
+      "at": 3
+     },
+     {
+      "label": "[the] coffee at work",
+      "fluid": true,
+      "ring": true,
+      "note": "ก้อนเจาะจง ใช้ the ได้",
+      "at": 4
+     }
+    ]
+   },
+   "steps": [
+    "ถุงข้าวหนึ่งถุง ไม่เจาะจง ชิ้นเดียว นี่คือที่เดียวที่ [a] ใช้ได้",
+    "ไข่หลายฟอง ไม่รู้จำนวนและไม่เจาะจง a ใช้ไม่ได้เพราะ a แปลว่าหนึ่ง จึงใช้ [some] แทน",
+    "พอพูดถึงไข่ชุดของแบรนด์นั้น คนฟังรู้ว่าชุดไหน ไม่ว่าจะพหูพจน์หรือไม่ [the] ใช้ได้หมด",
+    "กาแฟแบบทั่วไป เป็นก้อนที่นับไม่ได้ และไม่เจาะจง จึงไม่ใส่อะไรเลย คนเรียกว่า zero article",
+    "แต่กาแฟที่ออฟฟิศคือก้อนที่ชี้ได้ จึงกลับมาใช้ [the] สรุป: the ไปได้ทุกที่ที่เจาะจง ส่วน a ไปได้แค่ชิ้นเดียว"
+   ]
+  },
+  "contrast": [
+   {
+    "a": "[Dogs] are loyal.",
+    "af": "**หมาทั้งหมดในโลก** พูดแบบภาพรวม",
+    "b": "[The] dogs are loyal.",
+    "bf": "**หมาฝูงนั้น** ที่เรารู้กัน เช่น หมาของบ้านนี้",
+    "tip": "พูดถึงสิ่งทั่วไปแบบรวมๆ ใช้พหูพจน์เปล่าๆ ไม่ต้องมี the"
+   },
+   {
+    "a": "I love [music].",
+    "af": "**ดนตรีทั้งหมด** โดยทั่วไป",
+    "b": "I love [the] music in this cafe.",
+    "bf": "**เพลงที่ร้านนี้เปิด** เจาะจง"
+   },
+   {
+    "a": "There are [some] messages for you.",
+    "af": "**มีข้อความอยู่จำนวนหนึ่ง** ไม่รู้กี่ข้อความ",
+    "b": "There are [the] messages for you.",
+    "bf": "**ฟังแปลก** เพราะ there are ใช้แนะนำของใหม่ ซึ่งต้องไม่เจาะจง"
+   }
+  ],
+  "notice": {
+   "examples": [
+    {
+     "en": "I need [a] charger. Mine broke.",
+     "th": "ต้องหาที่ชาร์จสักอัน ของฉันพัง"
+    },
+    {
+     "en": "Can I get [some] water, please?",
+     "th": "ขอน้ำหน่อยได้ไหม"
+    },
+    {
+     "en": "[Kids] learn languages fast.",
+     "th": "เด็กเรียนภาษาได้เร็ว (เด็กโดยทั่วไป)"
+    },
+    {
+     "en": "[The] kids next door are so loud.",
+     "th": "เด็กบ้านข้างๆ เสียงดังมาก"
+    },
+    {
+     "en": "[Money] isn't everything.",
+     "th": "เงินไม่ใช่ทุกอย่าง"
+    },
+    {
+     "en": "Did you get [the] money I sent?",
+     "th": "ได้เงินที่ฉันโอนไปหรือยัง"
+    }
+   ],
+   "form": [
+    {
+     "label": "เจาะจง (คนฟังรู้ว่าอันไหน)",
+     "pattern": "[the] car · [the] cars · [the] milk"
+    },
+    {
+     "label": "ไม่เจาะจง ชิ้นเดียว",
+     "pattern": "[a] car (ห้าม a cars / a milk)"
+    },
+    {
+     "label": "ไม่เจาะจง หลายชิ้น/ก้อน จำนวนไม่รู้",
+     "pattern": "[some] cars · [some] milk"
+    },
+    {
+     "label": "ทั่วไป ภาพรวมทั้งหมด",
+     "pattern": "cars · milk (ไม่มีคำนำหน้า)"
+    }
+   ],
+   "tip": "จำเป็นตารางสองแกนก็พอ: แกนหนึ่งคือเจาะจงไหม อีกแกนคือชิ้นเดียว/หลายชิ้น/ก้อน ช่องที่ห้ามคือ a กับพหูพจน์หรือก้อน เพราะ a คือ one"
+  },
+  "traps": [
+   {
+    "wrong": "I like the coffee.",
+    "right": "I like [coffee].",
+    "why": "ถ้าหมายถึงชอบกาแฟโดยทั่วไป ไม่ต้องมี the คนไทยมักใส่ the เพราะคิดว่าเป็นการเน้น แต่ the แปลว่า 'อันนั้น'"
+   },
+   {
+    "wrong": "Can I have a water?",
+    "right": "Can I have [some] water?",
+    "why": "water เป็นก้อน a ใช้ไม่ได้ (ยกเว้นในร้านที่ a water หมายถึงน้ำหนึ่งขวด)"
+   },
+   {
+    "wrong": "Car is expensive in Thailand.",
+    "right": "[Cars are] expensive in Thailand.",
+    "why": "พูดแบบทั่วไปกับของนับได้ ใช้พหูพจน์ คำนามเอกพจน์เปล่าๆ ยืนไม่ได้"
+   }
+  ],
+  "practice": [
+   {
+    "type": "choose",
+    "q": "บอกว่าคุณไม่ชอบอาหารเผ็ด (โดยทั่วไป)",
+    "options": [
+     "I don't like spicy food.",
+     "I don't like the spicy food.",
+     "I don't like a spicy food."
+    ],
+    "answer": 0,
+    "why": "พูดแบบทั่วไป เป็นก้อน ไม่ใส่คำนำหน้า"
+   },
+   {
+    "type": "choose",
+    "q": "ถามว่าเพื่อนได้รับอีเมลที่คุณส่งไปเมื่อเช้าไหม",
+    "options": [
+     "Did you get the email I sent?",
+     "Did you get an email I sent?",
+     "Did you get email I sent?"
+    ],
+    "answer": 0,
+    "why": "อีเมลฉบับที่คุณส่ง เจาะจง จึงใช้ the"
+   },
+   {
+    "type": "feel",
+    "en": "Cats hate water.",
+    "options": [
+     "แมวทั้งหลายโดยทั่วไปเกลียดน้ำ",
+     "แมวของบ้านนี้เกลียดน้ำ",
+     "แมวตัวหนึ่งเกลียดน้ำ"
+    ],
+    "answer": 0,
+    "why": "พหูพจน์เปล่าๆ = ภาพรวมทั้งหมด"
+   },
+   {
+    "type": "feel",
+    "en": "The cats hate water.",
+    "options": [
+     "แมวทุกตัวในโลก",
+     "แมวกลุ่มที่เรารู้กันว่ากลุ่มไหน",
+     "แมวสักตัว"
+    ],
+    "answer": 1,
+    "why": "the ชี้ไปที่กลุ่มที่ทั้งคู่รู้"
+   },
+   {
+    "type": "choose",
+    "q": "บอกพนักงานว่าอยากได้ขนมปังหน่อย",
+    "options": [
+     "Could I get a bread?",
+     "Could I get breads?",
+     "Could I get some bread?"
+    ],
+    "answer": 2,
+    "why": "bread เป็นก้อน ใช้ some ห้าม a หรือเติม s"
+   },
+   {
+    "type": "build",
+    "q": "ฉันต้องการคำแนะนำหน่อย",
+    "words": [
+     "I",
+     "need",
+     "some",
+     "advice"
+    ],
+    "answer": "I need some advice.",
+    "why": "advice นับไม่ได้ ใช้ some ไม่ใช่ an"
+   },
+   {
+    "type": "build",
+    "q": "หนังสือบนโต๊ะเป็นของฉัน",
+    "words": [
+     "the",
+     "books",
+     "on",
+     "the",
+     "table",
+     "are",
+     "mine"
+    ],
+    "answer": "The books on the table are mine.",
+    "why": "หนังสือกองนั้น บนโต๊ะตัวนั้น เจาะจงทั้งคู่"
+   },
+   {
+    "type": "choose",
+    "q": "เปิดบทสนทนาว่าในตู้เย็นมีไข่อยู่บ้าง",
+    "options": [
+     "There are the eggs in the fridge.",
+     "There is egg in the fridge.",
+     "There are some eggs in the fridge."
+    ],
+    "answer": 2,
+    "why": "there are แนะนำของใหม่ ไม่เจาะจง หลายชิ้น จึงใช้ some"
+   }
+  ]
+ },
+ {
+  "id": "s6-03",
+  "title": "This / that / these / those",
+  "th": "นิ้วชี้: ใกล้ตัวหรือไกลตัว ทั้งในที่ เวลา และใจ",
+  "core": "**this/these = อยู่ในมือ ใกล้ตัว** ส่วน **that/those = อยู่ห่างออกไป** ความห่างนี้ไม่ได้มีแค่ระยะทาง แต่รวมถึง**เวลา** (ตอนนี้ vs เมื่อก่อน) และ**ความรู้สึก** (ของเรา vs ของที่อยากผลักออก)",
+  "scene": {
+   "where": "เพื่อนสองคนเดินดูร้านเสื้อผ้า",
+   "lines": [
+    {
+     "who": "Fah",
+     "en": "What do you think of [this] jacket?",
+     "th": "เสื้อแจ็คเก็ตตัวนี้เป็นไง (ถืออยู่)"
+    },
+    {
+     "who": "Leo",
+     "en": "It's okay. I like [that] one better, by the window.",
+     "th": "ก็โอเค ชอบตัวนั้นมากกว่า ที่อยู่ริมหน้าต่าง"
+    },
+    {
+     "who": "Fah",
+     "en": "[Those] boots next to it are cute too.",
+     "th": "บูทคู่นั้นข้างๆ ก็น่ารัก"
+    },
+    {
+     "who": "Leo",
+     "en": "Remember [that] store in Osaka? Everything was half price.",
+     "th": "จำร้านนั้นที่โอซาก้าได้ไหม ลดครึ่งราคาทุกอย่าง"
+    },
+    {
+     "who": "Fah",
+     "en": "Ugh, don't. [This] place is so expensive.",
+     "th": "อย่าพูดเลย ร้านนี้แพงมาก"
+    }
+   ]
+  },
+  "picture": {
+   "diagram": {
+    "type": "scale",
+    "left": "ใกล้ตัว",
+    "right": "ไกลตัว",
+    "title": "ระยะห่างจากผู้พูด",
+    "items": [
+     {
+      "v": 0.1,
+      "label": "this jacket",
+      "note": "อยู่ในมือ",
+      "at": 0
+     },
+     {
+      "v": 0.15,
+      "label": "these days",
+      "note": "ช่วงเวลาที่เราอยู่",
+      "at": 1
+     },
+     {
+      "v": 0.7,
+      "label": "that one by the window",
+      "note": "อยู่ห่างไป",
+      "at": 0
+     },
+     {
+      "v": 0.85,
+      "label": "that store in Osaka",
+      "note": "ไกลทั้งที่และเวลา",
+      "at": 2
+     },
+     {
+      "v": 0.9,
+      "label": "that guy",
+      "note": "ไกลทางใจ อยากผลักออก",
+      "at": 3
+     }
+    ]
+   },
+   "steps": [
+    "พื้นฐานที่สุดคือระยะทาง ของในมือคือ [this] ของที่ต้องชี้ออกไปคือ [that] พหูพจน์ก็แค่เปลี่ยนเป็น these/those",
+    "เวลาก็มีระยะห่าง ช่วงที่เรากำลังอยู่คือ [this] week, [these] days",
+    "เรื่องที่จบไปแล้ว อยู่ไกลในอดีต ใช้ [that] เช่น ร้านนั้นที่เคยไป วันนั้น ช่วงนั้น",
+    "ความรู้สึกก็เป็นระยะห่าง พูดว่า [that] guy คือการถอยห่างจากเขา มักฟังไม่ค่อยชอบ ส่วน [this] ทำให้รู้สึกใกล้และมีส่วนร่วม"
+   ]
+  },
+  "contrast": [
+   {
+    "a": "[This] is my sister.",
+    "af": "**แนะนำคนที่ยืนอยู่ข้างๆ** ใกล้ตัว",
+    "b": "[That]'s my sister.",
+    "bf": "**ชี้ไปที่คนไกลออกไป** หรือในรูปที่อยู่ห่าง"
+   },
+   {
+    "a": "I'm busy [this] week.",
+    "af": "**สัปดาห์ที่กำลังอยู่**",
+    "b": "I was busy [that] week.",
+    "bf": "**สัปดาห์นั้น** ที่ผ่านไปแล้ว",
+    "tip": "เรื่องในอดีตที่พูดถึงแล้ว ใช้ that แทบเสมอ"
+   },
+   {
+    "a": "[This] new manager is great.",
+    "af": "**ใกล้ใจ** พูดด้วยความรู้สึกบวก มีส่วนร่วม",
+    "b": "[That] new manager of yours...",
+    "bf": "**ถอยห่าง** น้ำเสียงไม่ค่อยปลื้ม"
+   },
+   {
+    "a": "Who's [this]?",
+    "af": "**รับโทรศัพท์ / เจอคนใหม่** ถามคนที่อยู่ตรงหน้าเรา",
+    "b": "Who's [that]?",
+    "bf": "**ถามถึงคนที่อยู่ห่างออกไป** หรือได้ยินเสียงเคาะประตู"
+   }
+  ],
+  "notice": {
+   "examples": [
+    {
+     "en": "Can you hold [this] for a second?",
+     "th": "ถือนี่ให้แป๊บนึงได้ไหม"
+    },
+    {
+     "en": "[Those] were the days.",
+     "th": "สมัยนั้นดีจริงๆ"
+    },
+    {
+     "en": "[That]'s a great idea.",
+     "th": "เป็นไอเดียที่ดีมาก (ตอบสิ่งที่อีกฝ่ายเพิ่งพูด)"
+    },
+    {
+     "en": "Listen to [this]. You won't believe it.",
+     "th": "ฟังนี่สิ ไม่เชื่อแน่"
+    },
+    {
+     "en": "[These] shoes are killing me.",
+     "th": "รองเท้าคู่นี้กัดเท้ามาก"
+    }
+   ],
+   "form": [
+    {
+     "label": "ใกล้ ชิ้นเดียว / หลายชิ้น",
+     "pattern": "[this] cup · [these] cups"
+    },
+    {
+     "label": "ไกล ชิ้นเดียว / หลายชิ้น",
+     "pattern": "[that] cup · [those] cups"
+    },
+    {
+     "label": "แทนคำนามที่พูดไปแล้ว",
+     "pattern": "[this one] · [that one] · [the ones]"
+    }
+   ],
+   "tip": "ตอบสิ่งที่อีกฝ่ายเพิ่งพูดมักใช้ that (That's true, That sounds fun) เพราะคำพูดนั้นออกจากปากเขา อยู่ฝั่งเขา ส่วนสิ่งที่เรากำลังจะพูดใช้ this (Check this out)"
+  },
+  "traps": [
+   {
+    "wrong": "This shoes are new.",
+    "right": "[These] shoes are new.",
+    "why": "คนไทยใช้ 'นี้' คำเดียวทั้งเอกพจน์และพหูพจน์ แต่อังกฤษต้องเปลี่ยนตาม: these กับพหูพจน์"
+   },
+   {
+    "wrong": "I like that ones.",
+    "right": "I like [those]. / I like [those ones].",
+    "why": "หลายชิ้นต้องเป็น those ไม่ใช่ that"
+   },
+   {
+    "wrong": "This time last year I was in Japan, this day was cold.",
+    "right": "...[that] day was cold.",
+    "why": "วันที่อยู่ในอดีต ไกลจากตอนนี้ ใช้ that"
+   }
+  ],
+  "practice": [
+   {
+    "type": "choose",
+    "q": "คุณถือมือถือเครื่องใหม่ บอกเพื่อนว่าเครื่องนี้เร็วมาก",
+    "options": [
+     "This phone is so fast.",
+     "That phone is so fast.",
+     "These phone is so fast."
+    ],
+    "answer": 0,
+    "why": "อยู่ในมือ ชิ้นเดียว = this"
+   },
+   {
+    "type": "choose",
+    "q": "ชี้ไปที่ตึกสูงๆ ไกลๆ ถามว่าคืออะไร",
+    "options": [
+     "What are those buildings?",
+     "What are these building?",
+     "What is those buildings?"
+    ],
+    "answer": 0,
+    "why": "ไกล + หลายตึก = those และกริยา are"
+   },
+   {
+    "type": "feel",
+    "en": "That boss of yours is something else.",
+    "options": [
+     "ชมว่าหัวหน้าเก่งมาก",
+     "น้ำเสียงถอยห่าง ไม่ค่อยปลื้มหัวหน้าคนนั้น",
+     "หัวหน้ายืนอยู่ไกล"
+    ],
+    "answer": 1,
+    "why": "that + of yours = ผลักออกไปไกลตัว มักแฝงความไม่ชอบ"
+   },
+   {
+    "type": "feel",
+    "en": "Those were the best years of my life.",
+    "options": [
+     "ปีที่กำลังเป็นอยู่",
+     "ปีที่จะมาถึง",
+     "ปีในอดีตที่ผ่านไปแล้ว"
+    ],
+    "answer": 2,
+    "why": "ไกลในเวลา = those"
+   },
+   {
+    "type": "choose",
+    "q": "เพื่อนเสนอว่าไปกินหมูกระทะกันไหม คุณตอบว่าน่าสนุก",
+    "options": [
+     "This sounds fun.",
+     "These sound fun.",
+     "That sounds fun."
+    ],
+    "answer": 2,
+    "why": "ตอบสิ่งที่อีกฝ่ายเพิ่งพูด ใช้ that"
+   },
+   {
+    "type": "build",
+    "q": "กล่องพวกนี้หนักมาก",
+    "words": [
+     "these",
+     "boxes",
+     "are",
+     "really",
+     "heavy"
+    ],
+    "answer": "These boxes are really heavy.",
+    "why": "ใกล้ตัว หลายกล่อง = these"
+   },
+   {
+    "type": "build",
+    "q": "ฉันจำวันนั้นได้ชัดเจน",
+    "words": [
+     "I",
+     "remember",
+     "that",
+     "day",
+     "clearly"
+    ],
+    "answer": "I remember that day clearly.",
+    "why": "วันในอดีต ไกลทางเวลา = that"
+   }
+  ]
+ },
+ {
+  "id": "s6-04",
+  "title": "No / none",
+  "th": "ชี้ไปที่ช่องว่าง: ของที่ควรมี แต่ไม่มีเลยสักชิ้น",
+  "core": "**no กับ none คือภาพ 'กล่องว่าง'** [no] วางหน้าคำนาม (no time, no cars) ส่วน [none] ยืนแทนคำนามได้เอง (none of them, I have none) ทั้งคู่หนักแน่นกว่า not any",
+  "scene": {
+   "where": "สองคนเพิ่งย้ายเข้าคอนโดใหม่",
+   "lines": [
+    {
+     "who": "Kim",
+     "en": "There's [no] Wi-Fi yet. They're coming on Monday.",
+     "th": "ยังไม่มีไวไฟเลย เขาจะมาติดวันจันทร์"
+    },
+    {
+     "who": "Dan",
+     "en": "Great. And [no] curtains either.",
+     "th": "เยี่ยม แล้วผ้าม่านก็ไม่มีด้วย"
+    },
+    {
+     "who": "Kim",
+     "en": "Did you bring any snacks?",
+     "th": "เอาขนมมาบ้างไหม"
+    },
+    {
+     "who": "Dan",
+     "en": "[None]. I thought you had some.",
+     "th": "ไม่มีเลยสักอย่าง นึกว่าเธอมี"
+    },
+    {
+     "who": "Kim",
+     "en": "[None of] the shops nearby are open, either.",
+     "th": "ร้านแถวนี้ก็ไม่มีร้านไหนเปิดเลย"
+    }
+   ]
+  },
+  "picture": {
+   "diagram": {
+    "type": "sets",
+    "groups": [
+     {
+      "label": "[no] curtains",
+      "n": 4,
+      "ghost": [
+       0,
+       1,
+       2,
+       3
+      ],
+      "note": "ที่ว่างที่ควรมีม่าน",
+      "at": 0
+     },
+     {
+      "label": "[no] Wi-Fi",
+      "fluid": true,
+      "ghost": [
+       0
+      ],
+      "note": "ก้อนที่ยังไม่มีเลย",
+      "at": 1
+     },
+     {
+      "label": "[none]",
+      "n": 3,
+      "ghost": [
+       0,
+       1,
+       2
+      ],
+      "note": "ยืนแทนคำนามเอง ไม่ต้องพูดซ้ำ",
+      "at": 2
+     },
+     {
+      "label": "[none of] the shops",
+      "n": 5,
+      "ghost": [
+       0,
+       1,
+       2,
+       3,
+       4
+      ],
+      "ring": true,
+      "note": "กลุ่มที่รู้กัน ไม่มีสักร้าน",
+      "at": 3
+     }
+    ]
+   },
+   "steps": [
+    "[no] วางหน้าคำนามตรงๆ ภาพคือที่ว่างที่ควรมีของอยู่ แต่ว่างเปล่า ใช้ได้กับพหูพจน์",
+    "ใช้กับของที่เป็นก้อนได้ด้วย เช่น [no] Wi-Fi, [no] time, [no] money",
+    "พอไม่อยากพูดคำนามซ้ำ ใช้ [none] ยืนเดี่ยวๆ แทน 'ไม่มีสักอันเลย'",
+    "ถ้าชี้ไปที่กลุ่มเฉพาะที่เรารู้กัน ใช้ [none of] the/my/these ร้านทุกร้านในวงคือศูนย์"
+   ]
+  },
+  "contrast": [
+   {
+    "a": "I don't have [any] time.",
+    "af": "**ปฏิเสธธรรมดา** ฟังสบายๆ",
+    "b": "I have [no] time.",
+    "bf": "**หนักแน่นกว่า** เน้นว่าศูนย์จริงๆ",
+    "tip": "ในการพูดทั่วไป not any พบบ่อยกว่า no ฟังเด็ดขาด"
+   },
+   {
+    "a": "[No] students passed.",
+    "af": "**นักเรียนโดยรวม** ไม่มีใครผ่าน",
+    "b": "[None of the] students passed.",
+    "bf": "**นักเรียนกลุ่มนั้น** ที่รู้กัน ไม่มีใครผ่าน"
+   },
+   {
+    "a": "[None of] my friends drives.",
+    "af": "**ฟังเป็นทางการ/ระวังภาษา** มองทีละคน",
+    "b": "[None of] my friends drive.",
+    "bf": "**ภาษาพูดปกติ** มองเป็นกลุ่ม",
+    "tip": "ทั้งสองแบบถูก แบบพหูพจน์พบบ่อยกว่าในภาษาพูด"
+   }
+  ],
+  "notice": {
+   "examples": [
+    {
+     "en": "[No] worries. I'll handle it.",
+     "th": "ไม่เป็นไร เดี๋ยวจัดการเอง"
+    },
+    {
+     "en": "There's [no] way I'm running in this heat.",
+     "th": "ไม่มีทางที่ฉันจะวิ่งในอากาศร้อนแบบนี้"
+    },
+    {
+     "en": "[No] one answered the phone.",
+     "th": "ไม่มีใครรับโทรศัพท์"
+    },
+    {
+     "en": "I wanted cake, but there was [none] left.",
+     "th": "อยากกินเค้ก แต่ไม่เหลือเลย"
+    },
+    {
+     "en": "[None of] this makes sense.",
+     "th": "ไม่มีอะไรในนี้ที่สมเหตุสมผลเลย"
+    }
+   ],
+   "form": [
+    {
+     "label": "หน้าคำนาม",
+     "pattern": "[no] + noun · [no] cars · [no] milk"
+    },
+    {
+     "label": "ยืนแทนคำนาม",
+     "pattern": "There are [none]. · I have [none]."
+    },
+    {
+     "label": "เจาะจงกลุ่ม",
+     "pattern": "[none of] + the / my / these + noun"
+    }
+   ],
+   "tip": "no ต้องมีคำนามตามหลังเสมอ none คือ no + one ที่หลอมรวมกัน จึงเป็นคำนามได้ในตัว ถ้าเห็นภาพนี้จะไม่เผลอพูดว่า no of them"
+  },
+  "traps": [
+   {
+    "wrong": "I don't have no money.",
+    "right": "I [have no] money. / I [don't have any] money.",
+    "why": "ภาษาอังกฤษมาตรฐานใช้คำปฏิเสธครั้งเดียว don't + no ซ้อนกันคือภาษาพูดแบบไม่เป็นทางการ"
+   },
+   {
+    "wrong": "No of my friends came.",
+    "right": "[None of] my friends came.",
+    "why": "หน้า of ต้องใช้ none เพราะ no ยืนเองไม่ได้"
+   },
+   {
+    "wrong": "How many tickets are left? No.",
+    "right": "[None].",
+    "why": "ตอบสั้นๆ ไม่มีคำนามตามหลัง ต้องใช้ none"
+   }
+  ],
+  "practice": [
+   {
+    "type": "choose",
+    "q": "บอกว่าในห้องประชุมไม่มีเก้าอี้ว่างสักตัว",
+    "options": [
+     "There are no empty chairs.",
+     "There are none empty chairs.",
+     "There are not empty chairs."
+    ],
+    "answer": 0,
+    "why": "หน้าคำนามใช้ no"
+   },
+   {
+    "type": "choose",
+    "q": "เพื่อนถามว่าเหลือกาแฟไหม คุณตอบสั้นๆ ว่าไม่เหลือเลย",
+    "options": [
+     "Sorry, there's none left.",
+     "Sorry, there's no left.",
+     "Sorry, there's any left."
+    ],
+    "answer": 0,
+    "why": "ไม่มีคำนามตามหลัง ต้องใช้ none"
+   },
+   {
+    "type": "feel",
+    "en": "I have no idea.",
+    "options": [
+     "รู้นิดหน่อย",
+     "ไม่รู้เลยจริงๆ หนักแน่น",
+     "ไม่อยากบอก"
+    ],
+    "answer": 1,
+    "why": "no = กล่องว่างสนิท"
+   },
+   {
+    "type": "feel",
+    "en": "None of the videos loaded.",
+    "options": [
+     "บางวิดีโอโหลดได้",
+     "วิดีโอโหลดช้า",
+     "วิดีโอชุดนั้นไม่โหลดเลยสักอัน"
+    ],
+    "answer": 2,
+    "why": "none of the = ศูนย์จากกลุ่มที่รู้กัน"
+   },
+   {
+    "type": "choose",
+    "q": "บอกว่าไม่มีเพื่อนร่วมทีมคนไหนรู้เรื่องนี้",
+    "options": [
+     "No of my teammates knew.",
+     "None my teammates knew.",
+     "None of my teammates knew."
+    ],
+    "answer": 2,
+    "why": "กลุ่มเฉพาะ ใช้ none of + my"
+   },
+   {
+    "type": "build",
+    "q": "ไม่มีใครบอกฉันเลย",
+    "words": [
+     "no",
+     "one",
+     "told",
+     "me"
+    ],
+    "answer": "No one told me.",
+    "why": "no one = ไม่มีใคร เขียนแยกสองคำ"
+   },
+   {
+    "type": "build",
+    "q": "ไม่มีปัญหา ส่งพรุ่งนี้ได้",
+    "words": [
+     "no",
+     "problem",
+     "you",
+     "can",
+     "send",
+     "it",
+     "tomorrow"
+    ],
+    "answer": "No problem, you can send it tomorrow.",
+    "why": "no + คำนาม เป็นวลีที่ใช้บ่อยมาก"
+   }
+  ]
+ },
+ {
+  "id": "s6-05",
+  "title": "Each / every",
+  "th": "each มองทีละคน every มองทั้งแถวพร้อมกัน",
+  "core": "**ทั้ง each และ every หมายถึงครบทุกตัว แต่กล้องต่างกัน** [each] ซูมดูทีละชิ้นแยกกัน ส่วน [every] ถอยออกมาเห็นทั้งกลุ่มเป็นภาพเดียว ไม่มีใครตกหล่น",
+  "scene": {
+   "where": "หัวหน้าทีมคุยเรื่องเวิร์กช็อปพรุ่งนี้",
+   "lines": [
+    {
+     "who": "Mai",
+     "en": "[Every] seat is taken for tomorrow.",
+     "th": "ที่นั่งพรุ่งนี้เต็มทุกที่แล้ว"
+    },
+    {
+     "who": "Sam",
+     "en": "Nice. Do we give [each] person a name tag?",
+     "th": "ดีเลย ให้ป้ายชื่อแต่ละคนไหม"
+    },
+    {
+     "who": "Mai",
+     "en": "Yes, and [each] table gets one laptop.",
+     "th": "ให้ แล้วแต่ละโต๊ะจะได้แล็ปท็อปหนึ่งเครื่อง"
+    },
+    {
+     "who": "Sam",
+     "en": "We do this [every] month, and I still get nervous.",
+     "th": "ทำทุกเดือน แต่ก็ยังตื่นเต้นทุกที"
+    }
+   ]
+  },
+  "picture": {
+   "diagram": {
+    "type": "sets",
+    "groups": [
+     {
+      "label": "[every] seat",
+      "n": 8,
+      "pick": [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7
+      ],
+      "note": "เห็นทั้งแถวพร้อมกัน ครบหมด",
+      "at": 0
+     },
+     {
+      "label": "[each] person",
+      "n": 4,
+      "pick": [
+       1
+      ],
+      "note": "ไล่ทีละคน คนนี้ได้ป้ายชื่อ",
+      "at": 1
+     },
+     {
+      "label": "[each] table",
+      "n": 3,
+      "pick": [
+       2
+      ],
+      "note": "ทีละโต๊ะ โต๊ะละเครื่อง",
+      "at": 2
+     },
+     {
+      "label": "[every] month",
+      "n": 12,
+      "pick": [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10,
+       11
+      ],
+      "note": "ความถี่ ทุกเดือนไม่เว้น",
+      "at": 3
+     }
+    ]
+   },
+   "steps": [
+    "[every] seat ถอยกล้องออกมาเห็นที่นั่งทั้งห้อง ทุกตัวเต็มพร้อมกัน",
+    "[each] person ซูมเข้าไปทีละคน เหมือนเดินแจกป้ายชื่อทีละคน",
+    "each เหมาะกับการแจก แบ่ง หรือเรื่องที่เกิดกับแต่ละชิ้นแยกกัน",
+    "บอกความถี่ใช้ [every] เกือบเสมอ every day, every week เพราะมองทั้งชุดว่าไม่เว้นเลย"
+   ]
+  },
+  "contrast": [
+   {
+    "a": "[Every] student got a certificate.",
+    "af": "**มองทั้งห้อง** ไม่มีใครพลาด",
+    "b": "[Each] student got a certificate.",
+    "bf": "**นึกภาพแจกทีละคน** เน้นความเป็นรายบุคคล",
+    "tip": "หลายประโยคใช้ได้ทั้งคู่ ต่างกันที่กล้อง"
+   },
+   {
+    "a": "She has a ring on [each] hand.",
+    "af": "**มือละวง** มองแยกสองมือ",
+    "b": "She has a ring on [every] hand.",
+    "bf": "**ฟังผิด** every ใช้กับกลุ่มอย่างน้อยสามขึ้นไป",
+    "tip": "มีแค่สองชิ้นใช้ each ได้ every ไม่ได้"
+   },
+   {
+    "a": "I think of you [every] day.",
+    "af": "**ทุกวันไม่เว้น** อารมณ์อบอุ่น",
+    "b": "[Each] day feels longer.",
+    "bf": "**ทีละวัน** แต่ละวันที่ผ่านไปรู้สึกยาวขึ้น"
+   }
+  ],
+  "notice": {
+   "examples": [
+    {
+     "en": "[Every] room has a view of the river.",
+     "th": "ทุกห้องมองเห็นวิวแม่น้ำ"
+    },
+    {
+     "en": "The tickets are 300 baht [each].",
+     "th": "ตั๋วใบละ 300 บาท"
+    },
+    {
+     "en": "[Each of] the kids got a balloon.",
+     "th": "เด็กแต่ละคนได้ลูกโป่ง"
+    },
+    {
+     "en": "I check my email [every] ten minutes.",
+     "th": "ฉันเช็กอีเมลทุกสิบนาที"
+    },
+    {
+     "en": "[Every] single person said yes.",
+     "th": "ทุกคนตอบตกลงเลยไม่มียกเว้น"
+    }
+   ],
+   "form": [
+    {
+     "label": "ตามด้วยคำนามเอกพจน์ + กริยาเอกพจน์",
+     "pattern": "[every] room [has] · [each] guest [gets]"
+    },
+    {
+     "label": "มีแค่ each ที่ทำได้",
+     "pattern": "[each of] the… · 100 baht [each] · two [each]"
+    },
+    {
+     "label": "ความถี่ / ช่วงเวลา",
+     "pattern": "[every] day · [every] two weeks · [every] other day"
+    }
+   ],
+   "tip": "ถึงความหมายจะเป็น 'ทั้งหมด' แต่คำนามหลัง each/every เป็นเอกพจน์ เพราะภาพคือการแตะทีละหนึ่งชิ้น (every = ทุกๆ หนึ่ง) กริยาจึงเป็นเอกพจน์ตาม"
+  },
+  "traps": [
+   {
+    "wrong": "Every students has a laptop.",
+    "right": "[Every student] has a laptop.",
+    "why": "ภาษาไทย 'นักเรียนทุกคน' ฟังเป็นพหูพจน์ แต่อังกฤษหลัง every ต้องเป็นเอกพจน์"
+   },
+   {
+    "wrong": "Every of them came.",
+    "right": "[Each of] them came. / [Every one of] them came.",
+    "why": "every ตามด้วย of ไม่ได้ ต้องใช้ each of หรือ every one of"
+   },
+   {
+    "wrong": "Each employees get a bonus.",
+    "right": "[Each employee gets] a bonus.",
+    "why": "เอกพจน์ทั้งคำนามและกริยา"
+   }
+  ],
+  "practice": [
+   {
+    "type": "choose",
+    "q": "บอกว่าคุณไปยิมวันเว้นวัน",
+    "options": [
+     "I go to the gym every other day.",
+     "I go to the gym each other day.",
+     "I go to the gym every other days."
+    ],
+    "answer": 0,
+    "why": "ความถี่ใช้ every และ every other day = วันเว้นวัน"
+   },
+   {
+    "type": "choose",
+    "q": "บอกว่าเสื้อตัวละ 250 บาท",
+    "options": [
+     "They're 250 baht each.",
+     "They're 250 baht every.",
+     "They're each 250 bahts."
+    ],
+    "answer": 0,
+    "why": "ไว้ท้ายประโยคแบบนี้ใช้ได้แค่ each"
+   },
+   {
+    "type": "feel",
+    "en": "Each guest received a handwritten card.",
+    "options": [
+     "มองภาพรวมว่าแขกได้การ์ด",
+     "เน้นทีละคน แต่ละคนได้การ์ดของตัวเอง",
+     "แขกบางคนได้การ์ด"
+    ],
+    "answer": 1,
+    "why": "each ซูมดูทีละคน"
+   },
+   {
+    "type": "feel",
+    "en": "Every seat was taken.",
+    "options": [
+     "ทั้งห้องเต็มหมดไม่เหลือ",
+     "บางที่นั่งว่าง",
+     "ไล่ดูทีละที่นั่ง"
+    ],
+    "answer": 0,
+    "why": "every = เห็นทั้งกลุ่มพร้อมกัน ครบหมด"
+   },
+   {
+    "type": "choose",
+    "q": "เพื่อนสองคนถือถุงคนละใบ",
+    "options": [
+     "Every of them is carrying a bag.",
+     "Every of them are carrying a bag.",
+     "Each of them is carrying a bag."
+    ],
+    "answer": 2,
+    "why": "สองคน + of them = each of"
+   },
+   {
+    "type": "build",
+    "q": "ทุกบ้านในซอยนี้มีหมา",
+    "words": [
+     "every",
+     "house",
+     "on",
+     "this",
+     "street",
+     "has",
+     "a",
+     "dog"
+    ],
+    "answer": "Every house on this street has a dog.",
+    "why": "every + เอกพจน์ + has"
+   },
+   {
+    "type": "build",
+    "q": "เด็กแต่ละคนได้ไอศกรีมหนึ่งแท่ง",
+    "words": [
+     "each",
+     "child",
+     "got",
+     "an",
+     "ice",
+     "pop"
+    ],
+    "answer": "Each child got an ice pop.",
+    "why": "แจกทีละคน ใช้ each + เอกพจน์"
+   }
+  ]
+ },
+ {
+  "id": "s6-06",
+  "title": "Either / neither / both",
+  "th": "โลกที่มีแค่สองตัวเลือก: เอาทั้งคู่ อันไหนก็ได้ หรือไม่เอาสักอัน",
+  "core": "**สามคำนี้ใช้เมื่อมีของแค่สองอย่าง** [both] = หยิบทั้งสอง [either] = หยิบอันไหนก็ได้หนึ่งอัน [neither] = ไม่หยิบสักอัน (not + either)",
+  "scene": {
+   "where": "เพื่อนสองคนเลือกร้านอาหารเย็น",
+   "lines": [
+    {
+     "who": "Ploy",
+     "en": "Thai or Japanese? I'm fine with [either].",
+     "th": "ไทยหรือญี่ปุ่น อันไหนก็ได้"
+    },
+    {
+     "who": "Ken",
+     "en": "Honestly, I love [both].",
+     "th": "จริงๆ ชอบทั้งคู่เลย"
+    },
+    {
+     "who": "Ploy",
+     "en": "[Neither] place takes reservations, though.",
+     "th": "แต่ทั้งสองร้านไม่รับจองนะ"
+    },
+    {
+     "who": "Ken",
+     "en": "Then let's go early. [Both of] us are starving anyway.",
+     "th": "งั้นไปเร็วๆ เลย ยังไงเราสองคนก็หิวมากอยู่แล้ว"
+    }
+   ]
+  },
+  "picture": {
+   "diagram": {
+    "type": "sets",
+    "groups": [
+     {
+      "label": "[both]",
+      "n": 2,
+      "pick": [
+       0,
+       1
+      ],
+      "note": "หยิบสองอันพร้อมกัน",
+      "at": 0
+     },
+     {
+      "label": "[either]",
+      "n": 2,
+      "pick": [
+       1
+      ],
+      "note": "อันไหนก็ได้ หนึ่งอัน",
+      "at": 1
+     },
+     {
+      "label": "[neither]",
+      "n": 2,
+      "ghost": [
+       0,
+       1
+      ],
+      "note": "ไม่เลือกสักอัน",
+      "at": 2
+     },
+     {
+      "label": "[either]... [or]",
+      "n": 2,
+      "pick": [
+       0
+      ],
+      "note": "ต้องเลือกหนึ่งในสอง",
+      "at": 3
+     }
+    ]
+   },
+   "steps": [
+    "มีร้านแค่สองร้านบนโต๊ะ [both] คือหยิบทั้งสองขึ้นมา ใช้กริยาพหูพจน์",
+    "[either] คือชี้ไปที่อันไหนก็ได้หนึ่งอัน ภาพยังเป็นชิ้นเดียว คำนามจึงเป็นเอกพจน์ (either place)",
+    "[neither] คือ not + either ไม่มีสักอันในสอง ประโยคเป็นปฏิเสธในตัวแล้ว ไม่ต้องใส่ not ซ้ำ",
+    "ถ้าจะพูดชื่อสองอัน ใช้ either A or B / neither A nor B / both A and B"
+   ]
+  },
+  "contrast": [
+   {
+    "a": "You can take [either] bus.",
+    "af": "**สายไหนก็ได้** สองสายไปถึงเหมือนกัน",
+    "b": "You can take [both] buses.",
+    "bf": "**ขึ้นทั้งสองสาย** เช่น ต่อรถ",
+    "tip": "either = เลือกหนึ่ง both = เอาสอง"
+   },
+   {
+    "a": "I don't like [either] of them.",
+    "af": "**ปฏิเสธแบบปกติ** ฟังสบายๆ",
+    "b": "I like [neither] of them.",
+    "bf": "**ทางการ/หนักแน่นกว่า** พบน้อยในภาษาพูด"
+   },
+   {
+    "a": "Me [neither].",
+    "af": "**ตอบประโยคปฏิเสธ** 'ฉันก็ไม่' (I don't like it. / Me neither.)",
+    "b": "Me [too].",
+    "bf": "**ตอบประโยคบอกเล่า** 'ฉันด้วย'",
+    "tip": "ภาษาไทยใช้ 'เหมือนกัน' ทั้งสองแบบ แต่อังกฤษต้องเลือกตามบวก/ลบ"
+   }
+  ],
+  "notice": {
+   "examples": [
+    {
+     "en": "[Both] my parents are retired.",
+     "th": "พ่อแม่ฉันเกษียณแล้วทั้งคู่"
+    },
+    {
+     "en": "We can meet on [either] Tuesday [or] Thursday.",
+     "th": "เจอกันวันอังคารหรือพฤหัสก็ได้"
+    },
+    {
+     "en": "[Neither] answer is wrong.",
+     "th": "ไม่มีคำตอบไหนผิด (ในสองข้อ)"
+    },
+    {
+     "en": "I'm not hungry. -- I'm not [either].",
+     "th": "ไม่หิว / ฉันก็ไม่หิว"
+    },
+    {
+     "en": "She speaks [both] Thai [and] Korean.",
+     "th": "เธอพูดได้ทั้งไทยและเกาหลี"
+    }
+   ],
+   "form": [
+    {
+     "label": "ทั้งคู่ (กริยาพหูพจน์)",
+     "pattern": "[both] + plural · [both of] us · [both] A [and] B"
+    },
+    {
+     "label": "อันไหนก็ได้ / ไม่สักอัน (คำนามเอกพจน์)",
+     "pattern": "[either] room · [neither] room"
+    },
+    {
+     "label": "คู่คำเชื่อม",
+     "pattern": "[either] A [or] B · [neither] A [nor] B"
+    },
+    {
+     "label": "ตอบตาม",
+     "pattern": "So do I / Me [too] · Neither do I / Me [neither]"
+    }
+   ],
+   "tip": "neither = n + either เหมือน never = n + ever ตัว n คือ not ที่ติดมาแล้ว จึงไม่ต้องเติม not อีก"
+  },
+  "traps": [
+   {
+    "wrong": "I don't like it. -- Me too.",
+    "right": "Me [neither]. / I don't [either].",
+    "why": "คนไทยตอบ 'too' ตลอดเพราะไทยใช้ 'เหมือนกัน' คำเดียว แต่ถ้าประโยคแรกปฏิเสธ ต้องใช้ neither/either"
+   },
+   {
+    "wrong": "Neither of them didn't come.",
+    "right": "[Neither of] them came.",
+    "why": "neither เป็นปฏิเสธอยู่แล้ว ใส่ didn't ซ้ำจะกลายเป็นปฏิเสธซ้อน"
+   },
+   {
+    "wrong": "Both of restaurant are good.",
+    "right": "[Both] restaurants are good. / [Both of the] restaurants are good.",
+    "why": "both ตามด้วยพหูพจน์ และถ้าใช้ of ต้องมี the/my/these"
+   }
+  ],
+  "practice": [
+   {
+    "type": "choose",
+    "q": "เพื่อนบอกว่า 'I can't swim.' คุณก็ว่ายไม่เป็นเหมือนกัน",
+    "options": [
+     "Me too.",
+     "Me either not.",
+     "Me neither."
+    ],
+    "answer": 2,
+    "why": "ตอบประโยคปฏิเสธ ใช้ me neither"
+   },
+   {
+    "type": "choose",
+    "q": "บอกว่าใช้บัตรใบไหนก็ได้ในสองใบ",
+    "options": [
+     "You can use either card.",
+     "You can use both card.",
+     "You can use neither cards."
+    ],
+    "answer": 0,
+    "why": "อันไหนก็ได้หนึ่งใบ = either + เอกพจน์"
+   },
+   {
+    "type": "feel",
+    "en": "Neither option works for me.",
+    "options": [
+     "ไม่ได้สักทางในสองทาง",
+     "ใช้ได้ทั้งสองทาง",
+     "ทางไหนก็ได้"
+    ],
+    "answer": 0,
+    "why": "neither = ไม่มีสักอัน"
+   },
+   {
+    "type": "feel",
+    "en": "Both of my sisters live abroad.",
+    "options": [
+     "พี่สาวคนเดียวอยู่ต่างประเทศ",
+     "พี่สาวทั้งสองคนอยู่ต่างประเทศ",
+     "พี่สาวไม่มีใครอยู่ต่างประเทศ"
+    ],
+    "answer": 1,
+    "why": "both = ทั้งสองคน"
+   },
+   {
+    "type": "choose",
+    "q": "บอกว่าเขาไม่ได้โทรมาและไม่ได้ส่งข้อความมาด้วย",
+    "options": [
+     "He either called nor texted.",
+     "He neither called or texted.",
+     "He neither called nor texted."
+    ],
+    "answer": 2,
+    "why": "คู่ที่ถูกคือ neither ... nor"
+   },
+   {
+    "type": "build",
+    "q": "เราทั้งสองคนทำงานที่บ้าน",
+    "words": [
+     "both",
+     "of",
+     "us",
+     "work",
+     "from",
+     "home"
+    ],
+    "answer": "Both of us work from home.",
+    "why": "both of + us + กริยาพหูพจน์"
+   },
+   {
+    "type": "build",
+    "q": "ไม่มีห้องไหนในสองห้องที่มีหน้าต่าง",
+    "words": [
+     "neither",
+     "room",
+     "has",
+     "a",
+     "window"
+    ],
+    "answer": "Neither room has a window.",
+    "why": "neither + เอกพจน์ + has"
+   }
+  ]
+ },
+ {
+  "id": "s6-07",
+  "title": "Singular and plural nouns",
+  "th": "ภาษาอังกฤษบังคับให้บอกเสมอว่า 'หนึ่ง' หรือ 'มากกว่าหนึ่ง'",
+  "core": "**ภาษาไทยพูดว่า 'มีแมว' ได้โดยไม่บอกว่ากี่ตัว แต่ภาษาอังกฤษบังคับให้เลือก** ทุกครั้งที่พูดคำนามนับได้ ต้องติดป้ายว่าตัวเดียว (a cat) หรือหลายตัว (cat[s]) ป้าย -s คือการบอกว่า 'มากกว่าหนึ่ง'",
+  "scene": {
+   "where": "สองคนคุยเรื่องสัตว์เลี้ยง",
+   "lines": [
+    {
+     "who": "Bee",
+     "en": "Do you have any [pets]?",
+     "th": "เลี้ยงสัตว์ไหม"
+    },
+    {
+     "who": "Max",
+     "en": "Two [cats] and a [fish].",
+     "th": "แมวสองตัวกับปลาหนึ่งตัว"
+    },
+    {
+     "who": "Bee",
+     "en": "My kids want a dog, but our apartment has no space.",
+     "th": "ลูกๆ ฉันอยากได้หมา แต่อพาร์ตเมนต์ไม่มีที่"
+    },
+    {
+     "who": "Max",
+     "en": "Cats are easier. They don't care about [people].",
+     "th": "แมวง่ายกว่า เขาไม่สนคนหรอก"
+    }
+   ]
+  },
+  "picture": {
+   "diagram": {
+    "type": "sets",
+    "groups": [
+     {
+      "label": "[a] cat",
+      "n": 1,
+      "pick": [
+       0
+      ],
+      "note": "หนึ่ง",
+      "at": 0
+     },
+     {
+      "label": "cat[s]",
+      "n": 3,
+      "pick": [
+       0,
+       1,
+       2
+      ],
+      "note": "มากกว่าหนึ่ง: เติม -s",
+      "at": 1
+     },
+     {
+      "label": "child → [children]",
+      "n": 4,
+      "pick": [
+       0,
+       1,
+       2,
+       3
+      ],
+      "note": "คำเก่าแก่ เปลี่ยนรูปทั้งคำ",
+      "at": 2
+     },
+     {
+      "label": "fish → fish",
+      "n": 4,
+      "pick": [
+       0,
+       1,
+       2,
+       3
+      ],
+      "note": "บางคำหน้าตาไม่เปลี่ยน",
+      "at": 3
+     }
+    ]
+   },
+   "steps": [
+    "ทุกคำนามนับได้ต้องตอบก่อนว่ากี่ชิ้น ถ้าหนึ่ง ใส่ a/an หรือ one",
+    "ถ้ามากกว่าหนึ่ง ติดป้าย -s/-es ที่ท้ายคำ แม้จะมีตัวเลขบอกอยู่แล้วก็ต้องเติม (two cat[s])",
+    "คำที่ใช้กันมานานมาก เช่น child, man, woman, person เปลี่ยนรูปทั้งคำแทนการเติม -s",
+    "บางคำเช่น fish, sheep, deer ใช้รูปเดิม ดูจำนวนจากคำรอบๆ แทน"
+   ]
+  },
+  "contrast": [
+   {
+    "a": "I bought [a] book.",
+    "af": "**หนึ่งเล่ม**",
+    "b": "I bought book[s].",
+    "bf": "**หลายเล่ม** ไม่บอกจำนวน",
+    "tip": "คำว่า 'I bought book.' เฉยๆ ไม่มีอยู่จริงในภาษาอังกฤษ"
+   },
+   {
+    "a": "My friend lives in Phuket.",
+    "af": "**เพื่อนคนเดียว** ที่อยู่ภูเก็ต",
+    "b": "My friend[s] live in Phuket.",
+    "bf": "**เพื่อนหลายคน**",
+    "tip": "-s ที่คำนาม กับ -s ที่กริยา สลับกัน: friend lives / friends live"
+   },
+   {
+    "a": "two [people]",
+    "af": "**รูปพหูพจน์ปกติ** ของ person",
+    "b": "two persons",
+    "bf": "**ฟังเป็นภาษากฎหมาย/ป้ายประกาศ** ในชีวิตจริงใช้ people"
+   }
+  ],
+  "notice": {
+   "examples": [
+    {
+     "en": "I have three meeting[s] today.",
+     "th": "วันนี้มีประชุมสามรอบ"
+    },
+    {
+     "en": "The [children] are asleep.",
+     "th": "เด็กๆ หลับแล้ว"
+    },
+    {
+     "en": "We need two more [boxes].",
+     "th": "ต้องการกล่องเพิ่มอีกสองใบ"
+    },
+    {
+     "en": "Many [women] in my team are engineers.",
+     "th": "ผู้หญิงหลายคนในทีมเป็นวิศวกร"
+    },
+    {
+     "en": "These jeans [are] too tight.",
+     "th": "กางเกงยีนส์ตัวนี้คับไป"
+    }
+   ],
+   "form": [
+    {
+     "label": "ปกติ",
+     "pattern": "car → car[s] · phone → phone[s]"
+    },
+    {
+     "label": "ลงท้ายเสียง s, sh, ch, x",
+     "pattern": "box → box[es] · watch → watch[es]"
+    },
+    {
+     "label": "พยัญชนะ + y",
+     "pattern": "city → cit[ies] · party → part[ies]"
+    },
+    {
+     "label": "เปลี่ยนทั้งคำ / ไม่เปลี่ยน",
+     "pattern": "man → [men] · tooth → [teeth] · fish → fish"
+    }
+   ],
+   "tip": "ของที่มีสองขาหรือสองข้างเสมอ เช่น jeans, glasses, scissors เป็นพหูพจน์ตลอดเพราะภาพคือของสองชิ้นติดกัน นับด้วย a pair of"
+  },
+  "traps": [
+   {
+    "wrong": "I have two brother.",
+    "right": "I have two brother[s].",
+    "why": "ภาษาไทย 'พี่ชายสองคน' ไม่เปลี่ยนรูป คนไทยจึงลืม -s แม้มีตัวเลขแล้วก็ต้องเติม"
+   },
+   {
+    "wrong": "There are many peoples here.",
+    "right": "There are a lot of [people] here.",
+    "why": "people เป็นพหูพจน์อยู่แล้ว (peoples แปลว่าชนชาติ)"
+   },
+   {
+    "wrong": "One of my friend is a pilot.",
+    "right": "One of my friend[s] is a pilot.",
+    "why": "one of = หนึ่งจากกลุ่ม กลุ่มต้องเป็นพหูพจน์"
+   }
+  ],
+  "practice": [
+   {
+    "type": "choose",
+    "q": "บอกว่าคุณมีลูกสามคน",
+    "options": [
+     "I have three child.",
+     "I have three childs.",
+     "I have three children."
+    ],
+    "answer": 2,
+    "why": "child เปลี่ยนเป็น children ทั้งคำ"
+   },
+   {
+    "type": "choose",
+    "q": "บอกว่าหนึ่งในเพื่อนร่วมงานของคุณเป็นคนญี่ปุ่น",
+    "options": [
+     "One of my coworkers is Japanese.",
+     "One of my coworker is Japanese.",
+     "One of my coworkers are Japanese."
+    ],
+    "answer": 0,
+    "why": "one of + พหูพจน์ แต่กริยาตาม one จึงเป็น is"
+   },
+   {
+    "type": "feel",
+    "en": "I'm meeting a friend tonight.",
+    "options": [
+     "เจอเพื่อนคนเดียว",
+     "เจอเพื่อนหลายคน",
+     "ไม่รู้ว่ากี่คน"
+    ],
+    "answer": 0,
+    "why": "a friend = หนึ่งคนชัดเจน"
+   },
+   {
+    "type": "feel",
+    "en": "My glasses are on the table.",
+    "options": [
+     "แว่นหลายอัน",
+     "แก้วน้ำหลายใบ",
+     "แว่นหนึ่งอัน แต่ภาษาอังกฤษมองเป็นของคู่"
+    ],
+    "answer": 2,
+    "why": "ของที่มีสองข้างเป็นพหูพจน์เสมอ"
+   },
+   {
+    "type": "choose",
+    "q": "บอกว่าเมืองใหญ่ในเอเชียหลายแห่งรถติดมาก",
+    "options": [
+     "Many big cities in Asia have bad traffic.",
+     "Many big city in Asia have bad traffic.",
+     "Many big citys in Asia have bad traffic."
+    ],
+    "answer": 0,
+    "why": "city → cities และ many ตามด้วยพหูพจน์"
+   },
+   {
+    "type": "build",
+    "q": "ฟันฉันเจ็บสองซี่",
+    "words": [
+     "two",
+     "of",
+     "my",
+     "teeth",
+     "hurt"
+    ],
+    "answer": "Two of my teeth hurt.",
+    "why": "tooth → teeth"
+   },
+   {
+    "type": "build",
+    "q": "ฉันซื้อกล่องมาห้าใบ",
+    "words": [
+     "I",
+     "bought",
+     "five",
+     "boxes"
+    ],
+    "answer": "I bought five boxes.",
+    "why": "box ลงท้าย x เติม -es"
+   }
+  ]
+ },
+ {
+  "id": "s6-08",
+  "title": "Countable and uncountable nouns",
+  "th": "มองเป็นชิ้นๆ ที่นับได้ หรือมองเป็นก้อนเนื้อเดียวกัน",
+  "core": "**นับได้หรือไม่ได้ ไม่ได้อยู่ที่ตัวของ แต่อยู่ที่ว่าภาษาอังกฤษ 'มอง' มันยังไง** ถ้ามองเห็นขอบเป็นชิ้นๆ = นับได้ (a coin, coins) ถ้ามองเป็นก้อนเนื้อเดียวไม่มีขอบ = นับไม่ได้ (money, water, advice)",
+  "scene": {
+   "where": "คุยกันในครัวตอนจะทำอาหาร",
+   "lines": [
+    {
+     "who": "Joy",
+     "en": "How much [rice] do we have?",
+     "th": "เรามีข้าวสารเหลือเท่าไร"
+    },
+    {
+     "who": "Ton",
+     "en": "Not much. But we have [a few] potatoes.",
+     "th": "ไม่เยอะ แต่มีมันฝรั่งอยู่สองสามหัว"
+    },
+    {
+     "who": "Joy",
+     "en": "Can you give me [some] advice? I've never cooked curry.",
+     "th": "ช่วยแนะนำหน่อยได้ไหม ไม่เคยทำแกงเลย"
+    },
+    {
+     "who": "Ton",
+     "en": "Just add two [cups of] water and lots of patience.",
+     "th": "ใส่น้ำสองถ้วย แล้วก็ใจเย็นเยอะๆ"
+    }
+   ]
+  },
+  "picture": {
+   "diagram": {
+    "type": "sets",
+    "groups": [
+     {
+      "label": "potato[es]",
+      "n": 5,
+      "pick": [
+       0,
+       2,
+       4
+      ],
+      "note": "ชิ้นมีขอบ นับได้",
+      "at": 0
+     },
+     {
+      "label": "rice",
+      "fluid": true,
+      "note": "เม็ดเล็กเกิน มองเป็นก้อน",
+      "at": 1
+     },
+     {
+      "label": "advice",
+      "fluid": true,
+      "note": "นามธรรม ก็มองเป็นก้อน",
+      "at": 2
+     },
+     {
+      "label": "two [cups of] water",
+      "n": 2,
+      "pick": [
+       0,
+       1
+      ],
+      "note": "อยากนับก้อน ต้องใส่ภาชนะ",
+      "at": 3
+     }
+    ]
+   },
+   "steps": [
+    "มันฝรั่งแต่ละหัวมีขอบชัด หยิบแยกได้ จึงนับได้: a potato, three potatoes",
+    "ข้าวสารก็เป็นเม็ด แต่เม็ดเล็กจนเรามองเป็นกองเดียว ภาษาอังกฤษจึงนับไม่ได้ ไม่มี a rice ไม่มี rices",
+    "advice, information, news เป็นก้อนความรู้ที่ไม่มีขอบ คนไทยพลาดบ่อยที่สุดตรงนี้",
+    "ถ้าอยากนับก้อน ให้ใส่ 'ภาชนะ' ที่นับได้ครอบมัน: a cup of, a piece of, a bottle of"
+   ]
+  },
+  "contrast": [
+   {
+    "a": "I'd like [a] coffee.",
+    "af": "**กาแฟหนึ่งแก้ว** มองเป็นชิ้น (สั่งในร้าน)",
+    "b": "I'd like [some] coffee.",
+    "bf": "**กาแฟ (ปริมาณหนึ่ง)** มองเป็นก้อน",
+    "tip": "หลายคำเปลี่ยนได้ตามว่ามองเป็นชิ้นหรือก้อน"
+   },
+   {
+    "a": "There's [a] hair in my soup.",
+    "af": "**เส้นเดียว** มีขอบ นับได้",
+    "b": "She has long [hair].",
+    "bf": "**ผมทั้งหัว** เป็นก้อน นับไม่ได้"
+   },
+   {
+    "a": "We need [more chairs].",
+    "af": "**เก้าอี้** ชิ้นๆ",
+    "b": "We need [more furniture].",
+    "bf": "**เฟอร์นิเจอร์** เป็นชื่อหมวด มองเป็นก้อน",
+    "tip": "คำที่เป็นชื่อหมวด (furniture, luggage, equipment) นับไม่ได้ ส่วนของในหมวดนับได้"
+   }
+  ],
+  "notice": {
+   "examples": [
+    {
+     "en": "Can I ask for [some] help?",
+     "th": "ขอความช่วยเหลือหน่อยได้ไหม"
+    },
+    {
+     "en": "That's [a piece of] good news.",
+     "th": "นั่นเป็นข่าวดีนะ"
+    },
+    {
+     "en": "How [much] luggage do you have?",
+     "th": "มีกระเป๋าเดินทางเท่าไร"
+    },
+    {
+     "en": "How [many] bags do you have?",
+     "th": "มีกระเป๋ากี่ใบ"
+    },
+    {
+     "en": "I don't have [much] time today.",
+     "th": "วันนี้ไม่ค่อยมีเวลา"
+    }
+   ],
+   "form": [
+    {
+     "label": "นับได้ (ชิ้น)",
+     "pattern": "[a] bag · two bag[s] · [many] bags · [a few] bags"
+    },
+    {
+     "label": "นับไม่ได้ (ก้อน)",
+     "pattern": "luggage · [much] luggage · [a little] luggage"
+    },
+    {
+     "label": "นับก้อนผ่านภาชนะ",
+     "pattern": "[a piece of] advice · [a bottle of] water · [a slice of] bread"
+    }
+   ],
+   "tip": "คำนามนับไม่ได้ใช้กริยาเอกพจน์เสมอ (The information is...) เพราะก้อนหนึ่งก้อนก็คือหนึ่งก้อน ไม่ว่าจะใหญ่แค่ไหน"
+  },
+  "traps": [
+   {
+    "wrong": "Can you give me some advices?",
+    "right": "Can you give me some [advice]?",
+    "why": "advice เป็นก้อน ห้ามเติม s ถ้าอยากนับ ใช้ a piece of advice"
+   },
+   {
+    "wrong": "I have many homeworks.",
+    "right": "I have [a lot of homework].",
+    "why": "homework นับไม่ได้ ใช้ a lot of หรือ much แทน many"
+   },
+   {
+    "wrong": "The informations are wrong.",
+    "right": "The [information is] wrong.",
+    "why": "information เป็นก้อน ไม่มีพหูพจน์ กริยาเป็นเอกพจน์"
+   }
+  ],
+  "practice": [
+   {
+    "type": "choose",
+    "q": "ถามว่ามีกระเป๋าเดินทางกี่ใบ",
+    "options": [
+     "How many luggages do you have?",
+     "How many bags do you have?",
+     "How much bags do you have?"
+    ],
+    "answer": 1,
+    "why": "bag นับได้ ใช้ many ส่วน luggage นับไม่ได้"
+   },
+   {
+    "type": "choose",
+    "q": "ขอข้อมูลเพิ่มเติมเกี่ยวกับคอร์ส",
+    "options": [
+     "Could I get more information about the course?",
+     "Could I get more informations about the course?",
+     "Could I get an information about the course?"
+    ],
+    "answer": 0,
+    "why": "information นับไม่ได้ ไม่เติม s ไม่มี an"
+   },
+   {
+    "type": "feel",
+    "en": "There's a hair on your shirt.",
+    "options": [
+     "ผมเส้นเดียวติดเสื้อ",
+     "ผมทั้งหัว",
+     "ทรงผมสวย"
+    ],
+    "answer": 0,
+    "why": "a hair = ชิ้นเดียวที่มีขอบ"
+   },
+   {
+    "type": "feel",
+    "en": "Two coffees, please.",
+    "options": [
+     "กาแฟสองแก้ว (มองเป็นชิ้น)",
+     "กาแฟสองชนิด",
+     "ประโยคผิด เพราะ coffee นับไม่ได้"
+    ],
+    "answer": 0,
+    "why": "ในร้าน กาแฟหนึ่งแก้วถูกมองเป็นหนึ่งชิ้น"
+   },
+   {
+    "type": "choose",
+    "q": "บอกว่าคุณไม่ค่อยมีเงิน",
+    "options": [
+     "I don't have many money.",
+     "I don't have much moneys.",
+     "I don't have much money."
+    ],
+    "answer": 2,
+    "why": "money นับไม่ได้ ใช้ much"
+   },
+   {
+    "type": "build",
+    "q": "ขอให้คำแนะนำหนึ่งข้อนะ",
+    "words": [
+     "let",
+     "me",
+     "give",
+     "you",
+     "a",
+     "piece",
+     "of",
+     "advice"
+    ],
+    "answer": "Let me give you a piece of advice.",
+    "why": "นับ advice ผ่าน a piece of"
+   },
+   {
+    "type": "build",
+    "q": "เฟอร์นิเจอร์นี้ราคาแพงมาก",
+    "words": [
+     "this",
+     "furniture",
+     "is",
+     "really",
+     "expensive"
+    ],
+    "answer": "This furniture is really expensive.",
+    "why": "furniture เป็นก้อน ใช้ this + is"
+   }
+  ]
+ },
+ {
+  "id": "s6-09",
+  "title": "Subject-verb agreement",
+  "th": "กริยาต้องมองหา 'หัว' ของประธาน แล้วผันตามหัวนั้น",
+  "core": "**กริยาฟังแค่ 'หัว' ของประธาน ไม่ฟังคำที่ห้อยท้าย** ประธานยาวแค่ไหนก็ตาม ให้หาคำนามหลักหนึ่งคำ ถ้าหัวเป็นเอกพจน์ กริยาเอกพจน์ ถ้าหัวเป็นพหูพจน์ กริยาพหูพจน์",
+  "scene": {
+   "where": "ทีมกำลังเตรียมงานนำเสนอ",
+   "lines": [
+    {
+     "who": "Nina",
+     "en": "The list of tasks [is] getting longer.",
+     "th": "รายการงานยาวขึ้นเรื่อยๆ"
+    },
+    {
+     "who": "Ray",
+     "en": "Everyone on the team [has] too much to do.",
+     "th": "ทุกคนในทีมมีงานล้นมือ"
+    },
+    {
+     "who": "Nina",
+     "en": "The slides for the client [are] almost done, though.",
+     "th": "แต่สไลด์สำหรับลูกค้าใกล้เสร็จแล้ว"
+    },
+    {
+     "who": "Ray",
+     "en": "Good. Two hours [is] all we have left.",
+     "th": "ดี เหลือเวลาแค่สองชั่วโมงเท่านั้น"
+    }
+   ]
+  },
+  "picture": {
+   "diagram": {
+    "type": "morph",
+    "rows": [
+     {
+      "s": "The list *is long .",
+      "note": "หัวคือ list เอกพจน์"
+     },
+     {
+      "s": "The list of_tasks *is long .",
+      "note": "ของห้อยท้ายไม่เปลี่ยนกริยา"
+     },
+     {
+      "s": "The tasks *are long .",
+      "note": "หัวเปลี่ยนเป็นพหูพจน์ กริยาเปลี่ยนตาม"
+     },
+     {
+      "s": "Everyone *is here .",
+      "note": "every- มองทีละคน เป็นเอกพจน์"
+     },
+     {
+      "s": "Two_hours *is enough .",
+      "note": "จำนวนที่มองเป็นก้อนเดียว ใช้เอกพจน์"
+     }
+    ]
+   },
+   "steps": [
+    "ประโยคสั้นๆ หัวคือ list หนึ่งรายการ กริยาจึงเป็น [is]",
+    "เติม of tasks เข้าไป คำว่า tasks อยู่ติดกริยา แต่มันแค่ห้อยท้าย หัวยังเป็น list อยู่ กริยาจึงยังเป็น [is]",
+    "ถ้าหัวเปลี่ยนเป็น tasks จริงๆ กริยาถึงจะเปลี่ยนเป็น [are]",
+    "everyone, somebody, nothing ดูเหมือนหลายคน แต่ภาษาอังกฤษมองทีละหนึ่ง จึงใช้เอกพจน์",
+    "เวลา เงิน ระยะทาง ถ้ามองเป็นก้อนเดียว ใช้เอกพจน์: Two hours [is] enough, 500 baht [is] a lot"
+   ]
+  },
+  "contrast": [
+   {
+    "a": "The box of donuts [is] on the table.",
+    "af": "**กล่องหนึ่งกล่อง** หัวคือ box",
+    "b": "The donuts in the box [are] gone.",
+    "bf": "**โดนัททั้งหลาย** หัวคือ donuts"
+   },
+   {
+    "a": "My team [is] amazing.",
+    "af": "**มองทีมเป็นหนึ่งหน่วย** (แบบ US)",
+    "b": "My team [are] all working from home.",
+    "bf": "**มองเป็นสมาชิกหลายคน** (พบมากในแบบ UK)",
+    "tip": "ภาษาอเมริกันใช้ team/family/company + is เป็นหลัก"
+   },
+   {
+    "a": "Ten kilometers [is] a long run.",
+    "af": "**ระยะทางเป็นก้อนเดียว**",
+    "b": "Ten runners [are] waiting.",
+    "bf": "**นักวิ่งสิบคน** แยกเป็นตัว"
+   }
+  ],
+  "notice": {
+   "examples": [
+    {
+     "en": "One of my friends [works] at Google.",
+     "th": "เพื่อนคนหนึ่งของฉันทำงานที่กูเกิล"
+    },
+    {
+     "en": "The quality of these photos [is] amazing.",
+     "th": "คุณภาพของรูปพวกนี้ดีมาก"
+    },
+    {
+     "en": "Nobody [knows] the password.",
+     "th": "ไม่มีใครรู้รหัสผ่าน"
+    },
+    {
+     "en": "The news [is] all over social media.",
+     "th": "ข่าวนี้เต็มโซเชียลเลย"
+    },
+    {
+     "en": "My parents and my sister [are] coming.",
+     "th": "พ่อแม่กับพี่สาวกำลังมา"
+    }
+   ],
+   "form": [
+    {
+     "label": "หาหัวของประธาน",
+     "pattern": "The [color] of the walls [is] nice."
+    },
+    {
+     "label": "A and B = สองสิ่ง",
+     "pattern": "Tom and Amy [are]…"
+    },
+    {
+     "label": "every- / some- / no- / any- + one/body/thing",
+     "pattern": "Everyone [is] · Nothing [works]"
+    },
+    {
+     "label": "one of + พหูพจน์",
+     "pattern": "One of the rooms [has] a view."
+    }
+   ],
+   "tip": "วิธีลัด: ลองตัดวลี of… / in… / with… ทิ้ง ถ้าประโยคที่เหลือยังสมบูรณ์ คำที่เหลือติดกริยาคือหัว"
+  },
+  "traps": [
+   {
+    "wrong": "The price of the tickets are high.",
+    "right": "The price of the tickets [is] high.",
+    "why": "หูได้ยิน tickets ใกล้กริยาจึงใช้ are แต่หัวคือ price"
+   },
+   {
+    "wrong": "Everyone have a laptop.",
+    "right": "Everyone [has] a laptop.",
+    "why": "everyone ความหมายเป็นทุกคน แต่ไวยากรณ์เป็นเอกพจน์"
+   },
+   {
+    "wrong": "One of my colleague are sick.",
+    "right": "One of my colleague[s is] sick.",
+    "why": "กลุ่มเป็นพหูพจน์ แต่หัวคือ one กริยาจึงเป็นเอกพจน์"
+   }
+  ],
+  "practice": [
+   {
+    "type": "choose",
+    "q": "บอกว่าปุ่มบนรีโมตเสีย (มีปุ่มเดียว)",
+    "options": [
+     "The button on the remotes are broken.",
+     "The button on the remote are broken.",
+     "The button on the remote is broken."
+    ],
+    "answer": 2,
+    "why": "หัวคือ button เอกพจน์"
+   },
+   {
+    "type": "choose",
+    "q": "บอกว่าทุกคนในออฟฟิศชอบหัวหน้าคนใหม่",
+    "options": [
+     "Everyone in the office likes the new boss.",
+     "Everyone in the office like the new boss.",
+     "Everyone in the office are liking the new boss."
+    ],
+    "answer": 0,
+    "why": "everyone + กริยาเอกพจน์"
+   },
+   {
+    "type": "feel",
+    "en": "Three days is not enough for Japan.",
+    "options": [
+     "มองสามวันเป็นช่วงเวลาก้อนเดียว",
+     "ประโยคผิดไวยากรณ์",
+     "พูดถึงสามวันแยกกัน"
+    ],
+    "answer": 0,
+    "why": "จำนวนเวลาที่มองเป็นก้อน ใช้เอกพจน์"
+   },
+   {
+    "type": "feel",
+    "en": "The keys to my car are missing.",
+    "options": [
+     "หัวของประธานคือ keys กุญแจหลายดอกหาย",
+     "หัวของประธานคือ car",
+     "รถหาย"
+    ],
+    "answer": 0,
+    "why": "keys เป็นหัว จึงใช้ are"
+   },
+   {
+    "type": "choose",
+    "q": "บอกว่าข้อมูลในรายงานนี้ล้าสมัย",
+    "options": [
+     "The data in this report are old-fashioned.",
+     "The informations in this report is outdated.",
+     "The information in this report is outdated."
+    ],
+    "answer": 2,
+    "why": "information เป็นก้อน ใช้ is"
+   },
+   {
+    "type": "build",
+    "q": "หนึ่งในห้องพักมีอ่างอาบน้ำ",
+    "words": [
+     "one",
+     "of",
+     "the",
+     "rooms",
+     "has",
+     "a",
+     "bathtub"
+    ],
+    "answer": "One of the rooms has a bathtub.",
+    "why": "หัวคือ one จึงใช้ has"
+   },
+   {
+    "type": "build",
+    "q": "ไม่มีใครรู้คำตอบ",
+    "words": [
+     "nobody",
+     "knows",
+     "the",
+     "answer"
+    ],
+    "answer": "Nobody knows the answer.",
+    "why": "nobody เป็นเอกพจน์ กริยาเติม -s"
+   }
+  ]
+ },
+ {
+  "id": "s6-10",
+  "title": "Abstract and concrete nouns",
+  "th": "ของที่จับได้ vs ความคิดที่จับไม่ได้ และคำที่เป็นได้ทั้งสองแบบ",
+  "core": "**คำนามที่จับต้องได้ (concrete) มักเป็นชิ้น ส่วนความคิด ความรู้สึก (abstract) มักเป็นก้อน** แต่ abstract หลายคำแปลงเป็นชิ้นได้: แบบก้อน = แนวคิดทั่วไป แบบชิ้น = ครั้งหนึ่ง เรื่องหนึ่ง อย่างหนึ่งที่เจาะจง",
+  "scene": {
+   "where": "สองคนคุยกันหลังเลิกงาน",
+   "lines": [
+    {
+     "who": "Pim",
+     "en": "I don't have [time] for the gym anymore.",
+     "th": "ไม่มีเวลาไปยิมแล้ว"
+    },
+    {
+     "who": "Ben",
+     "en": "I've tried to start running [many times].",
+     "th": "ฉันพยายามเริ่มวิ่งมาหลายครั้งแล้ว"
+    },
+    {
+     "who": "Pim",
+     "en": "[Success] takes discipline, I guess.",
+     "th": "ความสำเร็จต้องใช้วินัยมั้ง"
+    },
+    {
+     "who": "Ben",
+     "en": "Sure, but small [successes] keep me going.",
+     "th": "ใช่ แต่ความสำเร็จเล็กๆ แต่ละครั้งทำให้ไปต่อได้"
+    }
+   ]
+  },
+  "picture": {
+   "diagram": {
+    "type": "sets",
+    "groups": [
+     {
+      "label": "shoes",
+      "n": 4,
+      "pick": [
+       0,
+       1,
+       2,
+       3
+      ],
+      "note": "concrete จับได้ นับเป็นชิ้น",
+      "at": 0
+     },
+     {
+      "label": "time",
+      "fluid": true,
+      "note": "เวลาโดยรวม เป็นก้อน",
+      "at": 1
+     },
+     {
+      "label": "three time[s]",
+      "n": 3,
+      "pick": [
+       0,
+       1,
+       2
+      ],
+      "note": "ครั้ง แต่ละครั้งเป็นชิ้น",
+      "at": 2
+     },
+     {
+      "label": "success → [a] success",
+      "n": 1,
+      "pick": [
+       0
+      ],
+      "ring": true,
+      "note": "ความสำเร็จหนึ่งเรื่องที่เจาะจง",
+      "at": 3
+     }
+    ]
+   },
+   "steps": [
+    "ของที่จับได้ เห็นขอบ นับเป็นชิ้นตามปกติ",
+    "แนวคิด เช่น time, love, knowledge เป็นก้อนไม่มีขอบ จึงไม่มี a และไม่เติม s",
+    "แต่พอตัด time ออกมาเป็น 'ครั้ง' แต่ละครั้งมีขอบ นับได้ทันที",
+    "success ทั่วไปเป็นก้อน แต่ a success คืองานหรือเหตุการณ์หนึ่งที่สำเร็จ ภาพเปลี่ยนจากก้อนเป็นชิ้น"
+   ]
+  },
+  "contrast": [
+   {
+    "a": "I don't have [time].",
+    "af": "**เวลาโดยรวม** ก้อน",
+    "b": "I've been there three [times].",
+    "bf": "**ครั้ง** นับเป็นชิ้น"
+   },
+   {
+    "a": "[Experience] matters in this job.",
+    "af": "**ประสบการณ์สะสม** ก้อน",
+    "b": "That trip was [an experience].",
+    "bf": "**เหตุการณ์หนึ่งที่ประทับใจ** ชิ้น"
+   },
+   {
+    "a": "She has [a lot of] talent.",
+    "af": "**พรสวรรค์โดยรวม**",
+    "b": "She has many [talents].",
+    "bf": "**ความสามารถหลายอย่าง** แยกเป็นอย่างๆ"
+   }
+  ],
+  "notice": {
+   "examples": [
+    {
+     "en": "[Knowledge] is power.",
+     "th": "ความรู้คืออำนาจ"
+    },
+    {
+     "en": "I had [a] strange [thought] last night.",
+     "th": "เมื่อคืนมีความคิดแปลกๆ แวบเข้ามา"
+    },
+    {
+     "en": "We need people with [skill] and patience.",
+     "th": "เราต้องการคนที่มีฝีมือและความอดทน"
+    },
+    {
+     "en": "Cooking is one of my favorite [skills].",
+     "th": "การทำอาหารเป็นหนึ่งในทักษะที่ชอบ"
+    },
+    {
+     "en": "Thai [culture] is very food-centered.",
+     "th": "วัฒนธรรมไทยเน้นเรื่องอาหารมาก"
+    }
+   ],
+   "form": [
+    {
+     "label": "แนวคิดทั่วไป (ก้อน)",
+     "pattern": "time · success · experience · thought"
+    },
+    {
+     "label": "เรื่อง/ครั้ง/อย่าง (ชิ้น)",
+     "pattern": "[a] time · [a] success · [an] experience · thought[s]"
+    },
+    {
+     "label": "abstract ที่เป็นก้อนเสมอ",
+     "pattern": "advice · knowledge · happiness · fun"
+    }
+   ],
+   "tip": "ถามตัวเองว่ากำลังพูดถึง 'สิ่งนั้นโดยทั่วไป' หรือ 'ครั้งหนึ่ง/อย่างหนึ่ง' ถ้าโดยทั่วไป ไม่มี a ถ้าแยกเป็นอย่างๆ ได้ จึงนับ"
+  },
+  "traps": [
+   {
+    "wrong": "Have a good fun.",
+    "right": "Have [fun]. / Have a good [time].",
+    "why": "fun เป็นก้อนเสมอ ส่วน a good time ใช้ได้เพราะหมายถึงช่วงเวลาหนึ่ง"
+   },
+   {
+    "wrong": "He has a lot of knowledges.",
+    "right": "He has a lot of [knowledge].",
+    "why": "knowledge ไม่มีรูปพหูพจน์"
+   },
+   {
+    "wrong": "I have experience in Japan last year.",
+    "right": "I had [an] amazing [experience] in Japan last year.",
+    "why": "เหตุการณ์ที่เกิดครั้งหนึ่งเป็นชิ้น ต้องมี an"
+   }
+  ],
+  "practice": [
+   {
+    "type": "choose",
+    "q": "บอกว่าคุณไปเกาหลีมาสองครั้ง",
+    "options": [
+     "I've been to Korea two time.",
+     "I've been to Korea twice times.",
+     "I've been to Korea two times."
+    ],
+    "answer": 2,
+    "why": "ครั้ง = ชิ้น นับได้ (หรือพูดว่า twice)"
+   },
+   {
+    "type": "choose",
+    "q": "อวยพรเพื่อนก่อนไปปาร์ตี้",
+    "options": [
+     "Have fun.",
+     "Have a fun.",
+     "Have funs."
+    ],
+    "answer": 0,
+    "why": "fun เป็นก้อน ไม่มี a"
+   },
+   {
+    "type": "feel",
+    "en": "The launch was a huge success.",
+    "options": [
+     "ความสำเร็จโดยทั่วไป",
+     "งานเปิดตัวครั้งนั้นเป็นเรื่องหนึ่งที่สำเร็จมาก",
+     "ประโยคผิด"
+    ],
+    "answer": 1,
+    "why": "a success = เหตุการณ์หนึ่งที่สำเร็จ"
+   },
+   {
+    "type": "feel",
+    "en": "She has experience in sales.",
+    "options": [
+     "มีประสบการณ์สะสมด้านขาย",
+     "เจอเหตุการณ์ประทับใจครั้งหนึ่ง",
+     "เคยขายของครั้งเดียว"
+    ],
+    "answer": 0,
+    "why": "ไม่มี a = ประสบการณ์แบบก้อนสะสม"
+   },
+   {
+    "type": "choose",
+    "q": "บอกว่ามีความคิดดีๆ หลายอย่างจากการประชุม",
+    "options": [
+     "We got a lot of good thought.",
+     "We got a good thoughts.",
+     "We got some good thoughts."
+    ],
+    "answer": 2,
+    "why": "ความคิดแต่ละข้อ = ชิ้น นับได้"
+   },
+   {
+    "type": "build",
+    "q": "ความสุขสำคัญกว่าเงิน",
+    "words": [
+     "happiness",
+     "is",
+     "more",
+     "important",
+     "than",
+     "money"
+    ],
+    "answer": "Happiness is more important than money.",
+    "why": "แนวคิดทั่วไป ไม่มีคำนำหน้า"
+   },
+   {
+    "type": "build",
+    "q": "เราใช้เวลาดีๆ ด้วยกัน",
+    "words": [
+     "we",
+     "had",
+     "a",
+     "great",
+     "time",
+     "together"
+    ],
+    "answer": "We had a great time together.",
+    "why": "a time = ช่วงเวลาหนึ่ง เป็นชิ้น"
+   }
+  ]
+ },
+ {
+  "id": "s6-11",
+  "title": "Compound nouns",
+  "th": "เอาคำนามมาซ้อนกัน คำหน้าทำหน้าที่ขยาย คำหลังคือตัวจริง",
+  "core": "**ในคำนามประสม คำสุดท้ายคือตัวจริง คำข้างหน้าคือป้ายบอกประเภท** a [coffee] cup คือถ้วย (ประเภทกาแฟ) ส่วน a cup of coffee คือกาแฟ กลับลำดับกับภาษาไทยที่ตัวจริงอยู่หน้า (ถ้วยกาแฟ)",
+  "scene": {
+   "where": "เพื่อนสองคนเดินเล่นในห้าง",
+   "lines": [
+    {
+     "who": "Gus",
+     "en": "I need a new [phone case].",
+     "th": "ต้องซื้อเคสมือถือใหม่"
+    },
+    {
+     "who": "Lin",
+     "en": "There's a shop next to the [bus stop].",
+     "th": "มีร้านอยู่ข้างป้ายรถเมล์"
+    },
+    {
+     "who": "Gus",
+     "en": "Cool. Then let's grab some [ice cream].",
+     "th": "โอเค แล้วไปกินไอศกรีมกัน"
+    },
+    {
+     "who": "Lin",
+     "en": "Sure, after the [shoe store]. My [running shoes] are falling apart.",
+     "th": "ได้ หลังแวะร้านรองเท้า รองเท้าวิ่งฉันพังแล้ว"
+    }
+   ]
+  },
+  "picture": {
+   "diagram": {
+    "type": "morph",
+    "rows": [
+     {
+      "s": "a case for a phone",
+      "note": "อธิบายยาวๆ ตัวจริงคือ case"
+     },
+     {
+      "s": "a *phone case",
+      "note": "ย้ายป้ายมาไว้ข้างหน้า กลายเป็นคำเดียว"
+     },
+     {
+      "s": "two *phone cases",
+      "note": "พหูพจน์ เติม -s ที่คำสุดท้าย"
+     },
+     {
+      "s": "two *phone_case covers",
+      "note": "ซ้อนได้หลายชั้น คำสุดท้ายยังเป็นตัวจริง"
+     }
+    ]
+   },
+   "steps": [
+    "เริ่มจากประโยคยาวๆ: ของคือ case และทำมาเพื่อ phone",
+    "ภาษาอังกฤษย้าย phone มาไว้หน้าเป็นป้าย กลายเป็น phone case คำหน้าทำหน้าที่เหมือนคำคุณศัพท์",
+    "พอมีหลายชิ้น เติม -s ที่ตัวจริงตัวสุดท้าย ป้ายข้างหน้ายังเป็นเอกพจน์",
+    "ซ้อนได้หลายชั้น อ่านจากหลังมาหน้า ตัวสุดท้ายคือของ ข้างหน้าคือรายละเอียด"
+   ]
+  },
+  "contrast": [
+   {
+    "a": "a [coffee] cup",
+    "af": "**ถ้วย** สำหรับใส่กาแฟ อาจว่างอยู่",
+    "b": "a cup [of] coffee",
+    "bf": "**กาแฟ** หนึ่งถ้วย มีกาแฟอยู่ข้างใน",
+    "tip": "ตัวจริงของ compound อยู่ท้าย ส่วนของ 'a cup of' อยู่หลัง of"
+   },
+   {
+    "a": "a [dog] house",
+    "af": "**บ้านหมา** คือบ้าน",
+    "b": "a house dog",
+    "bf": "**หมาเลี้ยงในบ้าน** คือหมา"
+   },
+   {
+    "a": "a [ten-minute] walk",
+    "af": "**ป้ายหน้าคำ** ไม่เติม s และใส่ขีด",
+    "b": "a walk of ten minutes",
+    "bf": "**ถูกแต่ฟังแข็ง** ในภาษาพูดไม่ค่อยใช้"
+   }
+  ],
+  "notice": {
+   "examples": [
+    {
+     "en": "Where's the nearest [train station]?",
+     "th": "สถานีรถไฟที่ใกล้ที่สุดอยู่ไหน"
+    },
+    {
+     "en": "I left my [car keys] at home.",
+     "th": "ลืมกุญแจรถไว้ที่บ้าน"
+    },
+    {
+     "en": "We have a [team meeting] at ten.",
+     "th": "สิบโมงมีประชุมทีม"
+    },
+    {
+     "en": "My [sister-in-law] is a nurse.",
+     "th": "พี่สะใภ้ฉันเป็นพยาบาล"
+    },
+    {
+     "en": "It's a [five-star] hotel.",
+     "th": "เป็นโรงแรมห้าดาว"
+    }
+   ],
+   "form": [
+    {
+     "label": "ป้าย + ตัวจริง",
+     "pattern": "[bus] stop · [toothbrush] · [check-in]"
+    },
+    {
+     "label": "พหูพจน์ที่ตัวสุดท้าย",
+     "pattern": "bus stop[s] · birthday part[ies]"
+    },
+    {
+     "label": "ตัวเลข + หน่วย เป็นป้าย",
+     "pattern": "a [two-hour] meeting (ไม่ใช่ two-hours)"
+    }
+   ],
+   "tip": "ป้ายข้างหน้าทำหน้าที่แบบคำคุณศัพท์ และคำคุณศัพท์ในภาษาอังกฤษไม่มีพหูพจน์ ป้ายจึงเป็นเอกพจน์แม้ความหมายจะหลายชิ้น (a shoe store ขายรองเท้าหลายคู่)"
+  },
+  "traps": [
+   {
+    "wrong": "a three-days trip",
+    "right": "a [three-day] trip",
+    "why": "ตัวเลข+หน่วยที่เป็นป้ายหน้าคำนาม ไม่เติม s"
+   },
+   {
+    "wrong": "I'll have a cup coffee.",
+    "right": "I'll have a [cup of] coffee.",
+    "why": "หมายถึงตัวกาแฟ ต้องใช้ of"
+   },
+   {
+    "wrong": "We stopped at many bus stop.",
+    "right": "We stopped at many bus stop[s].",
+    "why": "พหูพจน์ต้องเติมที่คำสุดท้าย"
+   }
+  ],
+  "practice": [
+   {
+    "type": "choose",
+    "q": "บอกว่าขับรถไปสองชั่วโมง (เป็นการเดินทางแบบนั้น)",
+    "options": [
+     "It's a two-hour drive.",
+     "It's a two-hours drive.",
+     "It's a drive two-hour."
+    ],
+    "answer": 0,
+    "why": "ป้ายหน้าคำนามไม่เติม s"
+   },
+   {
+    "type": "choose",
+    "q": "ขอที่เปิดขวดหนึ่งอัน",
+    "options": [
+     "Do you have a bottle opener?",
+     "Do you have an opener bottle?",
+     "Do you have a bottles opener?"
+    ],
+    "answer": 0,
+    "why": "ตัวจริงคือ opener อยู่ท้าย"
+   },
+   {
+    "type": "feel",
+    "en": "Can you pass me that wine glass?",
+    "options": [
+     "แก้วสำหรับใส่ไวน์ (อาจว่าง)",
+     "ไวน์หนึ่งแก้ว",
+     "ขวดไวน์"
+    ],
+    "answer": 0,
+    "why": "ตัวจริงคือ glass ส่วน a glass of wine คือตัวไวน์"
+   },
+   {
+    "type": "feel",
+    "en": "She works at a pet food company.",
+    "options": [
+     "บริษัทอาหารที่เลี้ยงสัตว์",
+     "บริษัทที่ทำอาหารสัตว์เลี้ยง",
+     "อาหารของบริษัท"
+    ],
+    "answer": 1,
+    "why": "อ่านจากท้าย: company ที่ทำ pet food"
+   },
+   {
+    "type": "choose",
+    "q": "บอกว่าคุณได้รับเชิญไปงานวันเกิดหลายงาน",
+    "options": [
+     "I got invited to three birthdays parties.",
+     "I got invited to three birthday partys.",
+     "I got invited to three birthday parties."
+    ],
+    "answer": 2,
+    "why": "เติมพหูพจน์ที่คำสุดท้าย และ party → parties"
+   },
+   {
+    "type": "build",
+    "q": "ฉันลืมแปรงสีฟันไว้ที่โรงแรม",
+    "words": [
+     "I",
+     "left",
+     "my",
+     "toothbrush",
+     "at",
+     "the",
+     "hotel"
+    ],
+    "answer": "I left my toothbrush at the hotel.",
+    "why": "toothbrush เป็น compound เขียนติดกัน"
+   },
+   {
+    "type": "build",
+    "q": "เรามีประชุมทีมทุกวันจันทร์",
+    "words": [
+     "we",
+     "have",
+     "a",
+     "team",
+     "meeting",
+     "every",
+     "Monday"
+    ],
+    "answer": "We have a team meeting every Monday.",
+    "why": "team เป็นป้าย meeting คือตัวจริง"
+   }
+  ]
+ },
+ {
+  "id": "s6-12",
+  "title": "Numbers",
+  "th": "นับว่ากี่อัน (one, two) กับบอกว่าลำดับที่เท่าไร (first, second)",
+  "core": "**ตัวเลขมีสองหน้าที่: นับจำนวน (cardinal: one, two, three) กับบอกตำแหน่งในแถว (ordinal: first, second, third)** วันที่ ชั้น อันดับ และตัวส่วนของเศษส่วน คือการบอกตำแหน่ง จึงใช้ ordinal",
+  "scene": {
+   "where": "นัดเพื่อนทางโทรศัพท์",
+   "lines": [
+    {
+     "who": "Ja",
+     "en": "The party's on May [twenty-first], right?",
+     "th": "งานปาร์ตี้วันที่ 21 พฤษภาใช่ไหม"
+    },
+    {
+     "who": "Mike",
+     "en": "Yep. [Seventh] floor, room [seven-oh-two].",
+     "th": "ใช่ ชั้นเจ็ด ห้อง 702"
+    },
+    {
+     "who": "Ja",
+     "en": "How many people are coming?",
+     "th": "มีกี่คนมา"
+    },
+    {
+     "who": "Mike",
+     "en": "About [thirty]. Oh, and the rent split is [two-thirds] for me.",
+     "th": "ประมาณสามสิบ แล้วค่าเช่าห้องฉันจ่ายสองในสาม"
+    }
+   ]
+  },
+  "picture": {
+   "diagram": {
+    "type": "cards",
+    "items": [
+     {
+      "h": "[thirty] people",
+      "p": "cardinal: ตอบคำถาม 'กี่' นับจำนวน",
+      "at": 0
+     },
+     {
+      "h": "the [seventh] floor",
+      "p": "ordinal: ตอบคำถาม 'ที่เท่าไร' ตำแหน่งในแถว",
+      "at": 1
+     },
+     {
+      "h": "May [21st]",
+      "p": "วันที่คือวันลำดับที่ 21 ของเดือน เขียนเลข อ่าน twenty-first",
+      "at": 2
+     },
+     {
+      "h": "[two-thirds] · 3.[5]",
+      "p": "เศษส่วน: บนนับ ล่างเป็นลำดับ ทศนิยมอ่านทีละตัวหลัง point",
+      "at": 3
+     }
+    ]
+   },
+   "steps": [
+    "ถ้าถามว่า 'มีกี่' ตอบด้วยเลขนับ one, two, thirty",
+    "ถ้าถามว่า 'อยู่ที่ลำดับเท่าไร' เช่น ชั้น อันดับ ครั้งที่ ใช้ first, second, seventh",
+    "วันที่ก็คือลำดับวันในเดือน คนอเมริกันเขียน May 21 แต่พูดว่า May twenty-first",
+    "เศษส่วน 2/3 คือ 'สองชิ้น จากการแบ่งเป็นชิ้นที่สาม' บนจึงเป็นเลขนับ ล่างเป็นลำดับ และเติม s ถ้าบนมากกว่าหนึ่ง"
+   ]
+  },
+  "contrast": [
+   {
+    "a": "I live on the [third] floor.",
+    "af": "**ตำแหน่ง** ชั้นที่สาม",
+    "b": "The building has [three] floors.",
+    "bf": "**จำนวน** มีสามชั้น"
+   },
+   {
+    "a": "[thirteen]",
+    "af": "**13** เน้นเสียงท้าย thir-TEEN",
+    "b": "[thirty]",
+    "bf": "**30** เน้นเสียงหน้า THIR-ty",
+    "tip": "ฟังผิดบ่อยมากเวลาพูดราคา ให้เน้นพยางค์ให้ชัด"
+   },
+   {
+    "a": "two [hundred] people",
+    "af": "**ตัวเลขชัด** hundred ไม่เติม s",
+    "b": "[hundreds of] people",
+    "bf": "**จำนวนมากแบบไม่ระบุ** เติม s + of"
+   }
+  ],
+  "notice": {
+   "examples": [
+    {
+     "en": "It costs [two thousand] baht.",
+     "th": "ราคาสองพันบาท"
+    },
+    {
+     "en": "This is my [second] time in Seoul.",
+     "th": "นี่เป็นครั้งที่สองที่มาโซล"
+    },
+    {
+     "en": "My birthday is on June [3rd].",
+     "th": "วันเกิดฉันวันที่ 3 มิถุนายน"
+    },
+    {
+     "en": "About [a quarter] of the team is remote.",
+     "th": "ประมาณหนึ่งในสี่ของทีมทำงานทางไกล"
+    },
+    {
+     "en": "Inflation hit [3.2] percent.",
+     "th": "เงินเฟ้อแตะ 3.2 เปอร์เซ็นต์ (three point two)"
+    }
+   ],
+   "form": [
+    {
+     "label": "นับจำนวน",
+     "pattern": "one · twenty-five · [a hundred] · two [thousand]"
+    },
+    {
+     "label": "ลำดับ",
+     "pattern": "fir[st] · seco[nd] · thi[rd] · four[th] · twenty-fir[st]"
+    },
+    {
+     "label": "เศษส่วน / ทศนิยม / %",
+     "pattern": "[a half] · [two-thirds] · 0.75 = point seven five · 20 [percent]"
+    }
+   ],
+   "tip": "ordinal ส่วนใหญ่แค่เติม -th ยกเว้นสามตัวแรกที่เก่าแก่ที่สุด (first, second, third) และทุกตัวที่ลงท้ายด้วย 1, 2, 3 ก็ตามสามตัวนั้น (21st, 32nd, 43rd) ยกเว้น 11th, 12th, 13th"
+  },
+  "traps": [
+   {
+    "wrong": "three thousands baht",
+    "right": "three [thousand] baht",
+    "why": "หลังตัวเลขชัด hundred/thousand/million ไม่เติม s"
+   },
+   {
+    "wrong": "My birthday is on May five.",
+    "right": "My birthday is on May [fifth].",
+    "why": "วันที่อ่านเป็นลำดับ"
+   },
+   {
+    "wrong": "two-third of the money",
+    "right": "[two-thirds] of the money",
+    "why": "บนมากกว่าหนึ่ง ตัวส่วนต้องเติม s"
+   }
+  ],
+  "practice": [
+   {
+    "type": "choose",
+    "q": "บอกว่าห้องคุณอยู่ชั้นสิบสอง",
+    "options": [
+     "My room is on the twelfth floor.",
+     "My room is on the twelve floor.",
+     "My room is on twelve floors."
+    ],
+    "answer": 0,
+    "why": "ชั้น = ตำแหน่ง ใช้ ordinal"
+   },
+   {
+    "type": "choose",
+    "q": "บอกราคาห้าพันบาท",
+    "options": [
+     "It's five thousand baht.",
+     "It's five thousands baht.",
+     "It's five thousand bahts."
+    ],
+    "answer": 0,
+    "why": "thousand หลังตัวเลขไม่เติม s"
+   },
+   {
+    "type": "feel",
+    "en": "Hundreds of people showed up.",
+    "options": [
+     "ร้อยคนพอดี",
+     "คนจำนวนมาก หลายร้อย ไม่บอกตัวเลขชัด",
+     "ไม่ถึงร้อยคน"
+    ],
+    "answer": 1,
+    "why": "hundreds of = มากแบบไม่ระบุ"
+   },
+   {
+    "type": "feel",
+    "en": "This is my third coffee today.",
+    "options": [
+     "วันนี้มีกาแฟสามแก้ว",
+     "กาแฟสามชนิด",
+     "แก้วนี้เป็นแก้วที่สามของวันนี้"
+    ],
+    "answer": 2,
+    "why": "third = ตำแหน่งในลำดับ"
+   },
+   {
+    "type": "choose",
+    "q": "บอกว่าพนักงานสามในสี่ชอบนโยบายใหม่",
+    "options": [
+     "Three-fourth of the staff like it.",
+     "Three-four of the staff like it.",
+     "Three-quarters of the staff like it."
+    ],
+    "answer": 2,
+    "why": "บนมากกว่าหนึ่ง ตัวส่วนเติม s (three-quarters / three-fourths)"
+   },
+   {
+    "type": "build",
+    "q": "นี่เป็นครั้งแรกที่ฉันมาที่นี่",
+    "words": [
+     "this",
+     "is",
+     "my",
+     "first",
+     "time",
+     "here"
+    ],
+    "answer": "This is my first time here.",
+    "why": "ครั้งที่ = ordinal"
+   },
+   {
+    "type": "build",
+    "q": "ประชุมวันที่ 22 มีนาคม",
+    "words": [
+     "the",
+     "meeting",
+     "is",
+     "on",
+     "March",
+     "22nd"
+    ],
+    "answer": "The meeting is on March 22nd.",
+    "why": "วันที่ใช้ ordinal (อ่าน twenty-second)"
+   }
+  ]
+ },
+ {
+  "id": "s6-13",
+  "title": "Quantity",
+  "th": "เครื่องวัดปริมาณ: จากไม่มีเลยไปจนถึงทั้งหมด",
+  "core": "**คำบอกปริมาณคือเข็มบนเกจวัด** จาก no ไปจนถึง all และแต่ละคำมีสองฝั่ง: ฝั่งนับได้ (many, few) กับฝั่งก้อน (much, little) ส่วน a lot of, some, any ใช้ได้ทั้งสองฝั่ง",
+  "scene": {
+   "where": "เตรียมของไปปิกนิก",
+   "lines": [
+    {
+     "who": "Oat",
+     "en": "Do we have [enough] water?",
+     "th": "น้ำพอไหม"
+    },
+    {
+     "who": "Fern",
+     "en": "[A few] bottles. Not [many].",
+     "th": "มีไม่กี่ขวด ไม่เยอะ"
+    },
+    {
+     "who": "Oat",
+     "en": "Let's buy [some] ice too. It's going to be hot.",
+     "th": "ซื้อน้ำแข็งด้วย อากาศจะร้อน"
+    },
+    {
+     "who": "Fern",
+     "en": "There's [a little] space left in the cooler.",
+     "th": "กระติกยังเหลือที่อยู่นิดหน่อย"
+    },
+    {
+     "who": "Oat",
+     "en": "[Plenty of] room for snacks, then.",
+     "th": "งั้นมีที่ใส่ขนมเหลือเฟือ"
+    }
+   ]
+  },
+  "picture": {
+   "diagram": {
+    "type": "scale",
+    "left": "ไม่มีเลย",
+    "right": "ทั้งหมด",
+    "title": "ปริมาณ",
+    "items": [
+     {
+      "v": 0.02,
+      "label": "no / none",
+      "at": 0
+     },
+     {
+      "v": 0.15,
+      "label": "few · little",
+      "note": "น้อย (เน้นว่าไม่พอ)",
+      "at": 1
+     },
+     {
+      "v": 0.28,
+      "label": "a few · a little",
+      "note": "มีนิดหน่อย (พอใช้)",
+      "at": 1
+     },
+     {
+      "v": 0.45,
+      "label": "some",
+      "at": 2
+     },
+     {
+      "v": 0.75,
+      "label": "many · much · a lot of",
+      "at": 3
+     },
+     {
+      "v": 0.98,
+      "label": "all",
+      "at": 4
+     }
+    ]
+   },
+   "steps": [
+    "ซ้ายสุดคือกล่องว่าง no / none",
+    "few/little กับ a few/a little อยู่ใกล้กัน แต่ความรู้สึกต่าง ไม่มี a = มองแง่ลบ 'น้อยจนไม่พอ' มี a = มองแง่บวก 'มีอยู่นิดหน่อย'",
+    "some คือมีอยู่จำนวนหนึ่ง ไม่บอกตัวเลข ใช้ได้ทั้งชิ้นและก้อน",
+    "ฝั่งเยอะ: many กับของนับได้ much กับก้อน ส่วน a lot of ใช้ได้ทั้งคู่และฟังเป็นธรรมชาติที่สุดในประโยคบอกเล่า",
+    "ขวาสุดคือ all ทั้งหมด"
+   ]
+  },
+  "contrast": [
+   {
+    "a": "I have [a few] friends here.",
+    "af": "**มีเพื่อนอยู่บ้าง** โอเค ไม่เหงา",
+    "b": "I have [few] friends here.",
+    "bf": "**แทบไม่มีเพื่อนเลย** น้ำเสียงเหงา",
+    "tip": "ตัว a เล็กๆ เปลี่ยนแก้วครึ่งเต็มเป็นครึ่งว่าง"
+   },
+   {
+    "a": "Do you have [any] questions?",
+    "af": "**ถามเปิดกว้าง** ไม่คาดหวังว่าจะมีหรือไม่มี",
+    "b": "Do you have [some] questions?",
+    "bf": "**คาดว่าน่าจะมี** หรือกำลังเสนอ"
+   },
+   {
+    "a": "I don't have [much] time.",
+    "af": "**ปกติในประโยคปฏิเสธ** เป็นธรรมชาติ",
+    "b": "I have [much] time.",
+    "bf": "**แข็งและแปลก** ในประโยคบอกเล่าใช้ a lot of / plenty of"
+   }
+  ],
+  "notice": {
+   "examples": [
+    {
+     "en": "There's [plenty of] food. Help yourself.",
+     "th": "อาหารเหลือเฟือ ตักได้เลย"
+    },
+    {
+     "en": "I need [a little] more time.",
+     "th": "ขอเวลาอีกนิดนึง"
+    },
+    {
+     "en": "[Not many] people know this trick.",
+     "th": "ไม่ค่อยมีคนรู้ทริคนี้"
+    },
+    {
+     "en": "We don't have [enough] chairs.",
+     "th": "เก้าอี้ไม่พอ"
+    },
+    {
+     "en": "[Most] of my coworkers live in the suburbs.",
+     "th": "เพื่อนร่วมงานส่วนใหญ่อยู่ชานเมือง"
+    }
+   ],
+   "form": [
+    {
+     "label": "นับได้ (ชิ้น)",
+     "pattern": "[many] · [a few] / [few] · [several] + plural"
+    },
+    {
+     "label": "นับไม่ได้ (ก้อน)",
+     "pattern": "[much] · [a little] / [little] + uncountable"
+    },
+    {
+     "label": "ใช้ได้ทั้งสอง",
+     "pattern": "[a lot of] · [some] · [any] · [enough] · [plenty of] · [no]"
+    }
+   ],
+   "tip": "much/many ฟังดีที่สุดในคำถามและปฏิเสธ (How much? not many) ในประโยคบอกเล่าคนพูด a lot of แทน ถ้าจำแค่นี้จะฟังเป็นธรรมชาติขึ้นมาก"
+  },
+  "traps": [
+   {
+    "wrong": "There are much people here.",
+    "right": "There are [a lot of] people here.",
+    "why": "people นับได้ ใช้ many ได้ แต่ในประโยคบอกเล่าพูดว่า a lot of ฟังธรรมชาติกว่า much ใช้ไม่ได้เลย"
+   },
+   {
+    "wrong": "I have a few money.",
+    "right": "I have [a little] money.",
+    "why": "money เป็นก้อน ใช้ a little"
+   },
+   {
+    "wrong": "I don't have some cash.",
+    "right": "I don't have [any] cash.",
+    "why": "ประโยคปฏิเสธใช้ any"
+   }
+  ],
+  "practice": [
+   {
+    "type": "choose",
+    "q": "บอกว่ามีคนมางานเยอะมาก",
+    "options": [
+     "A lot of people came.",
+     "Much people came.",
+     "A lot people came."
+    ],
+    "answer": 0,
+    "why": "บอกเล่า + นับได้ ใช้ a lot of"
+   },
+   {
+    "type": "choose",
+    "q": "บอกว่าขอน้ำตาลหน่อยนิดเดียว",
+    "options": [
+     "Just a few sugar, please.",
+     "Just few sugar, please.",
+     "Just a little sugar, please."
+    ],
+    "answer": 2,
+    "why": "sugar เป็นก้อน ใช้ a little"
+   },
+   {
+    "type": "feel",
+    "en": "Few people understood the joke.",
+    "options": [
+     "มีคนเข้าใจอยู่บ้าง",
+     "แทบไม่มีใครเข้าใจมุกเลย",
+     "ทุกคนเข้าใจ"
+    ],
+    "answer": 1,
+    "why": "few ไม่มี a = น้อยจนแทบไม่มี"
+   },
+   {
+    "type": "feel",
+    "en": "I have a little time before my flight.",
+    "options": [
+     "มีเวลานิดหน่อย พอทำอะไรได้",
+     "ไม่มีเวลาเลย",
+     "มีเวลาเหลือเฟือ"
+    ],
+    "answer": 0,
+    "why": "a little = มีอยู่บ้าง แง่บวก"
+   },
+   {
+    "type": "choose",
+    "q": "ถามว่าใช้เวลาเท่าไร",
+    "options": [
+     "How much time does it take?",
+     "How many time does it take?",
+     "How many times it takes?"
+    ],
+    "answer": 0,
+    "why": "time (ระยะเวลา) เป็นก้อน ใช้ much"
+   },
+   {
+    "type": "build",
+    "q": "ไม่ค่อยมีคนรู้เรื่องนี้",
+    "words": [
+     "not",
+     "many",
+     "people",
+     "know",
+     "about",
+     "this"
+    ],
+    "answer": "Not many people know about this.",
+    "why": "not many + พหูพจน์"
+   },
+   {
+    "type": "build",
+    "q": "เรามีเวลาเหลือเฟือ",
+    "words": [
+     "we",
+     "have",
+     "plenty",
+     "of",
+     "time"
+    ],
+    "answer": "We have plenty of time.",
+    "why": "plenty of = มากเกินพอ ใช้ได้ทั้งชิ้นและก้อน"
+   },
+   {
+    "type": "feel",
+    "en": "There's not enough milk for everyone.",
+    "options": [
+     "นมพอสำหรับทุกคน",
+     "ไม่มีนมเลย",
+     "นมไม่พอสำหรับทุกคน"
+    ],
+    "answer": 2,
+    "why": "not enough = มีแต่ไม่ถึงที่ต้องการ"
+   }
+  ]
+ },
+ {
+  "id": "s6-14",
+  "title": "Approximate quantity",
+  "th": "พูดตัวเลขแบบคร่าวๆ และบอกความรู้สึกต่อตัวเลข",
+  "core": "**ในชีวิตจริงคนไม่ค่อยพูดตัวเลขเป๊ะ** แต่ใส่คำบอก 'ระยะห่าง' จากตัวเลขนั้น: about/around = แถวๆ, almost/nearly = เกือบถึง, just over / well over = เกินมานิด / เกินมาเยอะ และบอกได้ด้วยว่ารู้สึกว่ามันเยอะ (as many as) หรือน้อย (only)",
+  "scene": {
+   "where": "เพื่อนเล่าเรื่องงานสัมมนาที่เพิ่งไป",
+   "lines": [
+    {
+     "who": "Tan",
+     "en": "How many people were there?",
+     "th": "มีคนไปกี่คน"
+    },
+    {
+     "who": "Ice",
+     "en": "[Around] three hundred. The room was [almost] full.",
+     "th": "ประมาณสามร้อย ห้องเกือบเต็ม"
+    },
+    {
+     "who": "Tan",
+     "en": "And the ticket?",
+     "th": "แล้วตั๋วล่ะ"
+    },
+    {
+     "who": "Ice",
+     "en": "[As much as] five thousand baht. But [the majority of] people got it free from work.",
+     "th": "แพงถึงห้าพันบาท แต่คนส่วนใหญ่ได้ฟรีจากที่ทำงาน"
+    },
+    {
+     "who": "Tan",
+     "en": "I paid [just under] two thousand for mine last year.",
+     "th": "ปีที่แล้วฉันจ่ายไม่ถึงสองพันนิดหน่อย"
+    }
+   ]
+  },
+  "picture": {
+   "diagram": {
+    "type": "scale",
+    "left": "ต่ำกว่า",
+    "right": "สูงกว่า",
+    "title": "ระยะห่างจากตัวเลข 300",
+    "items": [
+     {
+      "v": 0.2,
+      "label": "well under 300",
+      "note": "ต่ำกว่าเยอะ",
+      "at": 2
+     },
+     {
+      "v": 0.42,
+      "label": "almost / nearly 300",
+      "note": "เกือบถึง ยังไม่ถึง",
+      "at": 1
+     },
+     {
+      "v": 0.5,
+      "label": "about / around 300",
+      "note": "แถวๆ นั้น",
+      "at": 0
+     },
+     {
+      "v": 0.58,
+      "label": "just over 300",
+      "note": "เกินมานิด",
+      "at": 2
+     },
+     {
+      "v": 0.85,
+      "label": "well over 300",
+      "note": "เกินมาเยอะ",
+      "at": 3
+     }
+    ]
+   },
+   "steps": [
+    "about / around / roughly วางตัวเลขไว้ตรงกลาง แล้วบอกว่า 'แถวๆ นี้' จะมากหรือน้อยกว่าก็ได้",
+    "almost / nearly บอกว่ายังไม่ถึง แต่ใกล้มาก",
+    "just over / just under เกินหรือขาดไปนิดเดียว",
+    "well over / well under ห่างจากตัวเลขเยอะ คำว่า well ในที่นี้แปลว่า 'มาก'"
+   ]
+  },
+  "contrast": [
+   {
+    "a": "It cost [as much as] 10,000 baht.",
+    "af": "**รู้สึกว่าแพงมาก** เกินคาด",
+    "b": "It cost [only] 10,000 baht.",
+    "bf": "**รู้สึกว่าถูก** น้อยกว่าที่คิด",
+    "tip": "ตัวเลขเท่ากัน แต่คำข้างหน้าบอกความรู้สึกของผู้พูด"
+   },
+   {
+    "a": "[A minority of] users complained.",
+    "af": "**ส่วนน้อย** ไม่ถึงครึ่ง มักน้อยมาก",
+    "b": "[The majority of] users complained.",
+    "bf": "**ส่วนใหญ่** เกินครึ่ง"
+   },
+   {
+    "a": "I waited [almost] an hour.",
+    "af": "**ไม่ถึงชั่วโมง** แต่ใกล้",
+    "b": "I waited [over] an hour.",
+    "bf": "**เกินชั่วโมง**"
+   }
+  ],
+  "notice": {
+   "examples": [
+    {
+     "en": "It takes [roughly] twenty minutes by bike.",
+     "th": "ปั่นจักรยานประมาณยี่สิบนาที"
+    },
+    {
+     "en": "[Nearly] half the office was sick last week.",
+     "th": "เกือบครึ่งออฟฟิศป่วยสัปดาห์ที่แล้ว"
+    },
+    {
+     "en": "The vast [majority of] customers pay by app.",
+     "th": "ลูกค้าส่วนใหญ่มากจ่ายผ่านแอป"
+    },
+    {
+     "en": "He sent [as many as] forty messages.",
+     "th": "เขาส่งข้อความมาถึงสี่สิบข้อความ (เยอะเกินไป)"
+    },
+    {
+     "en": "We have [only] two days left.",
+     "th": "เหลือแค่สองวัน"
+    }
+   ],
+   "form": [
+    {
+     "label": "แถวๆ",
+     "pattern": "[about] · [around] · [roughly] · [approximately] + number"
+    },
+    {
+     "label": "ใกล้แต่ยังไม่ถึง / เกินนิด / เกินเยอะ",
+     "pattern": "[almost] · [just over] · [well over]"
+    },
+    {
+     "label": "ความรู้สึก",
+     "pattern": "[as many / much as] (เยอะ) · [only] / [just] (น้อย)"
+    }
+   ],
+   "tip": "approximately ฟังเป็นทางการ เหมาะกับรายงาน ในการพูดใช้ about หรือ around ส่วน or so วางท้ายได้: twenty minutes or so"
+  },
+  "traps": [
+   {
+    "wrong": "Almost people like it.",
+    "right": "[Almost all] people like it. / [Most] people like it.",
+    "why": "almost ขยายตัวเลขหรือคำปริมาณ ไม่ขยายคำนามตรงๆ"
+   },
+   {
+    "wrong": "There were around of 50 people.",
+    "right": "There were [around] 50 people.",
+    "why": "around/about ตามด้วยตัวเลขตรงๆ ไม่มี of"
+   },
+   {
+    "wrong": "The most of people agreed.",
+    "right": "[Most] people agreed. / [Most of the] people agreed.",
+    "why": "most ไม่มี the ข้างหน้าเมื่อหมายถึงส่วนใหญ่"
+   }
+  ],
+  "practice": [
+   {
+    "type": "choose",
+    "q": "บอกว่าใช้เวลาเดินทางเกินสองชั่วโมงไปเยอะ",
+    "options": [
+     "It took well over two hours.",
+     "It took almost two hours.",
+     "It took just under two hours."
+    ],
+    "answer": 0,
+    "why": "well over = เกินเยอะ"
+   },
+   {
+    "type": "choose",
+    "q": "บอกว่ามีคนมาประมาณห้าสิบคน",
+    "options": [
+     "Around fifty people came.",
+     "About of fifty people came.",
+     "Almost people came."
+    ],
+    "answer": 0,
+    "why": "around + ตัวเลข ไม่มี of"
+   },
+   {
+    "type": "feel",
+    "en": "The repair cost as much as 20,000 baht.",
+    "options": [
+     "ผู้พูดรู้สึกว่าแพงมาก",
+     "ผู้พูดรู้สึกว่าถูก",
+     "ไม่รู้ราคา"
+    ],
+    "answer": 0,
+    "why": "as much as = เน้นว่าเยอะเกินคาด"
+   },
+   {
+    "type": "feel",
+    "en": "Only a handful of people showed up.",
+    "options": [
+     "คนมาเยอะ",
+     "คนมาน้อยมาก น่าผิดหวัง",
+     "คนมาพอดี"
+    ],
+    "answer": 1,
+    "why": "only + a handful = น้อยกว่าที่หวัง"
+   },
+   {
+    "type": "choose",
+    "q": "บอกว่าคุณเกือบพลาดเที่ยวบิน",
+    "options": [
+     "I nearly missed my flight.",
+     "I well missed my flight.",
+     "I around missed my flight."
+    ],
+    "answer": 0,
+    "why": "nearly = เกือบ ยังไม่เกิด"
+   },
+   {
+    "type": "build",
+    "q": "พนักงานส่วนใหญ่ทำงานจากบ้าน",
+    "words": [
+     "most",
+     "employees",
+     "work",
+     "from",
+     "home"
+    ],
+    "answer": "Most employees work from home.",
+    "why": "most + พหูพจน์ ไม่ต้องมี the"
+   },
+   {
+    "type": "build",
+    "q": "ใช้เวลาประมาณสิบนาที",
+    "words": [
+     "it",
+     "takes",
+     "about",
+     "ten",
+     "minutes"
+    ],
+    "answer": "It takes about ten minutes.",
+    "why": "about = แถวๆ ตัวเลข"
+   }
+  ]
+ },
+ {
+  "id": "s6-15",
+  "title": "Personal pronouns",
+  "th": "พอรู้แล้วว่าพูดถึงใคร ก็เปลี่ยนชื่อเป็นคำสั้นๆ ตามตำแหน่งในประโยค",
+  "core": "**สรรพนามคือป้ายชื่อสั้นๆ และรูปของมันเปลี่ยนตามตำแหน่ง** อยู่หน้ากริยา (คนทำ) = I, she, they อยู่หลังกริยาหรือหลังคำบุพบท (คนถูกกระทำ) = me, her, them ภาษาไทยใช้ 'ฉัน' คำเดียวทุกตำแหน่ง แต่อังกฤษเปลี่ยนรูป",
+  "scene": {
+   "where": "Nok เล่าเรื่องเพื่อนให้ Tom ฟัง",
+   "lines": [
+    {
+     "who": "Nok",
+     "en": "Did you meet Anna? [She] just moved here.",
+     "th": "เจอแอนนาหรือยัง เธอเพิ่งย้ายมา"
+    },
+    {
+     "who": "Tom",
+     "en": "Yeah, I met [her] yesterday. [She]'s really nice.",
+     "th": "เจอเมื่อวาน นิสัยดีมาก"
+    },
+    {
+     "who": "Nok",
+     "en": "[We]'re having dinner with [her] on Friday. Want to come?",
+     "th": "วันศุกร์เราจะกินข้าวกับเธอ มาด้วยไหม"
+    },
+    {
+     "who": "Tom",
+     "en": "Sure. Text [me] the place.",
+     "th": "ได้ ส่งที่ร้านมาให้ทีนะ"
+    },
+    {
+     "who": "Nok",
+     "en": "[It]'s that new ramen place.",
+     "th": "เป็นร้านราเมนเปิดใหม่ร้านนั้น"
+    }
+   ]
+  },
+  "picture": {
+   "diagram": {
+    "type": "morph",
+    "rows": [
+     {
+      "s": "Anna called Tom .",
+      "note": "ชื่อจริงทั้งสองฝั่ง"
+     },
+     {
+      "s": "*She called Tom .",
+      "note": "หน้ากริยา: she"
+     },
+     {
+      "s": "*She called *him .",
+      "note": "หลังกริยา: him"
+     },
+     {
+      "s": "*He called *her .",
+      "note": "สลับบทบาท รูปก็สลับตาม"
+     }
+    ]
+   },
+   "steps": [
+    "ครั้งแรกเราใช้ชื่อจริง เพราะคนฟังยังไม่รู้ว่าใคร",
+    "พอรู้แล้ว Anna ซึ่งเป็นคนทำ (หน้ากริยา) กลายเป็น [she]",
+    "Tom ซึ่งเป็นคนถูกโทรหา (หลังกริยา) กลายเป็น [him] ไม่ใช่ he",
+    "ถ้าบทบาทสลับ รูปคำก็สลับ: he ทำ her โดน คิดถึงตำแหน่ง ไม่ใช่คน"
+   ]
+  },
+  "contrast": [
+   {
+    "a": "[She] likes him.",
+    "af": "**เธอเป็นคนชอบ** อยู่หน้ากริยา",
+    "b": "He likes [her].",
+    "bf": "**เธอเป็นคนถูกชอบ** อยู่หลังกริยา"
+   },
+   {
+    "a": "Between you and [me]...",
+    "af": "**ถูกต้อง** หลัง between ต้องเป็น me",
+    "b": "Between you and I...",
+    "bf": "**ได้ยินบ่อยแต่ผิด** คนพยายามฟังดูหรู",
+    "tip": "ตัด you and ออกแล้วลองฟัง: between me ถูก, between I แปลก"
+   },
+   {
+    "a": "[It]'s raining.",
+    "af": "**it ว่างๆ** ภาษาอังกฤษต้องมีประธานเสมอ",
+    "b": "Is raining.",
+    "bf": "**ผิด** ไทยพูดว่า 'ฝนตก' ไม่ต้องมีประธาน แต่อังกฤษบังคับ"
+   }
+  ],
+  "notice": {
+   "examples": [
+    {
+     "en": "My boss texted [me] at midnight.",
+     "th": "หัวหน้าส่งข้อความมาตอนเที่ยงคืน"
+    },
+    {
+     "en": "Can you help [us] with this?",
+     "th": "ช่วยพวกเราเรื่องนี้หน่อยได้ไหม"
+    },
+    {
+     "en": "Someone left a bag here. Is [it] yours?",
+     "th": "มีคนลืมกระเป๋าไว้ เป็นของคุณหรือเปล่า"
+    },
+    {
+     "en": "If a customer calls, tell [them] I'm out.",
+     "th": "ถ้ามีลูกค้าโทรมา บอกเขาว่าฉันไม่อยู่"
+    },
+    {
+     "en": "[It]'s ten minutes from here.",
+     "th": "อยู่ห่างจากนี่สิบนาที"
+    }
+   ],
+   "form": [
+    {
+     "label": "หน้ากริยา (คนทำ)",
+     "pattern": "[I] · you · [he] · [she] · it · [we] · [they]"
+    },
+    {
+     "label": "หลังกริยา / หลังบุพบท",
+     "pattern": "[me] · you · [him] · [her] · it · [us] · [them]"
+    },
+    {
+     "label": "ไม่รู้เพศ / ไม่อยากระบุ",
+     "pattern": "[they] / [them] (คนเดียวก็ได้)"
+    }
+   ],
+   "tip": "ภาษาไทยละประธานได้ ('ไปแล้ว' 'ร้อนจัง') แต่ประโยคอังกฤษต้องมีประธานเสมอ ถ้าไม่มีคนทำจริงๆ ก็ใส่ it หรือ there ไว้เป็นที่ยึด"
+  },
+  "traps": [
+   {
+    "wrong": "Me and him went to the gym.",
+    "right": "[He and I] went to the gym.",
+    "why": "ตำแหน่งประธานต้องเป็น he/I (ในภาษาพูดคนเจ้าของภาษาพูดแบบผิดบ่อย แต่ในงานเขียนไม่ควรใช้)"
+   },
+   {
+    "wrong": "Is very hot today.",
+    "right": "[It]'s very hot today.",
+    "why": "คนไทยละประธานตามภาษาไทย ต้องมี it"
+   },
+   {
+    "wrong": "My sister, she works in Japan.",
+    "right": "My sister works in Japan.",
+    "why": "มีประธานแล้วไม่ต้องใส่สรรพนามซ้ำ"
+   }
+  ],
+  "practice": [
+   {
+    "type": "choose",
+    "q": "บอกว่าหัวหน้าโทรหาคุณเมื่อเช้า",
+    "options": [
+     "My boss called I this morning.",
+     "My boss called my this morning.",
+     "My boss called me this morning."
+    ],
+    "answer": 2,
+    "why": "หลังกริยา ใช้ me"
+   },
+   {
+    "type": "choose",
+    "q": "บอกว่าข้างนอกมืดแล้ว",
+    "options": [
+     "It's dark outside.",
+     "Is dark outside.",
+     "Dark outside is."
+    ],
+    "answer": 0,
+    "why": "ต้องมีประธาน it"
+   },
+   {
+    "type": "feel",
+    "en": "If anyone calls, tell them I'm busy.",
+    "options": [
+     "them หมายถึงคนหลายคนเท่านั้น",
+     "them ใช้แทนคนเดียวที่ไม่รู้ว่าเป็นใคร",
+     "ประโยคผิด ต้องใช้ him"
+    ],
+    "answer": 1,
+    "why": "they/them ใช้กับคนเดียวที่ไม่ระบุเพศได้"
+   },
+   {
+    "type": "feel",
+    "en": "Between you and me, I'm leaving the company.",
+    "options": [
+     "บอกความลับระหว่างเราสองคน",
+     "ประโยคผิด ต้องใช้ I",
+     "เล่าเรื่องคนอื่น"
+    ],
+    "answer": 0,
+    "why": "หลัง between ใช้ me และสำนวนนี้แปลว่าพูดกันเองนะ"
+   },
+   {
+    "type": "choose",
+    "q": "บอกว่าคุณกับเพื่อนจะไปเที่ยวเชียงใหม่",
+    "options": [
+     "Me and my friend are going to Chiang Mai.",
+     "My friend and I am going to Chiang Mai.",
+     "My friend and I are going to Chiang Mai."
+    ],
+    "answer": 2,
+    "why": "ประธานใช้ I และวางตัวเองไว้ท้ายเพื่อความสุภาพ"
+   },
+   {
+    "type": "build",
+    "q": "ช่วยส่งไฟล์ให้พวกเราได้ไหม",
+    "words": [
+     "can",
+     "you",
+     "send",
+     "us",
+     "the",
+     "file"
+    ],
+    "answer": "Can you send us the file?",
+    "why": "หลังกริยา ใช้ us"
+   },
+   {
+    "type": "build",
+    "q": "ฉันเจอเธอที่งาน",
+    "words": [
+     "I",
+     "met",
+     "her",
+     "at",
+     "the",
+     "event"
+    ],
+    "answer": "I met her at the event.",
+    "why": "หน้ากริยา I หลังกริยา her"
+   }
+  ]
+ },
+ {
+  "id": "s6-16",
+  "title": "Reflexive pronouns",
+  "th": "เมื่อการกระทำวิ่งกลับมาหาตัวคนทำเอง",
+  "core": "**-self/-selves คือกระจก: คนทำกับคนโดนเป็นคนเดียวกัน** ถ้า Tom cut Tom ภาษาอังกฤษจะพูดว่า Tom cut [himself] และยังใช้เน้นได้ว่า 'ทำเองกับมือ ไม่มีใครช่วย'",
+  "scene": {
+   "where": "เพื่อนสองคนคุยกันในครัว",
+   "lines": [
+    {
+     "who": "Gift",
+     "en": "Ouch. I just burned [myself].",
+     "th": "โอ๊ย เพิ่งโดนลวกตัวเอง"
+    },
+    {
+     "who": "Ton",
+     "en": "Are you okay? Run it under cold water.",
+     "th": "เป็นไรไหม เอาไปเปิดน้ำเย็นๆ"
+    },
+    {
+     "who": "Gift",
+     "en": "I'm fine. I made this sauce [myself], by the way.",
+     "th": "ไม่เป็นไร ซอสนี้ทำเองนะ"
+    },
+    {
+     "who": "Ton",
+     "en": "Nice. Help [yourself] to some bread.",
+     "th": "เยี่ยม หยิบขนมปังกินได้เลยนะ"
+    }
+   ]
+  },
+  "picture": {
+   "diagram": {
+    "type": "morph",
+    "rows": [
+     {
+      "s": "Tom cut Tom .",
+      "note": "คนทำกับคนโดนเป็นคนเดียวกัน"
+     },
+     {
+      "s": "Tom cut *himself .",
+      "note": "ใช้กระจก -self"
+     },
+     {
+      "s": "Tom cut *him .",
+      "note": "him = คนอื่น ไม่ใช่ Tom"
+     },
+     {
+      "s": "Tom *himself cut it .",
+      "note": "เน้น: Tom ทำเอง"
+     }
+    ]
+   },
+   "steps": [
+    "ถ้าพูดชื่อซ้ำ ฟังเหมือนสองคน ภาษาอังกฤษจึงมีคำกระจก",
+    "[himself] บอกชัดว่าการกระทำวิ่งย้อนกลับมาหา Tom",
+    "ถ้าใช้ him คนฟังจะคิดว่า Tom ไปทำร้ายผู้ชายอีกคน",
+    "-self ยังใช้เน้นว่าทำเองได้ด้วย วางหลังคนทำหรือท้ายประโยคก็ได้"
+   ]
+  },
+  "contrast": [
+   {
+    "a": "She looked at [herself] in the mirror.",
+    "af": "**มองตัวเอง**",
+    "b": "She looked at [her] in the mirror.",
+    "bf": "**มองผู้หญิงอีกคน** ในกระจก"
+   },
+   {
+    "a": "They blamed [themselves].",
+    "af": "**โทษตัวเอง** แต่ละคน",
+    "b": "They blamed [each other].",
+    "bf": "**โทษกันและกัน** A โทษ B, B โทษ A",
+    "tip": "-selves = ย้อนกลับมาที่ตัว each other = ส่งข้ามไปมา"
+   },
+   {
+    "a": "I fixed it [myself].",
+    "af": "**ทำเองกับมือ** ภูมิใจ",
+    "b": "I fixed it [by myself].",
+    "bf": "**ทำคนเดียว** ไม่มีใครช่วย"
+   }
+  ],
+  "notice": {
+   "examples": [
+    {
+     "en": "Did you enjoy [yourselves] at the concert?",
+     "th": "สนุกกันไหมที่คอนเสิร์ต"
+    },
+    {
+     "en": "Please make [yourself] at home.",
+     "th": "ทำตัวตามสบายเหมือนอยู่บ้านนะ"
+    },
+    {
+     "en": "He taught [himself] to code.",
+     "th": "เขาสอนตัวเองเขียนโค้ด"
+    },
+    {
+     "en": "The door locks [itself] at midnight.",
+     "th": "ประตูล็อกเองตอนเที่ยงคืน"
+    },
+    {
+     "en": "We live [by ourselves] now.",
+     "th": "ตอนนี้เราอยู่กันเองสองคน"
+    }
+   ],
+   "form": [
+    {
+     "label": "เอกพจน์",
+     "pattern": "[myself] · [yourself] · [himself] · [herself] · [itself]"
+    },
+    {
+     "label": "พหูพจน์",
+     "pattern": "[ourselves] · [yourselves] · [themselves]"
+    },
+    {
+     "label": "คนเดียว / ไม่มีใครช่วย",
+     "pattern": "[by] + myself / herself…"
+    }
+   ],
+   "tip": "กริยาบางตัวในภาษาไทยมีความหมาย 'ตัวเอง' แฝงอยู่ แต่อังกฤษไม่ใช้ -self เช่น relax, shower, feel, concentrate พูดแค่ I relaxed ไม่ใช่ I relaxed myself"
+  },
+  "traps": [
+   {
+    "wrong": "I feel myself tired.",
+    "right": "I [feel] tired.",
+    "why": "feel ไม่ต้องมี -self คนไทยแปลตรงจาก 'รู้สึกตัวเอง'"
+   },
+   {
+    "wrong": "He hurt hisself.",
+    "right": "He hurt [himself].",
+    "why": "รูปที่ถูกคือ himself และ themselves (ไม่ใช่ theirselves)"
+   },
+   {
+    "wrong": "Please contact myself for details.",
+    "right": "Please contact [me] for details.",
+    "why": "ใช้ -self แทน me เพื่อให้ฟังสุภาพ เป็นภาษาออฟฟิศที่ผิด ใช้ได้เฉพาะเมื่อคนทำคือ I"
+   }
+  ],
+  "practice": [
+   {
+    "type": "choose",
+    "q": "บอกว่าลูกชายคุณแต่งตัวเองได้แล้ว",
+    "options": [
+     "My son can dress him now.",
+     "My son can dress hisself now.",
+     "My son can dress himself now."
+    ],
+    "answer": 2,
+    "why": "คนทำกับคนโดนคือคนเดียวกัน"
+   },
+   {
+    "type": "choose",
+    "q": "เชิญแขกหลายคนให้ตักอาหารเอง",
+    "options": [
+     "Please help yourselves.",
+     "Please help yourself them.",
+     "Please help you."
+    ],
+    "answer": 0,
+    "why": "แขกหลายคน = yourselves"
+   },
+   {
+    "type": "feel",
+    "en": "She built the website herself.",
+    "options": [
+     "เธอทำเองกับมือ",
+     "เธอจ้างคนทำ",
+     "เธอทำให้คนอื่น"
+    ],
+    "answer": 0,
+    "why": "-self ท้ายประโยค = เน้นว่าทำเอง"
+   },
+   {
+    "type": "feel",
+    "en": "They kept texting each other.",
+    "options": [
+     "ส่งข้อความหาตัวเอง",
+     "ส่งข้อความหากันไปมา",
+     "ส่งหาคนอื่น"
+    ],
+    "answer": 1,
+    "why": "each other = ข้ามไปมาระหว่างกัน"
+   },
+   {
+    "type": "choose",
+    "q": "บอกว่าคุณผ่อนคลายที่ชายหาด",
+    "options": [
+     "I relaxed myself on the beach.",
+     "I relaxed me on the beach.",
+     "I relaxed on the beach."
+    ],
+    "answer": 2,
+    "why": "relax ไม่ใช้ -self"
+   },
+   {
+    "type": "build",
+    "q": "เขาเดินทางคนเดียว",
+    "words": [
+     "he",
+     "traveled",
+     "by",
+     "himself"
+    ],
+    "answer": "He traveled by himself.",
+    "why": "by himself = คนเดียว"
+   },
+   {
+    "type": "build",
+    "q": "ระวังอย่าทำตัวเองบาดเจ็บนะ",
+    "words": [
+     "be",
+     "careful",
+     "not",
+     "to",
+     "hurt",
+     "yourself"
+    ],
+    "answer": "Be careful not to hurt yourself.",
+    "why": "การกระทำย้อนกลับมาที่ you"
+   }
+  ]
+ },
+ {
+  "id": "s6-17",
+  "title": "Indefinite pronouns",
+  "th": "ใครสักคน ใครก็ได้ ไม่มีใคร ทุกคน: ชี้ไปที่คนที่ไม่รู้ว่าใคร",
+  "core": "**สี่ตระกูลคือสี่ภาพ** [some-] = มีอยู่แน่ๆ แต่ไม่รู้ว่าอันไหน [any-] = อันไหนก็ได้ เปิดกว้างทุกความเป็นไปได้ [no-] = ศูนย์ [every-] = ครบหมดทุกตัว แล้วต่อท้ายด้วย -one/-body (คน), -thing (ของ), -where (ที่)",
+  "scene": {
+   "where": "ออฟฟิศตอนเช้า มีของวางทิ้งไว้",
+   "lines": [
+    {
+     "who": "Pam",
+     "en": "[Someone] left a coffee on my desk.",
+     "th": "มีคนวางกาแฟไว้บนโต๊ะฉัน"
+    },
+    {
+     "who": "Jay",
+     "en": "Not me. Did you ask [anyone]?",
+     "th": "ไม่ใช่ฉันนะ ถามใครหรือยัง"
+    },
+    {
+     "who": "Pam",
+     "en": "[Nobody] knows. [Everyone] says it wasn't them.",
+     "th": "ไม่มีใครรู้ ทุกคนบอกว่าไม่ใช่"
+    },
+    {
+     "who": "Jay",
+     "en": "Maybe you have a secret fan [somewhere].",
+     "th": "อาจมีแฟนคลับลับๆ อยู่ที่ไหนสักแห่ง"
+    }
+   ]
+  },
+  "picture": {
+   "diagram": {
+    "type": "sets",
+    "groups": [
+     {
+      "label": "[someone]",
+      "n": 6,
+      "pick": [
+       4
+      ],
+      "note": "มีหนึ่งคนแน่ๆ แต่ไม่รู้ว่าใคร",
+      "at": 0
+     },
+     {
+      "label": "[anyone]?",
+      "n": 6,
+      "pick": [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5
+      ],
+      "note": "คนไหนก็ได้ เปิดทุกความเป็นไปได้",
+      "at": 1
+     },
+     {
+      "label": "[nobody]",
+      "n": 6,
+      "ghost": [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5
+      ],
+      "note": "ศูนย์",
+      "at": 2
+     },
+     {
+      "label": "[everyone]",
+      "n": 6,
+      "pick": [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5
+      ],
+      "ring": true,
+      "note": "ครบทุกคน มองเป็นกลุ่มเดียว",
+      "at": 3
+     }
+    ]
+   },
+   "steps": [
+    "[someone] มีอยู่จริงหนึ่งคน คนวางกาแฟ แต่ไม่รู้ว่าใคร",
+    "[anyone] ไม่ได้ชี้ใครเลย มันเปิดกว้างทุกคน จึงชอบอยู่ในคำถามและปฏิเสธ",
+    "[nobody] = ไม่มีสักคน ปฏิเสธในตัวแล้ว กริยาเป็นบอกเล่า",
+    "[everyone] = ทุกคนครบ แต่ไวยากรณ์เป็นเอกพจน์ (everyone is) เพราะแตะทีละคน"
+   ]
+  },
+  "contrast": [
+   {
+    "a": "Is [someone] there?",
+    "af": "**คิดว่าน่าจะมีคน** เช่น ได้ยินเสียง",
+    "b": "Is [anyone] there?",
+    "bf": "**ไม่รู้เลยว่ามีไหม** ถามเปิดกว้าง"
+   },
+   {
+    "a": "You can sit [anywhere].",
+    "af": "**ที่ไหนก็ได้** ทุกที่เปิด",
+    "b": "You can sit [somewhere] in the back.",
+    "bf": "**ที่ใดที่หนึ่ง** แถวหลัง"
+   },
+   {
+    "a": "Would you like [something] to drink?",
+    "af": "**เสนอ** คาดว่าอยากได้ สุภาพ",
+    "b": "Would you like [anything] to drink?",
+    "bf": "**ถามเปิดกว้าง** ไม่คาดหวัง",
+    "tip": "เวลาเสนอหรือขอ ใช้ some- แม้เป็นคำถาม เพราะเราคาดหวังคำตอบ yes"
+   }
+  ],
+  "notice": {
+   "examples": [
+    {
+     "en": "I didn't tell [anybody].",
+     "th": "ฉันไม่ได้บอกใครเลย"
+    },
+    {
+     "en": "[Everything] is going to be fine.",
+     "th": "ทุกอย่างจะไม่เป็นไร"
+    },
+    {
+     "en": "There's [nothing] in the fridge.",
+     "th": "ไม่มีอะไรในตู้เย็นเลย"
+    },
+    {
+     "en": "I want to go [somewhere] warm.",
+     "th": "อยากไปที่ไหนสักที่ที่อากาศอุ่น"
+    },
+    {
+     "en": "[Anyone] can learn this.",
+     "th": "ใครก็เรียนได้"
+    }
+   ],
+   "form": [
+    {
+     "label": "+ one / body = คน",
+     "pattern": "[someone] · [anyone] · [no one] · [everyone]"
+    },
+    {
+     "label": "+ thing = ของ",
+     "pattern": "[something] · [anything] · [nothing] · [everything]"
+    },
+    {
+     "label": "+ where = ที่",
+     "pattern": "[somewhere] · [anywhere] · [nowhere] · [everywhere]"
+    },
+    {
+     "label": "เติมคำคุณศัพท์ไว้หลัง",
+     "pattern": "something [new] · somewhere [quiet]"
+    }
+   ],
+   "tip": "any- ในประโยคบอกเล่าไม่ได้แปลว่า 'บางคน' แต่แปลว่า 'ใครก็ได้ ไม่เลือก' (Anyone can do it) ถ้าเข้าใจว่า any = เปิดทุกประตู จะใช้ได้ทุกตำแหน่ง"
+  },
+  "traps": [
+   {
+    "wrong": "I want to eat delicious something.",
+    "right": "I want to eat [something delicious].",
+    "why": "คำคุณศัพท์วางหลัง something/someone/somewhere"
+   },
+   {
+    "wrong": "Everybody are here.",
+    "right": "Everybody [is] here.",
+    "why": "every- เป็นเอกพจน์"
+   },
+   {
+    "wrong": "I didn't see nobody.",
+    "right": "I didn't see [anybody]. / I saw [nobody].",
+    "why": "ปฏิเสธครั้งเดียว ถ้ามี not แล้วใช้ any-"
+   }
+  ],
+  "practice": [
+   {
+    "type": "choose",
+    "q": "บอกว่าคุณไม่ได้ซื้ออะไรเลยที่ห้าง",
+    "options": [
+     "I didn't buy nothing.",
+     "I didn't buy something.",
+     "I didn't buy anything."
+    ],
+    "answer": 2,
+    "why": "มี not แล้ว ใช้ any-"
+   },
+   {
+    "type": "choose",
+    "q": "ชวนเพื่อนไปที่ไหนสักแห่งที่เงียบๆ",
+    "options": [
+     "Let's go somewhere quiet.",
+     "Let's go quiet somewhere.",
+     "Let's go anywhere quiet place."
+    ],
+    "answer": 0,
+    "why": "คำคุณศัพท์วางหลัง somewhere"
+   },
+   {
+    "type": "feel",
+    "en": "Anyone can join the club.",
+    "options": [
+     "มีบางคนเข้าได้",
+     "ใครก็เข้าได้ ไม่จำกัด",
+     "ไม่มีใครเข้าได้"
+    ],
+    "answer": 1,
+    "why": "any- ในประโยคบอกเล่า = ใครก็ได้"
+   },
+   {
+    "type": "feel",
+    "en": "Can I get you something?",
+    "options": [
+     "เสนออย่างสุภาพ คาดว่าอีกฝ่ายอาจอยากได้",
+     "ถามว่ามีของไหม",
+     "ปฏิเสธ"
+    ],
+    "answer": 0,
+    "why": "เสนอใช้ some- แม้เป็นคำถาม"
+   },
+   {
+    "type": "choose",
+    "q": "บอกว่าทุกคนในทีมชอบไอเดียนี้",
+    "options": [
+     "Everyone on the team love the idea.",
+     "Every on the team loves the idea.",
+     "Everyone on the team loves the idea."
+    ],
+    "answer": 2,
+    "why": "everyone + กริยาเอกพจน์"
+   },
+   {
+    "type": "build",
+    "q": "มีคนลืมร่มไว้",
+    "words": [
+     "someone",
+     "forgot",
+     "their",
+     "umbrella"
+    ],
+    "answer": "Someone forgot their umbrella.",
+    "why": "someone + their (ไม่รู้เพศ)"
+   },
+   {
+    "type": "build",
+    "q": "ไม่มีอะไรเปลี่ยนไป",
+    "words": [
+     "nothing",
+     "has",
+     "changed"
+    ],
+    "answer": "Nothing has changed.",
+    "why": "nothing เอกพจน์ ใช้ has"
+   }
+  ]
+ },
+ {
+  "id": "s6-18",
+  "title": "Possession",
+  "th": "บอกว่าของชิ้นนี้ผูกอยู่กับใคร",
+  "core": "**ความเป็นเจ้าของคือเชือกที่ผูกของกับคน** ภาษาอังกฤษวาง 'เจ้าของไว้ก่อน ของไว้หลัง' (Nok['s] phone, [my] phone) กลับกับไทยที่พูดว่า 'มือถือของนก' ถ้าไม่อยากพูดของซ้ำ ใช้ mine, yours, Nok's ยืนเดี่ยวได้",
+  "scene": {
+   "where": "หลังประชุม มีของวางเต็มโต๊ะ",
+   "lines": [
+    {
+     "who": "Ann",
+     "en": "Is this [your] charger?",
+     "th": "นี่ที่ชาร์จของเธอหรือเปล่า"
+    },
+    {
+     "who": "Bo",
+     "en": "No, [mine] is white. That's probably [Kevin's].",
+     "th": "ไม่ใช่ ของฉันสีขาว น่าจะเป็นของเควิน"
+    },
+    {
+     "who": "Ann",
+     "en": "And these notebooks?",
+     "th": "แล้วสมุดพวกนี้ล่ะ"
+    },
+    {
+     "who": "Bo",
+     "en": "[The interns'] notebooks. They left in a hurry.",
+     "th": "สมุดของเด็กฝึกงาน พวกเขารีบออกไป"
+    },
+    {
+     "who": "Ann",
+     "en": "Okay. Oh, a friend [of mine] is joining the team next week.",
+     "th": "โอเค อ้อ เพื่อนคนหนึ่งของฉันจะเข้าทีมสัปดาห์หน้า"
+    }
+   ]
+  },
+  "picture": {
+   "diagram": {
+    "type": "morph",
+    "rows": [
+     {
+      "s": "the charger of Kevin",
+      "note": "แปลตรงจากไทย ฟังแปลก"
+     },
+     {
+      "s": "*Kevin's charger",
+      "note": "ย้ายเจ้าของไปข้างหน้า + 's"
+     },
+     {
+      "s": "*his charger",
+      "note": "เปลี่ยนชื่อเป็นคำสั้น"
+     },
+     {
+      "s": "the charger is *his",
+      "note": "ไม่พูดของซ้ำ ใช้ his ยืนเดี่ยว"
+     },
+     {
+      "s": "a charger of *his",
+      "note": "หนึ่งในหลายอันของเขา"
+     }
+    ]
+   },
+   "steps": [
+    "แปลตรงจากไทย 'ที่ชาร์จของเควิน' ได้ the charger of Kevin ซึ่งคนไม่พูดกัน",
+    "ภาษาอังกฤษดึงเจ้าของมาไว้หน้า แล้วติดป้าย ['s] เป็นเชือกผูก",
+    "พอรู้แล้วว่าใคร เปลี่ยนเป็นคำสั้น my, your, his, her, our, their",
+    "ถ้าไม่อยากพูดคำนามซ้ำ ใช้รูปยืนเดี่ยว mine, yours, his, hers, ours, theirs",
+    "a friend [of mine] = เพื่อนคนหนึ่งในหลายคนของฉัน ใช้เมื่อเจ้าของมีหลายชิ้น"
+   ]
+  },
+  "contrast": [
+   {
+    "a": "my friend",
+    "af": "**เพื่อนคนนั้น** คนฟังน่าจะรู้ว่าใคร",
+    "b": "a friend [of mine]",
+    "bf": "**เพื่อนคนหนึ่ง** คนฟังไม่ต้องรู้จัก"
+   },
+   {
+    "a": "my sister['s] car",
+    "af": "**รถของพี่สาวคนเดียว**",
+    "b": "my sisters['] car",
+    "bf": "**รถของพี่สาวหลายคน** (ใช้ร่วมกัน)",
+    "tip": "พหูพจน์ที่ลงท้าย s แล้ว เติมแค่ ' ไม่ต้องเติม s อีก"
+   },
+   {
+    "a": "[its] color",
+    "af": "**สีของมัน** ความเป็นเจ้าของ ไม่มี '",
+    "b": "[it's] red",
+    "bf": "**it is** ตัวย่อ",
+    "tip": "it's มี ' เสมอหมายถึง it is / it has"
+   }
+  ],
+  "notice": {
+   "examples": [
+    {
+     "en": "Whose jacket is this? -- It's [Mark's].",
+     "th": "เสื้อใครเนี่ย / ของมาร์ก"
+    },
+    {
+     "en": "That's not my problem. It's [yours].",
+     "th": "นั่นไม่ใช่ปัญหาฉัน เป็นของเธอ"
+    },
+    {
+     "en": "We're going to [my parents'] place.",
+     "th": "เรากำลังไปบ้านพ่อแม่ฉัน"
+    },
+    {
+     "en": "The company changed [its] logo.",
+     "th": "บริษัทเปลี่ยนโลโก้"
+    },
+    {
+     "en": "I'll meet you at [Ploy's].",
+     "th": "เจอกันที่บ้านพลอย ('s ท้ายชื่อแทนบ้าน/ร้านได้)"
+    }
+   ],
+   "form": [
+    {
+     "label": "เจ้าของ + 's + ของ",
+     "pattern": "Nok['s] bag · the kids['] room · the children['s] toys"
+    },
+    {
+     "label": "หน้าคำนาม",
+     "pattern": "[my] · [your] · [his] · [her] · [its] · [our] · [their]"
+    },
+    {
+     "label": "ยืนเดี่ยว (ไม่มีคำนามตาม)",
+     "pattern": "[mine] · [yours] · [his] · [hers] · [ours] · [theirs]"
+    },
+    {
+     "label": "หนึ่งในหลายชิ้น",
+     "pattern": "a friend [of mine] · a cousin [of Nok's]"
+    }
+   ],
+   "tip": "ของที่ไม่มีชีวิตมักใช้ of มากกว่า 's: the end of the movie, the top of the page แต่คน สัตว์ องค์กร และเวลา ใช้ 's ได้เป็นธรรมชาติ (today's news, the team's plan)"
+  },
+  "traps": [
+   {
+    "wrong": "This is the car of my father.",
+    "right": "This is my father['s] car.",
+    "why": "คนไทยแปลตรงจาก 'ของ' แต่กับคน ภาษาอังกฤษใช้ 's ไว้ข้างหน้า"
+   },
+   {
+    "wrong": "The dog wagged it's tail.",
+    "right": "The dog wagged [its] tail.",
+    "why": "its (ของมัน) ไม่มี ' ส่วน it's = it is"
+   },
+   {
+    "wrong": "This bag is my.",
+    "right": "This bag is [mine].",
+    "why": "ไม่มีคำนามตามหลัง ต้องใช้รูปยืนเดี่ยว"
+   }
+  ],
+  "practice": [
+   {
+    "type": "choose",
+    "q": "บอกว่านี่คือห้องของลูกๆ (หลายคน)",
+    "options": [
+     "This is the kids' room.",
+     "This is the kid's room.",
+     "This is the room of kids."
+    ],
+    "answer": 0,
+    "why": "พหูพจน์ลงท้าย s เติมแค่ '"
+   },
+   {
+    "type": "choose",
+    "q": "เพื่อนถามว่าร่มคันนี้ของใคร คุณตอบว่าของฉัน",
+    "options": [
+     "It's my.",
+     "It's mine.",
+     "It's me."
+    ],
+    "answer": 1,
+    "why": "ไม่มีคำนามตาม ใช้ mine"
+   },
+   {
+    "type": "feel",
+    "en": "A colleague of mine recommended this place.",
+    "options": [
+     "เพื่อนร่วมงานคนหนึ่งในหลายคน",
+     "เพื่อนร่วมงานคนเดียวที่ฉันมี",
+     "เพื่อนร่วมงานของคนอื่น"
+    ],
+    "answer": 0,
+    "why": "a ... of mine = หนึ่งในหลายคน"
+   },
+   {
+    "type": "feel",
+    "en": "The app updated its design.",
+    "options": [
+     "its = it is",
+     "ประโยคผิด",
+     "its = ของมัน (ของแอป)"
+    ],
+    "answer": 2,
+    "why": "its ไม่มี ' = ความเป็นเจ้าของ"
+   },
+   {
+    "type": "choose",
+    "q": "บอกว่าตอนจบของหนังน่าผิดหวัง",
+    "options": [
+     "The end of the movie was disappointing.",
+     "The movie's end's was disappointing.",
+     "The end of movie's was disappointing."
+    ],
+    "answer": 0,
+    "why": "ของที่ไม่มีชีวิต ใช้ the ... of ... เป็นธรรมชาติ"
+   },
+   {
+    "type": "build",
+    "q": "นั่นคือแล็ปท็อปของพี่ชายฉัน",
+    "words": [
+     "that's",
+     "my",
+     "brother's",
+     "laptop"
+    ],
+    "answer": "That's my brother's laptop.",
+    "why": "เจ้าของ + 's + ของ"
+   },
+   {
+    "type": "build",
+    "q": "บ้านพวกเขาใหญ่กว่าของเรา",
+    "words": [
+     "their",
+     "house",
+     "is",
+     "bigger",
+     "than",
+     "ours"
+    ],
+    "answer": "Their house is bigger than ours.",
+    "why": "ours ยืนเดี่ยวแทน our house"
+   }
+  ]
+ },
+ {
+  "id": "s6-check",
+  "kind": "check",
+  "title": "Native Check: Nouns & Pointing",
+  "th": "เช็กว่าคุณชี้ นับ และผูกเจ้าของได้แบบเจ้าของภาษาหรือยัง",
+  "core": "ทุกข้อให้ถามสามคำถาม: คนฟังรู้ไหมว่าอันไหน (a/the) มองเป็นชิ้นหรือเป็นก้อน (นับได้ไหม) และหัวของประธานคืออะไร (กริยาเอกพจน์หรือพหูพจน์) อย่าเดาจากภาษาไทย",
+  "practice": [
+   {
+    "type": "choose",
+    "q": "คุณเล่าว่าเมื่อวานเจอร้านกาแฟใหม่ แล้วพูดถึงมันต่อ",
+    "options": [
+     "I found a new cafe. A cafe has great cake.",
+     "I found the new cafe. A cafe has great cake.",
+     "I found a new cafe. The cafe has great cake."
+    ],
+    "answer": 2,
+    "why": "แนะนำครั้งแรกใช้ a พอคนฟังรู้แล้วเปลี่ยนเป็น the"
+   },
+   {
+    "type": "feel",
+    "en": "I love the music.",
+    "options": [
+     "รักดนตรีทุกชนิดโดยทั่วไป",
+     "ชอบเพลงที่เปิดอยู่หรือเพลงที่พูดถึงกัน",
+     "ประโยคผิด"
+    ],
+    "answer": 1,
+    "why": "the = ชี้ไปที่เพลงที่รู้กัน ถ้าโดยทั่วไปพูดแค่ I love music"
+   },
+   {
+    "type": "choose",
+    "q": "ขอคำแนะนำเรื่องการลงทุน",
+    "options": [
+     "Can you give me some advice on investing?",
+     "Can you give me an advice on investing?",
+     "Can you give me some advices on investing?"
+    ],
+    "answer": 0,
+    "why": "advice เป็นก้อน ไม่มี a ไม่เติม s"
+   },
+   {
+    "type": "feel",
+    "en": "Those were good times.",
+    "options": [
+     "ช่วงเวลาที่กำลังเป็นอยู่",
+     "เวลาที่จะมาถึง",
+     "ช่วงเวลาดีๆ ในอดีตที่ไกลออกไปแล้ว"
+    ],
+    "answer": 2,
+    "why": "those = ไกลทางเวลา"
+   },
+   {
+    "type": "choose",
+    "q": "เพื่อนบอกว่า 'I don't eat pork.' คุณก็ไม่กินเหมือนกัน",
+    "options": [
+     "Me neither.",
+     "Me too.",
+     "Me either not."
+    ],
+    "answer": 0,
+    "why": "ตอบประโยคปฏิเสธใช้ neither"
+   },
+   {
+    "type": "choose",
+    "q": "บอกว่าราคาของห้องพักในเมืองนี้สูงขึ้น",
+    "options": [
+     "The price of hotel rooms in this city have gone up.",
+     "The price of hotel rooms in this city has gone up.",
+     "The prices of hotel room in this city has gone up."
+    ],
+    "answer": 1,
+    "why": "หัวคือ price เอกพจน์ ใช้ has"
+   },
+   {
+    "type": "feel",
+    "en": "She has few close friends.",
+    "options": [
+     "มีเพื่อนสนิทอยู่บ้าง พอใจ",
+     "มีเพื่อนสนิทเยอะ",
+     "แทบไม่มีเพื่อนสนิทเลย"
+    ],
+    "answer": 2,
+    "why": "few ไม่มี a = น้อยจนแทบไม่มี"
+   },
+   {
+    "type": "choose",
+    "q": "บอกว่าทุกห้องในโรงแรมมีระเบียง",
+    "options": [
+     "Every rooms has a balcony.",
+     "Every room have a balcony.",
+     "Every room has a balcony."
+    ],
+    "answer": 2,
+    "why": "every + เอกพจน์ + has"
+   },
+   {
+    "type": "feel",
+    "en": "He fixed the bike himself.",
+    "options": [
+     "ซ่อมเองกับมือ",
+     "จ้างร้านซ่อม",
+     "ซ่อมให้คนอื่น"
+    ],
+    "answer": 0,
+    "why": "-self ท้ายประโยค = เน้นว่าทำเอง"
+   },
+   {
+    "type": "choose",
+    "q": "บอกว่าคุณจองเที่ยวบินสามชั่วโมง",
+    "options": [
+     "I booked a three-hours flight.",
+     "I booked a three-hour flight.",
+     "I booked a flight three-hours."
+    ],
+    "answer": 1,
+    "why": "ตัวเลข+หน่วยเป็นป้ายหน้าคำนาม ไม่เติม s"
+   },
+   {
+    "type": "build",
+    "q": "เพื่อนคนหนึ่งของฉันเป็นนักบิน",
+    "words": [
+     "a",
+     "friend",
+     "of",
+     "mine",
+     "is",
+     "a",
+     "pilot"
+    ],
+    "answer": "A friend of mine is a pilot.",
+    "why": "a friend of mine = หนึ่งในหลายคน และอาชีพต้องมี a"
+   },
+   {
+    "type": "build",
+    "q": "ไม่มีใครในทีมรู้เรื่องนี้",
+    "words": [
+     "nobody",
+     "on",
+     "the",
+     "team",
+     "knows",
+     "about",
+     "it"
+    ],
+    "answer": "Nobody on the team knows about it.",
+    "why": "nobody เอกพจน์ ปฏิเสธในตัว ไม่ต้องมี not"
+   }
+  ]
+ }
+]

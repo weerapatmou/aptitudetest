@@ -1,0 +1,3055 @@
+[
+ {
+  "id": "s2-01",
+  "title": "The future with 'going to'",
+  "th": "A future that is already set up right now",
+  "core": "**going to = a future with its roots in the present.** Maybe you already made the plan in your head, or you can see the evidence in front of you. Either way, you are **already walking toward it**.",
+  "scene": {
+   "where": "Mint and Jay are chatting at lunch. Outside, the sky is getting dark.",
+   "lines": [
+    {
+     "who": "Mint",
+     "en": "Any plans for the long weekend?"
+    },
+    {
+     "who": "Jay",
+     "en": "Yeah, I['m going to] visit my grandma in Lampang."
+    },
+    {
+     "who": "Mint",
+     "en": "Nice. I['m going to] do absolutely nothing."
+    },
+    {
+     "who": "Jay",
+     "en": "Look at those clouds. It['s going to] pour any minute.",
+     "th": "pour = rain very hard"
+    },
+    {
+     "who": "Mint",
+     "en": "Ugh, and I didn't bring an umbrella."
+    }
+   ]
+  },
+  "picture": {
+   "diagram": {
+    "type": "timeline",
+    "axis": {
+     "left": "past",
+     "right": "future",
+     "now": "now"
+    },
+    "items": [
+     {
+      "k": "point",
+      "t": -0.4,
+      "label": "decided",
+      "note": "in my head",
+      "tone": "ink",
+      "row": 0,
+      "at": 0
+     },
+     {
+      "k": "arrow",
+      "from": -0.4,
+      "to": 0.55,
+      "label": "going to visit",
+      "row": 0,
+      "at": 1
+     },
+     {
+      "k": "point",
+      "t": 0.55,
+      "label": "visit grandma",
+      "row": 0,
+      "at": 1
+     },
+     {
+      "k": "state",
+      "from": -0.15,
+      "to": 0.05,
+      "label": "dark clouds",
+      "tone": "muted",
+      "row": 1,
+      "at": 2
+     },
+     {
+      "k": "point",
+      "t": 0.2,
+      "label": "it's going to rain",
+      "row": 1,
+      "at": 3
+     }
+    ]
+   },
+   "steps": [
+    "Jay decided to visit his grandma before this talk. He isn't deciding now. The blue dot is the decision, back in the past.",
+    "From that decision, an arrow runs through 'now' toward the future. He is already on the road. This is the picture of [going to].",
+    "The other kind is evidence: the dark clouds are here right now. You can see them.",
+    "From what you see, you can say it [is going to] rain. It is really coming. This is not a wild guess."
+   ]
+  },
+  "contrast": [
+   {
+    "a": "I['m going to] call her tonight.",
+    "af": "**Already planned.** I made up my mind before.",
+    "b": "I['ll] call her tonight.",
+    "bf": "**Decided just now**, or a promise.",
+    "tip": "If the plan already exists, going to sounds more natural."
+   },
+   {
+    "a": "Watch out, you['re going to] spill that.",
+    "af": "**I can see it.** The glass is tilting. It's about to spill.",
+    "b": "You['ll] probably spill it.",
+    "bf": "**A guess from a feeling.** Nothing specific in front of me."
+   },
+   {
+    "a": "We['re going to] buy a car.",
+    "af": "**We've decided**, but maybe nothing is booked yet.",
+    "b": "We['re buying] a car on Saturday.",
+    "bf": "**It's arranged.** There's a day and a time, like it's in the calendar."
+   }
+  ],
+  "notice": {
+   "examples": [
+    {
+     "en": "I['m going to] start running again next month."
+    },
+    {
+     "en": "She['s going to] have a baby in May."
+    },
+    {
+     "en": "This meeting['s going to] run late, I can tell.",
+     "th": "run late = go past the planned end time"
+    },
+    {
+     "en": "Are you [going to] tell him?"
+    },
+    {
+     "en": "I['m not going to] lie, that was rough.",
+     "th": "= to be honest, that was hard"
+    }
+   ],
+   "form": [
+    {
+     "label": "be = now",
+     "pattern": "I [am] · she [is] · they [are]"
+    },
+    {
+     "label": "going to = on the road",
+     "pattern": "be + [going to] + verb"
+    },
+    {
+     "label": "fast, spoken form",
+     "pattern": "going to → [gonna] (speech only, not formal writing)"
+    }
+   ],
+   "tip": "The 'be' at the front is present tense. That tells you the root of this future is now. 'Going to' is a picture of someone already walking that way. Remember the journey, not a rule."
+  },
+  "traps": [
+   {
+    "wrong": "I going to visit my mom.",
+    "right": "I['m going to] visit my mom.",
+    "why": "In Thai you just say 'ja'. In English you need am/is/are, because that's the piece that says the root is in the present."
+   },
+   {
+    "wrong": "She's going to visits Japan.",
+    "right": "She's going to [visit] Japan.",
+    "why": "After 'to', always use the base verb. The -s is already on 'is'."
+   },
+   {
+    "wrong": "The phone is ringing. I'm going to get it.",
+    "right": "The phone's ringing. I['ll] get it.",
+    "why": "A decision made on the spot uses will. There was no plan before."
+   }
+  ],
+  "practice": [
+   {
+    "type": "choose",
+    "q": "A friend asks why you bought so much flour and so many eggs. You already planned to bake a cake.",
+    "options": [
+     "I'll bake a cake.",
+     "I bake a cake.",
+     "I'm going to bake a cake."
+    ],
+    "answer": 2,
+    "why": "A plan you made earlier uses going to."
+   },
+   {
+    "type": "feel",
+    "en": "He's going to fall off that ladder.",
+    "options": [
+     "Just a guess that he might fall one day",
+     "I can see the ladder shaking. He's about to fall.",
+     "He already fell"
+    ],
+    "answer": 1,
+    "why": "going to based on evidence in front of you."
+   },
+   {
+    "type": "build",
+    "q": "Say you're quitting next year (you've already decided).",
+    "words": [
+     "I'm",
+     "going",
+     "to",
+     "quit",
+     "next",
+     "year"
+    ],
+    "answer": "I'm going to quit next year.",
+    "why": "The plan is already in your head."
+   },
+   {
+    "type": "feel",
+    "en": "We're not going to make it.",
+    "options": [
+     "Looking at the situation, we definitely won't be on time",
+     "A promise not to do something",
+     "I don't want to go"
+    ],
+    "answer": 0,
+    "why": "make it = get there in time. going to comes from what you see, like heavy traffic."
+   },
+   {
+    "type": "choose",
+    "q": "Look at the score: your team is far ahead with 2 minutes left.",
+    "options": [
+     "We're going to win.",
+     "We win.",
+     "We'd win."
+    ],
+    "answer": 0,
+    "why": "The evidence is clear and right in front of you."
+   },
+   {
+    "type": "choose",
+    "q": "Ask a friend what they plan to do with their bonus.",
+    "options": [
+     "What will you do with the bonus?",
+     "What are you going to do with the bonus?",
+     "What do you do with the bonus?"
+    ],
+    "answer": 1,
+    "why": "You're asking about a plan they probably already have. going to is most natural."
+   },
+   {
+    "type": "build",
+    "q": "Warn someone: careful, you're about to drop the glass.",
+    "words": [
+     "careful",
+     "you're",
+     "going",
+     "to",
+     "drop",
+     "it"
+    ],
+    "answer": "Careful, you're going to drop it.",
+    "why": "You can see it about to happen."
+   }
+  ]
+ },
+ {
+  "id": "s2-02",
+  "title": "The future with 'will'",
+  "th": "A future you decide, promise or believe as you speak",
+  "core": "**will = a future that is born in your head as you speak.** You decide now, promise, offer, or believe something will happen, **with no evidence in front of you**.",
+  "scene": {
+   "where": "At the office. A meeting just ended, and the team is splitting up the work.",
+   "lines": [
+    {
+     "who": "Ann",
+     "en": "Someone needs to send the notes to the client."
+    },
+    {
+     "who": "Mark",
+     "en": "I['ll] do it. I['ll] send them before lunch."
+    },
+    {
+     "who": "Ann",
+     "en": "Thanks. Do you think they['ll] like the new price?"
+    },
+    {
+     "who": "Mark",
+     "en": "Honestly, I think they['ll] push back a little.",
+     "th": "push back = argue against it, ask for a better deal"
+    },
+    {
+     "who": "Ann",
+     "en": "[Shall] we prepare a backup offer, then?"
+    }
+   ]
+  },
+  "picture": {
+   "diagram": {
+    "type": "scale",
+    "left": "just a thought",
+    "right": "evidence / a plan",
+    "title": "Where does this future come from?",
+    "items": [
+     {
+      "v": 0.12,
+      "label": "I'll do it",
+      "note": "decided now",
+      "at": 0
+     },
+     {
+      "v": 0.3,
+      "label": "I'll send them",
+      "note": "a promise",
+      "at": 1
+     },
+     {
+      "v": 0.45,
+      "label": "I think they'll...",
+      "note": "a belief",
+      "at": 2
+     },
+     {
+      "v": 0.88,
+      "label": "going to",
+      "note": "rooted in now",
+      "at": 3
+     }
+    ]
+   },
+   "steps": [
+    "Mark didn't plan this. He decided the moment he heard someone had to send the notes. So [I'll] is born right then.",
+    "When he says he'll send them before lunch, it becomes a promise. will is a commitment from the heart, made now.",
+    "Thinking the client will push back is a belief in his head, with no evidence. So it often comes with I think, probably, I'm sure.",
+    "On the right is going to, rooted in evidence or a plan. The more a future comes only from 'what I think right now', the more it belongs to will."
+   ]
+  },
+  "contrast": [
+   {
+    "a": "I['ll] have the pad thai.",
+    "af": "**Chosen while ordering.** Decided at the menu.",
+    "b": "I['m going to] have the pad thai.",
+    "bf": "**Decided before I came** to the restaurant."
+   },
+   {
+    "a": "I think it['ll] rain tomorrow.",
+    "af": "**A guess.** A feeling or general info.",
+    "b": "It['s going to] rain.",
+    "bf": "**I can see dark clouds now.** Clear evidence."
+   },
+   {
+    "a": "The door [won't] open.",
+    "af": "**The door refuses to open**, like it's being stubborn.",
+    "b": "The door [doesn't] open.",
+    "bf": "**This door can't open at all.** That's just how it is.",
+    "tip": "won't also works for things that 'refuse' to work, like My laptop won't turn on."
+   }
+  ],
+  "notice": {
+   "examples": [
+    {
+     "en": "Don't worry, I [won't] tell anyone."
+    },
+    {
+     "en": "It's heavy. I['ll] help you with that."
+    },
+    {
+     "en": "You['ll] love this place."
+    },
+    {
+     "en": "AI [will] probably change how we work."
+    },
+    {
+     "en": "[Shall] I open the window?"
+    }
+   ],
+   "form": [
+    {
+     "label": "same for every subject",
+     "pattern": "I / she / they + [will] + verb"
+    },
+    {
+     "label": "in real speech",
+     "pattern": "I['ll] · you['ll] · it['ll] · [won't] = will not"
+    },
+    {
+     "label": "offer / suggest (I, we)",
+     "pattern": "[Shall] I...? · [Shall] we...?"
+    }
+   ],
+   "tip": "will first meant 'want' or 'intend'. So it fits decisions, promises and beliefs, which all happen in the speaker's mind at that moment."
+  },
+  "traps": [
+   {
+    "wrong": "I will to call you.",
+    "right": "I['ll] call you.",
+    "why": "After will, use the base verb. No 'to'."
+   },
+   {
+    "wrong": "She wills come.",
+    "right": "She [will] come.",
+    "why": "will never takes -s, whoever the subject is."
+   },
+   {
+    "wrong": "A: The phone's ringing. B: I answer it.",
+    "right": "I['ll] answer it.",
+    "why": "In Thai you can say 'I'll get it' with no future word. In English you need 'll to show it's a decision made now."
+   }
+  ],
+  "practice": [
+   {
+    "type": "choose",
+    "q": "Your friend forgot their wallet. You offer to pay.",
+    "options": [
+     "I'm paying.",
+     "Don't worry, I'll pay.",
+     "I pay."
+    ],
+    "answer": 1,
+    "why": "You decide to offer right then, so use will."
+   },
+   {
+    "type": "feel",
+    "en": "My car won't start.",
+    "options": [
+     "My car won't start at some point in the future",
+     "My car refuses to start. I tried and it won't go.",
+     "I don't want to drive"
+    ],
+    "answer": 1,
+    "why": "won't = refuses. It works for machines too."
+   },
+   {
+    "type": "build",
+    "q": "Promise you won't be late again.",
+    "words": [
+     "I",
+     "promise",
+     "I",
+     "won't",
+     "be",
+     "late",
+     "again"
+    ],
+    "answer": "I promise I won't be late again.",
+    "why": "Promises use will/won't."
+   },
+   {
+    "type": "choose",
+    "q": "You guess your team will win next week's game (nothing really points to it).",
+    "options": [
+     "I think we'll win.",
+     "We're winning.",
+     "We win next week."
+    ],
+    "answer": 0,
+    "why": "A belief in your head with no evidence: I think + will."
+   },
+   {
+    "type": "feel",
+    "en": "Shall we get started?",
+    "options": [
+     "Asking when we will start",
+     "An order to start",
+     "A polite suggestion: shall we begin now?"
+    ],
+    "answer": 2,
+    "why": "Shall we...? is a suggestion or an offer."
+   },
+   {
+    "type": "choose",
+    "q": "You're at the menu and you just made up your mind.",
+    "options": [
+     "I'm going to get the green curry.",
+     "I'll get the green curry.",
+     "I get the green curry."
+    ],
+    "answer": 1,
+    "why": "Decided at the moment of speaking."
+   },
+   {
+    "type": "feel",
+    "en": "You'll be fine.",
+    "options": [
+     "Encouragement: I believe you'll be okay",
+     "An order to behave well",
+     "You are already fine"
+    ],
+    "answer": 0,
+    "why": "will = the speaker's belief. Very common for comforting someone."
+   },
+   {
+    "type": "build",
+    "q": "Promise to send the file within the hour.",
+    "words": [
+     "I'll",
+     "send",
+     "you",
+     "the",
+     "file",
+     "within",
+     "the",
+     "hour"
+    ],
+    "answer": "I'll send you the file within the hour.",
+    "why": "A promise made right then."
+   }
+  ]
+ },
+ {
+  "id": "s2-03",
+  "title": "The present for future events",
+  "th": "A future so fixed in the calendar it feels present",
+  "core": "**When the future is locked in, we talk about it in the present.** Fixed timetables use the present simple. Arrangements we've made use the present continuous. It's like **opening the calendar and reading it out**.",
+  "scene": {
+   "where": "Fon is on the phone with Nick about their trip to Chiang Mai.",
+   "lines": [
+    {
+     "who": "Fon",
+     "en": "What time does our flight [leave]?"
+    },
+    {
+     "who": "Nick",
+     "en": "It [leaves] at 7:40, so we need to be there by six."
+    },
+    {
+     "who": "Fon",
+     "en": "Ugh, early. Are you [doing] anything tonight?"
+    },
+    {
+     "who": "Nick",
+     "en": "I['m having] dinner with my cousins, but I['m leaving] early."
+    }
+   ]
+  },
+  "picture": {
+   "diagram": {
+    "type": "timeline",
+    "axis": {
+     "left": "past",
+     "right": "future",
+     "now": "now"
+    },
+    "items": [
+     {
+      "k": "repeat",
+      "from": -0.9,
+      "to": 0.9,
+      "n": 8,
+      "label": "flights leave at 7:40",
+      "tone": "muted",
+      "row": 0,
+      "at": 0
+     },
+     {
+      "k": "point",
+      "t": 0.5,
+      "label": "it leaves at 7:40",
+      "row": 0,
+      "at": 1
+     },
+     {
+      "k": "point",
+      "t": -0.5,
+      "label": "arranged",
+      "tone": "ink",
+      "row": 1,
+      "at": 2
+     },
+     {
+      "k": "point",
+      "t": 0.25,
+      "label": "I'm having dinner",
+      "row": 1,
+      "at": 3
+     }
+    ]
+   },
+   "steps": [
+    "A flight schedule is a fixed system. It doesn't depend on anyone's mood. We see it like a regular fact about the world.",
+    "So you can talk about tomorrow's flight in the present simple: [leaves]. It's already in the timetable.",
+    "Dinner is an arrangement between people. They talked and booked a table. That happened in the past.",
+    "So we say [I'm having]. The plan is already in motion and in our calendar. It just hasn't arrived yet."
+   ]
+  },
+  "contrast": [
+   {
+    "a": "The class [starts] at nine.",
+    "af": "**The school timetable.** It's a system. Same every time.",
+    "b": "I['m starting] a new class on Monday.",
+    "bf": "**A personal plan that's arranged.** I've signed up."
+   },
+   {
+    "a": "I['m meeting] Tom at six.",
+    "af": "**We've arranged it.** Tom knows too.",
+    "b": "I['m going to] meet Tom.",
+    "bf": "**I intend to.** Maybe I haven't told Tom yet."
+   },
+   {
+    "a": "I['m seeing] the dentist tomorrow.",
+    "af": "**I have a dentist appointment.** It's booked.",
+    "b": "I['ll] see the dentist tomorrow.",
+    "bf": "**Just decided**, or a promise. Nothing booked yet."
+   }
+  ],
+  "notice": {
+   "examples": [
+    {
+     "en": "The concert [starts] at eight."
+    },
+    {
+     "en": "My contract [ends] in March."
+    },
+    {
+     "en": "We['re flying] to Seoul next Friday."
+    },
+    {
+     "en": "What are you [doing] this weekend?"
+    },
+    {
+     "en": "She['s not coming] to the party."
+    }
+   ],
+   "form": [
+    {
+     "label": "timetable / system",
+     "pattern": "the train [leaves] · the store [opens]"
+    },
+    {
+     "label": "people's arrangements",
+     "pattern": "I['m meeting] · we['re flying] + future time"
+    },
+    {
+     "label": "needs a time word",
+     "pattern": "tomorrow · at six · next week · on Friday"
+    }
+   ],
+   "tip": "The present works because, to a native speaker, these things are 'already settled'. There's no doubt left, so no future word is needed."
+  },
+  "traps": [
+   {
+    "wrong": "I'm meeting Tom.",
+    "right": "I['m meeting] Tom [tomorrow].",
+    "why": "Without a time word or context, people will think you're meeting him right now."
+   },
+   {
+    "wrong": "It's going to rain tomorrow, so I stay home.",
+    "right": "It's going to rain, so I['ll] stay home.",
+    "why": "The present simple for the future is for timetables, not for our own decisions."
+   },
+   {
+    "wrong": "Tomorrow I go to the dentist.",
+    "right": "Tomorrow I['m going] to the dentist.",
+    "why": "The present simple is for system timetables. For a personal appointment, the present continuous sounds more natural."
+   }
+  ],
+  "practice": [
+   {
+    "type": "choose",
+    "q": "Tell someone the time of tonight's last train.",
+    "options": [
+     "The last train is going to leave at 11:50.",
+     "The last train leaves at 11:50.",
+     "The last train will leaving at 11:50."
+    ],
+    "answer": 1,
+    "why": "A timetable uses the present simple."
+   },
+   {
+    "type": "feel",
+    "en": "I'm having lunch with Joy on Thursday.",
+    "options": [
+     "I plan to invite Joy",
+     "I've already arranged lunch with Joy",
+     "I have lunch with Joy every Thursday"
+    ],
+    "answer": 1,
+    "why": "Present continuous + a future time = an arrangement."
+   },
+   {
+    "type": "build",
+    "q": "Ask what time the movie starts.",
+    "words": [
+     "what",
+     "time",
+     "does",
+     "the",
+     "movie",
+     "start"
+    ],
+    "answer": "What time does the movie start?",
+    "why": "Asking about a fixed schedule."
+   },
+   {
+    "type": "choose",
+    "q": "Tell a friend you're moving this Saturday (you've already hired a moving truck).",
+    "options": [
+     "I'm moving on Saturday.",
+     "I move on Saturday.",
+     "I'll move on Saturday."
+    ],
+    "answer": 0,
+    "why": "A plan that's already arranged."
+   },
+   {
+    "type": "feel",
+    "en": "The sale ends on Sunday.",
+    "options": [
+     "A guess that it will probably end on Sunday",
+     "There's a sale every Sunday",
+     "It's officially set to end on Sunday"
+    ],
+    "answer": 2,
+    "why": "A fixed schedule uses the present simple."
+   },
+   {
+    "type": "choose",
+    "q": "Ask a friend if they have plans tonight.",
+    "options": [
+     "What do you do tonight?",
+     "What will you do tonight?",
+     "What are you doing tonight?"
+    ],
+    "answer": 2,
+    "why": "Asking about arrangements: present continuous."
+   },
+   {
+    "type": "build",
+    "q": "Say you're flying to Phuket tomorrow.",
+    "words": [
+     "we're",
+     "flying",
+     "to",
+     "Phuket",
+     "tomorrow"
+    ],
+    "answer": "We're flying to Phuket tomorrow.",
+    "why": "The tickets are booked. It's an arrangement."
+   }
+  ]
+ },
+ {
+  "id": "s2-04",
+  "title": "The future continuous",
+  "th": "Zoom the camera into the middle of a future event",
+  "core": "**will be + -ing = jump to a point in the future and see what you'll 'be doing' then.** It also gently describes things that will happen **in the normal course of events**, without sounding like a plan or a request.",
+  "scene": {
+   "where": "Pim and Leo are setting up a work call on Zoom.",
+   "lines": [
+    {
+     "who": "Leo",
+     "en": "Can I call you at three tomorrow?"
+    },
+    {
+     "who": "Pim",
+     "en": "At three I['ll be sitting] in a client meeting."
+    },
+    {
+     "who": "Leo",
+     "en": "How about five?"
+    },
+    {
+     "who": "Pim",
+     "en": "Five's fine. I['ll be driving] home, but I can talk."
+    },
+    {
+     "who": "Leo",
+     "en": "Great. Will you [be using] the slides from last week?"
+    }
+   ]
+  },
+  "picture": {
+   "diagram": {
+    "type": "timeline",
+    "axis": {
+     "left": "past",
+     "right": "future",
+     "now": "now"
+    },
+    "items": [
+     {
+      "k": "ref",
+      "t": 0.4,
+      "label": "3 p.m. tomorrow",
+      "at": 0
+     },
+     {
+      "k": "span",
+      "from": 0.25,
+      "to": 0.6,
+      "label": "be sitting in a meeting",
+      "row": 0,
+      "at": 1
+     },
+     {
+      "k": "ref",
+      "t": 0.75,
+      "label": "5 p.m.",
+      "at": 2
+     },
+     {
+      "k": "span",
+      "from": 0.65,
+      "to": 0.9,
+      "label": "be driving home",
+      "tone": "ink",
+      "row": 1,
+      "at": 2
+     }
+    ]
+   },
+   "steps": [
+    "First, put a pin in the future: 3 p.m. tomorrow.",
+    "At that pin, Pim is in the middle of a meeting. It starts before three and isn't over yet. Same picture as the present continuous, just with the camera moved to the future.",
+    "Five o'clock is the same. She'll be in the middle of driving. The wavy line covers the pin.",
+    "Asking [Will you be using]...? sounds softer than Will you use...? You're asking about something that will happen anyway, not pushing for a decision."
+   ]
+  },
+  "contrast": [
+   {
+    "a": "At 8 tonight I['ll watch] the game.",
+    "af": "**A decision or plan** to start watching at eight.",
+    "b": "At 8 tonight I['ll be watching] the game.",
+    "bf": "**At eight I'll be in the middle of watching.** The game started earlier."
+   },
+   {
+    "a": "Will you [come] to the party?",
+    "af": "**Sounds like an invitation or request.** You have to say yes or no.",
+    "b": "Will you [be coming] to the party?",
+    "bf": "**Just asking for information.** No pressure.",
+    "tip": "To ask about plans politely, use will be + -ing."
+   },
+   {
+    "a": "I['ll be passing] the post office.",
+    "af": "**I'll go past it anyway** on my way. I'm not going there just for this.",
+    "b": "I['ll go] to the post office.",
+    "bf": "**I intend to go.** It's a decision."
+   }
+  ],
+  "notice": {
+   "examples": [
+    {
+     "en": "This time next week, I['ll be lying] on a beach."
+    },
+    {
+     "en": "Don't call at seven. We['ll be having] dinner."
+    },
+    {
+     "en": "I['ll be working] from home all week."
+    },
+    {
+     "en": "Will you [be needing] the car tomorrow?"
+    },
+    {
+     "en": "The plane [will be landing] in about 20 minutes."
+    }
+   ],
+   "form": [
+    {
+     "label": "will = future",
+     "pattern": "[will] + be"
+    },
+    {
+     "label": "be + -ing = in the middle",
+     "pattern": "will [be] work[ing]"
+    },
+    {
+     "label": "time pin",
+     "pattern": "at 3 tomorrow · this time next week · when you arrive"
+    }
+   ],
+   "tip": "Just remember: continuous means being in the middle of something. The word in front sets the time: am = now, was = past, will be = future. You can put them together yourself."
+  },
+  "traps": [
+   {
+    "wrong": "Tomorrow at 3 I will working.",
+    "right": "Tomorrow at 3 I['ll be working].",
+    "why": "You need 'be' after will, because -ing always needs be."
+   },
+   {
+    "wrong": "When you will arrive, I'll be cooking.",
+    "right": "When you [arrive], I'll be cooking.",
+    "why": "After when, use the present simple even for the future. One will is enough."
+   },
+   {
+    "wrong": "At 9 I'll be knowing the results.",
+    "right": "At 9 I['ll know] the results.",
+    "why": "know is a state. It doesn't take the -ing form."
+   }
+  ],
+  "practice": [
+   {
+    "type": "choose",
+    "q": "Say that at 10 tomorrow you'll be in the middle of your exam, so don't message you.",
+    "options": [
+     "At 10 I'll take my exam.",
+     "At 10 I'll be taking my exam.",
+     "At 10 I take my exam."
+    ],
+    "answer": 1,
+    "why": "In the middle of an event at a future time pin."
+   },
+   {
+    "type": "feel",
+    "en": "Will you be joining us for lunch?",
+    "options": [
+     "A polite question: are you planning to come?",
+     "An order to come to lunch",
+     "A complaint that you never come"
+    ],
+    "answer": 0,
+    "why": "will be + -ing sounds soft. It asks about plans."
+   },
+   {
+    "type": "build",
+    "q": "Say that at seven you'll be in the middle of dinner.",
+    "words": [
+     "we'll",
+     "be",
+     "having",
+     "dinner",
+     "at",
+     "seven"
+    ],
+    "answer": "We'll be having dinner at seven.",
+    "why": "A picture of being mid-action in the future."
+   },
+   {
+    "type": "feel",
+    "en": "I'll be seeing Ben tomorrow, so I can give it to him.",
+    "options": [
+     "I'm going to see Ben just to give it to him",
+     "I'll see Ben anyway, so I can pass it on",
+     "I'm not sure I'll see him"
+    ],
+    "answer": 1,
+    "why": "Something that will happen anyway, not a special plan."
+   },
+   {
+    "type": "choose",
+    "q": "Tell a friend that this time next year you'll be studying in London.",
+    "options": [
+     "This time next year I'll be studying in London.",
+     "This time next year I study in London.",
+     "This time next year I'll study in London."
+    ],
+    "answer": 0,
+    "why": "A picture of yourself in the middle of studying at that time."
+   },
+   {
+    "type": "choose",
+    "q": "Politely ask your boss if they'll need the meeting room tomorrow.",
+    "options": [
+     "Do you use the meeting room tomorrow?",
+     "Will you use the meeting room tomorrow?",
+     "Will you be using the meeting room tomorrow?"
+    ],
+    "answer": 2,
+    "why": "This form asks about plans without sounding like a request or pressure."
+   },
+   {
+    "type": "feel",
+    "en": "Don't come at nine. I'll be sleeping.",
+    "options": [
+     "I'll go to bed at nine",
+     "At nine I'll still be asleep",
+     "I'll sleep all day"
+    ],
+    "answer": 1,
+    "why": "At nine, you'll be in the middle of sleeping."
+   }
+  ]
+ },
+ {
+  "id": "s2-05",
+  "title": "The future perfect",
+  "th": "Stand in the future and look back at what's done",
+  "core": "**will have + V3 = stand at a pin in the future, turn around, and see that the thing is already finished.** It's the present perfect with your standing point moved forward.",
+  "scene": {
+   "where": "The team is rushing to finish work for a client deadline on Friday.",
+   "lines": [
+    {
+     "who": "Boss",
+     "en": "Will the report be ready by Friday?"
+    },
+    {
+     "who": "Kim",
+     "en": "Yes. We['ll have finished] the draft by Wednesday."
+    },
+    {
+     "who": "Boss",
+     "en": "And the numbers?"
+    },
+    {
+     "who": "Kim",
+     "en": "Tony [will have checked] them all by then."
+    },
+    {
+     "who": "Boss",
+     "en": "Good. By the end of this, you['ll have earned] a long weekend.",
+     "th": "= you will deserve a long weekend"
+    }
+   ]
+  },
+  "picture": {
+   "diagram": {
+    "type": "timeline",
+    "axis": {
+     "left": "past",
+     "right": "future",
+     "now": "now"
+    },
+    "items": [
+     {
+      "k": "ref",
+      "t": 0.6,
+      "label": "by Wednesday",
+      "at": 0
+     },
+     {
+      "k": "span",
+      "from": 0,
+      "to": 0.4,
+      "label": "writing the draft",
+      "tone": "muted",
+      "row": 1,
+      "at": 1
+     },
+     {
+      "k": "point",
+      "t": 0.4,
+      "label": "finished",
+      "row": 1,
+      "at": 1
+     },
+     {
+      "k": "arrow",
+      "from": 0.4,
+      "to": 0.6,
+      "label": "done, result in hand",
+      "tone": "ink",
+      "row": 0,
+      "at": 2
+     },
+     {
+      "k": "point",
+      "t": 0.3,
+      "label": "checked the numbers",
+      "row": 2,
+      "at": 3
+     }
+    ]
+   },
+   "steps": [
+    "First, put a pin in the future: Wednesday. This is where we will stand.",
+    "Writing the draft starts now and ends before the pin. The exact day doesn't matter.",
+    "Stand on Wednesday and look back. The work is already done. That's [will have finished].",
+    "Same with Tony's numbers: at that pin, they're all checked. That's why 'by' goes with this form almost every time."
+   ]
+  },
+  "contrast": [
+   {
+    "a": "I['ll finish] it at 5.",
+    "af": "**I'll finish right at five.** It points to the moment it ends.",
+    "b": "I['ll have finished] it by 5.",
+    "bf": "**By five it will be done.** Maybe even earlier."
+   },
+   {
+    "a": "At 9 I['ll be eating].",
+    "af": "**At nine I'll be in the middle of eating.**",
+    "b": "At 9 I['ll have eaten].",
+    "bf": "**At nine I'll be done eating.** Already full.",
+    "tip": "be + -ing = inside the action. have + V3 = looking back at it finished."
+   },
+   {
+    "a": "In June I['ll have worked] here for ten years.",
+    "af": "**Stand in June and count back.** Ten full years.",
+    "b": "In June I['ll work] here.",
+    "bf": "**In June I'll start or work here.** No counting of time."
+   }
+  ],
+  "notice": {
+   "examples": [
+    {
+     "en": "By the time you get here, the movie [will have started]."
+    },
+    {
+     "en": "We['ll have paid] off the condo by 2030.",
+     "th": "pay off = pay all of it back"
+    },
+    {
+     "en": "Next month, they['ll have been] married for 20 years."
+    },
+    {
+     "en": "Don't worry, she['ll have forgotten] about it by Monday."
+    },
+    {
+     "en": "[Will] you [have finished] by noon?"
+    }
+   ],
+   "form": [
+    {
+     "label": "will = future viewpoint",
+     "pattern": "[will] + have + V3"
+    },
+    {
+     "label": "have + V3 = done, look back",
+     "pattern": "will [have finished] · will [have gone]"
+    },
+    {
+     "label": "time pin",
+     "pattern": "by Friday · by then · by the time + present simple"
+    }
+   ],
+   "tip": "have + V3 means 'holding a finished result in your hand'. Put will in front, and you're holding that result at a point in the future."
+  },
+  "traps": [
+   {
+    "wrong": "By Friday I will finished.",
+    "right": "By Friday I['ll have finished].",
+    "why": "You need 'have' between will and V3."
+   },
+   {
+    "wrong": "By the time you will arrive, I'll have left.",
+    "right": "By the time you [arrive], I'll have left.",
+    "why": "After by the time / when, use the present simple even for the future."
+   },
+   {
+    "wrong": "I'll have finished it until Friday.",
+    "right": "I'll have finished it [by] Friday.",
+    "why": "until = keep going up to that time. by = no later than that time. Thai uses one word for both, so people mix them up a lot."
+   }
+  ],
+  "practice": [
+   {
+    "type": "choose",
+    "q": "Say that by the time your friend gets to the restaurant, you'll be done eating.",
+    "options": [
+     "By the time you come, I'll eat.",
+     "By the time you come, I'll have eaten.",
+     "By the time you come, I'll be eating."
+    ],
+    "answer": 1,
+    "why": "Stand at the moment your friend arrives and look back: eating is over."
+   },
+   {
+    "type": "feel",
+    "en": "I'll have read the book by Monday.",
+    "options": [
+     "I'll start reading on Monday",
+     "By Monday I'll be done reading it",
+     "On Monday I'll be in the middle of reading"
+    ],
+    "answer": 1,
+    "why": "will have + V3 = finished at that pin."
+   },
+   {
+    "type": "build",
+    "q": "Say that by December you'll have saved enough money.",
+    "words": [
+     "we'll",
+     "have",
+     "saved",
+     "enough",
+     "by",
+     "December"
+    ],
+    "answer": "We'll have saved enough by December.",
+    "why": "A result you hold at a future pin."
+   },
+   {
+    "type": "choose",
+    "q": "At the end of this month, you'll have worked here for five full years.",
+    "options": [
+     "I'll have worked here for five years.",
+     "I'll work here for five years.",
+     "I'm working here for five years."
+    ],
+    "answer": 0,
+    "why": "Stand at the end of the month and count back."
+   },
+   {
+    "type": "feel",
+    "en": "They'll be landing at six.",
+    "q": "Compared with They'll have landed by six, what picture does this give?",
+    "options": [
+     "At six the landing is over",
+     "At six they'll be in the middle of landing",
+     "They won't land"
+    ],
+    "answer": 1,
+    "why": "be + -ing = in the middle of it, not looking back."
+   },
+   {
+    "type": "choose",
+    "q": "Comfort a friend: by next week everyone will have forgotten this embarrassing moment.",
+    "options": [
+     "Everyone forgets by next week.",
+     "Everyone will be forgetting by next week.",
+     "Everyone will have forgotten by next week."
+    ],
+    "answer": 2,
+    "why": "Stand at next week and see that it's already forgotten."
+   },
+   {
+    "type": "build",
+    "q": "Say that by the time they wake up, you'll already be gone.",
+    "words": [
+     "by",
+     "the",
+     "time",
+     "you",
+     "wake",
+     "up",
+     "I'll",
+     "have",
+     "left"
+    ],
+    "answer": "By the time you wake up, I'll have left.",
+    "why": "After by the time, use the present simple. The finished result uses will have."
+   }
+  ]
+ },
+ {
+  "id": "s2-06",
+  "title": "The future in the past",
+  "th": "Go back to a past moment and look forward from there",
+  "core": "**Take any future form and move it one step into the past, and you get the future seen from the past.** will → would, am going to → was going to, am meeting → was meeting. We use it to say 'back then I thought I would...', and **often it didn't happen**.",
+  "scene": {
+   "where": "Ice tells Pam what happened yesterday.",
+   "lines": [
+    {
+     "who": "Pam",
+     "en": "I thought you [were going to] the gym yesterday."
+    },
+    {
+     "who": "Ice",
+     "en": "I [was going to] go, but it rained."
+    },
+    {
+     "who": "Pam",
+     "en": "And you [were meeting] Dan after that, right?"
+    },
+    {
+     "who": "Ice",
+     "en": "Yeah, but he cancelled. He said he [would] call me today."
+    },
+    {
+     "who": "Pam",
+     "en": "Has he?"
+    },
+    {
+     "who": "Ice",
+     "en": "Nope. I knew he [wouldn't]."
+    }
+   ]
+  },
+  "picture": {
+   "diagram": {
+    "type": "timeline",
+    "axis": {
+     "left": "past",
+     "right": "future",
+     "now": "now"
+    },
+    "items": [
+     {
+      "k": "ref",
+      "t": -0.6,
+      "label": "yesterday morning",
+      "at": 0
+     },
+     {
+      "k": "arrow",
+      "from": -0.6,
+      "to": -0.3,
+      "label": "was going to go",
+      "row": 0,
+      "at": 1
+     },
+     {
+      "k": "point",
+      "t": -0.3,
+      "label": "gym (didn't go)",
+      "tone": "muted",
+      "row": 0,
+      "at": 2
+     },
+     {
+      "k": "arrow",
+      "from": -0.6,
+      "to": 0.1,
+      "label": "said he would call",
+      "tone": "ink",
+      "row": 1,
+      "at": 3
+     }
+    ]
+   },
+   "steps": [
+    "Go back and stand at yesterday morning. That was Ice's 'now' at the time.",
+    "From there, she looked ahead to the gym. It's going to, moved back one step: [was going to].",
+    "But it rained, so she didn't go. That's why this form often means 'I meant to, but I didn't'.",
+    "Yesterday Dan said 'I will call'. When Ice retells it, will moves back to [would]. The arrow points to today, and it still hasn't happened."
+   ]
+  },
+  "contrast": [
+   {
+    "a": "I['m going to] call you.",
+    "af": "**I plan to call.** There's still a chance.",
+    "b": "I [was going to] call you.",
+    "bf": "**I meant to, but I didn't.** Often followed by but."
+   },
+   {
+    "a": "He says he['ll] help.",
+    "af": "**Right now he says he'll help.**",
+    "b": "He said he['d] help.",
+    "bf": "**He said in the past he'd help.** Seen from the past. Maybe he still hasn't.",
+    "tip": "said + would is very common when you remind someone of a promise."
+   },
+   {
+    "a": "I [was meeting] Ann at six.",
+    "af": "**I had a plan to meet Ann** (telling it later).",
+    "b": "I [met] Ann at six.",
+    "bf": "**I really did meet Ann** at six."
+   }
+  ],
+  "notice": {
+   "examples": [
+    {
+     "en": "We [were going to] eat out, but we were too tired.",
+     "th": "eat out = eat at a restaurant"
+    },
+    {
+     "en": "I knew this [would] happen."
+    },
+    {
+     "en": "She promised she['d] be on time."
+    },
+    {
+     "en": "I [was about to] leave when you called."
+    },
+    {
+     "en": "They [were flying] out the next morning, so they slept early.",
+     "th": "fly out = leave by plane"
+    }
+   ],
+   "form": [
+    {
+     "label": "will → would",
+     "pattern": "he said he [would] call"
+    },
+    {
+     "label": "am going to → was going to",
+     "pattern": "I [was going to] go, but..."
+    },
+    {
+     "label": "am meeting → was meeting",
+     "pattern": "I [was meeting] her the next day"
+    }
+   ],
+   "tip": "No need to learn three formulas. Take a future form you already know and move its first helper verb one step into the past. The whole picture moves back with it."
+  },
+  "traps": [
+   {
+    "wrong": "He said he will call me yesterday.",
+    "right": "He said he['d] call me.",
+    "why": "When you report what someone said before, change will to would. Thai speakers often keep will, because Thai verbs don't change."
+   },
+   {
+    "wrong": "I was go to call you.",
+    "right": "I [was going to] call you.",
+    "why": "You need the full form: was + going to + verb."
+   },
+   {
+    "wrong": "I was going to call you, and I called.",
+    "right": "I was going to call you, [but] I forgot.",
+    "why": "This form is usually for things that didn't happen. If you really did it, just say I called you."
+   }
+  ],
+  "practice": [
+   {
+    "type": "choose",
+    "q": "Tell a friend you meant to text them but forgot.",
+    "options": [
+     "I'm going to text you, but I forgot.",
+     "I was going to text you, but I forgot.",
+     "I'll text you, but I forgot."
+    ],
+    "answer": 1,
+    "why": "A future seen from the past that didn't happen."
+   },
+   {
+    "type": "feel",
+    "en": "You said you'd be here by eight.",
+    "options": [
+     "A reminder: you said you'd arrive by eight",
+     "Asking what time you'll come",
+     "Praising you for being on time"
+    ],
+    "answer": 0,
+    "why": "said + would = a promise in the past, often used as a reminder."
+   },
+   {
+    "type": "build",
+    "q": "Say you already knew they would like it.",
+    "words": [
+     "I",
+     "knew",
+     "you'd",
+     "like",
+     "it"
+    ],
+    "answer": "I knew you'd like it.",
+    "why": "will moves back to would, because you're looking from a moment in the past."
+   },
+   {
+    "type": "choose",
+    "q": "Say you were just about to go to bed when the power went out.",
+    "options": [
+     "I'm about to go to bed when the power went out.",
+     "I was about to go to bed when the power went out.",
+     "I will go to bed when the power went out."
+    ],
+    "answer": 1,
+    "why": "was about to = something a few seconds away, seen from the past."
+   },
+   {
+    "type": "feel",
+    "en": "We were getting married in June, but we postponed it.",
+    "options": [
+     "We got married in June",
+     "We get married every June",
+     "We had set a June wedding date, but moved it"
+    ],
+    "answer": 2,
+    "why": "Past continuous = an arrangement, seen from the past."
+   },
+   {
+    "type": "choose",
+    "q": "Say your friend promised she wouldn't tell anyone.",
+    "options": [
+     "She promised she won't tell anyone.",
+     "She promised she wouldn't tell anyone.",
+     "She promised she doesn't tell anyone."
+    ],
+    "answer": 1,
+    "why": "A past promise: will moves back to would."
+   },
+   {
+    "type": "build",
+    "q": "Say you meant to call but got busy.",
+    "words": [
+     "I",
+     "was",
+     "going",
+     "to",
+     "call",
+     "but",
+     "I",
+     "got",
+     "busy"
+    ],
+    "answer": "I was going to call, but I got busy.",
+    "why": "A past plan you didn't carry out."
+   }
+  ]
+ },
+ {
+  "id": "s2-07",
+  "title": "Future overview",
+  "th": "Pick a future form by how 'fixed' it feels in your head",
+  "core": "**English has no single future form.** Native speakers choose with one question: **how fixed is this future, and where are its roots?** Just in my head, in a plan, in an arrangement, or in a timetable?",
+  "scene": {
+   "where": "Two coworkers chat on Friday evening before going home.",
+   "lines": [
+    {
+     "who": "Nat",
+     "en": "My bus [leaves] at 6:15, so I can't stay long."
+    },
+    {
+     "who": "Sue",
+     "en": "Are you [doing] anything fun this weekend?"
+    },
+    {
+     "who": "Nat",
+     "en": "I['m going to] paint my bedroom. Finally."
+    },
+    {
+     "who": "Sue",
+     "en": "Oh, I have extra brushes. I['ll] bring them over.",
+     "th": "bring them over = bring them to your place"
+    },
+    {
+     "who": "Nat",
+     "en": "Thanks. I bet I['ll] get paint everywhere.",
+     "th": "I bet = I'm pretty sure"
+    }
+   ]
+  },
+  "picture": {
+   "diagram": {
+    "type": "scale",
+    "left": "thought of now",
+    "right": "locked in",
+    "title": "How fixed is this future?",
+    "items": [
+     {
+      "v": 0.08,
+      "label": "I'll bring them",
+      "note": "decided now",
+      "at": 0
+     },
+     {
+      "v": 0.25,
+      "label": "I'll get paint...",
+      "note": "guess / belief",
+      "at": 0
+     },
+     {
+      "v": 0.5,
+      "label": "I'm going to paint",
+      "note": "already intended",
+      "at": 1
+     },
+     {
+      "v": 0.72,
+      "label": "I'm meeting Sue",
+      "note": "arranged with people",
+      "at": 2
+     },
+     {
+      "v": 0.92,
+      "label": "my bus leaves",
+      "note": "fixed timetable",
+      "at": 3
+     }
+    ]
+   },
+   "steps": [
+    "On the far left is a future born in your head as you speak: a quick decision or a guess. Use [will].",
+    "Next is an intention you had before, or something you can see coming. Use [going to].",
+    "An arrangement with other people uses the present continuous, as if it's already in motion.",
+    "On the far right is a system timetable that doesn't depend on anyone. Just use the present simple.",
+    "will be + -ing and will have + V3 move the camera to a pin in the future, to see what you'll be doing then, or what will be done."
+   ]
+  },
+  "contrast": [
+   {
+    "a": "I['ll] help you move.",
+    "af": "**Just offered.** Decided on hearing it.",
+    "b": "I['m helping] you move on Sunday.",
+    "bf": "**Already agreed.** It's in the schedule."
+   },
+   {
+    "a": "It['ll] be a tough year.",
+    "af": "**A personal opinion**, looking at the big picture.",
+    "b": "It['s going to] be a tough year.",
+    "bf": "**I can already see signs**, like sales dropping since January."
+   },
+   {
+    "a": "At noon I['ll be presenting].",
+    "af": "**At noon I'll be in the middle of presenting.**",
+    "b": "By noon I['ll have presented].",
+    "bf": "**By noon the presentation will be over.** What a relief."
+   }
+  ],
+  "notice": {
+   "examples": [
+    {
+     "en": "The webinar [starts] at 2 p.m. Bangkok time."
+    },
+    {
+     "en": "We['re having] a team lunch on Friday."
+    },
+    {
+     "en": "I['m going to] ask for a raise."
+    },
+    {
+     "en": "Hang on, I['ll] check.",
+     "th": "hang on = wait a moment"
+    },
+    {
+     "en": "This time tomorrow, I['ll be flying] over India."
+    }
+   ],
+   "form": [
+    {
+     "label": "in my head, now",
+     "pattern": "[will] + verb"
+    },
+    {
+     "label": "intention / evidence",
+     "pattern": "am/is/are [going to] + verb"
+    },
+    {
+     "label": "arrangement / timetable",
+     "pattern": "I['m meeting] · it [leaves]"
+    },
+    {
+     "label": "standing in the future",
+     "pattern": "will [be] + -ing · will [have] + V3"
+    }
+   ],
+   "tip": "If you're not sure, ask yourself: 'When was this decided, and who locked it in?' The answer picks the form for you. Often more than one form works. The feeling is just a little different."
+  },
+  "traps": [
+   {
+    "wrong": "Tomorrow I go shopping with Ann.",
+    "right": "Tomorrow I['m going] shopping with Ann.",
+    "why": "Personal plans don't use the present simple. Thai verbs don't change, so this mistake is very common."
+   },
+   {
+    "wrong": "Look at the traffic. We'll be late.",
+    "right": "Look at the traffic. We['re going to] be late.",
+    "why": "Not exactly wrong, but with evidence in front of you, going to sounds more natural."
+   },
+   {
+    "wrong": "I'm calling you when I'll get home.",
+    "right": "I['ll] call you when I [get] home.",
+    "why": "After when, use the present simple. A promise uses will."
+   }
+  ],
+  "practice": [
+   {
+    "type": "choose",
+    "q": "The shop closes at 9 every day. Tell a friend what time it closes tonight.",
+    "options": [
+     "It's going to close at 9.",
+     "It closes at 9.",
+     "It'll be closing at 9."
+    ],
+    "answer": 1,
+    "why": "The shop's timetable uses the present simple."
+   },
+   {
+    "type": "feel",
+    "en": "I'm going to tell her the truth.",
+    "options": [
+     "I just thought of it now",
+     "I've already made up my mind",
+     "I already told her"
+    ],
+    "answer": 1,
+    "why": "going to = an intention you had before."
+   },
+   {
+    "type": "choose",
+    "q": "The lights in the room go out. You say you'll go and check the breaker.",
+    "options": [
+     "I'll check the breaker.",
+     "I check the breaker.",
+     "I'm checking the breaker tomorrow."
+    ],
+    "answer": 0,
+    "why": "A quick decision uses will."
+   },
+   {
+    "type": "feel",
+    "en": "We're meeting the investors on Tuesday.",
+    "options": [
+     "We'd like to meet investors someday",
+     "We have a meeting with investors set for Tuesday",
+     "We meet investors every Tuesday"
+    ],
+    "answer": 1,
+    "why": "Present continuous + a future time = an arrangement."
+   },
+   {
+    "type": "build",
+    "q": "Say that this time tomorrow you'll be in the middle of an exam.",
+    "words": [
+     "this",
+     "time",
+     "tomorrow",
+     "I'll",
+     "be",
+     "taking",
+     "an",
+     "exam"
+    ],
+    "answer": "This time tomorrow, I'll be taking an exam.",
+    "why": "Stand at a future pin, in the middle of the action."
+   },
+   {
+    "type": "choose",
+    "q": "By the end of the week, the team will be done moving the system.",
+    "options": [
+     "The team will have moved the system by Friday.",
+     "The team moves the system by Friday.",
+     "The team will be moving the system by Friday."
+    ],
+    "answer": 0,
+    "why": "by + looking back at something finished."
+   },
+   {
+    "type": "build",
+    "q": "Point at the sky and say snow is coming.",
+    "words": [
+     "look",
+     "at",
+     "the",
+     "sky",
+     "it's",
+     "going",
+     "to",
+     "snow"
+    ],
+    "answer": "Look at the sky, it's going to snow.",
+    "why": "There's evidence right in front of you."
+   }
+  ]
+ },
+ {
+  "id": "s2-08",
+  "title": "Conditional sentences",
+  "th": "The further from reality, the further back the verb goes",
+  "core": "**In an if sentence, a past form doesn't mean 'past'. It means 'distant from reality'.** Always true: present. Really possible: present + will. Just imagining: past + would. A past you can't change: had + V3 + would have.",
+  "scene": {
+   "where": "Joe and May talk about the lottery while waiting for coffee.",
+   "lines": [
+    {
+     "who": "May",
+     "en": "If you [heat] ice, it melts. If I [drink] coffee after four, I can't sleep."
+    },
+    {
+     "who": "Joe",
+     "en": "Ha. If it [rains] later, I['ll] just work from here."
+    },
+    {
+     "who": "May",
+     "en": "If I [won] the lottery, I['d] quit tomorrow."
+    },
+    {
+     "who": "Joe",
+     "en": "If you['d bought] a ticket, you [might have] won last week."
+    },
+    {
+     "who": "May",
+     "en": "Don't remind me."
+    }
+   ]
+  },
+  "picture": {
+   "diagram": {
+    "type": "scale",
+    "left": "reality",
+    "right": "furthest from reality",
+    "title": "Distance from the real world",
+    "items": [
+     {
+      "v": 0.05,
+      "label": "If you heat ice, it melts",
+      "note": "always true",
+      "at": 0
+     },
+     {
+      "v": 0.3,
+      "label": "If it rains, I'll...",
+      "note": "really possible",
+      "at": 1
+     },
+     {
+      "v": 0.65,
+      "label": "If I won, I'd...",
+      "note": "just imagining",
+      "at": 2
+     },
+     {
+      "v": 0.95,
+      "label": "If I'd bought...",
+      "note": "a past you can't fix",
+      "at": 3
+     },
+     {
+      "v": 0.8,
+      "label": "If I'd studied, I'd be...",
+      "note": "unreal past, result now",
+      "at": 4
+     }
+    ]
+   },
+   "steps": [
+    "The far left is the real world, every time. Nothing to imagine. Present on both sides. This is called the zero conditional.",
+    "It might really rain. We're still in the real world, so it's present on the if side and [will] on the result side.",
+    "Winning the lottery is almost impossible. So we move the verbs back one step: [won] and [would]. The past form is a signal: 'this is just a dream'.",
+    "If it's in the past and didn't happen, move back one more step: [had bought] and [would have]. That's the furthest from reality.",
+    "You can mix them. An unreal past with a result that reaches now: If I['d studied] law, I['d be] rich now."
+   ]
+  },
+  "contrast": [
+   {
+    "a": "If I [have] time, I['ll] call you.",
+    "af": "**There's a real chance.** If I'm free, I'll call.",
+    "b": "If I [had] time, I['d] call you.",
+    "bf": "**I'm actually not free.** I'm just saying I would if I were.",
+    "tip": "had here isn't past. It's distance from reality."
+   },
+   {
+    "a": "If she [asks], I['ll] tell her.",
+    "af": "**She might really ask.** I'm ready.",
+    "b": "If she['d asked], I['d have told] her.",
+    "bf": "**She didn't ask**, so I didn't tell her. It's over."
+   },
+   {
+    "a": "If I [were] you, I['d] take it.",
+    "af": "**I can't be you, of course.** It's soft advice.",
+    "b": "If I [am] wrong, tell me.",
+    "bf": "**I might really be wrong.** I'm leaving that open."
+   }
+  ],
+  "notice": {
+   "examples": [
+    {
+     "en": "If you [press] this, the screen [turns] off."
+    },
+    {
+     "en": "If we [leave] now, we['ll] beat the traffic.",
+     "th": "beat the traffic = leave before the traffic gets bad"
+    },
+    {
+     "en": "If I [lived] closer, I['d] visit more often."
+    },
+    {
+     "en": "If I['d known], I [would have] come earlier."
+    },
+    {
+     "en": "If I hadn't missed the flight, I['d be] in Tokyo now."
+    }
+   ],
+   "form": [
+    {
+     "label": "always true",
+     "pattern": "If + present, [present]"
+    },
+    {
+     "label": "really possible",
+     "pattern": "If + present, [will] + verb"
+    },
+    {
+     "label": "imagining now",
+     "pattern": "If + [past], [would] + verb"
+    },
+    {
+     "label": "past that didn't happen",
+     "pattern": "If + [had] V3, [would have] + V3"
+    }
+   ],
+   "tip": "Each step away from reality moves the verb one step back: present → past → past perfect, and will → would → would have. Once you see this picture, you don't need to count types 0-1-2-3."
+  },
+  "traps": [
+   {
+    "wrong": "If it will rain, I'll stay home.",
+    "right": "If it [rains], I'll stay home.",
+    "why": "No will on the if side. The if side is the condition you imagine. will goes only on the result side."
+   },
+   {
+    "wrong": "If I would have money, I would buy it.",
+    "right": "If I [had] money, I['d] buy it.",
+    "why": "would goes on the result side. The if side uses the past to show distance."
+   },
+   {
+    "wrong": "If I knew yesterday, I would come.",
+    "right": "If I['d known] yesterday, I['d have come].",
+    "why": "A past event that didn't happen needs one more step back. Thai uses the same 'if... would' pattern for everything, so this mistake is common."
+   }
+  ],
+  "practice": [
+   {
+    "type": "choose",
+    "q": "Gently advise a friend to take this job.",
+    "options": [
+     "If I am you, I'll take it.",
+     "If I were you, I'd take it.",
+     "If I was you, I take it."
+    ],
+    "answer": 1,
+    "why": "You can't really be your friend, so use distance: were + would."
+   },
+   {
+    "type": "feel",
+    "en": "If I had a car, I'd drive you.",
+    "options": [
+     "I have a car, I'll drive you",
+     "I used to have a car",
+     "I don't have a car, so I can't drive you"
+    ],
+    "answer": 2,
+    "why": "A past form in an if sentence = not true now."
+   },
+   {
+    "type": "choose",
+    "q": "Say that if you're free tonight, you'll stop by (there's a real chance).",
+    "options": [
+     "If I'm free tonight, I'll stop by.",
+     "If I were free tonight, I'd stop by.",
+     "If I'll be free tonight, I stop by."
+    ],
+    "answer": 0,
+    "why": "Really possible: present + will."
+   },
+   {
+    "type": "feel",
+    "en": "If you'd told me, I would have helped.",
+    "options": [
+     "You told me, so I helped",
+     "You didn't tell me, so I didn't help",
+     "If you tell me, I'll help"
+    ],
+    "answer": 1,
+    "why": "had + V3 / would have = a past that didn't happen."
+   },
+   {
+    "type": "build",
+    "q": "Say that mixing red and yellow gives you orange.",
+    "words": [
+     "if",
+     "you",
+     "mix",
+     "red",
+     "and",
+     "yellow",
+     "you",
+     "get",
+     "orange"
+    ],
+    "answer": "If you mix red and yellow, you get orange.",
+    "why": "True every time: present on both sides."
+   },
+   {
+    "type": "choose",
+    "q": "You went to bed late last night, so you're very sleepy now. Talk about what isn't true.",
+    "options": [
+     "If I went to bed earlier, I won't be tired.",
+     "If I go to bed earlier, I'm not tired.",
+     "If I'd gone to bed earlier, I wouldn't be so tired."
+    ],
+    "answer": 2,
+    "why": "Unreal past (had gone) with a result now (wouldn't be)."
+   },
+   {
+    "type": "build",
+    "q": "Say that if you had known, you wouldn't have come.",
+    "words": [
+     "if",
+     "I'd",
+     "known",
+     "I",
+     "wouldn't",
+     "have",
+     "come"
+    ],
+    "answer": "If I'd known, I wouldn't have come.",
+    "why": "Two steps back, because it's a past you can't fix."
+   },
+   {
+    "type": "feel",
+    "en": "If I won the lottery, I'd buy an island.",
+    "options": [
+     "I'm sure I'll win",
+     "Just daydreaming. It almost can't happen.",
+     "I already won"
+    ],
+    "answer": 1,
+    "why": "past + would = imagining."
+   }
+  ]
+ },
+ {
+  "id": "s2-09",
+  "title": "Other conditional sentences",
+  "th": "Swap will/would for other modals to tune the result",
+  "core": "**The result side of an if sentence is a confidence dial.** You can replace will/would with might, could, should or can. unless means 'if not', and Had I known... is a formal if with the word order flipped.",
+  "scene": {
+   "where": "The team talks about a backup plan before a product launch.",
+   "lines": [
+    {
+     "who": "Lin",
+     "en": "If the supplier is late, we [might] miss the launch."
+    },
+    {
+     "who": "Ray",
+     "en": "If that happens, we [could] use the backup vendor."
+    },
+    {
+     "who": "Lin",
+     "en": "We won't make it [unless] they confirm by Monday.",
+     "th": "make it = be ready in time"
+    },
+    {
+     "who": "Ray",
+     "en": "[Had] we [known] earlier, we could have ordered more."
+    }
+   ]
+  },
+  "picture": {
+   "diagram": {
+    "type": "scale",
+    "left": "maybe",
+    "right": "certain",
+    "title": "Result side: how sure?",
+    "items": [
+     {
+      "v": 0.95,
+      "label": "we'll miss it",
+      "note": "sure",
+      "at": 0
+     },
+     {
+      "v": 0.7,
+      "label": "we should be fine",
+      "note": "probably",
+      "at": 1
+     },
+     {
+      "v": 0.5,
+      "label": "we could use...",
+      "note": "possible, an option",
+      "at": 2
+     },
+     {
+      "v": 0.3,
+      "label": "we might miss it",
+      "note": "maybe",
+      "at": 3
+     }
+    ]
+   },
+   "steps": [
+    "A normal if sentence uses [will] on the result side. You're sure the result will follow.",
+    "Change it to [should] and it means 'probably', as expected.",
+    "[could] says something is possible or doable. Use it to offer an option.",
+    "[might] lowers your confidence even more. It may or may not happen. The distance from reality works the same: could have / might have are for a past that didn't happen."
+   ]
+  },
+  "contrast": [
+   {
+    "a": "If we hurry, we['ll] catch it.",
+    "af": "**Sure we'll make it.**",
+    "b": "If we hurry, we [might] catch it.",
+    "bf": "**There's a chance.** We may or may not make it."
+   },
+   {
+    "a": "If you don't call, she'll worry.",
+    "af": "**If you don't call.** Plain and direct.",
+    "b": "[Unless] you call, she'll worry.",
+    "bf": "**Same meaning**, but stresses that calling is the only way.",
+    "tip": "unless already contains 'not'. Don't add another not."
+   },
+   {
+    "a": "If I had known, I would have said something.",
+    "af": "**Normal spoken English.**",
+    "b": "[Had] I [known], I would have said something.",
+    "bf": "**Formal, sounds like writing.** Drop if and move had to the front."
+   }
+  ],
+  "notice": {
+   "examples": [
+    {
+     "en": "If you're free later, you [could] join us."
+    },
+    {
+     "en": "If the pain gets worse, you [should] see a doctor."
+    },
+    {
+     "en": "If I had more time, I [might] learn the piano."
+    },
+    {
+     "en": "If she'd left earlier, she [could have] caught the train."
+    },
+    {
+     "en": "I won't go [unless] you come with me."
+    }
+   ],
+   "form": [
+    {
+     "label": "really possible result",
+     "pattern": "If + present, [might / could / should / can] + verb"
+    },
+    {
+     "label": "imagined result",
+     "pattern": "If + past, [could / might] + verb"
+    },
+    {
+     "label": "past that didn't happen",
+     "pattern": "If + had V3, [could have / might have] + V3"
+    },
+    {
+     "label": "if not / formal",
+     "pattern": "[unless] + present · [Had] + subject + V3"
+    }
+   ],
+   "tip": "The frame stays the same: move the verb back by distance from reality. You just swap the modal on the result side to say how sure you are, what's possible, or what you advise."
+  },
+  "traps": [
+   {
+    "wrong": "Unless you don't hurry, you'll be late.",
+    "right": "[Unless] you hurry, you'll be late.",
+    "why": "unless already means 'if not'. Adding don't flips the meaning upside down."
+   },
+   {
+    "wrong": "If I had known, I could came.",
+    "right": "If I had known, I [could have come].",
+    "why": "A past that didn't happen uses could have + V3."
+   },
+   {
+    "wrong": "Had I know, I would have helped.",
+    "right": "[Had] I [known], I would have helped.",
+    "why": "The flipped form still needs V3."
+   }
+  ],
+  "practice": [
+   {
+    "type": "choose",
+    "q": "Say that if you hurry you might make it, but you're not sure.",
+    "options": [
+     "If we run, we'll make it.",
+     "If we run, we might make it.",
+     "If we run, we made it."
+    ],
+    "answer": 1,
+    "why": "might = less confident."
+   },
+   {
+    "type": "feel",
+    "en": "Unless it rains, we'll eat outside.",
+    "options": [
+     "If it rains, we'll eat outside",
+     "If it doesn't rain, we'll eat outside",
+     "We'll eat outside no matter what"
+    ],
+    "answer": 1,
+    "why": "unless = if not."
+   },
+   {
+    "type": "choose",
+    "q": "Advise a friend to see a doctor if their throat still hurts.",
+    "options": [
+     "If it still hurts, you should see a doctor.",
+     "If it still hurts, you would see a doctor.",
+     "If it still hurt, you see a doctor."
+    ],
+    "answer": 0,
+    "why": "should on the result side = advice."
+   },
+   {
+    "type": "feel",
+    "en": "Had I known about the traffic, I'd have taken the train.",
+    "options": [
+     "A formal way to say If I had known...",
+     "I have a train",
+     "I knew about the traffic, so I took the train"
+    ],
+    "answer": 0,
+    "why": "Moving had to the front instead of if sounds formal."
+   },
+   {
+    "type": "build",
+    "q": "Say you could help if they asked (imagined).",
+    "words": [
+     "if",
+     "you",
+     "asked",
+     "I",
+     "could",
+     "help"
+    ],
+    "answer": "If you asked, I could help.",
+    "why": "past + could = imagined, and it shows ability."
+   },
+   {
+    "type": "choose",
+    "q": "Say that if you had practiced more back then, you might have won.",
+    "options": [
+     "If we practiced more, we might win.",
+     "If we'd practiced more, we might have won.",
+     "If we practice more, we might won."
+    ],
+    "answer": 1,
+    "why": "A past that didn't happen + not sure."
+   },
+   {
+    "type": "build",
+    "q": "Tell someone not to call you unless it's urgent.",
+    "words": [
+     "don't",
+     "call",
+     "me",
+     "unless",
+     "it's",
+     "urgent"
+    ],
+    "answer": "Don't call me unless it's urgent.",
+    "why": "unless = except when / if not."
+   }
+  ]
+ },
+ {
+  "id": "s2-10",
+  "title": "Conditional sentences overview",
+  "th": "Big picture: four ifs, four distances from reality",
+  "core": "**Every if sentence has two halves: the condition and the result.** You can swap their order. If 'if' comes first, use a comma. If the result comes first, no comma. All the verbs are chosen by **distance from reality and the time you're talking about**.",
+  "scene": {
+   "where": "Toon is showing a new intern how to use the office coffee machine.",
+   "lines": [
+    {
+     "who": "Toon",
+     "en": "If the light [turns] red, the machine [needs] water."
+    },
+    {
+     "who": "Intern",
+     "en": "Okay. What if I [break] it?"
+    },
+    {
+     "who": "Toon",
+     "en": "You['ll] be fine if you [follow] the steps."
+    },
+    {
+     "who": "Toon",
+     "en": "If I [were] you, I['d] avoid the espresso button."
+    },
+    {
+     "who": "Intern",
+     "en": "If you [hadn't told] me, I['d have pressed] it first."
+    }
+   ]
+  },
+  "picture": {
+   "diagram": {
+    "type": "morph",
+    "rows": [
+     {
+      "s": "If the_light_turns_red , it needs water .",
+      "note": "always true: present + present"
+     },
+     {
+      "s": "It needs water if the_light_turns_red .",
+      "note": "result first: no comma"
+     },
+     {
+      "s": "If you follow_the_steps , *you'll be_fine .",
+      "note": "really possible: result uses will"
+     },
+     {
+      "s": "If I *were you , *I'd avoid it .",
+      "note": "imagined: past + would"
+     },
+     {
+      "s": "If you *hadn't_told me , *I'd_have_pressed it .",
+      "note": "past that didn't happen: one more step"
+     }
+    ]
+   },
+   "steps": [
+    "Start with a condition and result that are true every time. Present on both sides. 'If' comes first, with a comma between.",
+    "You can put the result first. Same meaning, just no comma.",
+    "If the result is a really possible future, the result side changes to [will]. The if side stays present.",
+    "If it's imagined and not true, both sides move back one step: [were] and [would].",
+    "If it's a past that didn't happen, move back one more step: [hadn't told] and [would have]. That's the furthest distance."
+   ]
+  },
+  "contrast": [
+   {
+    "a": "[If] I see him, I'll tell him.",
+    "af": "**I may or may not see him.** Not sure.",
+    "b": "[When] I see him, I'll tell him.",
+    "bf": "**I'll definitely see him.** It's just not time yet.",
+    "tip": "when = sure to happen. if = might happen."
+   },
+   {
+    "a": "If you [heat] butter, it melts.",
+    "af": "**A general fact.** Every time.",
+    "b": "If you [heat] the butter, it['ll] melt.",
+    "bf": "**This specific situation.** This piece of butter, right here."
+   },
+   {
+    "a": "If I [had] more money, I['d] travel.",
+    "af": "**I don't have enough money now.** Imagining the present.",
+    "b": "If I['d had] more money, I['d have traveled].",
+    "bf": "**I didn't have enough money then.** The past is over."
+   }
+  ],
+  "notice": {
+   "examples": [
+    {
+     "en": "If you [don't water] plants, they die."
+    },
+    {
+     "en": "I['ll] text you [when] I land."
+    },
+    {
+     "en": "We['d] go out more if we [didn't have] kids."
+    },
+    {
+     "en": "If he['d checked] the email, he [wouldn't have] missed it."
+    },
+    {
+     "en": "Call me if you need anything."
+    }
+   ],
+   "form": [
+    {
+     "label": "if first",
+     "pattern": "If + condition[,] result"
+    },
+    {
+     "label": "result first",
+     "pattern": "result + if + condition (no comma)"
+    },
+    {
+     "label": "distance from reality",
+     "pattern": "present → [past] → [had] + V3"
+    },
+    {
+     "label": "result side",
+     "pattern": "present / [will] → [would] → [would have]"
+    }
+   ],
+   "tip": "Instead of memorizing zero, first, second, third, ask two questions: is this real or just imagined? Am I talking about now or the past? Those two answers give you every verb in the sentence."
+  },
+  "traps": [
+   {
+    "wrong": "I'll tell him, if I see him.",
+    "right": "I'll tell him if I see him.",
+    "why": "When the result comes first, no comma."
+   },
+   {
+    "wrong": "When I will see him, I'll tell him.",
+    "right": "When I [see] him, I'll tell him.",
+    "why": "After when / if, use the present even for the future."
+   },
+   {
+    "wrong": "If I would be rich, I would help.",
+    "right": "If I [were] rich, I would help.",
+    "why": "would goes only on the result side. The if side uses the past."
+   }
+  ],
+  "practice": [
+   {
+    "type": "choose",
+    "q": "Say you'll call when you get home (you'll definitely get home).",
+    "options": [
+     "I'll call you if I get home.",
+     "I'll call you when I get home.",
+     "I call you when I'll get home."
+    ],
+    "answer": 1,
+    "why": "It will surely happen, so use when."
+   },
+   {
+    "type": "feel",
+    "en": "If I see Kate, I'll say hi.",
+    "options": [
+     "I may or may not see Kate",
+     "I'll definitely see Kate",
+     "There's no way I'll see Kate"
+    ],
+    "answer": 0,
+    "why": "if = not sure it will happen."
+   },
+   {
+    "type": "choose",
+    "q": "Pick the sentence with the comma in the right place.",
+    "options": [
+     "You'll feel better, if you rest.",
+     "If you rest you'll feel, better.",
+     "If you rest, you'll feel better."
+    ],
+    "answer": 2,
+    "why": "'If' comes first, so a comma goes before the result."
+   },
+   {
+    "type": "feel",
+    "en": "If we'd had more time, we'd have visited the temple.",
+    "options": [
+     "We had time, so we visited the temple",
+     "We'll visit the temple if we have time",
+     "We didn't have enough time back then, so we didn't go"
+    ],
+    "answer": 2,
+    "why": "had + V3 = a past that didn't happen."
+   },
+   {
+    "type": "build",
+    "q": "Say that if you were them, you'd wait.",
+    "words": [
+     "if",
+     "I",
+     "were",
+     "you",
+     "I'd",
+     "wait"
+    ],
+    "answer": "If I were you, I'd wait.",
+    "why": "Imagined and not true: were + would."
+   },
+   {
+    "type": "choose",
+    "q": "A general fact: when people don't sleep, they get grumpy.",
+    "options": [
+     "If people don't sleep, they get grumpy.",
+     "If people didn't sleep, they'd got grumpy.",
+     "If people won't sleep, they get grumpy."
+    ],
+    "answer": 0,
+    "why": "Always true: present on both sides."
+   },
+   {
+    "type": "build",
+    "q": "Tell someone to let you know if they need help.",
+    "words": [
+     "let",
+     "me",
+     "know",
+     "if",
+     "you",
+     "need",
+     "help"
+    ],
+    "answer": "Let me know if you need help.",
+    "why": "Result first, so no comma."
+   }
+  ]
+ },
+ {
+  "id": "s2-11",
+  "title": "Future possibilities",
+  "th": "what if / suppose / in case: exploring futures that might happen",
+  "core": "**what if and suppose open an imagined scene.** Present = I think it could really happen. Past = I think it's unlikely. Past perfect = a past that could have happened but didn't. **in case** means getting ready now, just in case it happens.",
+  "scene": {
+   "where": "Bee and Art are getting ready for a hike on Doi Inthanon.",
+   "lines": [
+    {
+     "who": "Bee",
+     "en": "What if it [rains] up there?"
+    },
+    {
+     "who": "Art",
+     "en": "I packed ponchos [in case] it does."
+    },
+    {
+     "who": "Bee",
+     "en": "And [suppose] we [got] lost? Like, really lost?"
+    },
+    {
+     "who": "Art",
+     "en": "We won't. But I'm bringing a power bank, [just in case]."
+    },
+    {
+     "who": "Bee",
+     "en": "What if we['d gone] last week, when it stormed?"
+    }
+   ]
+  },
+  "picture": {
+   "diagram": {
+    "type": "scale",
+    "left": "unlikely / didn't happen",
+    "right": "a real chance",
+    "title": "How close to reality is it?",
+    "items": [
+     {
+      "v": 0.85,
+      "label": "What if it rains?",
+      "note": "present",
+      "at": 0
+     },
+     {
+      "v": 0.75,
+      "label": "in case it rains",
+      "note": "get ready first",
+      "at": 1
+     },
+     {
+      "v": 0.35,
+      "label": "Suppose we got lost",
+      "note": "past",
+      "at": 2
+     },
+     {
+      "v": 0.05,
+      "label": "What if we'd gone...",
+      "note": "past perfect",
+      "at": 3
+     }
+    ]
+   },
+   "steps": [
+    "Bee thinks rain on the mountain could really happen, so she uses the present [rains] after what if.",
+    "Art answers with [in case]. He does something now to be ready for what might happen, not because it already happened.",
+    "Getting lost seems unlikely, so Bee moves the verb back to the past: [got]. Same distance idea as in if sentences.",
+    "For a past they escaped (they didn't go during the storm), move back one more step: [had gone]. The furthest from reality."
+   ]
+  },
+  "contrast": [
+   {
+    "a": "What if he [says] no?",
+    "af": "**Really worried.** He might say no.",
+    "b": "What if he [said] no?",
+    "bf": "**He probably won't say no.** Just thinking about it."
+   },
+   {
+    "a": "Take an umbrella [in case] it rains.",
+    "af": "**Take it now**, just in case it rains.",
+    "b": "Take an umbrella [if] it rains.",
+    "bf": "**Take it only when it rains.** If it doesn't, no need.",
+    "tip": "in case = do it ahead of time. if = do it when the condition happens."
+   },
+   {
+    "a": "I'll bring snacks [in case] we get hungry.",
+    "af": "**A fair chance** we'll get hungry.",
+    "b": "I'll bring snacks, [just in case].",
+    "bf": "**Probably won't get hungry**, but just to be safe."
+   }
+  ],
+  "notice": {
+   "examples": [
+    {
+     "en": "What if the client [cancels]?"
+    },
+    {
+     "en": "[Suppose] you [moved] abroad. Where would you go?"
+    },
+    {
+     "en": "Save the file now, [in case] the app crashes."
+    },
+    {
+     "en": "I'll write it down, [just in case] I forget."
+    },
+    {
+     "en": "What if you['d missed] the flight?"
+    }
+   ],
+   "form": [
+    {
+     "label": "a real chance",
+     "pattern": "What if / Suppose + [present]"
+    },
+    {
+     "label": "unlikely",
+     "pattern": "What if / Suppose + [past]"
+    },
+    {
+     "label": "past that didn't happen",
+     "pattern": "What if + [had] + V3"
+    },
+    {
+     "label": "get ready first",
+     "pattern": "action + [in case] + present"
+    }
+   ],
+   "tip": "The same distance rule works here. The less likely you think it is, the further back toward the past the verb goes. Listeners feel this right away from the verb form."
+  },
+  "traps": [
+   {
+    "wrong": "Bring a jacket in case it will be cold.",
+    "right": "Bring a jacket in case it['s] cold.",
+    "why": "After in case, use the present. No will."
+   },
+   {
+    "wrong": "I'll take an umbrella if it rains.",
+    "right": "I'll take an umbrella [in case] it rains.",
+    "why": "Thai speakers often use if for 'just in case'. But if means you take it only once it rains, which is too late."
+   },
+   {
+    "wrong": "Suppose you win the lottery, what you would do?",
+    "right": "Suppose you won the lottery, what [would you] do?",
+    "why": "Something unlikely uses the past, and in a question would goes before the subject."
+   }
+  ],
+  "practice": [
+   {
+    "type": "choose",
+    "q": "Tell a friend to take an emergency number, just in case something happens.",
+    "options": [
+     "Take this number if something happens.",
+     "Take this number in case something happens.",
+     "Take this number in case something will happen."
+    ],
+    "answer": 1,
+    "why": "Getting ready ahead of time: in case + present."
+   },
+   {
+    "type": "feel",
+    "en": "What if we missed the last train?",
+    "options": [
+     "Very worried we'll miss it",
+     "Just imagining. We probably won't miss it.",
+     "We already missed it"
+    ],
+    "answer": 1,
+    "why": "past = unlikely."
+   },
+   {
+    "type": "choose",
+    "q": "Ask, really worried, what happens if the system crashes during the demo.",
+    "options": [
+     "What if the system crashed?",
+     "What if the system will crash?",
+     "What if the system crashes?"
+    ],
+    "answer": 2,
+    "why": "A real chance uses the present."
+   },
+   {
+    "type": "feel",
+    "en": "What if you'd taken that job in Singapore?",
+    "options": [
+     "He didn't take that job. Imagining the past.",
+     "He's about to take the job",
+     "He already took the job"
+    ],
+    "answer": 0,
+    "why": "had + V3 = a past that didn't happen."
+   },
+   {
+    "type": "build",
+    "q": "Say you'll charge your phone, just to be safe.",
+    "words": [
+     "I'll",
+     "charge",
+     "my",
+     "phone",
+     "just",
+     "in",
+     "case"
+    ],
+    "answer": "I'll charge my phone, just in case.",
+    "why": "just in case = to be safe, even if it's probably not needed."
+   },
+   {
+    "type": "choose",
+    "q": "Ask a friend to imagine having a year off work.",
+    "options": [
+     "Suppose you had a year off. What would you do?",
+     "Suppose you have a year off. What do you do?",
+     "Suppose you'll have a year off. What will you do?"
+    ],
+    "answer": 0,
+    "why": "Something unlikely: past + would."
+   },
+   {
+    "type": "build",
+    "q": "Ask, worried: what if he doesn't come?",
+    "words": [
+     "what",
+     "if",
+     "he",
+     "doesn't",
+     "show",
+     "up"
+    ],
+    "answer": "What if he doesn't show up?",
+    "why": "Really worried, so use the present. show up = arrive."
+   }
+  ]
+ },
+ {
+  "id": "s2-12",
+  "title": "Wishes and regrets",
+  "th": "wish: wanting reality to be different, so the verb moves away from it",
+  "core": "**wish points at reality and says 'I want it to be different'.** What you want isn't true, so wish uses the same distance as if: now uses the past, the past uses the past perfect, and wanting someone else to change uses would.",
+  "scene": {
+   "where": "Two friends are stuck in traffic on the way home from a wedding.",
+   "lines": [
+    {
+     "who": "Ploy",
+     "en": "I [wish] I [lived] closer to the city."
+    },
+    {
+     "who": "Tee",
+     "en": "Same. I wish I['d taken] the BTS instead."
+    },
+    {
+     "who": "Ploy",
+     "en": "And I [wish] that guy [would] stop honking."
+    },
+    {
+     "who": "Tee",
+     "en": "[If only] I [hadn't eaten] so much cake."
+    },
+    {
+     "who": "Ploy",
+     "en": "I wish I [could] sleep in the car like you."
+    }
+   ]
+  },
+  "picture": {
+   "diagram": {
+    "type": "timeline",
+    "axis": {
+     "left": "past",
+     "right": "future",
+     "now": "now"
+    },
+    "items": [
+     {
+      "k": "state",
+      "from": -0.2,
+      "to": 0.2,
+      "label": "I live far away",
+      "tone": "muted",
+      "row": 0,
+      "at": 0
+     },
+     {
+      "k": "point",
+      "t": -0.2,
+      "label": "wish I lived closer",
+      "note": "one step back",
+      "row": 0,
+      "at": 1
+     },
+     {
+      "k": "point",
+      "t": -0.55,
+      "label": "took a taxi",
+      "tone": "muted",
+      "row": 1,
+      "at": 2
+     },
+     {
+      "k": "point",
+      "t": -0.85,
+      "label": "wish I'd taken the BTS",
+      "note": "two steps back",
+      "row": 1,
+      "at": 3
+     },
+     {
+      "k": "span",
+      "from": -0.1,
+      "to": 0.4,
+      "label": "wish he would stop",
+      "tone": "ink",
+      "row": 2,
+      "at": 4
+     }
+    ]
+   },
+   "steps": [
+    "Reality now: Ploy lives far from the city. The gray line is the real world.",
+    "What she wants isn't true, so the verb moves back one step: [lived]. Not because it's past, but because it's far from reality.",
+    "Reality in the past: Tee already took a taxi. That can't change.",
+    "Wanting to fix the past means one more step back: [had taken]. This is regret, like 'I should have known'.",
+    "To want another person or a situation to change, use [would]. It often sounds annoyed."
+   ]
+  },
+  "contrast": [
+   {
+    "a": "I [hope] you pass.",
+    "af": "**A real chance.** I hope it happens.",
+    "b": "I [wish] you'd passed.",
+    "bf": "**You already failed.** I feel sorry for you.",
+    "tip": "hope = still possible. wish = not true, or too late."
+   },
+   {
+    "a": "I wish I [had] more time.",
+    "af": "**I don't have time now.** I want more.",
+    "b": "I wish I['d had] more time.",
+    "bf": "**I didn't have time then.** It's over. I regret it."
+   },
+   {
+    "a": "I wish you [were] here.",
+    "af": "**I miss you.** You're not here.",
+    "b": "I wish you [would] listen.",
+    "bf": "**I'm annoyed.** I want you to stop not listening."
+   }
+  ],
+  "notice": {
+   "examples": [
+    {
+     "en": "I [wish] I [knew] how to cook."
+    },
+    {
+     "en": "She wishes she [hadn't said] that."
+    },
+    {
+     "en": "I wish it [would] stop raining."
+    },
+    {
+     "en": "[If only] I['d saved] my work."
+    },
+    {
+     "en": "I wish I [could] come, but I'm working."
+    }
+   ],
+   "form": [
+    {
+     "label": "want now to be different",
+     "pattern": "wish + [past] · wish I [were]"
+    },
+    {
+     "label": "regret the past",
+     "pattern": "wish + [had] + V3"
+    },
+    {
+     "label": "want someone to change",
+     "pattern": "wish + someone + [would] + verb"
+    },
+    {
+     "label": "stronger feeling",
+     "pattern": "[If only] + past / had V3"
+    }
+   ],
+   "tip": "wish uses the same distance rule as if: not true now, one step back. Want to fix the past, two steps back. No need to learn it as a separate topic."
+  },
+  "traps": [
+   {
+    "wrong": "I wish I have a car.",
+    "right": "I wish I [had] a car.",
+    "why": "What you wish for isn't true now, so move back to the past. In Thai 'I want a car' doesn't change form, so people keep have."
+   },
+   {
+    "wrong": "I wish you pass the exam.",
+    "right": "I [hope] you pass the exam.",
+    "why": "For good wishes about something still possible, use hope. wish here sounds like you believe they won't pass."
+   },
+   {
+    "wrong": "I wish I would be taller.",
+    "right": "I wish I [were] taller.",
+    "why": "would is for other people or situations you want to change, not for yourself and things you can't control."
+   }
+  ],
+  "practice": [
+   {
+    "type": "choose",
+    "q": "You want to speak Japanese (you can't now).",
+    "options": [
+     "I wish I speak Japanese.",
+     "I wish I spoke Japanese.",
+     "I hope I spoke Japanese."
+    ],
+    "answer": 1,
+    "why": "Not true now, so move back to the past."
+   },
+   {
+    "type": "feel",
+    "en": "I wish I hadn't sent that email.",
+    "options": [
+     "I'm about to send the email",
+     "I sent it, and I regret it",
+     "I'm glad I sent it"
+    ],
+    "answer": 1,
+    "why": "wish + had V3 = regret about the past."
+   },
+   {
+    "type": "choose",
+    "q": "Wish a friend luck before a job interview.",
+    "options": [
+     "I wish you get the job.",
+     "I hope you get the job.",
+     "I wish you got the job."
+    ],
+    "answer": 1,
+    "why": "It's still possible, so use hope."
+   },
+   {
+    "type": "feel",
+    "en": "I wish my neighbor would turn the music down.",
+    "options": [
+     "Thanking the neighbor",
+     "The neighbor already turned it down",
+     "Annoyed. I want them to turn it down."
+    ],
+    "answer": 2,
+    "why": "wish + would = wanting someone else to change, often with annoyance."
+   },
+   {
+    "type": "build",
+    "q": "Say you regret not listening to them from the start.",
+    "words": [
+     "I",
+     "wish",
+     "I'd",
+     "listened",
+     "to",
+     "you"
+    ],
+    "answer": "I wish I'd listened to you.",
+    "why": "Regret about the past: two steps back."
+   },
+   {
+    "type": "choose",
+    "q": "You miss a friend who lives abroad and want them here with you.",
+    "options": [
+     "I wish you are here.",
+     "I wish you would be here.",
+     "I wish you were here."
+    ],
+    "answer": 2,
+    "why": "Not true now, so use were."
+   },
+   {
+    "type": "build",
+    "q": "Say how nice it would be to have more time.",
+    "words": [
+     "if",
+     "only",
+     "I",
+     "had",
+     "more",
+     "time"
+    ],
+    "answer": "If only I had more time.",
+    "why": "If only = a stronger wish. Use the past."
+   },
+   {
+    "type": "feel",
+    "en": "I wish I could help, but I'm stuck in Chiang Mai.",
+    "options": [
+     "I really want to help, but I can't",
+     "I can definitely help",
+     "I don't want to help"
+    ],
+    "answer": 0,
+    "why": "wish + could = an ability you don't have now."
+   }
+  ]
+ },
+ {
+  "id": "s2-check",
+  "kind": "check",
+  "title": "Native Check: Future & Hypothetical",
+  "th": "Can you choose future and imagined forms by feeling?",
+  "core": "**Don't think of rule names.** Ask yourself two things: **how fixed is this future, and where are its roots?** And **how far is this from reality?** Then pick the form that matches that picture.",
+  "practice": [
+   {
+    "type": "choose",
+    "q": "A friend says they're thirsty. You offer to get them some water.",
+    "options": [
+     "I'm going to get you some water.",
+     "I'll get you some water.",
+     "I get you some water."
+    ],
+    "answer": 1,
+    "why": "Decided as you speak: will."
+   },
+   {
+    "type": "feel",
+    "en": "Look at him. He's going to cry.",
+    "options": [
+     "A guess that he might cry one day",
+     "I can see the signs. He's about to cry.",
+     "He cries every day"
+    ],
+    "answer": 1,
+    "why": "going to based on evidence in front of you."
+   },
+   {
+    "type": "choose",
+    "q": "Tell someone what time the mall opens tomorrow (its usual hours).",
+    "options": [
+     "The mall opens at 10 tomorrow.",
+     "The mall is going to open at 10 tomorrow.",
+     "The mall will be opening at 10 tomorrow."
+    ],
+    "answer": 0,
+    "why": "A system timetable: present simple."
+   },
+   {
+    "type": "feel",
+    "en": "I'm seeing my doctor on Friday.",
+    "options": [
+     "I want to see a doctor",
+     "I see the doctor every Friday",
+     "I have a doctor's appointment on Friday"
+    ],
+    "answer": 2,
+    "why": "Present continuous + a future time = an arrangement."
+   },
+   {
+    "type": "choose",
+    "q": "At 2 p.m. tomorrow you'll be in the middle of a presentation. Tell a friend not to call.",
+    "options": [
+     "At 2 I'll present, so don't call.",
+     "At 2 I'll be presenting, so don't call.",
+     "At 2 I'll have presented, so don't call."
+    ],
+    "answer": 1,
+    "why": "In the middle of an event at a future pin."
+   },
+   {
+    "type": "feel",
+    "en": "By the time we get there, the show will have started.",
+    "options": [
+     "We'll arrive right as it starts",
+     "We'll arrive before it starts",
+     "When we arrive, the show will already have started"
+    ],
+    "answer": 2,
+    "why": "will have + V3 = already done or happened at that pin."
+   },
+   {
+    "type": "choose",
+    "q": "Say you meant to go to the party but got sick and didn't go.",
+    "options": [
+     "I'm going to go, but I got sick.",
+     "I'll go, but I got sick.",
+     "I was going to go, but I got sick."
+    ],
+    "answer": 2,
+    "why": "A future seen from the past that didn't happen."
+   },
+   {
+    "type": "feel",
+    "en": "If I had more money, I'd buy a house.",
+    "options": [
+     "I don't have enough money now. Just imagining.",
+     "I had money and bought a house",
+     "I'm about to buy a house"
+    ],
+    "answer": 0,
+    "why": "A past form in an if sentence = distant from reality now."
+   },
+   {
+    "type": "choose",
+    "q": "Say that if you had left earlier yesterday, you wouldn't have missed the flight.",
+    "options": [
+     "If I left earlier, I won't miss the flight.",
+     "If I'd left earlier, I wouldn't have missed the flight.",
+     "If I leave earlier, I wouldn't miss the flight."
+    ],
+    "answer": 1,
+    "why": "A past that didn't happen: two steps back."
+   },
+   {
+    "type": "choose",
+    "q": "Tell a younger coworker to take a power bank in case their phone dies.",
+    "options": [
+     "Take a power bank if your phone dies.",
+     "Take a power bank in case your phone dies.",
+     "Take a power bank in case your phone will die."
+    ],
+    "answer": 1,
+    "why": "Getting ready ahead of time: in case + present."
+   },
+   {
+    "type": "build",
+    "q": "Say you regret not booking a hotel.",
+    "words": [
+     "I",
+     "wish",
+     "I'd",
+     "booked",
+     "a",
+     "hotel"
+    ],
+    "answer": "I wish I'd booked a hotel.",
+    "why": "Regret about the past: wish + had V3."
+   },
+   {
+    "type": "build",
+    "q": "Say you'll go to the beach if it doesn't rain.",
+    "words": [
+     "we'll",
+     "go",
+     "to",
+     "the",
+     "beach",
+     "unless",
+     "it",
+     "rains"
+    ],
+    "answer": "We'll go to the beach unless it rains.",
+    "why": "unless = if not. The result comes first, so no comma."
+   }
+  ]
+ }
+]

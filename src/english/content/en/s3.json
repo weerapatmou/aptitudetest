@@ -1,0 +1,3508 @@
+[
+ {
+  "id": "s3-01",
+  "title": "Forming questions",
+  "th": "A question pulls the helper verb to the front",
+  "core": "**An English question = the 'helper' (be / do / can / have) jumps in front of the subject.** The helper at the front tells the listener from the very first word: 'This is a question.'",
+  "scene": {
+   "where": "Ploy's first day on a new team. A teammate starts a chat.",
+   "lines": [
+    {
+     "who": "Jake",
+     "en": "[Are] you the new analyst?"
+    },
+    {
+     "who": "Ploy",
+     "en": "Yes, I started today. [Do] you sit near the window?"
+    },
+    {
+     "who": "Jake",
+     "en": "Yeah. [Have] you met the boss yet?"
+    },
+    {
+     "who": "Ploy",
+     "en": "Not yet. [Can] you introduce me later?"
+    },
+    {
+     "who": "Jake",
+     "en": "Sure. [Did] anyone show you the coffee machine?"
+    }
+   ]
+  },
+  "picture": {
+   "diagram": {
+    "type": "morph",
+    "rows": [
+     {
+      "s": "She is working from home .",
+      "note": "Statement. It already has the helper is."
+     },
+     {
+      "s": "*Is she working from home ?",
+      "note": "is jumps in front of the subject. Now it's a question."
+     },
+     {
+      "s": "She works from home .",
+      "note": "No helper. Only the main verb works."
+     },
+     {
+      "s": "*Does she work from home ?",
+      "note": "does comes in as the helper. The -s moves to does."
+     },
+     {
+      "s": "*Can she work from home ?",
+      "note": "can is a helper too. It just jumps."
+     }
+    ]
+   },
+   "steps": [
+    "Start with a normal statement. The subject comes first, then the helper is.",
+    "To ask, just move is to the very front. The listener hears the first word and knows it's a question. In Thai you wait for the end of the sentence, but not in English.",
+    "The problem: this sentence has no helper to move. It only has works.",
+    "So English calls in do/does/did to be the helper. It takes the time and the -s, and the main verb goes back to its base form: [work].",
+    "Modals like can, will and should are helpers already. They move to the front just like is."
+   ]
+  },
+  "contrast": [
+   {
+    "a": "You're coming?",
+    "af": "**Surprised or double-checking.** Said with rising voice at the end. Casual talk.",
+    "b": "[Are] you coming?",
+    "bf": "**A normal, direct question.** Works anywhere.",
+    "tip": "A statement with a rising voice means 'Wait, really?' It's not the main way to ask."
+   },
+   {
+    "a": "[Does] he like spicy food?",
+    "af": "**Asks about a habit.** The helper does already carries the -s.",
+    "b": "[Did] he like the food?",
+    "bf": "**Asks about one time in the past.** did carries the past instead."
+   },
+   {
+    "a": "[Have] you eaten?",
+    "af": "**Asks 'Have you eaten yet?'** The helper have moves to the front.",
+    "b": "[Did] you eat?",
+    "bf": "**Asks about a time that's over,** like 'Did you eat at lunch?'"
+   }
+  ],
+  "notice": {
+   "examples": [
+    {
+     "en": "[Is] this seat taken?",
+     "th": "= Is someone sitting here?"
+    },
+    {
+     "en": "[Do] you take card?",
+     "th": "= Can I pay by card?"
+    },
+    {
+     "en": "[Did] you get my message?"
+    },
+    {
+     "en": "[Have] you tried the new Thai place?"
+    },
+    {
+     "en": "[Could] you send me the link?"
+    }
+   ],
+   "form": [
+    {
+     "label": "Has a helper: move it up",
+     "pattern": "[is / are / can / have / will] + subject + ...?"
+    },
+    {
+     "label": "No helper: call in do",
+     "pattern": "[do / does / did] + subject + base verb ...?"
+    },
+    {
+     "label": "be is the main verb: move be",
+     "pattern": "[Are] you ready? · [Was] it expensive?"
+    }
+   ],
+   "tip": "Thai adds 'mai' at the end. English signals the question at the start. Think of the helper as a question sign you hold up first. If you have no sign in your hand, grab do."
+  },
+  "traps": [
+   {
+    "wrong": "You like coffee?",
+    "right": "[Do] you like coffee?",
+    "why": "Thai speakers often use a statement and just raise their voice. People will understand, but it sounds casual and a bit surprised. For a normal question, use do."
+   },
+   {
+    "wrong": "Does she works here?",
+    "right": "[Does] she [work] here?",
+    "why": "The -s already moved to does. The main verb doesn't need another -s."
+   },
+   {
+    "wrong": "Did you went home?",
+    "right": "[Did] you [go] home?",
+    "why": "did already carries the past. The main verb goes back to its base form."
+   }
+  ],
+  "practice": [
+   {
+    "type": "choose",
+    "q": "Ask a friend if they went to the gym yesterday.",
+    "options": [
+     "Do you go to the gym yesterday?",
+     "Did you went to the gym yesterday?",
+     "Did you go to the gym yesterday?"
+    ],
+    "answer": 2,
+    "why": "For the past, did is the helper. The main verb goes back to go."
+   },
+   {
+    "type": "feel",
+    "en": "You're leaving already?",
+    "options": [
+     "Surprised that they're leaving so soon",
+     "A plain question: are you leaving?",
+     "Telling them to leave"
+    ],
+    "answer": 0,
+    "why": "A statement with a rising voice sounds surprised. You check if you heard right."
+   },
+   {
+    "type": "build",
+    "q": "Ask if their brother works here.",
+    "words": [
+     "does",
+     "your",
+     "brother",
+     "work",
+     "here"
+    ],
+    "answer": "Does your brother work here?",
+    "why": "your brother = he, so use does, and work has no -s."
+   },
+   {
+    "type": "choose",
+    "q": "Ask a customer if they're ready to order.",
+    "options": [
+     "Do you ready to order?",
+     "Are you ready to order?",
+     "You are ready to order?"
+    ],
+    "answer": 1,
+    "why": "ready is not a verb. The main verb is be, so are moves to the front."
+   },
+   {
+    "type": "feel",
+    "en": "Have you been to Japan?",
+    "options": [
+     "Asks if you're in Japan now",
+     "Asks if you've ever been to Japan in your life",
+     "Asks if you'll go to Japan"
+    ],
+    "answer": 1,
+    "why": "have at the front means present perfect. It asks about your experience up to now."
+   },
+   {
+    "type": "choose",
+    "q": "Ask a coworker to turn off the light.",
+    "options": [
+     "Do you turn off the light?",
+     "You can turn off the light?",
+     "Can you turn off the light?"
+    ],
+    "answer": 2,
+    "why": "For a request, put can at the front. 'Do you turn off...' asks if that's something you usually do."
+   },
+   {
+    "type": "build",
+    "q": "Ask if they locked the door.",
+    "words": [
+     "did",
+     "you",
+     "lock",
+     "the",
+     "door"
+    ],
+    "answer": "Did you lock the door?",
+    "why": "It asks about something already done, so use did + lock."
+   }
+  ]
+ },
+ {
+  "id": "s3-02",
+  "title": "Question words",
+  "th": "A question word points at the missing piece",
+  "core": "**A question word is a sign that shows which piece of information is missing.** who = person, where = place, when = time, why = reason, how = way or condition. The listener knows right away what to fill in.",
+  "scene": {
+   "where": "Mint calls a friend who just got back from a trip to Chiang Mai.",
+   "lines": [
+    {
+     "who": "Mint",
+     "en": "[How] was Chiang Mai?"
+    },
+    {
+     "who": "Arm",
+     "en": "Amazing. We stayed in the old city."
+    },
+    {
+     "who": "Mint",
+     "en": "[Who] did you go with?"
+    },
+    {
+     "who": "Arm",
+     "en": "My cousins. [Why] didn't you come?"
+    },
+    {
+     "who": "Mint",
+     "en": "Work. [Which] café should I try next time?"
+    }
+   ]
+  },
+  "picture": {
+   "diagram": {
+    "type": "cards",
+    "items": [
+     {
+      "h": "[who] · [what]",
+      "p": "The gap is a person or a thing",
+      "at": 0
+     },
+     {
+      "h": "[where] · [when]",
+      "p": "The gap is a place or a time",
+      "at": 1
+     },
+     {
+      "h": "[why] · [how]",
+      "p": "The gap is a reason, or a way or condition",
+      "at": 2
+     },
+     {
+      "h": "[which] · [whose]",
+      "p": "Pick from options you can see / who owns it",
+      "at": 3
+     },
+     {
+      "h": "[how] + long / much / often",
+      "p": "how + a word asks about size, amount or frequency",
+      "at": 4
+     }
+    ]
+   },
+   "steps": [
+    "Every sentence has many pieces of information. A question points at the piece you don't know. who and what point at people and things.",
+    "where points at a spot on the map. when points at a spot on the calendar.",
+    "why asks for the reason behind something. how asks for the way, or asks what something was like, as in [How] was the trip?",
+    "Use which when both people have a set of options in mind. what is wider, with no fixed options. whose asks who owns something.",
+    "how can also join other words. [How long], [How much] and [How often] help you ask for an exact number."
+   ]
+  },
+  "contrast": [
+   {
+    "a": "[What] color do you want?",
+    "af": "**Wide open.** Any color in the world.",
+    "b": "[Which] color do you want?",
+    "bf": "**Pick from what's here,** like only black or white.",
+    "tip": "If you can see the options, use which."
+   },
+   {
+    "a": "[How] is your mom?",
+    "af": "**Asks about health or how she is now.** Is she OK?",
+    "b": "[What] is your mom like?",
+    "bf": "**Asks about her personality.** What kind of person is she?"
+   },
+   {
+    "a": "[How long] does it take?",
+    "af": "**Asks about time.** How much time?",
+    "b": "[How often] do you go?",
+    "bf": "**Asks about frequency.** How many times?"
+   }
+  ],
+  "notice": {
+   "examples": [
+    {
+     "en": "[Where] did you park?"
+    },
+    {
+     "en": "[When] does the sale end?"
+    },
+    {
+     "en": "[Whose] laptop is this?"
+    },
+    {
+     "en": "[How much] is the delivery fee?"
+    },
+    {
+     "en": "[Why] is everyone so quiet today?"
+    }
+   ],
+   "form": [
+    {
+     "label": "The gap sign goes first",
+     "pattern": "[Where] + helper + subject + ...?"
+    },
+    {
+     "label": "Pick from options",
+     "pattern": "[Which] one · [Which] flight"
+    },
+    {
+     "label": "Ask for a number",
+     "pattern": "[How] much / many / long / far / often / old"
+    }
+   ],
+   "tip": "Thai puts 'where' and 'when' at the end. English pulls this sign to the very front, because what the speaker most wants to know comes first."
+  },
+  "traps": [
+   {
+    "wrong": "You go where?",
+    "right": "[Where] are you going?",
+    "why": "This follows Thai word order. It sounds blunt and isn't the normal form. Move where to the front, then add the helper."
+   },
+   {
+    "wrong": "How much people came?",
+    "right": "[How many] people came?",
+    "why": "You can count people one by one, so use how many. Use how much for money or things you can't count."
+   },
+   {
+    "wrong": "What is your mom like? (to ask if she's OK)",
+    "right": "[How] is your mom?",
+    "why": "what...like asks about personality. If you care about her health, use how."
+   }
+  ],
+  "practice": [
+   {
+    "type": "choose",
+    "q": "The shop has only two shirts. Ask your friend which one they like.",
+    "options": [
+     "Which one do you like?",
+     "What one do you like?",
+     "Who one do you like?"
+    ],
+    "answer": 0,
+    "why": "There's a small set of options right in front of you, so use which."
+   },
+   {
+    "type": "feel",
+    "en": "What's your new boss like?",
+    "options": [
+     "Asks what the new boss likes",
+     "Asks if the new boss is OK",
+     "Asks what kind of person the new boss is"
+    ],
+    "answer": 2,
+    "why": "what...like asks about personality, not about what they like."
+   },
+   {
+    "type": "build",
+    "q": "Ask how often they go to the office.",
+    "words": [
+     "how",
+     "often",
+     "do",
+     "you",
+     "go",
+     "to",
+     "the",
+     "office"
+    ],
+    "answer": "How often do you go to the office?",
+    "why": "how often asks about frequency. Then do + subject."
+   },
+   {
+    "type": "choose",
+    "q": "You find an umbrella left behind. Ask who it belongs to.",
+    "options": [
+     "Whose umbrella is this?",
+     "Who umbrella is this?",
+     "Which umbrella is this?"
+    ],
+    "answer": 0,
+    "why": "To ask about the owner, use whose."
+   },
+   {
+    "type": "feel",
+    "en": "How was the interview?",
+    "options": [
+     "Asks about the steps of the interview",
+     "Asks how it went and how you felt",
+     "Asks when the interview was"
+    ],
+    "answer": 1,
+    "why": "How was...? asks what something was like, or how you felt about it."
+   },
+   {
+    "type": "choose",
+    "q": "Ask how far the airport is from here.",
+    "options": [
+     "How long is the airport from here?",
+     "How far is the airport from here?",
+     "Where far is the airport?"
+    ],
+    "answer": 1,
+    "why": "To ask about distance, use how far."
+   },
+   {
+    "type": "build",
+    "q": "Ask why they moved to Bangkok.",
+    "words": [
+     "why",
+     "did",
+     "you",
+     "move",
+     "to",
+     "Bangkok"
+    ],
+    "answer": "Why did you move to Bangkok?",
+    "why": "why asks for a reason. Then did, because it's in the past."
+   }
+  ]
+ },
+ {
+  "id": "s3-03",
+  "title": "Open questions",
+  "th": "Open questions: question word first, helper right after",
+  "core": "**An open question can't be answered with yes or no.** The shape is 'gap sign + helper + subject'. It's just a question word stuck in front of a yes/no question.",
+  "scene": {
+   "where": "Nok chats with a foreign friend who just started working in Bangkok.",
+   "lines": [
+    {
+     "who": "Nok",
+     "en": "[Where are] you staying?"
+    },
+    {
+     "who": "Leo",
+     "en": "Near Asok. It's pretty convenient."
+    },
+    {
+     "who": "Nok",
+     "en": "Nice. [How do] you get to work?"
+    },
+    {
+     "who": "Leo",
+     "en": "BTS. [What do] people do here on weekends?"
+    },
+    {
+     "who": "Nok",
+     "en": "Depends. [What kind of] things do you like?",
+     "th": "Depends = It depends"
+    }
+   ]
+  },
+  "picture": {
+   "diagram": {
+    "type": "morph",
+    "rows": [
+     {
+      "s": "The meeting is at_3 .",
+      "note": "Statement. The main verb is is."
+     },
+     {
+      "s": "*When is the meeting ?",
+      "note": "when goes first, is follows. at 3 is gone: it's what we ask."
+     },
+     {
+      "s": "They live in_Ari .",
+      "note": "No helper."
+     },
+     {
+      "s": "*Where *do they live ?",
+      "note": "where goes first, then do is called in."
+     },
+     {
+      "s": "*Where *can they park ?",
+      "note": "can is already there. Put it right after where."
+     }
+    ]
+   },
+   "steps": [
+    "The statement has all the information, including the time: at 3.",
+    "If you don't know the time, that piece is missing. The sign [When] takes its place at the very front. Then is jumps up, just like in a yes/no question.",
+    "This sentence only has the verb live. There's no helper.",
+    "So you call in do as the helper: where + do + they + live.",
+    "One formula works with every helper: question word + helper + subject + the rest."
+   ]
+  },
+  "contrast": [
+   {
+    "a": "[Do] you live near here?",
+    "af": "**Closed question.** Answer yes or no.",
+    "b": "[Where do] you live?",
+    "bf": "**Open question.** You must give information.",
+    "tip": "Open questions usually go down at the end. Closed questions usually go up."
+   },
+   {
+    "a": "[Where is] the bathroom?",
+    "af": "**be is the main verb.** be comes right after where. No do.",
+    "b": "[Where do] you usually eat?",
+    "bf": "**Any other verb** needs do to help."
+   },
+   {
+    "a": "[What are] you doing?",
+    "af": "**Asks about right now.** What are you busy with?",
+    "b": "[What do] you do?",
+    "bf": "**Asks about your job.**",
+    "tip": "What do you do? doesn't ask about today. It asks what your job is."
+   }
+  ],
+  "notice": {
+   "examples": [
+    {
+     "en": "[What time does] the store close?"
+    },
+    {
+     "en": "[How long have] you worked here?"
+    },
+    {
+     "en": "[Where did] you buy that bag?"
+    },
+    {
+     "en": "[Why is] the line so long?"
+    },
+    {
+     "en": "[What should] I bring?"
+    }
+   ],
+   "form": [
+    {
+     "label": "be is the main verb",
+     "pattern": "[Question word] + [am/is/are/was/were] + subject?"
+    },
+    {
+     "label": "Already has a helper",
+     "pattern": "[Question word] + [can/have/will] + subject + verb?"
+    },
+    {
+     "label": "No helper",
+     "pattern": "[Question word] + [do/does/did] + subject + base verb?"
+    }
+   ],
+   "tip": "If you can make yes/no questions, open questions are easy. Just put the question word in front. No new formula to learn."
+  },
+  "traps": [
+   {
+    "wrong": "Where you live?",
+    "right": "[Where do] you live?",
+    "why": "The helper is missing. Thai has no word like this, so Thai speakers often forget it. You need do between where and you."
+   },
+   {
+    "wrong": "What time the bus leaves?",
+    "right": "[What time does] the bus leave?",
+    "why": "Use does, and then leave has no -s."
+   },
+   {
+    "wrong": "Where is going she?",
+    "right": "[Where is] she going?",
+    "why": "Only the helper is moves up. going stays after the subject."
+   }
+  ],
+  "practice": [
+   {
+    "type": "choose",
+    "q": "Ask a new friend what their job is.",
+    "options": [
+     "What are you doing?",
+     "What you do?",
+     "What do you do?"
+    ],
+    "answer": 2,
+    "why": "What do you do? asks about someone's job."
+   },
+   {
+    "type": "feel",
+    "en": "What are you doing?",
+    "options": [
+     "Asks what you're doing right now",
+     "Asks about your job",
+     "Asks what you did yesterday"
+    ],
+    "answer": 0,
+    "why": "are + -ing zooms in on now. It asks about this moment."
+   },
+   {
+    "type": "build",
+    "q": "Ask what time the train leaves.",
+    "words": [
+     "what",
+     "time",
+     "does",
+     "the",
+     "train",
+     "leave"
+    ],
+    "answer": "What time does the train leave?",
+    "why": "the train = it, so use does, and leave has no -s."
+   },
+   {
+    "type": "choose",
+    "q": "Ask where she went yesterday.",
+    "options": [
+     "Where you went yesterday?",
+     "Where did you went yesterday?",
+     "Where did you go yesterday?"
+    ],
+    "answer": 2,
+    "why": "Past: where + did + you + go."
+   },
+   {
+    "type": "feel",
+    "en": "Where do you work?",
+    "options": [
+     "Asks about your regular workplace",
+     "Asks where you're working today",
+     "Asks where you used to work"
+    ],
+    "answer": 0,
+    "why": "do + work = present simple. It asks about something regular."
+   },
+   {
+    "type": "choose",
+    "q": "Ask why the store is closed.",
+    "options": [
+     "Why does the store closed?",
+     "Why is the store closed?",
+     "Why the store is closed?"
+    ],
+    "answer": 1,
+    "why": "closed is a state, so the sentence uses be: why + is + the store."
+   },
+   {
+    "type": "build",
+    "q": "Ask how long they have studied English.",
+    "words": [
+     "how",
+     "long",
+     "have",
+     "you",
+     "studied",
+     "English"
+    ],
+    "answer": "How long have you studied English?",
+    "also": [
+     "How long have you been studying English?"
+    ],
+    "why": "have is already there (present perfect), so have is the helper after how long."
+   }
+  ]
+ },
+ {
+  "id": "s3-04",
+  "title": "Object and subject questions",
+  "th": "Asking who did it, or who it was done to",
+  "core": "**If you don't know 'who did it', the question word just sits in the subject's place. Nothing moves.** But if you don't know 'who or what it was done to', the question word goes to the front and you call in the helper do.",
+  "scene": {
+   "where": "In a meeting room. Someone spilled coffee on the table.",
+   "lines": [
+    {
+     "who": "Fah",
+     "en": "Oh no. [Who spilled] coffee here?"
+    },
+    {
+     "who": "Mike",
+     "en": "Not me. Tom was sitting there."
+    },
+    {
+     "who": "Fah",
+     "en": "And [who did] Tom call just now? He ran out.",
+     "th": "ran out = left quickly"
+    },
+    {
+     "who": "Mike",
+     "en": "His wife, I think. [What happened]?"
+    },
+    {
+     "who": "Fah",
+     "en": "No idea. [What did] he say?"
+    }
+   ]
+  },
+  "picture": {
+   "diagram": {
+    "type": "morph",
+    "rows": [
+     {
+      "s": "Nok called Tom .",
+      "note": "Nok = the caller (subject). Tom = got the call (object)."
+     },
+     {
+      "s": "*Who called Tom ?",
+      "note": "Caller unknown: Who simply takes Nok's place."
+     },
+     {
+      "s": "Nok called *Tom .",
+      "note": "Now imagine we don't know who got the call."
+     },
+     {
+      "s": "*Who *did Nok call ?",
+      "note": "Who goes first, did comes in, called becomes call."
+     }
+    ]
+   },
+   "steps": [
+    "The sentence has two people: the doer (Nok) and the one it's done to (Tom).",
+    "If the missing person is the doer, Who just takes Nok's seat. The word order stays the same. No did, because nothing has to move.",
+    "Now, if the person you don't know is the one who got the call, the gap is at the end.",
+    "The question word must go to the front, so you need the full question shape: Who + did + Nok + call. The meaning is totally different."
+   ]
+  },
+  "contrast": [
+   {
+    "a": "[Who called] you?",
+    "af": "**Someone called you. Who?** Asks about the caller.",
+    "b": "[Who did] you call?",
+    "bf": "**You called someone. Who?** Asks about the person called.",
+    "tip": "With did, you're asking about the person the action was done to."
+   },
+   {
+    "a": "[What happened]?",
+    "af": "**Asks about the event.** what is the subject. No did.",
+    "b": "[What did] you do?",
+    "bf": "**Asks what you did.** what is the object. You need did."
+   },
+   {
+    "a": "[Who likes] Ben?",
+    "af": "**Does anyone like Ben?** The answer is the one who likes.",
+    "b": "[Who does] Ben like?",
+    "bf": "**Ben likes someone. Who?** The answer is the one Ben likes."
+   }
+  ],
+  "notice": {
+   "examples": [
+    {
+     "en": "[Who wants] more rice?"
+    },
+    {
+     "en": "[What made] you change your mind?"
+    },
+    {
+     "en": "[Who did] you invite?"
+    },
+    {
+     "en": "[What does] this button do?"
+    },
+    {
+     "en": "[Which team won]?"
+    }
+   ],
+   "form": [
+    {
+     "label": "Asking for the doer (subject)",
+     "pattern": "[Who / What] + verb (with -s/-ed as usual)?"
+    },
+    {
+     "label": "Asking for the object",
+     "pattern": "[Who / What] + [do/does/did] + subject + verb?"
+    }
+   ],
+   "tip": "Simple idea: who/what sits in the empty slot. If that slot is already at the front (the subject), nothing moves, and you don't need do."
+  },
+  "traps": [
+   {
+    "wrong": "Who did call you?",
+    "right": "[Who called] you?",
+    "why": "You're asking for the caller, so who is the subject. No did. With did, it sounds like strong emphasis, or it's just wrong."
+   },
+   {
+    "wrong": "What did happen?",
+    "right": "[What happened]?",
+    "why": "what is the thing that happened. It's the subject, so use the past verb directly."
+   },
+   {
+    "wrong": "Who you met?",
+    "right": "[Who did] you meet?",
+    "why": "You're asking for the person you met (the object). You need did, and meet in base form."
+   }
+  ],
+  "practice": [
+   {
+    "type": "choose",
+    "q": "You want to know who sent this email.",
+    "options": [
+     "Who did send this email?",
+     "Who sent this email?",
+     "Who did this email send?"
+    ],
+    "answer": 1,
+    "why": "You're asking for the sender (the subject). No did."
+   },
+   {
+    "type": "feel",
+    "en": "Who did Mai invite?",
+    "options": [
+     "Asks who invited Mai",
+     "Asks if Mai was invited",
+     "Asks who Mai invited"
+    ],
+    "answer": 2,
+    "why": "With did, Mai is the doer. The question asks about the person invited."
+   },
+   {
+    "type": "feel",
+    "en": "Who invited Mai?",
+    "options": [
+     "Asks who invited Mai",
+     "Asks who Mai invited",
+     "Asks who Mai went with"
+    ],
+    "answer": 0,
+    "why": "No did, and who is the subject. It asks for the person who invited."
+   },
+   {
+    "type": "choose",
+    "q": "Your friend looks sad. Ask what happened.",
+    "options": [
+     "What did happen?",
+     "What was happen?",
+     "What happened?"
+    ],
+    "answer": 2,
+    "why": "what is the subject of happen. No did."
+   },
+   {
+    "type": "build",
+    "q": "Ask who broke the glass.",
+    "words": [
+     "who",
+     "broke",
+     "the",
+     "glass"
+    ],
+    "answer": "Who broke the glass?",
+    "why": "You're asking for the doer. who takes the subject's place, so just use broke."
+   },
+   {
+    "type": "choose",
+    "q": "You want to know what the boss said in the meeting.",
+    "options": [
+     "What did the boss say?",
+     "What said the boss?",
+     "What the boss said?"
+    ],
+    "answer": 0,
+    "why": "what is the thing said (the object), so you need did."
+   },
+   {
+    "type": "build",
+    "q": "Ask who they met at the party.",
+    "words": [
+     "who",
+     "did",
+     "you",
+     "meet",
+     "at",
+     "the",
+     "party"
+    ],
+    "answer": "Who did you meet at the party?",
+    "why": "The person met is the object. Use did + meet."
+   }
+  ]
+ },
+ {
+  "id": "s3-05",
+  "title": "Indirect questions",
+  "th": "Wrap a question in a polite box; the inside goes back to normal order",
+  "core": "**An indirect question puts a question inside a polite box,** like Do you know... / Could you tell me... The outer box is already the question, so the question inside **goes back to normal statement order.**",
+  "scene": {
+   "where": "Ploy asks for help at a hotel front desk in London.",
+   "lines": [
+    {
+     "who": "Ploy",
+     "en": "Hi, could you tell me [what time breakfast starts]?"
+    },
+    {
+     "who": "Staff",
+     "en": "It starts at 6:30, in the lobby."
+    },
+    {
+     "who": "Ploy",
+     "en": "Thanks. Do you know [if there's a pharmacy] nearby?"
+    },
+    {
+     "who": "Staff",
+     "en": "There's one around the corner. I'm not sure [when it closes], though."
+    }
+   ]
+  },
+  "picture": {
+   "diagram": {
+    "type": "morph",
+    "rows": [
+     {
+      "s": "Where is the station ?",
+      "note": "Direct question. is comes before the subject."
+     },
+     {
+      "s": "Could you tell me where the station *is ?",
+      "note": "Inside the box, is goes back after the subject."
+     },
+     {
+      "s": "What time *does it open ?",
+      "note": "A direct question with does."
+     },
+     {
+      "s": "Do you know what time it *opens ?",
+      "note": "does is gone. The -s comes back to opens."
+     },
+     {
+      "s": "I wonder *if it is open today .",
+      "note": "A yes/no question uses if or whether to link."
+     }
+    ]
+   },
+   "steps": [
+    "A direct question can sound blunt, especially with strangers.",
+    "Put the box [Could you tell me] in front. The box does the asking, so the inside doesn't need to flip. is goes back to its normal place after the station.",
+    "This direct question needs does as its helper.",
+    "Inside the box, does has no job, so it disappears. The -s goes back onto the verb: [opens], just like in a statement.",
+    "A yes/no question has no question word to link with, so use [if] or whether as the bridge. If the box is a statement, like I wonder, end with a period."
+   ]
+  },
+  "contrast": [
+   {
+    "a": "Where's the restroom?",
+    "af": "**Direct and short.** For people you know, or when you're in a hurry.",
+    "b": "Do you know [where the restroom is]?",
+    "bf": "**Polite and softer.** Good with strangers and staff.",
+    "tip": "The longer the box, the more polite and careful it sounds."
+   },
+   {
+    "a": "Is the shop open?",
+    "af": "**A direct yes/no question.**",
+    "b": "Do you know [if the shop is open]?",
+    "bf": "**A polite, indirect question.** Linked with if."
+   },
+   {
+    "a": "Why did he quit?",
+    "af": "**Asks someone who probably knows.**",
+    "b": "I wonder [why he quit].",
+    "bf": "**Thinking out loud.** Nobody has to answer."
+   }
+  ],
+  "notice": {
+   "examples": [
+    {
+     "en": "Can you tell me [how much this costs]?"
+    },
+    {
+     "en": "Do you know [where Mark sits]?"
+    },
+    {
+     "en": "I'm not sure [if I locked the car]."
+    },
+    {
+     "en": "Do you have any idea [what time it is]?"
+    },
+    {
+     "en": "I was wondering [whether you could help me].",
+     "th": "= Could you help me? (very polite)"
+    }
+   ],
+   "form": [
+    {
+     "label": "Polite boxes",
+     "pattern": "Could you tell me · Do you know · I wonder · I'm not sure"
+    },
+    {
+     "label": "With a question word",
+     "pattern": "box + [where] + subject + verb"
+    },
+    {
+     "label": "Yes/no question",
+     "pattern": "box + [if / whether] + subject + verb"
+    }
+   ],
+   "tip": "A sentence can only flip into question order once. The outer box has already used that turn, so the inside stays in normal order."
+  },
+  "traps": [
+   {
+    "wrong": "Do you know where is the station?",
+    "right": "Do you know [where the station is]?",
+    "why": "The most common mistake. Inside the box, use statement order: is goes to the end."
+   },
+   {
+    "wrong": "Can you tell me what time does it start?",
+    "right": "Can you tell me [what time it starts]?",
+    "why": "does disappears inside the box. The -s goes back to starts."
+   },
+   {
+    "wrong": "I wonder is she coming.",
+    "right": "I wonder [if she's coming].",
+    "why": "A yes/no question needs if or whether to link it."
+   }
+  ],
+  "practice": [
+   {
+    "type": "choose",
+    "q": "Politely ask a stranger where the bus stop is.",
+    "options": [
+     "Do you know where is the bus stop?",
+     "Do you know where the bus stop is?",
+     "Do you know where does the bus stop?"
+    ],
+    "answer": 1,
+    "why": "Inside the box, use statement order: the bus stop is."
+   },
+   {
+    "type": "feel",
+    "en": "I wonder why she left early.",
+    "options": [
+     "A direct question that needs an answer",
+     "Wondering out loud; anyone can answer",
+     "Blaming her for leaving early"
+    ],
+    "answer": 1,
+    "why": "I wonder is a statement box. It sounds like thinking out loud."
+   },
+   {
+    "type": "build",
+    "q": "Politely ask how much the ticket costs.",
+    "words": [
+     "could",
+     "you",
+     "tell",
+     "me",
+     "how",
+     "much",
+     "the",
+     "ticket",
+     "costs"
+    ],
+    "answer": "Could you tell me how much the ticket costs?",
+    "why": "does disappears, and costs has -s like a statement."
+   },
+   {
+    "type": "choose",
+    "q": "Ask a coworker if they know whether the meeting is canceled.",
+    "options": [
+     "Do you know is the meeting canceled?",
+     "Do you know the meeting is canceled?",
+     "Do you know if the meeting is canceled?"
+    ],
+    "answer": 2,
+    "why": "A yes/no question inside the box needs if."
+   },
+   {
+    "type": "feel",
+    "en": "Could you tell me where the elevator is?",
+    "options": [
+     "Polite; good for staff or strangers",
+     "Blunt, like an order",
+     "Sarcastic"
+    ],
+    "answer": 0,
+    "why": "The box Could you tell me makes the question soft and polite."
+   },
+   {
+    "type": "choose",
+    "q": "Say you're not sure when he moved.",
+    "options": [
+     "I'm not sure when did he move.",
+     "I'm not sure when moved he.",
+     "I'm not sure when he moved."
+    ],
+    "answer": 2,
+    "why": "did disappears, and moved is back as a normal past verb."
+   },
+   {
+    "type": "build",
+    "q": "Ask if they know whether this place takes cards.",
+    "words": [
+     "do",
+     "you",
+     "know",
+     "if",
+     "they",
+     "take",
+     "cards"
+    ],
+    "answer": "Do you know if they take cards?",
+    "also": [
+     "Do you know whether they take cards?"
+    ],
+    "why": "A yes/no question uses if, then statement order."
+   }
+  ]
+ },
+ {
+  "id": "s3-06",
+  "title": "Question tags",
+  "th": "A little tag at the end that asks the other person to confirm",
+  "core": "**A question tag says what you think is true, then turns to ask 'right?'** The tag **flips the polarity** of the sentence: positive becomes negative, negative becomes positive. It uses the same helper.",
+  "scene": {
+   "where": "Nok and Ben are waiting to board at the airport.",
+   "lines": [
+    {
+     "who": "Nok",
+     "en": "Our gate is B12, [isn't it]?"
+    },
+    {
+     "who": "Ben",
+     "en": "Yeah. You packed the chargers, [didn't you]?"
+    },
+    {
+     "who": "Nok",
+     "en": "Of course. You haven't checked in online, [have you]?"
+    },
+    {
+     "who": "Ben",
+     "en": "Oops. We still have time, [don't we]?"
+    }
+   ]
+  },
+  "picture": {
+   "diagram": {
+    "type": "morph",
+    "rows": [
+     {
+      "s": "You are coming tonight .",
+      "note": "Say what you think is true."
+     },
+     {
+      "s": "You are coming tonight , *aren't you ?",
+      "note": "Positive, so the tag is negative. Same helper: are."
+     },
+     {
+      "s": "She doesn't eat meat , *does she ?",
+      "note": "Negative, so the tag is positive."
+     },
+     {
+      "s": "You sent the file , *didn't you ?",
+      "note": "No helper, so the tag uses did."
+     },
+     {
+      "s": "I'm late , *aren't I ?",
+      "note": "Special case: I am uses aren't I."
+     }
+    ]
+   },
+   "steps": [
+    "Start with a sentence you're fairly sure about.",
+    "Add a flipped tag, [aren't you]. It's like holding up a mirror for the other person to confirm. If your voice goes down, you're just inviting them to agree. If it goes up, you're really not sure.",
+    "If the sentence is negative, the tag flips to positive, to balance it.",
+    "If the sentence has no helper, borrow do/does/did for the tag, like when you make a question.",
+    "There's no 'amn't' in everyday speech, so people use [aren't I] instead."
+   ]
+  },
+  "contrast": [
+   {
+    "a": "It's hot today, [isn't it]? (voice goes down)",
+    "af": "**Inviting agreement.** Not really asking, just making conversation.",
+    "b": "The meeting is at 2, [isn't it]? (voice goes up)",
+    "bf": "**Really not sure.** You want them to confirm.",
+    "tip": "Same words. The difference is how your voice ends."
+   },
+   {
+    "a": "You're not busy, [are you]?",
+    "af": "**You expect they're not busy.** Often followed by asking for help.",
+    "b": "You're busy, [aren't you]?",
+    "bf": "**You expect they're busy.** Maybe you feel for them or don't want to bother them."
+   },
+   {
+    "a": "Is the shop open?",
+    "af": "**A neutral question.** No expectation.",
+    "b": "The shop is open, [isn't it]?",
+    "bf": "**You already have an answer in mind.** You just want to confirm."
+   }
+  ],
+  "notice": {
+   "examples": [
+    {
+     "en": "That was a great movie, [wasn't it]?"
+    },
+    {
+     "en": "You can drive, [can't you]?"
+    },
+    {
+     "en": "He hasn't replied yet, [has he]?"
+    },
+    {
+     "en": "We should leave soon, [shouldn't we]?"
+    },
+    {
+     "en": "Let's grab lunch, [shall we]?",
+     "th": "grab lunch = go get lunch"
+    }
+   ],
+   "form": [
+    {
+     "label": "Positive, then negative tag",
+     "pattern": "You're tired, [aren't you]?"
+    },
+    {
+     "label": "Negative, then positive tag",
+     "pattern": "You don't eat pork, [do you]?"
+    },
+    {
+     "label": "No helper: use do",
+     "pattern": "She lives here, [doesn't she]?"
+    }
+   ],
+   "tip": "The tag is the sentence's own helper + a pronoun for the subject, with the polarity flipped. No need to memorize. Just look at which helper the sentence uses."
+  },
+  "traps": [
+   {
+    "wrong": "You're coming, right? → You're coming, isn't it?",
+    "right": "You're coming, [aren't you]?",
+    "why": "Thai speakers often use isn't it for every sentence, like Thai 'chai mai'. But the tag must match the subject and helper. If you're not sure, right? is safer."
+   },
+   {
+    "wrong": "She likes cats, isn't she?",
+    "right": "She likes cats, [doesn't she]?",
+    "why": "likes has no helper, so borrow does for the tag."
+   },
+   {
+    "wrong": "You don't smoke, don't you?",
+    "right": "You don't smoke, [do you]?",
+    "why": "The sentence is already negative, so the tag must be positive."
+   }
+  ],
+  "practice": [
+   {
+    "type": "choose",
+    "q": "Check with a friend that they've been to Japan before.",
+    "options": [
+     "You've been to Japan, haven't you?",
+     "You've been to Japan, isn't it?",
+     "You've been to Japan, didn't you?"
+    ],
+    "answer": 0,
+    "why": "The helper is have, so use haven't you."
+   },
+   {
+    "type": "feel",
+    "en": "It's a beautiful day, isn't it? (voice goes down)",
+    "options": [
+     "Not sure if the weather is nice",
+     "Making conversation, inviting agreement",
+     "Being sarcastic about bad weather"
+    ],
+    "answer": 1,
+    "why": "Voice going down = confident. You just invite them to agree."
+   },
+   {
+    "type": "choose",
+    "q": "You think he doesn't eat beef. Check with someone.",
+    "options": [
+     "He doesn't eat beef, doesn't he?",
+     "He doesn't eat beef, does he?",
+     "He doesn't eat beef, is he?"
+    ],
+    "answer": 1,
+    "why": "Negative sentence, positive tag. Use the same helper: does."
+   },
+   {
+    "type": "feel",
+    "en": "You're not free on Saturday, are you?",
+    "options": [
+     "You think they're free and you're about to invite them",
+     "You're confirming they're definitely free",
+     "You think they're not free, but you secretly hope they are"
+    ],
+    "answer": 2,
+    "why": "Negative + positive tag often hides a polite hope, before you ask or invite."
+   },
+   {
+    "type": "build",
+    "q": "Check that she turned off the AC.",
+    "words": [
+     "you",
+     "turned",
+     "off",
+     "the",
+     "AC",
+     "didn't",
+     "you"
+    ],
+    "answer": "You turned off the AC, didn't you?",
+    "why": "turned is past with no helper, so use didn't you."
+   },
+   {
+    "type": "choose",
+    "q": "Say you're late and ask to confirm.",
+    "options": [
+     "I'm late, aren't I?",
+     "I'm late, amn't I?",
+     "I'm late, isn't I?"
+    ],
+    "answer": 0,
+    "why": "I am uses the tag aren't I."
+   },
+   {
+    "type": "build",
+    "q": "Check that they can swim.",
+    "words": [
+     "you",
+     "can",
+     "swim",
+     "can't",
+     "you"
+    ],
+    "answer": "You can swim, can't you?",
+    "why": "can is the helper in the sentence, so the tag uses can't."
+   }
+  ]
+ },
+ {
+  "id": "s3-07",
+  "title": "Short questions",
+  "th": "Short 'Really?' questions that keep the conversation going",
+  "core": "**Short questions like Did you? / Is she? don't ask for new information.** They're an echo that says 'I'm listening, I'm interested, tell me more.' Use the same helper and the same polarity as the other person.",
+  "scene": {
+   "where": "Two friends meet at a café after a long time.",
+   "lines": [
+    {
+     "who": "Pim",
+     "en": "I quit my job last month."
+    },
+    {
+     "who": "Oat",
+     "en": "[Did you]? What happened?"
+    },
+    {
+     "who": "Pim",
+     "en": "I'm starting my own bakery."
+    },
+    {
+     "who": "Oat",
+     "en": "[Are you]? That's awesome. My sister can't bake at all."
+    },
+    {
+     "who": "Pim",
+     "en": "[Can't she]? I'll teach her."
+    }
+   ]
+  },
+  "picture": {
+   "diagram": {
+    "type": "morph",
+    "rows": [
+     {
+      "s": "I quit my job .",
+      "note": "Your friend shares news (past, no helper)."
+     },
+     {
+      "s": "I quit my job . — *Did you ?",
+      "note": "Borrow did to echo. I becomes you."
+     },
+     {
+      "s": "She's moving to Japan . — *Is she ?",
+      "note": "is is already there. Echo the same one."
+     },
+     {
+      "s": "We can't come . — *Can't you ?",
+      "note": "Negative sentence, negative short question."
+     }
+    ]
+   },
+   "steps": [
+    "The other person shares some news. You want to show you're listening and interested.",
+    "In Thai you say 'jing ror'. In English you echo the helper back: [Did you?] The subject changes to the person you're talking to.",
+    "If the sentence already has a helper, just use that one.",
+    "Unlike a question tag, you don't flip the polarity. If they say something negative, you echo it negative, because you're repeating what they said."
+   ]
+  },
+  "contrast": [
+   {
+    "a": "Really?",
+    "af": "**A general reply.** Works anytime, but sounds short and flat.",
+    "b": "[Did you]?",
+    "bf": "**Sounds more involved.** Shows you really caught what they said.",
+    "tip": "Mix them. You don't have to say Really every time."
+   },
+   {
+    "a": "[Is he]? (voice goes up, interested)",
+    "af": "**Interested, wants to hear more.**",
+    "b": "Is he? (flat voice)",
+    "bf": "**Doesn't quite believe it, or isn't very interested.**",
+    "tip": "Your voice matters more than the words."
+   },
+   {
+    "a": "We can't come. – [Can't you]?",
+    "af": "**Echoes the same polarity.** Surprised they can't come.",
+    "b": "You're coming, [aren't you]?",
+    "bf": "**A question tag flips it.** Asks them to confirm what you think."
+   }
+  ],
+  "notice": {
+   "examples": [
+    {
+     "en": "I've never seen snow. – [Haven't you]?"
+    },
+    {
+     "en": "He speaks five languages. – [Does he]?"
+    },
+    {
+     "en": "It was my birthday yesterday. – [Was it]? Happy birthday."
+    },
+    {
+     "en": "I'll be in Bangkok next week. – [Will you]? Let's meet up.",
+     "th": "meet up = get together"
+    },
+    {
+     "en": "They don't have kids. – [Don't they]?"
+    }
+   ],
+   "form": [
+    {
+     "label": "Echo the same helper",
+     "pattern": "She's tired. – [Is she]?"
+    },
+    {
+     "label": "No helper: use do",
+     "pattern": "He works nights. – [Does he]?"
+    },
+    {
+     "label": "Same polarity as the speaker",
+     "pattern": "I don't drink. – [Don't you]?"
+    }
+   ],
+   "tip": "Think of it as repeating their sentence in the shortest way possible. Keep only the helper + a pronoun, and turn it into a question."
+  },
+  "traps": [
+   {
+    "wrong": "I went to Korea. – Are you?",
+    "right": "I went to Korea. – [Did you]?",
+    "why": "Match the time of their sentence. went is past, so use did."
+   },
+   {
+    "wrong": "My dad likes jazz. – Do you?",
+    "right": "My dad likes jazz. – [Does he]?",
+    "why": "Echo the person being talked about: my dad = he."
+   },
+   {
+    "wrong": "I can't swim. – Can you?",
+    "right": "I can't swim. – [Can't you]?",
+    "why": "A short question keeps the same polarity as the original. Don't flip it."
+   }
+  ],
+  "practice": [
+   {
+    "type": "choose",
+    "q": "Your friend says 'I'm getting married.' Reply with interest.",
+    "options": [
+     "Do you?",
+     "Aren't you?",
+     "Are you?"
+    ],
+    "answer": 2,
+    "why": "The sentence uses am, so reply with are you, positive."
+   },
+   {
+    "type": "feel",
+    "en": "I failed my driving test. – Did you?",
+    "options": [
+     "Shows you're listening and you feel for them",
+     "Asks when the test was",
+     "Blames them for failing"
+    ],
+    "answer": 0,
+    "why": "A short question doesn't ask for new information. It just shows you're listening."
+   },
+   {
+    "type": "choose",
+    "q": "Your friend says 'Mai doesn't eat seafood.'",
+    "options": [
+     "Does she?",
+     "Doesn't she?",
+     "Isn't she?"
+    ],
+    "answer": 1,
+    "why": "Negative sentence, so echo it negative: doesn't she."
+   },
+   {
+    "type": "feel",
+    "en": "Oh, are you? (flat voice, not rising)",
+    "options": [
+     "Very excited",
+     "Not very interested, or doesn't quite believe it",
+     "Saying thank you"
+    ],
+    "answer": 1,
+    "why": "A flat voice makes it sound bored or doubtful."
+   },
+   {
+    "type": "choose",
+    "q": "Your friend says 'I've lived here for ten years.'",
+    "options": [
+     "Did you?",
+     "Do you?",
+     "Have you?"
+    ],
+    "answer": 2,
+    "why": "The helper is have (present perfect), so echo have you."
+   },
+   {
+    "type": "build",
+    "q": "Your friend says 'My brother works at Google.' Reply: Really?",
+    "words": [
+     "does",
+     "he"
+    ],
+    "answer": "Does he?",
+    "why": "works has no helper, so borrow does + he."
+   },
+   {
+    "type": "build",
+    "q": "Reply with surprise to 'We won't be there.'",
+    "words": [
+     "won't",
+     "you"
+    ],
+    "answer": "Won't you?",
+    "why": "Echo the same won't, negative as before."
+   }
+  ]
+ },
+ {
+  "id": "s3-08",
+  "title": "Short answers",
+  "th": "Short but polite: Yes/No + the same helper",
+  "core": "**A short answer uses the same helper as the question.** Yes, I am. / No, I didn't. It sits in the middle: not as blunt as 'Yes.', not as long as a full sentence.",
+  "scene": {
+   "where": "The boss checks the work before a client presentation.",
+   "lines": [
+    {
+     "who": "Boss",
+     "en": "Did you update the slides?"
+    },
+    {
+     "who": "Mint",
+     "en": "Yes, [I did]."
+    },
+    {
+     "who": "Boss",
+     "en": "Is the client joining online?"
+    },
+    {
+     "who": "Mint",
+     "en": "No, [they aren't]. They're coming in person."
+    },
+    {
+     "who": "Boss",
+     "en": "Can you run the demo?"
+    },
+    {
+     "who": "Mint",
+     "en": "Yes, [I can]."
+    }
+   ]
+  },
+  "picture": {
+   "diagram": {
+    "type": "morph",
+    "rows": [
+     {
+      "s": "Are you coming ?",
+      "note": "The question uses are."
+     },
+     {
+      "s": "Are you coming ? — Yes , I *am .",
+      "note": "Answer with the same helper. you becomes I."
+     },
+     {
+      "s": "Did you call her ? — No , I *didn't .",
+      "note": "did in the question, did in the answer."
+     },
+     {
+      "s": "Can you drive ? — Yes , I *can .",
+      "note": "Ask with can, answer with can. Drop the rest."
+     }
+    ]
+   },
+   "steps": [
+    "Every yes/no question has a helper at the front.",
+    "The answer picks up that same helper, [I am], and stops. No need to repeat coming. You both already know it.",
+    "Ask with did, answer with did. For no, the short form [didn't] sounds natural.",
+    "One rule for all: answer with whatever the question asked with."
+   ]
+  },
+  "contrast": [
+   {
+    "a": "Yes.",
+    "af": "**Short and blunt.** Sometimes sounds like you don't want to talk.",
+    "b": "Yes, [I do].",
+    "bf": "**Complete, polite and natural.**",
+    "tip": "With your boss or a client, a short answer is the safest choice."
+   },
+   {
+    "a": "Yes, [I am].",
+    "af": "**Short answer with the full form.** am at the end must be full.",
+    "b": "Yes, I'm.",
+    "bf": "**Wrong.** Don't shorten a helper at the end of a sentence.",
+    "tip": "Only the negative can be shortened: No, I'm not / No, it isn't."
+   },
+   {
+    "a": "No, [I don't]. I prefer tea.",
+    "af": "**Says no, then adds a little more.** Sounds friendly.",
+    "b": "No.",
+    "bf": "**A flat no.** Can sound cold."
+   }
+  ],
+  "notice": {
+   "examples": [
+    {
+     "en": "Do you like spicy food? – Yes, [I do]."
+    },
+    {
+     "en": "Has she arrived? – No, [she hasn't] yet."
+    },
+    {
+     "en": "Will it be ready by Friday? – Yes, [it will]."
+    },
+    {
+     "en": "Were you at the party? – No, [I wasn't]."
+    },
+    {
+     "en": "Should I bring anything? – No, [you don't] need to."
+    }
+   ],
+   "form": [
+    {
+     "label": "Yes",
+     "pattern": "Yes, + subject + [full helper]"
+    },
+    {
+     "label": "No",
+     "pattern": "No, + subject + [helper + n't]"
+    },
+    {
+     "label": "Switch the subject's point of view",
+     "pattern": "you → I · your mom → she"
+    }
+   ],
+   "tip": "In Thai you answer by repeating the verb ('like', 'go'). In English you answer with the helper instead, because the helper already carries the time and the yes/no."
+  },
+  "traps": [
+   {
+    "wrong": "Do you like it? – Yes, I like.",
+    "right": "Yes, [I do].",
+    "why": "This comes straight from Thai. English doesn't answer with a verb on its own. Use do instead, or say the full Yes, I like it."
+   },
+   {
+    "wrong": "Are you hungry? – Yes, I'm.",
+    "right": "Yes, [I am].",
+    "why": "A helper at the end of a sentence must be in full form. Don't shorten it."
+   },
+   {
+    "wrong": "Did you eat? – Yes, I do.",
+    "right": "Yes, [I did].",
+    "why": "The question is past (did), so the answer must use did too."
+   }
+  ],
+  "practice": [
+   {
+    "type": "choose",
+    "q": "A customer asks 'Is this seat free?' It is.",
+    "options": [
+     "Yes, it is.",
+     "Yes, it's.",
+     "Yes, it does."
+    ],
+    "answer": 0,
+    "why": "is at the end must be in full form."
+   },
+   {
+    "type": "feel",
+    "en": "Do you have a minute? – Yes.",
+    "options": [
+     "Warm and willing",
+     "Very formal",
+     "Short and blunt; may sound like you don't want to talk"
+    ],
+    "answer": 2,
+    "why": "Just Yes. is correct but blunt. Yes, I do. or Sure. sounds softer."
+   },
+   {
+    "type": "choose",
+    "q": "Say you didn't see him yesterday. ('Did you see Tom yesterday?')",
+    "options": [
+     "No, I didn't.",
+     "No, I don't.",
+     "No, I wasn't."
+    ],
+    "answer": 0,
+    "why": "Asked with did, answer with didn't."
+   },
+   {
+    "type": "feel",
+    "en": "Can you hear me? – Yes, I can.",
+    "options": [
+     "An unsure answer",
+     "A clear, polite, complete answer",
+     "A sarcastic answer"
+    ],
+    "answer": 1,
+    "why": "A short answer is the standard polite way to reply."
+   },
+   {
+    "type": "choose",
+    "q": "Mom asks 'Has your brother called?' He hasn't yet.",
+    "options": [
+     "No, he didn't.",
+     "No, he hasn't.",
+     "No, he isn't."
+    ],
+    "answer": 1,
+    "why": "Asked with has, answer with hasn't. your brother = he."
+   },
+   {
+    "type": "build",
+    "q": "Answer 'Are your parents coming?' with yes.",
+    "words": [
+     "yes",
+     "they",
+     "are"
+    ],
+    "answer": "Yes, they are.",
+    "why": "your parents = they. Use are in full form at the end."
+   },
+   {
+    "type": "build",
+    "q": "Answer 'Does Mai work here?' with no.",
+    "words": [
+     "no",
+     "she",
+     "doesn't"
+    ],
+    "answer": "No, she doesn't.",
+    "why": "Asked with does, answer with doesn't."
+   }
+  ]
+ },
+ {
+  "id": "s3-09",
+  "title": "Questions overview",
+  "th": "A map of every question type and what each one does",
+  "core": "**Every type of question uses the same tool: the helper.** The only difference is what you want from the other person: information, a confirmation, or just to show you're listening.",
+  "scene": {
+   "where": "Arm chats with a new coworker at lunch.",
+   "lines": [
+    {
+     "who": "Arm",
+     "en": "[Do] you live around here?"
+    },
+    {
+     "who": "Joy",
+     "en": "Yeah, in Thonglor. [Where do] you live?"
+    },
+    {
+     "who": "Arm",
+     "en": "Bang Na. You drive to work, [don't you]?"
+    },
+    {
+     "who": "Joy",
+     "en": "No, I take the BTS. I hate traffic."
+    },
+    {
+     "who": "Arm",
+     "en": "[Do you]? Me too. Do you know [where the gym is]?"
+    }
+   ]
+  },
+  "picture": {
+   "diagram": {
+    "type": "cards",
+    "items": [
+     {
+      "h": "[Do] you...? · [Is] it...?",
+      "p": "Closed: you want yes/no. Voice usually goes up.",
+      "at": 0
+     },
+     {
+      "h": "[Where do] you...?",
+      "p": "Open: you want information. Voice usually goes down.",
+      "at": 1
+     },
+     {
+      "h": "[Who called]? / [Who did] you call?",
+      "p": "Asking for the doer: no do / for the object: with do",
+      "at": 2
+     },
+     {
+      "h": "..., [isn't it]? · [Did you]?",
+      "p": "Tag: asks to confirm (flipped) / short question: shows you're listening (same)",
+      "at": 3
+     },
+     {
+      "h": "Do you know [where it is]?",
+      "p": "Indirect: wrapped to be polite; inside is statement order",
+      "at": 4
+     }
+    ]
+   },
+   "steps": [
+    "Want a yes/no answer? Use a closed question. Move the helper to the front.",
+    "Want information? Put a question word in front of the closed question.",
+    "If the unknown part is the doer, the question word sits in the subject's place. No do.",
+    "Tags and short questions don't look for new information. A tag asks to confirm. A short question shows you're listening. The difference is whether you flip the polarity.",
+    "Want to be polite? Wrap the question in a box like Do you know. Then the inside doesn't flip."
+   ]
+  },
+  "contrast": [
+   {
+    "a": "[Is] she Thai?",
+    "af": "**No idea at all.** A neutral question.",
+    "b": "She's Thai, [isn't she]?",
+    "bf": "**Fairly sure.** Asking to confirm."
+   },
+   {
+    "a": "Where is the bank?",
+    "af": "**Direct.** Short.",
+    "b": "Could you tell me [where the bank is]?",
+    "bf": "**Indirect.** More polite."
+   },
+   {
+    "a": "She's moving. – [Is she]?",
+    "af": "**Short question.** Shows interest, not a real question.",
+    "b": "[Is she] moving?",
+    "bf": "**A real question.** You want the answer."
+   }
+  ],
+  "notice": {
+   "examples": [
+    {
+     "en": "[Have] you finished the report?",
+     "th": "(closed)"
+    },
+    {
+     "en": "[What did] the client say?",
+     "th": "(open, asking for the object)"
+    },
+    {
+     "en": "[Who sent] this?",
+     "th": "(asking for the subject)"
+    },
+    {
+     "en": "You're from Phuket, [aren't you]?",
+     "th": "(tag)"
+    },
+    {
+     "en": "Do you remember [what time we agreed]?",
+     "th": "(indirect)"
+    }
+   ],
+   "form": [
+    {
+     "label": "Closed",
+     "pattern": "[helper] + subject + ...?"
+    },
+    {
+     "label": "Open",
+     "pattern": "[question word] + helper + subject + ...?"
+    },
+    {
+     "label": "Indirect",
+     "pattern": "box + [question word / if] + subject + verb"
+    }
+   ],
+   "tip": "Don't memorize six formulas. Ask yourself 'What do I want from the listener?' and pick the tool. The helper is the one part they all share."
+  },
+  "traps": [
+   {
+    "wrong": "Do you know where does she live?",
+    "right": "Do you know [where she lives]?",
+    "why": "This puts an open-question shape inside an indirect box. Very common mistake. The inside must use statement order."
+   },
+   {
+    "wrong": "Who did break the window?",
+    "right": "[Who broke] the window?",
+    "why": "You're asking for the doer, so who is the subject. No did."
+   },
+   {
+    "wrong": "She lives here, isn't it?",
+    "right": "She lives here, [doesn't she]?",
+    "why": "The tag must match the sentence's subject and helper. It's not isn't it every time."
+   }
+  ],
+  "practice": [
+   {
+    "type": "choose",
+    "q": "You want to know the name of the restaurant your friend went to yesterday.",
+    "options": [
+     "Did you go to a restaurant?",
+     "You went to a restaurant, didn't you?",
+     "Which restaurant did you go to?"
+    ],
+    "answer": 2,
+    "why": "You want information, so use an open question."
+   },
+   {
+    "type": "feel",
+    "en": "You're coming to the party, aren't you?",
+    "options": [
+     "Fairly sure they're coming; asking to confirm",
+     "No idea if they're coming",
+     "Showing you're listening"
+    ],
+    "answer": 0,
+    "why": "Use a tag when you already have an answer in mind."
+   },
+   {
+    "type": "choose",
+    "q": "Politely ask a staff member which floor the meeting room is on.",
+    "options": [
+     "Which floor is the meeting room on?",
+     "Could you tell me which floor is the meeting room on?",
+     "Could you tell me which floor the meeting room is on?"
+    ],
+    "answer": 2,
+    "why": "It's indirect to be polite, so the inside uses statement order."
+   },
+   {
+    "type": "feel",
+    "en": "I just got promoted. – Did you?",
+    "options": [
+     "Shows interest and invites them to say more",
+     "Doesn't believe it; wants proof",
+     "Asks when they got promoted"
+    ],
+    "answer": 0,
+    "why": "A short question is a reply. It doesn't look for new information."
+   },
+   {
+    "type": "choose",
+    "q": "You want to know who booked the table.",
+    "options": [
+     "Who did book the table?",
+     "Who booked the table?",
+     "Who the table booked?"
+    ],
+    "answer": 1,
+    "why": "You're asking for the doer. No did."
+   },
+   {
+    "type": "build",
+    "q": "Check that they've been to Korea before.",
+    "words": [
+     "you've",
+     "been",
+     "to",
+     "Korea",
+     "haven't",
+     "you"
+    ],
+    "answer": "You've been to Korea, haven't you?",
+    "why": "The helper is have, so the tag is haven't you."
+   },
+   {
+    "type": "build",
+    "q": "Ask if they know when he arrived.",
+    "words": [
+     "do",
+     "you",
+     "know",
+     "when",
+     "he",
+     "arrived"
+    ],
+    "answer": "Do you know when he arrived?",
+    "why": "Inside the box, did disappears and arrived is a normal past verb."
+   }
+  ]
+ },
+ {
+  "id": "s3-10",
+  "title": "Reported speech",
+  "th": "Passing on what someone said, from where you stand now",
+  "core": "**Reported speech tells someone else's words from your point of view.** Their words move into the teller's world. Pronouns change to match who really spoke, and the time usually steps back one level, because those words were said in the past.",
+  "scene": {
+   "where": "Fah tells her boyfriend about a call from a friend this morning.",
+   "lines": [
+    {
+     "who": "Fah",
+     "en": "Ben called this morning. He [said] he [was] sick."
+    },
+    {
+     "who": "Ton",
+     "en": "Oh no. Is he coming tomorrow?"
+    },
+    {
+     "who": "Fah",
+     "en": "He [told] me he [wasn't] sure."
+    },
+    {
+     "who": "Ton",
+     "en": "What about the presentation?"
+    },
+    {
+     "who": "Fah",
+     "en": "He [said] Mint [would] cover it.",
+     "th": "cover it = do it for him"
+    }
+   ]
+  },
+  "picture": {
+   "diagram": {
+    "type": "morph",
+    "rows": [
+     {
+      "s": "Ben : I am sick .",
+      "note": "Ben's real words this morning."
+     },
+     {
+      "s": "Ben said *he *was sick .",
+      "note": "I becomes he. am steps back to was."
+     },
+     {
+      "s": "Ben told *me he was sick .",
+      "note": "tell needs a listener after it."
+     },
+     {
+      "s": "Ben said that he was sick .",
+      "note": "You can add that, or leave it out."
+     }
+    ]
+   },
+   "steps": [
+    "Ben spoke in his own world this morning. He used I and am, because for him it was 'now'.",
+    "Fah retells it from her world. Ben's I becomes [he]. And because the words are in the past now, am steps back to [was], as if the camera moves back to the moment he spoke.",
+    "say and tell mean the same, but tell must say who you told: [told me]. say doesn't need that.",
+    "that is just a bridge. In speech, people usually drop it."
+   ]
+  },
+  "contrast": [
+   {
+    "a": "She [said] she was tired.",
+    "af": "**say needs no listener.** Focus on the words.",
+    "b": "She [told me] she was tired.",
+    "bf": "**tell needs a listener.** Focus on who was told.",
+    "tip": "said me and told that are both wrong."
+   },
+   {
+    "a": "He said, 'I [love] this place.'",
+    "af": "**Direct quote.** Like playing back a recording.",
+    "b": "He said he [loved] the place.",
+    "bf": "**Told in your own words.** Adjusted to your point of view."
+   },
+   {
+    "a": "Mai says she['s] busy.",
+    "af": "**Just said, still true.** Reported with says, no step back.",
+    "b": "Mai said she [was] busy.",
+    "bf": "**Retelling something said earlier.** Normal step back."
+   }
+  ],
+  "notice": {
+   "examples": [
+    {
+     "en": "My boss [said] the deadline [was] Friday."
+    },
+    {
+     "en": "She [told] us she [had] a new job."
+    },
+    {
+     "en": "He [said] he [didn't] like crowds."
+    },
+    {
+     "en": "They [told] me the store [was] closed."
+    },
+    {
+     "en": "Nok [said] that her phone [was] broken."
+    }
+   ],
+   "form": [
+    {
+     "label": "say: no listener needed",
+     "pattern": "He [said] (that) + sentence"
+    },
+    {
+     "label": "tell: listener needed",
+     "pattern": "He [told] me (that) + sentence"
+    },
+    {
+     "label": "Point of view changes",
+     "pattern": "I → he/she · my → his/her · am → [was]"
+    }
+   ],
+   "tip": "In Thai you say 'he said he is sick' and keep the time the same. In English, the verb also shows the words are in the past, so the time steps back along with said."
+  },
+  "traps": [
+   {
+    "wrong": "He said me he was busy.",
+    "right": "He [told me] he was busy.",
+    "why": "say isn't followed directly by the listener. To say who you spoke to, use tell, or said to me."
+   },
+   {
+    "wrong": "She said she is tired. (telling about yesterday)",
+    "right": "She said she [was] tired.",
+    "why": "Thai doesn't change the time, so Thai speakers forget to step back. If it's already over, step back to was."
+   },
+   {
+    "wrong": "Tom said I was late. (meaning Tom was late)",
+    "right": "Tom said [he] was late.",
+    "why": "Change the pronoun to fit the teller's point of view. If not, the meaning changes: now you are the one who was late."
+   }
+  ],
+  "practice": [
+   {
+    "type": "choose",
+    "q": "Tell someone that Joy told you she was hungry.",
+    "options": [
+     "Joy said me she was hungry.",
+     "Joy told me she was hungry.",
+     "Joy told she was hungry."
+    ],
+    "answer": 1,
+    "why": "tell + listener."
+   },
+   {
+    "type": "feel",
+    "en": "He said he was moving to Chiang Mai.",
+    "options": [
+     "He's saying it right now",
+     "He has definitely moved already",
+     "Retelling something he said earlier"
+    ],
+    "answer": 2,
+    "why": "said + was means retelling words that were said before."
+   },
+   {
+    "type": "choose",
+    "q": "Yesterday Ken said 'I'm busy.' Retell it today.",
+    "options": [
+     "Ken said he was busy.",
+     "Ken said he's busy yesterday.",
+     "Ken said I was busy."
+    ],
+    "answer": 0,
+    "why": "I → he, and am → was."
+   },
+   {
+    "type": "feel",
+    "en": "Mai says she can't come.",
+    "options": [
+     "She said it a long time ago",
+     "Not sure if she really said it",
+     "She just said it, and it's still true now"
+    ],
+    "answer": 2,
+    "why": "Present says = fresh news. No step back."
+   },
+   {
+    "type": "build",
+    "q": "Say that she told you she liked her new job.",
+    "words": [
+     "she",
+     "told",
+     "me",
+     "she",
+     "liked",
+     "her",
+     "new",
+     "job"
+    ],
+    "answer": "She told me she liked her new job.",
+    "why": "told + listener, and like steps back to liked."
+   },
+   {
+    "type": "choose",
+    "q": "Retell your boss's words: 'The meeting is canceled.'",
+    "options": [
+     "My boss said the meeting was canceled.",
+     "My boss told the meeting was canceled.",
+     "My boss said me the meeting is canceled."
+    ],
+    "answer": 0,
+    "why": "said needs no listener, and is steps back to was."
+   },
+   {
+    "type": "build",
+    "q": "Say that he said he was tired.",
+    "words": [
+     "he",
+     "said",
+     "he",
+     "was",
+     "tired"
+    ],
+    "answer": "He said he was tired.",
+    "why": "I am → he was."
+   }
+  ]
+ },
+ {
+  "id": "s3-11",
+  "title": "Tenses in reported speech",
+  "th": "Step the time back one level, because we look back to when they spoke",
+  "core": "**Backshift moves the speaker's 'now' back into the past.** So everything in their words steps back one level: is → was, did → had done, will → would.",
+  "scene": {
+   "where": "Ploy tells a friend about a job interview last week.",
+   "lines": [
+    {
+     "who": "Ploy",
+     "en": "The manager said they [were] growing fast."
+    },
+    {
+     "who": "Ploy",
+     "en": "She said they [had hired] ten people last month."
+    },
+    {
+     "who": "Gun",
+     "en": "Did she say when you'd hear back?",
+     "th": "hear back = get a reply"
+    },
+    {
+     "who": "Ploy",
+     "en": "She said she [would] call me this week."
+    },
+    {
+     "who": "Gun",
+     "en": "So she still might call today."
+    }
+   ]
+  },
+  "picture": {
+   "diagram": {
+    "type": "timeline",
+    "axis": {
+     "left": "past",
+     "right": "future",
+     "now": "now"
+    },
+    "items": [
+     {
+      "k": "ref",
+      "t": -0.5,
+      "label": "when she spoke",
+      "tone": "ink",
+      "at": 0
+     },
+     {
+      "k": "state",
+      "from": -0.75,
+      "to": -0.3,
+      "label": "is → was growing",
+      "row": 0,
+      "at": 1
+     },
+     {
+      "k": "point",
+      "t": -0.85,
+      "label": "hired → had hired",
+      "row": 1,
+      "at": 2
+     },
+     {
+      "k": "point",
+      "t": -0.2,
+      "label": "will → would call",
+      "row": 2,
+      "at": 3
+     },
+     {
+      "k": "state",
+      "from": -1,
+      "to": 1,
+      "label": "water boils at 100°C",
+      "tone": "muted",
+      "row": 0,
+      "at": 4
+     }
+    ]
+   },
+   "steps": [
+    "The blue line is when the manager spoke. For her, that moment was 'now'. But for Ploy, telling it today, it's already the past.",
+    "What was present for her (is growing) steps back to [was growing], because from today it's in the past.",
+    "What was already past for her (hired) is one layer deeper, so it becomes [had hired]: 'the past of the past'.",
+    "Her future (will call) steps back to [would]: 'the future seen from the past'.",
+    "But if what she said is still true, or is a general fact, you don't have to step back. The speaker chooses, based on whether it still feels fresh."
+   ]
+  },
+  "contrast": [
+   {
+    "a": "He said he [was] in Tokyo.",
+    "af": "**Normal step back.** Retelling something past. He may not be there now.",
+    "b": "He said he['s] in Tokyo.",
+    "bf": "**No step back.** Stresses that he's still there now.",
+    "tip": "You can skip the step back when it's still true as you tell it."
+   },
+   {
+    "a": "She said she [would] help.",
+    "af": "**Will help.** The future, seen from when she spoke.",
+    "b": "She said she [had helped].",
+    "bf": "**Already helped,** before she spoke."
+   },
+   {
+    "a": "Tom said he [could] swim.",
+    "af": "**can → could.** Normal step back.",
+    "b": "Tom said he [might] be late.",
+    "bf": "**might can't step back.** It stays the same.",
+    "tip": "could, might, should and would have nowhere to go, so they stay."
+   }
+  ],
+  "notice": {
+   "examples": [
+    {
+     "en": "She said she [was working] from home.",
+     "th": "(am working → was working)"
+    },
+    {
+     "en": "He said he['d] already [eaten].",
+     "th": "(have eaten → had eaten)"
+    },
+    {
+     "en": "They said they [had moved] in 2020.",
+     "th": "(moved → had moved)"
+    },
+    {
+     "en": "Mom said she [would] pick me up.",
+     "th": "(will → would)"
+    },
+    {
+     "en": "He said I [could] use his laptop.",
+     "th": "(can → could)"
+    }
+   ],
+   "form": [
+    {
+     "label": "Present → past",
+     "pattern": "am/is → [was] · do → [did] · am doing → [was doing]"
+    },
+    {
+     "label": "Past / perfect → past perfect",
+     "pattern": "did / have done → [had done]"
+    },
+    {
+     "label": "will / can → would / could",
+     "pattern": "will → [would] · can → [could]"
+    }
+   ],
+   "tip": "No need to memorize a table. Picture the camera stepping back one step. Everything in the original words steps back together. Anything already at the end of the line (had done, would, might) can't go further."
+  },
+  "traps": [
+   {
+    "wrong": "He said he will call me.",
+    "right": "He said he [would] call me.",
+    "why": "If he already said it and you're retelling it, will steps back to would. Keep will only when it hasn't happened yet and you want to stress it's still the plan."
+   },
+   {
+    "wrong": "She said she has finished.",
+    "right": "She said she [had] finished.",
+    "why": "has finished steps back to had finished."
+   },
+   {
+    "wrong": "He said he had might come.",
+    "right": "He said he [might] come.",
+    "why": "might can't step back. It stays the same."
+   }
+  ],
+  "practice": [
+   {
+    "type": "choose",
+    "q": "Nok said 'I'm looking for a new apartment.' Retell it.",
+    "options": [
+     "Nok said she is looking for a new apartment.",
+     "Nok said she was looking for a new apartment.",
+     "Nok said she had look for a new apartment."
+    ],
+    "answer": 1,
+    "why": "am looking steps back to was looking."
+   },
+   {
+    "type": "feel",
+    "en": "He said he had already left.",
+    "options": [
+     "He would leave after speaking",
+     "He left before he spoke",
+     "He was leaving as he spoke"
+    ],
+    "answer": 1,
+    "why": "had left = the past of the past. It happened before he spoke."
+   },
+   {
+    "type": "choose",
+    "q": "Your friend said 'I'll send it tonight.' Retell it the next day.",
+    "options": [
+     "She said she will send it tonight.",
+     "She said she sends it tonight.",
+     "She said she would send it that night."
+    ],
+    "answer": 2,
+    "why": "will → would, and tonight → that night, because it's a new day now."
+   },
+   {
+    "type": "feel",
+    "en": "She said she's allergic to peanuts.",
+    "options": [
+     "She's still allergic, so no step back",
+     "She used to be allergic, but not now",
+     "It breaks the rule"
+    ],
+    "answer": 0,
+    "why": "No step back because it's still true, and you want the listener to be careful."
+   },
+   {
+    "type": "choose",
+    "q": "Ken said 'I can't find my keys.' Retell it.",
+    "options": [
+     "Ken said he can't found his keys.",
+     "Ken said he hadn't can find his keys.",
+     "Ken said he couldn't find his keys."
+    ],
+    "answer": 2,
+    "why": "can't → couldn't."
+   },
+   {
+    "type": "build",
+    "q": "Say that he said he had been to Paris.",
+    "words": [
+     "he",
+     "said",
+     "he",
+     "had",
+     "been",
+     "to",
+     "Paris"
+    ],
+    "answer": "He said he had been to Paris.",
+    "why": "have been steps back to had been."
+   },
+   {
+    "type": "build",
+    "q": "Say that she said she would be late.",
+    "words": [
+     "she",
+     "said",
+     "she",
+     "would",
+     "be",
+     "late"
+    ],
+    "answer": "She said she would be late.",
+    "also": [
+     "She said she'd be late."
+    ],
+    "why": "will → would."
+   }
+  ]
+ },
+ {
+  "id": "s3-12",
+  "title": "Reporting verbs",
+  "th": "Choose a reporting verb that shows the speaker's tone and intent",
+  "core": "**said is just a 'security camera'. It only records that someone spoke.** Reporting verbs like admit, promise, complain and warn **interpret the intent**, so the listener can see how the person felt when they said it.",
+  "scene": {
+   "where": "Mint tells Arm, who was off sick, about the team meeting.",
+   "lines": [
+    {
+     "who": "Arm",
+     "en": "So how did it go?"
+    },
+    {
+     "who": "Mint",
+     "en": "Jay [admitted] that he missed the deadline."
+    },
+    {
+     "who": "Mint",
+     "en": "The client [complained] that the report was too long."
+    },
+    {
+     "who": "Arm",
+     "en": "Ouch. What did the boss do?"
+    },
+    {
+     "who": "Mint",
+     "en": "She [told] us to cut it down and [promised] to talk to the client.",
+     "th": "cut it down = make it shorter"
+    }
+   ]
+  },
+  "picture": {
+   "diagram": {
+    "type": "cards",
+    "items": [
+     {
+      "h": "[said] · [told]",
+      "p": "Neutral. Only says someone spoke. No feeling.",
+      "at": 0
+     },
+     {
+      "h": "[admitted] · [complained] · [explained]",
+      "p": "+ that: shows intent: admit, complain, explain",
+      "at": 1
+     },
+     {
+      "h": "[promised] · [agreed] · [offered] + to",
+      "p": "The speaker commits to doing it",
+      "at": 2
+     },
+     {
+      "h": "[asked] · [advised] · [warned] + someone + to",
+      "p": "The speaker wants someone else to do it",
+      "at": 3
+     }
+    ]
+   },
+   "steps": [
+    "said and told just pass on the words. The listener has to guess the feeling.",
+    "Change it to admitted, and you see it at once: he didn't want to say it, but he did. complained shows someone unhappy. Both take that + a sentence, like said.",
+    "In this group, the speaker commits to something. Use to + verb, with no other person in between.",
+    "In this group, the speaker wants someone else to act. Put that person before to: told [us to] cut it."
+   ]
+  },
+  "contrast": [
+   {
+    "a": "He [said] he broke the vase.",
+    "af": "**Just reporting.** No tone.",
+    "b": "He [admitted] he broke the vase.",
+    "bf": "**Admitted it, not happily.** Like he got caught.",
+    "tip": "The reporting verb does the job of tone of voice."
+   },
+   {
+    "a": "She [told] me to call her.",
+    "af": "**Told me to do it.** Direct.",
+    "b": "She [asked] me to call her.",
+    "bf": "**Asked me nicely.** Softer."
+   },
+   {
+    "a": "He [promised] to fix it.",
+    "af": "**Promised to do it himself.** No one in between.",
+    "b": "He [reminded] me to fix it.",
+    "bf": "**Reminded me to do it.** me is in between."
+   }
+  ],
+  "notice": {
+   "examples": [
+    {
+     "en": "She [explained] that the system was down.",
+     "th": "was down = was not working"
+    },
+    {
+     "en": "He [offered] to drive us home."
+    },
+    {
+     "en": "The doctor [advised] me to rest."
+    },
+    {
+     "en": "My mom [warned] me to be careful."
+    },
+    {
+     "en": "They [agreed] to share the cost."
+    }
+   ],
+   "form": [
+    {
+     "label": "+ that + sentence",
+     "pattern": "admit · explain · complain · claim + [that]"
+    },
+    {
+     "label": "+ to + verb (I do it)",
+     "pattern": "promise · agree · offer · refuse + [to do]"
+    },
+    {
+     "label": "+ person + to + verb (they do it)",
+     "pattern": "tell · ask · advise · remind · warn + [someone to do]"
+    }
+   ],
+   "tip": "Ask yourself: 'Who will do it?' If the speaker does it, add to right away. If someone else does it, put that person before to."
+  },
+  "traps": [
+   {
+    "wrong": "She suggested me to try it.",
+    "right": "She [suggested] that I try it.",
+    "why": "suggest doesn't use person + to. Use suggest that... or suggest trying."
+   },
+   {
+    "wrong": "He explained me the problem.",
+    "right": "He [explained] the problem to me.",
+    "why": "explain isn't followed directly by a person. You need to me."
+   },
+   {
+    "wrong": "My boss told to finish it today.",
+    "right": "My boss [told us to] finish it today.",
+    "why": "tell needs the person being told before to."
+   }
+  ],
+  "practice": [
+   {
+    "type": "choose",
+    "q": "Say your friend admitted he forgot your birthday.",
+    "options": [
+     "He admitted that he forgot my birthday.",
+     "He promised that he forgot my birthday.",
+     "He offered that he forgot my birthday."
+    ],
+    "answer": 0,
+    "why": "admit = say something true that you didn't really want to say."
+   },
+   {
+    "type": "feel",
+    "en": "She complained that the room was cold.",
+    "options": [
+     "Just stating the temperature",
+     "Showing she was unhappy",
+     "Thanking someone for the cold room"
+    ],
+    "answer": 1,
+    "why": "complain adds an unhappy feeling to the words."
+   },
+   {
+    "type": "choose",
+    "q": "Say the doctor advised you to drink more water.",
+    "options": [
+     "The doctor advised to drink more water me.",
+     "The doctor advised me to drink more water.",
+     "The doctor advised me drink more water."
+    ],
+    "answer": 1,
+    "why": "advise + person + to + verb."
+   },
+   {
+    "type": "feel",
+    "en": "He refused to apologize.",
+    "options": [
+     "He apologized",
+     "He forgot to apologize",
+     "He wouldn't apologize, even when asked"
+    ],
+    "answer": 2,
+    "why": "refuse = say no on purpose."
+   },
+   {
+    "type": "choose",
+    "q": "Say your friend offered to help you move.",
+    "options": [
+     "She offered to help me move.",
+     "She offered me that help move.",
+     "She told to help me move."
+    ],
+    "answer": 0,
+    "why": "offer + to + verb. The speaker does it herself."
+   },
+   {
+    "type": "build",
+    "q": "Say he reminded you to lock the door.",
+    "words": [
+     "he",
+     "reminded",
+     "me",
+     "to",
+     "lock",
+     "the",
+     "door"
+    ],
+    "answer": "He reminded me to lock the door.",
+    "why": "remind + person + to + verb."
+   },
+   {
+    "type": "build",
+    "q": "Say she promised to call you.",
+    "words": [
+     "she",
+     "promised",
+     "to",
+     "call",
+     "me"
+    ],
+    "answer": "She promised to call me.",
+    "why": "promise + to. The speaker commits herself."
+   }
+  ]
+ },
+ {
+  "id": "s3-13",
+  "title": "Reported speech with negatives",
+  "th": "Reporting negatives: the helper steps back, and not goes with it",
+  "core": "**In a negative sentence, the helper carries the time.** When the time steps back, the helper steps back (don't → didn't, isn't → wasn't). A 'don't do it' order becomes **told someone not to**.",
+  "scene": {
+   "where": "Pim talks about her first day with a strict manager.",
+   "lines": [
+    {
+     "who": "Pim",
+     "en": "My manager said she [didn't] like long emails."
+    },
+    {
+     "who": "Pim",
+     "en": "She told me [not to] use my phone in meetings."
+    },
+    {
+     "who": "Ice",
+     "en": "Strict. Anything else?"
+    },
+    {
+     "who": "Pim",
+     "en": "She said the team [wasn't] ready for the launch."
+    },
+    {
+     "who": "Pim",
+     "en": "And she said she [hadn't] read my report yet."
+    }
+   ]
+  },
+  "picture": {
+   "diagram": {
+    "type": "morph",
+    "rows": [
+     {
+      "s": "Ken : I *don't eat pork .",
+      "note": "His real words. The helper is don't."
+     },
+     {
+      "s": "Ken said he *didn't eat pork .",
+      "note": "don't steps back to didn't. eat stays the same."
+     },
+     {
+      "s": "Boss : *Don't be late .",
+      "note": "A 'don't' order."
+     },
+     {
+      "s": "Boss told us *not to be late .",
+      "note": "Don't becomes not to, after the listener."
+     }
+    ]
+   },
+   "steps": [
+    "A negative sentence has the helper don't. It carries both the time and the 'no'.",
+    "When you retell it, only the helper steps back to [didn't]. The main verb eat stays in base form.",
+    "A 'don't' order has no subject and no time to step back.",
+    "So it changes to told + person + [not to] + verb. Think of not standing right in front of the thing that's not allowed."
+   ]
+  },
+  "contrast": [
+   {
+    "a": "She told me [not to] wait.",
+    "af": "**Don't wait.** She said no waiting.",
+    "b": "She [didn't tell] me to wait.",
+    "bf": "**She never said to wait.** She just didn't mention it.",
+    "tip": "Where you put not changes the whole meaning."
+   },
+   {
+    "a": "He said he [didn't] know.",
+    "af": "**He said he doesn't know.**",
+    "b": "He [didn't say] he knew.",
+    "bf": "**He never said he knew.** Maybe he knew but didn't say."
+   },
+   {
+    "a": "She said she [wasn't] coming.",
+    "af": "**A clear no.** She's not coming.",
+    "b": "She said she [might not] come.",
+    "bf": "**Not sure yet.** She may not come."
+   }
+  ],
+  "notice": {
+   "examples": [
+    {
+     "en": "He said he [wasn't] feeling well."
+    },
+    {
+     "en": "They said they [hadn't] received the payment."
+    },
+    {
+     "en": "She said she [couldn't] make it.",
+     "th": "make it = come"
+    },
+    {
+     "en": "The guide warned us [not to] feed the monkeys."
+    },
+    {
+     "en": "I asked him [not to] tell anyone."
+    }
+   ],
+   "form": [
+    {
+     "label": "Normal negatives: helper steps back",
+     "pattern": "don't → [didn't] · isn't → [wasn't] · hasn't → [hadn't]"
+    },
+    {
+     "label": "Negative modals",
+     "pattern": "can't → [couldn't] · won't → [wouldn't]"
+    },
+    {
+     "label": "'Don't' orders",
+     "pattern": "told / asked / warned + person + [not to] + verb"
+    }
+   ],
+   "tip": "not doesn't wander. It always sticks to the helper. If there's no helper (an order), it sticks in front of to instead."
+  },
+  "traps": [
+   {
+    "wrong": "He said he didn't ate pork.",
+    "right": "He said he [didn't eat] pork.",
+    "why": "didn't already carries the past. The main verb doesn't need to be past again."
+   },
+   {
+    "wrong": "She told me don't be late.",
+    "right": "She told me [not to] be late.",
+    "why": "This is a word-for-word copy of Thai 'told me don't be late'. When you report it, change don't to not to."
+   },
+   {
+    "wrong": "He told me to not worry. (OK, but) He told me no worry.",
+    "right": "He told me [not to] worry.",
+    "why": "no worry isn't a correct pattern. The most natural form is not to + verb."
+   }
+  ],
+  "practice": [
+   {
+    "type": "choose",
+    "q": "Your friend said 'I don't have time.' Retell it.",
+    "options": [
+     "She said she didn't had time.",
+     "She said she doesn't have time yesterday.",
+     "She said she didn't have time."
+    ],
+    "answer": 2,
+    "why": "don't → didn't, and have stays in base form."
+   },
+   {
+    "type": "feel",
+    "en": "He told me not to call.",
+    "options": [
+     "He said I shouldn't call",
+     "He didn't say to call",
+     "He forgot to mention calling"
+    ],
+    "answer": 0,
+    "why": "not to = don't do it."
+   },
+   {
+    "type": "feel",
+    "en": "He didn't tell me to call.",
+    "options": [
+     "He said I shouldn't call",
+     "He never told me to call (didn't mention it)",
+     "He told me to call"
+    ],
+    "answer": 1,
+    "why": "not is on tell = there was no order at all."
+   },
+   {
+    "type": "choose",
+    "q": "Mom said 'Don't stay out late.' Retell it.",
+    "options": [
+     "Mom told me don't stay out late.",
+     "Mom told me not to stay out late.",
+     "Mom told not me to stay out late."
+    ],
+    "answer": 1,
+    "why": "A 'don't' order → told + person + not to."
+   },
+   {
+    "type": "choose",
+    "q": "The client said 'We haven't decided.' Retell it.",
+    "options": [
+     "They said they didn't decided.",
+     "They said they haven't decide.",
+     "They said they hadn't decided."
+    ],
+    "answer": 2,
+    "why": "haven't → hadn't + decided."
+   },
+   {
+    "type": "build",
+    "q": "Say that he said he couldn't swim.",
+    "words": [
+     "he",
+     "said",
+     "he",
+     "couldn't",
+     "swim"
+    ],
+    "answer": "He said he couldn't swim.",
+    "why": "can't steps back to couldn't."
+   },
+   {
+    "type": "build",
+    "q": "Say the doctor warned you not to lift heavy things.",
+    "words": [
+     "the",
+     "doctor",
+     "warned",
+     "me",
+     "not",
+     "to",
+     "lift",
+     "heavy",
+     "things"
+    ],
+    "answer": "The doctor warned me not to lift heavy things.",
+    "why": "warn + person + not to + verb."
+   }
+  ]
+ },
+ {
+  "id": "s3-14",
+  "title": "Reported questions",
+  "th": "Reporting what someone asked: the question goes back to normal order",
+  "core": "**When you report that someone asked something, it's not your question anymore.** So it goes back to statement order. No question mark, the helper do disappears, and the time steps back like normal reported speech.",
+  "scene": {
+   "where": "Arm tells a friend about a job interview with a foreign company.",
+   "lines": [
+    {
+     "who": "Arm",
+     "en": "They asked me [why I wanted] to leave my job."
+    },
+    {
+     "who": "Arm",
+     "en": "Then they asked [if I could] start next month."
+    },
+    {
+     "who": "Bee",
+     "en": "Did they ask about salary?"
+    },
+    {
+     "who": "Arm",
+     "en": "Yeah. The HR lady asked [how much I was] making now.",
+     "th": "making = earning"
+    },
+    {
+     "who": "Arm",
+     "en": "She also wanted to know [whether I had] any questions."
+    }
+   ]
+  },
+  "picture": {
+   "diagram": {
+    "type": "morph",
+    "rows": [
+     {
+      "s": "HR : Where *do you live ?",
+      "note": "HR's direct question."
+     },
+     {
+      "s": "HR asked where I *lived .",
+      "note": "do is gone. live steps back to lived. Statement order."
+     },
+     {
+      "s": "HR : *Are you free on_Friday ?",
+      "note": "A yes/no question."
+     },
+     {
+      "s": "HR asked *if I was free on_Friday .",
+      "note": "Link with if. are you → I was."
+     }
+    ]
+   },
+   "steps": [
+    "The direct question has the helper do before the subject, because HR is really asking.",
+    "When you retell it, you're not asking anyone. You're just reporting. So the question relaxes back into a normal sentence. do disappears and the time steps back: [lived].",
+    "A yes/no question has no question word to use as a bridge.",
+    "So use [if] or whether as the bridge, then statement order. are you becomes I was."
+   ]
+  },
+  "contrast": [
+   {
+    "a": "She asked, 'Where [is] the station?'",
+    "af": "**Direct quote.** Still a question.",
+    "b": "She asked where the station [was].",
+    "bf": "**Retold.** Now it's a statement. No question mark."
+   },
+   {
+    "a": "He asked [if] I was OK.",
+    "af": "**Everyday speech.** if is the most common.",
+    "b": "He asked [whether] I was OK.",
+    "bf": "**A bit more formal,** or stresses that there are two options."
+   },
+   {
+    "a": "She asked me [what I did].",
+    "af": "**Asked about my job** (What do you do?)",
+    "b": "She asked me [what I was doing].",
+    "bf": "**Asked what I was doing at that moment** (What are you doing?)"
+   }
+  ],
+  "notice": {
+   "examples": [
+    {
+     "en": "He asked me [where I worked]."
+    },
+    {
+     "en": "She asked [if we had] a reservation."
+    },
+    {
+     "en": "My dad asked [when I would] be home."
+    },
+    {
+     "en": "They asked [whether the price included] tax."
+    },
+    {
+     "en": "The officer asked [who had] called the police."
+    }
+   ],
+   "form": [
+    {
+     "label": "With a question word",
+     "pattern": "asked (+ person) + [where / why / how] + subject + verb (stepped back)"
+    },
+    {
+     "label": "Yes/no question",
+     "pattern": "asked (+ person) + [if / whether] + subject + verb"
+    },
+    {
+     "label": "Not needed",
+     "pattern": "do / does / did for asking · the question mark"
+    }
+   ],
+   "tip": "It's the same shape as an indirect question: a question inside a box. Here the box is He asked... You just add the step back in time, because it's already over."
+  },
+  "traps": [
+   {
+    "wrong": "She asked me where did I live.",
+    "right": "She asked me [where I lived].",
+    "why": "You forgot to relax the question. Drop did and use statement order."
+   },
+   {
+    "wrong": "He asked was I hungry.",
+    "right": "He asked [if I was] hungry.",
+    "why": "A yes/no question needs if or whether."
+   },
+   {
+    "wrong": "They asked me that if I could help.",
+    "right": "They asked me [if I could] help.",
+    "why": "asked doesn't take that. Link directly with if or a question word."
+   }
+  ],
+  "practice": [
+   {
+    "type": "choose",
+    "q": "Your friend asked 'What time is it?' Retell it.",
+    "options": [
+     "She asked what time it was.",
+     "She asked what time was it.",
+     "She asked that what time it was."
+    ],
+    "answer": 0,
+    "why": "Statement order: it was."
+   },
+   {
+    "type": "feel",
+    "en": "He asked me what I did.",
+    "options": [
+     "Asked what I was doing at that moment",
+     "Asked what I did yesterday",
+     "Asked what my job is"
+    ],
+    "answer": 2,
+    "why": "It comes from What do you do? stepped back to what I did = a question about your job."
+   },
+   {
+    "type": "choose",
+    "q": "Your boss asked 'Can you work on Saturday?' Retell it.",
+    "options": [
+     "My boss asked if I could work on Saturday.",
+     "My boss asked could I work on Saturday.",
+     "My boss asked me that I could work on Saturday."
+    ],
+    "answer": 0,
+    "why": "Yes/no uses if, and can steps back to could."
+   },
+   {
+    "type": "feel",
+    "en": "She asked whether I wanted tea or coffee.",
+    "options": [
+     "Asked what I like to drink in general",
+     "Asked me to pick one of two options",
+     "Offered both tea and coffee at once"
+    ],
+    "answer": 1,
+    "why": "whether is often used when there are clear options."
+   },
+   {
+    "type": "choose",
+    "q": "Mom asked 'Did you eat?' Retell it.",
+    "options": [
+     "Mom asked if I ate.",
+     "Mom asked if I had eaten.",
+     "Mom asked did I eat."
+    ],
+    "answer": 1,
+    "why": "did eat steps back to had eaten, linked with if."
+   },
+   {
+    "type": "build",
+    "q": "Say he asked where you lived.",
+    "words": [
+     "he",
+     "asked",
+     "where",
+     "I",
+     "lived"
+    ],
+    "answer": "He asked where I lived.",
+    "why": "Drop do, use statement order, and live steps back to lived."
+   },
+   {
+    "type": "build",
+    "q": "Say she asked you if you were free.",
+    "words": [
+     "she",
+     "asked",
+     "me",
+     "if",
+     "I",
+     "was",
+     "free"
+    ],
+    "answer": "She asked me if I was free.",
+    "why": "Yes/no uses if, and are you → I was."
+   }
+  ]
+ },
+ {
+  "id": "s3-15",
+  "title": "Reported speech overview",
+  "th": "The big picture: the further you are from the moment, the more words change",
+  "core": "**Every change in reported speech comes from one question: how far is the teller from the moment the words were said?** People (I/you), places (here), times (tomorrow) and tenses are all tied to the original speaker's point of view. If your point of view is different, these words must change.",
+  "scene": {
+   "where": "Nok tells a friend about a plan Ann made last week.",
+   "lines": [
+    {
+     "who": "Nok",
+     "en": "Last week Ann said she [could] meet me at the mall [the next day]."
+    },
+    {
+     "who": "Nok",
+     "en": "But she never showed up.",
+     "th": "showed up = came"
+    },
+    {
+     "who": "Bow",
+     "en": "Seriously? Did she text you?"
+    },
+    {
+     "who": "Nok",
+     "en": "Yeah, just now. She says she['s] really sorry."
+    },
+    {
+     "who": "Nok",
+     "en": "She said she [would] buy me dinner [this] weekend.",
+     "th": "buy me dinner = pay for my dinner"
+    }
+   ]
+  },
+  "picture": {
+   "diagram": {
+    "type": "morph",
+    "rows": [
+     {
+      "s": "Ann : I can meet you here tomorrow .",
+      "note": "Ann's real words, at the mall, last week."
+     },
+     {
+      "s": "Ann says *she can meet *me here tomorrow .",
+      "note": "Told right away, same place: only people change."
+     },
+     {
+      "s": "Ann said *she *could meet *me *there *the_next_day .",
+      "note": "A week later, elsewhere: people, time, place all change."
+     },
+     {
+      "s": "Ann said she *might be late .",
+      "note": "might / should / could always stay the same."
+     }
+    ]
+   },
+   "steps": [
+    "Ann speaks from her point of view: I is Ann, here is the mall, tomorrow is the day after she spoke.",
+    "If you retell it right away, in the same place, on the same day, your view is almost the same. Use [says], change only the pronouns, and don't step back the time.",
+    "If you retell it a week later somewhere else, everything tied to her view must move: can → [could], here → [there], tomorrow → [the next day].",
+    "Modals with no past form to step back to, like might, should, could and would, stay the same."
+   ]
+  },
+  "contrast": [
+   {
+    "a": "He [says] he's tired.",
+    "af": "**Live report.** Just said, still true, no step back.",
+    "b": "He [said] he was tired.",
+    "bf": "**Retelling something past.** Step back the time."
+   },
+   {
+    "a": "She said she'd come [tomorrow].",
+    "af": "**Told on the same day she said it.** Tomorrow is still tomorrow.",
+    "b": "She said she'd come [the next day].",
+    "bf": "**Told later.** That day may be over already."
+   },
+   {
+    "a": "He said, 'I [love] it [here].'",
+    "af": "**Direct quote.** Every word is from his view.",
+    "b": "He said he [loved] it [there].",
+    "bf": "**Told from your view.** It's not 'here' anymore."
+   }
+  ],
+  "notice": {
+   "examples": [
+    {
+     "en": "She said she'd call me [the following week].",
+     "th": "(she said: next week)"
+    },
+    {
+     "en": "He told me he'd been sick [the day before].",
+     "th": "(he said: yesterday)"
+    },
+    {
+     "en": "They said they were staying [at that hotel].",
+     "th": "(they said: this hotel)"
+    },
+    {
+     "en": "My boss [says] the deadline is Friday.",
+     "th": "(still true now)"
+    },
+    {
+     "en": "She said I [should] apply.",
+     "th": "(should stays the same)"
+    }
+   ],
+   "form": [
+    {
+     "label": "People",
+     "pattern": "I → [he/she] · my → [his/her] · you → [me]"
+    },
+    {
+     "label": "Time",
+     "pattern": "now → [then] · today → [that day] · tomorrow → [the next day] · yesterday → [the day before]"
+    },
+    {
+     "label": "Place / thing",
+     "pattern": "here → [there] · this → [that]"
+    }
+   ],
+   "tip": "Don't change words just because a table says so. Ask: 'As I tell it, does this word still point to the same thing?' If you tell it the same day in the same place, tomorrow is still tomorrow."
+  },
+  "traps": [
+   {
+    "wrong": "Last month he said he would come tomorrow.",
+    "right": "Last month he said he would come [the next day].",
+    "why": "His 'tomorrow' last month isn't your tomorrow. Change it so it points to the right day."
+   },
+   {
+    "wrong": "She said she should went.",
+    "right": "She said she [should] go.",
+    "why": "should doesn't step back, and it's always followed by the base verb."
+   },
+   {
+    "wrong": "He says he was hungry. (he just said it)",
+    "right": "He says he['s] hungry.",
+    "why": "When you report with says, don't step back the time."
+   }
+  ],
+  "practice": [
+   {
+    "type": "choose",
+    "q": "Two weeks ago your friend said 'I'll see you next week.' Retell it today.",
+    "options": [
+     "She said she'll see me next week.",
+     "She said she would see you next week.",
+     "She said she would see me the following week."
+    ],
+    "answer": 2,
+    "why": "will → would, you → me, next week → the following week."
+   },
+   {
+    "type": "feel",
+    "en": "He says he's on his way.",
+    "options": [
+     "He just told me; the news is fresh",
+     "He said it a long time ago",
+     "Not sure it's true"
+    ],
+    "answer": 0,
+    "why": "Present says = a live report. No step back."
+   },
+   {
+    "type": "choose",
+    "q": "Yesterday at the office, Tom said 'I was here yesterday.' Today you retell it at a café.",
+    "options": [
+     "Tom said he was here yesterday.",
+     "Tom said I had been there the day before.",
+     "Tom said he had been there the day before."
+    ],
+    "answer": 2,
+    "why": "was → had been, here → there, yesterday → the day before."
+   },
+   {
+    "type": "feel",
+    "en": "She said she might change jobs.",
+    "options": [
+     "She may change; it's not certain",
+     "She has decided to change",
+     "She has already changed"
+    ],
+    "answer": 0,
+    "why": "might stays the same. It's still just a possibility."
+   },
+   {
+    "type": "choose",
+    "q": "You just finished talking. Your friend said 'I'm coming tomorrow.' You retell it right away, the same day.",
+    "options": [
+     "She said she was coming the next day.",
+     "She says she's coming tomorrow.",
+     "She says she was coming tomorrow."
+    ],
+    "answer": 1,
+    "why": "Told right away on the same day, tomorrow still points to the same day. No step back."
+   },
+   {
+    "type": "build",
+    "q": "Say he said he liked it there.",
+    "words": [
+     "he",
+     "said",
+     "he",
+     "liked",
+     "it",
+     "there"
+    ],
+    "answer": "He said he liked it there.",
+    "why": "like → liked, here → there."
+   },
+   {
+    "type": "build",
+    "q": "Say she told you that you should take a break.",
+    "words": [
+     "she",
+     "told",
+     "me",
+     "I",
+     "should",
+     "take",
+     "a",
+     "break"
+    ],
+    "answer": "She told me I should take a break.",
+    "why": "should stays the same, and you → I."
+   }
+  ]
+ },
+ {
+  "id": "s3-check",
+  "kind": "check",
+  "title": "Native Check: Asking & Reporting",
+  "th": "Check how naturally you can ask and retell",
+  "core": "Before each answer, ask yourself two things: **Where is the helper?** and **Whose point of view is the teller using?** If you can answer these, the sentence shape will follow.",
+  "practice": [
+   {
+    "type": "choose",
+    "q": "Ask a friend where their sister works.",
+    "options": [
+     "Where your sister works?",
+     "Where does your sister work?",
+     "Where does your sister works?"
+    ],
+    "answer": 1,
+    "why": "Call in does as the helper. The -s moves to does."
+   },
+   {
+    "type": "feel",
+    "en": "Who did Joy call?",
+    "options": [
+     "Asks who called Joy",
+     "Asks if Joy answered the phone",
+     "Asks who Joy called"
+    ],
+    "answer": 2,
+    "why": "With did, Joy is the doer. It asks about the person who got the call."
+   },
+   {
+    "type": "choose",
+    "q": "Politely ask a staff member where the elevator is.",
+    "options": [
+     "Could you tell me where the elevator is?",
+     "Could you tell me where is the elevator?",
+     "Where the elevator is, please?"
+    ],
+    "answer": 0,
+    "why": "Inside a polite box, use statement order."
+   },
+   {
+    "type": "feel",
+    "en": "We're meeting at 7, aren't we? (voice goes up)",
+    "options": [
+     "Confident; just inviting agreement",
+     "Surprised",
+     "Really not sure; wants confirmation"
+    ],
+    "answer": 2,
+    "why": "A tag with a rising voice = you really want a confirmation."
+   },
+   {
+    "type": "choose",
+    "q": "Your friend says 'I've never tried durian.' Reply with surprise.",
+    "options": [
+     "Haven't you?",
+     "Have you?",
+     "Didn't you?"
+    ],
+    "answer": 0,
+    "why": "A short question keeps the speaker's polarity: haven't you."
+   },
+   {
+    "type": "choose",
+    "q": "Answer 'Is Ben in the office today?' with yes.",
+    "options": [
+     "Yes, he's.",
+     "Yes, he is.",
+     "Yes, he does."
+    ],
+    "answer": 1,
+    "why": "A helper at the end must be in full form."
+   },
+   {
+    "type": "choose",
+    "q": "Mint said 'I'm moving to Singapore.' Retell it a month later.",
+    "options": [
+     "Mint said she is moving to Singapore.",
+     "Mint said she was moving to Singapore.",
+     "Mint said I was moving to Singapore."
+    ],
+    "answer": 1,
+    "why": "I → she, and am moving → was moving."
+   },
+   {
+    "type": "feel",
+    "en": "She admitted that she'd lied.",
+    "options": [
+     "She was proud she lied",
+     "She denied lying",
+     "She admitted it, not very happily"
+    ],
+    "answer": 2,
+    "why": "admit = say something true that you didn't want to say."
+   },
+   {
+    "type": "choose",
+    "q": "Your boss said 'Don't send it yet.' Retell it.",
+    "options": [
+     "She told me not to send it yet.",
+     "She told me don't send it yet.",
+     "She didn't tell me to send it yet."
+    ],
+    "answer": 0,
+    "why": "A 'don't' order → told + person + not to."
+   },
+   {
+    "type": "feel",
+    "en": "He asked if I was OK.",
+    "options": [
+     "He said I was OK",
+     "I asked him if he was OK",
+     "Reporting that he asked if I was OK"
+    ],
+    "answer": 2,
+    "why": "asked if = reporting a yes/no question."
+   },
+   {
+    "type": "build",
+    "q": "Say he asked when you had arrived.",
+    "words": [
+     "he",
+     "asked",
+     "when",
+     "I",
+     "had",
+     "arrived"
+    ],
+    "answer": "He asked when I had arrived.",
+    "also": [
+     "He asked when I arrived."
+    ],
+    "why": "A reported question uses statement order. did arrive steps back to had arrived."
+   },
+   {
+    "type": "build",
+    "q": "Ask if they know what time this place closes.",
+    "words": [
+     "do",
+     "you",
+     "know",
+     "what",
+     "time",
+     "this",
+     "place",
+     "closes"
+    ],
+    "answer": "Do you know what time this place closes?",
+    "why": "Inside the box, does disappears and the -s goes back to closes."
+   }
+  ]
+ }
+]

@@ -1,0 +1,3627 @@
+[
+ {
+  "id": "s3-01",
+  "title": "Forming questions",
+  "th": "คำถามคือการดึงตัวช่วยกริยามาไว้หน้าสุด",
+  "core": "**ประโยคคำถามภาษาอังกฤษ = ส่ง 'ตัวช่วย' (be / do / can / have) กระโดดไปหน้าประธาน** ตัวช่วยที่ขึ้นหน้าคือสัญญาณบอกผู้ฟังตั้งแต่คำแรกว่า 'นี่คือคำถามนะ'",
+  "scene": {
+   "where": "วันแรกที่ Ploy ย้ายมาทีมใหม่ เพื่อนร่วมทีมชวนคุย",
+   "lines": [
+    {
+     "who": "Jake",
+     "en": "[Are] you the new analyst?",
+     "th": "คุณคือ analyst คนใหม่ใช่ไหม"
+    },
+    {
+     "who": "Ploy",
+     "en": "Yes, I started today. [Do] you sit near the window?",
+     "th": "ใช่ค่ะ เริ่มวันนี้ คุณนั่งใกล้หน้าต่างเหรอ"
+    },
+    {
+     "who": "Jake",
+     "en": "Yeah. [Have] you met the boss yet?",
+     "th": "ใช่ เจอหัวหน้าหรือยัง"
+    },
+    {
+     "who": "Ploy",
+     "en": "Not yet. [Can] you introduce me later?",
+     "th": "ยังเลย เดี๋ยวช่วยแนะนำหน่อยได้ไหม"
+    },
+    {
+     "who": "Jake",
+     "en": "Sure. [Did] anyone show you the coffee machine?",
+     "th": "ได้สิ มีใครพาไปดูเครื่องกาแฟหรือยัง"
+    }
+   ]
+  },
+  "picture": {
+   "diagram": {
+    "type": "morph",
+    "rows": [
+     {
+      "s": "She is working from home .",
+      "note": "ประโยคบอกเล่า มี is เป็นตัวช่วยอยู่แล้ว"
+     },
+     {
+      "s": "*Is she working from home ?",
+      "note": "is กระโดดไปหน้าประธาน กลายเป็นคำถาม"
+     },
+     {
+      "s": "She works from home .",
+      "note": "ไม่มีตัวช่วย มีแต่กริยาหลัก works"
+     },
+     {
+      "s": "*Does she work from home ?",
+      "note": "เรียก does มาเป็นตัวช่วย -s ย้ายไปอยู่ที่ does"
+     },
+     {
+      "s": "*Can she work from home ?",
+      "note": "can ก็เป็นตัวช่วย กระโดดได้เลย"
+     }
+    ]
+   },
+   "steps": [
+    "เริ่มจากประโยคบอกเล่าธรรมดา ประธานอยู่หน้า ตามด้วยตัวช่วย is",
+    "จะถาม แค่ยก is ไปไว้หน้าสุด ผู้ฟังได้ยินคำแรกก็รู้แล้วว่าถาม ไม่ต้องรอฟังน้ำเสียงท้ายประโยคแบบภาษาไทย",
+    "ปัญหาคือประโยคนี้ไม่มีตัวช่วยให้ยก มีแต่ works",
+    "ภาษาอังกฤษเลยเรียก do/does/did มาทำหน้าที่ตัวช่วย มันรับเวลาและ -s ไปเอง กริยาหลักจึงกลับเป็นรูปธรรมดา [work]",
+    "modal อย่าง can, will, should ก็เป็นตัวช่วยในตัว ยกขึ้นหน้าได้เลยเหมือน is"
+   ]
+  },
+  "contrast": [
+   {
+    "a": "You're coming?",
+    "af": "**ถามแบบแปลกใจ/เช็กซ้ำ** พูดด้วยเสียงสูงท้าย ใช้ในบทสนทนาสบายๆ",
+    "b": "[Are] you coming?",
+    "bf": "**คำถามตรงๆ ปกติ** ใช้ได้ทุกที่",
+    "tip": "ประโยคบอกเล่า+เสียงสูงคือคำถามแบบ 'เอ๊ะ จริงเหรอ' ไม่ใช่วิธีถามหลัก"
+   },
+   {
+    "a": "[Does] he like spicy food?",
+    "af": "**ถามเรื่องนิสัยปกติ** ตัวช่วย does รับ -s ไปแล้ว",
+    "b": "[Did] he like the food?",
+    "bf": "**ถามถึงครั้งที่ผ่านไปแล้ว** did รับเวลาอดีตไปแทน"
+   },
+   {
+    "a": "[Have] you eaten?",
+    "af": "**ถามว่ากินหรือยัง** ตัวช่วย have ยกขึ้นหน้าได้เลย",
+    "b": "[Did] you eat?",
+    "bf": "**ถามถึงช่วงที่จบแล้ว** เช่น ตอนพักเที่ยงได้กินไหม"
+   }
+  ],
+  "notice": {
+   "examples": [
+    {
+     "en": "[Is] this seat taken?",
+     "th": "ที่นี่มีคนนั่งไหม"
+    },
+    {
+     "en": "[Do] you take card?",
+     "th": "รับบัตรไหมคะ"
+    },
+    {
+     "en": "[Did] you get my message?",
+     "th": "ได้ข้อความที่ส่งไปไหม"
+    },
+    {
+     "en": "[Have] you tried the new Thai place?",
+     "th": "ลองร้านไทยร้านใหม่หรือยัง"
+    },
+    {
+     "en": "[Could] you send me the link?",
+     "th": "ช่วยส่งลิงก์ให้หน่อยได้ไหม"
+    }
+   ],
+   "form": [
+    {
+     "label": "มีตัวช่วยอยู่แล้ว: ยกขึ้นหน้า",
+     "pattern": "[is / are / can / have / will] + ประธาน + ...?"
+    },
+    {
+     "label": "ไม่มีตัวช่วย: เรียก do มา",
+     "pattern": "[do / does / did] + ประธาน + กริยารูปธรรมดา ...?"
+    },
+    {
+     "label": "be เป็นกริยาหลัก: ยก be เลย",
+     "pattern": "[Are] you ready? · [Was] it expensive?"
+    }
+   ],
+   "tip": "ภาษาไทยเติม 'ไหม' ไว้ท้าย ภาษาอังกฤษบอกตั้งแต่หน้าประโยค คิดว่าตัวช่วยคือป้ายคำถามที่ต้องยกขึ้นก่อน ถ้าไม่มีป้ายในมือ ก็หยิบ do มาใช้"
+  },
+  "traps": [
+   {
+    "wrong": "You like coffee?",
+    "right": "[Do] you like coffee?",
+    "why": "คนไทยชอบใช้ประโยคบอกเล่าแล้วขึ้นเสียงแทน 'ไหม' ฟังได้แต่ดูไม่เป็นทางการและฟังเหมือนแปลกใจ ถามปกติควรมี do"
+   },
+   {
+    "wrong": "Does she works here?",
+    "right": "[Does] she [work] here?",
+    "why": "-s ย้ายไปอยู่ที่ does แล้ว กริยาหลักไม่ต้องมี -s ซ้ำ"
+   },
+   {
+    "wrong": "Did you went home?",
+    "right": "[Did] you [go] home?",
+    "why": "did แบกความเป็นอดีตไปแล้ว กริยาหลักกลับเป็นรูปธรรมดา"
+   }
+  ],
+  "practice": [
+   {
+    "type": "choose",
+    "q": "ถามเพื่อนว่าเมื่อวานไปยิมหรือเปล่า",
+    "options": [
+     "Do you go to the gym yesterday?",
+     "Did you went to the gym yesterday?",
+     "Did you go to the gym yesterday?"
+    ],
+    "answer": 2,
+    "why": "อดีตใช้ did เป็นตัวช่วย กริยาหลักกลับเป็นรูปธรรมดา go"
+   },
+   {
+    "type": "feel",
+    "en": "You're leaving already?",
+    "options": [
+     "แปลกใจว่าจะกลับแล้วเหรอ",
+     "ถามข้อมูลเรียบๆ ว่าจะกลับไหม",
+     "สั่งให้กลับ"
+    ],
+    "answer": 0,
+    "why": "ประโยคบอกเล่า+เสียงสูง ให้ความรู้สึกแปลกใจ เช็กว่าได้ยินถูกไหม"
+   },
+   {
+    "type": "build",
+    "q": "พี่ชายคุณทำงานที่นี่เหรอ",
+    "words": [
+     "does",
+     "your",
+     "brother",
+     "work",
+     "here"
+    ],
+    "answer": "Does your brother work here?",
+    "why": "your brother = he จึงใช้ does และ work ไม่มี -s"
+   },
+   {
+    "type": "choose",
+    "q": "ถามลูกค้าว่าพร้อมสั่งอาหารหรือยัง",
+    "options": [
+     "Do you ready to order?",
+     "Are you ready to order?",
+     "You are ready to order?"
+    ],
+    "answer": 1,
+    "why": "ready ไม่ใช่กริยา ประโยคใช้ be เป็นกริยาหลัก จึงยก are ขึ้นหน้า"
+   },
+   {
+    "type": "feel",
+    "en": "Have you been to Japan?",
+    "options": [
+     "ถามว่าตอนนี้อยู่ญี่ปุ่นไหม",
+     "ถามว่าเคยไปญี่ปุ่นมาบ้างไหมในชีวิต",
+     "ถามว่าจะไปญี่ปุ่นไหม"
+    ],
+    "answer": 1,
+    "why": "have ที่ยกขึ้นหน้าคือ present perfect ถามประสบการณ์จนถึงตอนนี้"
+   },
+   {
+    "type": "choose",
+    "q": "ขอให้เพื่อนร่วมงานช่วยปิดไฟ",
+    "options": [
+     "Do you turn off the light?",
+     "You can turn off the light?",
+     "Can you turn off the light?"
+    ],
+    "answer": 2,
+    "why": "ขอร้องใช้ can ยกขึ้นหน้า ส่วน 'Do you turn off...' แปลว่าถามว่าปกติเป็นคนปิดไฟไหม"
+   },
+   {
+    "type": "build",
+    "q": "คุณได้ล็อกประตูหรือเปล่า",
+    "words": [
+     "did",
+     "you",
+     "lock",
+     "the",
+     "door"
+    ],
+    "answer": "Did you lock the door?",
+    "why": "ถามถึงสิ่งที่ทำไปแล้ว ใช้ did + lock"
+   }
+  ]
+ },
+ {
+  "id": "s3-02",
+  "title": "Question words",
+  "th": "คำแสดงคำถามคือการชี้ไปที่ 'ช่องว่าง' ของข้อมูล",
+  "core": "**Question word คือป้ายที่ชี้ว่าข้อมูลชิ้นไหนหายไป** who = คน, where = ที่, when = เวลา, why = เหตุผล, how = วิธีหรือสภาพ ผู้ฟังรู้ทันทีว่าต้องเติมอะไร",
+  "scene": {
+   "where": "Mint โทรหาเพื่อนที่เพิ่งกลับจากทริปเชียงใหม่",
+   "lines": [
+    {
+     "who": "Mint",
+     "en": "[How] was Chiang Mai?",
+     "th": "เชียงใหม่เป็นไงบ้าง"
+    },
+    {
+     "who": "Arm",
+     "en": "Amazing. We stayed in the old city.",
+     "th": "สุดยอด พักในเมืองเก่า"
+    },
+    {
+     "who": "Mint",
+     "en": "[Who] did you go with?",
+     "th": "ไปกับใคร"
+    },
+    {
+     "who": "Arm",
+     "en": "My cousins. [Why] didn't you come?",
+     "th": "กับลูกพี่ลูกน้อง ทำไมเธอไม่มาล่ะ"
+    },
+    {
+     "who": "Mint",
+     "en": "Work. [Which] café should I try next time?",
+     "th": "งานน่ะ คราวหน้าควรลองคาเฟ่ไหนดี"
+    }
+   ]
+  },
+  "picture": {
+   "diagram": {
+    "type": "cards",
+    "items": [
+     {
+      "h": "[who] · [what]",
+      "p": "ช่องว่างคือ คน / สิ่งของ",
+      "at": 0
+     },
+     {
+      "h": "[where] · [when]",
+      "p": "ช่องว่างคือ สถานที่ / เวลา",
+      "at": 1
+     },
+     {
+      "h": "[why] · [how]",
+      "p": "ช่องว่างคือ เหตุผล / วิธีการหรือสภาพ",
+      "at": 2
+     },
+     {
+      "h": "[which] · [whose]",
+      "p": "เลือกจากตัวเลือกที่เห็นอยู่ / ของใคร",
+      "at": 3
+     },
+     {
+      "h": "[how] + long / much / often",
+      "p": "how ต่อคำเพื่อถามขนาด ปริมาณ ความถี่",
+      "at": 4
+     }
+    ]
+   },
+   "steps": [
+    "ทุกประโยคมีข้อมูลหลายชิ้น คำถามคือการชี้ว่าชิ้นไหนเราไม่รู้ who กับ what ชี้ไปที่คนและสิ่งของ",
+    "where ชี้ที่ตำแหน่งบนแผนที่ when ชี้ที่จุดบนปฏิทิน",
+    "why ถามหาเหตุผลเบื้องหลัง how ถามหาวิธี หรือถามว่าสภาพเป็นยังไง เช่น [How] was the trip?",
+    "which ใช้เมื่อมีตัวเลือกอยู่ในใจทั้งสองฝ่าย ส่วน what ถามกว้างๆ ไม่มีตัวเลือกจำกัด whose ถามหาเจ้าของ",
+    "how ยังเป็นคำที่ต่อเติมได้ [How long], [How much], [How often] ช่วยให้ถามตัวเลขได้ตรงจุด"
+   ]
+  },
+  "contrast": [
+   {
+    "a": "[What] color do you want?",
+    "af": "**ถามกว้างๆ** สีอะไรก็ได้ในโลก",
+    "b": "[Which] color do you want?",
+    "bf": "**เลือกจากที่มีให้ดู** เช่น มีแค่ดำกับขาว",
+    "tip": "เห็นตัวเลือกอยู่ตรงหน้า ใช้ which"
+   },
+   {
+    "a": "[How] is your mom?",
+    "af": "**ถามสุขภาพ/สภาพตอนนี้** แม่สบายดีไหม",
+    "b": "[What] is your mom like?",
+    "bf": "**ถามนิสัยหรือลักษณะ** แม่เป็นคนยังไง"
+   },
+   {
+    "a": "[How long] does it take?",
+    "af": "**ถามระยะเวลา** ใช้เวลานานแค่ไหน",
+    "b": "[How often] do you go?",
+    "bf": "**ถามความถี่** ไปบ่อยแค่ไหน"
+   }
+  ],
+  "notice": {
+   "examples": [
+    {
+     "en": "[Where] did you park?",
+     "th": "จอดรถไว้ตรงไหน"
+    },
+    {
+     "en": "[When] does the sale end?",
+     "th": "เซลหมดเมื่อไหร่"
+    },
+    {
+     "en": "[Whose] laptop is this?",
+     "th": "โน้ตบุ๊กเครื่องนี้ของใคร"
+    },
+    {
+     "en": "[How much] is the delivery fee?",
+     "th": "ค่าส่งเท่าไหร่"
+    },
+    {
+     "en": "[Why] is everyone so quiet today?",
+     "th": "วันนี้ทำไมทุกคนเงียบจัง"
+    }
+   ],
+   "form": [
+    {
+     "label": "ป้ายชี้ช่องว่าง วางหน้าสุด",
+     "pattern": "[Where] + ตัวช่วย + ประธาน + ...?"
+    },
+    {
+     "label": "เลือกจากตัวเลือก",
+     "pattern": "[Which] one · [Which] flight"
+    },
+    {
+     "label": "ถามตัวเลข",
+     "pattern": "[How] much / many / long / far / often / old"
+    }
+   ],
+   "tip": "ภาษาไทยวาง 'ที่ไหน' 'เมื่อไหร่' ไว้ท้าย ภาษาอังกฤษดึงป้ายนี้มาหน้าสุด เพราะสิ่งที่ผู้พูดอยากรู้ที่สุดต้องมาก่อน"
+  },
+  "traps": [
+   {
+    "wrong": "You go where?",
+    "right": "[Where] are you going?",
+    "why": "เรียงตามภาษาไทย 'ไปไหน' ฟังห้วนและไม่ใช่รูปปกติ ต้องดึง where มาหน้าแล้วตามด้วยตัวช่วย"
+   },
+   {
+    "wrong": "How much people came?",
+    "right": "[How many] people came?",
+    "why": "people นับเป็นคนๆ ได้ ใช้ how many ส่วน how much ใช้กับเงินหรือของที่นับไม่ได้"
+   },
+   {
+    "wrong": "What is your mom like? (ถามว่าแม่สบายดีไหม)",
+    "right": "[How] is your mom?",
+    "why": "what...like ถามนิสัย ถ้าห่วงสุขภาพใช้ how"
+   }
+  ],
+  "practice": [
+   {
+    "type": "choose",
+    "q": "ร้านมีเสื้อแค่สองตัวให้เลือก ถามเพื่อนว่าชอบตัวไหน",
+    "options": [
+     "Which one do you like?",
+     "What one do you like?",
+     "Who one do you like?"
+    ],
+    "answer": 0,
+    "why": "มีตัวเลือกจำกัดอยู่ตรงหน้า ใช้ which"
+   },
+   {
+    "type": "feel",
+    "en": "What's your new boss like?",
+    "options": [
+     "ถามว่าหัวหน้าใหม่ชอบอะไร",
+     "ถามว่าหัวหน้าใหม่สบายดีไหม",
+     "ถามว่าหัวหน้าใหม่เป็นคนแบบไหน"
+    ],
+    "answer": 2,
+    "why": "what...like ถามลักษณะนิสัย ไม่ได้ถามว่าเขาชอบอะไร"
+   },
+   {
+    "type": "build",
+    "q": "คุณไปออฟฟิศบ่อยแค่ไหน",
+    "words": [
+     "how",
+     "often",
+     "do",
+     "you",
+     "go",
+     "to",
+     "the",
+     "office"
+    ],
+    "answer": "How often do you go to the office?",
+    "why": "how often ถามความถี่ ตามด้วย do + ประธาน"
+   },
+   {
+    "type": "choose",
+    "q": "เจอร่มวางทิ้งไว้ ถามว่าของใคร",
+    "options": [
+     "Whose umbrella is this?",
+     "Who umbrella is this?",
+     "Which umbrella is this?"
+    ],
+    "answer": 0,
+    "why": "ถามหาเจ้าของใช้ whose"
+   },
+   {
+    "type": "feel",
+    "en": "How was the interview?",
+    "options": [
+     "ถามว่าสัมภาษณ์ยังไง ขั้นตอนอะไร",
+     "ถามว่าผลเป็นยังไง รู้สึกยังไง",
+     "ถามว่าสัมภาษณ์เมื่อไหร่"
+    ],
+    "answer": 1,
+    "why": "How was...? ถามสภาพ/ความรู้สึกต่อสิ่งที่ผ่านไปแล้ว"
+   },
+   {
+    "type": "choose",
+    "q": "ถามว่าจากที่นี่ไปสนามบินไกลแค่ไหน",
+    "options": [
+     "How long is the airport from here?",
+     "How far is the airport from here?",
+     "Where far is the airport?"
+    ],
+    "answer": 1,
+    "why": "ถามระยะทางใช้ how far"
+   },
+   {
+    "type": "build",
+    "q": "ทำไมคุณถึงย้ายมากรุงเทพฯ",
+    "words": [
+     "why",
+     "did",
+     "you",
+     "move",
+     "to",
+     "Bangkok"
+    ],
+    "answer": "Why did you move to Bangkok?",
+    "why": "why ถามเหตุผล ตามด้วย did เพราะเป็นเรื่องที่ผ่านไปแล้ว"
+   }
+  ]
+ },
+ {
+  "id": "s3-03",
+  "title": "Open questions",
+  "th": "คำถามปลายเปิด: ป้ายคำถามนำหน้า ตัวช่วยตามติด",
+  "core": "**Open question คือคำถามที่ตอบ yes/no ไม่ได้** โครงคือ 'ป้ายช่องว่าง + ตัวช่วย + ประธาน' เหมือนเอา question word มาต่อหน้าคำถาม yes/no",
+  "scene": {
+   "where": "Nok คุยกับเพื่อนชาวต่างชาติที่เพิ่งมาทำงานกรุงเทพฯ",
+   "lines": [
+    {
+     "who": "Nok",
+     "en": "[Where are] you staying?",
+     "th": "พักอยู่ที่ไหน"
+    },
+    {
+     "who": "Leo",
+     "en": "Near Asok. It's pretty convenient.",
+     "th": "แถวอโศก สะดวกดี"
+    },
+    {
+     "who": "Nok",
+     "en": "Nice. [How do] you get to work?",
+     "th": "ดีเลย ไปทำงานยังไง"
+    },
+    {
+     "who": "Leo",
+     "en": "BTS. [What do] people do here on weekends?",
+     "th": "บีทีเอส แล้วคนที่นี่ทำอะไรกันวันหยุด"
+    },
+    {
+     "who": "Nok",
+     "en": "Depends. [What kind of] things do you like?",
+     "th": "แล้วแต่นะ เธอชอบอะไรแบบไหนล่ะ"
+    }
+   ]
+  },
+  "picture": {
+   "diagram": {
+    "type": "morph",
+    "rows": [
+     {
+      "s": "The meeting is at_3 .",
+      "note": "บอกเล่า กริยาหลักคือ is"
+     },
+     {
+      "s": "*When is the meeting ?",
+      "note": "when ขึ้นหน้า is ตามมาติดๆ at_3 หายไปเพราะคือสิ่งที่ถาม"
+     },
+     {
+      "s": "They live in_Ari .",
+      "note": "ไม่มีตัวช่วย"
+     },
+     {
+      "s": "*Where *do they live ?",
+      "note": "where ขึ้นหน้า ตามด้วย do ที่ถูกเรียกมา"
+     },
+     {
+      "s": "*Where *can they park ?",
+      "note": "มี can อยู่แล้ว ใช้ can ต่อจาก where ได้เลย"
+     }
+    ]
+   },
+   "steps": [
+    "ประโยคบอกเล่ามีข้อมูลเวลา at 3 อยู่ครบ",
+    "ถ้าไม่รู้เวลา ข้อมูลส่วนนั้นหายไป แล้วป้าย [When] มาแทนที่ไว้หน้าสุด จากนั้น is กระโดดตามมาเหมือนคำถาม yes/no",
+    "ประโยคนี้มีแต่กริยา live ไม่มีตัวช่วย",
+    "จึงต้องเรียก do มาเป็นตัวช่วย เรียงเป็น where + do + they + live",
+    "สูตรเดียวใช้ได้ทุกตัวช่วย: ป้ายคำถาม + ตัวช่วย + ประธาน + ส่วนที่เหลือ"
+   ]
+  },
+  "contrast": [
+   {
+    "a": "[Do] you live near here?",
+    "af": "**คำถามปิด** ตอบแค่ yes/no",
+    "b": "[Where do] you live?",
+    "bf": "**คำถามเปิด** ต้องตอบเป็นข้อมูล",
+    "tip": "คำถามเปิดพูดเสียงลงท้าย คำถามปิดมักเสียงขึ้นท้าย"
+   },
+   {
+    "a": "[Where is] the bathroom?",
+    "af": "**be เป็นกริยาหลัก** be มาต่อ where เลย ไม่ต้องมี do",
+    "b": "[Where do] you usually eat?",
+    "bf": "**กริยาอื่น** ต้องเรียก do มาช่วย"
+   },
+   {
+    "a": "[What are] you doing?",
+    "af": "**ถามตอนนี้** กำลังทำอะไรอยู่",
+    "b": "[What do] you do?",
+    "bf": "**ถามอาชีพ** ทำงานอะไร",
+    "tip": "What do you do? ไม่ได้ถามว่าวันนี้ทำอะไร แต่ถามอาชีพ"
+   }
+  ],
+  "notice": {
+   "examples": [
+    {
+     "en": "[What time does] the store close?",
+     "th": "ร้านปิดกี่โมง"
+    },
+    {
+     "en": "[How long have] you worked here?",
+     "th": "ทำงานที่นี่มานานแค่ไหนแล้ว"
+    },
+    {
+     "en": "[Where did] you buy that bag?",
+     "th": "ซื้อกระเป๋าใบนั้นมาจากไหน"
+    },
+    {
+     "en": "[Why is] the line so long?",
+     "th": "ทำไมคิวยาวจัง"
+    },
+    {
+     "en": "[What should] I bring?",
+     "th": "ฉันควรเอาอะไรไปบ้าง"
+    }
+   ],
+   "form": [
+    {
+     "label": "be เป็นกริยาหลัก",
+     "pattern": "[Question word] + [am/is/are/was/were] + ประธาน?"
+    },
+    {
+     "label": "มีตัวช่วยอยู่แล้ว",
+     "pattern": "[Question word] + [can/have/will] + ประธาน + กริยา?"
+    },
+    {
+     "label": "ไม่มีตัวช่วย",
+     "pattern": "[Question word] + [do/does/did] + ประธาน + กริยารูปธรรมดา?"
+    }
+   ],
+   "tip": "ถ้าทำคำถาม yes/no เป็นแล้ว คำถามเปิดคือแค่แปะป้ายคำถามไว้ข้างหน้า ไม่ต้องจำสูตรใหม่"
+  },
+  "traps": [
+   {
+    "wrong": "Where you live?",
+    "right": "[Where do] you live?",
+    "why": "ขาดตัวช่วย ภาษาไทยไม่มีตัวนี้ คนไทยจึงลืมบ่อย ต้องมี do คั่นระหว่าง where กับ you"
+   },
+   {
+    "wrong": "What time the bus leaves?",
+    "right": "[What time does] the bus leave?",
+    "why": "ต้องใช้ does แล้วกริยา leave ไม่มี -s"
+   },
+   {
+    "wrong": "Where is going she?",
+    "right": "[Where is] she going?",
+    "why": "ตัวช่วย is ขึ้นหน้าตัวเดียว ส่วน going ยังอยู่หลังประธาน"
+   }
+  ],
+  "practice": [
+   {
+    "type": "choose",
+    "q": "ถามเพื่อนใหม่ว่าทำงานอะไร",
+    "options": [
+     "What are you doing?",
+     "What you do?",
+     "What do you do?"
+    ],
+    "answer": 2,
+    "why": "What do you do? คือถามอาชีพ"
+   },
+   {
+    "type": "feel",
+    "en": "What are you doing?",
+    "options": [
+     "ถามว่าตอนนี้กำลังทำอะไร",
+     "ถามอาชีพ",
+     "ถามว่าเมื่อวานทำอะไร"
+    ],
+    "answer": 0,
+    "why": "are + -ing คือภาพซูมเข้า ถามตอนนี้"
+   },
+   {
+    "type": "build",
+    "q": "รถไฟออกกี่โมง",
+    "words": [
+     "what",
+     "time",
+     "does",
+     "the",
+     "train",
+     "leave"
+    ],
+    "answer": "What time does the train leave?",
+    "why": "the train = it ใช้ does และ leave ไม่มี -s"
+   },
+   {
+    "type": "choose",
+    "q": "ถามว่าเมื่อวานเธอไปไหนมา",
+    "options": [
+     "Where you went yesterday?",
+     "Where did you went yesterday?",
+     "Where did you go yesterday?"
+    ],
+    "answer": 2,
+    "why": "อดีต: where + did + you + go"
+   },
+   {
+    "type": "feel",
+    "en": "Where do you work?",
+    "options": [
+     "ถามสถานที่ทำงานประจำ",
+     "ถามว่าวันนี้ไปทำงานที่ไหน",
+     "ถามว่าเคยทำงานที่ไหน"
+    ],
+    "answer": 0,
+    "why": "do + work = present simple ถามสิ่งที่เป็นประจำ"
+   },
+   {
+    "type": "choose",
+    "q": "ถามว่าทำไมร้านปิด",
+    "options": [
+     "Why does the store closed?",
+     "Why is the store closed?",
+     "Why the store is closed?"
+    ],
+    "answer": 1,
+    "why": "closed เป็นสภาพ ประโยคใช้ be: why + is + the store"
+   },
+   {
+    "type": "build",
+    "q": "คุณเรียนภาษาอังกฤษมานานแค่ไหนแล้ว",
+    "words": [
+     "how",
+     "long",
+     "have",
+     "you",
+     "studied",
+     "English"
+    ],
+    "answer": "How long have you studied English?",
+    "also": [
+     "How long have you been studying English?"
+    ],
+    "why": "มี have อยู่แล้ว (present perfect) จึงใช้ have เป็นตัวช่วยต่อจาก how long"
+   }
+  ]
+ },
+ {
+  "id": "s3-04",
+  "title": "Object and subject questions",
+  "th": "ถามหาคนทำ หรือถามหาคนถูกกระทำ",
+  "core": "**ถ้าไม่รู้ 'ใครทำ' question word ก็นั่งตรงที่ประธานเลย ไม่ต้องย้ายอะไร** แต่ถ้าไม่รู้ 'ทำกับใคร/ทำอะไร' ต้องดึงคำถามขึ้นหน้าแล้วเรียกตัวช่วย do มา",
+  "scene": {
+   "where": "ในห้องประชุม มีคนทำกาแฟหกบนโต๊ะ",
+   "lines": [
+    {
+     "who": "Fah",
+     "en": "Oh no. [Who spilled] coffee here?",
+     "th": "ตายแล้ว ใครทำกาแฟหกตรงนี้"
+    },
+    {
+     "who": "Mike",
+     "en": "Not me. Tom was sitting there.",
+     "th": "ไม่ใช่ผม Tom นั่งตรงนั้น"
+    },
+    {
+     "who": "Fah",
+     "en": "And [who did] Tom call just now? He ran out.",
+     "th": "แล้วเมื่อกี้ Tom โทรหาใคร เขาวิ่งออกไปเลย"
+    },
+    {
+     "who": "Mike",
+     "en": "His wife, I think. [What happened]?",
+     "th": "ภรรยามั้ง เกิดอะไรขึ้น"
+    },
+    {
+     "who": "Fah",
+     "en": "No idea. [What did] he say?",
+     "th": "ไม่รู้เหมือนกัน เขาพูดว่าอะไร"
+    }
+   ]
+  },
+  "picture": {
+   "diagram": {
+    "type": "morph",
+    "rows": [
+     {
+      "s": "Nok called Tom .",
+      "note": "Nok = คนโทร (ประธาน) Tom = คนรับสาย (กรรม)"
+     },
+     {
+      "s": "*Who called Tom ?",
+      "note": "ไม่รู้คนโทร: Who นั่งแทน Nok ตรงนั้นเลย"
+     },
+     {
+      "s": "Nok called *Tom .",
+      "note": "ทีนี้สมมติไม่รู้คนรับสาย"
+     },
+     {
+      "s": "*Who *did Nok call ?",
+      "note": "Who ขึ้นหน้า เรียก did มา called กลับเป็น call"
+     }
+    ]
+   },
+   "steps": [
+    "ประโยคมีสองคน คนทำ (Nok) กับคนถูกกระทำ (Tom)",
+    "ถ้าคนที่หายไปคือคนทำ Who แค่สวมที่ของ Nok ลำดับคำเหมือนเดิมทุกอย่าง ไม่มี did เพราะไม่มีอะไรต้องย้าย",
+    "ทีนี้ถ้าคนที่เราไม่รู้คือคนรับสาย ช่องว่างอยู่ท้ายประโยค",
+    "คำถามต้องขึ้นหน้า จึงต้องใช้โครงคำถามเต็มๆ: Who + did + Nok + call ความหมายต่างกันคนละเรื่อง"
+   ]
+  },
+  "contrast": [
+   {
+    "a": "[Who called] you?",
+    "af": "**ใครโทรมาหาเธอ** ถามหาคนโทร",
+    "b": "[Who did] you call?",
+    "bf": "**เธอโทรหาใคร** ถามหาคนรับ",
+    "tip": "มี did = คนที่ถามถึงคือผู้ถูกกระทำ"
+   },
+   {
+    "a": "[What happened]?",
+    "af": "**ถามหาเหตุการณ์** what เป็นประธาน ไม่มี did",
+    "b": "[What did] you do?",
+    "bf": "**ถามว่าเธอทำอะไร** what เป็นกรรม ต้องมี did"
+   },
+   {
+    "a": "[Who likes] Ben?",
+    "af": "**มีใครชอบ Ben บ้าง** คนชอบคือคำตอบ",
+    "b": "[Who does] Ben like?",
+    "bf": "**Ben ชอบใคร** คนถูกชอบคือคำตอบ"
+   }
+  ],
+  "notice": {
+   "examples": [
+    {
+     "en": "[Who wants] more rice?",
+     "th": "ใครเอาข้าวเพิ่มบ้าง"
+    },
+    {
+     "en": "[What made] you change your mind?",
+     "th": "อะไรทำให้เปลี่ยนใจ"
+    },
+    {
+     "en": "[Who did] you invite?",
+     "th": "เธอชวนใครมาบ้าง"
+    },
+    {
+     "en": "[What does] this button do?",
+     "th": "ปุ่มนี้มีไว้ทำอะไร"
+    },
+    {
+     "en": "[Which team won]?",
+     "th": "ทีมไหนชนะ"
+    }
+   ],
+   "form": [
+    {
+     "label": "ถามหาคนทำ (subject question)",
+     "pattern": "[Who / What] + กริยา (มี -s/-ed ตามปกติ)?"
+    },
+    {
+     "label": "ถามหาสิ่งที่ถูกกระทำ (object question)",
+     "pattern": "[Who / What] + [do/does/did] + ประธาน + กริยา?"
+    }
+   ],
+   "tip": "คิดง่ายๆ ว่า who/what ไปนั่งตรงช่องที่หายไป ถ้าช่องนั้นอยู่หน้าสุดอยู่แล้ว (ประธาน) ก็ไม่ต้องขยับอะไร ไม่ต้องมี do"
+  },
+  "traps": [
+   {
+    "wrong": "Who did call you?",
+    "right": "[Who called] you?",
+    "why": "ถามหาคนโทร who เป็นประธานแล้ว ไม่ต้องใช้ did ถ้าใส่ did จะฟังเหมือนเน้นแรงๆ หรือผิดไปเลย"
+   },
+   {
+    "wrong": "What did happen?",
+    "right": "[What happened]?",
+    "why": "what คือสิ่งที่เกิด เป็นประธาน ใช้กริยาอดีตตรงๆ"
+   },
+   {
+    "wrong": "Who you met?",
+    "right": "[Who did] you meet?",
+    "why": "ถามหาคนที่ถูกเจอ (กรรม) ต้องมี did และ meet รูปธรรมดา"
+   }
+  ],
+  "practice": [
+   {
+    "type": "choose",
+    "q": "อยากรู้ว่าใครเป็นคนส่งอีเมลนี้มา",
+    "options": [
+     "Who did send this email?",
+     "Who sent this email?",
+     "Who did this email send?"
+    ],
+    "answer": 1,
+    "why": "ถามหาคนส่ง (ประธาน) ไม่ต้องมี did"
+   },
+   {
+    "type": "feel",
+    "en": "Who did Mai invite?",
+    "options": [
+     "ถามว่าใครชวน Mai",
+     "ถามว่า Mai ถูกชวนไหม",
+     "ถามว่า Mai ชวนใคร"
+    ],
+    "answer": 2,
+    "why": "มี did = Mai เป็นคนทำ คำถามถามหาคนที่ถูกชวน"
+   },
+   {
+    "type": "feel",
+    "en": "Who invited Mai?",
+    "options": [
+     "ถามว่าใครเป็นคนชวน Mai",
+     "ถามว่า Mai ชวนใคร",
+     "ถามว่า Mai ไปกับใคร"
+    ],
+    "answer": 0,
+    "why": "ไม่มี did who อยู่ที่ประธาน จึงถามหาคนชวน"
+   },
+   {
+    "type": "choose",
+    "q": "เห็นเพื่อนหน้าเศร้า ถามว่าเกิดอะไรขึ้น",
+    "options": [
+     "What did happen?",
+     "What was happen?",
+     "What happened?"
+    ],
+    "answer": 2,
+    "why": "what เป็นประธานของ happen ไม่มี did"
+   },
+   {
+    "type": "build",
+    "q": "ใครทำแก้วแตก",
+    "words": [
+     "who",
+     "broke",
+     "the",
+     "glass"
+    ],
+    "answer": "Who broke the glass?",
+    "why": "ถามหาคนทำ who แทนที่ประธาน ใช้ broke ได้เลย"
+   },
+   {
+    "type": "choose",
+    "q": "อยากรู้ว่าหัวหน้าพูดอะไรในที่ประชุม",
+    "options": [
+     "What did the boss say?",
+     "What said the boss?",
+     "What the boss said?"
+    ],
+    "answer": 0,
+    "why": "what คือสิ่งที่ถูกพูด (กรรม) จึงต้องมี did"
+   },
+   {
+    "type": "build",
+    "q": "คุณเจอใครที่งานปาร์ตี้",
+    "words": [
+     "who",
+     "did",
+     "you",
+     "meet",
+     "at",
+     "the",
+     "party"
+    ],
+    "answer": "Who did you meet at the party?",
+    "why": "คนที่ถูกเจอเป็นกรรม ใช้ did + meet"
+   }
+  ]
+ },
+ {
+  "id": "s3-05",
+  "title": "Indirect questions",
+  "th": "ห่อคำถามด้วยประโยคสุภาพ คำถามข้างในกลับเป็นลำดับปกติ",
+  "core": "**Indirect question คือการเอาคำถามไปใส่กล่องสุภาพ** อย่าง Do you know... / Could you tell me... เมื่อกล่องข้างนอกเป็นคำถามแล้ว คำถามข้างในจึง**กลับไปเรียงแบบประโยคบอกเล่า**",
+  "scene": {
+   "where": "Ploy ไปติดต่อเคาน์เตอร์โรงแรมที่ลอนดอน",
+   "lines": [
+    {
+     "who": "Ploy",
+     "en": "Hi, could you tell me [what time breakfast starts]?",
+     "th": "สวัสดีค่ะ ขอทราบหน่อยว่าอาหารเช้าเริ่มกี่โมง"
+    },
+    {
+     "who": "Staff",
+     "en": "It starts at 6:30, in the lobby.",
+     "th": "เริ่ม 6 โมงครึ่งครับ ที่ล็อบบี้"
+    },
+    {
+     "who": "Ploy",
+     "en": "Thanks. Do you know [if there's a pharmacy] nearby?",
+     "th": "ขอบคุณค่ะ ทราบไหมคะว่าแถวนี้มีร้านขายยาไหม"
+    },
+    {
+     "who": "Staff",
+     "en": "There's one around the corner. I'm not sure [when it closes], though.",
+     "th": "มีอยู่หัวมุมครับ แต่ไม่แน่ใจว่าปิดกี่โมง"
+    }
+   ]
+  },
+  "picture": {
+   "diagram": {
+    "type": "morph",
+    "rows": [
+     {
+      "s": "Where is the station ?",
+      "note": "คำถามตรง is อยู่หน้าประธาน"
+     },
+     {
+      "s": "Could you tell me where the station *is ?",
+      "note": "อยู่ในกล่องแล้ว is กลับไปอยู่หลังประธาน"
+     },
+     {
+      "s": "What time *does it open ?",
+      "note": "คำถามตรงที่ใช้ does"
+     },
+     {
+      "s": "Do you know what time it *opens ?",
+      "note": "does หายไป -s กลับมาที่ opens"
+     },
+     {
+      "s": "I wonder *if it is open today .",
+      "note": "คำถาม yes/no ใช้ if หรือ whether เป็นตัวเชื่อม"
+     }
+    ]
+   },
+   "steps": [
+    "คำถามตรงฟังห้วนได้ โดยเฉพาะกับคนแปลกหน้า",
+    "ใส่กล่อง [Could you tell me] ไว้ข้างหน้า ตัวกล่องทำหน้าที่ถามแล้ว ส่วนข้างในเลยไม่ต้องสลับ is กลับไปอยู่ที่เดิมหลัง the station",
+    "ถ้าคำถามตรงต้องใช้ does เป็นตัวช่วย",
+    "พอเข้ากล่อง does ไม่มีงานทำแล้ว จึงหายไป และ -s กลับไปติดที่กริยา [opens] เหมือนประโยคบอกเล่า",
+    "คำถาม yes/no ไม่มี question word ให้ต่อ จึงใช้ [if] หรือ whether เป็นสะพานเชื่อม ถ้ากล่องเป็นประโยคบอกเล่า เช่น I wonder ก็จบด้วยจุด"
+   ]
+  },
+  "contrast": [
+   {
+    "a": "Where's the restroom?",
+    "af": "**ตรง กระชับ** ใช้กับคนรู้จักหรือสถานการณ์เร่งรีบ",
+    "b": "Do you know [where the restroom is]?",
+    "bf": "**สุภาพ นุ่มขึ้น** เหมาะกับคนแปลกหน้า พนักงาน",
+    "tip": "ยิ่งกล่องยาว ยิ่งรู้สึกสุภาพและเกรงใจ"
+   },
+   {
+    "a": "Is the shop open?",
+    "af": "**ถามตรง yes/no**",
+    "b": "Do you know [if the shop is open]?",
+    "bf": "**ถามอ้อมอย่างสุภาพ** ใช้ if เชื่อม"
+   },
+   {
+    "a": "Why did he quit?",
+    "af": "**ถามคนที่น่าจะรู้คำตอบ**",
+    "b": "I wonder [why he quit].",
+    "bf": "**คิดดังๆ** ไม่ได้บังคับให้ใครตอบ"
+   }
+  ],
+  "notice": {
+   "examples": [
+    {
+     "en": "Can you tell me [how much this costs]?",
+     "th": "ช่วยบอกหน่อยได้ไหมว่าอันนี้ราคาเท่าไหร่"
+    },
+    {
+     "en": "Do you know [where Mark sits]?",
+     "th": "รู้ไหมว่า Mark นั่งตรงไหน"
+    },
+    {
+     "en": "I'm not sure [if I locked the car].",
+     "th": "ไม่แน่ใจว่าล็อกรถหรือยัง"
+    },
+    {
+     "en": "Do you have any idea [what time it is]?",
+     "th": "พอรู้ไหมว่าตอนนี้กี่โมง"
+    },
+    {
+     "en": "I was wondering [whether you could help me].",
+     "th": "ไม่ทราบว่าพอจะช่วยได้ไหม"
+    }
+   ],
+   "form": [
+    {
+     "label": "กล่องสุภาพ",
+     "pattern": "Could you tell me · Do you know · I wonder · I'm not sure"
+    },
+    {
+     "label": "มี question word",
+     "pattern": "กล่อง + [where] + ประธาน + กริยา"
+    },
+    {
+     "label": "คำถาม yes/no",
+     "pattern": "กล่อง + [if / whether] + ประธาน + กริยา"
+    }
+   ],
+   "tip": "ประโยคหนึ่งมีจุดสลับคำถามได้ครั้งเดียว กล่องข้างนอกใช้สิทธิ์นั้นไปแล้ว ข้างในจึงเรียงตามปกติ"
+  },
+  "traps": [
+   {
+    "wrong": "Do you know where is the station?",
+    "right": "Do you know [where the station is]?",
+    "why": "ผิดบ่อยที่สุด ข้างในกล่องต้องเรียงแบบบอกเล่า is ไปไว้ท้าย"
+   },
+   {
+    "wrong": "Can you tell me what time does it start?",
+    "right": "Can you tell me [what time it starts]?",
+    "why": "does หายไปเมื่ออยู่ในกล่อง -s กลับไปที่ starts"
+   },
+   {
+    "wrong": "I wonder is she coming.",
+    "right": "I wonder [if she's coming].",
+    "why": "คำถาม yes/no ต้องมี if หรือ whether เชื่อม"
+   }
+  ],
+  "practice": [
+   {
+    "type": "choose",
+    "q": "ถามคนแปลกหน้าอย่างสุภาพว่าป้ายรถเมล์อยู่ไหน",
+    "options": [
+     "Do you know where is the bus stop?",
+     "Do you know where the bus stop is?",
+     "Do you know where does the bus stop?"
+    ],
+    "answer": 1,
+    "why": "ข้างในกล่องเรียงแบบบอกเล่า: the bus stop is"
+   },
+   {
+    "type": "feel",
+    "en": "I wonder why she left early.",
+    "options": [
+     "ถามตรงๆ บังคับให้ตอบ",
+     "สงสัยออกมาดังๆ ใครจะตอบก็ได้",
+     "ต่อว่าที่เธอกลับก่อน"
+    ],
+    "answer": 1,
+    "why": "I wonder เป็นกล่องบอกเล่า ฟังเหมือนคิดดังๆ"
+   },
+   {
+    "type": "build",
+    "q": "ช่วยบอกได้ไหมว่าตั๋วราคาเท่าไหร่",
+    "words": [
+     "could",
+     "you",
+     "tell",
+     "me",
+     "how",
+     "much",
+     "the",
+     "ticket",
+     "costs"
+    ],
+    "answer": "Could you tell me how much the ticket costs?",
+    "why": "does หายไป costs มี -s แบบประโยคบอกเล่า"
+   },
+   {
+    "type": "choose",
+    "q": "ถามเพื่อนร่วมงานว่ารู้ไหมว่าประชุมยกเลิกหรือเปล่า",
+    "options": [
+     "Do you know is the meeting canceled?",
+     "Do you know the meeting is canceled?",
+     "Do you know if the meeting is canceled?"
+    ],
+    "answer": 2,
+    "why": "คำถาม yes/no ในกล่องต้องใช้ if"
+   },
+   {
+    "type": "feel",
+    "en": "Could you tell me where the elevator is?",
+    "options": [
+     "สุภาพ เหมาะกับพนักงานหรือคนแปลกหน้า",
+     "ห้วน ฟังเหมือนสั่ง",
+     "ประชดประชัน"
+    ],
+    "answer": 0,
+    "why": "กล่อง Could you tell me ทำให้คำถามนุ่มและเกรงใจ"
+   },
+   {
+    "type": "choose",
+    "q": "บอกว่าไม่แน่ใจว่าเขาย้ายไปเมื่อไหร่",
+    "options": [
+     "I'm not sure when did he move.",
+     "I'm not sure when moved he.",
+     "I'm not sure when he moved."
+    ],
+    "answer": 2,
+    "why": "did หายไป moved กลับมาเป็นกริยาอดีตตามปกติ"
+   },
+   {
+    "type": "build",
+    "q": "รู้ไหมว่าร้านนี้รับบัตรหรือเปล่า",
+    "words": [
+     "do",
+     "you",
+     "know",
+     "if",
+     "they",
+     "take",
+     "cards"
+    ],
+    "answer": "Do you know if they take cards?",
+    "also": [
+     "Do you know whether they take cards?"
+    ],
+    "why": "คำถาม yes/no ใช้ if แล้วเรียงแบบบอกเล่า"
+   }
+  ]
+ },
+ {
+  "id": "s3-06",
+  "title": "Question tags",
+  "th": "หางคำถามท้ายประโยค: ขอให้อีกฝ่ายยืนยัน",
+  "core": "**Question tag คือการพูดสิ่งที่เราคิดว่าจริง แล้วหันไปถามว่า 'ใช่ไหม'** หางจะ**กลับขั้ว**จากประโยคหน้า บวกเป็นลบ ลบเป็นบวก และใช้ตัวช่วยตัวเดิม",
+  "scene": {
+   "where": "Nok กับ Ben รอขึ้นเครื่องที่สนามบิน",
+   "lines": [
+    {
+     "who": "Nok",
+     "en": "Our gate is B12, [isn't it]?",
+     "th": "เกตเราคือ B12 ใช่ไหม"
+    },
+    {
+     "who": "Ben",
+     "en": "Yeah. You packed the chargers, [didn't you]?",
+     "th": "ใช่ เธอเก็บสายชาร์จมาแล้วใช่ไหม"
+    },
+    {
+     "who": "Nok",
+     "en": "Of course. You haven't checked in online, [have you]?",
+     "th": "แน่นอน เธอยังไม่ได้เช็กอินออนไลน์ใช่ไหมเนี่ย"
+    },
+    {
+     "who": "Ben",
+     "en": "Oops. We still have time, [don't we]?",
+     "th": "อุ๊ย ยังมีเวลาอยู่ใช่ไหม"
+    }
+   ]
+  },
+  "picture": {
+   "diagram": {
+    "type": "morph",
+    "rows": [
+     {
+      "s": "You are coming tonight .",
+      "note": "บอกสิ่งที่เราคิดว่าจริง"
+     },
+     {
+      "s": "You are coming tonight , *aren't you ?",
+      "note": "บวก แล้วหางเป็นลบ ใช้ are ตัวเดิม"
+     },
+     {
+      "s": "She doesn't eat meat , *does she ?",
+      "note": "ลบ แล้วหางเป็นบวก"
+     },
+     {
+      "s": "You sent the file , *didn't you ?",
+      "note": "ไม่มีตัวช่วย ใช้ did ในหาง"
+     },
+     {
+      "s": "I'm late , *aren't I ?",
+      "note": "ข้อยกเว้น: I am ใช้ aren't I"
+     }
+    ]
+   },
+   "steps": [
+    "เริ่มจากประโยคที่เรามั่นใจระดับหนึ่ง",
+    "ต่อหางกลับขั้ว [aren't you] เหมือนถือกระจกส่องกลับไปให้อีกฝ่ายยืนยัน ถ้าพูดเสียงลงท้าย แปลว่าแค่ชวนให้เห็นด้วย ถ้าเสียงขึ้นแปลว่าไม่แน่ใจจริงๆ",
+    "ถ้าประโยคหน้าเป็นลบ หางก็กลับเป็นบวก ให้สมดุลกัน",
+    "ประโยคไม่มีตัวช่วย ก็ยืม do/does/did มาใช้ในหาง เหมือนตอนทำคำถาม",
+    "I am ไม่มีรูป amn't ในภาษาพูด คนจึงใช้ [aren't I] แทน"
+   ]
+  },
+  "contrast": [
+   {
+    "a": "It's hot today, [isn't it]? (เสียงลง)",
+    "af": "**ชวนเห็นด้วย** แทบไม่ได้ถาม แค่ชวนคุย",
+    "b": "The meeting is at 2, [isn't it]? (เสียงขึ้น)",
+    "bf": "**ไม่แน่ใจจริงๆ** อยากให้ช่วยยืนยัน",
+    "tip": "คำเดียวกัน ต่างกันที่น้ำเสียงท้าย"
+   },
+   {
+    "a": "You're not busy, [are you]?",
+    "af": "**คาดว่าไม่ยุ่ง** มักตามด้วยขอให้ช่วยอะไร",
+    "b": "You're busy, [aren't you]?",
+    "bf": "**คาดว่ายุ่ง** เช่น เห็นใจหรือจะไม่รบกวน"
+   },
+   {
+    "a": "Is the shop open?",
+    "af": "**ถามกลางๆ** ไม่มีความคาดหวัง",
+    "b": "The shop is open, [isn't it]?",
+    "bf": "**มีคำตอบในใจแล้ว** ขอยืนยันเฉยๆ"
+   }
+  ],
+  "notice": {
+   "examples": [
+    {
+     "en": "That was a great movie, [wasn't it]?",
+     "th": "หนังสนุกมากเลยเนอะ"
+    },
+    {
+     "en": "You can drive, [can't you]?",
+     "th": "เธอขับรถเป็นใช่ไหม"
+    },
+    {
+     "en": "He hasn't replied yet, [has he]?",
+     "th": "เขายังไม่ตอบใช่ไหม"
+    },
+    {
+     "en": "We should leave soon, [shouldn't we]?",
+     "th": "เราควรออกกันแล้วใช่ไหม"
+    },
+    {
+     "en": "Let's grab lunch, [shall we]?",
+     "th": "ไปกินข้าวกันไหม"
+    }
+   ],
+   "form": [
+    {
+     "label": "บวก แล้วหางลบ",
+     "pattern": "You're tired, [aren't you]?"
+    },
+    {
+     "label": "ลบ แล้วหางบวก",
+     "pattern": "You don't eat pork, [do you]?"
+    },
+    {
+     "label": "ไม่มีตัวช่วย: ใช้ do",
+     "pattern": "She lives here, [doesn't she]?"
+    }
+   ],
+   "tip": "หางคือตัวช่วยของประโยคเดิม + ประธานเป็นสรรพนาม แล้วกลับขั้ว ไม่ต้องจำ แค่มองว่าประโยคหน้าใช้ตัวช่วยอะไร"
+  },
+  "traps": [
+   {
+    "wrong": "You're coming, right? → You're coming, isn't it?",
+    "right": "You're coming, [aren't you]?",
+    "why": "คนไทยชอบใช้ isn't it กับทุกประโยคเหมือนคำว่า 'ใช่ไหม' แต่หางต้องตรงกับประธานและตัวช่วย ถ้าไม่แน่ใจใช้ right? ปลอดภัยกว่า"
+   },
+   {
+    "wrong": "She likes cats, isn't she?",
+    "right": "She likes cats, [doesn't she]?",
+    "why": "likes ไม่มีตัวช่วย ต้องยืม does มาในหาง"
+   },
+   {
+    "wrong": "You don't smoke, don't you?",
+    "right": "You don't smoke, [do you]?",
+    "why": "ประโยคหน้าเป็นลบแล้ว หางต้องเป็นบวก"
+   }
+  ],
+  "practice": [
+   {
+    "type": "choose",
+    "q": "ยืนยันกับเพื่อนว่าเขาเคยไปญี่ปุ่นมาแล้ว",
+    "options": [
+     "You've been to Japan, haven't you?",
+     "You've been to Japan, isn't it?",
+     "You've been to Japan, didn't you?"
+    ],
+    "answer": 0,
+    "why": "ตัวช่วยคือ have จึงใช้ haven't you"
+   },
+   {
+    "type": "feel",
+    "en": "It's a beautiful day, isn't it? (เสียงลงท้าย)",
+    "options": [
+     "ไม่แน่ใจว่าวันนี้อากาศดีไหม",
+     "ชวนคุย ชวนให้เห็นด้วย",
+     "ประชดว่าอากาศแย่"
+    ],
+    "answer": 1,
+    "why": "เสียงลงท้าย = มั่นใจ แค่ชวนอีกฝ่ายเห็นด้วย"
+   },
+   {
+    "type": "choose",
+    "q": "คิดว่าเขาไม่ได้ทานเนื้อ ขอยืนยัน",
+    "options": [
+     "He doesn't eat beef, doesn't he?",
+     "He doesn't eat beef, does he?",
+     "He doesn't eat beef, is he?"
+    ],
+    "answer": 1,
+    "why": "ประโยคลบ หางบวก ใช้ does ตัวเดิม"
+   },
+   {
+    "type": "feel",
+    "en": "You're not free on Saturday, are you?",
+    "options": [
+     "คาดว่าว่าง และกำลังจะชวน",
+     "ยืนยันว่าว่างแน่นอน",
+     "คาดว่าไม่ว่าง แต่แอบหวังว่าจะว่าง"
+    ],
+    "answer": 2,
+    "why": "ลบ+หางบวก มักแฝงความหวังแบบเกรงใจ ก่อนขอหรือชวน"
+   },
+   {
+    "type": "build",
+    "q": "เธอปิดแอร์แล้วใช่ไหม",
+    "words": [
+     "you",
+     "turned",
+     "off",
+     "the",
+     "AC",
+     "didn't",
+     "you"
+    ],
+    "answer": "You turned off the AC, didn't you?",
+    "why": "turned เป็นอดีต ไม่มีตัวช่วย ใช้ didn't you"
+   },
+   {
+    "type": "choose",
+    "q": "บอกว่าตัวเองมาสาย แล้วถามยืนยัน",
+    "options": [
+     "I'm late, aren't I?",
+     "I'm late, amn't I?",
+     "I'm late, isn't I?"
+    ],
+    "answer": 0,
+    "why": "I am ใช้หาง aren't I"
+   },
+   {
+    "type": "build",
+    "q": "เธอว่ายน้ำเป็นใช่ไหม",
+    "words": [
+     "you",
+     "can",
+     "swim",
+     "can't",
+     "you"
+    ],
+    "answer": "You can swim, can't you?",
+    "why": "can เป็นตัวช่วยในประโยค หางจึงใช้ can't"
+   }
+  ]
+ },
+ {
+  "id": "s3-07",
+  "title": "Short questions",
+  "th": "คำถามสั้นๆ ตอบรับว่า 'จริงเหรอ' เพื่อให้คุยต่อ",
+  "core": "**Short question อย่าง Did you? / Is she? ไม่ได้ขอข้อมูลใหม่** มันคือเสียงสะท้อนบอกว่า 'ฟังอยู่นะ สนใจ เล่าต่อสิ' ใช้ตัวช่วยกับขั้วเดียวกับที่อีกฝ่ายพูด",
+  "scene": {
+   "where": "เพื่อนสองคนเจอกันที่ร้านกาแฟหลังไม่ได้เจอกันนาน",
+   "lines": [
+    {
+     "who": "Pim",
+     "en": "I quit my job last month.",
+     "th": "ฉันลาออกจากงานเดือนที่แล้ว"
+    },
+    {
+     "who": "Oat",
+     "en": "[Did you]? What happened?",
+     "th": "จริงเหรอ เกิดอะไรขึ้น"
+    },
+    {
+     "who": "Pim",
+     "en": "I'm starting my own bakery.",
+     "th": "จะเปิดร้านเบเกอรี่ของตัวเอง"
+    },
+    {
+     "who": "Oat",
+     "en": "[Are you]? That's awesome. My sister can't bake at all.",
+     "th": "จริงดิ เจ๋งมาก น้องสาวฉันทำขนมไม่เป็นเลย"
+    },
+    {
+     "who": "Pim",
+     "en": "[Can't she]? I'll teach her.",
+     "th": "ไม่เป็นเลยเหรอ เดี๋ยวสอนให้"
+    }
+   ]
+  },
+  "picture": {
+   "diagram": {
+    "type": "morph",
+    "rows": [
+     {
+      "s": "I quit my job .",
+      "note": "เพื่อนเล่าเรื่อง (อดีต ไม่มีตัวช่วย)"
+     },
+     {
+      "s": "I quit my job . — *Did you ?",
+      "note": "ยืม did มาสะท้อน I เปลี่ยนเป็น you"
+     },
+     {
+      "s": "She's moving to Japan . — *Is she ?",
+      "note": "มี is อยู่แล้ว สะท้อนตัวเดิม"
+     },
+     {
+      "s": "We can't come . — *Can't you ?",
+      "note": "ประโยคลบ คำถามสั้นก็ลบ"
+     }
+    ]
+   },
+   "steps": [
+    "อีกฝ่ายเล่าข่าวมา เราอยากแสดงว่ากำลังฟังและสนใจ",
+    "ภาษาไทยพูดว่า 'จริงเหรอ' ภาษาอังกฤษสะท้อนตัวช่วยกลับไป [Did you?] ประธานเปลี่ยนมุมเป็นคนที่เราคุยด้วย",
+    "ถ้าประโยคมีตัวช่วยอยู่แล้ว ก็หยิบตัวนั้นมาใช้เลย",
+    "ต่างจาก question tag ตรงที่ไม่กลับขั้ว อีกฝ่ายพูดลบ เราก็สะท้อนลบ เพราะเรากำลังทวนสิ่งที่เขาพูด"
+   ]
+  },
+  "contrast": [
+   {
+    "a": "Really?",
+    "af": "**ตอบรับกว้างๆ** ใช้ได้ทุกกรณี แต่ฟังสั้นและเรียบ",
+    "b": "[Did you]?",
+    "bf": "**ฟังมีส่วนร่วมกว่า** แสดงว่าจับใจความได้จริง",
+    "tip": "ใช้สลับกันไป ไม่ต้องพูด Really ทุกประโยค"
+   },
+   {
+    "a": "[Is he]? (เสียงขึ้น สนใจ)",
+    "af": "**สนใจ อยากฟังต่อ**",
+    "b": "Is he? (เสียงแบน)",
+    "bf": "**ไม่ค่อยเชื่อ หรือไม่ค่อยสนใจ**",
+    "tip": "น้ำเสียงสำคัญกว่าคำ"
+   },
+   {
+    "a": "We can't come. – [Can't you]?",
+    "af": "**ทวนขั้วเดิม** แปลกใจที่มาไม่ได้",
+    "b": "You're coming, [aren't you]?",
+    "bf": "**question tag กลับขั้ว** ขอยืนยันความคิดเรา"
+   }
+  ],
+  "notice": {
+   "examples": [
+    {
+     "en": "I've never seen snow. – [Haven't you]?",
+     "th": "ฉันไม่เคยเห็นหิมะเลย - ไม่เคยเลยเหรอ"
+    },
+    {
+     "en": "He speaks five languages. – [Does he]?",
+     "th": "เขาพูดได้ห้าภาษา - จริงเหรอ"
+    },
+    {
+     "en": "It was my birthday yesterday. – [Was it]? Happy birthday.",
+     "th": "เมื่อวานวันเกิดฉัน - จริงเหรอ สุขสันต์วันเกิดนะ"
+    },
+    {
+     "en": "I'll be in Bangkok next week. – [Will you]? Let's meet up.",
+     "th": "อาทิตย์หน้าจะไปกรุงเทพฯ - จริงเหรอ เจอกันหน่อย"
+    },
+    {
+     "en": "They don't have kids. – [Don't they]?",
+     "th": "เขาไม่มีลูก - ไม่มีเหรอ"
+    }
+   ],
+   "form": [
+    {
+     "label": "สะท้อนตัวช่วยเดิม",
+     "pattern": "She's tired. – [Is she]?"
+    },
+    {
+     "label": "ไม่มีตัวช่วย: ใช้ do",
+     "pattern": "He works nights. – [Does he]?"
+    },
+    {
+     "label": "ขั้วเดียวกับคนพูด",
+     "pattern": "I don't drink. – [Don't you]?"
+    }
+   ],
+   "tip": "มองว่าเรากำลังทวนประโยคของเขาแบบย่อสุดๆ เก็บไว้แค่ตัวช่วย + สรรพนาม แล้วพลิกเป็นคำถาม"
+  },
+  "traps": [
+   {
+    "wrong": "I went to Korea. – Are you?",
+    "right": "I went to Korea. – [Did you]?",
+    "why": "ต้องตรงกับเวลาของประโยคเขา went เป็นอดีต ใช้ did"
+   },
+   {
+    "wrong": "My dad likes jazz. – Do you?",
+    "right": "My dad likes jazz. – [Does he]?",
+    "why": "สะท้อนถึงคนที่ถูกพูดถึง my dad = he"
+   },
+   {
+    "wrong": "I can't swim. – Can you?",
+    "right": "I can't swim. – [Can't you]?",
+    "why": "short question ใช้ขั้วเดียวกับประโยคเดิม ไม่กลับขั้ว"
+   }
+  ],
+  "practice": [
+   {
+    "type": "choose",
+    "q": "เพื่อนบอก 'I'm getting married.' ตอบรับแบบสนใจ",
+    "options": [
+     "Do you?",
+     "Aren't you?",
+     "Are you?"
+    ],
+    "answer": 2,
+    "why": "ประโยคใช้ am ตอบด้วย are you แบบขั้วบวก"
+   },
+   {
+    "type": "feel",
+    "en": "I failed my driving test. – Did you?",
+    "options": [
+     "แสดงว่าฟังอยู่และรู้สึกตาม",
+     "ถามว่าสอบเมื่อไหร่",
+     "ต่อว่าที่สอบตก"
+    ],
+    "answer": 0,
+    "why": "short question ไม่ได้ขอข้อมูลใหม่ แค่สะท้อนว่าฟังอยู่"
+   },
+   {
+    "type": "choose",
+    "q": "เพื่อนบอก 'Mai doesn't eat seafood.'",
+    "options": [
+     "Does she?",
+     "Doesn't she?",
+     "Isn't she?"
+    ],
+    "answer": 1,
+    "why": "ประโยคลบ ทวนขั้วลบ doesn't she"
+   },
+   {
+    "type": "feel",
+    "en": "Oh, are you? (เสียงแบน ไม่ขึ้น)",
+    "options": [
+     "ตื่นเต้นมาก",
+     "ไม่ค่อยสนใจหรือไม่ค่อยเชื่อ",
+     "ขอบคุณ"
+    ],
+    "answer": 1,
+    "why": "เสียงแบนทำให้ฟังเฉยหรือสงสัย"
+   },
+   {
+    "type": "choose",
+    "q": "เพื่อนบอก 'I've lived here for ten years.'",
+    "options": [
+     "Did you?",
+     "Do you?",
+     "Have you?"
+    ],
+    "answer": 2,
+    "why": "ตัวช่วยคือ have (present perfect) จึงทวน have you"
+   },
+   {
+    "type": "build",
+    "q": "พี่ชายฉันทำงานที่ Google - จริงเหรอ (ตอบว่าอะไร)",
+    "words": [
+     "does",
+     "he"
+    ],
+    "answer": "Does he?",
+    "why": "works ไม่มีตัวช่วย ยืม does + he"
+   },
+   {
+    "type": "build",
+    "q": "ตอบรับ 'We won't be there.' แบบแปลกใจ",
+    "words": [
+     "won't",
+     "you"
+    ],
+    "answer": "Won't you?",
+    "why": "ทวน won't ตัวเดิม ขั้วลบเหมือนเดิม"
+   }
+  ]
+ },
+ {
+  "id": "s3-08",
+  "title": "Short answers",
+  "th": "ตอบสั้นแต่สุภาพ: Yes/No + ตัวช่วยตัวเดิม",
+  "core": "**Short answer คือการตอบด้วยตัวช่วยเดียวกับที่คำถามใช้** Yes, I am. / No, I didn't. มันอยู่ตรงกลางระหว่าง 'Yes.' ที่ห้วน กับประโยคเต็มที่ยาวเกินไป",
+  "scene": {
+   "where": "หัวหน้าเช็กงานก่อนนำเสนอลูกค้า",
+   "lines": [
+    {
+     "who": "Boss",
+     "en": "Did you update the slides?",
+     "th": "อัปเดตสไลด์แล้วหรือยัง"
+    },
+    {
+     "who": "Mint",
+     "en": "Yes, [I did].",
+     "th": "อัปเดตแล้วค่ะ"
+    },
+    {
+     "who": "Boss",
+     "en": "Is the client joining online?",
+     "th": "ลูกค้าเข้าออนไลน์ไหม"
+    },
+    {
+     "who": "Mint",
+     "en": "No, [they aren't]. They're coming in person.",
+     "th": "ไม่ค่ะ เขาจะมาด้วยตัวเอง"
+    },
+    {
+     "who": "Boss",
+     "en": "Can you run the demo?",
+     "th": "เธอรันเดโมได้ไหม"
+    },
+    {
+     "who": "Mint",
+     "en": "Yes, [I can].",
+     "th": "ได้ค่ะ"
+    }
+   ]
+  },
+  "picture": {
+   "diagram": {
+    "type": "morph",
+    "rows": [
+     {
+      "s": "Are you coming ?",
+      "note": "คำถามใช้ are"
+     },
+     {
+      "s": "Are you coming ? — Yes , I *am .",
+      "note": "ตอบด้วยตัวช่วยเดิม you เปลี่ยนเป็น I"
+     },
+     {
+      "s": "Did you call her ? — No , I *didn't .",
+      "note": "did ในคำถาม ก็ did ในคำตอบ"
+     },
+     {
+      "s": "Can you drive ? — Yes , I *can .",
+      "note": "can ถาม can ตอบ ตัดส่วนที่เหลือทิ้ง"
+     }
+    ]
+   },
+   "steps": [
+    "คำถาม yes/no ทุกประโยคมีตัวช่วยอยู่หน้าสุด",
+    "คำตอบหยิบตัวช่วยตัวนั้นกลับมาใช้ [I am] แล้วหยุด ไม่ต้องพูด coming ซ้ำ เพราะทั้งคู่รู้อยู่แล้ว",
+    "ถามด้วย did ก็ตอบด้วย did ถ้าตอบไม่ ใช้รูปย่อ [didn't] ฟังเป็นธรรมชาติ",
+    "หลักเดียวใช้ได้หมด: ถามด้วยอะไร ตอบด้วยอันนั้น"
+   ]
+  },
+  "contrast": [
+   {
+    "a": "Yes.",
+    "af": "**สั้นห้วน** บางครั้งฟังเหมือนไม่อยากคุย",
+    "b": "Yes, [I do].",
+    "bf": "**ครบ สุภาพ เป็นธรรมชาติ**",
+    "tip": "กับหัวหน้าหรือลูกค้า ใช้ short answer ปลอดภัยที่สุด"
+   },
+   {
+    "a": "Yes, [I am].",
+    "af": "**ตอบสั้นด้วยรูปเต็ม** am อยู่ท้ายต้องเต็ม",
+    "b": "Yes, I'm.",
+    "bf": "**ผิด** ห้ามย่อเมื่อตัวช่วยอยู่ท้ายประโยค",
+    "tip": "ย่อได้เฉพาะรูปปฏิเสธ: No, I'm not / No, it isn't"
+   },
+   {
+    "a": "No, [I don't]. I prefer tea.",
+    "af": "**ตอบไม่แล้วเสริมข้อมูล** ฟังเป็นมิตร",
+    "b": "No.",
+    "bf": "**ปฏิเสธห้วนๆ** อาจฟังเย็นชา"
+   }
+  ],
+  "notice": {
+   "examples": [
+    {
+     "en": "Do you like spicy food? – Yes, [I do].",
+     "th": "ชอบอาหารเผ็ดไหม - ชอบ"
+    },
+    {
+     "en": "Has she arrived? – No, [she hasn't] yet.",
+     "th": "เธอมาถึงหรือยัง - ยังเลย"
+    },
+    {
+     "en": "Will it be ready by Friday? – Yes, [it will].",
+     "th": "เสร็จทันศุกร์ไหม - ทัน"
+    },
+    {
+     "en": "Were you at the party? – No, [I wasn't].",
+     "th": "ไปงานปาร์ตี้ไหม - ไม่ได้ไป"
+    },
+    {
+     "en": "Should I bring anything? – No, [you don't] need to.",
+     "th": "ต้องเอาอะไรไปไหม - ไม่ต้อง"
+    }
+   ],
+   "form": [
+    {
+     "label": "ใช่",
+     "pattern": "Yes, + ประธาน + [ตัวช่วยรูปเต็ม]"
+    },
+    {
+     "label": "ไม่",
+     "pattern": "No, + ประธาน + [ตัวช่วย + n't]"
+    },
+    {
+     "label": "สลับมุมประธาน",
+     "pattern": "you → I · your mom → she"
+    }
+   ],
+   "tip": "ภาษาไทยตอบด้วยกริยาซ้ำ ('ชอบ' 'ไป') ภาษาอังกฤษตอบด้วยตัวช่วยแทน เพราะตัวช่วยแบกเวลาและขั้วไว้หมดแล้ว"
+  },
+  "traps": [
+   {
+    "wrong": "Do you like it? – Yes, I like.",
+    "right": "Yes, [I do].",
+    "why": "แปลจากไทย 'ชอบ' ตรงๆ ภาษาอังกฤษไม่ตอบด้วยกริยาลอยๆ ต้องใช้ do แทน หรือพูด Yes, I like it. เต็มๆ"
+   },
+   {
+    "wrong": "Are you hungry? – Yes, I'm.",
+    "right": "Yes, [I am].",
+    "why": "ตัวช่วยที่อยู่ท้ายประโยคต้องเป็นรูปเต็ม ห้ามย่อ"
+   },
+   {
+    "wrong": "Did you eat? – Yes, I do.",
+    "right": "Yes, [I did].",
+    "why": "คำถามเป็นอดีต (did) คำตอบต้องเป็น did ด้วย"
+   }
+  ],
+  "practice": [
+   {
+    "type": "choose",
+    "q": "ลูกค้าถาม 'Is this seat free?' ที่ว่างอยู่",
+    "options": [
+     "Yes, it is.",
+     "Yes, it's.",
+     "Yes, it does."
+    ],
+    "answer": 0,
+    "why": "is อยู่ท้ายต้องเป็นรูปเต็ม"
+   },
+   {
+    "type": "feel",
+    "en": "Do you have a minute? – Yes.",
+    "options": [
+     "ฟังอบอุ่นและเต็มใจ",
+     "ฟังเป็นทางการมาก",
+     "ฟังสั้นห้วน อาจดูไม่อยากคุย"
+    ],
+    "answer": 2,
+    "why": "Yes. คำเดียวถูกแต่ห้วน Yes, I do. หรือ Sure. ฟังนุ่มกว่า"
+   },
+   {
+    "type": "choose",
+    "q": "ตอบว่าไม่ได้เจอเขาเมื่อวาน ('Did you see Tom yesterday?')",
+    "options": [
+     "No, I didn't.",
+     "No, I don't.",
+     "No, I wasn't."
+    ],
+    "answer": 0,
+    "why": "ถามด้วย did ตอบด้วย didn't"
+   },
+   {
+    "type": "feel",
+    "en": "Can you hear me? – Yes, I can.",
+    "options": [
+     "ตอบแบบไม่แน่ใจ",
+     "ตอบชัด สุภาพ ครบ",
+     "ตอบแบบประชด"
+    ],
+    "answer": 1,
+    "why": "short answer คือมาตรฐานของการตอบสุภาพ"
+   },
+   {
+    "type": "choose",
+    "q": "แม่ถาม 'Has your brother called?' ยังไม่โทรมา",
+    "options": [
+     "No, he didn't.",
+     "No, he hasn't.",
+     "No, he isn't."
+    ],
+    "answer": 1,
+    "why": "ถามด้วย has ตอบด้วย hasn't และ your brother = he"
+   },
+   {
+    "type": "build",
+    "q": "ตอบ 'Are your parents coming?' ว่าใช่ มากัน",
+    "words": [
+     "yes",
+     "they",
+     "are"
+    ],
+    "answer": "Yes, they are.",
+    "why": "your parents = they ใช้ are รูปเต็มไว้ท้าย"
+   },
+   {
+    "type": "build",
+    "q": "ตอบ 'Does Mai work here?' ว่าไม่",
+    "words": [
+     "no",
+     "she",
+     "doesn't"
+    ],
+    "answer": "No, she doesn't.",
+    "why": "ถามด้วย does ตอบ doesn't"
+   }
+  ]
+ },
+ {
+  "id": "s3-09",
+  "title": "Questions overview",
+  "th": "แผนที่รวมคำถามทุกแบบ ดูว่าแต่ละแบบทำงานอะไร",
+  "core": "**คำถามทุกแบบใช้เครื่องมือเดียวกันคือ 'ตัวช่วย'** ต่างกันแค่ว่าเราอยากได้อะไรจากอีกฝ่าย: ข้อมูล คำยืนยัน หรือแค่แสดงว่ากำลังฟัง",
+  "scene": {
+   "where": "Arm คุยกับเพื่อนร่วมงานใหม่ตอนพักเที่ยง",
+   "lines": [
+    {
+     "who": "Arm",
+     "en": "[Do] you live around here?",
+     "th": "อยู่แถวนี้เหรอ"
+    },
+    {
+     "who": "Joy",
+     "en": "Yeah, in Thonglor. [Where do] you live?",
+     "th": "ใช่ ทองหล่อ แล้วเธออยู่ไหน"
+    },
+    {
+     "who": "Arm",
+     "en": "Bang Na. You drive to work, [don't you]?",
+     "th": "บางนา เธอขับรถมาทำงานใช่ไหม"
+    },
+    {
+     "who": "Joy",
+     "en": "No, I take the BTS. I hate traffic.",
+     "th": "เปล่า นั่งบีทีเอส เกลียดรถติด"
+    },
+    {
+     "who": "Arm",
+     "en": "[Do you]? Me too. Do you know [where the gym is]?",
+     "th": "เหมือนกันเลย รู้ไหมว่ายิมอยู่ตรงไหน"
+    }
+   ]
+  },
+  "picture": {
+   "diagram": {
+    "type": "cards",
+    "items": [
+     {
+      "h": "[Do] you...? · [Is] it...?",
+      "p": "ปิด: ต้องการ yes/no มักเสียงขึ้นท้าย",
+      "at": 0
+     },
+     {
+      "h": "[Where do] you...?",
+      "p": "เปิด: ต้องการข้อมูล มักเสียงลงท้าย",
+      "at": 1
+     },
+     {
+      "h": "[Who called]? / [Who did] you call?",
+      "p": "ถามหาคนทำ ไม่มี do / ถามหาคนถูกกระทำ มี do",
+      "at": 2
+     },
+     {
+      "h": "..., [isn't it]? · [Did you]?",
+      "p": "หาง: ขอยืนยัน (กลับขั้ว) / คำถามสั้น: บอกว่าฟังอยู่ (ขั้วเดิม)",
+      "at": 3
+     },
+     {
+      "h": "Do you know [where it is]?",
+      "p": "อ้อม: ห่อให้สุภาพ ข้างในเรียงแบบบอกเล่า",
+      "at": 4
+     }
+    ]
+   },
+   "steps": [
+    "อยากได้คำตอบ yes/no ใช้คำถามปิด ยกตัวช่วยขึ้นหน้า",
+    "อยากได้ข้อมูล แปะป้าย question word ไว้หน้าคำถามปิด",
+    "ถ้าสิ่งที่ไม่รู้คือคนทำ ป้ายคำถามนั่งที่ประธานเลย ไม่ต้องใช้ do",
+    "หางคำถามกับคำถามสั้นไม่ได้หาข้อมูลใหม่ อันแรกขอยืนยัน อันหลังบอกว่าฟังอยู่ ต่างกันที่การกลับขั้ว",
+    "อยากสุภาพ ห่อคำถามด้วยกล่องอย่าง Do you know แล้วข้างในไม่ต้องสลับ"
+   ]
+  },
+  "contrast": [
+   {
+    "a": "[Is] she Thai?",
+    "af": "**ไม่รู้เลย** ถามกลางๆ",
+    "b": "She's Thai, [isn't she]?",
+    "bf": "**ค่อนข้างแน่ใจ** ขอยืนยัน"
+   },
+   {
+    "a": "Where is the bank?",
+    "af": "**ถามตรง** สั้น",
+    "b": "Could you tell me [where the bank is]?",
+    "bf": "**ถามอ้อม** สุภาพกว่า"
+   },
+   {
+    "a": "She's moving. – [Is she]?",
+    "af": "**คำถามสั้น** แสดงความสนใจ ไม่ได้ถามจริงจัง",
+    "b": "[Is she] moving?",
+    "bf": "**คำถามจริง** อยากรู้คำตอบ"
+   }
+  ],
+  "notice": {
+   "examples": [
+    {
+     "en": "[Have] you finished the report?",
+     "th": "รายงานเสร็จหรือยัง (ปิด)"
+    },
+    {
+     "en": "[What did] the client say?",
+     "th": "ลูกค้าว่ายังไง (เปิด/ถามหากรรม)"
+    },
+    {
+     "en": "[Who sent] this?",
+     "th": "ใครส่งมา (ถามหาประธาน)"
+    },
+    {
+     "en": "You're from Phuket, [aren't you]?",
+     "th": "เธอมาจากภูเก็ตใช่ไหม (หาง)"
+    },
+    {
+     "en": "Do you remember [what time we agreed]?",
+     "th": "จำได้ไหมว่าเรานัดกันกี่โมง (อ้อม)"
+    }
+   ],
+   "form": [
+    {
+     "label": "ปิด",
+     "pattern": "[ตัวช่วย] + ประธาน + ...?"
+    },
+    {
+     "label": "เปิด",
+     "pattern": "[question word] + ตัวช่วย + ประธาน + ...?"
+    },
+    {
+     "label": "อ้อม",
+     "pattern": "กล่อง + [question word / if] + ประธาน + กริยา"
+    }
+   ],
+   "tip": "อย่าจำเป็นหกสูตร ให้ถามตัวเองว่า 'อยากได้อะไรจากคนฟัง' แล้วเลือกเครื่องมือ ตัวช่วยคือชิ้นส่วนเดียวที่ใช้ร่วมกันหมด"
+  },
+  "traps": [
+   {
+    "wrong": "Do you know where does she live?",
+    "right": "Do you know [where she lives]?",
+    "why": "เอาโครงคำถามเปิดไปใส่ในกล่องอ้อม ผิดบ่อยมาก ข้างในต้องเรียงแบบบอกเล่า"
+   },
+   {
+    "wrong": "Who did break the window?",
+    "right": "[Who broke] the window?",
+    "why": "ถามหาคนทำ who เป็นประธาน ไม่ต้องมี did"
+   },
+   {
+    "wrong": "She lives here, isn't it?",
+    "right": "She lives here, [doesn't she]?",
+    "why": "หางต้องตรงกับประธานและตัวช่วยของประโยค ไม่ใช่ isn't it ทุกครั้ง"
+   }
+  ],
+  "practice": [
+   {
+    "type": "choose",
+    "q": "อยากรู้ชื่อร้านที่เพื่อนไปกินเมื่อวาน",
+    "options": [
+     "Did you go to a restaurant?",
+     "You went to a restaurant, didn't you?",
+     "Which restaurant did you go to?"
+    ],
+    "answer": 2,
+    "why": "อยากได้ข้อมูล ใช้คำถามเปิด"
+   },
+   {
+    "type": "feel",
+    "en": "You're coming to the party, aren't you?",
+    "options": [
+     "ค่อนข้างแน่ใจว่ามา ขอยืนยัน",
+     "ไม่รู้เลยว่าจะมาไหม",
+     "แสดงว่าฟังอยู่"
+    ],
+    "answer": 0,
+    "why": "หางคำถามใช้เมื่อมีคำตอบในใจแล้ว"
+   },
+   {
+    "type": "choose",
+    "q": "ถามเจ้าหน้าที่อย่างสุภาพว่าห้องประชุมอยู่ชั้นไหน",
+    "options": [
+     "Which floor is the meeting room on?",
+     "Could you tell me which floor is the meeting room on?",
+     "Could you tell me which floor the meeting room is on?"
+    ],
+    "answer": 2,
+    "why": "อ้อมให้สุภาพ ข้างในเรียงแบบบอกเล่า"
+   },
+   {
+    "type": "feel",
+    "en": "I just got promoted. – Did you?",
+    "options": [
+     "แสดงความสนใจ ชวนเล่าต่อ",
+     "ไม่เชื่อ ขอหลักฐาน",
+     "ถามว่าเลื่อนเมื่อไหร่"
+    ],
+    "answer": 0,
+    "why": "คำถามสั้นทำหน้าที่ตอบรับ ไม่ได้หาข้อมูลใหม่"
+   },
+   {
+    "type": "choose",
+    "q": "อยากรู้ว่าใครเป็นคนจองโต๊ะ",
+    "options": [
+     "Who did book the table?",
+     "Who booked the table?",
+     "Who the table booked?"
+    ],
+    "answer": 1,
+    "why": "ถามหาคนทำ ไม่ใช้ did"
+   },
+   {
+    "type": "build",
+    "q": "เธอเคยไปเกาหลีมาแล้วใช่ไหม",
+    "words": [
+     "you've",
+     "been",
+     "to",
+     "Korea",
+     "haven't",
+     "you"
+    ],
+    "answer": "You've been to Korea, haven't you?",
+    "why": "ตัวช่วย have หางจึงเป็น haven't you"
+   },
+   {
+    "type": "build",
+    "q": "คุณรู้ไหมว่าเขามาถึงเมื่อไหร่",
+    "words": [
+     "do",
+     "you",
+     "know",
+     "when",
+     "he",
+     "arrived"
+    ],
+    "answer": "Do you know when he arrived?",
+    "why": "อยู่ในกล่อง did หายไป arrived เป็นกริยาอดีตตามปกติ"
+   }
+  ]
+ },
+ {
+  "id": "s3-10",
+  "title": "Reported speech",
+  "th": "เล่าต่อว่าคนอื่นพูดอะไร โดยมองจากมุมของเราตอนนี้",
+  "core": "**Reported speech คือการเล่าคำพูดของคนอื่นจากมุมของเรา** คำพูดเดิมถูกย้ายมาอยู่ในโลกของผู้เล่า สรรพนามเปลี่ยนตามคนที่พูดจริง และเวลามักถอยไปหนึ่งขั้น เพราะคำพูดนั้นเกิดขึ้นไปแล้ว",
+  "scene": {
+   "where": "Fah เล่าให้แฟนฟังเรื่องที่คุยกับเพื่อนเมื่อเช้า",
+   "lines": [
+    {
+     "who": "Fah",
+     "en": "Ben called this morning. He [said] he [was] sick.",
+     "th": "เมื่อเช้า Ben โทรมา บอกว่าไม่สบาย"
+    },
+    {
+     "who": "Ton",
+     "en": "Oh no. Is he coming tomorrow?",
+     "th": "แย่จัง พรุ่งนี้เขามาไหม"
+    },
+    {
+     "who": "Fah",
+     "en": "He [told] me he [wasn't] sure.",
+     "th": "เขาบอกฉันว่ายังไม่แน่ใจ"
+    },
+    {
+     "who": "Ton",
+     "en": "What about the presentation?",
+     "th": "แล้วพรีเซนต์ล่ะ"
+    },
+    {
+     "who": "Fah",
+     "en": "He [said] Mint [would] cover it.",
+     "th": "เขาบอกว่า Mint จะทำแทน"
+    }
+   ]
+  },
+  "picture": {
+   "diagram": {
+    "type": "morph",
+    "rows": [
+     {
+      "s": "Ben : I am sick .",
+      "note": "คำพูดจริงของ Ben เมื่อเช้า"
+     },
+     {
+      "s": "Ben said *he *was sick .",
+      "note": "I กลายเป็น he am ถอยเป็น was"
+     },
+     {
+      "s": "Ben told *me he was sick .",
+      "note": "tell ต้องมีคนฟังตามหลัง"
+     },
+     {
+      "s": "Ben said that he was sick .",
+      "note": "ใส่ that ได้ ไม่ใส่ก็ได้"
+     }
+    ]
+   },
+   "steps": [
+    "Ben พูดในโลกของเขาเมื่อเช้า ใช้ I และ am เพราะสำหรับเขามันคือตอนนั้น",
+    "Fah เล่าต่อจากโลกของเธอ ตอนนี้ I ของ Ben กลายเป็น [he] และเพราะคำพูดอยู่ในอดีตแล้ว am ถอยไปเป็น [was] เหมือนกล้องถอยหลังไปตอนที่เขาพูด",
+    "say กับ tell ความหมายเดียวกัน แต่ tell ต้องบอกว่าพูดกับใคร [told me] ส่วน say ไม่ต้อง",
+    "that เป็นแค่สะพาน ภาษาพูดมักตัดทิ้ง"
+   ]
+  },
+  "contrast": [
+   {
+    "a": "She [said] she was tired.",
+    "af": "**say ไม่ต้องมีคนฟัง** เน้นที่คำพูด",
+    "b": "She [told me] she was tired.",
+    "bf": "**tell ต้องมีคนฟัง** เน้นว่าบอกใคร",
+    "tip": "said me / told that ผิดทั้งคู่"
+   },
+   {
+    "a": "He said, 'I [love] this place.'",
+    "af": "**ยกคำพูดตรง** เหมือนอัดเสียงมาเปิด",
+    "b": "He said he [loved] the place.",
+    "bf": "**เล่าด้วยปากเรา** ปรับคำให้เข้ากับมุมของเรา"
+   },
+   {
+    "a": "Mai says she['s] busy.",
+    "af": "**เพิ่งพูด/ยังเป็นจริงอยู่** รายงานด้วย says ไม่ต้องถอยเวลา",
+    "b": "Mai said she [was] busy.",
+    "bf": "**เล่าเรื่องที่พูดไปแล้ว** ถอยเวลาตามปกติ"
+   }
+  ],
+  "notice": {
+   "examples": [
+    {
+     "en": "My boss [said] the deadline [was] Friday.",
+     "th": "หัวหน้าบอกว่าเดดไลน์วันศุกร์"
+    },
+    {
+     "en": "She [told] us she [had] a new job.",
+     "th": "เธอบอกพวกเราว่าได้งานใหม่"
+    },
+    {
+     "en": "He [said] he [didn't] like crowds.",
+     "th": "เขาบอกว่าไม่ชอบที่คนเยอะ"
+    },
+    {
+     "en": "They [told] me the store [was] closed.",
+     "th": "เขาบอกฉันว่าร้านปิด"
+    },
+    {
+     "en": "Nok [said] that her phone [was] broken.",
+     "th": "นกบอกว่ามือถือเสีย"
+    }
+   ],
+   "form": [
+    {
+     "label": "say: ไม่ต้องมีคนฟัง",
+     "pattern": "He [said] (that) + ประโยค"
+    },
+    {
+     "label": "tell: ต้องมีคนฟัง",
+     "pattern": "He [told] me (that) + ประโยค"
+    },
+    {
+     "label": "มุมเปลี่ยน",
+     "pattern": "I → he/she · my → his/her · am → [was]"
+    }
+   ],
+   "tip": "ภาษาไทยเล่าต่อว่า 'เขาบอกว่าเขาป่วย' โดยไม่เปลี่ยนเวลา แต่ภาษาอังกฤษให้กริยาบอกด้วยว่าคำพูดนั้นอยู่ในอดีต เวลาจึงถอยตามกริยา said"
+  },
+  "traps": [
+   {
+    "wrong": "He said me he was busy.",
+    "right": "He [told me] he was busy.",
+    "why": "say ไม่ตามด้วยคนฟังตรงๆ ถ้าจะบอกว่าพูดกับใคร ใช้ tell หรือ said to me"
+   },
+   {
+    "wrong": "She said she is tired. (เล่าเรื่องเมื่อวาน)",
+    "right": "She said she [was] tired.",
+    "why": "ภาษาไทยไม่เปลี่ยนเวลา คนไทยจึงลืมถอย ถ้าเหตุการณ์ผ่านไปแล้ว ถอยเป็น was"
+   },
+   {
+    "wrong": "Tom said I was late. (หมายถึง Tom มาสาย)",
+    "right": "Tom said [he] was late.",
+    "why": "ต้องเปลี่ยนสรรพนามตามมุมผู้เล่า ไม่งั้นความหมายเปลี่ยนเป็นเราเองที่สาย"
+   }
+  ],
+  "practice": [
+   {
+    "type": "choose",
+    "q": "เล่าว่า Joy บอกคุณว่าเธอหิว",
+    "options": [
+     "Joy said me she was hungry.",
+     "Joy told me she was hungry.",
+     "Joy told she was hungry."
+    ],
+    "answer": 1,
+    "why": "tell + คนฟัง"
+   },
+   {
+    "type": "feel",
+    "en": "He said he was moving to Chiang Mai.",
+    "options": [
+     "เขากำลังพูดอยู่ตอนนี้",
+     "เขาย้ายไปแล้วแน่นอน",
+     "เล่าคำพูดที่เขาพูดไว้ก่อนหน้า"
+    ],
+    "answer": 2,
+    "why": "said + was คือเล่าคำพูดที่เกิดไปแล้ว"
+   },
+   {
+    "type": "choose",
+    "q": "เมื่อวาน Ken พูดว่า 'I'm busy.' เล่าวันนี้",
+    "options": [
+     "Ken said he was busy.",
+     "Ken said he's busy yesterday.",
+     "Ken said I was busy."
+    ],
+    "answer": 0,
+    "why": "I → he และ am → was"
+   },
+   {
+    "type": "feel",
+    "en": "Mai says she can't come.",
+    "options": [
+     "พูดไว้นานแล้ว",
+     "ไม่แน่ใจว่าพูดจริงไหม",
+     "เพิ่งพูด และยังเป็นจริงอยู่ตอนนี้"
+    ],
+    "answer": 2,
+    "why": "says ปัจจุบัน = ข่าวสดๆ ไม่ถอยเวลา"
+   },
+   {
+    "type": "build",
+    "q": "เธอบอกฉันว่าเธอชอบงานใหม่",
+    "words": [
+     "she",
+     "told",
+     "me",
+     "she",
+     "liked",
+     "her",
+     "new",
+     "job"
+    ],
+    "answer": "She told me she liked her new job.",
+    "why": "told + คนฟัง และ like ถอยเป็น liked"
+   },
+   {
+    "type": "choose",
+    "q": "เล่าว่าหัวหน้าพูดว่า 'The meeting is canceled.'",
+    "options": [
+     "My boss said the meeting was canceled.",
+     "My boss told the meeting was canceled.",
+     "My boss said me the meeting is canceled."
+    ],
+    "answer": 0,
+    "why": "said ไม่ต้องมีคนฟัง และ is ถอยเป็น was"
+   },
+   {
+    "type": "build",
+    "q": "เขาบอกว่าเขาเหนื่อย",
+    "words": [
+     "he",
+     "said",
+     "he",
+     "was",
+     "tired"
+    ],
+    "answer": "He said he was tired.",
+    "why": "I am → he was"
+   }
+  ]
+ },
+ {
+  "id": "s3-11",
+  "title": "Tenses in reported speech",
+  "th": "ถอยเวลาหนึ่งขั้น เพราะเรามองย้อนกลับไปตอนที่เขาพูด",
+  "core": "**Backshift คือการย้ายจุด 'ตอนนี้' ของผู้พูดเดิมถอยกลับไปในอดีต** ทุกอย่างในคำพูดเขาจึงถอยตามไปหนึ่งขั้น: is → was, did → had done, will → would",
+  "scene": {
+   "where": "Ploy เล่าให้เพื่อนฟังถึงสัมภาษณ์งานเมื่อสัปดาห์ก่อน",
+   "lines": [
+    {
+     "who": "Ploy",
+     "en": "The manager said they [were] growing fast.",
+     "th": "ผู้จัดการบอกว่าบริษัทกำลังโตเร็ว"
+    },
+    {
+     "who": "Ploy",
+     "en": "She said they [had hired] ten people last month.",
+     "th": "เธอบอกว่าเดือนก่อนรับคนไปสิบคน"
+    },
+    {
+     "who": "Gun",
+     "en": "Did she say when you'd hear back?",
+     "th": "เขาบอกไหมว่าจะแจ้งผลเมื่อไหร่"
+    },
+    {
+     "who": "Ploy",
+     "en": "She said she [would] call me this week.",
+     "th": "เธอบอกว่าจะโทรมาภายในสัปดาห์นี้"
+    },
+    {
+     "who": "Gun",
+     "en": "So she still might call today.",
+     "th": "งั้นวันนี้อาจโทรมาก็ได้นะ"
+    }
+   ]
+  },
+  "picture": {
+   "diagram": {
+    "type": "timeline",
+    "axis": {
+     "left": "อดีต",
+     "right": "อนาคต",
+     "now": "ตอนเล่า"
+    },
+    "items": [
+     {
+      "k": "ref",
+      "t": -0.5,
+      "label": "ตอนที่เธอพูด",
+      "tone": "ink",
+      "at": 0
+     },
+     {
+      "k": "state",
+      "from": -0.75,
+      "to": -0.3,
+      "label": "is → was growing",
+      "row": 0,
+      "at": 1
+     },
+     {
+      "k": "point",
+      "t": -0.85,
+      "label": "hired → had hired",
+      "row": 1,
+      "at": 2
+     },
+     {
+      "k": "point",
+      "t": -0.2,
+      "label": "will → would call",
+      "row": 2,
+      "at": 3
+     },
+     {
+      "k": "state",
+      "from": -1,
+      "to": 1,
+      "label": "water boils at 100°C",
+      "tone": "muted",
+      "row": 0,
+      "at": 4
+     }
+    ]
+   },
+   "steps": [
+    "เส้นฟ้าคือตอนที่ผู้จัดการพูด สำหรับเธอ จุดนั้นคือ 'ตอนนี้' แต่สำหรับ Ploy ที่เล่าวันนี้ มันคืออดีตไปแล้ว",
+    "สิ่งที่เป็นปัจจุบันของเธอ (is growing) จึงถอยเป็น [was growing] เพราะมองจากตอนเล่ามันอยู่ในอดีต",
+    "สิ่งที่เป็นอดีตของเธอ (hired) อยู่ลึกเข้าไปอีกชั้น จึงเป็น [had hired] คือ 'อดีตของอดีต'",
+    "อนาคตของเธอ (will call) ก็ถอยเป็น [would] คือ 'อนาคตมองจากอดีต'",
+    "แต่ถ้าสิ่งที่พูดยังจริงอยู่หรือเป็นความจริงทั่วไป จะไม่ถอยก็ได้ คนพูดเลือกได้ตามว่าเรื่องนั้นยังสดอยู่หรือไม่"
+   ]
+  },
+  "contrast": [
+   {
+    "a": "He said he [was] in Tokyo.",
+    "af": "**ถอยตามปกติ** เล่าเรื่องที่ผ่านไปแล้ว ตอนนี้อาจไม่อยู่แล้ว",
+    "b": "He said he['s] in Tokyo.",
+    "bf": "**ไม่ถอย** เน้นว่าตอนนี้ยังอยู่ที่นั่น",
+    "tip": "ไม่ถอยได้เมื่อเรื่องนั้นยังจริงอยู่ตอนเล่า"
+   },
+   {
+    "a": "She said she [would] help.",
+    "af": "**จะช่วย** อนาคตมองจากตอนที่เธอพูด",
+    "b": "She said she [had helped].",
+    "bf": "**เคยช่วยไปแล้ว** ก่อนตอนที่เธอพูด"
+   },
+   {
+    "a": "Tom said he [could] swim.",
+    "af": "**can → could** ถอยปกติ",
+    "b": "Tom said he [might] be late.",
+    "bf": "**might ถอยไม่ได้แล้ว** อยู่เหมือนเดิม",
+    "tip": "could, might, should, would ไม่มีที่ให้ถอย จึงคงเดิม"
+   }
+  ],
+  "notice": {
+   "examples": [
+    {
+     "en": "She said she [was working] from home.",
+     "th": "เธอบอกว่ากำลังทำงานจากบ้าน (am working → was working)"
+    },
+    {
+     "en": "He said he['d] already [eaten].",
+     "th": "เขาบอกว่ากินไปแล้ว (have eaten → had eaten)"
+    },
+    {
+     "en": "They said they [had moved] in 2020.",
+     "th": "เขาบอกว่าย้ายมาเมื่อปี 2020 (moved → had moved)"
+    },
+    {
+     "en": "Mom said she [would] pick me up.",
+     "th": "แม่บอกว่าจะมารับ (will → would)"
+    },
+    {
+     "en": "He said I [could] use his laptop.",
+     "th": "เขาบอกว่าใช้โน้ตบุ๊กเขาได้ (can → could)"
+    }
+   ],
+   "form": [
+    {
+     "label": "ปัจจุบัน → อดีต",
+     "pattern": "am/is → [was] · do → [did] · am doing → [was doing]"
+    },
+    {
+     "label": "อดีต / perfect → past perfect",
+     "pattern": "did / have done → [had done]"
+    },
+    {
+     "label": "will / can → would / could",
+     "pattern": "will → [would] · can → [could]"
+    }
+   ],
+   "tip": "ไม่ต้องจำตาราง ให้นึกภาพถอยกล้องหนึ่งก้าว ทุกอย่างในคำพูดเดิมถอยไปพร้อมกัน ส่วนอะไรที่อยู่ท้ายสุดแล้ว (had done, would, might) ก็ถอยต่อไม่ได้"
+  },
+  "traps": [
+   {
+    "wrong": "He said he will call me.",
+    "right": "He said he [would] call me.",
+    "why": "ถ้าเขาพูดไปแล้วและเราเล่าย้อน will ต้องถอยเป็น would ใช้ will ได้เฉพาะเมื่อเรื่องยังไม่เกิดและอยากเน้นว่ายังเป็นแผนอยู่"
+   },
+   {
+    "wrong": "She said she has finished.",
+    "right": "She said she [had] finished.",
+    "why": "has finished ถอยเป็น had finished"
+   },
+   {
+    "wrong": "He said he had might come.",
+    "right": "He said he [might] come.",
+    "why": "might ถอยไม่ได้ คงรูปเดิม"
+   }
+  ],
+  "practice": [
+   {
+    "type": "choose",
+    "q": "Nok พูดว่า 'I'm looking for a new apartment.' เล่าต่อ",
+    "options": [
+     "Nok said she is looking for a new apartment.",
+     "Nok said she was looking for a new apartment.",
+     "Nok said she had look for a new apartment."
+    ],
+    "answer": 1,
+    "why": "am looking ถอยเป็น was looking"
+   },
+   {
+    "type": "feel",
+    "en": "He said he had already left.",
+    "options": [
+     "จะออกไปหลังจากพูด",
+     "ออกไปก่อนตอนที่เขาพูด",
+     "กำลังออกไปตอนพูด"
+    ],
+    "answer": 1,
+    "why": "had left = อดีตของอดีต เกิดก่อนตอนที่เขาพูด"
+   },
+   {
+    "type": "choose",
+    "q": "เพื่อนพูดว่า 'I'll send it tonight.' เล่าวันรุ่งขึ้น",
+    "options": [
+     "She said she will send it tonight.",
+     "She said she sends it tonight.",
+     "She said she would send it that night."
+    ],
+    "answer": 2,
+    "why": "will → would และ tonight → that night เพราะมองจากวันใหม่"
+   },
+   {
+    "type": "feel",
+    "en": "She said she's allergic to peanuts.",
+    "options": [
+     "ยังแพ้อยู่ตอนนี้ จึงไม่ถอยเวลา",
+     "เคยแพ้ แต่ตอนนี้หายแล้ว",
+     "พูดผิดหลัก"
+    ],
+    "answer": 0,
+    "why": "ไม่ถอยเพราะเรื่องยังจริงอยู่ และอยากให้คนฟังระวัง"
+   },
+   {
+    "type": "choose",
+    "q": "Ken พูดว่า 'I can't find my keys.' เล่าต่อ",
+    "options": [
+     "Ken said he can't found his keys.",
+     "Ken said he hadn't can find his keys.",
+     "Ken said he couldn't find his keys."
+    ],
+    "answer": 2,
+    "why": "can't → couldn't"
+   },
+   {
+    "type": "build",
+    "q": "เขาบอกว่าเคยไปปารีสมาแล้ว",
+    "words": [
+     "he",
+     "said",
+     "he",
+     "had",
+     "been",
+     "to",
+     "Paris"
+    ],
+    "answer": "He said he had been to Paris.",
+    "why": "have been ถอยเป็น had been"
+   },
+   {
+    "type": "build",
+    "q": "เธอบอกว่าจะมาสาย",
+    "words": [
+     "she",
+     "said",
+     "she",
+     "would",
+     "be",
+     "late"
+    ],
+    "answer": "She said she would be late.",
+    "also": [
+     "She said she'd be late."
+    ],
+    "why": "will → would"
+   }
+  ]
+ },
+ {
+  "id": "s3-12",
+  "title": "Reporting verbs",
+  "th": "เลือกกริยาเล่าที่บอกน้ำเสียงและเจตนาของคนพูด",
+  "core": "**said เป็นแค่ 'กล้องวงจรปิด' บันทึกว่ามีคนพูด** แต่ reporting verb อย่าง admit, promise, complain, warn คือการ**ตีความเจตนา**ให้คนฟังเห็นว่าเขาพูดด้วยอารมณ์ไหน",
+  "scene": {
+   "where": "Mint เล่าเรื่องประชุมทีมให้ Arm ที่ลาป่วยฟัง",
+   "lines": [
+    {
+     "who": "Arm",
+     "en": "So how did it go?",
+     "th": "เป็นไงบ้าง"
+    },
+    {
+     "who": "Mint",
+     "en": "Jay [admitted] that he missed the deadline.",
+     "th": "Jay ยอมรับว่าพลาดเดดไลน์"
+    },
+    {
+     "who": "Mint",
+     "en": "The client [complained] that the report was too long.",
+     "th": "ลูกค้าบ่นว่ารายงานยาวเกินไป"
+    },
+    {
+     "who": "Arm",
+     "en": "Ouch. What did the boss do?",
+     "th": "โอ๊ย แล้วหัวหน้าทำไง"
+    },
+    {
+     "who": "Mint",
+     "en": "She [told] us to cut it down and [promised] to talk to the client.",
+     "th": "เขาให้พวกเราตัดให้สั้นลง แล้วสัญญาว่าจะคุยกับลูกค้าเอง"
+    }
+   ]
+  },
+  "picture": {
+   "diagram": {
+    "type": "cards",
+    "items": [
+     {
+      "h": "[said] · [told]",
+      "p": "กลางๆ บอกแค่ว่ามีคนพูด ไม่มีอารมณ์",
+      "at": 0
+     },
+     {
+      "h": "[admitted] · [complained] · [explained]",
+      "p": "+ that: บอกเจตนา ยอมรับ บ่น อธิบาย",
+      "at": 1
+     },
+     {
+      "h": "[promised] · [agreed] · [offered] + to",
+      "p": "ผู้พูดผูกมัดตัวเองว่าจะทำ",
+      "at": 2
+     },
+     {
+      "h": "[asked] · [advised] · [warned] + someone + to",
+      "p": "ผู้พูดอยากให้อีกคนทำ",
+      "at": 3
+     }
+    ]
+   },
+   "steps": [
+    "said กับ told แค่ส่งต่อคำพูด คนฟังต้องเดาอารมณ์เอง",
+    "เปลี่ยนเป็น admitted ปุ๊บ เห็นภาพทันทีว่าเขาไม่อยากพูด แต่ก็ยอมรับ complained ให้ภาพคนไม่พอใจ ตามด้วย that + ประโยคเหมือน said",
+    "กลุ่มที่ผู้พูดสัญญากับตัวเอง ตามด้วย to + กริยา โดยไม่ต้องมีคนอื่นคั่น",
+    "กลุ่มที่ผู้พูดอยากให้อีกคนทำ ต้องมีคนนั้นคั่นกลางก่อน to: told [us to] cut it"
+   ]
+  },
+  "contrast": [
+   {
+    "a": "He [said] he broke the vase.",
+    "af": "**เล่าเฉยๆ** ไม่มีน้ำเสียง",
+    "b": "He [admitted] he broke the vase.",
+    "bf": "**ยอมรับแบบไม่เต็มใจ** เหมือนถูกจับได้",
+    "tip": "กริยาเล่าทำงานแทนน้ำเสียง"
+   },
+   {
+    "a": "She [told] me to call her.",
+    "af": "**สั่ง/บอกให้ทำ** ตรงๆ",
+    "b": "She [asked] me to call her.",
+    "bf": "**ขอร้อง** นุ่มกว่า"
+   },
+   {
+    "a": "He [promised] to fix it.",
+    "af": "**สัญญาว่าจะทำเอง** ไม่มีคนอื่นคั่น",
+    "b": "He [reminded] me to fix it.",
+    "bf": "**เตือนให้ฉันทำ** มี me คั่น"
+   }
+  ],
+  "notice": {
+   "examples": [
+    {
+     "en": "She [explained] that the system was down.",
+     "th": "เธออธิบายว่าระบบล่ม"
+    },
+    {
+     "en": "He [offered] to drive us home.",
+     "th": "เขาเสนอว่าจะขับไปส่งบ้าน"
+    },
+    {
+     "en": "The doctor [advised] me to rest.",
+     "th": "หมอแนะนำให้พักผ่อน"
+    },
+    {
+     "en": "My mom [warned] me to be careful.",
+     "th": "แม่เตือนให้ระวังตัว"
+    },
+    {
+     "en": "They [agreed] to share the cost.",
+     "th": "เขาตกลงว่าจะหารค่าใช้จ่าย"
+    }
+   ],
+   "form": [
+    {
+     "label": "+ that + ประโยค",
+     "pattern": "admit · explain · complain · claim + [that]"
+    },
+    {
+     "label": "+ to + กริยา (ตัวเองทำ)",
+     "pattern": "promise · agree · offer · refuse + [to do]"
+    },
+    {
+     "label": "+ คน + to + กริยา (อีกคนทำ)",
+     "pattern": "tell · ask · advise · remind · warn + [someone to do]"
+    }
+   ],
+   "tip": "ถามตัวเองว่า 'ใครจะเป็นคนทำ' ถ้าผู้พูดทำเอง ต่อ to เลย ถ้าอีกคนทำ ต้องวางคนนั้นไว้ก่อน to"
+  },
+  "traps": [
+   {
+    "wrong": "She suggested me to try it.",
+    "right": "She [suggested] that I try it.",
+    "why": "suggest ไม่ใช้โครง คน + to ใช้ suggest that... หรือ suggest trying"
+   },
+   {
+    "wrong": "He explained me the problem.",
+    "right": "He [explained] the problem to me.",
+    "why": "explain ไม่ตามด้วยคนตรงๆ ต้องมี to me"
+   },
+   {
+    "wrong": "My boss told to finish it today.",
+    "right": "My boss [told us to] finish it today.",
+    "why": "tell ต้องมีคนที่ถูกบอกก่อน to"
+   }
+  ],
+  "practice": [
+   {
+    "type": "choose",
+    "q": "เล่าว่าเพื่อนยอมรับว่าลืมวันเกิดคุณ",
+    "options": [
+     "He admitted that he forgot my birthday.",
+     "He promised that he forgot my birthday.",
+     "He offered that he forgot my birthday."
+    ],
+    "answer": 0,
+    "why": "admit = ยอมรับเรื่องที่ไม่ค่อยอยากพูด"
+   },
+   {
+    "type": "feel",
+    "en": "She complained that the room was cold.",
+    "options": [
+     "บอกอุณหภูมิเฉยๆ",
+     "แสดงความไม่พอใจ",
+     "ขอบคุณที่ห้องเย็น"
+    ],
+    "answer": 1,
+    "why": "complain ใส่อารมณ์ไม่พอใจให้คำพูด"
+   },
+   {
+    "type": "choose",
+    "q": "เล่าว่าหมอแนะนำให้คุณดื่มน้ำเยอะๆ",
+    "options": [
+     "The doctor advised to drink more water me.",
+     "The doctor advised me to drink more water.",
+     "The doctor advised me drink more water."
+    ],
+    "answer": 1,
+    "why": "advise + คน + to + กริยา"
+   },
+   {
+    "type": "feel",
+    "en": "He refused to apologize.",
+    "options": [
+     "ขอโทษแล้ว",
+     "ลืมขอโทษ",
+     "ไม่ยอมขอโทษทั้งที่ถูกขอให้ทำ"
+    ],
+    "answer": 2,
+    "why": "refuse = ปฏิเสธอย่างตั้งใจ"
+   },
+   {
+    "type": "choose",
+    "q": "เล่าว่าเพื่อนเสนอว่าจะช่วยย้ายของ",
+    "options": [
+     "She offered to help me move.",
+     "She offered me that help move.",
+     "She told to help me move."
+    ],
+    "answer": 0,
+    "why": "offer + to + กริยา ผู้พูดทำเอง"
+   },
+   {
+    "type": "build",
+    "q": "เขาเตือนให้ฉันล็อกประตู",
+    "words": [
+     "he",
+     "reminded",
+     "me",
+     "to",
+     "lock",
+     "the",
+     "door"
+    ],
+    "answer": "He reminded me to lock the door.",
+    "why": "remind + คน + to + กริยา"
+   },
+   {
+    "type": "build",
+    "q": "เธอสัญญาว่าจะโทรหาฉัน",
+    "words": [
+     "she",
+     "promised",
+     "to",
+     "call",
+     "me"
+    ],
+    "answer": "She promised to call me.",
+    "why": "promise + to ผู้พูดผูกมัดตัวเอง"
+   }
+  ]
+ },
+ {
+  "id": "s3-13",
+  "title": "Reported speech with negatives",
+  "th": "เล่าต่อประโยคปฏิเสธ: ตัวช่วยถอยเวลา not ตามไปด้วย",
+  "core": "**ในประโยคปฏิเสธ ตัวช่วยคือคนแบกเวลา** เวลาถอย ตัวช่วยก็ถอย (don't → didn't, isn't → wasn't) ส่วนคำสั่งห้าม 'อย่าทำ' กลายเป็น **told someone not to**",
+  "scene": {
+   "where": "Pim เล่าเรื่องวันแรกที่ทำงานกับหัวหน้าที่เข้มงวด",
+   "lines": [
+    {
+     "who": "Pim",
+     "en": "My manager said she [didn't] like long emails.",
+     "th": "หัวหน้าบอกว่าไม่ชอบอีเมลยาวๆ"
+    },
+    {
+     "who": "Pim",
+     "en": "She told me [not to] use my phone in meetings.",
+     "th": "เธอบอกไม่ให้เล่นมือถือในห้องประชุม"
+    },
+    {
+     "who": "Ice",
+     "en": "Strict. Anything else?",
+     "th": "เข้มนะ มีอะไรอีกไหม"
+    },
+    {
+     "who": "Pim",
+     "en": "She said the team [wasn't] ready for the launch.",
+     "th": "เธอบอกว่าทีมยังไม่พร้อมเปิดตัว"
+    },
+    {
+     "who": "Pim",
+     "en": "And she said she [hadn't] read my report yet.",
+     "th": "แล้วก็บอกว่ายังไม่ได้อ่านรายงานฉันเลย"
+    }
+   ]
+  },
+  "picture": {
+   "diagram": {
+    "type": "morph",
+    "rows": [
+     {
+      "s": "Ken : I *don't eat pork .",
+      "note": "คำพูดจริง ตัวช่วย don't"
+     },
+     {
+      "s": "Ken said he *didn't eat pork .",
+      "note": "don't ถอยเป็น didn't eat ไม่เปลี่ยน"
+     },
+     {
+      "s": "Boss : *Don't be late .",
+      "note": "คำสั่งห้าม"
+     },
+     {
+      "s": "Boss told us *not to be late .",
+      "note": "Don't กลายเป็น not to วางหลังคนฟัง"
+     }
+    ]
+   },
+   "steps": [
+    "ประโยคปฏิเสธมีตัวช่วย don't แบกทั้งเวลาและความเป็นลบ",
+    "เล่าต่อ ถอยแค่ตัวช่วยเป็น [didn't] กริยาหลัก eat ยังเป็นรูปธรรมดาเหมือนเดิม",
+    "คำสั่งห้ามไม่มีประธาน ไม่มีเวลาให้ถอย",
+    "จึงเปลี่ยนเป็นโครง told + คน + [not to] + กริยา คิดว่า not วางไว้ข้างหน้าสิ่งที่ถูกห้าม"
+   ]
+  },
+  "contrast": [
+   {
+    "a": "She told me [not to] wait.",
+    "af": "**ห้ามรอ** ไม่ต้องรอนะ",
+    "b": "She [didn't tell] me to wait.",
+    "bf": "**ไม่ได้สั่งให้รอ** แค่ไม่ได้พูดถึงเลย",
+    "tip": "ตำแหน่ง not เปลี่ยนความหมายทั้งประโยค"
+   },
+   {
+    "a": "He said he [didn't] know.",
+    "af": "**เล่าว่าเขาไม่รู้**",
+    "b": "He [didn't say] he knew.",
+    "bf": "**เขาไม่ได้พูดว่ารู้** อาจรู้แต่ไม่ได้บอก"
+   },
+   {
+    "a": "She said she [wasn't] coming.",
+    "af": "**ปฏิเสธชัด** บอกว่าไม่มา",
+    "b": "She said she [might not] come.",
+    "bf": "**ยังไม่แน่** อาจไม่มา"
+   }
+  ],
+  "notice": {
+   "examples": [
+    {
+     "en": "He said he [wasn't] feeling well.",
+     "th": "เขาบอกว่ารู้สึกไม่ค่อยสบาย"
+    },
+    {
+     "en": "They said they [hadn't] received the payment.",
+     "th": "เขาบอกว่ายังไม่ได้รับเงิน"
+    },
+    {
+     "en": "She said she [couldn't] make it.",
+     "th": "เธอบอกว่ามาไม่ได้"
+    },
+    {
+     "en": "The guide warned us [not to] feed the monkeys.",
+     "th": "ไกด์เตือนไม่ให้ให้อาหารลิง"
+    },
+    {
+     "en": "I asked him [not to] tell anyone.",
+     "th": "ฉันขอเขาไว้ว่าอย่าบอกใคร"
+    }
+   ],
+   "form": [
+    {
+     "label": "ปฏิเสธทั่วไป: ตัวช่วยถอย",
+     "pattern": "don't → [didn't] · isn't → [wasn't] · hasn't → [hadn't]"
+    },
+    {
+     "label": "modal ปฏิเสธ",
+     "pattern": "can't → [couldn't] · won't → [wouldn't]"
+    },
+    {
+     "label": "คำสั่งห้าม",
+     "pattern": "told / asked / warned + คน + [not to] + กริยา"
+    }
+   ],
+   "tip": "not ไม่ย้ายไปไหน มันเกาะตัวช่วยเสมอ ถ้าไม่มีตัวช่วย (คำสั่ง) ก็เกาะหน้า to แทน"
+  },
+  "traps": [
+   {
+    "wrong": "He said he didn't ate pork.",
+    "right": "He said he [didn't eat] pork.",
+    "why": "didn't แบกอดีตแล้ว กริยาหลักไม่ต้องเป็นอดีตซ้ำ"
+   },
+   {
+    "wrong": "She told me don't be late.",
+    "right": "She told me [not to] be late.",
+    "why": "แปลจากไทย 'บอกว่าอย่ามาสาย' ตรงๆ ในการเล่าต่อ ต้องเปลี่ยน don't เป็น not to"
+   },
+   {
+    "wrong": "He told me to not worry. (ใช้ได้ แต่) He told me no worry.",
+    "right": "He told me [not to] worry.",
+    "why": "no worry ไม่ใช่โครงที่ถูก รูปที่เป็นธรรมชาติที่สุดคือ not to + กริยา"
+   }
+  ],
+  "practice": [
+   {
+    "type": "choose",
+    "q": "เพื่อนพูดว่า 'I don't have time.' เล่าต่อ",
+    "options": [
+     "She said she didn't had time.",
+     "She said she doesn't have time yesterday.",
+     "She said she didn't have time."
+    ],
+    "answer": 2,
+    "why": "don't → didn't แล้ว have ยังเป็นรูปธรรมดา"
+   },
+   {
+    "type": "feel",
+    "en": "He told me not to call.",
+    "options": [
+     "เขาห้ามไม่ให้โทร",
+     "เขาไม่ได้บอกให้โทร",
+     "เขาลืมบอกเรื่องโทร"
+    ],
+    "answer": 0,
+    "why": "not to = ห้ามทำสิ่งนั้น"
+   },
+   {
+    "type": "feel",
+    "en": "He didn't tell me to call.",
+    "options": [
+     "เขาห้ามโทร",
+     "เขาไม่ได้สั่งให้โทร (ไม่ได้พูดถึง)",
+     "เขาบอกให้โทร"
+    ],
+    "answer": 1,
+    "why": "not อยู่ที่ tell = ไม่ได้มีการสั่ง"
+   },
+   {
+    "type": "choose",
+    "q": "แม่พูดว่า 'Don't stay out late.' เล่าต่อ",
+    "options": [
+     "Mom told me don't stay out late.",
+     "Mom told me not to stay out late.",
+     "Mom told not me to stay out late."
+    ],
+    "answer": 1,
+    "why": "คำสั่งห้าม → told + คน + not to"
+   },
+   {
+    "type": "choose",
+    "q": "ลูกค้าพูดว่า 'We haven't decided.' เล่าต่อ",
+    "options": [
+     "They said they didn't decided.",
+     "They said they haven't decide.",
+     "They said they hadn't decided."
+    ],
+    "answer": 2,
+    "why": "haven't → hadn't + decided"
+   },
+   {
+    "type": "build",
+    "q": "เขาบอกว่าเขาว่ายน้ำไม่เป็น",
+    "words": [
+     "he",
+     "said",
+     "he",
+     "couldn't",
+     "swim"
+    ],
+    "answer": "He said he couldn't swim.",
+    "why": "can't ถอยเป็น couldn't"
+   },
+   {
+    "type": "build",
+    "q": "หมอเตือนฉันไม่ให้ยกของหนัก",
+    "words": [
+     "the",
+     "doctor",
+     "warned",
+     "me",
+     "not",
+     "to",
+     "lift",
+     "heavy",
+     "things"
+    ],
+    "answer": "The doctor warned me not to lift heavy things.",
+    "why": "warn + คน + not to + กริยา"
+   }
+  ]
+ },
+ {
+  "id": "s3-14",
+  "title": "Reported questions",
+  "th": "เล่าว่ามีคนถามอะไร: คำถามกลายเป็นประโยคเรียงปกติ",
+  "core": "**เมื่อเล่าต่อว่ามีคนถาม คำถามนั้นไม่ใช่คำถามของเราอีกแล้ว** มันจึงกลับไปเรียงแบบประโยคบอกเล่า ไม่มีเครื่องหมาย ? ตัวช่วย do หายไป และเวลาถอยเหมือน reported speech ปกติ",
+  "scene": {
+   "where": "Arm เล่าให้เพื่อนฟังเรื่องสัมภาษณ์งานกับบริษัทต่างชาติ",
+   "lines": [
+    {
+     "who": "Arm",
+     "en": "They asked me [why I wanted] to leave my job.",
+     "th": "เขาถามว่าทำไมอยากออกจากงานเดิม"
+    },
+    {
+     "who": "Arm",
+     "en": "Then they asked [if I could] start next month.",
+     "th": "แล้วถามว่าเริ่มงานเดือนหน้าได้ไหม"
+    },
+    {
+     "who": "Bee",
+     "en": "Did they ask about salary?",
+     "th": "เขาถามเรื่องเงินเดือนไหม"
+    },
+    {
+     "who": "Arm",
+     "en": "Yeah. The HR lady asked [how much I was] making now.",
+     "th": "ถาม คุณ HR ถามว่าตอนนี้ได้เท่าไหร่"
+    },
+    {
+     "who": "Arm",
+     "en": "She also wanted to know [whether I had] any questions.",
+     "th": "เขาอยากรู้ด้วยว่าฉันมีคำถามอะไรไหม"
+    }
+   ]
+  },
+  "picture": {
+   "diagram": {
+    "type": "morph",
+    "rows": [
+     {
+      "s": "HR : Where *do you live ?",
+      "note": "คำถามตรงของ HR"
+     },
+     {
+      "s": "HR asked where I *lived .",
+      "note": "do หาย live ถอยเป็น lived เรียงแบบบอกเล่า"
+     },
+     {
+      "s": "HR : *Are you free on_Friday ?",
+      "note": "คำถาม yes/no"
+     },
+     {
+      "s": "HR asked *if I was free on_Friday .",
+      "note": "ใช้ if เชื่อม are you → I was"
+     }
+    ]
+   },
+   "steps": [
+    "คำถามตรงมีตัวช่วย do อยู่หน้าประธาน เพราะ HR กำลังถามจริงๆ",
+    "พอเราเล่าต่อ เราไม่ได้ถามใคร เราแค่รายงาน คำถามจึงคลายตัวกลับเป็นประโยคธรรมดา do หายไป เวลาถอยไปที่ [lived]",
+    "คำถาม yes/no ไม่มี question word ให้ใช้เป็นสะพาน",
+    "จึงใช้ [if] หรือ whether เป็นสะพานแทน แล้วเรียงแบบบอกเล่า are you กลายเป็น I was"
+   ]
+  },
+  "contrast": [
+   {
+    "a": "She asked, 'Where [is] the station?'",
+    "af": "**ยกคำพูดตรง** ยังเป็นคำถามอยู่",
+    "b": "She asked where the station [was].",
+    "bf": "**เล่าต่อ** กลายเป็นประโยคบอกเล่า ไม่มี ?"
+   },
+   {
+    "a": "He asked [if] I was OK.",
+    "af": "**ภาษาพูดทั่วไป** if ใช้บ่อยที่สุด",
+    "b": "He asked [whether] I was OK.",
+    "bf": "**ทางการขึ้นนิด** หรือเน้นว่ามีสองทางเลือก"
+   },
+   {
+    "a": "She asked me [what I did].",
+    "af": "**ถามว่าทำอาชีพอะไร** (What do you do?)",
+    "b": "She asked me [what I was doing].",
+    "bf": "**ถามว่าตอนนั้นกำลังทำอะไร** (What are you doing?)"
+   }
+  ],
+  "notice": {
+   "examples": [
+    {
+     "en": "He asked me [where I worked].",
+     "th": "เขาถามว่าฉันทำงานที่ไหน"
+    },
+    {
+     "en": "She asked [if we had] a reservation.",
+     "th": "เธอถามว่าเราจองไว้หรือเปล่า"
+    },
+    {
+     "en": "My dad asked [when I would] be home.",
+     "th": "พ่อถามว่าจะกลับบ้านกี่โมง"
+    },
+    {
+     "en": "They asked [whether the price included] tax.",
+     "th": "เขาถามว่าราคารวมภาษีหรือยัง"
+    },
+    {
+     "en": "The officer asked [who had] called the police.",
+     "th": "เจ้าหน้าที่ถามว่าใครเป็นคนแจ้งตำรวจ"
+    }
+   ],
+   "form": [
+    {
+     "label": "มี question word",
+     "pattern": "asked (+ คน) + [where / why / how] + ประธาน + กริยา (ถอยเวลา)"
+    },
+    {
+     "label": "คำถาม yes/no",
+     "pattern": "asked (+ คน) + [if / whether] + ประธาน + กริยา"
+    },
+    {
+     "label": "ไม่ต้องมี",
+     "pattern": "do / does / did ที่ใช้ถาม · เครื่องหมาย ?"
+    }
+   ],
+   "tip": "โครงเดียวกับ indirect question คือคำถามที่อยู่ในกล่อง กล่องในที่นี้คือ He asked... แค่เพิ่มการถอยเวลาเพราะเป็นเรื่องที่ผ่านไปแล้ว"
+  },
+  "traps": [
+   {
+    "wrong": "She asked me where did I live.",
+    "right": "She asked me [where I lived].",
+    "why": "ลืมคลายคำถาม ต้องตัด did ทิ้งแล้วเรียงแบบบอกเล่า"
+   },
+   {
+    "wrong": "He asked was I hungry.",
+    "right": "He asked [if I was] hungry.",
+    "why": "คำถาม yes/no ต้องใช้ if หรือ whether"
+   },
+   {
+    "wrong": "They asked me that if I could help.",
+    "right": "They asked me [if I could] help.",
+    "why": "asked ไม่ใช้ that ใช้ if หรือ question word เชื่อมโดยตรง"
+   }
+  ],
+  "practice": [
+   {
+    "type": "choose",
+    "q": "เพื่อนถามว่า 'What time is it?' เล่าต่อ",
+    "options": [
+     "She asked what time it was.",
+     "She asked what time was it.",
+     "She asked that what time it was."
+    ],
+    "answer": 0,
+    "why": "เรียงแบบบอกเล่า: it was"
+   },
+   {
+    "type": "feel",
+    "en": "He asked me what I did.",
+    "options": [
+     "ถามว่าตอนนั้นกำลังทำอะไร",
+     "ถามว่าเมื่อวานทำอะไร",
+     "ถามว่าทำอาชีพอะไร"
+    ],
+    "answer": 2,
+    "why": "มาจาก What do you do? ถอยเป็น what I did = ถามอาชีพ"
+   },
+   {
+    "type": "choose",
+    "q": "หัวหน้าถามว่า 'Can you work on Saturday?' เล่าต่อ",
+    "options": [
+     "My boss asked if I could work on Saturday.",
+     "My boss asked could I work on Saturday.",
+     "My boss asked me that I could work on Saturday."
+    ],
+    "answer": 0,
+    "why": "yes/no ใช้ if + can ถอยเป็น could"
+   },
+   {
+    "type": "feel",
+    "en": "She asked whether I wanted tea or coffee.",
+    "options": [
+     "ถามว่าชอบดื่มอะไรทั่วไป",
+     "ถามแบบมีสองทางเลือกให้เลือก",
+     "เสนอทั้งชาและกาแฟพร้อมกัน"
+    ],
+    "answer": 1,
+    "why": "whether มักใช้เมื่อมีตัวเลือกชัดเจน"
+   },
+   {
+    "type": "choose",
+    "q": "แม่ถามว่า 'Did you eat?' เล่าต่อ",
+    "options": [
+     "Mom asked if I ate.",
+     "Mom asked if I had eaten.",
+     "Mom asked did I eat."
+    ],
+    "answer": 1,
+    "why": "did eat ถอยเป็น had eaten และใช้ if เชื่อม"
+   },
+   {
+    "type": "build",
+    "q": "เขาถามว่าฉันอยู่ที่ไหน",
+    "words": [
+     "he",
+     "asked",
+     "where",
+     "I",
+     "lived"
+    ],
+    "answer": "He asked where I lived.",
+    "why": "ตัด do ทิ้ง เรียงแบบบอกเล่า live ถอยเป็น lived"
+   },
+   {
+    "type": "build",
+    "q": "เธอถามฉันว่าฉันว่างไหม",
+    "words": [
+     "she",
+     "asked",
+     "me",
+     "if",
+     "I",
+     "was",
+     "free"
+    ],
+    "answer": "She asked me if I was free.",
+    "why": "yes/no ใช้ if และ are you → I was"
+   }
+  ]
+ },
+ {
+  "id": "s3-15",
+  "title": "Reported speech overview",
+  "th": "ภาพรวม: ยิ่งห่างจากตอนพูดทั้งเวลาและที่ ยิ่งต้องปรับคำ",
+  "core": "**ทุกการเปลี่ยนใน reported speech มาจากคำถามเดียว: ผู้เล่าอยู่ห่างจากตอนที่พูดแค่ไหน** คน (I/you), ที่ (here), เวลา (tomorrow) และ tense ล้วนผูกกับมุมของผู้พูดเดิม ถ้ามุมของเราต่างไป คำพวกนี้ก็ต้องปรับ",
+  "scene": {
+   "where": "Nok เล่าให้เพื่อนฟังถึงนัดที่ Ann พูดไว้เมื่อสัปดาห์ก่อน",
+   "lines": [
+    {
+     "who": "Nok",
+     "en": "Last week Ann said she [could] meet me at the mall [the next day].",
+     "th": "สัปดาห์ก่อน Ann บอกว่าวันรุ่งขึ้นเจอฉันที่ห้างได้"
+    },
+    {
+     "who": "Nok",
+     "en": "But she never showed up.",
+     "th": "แต่สุดท้ายไม่มา"
+    },
+    {
+     "who": "Bow",
+     "en": "Seriously? Did she text you?",
+     "th": "จริงดิ เขาส่งข้อความมาไหม"
+    },
+    {
+     "who": "Nok",
+     "en": "Yeah, just now. She says she['s] really sorry.",
+     "th": "เพิ่งส่งมาเมื่อกี้ บอกว่าขอโทษมาก"
+    },
+    {
+     "who": "Nok",
+     "en": "She said she [would] buy me dinner [this] weekend.",
+     "th": "บอกว่าสุดสัปดาห์นี้จะเลี้ยงข้าว"
+    }
+   ]
+  },
+  "picture": {
+   "diagram": {
+    "type": "morph",
+    "rows": [
+     {
+      "s": "Ann : I can meet you here tomorrow .",
+      "note": "คำพูดจริงของ Ann ที่ห้าง เมื่อสัปดาห์ก่อน"
+     },
+     {
+      "s": "Ann says *she can meet *me here tomorrow .",
+      "note": "เล่าทันที ที่เดิม: เปลี่ยนแค่คน"
+     },
+     {
+      "s": "Ann said *she *could meet *me *there *the_next_day .",
+      "note": "เล่าสัปดาห์ต่อมาที่อื่น: เปลี่ยนทั้งคน เวลา ที่"
+     },
+     {
+      "s": "Ann said she *might be late .",
+      "note": "might / should / could คงเดิมเสมอ"
+     }
+    ]
+   },
+   "steps": [
+    "Ann พูดจากมุมของเธอ: I คือ Ann, here คือห้าง, tomorrow คือวันถัดจากวันที่พูด",
+    "ถ้าเล่าต่อทันที ที่เดิม วันเดิม มุมเกือบเหมือนกัน ใช้ [says] เปลี่ยนแค่สรรพนาม เวลาไม่ต้องถอย",
+    "ถ้าเล่าหลังจากนั้นหนึ่งสัปดาห์ในที่อื่น ทุกอย่างที่ผูกกับมุมเดิมต้องขยับ: can → [could], here → [there], tomorrow → [the next day]",
+    "modal ที่ไม่มีรูปอดีตให้ถอยแล้ว เช่น might, should, could, would อยู่เหมือนเดิม"
+   ]
+  },
+  "contrast": [
+   {
+    "a": "He [says] he's tired.",
+    "af": "**รายงานสด** เพิ่งพูด ยังจริงอยู่ ไม่ถอย",
+    "b": "He [said] he was tired.",
+    "bf": "**เล่าเรื่องที่ผ่านไป** ถอยเวลา"
+   },
+   {
+    "a": "She said she'd come [tomorrow].",
+    "af": "**เล่าวันเดียวกับที่พูด** พรุ่งนี้ยังเป็นพรุ่งนี้",
+    "b": "She said she'd come [the next day].",
+    "bf": "**เล่าทีหลัง** วันนั้นอาจผ่านไปแล้ว"
+   },
+   {
+    "a": "He said, 'I [love] it [here].'",
+    "af": "**ยกคำพูดตรง** คำทุกคำเป็นมุมของเขา",
+    "b": "He said he [loved] it [there].",
+    "bf": "**เล่าจากมุมเรา** ที่ไม่ใช่ที่นี่แล้ว"
+   }
+  ],
+  "notice": {
+   "examples": [
+    {
+     "en": "She said she'd call me [the following week].",
+     "th": "เธอบอกว่าจะโทรหาอาทิตย์ถัดมา (next week)"
+    },
+    {
+     "en": "He told me he'd been sick [the day before].",
+     "th": "เขาบอกว่าเมื่อวานนั้นป่วย (yesterday)"
+    },
+    {
+     "en": "They said they were staying [at that hotel].",
+     "th": "เขาบอกว่าพักโรงแรมนั้น (this hotel)"
+    },
+    {
+     "en": "My boss [says] the deadline is Friday.",
+     "th": "หัวหน้าบอกว่าเดดไลน์วันศุกร์ (ยังเป็นจริงอยู่)"
+    },
+    {
+     "en": "She said I [should] apply.",
+     "th": "เธอบอกว่าฉันควรสมัคร (should คงเดิม)"
+    }
+   ],
+   "form": [
+    {
+     "label": "คน",
+     "pattern": "I → [he/she] · my → [his/her] · you → [me]"
+    },
+    {
+     "label": "เวลา",
+     "pattern": "now → [then] · today → [that day] · tomorrow → [the next day] · yesterday → [the day before]"
+    },
+    {
+     "label": "ที่ / สิ่ง",
+     "pattern": "here → [there] · this → [that]"
+    }
+   ],
+   "tip": "อย่าเปลี่ยนตามตาราง ให้ถามว่า 'ตอนเล่า คำนั้นยังชี้ไปที่เดิมไหม' ถ้าเล่าวันเดียวกันในที่เดิม tomorrow ก็ยังเป็น tomorrow"
+  },
+  "traps": [
+   {
+    "wrong": "Last month he said he would come tomorrow.",
+    "right": "Last month he said he would come [the next day].",
+    "why": "tomorrow ของเขาเมื่อเดือนก่อน ไม่ใช่พรุ่งนี้ของเรา ต้องเปลี่ยนให้ชี้ถูกวัน"
+   },
+   {
+    "wrong": "She said she should went.",
+    "right": "She said she [should] go.",
+    "why": "should ไม่ถอย และตามด้วยกริยารูปธรรมดาเสมอ"
+   },
+   {
+    "wrong": "He says he was hungry. (เพิ่งพูดเมื่อกี้)",
+    "right": "He says he['s] hungry.",
+    "why": "รายงานด้วย says ไม่ต้องถอยเวลา"
+   }
+  ],
+  "practice": [
+   {
+    "type": "choose",
+    "q": "สองสัปดาห์ก่อน เพื่อนพูดว่า 'I'll see you next week.' เล่าวันนี้",
+    "options": [
+     "She said she'll see me next week.",
+     "She said she would see you next week.",
+     "She said she would see me the following week."
+    ],
+    "answer": 2,
+    "why": "will → would, you → me, next week → the following week"
+   },
+   {
+    "type": "feel",
+    "en": "He says he's on his way.",
+    "options": [
+     "เพิ่งบอกมา ข้อมูลยังสด",
+     "พูดไว้นานแล้ว",
+     "ไม่แน่ใจว่าจริง"
+    ],
+    "answer": 0,
+    "why": "says ปัจจุบัน = รายงานสด ไม่ถอยเวลา"
+   },
+   {
+    "type": "choose",
+    "q": "เมื่อวาน Tom พูดว่า 'I was here yesterday.' (ที่ออฟฟิศ) วันนี้เล่าที่ร้านกาแฟ",
+    "options": [
+     "Tom said he was here yesterday.",
+     "Tom said I had been there the day before.",
+     "Tom said he had been there the day before."
+    ],
+    "answer": 2,
+    "why": "was → had been, here → there, yesterday → the day before"
+   },
+   {
+    "type": "feel",
+    "en": "She said she might change jobs.",
+    "options": [
+     "อาจจะเปลี่ยน ยังไม่แน่",
+     "ตัดสินใจแล้วว่าจะเปลี่ยน",
+     "เปลี่ยนไปแล้ว"
+    ],
+    "answer": 0,
+    "why": "might คงเดิม ยังเป็นความเป็นไปได้"
+   },
+   {
+    "type": "choose",
+    "q": "เพิ่งคุยเสร็จ เพื่อนบอกว่า 'I'm coming tomorrow.' เล่าต่อทันทีวันเดียวกัน",
+    "options": [
+     "She said she was coming the next day.",
+     "She says she's coming tomorrow.",
+     "She says she was coming tomorrow."
+    ],
+    "answer": 1,
+    "why": "เล่าทันที วันเดียวกัน tomorrow ยังชี้วันเดิม ไม่ต้องถอย"
+   },
+   {
+    "type": "build",
+    "q": "เขาบอกว่าเขาชอบที่นั่น",
+    "words": [
+     "he",
+     "said",
+     "he",
+     "liked",
+     "it",
+     "there"
+    ],
+    "answer": "He said he liked it there.",
+    "why": "like → liked, here → there"
+   },
+   {
+    "type": "build",
+    "q": "เธอบอกฉันว่าฉันควรพักบ้าง",
+    "words": [
+     "she",
+     "told",
+     "me",
+     "I",
+     "should",
+     "take",
+     "a",
+     "break"
+    ],
+    "answer": "She told me I should take a break.",
+    "why": "should คงเดิม และ you → I"
+   }
+  ]
+ },
+ {
+  "id": "s3-check",
+  "kind": "check",
+  "title": "Native Check: Asking & Reporting",
+  "th": "เช็กว่าถามและเล่าต่อได้เป็นธรรมชาติแค่ไหน",
+  "core": "ก่อนตอบแต่ละข้อ ถามตัวเองสองข้อ: **ตัวช่วยอยู่ไหน** และ **ผู้เล่ามองจากมุมไหน** ถ้าตอบสองข้อนี้ได้ โครงประโยคจะตามมาเอง",
+  "practice": [
+   {
+    "type": "choose",
+    "q": "ถามเพื่อนว่าน้องสาวเขาทำงานที่ไหน",
+    "options": [
+     "Where your sister works?",
+     "Where does your sister work?",
+     "Where does your sister works?"
+    ],
+    "answer": 1,
+    "why": "เรียก does มาเป็นตัวช่วย -s ย้ายไปอยู่ที่ does"
+   },
+   {
+    "type": "feel",
+    "en": "Who did Joy call?",
+    "options": [
+     "ถามว่าใครโทรหา Joy",
+     "ถามว่า Joy รับสายไหม",
+     "ถามว่า Joy โทรหาใคร"
+    ],
+    "answer": 2,
+    "why": "มี did = Joy เป็นคนทำ ถามหาคนรับสาย"
+   },
+   {
+    "type": "choose",
+    "q": "ถามพนักงานอย่างสุภาพว่าลิฟต์อยู่ตรงไหน",
+    "options": [
+     "Could you tell me where the elevator is?",
+     "Could you tell me where is the elevator?",
+     "Where the elevator is, please?"
+    ],
+    "answer": 0,
+    "why": "ในกล่องสุภาพ เรียงแบบบอกเล่า"
+   },
+   {
+    "type": "feel",
+    "en": "We're meeting at 7, aren't we? (เสียงขึ้น)",
+    "options": [
+     "มั่นใจ แค่ชวนเห็นด้วย",
+     "แปลกใจ",
+     "ไม่แน่ใจจริงๆ อยากให้ยืนยัน"
+    ],
+    "answer": 2,
+    "why": "หางคำถามเสียงขึ้น = อยากได้คำยืนยันจริงๆ"
+   },
+   {
+    "type": "choose",
+    "q": "เพื่อนบอก 'I've never tried durian.' ตอบรับแบบแปลกใจ",
+    "options": [
+     "Haven't you?",
+     "Have you?",
+     "Didn't you?"
+    ],
+    "answer": 0,
+    "why": "คำถามสั้นใช้ขั้วเดียวกับคนพูด: haven't you"
+   },
+   {
+    "type": "choose",
+    "q": "ตอบ 'Is Ben in the office today?' ว่าใช่",
+    "options": [
+     "Yes, he's.",
+     "Yes, he is.",
+     "Yes, he does."
+    ],
+    "answer": 1,
+    "why": "ตัวช่วยอยู่ท้ายต้องเป็นรูปเต็ม"
+   },
+   {
+    "type": "choose",
+    "q": "Mint พูดว่า 'I'm moving to Singapore.' เล่าเมื่อเดือนต่อมา",
+    "options": [
+     "Mint said she is moving to Singapore.",
+     "Mint said she was moving to Singapore.",
+     "Mint said I was moving to Singapore."
+    ],
+    "answer": 1,
+    "why": "I → she และ am moving → was moving"
+   },
+   {
+    "type": "feel",
+    "en": "She admitted that she'd lied.",
+    "options": [
+     "เธอภูมิใจที่โกหก",
+     "เธอปฏิเสธว่าไม่ได้โกหก",
+     "เธอยอมรับแบบไม่ค่อยเต็มใจ"
+    ],
+    "answer": 2,
+    "why": "admit = ยอมรับสิ่งที่ไม่อยากพูด"
+   },
+   {
+    "type": "choose",
+    "q": "หัวหน้าพูดว่า 'Don't send it yet.' เล่าต่อ",
+    "options": [
+     "She told me not to send it yet.",
+     "She told me don't send it yet.",
+     "She didn't tell me to send it yet."
+    ],
+    "answer": 0,
+    "why": "คำสั่งห้าม → told + คน + not to"
+   },
+   {
+    "type": "feel",
+    "en": "He asked if I was OK.",
+    "options": [
+     "เขาบอกว่าฉันโอเค",
+     "ฉันถามเขาว่าโอเคไหม",
+     "เล่าว่าเขาถามว่าฉันโอเคไหม"
+    ],
+    "answer": 2,
+    "why": "asked if = เล่าคำถาม yes/no"
+   },
+   {
+    "type": "build",
+    "q": "เขาถามว่าฉันมาถึงเมื่อไหร่",
+    "words": [
+     "he",
+     "asked",
+     "when",
+     "I",
+     "had",
+     "arrived"
+    ],
+    "answer": "He asked when I had arrived.",
+    "also": [
+     "He asked when I arrived."
+    ],
+    "why": "คำถามที่เล่าต่อเรียงแบบบอกเล่า did arrive ถอยเป็น had arrived"
+   },
+   {
+    "type": "build",
+    "q": "คุณรู้ไหมว่าร้านนี้ปิดกี่โมง",
+    "words": [
+     "do",
+     "you",
+     "know",
+     "what",
+     "time",
+     "this",
+     "place",
+     "closes"
+    ],
+    "answer": "Do you know what time this place closes?",
+    "why": "ในกล่อง does หายไป -s กลับไปที่ closes"
+   }
+  ]
+ }
+]

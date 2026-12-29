@@ -1,0 +1,4228 @@
+[
+ {
+  "id": "s1-01",
+  "title": "The present simple",
+  "th": "What is true about you, not just this second",
+  "core": "**The present simple does not mean 'right now'.** You look from far away and see something as a **normal part** of a person or the world: a habit, something always true, or who someone is.",
+  "scene": {
+   "where": "At a company party. Two new people introduce themselves.",
+   "lines": [
+    {
+     "who": "Ploy",
+     "en": "So what do you [do]?",
+     "th": "= What's your job?"
+    },
+    {
+     "who": "Ben",
+     "en": "I [work] in logistics. I [plan] delivery routes."
+    },
+    {
+     "who": "Ploy",
+     "en": "Oh nice. Do you [travel] a lot?"
+    },
+    {
+     "who": "Ben",
+     "en": "Not really. I mostly [stay] in the office. My boss [travels] every week, though."
+    }
+   ]
+  },
+  "picture": {
+   "diagram": {
+    "type": "timeline",
+    "axis": {
+     "left": "past",
+     "right": "future",
+     "now": "now"
+    },
+    "items": [
+     {
+      "k": "repeat",
+      "from": -0.9,
+      "to": 0.9,
+      "n": 9,
+      "label": "I work in logistics",
+      "row": 0,
+      "at": 0
+     },
+     {
+      "k": "state",
+      "from": -1,
+      "to": 1,
+      "label": "My boss travels every week",
+      "tone": "ink",
+      "row": 1,
+      "at": 1
+     },
+     {
+      "k": "state",
+      "from": -1,
+      "to": 1,
+      "label": "Water boils at 100°C",
+      "tone": "muted",
+      "row": 2,
+      "at": 2
+     }
+    ]
+   },
+   "steps": [
+    "Ben isn't saying 'I'm working this second'. He's talking about something he does again and again, so it's part of who he is. The line covers past, present and future.",
+    "His boss [travels] every week. That's a pattern in his life. It doesn't mean he's on a plane right now.",
+    "Facts about the world use the same picture. You look from far away and see that it's always like this.",
+    "Notice that the 'now' line hardly matters here. That's the heart of the present simple: not 'this second', but 'what's normal'."
+   ]
+  },
+  "contrast": [
+   {
+    "a": "I [drink] coffee.",
+    "af": "**I'm a coffee drinker.** It's a habit. I may not be drinking any now.",
+    "b": "I['m drinking] coffee.",
+    "bf": "**There's a cup in my hand right now.** We only look at this moment.",
+    "tip": "'Do you drink coffee?' asks if you're a coffee person. It's not an invitation."
+   },
+   {
+    "a": "She [teaches] English.",
+    "af": "**It's her job.** She's an English teacher.",
+    "b": "She['s teaching] English this term.",
+    "bf": "**Just for now.** She's teaching this term, but maybe not usually."
+   },
+   {
+    "a": "The store [opens] at 9.",
+    "af": "**A regular schedule.** It opens at 9 every day.",
+    "b": "The store [is opening] at 9.",
+    "bf": "**Sounds like a special event,** like today only, or a grand opening."
+   }
+  ],
+  "notice": {
+   "examples": [
+    {
+     "en": "I [take] the BTS to work."
+    },
+    {
+     "en": "He [lives] near Ari."
+    },
+    {
+     "en": "My phone [dies] by 4 p.m. every day.",
+     "th": "= my battery runs out"
+    },
+    {
+     "en": "This app [saves] me so much time."
+    },
+    {
+     "en": "She [watches] K-dramas to relax."
+    }
+   ],
+   "form": [
+    {
+     "label": "I / you / we / they",
+     "pattern": "I [work] · they [live]"
+    },
+    {
+     "label": "he / she / it / one name",
+     "pattern": "she work[s] · he watch[es] · it carr[ies]"
+    },
+    {
+     "label": "How often (optional)",
+     "pattern": "always · usually · often · sometimes · never"
+    }
+   ],
+   "tip": "Why does he/she/it need -s? English kept a verb ending only here. Think of -s as a little sign that says 'one other person, not me or you'. Say it out loud so you can hear it, and it will start to feel natural."
+  },
+  "traps": [
+   {
+    "wrong": "She work at a bank.",
+    "right": "She [works] at a bank.",
+    "why": "Thai has no verb endings, so it's easy to forget -s. Say 'works' out loud and make the s sound clear."
+   },
+   {
+    "wrong": "I am work every day.",
+    "right": "I [work] every day.",
+    "why": "Don't put am/is/are before the verb. The present simple needs just one verb."
+   },
+   {
+    "wrong": "Now I live with my parents, I am living here since 2020.",
+    "right": "I [live] with my parents.",
+    "why": "For a long situation you don't see as temporary, the present simple sounds more natural."
+   }
+  ],
+  "practice": [
+   {
+    "type": "choose",
+    "q": "A friend asks how you usually get to work.",
+    "options": [
+     "I'm taking the MRT.",
+     "I take the MRT.",
+     "I took the MRT."
+    ],
+    "answer": 1,
+    "why": "They ask about something you do regularly, so use the far-away picture: the present simple."
+   },
+   {
+    "type": "feel",
+    "en": "Do you smoke?",
+    "options": [
+     "It asks if you are a smoker.",
+     "It asks if you are smoking right now.",
+     "It invites you to smoke together."
+    ],
+    "answer": 0,
+    "why": "The present simple asks about habits and who you are, not about this second."
+   },
+   {
+    "type": "build",
+    "q": "Say: my sister works at a hospital.",
+    "words": [
+     "my",
+     "sister",
+     "works",
+     "at",
+     "a",
+     "hospital"
+    ],
+    "answer": "My sister works at a hospital.",
+    "why": "My sister = one other person, so the verb takes -s."
+   },
+   {
+    "type": "choose",
+    "q": "You explain a scientific fact.",
+    "options": [
+     "The sun is rising in the east.",
+     "The sun rose in the east.",
+     "The sun rises in the east."
+    ],
+    "answer": 2,
+    "why": "Something that is always true uses the present simple."
+   },
+   {
+    "type": "feel",
+    "en": "He plays the guitar.",
+    "options": [
+     "He is playing the guitar right now.",
+     "He can play the guitar (a skill or a hobby).",
+     "He will play the guitar tonight."
+    ],
+    "answer": 1,
+    "why": "It's a normal part of who he is. It isn't tied to now."
+   },
+   {
+    "type": "choose",
+    "q": "Say that the coffee shop near your office is closed every Sunday.",
+    "options": [
+     "It closes on Sundays.",
+     "It's closing on Sundays.",
+     "It close on Sundays."
+    ],
+    "answer": 0,
+    "why": "A regular schedule, and 'it' needs -s."
+   },
+   {
+    "type": "build",
+    "q": "Say that you don't usually eat breakfast (use 'never').",
+    "words": [
+     "I",
+     "never",
+     "eat",
+     "breakfast"
+    ],
+    "answer": "I never eat breakfast.",
+    "why": "Words for how often go before the main verb."
+   }
+  ]
+ },
+ {
+  "id": "s1-04",
+  "title": "The present continuous",
+  "th": "Zoom into the middle of something unfinished",
+  "core": "**The present continuous zooms the camera into the middle of an action.** We are inside it. It has started, it hasn't finished, and it feels **temporary**.",
+  "scene": {
+   "where": "Nok calls Tom on a Wednesday evening.",
+   "lines": [
+    {
+     "who": "Nok",
+     "en": "Hey, are you free? I['m standing] outside your building."
+    },
+    {
+     "who": "Tom",
+     "en": "Sorry, I['m working] late tonight. We['re finishing] a big proposal."
+    },
+    {
+     "who": "Nok",
+     "en": "You['re always working] late these days."
+    },
+    {
+     "who": "Tom",
+     "en": "I know. It['s getting] ridiculous. Next week will be better.",
+     "th": "= it's becoming too much"
+    }
+   ]
+  },
+  "picture": {
+   "diagram": {
+    "type": "timeline",
+    "axis": {
+     "left": "past",
+     "right": "future",
+     "now": "now"
+    },
+    "items": [
+     {
+      "k": "span",
+      "from": -0.25,
+      "to": 0.25,
+      "label": "I'm standing outside",
+      "row": 0,
+      "at": 0
+     },
+     {
+      "k": "span",
+      "from": -0.55,
+      "to": 0.45,
+      "label": "We're finishing a proposal",
+      "tone": "ink",
+      "row": 1,
+      "at": 1
+     },
+     {
+      "k": "repeat",
+      "from": -0.9,
+      "to": 0.9,
+      "n": 9,
+      "label": "I work",
+      "tone": "muted",
+      "row": 2,
+      "at": 2
+     }
+    ]
+   },
+   "steps": [
+    "Nok is standing outside the building. The wavy line is an action 'in motion'. It started a little before now and it isn't over.",
+    "Tom may not be typing every second, but he's 'in the middle of' the proposal. It's still a zoomed-in picture, just with a wider frame.",
+    "Compare the present simple (the grey line): that's the far-away view of a whole life. The continuous is a small frame with edges. It will end.",
+    "When you say [always working], it sounds like a complaint: 'it's too much lately'. You put a temporary picture on top of something that keeps happening."
+   ]
+  },
+  "contrast": [
+   {
+    "a": "I [live] in Bangkok.",
+    "af": "**My home is here.** It's permanent.",
+    "b": "I['m living] in Bangkok right now.",
+    "bf": "**I'm here for now,** maybe for work. I'll move later."
+   },
+   {
+    "a": "He [is] rude.",
+    "af": "**He's a rude person.** It's who he is.",
+    "b": "He['s being] rude.",
+    "bf": "**He's acting rude right now.** It's not how he usually is.",
+    "tip": "Adding -ing, even to 'be', means 'only right now'."
+   },
+   {
+    "a": "You always [work] late.",
+    "af": "**A plain fact.** You normally work late.",
+    "b": "You['re always working] late.",
+    "bf": "**A complaining tone.** It's too much."
+   }
+  ],
+  "notice": {
+   "examples": [
+    {
+     "en": "Shh, the baby['s sleeping]."
+    },
+    {
+     "en": "I['m reading] a great book about habits."
+    },
+    {
+     "en": "Prices [are going] up every month."
+    },
+    {
+     "en": "We['re using] a new system at work."
+    },
+    {
+     "en": "Your English [is getting] better."
+    }
+   ],
+   "form": [
+    {
+     "label": "Picture: 'in the middle'",
+     "pattern": "[am / is / are] + verb-[ing]"
+    },
+    {
+     "label": "be = now / -ing = moving",
+     "pattern": "I['m] work[ing] · she['s] travel[ing] · they['re] wait[ing]"
+    },
+    {
+     "label": "Common time words",
+     "pattern": "now · right now · these days · this week · currently"
+    }
+   ],
+   "tip": "Two pieces: 'be' shows the time (am/is/are = present) and -ing shows the view (inside the action). Once you see this, the past and future continuous just change the 'be'."
+  },
+  "traps": [
+   {
+    "wrong": "I working now.",
+    "right": "I['m working] now.",
+    "why": "You can't drop 'am'. 'Be' is the piece that shows the time. -ing alone doesn't say when."
+   },
+   {
+    "wrong": "I'm knowing the answer.",
+    "right": "I [know] the answer.",
+    "why": "'Know' is a state in your head. Nothing starts, moves or ends, so it doesn't zoom into -ing (see Action and state verbs)."
+   },
+   {
+    "wrong": "Every morning I'm drinking coffee.",
+    "right": "Every morning I [drink] coffee.",
+    "why": "'Every morning' is a far-away habit picture, so use the present simple."
+   }
+  ],
+  "practice": [
+   {
+    "type": "choose",
+    "q": "A friend calls while you're driving. What do you say?",
+    "options": [
+     "I drive. Can I call you back?",
+     "I'm driving. Can I call you back?",
+     "I drove. Can I call you back?"
+    ],
+    "answer": 1,
+    "why": "You're in the middle of it right now, so use the zoomed-in picture."
+   },
+   {
+    "type": "feel",
+    "en": "She's working from home this month.",
+    "options": [
+     "She always works from home. It's permanent.",
+     "This month is special. It's temporary.",
+     "She used to work from home."
+    ],
+    "answer": 1,
+    "why": "'This month' + continuous = a temporary frame with edges."
+   },
+   {
+    "type": "feel",
+    "en": "He's always borrowing my charger.",
+    "options": [
+     "It's just a fact.",
+     "It's praise. He's a nice guy.",
+     "It's a complaint. He borrows it so often it's annoying."
+    ],
+    "answer": 2,
+    "why": "'Always' + continuous gives an annoyed tone."
+   },
+   {
+    "type": "build",
+    "q": "Say that you're learning Japanese at the moment.",
+    "words": [
+     "I'm",
+     "learning",
+     "Japanese",
+     "these",
+     "days"
+    ],
+    "answer": "I'm learning Japanese these days.",
+    "why": "'These days' = for now, temporary."
+   },
+   {
+    "type": "choose",
+    "q": "Say you're Thai and have lived in Bangkok all your life.",
+    "options": [
+     "I live in Bangkok.",
+     "I'm living in Bangkok.",
+     "I'm live in Bangkok."
+    ],
+    "answer": 0,
+    "why": "It's permanent and part of who you are, so use the present simple."
+   },
+   {
+    "type": "choose",
+    "q": "Say the weather is getting hotter every year.",
+    "options": [
+     "It gets hotter every year.",
+     "It's getting hotter every year.",
+     "It got hotter every year."
+    ],
+    "answer": 1,
+    "why": "A change that is still going on uses the continuous (get + -ing shows a trend)."
+   },
+   {
+    "type": "build",
+    "q": "Ask for quiet because Dad is on the phone.",
+    "words": [
+     "be",
+     "quiet",
+     "Dad's",
+     "talking",
+     "on",
+     "the",
+     "phone"
+    ],
+    "answer": "Be quiet, Dad's talking on the phone.",
+    "why": "It's happening right in front of you now, so use the zoomed-in picture."
+   }
+  ]
+ },
+ {
+  "id": "s1-02",
+  "title": "The present simple negative",
+  "th": "Saying 'not' about habits: put a 'not' sign before the verb",
+  "core": "**A negative puts a 'not' sign in front of the verb.** But English can't stick it on directly. The helper do/does has to hold 'not', and the helper also **takes the -s**.",
+  "scene": {
+   "where": "Mint invites a foreign coworker to lunch.",
+   "lines": [
+    {
+     "who": "Mint",
+     "en": "Want to try the som tam place?"
+    },
+    {
+     "who": "Leo",
+     "en": "Sure, but I [don't eat] spicy food."
+    },
+    {
+     "who": "Mint",
+     "en": "No problem. They [don't use] much chili if you ask."
+    },
+    {
+     "who": "Leo",
+     "en": "And Jay? He [doesn't like] crowds."
+    },
+    {
+     "who": "Mint",
+     "en": "It [doesn't get] busy until 12:30. We're fine."
+    }
+   ]
+  },
+  "picture": {
+   "diagram": {
+    "type": "morph",
+    "rows": [
+     {
+      "s": "Jay likes crowds .",
+      "note": "a normal habit"
+     },
+     {
+      "s": "Jay *does like crowds .",
+      "note": "likes splits: does + like"
+     },
+     {
+      "s": "Jay does *not like crowds .",
+      "note": "not sits after does"
+     },
+     {
+      "s": "Jay *doesn't like crowds .",
+      "note": "spoken: doesn't"
+     }
+    ]
+   },
+   "steps": [
+    "Start with a normal habit sentence. 'Likes' has -s because Jay is one other person.",
+    "Imagine 'likes' has 'does' hidden inside. When it splits, the -s moves to 'does' and 'like' goes back to its base form.",
+    "Now 'not' has somewhere to sit. 'Not' always attaches to the helper, never to the main verb.",
+    "In real speech almost everyone says 'doesn't'. It sounds more natural. 'Does not' sounds strong or formal."
+   ]
+  },
+  "contrast": [
+   {
+    "a": "I [don't drink] coffee.",
+    "af": "**I'm not a coffee drinker.** A habit, who I am.",
+    "b": "I['m not drinking] coffee.",
+    "bf": "**I'm not drinking it these days,** maybe I'm taking a break.",
+    "tip": "Negatives use the same pictures: far away for habits, zoomed in for now."
+   },
+   {
+    "a": "She [doesn't work] on Fridays.",
+    "af": "**Her normal schedule.** No work on Fridays.",
+    "b": "She [isn't] at work today.",
+    "bf": "**Her situation today.** Use be + not, no 'does'."
+   },
+   {
+    "a": "It [doesn't matter].",
+    "af": "**It's fine, it's not important.** A very common everyday phrase.",
+    "b": "It [does not matter].",
+    "bf": "**Strong and firm,** like saying it slowly, word by word."
+   }
+  ],
+  "notice": {
+   "examples": [
+    {
+     "en": "I [don't watch] the news anymore."
+    },
+    {
+     "en": "My boss [doesn't check] Slack after 6."
+    },
+    {
+     "en": "This laptop [doesn't have] a USB port."
+    },
+    {
+     "en": "We [don't need] a meeting for this."
+    },
+    {
+     "en": "I['m not] a morning person.",
+     "th": "= I don't like getting up early"
+    }
+   ],
+   "form": [
+    {
+     "label": "I / you / we / they",
+     "pattern": "[don't] + verb · I [don't] know"
+    },
+    {
+     "label": "he / she / it",
+     "pattern": "[doesn't] + verb (no -s) · she [doesn't] know"
+    },
+    {
+     "label": "be: no 'do' needed",
+     "pattern": "I['m not] · he [isn't] · they [aren't]"
+    }
+   ],
+   "tip": "A sentence can have -s in only one place. If 'does' already has it, the main verb doesn't need it. Picture the -s 'moving house' instead of memorizing a rule."
+  },
+  "traps": [
+   {
+    "wrong": "He doesn't likes it.",
+    "right": "He [doesn't like] it.",
+    "why": "The -s has moved to 'does', so the main verb is in its base form."
+   },
+   {
+    "wrong": "I no understand.",
+    "right": "I [don't understand].",
+    "why": "In Thai you just put 'mai' before the verb. English needs the helper 'do' to hold 'not'."
+   },
+   {
+    "wrong": "She don't care.",
+    "right": "She [doesn't care].",
+    "why": "'She' needs 'doesn't'. You may hear 'she don't' in some casual speech, but it's not correct in normal English."
+   }
+  ],
+  "practice": [
+   {
+    "type": "choose",
+    "q": "Say your younger brother doesn't play games at all.",
+    "options": [
+     "My brother don't play games.",
+     "My brother doesn't plays games.",
+     "My brother doesn't play games."
+    ],
+    "answer": 2,
+    "why": "'Brother' is one other person: doesn't + base verb."
+   },
+   {
+    "type": "feel",
+    "en": "I don't eat meat.",
+    "options": [
+     "I'm someone who doesn't eat meat.",
+     "I didn't order meat this meal.",
+     "I didn't eat meat before."
+    ],
+    "answer": 0,
+    "why": "The present simple negative talks about habits or who you are."
+   },
+   {
+    "type": "build",
+    "q": "Say your boss doesn't like long meetings.",
+    "words": [
+     "my",
+     "boss",
+     "doesn't",
+     "like",
+     "long",
+     "meetings"
+    ],
+    "answer": "My boss doesn't like long meetings.",
+    "why": "'Does' takes the -s, so 'like' has no -s."
+   },
+   {
+    "type": "choose",
+    "q": "Say you're not hungry right now.",
+    "options": [
+     "I don't hungry.",
+     "I'm not hungry.",
+     "I doesn't hungry."
+    ],
+    "answer": 1,
+    "why": "'Hungry' goes with 'be', so the negative is 'not' after 'am'."
+   },
+   {
+    "type": "feel",
+    "en": "It doesn't matter.",
+    "options": [
+     "It's fine. It's no big deal.",
+     "It doesn't work.",
+     "I don't know."
+    ],
+    "answer": 0,
+    "why": "A common phrase meaning it's not important, it's fine."
+   },
+   {
+    "type": "choose",
+    "q": "Say this shop doesn't take credit cards.",
+    "options": [
+     "They aren't take cards.",
+     "They doesn't take cards.",
+     "They don't take cards."
+    ],
+    "answer": 2,
+    "why": "'They' uses don't + base verb."
+   },
+   {
+    "type": "build",
+    "q": "Say your team doesn't work on Saturdays.",
+    "words": [
+     "we",
+     "don't",
+     "work",
+     "on",
+     "Saturdays"
+    ],
+    "answer": "We don't work on Saturdays.",
+    "why": "A regular schedule, made negative with 'don't'."
+   }
+  ]
+ },
+ {
+  "id": "s1-03",
+  "title": "Present simple questions",
+  "th": "Asking about normal things: send do/does to the front",
+  "core": "**An English question starts with a signal that says 'this is a question'.** In the present simple, that signal is **do/does running to the front**, and it takes the -s with it.",
+  "scene": {
+   "where": "Fah chats with a new person who just joined the team.",
+   "lines": [
+    {
+     "who": "Fah",
+     "en": "Where [do] you [live]?"
+    },
+    {
+     "who": "Sam",
+     "en": "In Bang Na. [Do] you [know] it?"
+    },
+    {
+     "who": "Fah",
+     "en": "Yeah. How long [does] it [take] you to get here?"
+    },
+    {
+     "who": "Sam",
+     "en": "About an hour. [Does] the team ever [work] remotely?",
+     "th": "= work from home"
+    },
+    {
+     "who": "Fah",
+     "en": "Yes, on Fridays."
+    }
+   ]
+  },
+  "picture": {
+   "diagram": {
+    "type": "morph",
+    "rows": [
+     {
+      "s": "She works from home .",
+      "note": "a statement"
+     },
+     {
+      "s": "She *does work from home .",
+      "note": "works splits: does + work"
+     },
+     {
+      "s": "*Does she work from home ?",
+      "note": "does goes to the front"
+     },
+     {
+      "s": "*Where does she work ?",
+      "note": "question word before does"
+     }
+    ]
+   },
+   "steps": [
+    "Start with a normal statement. 'Works' has -s.",
+    "Like the negative lesson, imagine 'works' has 'does' hidden inside. When it splits, the -s goes with 'does'.",
+    "'Does' runs to the front. The listener hears the first word and knows right away: 'this is a question'. The answer is yes or no.",
+    "To ask for information, put a question word like where / what / how before 'does'. Everything else stays in the same order."
+   ]
+  },
+  "contrast": [
+   {
+    "a": "[Do] you [drink] coffee?",
+    "af": "**Asking about a habit.** Are you a coffee person?",
+    "b": "[Are] you [drinking] coffee?",
+    "bf": "**Asking about now.** Are you drinking it? Is this cup yours?"
+   },
+   {
+    "a": "What [do] you [do]?",
+    "af": "**Asking about a job.** What's your work?",
+    "b": "What [are] you [doing]?",
+    "bf": "**Asking about now.** What are you doing at the moment?",
+    "tip": "'What do you do?' is the standard polite question when you meet someone new."
+   },
+   {
+    "a": "Who [calls] you every night?",
+    "af": "**'Who' does the calling.** No 'does', because the question word is already in the subject spot.",
+    "b": "Who [do] you [call] every night?",
+    "bf": "**'Who' gets the call.** You need 'do'."
+   }
+  ],
+  "notice": {
+   "examples": [
+    {
+     "en": "[Does] this train [stop] at Asok?"
+    },
+    {
+     "en": "How often [do] you [go] to the gym?"
+    },
+    {
+     "en": "What time [does] the meeting [start]?"
+    },
+    {
+     "en": "[Do] they [deliver] on weekends?"
+    },
+    {
+     "en": "[Is] she new here?"
+    }
+   ],
+   "form": [
+    {
+     "label": "yes/no",
+     "pattern": "[Do / Does] + person + verb ?"
+    },
+    {
+     "label": "asking for info",
+     "pattern": "Where / What / How + [do / does] + person + verb ?"
+    },
+    {
+     "label": "be swaps by itself",
+     "pattern": "[Are] you ready? · [Is] it far?"
+    },
+    {
+     "label": "short answers",
+     "pattern": "Yes, I [do]. · No, she [doesn't]."
+    }
+   ],
+   "tip": "Do/does is a 'question flag'. Thai doesn't have one at the start (Thai puts 'mai' at the end). English tells you it's a question from the very first word."
+  },
+  "traps": [
+   {
+    "wrong": "You like spicy food?",
+    "right": "[Do] you [like] spicy food?",
+    "why": "If you translate straight from Thai, you lose 'do'. You may hear this in very casual speech, but a full question needs 'do'."
+   },
+   {
+    "wrong": "Does he works here?",
+    "right": "[Does] he [work] here?",
+    "why": "The -s is already on 'does', so 'work' is in its base form."
+   },
+   {
+    "wrong": "Where you live?",
+    "right": "Where [do] you [live]?",
+    "why": "After where/what you need do/does before the person."
+   }
+  ],
+  "practice": [
+   {
+    "type": "choose",
+    "q": "Ask a friend where his sister works.",
+    "options": [
+     "Where your sister works?",
+     "Where does your sister work?",
+     "Where does your sister works?"
+    ],
+    "answer": 1,
+    "why": "where + does + person + base verb."
+   },
+   {
+    "type": "feel",
+    "en": "What do you do?",
+    "options": [
+     "What are you doing right now?",
+     "What's your job?",
+     "What will you do next?"
+    ],
+    "answer": 1,
+    "why": "The present simple asks what you do regularly, so it asks about your job."
+   },
+   {
+    "type": "build",
+    "q": "Ask if this shop is open on Sundays.",
+    "words": [
+     "does",
+     "this",
+     "shop",
+     "open",
+     "on",
+     "Sundays"
+    ],
+    "answer": "Does this shop open on Sundays?",
+    "why": "'Shop' is one thing, so 'does' goes to the front."
+   },
+   {
+    "type": "choose",
+    "q": "Ask who cooks dinner at home every day ('who' is the cook).",
+    "options": [
+     "Who does cooks dinner?",
+     "Who do cook dinner?",
+     "Who cooks dinner?"
+    ],
+    "answer": 2,
+    "why": "'Who' is the subject, so no 'does'. The verb takes -s as usual."
+   },
+   {
+    "type": "feel",
+    "en": "Do you take cards?",
+    "q": "You ask this at a shop. What does it mean?",
+    "options": [
+     "Does the shop accept cards?",
+     "Are you holding a card right now?",
+     "Do you collect cards?"
+    ],
+    "answer": 0,
+    "why": "It asks about the shop's normal policy."
+   },
+   {
+    "type": "choose",
+    "q": "Ask how long the trip usually takes.",
+    "options": [
+     "How long it takes?",
+     "How long is it take?",
+     "How long does it take?"
+    ],
+    "answer": 2,
+    "why": "how long + does + it + take."
+   },
+   {
+    "type": "build",
+    "q": "Ask a friend if they drink tea.",
+    "words": [
+     "do",
+     "you",
+     "drink",
+     "tea"
+    ],
+    "answer": "Do you drink tea?",
+    "why": "Asking about a habit, so 'do' goes to the front."
+   },
+   {
+    "type": "feel",
+    "en": "Who do you live with?",
+    "options": [
+     "Who is the person you live with?",
+     "Who lives with you (who moved in)?",
+     "Who did you live with before?"
+    ],
+    "answer": 0,
+    "why": "With 'do', 'who' is the person being talked about, and 'you' is the one who lives there."
+   }
+  ]
+ },
+ {
+  "id": "s1-05",
+  "title": "Action and state verbs",
+  "th": "Verbs that move and verbs that stay still",
+  "core": "**Some verbs are actions. They start and end, so you can zoom into the middle.** Others are **still states** in your head, your heart, or about owning things. Zoom in and nothing moves, so they don't usually take -ing.",
+  "scene": {
+   "where": "In the kitchen. Ann is making curry when Pete walks in.",
+   "lines": [
+    {
+     "who": "Pete",
+     "en": "What [are] you [making]? It [smells] amazing."
+    },
+    {
+     "who": "Ann",
+     "en": "Green curry. I['m tasting] it now. Hmm, it [needs] more salt."
+    },
+    {
+     "who": "Pete",
+     "en": "I [love] green curry. Do you [want] help?"
+    },
+    {
+     "who": "Ann",
+     "en": "I [think] I'm OK. I['m thinking] about dessert, though.",
+     "th": "= I don't need help"
+    }
+   ]
+  },
+  "picture": {
+   "diagram": {
+    "type": "timeline",
+    "axis": {
+     "left": "past",
+     "right": "future",
+     "now": "now"
+    },
+    "items": [
+     {
+      "k": "span",
+      "from": -0.3,
+      "to": 0.2,
+      "label": "I'm tasting it",
+      "row": 0,
+      "at": 0
+     },
+     {
+      "k": "state",
+      "from": -1,
+      "to": 1,
+      "label": "I love green curry",
+      "tone": "ink",
+      "row": 1,
+      "at": 1
+     },
+     {
+      "k": "state",
+      "from": -0.6,
+      "to": 0.6,
+      "label": "It smells amazing",
+      "tone": "ink",
+      "row": 2,
+      "at": 2
+     },
+     {
+      "k": "span",
+      "from": -0.2,
+      "to": 0.3,
+      "label": "I'm thinking about",
+      "tone": "pen",
+      "row": 0,
+      "at": 3
+     }
+    ]
+   },
+   "steps": [
+    "Tasting is an action. It starts and it ends. The wavy line shows it's moving, so -ing fits easily.",
+    "'Love' is a feeling that sits still in your heart. Nothing moves, so it's a flat band. That's why we say 'I love', not 'I'm loving'.",
+    "'Smell' meaning 'have a smell' is also a state. It's a quality of the curry, not an action.",
+    "Some verbs have two faces. 'Think' meaning 'have an opinion' is a state. 'Think about' meaning 'use your brain' is an action, so -ing is fine."
+   ]
+  },
+  "contrast": [
+   {
+    "a": "I [think] it's a good idea.",
+    "af": "**My opinion.** A state in my head.",
+    "b": "I['m thinking] about it.",
+    "bf": "**I'm still deciding.** My brain is working on it."
+   },
+   {
+    "a": "We [have] two cars.",
+    "af": "**We own them.** A state.",
+    "b": "We['re having] dinner.",
+    "bf": "**We're eating.** 'Have' as an action.",
+    "tip": "'Have' meaning own or possess doesn't take -ing, but 'have lunch' and 'have a shower' do."
+   },
+   {
+    "a": "The soup [tastes] great.",
+    "af": "**How the soup tastes.** A quality.",
+    "b": "She['s tasting] the soup.",
+    "bf": "**She's trying it.** An action by a person."
+   },
+   {
+    "a": "I [love] this song.",
+    "af": "**I like this song.** Normal use.",
+    "b": "I['m loving] this song.",
+    "bf": "**Modern casual style.** I'm really into it lately. Relaxed and informal."
+   }
+  ],
+  "notice": {
+   "examples": [
+    {
+     "en": "I [don't understand] this email."
+    },
+    {
+     "en": "This bag [belongs] to Nina."
+    },
+    {
+     "en": "She['s seeing] a client at 3.",
+     "th": "= she's meeting a client"
+    },
+    {
+     "en": "You [seem] tired today."
+    },
+    {
+     "en": "I [need] a break."
+    }
+   ],
+   "form": [
+    {
+     "label": "in your head",
+     "pattern": "[know] · [understand] · [believe] · [remember] · [mean]"
+    },
+    {
+     "label": "in your heart",
+     "pattern": "[like] · [love] · [hate] · [want] · [prefer] · [need]"
+    },
+    {
+     "label": "owning / qualities",
+     "pattern": "[have] · [own] · [belong] · [seem] · [cost] · [contain]"
+    },
+    {
+     "label": "two faces",
+     "pattern": "think · have · see · taste · smell · be"
+    }
+   ],
+   "tip": "Don't memorize a list. Ask yourself: 'If I filmed it, would I see something move?' If you'd see an action, -ing works. If it's in your head or heart, usually not."
+  },
+  "traps": [
+   {
+    "wrong": "I'm wanting a coffee.",
+    "right": "I [want] a coffee.",
+    "why": "'Want' is a wish in your heart, a state. Use the present simple even when you mean right now."
+   },
+   {
+    "wrong": "Are you understanding me?",
+    "right": "[Do] you [understand] me?",
+    "why": "'Understand' is a state in your head, so ask with 'do'."
+   },
+   {
+    "wrong": "This phone is costing 30,000 baht.",
+    "right": "This phone [costs] 30,000 baht.",
+    "why": "A price is a quality of a thing, not an action."
+   }
+  ],
+  "practice": [
+   {
+    "type": "choose",
+    "q": "Tell a friend you know the answer now.",
+    "options": [
+     "I'm knowing the answer.",
+     "I know the answer.",
+     "I knowing the answer."
+    ],
+    "answer": 1,
+    "why": "'Know' is a state in your head. Even for now, use the present simple."
+   },
+   {
+    "type": "feel",
+    "en": "I'm thinking about changing jobs.",
+    "options": [
+     "I'm still deciding about changing jobs.",
+     "My opinion is that I should change jobs.",
+     "I already changed jobs."
+    ],
+    "answer": 0,
+    "why": "'Think about' + -ing is a thinking process that isn't finished."
+   },
+   {
+    "type": "choose",
+    "q": "Say you're having lunch right now and will call back later.",
+    "options": [
+     "I have lunch. I'll call you back.",
+     "I'm have lunch. I'll call you back.",
+     "I'm having lunch. I'll call you back."
+    ],
+    "answer": 2,
+    "why": "'Have lunch' is an action, so you can zoom in with -ing."
+   },
+   {
+    "type": "feel",
+    "en": "This soup tastes a bit salty.",
+    "options": [
+     "Someone is tasting the soup.",
+     "The soup is a little too salty.",
+     "The soup is going to be salty."
+    ],
+    "answer": 1,
+    "why": "Here 'taste' is a quality of the soup, a state."
+   },
+   {
+    "type": "build",
+    "q": "Say this car is your dad's.",
+    "words": [
+     "this",
+     "car",
+     "belongs",
+     "to",
+     "my",
+     "dad"
+    ],
+    "answer": "This car belongs to my dad.",
+    "why": "'Belong' is about owning, so no -ing."
+   },
+   {
+    "type": "choose",
+    "q": "Say your friend looks tired today.",
+    "options": [
+     "You're seeming tired today.",
+     "You seem tired today.",
+     "You are seem tired today."
+    ],
+    "answer": 1,
+    "why": "'Seem' is a state, so no -ing."
+   },
+   {
+    "type": "build",
+    "q": "Say you're meeting a client this afternoon.",
+    "words": [
+     "I'm",
+     "seeing",
+     "a",
+     "client",
+     "this",
+     "afternoon"
+    ],
+    "answer": "I'm seeing a client this afternoon.",
+    "why": "'See' meaning 'meet' is an action, so -ing is fine."
+   }
+  ]
+ },
+ {
+  "id": "s1-06",
+  "title": "Present tenses overview",
+  "th": "Pick a lens: the whole life, or just this period",
+  "core": "**The present has two lenses.** The present simple is a **wide-angle lens**: habits, facts, who you are. The present continuous is a **zoom lens**: only what's happening now and will end. Choose the lens for what you want the listener to see.",
+  "scene": {
+   "where": "Joy is on a video call with her mom, who lives in the countryside.",
+   "lines": [
+    {
+     "who": "Mom",
+     "en": "What [are] you [doing]? It's so noisy."
+    },
+    {
+     "who": "Joy",
+     "en": "I['m waiting] for the bus. It [comes] every ten minutes, but it's late."
+    },
+    {
+     "who": "Mom",
+     "en": "Do you still [take] the bus every day?"
+    },
+    {
+     "who": "Joy",
+     "en": "Usually, yes. But this month I['m driving] my friend's car."
+    },
+    {
+     "who": "Mom",
+     "en": "And work? [Are] you [enjoying] it?"
+    }
+   ]
+  },
+  "picture": {
+   "diagram": {
+    "type": "timeline",
+    "axis": {
+     "left": "past",
+     "right": "future",
+     "now": "now"
+    },
+    "items": [
+     {
+      "k": "repeat",
+      "from": -0.9,
+      "to": 0.9,
+      "n": 9,
+      "label": "It comes every 10 min",
+      "tone": "muted",
+      "row": 0,
+      "at": 0
+     },
+     {
+      "k": "span",
+      "from": -0.15,
+      "to": 0.15,
+      "label": "I'm waiting",
+      "row": 1,
+      "at": 1
+     },
+     {
+      "k": "repeat",
+      "from": -0.9,
+      "to": 0.9,
+      "n": 7,
+      "label": "I take the bus",
+      "tone": "ink",
+      "row": 2,
+      "at": 2
+     },
+     {
+      "k": "span",
+      "from": -0.4,
+      "to": 0.4,
+      "label": "I'm driving this month",
+      "row": 1,
+      "at": 3
+     }
+    ]
+   },
+   "steps": [
+    "The bus comes every ten minutes. It's a regular schedule, so the wide lens: present simple.",
+    "Joy is standing and waiting right here. The short wavy line across 'now' is the zoom lens.",
+    "Taking the bus every day is a habit in her life. The far-away picture again.",
+    "But this month she's driving instead. That's a temporary frame with edges. The zoom is wider, a whole month, but it's still 'temporary'."
+   ]
+  },
+  "contrast": [
+   {
+    "a": "I [work] from home.",
+    "af": "**This is how I work.** It's permanent.",
+    "b": "I['m working] from home this week.",
+    "bf": "**This week is a special case.**"
+   },
+   {
+    "a": "The bus [leaves] at 8.",
+    "af": "**The timetable.** Every day.",
+    "b": "The bus [is leaving].",
+    "bf": "**The bus is about to go now.** Hurry."
+   },
+   {
+    "a": "What [do] you [think]?",
+    "af": "**Asking for an opinion.** What's your view?",
+    "b": "What [are] you [thinking]?",
+    "bf": "**What's going on in your head now?** Or a tone of 'What were you thinking?'",
+    "tip": "The zoom lens with 'think' shows thoughts in motion."
+   }
+  ],
+  "notice": {
+   "examples": [
+    {
+     "en": "He [runs] a small café, but he['s helping] us this week.",
+     "th": "= he owns and manages a café"
+    },
+    {
+     "en": "I usually [cook], but tonight we['re ordering] in.",
+     "th": "= getting food delivered"
+    },
+    {
+     "en": "Thai food [is] getting popular everywhere."
+    },
+    {
+     "en": "She [speaks] three languages."
+    },
+    {
+     "en": "Look, it['s raining] again."
+    }
+   ],
+   "form": [
+    {
+     "label": "wide: habit/fact/schedule",
+     "pattern": "I [work] · she [works] · it [leaves]"
+    },
+    {
+     "label": "zoom: now/temporary/changing",
+     "pattern": "I['m working] · she['s working]"
+    },
+    {
+     "label": "wide-lens signals",
+     "pattern": "usually · every day · always · on Mondays"
+    },
+    {
+     "label": "zoom-lens signals",
+     "pattern": "now · this week · these days · at the moment"
+    }
+   ],
+   "tip": "If you're not sure, ask yourself: 'Do I want the listener to see my whole life, or just this frame?' That's enough to choose."
+  },
+  "traps": [
+   {
+    "wrong": "Usually I'm going to work by bus.",
+    "right": "Usually I [go] to work by bus.",
+    "why": "'Usually' is the wide lens, so use the present simple."
+   },
+   {
+    "wrong": "Look, it rains.",
+    "right": "Look, it['s raining].",
+    "why": "'Look' points at something happening in front of you, so you need the zoom lens."
+   },
+   {
+    "wrong": "I'm living in Thailand all my life.",
+    "right": "I've [lived] in Thailand all my life.",
+    "why": "Something that runs from the past up to now uses the present perfect (lesson s1-12), not the continuous."
+   }
+  ],
+  "practice": [
+   {
+    "type": "choose",
+    "q": "Say she usually works in Silom, but this week she's in Chiang Mai.",
+    "options": [
+     "She's working in Silom, but she works in Chiang Mai this week.",
+     "She works in Silom, but she works in Chiang Mai this week.",
+     "She works in Silom, but she's working in Chiang Mai this week."
+    ],
+    "answer": 2,
+    "why": "Usually = wide lens. This week = a temporary zoom."
+   },
+   {
+    "type": "feel",
+    "en": "I'm staying with my aunt.",
+    "options": [
+     "I'm at my aunt's place for now.",
+     "I live at my aunt's place for good.",
+     "I used to live with my aunt."
+    ],
+    "answer": 0,
+    "why": "The continuous gives a temporary picture."
+   },
+   {
+    "type": "choose",
+    "q": "Point out to a friend that her cat is eating your snack.",
+    "options": [
+     "Your cat eats my snack.",
+     "Your cat eat my snack.",
+     "Your cat's eating my snack."
+    ],
+    "answer": 2,
+    "why": "It's happening in front of you now, so use the zoom lens."
+   },
+   {
+    "type": "feel",
+    "en": "Prices are going up.",
+    "options": [
+     "Prices are rising these days.",
+     "Prices always rise. It's natural.",
+     "Prices will rise next year."
+    ],
+    "answer": 0,
+    "why": "The continuous shows a change that is happening now."
+   },
+   {
+    "type": "build",
+    "q": "Say you usually get up at six.",
+    "words": [
+     "I",
+     "usually",
+     "get",
+     "up",
+     "at",
+     "six"
+    ],
+    "answer": "I usually get up at six.",
+    "why": "A regular habit, so the wide lens."
+   },
+   {
+    "type": "choose",
+    "q": "Say your older brother can speak Chinese.",
+    "options": [
+     "My brother is speaking Chinese.",
+     "My brother speaks Chinese.",
+     "My brother speak Chinese."
+    ],
+    "answer": 1,
+    "why": "A skill he has is a wide-lens picture."
+   },
+   {
+    "type": "build",
+    "q": "Say your team is using a new app at the moment.",
+    "words": [
+     "we're",
+     "using",
+     "a",
+     "new",
+     "app",
+     "these",
+     "days"
+    ],
+    "answer": "We're using a new app these days.",
+    "why": "'These days' = a temporary frame."
+   }
+  ]
+ },
+ {
+  "id": "s1-07",
+  "title": "Imperatives",
+  "th": "Orders, requests and advice with a bare verb",
+  "core": "**An imperative hands the verb straight to the person in front of you.** No 'you' is needed, because both of you know who you're talking to. How strong it sounds depends on your tone and the words you add, from a **sharp order** to a **warm invitation**.",
+  "scene": {
+   "where": "A friend visits Pim's new condo for the first time.",
+   "lines": [
+    {
+     "who": "Pim",
+     "en": "Hi, [come] in. [Don't worry] about your shoes.",
+     "th": "= you can keep your shoes on"
+    },
+    {
+     "who": "Kate",
+     "en": "Wow, it's so bright."
+    },
+    {
+     "who": "Pim",
+     "en": "[Have] a seat. [Help] yourself to snacks.",
+     "th": "= sit down; take what you like"
+    },
+    {
+     "who": "Kate",
+     "en": "Thanks. Oh, [let's take] a photo on the balcony."
+    },
+    {
+     "who": "Pim",
+     "en": "Sure, but [be] careful. The floor's wet."
+    }
+   ]
+  },
+  "picture": {
+   "diagram": {
+    "type": "scale",
+    "left": "sharp, direct",
+    "right": "soft, warm",
+    "title": "How strong it sounds",
+    "items": [
+     {
+      "v": 0.08,
+      "label": "Sit down.",
+      "note": "a direct order",
+      "at": 0
+     },
+     {
+      "v": 0.35,
+      "label": "Sit down, please.",
+      "note": "a bit more polite",
+      "at": 1
+     },
+     {
+      "v": 0.65,
+      "label": "Have a seat.",
+      "note": "a host's invitation",
+      "at": 2
+     },
+     {
+      "v": 0.92,
+      "label": "Let's sit down.",
+      "note": "doing it together",
+      "at": 3
+     }
+    ]
+   },
+   "steps": [
+    "A bare verb, with no person and no time, is the most direct form. With a hard tone it sounds like a teacher giving orders.",
+    "Adding 'please' helps a little, but it's still an order.",
+    "Change to a 'giving' verb like 'have a seat' or 'help yourself' and it sounds like an invitation, not an order.",
+    "'Let's' includes yourself. The order becomes an invitation to do it together."
+   ]
+  },
+  "contrast": [
+   {
+    "a": "[Wait] here.",
+    "af": "**An order.** Sounds sharp.",
+    "b": "[Just wait] here a sec.",
+    "bf": "**Softer.** 'Just' and 'a sec' make it friendly."
+   },
+   {
+    "a": "[Don't touch] that.",
+    "af": "**A direct 'no'.**",
+    "b": "[Don't worry] about it.",
+    "bf": "**Comfort.** Same form, but it feels kind.",
+    "tip": "Imperatives are not always rude. It depends on the verb you choose."
+   },
+   {
+    "a": "[Call] me.",
+    "af": "**A short order or request.**",
+    "b": "[Let's call] her.",
+    "bf": "**An invitation.** We do it together."
+   }
+  ],
+  "notice": {
+   "examples": [
+    {
+     "en": "[Turn] left at the second light."
+    },
+    {
+     "en": "[Don't forget] your charger."
+    },
+    {
+     "en": "[Enjoy] your trip."
+    },
+    {
+     "en": "[Let's grab] lunch after this.",
+     "th": "= let's go and get lunch"
+    },
+    {
+     "en": "[Be] honest with me."
+    }
+   ],
+   "form": [
+    {
+     "label": "do it",
+     "pattern": "[verb] ... · [Close] the door."
+    },
+    {
+     "label": "don't do it",
+     "pattern": "[Don't] + verb · [Don't be] late."
+    },
+    {
+     "label": "invite",
+     "pattern": "[Let's] + verb · [Let's not] + verb"
+    },
+    {
+     "label": "soften",
+     "pattern": "please · just · ... , will you?"
+    }
+   ],
+   "tip": "The verb is bare because there's no time to show (it hasn't happened yet) and no person to name (the listener is right there). English drops everything you both already know."
+  },
+  "traps": [
+   {
+    "wrong": "Don't be worry.",
+    "right": "[Don't worry].",
+    "why": "'Worry' is already a verb, so no 'be'. Use 'be' only with adjectives, like 'Don't be shy.'"
+   },
+   {
+    "wrong": "You sit here.",
+    "right": "[Sit] here.",
+    "why": "Putting 'you' in front sounds like pointing a finger at someone. Normally you leave it out."
+   },
+   {
+    "wrong": "Let's to go.",
+    "right": "[Let's go].",
+    "why": "After 'let's', use the bare verb with no 'to'."
+   }
+  ],
+  "practice": [
+   {
+    "type": "choose",
+    "q": "Your friend is nervous about a presentation. Comfort them.",
+    "options": [
+     "Don't worry.",
+     "Don't be worry.",
+     "No worry you."
+    ],
+    "answer": 0,
+    "why": "don't + bare verb."
+   },
+   {
+    "type": "feel",
+    "en": "Help yourself.",
+    "q": "The host says this while putting snacks on the table.",
+    "options": [
+     "Help yourself, I won't help you.",
+     "Please help me.",
+     "Take as much as you like."
+    ],
+    "answer": 2,
+    "why": "'Help yourself' invites you to take what you want."
+   },
+   {
+    "type": "choose",
+    "q": "Tell your friend it's time to go home together.",
+    "options": [
+     "Let's going home.",
+     "Let's go home.",
+     "Let's to go home."
+    ],
+    "answer": 1,
+    "why": "let's + bare verb."
+   },
+   {
+    "type": "feel",
+    "en": "Have a seat.",
+    "options": [
+     "A hard order.",
+     "A polite invitation to sit.",
+     "A question: is there a seat?"
+    ],
+    "answer": 1,
+    "why": "'Have a seat' sounds like you're offering a seat, so it's softer than 'sit down'."
+   },
+   {
+    "type": "build",
+    "q": "Remind someone not to forget to call their mom.",
+    "words": [
+     "don't",
+     "forget",
+     "to",
+     "call",
+     "Mom"
+    ],
+    "answer": "Don't forget to call Mom.",
+    "why": "A 'don't' with don't + bare verb."
+   },
+   {
+    "type": "choose",
+    "q": "Tell a shy friend not to be shy.",
+    "options": [
+     "Don't shy.",
+     "Not be shy.",
+     "Don't be shy."
+    ],
+    "answer": 2,
+    "why": "'Shy' is an adjective, so it needs 'be'."
+   },
+   {
+    "type": "build",
+    "q": "Warn someone that the floor is slippery.",
+    "words": [
+     "be",
+     "careful",
+     "the",
+     "floor",
+     "is",
+     "slippery"
+    ],
+    "answer": "Be careful, the floor is slippery.",
+    "why": "'Careful' is an adjective, so it starts with 'be'."
+   }
+  ]
+ },
+ {
+  "id": "s1-08",
+  "title": "The past simple",
+  "th": "Finished events, at a distance from now",
+  "core": "**The past simple shows a finished event, cut off from now.** We look back and see it as **a closed point or block**. There's a gap between it and the present, and there's often a clear time with it.",
+  "scene": {
+   "where": "Monday morning. Two coworkers chat in the office kitchen.",
+   "lines": [
+    {
+     "who": "Nan",
+     "en": "How was your weekend?"
+    },
+    {
+     "who": "Mark",
+     "en": "Great. We [drove] to Khao Yai on Saturday."
+    },
+    {
+     "who": "Nan",
+     "en": "Nice. Did you stay over?",
+     "th": "= stay the night"
+    },
+    {
+     "who": "Mark",
+     "en": "Yeah, we [found] a small resort and [stayed] one night."
+    },
+    {
+     "who": "Nan",
+     "en": "I [stayed] home and [slept] all day."
+    }
+   ]
+  },
+  "picture": {
+   "diagram": {
+    "type": "timeline",
+    "axis": {
+     "left": "past",
+     "right": "future",
+     "now": "now"
+    },
+    "items": [
+     {
+      "k": "ref",
+      "t": -0.55,
+      "label": "on Saturday",
+      "at": 0
+     },
+     {
+      "k": "point",
+      "t": -0.6,
+      "label": "We drove",
+      "row": 0,
+      "at": 1
+     },
+     {
+      "k": "point",
+      "t": -0.5,
+      "label": "found a resort",
+      "row": 1,
+      "at": 2
+     },
+     {
+      "k": "span",
+      "from": -0.5,
+      "to": -0.35,
+      "label": "stayed one night",
+      "tone": "ink",
+      "row": 2,
+      "at": 2
+     },
+     {
+      "k": "state",
+      "from": -0.1,
+      "to": 0.2,
+      "label": "back at work",
+      "tone": "muted",
+      "note": "now, apart from past",
+      "row": 0,
+      "at": 3
+     }
+    ]
+   },
+   "steps": [
+    "There's a clear time: 'on Saturday' is a point in the past that both people know.",
+    "Driving to Khao Yai happened and finished. It doesn't continue up to now.",
+    "Events come in order: they found a resort, then stayed a night. The stay is finished too. Even a period of time can be a closed block.",
+    "There's a gap between these blocks and now. That's the heart of the past simple: finished, over there, not here."
+   ]
+  },
+  "contrast": [
+   {
+    "a": "I [lost] my wallet.",
+    "af": "**Telling a past event.** Maybe I found it again.",
+    "b": "I['ve lost] my wallet.",
+    "bf": "**I still can't find it.** The result is still here (see the present perfect)."
+   },
+   {
+    "a": "She [lived] in London.",
+    "af": "**She used to live there, not now.** Cut off.",
+    "b": "She [lives] in London.",
+    "bf": "**She still lives there now.**",
+    "tip": "Using the past suggests that the situation is over."
+   },
+   {
+    "a": "We [met] in 2018.",
+    "af": "**One point.** The first time we met.",
+    "b": "We [dated] for two years.",
+    "bf": "**A closed period.** Those two years are over."
+   }
+  ],
+  "notice": {
+   "examples": [
+    {
+     "en": "I [finished] the report last night."
+    },
+    {
+     "en": "We [moved] here in 2021."
+    },
+    {
+     "en": "He [quit] his job and [opened] a café."
+    },
+    {
+     "en": "The meeting [was] too long."
+    },
+    {
+     "en": "I [saw] your post this morning."
+    }
+   ],
+   "form": [
+    {
+     "label": "regular",
+     "pattern": "work → work[ed] · stay → stay[ed] · stop → stop[ped]"
+    },
+    {
+     "label": "irregular (very common)",
+     "pattern": "go → [went] · see → [saw] · get → [got] · buy → [bought]"
+    },
+    {
+     "label": "be",
+     "pattern": "I / he / she / it [was] · you / we / they [were]"
+    },
+    {
+     "label": "finished-time words",
+     "pattern": "yesterday · last week · in 2020 · two days ago"
+    }
+   ],
+   "tip": "-ed is a sign that says 'further away'. Thai uses words like 'yesterday' or 'laew' to help, but English puts the distance right on the verb. Learn irregular verbs by hearing them often, not by sitting and memorizing tables."
+  },
+  "traps": [
+   {
+    "wrong": "Yesterday I go to the mall.",
+    "right": "Yesterday I [went] to the mall.",
+    "why": "In Thai, the word 'yesterday' is enough. In English you must change the verb too."
+   },
+   {
+    "wrong": "I have seen him yesterday.",
+    "right": "I [saw] him yesterday.",
+    "why": "There's a clear finished time (yesterday), so you must use the past simple."
+   },
+   {
+    "wrong": "She buyed a new phone.",
+    "right": "She [bought] a new phone.",
+    "why": "'Buy' is an irregular verb."
+   }
+  ],
+  "practice": [
+   {
+    "type": "choose",
+    "q": "Say you bought new shoes yesterday.",
+    "options": [
+     "I bought new shoes yesterday.",
+     "I buy new shoes yesterday.",
+     "I have bought new shoes yesterday."
+    ],
+    "answer": 0,
+    "why": "Yesterday = a finished point, so the past simple."
+   },
+   {
+    "type": "feel",
+    "en": "I worked at a bank.",
+    "options": [
+     "I work at a bank now.",
+     "I'm going to work at a bank.",
+     "I used to work at a bank, but not anymore."
+    ],
+    "answer": 2,
+    "why": "The past simple suggests the situation is over."
+   },
+   {
+    "type": "build",
+    "q": "Say you and your partner met at a friend's wedding.",
+    "words": [
+     "we",
+     "met",
+     "at",
+     "a",
+     "friend's",
+     "wedding"
+    ],
+    "answer": "We met at a friend's wedding.",
+    "why": "A single event in the past."
+   },
+   {
+    "type": "choose",
+    "q": "Say it was really hot yesterday.",
+    "options": [
+     "It was really hot yesterday.",
+     "It is really hot yesterday.",
+     "It were really hot yesterday."
+    ],
+    "answer": 0,
+    "why": "'It' uses 'was'."
+   },
+   {
+    "type": "feel",
+    "en": "She lived in Japan for five years.",
+    "options": [
+     "She still lives in Japan, for five years now.",
+     "She lived in Japan for five years, but not anymore.",
+     "She will live in Japan for five years."
+    ],
+    "answer": 1,
+    "why": "Those five years are a closed block in the past."
+   },
+   {
+    "type": "choose",
+    "q": "Say you woke up late and missed the train.",
+    "options": [
+     "I woke up late and missed the train.",
+     "I wake up late and miss the train.",
+     "I woke up late and miss the train."
+    ],
+    "answer": 0,
+    "why": "A chain of past events: every verb is in the past."
+   },
+   {
+    "type": "build",
+    "q": "Say he sent the email two hours ago.",
+    "words": [
+     "he",
+     "sent",
+     "the",
+     "email",
+     "two",
+     "hours",
+     "ago"
+    ],
+    "answer": "He sent the email two hours ago.",
+    "why": "'Ago' points to a time in the past. 'Send' is irregular."
+   }
+  ]
+ },
+ {
+  "id": "s1-09",
+  "title": "The past simple negative",
+  "th": "Saying 'not' about the past: did holds the past for you",
+  "core": "**For a past negative, use didn't for everyone.** 'Did' **takes the past and holds it**, so the main verb goes back to its base form. It's just like the -s moving to 'does'.",
+  "scene": {
+   "where": "Bee talks to a teammate after an online meeting.",
+   "lines": [
+    {
+     "who": "Bee",
+     "en": "You were quiet in the call."
+    },
+    {
+     "who": "Ton",
+     "en": "Sorry, my mic [didn't work] at first."
+    },
+    {
+     "who": "Bee",
+     "en": "Did you hear the budget part?"
+    },
+    {
+     "who": "Ton",
+     "en": "Not really. I [didn't catch] the numbers.",
+     "th": "= I didn't hear them clearly"
+    },
+    {
+     "who": "Bee",
+     "en": "Don't worry. It [wasn't] final anyway."
+    }
+   ]
+  },
+  "picture": {
+   "diagram": {
+    "type": "morph",
+    "rows": [
+     {
+      "s": "My mic worked .",
+      "note": "a past statement"
+     },
+     {
+      "s": "My mic *did work .",
+      "note": "worked splits: did + work"
+     },
+     {
+      "s": "My mic did *not work .",
+      "note": "not sits after did"
+     },
+     {
+      "s": "My mic *didn't work .",
+      "note": "spoken: didn't"
+     }
+    ]
+   },
+   "steps": [
+    "Start with 'worked'. The -ed shows it's past.",
+    "Imagine 'worked' has 'did' hidden inside. When it splits, the past goes to 'did' and 'work' goes back to its base form.",
+    "'Not' attaches to the helper, as always. This time the helper is 'did'.",
+    "'Didn't' works for everyone. No -s to think about, so it's even easier than the present."
+   ]
+  },
+  "contrast": [
+   {
+    "a": "I [didn't see] the message.",
+    "af": "**I didn't see it at that time.** A block in the past.",
+    "b": "I [haven't seen] the message.",
+    "bf": "**I still haven't seen it.** I might see it later."
+   },
+   {
+    "a": "He [didn't come].",
+    "af": "**He didn't come.** A plain fact.",
+    "b": "He [did not come].",
+    "bf": "**Strong.** Like making a firm point, or in writing."
+   },
+   {
+    "a": "It [wasn't] easy.",
+    "af": "**It wasn't easy.** With 'be', use wasn't, no 'did'.",
+    "b": "It [didn't look] easy.",
+    "bf": "**It didn't look easy.** Other verbs need didn't.",
+    "tip": "'Be' doesn't need a helper because it is a helper itself."
+   }
+  ],
+  "notice": {
+   "examples": [
+    {
+     "en": "I [didn't sleep] well last night."
+    },
+    {
+     "en": "She [didn't reply] to my email."
+    },
+    {
+     "en": "We [didn't have] time for lunch."
+    },
+    {
+     "en": "The hotel [wasn't] as nice as the photos."
+    },
+    {
+     "en": "They [weren't] home when I called."
+    }
+   ],
+   "form": [
+    {
+     "label": "everyone",
+     "pattern": "[didn't] + base verb"
+    },
+    {
+     "label": "be, singular",
+     "pattern": "I / he / she / it [wasn't]"
+    },
+    {
+     "label": "be, plural / you",
+     "pattern": "you / we / they [weren't]"
+    }
+   ],
+   "tip": "Remember one picture: the past can be in only one place. If 'did' already holds it, the main verb stays in its base form."
+  },
+  "traps": [
+   {
+    "wrong": "I didn't went there.",
+    "right": "I [didn't go] there.",
+    "why": "'Did' already holds the past, so 'go' is in its base form."
+   },
+   {
+    "wrong": "I not finished it.",
+    "right": "I [didn't finish] it.",
+    "why": "In Thai you can just add 'mai'. English needs 'did' to hold 'not'."
+   },
+   {
+    "wrong": "She didn't happy.",
+    "right": "She [wasn't] happy.",
+    "why": "'Happy' is an adjective and goes with 'be', so it's 'wasn't'."
+   }
+  ],
+  "practice": [
+   {
+    "type": "choose",
+    "q": "Say you didn't go to work yesterday.",
+    "options": [
+     "I didn't went to work yesterday.",
+     "I don't go to work yesterday.",
+     "I didn't go to work yesterday."
+    ],
+    "answer": 2,
+    "why": "didn't + base verb."
+   },
+   {
+    "type": "feel",
+    "en": "I didn't get your message.",
+    "options": [
+     "I have never received any message from you in my life.",
+     "I didn't receive that message back then.",
+     "I won't accept the message."
+    ],
+    "answer": 1,
+    "why": "It's a block in the past, about that one message."
+   },
+   {
+    "type": "choose",
+    "q": "Say the movie last night wasn't fun.",
+    "options": [
+     "The movie didn't fun.",
+     "The movie wasn't fun.",
+     "The movie weren't fun."
+    ],
+    "answer": 1,
+    "why": "'Fun' goes with 'be', and 'movie' is singular."
+   },
+   {
+    "type": "build",
+    "q": "Say he didn't lock the door.",
+    "words": [
+     "he",
+     "didn't",
+     "lock",
+     "the",
+     "door"
+    ],
+    "answer": "He didn't lock the door.",
+    "why": "didn't + 'lock' in its base form."
+   },
+   {
+    "type": "feel",
+    "en": "We weren't ready.",
+    "options": [
+     "We're not ready now.",
+     "We won't be ready.",
+     "We weren't ready at that time."
+    ],
+    "answer": 2,
+    "why": "'Weren't' is 'be' in the past."
+   },
+   {
+    "type": "choose",
+    "q": "Say they didn't pay.",
+    "options": [
+     "They didn't pay.",
+     "They didn't paid.",
+     "They not paid."
+    ],
+    "answer": 0,
+    "why": "'Did' holds the past, so 'pay' is in its base form."
+   },
+   {
+    "type": "build",
+    "q": "Say you didn't sleep last night.",
+    "words": [
+     "I",
+     "didn't",
+     "sleep",
+     "last",
+     "night"
+    ],
+    "answer": "I didn't sleep last night.",
+    "why": "'Last night' points to the past. Make it negative with didn't."
+   }
+  ]
+ },
+ {
+  "id": "s1-10",
+  "title": "Past simple questions",
+  "th": "Asking about the past: did goes first and takes the past with it",
+  "core": "**Past questions use the same picture as do/does.** Just change it to **'did' running to the front**, holding the past. The main verb goes back to its base form.",
+  "scene": {
+   "where": "Aom talks to a younger teammate who just got back from Japan.",
+   "lines": [
+    {
+     "who": "Aom",
+     "en": "Welcome back. When [did] you [land]?"
+    },
+    {
+     "who": "Ken",
+     "en": "Last night, around eleven."
+    },
+    {
+     "who": "Aom",
+     "en": "[Did] you [go] to Osaka in the end?",
+     "th": "= finally, after all"
+    },
+    {
+     "who": "Ken",
+     "en": "Yes, we did. We ate so much."
+    },
+    {
+     "who": "Aom",
+     "en": "What [did] you [like] most?"
+    }
+   ]
+  },
+  "picture": {
+   "diagram": {
+    "type": "morph",
+    "rows": [
+     {
+      "s": "You went to Osaka .",
+      "note": "a past statement"
+     },
+     {
+      "s": "You *did go to Osaka .",
+      "note": "went splits: did + go"
+     },
+     {
+      "s": "*Did you go to Osaka ?",
+      "note": "did goes to the front"
+     },
+     {
+      "s": "*When did you go to Osaka ?",
+      "note": "question word first"
+     }
+    ]
+   },
+   "steps": [
+    "'Went' is the irregular past of 'go'.",
+    "Think of 'went' as did + go. When it splits, the past sits on 'did' and 'go' goes back to its base form.",
+    "'Did' runs to the front. From the first word it signals: 'this is a question about the past'.",
+    "To ask when, put 'when' before 'did'. The rest stays in the same order."
+   ]
+  },
+  "contrast": [
+   {
+    "a": "[Did] you [eat]?",
+    "af": "**Asking about the last meal.** Did you eat that meal?",
+    "b": "[Have] you [eaten]?",
+    "bf": "**Asking about now.** Is your stomach empty?",
+    "tip": "Both are fine. Americans often say 'Did you eat?' in daily life."
+   },
+   {
+    "a": "Who [called] you?",
+    "af": "**'Who' made the call.** No 'did'.",
+    "b": "Who [did] you [call]?",
+    "bf": "**'Who' got the call.** You need 'did'."
+   },
+   {
+    "a": "[Were] you at home?",
+    "af": "**Asking about a place or state.** 'Be' moves to the front by itself.",
+    "b": "[Did] you [stay] at home?",
+    "bf": "**Asking about an action.** Use 'did'."
+   }
+  ],
+  "notice": {
+   "examples": [
+    {
+     "en": "[Did] you [get] my message?"
+    },
+    {
+     "en": "Where [did] you [park]?"
+    },
+    {
+     "en": "How [did] the interview [go]?",
+     "th": "= was the interview OK?"
+    },
+    {
+     "en": "[Was] the traffic bad?"
+    },
+    {
+     "en": "Why [did] they [cancel] the event?"
+    }
+   ],
+   "form": [
+    {
+     "label": "yes/no",
+     "pattern": "[Did] + person + base verb ?"
+    },
+    {
+     "label": "asking for info",
+     "pattern": "What / Where / When + [did] + person + verb ?"
+    },
+    {
+     "label": "be",
+     "pattern": "[Was] it ...? · [Were] you ...?"
+    },
+    {
+     "label": "short answers",
+     "pattern": "Yes, I [did]. · No, we [didn't]."
+    }
+   ],
+   "tip": "'Did' works exactly like do/does, but it's easier because it's the same for everyone."
+  },
+  "traps": [
+   {
+    "wrong": "Did you went home?",
+    "right": "[Did] you [go] home?",
+    "why": "The past is already on 'did', so 'go' is in its base form."
+   },
+   {
+    "wrong": "Where you went?",
+    "right": "Where [did] you [go]?",
+    "why": "After a question word you need 'did' before the person."
+   },
+   {
+    "wrong": "Did she busy?",
+    "right": "[Was] she busy?",
+    "why": "'Busy' goes with 'be', so ask with 'was'."
+   }
+  ],
+  "practice": [
+   {
+    "type": "choose",
+    "q": "Ask a friend where they went yesterday.",
+    "options": [
+     "Where did you went yesterday?",
+     "Where you went yesterday?",
+     "Where did you go yesterday?"
+    ],
+    "answer": 2,
+    "why": "where + did + person + base verb."
+   },
+   {
+    "type": "feel",
+    "en": "How did it go?",
+    "options": [
+     "It asks how something went, like an interview or a meeting.",
+     "It asks how you traveled there.",
+     "It asks where something disappeared to."
+    ],
+    "answer": 0,
+    "why": "'How did it go?' is a common way to ask about the result of something that just happened."
+   },
+   {
+    "type": "build",
+    "q": "Ask if they watched that movie (a past question).",
+    "words": [
+     "did",
+     "you",
+     "watch",
+     "that",
+     "movie"
+    ],
+    "answer": "Did you watch that movie?",
+    "why": "'Did' goes first, and 'watch' is in its base form."
+   },
+   {
+    "type": "choose",
+    "q": "Ask who ate your cake ('who' is the eater).",
+    "options": [
+     "Who did eat my cake?",
+     "Who ate my cake?",
+     "Who did ate my cake?"
+    ],
+    "answer": 1,
+    "why": "'Who' did the action, so use the past verb directly, no 'did'."
+   },
+   {
+    "type": "feel",
+    "en": "Who did you meet?",
+    "options": [
+     "Who was the person you met?",
+     "Who came to meet you?",
+     "Who will you meet?"
+    ],
+    "answer": 0,
+    "why": "With 'did', 'who' is the person who was met."
+   },
+   {
+    "type": "choose",
+    "q": "Ask if they were tired yesterday.",
+    "options": [
+     "Did you tired yesterday?",
+     "Was you tired yesterday?",
+     "Were you tired yesterday?"
+    ],
+    "answer": 2,
+    "why": "'Tired' goes with 'be', and 'you' uses 'were'."
+   },
+   {
+    "type": "build",
+    "q": "Ask why he left his job.",
+    "words": [
+     "why",
+     "did",
+     "he",
+     "quit"
+    ],
+    "answer": "Why did he quit?",
+    "why": "why + did + he + quit ('quit' looks the same in the base and past forms)."
+   }
+  ]
+ },
+ {
+  "id": "s1-11",
+  "title": "The past continuous",
+  "th": "A scene in progress when something else breaks in",
+  "core": "**The past continuous sets a scene in the past.** You go back in time and stand in the middle of something unfinished, and often **a short event cuts in** during the scene.",
+  "scene": {
+   "where": "Ning tells a friend what happened last night.",
+   "lines": [
+    {
+     "who": "Ning",
+     "en": "You won't believe this. I [was cooking] dinner last night..."
+    },
+    {
+     "who": "Ning",
+     "en": "...and the power went out.",
+     "th": "= the electricity stopped"
+    },
+    {
+     "who": "Max",
+     "en": "Oh no. What [were] you [making]?"
+    },
+    {
+     "who": "Ning",
+     "en": "Pad kra pao. My roommate [was showering], so she screamed."
+    },
+    {
+     "who": "Max",
+     "en": "Ha, I [was sleeping]. I didn't notice anything."
+    }
+   ]
+  },
+  "picture": {
+   "diagram": {
+    "type": "timeline",
+    "axis": {
+     "left": "past",
+     "right": "future",
+     "now": "now"
+    },
+    "items": [
+     {
+      "k": "span",
+      "from": -0.8,
+      "to": -0.35,
+      "label": "was cooking",
+      "row": 0,
+      "at": 0
+     },
+     {
+      "k": "point",
+      "t": -0.55,
+      "label": "the power went out",
+      "tone": "ink",
+      "row": 1,
+      "at": 1
+     },
+     {
+      "k": "span",
+      "from": -0.7,
+      "to": -0.45,
+      "label": "was showering",
+      "tone": "pen",
+      "row": 2,
+      "at": 2
+     },
+     {
+      "k": "ref",
+      "t": -0.55,
+      "label": "the power cut",
+      "at": 3
+     }
+    ]
+   },
+   "steps": [
+    "Cooking is the background. It's a wavy line in the past, and we take the listener to stand in the middle of that scene.",
+    "The power cut is a short point that cuts into the scene. It uses the past simple because it happened and ended at once.",
+    "The roommate was in the middle of her own scene at the same time. Two wavy lines can run side by side.",
+    "If you pause the picture at the moment the power went out, everyone was doing something. That's what the past continuous tells."
+   ]
+  },
+  "contrast": [
+   {
+    "a": "When he arrived, we [were eating].",
+    "af": "**He came while we were eating.** We started first, he walked in.",
+    "b": "When he arrived, we [ate].",
+    "bf": "**He came first, then we ate.** One event after another.",
+    "tip": "Continuous = a scene already going. Simple = the next event."
+   },
+   {
+    "a": "I [read] a book last night.",
+    "af": "**I finished it.** A closed block.",
+    "b": "I [was reading] a book last night.",
+    "bf": "**I was in the middle of reading.** It doesn't say if I finished."
+   },
+   {
+    "a": "It [rained] all day.",
+    "af": "**A summary of the whole day.** One block.",
+    "b": "It [was raining] when I woke up.",
+    "bf": "**Setting the mood.** When I woke up, rain was falling."
+   }
+  ],
+  "notice": {
+   "examples": [
+    {
+     "en": "I [was driving] when you called."
+    },
+    {
+     "en": "What [were] you [doing] at 10 last night?"
+    },
+    {
+     "en": "She [was typing] while he [was talking]."
+    },
+    {
+     "en": "The sun [was setting] and the beach [was getting] quiet."
+    },
+    {
+     "en": "We [weren't paying] attention.",
+     "th": "= we weren't listening carefully"
+    }
+   ],
+   "form": [
+    {
+     "label": "past be + -ing",
+     "pattern": "I / he / she [was] + verb-[ing]"
+    },
+    {
+     "label": "plural / you",
+     "pattern": "you / we / they [were] + verb-[ing]"
+    },
+    {
+     "label": "scene + interruption",
+     "pattern": "I [was walking] when it [started] to rain."
+    },
+    {
+     "label": "two scenes at once",
+     "pattern": "... [while] ... [was] ...-ing"
+    }
+   ],
+   "tip": "The pieces are the same as the present continuous. Just change am/is/are to was/were to move the camera into the past."
+  },
+  "traps": [
+   {
+    "wrong": "When you called, I cooked.",
+    "right": "When you called, I [was cooking].",
+    "why": "If the cooking started before the call, use the continuous. Otherwise it sounds like you started cooking after the call."
+   },
+   {
+    "wrong": "I was knowing her at school.",
+    "right": "I [knew] her at school.",
+    "why": "'Know' is a state, so no -ing, even in the past."
+   },
+   {
+    "wrong": "Every summer we were going to Hua Hin.",
+    "right": "Every summer we [went] to Hua Hin.",
+    "why": "A past habit isn't a scene. Use the past simple or 'used to' (lesson s1-16)."
+   }
+  ],
+  "practice": [
+   {
+    "type": "choose",
+    "q": "Say you were walking home when it started to rain.",
+    "options": [
+     "I walked home when it was starting to rain.",
+     "I was walking home when it started to rain.",
+     "I was walking home when it was start to rain."
+    ],
+    "answer": 1,
+    "why": "Walking is the scene. The rain is the event that cuts in."
+   },
+   {
+    "type": "feel",
+    "en": "When I got there, they were leaving.",
+    "options": [
+     "I arrived, and they left much later.",
+     "I arrived just as they were leaving.",
+     "They had left a long time before."
+    ],
+    "answer": 1,
+    "why": "'Were leaving' = in the middle of leaving. I arrived right at that moment."
+   },
+   {
+    "type": "build",
+    "q": "Ask what they were doing at nine last night.",
+    "words": [
+     "what",
+     "were",
+     "you",
+     "doing",
+     "at",
+     "nine",
+     "last",
+     "night"
+    ],
+    "answer": "What were you doing at nine last night?",
+    "why": "You ask about the middle of a scene at a certain time."
+   },
+   {
+    "type": "feel",
+    "en": "I was reading your report on the train.",
+    "options": [
+     "I finished reading it on the train.",
+     "I will read it on the train.",
+     "I was reading it during the train ride, maybe not finished."
+    ],
+    "answer": 2,
+    "why": "The continuous doesn't say if it finished."
+   },
+   {
+    "type": "choose",
+    "q": "Say that when Mom came home, the kids were playing games.",
+    "options": [
+     "When Mom came home, the kids were playing games.",
+     "When Mom was coming home, the kids played games.",
+     "When Mom came home, the kids play games."
+    ],
+    "answer": 0,
+    "why": "Mom coming home = a point. Playing games = a scene already going."
+   },
+   {
+    "type": "choose",
+    "q": "Say he listened to music while he was working.",
+    "options": [
+     "He was listen to music while he working.",
+     "He listens to music while he worked.",
+     "He listened to music while he was working."
+    ],
+    "answer": 2,
+    "why": "'While' + 'was working' is a long scene."
+   },
+   {
+    "type": "build",
+    "q": "Tell a friend you were taking a shower when they called you.",
+    "words": [
+     "I",
+     "was",
+     "taking",
+     "a",
+     "shower",
+     "when",
+     "you",
+     "called"
+    ],
+    "answer": "I was taking a shower when you called.",
+    "why": "A scene + an event that cuts in."
+   }
+  ]
+ },
+ {
+  "id": "s1-12",
+  "title": "The present perfect simple",
+  "th": "Past events that still connect to now",
+  "core": "**The present perfect stands at 'now' and looks back.** It doesn't care when something happened. It cares about **the result or experience you still have now**.",
+  "scene": {
+   "where": "Gift is standing outside the office and can't find her keys.",
+   "lines": [
+    {
+     "who": "Gift",
+     "en": "Ugh, I['ve lost] my keys."
+    },
+    {
+     "who": "Paul",
+     "en": "Again? [Have] you [checked] your bag?"
+    },
+    {
+     "who": "Gift",
+     "en": "Twice. This [has happened] three times this month."
+    },
+    {
+     "who": "Paul",
+     "en": "You should get one of those tracker tags. I['ve used] one for years.",
+     "th": "= a small device that helps find lost things"
+    },
+    {
+     "who": "Gift",
+     "en": "I['ve never tried] one. Is it good?"
+    }
+   ]
+  },
+  "picture": {
+   "diagram": {
+    "type": "timeline",
+    "axis": {
+     "left": "past",
+     "right": "future",
+     "now": "now"
+    },
+    "items": [
+     {
+      "k": "point",
+      "t": -0.35,
+      "label": "lost my keys",
+      "note": "when? not important",
+      "row": 0,
+      "at": 0
+     },
+     {
+      "k": "arrow",
+      "from": -0.35,
+      "to": 0,
+      "label": "still lost now",
+      "tone": "ink",
+      "row": 0,
+      "at": 1
+     },
+     {
+      "k": "repeat",
+      "from": -0.4,
+      "to": -0.05,
+      "n": 3,
+      "label": "three times this month",
+      "row": 1,
+      "at": 2
+     },
+     {
+      "k": "arrow",
+      "from": -0.85,
+      "to": 0,
+      "label": "used one for years",
+      "tone": "ink",
+      "row": 2,
+      "at": 3
+     }
+    ]
+   },
+   "steps": [
+    "When did she lose the keys? Nobody knows, and it doesn't matter. This point floats in the past with no time attached.",
+    "What matters is the arrow that reaches now: she still has no keys. That's why we use the present perfect.",
+    "Three times this month. The month isn't over, so the time frame is still open up to now, and we can count them all.",
+    "Used one for years: it started in the past and he still uses one. A long arrow reaches the present."
+   ]
+  },
+  "contrast": [
+   {
+    "a": "I [lost] my keys yesterday.",
+    "af": "**Telling what happened yesterday.** Maybe I found them.",
+    "b": "I['ve lost] my keys.",
+    "bf": "**I still don't have my keys.** The result is still here.",
+    "tip": "If there's a finished time (yesterday, last week), always use the past simple."
+   },
+   {
+    "a": "Did you see the new Marvel movie?",
+    "af": "**Asking about an event,** when the movie was out.",
+    "b": "[Have] you [seen] the new Marvel movie?",
+    "bf": "**Asking about experience.** Have you seen it, up to now?"
+   },
+   {
+    "a": "He [worked] here for two years.",
+    "af": "**He worked here, and it's over.** He's gone.",
+    "b": "He['s worked] here for two years.",
+    "bf": "**Two years so far, and he still works here.**"
+   },
+   {
+    "a": "I [went] to Japan in 2019.",
+    "af": "**That one trip.**",
+    "b": "I['ve been] to Japan.",
+    "bf": "**A life experience.** I've been there before."
+   }
+  ],
+  "notice": {
+   "examples": [
+    {
+     "en": "I['ve just sent] you the file."
+    },
+    {
+     "en": "She [hasn't replied] yet."
+    },
+    {
+     "en": "[Have] you ever [tried] durian?"
+    },
+    {
+     "en": "We['ve known] each other since college."
+    },
+    {
+     "en": "Prices [have gone] up a lot."
+    }
+   ],
+   "form": [
+    {
+     "label": "have / has + past participle",
+     "pattern": "I [have] work[ed] · she [has] [gone]"
+    },
+    {
+     "label": "negative / question",
+     "pattern": "I [haven't] seen · [Have] you seen ...?"
+    },
+    {
+     "label": "open time frames",
+     "pattern": "since 2020 · for 3 years · this month · today"
+    },
+    {
+     "label": "common helpers",
+     "pattern": "just · already · yet · ever · never"
+    }
+   ],
+   "tip": "'Have' means 'hold in your hand now', so the picture is literal: 'I have lost my keys' = right now I 'have' the losing of my keys with me. 'Have' is present, so the whole picture is anchored to now."
+  },
+  "traps": [
+   {
+    "wrong": "I have finished it yesterday.",
+    "right": "I [finished] it yesterday.",
+    "why": "'Yesterday' is cut off from now, so it can't go with the present perfect."
+   },
+   {
+    "wrong": "I live here since 2020.",
+    "right": "I['ve lived] here since 2020.",
+    "why": "'Since' draws a line from the past up to now, so you need the present perfect."
+   },
+   {
+    "wrong": "Did you ever go to Korea?",
+    "right": "[Have] you ever [been] to Korea?",
+    "why": "You're asking about experience in your whole life up to now. 'Have been' sounds more natural."
+   }
+  ],
+  "practice": [
+   {
+    "type": "choose",
+    "q": "Say you've finished the report and they can have it now.",
+    "options": [
+     "I've finished the report, so you can have it.",
+     "I finished the report, so you can have it.",
+     "I finish the report, so you can have it."
+    ],
+    "answer": 0,
+    "why": "The result is here now (the report is ready), so use the present perfect."
+   },
+   {
+    "type": "feel",
+    "en": "She's gone to Phuket.",
+    "options": [
+     "She went to Phuket and came back.",
+     "She's in Phuket now and hasn't come back.",
+     "She's going to Phuket."
+    ],
+    "answer": 1,
+    "why": "'Has gone' = went and is still there. 'Has been' = went and came back."
+   },
+   {
+    "type": "build",
+    "q": "Say you've known him for ten years.",
+    "words": [
+     "I've",
+     "known",
+     "him",
+     "for",
+     "ten",
+     "years"
+    ],
+    "answer": "I've known him for ten years.",
+    "why": "A period from the past up to now: present perfect + 'for'."
+   },
+   {
+    "type": "choose",
+    "q": "Say you went to a concert last week.",
+    "options": [
+     "I went to a concert last week.",
+     "I've been to a concert last week.",
+     "I've gone to a concert last week."
+    ],
+    "answer": 0,
+    "why": "'Last week' is closed, so use the past simple."
+   },
+   {
+    "type": "feel",
+    "en": "Have you eaten?",
+    "options": [
+     "It asks what you ate yesterday.",
+     "It invites you to eat tomorrow.",
+     "It asks if you're full now or still hungry."
+    ],
+    "answer": 2,
+    "why": "The present perfect asks about a situation that affects now."
+   },
+   {
+    "type": "choose",
+    "q": "Say you haven't checked your email yet.",
+    "options": [
+     "I didn't check my email yet.",
+     "I haven't checked my email yet.",
+     "I don't check my email yet."
+    ],
+    "answer": 1,
+    "why": "'Yet' = up to now. It goes with the present perfect."
+   },
+   {
+    "type": "feel",
+    "en": "He's worked here since 2018.",
+    "options": [
+     "He worked here in 2018 and then left.",
+     "He's worked here since 2018 and still does.",
+     "He's going to start working here."
+    ],
+    "answer": 1,
+    "why": "'Since' draws a line up to now."
+   },
+   {
+    "type": "build",
+    "q": "Ask if they have ever been to Korea.",
+    "words": [
+     "have",
+     "you",
+     "ever",
+     "been",
+     "to",
+     "Korea"
+    ],
+    "answer": "Have you ever been to Korea?",
+    "why": "Asking about experience: have + ever + been."
+   }
+  ]
+ },
+ {
+  "id": "s1-13",
+  "title": "The present perfect continuous",
+  "th": "Doing something non-stop up to now, and you can still see the signs",
+  "core": "**The present perfect continuous is a wavy line from the past up to now.** It focuses on **how long and how continuous** the action is, more than on finished work, and there are often signs you can see now.",
+  "scene": {
+   "where": "Ice walks into the meeting room, red-faced and out of breath.",
+   "lines": [
+    {
+     "who": "Dao",
+     "en": "Are you OK? You look exhausted."
+    },
+    {
+     "who": "Ice",
+     "en": "I['ve been running] around all morning.",
+     "th": "= I've been very busy, going from place to place"
+    },
+    {
+     "who": "Dao",
+     "en": "The client again?"
+    },
+    {
+     "who": "Ice",
+     "en": "Yeah. They['ve been changing] the brief since Monday.",
+     "th": "= the project instructions"
+    },
+    {
+     "who": "Dao",
+     "en": "How long [have] you [been working] on it?"
+    },
+    {
+     "who": "Ice",
+     "en": "Three weeks. And I've only finished two slides."
+    }
+   ]
+  },
+  "picture": {
+   "diagram": {
+    "type": "timeline",
+    "axis": {
+     "left": "past",
+     "right": "future",
+     "now": "now"
+    },
+    "items": [
+     {
+      "k": "span",
+      "from": -0.45,
+      "to": 0,
+      "label": "have been running",
+      "row": 0,
+      "at": 0
+     },
+     {
+      "k": "point",
+      "t": 0,
+      "label": "look exhausted",
+      "note": "signs you see now",
+      "tone": "ink",
+      "row": 1,
+      "at": 1
+     },
+     {
+      "k": "span",
+      "from": -0.8,
+      "to": 0.1,
+      "label": "have been working on it",
+      "row": 2,
+      "at": 2
+     },
+     {
+      "k": "point",
+      "t": -0.1,
+      "label": "finished two slides",
+      "note": "results you can count",
+      "tone": "ink",
+      "row": 1,
+      "at": 3
+     }
+    ]
+   },
+   "steps": [
+    "The wavy line starts this morning and runs right up to now. The action just stopped, or it hasn't stopped yet.",
+    "What you see now are the signs: a red face, heavy breathing. The continuous says 'this is why I look like this'.",
+    "Three weeks on the project, and still going. The focus is on how long it's been.",
+    "For results you can count, like two slides, use the present perfect simple, because they're finished."
+   ]
+  },
+  "contrast": [
+   {
+    "a": "I['ve painted] the room.",
+    "af": "**The room is done.** Look at the result.",
+    "b": "I['ve been painting] the room.",
+    "bf": "**I've been painting.** Maybe not done. Paint is still on my hands.",
+    "tip": "Simple = result. Continuous = the activity and its signs."
+   },
+   {
+    "a": "She['s written] three emails.",
+    "af": "**You can count them.** Three are done.",
+    "b": "She['s been writing] emails all morning.",
+    "bf": "**The whole morning went into writing.** No counting."
+   },
+   {
+    "a": "I['ve lived] here for years.",
+    "af": "**Permanent.** This is my home.",
+    "b": "I['ve been living] here for a few months.",
+    "bf": "**Temporary.** I haven't been here long and may move again."
+   }
+  ],
+  "notice": {
+   "examples": [
+    {
+     "en": "It['s been raining] since last night."
+    },
+    {
+     "en": "I['ve been trying] to call you all day."
+    },
+    {
+     "en": "How long [have] you [been learning] English?"
+    },
+    {
+     "en": "Your eyes are red. [Have] you [been crying]?"
+    },
+    {
+     "en": "We['ve been waiting] for 40 minutes."
+    }
+   ],
+   "form": [
+    {
+     "label": "have / has + been + -ing",
+     "pattern": "I['ve] [been] work[ing] · she['s] [been] wait[ing]"
+    },
+    {
+     "label": "asking how long",
+     "pattern": "How long [have] you [been] ...-ing?"
+    },
+    {
+     "label": "common time words",
+     "pattern": "for · since · all day · lately · recently"
+    }
+   ],
+   "tip": "Put the pieces together: have (anchored to now) + been (stretching from the past) + -ing (in motion). You get a wavy line that reaches exactly up to now."
+  },
+  "traps": [
+   {
+    "wrong": "I'm waiting here for an hour.",
+    "right": "I['ve been waiting] here for an hour.",
+    "why": "'For an hour' stretches from the past to now, so you need 'have been'."
+   },
+   {
+    "wrong": "I've been knowing her for years.",
+    "right": "I['ve known] her for years.",
+    "why": "'Know' is a state, so use the present perfect simple."
+   },
+   {
+    "wrong": "I've been drinking three coffees today.",
+    "right": "I['ve had] three coffees today.",
+    "why": "When you give a number you can count, use the simple, not the continuous."
+   }
+  ],
+  "practice": [
+   {
+    "type": "choose",
+    "q": "Your friend is late. Say you've been waiting for half an hour.",
+    "options": [
+     "I'm waiting for half an hour.",
+     "I waited for half an hour.",
+     "I've been waiting for half an hour."
+    ],
+    "answer": 2,
+    "why": "You've waited up to now and you're still waiting."
+   },
+   {
+    "type": "feel",
+    "en": "I've been cleaning the kitchen.",
+    "options": [
+     "I've just been cleaning. Maybe not done, and I'm tired.",
+     "The kitchen is completely clean.",
+     "I'm going to clean the kitchen."
+    ],
+    "answer": 0,
+    "why": "The continuous focuses on the activity and its signs. It doesn't say it's done."
+   },
+   {
+    "type": "choose",
+    "q": "Say you've sent five emails today.",
+    "options": [
+     "I've been sending five emails today.",
+     "I'm sending five emails today.",
+     "I've sent five emails today."
+    ],
+    "answer": 2,
+    "why": "A number you can count, so use the simple."
+   },
+   {
+    "type": "feel",
+    "en": "She's been crying.",
+    "options": [
+     "You can see signs that she cried recently.",
+     "She's about to cry.",
+     "She cried last year."
+    ],
+    "answer": 0,
+    "why": "Signs you can see now, like red eyes."
+   },
+   {
+    "type": "build",
+    "q": "Ask how long they've been learning Japanese.",
+    "words": [
+     "how",
+     "long",
+     "have",
+     "you",
+     "been",
+     "learning",
+     "Japanese"
+    ],
+    "answer": "How long have you been learning Japanese?",
+    "why": "Asking how long something has continued up to now."
+   },
+   {
+    "type": "choose",
+    "q": "Say it's been raining since this morning.",
+    "options": [
+     "It rains since this morning.",
+     "It's been raining since this morning.",
+     "It's raining since this morning."
+    ],
+    "answer": 1,
+    "why": "'Since' draws a line up to now, plus a continuing action."
+   },
+   {
+    "type": "build",
+    "q": "Say you haven't been sleeping well recently.",
+    "words": [
+     "I",
+     "haven't",
+     "been",
+     "sleeping",
+     "well",
+     "lately"
+    ],
+    "answer": "I haven't been sleeping well lately.",
+    "why": "'Lately' = recently, up to now, continuing."
+   }
+  ]
+ },
+ {
+  "id": "s1-14",
+  "title": "The past perfect simple",
+  "th": "The past of the past: before the moment in the story",
+  "core": "**The past perfect stands at a point in the past and looks further back.** It's the present perfect with **the viewpoint moved from 'now' into the past**. Use it when you want to make clear what happened first.",
+  "scene": {
+   "where": "Kwan tells a friend about going to the movies yesterday.",
+   "lines": [
+    {
+     "who": "Kwan",
+     "en": "We got to the cinema at 7:15, but the movie [had] already [started]."
+    },
+    {
+     "who": "Lin",
+     "en": "Oh no. Did you miss much?"
+    },
+    {
+     "who": "Kwan",
+     "en": "Not much. But Jay was annoyed. He [had bought] the tickets weeks ago."
+    },
+    {
+     "who": "Lin",
+     "en": "Was it good, at least?"
+    },
+    {
+     "who": "Kwan",
+     "en": "Amazing. I [had never seen] anything like it."
+    }
+   ]
+  },
+  "picture": {
+   "diagram": {
+    "type": "timeline",
+    "axis": {
+     "left": "past",
+     "right": "future",
+     "now": "now"
+    },
+    "items": [
+     {
+      "k": "ref",
+      "t": -0.35,
+      "label": "got there at 7:15",
+      "at": 0
+     },
+     {
+      "k": "point",
+      "t": -0.5,
+      "label": "had started",
+      "row": 0,
+      "at": 1
+     },
+     {
+      "k": "point",
+      "t": -0.85,
+      "label": "had bought tickets",
+      "tone": "ink",
+      "row": 1,
+      "at": 2
+     },
+     {
+      "k": "arrow",
+      "from": -0.95,
+      "to": -0.35,
+      "label": "had never seen",
+      "tone": "muted",
+      "row": 2,
+      "at": 3
+     }
+    ]
+   },
+   "steps": [
+    "The viewpoint of the story is arriving at the cinema. The blue dashed line is the 'now' of the story.",
+    "The movie started before that moment, so we look one more step back: had + past participle.",
+    "Buying the tickets was even earlier. It's still 'had bought', because it's also before the viewpoint.",
+    "'Had never seen' is all her experience up to that past moment. It's like 'I've never seen', moved into the past."
+   ]
+  },
+  "contrast": [
+   {
+    "a": "When I arrived, the movie [started].",
+    "af": "**I arrived, then the movie started.** Just in time.",
+    "b": "When I arrived, the movie [had started].",
+    "bf": "**The movie started before I came.** I was late.",
+    "tip": "'Had' changes the whole order of events."
+   },
+   {
+    "a": "I [had never been] to Bali before that trip.",
+    "af": "**Before that trip, I'd never been.** Seen from the past.",
+    "b": "I['ve never been] to Bali.",
+    "bf": "**Up to now, I've never been.** Seen from the present."
+   },
+   {
+    "a": "She left after she [finished] her coffee.",
+    "af": "**'After' already shows the order.** The past simple is fine and sounds relaxed.",
+    "b": "She left after she [had finished] her coffee.",
+    "bf": "**Stresses that she finished first.** Also correct, a little more formal."
+   }
+  ],
+  "notice": {
+   "examples": [
+    {
+     "en": "By the time we got there, everyone [had left]."
+    },
+    {
+     "en": "I realized I [had forgotten] my laptop."
+    },
+    {
+     "en": "He [hadn't eaten] all day, so he was starving.",
+     "th": "= very hungry"
+    },
+    {
+     "en": "[Had] you [met] her before the party?"
+    },
+    {
+     "en": "The shop [had closed] when I finally found it."
+    }
+   ],
+   "form": [
+    {
+     "label": "everyone",
+     "pattern": "[had] + past participle"
+    },
+    {
+     "label": "negative / question",
+     "pattern": "[hadn't] gone · [Had] you seen ...?"
+    },
+    {
+     "label": "words that set the point",
+     "pattern": "by the time · when · before · already · never"
+    }
+   ],
+   "tip": "'Have' = you have it now. 'Had' = you had it then. It uses the same pieces as the present perfect, just with the viewpoint moved back into the past."
+  },
+  "traps": [
+   {
+    "wrong": "I had gone to the gym yesterday.",
+    "right": "I [went] to the gym yesterday.",
+    "why": "If there's no other past point to look back from, you don't need the past perfect. Thai speakers often use 'had' to mean 'laew' (already), but it isn't needed."
+   },
+   {
+    "wrong": "When I arrived, she already left.",
+    "right": "When I arrived, she [had already left].",
+    "why": "If she left before you arrived, you need 'had'. Otherwise the order isn't clear."
+   },
+   {
+    "wrong": "I didn't know him because I never met him.",
+    "right": "I didn't know him because I [had never met] him.",
+    "why": "'Never met him up to then' needs to be seen from the past viewpoint."
+   }
+  ],
+  "practice": [
+   {
+    "type": "choose",
+    "q": "Say you got to the airport, but the plane had already gone.",
+    "options": [
+     "When I got to the airport, the plane had left.",
+     "When I got to the airport, the plane left.",
+     "When I had got to the airport, the plane left."
+    ],
+    "answer": 0,
+    "why": "The plane left before the viewpoint (arriving), so 'had left'."
+   },
+   {
+    "type": "feel",
+    "en": "When I called, she had gone to bed.",
+    "options": [
+     "I called, and then she went to bed.",
+     "She was going to bed when I called.",
+     "When I called, she was already in bed."
+    ],
+    "answer": 2,
+    "why": "'Had gone' happened before the call."
+   },
+   {
+    "type": "build",
+    "q": "Say you had never tried Mexican food before that night.",
+    "words": [
+     "I",
+     "had",
+     "never",
+     "tried",
+     "Mexican",
+     "food",
+     "before",
+     "that",
+     "night"
+    ],
+    "answer": "I had never tried Mexican food before that night.",
+    "why": "Experience up to a past viewpoint."
+   },
+   {
+    "type": "choose",
+    "q": "Tell yesterday's events in normal order: woke up, showered, left.",
+    "options": [
+     "I had woken up, had showered, and had left.",
+     "I woke up, showered, and left.",
+     "I woke up, had showered, and left."
+    ],
+    "answer": 1,
+    "why": "You're telling events in order, with no going back, so use the past simple for all."
+   },
+   {
+    "type": "feel",
+    "en": "By the time the police came, the thief had escaped.",
+    "options": [
+     "The police caught the thief in time.",
+     "The thief got away before the police arrived.",
+     "The thief ran while the police were coming."
+    ],
+    "answer": 1,
+    "why": "by the time + had = it happened before the viewpoint."
+   },
+   {
+    "type": "choose",
+    "q": "Say he was very hungry because he hadn't eaten all day.",
+    "options": [
+     "He was starving because he doesn't eat all day.",
+     "He had been starving because he didn't eat all day.",
+     "He was starving because he hadn't eaten all day."
+    ],
+    "answer": 2,
+    "why": "Not eating came first and caused the hunger at that time."
+   },
+   {
+    "type": "build",
+    "q": "Say the shop had closed when you and your friends arrived.",
+    "words": [
+     "the",
+     "shop",
+     "had",
+     "closed",
+     "when",
+     "we",
+     "arrived"
+    ],
+    "answer": "The shop had closed when we arrived.",
+    "why": "It closed before the moment you arrived."
+   }
+  ]
+ },
+ {
+  "id": "s1-15",
+  "title": "The past perfect continuous",
+  "th": "Doing something non-stop up to a point in the past",
+  "core": "**The past perfect continuous is a wavy line that runs up to a point in the past.** It's the same picture as 'have been -ing', but **the whole picture is moved back into the past**. Use it to explain why things were the way they were.",
+  "scene": {
+   "where": "Arm talks about the day he drove back to his home province.",
+   "lines": [
+    {
+     "who": "Arm",
+     "en": "When we finally reached Korat, I was exhausted."
+    },
+    {
+     "who": "Mai",
+     "en": "How long [had] you [been driving]?"
+    },
+    {
+     "who": "Arm",
+     "en": "Six hours. We['d been sitting] in traffic since Rangsit.",
+     "th": "= stuck in traffic"
+    },
+    {
+     "who": "Mai",
+     "en": "And the kids?"
+    },
+    {
+     "who": "Arm",
+     "en": "Asleep. They['d been fighting] the whole way, so they were tired too."
+    }
+   ]
+  },
+  "picture": {
+   "diagram": {
+    "type": "timeline",
+    "axis": {
+     "left": "past",
+     "right": "future",
+     "now": "now"
+    },
+    "items": [
+     {
+      "k": "ref",
+      "t": -0.3,
+      "label": "reached Korat",
+      "at": 0
+     },
+     {
+      "k": "span",
+      "from": -0.8,
+      "to": -0.3,
+      "label": "had been driving",
+      "row": 0,
+      "at": 1
+     },
+     {
+      "k": "point",
+      "t": -0.3,
+      "label": "exhausted",
+      "note": "signs back then",
+      "tone": "ink",
+      "row": 1,
+      "at": 2
+     },
+     {
+      "k": "span",
+      "from": -0.75,
+      "to": -0.32,
+      "label": "had been fighting",
+      "tone": "muted",
+      "row": 2,
+      "at": 3
+     }
+    ]
+   },
+   "steps": [
+    "The viewpoint is arriving in Korat. That's the 'now' of the story.",
+    "The driving started long before that and runs right up to the viewpoint. The focus is on how long it was.",
+    "Being tired at that moment is a sign of the wavy line. It's like 'I've been running' and being tired, but moved into the past.",
+    "The kids fighting the whole way uses the same picture. It explains why they were fast asleep."
+   ]
+  },
+  "contrast": [
+   {
+    "a": "She was tired because she [had been working] all night.",
+    "af": "**Focus on a long activity** that made her tired.",
+    "b": "She was happy because she [had finished] the report.",
+    "bf": "**Focus on a finished result.**",
+    "tip": "Same as the present perfect pair: continuous = activity, simple = result."
+   },
+   {
+    "a": "I['ve been waiting] for an hour.",
+    "af": "**Waiting up to now.** Still waiting.",
+    "b": "I['d been waiting] for an hour when she showed up.",
+    "bf": "**Waiting up to when she came.** All of it is in the past."
+   },
+   {
+    "a": "He [was running] when I saw him.",
+    "af": "**He was in the middle of running** when I saw him.",
+    "b": "He [had been running] when I saw him.",
+    "bf": "**He had just been running.** Out of breath and sweaty when I saw him."
+   }
+  ],
+  "notice": {
+   "examples": [
+    {
+     "en": "The ground was wet. It [had been raining]."
+    },
+    {
+     "en": "We['d been dating] for five years when we got married."
+    },
+    {
+     "en": "His eyes were red. He [had been staring] at screens all day."
+    },
+    {
+     "en": "How long [had] they [been living] there before they moved?"
+    },
+    {
+     "en": "I [hadn't been sleeping] well, so I made mistakes."
+    }
+   ],
+   "form": [
+    {
+     "label": "everyone",
+     "pattern": "[had been] + verb-[ing]"
+    },
+    {
+     "label": "short form in speech",
+     "pattern": "I['d] been waiting · she['d] been crying"
+    },
+    {
+     "label": "common time words",
+     "pattern": "for · since · all day · when · before"
+    }
+   ],
+   "tip": "had (moved back to the past) + been (stretching) + -ing (in motion). If you understand 'have been -ing', just change 'have' to 'had' and you get this lesson for free."
+  },
+  "traps": [
+   {
+    "wrong": "I was waiting for two hours when he came.",
+    "right": "I['d been waiting] for two hours when he came.",
+    "why": "'For two hours' stretches up to the viewpoint, so you need 'had been -ing'."
+   },
+   {
+    "wrong": "She had been knowing him for years.",
+    "right": "She [had known] him for years.",
+    "why": "'Know' is a state, so use the past perfect simple."
+   },
+   {
+    "wrong": "I had been worked there for a year.",
+    "right": "I [had been working] there for a year.",
+    "why": "After 'had been' you need -ing."
+   }
+  ],
+  "practice": [
+   {
+    "type": "choose",
+    "q": "Say she was out of breath because she had just been running.",
+    "options": [
+     "She was out of breath because she had been running.",
+     "She was out of breath because she was running.",
+     "She was out of breath because she has been running."
+    ],
+    "answer": 0,
+    "why": "Signs in the past of an activity done before."
+   },
+   {
+    "type": "feel",
+    "en": "We'd been driving for hours when the car broke down.",
+    "options": [
+     "The car broke down before we left.",
+     "We will drive for many more hours.",
+     "We had driven for hours, and then the car broke down."
+    ],
+    "answer": 2,
+    "why": "The wavy line runs up to the moment the car broke down."
+   },
+   {
+    "type": "build",
+    "q": "Say you had been waiting for an hour when he arrived.",
+    "words": [
+     "I'd",
+     "been",
+     "waiting",
+     "for",
+     "an",
+     "hour",
+     "when",
+     "he",
+     "arrived"
+    ],
+    "answer": "I'd been waiting for an hour when he arrived.",
+    "why": "A long time running up to a past viewpoint."
+   },
+   {
+    "type": "choose",
+    "q": "Say he was happy because he had finished the project.",
+    "options": [
+     "He was happy because he had finished the project.",
+     "He was happy because he had been finishing the project.",
+     "He was happy because he finishes the project."
+    ],
+    "answer": 0,
+    "why": "Focus on a finished result, so use the simple."
+   },
+   {
+    "type": "feel",
+    "en": "The streets were wet. It had been raining.",
+    "options": [
+     "It was about to rain.",
+     "It had rained just before that.",
+     "It rains all the time."
+    ],
+    "answer": 1,
+    "why": "Signs of an activity before the viewpoint."
+   },
+   {
+    "type": "choose",
+    "q": "Ask how long he had worked at his old company before he quit.",
+    "options": [
+     "How long had he been working there before he quit?",
+     "How long has he been working there before he quit?",
+     "How long was he work there before he quit?"
+    ],
+    "answer": 0,
+    "why": "The whole picture is in the past, going back from when he quit."
+   },
+   {
+    "type": "build",
+    "q": "Say they weren't talking because they'd been arguing.",
+    "words": [
+     "they'd",
+     "been",
+     "arguing",
+     "so",
+     "they",
+     "weren't",
+     "talking"
+    ],
+    "answer": "They'd been arguing, so they weren't talking.",
+    "why": "An earlier activity explains the situation at that time."
+   }
+  ]
+ },
+ {
+  "id": "s1-16",
+  "title": "'Used to' and 'would'",
+  "th": "Life before, which isn't like that anymore",
+  "core": "**'Used to' is like opening an old photo album.** You see a habit or a situation that lasted a long time, then **cut back to now, when it's no longer true**. 'Would' is the storyteller's voice for things you did again and again.",
+  "scene": {
+   "where": "Ploy and her dad look at old photos from when he was a teenager.",
+   "lines": [
+    {
+     "who": "Ploy",
+     "en": "Dad, you [used to have] long hair?"
+    },
+    {
+     "who": "Dad",
+     "en": "Ha, yes. And I [used to play] in a band."
+    },
+    {
+     "who": "Dad",
+     "en": "Every Friday we['d practice] in my friend's garage."
+    },
+    {
+     "who": "Ploy",
+     "en": "[Did] you [use to] write songs?"
+    },
+    {
+     "who": "Dad",
+     "en": "A few. I [didn't use to] care about money back then.",
+     "th": "= at that time"
+    }
+   ]
+  },
+  "picture": {
+   "diagram": {
+    "type": "timeline",
+    "axis": {
+     "left": "past",
+     "right": "future",
+     "now": "now"
+    },
+    "items": [
+     {
+      "k": "state",
+      "from": -1,
+      "to": -0.45,
+      "label": "used to have long hair",
+      "tone": "ink",
+      "row": 0,
+      "at": 0
+     },
+     {
+      "k": "repeat",
+      "from": -0.95,
+      "to": -0.45,
+      "n": 6,
+      "label": "would practice on Fridays",
+      "row": 1,
+      "at": 1
+     },
+     {
+      "k": "ref",
+      "t": -0.4,
+      "label": "things changed",
+      "at": 2
+     },
+     {
+      "k": "state",
+      "from": -0.35,
+      "to": 0.6,
+      "label": "short hair now",
+      "tone": "muted",
+      "row": 0,
+      "at": 3
+     }
+    ]
+   },
+   "steps": [
+    "Long hair was a situation that lasted a long time in the past. The band sits fully on the left. 'Used to' works with situations.",
+    "Band practice every Friday was a repeated action. You can use 'used to' or 'would'. 'Would' has a 'remembering the old days' feeling.",
+    "The heart of 'used to' is this dividing line. It suggests that it's not like that anymore.",
+    "Now his hair is short and he doesn't play anymore. The present picture clearly contrasts with the old one."
+   ]
+  },
+  "contrast": [
+   {
+    "a": "I [used to live] in Hat Yai.",
+    "af": "**I lived there, but not now.** Focus on the difference from now.",
+    "b": "I [lived] in Hat Yai for three years.",
+    "bf": "**A past fact.** One block, and you can give the length.",
+    "tip": "Don't use 'used to' with a number of times or an exact length of time."
+   },
+   {
+    "a": "We [used to go] to the beach every summer.",
+    "af": "**General storytelling.** Always works.",
+    "b": "We['d go] to the beach every summer.",
+    "bf": "**A nostalgic, warm tone.** Often follows a 'used to' sentence."
+   },
+   {
+    "a": "I [used to work] late.",
+    "af": "**I worked late before.** Not anymore.",
+    "b": "I['m used to working] late.",
+    "bf": "**I'm comfortable working late.** A different meaning.",
+    "tip": "be used to + -ing = be familiar with it, not a past habit."
+   }
+  ],
+  "notice": {
+   "examples": [
+    {
+     "en": "This street [used to be] so quiet."
+    },
+    {
+     "en": "I [used to hate] vegetables. Now I love them."
+    },
+    {
+     "en": "My grandma [would tell] us ghost stories every night."
+    },
+    {
+     "en": "[Did] you [use to] wear glasses?"
+    },
+    {
+     "en": "She [didn't use to] drink coffee."
+    }
+   ],
+   "form": [
+    {
+     "label": "old habit or situation",
+     "pattern": "[used to] + base verb"
+    },
+    {
+     "label": "negative / question",
+     "pattern": "[didn't use to] · [Did] you [use to] ...?"
+    },
+    {
+     "label": "old habit (no states)",
+     "pattern": "[would] / ['d] + verb"
+    }
+   ],
+   "tip": "'Used to' is already past. When 'did' holds the past, 'used' goes back to 'use', just like 'did go', not 'did went'."
+  },
+  "traps": [
+   {
+    "wrong": "I use to play football.",
+    "right": "I [used to play] football.",
+    "why": "In a statement it must be 'used', because it's past. Both sound the same when spoken, so people make this mistake in writing."
+   },
+   {
+    "wrong": "I would have long hair.",
+    "right": "I [used to have] long hair.",
+    "why": "'Would' is only for repeated actions, not for states like have, be, live."
+   },
+   {
+    "wrong": "Did you used to smoke?",
+    "right": "[Did] you [use to] smoke?",
+    "why": "'Did' holds the past, so use 'use to'."
+   }
+  ],
+  "practice": [
+   {
+    "type": "choose",
+    "q": "Say you used to be heavy, but you're slim now.",
+    "options": [
+     "I would be fat.",
+     "I use to be overweight.",
+     "I used to be overweight."
+    ],
+    "answer": 2,
+    "why": "A past state: 'used to' works, 'would' doesn't."
+   },
+   {
+    "type": "feel",
+    "en": "I used to live in Chiang Mai.",
+    "options": [
+     "I still live in Chiang Mai.",
+     "I lived there before, but not now.",
+     "I'm about to move to Chiang Mai."
+    ],
+    "answer": 1,
+    "why": "'Used to' suggests it's not true anymore."
+   },
+   {
+    "type": "feel",
+    "en": "Every Sunday, Grandpa would take us fishing.",
+    "options": [
+     "Grandpa will take us fishing this Sunday.",
+     "Remembering how Grandpa took us fishing every week.",
+     "Grandpa wants to take us fishing."
+    ],
+    "answer": 1,
+    "why": "would + every Sunday = a repeated past habit, with a nostalgic tone."
+   },
+   {
+    "type": "build",
+    "q": "Ask if they used to wear glasses.",
+    "words": [
+     "did",
+     "you",
+     "use",
+     "to",
+     "wear",
+     "glasses"
+    ],
+    "answer": "Did you use to wear glasses?",
+    "why": "A question uses did + use to."
+   },
+   {
+    "type": "choose",
+    "q": "Say you're used to the hot weather now.",
+    "options": [
+     "I used to the heat.",
+     "I use to the heat.",
+     "I'm used to the heat."
+    ],
+    "answer": 2,
+    "why": "be used to = be familiar with it."
+   },
+   {
+    "type": "choose",
+    "q": "Say you didn't like sushi before.",
+    "options": [
+     "I didn't use to like sushi.",
+     "I didn't used to like sushi.",
+     "I wouldn't like sushi."
+    ],
+    "answer": 0,
+    "why": "After 'didn't', use 'use to'. 'Like' is a state, so 'would' doesn't work."
+   },
+   {
+    "type": "build",
+    "q": "Say this street used to have lots of trees.",
+    "words": [
+     "this",
+     "street",
+     "used",
+     "to",
+     "have",
+     "lots",
+     "of",
+     "trees"
+    ],
+    "answer": "This street used to have lots of trees.",
+    "why": "An old situation that isn't true anymore."
+   }
+  ]
+ },
+ {
+  "id": "s1-17",
+  "title": "Past tenses overview",
+  "th": "Telling past stories with depth: blocks, scenes and flashbacks",
+  "core": "**Telling a past story is like editing a movie.** The past simple is **the main action moving forward**. The past continuous is **the background**. The past perfect is **a flashback**. And 'used to' is **a picture of life before**.",
+  "scene": {
+   "where": "Bow talks about her first day working abroad.",
+   "lines": [
+    {
+     "who": "Bow",
+     "en": "It [was raining] when I [landed] in London."
+    },
+    {
+     "who": "Bow",
+     "en": "I['d never been] abroad alone before."
+    },
+    {
+     "who": "Bow",
+     "en": "I [took] a taxi, but I [realized] I['d left] my phone on the plane."
+    },
+    {
+     "who": "Joe",
+     "en": "Oh no. What did you do?"
+    },
+    {
+     "who": "Bow",
+     "en": "I [used to panic] easily, but that day I just [laughed].",
+     "th": "= I used to get scared or stressed quickly"
+    }
+   ]
+  },
+  "picture": {
+   "diagram": {
+    "type": "timeline",
+    "axis": {
+     "left": "past",
+     "right": "future",
+     "now": "now"
+    },
+    "items": [
+     {
+      "k": "point",
+      "t": -0.5,
+      "label": "I landed",
+      "row": 0,
+      "at": 0
+     },
+     {
+      "k": "point",
+      "t": -0.4,
+      "label": "took a taxi",
+      "row": 0,
+      "at": 0
+     },
+     {
+      "k": "span",
+      "from": -0.65,
+      "to": -0.3,
+      "label": "was raining",
+      "tone": "ink",
+      "row": 1,
+      "at": 1
+     },
+     {
+      "k": "point",
+      "t": -0.55,
+      "label": "had left my phone",
+      "tone": "pen",
+      "row": 2,
+      "at": 2
+     },
+     {
+      "k": "repeat",
+      "from": -0.98,
+      "to": -0.7,
+      "n": 5,
+      "label": "used to panic",
+      "tone": "muted",
+      "row": 2,
+      "at": 3
+     },
+     {
+      "k": "ref",
+      "t": -0.4,
+      "label": "realized",
+      "at": 4
+     }
+    ]
+   },
+   "steps": [
+    "The main action moves forward one point at a time: the plane landed, then she took a taxi. Past simple, because these events happened, ended, and came in order.",
+    "The rain is the background around the scene. It's a wavy line covering the main events: past continuous.",
+    "Leaving the phone happened before the taxi, so the storyteller goes back in time with a flashback: past perfect.",
+    "Panicking easily was a habit in her past life that has changed: 'used to'.",
+    "The moment she realized is the story's viewpoint. Everything is placed in relation to it. Choosing a tense tells the listener where each piece sits in the picture."
+   ]
+  },
+  "contrast": [
+   {
+    "a": "When she called, I [took] a shower.",
+    "af": "**She called, then I took a shower.** One after another.",
+    "b": "When she called, I [was taking] a shower.",
+    "bf": "**She called while I was in the shower.** The scene was already going."
+   },
+   {
+    "a": "When she called, I [had taken] a shower.",
+    "af": "**I'd finished my shower before she called.** A flashback.",
+    "b": "When she called, I [had been taking] a shower.",
+    "bf": "**I'd just been in the shower.** My hair was still wet.",
+    "tip": "Same sentence, different tense, and the whole scene changes."
+   },
+   {
+    "a": "I [played] tennis last Sunday.",
+    "af": "**One time,** last Sunday.",
+    "b": "I [used to play] tennis.",
+    "bf": "**I played regularly before.** Not anymore."
+   }
+  ],
+  "notice": {
+   "examples": [
+    {
+     "en": "We [were having] dinner when the lights [went] out.",
+     "th": "= the electricity stopped"
+    },
+    {
+     "en": "By the time I [got] home, the kids [had fallen] asleep."
+    },
+    {
+     "en": "He [had been working] there for years when he [quit]."
+    },
+    {
+     "en": "We [used to live] next door to each other."
+    },
+    {
+     "en": "She [opened] the door, [smiled], and [walked] in."
+    }
+   ],
+   "form": [
+    {
+     "label": "main action / order",
+     "pattern": "past simple · I [went]"
+    },
+    {
+     "label": "background / open scene",
+     "pattern": "past continuous · I [was going]"
+    },
+    {
+     "label": "flashback",
+     "pattern": "past perfect · I [had gone] · I [had been going]"
+    },
+    {
+     "label": "life before",
+     "pattern": "[used to] go · [would] go"
+    }
+   ],
+   "tip": "Most of a story uses the past simple as its backbone. Use the other tenses only when you need depth. If every sentence has 'had', the story feels heavy and confusing."
+  },
+  "traps": [
+   {
+    "wrong": "Yesterday I go to work, and my boss is angry.",
+    "right": "Yesterday I [went] to work, and my boss [was] angry.",
+    "why": "In a past story, every verb must be past. Thai has no verb endings, so this is a very common mistake."
+   },
+   {
+    "wrong": "I had met him at a party last year.",
+    "right": "I [met] him at a party last year.",
+    "why": "There's no other past viewpoint. For simple storytelling, use the past simple."
+   },
+   {
+    "wrong": "When I was a kid, I was playing outside every day.",
+    "right": "When I was a kid, I [used to play] outside every day.",
+    "why": "A repeated past habit uses 'used to' or the past simple, not the continuous."
+   }
+  ],
+  "practice": [
+   {
+    "type": "choose",
+    "q": "Say that when your boyfriend arrived, you had already finished cooking.",
+    "options": [
+     "When he arrived, I cooked dinner.",
+     "When he arrived, I was cooking dinner.",
+     "When he arrived, I had cooked dinner."
+    ],
+    "answer": 2,
+    "why": "Finished before he came = a flashback."
+   },
+   {
+    "type": "feel",
+    "en": "When he arrived, I was cooking dinner.",
+    "options": [
+     "He came while I was cooking.",
+     "He came, and then I started cooking.",
+     "I finished cooking before he came."
+    ],
+    "answer": 0,
+    "why": "Continuous = a scene already going when he came."
+   },
+   {
+    "type": "choose",
+    "q": "Say kids used to play outside every day.",
+    "options": [
+     "Kids were playing outside every day.",
+     "Kids used to play outside every day.",
+     "Kids had played outside every day."
+    ],
+    "answer": 1,
+    "why": "A past habit that has changed now."
+   },
+   {
+    "type": "feel",
+    "en": "I'd been studying all night, so I fell asleep in the exam.",
+    "options": [
+     "I studied all night before the exam, so I fell asleep during it.",
+     "I'm going to study all night.",
+     "I studied after the exam."
+    ],
+    "answer": 0,
+    "why": "'Had been -ing' explains the cause of a past event."
+   },
+   {
+    "type": "build",
+    "q": "Say it was raining when you and your team left the office.",
+    "words": [
+     "it",
+     "was",
+     "raining",
+     "when",
+     "we",
+     "left",
+     "the",
+     "office"
+    ],
+    "answer": "It was raining when we left the office.",
+    "why": "The rain is the background. Leaving the office is the main event."
+   },
+   {
+    "type": "choose",
+    "q": "Say she opened the email, read it, and smiled.",
+    "options": [
+     "She was opening the email, was reading it, and was smiling.",
+     "She had opened the email, had read it, and had smiled.",
+     "She opened the email, read it, and smiled."
+    ],
+    "answer": 2,
+    "why": "A chain of main events uses the past simple, one after another."
+   },
+   {
+    "type": "build",
+    "q": "Say you had never seen snow before that trip.",
+    "words": [
+     "I",
+     "had",
+     "never",
+     "seen",
+     "snow",
+     "before",
+     "that",
+     "trip"
+    ],
+    "answer": "I had never seen snow before that trip.",
+    "why": "Experience up to a past viewpoint."
+   }
+  ]
+ },
+ {
+  "id": "s1-check",
+  "kind": "check",
+  "title": "Native Check: Core Time & Aspect",
+  "th": "Match each time picture to what a native speaker feels",
+  "core": "**Don't ask 'which rule?'** Ask 'where is the speaker standing, and how do they see the event?' Wide lens or zoom? Finished, or still connected to now? Before or after the viewpoint?",
+  "practice": [
+   {
+    "type": "choose",
+    "q": "A friend asks why you didn't answer the phone. You're in a meeting right now.",
+    "options": [
+     "Sorry, I have a meeting.",
+     "Sorry, I'm in a meeting.",
+     "Sorry, I had a meeting."
+    ],
+    "answer": 1,
+    "why": "You're in the middle of it now, so use the zoomed-in picture ('in a meeting' is be + a place)."
+   },
+   {
+    "type": "feel",
+    "en": "He's always interrupting me.",
+    "options": [
+     "Praise: he's very eager.",
+     "A complaint: he keeps cutting in and it's annoying.",
+     "He cut in only once."
+    ],
+    "answer": 1,
+    "why": "'Always' + continuous gives a complaining tone."
+   },
+   {
+    "type": "choose",
+    "q": "Say you understand now.",
+    "options": [
+     "I'm understanding now.",
+     "I've been understanding now.",
+     "I understand now."
+    ],
+    "answer": 2,
+    "why": "'Understand' is a state in your head, so no -ing."
+   },
+   {
+    "type": "feel",
+    "en": "I've lost my phone.",
+    "options": [
+     "I still can't find it.",
+     "I lost it before, but I found it.",
+     "I'm about to lose it."
+    ],
+    "answer": 0,
+    "why": "Present perfect = the result is still here now."
+   },
+   {
+    "type": "choose",
+    "q": "Say you first met your partner in 2019.",
+    "options": [
+     "We've met in 2019.",
+     "We had met in 2019.",
+     "We met in 2019."
+    ],
+    "answer": 2,
+    "why": "A clear, finished year, so use the past simple."
+   },
+   {
+    "type": "feel",
+    "en": "When I got to the station, the train had left.",
+    "options": [
+     "The train left before I arrived.",
+     "I arrived, and then the train left.",
+     "The train was leaving just then."
+    ],
+    "answer": 0,
+    "why": "'Had left' = a flashback, before the viewpoint."
+   },
+   {
+    "type": "choose",
+    "q": "Say you've worked at this company for five years (and still do).",
+    "options": [
+     "I work here for five years.",
+     "I've worked here for five years.",
+     "I worked here for five years."
+    ],
+    "answer": 1,
+    "why": "From the past up to now, so use the present perfect."
+   },
+   {
+    "type": "feel",
+    "en": "Your hands are dirty. Have you been gardening?",
+    "options": [
+     "It asks if you were just gardening, because of the signs.",
+     "It asks if you like gardening.",
+     "It invites you to do some gardening."
+    ],
+    "answer": 0,
+    "why": "Perfect continuous = signs of an activity you just did."
+   },
+   {
+    "type": "choose",
+    "q": "Say you used to play the piano, but you don't anymore.",
+    "options": [
+     "I would play the piano.",
+     "I was playing the piano.",
+     "I used to play the piano."
+    ],
+    "answer": 2,
+    "why": "'Used to' clearly cuts the past off from now."
+   },
+   {
+    "type": "build",
+    "q": "Ask if she works from home (as a normal thing).",
+    "words": [
+     "does",
+     "she",
+     "work",
+     "from",
+     "home"
+    ],
+    "answer": "Does she work from home?",
+    "why": "Asking about a habit: 'does' goes first, and 'work' is in its base form."
+   },
+   {
+    "type": "build",
+    "q": "Tell a friend you were driving when they called you.",
+    "words": [
+     "I",
+     "was",
+     "driving",
+     "when",
+     "you",
+     "called"
+    ],
+    "answer": "I was driving when you called.",
+    "why": "A scene already going + an event that cuts in."
+   },
+   {
+    "type": "build",
+    "q": "Say he didn't come to the meeting yesterday.",
+    "words": [
+     "he",
+     "didn't",
+     "come",
+     "to",
+     "the",
+     "meeting",
+     "yesterday"
+    ],
+    "answer": "He didn't come to the meeting yesterday.",
+    "why": "'Didn't' holds the past, so 'come' is in its base form."
+   }
+  ]
+ }
+]

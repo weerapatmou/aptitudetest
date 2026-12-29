@@ -1,0 +1,4442 @@
+[
+ {
+  "id": "s6-01",
+  "title": "Articles",
+  "th": "a vs the comes down to one question: does the listener know which one?",
+  "core": "**a/an and the are not about number. They are about what's in the listener's head.** If the listener doesn't know which one yet, use [a] (you're bringing in something new). If the listener can point to it, use [the] (something you both already share).",
+  "scene": {
+   "where": "Mint tells a coworker about her weekend over lunch.",
+   "lines": [
+    {
+     "who": "Mint",
+     "en": "I bought [a] new lamp last weekend."
+    },
+    {
+     "who": "Joe",
+     "en": "Nice. Where did you put [the] lamp?"
+    },
+    {
+     "who": "Mint",
+     "en": "Next to [the] sofa. But [the] bulb is way too bright.",
+     "th": "way too bright = much too bright"
+    },
+    {
+     "who": "Joe",
+     "en": "Just get [a] warmer bulb. [The] hardware store downstairs has them."
+    },
+    {
+     "who": "Mint",
+     "en": "Good idea. I'll go after work."
+    }
+   ]
+  },
+  "picture": {
+   "diagram": {
+    "type": "sets",
+    "groups": [
+     {
+      "label": "[a] new lamp",
+      "n": 5,
+      "pick": [
+       3
+      ],
+      "note": "new to Joe: any lamp",
+      "at": 0
+     },
+     {
+      "label": "[the] lamp",
+      "n": 1,
+      "pick": [
+       0
+      ],
+      "ring": true,
+      "note": "already mentioned",
+      "at": 1
+     },
+     {
+      "label": "[the] bulb",
+      "n": 1,
+      "pick": [
+       0
+      ],
+      "ring": true,
+      "note": "a lamp has one bulb",
+      "at": 2
+     },
+     {
+      "label": "[a] warmer bulb",
+      "n": 6,
+      "pick": [
+       1
+      ],
+      "note": "any bulb of this kind",
+      "at": 3
+     },
+     {
+      "label": "[the] store downstairs",
+      "n": 1,
+      "pick": [
+       0
+      ],
+      "ring": true,
+      "note": "only one, both know it",
+      "at": 4
+     }
+    ]
+   },
+   "steps": [
+    "First, Mint takes 'one lamp out of all the lamps in the world' and puts it in Joe's head. He has never seen it, so she uses [a].",
+    "The second time, the lamp is already in Joe's head. The circle around it means 'the one we just talked about', so it becomes [the].",
+    "Nobody mentioned the bulb before. But a lamp has only one bulb, so Joe can point to it right away. This [the] comes from shared knowledge, not from repeating.",
+    "The warmer bulb Joe suggests doesn't exist yet. Any bulb of that kind will do, so we go back to [a].",
+    "There's only one store downstairs, and both of them know it, so it's [the] from the very first time. The whole rule fits in one question: 'Can the listener point to which one?'"
+   ]
+  },
+  "contrast": [
+   {
+    "a": "Can you pass me [a] pen?",
+    "af": "**Any pen at all.** I just need one.",
+    "b": "Can you pass me [the] pen?",
+    "bf": "**That pen**, the one we can both see or just talked about.",
+    "tip": "One small word changes the meaning from 'any one' to 'that exact one'."
+   },
+   {
+    "a": "I saw [a] doctor yesterday.",
+    "af": "**I went to see a doctor.** Which one doesn't matter.",
+    "b": "I saw [the] doctor yesterday.",
+    "bf": "**The doctor we both know about**, like my usual doctor or the one we were discussing."
+   },
+   {
+    "a": "She works in [a] hotel.",
+    "af": "**She works at some hotel.** This tells you her type of job.",
+    "b": "She works in [the] hotel.",
+    "bf": "**That hotel**, the one we just mentioned or can see right now."
+   },
+   {
+    "a": "He's [a] manager.",
+    "af": "**His job or role.** One of many managers.",
+    "b": "He's [the] manager.",
+    "bf": "**The manager of this place.** There's only one.",
+    "tip": "Always use a for jobs. In Thai you just say 'he is manager', but English needs the little label."
+   }
+  ],
+  "notice": {
+   "examples": [
+    {
+     "en": "There's [a] cat on our roof. [The] cat looks hungry."
+    },
+    {
+     "en": "Could you close [the] window?"
+    },
+    {
+     "en": "I need [an] umbrella. It's pouring.",
+     "th": "It's pouring = it's raining very hard"
+    },
+    {
+     "en": "[The] sun is brutal today.",
+     "th": "brutal = very strong, too hot"
+    },
+    {
+     "en": "We stayed at [an] old hotel near [the] beach."
+    }
+   ],
+   "form": [
+    {
+     "label": "Listener doesn't know which one",
+     "pattern": "[a] + consonant sound · [an] + vowel sound"
+    },
+    {
+     "label": "Listener can point to it",
+     "pattern": "[the] + any noun"
+    },
+    {
+     "label": "a or an: listen to the sound, not the spelling",
+     "pattern": "[an] hour · [a] university · [an] MBA"
+    }
+   ],
+   "tip": "a comes from the word one, so it only works with one single countable thing. the comes from that, so it points. Remember a = 'one (any one)' and the = 'that one', and you'll choose correctly without memorizing rules."
+  },
+  "traps": [
+   {
+    "wrong": "I have meeting at 3.",
+    "right": "I have [a] meeting at 3.",
+    "why": "Thai has no articles, so Thai speakers often drop them. But a singular countable noun can't stand alone. It needs a, the, my, this, or something similar."
+   },
+   {
+    "wrong": "She is teacher.",
+    "right": "She's [a] teacher.",
+    "why": "Jobs need a, because she is 'one person in the group of teachers'."
+   },
+   {
+    "wrong": "I bought a shirt. A shirt is blue.",
+    "right": "I bought a shirt. [The] shirt is blue.",
+    "why": "Once you've introduced it, the listener knows which one. Switch to the (or it)."
+   }
+  ],
+  "practice": [
+   {
+    "type": "choose",
+    "q": "You tell a friend you found a stray dog yesterday. Your friend didn't know about it.",
+    "options": [
+     "I found the dog near my condo.",
+     "I found dog near my condo.",
+     "I found a dog near my condo."
+    ],
+    "answer": 2,
+    "why": "Your friend doesn't know which dog yet. It's new information, so use a."
+   },
+   {
+    "type": "choose",
+    "q": "There's one projector in the meeting room. You ask a coworker to turn it on.",
+    "options": [
+     "Can you turn on the projector?",
+     "Can you turn on a projector?",
+     "Can you turn on projector?"
+    ],
+    "answer": 0,
+    "why": "You both know which one, because there's only one in the room."
+   },
+   {
+    "type": "feel",
+    "en": "Did you lock the door?",
+    "options": [
+     "It's about a door you both know, like your front door.",
+     "It's about any door at all.",
+     "It's asking if there is a door."
+    ],
+    "answer": 0,
+    "why": "the = a door you can point to, like the front door of your home."
+   },
+   {
+    "type": "feel",
+    "en": "I'm looking for a job.",
+    "options": [
+     "I already have one job in mind.",
+     "I'm looking for some job. Nothing specific yet.",
+     "I'm looking for my old job."
+    ],
+    "answer": 1,
+    "why": "a job = any suitable job. It doesn't exist yet."
+   },
+   {
+    "type": "choose",
+    "q": "Say you waited for your friend for one hour.",
+    "options": [
+     "I waited for a hour.",
+     "I waited for the hour.",
+     "I waited for an hour."
+    ],
+    "answer": 2,
+    "why": "hour starts with a vowel sound (the h is silent), so use an."
+   },
+   {
+    "type": "build",
+    "q": "Say that your older brother is an engineer.",
+    "words": [
+     "my",
+     "brother",
+     "is",
+     "an",
+     "engineer"
+    ],
+    "answer": "My brother is an engineer.",
+    "why": "Jobs need a/an, and engineer starts with a vowel sound."
+   },
+   {
+    "type": "build",
+    "q": "At the dinner table, ask someone to pass the salt.",
+    "words": [
+     "could",
+     "you",
+     "pass",
+     "the",
+     "salt"
+    ],
+    "answer": "Could you pass the salt?",
+    "why": "It's the salt on the table that you can both see, so use the."
+   },
+   {
+    "type": "feel",
+    "en": "We need a new manager.",
+    "options": [
+     "They already have someone in mind.",
+     "It's about the current manager.",
+     "They need some new manager. They don't know who yet."
+    ],
+    "answer": 2,
+    "why": "a = not a clear person yet. Anyone who fits."
+   }
+  ]
+ },
+ {
+  "id": "s6-02",
+  "title": "Articles overview",
+  "th": "a, the, some, or nothing: choose with two questions",
+  "core": "**Every time you use a noun, ask two things: (1) Is it specific? Does the listener know which one? (2) Is it a piece or a mass?** Specific = always [the]. Not specific: one piece = [a]; several pieces or a mass = [some], or nothing at all when you speak in general.",
+  "scene": {
+   "where": "Two people shopping together at the supermarket.",
+   "lines": [
+    {
+     "who": "Ann",
+     "en": "We need [some] eggs and [a] bag of rice."
+    },
+    {
+     "who": "Pete",
+     "en": "Got it. Do you want [the] eggs from the farm brand?",
+     "th": "Got it = OK, I understand"
+    },
+    {
+     "who": "Ann",
+     "en": "Sure. Oh, and [coffee]. We're out.",
+     "th": "We're out = we have none left"
+    },
+    {
+     "who": "Pete",
+     "en": "I thought you quit [coffee].",
+     "th": "quit = stopped drinking"
+    },
+    {
+     "who": "Ann",
+     "en": "I tried. [The] coffee at work is just terrible."
+    }
+   ]
+  },
+  "picture": {
+   "diagram": {
+    "type": "sets",
+    "groups": [
+     {
+      "label": "[a] bag",
+      "n": 5,
+      "pick": [
+       1
+      ],
+      "note": "one, not specific",
+      "at": 0
+     },
+     {
+      "label": "[some] eggs",
+      "n": 8,
+      "pick": [
+       0,
+       2,
+       5
+      ],
+      "note": "several, how many?",
+      "at": 1
+     },
+     {
+      "label": "[the] eggs",
+      "n": 6,
+      "pick": [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5
+      ],
+      "ring": true,
+      "note": "that set we know",
+      "at": 2
+     },
+     {
+      "label": "coffee",
+      "fluid": true,
+      "note": "general: no article",
+      "at": 3
+     },
+     {
+      "label": "[the] coffee at work",
+      "fluid": true,
+      "ring": true,
+      "note": "specific mass: the",
+      "at": 4
+     }
+    ]
+   },
+   "steps": [
+    "One bag of rice: not specific, one piece. This is the only place where [a] works.",
+    "Several eggs: we don't know how many, and they're not specific. a doesn't work, because a means one. So we use [some].",
+    "Then they talk about the eggs from that brand. The listener knows which set, so [the] works, plural or not.",
+    "Coffee in general is a mass you can't count, and it's not specific, so we put nothing in front. This is called the zero article.",
+    "But the coffee at work is a mass you can point to, so [the] comes back. In short: the goes anywhere something is specific, but a only goes with one single piece."
+   ]
+  },
+  "contrast": [
+   {
+    "a": "[Dogs] are loyal.",
+    "af": "**All dogs in the world.** A general statement.",
+    "b": "[The] dogs are loyal.",
+    "bf": "**That group of dogs** we both know, like the dogs in this house.",
+    "tip": "To talk about things in general, use a plain plural with no the."
+   },
+   {
+    "a": "I love [music].",
+    "af": "**Music in general.**",
+    "b": "I love [the] music in this cafe.",
+    "bf": "**The music this cafe plays.** Specific."
+   },
+   {
+    "a": "There are [some] messages for you.",
+    "af": "**There are a number of messages.** We don't know how many.",
+    "b": "There are [the] messages for you.",
+    "bf": "**Sounds strange.** there are introduces something new, so it can't be specific."
+   }
+  ],
+  "notice": {
+   "examples": [
+    {
+     "en": "I need [a] charger. Mine broke."
+    },
+    {
+     "en": "Can I get [some] water, please?"
+    },
+    {
+     "en": "[Kids] learn languages fast."
+    },
+    {
+     "en": "[The] kids next door are so loud."
+    },
+    {
+     "en": "[Money] isn't everything."
+    },
+    {
+     "en": "Did you get [the] money I sent?"
+    }
+   ],
+   "form": [
+    {
+     "label": "Specific (listener knows which)",
+     "pattern": "[the] car · [the] cars · [the] milk"
+    },
+    {
+     "label": "Not specific, one piece",
+     "pattern": "[a] car (never a cars / a milk)"
+    },
+    {
+     "label": "Not specific, many or a mass",
+     "pattern": "[some] cars · [some] milk"
+    },
+    {
+     "label": "General, the whole idea",
+     "pattern": "cars · milk (no article)"
+    }
+   ],
+   "tip": "Just picture a table with two sides: one side is 'specific or not', the other is 'one piece / many pieces / mass'. The only forbidden box is a with plurals or masses, because a means one."
+  },
+  "traps": [
+   {
+    "wrong": "I like the coffee.",
+    "right": "I like [coffee].",
+    "why": "If you mean coffee in general, don't use the. Thai speakers often add the for emphasis, but the means 'that one'."
+   },
+   {
+    "wrong": "Can I have a water?",
+    "right": "Can I have [some] water?",
+    "why": "water is a mass, so a doesn't work (except in a cafe, where a water can mean one bottle)."
+   },
+   {
+    "wrong": "Car is expensive in Thailand.",
+    "right": "[Cars are] expensive in Thailand.",
+    "why": "For countable things in general, use the plural. A bare singular noun can't stand alone."
+   }
+  ],
+  "practice": [
+   {
+    "type": "choose",
+    "q": "Say that you don't like spicy food (in general).",
+    "options": [
+     "I don't like spicy food.",
+     "I don't like the spicy food.",
+     "I don't like a spicy food."
+    ],
+    "answer": 0,
+    "why": "It's general and a mass, so no article."
+   },
+   {
+    "type": "choose",
+    "q": "Ask a friend if they got the email you sent this morning.",
+    "options": [
+     "Did you get the email I sent?",
+     "Did you get an email I sent?",
+     "Did you get email I sent?"
+    ],
+    "answer": 0,
+    "why": "It's the email you sent, which is specific, so use the."
+   },
+   {
+    "type": "feel",
+    "en": "Cats hate water.",
+    "options": [
+     "Cats in general hate water.",
+     "The cats in this house hate water.",
+     "One cat hates water."
+    ],
+    "answer": 0,
+    "why": "A plain plural = the whole group in general."
+   },
+   {
+    "type": "feel",
+    "en": "The cats hate water.",
+    "options": [
+     "Every cat in the world.",
+     "A group of cats we both know.",
+     "Some cat."
+    ],
+    "answer": 1,
+    "why": "the points to a group you both know."
+   },
+   {
+    "type": "choose",
+    "q": "Tell the server you'd like some bread.",
+    "options": [
+     "Could I get a bread?",
+     "Could I get breads?",
+     "Could I get some bread?"
+    ],
+    "answer": 2,
+    "why": "bread is a mass. Use some. Don't use a or add s."
+   },
+   {
+    "type": "build",
+    "q": "Say that you need some advice.",
+    "words": [
+     "I",
+     "need",
+     "some",
+     "advice"
+    ],
+    "answer": "I need some advice.",
+    "why": "advice is uncountable. Use some, not an."
+   },
+   {
+    "type": "build",
+    "q": "Say the books on the table are yours.",
+    "words": [
+     "the",
+     "books",
+     "on",
+     "the",
+     "table",
+     "are",
+     "mine"
+    ],
+    "answer": "The books on the table are mine.",
+    "why": "That pile of books, on that table: both are specific."
+   },
+   {
+    "type": "choose",
+    "q": "Start a conversation by saying there are some eggs in the fridge.",
+    "options": [
+     "There are the eggs in the fridge.",
+     "There is egg in the fridge.",
+     "There are some eggs in the fridge."
+    ],
+    "answer": 2,
+    "why": "there are introduces something new: not specific and more than one, so use some."
+   }
+  ]
+ },
+ {
+  "id": "s6-03",
+  "title": "This / that / these / those",
+  "th": "A pointing finger: near or far, in space, time, and feeling",
+  "core": "**this/these = in your hand, close to you.** **that/those = farther away.** This distance isn't only about space. It's also about **time** (now vs. back then) and **feeling** (mine vs. something I want to push away).",
+  "scene": {
+   "where": "Two friends looking around a clothing store.",
+   "lines": [
+    {
+     "who": "Fah",
+     "en": "What do you think of [this] jacket?"
+    },
+    {
+     "who": "Leo",
+     "en": "It's okay. I like [that] one better, by the window."
+    },
+    {
+     "who": "Fah",
+     "en": "[Those] boots next to it are cute too."
+    },
+    {
+     "who": "Leo",
+     "en": "Remember [that] store in Osaka? Everything was half price."
+    },
+    {
+     "who": "Fah",
+     "en": "Ugh, don't. [This] place is so expensive.",
+     "th": "don't = don't talk about it"
+    }
+   ]
+  },
+  "picture": {
+   "diagram": {
+    "type": "scale",
+    "left": "near",
+    "right": "far",
+    "title": "distance from speaker",
+    "items": [
+     {
+      "v": 0.1,
+      "label": "this jacket",
+      "note": "in my hand",
+      "at": 0
+     },
+     {
+      "v": 0.15,
+      "label": "these days",
+      "note": "the time we're in",
+      "at": 1
+     },
+     {
+      "v": 0.7,
+      "label": "that one by the window",
+      "note": "over there",
+      "at": 0
+     },
+     {
+      "v": 0.85,
+      "label": "that store in Osaka",
+      "note": "far in place and time",
+      "at": 2
+     },
+     {
+      "v": 0.9,
+      "label": "that guy",
+      "note": "far in feeling",
+      "at": 3
+     }
+    ]
+   },
+   "steps": [
+    "The most basic idea is space. Something in your hand is [this]. Something you have to point at is [that]. For plurals, just use these/those.",
+    "Time has distance too. The period we're in now is [this] week, [these] days.",
+    "Things that are over, far back in the past, take [that]: that store we went to, that day, that time.",
+    "Feelings are a kind of distance too. Saying [that] guy pushes him away and often sounds negative. [this] makes things feel close and involved."
+   ]
+  },
+  "contrast": [
+   {
+    "a": "[This] is my sister.",
+    "af": "**Introducing someone standing next to you.** Close.",
+    "b": "[That]'s my sister.",
+    "bf": "**Pointing at someone farther away**, or in a photo over there."
+   },
+   {
+    "a": "I'm busy [this] week.",
+    "af": "**The week we're in now.**",
+    "b": "I was busy [that] week.",
+    "bf": "**That week**, which is already over.",
+    "tip": "For past events you've already mentioned, you almost always use that."
+   },
+   {
+    "a": "[This] new manager is great.",
+    "af": "**Close in feeling.** Positive and involved.",
+    "b": "[That] new manager of yours...",
+    "bf": "**Pushing away.** The tone is not very happy."
+   },
+   {
+    "a": "Who's [this]?",
+    "af": "**On the phone, or meeting someone new.** Asking about the person right in front of you.",
+    "b": "Who's [that]?",
+    "bf": "**Asking about someone farther away**, or someone knocking at the door."
+   }
+  ],
+  "notice": {
+   "examples": [
+    {
+     "en": "Can you hold [this] for a second?"
+    },
+    {
+     "en": "[Those] were the days.",
+     "th": "= life was better back then"
+    },
+    {
+     "en": "[That]'s a great idea."
+    },
+    {
+     "en": "Listen to [this]. You won't believe it."
+    },
+    {
+     "en": "[These] shoes are killing me.",
+     "th": "are killing me = hurt my feet a lot"
+    }
+   ],
+   "form": [
+    {
+     "label": "Near: one / many",
+     "pattern": "[this] cup · [these] cups"
+    },
+    {
+     "label": "Far: one / many",
+     "pattern": "[that] cup · [those] cups"
+    },
+    {
+     "label": "Replacing a noun already said",
+     "pattern": "[this one] · [that one] · [the ones]"
+    }
+   ],
+   "tip": "When you respond to what someone just said, you usually use that (That's true, That sounds fun). Their words came from their side, so they're 'over there'. For what you're about to say, use this (Check this out)."
+  },
+  "traps": [
+   {
+    "wrong": "This shoes are new.",
+    "right": "[These] shoes are new.",
+    "why": "Thai uses one word for 'this' with singular and plural. English changes it: these goes with plurals."
+   },
+   {
+    "wrong": "I like that ones.",
+    "right": "I like [those]. / I like [those ones].",
+    "why": "For more than one, use those, not that."
+   },
+   {
+    "wrong": "This time last year I was in Japan, this day was cold.",
+    "right": "...[that] day was cold.",
+    "why": "A day in the past is far from now, so use that."
+   }
+  ],
+  "practice": [
+   {
+    "type": "choose",
+    "q": "You're holding your new phone. Tell a friend it's really fast.",
+    "options": [
+     "This phone is so fast.",
+     "That phone is so fast.",
+     "These phone is so fast."
+    ],
+    "answer": 0,
+    "why": "In your hand, one thing = this."
+   },
+   {
+    "type": "choose",
+    "q": "You point at some tall buildings far away and ask what they are.",
+    "options": [
+     "What are those buildings?",
+     "What are these building?",
+     "What is those buildings?"
+    ],
+    "answer": 0,
+    "why": "Far away + more than one building = those, with the verb are."
+   },
+   {
+    "type": "feel",
+    "en": "That boss of yours is something else.",
+    "options": [
+     "Praising the boss for being great.",
+     "A distant tone: not very happy with that boss.",
+     "The boss is standing far away."
+    ],
+    "answer": 1,
+    "why": "that + of yours pushes the person away and often hides a dislike."
+   },
+   {
+    "type": "feel",
+    "en": "Those were the best years of my life.",
+    "options": [
+     "The years happening now.",
+     "The years to come.",
+     "Years in the past that are over."
+    ],
+    "answer": 2,
+    "why": "Far in time = those."
+   },
+   {
+    "type": "choose",
+    "q": "A friend suggests going out for Thai BBQ. You say it sounds fun.",
+    "options": [
+     "This sounds fun.",
+     "These sound fun.",
+     "That sounds fun."
+    ],
+    "answer": 2,
+    "why": "You're responding to what they just said, so use that."
+   },
+   {
+    "type": "build",
+    "q": "Say these boxes (near you) are really heavy.",
+    "words": [
+     "these",
+     "boxes",
+     "are",
+     "really",
+     "heavy"
+    ],
+    "answer": "These boxes are really heavy.",
+    "why": "Near you, more than one box = these."
+   },
+   {
+    "type": "build",
+    "q": "Say you remember that day clearly.",
+    "words": [
+     "I",
+     "remember",
+     "that",
+     "day",
+     "clearly"
+    ],
+    "answer": "I remember that day clearly.",
+    "why": "A day in the past is far in time = that."
+   }
+  ]
+ },
+ {
+  "id": "s6-04",
+  "title": "No / none",
+  "th": "Pointing at a gap: something that should be there, but isn't",
+  "core": "**no and none paint the picture of an empty box.** [no] goes before a noun (no time, no cars). [none] stands in for the noun by itself (none of them, I have none). Both sound stronger than not any.",
+  "scene": {
+   "where": "Two people who just moved into a new condo.",
+   "lines": [
+    {
+     "who": "Kim",
+     "en": "There's [no] Wi-Fi yet. They're coming on Monday."
+    },
+    {
+     "who": "Dan",
+     "en": "Great. And [no] curtains either.",
+     "th": "Great = said sarcastically, it's not great"
+    },
+    {
+     "who": "Kim",
+     "en": "Did you bring any snacks?"
+    },
+    {
+     "who": "Dan",
+     "en": "[None]. I thought you had some."
+    },
+    {
+     "who": "Kim",
+     "en": "[None of] the shops nearby are open, either."
+    }
+   ]
+  },
+  "picture": {
+   "diagram": {
+    "type": "sets",
+    "groups": [
+     {
+      "label": "[no] curtains",
+      "n": 4,
+      "ghost": [
+       0,
+       1,
+       2,
+       3
+      ],
+      "note": "should be here, isn't",
+      "at": 0
+     },
+     {
+      "label": "[no] Wi-Fi",
+      "fluid": true,
+      "ghost": [
+       0
+      ],
+      "note": "none of it yet",
+      "at": 1
+     },
+     {
+      "label": "[none]",
+      "n": 3,
+      "ghost": [
+       0,
+       1,
+       2
+      ],
+      "note": "stands alone, no noun",
+      "at": 2
+     },
+     {
+      "label": "[none of] the shops",
+      "n": 5,
+      "ghost": [
+       0,
+       1,
+       2,
+       3,
+       4
+      ],
+      "ring": true,
+      "note": "known group, zero open",
+      "at": 3
+     }
+    ]
+   },
+   "steps": [
+    "[no] goes right before a noun. The picture is a space where something should be, but it's empty. It works with plurals.",
+    "It also works with masses: [no] Wi-Fi, [no] time, [no] money.",
+    "When you don't want to repeat the noun, use [none] by itself. It means 'not even one'.",
+    "When you point to a specific group you both know, use [none of] the/my/these. Every shop in the circle counts as zero."
+   ]
+  },
+  "contrast": [
+   {
+    "a": "I don't have [any] time.",
+    "af": "**A normal negative.** Sounds relaxed.",
+    "b": "I have [no] time.",
+    "bf": "**Stronger.** It stresses that it's really zero.",
+    "tip": "In everyday speech, not any is more common. no sounds firm and final."
+   },
+   {
+    "a": "[No] students passed.",
+    "af": "**Students in general.** Nobody passed.",
+    "b": "[None of the] students passed.",
+    "bf": "**That group of students** we know about. Nobody passed."
+   },
+   {
+    "a": "[None of] my friends drives.",
+    "af": "**Formal or careful.** Looks at one person at a time.",
+    "b": "[None of] my friends drive.",
+    "bf": "**Normal spoken English.** Sees them as a group.",
+    "tip": "Both are correct. The plural version is more common in speech."
+   }
+  ],
+  "notice": {
+   "examples": [
+    {
+     "en": "[No] worries. I'll handle it.",
+     "th": "No worries = it's fine, don't worry"
+    },
+    {
+     "en": "There's [no] way I'm running in this heat.",
+     "th": "There's no way = I will definitely not"
+    },
+    {
+     "en": "[No] one answered the phone."
+    },
+    {
+     "en": "I wanted cake, but there was [none] left."
+    },
+    {
+     "en": "[None of] this makes sense."
+    }
+   ],
+   "form": [
+    {
+     "label": "Before a noun",
+     "pattern": "[no] + noun · [no] cars · [no] milk"
+    },
+    {
+     "label": "Instead of a noun",
+     "pattern": "There are [none]. · I have [none]."
+    },
+    {
+     "label": "A specific group",
+     "pattern": "[none of] + the / my / these + noun"
+    }
+   ],
+   "tip": "no always needs a noun after it. none is no + one melted together, so it already works as a noun. Once you see this, you won't say no of them by mistake."
+  },
+  "traps": [
+   {
+    "wrong": "I don't have no money.",
+    "right": "I [have no] money. / I [don't have any] money.",
+    "why": "Standard English uses only one negative. don't + no together is very informal speech."
+   },
+   {
+    "wrong": "No of my friends came.",
+    "right": "[None of] my friends came.",
+    "why": "Before of, use none, because no can't stand alone."
+   },
+   {
+    "wrong": "How many tickets are left? No.",
+    "right": "[None].",
+    "why": "A short answer with no noun after it needs none."
+   }
+  ],
+  "practice": [
+   {
+    "type": "choose",
+    "q": "Say there isn't a single empty chair in the meeting room.",
+    "options": [
+     "There are no empty chairs.",
+     "There are none empty chairs.",
+     "There are not empty chairs."
+    ],
+    "answer": 0,
+    "why": "Before a noun, use no."
+   },
+   {
+    "type": "choose",
+    "q": "A friend asks if there's any coffee left. Give a short answer: there's none.",
+    "options": [
+     "Sorry, there's none left.",
+     "Sorry, there's no left.",
+     "Sorry, there's any left."
+    ],
+    "answer": 0,
+    "why": "There's no noun after it, so you need none."
+   },
+   {
+    "type": "feel",
+    "en": "I have no idea.",
+    "options": [
+     "I know a little.",
+     "I really don't know at all. It's strong.",
+     "I don't want to tell you."
+    ],
+    "answer": 1,
+    "why": "no = a completely empty box."
+   },
+   {
+    "type": "feel",
+    "en": "None of the videos loaded.",
+    "options": [
+     "Some videos loaded.",
+     "The videos loaded slowly.",
+     "Not one video in that set loaded."
+    ],
+    "answer": 2,
+    "why": "none of the = zero out of a group you know."
+   },
+   {
+    "type": "choose",
+    "q": "Say that none of your teammates knew about this.",
+    "options": [
+     "No of my teammates knew.",
+     "None my teammates knew.",
+     "None of my teammates knew."
+    ],
+    "answer": 2,
+    "why": "A specific group: none of + my."
+   },
+   {
+    "type": "build",
+    "q": "Say that nobody told you.",
+    "words": [
+     "no",
+     "one",
+     "told",
+     "me"
+    ],
+    "answer": "No one told me.",
+    "why": "no one = nobody. Write it as two words."
+   },
+   {
+    "type": "build",
+    "q": "Tell someone it's no problem, they can send it tomorrow.",
+    "words": [
+     "no",
+     "problem",
+     "you",
+     "can",
+     "send",
+     "it",
+     "tomorrow"
+    ],
+    "answer": "No problem, you can send it tomorrow.",
+    "why": "no + noun makes very common phrases."
+   }
+  ]
+ },
+ {
+  "id": "s6-05",
+  "title": "Each / every",
+  "th": "each looks at one at a time; every sees the whole row at once",
+  "core": "**each and every both mean 'all of them', but the camera is different.** [each] zooms in on one item at a time, separately. [every] steps back and sees the whole group as one picture, with nobody left out.",
+  "scene": {
+   "where": "A team lead talks about tomorrow's workshop.",
+   "lines": [
+    {
+     "who": "Mai",
+     "en": "[Every] seat is taken for tomorrow.",
+     "th": "is taken = is already booked"
+    },
+    {
+     "who": "Sam",
+     "en": "Nice. Do we give [each] person a name tag?"
+    },
+    {
+     "who": "Mai",
+     "en": "Yes, and [each] table gets one laptop."
+    },
+    {
+     "who": "Sam",
+     "en": "We do this [every] month, and I still get nervous."
+    }
+   ]
+  },
+  "picture": {
+   "diagram": {
+    "type": "sets",
+    "groups": [
+     {
+      "label": "[every] seat",
+      "n": 8,
+      "pick": [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7
+      ],
+      "note": "whole row, all full",
+      "at": 0
+     },
+     {
+      "label": "[each] person",
+      "n": 4,
+      "pick": [
+       1
+      ],
+      "note": "one by one: a tag",
+      "at": 1
+     },
+     {
+      "label": "[each] table",
+      "n": 3,
+      "pick": [
+       2
+      ],
+      "note": "one laptop per table",
+      "at": 2
+     },
+     {
+      "label": "[every] month",
+      "n": 12,
+      "pick": [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10,
+       11
+      ],
+      "note": "frequency, no gaps",
+      "at": 3
+     }
+    ]
+   },
+   "steps": [
+    "[every] seat: the camera pulls back and sees all the seats in the room. Every one is full at the same time.",
+    "[each] person: the camera zooms in on one person at a time, like handing out name tags one by one.",
+    "each is good for handing out, sharing, or things that happen to each item separately.",
+    "For frequency, you almost always use [every]: every day, every week. You see the whole set with no gaps."
+   ]
+  },
+  "contrast": [
+   {
+    "a": "[Every] student got a certificate.",
+    "af": "**Looking at the whole class.** Nobody missed out.",
+    "b": "[Each] student got a certificate.",
+    "bf": "**Picture handing them out one by one.** It stresses each individual.",
+    "tip": "In many sentences both work. The difference is the camera."
+   },
+   {
+    "a": "She has a ring on [each] hand.",
+    "af": "**One ring per hand.** Looking at the two hands separately.",
+    "b": "She has a ring on [every] hand.",
+    "bf": "**Sounds wrong.** every needs a group of at least three.",
+    "tip": "With only two things, use each, not every."
+   },
+   {
+    "a": "I think of you [every] day.",
+    "af": "**Every day, no gaps.** A warm feeling.",
+    "b": "[Each] day feels longer.",
+    "bf": "**One day at a time.** Each day that passes feels longer."
+   }
+  ],
+  "notice": {
+   "examples": [
+    {
+     "en": "[Every] room has a view of the river."
+    },
+    {
+     "en": "The tickets are 300 baht [each]."
+    },
+    {
+     "en": "[Each of] the kids got a balloon."
+    },
+    {
+     "en": "I check my email [every] ten minutes."
+    },
+    {
+     "en": "[Every] single person said yes.",
+     "th": "every single = every one, with no exceptions"
+    }
+   ],
+   "form": [
+    {
+     "label": "Singular noun + singular verb",
+     "pattern": "[every] room [has] · [each] guest [gets]"
+    },
+    {
+     "label": "Only each can do this",
+     "pattern": "[each of] the… · 100 baht [each] · two [each]"
+    },
+    {
+     "label": "Frequency / time",
+     "pattern": "[every] day · [every] two weeks · [every] other day"
+    }
+   ],
+   "tip": "The meaning is 'all', but the noun after each/every is singular. The picture is touching one item at a time (every = every single one), so the verb is singular too."
+  },
+  "traps": [
+   {
+    "wrong": "Every students has a laptop.",
+    "right": "[Every student] has a laptop.",
+    "why": "In Thai, 'every student' feels plural. In English, the noun after every must be singular."
+   },
+   {
+    "wrong": "Every of them came.",
+    "right": "[Each of] them came. / [Every one of] them came.",
+    "why": "every can't be followed by of. Use each of or every one of."
+   },
+   {
+    "wrong": "Each employees get a bonus.",
+    "right": "[Each employee gets] a bonus.",
+    "why": "Both the noun and the verb are singular."
+   }
+  ],
+  "practice": [
+   {
+    "type": "choose",
+    "q": "Say that you go to the gym every second day.",
+    "options": [
+     "I go to the gym every other day.",
+     "I go to the gym each other day.",
+     "I go to the gym every other days."
+    ],
+    "answer": 0,
+    "why": "Frequency uses every, and every other day = one day yes, one day no."
+   },
+   {
+    "type": "choose",
+    "q": "Say the shirts cost 250 baht per shirt.",
+    "options": [
+     "They're 250 baht each.",
+     "They're 250 baht every.",
+     "They're each 250 bahts."
+    ],
+    "answer": 0,
+    "why": "Only each can go at the end of a sentence like this."
+   },
+   {
+    "type": "feel",
+    "en": "Each guest received a handwritten card.",
+    "options": [
+     "A big-picture view: the guests got cards.",
+     "One guest at a time: every guest got their own card.",
+     "Some guests got cards."
+    ],
+    "answer": 1,
+    "why": "each zooms in on one person at a time."
+   },
+   {
+    "type": "feel",
+    "en": "Every seat was taken.",
+    "options": [
+     "The whole room was full, nothing left.",
+     "Some seats were empty.",
+     "Checking the seats one by one."
+    ],
+    "answer": 0,
+    "why": "every = seeing the whole group at once, all of it."
+   },
+   {
+    "type": "choose",
+    "q": "Two friends are each carrying one bag.",
+    "options": [
+     "Every of them is carrying a bag.",
+     "Every of them are carrying a bag.",
+     "Each of them is carrying a bag."
+    ],
+    "answer": 2,
+    "why": "Two people + of them = each of."
+   },
+   {
+    "type": "build",
+    "q": "Say that every house on this street has a dog.",
+    "words": [
+     "every",
+     "house",
+     "on",
+     "this",
+     "street",
+     "has",
+     "a",
+     "dog"
+    ],
+    "answer": "Every house on this street has a dog.",
+    "why": "every + singular noun + has."
+   },
+   {
+    "type": "build",
+    "q": "Say each child got one ice pop.",
+    "words": [
+     "each",
+     "child",
+     "got",
+     "an",
+     "ice",
+     "pop"
+    ],
+    "answer": "Each child got an ice pop.",
+    "why": "Handing out one by one: each + singular noun."
+   }
+  ]
+ },
+ {
+  "id": "s6-06",
+  "title": "Either / neither / both",
+  "th": "A world with only two choices: both, either one, or neither",
+  "core": "**These three words are for when there are only two things.** [both] = take the two. [either] = take any one of the two. [neither] = take none of them (not + either).",
+  "scene": {
+   "where": "Two friends choosing where to have dinner.",
+   "lines": [
+    {
+     "who": "Ploy",
+     "en": "Thai or Japanese? I'm fine with [either].",
+     "th": "I'm fine with either = either one is OK for me"
+    },
+    {
+     "who": "Ken",
+     "en": "Honestly, I love [both]."
+    },
+    {
+     "who": "Ploy",
+     "en": "[Neither] place takes reservations, though."
+    },
+    {
+     "who": "Ken",
+     "en": "Then let's go early. [Both of] us are starving anyway.",
+     "th": "starving = very hungry"
+    }
+   ]
+  },
+  "picture": {
+   "diagram": {
+    "type": "sets",
+    "groups": [
+     {
+      "label": "[both]",
+      "n": 2,
+      "pick": [
+       0,
+       1
+      ],
+      "note": "take the two together",
+      "at": 0
+     },
+     {
+      "label": "[either]",
+      "n": 2,
+      "pick": [
+       1
+      ],
+      "note": "any one of the two",
+      "at": 1
+     },
+     {
+      "label": "[neither]",
+      "n": 2,
+      "ghost": [
+       0,
+       1
+      ],
+      "note": "not one of the two",
+      "at": 2
+     },
+     {
+      "label": "[either]... [or]",
+      "n": 2,
+      "pick": [
+       0
+      ],
+      "note": "must pick one of two",
+      "at": 3
+     }
+    ]
+   },
+   "steps": [
+    "There are only two restaurants on the table. [both] means picking up both of them. Use a plural verb.",
+    "[either] points to any one of the two. The picture is still one thing, so the noun is singular (either place).",
+    "[neither] is not + either: not one of the two. The sentence is already negative, so don't add not again.",
+    "To name the two things, use either A or B / neither A nor B / both A and B."
+   ]
+  },
+  "contrast": [
+   {
+    "a": "You can take [either] bus.",
+    "af": "**Either bus is fine.** Both go to the same place.",
+    "b": "You can take [both] buses.",
+    "bf": "**Take both buses**, for example to change from one to the other.",
+    "tip": "either = pick one; both = take two."
+   },
+   {
+    "a": "I don't like [either] of them.",
+    "af": "**A normal negative.** Sounds relaxed.",
+    "b": "I like [neither] of them.",
+    "bf": "**More formal and stronger.** Less common in speech."
+   },
+   {
+    "a": "Me [neither].",
+    "af": "**Agreeing with a negative.** 'Me, not either.' (I don't like it. / Me neither.)",
+    "b": "Me [too].",
+    "bf": "**Agreeing with a positive.** 'Me as well.'",
+    "tip": "Thai uses the same word for both. English makes you choose based on positive or negative."
+   }
+  ],
+  "notice": {
+   "examples": [
+    {
+     "en": "[Both] my parents are retired."
+    },
+    {
+     "en": "We can meet on [either] Tuesday [or] Thursday."
+    },
+    {
+     "en": "[Neither] answer is wrong."
+    },
+    {
+     "en": "I'm not hungry. -- I'm not [either]."
+    },
+    {
+     "en": "She speaks [both] Thai [and] Korean."
+    }
+   ],
+   "form": [
+    {
+     "label": "Both (plural verb)",
+     "pattern": "[both] + plural · [both of] us · [both] A [and] B"
+    },
+    {
+     "label": "Any one / not one (singular noun)",
+     "pattern": "[either] room · [neither] room"
+    },
+    {
+     "label": "Paired linking words",
+     "pattern": "[either] A [or] B · [neither] A [nor] B"
+    },
+    {
+     "label": "Agreeing",
+     "pattern": "So do I / Me [too] · Neither do I / Me [neither]"
+    }
+   ],
+   "tip": "neither = n + either, just like never = n + ever. The n is a built-in not, so you don't add another not."
+  },
+  "traps": [
+   {
+    "wrong": "I don't like it. -- Me too.",
+    "right": "Me [neither]. / I don't [either].",
+    "why": "Thai speakers often say too every time, because Thai uses one word for both. If the first sentence is negative, use neither/either."
+   },
+   {
+    "wrong": "Neither of them didn't come.",
+    "right": "[Neither of] them came.",
+    "why": "neither is already negative. Adding didn't makes a double negative."
+   },
+   {
+    "wrong": "Both of restaurant are good.",
+    "right": "[Both] restaurants are good. / [Both of the] restaurants are good.",
+    "why": "both takes a plural noun, and with of you need the/my/these."
+   }
+  ],
+  "practice": [
+   {
+    "type": "choose",
+    "q": "Your friend says 'I can't swim.' You can't swim either.",
+    "options": [
+     "Me too.",
+     "Me either not.",
+     "Me neither."
+    ],
+    "answer": 2,
+    "why": "Agreeing with a negative: me neither."
+   },
+   {
+    "type": "choose",
+    "q": "Say they can use either of the two cards.",
+    "options": [
+     "You can use either card.",
+     "You can use both card.",
+     "You can use neither cards."
+    ],
+    "answer": 0,
+    "why": "Any one card = either + singular noun."
+   },
+   {
+    "type": "feel",
+    "en": "Neither option works for me.",
+    "options": [
+     "Not one of the two options works.",
+     "Both options work.",
+     "Any option is fine."
+    ],
+    "answer": 0,
+    "why": "neither = not one of them."
+   },
+   {
+    "type": "feel",
+    "en": "Both of my sisters live abroad.",
+    "options": [
+     "Only one sister lives abroad.",
+     "My two sisters both live abroad.",
+     "Neither sister lives abroad."
+    ],
+    "answer": 1,
+    "why": "both = the two of them."
+   },
+   {
+    "type": "choose",
+    "q": "Say he didn't call, and he didn't text either.",
+    "options": [
+     "He either called nor texted.",
+     "He neither called or texted.",
+     "He neither called nor texted."
+    ],
+    "answer": 2,
+    "why": "The correct pair is neither ... nor."
+   },
+   {
+    "type": "build",
+    "q": "Say that the two of you work from home.",
+    "words": [
+     "both",
+     "of",
+     "us",
+     "work",
+     "from",
+     "home"
+    ],
+    "answer": "Both of us work from home.",
+    "why": "both of + us + plural verb."
+   },
+   {
+    "type": "build",
+    "q": "Say that not one of the two rooms has a window.",
+    "words": [
+     "neither",
+     "room",
+     "has",
+     "a",
+     "window"
+    ],
+    "answer": "Neither room has a window.",
+    "why": "neither + singular noun + has."
+   }
+  ]
+ },
+ {
+  "id": "s6-07",
+  "title": "Singular and plural nouns",
+  "th": "English always makes you say 'one' or 'more than one'",
+  "core": "**In Thai you can say 'there's cat' without saying how many. English forces you to choose.** Every time you use a countable noun, you add a label: one (a cat) or more than one (cat[s]). The -s label means 'more than one'.",
+  "scene": {
+   "where": "Two people talking about pets.",
+   "lines": [
+    {
+     "who": "Bee",
+     "en": "Do you have any [pets]?"
+    },
+    {
+     "who": "Max",
+     "en": "Two [cats] and a [fish]."
+    },
+    {
+     "who": "Bee",
+     "en": "My kids want a dog, but our apartment has no space."
+    },
+    {
+     "who": "Max",
+     "en": "Cats are easier. They don't care about [people]."
+    }
+   ]
+  },
+  "picture": {
+   "diagram": {
+    "type": "sets",
+    "groups": [
+     {
+      "label": "[a] cat",
+      "n": 1,
+      "pick": [
+       0
+      ],
+      "note": "one",
+      "at": 0
+     },
+     {
+      "label": "cat[s]",
+      "n": 3,
+      "pick": [
+       0,
+       1,
+       2
+      ],
+      "note": "more than one: add -s",
+      "at": 1
+     },
+     {
+      "label": "child → [children]",
+      "n": 4,
+      "pick": [
+       0,
+       1,
+       2,
+       3
+      ],
+      "note": "old word, new shape",
+      "at": 2
+     },
+     {
+      "label": "fish → fish",
+      "n": 4,
+      "pick": [
+       0,
+       1,
+       2,
+       3
+      ],
+      "note": "some don't change",
+      "at": 3
+     }
+    ]
+   },
+   "steps": [
+    "Every countable noun first has to answer: how many? If it's one, use a/an or one.",
+    "If it's more than one, add -s/-es to the end. Even if a number already tells you, you still add it (two cat[s]).",
+    "Very old, common words like child, man, woman, person change the whole word instead of adding -s.",
+    "Some words like fish, sheep, deer keep the same form. You tell the number from the words around them."
+   ]
+  },
+  "contrast": [
+   {
+    "a": "I bought [a] book.",
+    "af": "**One book.**",
+    "b": "I bought book[s].",
+    "bf": "**Several books.** No exact number.",
+    "tip": "'I bought book.' on its own doesn't exist in English."
+   },
+   {
+    "a": "My friend lives in Phuket.",
+    "af": "**One friend** lives in Phuket.",
+    "b": "My friend[s] live in Phuket.",
+    "bf": "**Several friends.**",
+    "tip": "The -s on the noun and the -s on the verb swap places: friend lives / friends live."
+   },
+   {
+    "a": "two [people]",
+    "af": "**The normal plural** of person.",
+    "b": "two persons",
+    "bf": "**Sounds legal or like a sign.** In real life, use people."
+   }
+  ],
+  "notice": {
+   "examples": [
+    {
+     "en": "I have three meeting[s] today."
+    },
+    {
+     "en": "The [children] are asleep."
+    },
+    {
+     "en": "We need two more [boxes]."
+    },
+    {
+     "en": "Many [women] in my team are engineers."
+    },
+    {
+     "en": "These jeans [are] too tight."
+    }
+   ],
+   "form": [
+    {
+     "label": "Regular",
+     "pattern": "car → car[s] · phone → phone[s]"
+    },
+    {
+     "label": "Ends in s, sh, ch, x sound",
+     "pattern": "box → box[es] · watch → watch[es]"
+    },
+    {
+     "label": "Consonant + y",
+     "pattern": "city → cit[ies] · party → part[ies]"
+    },
+    {
+     "label": "Whole word changes / no change",
+     "pattern": "man → [men] · tooth → [teeth] · fish → fish"
+    }
+   ],
+   "tip": "Things that always have two legs or two sides, like jeans, glasses, and scissors, are always plural. The picture is two pieces joined together. To count them, use a pair of."
+  },
+  "traps": [
+   {
+    "wrong": "I have two brother.",
+    "right": "I have two brother[s].",
+    "why": "In Thai, the noun doesn't change after a number, so Thai speakers forget the -s. Even with a number, you must add it."
+   },
+   {
+    "wrong": "There are many peoples here.",
+    "right": "There are a lot of [people] here.",
+    "why": "people is already plural. (peoples means nations or ethnic groups.)"
+   },
+   {
+    "wrong": "One of my friend is a pilot.",
+    "right": "One of my friend[s] is a pilot.",
+    "why": "one of = one from a group, and the group must be plural."
+   }
+  ],
+  "practice": [
+   {
+    "type": "choose",
+    "q": "Say that you have three kids.",
+    "options": [
+     "I have three child.",
+     "I have three childs.",
+     "I have three children."
+    ],
+    "answer": 2,
+    "why": "child changes completely to children."
+   },
+   {
+    "type": "choose",
+    "q": "Say that one of your coworkers is Japanese.",
+    "options": [
+     "One of my coworkers is Japanese.",
+     "One of my coworker is Japanese.",
+     "One of my coworkers are Japanese."
+    ],
+    "answer": 0,
+    "why": "one of + plural noun, but the verb follows one, so it's is."
+   },
+   {
+    "type": "feel",
+    "en": "I'm meeting a friend tonight.",
+    "options": [
+     "Meeting one friend.",
+     "Meeting several friends.",
+     "We don't know how many."
+    ],
+    "answer": 0,
+    "why": "a friend = clearly one person."
+   },
+   {
+    "type": "feel",
+    "en": "My glasses are on the table.",
+    "options": [
+     "Several pairs of glasses.",
+     "Several drinking glasses.",
+     "One pair of glasses, but English sees it as a pair."
+    ],
+    "answer": 2,
+    "why": "Things with two sides are always plural."
+   },
+   {
+    "type": "choose",
+    "q": "Say that many big cities in Asia have bad traffic.",
+    "options": [
+     "Many big cities in Asia have bad traffic.",
+     "Many big city in Asia have bad traffic.",
+     "Many big citys in Asia have bad traffic."
+    ],
+    "answer": 0,
+    "why": "city → cities, and many takes a plural noun."
+   },
+   {
+    "type": "build",
+    "q": "Say that two of your teeth hurt.",
+    "words": [
+     "two",
+     "of",
+     "my",
+     "teeth",
+     "hurt"
+    ],
+    "answer": "Two of my teeth hurt.",
+    "why": "tooth → teeth."
+   },
+   {
+    "type": "build",
+    "q": "Say that you bought five boxes.",
+    "words": [
+     "I",
+     "bought",
+     "five",
+     "boxes"
+    ],
+    "answer": "I bought five boxes.",
+    "why": "box ends in x, so add -es."
+   }
+  ]
+ },
+ {
+  "id": "s6-08",
+  "title": "Countable and uncountable nouns",
+  "th": "Do you see separate pieces you can count, or one smooth mass?",
+  "core": "**Countable or not doesn't depend on the thing itself. It depends on how English 'sees' it.** If you see edges and separate pieces = countable (a coin, coins). If you see one mass with no edges = uncountable (money, water, advice).",
+  "scene": {
+   "where": "Two people talking in the kitchen before cooking.",
+   "lines": [
+    {
+     "who": "Joy",
+     "en": "How much [rice] do we have?"
+    },
+    {
+     "who": "Ton",
+     "en": "Not much. But we have [a few] potatoes."
+    },
+    {
+     "who": "Joy",
+     "en": "Can you give me [some] advice? I've never cooked curry."
+    },
+    {
+     "who": "Ton",
+     "en": "Just add two [cups of] water and lots of patience."
+    }
+   ]
+  },
+  "picture": {
+   "diagram": {
+    "type": "sets",
+    "groups": [
+     {
+      "label": "potato[es]",
+      "n": 5,
+      "pick": [
+       0,
+       2,
+       4
+      ],
+      "note": "clear edges: countable",
+      "at": 0
+     },
+     {
+      "label": "rice",
+      "fluid": true,
+      "note": "grains too small: mass",
+      "at": 1
+     },
+     {
+      "label": "advice",
+      "fluid": true,
+      "note": "abstract: also a mass",
+      "at": 2
+     },
+     {
+      "label": "two [cups of] water",
+      "n": 2,
+      "pick": [
+       0,
+       1
+      ],
+      "note": "container to count",
+      "at": 3
+     }
+    ]
+   },
+   "steps": [
+    "Each potato has clear edges and you can pick them up one by one, so they're countable: a potato, three potatoes.",
+    "Rice is made of grains too, but they're so small that we see one pile. So in English it's uncountable: no a rice, no rices.",
+    "advice, information, and news are masses of knowledge with no edges. This is where Thai speakers slip up most often.",
+    "To count a mass, put it in a 'container' you can count: a cup of, a piece of, a bottle of."
+   ]
+  },
+  "contrast": [
+   {
+    "a": "I'd like [a] coffee.",
+    "af": "**One cup of coffee.** Seen as a piece (ordering in a cafe).",
+    "b": "I'd like [some] coffee.",
+    "bf": "**Some coffee (an amount).** Seen as a mass.",
+    "tip": "Many words can switch, depending on whether you see a piece or a mass."
+   },
+   {
+    "a": "There's [a] hair in my soup.",
+    "af": "**One single hair.** It has edges, so it's countable.",
+    "b": "She has long [hair].",
+    "bf": "**All the hair on her head.** A mass, uncountable."
+   },
+   {
+    "a": "We need [more chairs].",
+    "af": "**Chairs**: separate pieces.",
+    "b": "We need [more furniture].",
+    "bf": "**Furniture** is a category name, seen as a mass.",
+    "tip": "Category words (furniture, luggage, equipment) are uncountable. The things inside the category are countable."
+   }
+  ],
+  "notice": {
+   "examples": [
+    {
+     "en": "Can I ask for [some] help?"
+    },
+    {
+     "en": "That's [a piece of] good news."
+    },
+    {
+     "en": "How [much] luggage do you have?"
+    },
+    {
+     "en": "How [many] bags do you have?"
+    },
+    {
+     "en": "I don't have [much] time today."
+    }
+   ],
+   "form": [
+    {
+     "label": "Countable (pieces)",
+     "pattern": "[a] bag · two bag[s] · [many] bags · [a few] bags"
+    },
+    {
+     "label": "Uncountable (mass)",
+     "pattern": "luggage · [much] luggage · [a little] luggage"
+    },
+    {
+     "label": "Count a mass with a container",
+     "pattern": "[a piece of] advice · [a bottle of] water · [a slice of] bread"
+    }
+   ],
+   "tip": "Uncountable nouns always take a singular verb (The information is...). One mass is still one mass, no matter how big it is."
+  },
+  "traps": [
+   {
+    "wrong": "Can you give me some advices?",
+    "right": "Can you give me some [advice]?",
+    "why": "advice is a mass, so never add s. To count it, use a piece of advice."
+   },
+   {
+    "wrong": "I have many homeworks.",
+    "right": "I have [a lot of homework].",
+    "why": "homework is uncountable. Use a lot of or much instead of many."
+   },
+   {
+    "wrong": "The informations are wrong.",
+    "right": "The [information is] wrong.",
+    "why": "information is a mass with no plural, so the verb is singular."
+   }
+  ],
+  "practice": [
+   {
+    "type": "choose",
+    "q": "Ask how many bags someone has.",
+    "options": [
+     "How many luggages do you have?",
+     "How many bags do you have?",
+     "How much bags do you have?"
+    ],
+    "answer": 1,
+    "why": "bag is countable, so use many. luggage is uncountable."
+   },
+   {
+    "type": "choose",
+    "q": "Ask for more information about the course.",
+    "options": [
+     "Could I get more information about the course?",
+     "Could I get more informations about the course?",
+     "Could I get an information about the course?"
+    ],
+    "answer": 0,
+    "why": "information is uncountable: no s, no an."
+   },
+   {
+    "type": "feel",
+    "en": "There's a hair on your shirt.",
+    "options": [
+     "One single hair on the shirt.",
+     "All the hair on someone's head.",
+     "A nice hairstyle."
+    ],
+    "answer": 0,
+    "why": "a hair = one piece with edges."
+   },
+   {
+    "type": "feel",
+    "en": "Two coffees, please.",
+    "options": [
+     "Two cups of coffee (seen as pieces).",
+     "Two kinds of coffee.",
+     "Wrong, because coffee is uncountable."
+    ],
+    "answer": 0,
+    "why": "In a cafe, one cup of coffee is seen as one piece."
+   },
+   {
+    "type": "choose",
+    "q": "Say that you don't have much money.",
+    "options": [
+     "I don't have many money.",
+     "I don't have much moneys.",
+     "I don't have much money."
+    ],
+    "answer": 2,
+    "why": "money is uncountable, so use much."
+   },
+   {
+    "type": "build",
+    "q": "Offer to give someone one piece of advice.",
+    "words": [
+     "let",
+     "me",
+     "give",
+     "you",
+     "a",
+     "piece",
+     "of",
+     "advice"
+    ],
+    "answer": "Let me give you a piece of advice.",
+    "why": "Count advice with a piece of."
+   },
+   {
+    "type": "build",
+    "q": "Say this furniture is really expensive.",
+    "words": [
+     "this",
+     "furniture",
+     "is",
+     "really",
+     "expensive"
+    ],
+    "answer": "This furniture is really expensive.",
+    "why": "furniture is a mass, so use this + is."
+   }
+  ]
+ },
+ {
+  "id": "s6-09",
+  "title": "Subject-verb agreement",
+  "th": "The verb looks for the 'head' of the subject and follows it",
+  "core": "**The verb listens only to the 'head' of the subject, not the words hanging after it.** However long the subject is, find the one main noun. Singular head = singular verb. Plural head = plural verb.",
+  "scene": {
+   "where": "A team getting ready for a presentation.",
+   "lines": [
+    {
+     "who": "Nina",
+     "en": "The list of tasks [is] getting longer."
+    },
+    {
+     "who": "Ray",
+     "en": "Everyone on the team [has] too much to do."
+    },
+    {
+     "who": "Nina",
+     "en": "The slides for the client [are] almost done, though."
+    },
+    {
+     "who": "Ray",
+     "en": "Good. Two hours [is] all we have left."
+    }
+   ]
+  },
+  "picture": {
+   "diagram": {
+    "type": "morph",
+    "rows": [
+     {
+      "s": "The list *is long .",
+      "note": "head: list (singular)"
+     },
+     {
+      "s": "The list of_tasks *is long .",
+      "note": "add-on: no change"
+     },
+     {
+      "s": "The tasks *are long .",
+      "note": "plural head: are"
+     },
+     {
+      "s": "Everyone *is here .",
+      "note": "every-: one at a time"
+     },
+     {
+      "s": "Two_hours *is enough .",
+      "note": "one amount: singular"
+     }
+    ]
+   },
+   "steps": [
+    "In the short sentence, the head is list, one list, so the verb is [is].",
+    "Add of tasks. The word tasks now sits right next to the verb, but it's just hanging on. The head is still list, so the verb stays [is].",
+    "Only when the head really changes to tasks does the verb change to [are].",
+    "everyone, somebody, nothing seem like many people, but English sees them one at a time, so they're singular.",
+    "Time, money, and distance are singular when you see them as one amount: Two hours [is] enough, 500 baht [is] a lot."
+   ]
+  },
+  "contrast": [
+   {
+    "a": "The box of donuts [is] on the table.",
+    "af": "**One box.** The head is box.",
+    "b": "The donuts in the box [are] gone.",
+    "bf": "**The donuts.** The head is donuts."
+   },
+   {
+    "a": "My team [is] amazing.",
+    "af": "**The team as one unit** (US style).",
+    "b": "My team [are] all working from home.",
+    "bf": "**The team as many members** (common in UK English).",
+    "tip": "American English mainly uses team/family/company + is."
+   },
+   {
+    "a": "Ten kilometers [is] a long run.",
+    "af": "**The distance as one amount.**",
+    "b": "Ten runners [are] waiting.",
+    "bf": "**Ten runners**, as separate people."
+   }
+  ],
+  "notice": {
+   "examples": [
+    {
+     "en": "One of my friends [works] at Google."
+    },
+    {
+     "en": "The quality of these photos [is] amazing."
+    },
+    {
+     "en": "Nobody [knows] the password."
+    },
+    {
+     "en": "The news [is] all over social media.",
+     "th": "all over social media = everywhere on social media"
+    },
+    {
+     "en": "My parents and my sister [are] coming."
+    }
+   ],
+   "form": [
+    {
+     "label": "Find the head of the subject",
+     "pattern": "The [color] of the walls [is] nice."
+    },
+    {
+     "label": "A and B = two things",
+     "pattern": "Tom and Amy [are]…"
+    },
+    {
+     "label": "every- / some- / no- / any- + one/body/thing",
+     "pattern": "Everyone [is] · Nothing [works]"
+    },
+    {
+     "label": "one of + plural",
+     "pattern": "One of the rooms [has] a view."
+    }
+   ],
+   "tip": "Shortcut: cross out the phrase with of… / in… / with…. If what's left is still a full sentence, the word left next to the verb is the head."
+  },
+  "traps": [
+   {
+    "wrong": "The price of the tickets are high.",
+    "right": "The price of the tickets [is] high.",
+    "why": "Your ear hears tickets next to the verb and picks are. But the head is price."
+   },
+   {
+    "wrong": "Everyone have a laptop.",
+    "right": "Everyone [has] a laptop.",
+    "why": "everyone means all the people, but in grammar it's singular."
+   },
+   {
+    "wrong": "One of my colleague are sick.",
+    "right": "One of my colleague[s is] sick.",
+    "why": "The group is plural, but the head is one, so the verb is singular."
+   }
+  ],
+  "practice": [
+   {
+    "type": "choose",
+    "q": "Say the button on the remote is broken (there's one button).",
+    "options": [
+     "The button on the remotes are broken.",
+     "The button on the remote are broken.",
+     "The button on the remote is broken."
+    ],
+    "answer": 2,
+    "why": "The head is button, which is singular."
+   },
+   {
+    "type": "choose",
+    "q": "Say that everyone in the office likes the new boss.",
+    "options": [
+     "Everyone in the office likes the new boss.",
+     "Everyone in the office like the new boss.",
+     "Everyone in the office are liking the new boss."
+    ],
+    "answer": 0,
+    "why": "everyone + singular verb."
+   },
+   {
+    "type": "feel",
+    "en": "Three days is not enough for Japan.",
+    "options": [
+     "Three days seen as one block of time.",
+     "The sentence is grammatically wrong.",
+     "Talking about three separate days."
+    ],
+    "answer": 0,
+    "why": "An amount of time seen as one block takes a singular verb."
+   },
+   {
+    "type": "feel",
+    "en": "The keys to my car are missing.",
+    "options": [
+     "The head is keys: several keys are missing.",
+     "The head is car.",
+     "The car is missing."
+    ],
+    "answer": 0,
+    "why": "keys is the head, so the verb is are."
+   },
+   {
+    "type": "choose",
+    "q": "Say that the information in this report is outdated.",
+    "options": [
+     "The data in this report are old-fashioned.",
+     "The informations in this report is outdated.",
+     "The information in this report is outdated."
+    ],
+    "answer": 2,
+    "why": "information is a mass, so use is."
+   },
+   {
+    "type": "build",
+    "q": "Say that one of the rooms has a bathtub.",
+    "words": [
+     "one",
+     "of",
+     "the",
+     "rooms",
+     "has",
+     "a",
+     "bathtub"
+    ],
+    "answer": "One of the rooms has a bathtub.",
+    "why": "The head is one, so use has."
+   },
+   {
+    "type": "build",
+    "q": "Say that nobody knows the answer.",
+    "words": [
+     "nobody",
+     "knows",
+     "the",
+     "answer"
+    ],
+    "answer": "Nobody knows the answer.",
+    "why": "nobody is singular, so the verb gets -s."
+   }
+  ]
+ },
+ {
+  "id": "s6-10",
+  "title": "Abstract and concrete nouns",
+  "th": "Things you can touch vs. ideas you can't, and words that can be both",
+  "core": "**Concrete nouns (things you can touch) are usually pieces. Abstract nouns (ideas, feelings) are usually masses.** But many abstract nouns can turn into pieces: as a mass = the general idea; as a piece = one time, one event, one specific thing.",
+  "scene": {
+   "where": "Two people chatting after work.",
+   "lines": [
+    {
+     "who": "Pim",
+     "en": "I don't have [time] for the gym anymore."
+    },
+    {
+     "who": "Ben",
+     "en": "I've tried to start running [many times]."
+    },
+    {
+     "who": "Pim",
+     "en": "[Success] takes discipline, I guess."
+    },
+    {
+     "who": "Ben",
+     "en": "Sure, but small [successes] keep me going.",
+     "th": "keep me going = help me continue"
+    }
+   ]
+  },
+  "picture": {
+   "diagram": {
+    "type": "sets",
+    "groups": [
+     {
+      "label": "shoes",
+      "n": 4,
+      "pick": [
+       0,
+       1,
+       2,
+       3
+      ],
+      "note": "concrete: count pieces",
+      "at": 0
+     },
+     {
+      "label": "time",
+      "fluid": true,
+      "note": "time in general: mass",
+      "at": 1
+     },
+     {
+      "label": "three time[s]",
+      "n": 3,
+      "pick": [
+       0,
+       1,
+       2
+      ],
+      "note": "occasions: pieces",
+      "at": 2
+     },
+     {
+      "label": "success → [a] success",
+      "n": 1,
+      "pick": [
+       0
+      ],
+      "ring": true,
+      "note": "one specific win",
+      "at": 3
+     }
+    ]
+   },
+   "steps": [
+    "Things you can touch have clear edges, so you count them as pieces as usual.",
+    "Ideas like time, love, and knowledge are masses with no edges, so there's no a and no -s.",
+    "But when you cut time into 'occasions', each occasion has edges, and you can count it right away.",
+    "success in general is a mass. But a success is one project or event that went well. The picture changes from a mass to a piece."
+   ]
+  },
+  "contrast": [
+   {
+    "a": "I don't have [time].",
+    "af": "**Time in general.** A mass.",
+    "b": "I've been there three [times].",
+    "bf": "**Occasions.** Counted as pieces."
+   },
+   {
+    "a": "[Experience] matters in this job.",
+    "af": "**Experience you build up over time.** A mass.",
+    "b": "That trip was [an experience].",
+    "bf": "**One memorable event.** A piece."
+   },
+   {
+    "a": "She has [a lot of] talent.",
+    "af": "**Talent in general.**",
+    "b": "She has many [talents].",
+    "bf": "**Many different abilities**, one by one."
+   }
+  ],
+  "notice": {
+   "examples": [
+    {
+     "en": "[Knowledge] is power."
+    },
+    {
+     "en": "I had [a] strange [thought] last night."
+    },
+    {
+     "en": "We need people with [skill] and patience."
+    },
+    {
+     "en": "Cooking is one of my favorite [skills]."
+    },
+    {
+     "en": "Thai [culture] is very food-centered.",
+     "th": "food-centered = food is the main focus"
+    }
+   ],
+   "form": [
+    {
+     "label": "General idea (mass)",
+     "pattern": "time · success · experience · thought"
+    },
+    {
+     "label": "One event / time / kind (piece)",
+     "pattern": "[a] time · [a] success · [an] experience · thought[s]"
+    },
+    {
+     "label": "Abstract nouns that are always a mass",
+     "pattern": "advice · knowledge · happiness · fun"
+    }
+   ],
+   "tip": "Ask yourself: am I talking about 'the thing in general' or 'one time / one kind'? If it's general, no a. If you can split it into separate ones, then you can count it."
+  },
+  "traps": [
+   {
+    "wrong": "Have a good fun.",
+    "right": "Have [fun]. / Have a good [time].",
+    "why": "fun is always a mass. a good time works because it means one period of time."
+   },
+   {
+    "wrong": "He has a lot of knowledges.",
+    "right": "He has a lot of [knowledge].",
+    "why": "knowledge has no plural form."
+   },
+   {
+    "wrong": "I have experience in Japan last year.",
+    "right": "I had [an] amazing [experience] in Japan last year.",
+    "why": "Something that happened once is a piece, so it needs an."
+   }
+  ],
+  "practice": [
+   {
+    "type": "choose",
+    "q": "Say you've been to Korea twice.",
+    "options": [
+     "I've been to Korea two time.",
+     "I've been to Korea twice times.",
+     "I've been to Korea two times."
+    ],
+    "answer": 2,
+    "why": "Occasions are pieces, so they're countable (or just say twice)."
+   },
+   {
+    "type": "choose",
+    "q": "Wish a friend a good time before they go to a party.",
+    "options": [
+     "Have fun.",
+     "Have a fun.",
+     "Have funs."
+    ],
+    "answer": 0,
+    "why": "fun is a mass, so no a."
+   },
+   {
+    "type": "feel",
+    "en": "The launch was a huge success.",
+    "options": [
+     "Success in general.",
+     "That launch was one event that went really well.",
+     "The sentence is wrong."
+    ],
+    "answer": 1,
+    "why": "a success = one event that went well."
+   },
+   {
+    "type": "feel",
+    "en": "She has experience in sales.",
+    "options": [
+     "She has built up experience in sales over time.",
+     "She had one memorable event.",
+     "She sold something once."
+    ],
+    "answer": 0,
+    "why": "No a = experience as a mass, built up over time."
+   },
+   {
+    "type": "choose",
+    "q": "Say you got several good ideas from the meeting.",
+    "options": [
+     "We got a lot of good thought.",
+     "We got a good thoughts.",
+     "We got some good thoughts."
+    ],
+    "answer": 2,
+    "why": "Each idea is a piece, so it's countable."
+   },
+   {
+    "type": "build",
+    "q": "Say that happiness is more important than money.",
+    "words": [
+     "happiness",
+     "is",
+     "more",
+     "important",
+     "than",
+     "money"
+    ],
+    "answer": "Happiness is more important than money.",
+    "why": "A general idea, so no article."
+   },
+   {
+    "type": "build",
+    "q": "Say you had a great time together.",
+    "words": [
+     "we",
+     "had",
+     "a",
+     "great",
+     "time",
+     "together"
+    ],
+    "answer": "We had a great time together.",
+    "why": "a time = one period of time, a piece."
+   }
+  ]
+ },
+ {
+  "id": "s6-11",
+  "title": "Compound nouns",
+  "th": "Stack nouns together: the front ones describe, the last one is the real thing",
+  "core": "**In a compound noun, the last word is the real thing. The words in front are labels that tell you what kind.** a [coffee] cup is a cup (the coffee kind). a cup of coffee is coffee. This is the opposite of Thai, where the real thing comes first.",
+  "scene": {
+   "where": "Two friends walking around a mall.",
+   "lines": [
+    {
+     "who": "Gus",
+     "en": "I need a new [phone case]."
+    },
+    {
+     "who": "Lin",
+     "en": "There's a shop next to the [bus stop]."
+    },
+    {
+     "who": "Gus",
+     "en": "Cool. Then let's grab some [ice cream].",
+     "th": "grab = quickly get"
+    },
+    {
+     "who": "Lin",
+     "en": "Sure, after the [shoe store]. My [running shoes] are falling apart.",
+     "th": "falling apart = breaking into pieces"
+    }
+   ]
+  },
+  "picture": {
+   "diagram": {
+    "type": "morph",
+    "rows": [
+     {
+      "s": "a case for a phone",
+      "note": "long way: thing = case"
+     },
+     {
+      "s": "a *phone case",
+      "note": "label moves to front"
+     },
+     {
+      "s": "two *phone cases",
+      "note": "-s on the last word"
+     },
+     {
+      "s": "two *phone_case covers",
+      "note": "stacked: last = thing"
+     }
+    ]
+   },
+   "steps": [
+    "Start with the long version: the thing is a case, and it's made for a phone.",
+    "English moves phone to the front as a label, so it becomes phone case. The front word works like an adjective.",
+    "When there's more than one, add -s to the real thing at the end. The label in front stays singular.",
+    "You can stack several layers. Read from the back: the last word is the thing, and the words before it are details."
+   ]
+  },
+  "contrast": [
+   {
+    "a": "a [coffee] cup",
+    "af": "**A cup** made for coffee. It might be empty.",
+    "b": "a cup [of] coffee",
+    "bf": "**Coffee**, one cup of it. There's coffee inside.",
+    "tip": "In a compound, the real thing is at the end. With a cup of, the real thing comes after of."
+   },
+   {
+    "a": "a [dog] house",
+    "af": "**A house for a dog.** It's a house.",
+    "b": "a house dog",
+    "bf": "**A dog that lives indoors.** It's a dog."
+   },
+   {
+    "a": "a [ten-minute] walk",
+    "af": "**A label in front.** No -s, and use a hyphen.",
+    "b": "a walk of ten minutes",
+    "bf": "**Correct but stiff.** Not common in speech."
+   }
+  ],
+  "notice": {
+   "examples": [
+    {
+     "en": "Where's the nearest [train station]?"
+    },
+    {
+     "en": "I left my [car keys] at home."
+    },
+    {
+     "en": "We have a [team meeting] at ten."
+    },
+    {
+     "en": "My [sister-in-law] is a nurse.",
+     "th": "sister-in-law = your brother's wife or your spouse's sister"
+    },
+    {
+     "en": "It's a [five-star] hotel."
+    }
+   ],
+   "form": [
+    {
+     "label": "Label + real thing",
+     "pattern": "[bus] stop · [toothbrush] · [check-in]"
+    },
+    {
+     "label": "Plural on the last word",
+     "pattern": "bus stop[s] · birthday part[ies]"
+    },
+    {
+     "label": "Number + unit as a label",
+     "pattern": "a [two-hour] meeting (not two-hours)"
+    }
+   ],
+   "tip": "The label in front works like an adjective, and English adjectives have no plural. So the label stays singular even when the meaning is plural (a shoe store sells many pairs of shoes)."
+  },
+  "traps": [
+   {
+    "wrong": "a three-days trip",
+    "right": "a [three-day] trip",
+    "why": "A number + unit used as a label before a noun takes no -s."
+   },
+   {
+    "wrong": "I'll have a cup coffee.",
+    "right": "I'll have a [cup of] coffee.",
+    "why": "You mean the coffee itself, so you need of."
+   },
+   {
+    "wrong": "We stopped at many bus stop.",
+    "right": "We stopped at many bus stop[s].",
+    "why": "The plural -s goes on the last word."
+   }
+  ],
+  "practice": [
+   {
+    "type": "choose",
+    "q": "Say it's a drive that takes two hours.",
+    "options": [
+     "It's a two-hour drive.",
+     "It's a two-hours drive.",
+     "It's a drive two-hour."
+    ],
+    "answer": 0,
+    "why": "A label before a noun takes no -s."
+   },
+   {
+    "type": "choose",
+    "q": "Ask if someone has a tool for opening bottles.",
+    "options": [
+     "Do you have a bottle opener?",
+     "Do you have an opener bottle?",
+     "Do you have a bottles opener?"
+    ],
+    "answer": 0,
+    "why": "The real thing is opener, at the end."
+   },
+   {
+    "type": "feel",
+    "en": "Can you pass me that wine glass?",
+    "options": [
+     "A glass made for wine (maybe empty).",
+     "One glass of wine.",
+     "A bottle of wine."
+    ],
+    "answer": 0,
+    "why": "The real thing is glass. a glass of wine means the wine itself."
+   },
+   {
+    "type": "feel",
+    "en": "She works at a pet food company.",
+    "options": [
+     "A food company that keeps pets.",
+     "A company that makes food for pets.",
+     "The company's food."
+    ],
+    "answer": 1,
+    "why": "Read from the end: a company that makes pet food."
+   },
+   {
+    "type": "choose",
+    "q": "Say you were invited to three birthday parties.",
+    "options": [
+     "I got invited to three birthdays parties.",
+     "I got invited to three birthday partys.",
+     "I got invited to three birthday parties."
+    ],
+    "answer": 2,
+    "why": "The plural goes on the last word, and party → parties."
+   },
+   {
+    "type": "build",
+    "q": "Say you left your toothbrush at the hotel.",
+    "words": [
+     "I",
+     "left",
+     "my",
+     "toothbrush",
+     "at",
+     "the",
+     "hotel"
+    ],
+    "answer": "I left my toothbrush at the hotel.",
+    "why": "toothbrush is a compound written as one word."
+   },
+   {
+    "type": "build",
+    "q": "Say you have a team meeting every Monday.",
+    "words": [
+     "we",
+     "have",
+     "a",
+     "team",
+     "meeting",
+     "every",
+     "Monday"
+    ],
+    "answer": "We have a team meeting every Monday.",
+    "why": "team is the label, and meeting is the real thing."
+   }
+  ]
+ },
+ {
+  "id": "s6-12",
+  "title": "Numbers",
+  "th": "Counting how many (one, two) vs. saying which place (first, second)",
+  "core": "**Numbers have two jobs: counting (cardinal: one, two, three) and showing a position in a line (ordinal: first, second, third).** Dates, floors, rankings, and the bottom part of a fraction all show a position, so they use ordinals.",
+  "scene": {
+   "where": "Making plans with a friend on the phone.",
+   "lines": [
+    {
+     "who": "Ja",
+     "en": "The party's on May [twenty-first], right?"
+    },
+    {
+     "who": "Mike",
+     "en": "Yep. [Seventh] floor, room [seven-oh-two].",
+     "th": "seven-oh-two = 702 (oh = zero)"
+    },
+    {
+     "who": "Ja",
+     "en": "How many people are coming?"
+    },
+    {
+     "who": "Mike",
+     "en": "About [thirty]. Oh, and the rent split is [two-thirds] for me.",
+     "th": "rent split = how the rent is shared"
+    }
+   ]
+  },
+  "picture": {
+   "diagram": {
+    "type": "cards",
+    "items": [
+     {
+      "h": "[thirty] people",
+      "p": "Cardinal: answers 'how many?' It counts.",
+      "at": 0
+     },
+     {
+      "h": "the [seventh] floor",
+      "p": "Ordinal: answers 'which one in the line?' It shows position.",
+      "at": 1
+     },
+     {
+      "h": "May [21st]",
+      "p": "A date is day number 21 of the month. Write the number, say twenty-first.",
+      "at": 2
+     },
+     {
+      "h": "[two-thirds] · 3.[5]",
+      "p": "Fractions: the top counts, the bottom is an ordinal. Decimals: read each digit after point.",
+      "at": 3
+     }
+    ]
+   },
+   "steps": [
+    "If the question is 'how many?', answer with a counting number: one, two, thirty.",
+    "If the question is 'which place?', like floors, rankings, or 'the nth time', use first, second, seventh.",
+    "A date is the position of the day in the month. Americans write May 21 but say May twenty-first.",
+    "The fraction 2/3 means 'two pieces, each one a third'. So the top is a counting number and the bottom is an ordinal, with -s if the top is more than one."
+   ]
+  },
+  "contrast": [
+   {
+    "a": "I live on the [third] floor.",
+    "af": "**Position.** Floor number three.",
+    "b": "The building has [three] floors.",
+    "bf": "**Amount.** There are three floors."
+   },
+   {
+    "a": "[thirteen]",
+    "af": "**13.** Stress the end: thir-TEEN.",
+    "b": "[thirty]",
+    "bf": "**30.** Stress the start: THIR-ty.",
+    "tip": "People mishear these all the time with prices. Stress the right syllable clearly."
+   },
+   {
+    "a": "two [hundred] people",
+    "af": "**An exact number.** hundred takes no -s.",
+    "b": "[hundreds of] people",
+    "bf": "**A large, unspecified number.** Add -s + of."
+   }
+  ],
+  "notice": {
+   "examples": [
+    {
+     "en": "It costs [two thousand] baht."
+    },
+    {
+     "en": "This is my [second] time in Seoul."
+    },
+    {
+     "en": "My birthday is on June [3rd]."
+    },
+    {
+     "en": "About [a quarter] of the team is remote.",
+     "th": "remote = works from home or another place"
+    },
+    {
+     "en": "Inflation hit [3.2] percent.",
+     "th": "say: three point two"
+    }
+   ],
+   "form": [
+    {
+     "label": "Counting",
+     "pattern": "one · twenty-five · [a hundred] · two [thousand]"
+    },
+    {
+     "label": "Position",
+     "pattern": "fir[st] · seco[nd] · thi[rd] · four[th] · twenty-fir[st]"
+    },
+    {
+     "label": "Fractions / decimals / %",
+     "pattern": "[a half] · [two-thirds] · 0.75 = point seven five · 20 [percent]"
+    }
+   ],
+   "tip": "Most ordinals just add -th. The exceptions are the three oldest ones (first, second, third), and every number ending in 1, 2, 3 follows them (21st, 32nd, 43rd), except 11th, 12th, and 13th."
+  },
+  "traps": [
+   {
+    "wrong": "three thousands baht",
+    "right": "three [thousand] baht",
+    "why": "After an exact number, hundred/thousand/million take no -s."
+   },
+   {
+    "wrong": "My birthday is on May five.",
+    "right": "My birthday is on May [fifth].",
+    "why": "Dates are read as ordinals."
+   },
+   {
+    "wrong": "two-third of the money",
+    "right": "[two-thirds] of the money",
+    "why": "When the top is more than one, the bottom takes -s."
+   }
+  ],
+  "practice": [
+   {
+    "type": "choose",
+    "q": "Say your room is on floor number 12.",
+    "options": [
+     "My room is on the twelfth floor.",
+     "My room is on the twelve floor.",
+     "My room is on twelve floors."
+    ],
+    "answer": 0,
+    "why": "A floor is a position, so use an ordinal."
+   },
+   {
+    "type": "choose",
+    "q": "Say the price is 5,000 baht.",
+    "options": [
+     "It's five thousand baht.",
+     "It's five thousands baht.",
+     "It's five thousand bahts."
+    ],
+    "answer": 0,
+    "why": "thousand after a number takes no -s."
+   },
+   {
+    "type": "feel",
+    "en": "Hundreds of people showed up.",
+    "options": [
+     "Exactly one hundred people.",
+     "A lot of people, several hundred, no exact number.",
+     "Fewer than a hundred people."
+    ],
+    "answer": 1,
+    "why": "hundreds of = a lot, not exact."
+   },
+   {
+    "type": "feel",
+    "en": "This is my third coffee today.",
+    "options": [
+     "I have three coffees today.",
+     "Three kinds of coffee.",
+     "This cup is number three today."
+    ],
+    "answer": 2,
+    "why": "third = a position in order."
+   },
+   {
+    "type": "choose",
+    "q": "Say that three out of four staff members like the new policy.",
+    "options": [
+     "Three-fourth of the staff like it.",
+     "Three-four of the staff like it.",
+     "Three-quarters of the staff like it."
+    ],
+    "answer": 2,
+    "why": "The top is more than one, so the bottom takes -s (three-quarters / three-fourths)."
+   },
+   {
+    "type": "build",
+    "q": "Say this is the first time you've been here.",
+    "words": [
+     "this",
+     "is",
+     "my",
+     "first",
+     "time",
+     "here"
+    ],
+    "answer": "This is my first time here.",
+    "why": "'The nth time' uses an ordinal."
+   },
+   {
+    "type": "build",
+    "q": "Say the meeting is on March 22.",
+    "words": [
+     "the",
+     "meeting",
+     "is",
+     "on",
+     "March",
+     "22nd"
+    ],
+    "answer": "The meeting is on March 22nd.",
+    "why": "Dates use ordinals (say twenty-second)."
+   }
+  ]
+ },
+ {
+  "id": "s6-13",
+  "title": "Quantity",
+  "th": "A quantity gauge: from nothing at all to everything",
+  "core": "**Quantity words are the needle on a gauge**, from no to all. Many of them come in two versions: one for countable things (many, few) and one for masses (much, little). a lot of, some, and any work for both.",
+  "scene": {
+   "where": "Packing for a picnic.",
+   "lines": [
+    {
+     "who": "Oat",
+     "en": "Do we have [enough] water?"
+    },
+    {
+     "who": "Fern",
+     "en": "[A few] bottles. Not [many]."
+    },
+    {
+     "who": "Oat",
+     "en": "Let's buy [some] ice too. It's going to be hot."
+    },
+    {
+     "who": "Fern",
+     "en": "There's [a little] space left in the cooler."
+    },
+    {
+     "who": "Oat",
+     "en": "[Plenty of] room for snacks, then.",
+     "th": "plenty of = more than enough"
+    }
+   ]
+  },
+  "picture": {
+   "diagram": {
+    "type": "scale",
+    "left": "nothing",
+    "right": "everything",
+    "title": "amount",
+    "items": [
+     {
+      "v": 0.02,
+      "label": "no / none",
+      "at": 0
+     },
+     {
+      "v": 0.15,
+      "label": "few · little",
+      "note": "too little (negative)",
+      "at": 1
+     },
+     {
+      "v": 0.28,
+      "label": "a few · a little",
+      "note": "some (positive)",
+      "at": 1
+     },
+     {
+      "v": 0.45,
+      "label": "some",
+      "at": 2
+     },
+     {
+      "v": 0.75,
+      "label": "many · much · a lot of",
+      "at": 3
+     },
+     {
+      "v": 0.98,
+      "label": "all",
+      "at": 4
+     }
+    ]
+   },
+   "steps": [
+    "On the far left is the empty box: no / none.",
+    "few/little and a few/a little sit close together, but they feel different. Without a, it's negative: 'so little it's not enough'. With a, it's positive: 'there's a bit'.",
+    "some means there's a certain amount, with no exact number. It works for both pieces and masses.",
+    "On the 'lots' side: many for countable things, much for masses. a lot of works for both and sounds most natural in positive sentences.",
+    "On the far right is all: everything."
+   ]
+  },
+  "contrast": [
+   {
+    "a": "I have [a few] friends here.",
+    "af": "**I have some friends.** It's OK, I'm not lonely.",
+    "b": "I have [few] friends here.",
+    "bf": "**I have almost no friends.** It sounds lonely.",
+    "tip": "One tiny a turns a half-full glass into a half-empty one."
+   },
+   {
+    "a": "Do you have [any] questions?",
+    "af": "**An open question.** No expectation either way.",
+    "b": "Do you have [some] questions?",
+    "bf": "**You expect there are some**, or you're offering."
+   },
+   {
+    "a": "I don't have [much] time.",
+    "af": "**Normal in a negative sentence.** Sounds natural.",
+    "b": "I have [much] time.",
+    "bf": "**Stiff and strange.** In positive sentences, use a lot of / plenty of."
+   }
+  ],
+  "notice": {
+   "examples": [
+    {
+     "en": "There's [plenty of] food. Help yourself.",
+     "th": "Help yourself = take some, you don't need to ask"
+    },
+    {
+     "en": "I need [a little] more time."
+    },
+    {
+     "en": "[Not many] people know this trick."
+    },
+    {
+     "en": "We don't have [enough] chairs."
+    },
+    {
+     "en": "[Most] of my coworkers live in the suburbs."
+    }
+   ],
+   "form": [
+    {
+     "label": "Countable (pieces)",
+     "pattern": "[many] · [a few] / [few] · [several] + plural"
+    },
+    {
+     "label": "Uncountable (mass)",
+     "pattern": "[much] · [a little] / [little] + uncountable"
+    },
+    {
+     "label": "Works for both",
+     "pattern": "[a lot of] · [some] · [any] · [enough] · [plenty of] · [no]"
+    }
+   ],
+   "tip": "much/many sound best in questions and negatives (How much? not many). In positive sentences, people say a lot of instead. Remember just this, and you'll sound much more natural."
+  },
+  "traps": [
+   {
+    "wrong": "There are much people here.",
+    "right": "There are [a lot of] people here.",
+    "why": "people is countable, so many is possible, but a lot of sounds more natural in a positive sentence. much doesn't work at all."
+   },
+   {
+    "wrong": "I have a few money.",
+    "right": "I have [a little] money.",
+    "why": "money is a mass, so use a little."
+   },
+   {
+    "wrong": "I don't have some cash.",
+    "right": "I don't have [any] cash.",
+    "why": "Negative sentences use any."
+   }
+  ],
+  "practice": [
+   {
+    "type": "choose",
+    "q": "Say a lot of people came to the event.",
+    "options": [
+     "A lot of people came.",
+     "Much people came.",
+     "A lot people came."
+    ],
+    "answer": 0,
+    "why": "Positive sentence + countable noun: use a lot of."
+   },
+   {
+    "type": "choose",
+    "q": "Ask for just a small amount of sugar.",
+    "options": [
+     "Just a few sugar, please.",
+     "Just few sugar, please.",
+     "Just a little sugar, please."
+    ],
+    "answer": 2,
+    "why": "sugar is a mass, so use a little."
+   },
+   {
+    "type": "feel",
+    "en": "Few people understood the joke.",
+    "options": [
+     "Some people understood it.",
+     "Almost nobody understood the joke.",
+     "Everyone understood it."
+    ],
+    "answer": 1,
+    "why": "few without a = so few it's almost none."
+   },
+   {
+    "type": "feel",
+    "en": "I have a little time before my flight.",
+    "options": [
+     "I have a bit of time, enough to do something.",
+     "I have no time at all.",
+     "I have lots of extra time."
+    ],
+    "answer": 0,
+    "why": "a little = there's some. Positive."
+   },
+   {
+    "type": "choose",
+    "q": "Ask how long it takes.",
+    "options": [
+     "How much time does it take?",
+     "How many time does it take?",
+     "How many times it takes?"
+    ],
+    "answer": 0,
+    "why": "time (as a length of time) is a mass, so use much."
+   },
+   {
+    "type": "build",
+    "q": "Say that not many people know about this.",
+    "words": [
+     "not",
+     "many",
+     "people",
+     "know",
+     "about",
+     "this"
+    ],
+    "answer": "Not many people know about this.",
+    "why": "not many + plural noun."
+   },
+   {
+    "type": "build",
+    "q": "Say you have more than enough time.",
+    "words": [
+     "we",
+     "have",
+     "plenty",
+     "of",
+     "time"
+    ],
+    "answer": "We have plenty of time.",
+    "why": "plenty of = more than enough. Works for pieces and masses."
+   },
+   {
+    "type": "feel",
+    "en": "There's not enough milk for everyone.",
+    "options": [
+     "There's enough milk for everyone.",
+     "There's no milk at all.",
+     "There's some milk, but not enough for everyone."
+    ],
+    "answer": 2,
+    "why": "not enough = there is some, but less than you need."
+   }
+  ]
+ },
+ {
+  "id": "s6-14",
+  "title": "Approximate quantity",
+  "th": "Saying numbers roughly, and showing how you feel about them",
+  "core": "**In real life, people rarely give exact numbers.** Instead, they add words that show the 'distance' from the number: about/around = close to it, almost/nearly = not quite there, just over / well over = a little more / a lot more. You can also show if a number feels big (as many as) or small (only).",
+  "scene": {
+   "where": "A friend talks about a seminar she just went to.",
+   "lines": [
+    {
+     "who": "Tan",
+     "en": "How many people were there?"
+    },
+    {
+     "who": "Ice",
+     "en": "[Around] three hundred. The room was [almost] full."
+    },
+    {
+     "who": "Tan",
+     "en": "And the ticket?"
+    },
+    {
+     "who": "Ice",
+     "en": "[As much as] five thousand baht. But [the majority of] people got it free from work."
+    },
+    {
+     "who": "Tan",
+     "en": "I paid [just under] two thousand for mine last year."
+    }
+   ]
+  },
+  "picture": {
+   "diagram": {
+    "type": "scale",
+    "left": "lower",
+    "right": "higher",
+    "title": "distance from 300",
+    "items": [
+     {
+      "v": 0.2,
+      "label": "well under 300",
+      "note": "a lot lower",
+      "at": 2
+     },
+     {
+      "v": 0.42,
+      "label": "almost / nearly 300",
+      "note": "close, not there yet",
+      "at": 1
+     },
+     {
+      "v": 0.5,
+      "label": "about / around 300",
+      "note": "somewhere near",
+      "at": 0
+     },
+     {
+      "v": 0.58,
+      "label": "just over 300",
+      "note": "a little more",
+      "at": 2
+     },
+     {
+      "v": 0.85,
+      "label": "well over 300",
+      "note": "a lot more",
+      "at": 3
+     }
+    ]
+   },
+   "steps": [
+    "about / around / roughly put the number in the middle and say 'somewhere near here'. It could be a bit more or a bit less.",
+    "almost / nearly say it hasn't reached the number yet, but it's very close.",
+    "just over / just under mean a tiny bit more or less.",
+    "well over / well under mean far from the number. Here, well means 'a lot'."
+   ]
+  },
+  "contrast": [
+   {
+    "a": "It cost [as much as] 10,000 baht.",
+    "af": "**It feels very expensive.** More than expected.",
+    "b": "It cost [only] 10,000 baht.",
+    "bf": "**It feels cheap.** Less than expected.",
+    "tip": "Same number, but the word in front shows how the speaker feels."
+   },
+   {
+    "a": "[A minority of] users complained.",
+    "af": "**A small part.** Less than half, often very few.",
+    "b": "[The majority of] users complained.",
+    "bf": "**Most of them.** More than half."
+   },
+   {
+    "a": "I waited [almost] an hour.",
+    "af": "**Less than an hour**, but close.",
+    "b": "I waited [over] an hour.",
+    "bf": "**More than an hour.**"
+   }
+  ],
+  "notice": {
+   "examples": [
+    {
+     "en": "It takes [roughly] twenty minutes by bike."
+    },
+    {
+     "en": "[Nearly] half the office was sick last week."
+    },
+    {
+     "en": "The vast [majority of] customers pay by app.",
+     "th": "the vast majority = almost all"
+    },
+    {
+     "en": "He sent [as many as] forty messages."
+    },
+    {
+     "en": "We have [only] two days left."
+    }
+   ],
+   "form": [
+    {
+     "label": "Close to",
+     "pattern": "[about] · [around] · [roughly] · [approximately] + number"
+    },
+    {
+     "label": "Almost there / a bit over / far over",
+     "pattern": "[almost] · [just over] · [well over]"
+    },
+    {
+     "label": "Feeling",
+     "pattern": "[as many / much as] (a lot) · [only] / [just] (a little)"
+    }
+   ],
+   "tip": "approximately sounds formal and fits reports. In speech, use about or around. You can also put or so at the end: twenty minutes or so."
+  },
+  "traps": [
+   {
+    "wrong": "Almost people like it.",
+    "right": "[Almost all] people like it. / [Most] people like it.",
+    "why": "almost goes with a number or a quantity word, not directly with a noun."
+   },
+   {
+    "wrong": "There were around of 50 people.",
+    "right": "There were [around] 50 people.",
+    "why": "around/about go straight before the number. No of."
+   },
+   {
+    "wrong": "The most of people agreed.",
+    "right": "[Most] people agreed. / [Most of the] people agreed.",
+    "why": "When most means 'the majority', there's no the before it."
+   }
+  ],
+  "practice": [
+   {
+    "type": "choose",
+    "q": "Say the trip took a lot more than two hours.",
+    "options": [
+     "It took well over two hours.",
+     "It took almost two hours.",
+     "It took just under two hours."
+    ],
+    "answer": 0,
+    "why": "well over = a lot more."
+   },
+   {
+    "type": "choose",
+    "q": "Say about fifty people came.",
+    "options": [
+     "Around fifty people came.",
+     "About of fifty people came.",
+     "Almost people came."
+    ],
+    "answer": 0,
+    "why": "around + number, no of."
+   },
+   {
+    "type": "feel",
+    "en": "The repair cost as much as 20,000 baht.",
+    "options": [
+     "The speaker feels it's very expensive.",
+     "The speaker feels it's cheap.",
+     "The price is unknown."
+    ],
+    "answer": 0,
+    "why": "as much as = stresses that it's more than expected."
+   },
+   {
+    "type": "feel",
+    "en": "Only a handful of people showed up.",
+    "options": [
+     "Lots of people came.",
+     "Very few people came. It's disappointing.",
+     "Just the right number came."
+    ],
+    "answer": 1,
+    "why": "only + a handful = fewer than hoped."
+   },
+   {
+    "type": "choose",
+    "q": "Say you almost missed your flight.",
+    "options": [
+     "I nearly missed my flight.",
+     "I well missed my flight.",
+     "I around missed my flight."
+    ],
+    "answer": 0,
+    "why": "nearly = almost. It didn't happen."
+   },
+   {
+    "type": "build",
+    "q": "Say most employees work from home.",
+    "words": [
+     "most",
+     "employees",
+     "work",
+     "from",
+     "home"
+    ],
+    "answer": "Most employees work from home.",
+    "why": "most + plural noun, no the."
+   },
+   {
+    "type": "build",
+    "q": "Say it takes about ten minutes.",
+    "words": [
+     "it",
+     "takes",
+     "about",
+     "ten",
+     "minutes"
+    ],
+    "answer": "It takes about ten minutes.",
+    "why": "about = close to the number."
+   }
+  ]
+ },
+ {
+  "id": "s6-15",
+  "title": "Personal pronouns",
+  "th": "Once we know who, swap the name for a short word that fits its place",
+  "core": "**Pronouns are short name tags, and their form changes with their place.** Before the verb (the doer) = I, she, they. After the verb or a preposition (the receiver) = me, her, them. Thai uses the same word for 'I' in every position, but English changes the form.",
+  "scene": {
+   "where": "Nok tells Tom about a friend.",
+   "lines": [
+    {
+     "who": "Nok",
+     "en": "Did you meet Anna? [She] just moved here."
+    },
+    {
+     "who": "Tom",
+     "en": "Yeah, I met [her] yesterday. [She]'s really nice."
+    },
+    {
+     "who": "Nok",
+     "en": "[We]'re having dinner with [her] on Friday. Want to come?"
+    },
+    {
+     "who": "Tom",
+     "en": "Sure. Text [me] the place."
+    },
+    {
+     "who": "Nok",
+     "en": "[It]'s that new ramen place."
+    }
+   ]
+  },
+  "picture": {
+   "diagram": {
+    "type": "morph",
+    "rows": [
+     {
+      "s": "Anna called Tom .",
+      "note": "real names"
+     },
+     {
+      "s": "*She called Tom .",
+      "note": "before the verb: she"
+     },
+     {
+      "s": "*She called *him .",
+      "note": "after the verb: him"
+     },
+     {
+      "s": "*He called *her .",
+      "note": "roles swap, forms swap"
+     }
+    ]
+   },
+   "steps": [
+    "The first time, we use real names, because the listener doesn't know who yet.",
+    "Once we know, Anna, the doer (before the verb), becomes [she].",
+    "Tom, the one being called (after the verb), becomes [him], not he.",
+    "If the roles swap, the forms swap: he does it, her receives it. Think about the position, not the person."
+   ]
+  },
+  "contrast": [
+   {
+    "a": "[She] likes him.",
+    "af": "**She is the one who likes.** Before the verb.",
+    "b": "He likes [her].",
+    "bf": "**She is the one who is liked.** After the verb."
+   },
+   {
+    "a": "Between you and [me]...",
+    "af": "**Correct.** After between, use me.",
+    "b": "Between you and I...",
+    "bf": "**Common but wrong.** People say it to sound fancy.",
+    "tip": "Take out you and and listen: between me is right, between I sounds odd."
+   },
+   {
+    "a": "[It]'s raining.",
+    "af": "**An empty it.** English always needs a subject.",
+    "b": "Is raining.",
+    "bf": "**Wrong.** In Thai you can just say 'raining' with no subject, but English requires one."
+   }
+  ],
+  "notice": {
+   "examples": [
+    {
+     "en": "My boss texted [me] at midnight."
+    },
+    {
+     "en": "Can you help [us] with this?"
+    },
+    {
+     "en": "Someone left a bag here. Is [it] yours?"
+    },
+    {
+     "en": "If a customer calls, tell [them] I'm out.",
+     "th": "I'm out = I'm not in the office"
+    },
+    {
+     "en": "[It]'s ten minutes from here."
+    }
+   ],
+   "form": [
+    {
+     "label": "Before the verb (doer)",
+     "pattern": "[I] · you · [he] · [she] · it · [we] · [they]"
+    },
+    {
+     "label": "After a verb / preposition",
+     "pattern": "[me] · you · [him] · [her] · it · [us] · [them]"
+    },
+    {
+     "label": "Gender unknown / not stated",
+     "pattern": "[they] / [them] (even for one person)"
+    }
+   ],
+   "tip": "Thai can drop the subject ('went already', 'so hot'), but an English sentence always needs one. If there's no real doer, put it or there in that spot as a placeholder."
+  },
+  "traps": [
+   {
+    "wrong": "Me and him went to the gym.",
+    "right": "[He and I] went to the gym.",
+    "why": "The subject position needs he/I. Native speakers often say the wrong form in casual speech, but avoid it in writing."
+   },
+   {
+    "wrong": "Is very hot today.",
+    "right": "[It]'s very hot today.",
+    "why": "Thai speakers drop the subject like in Thai. English needs it."
+   },
+   {
+    "wrong": "My sister, she works in Japan.",
+    "right": "My sister works in Japan.",
+    "why": "You already have a subject, so don't repeat it with a pronoun."
+   }
+  ],
+  "practice": [
+   {
+    "type": "choose",
+    "q": "Say your boss called you this morning.",
+    "options": [
+     "My boss called I this morning.",
+     "My boss called my this morning.",
+     "My boss called me this morning."
+    ],
+    "answer": 2,
+    "why": "After the verb, use me."
+   },
+   {
+    "type": "choose",
+    "q": "Say it's already dark outside.",
+    "options": [
+     "It's dark outside.",
+     "Is dark outside.",
+     "Dark outside is."
+    ],
+    "answer": 0,
+    "why": "You need the subject it."
+   },
+   {
+    "type": "feel",
+    "en": "If anyone calls, tell them I'm busy.",
+    "options": [
+     "them only means several people.",
+     "them refers to one unknown person.",
+     "Wrong, it should be him."
+    ],
+    "answer": 1,
+    "why": "they/them can refer to one person when the gender isn't known."
+   },
+   {
+    "type": "feel",
+    "en": "Between you and me, I'm leaving the company.",
+    "options": [
+     "Sharing a secret between the two of us.",
+     "Wrong, it should be I.",
+     "Talking about someone else."
+    ],
+    "answer": 0,
+    "why": "After between, use me. This phrase means 'just between us'."
+   },
+   {
+    "type": "choose",
+    "q": "Say you and a friend are going to Chiang Mai.",
+    "options": [
+     "Me and my friend are going to Chiang Mai.",
+     "My friend and I am going to Chiang Mai.",
+     "My friend and I are going to Chiang Mai."
+    ],
+    "answer": 2,
+    "why": "The subject uses I, and you put yourself last to be polite."
+   },
+   {
+    "type": "build",
+    "q": "Ask someone to send the file to you and your team.",
+    "words": [
+     "can",
+     "you",
+     "send",
+     "us",
+     "the",
+     "file"
+    ],
+    "answer": "Can you send us the file?",
+    "why": "After the verb, use us."
+   },
+   {
+    "type": "build",
+    "q": "Say you met her at the event.",
+    "words": [
+     "I",
+     "met",
+     "her",
+     "at",
+     "the",
+     "event"
+    ],
+    "answer": "I met her at the event.",
+    "why": "Before the verb: I. After the verb: her."
+   }
+  ]
+ },
+ {
+  "id": "s6-16",
+  "title": "Reflexive pronouns",
+  "th": "When the action bounces back to the person who did it",
+  "core": "**-self/-selves is a mirror: the doer and the receiver are the same person.** If Tom cut Tom, English says Tom cut [himself]. It can also add emphasis: 'I did it with my own hands, nobody helped.'",
+  "scene": {
+   "where": "Two friends talking in the kitchen.",
+   "lines": [
+    {
+     "who": "Gift",
+     "en": "Ouch. I just burned [myself]."
+    },
+    {
+     "who": "Ton",
+     "en": "Are you okay? Run it under cold water.",
+     "th": "Run it under cold water = put it under cold running water"
+    },
+    {
+     "who": "Gift",
+     "en": "I'm fine. I made this sauce [myself], by the way."
+    },
+    {
+     "who": "Ton",
+     "en": "Nice. Help [yourself] to some bread.",
+     "th": "Help yourself to = please take some"
+    }
+   ]
+  },
+  "picture": {
+   "diagram": {
+    "type": "morph",
+    "rows": [
+     {
+      "s": "Tom cut Tom .",
+      "note": "doer = receiver"
+     },
+     {
+      "s": "Tom cut *himself .",
+      "note": "use the -self mirror"
+     },
+     {
+      "s": "Tom cut *him .",
+      "note": "him = someone else"
+     },
+     {
+      "s": "Tom *himself cut it .",
+      "note": "emphasis: Tom did it"
+     }
+    ]
+   },
+   "steps": [
+    "If you repeat the name, it sounds like two people. So English has a mirror word.",
+    "[himself] makes it clear that the action bounces back to Tom.",
+    "If you use him, the listener will think Tom hurt another man.",
+    "-self can also stress that you did it yourself. Put it after the doer or at the end of the sentence."
+   ]
+  },
+  "contrast": [
+   {
+    "a": "She looked at [herself] in the mirror.",
+    "af": "**She looked at herself.**",
+    "b": "She looked at [her] in the mirror.",
+    "bf": "**She looked at another woman** in the mirror."
+   },
+   {
+    "a": "They blamed [themselves].",
+    "af": "**Each one blamed themselves.**",
+    "b": "They blamed [each other].",
+    "bf": "**They blamed one another.** A blamed B, B blamed A.",
+    "tip": "-selves = bounces back to yourself. each other = goes back and forth."
+   },
+   {
+    "a": "I fixed it [myself].",
+    "af": "**With my own hands.** Proud.",
+    "b": "I fixed it [by myself].",
+    "bf": "**Alone.** Nobody helped."
+   }
+  ],
+  "notice": {
+   "examples": [
+    {
+     "en": "Did you enjoy [yourselves] at the concert?",
+     "th": "enjoy yourselves = have a good time"
+    },
+    {
+     "en": "Please make [yourself] at home.",
+     "th": "make yourself at home = relax, act like it's your home"
+    },
+    {
+     "en": "He taught [himself] to code."
+    },
+    {
+     "en": "The door locks [itself] at midnight."
+    },
+    {
+     "en": "We live [by ourselves] now."
+    }
+   ],
+   "form": [
+    {
+     "label": "Singular",
+     "pattern": "[myself] · [yourself] · [himself] · [herself] · [itself]"
+    },
+    {
+     "label": "Plural",
+     "pattern": "[ourselves] · [yourselves] · [themselves]"
+    },
+    {
+     "label": "Alone / without help",
+     "pattern": "[by] + myself / herself…"
+    }
+   ],
+   "tip": "Some verbs feel like they include 'yourself' in Thai, but English doesn't use -self with them: relax, shower, feel, concentrate. Just say I relaxed, not I relaxed myself."
+  },
+  "traps": [
+   {
+    "wrong": "I feel myself tired.",
+    "right": "I [feel] tired.",
+    "why": "feel doesn't need -self. Thai speakers sometimes translate it word for word."
+   },
+   {
+    "wrong": "He hurt hisself.",
+    "right": "He hurt [himself].",
+    "why": "The correct forms are himself and themselves (not theirselves)."
+   },
+   {
+    "wrong": "Please contact myself for details.",
+    "right": "Please contact [me] for details.",
+    "why": "Using -self instead of me to sound polite is a common office mistake. Use myself only when I is the doer."
+   }
+  ],
+  "practice": [
+   {
+    "type": "choose",
+    "q": "Say your son can now get dressed without help.",
+    "options": [
+     "My son can dress him now.",
+     "My son can dress hisself now.",
+     "My son can dress himself now."
+    ],
+    "answer": 2,
+    "why": "The doer and the receiver are the same person."
+   },
+   {
+    "type": "choose",
+    "q": "Invite several guests to take food for themselves.",
+    "options": [
+     "Please help yourselves.",
+     "Please help yourself them.",
+     "Please help you."
+    ],
+    "answer": 0,
+    "why": "Several guests = yourselves."
+   },
+   {
+    "type": "feel",
+    "en": "She built the website herself.",
+    "options": [
+     "She made it with her own hands.",
+     "She hired someone to make it.",
+     "She made it for someone else."
+    ],
+    "answer": 0,
+    "why": "-self at the end = stresses she did it herself."
+   },
+   {
+    "type": "feel",
+    "en": "They kept texting each other.",
+    "options": [
+     "They texted themselves.",
+     "They texted back and forth.",
+     "They texted other people."
+    ],
+    "answer": 1,
+    "why": "each other = back and forth between them."
+   },
+   {
+    "type": "choose",
+    "q": "Say you relaxed on the beach.",
+    "options": [
+     "I relaxed myself on the beach.",
+     "I relaxed me on the beach.",
+     "I relaxed on the beach."
+    ],
+    "answer": 2,
+    "why": "relax doesn't take -self."
+   },
+   {
+    "type": "build",
+    "q": "Say he traveled alone.",
+    "words": [
+     "he",
+     "traveled",
+     "by",
+     "himself"
+    ],
+    "answer": "He traveled by himself.",
+    "why": "by himself = alone."
+   },
+   {
+    "type": "build",
+    "q": "Tell someone to be careful not to get hurt.",
+    "words": [
+     "be",
+     "careful",
+     "not",
+     "to",
+     "hurt",
+     "yourself"
+    ],
+    "answer": "Be careful not to hurt yourself.",
+    "why": "The action bounces back to you."
+   }
+  ]
+ },
+ {
+  "id": "s6-17",
+  "title": "Indefinite pronouns",
+  "th": "Someone, anyone, no one, everyone: pointing at people we can't name",
+  "core": "**Four families, four pictures.** [some-] = it definitely exists, but we don't know which. [any-] = any one at all, every option is open. [no-] = zero. [every-] = all of them. Then add -one/-body (people), -thing (things), -where (places).",
+  "scene": {
+   "where": "At the office in the morning, someone has left something behind.",
+   "lines": [
+    {
+     "who": "Pam",
+     "en": "[Someone] left a coffee on my desk."
+    },
+    {
+     "who": "Jay",
+     "en": "Not me. Did you ask [anyone]?"
+    },
+    {
+     "who": "Pam",
+     "en": "[Nobody] knows. [Everyone] says it wasn't them."
+    },
+    {
+     "who": "Jay",
+     "en": "Maybe you have a secret fan [somewhere]."
+    }
+   ]
+  },
+  "picture": {
+   "diagram": {
+    "type": "sets",
+    "groups": [
+     {
+      "label": "[someone]",
+      "n": 6,
+      "pick": [
+       4
+      ],
+      "note": "one person, but who?",
+      "at": 0
+     },
+     {
+      "label": "[anyone]?",
+      "n": 6,
+      "pick": [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5
+      ],
+      "note": "any one, all open",
+      "at": 1
+     },
+     {
+      "label": "[nobody]",
+      "n": 6,
+      "ghost": [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5
+      ],
+      "note": "zero",
+      "at": 2
+     },
+     {
+      "label": "[everyone]",
+      "n": 6,
+      "pick": [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5
+      ],
+      "ring": true,
+      "note": "all, as one group",
+      "at": 3
+     }
+    ]
+   },
+   "steps": [
+    "[someone] is one real person, the one who left the coffee, but we don't know who.",
+    "[anyone] doesn't point at anyone. It's open to everybody, so it likes questions and negatives.",
+    "[nobody] = not one person. It's already negative, so the verb stays positive.",
+    "[everyone] = all the people, but in grammar it's singular (everyone is), because you touch one person at a time."
+   ]
+  },
+  "contrast": [
+   {
+    "a": "Is [someone] there?",
+    "af": "**You think someone is probably there**, for example you heard a noise.",
+    "b": "Is [anyone] there?",
+    "bf": "**You have no idea if anyone is there.** An open question."
+   },
+   {
+    "a": "You can sit [anywhere].",
+    "af": "**Anywhere at all.** Every place is open.",
+    "b": "You can sit [somewhere] in the back.",
+    "bf": "**Some place** in the back rows."
+   },
+   {
+    "a": "Would you like [something] to drink?",
+    "af": "**An offer.** You expect a yes. Polite.",
+    "b": "Would you like [anything] to drink?",
+    "bf": "**An open question.** No expectation.",
+    "tip": "When you offer or ask for something, use some- even in a question, because you expect the answer yes."
+   }
+  ],
+  "notice": {
+   "examples": [
+    {
+     "en": "I didn't tell [anybody]."
+    },
+    {
+     "en": "[Everything] is going to be fine."
+    },
+    {
+     "en": "There's [nothing] in the fridge."
+    },
+    {
+     "en": "I want to go [somewhere] warm."
+    },
+    {
+     "en": "[Anyone] can learn this."
+    }
+   ],
+   "form": [
+    {
+     "label": "+ one / body = people",
+     "pattern": "[someone] · [anyone] · [no one] · [everyone]"
+    },
+    {
+     "label": "+ thing = things",
+     "pattern": "[something] · [anything] · [nothing] · [everything]"
+    },
+    {
+     "label": "+ where = places",
+     "pattern": "[somewhere] · [anywhere] · [nowhere] · [everywhere]"
+    },
+    {
+     "label": "Adjectives go after",
+     "pattern": "something [new] · somewhere [quiet]"
+    }
+   ],
+   "tip": "In a positive sentence, any- doesn't mean 'some people'. It means 'anyone at all, it doesn't matter who' (Anyone can do it). If you see any as opening every door, you can use it anywhere."
+  },
+  "traps": [
+   {
+    "wrong": "I want to eat delicious something.",
+    "right": "I want to eat [something delicious].",
+    "why": "Adjectives go after something/someone/somewhere."
+   },
+   {
+    "wrong": "Everybody are here.",
+    "right": "Everybody [is] here.",
+    "why": "every- words are singular."
+   },
+   {
+    "wrong": "I didn't see nobody.",
+    "right": "I didn't see [anybody]. / I saw [nobody].",
+    "why": "Use only one negative. If you already have not, use any-."
+   }
+  ],
+  "practice": [
+   {
+    "type": "choose",
+    "q": "Say you didn't buy anything at the mall.",
+    "options": [
+     "I didn't buy nothing.",
+     "I didn't buy something.",
+     "I didn't buy anything."
+    ],
+    "answer": 2,
+    "why": "You already have not, so use any-."
+   },
+   {
+    "type": "choose",
+    "q": "Invite a friend to go to some quiet place.",
+    "options": [
+     "Let's go somewhere quiet.",
+     "Let's go quiet somewhere.",
+     "Let's go anywhere quiet place."
+    ],
+    "answer": 0,
+    "why": "The adjective goes after somewhere."
+   },
+   {
+    "type": "feel",
+    "en": "Anyone can join the club.",
+    "options": [
+     "Only some people can join.",
+     "Anybody can join, no limits.",
+     "Nobody can join."
+    ],
+    "answer": 1,
+    "why": "any- in a positive sentence = anyone at all."
+   },
+   {
+    "type": "feel",
+    "en": "Can I get you something?",
+    "options": [
+     "A polite offer. You think they might want something.",
+     "Asking if they have anything.",
+     "Saying no."
+    ],
+    "answer": 0,
+    "why": "Offers use some- even in questions."
+   },
+   {
+    "type": "choose",
+    "q": "Say everyone on the team loves the idea.",
+    "options": [
+     "Everyone on the team love the idea.",
+     "Every on the team loves the idea.",
+     "Everyone on the team loves the idea."
+    ],
+    "answer": 2,
+    "why": "everyone + singular verb."
+   },
+   {
+    "type": "build",
+    "q": "Say that someone forgot their umbrella.",
+    "words": [
+     "someone",
+     "forgot",
+     "their",
+     "umbrella"
+    ],
+    "answer": "Someone forgot their umbrella.",
+    "why": "someone + their (gender unknown)."
+   },
+   {
+    "type": "build",
+    "q": "Say that nothing has changed.",
+    "words": [
+     "nothing",
+     "has",
+     "changed"
+    ],
+    "answer": "Nothing has changed.",
+    "why": "nothing is singular, so use has."
+   }
+  ]
+ },
+ {
+  "id": "s6-18",
+  "title": "Possession",
+  "th": "Showing who a thing belongs to",
+  "core": "**Possession is a rope that ties a thing to a person.** English puts the owner first and the thing second (Nok['s] phone, [my] phone), the opposite of Thai, where you say 'phone of Nok'. If you don't want to repeat the thing, mine, yours, or Nok's can stand alone.",
+  "scene": {
+   "where": "After a meeting, the table is covered with stuff.",
+   "lines": [
+    {
+     "who": "Ann",
+     "en": "Is this [your] charger?"
+    },
+    {
+     "who": "Bo",
+     "en": "No, [mine] is white. That's probably [Kevin's]."
+    },
+    {
+     "who": "Ann",
+     "en": "And these notebooks?"
+    },
+    {
+     "who": "Bo",
+     "en": "[The interns'] notebooks. They left in a hurry.",
+     "th": "in a hurry = very quickly"
+    },
+    {
+     "who": "Ann",
+     "en": "Okay. Oh, a friend [of mine] is joining the team next week."
+    }
+   ]
+  },
+  "picture": {
+   "diagram": {
+    "type": "morph",
+    "rows": [
+     {
+      "s": "the charger of Kevin",
+      "note": "word for word: odd"
+     },
+     {
+      "s": "*Kevin's charger",
+      "note": "owner first + 's"
+     },
+     {
+      "s": "*his charger",
+      "note": "short word for name"
+     },
+     {
+      "s": "the charger is *his",
+      "note": "no repeat: his alone"
+     },
+     {
+      "s": "a charger of *his",
+      "note": "one of his chargers"
+     }
+    ]
+   },
+   "steps": [
+    "Translate 'Kevin's charger' word for word from Thai and you get the charger of Kevin, which nobody says.",
+    "English pulls the owner to the front and adds the tag ['s] as the rope.",
+    "Once we know who, switch to a short word: my, your, his, her, our, their.",
+    "If you don't want to repeat the noun, use the stand-alone form: mine, yours, his, hers, ours, theirs.",
+    "a friend [of mine] = one of my many friends. Use it when the owner has more than one."
+   ]
+  },
+  "contrast": [
+   {
+    "a": "my friend",
+    "af": "**That friend.** The listener probably knows who.",
+    "b": "a friend [of mine]",
+    "bf": "**One of my friends.** The listener doesn't need to know them."
+   },
+   {
+    "a": "my sister['s] car",
+    "af": "**The car of my one sister.**",
+    "b": "my sisters['] car",
+    "bf": "**The car of my sisters** (they share it).",
+    "tip": "For plurals already ending in s, add only ', not another s."
+   },
+   {
+    "a": "[its] color",
+    "af": "**Its color.** Possession, no apostrophe.",
+    "b": "[it's] red",
+    "bf": "**it is**, the short form.",
+    "tip": "it's with an apostrophe always means it is / it has."
+   }
+  ],
+  "notice": {
+   "examples": [
+    {
+     "en": "Whose jacket is this? -- It's [Mark's]."
+    },
+    {
+     "en": "That's not my problem. It's [yours]."
+    },
+    {
+     "en": "We're going to [my parents'] place.",
+     "th": "place = home"
+    },
+    {
+     "en": "The company changed [its] logo."
+    },
+    {
+     "en": "I'll meet you at [Ploy's].",
+     "th": "Ploy's = Ploy's home ('s after a name can mean a home or shop)"
+    }
+   ],
+   "form": [
+    {
+     "label": "Owner + 's + thing",
+     "pattern": "Nok['s] bag · the kids['] room · the children['s] toys"
+    },
+    {
+     "label": "Before a noun",
+     "pattern": "[my] · [your] · [his] · [her] · [its] · [our] · [their]"
+    },
+    {
+     "label": "Stand-alone (no noun after)",
+     "pattern": "[mine] · [yours] · [his] · [hers] · [ours] · [theirs]"
+    },
+    {
+     "label": "One of several",
+     "pattern": "a friend [of mine] · a cousin [of Nok's]"
+    }
+   ],
+   "tip": "With non-living things, of is more common than 's: the end of the movie, the top of the page. But people, animals, organizations, and time sound natural with 's (today's news, the team's plan)."
+  },
+  "traps": [
+   {
+    "wrong": "This is the car of my father.",
+    "right": "This is my father['s] car.",
+    "why": "Thai speakers translate 'of' directly. But with people, English puts 's in front."
+   },
+   {
+    "wrong": "The dog wagged it's tail.",
+    "right": "The dog wagged [its] tail.",
+    "why": "its (belonging to it) has no apostrophe. it's = it is."
+   },
+   {
+    "wrong": "This bag is my.",
+    "right": "This bag is [mine].",
+    "why": "There's no noun after it, so use the stand-alone form."
+   }
+  ],
+  "practice": [
+   {
+    "type": "choose",
+    "q": "Say this is your kids' room (you have more than one kid).",
+    "options": [
+     "This is the kids' room.",
+     "This is the kid's room.",
+     "This is the room of kids."
+    ],
+    "answer": 0,
+    "why": "A plural ending in s: just add '."
+   },
+   {
+    "type": "choose",
+    "q": "A friend asks whose umbrella this is. Say it's yours.",
+    "options": [
+     "It's my.",
+     "It's mine.",
+     "It's me."
+    ],
+    "answer": 1,
+    "why": "No noun after it, so use mine."
+   },
+   {
+    "type": "feel",
+    "en": "A colleague of mine recommended this place.",
+    "options": [
+     "One of my several colleagues.",
+     "My only colleague.",
+     "Someone else's colleague."
+    ],
+    "answer": 0,
+    "why": "a ... of mine = one of many."
+   },
+   {
+    "type": "feel",
+    "en": "The app updated its design.",
+    "options": [
+     "its = it is",
+     "The sentence is wrong.",
+     "its = belonging to it (the app)"
+    ],
+    "answer": 2,
+    "why": "its with no apostrophe = possession."
+   },
+   {
+    "type": "choose",
+    "q": "Say the ending of the movie was disappointing.",
+    "options": [
+     "The end of the movie was disappointing.",
+     "The movie's end's was disappointing.",
+     "The end of movie's was disappointing."
+    ],
+    "answer": 0,
+    "why": "For non-living things, the ... of ... sounds natural."
+   },
+   {
+    "type": "build",
+    "q": "Say that's your brother's laptop.",
+    "words": [
+     "that's",
+     "my",
+     "brother's",
+     "laptop"
+    ],
+    "answer": "That's my brother's laptop.",
+    "why": "Owner + 's + thing."
+   },
+   {
+    "type": "build",
+    "q": "Say their house is bigger than yours (your family's).",
+    "words": [
+     "their",
+     "house",
+     "is",
+     "bigger",
+     "than",
+     "ours"
+    ],
+    "answer": "Their house is bigger than ours.",
+    "why": "ours stands alone and means our house."
+   }
+  ]
+ },
+ {
+  "id": "s6-check",
+  "kind": "check",
+  "title": "Native Check: Nouns & Pointing",
+  "th": "Check if you can point, count, and show ownership like a native speaker",
+  "core": "For every item, ask three questions: Does the listener know which one (a/the)? Is it a piece or a mass (countable or not)? What is the head of the subject (singular or plural verb)? Don't guess from Thai.",
+  "practice": [
+   {
+    "type": "choose",
+    "q": "You found a new cafe yesterday. Tell a friend about it, then keep talking about it.",
+    "options": [
+     "I found a new cafe. A cafe has great cake.",
+     "I found the new cafe. A cafe has great cake.",
+     "I found a new cafe. The cafe has great cake."
+    ],
+    "answer": 2,
+    "why": "Use a the first time. Once the listener knows it, switch to the."
+   },
+   {
+    "type": "feel",
+    "en": "I love the music.",
+    "options": [
+     "I love all kinds of music in general.",
+     "I like the music that's playing, or the music we're talking about.",
+     "The sentence is wrong."
+    ],
+    "answer": 1,
+    "why": "the = points to music you both know. For music in general, just say I love music."
+   },
+   {
+    "type": "choose",
+    "q": "Ask for some advice on investing.",
+    "options": [
+     "Can you give me some advice on investing?",
+     "Can you give me an advice on investing?",
+     "Can you give me some advices on investing?"
+    ],
+    "answer": 0,
+    "why": "advice is a mass: no a, no s."
+   },
+   {
+    "type": "feel",
+    "en": "Those were good times.",
+    "options": [
+     "The time we're in now.",
+     "Time still to come.",
+     "Good times in the past, far away now."
+    ],
+    "answer": 2,
+    "why": "those = far in time."
+   },
+   {
+    "type": "choose",
+    "q": "Your friend says 'I don't eat pork.' You don't either.",
+    "options": [
+     "Me neither.",
+     "Me too.",
+     "Me either not."
+    ],
+    "answer": 0,
+    "why": "Agreeing with a negative: use neither."
+   },
+   {
+    "type": "choose",
+    "q": "Say the price of hotel rooms in this city has gone up.",
+    "options": [
+     "The price of hotel rooms in this city have gone up.",
+     "The price of hotel rooms in this city has gone up.",
+     "The prices of hotel room in this city has gone up."
+    ],
+    "answer": 1,
+    "why": "The head is price, which is singular, so use has."
+   },
+   {
+    "type": "feel",
+    "en": "She has few close friends.",
+    "options": [
+     "She has some close friends and is happy.",
+     "She has lots of close friends.",
+     "She has almost no close friends."
+    ],
+    "answer": 2,
+    "why": "few without a = so few it's almost none."
+   },
+   {
+    "type": "choose",
+    "q": "Say every room in the hotel has a balcony.",
+    "options": [
+     "Every rooms has a balcony.",
+     "Every room have a balcony.",
+     "Every room has a balcony."
+    ],
+    "answer": 2,
+    "why": "every + singular noun + has."
+   },
+   {
+    "type": "feel",
+    "en": "He fixed the bike himself.",
+    "options": [
+     "He fixed it with his own hands.",
+     "He paid a shop to fix it.",
+     "He fixed it for someone else."
+    ],
+    "answer": 0,
+    "why": "-self at the end = stresses he did it himself."
+   },
+   {
+    "type": "choose",
+    "q": "Say you booked a flight that takes three hours.",
+    "options": [
+     "I booked a three-hours flight.",
+     "I booked a three-hour flight.",
+     "I booked a flight three-hours."
+    ],
+    "answer": 1,
+    "why": "A number + unit used as a label before a noun takes no -s."
+   },
+   {
+    "type": "build",
+    "q": "Say that one of your friends is a pilot.",
+    "words": [
+     "a",
+     "friend",
+     "of",
+     "mine",
+     "is",
+     "a",
+     "pilot"
+    ],
+    "answer": "A friend of mine is a pilot.",
+    "why": "a friend of mine = one of many, and jobs need a."
+   },
+   {
+    "type": "build",
+    "q": "Say that nobody on the team knows about it.",
+    "words": [
+     "nobody",
+     "on",
+     "the",
+     "team",
+     "knows",
+     "about",
+     "it"
+    ],
+    "answer": "Nobody on the team knows about it.",
+    "why": "nobody is singular and already negative, so no not is needed."
+   }
+  ]
+ }
+]

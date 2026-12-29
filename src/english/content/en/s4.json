@@ -1,0 +1,2798 @@
+[
+ {
+  "id": "s4-01",
+  "title": "The passive",
+  "th": "Move the camera to the thing that receives the action",
+  "core": "**The passive moves the camera.** It stops looking at the person who does the action and focuses on **the thing that receives it**. That thing moves to the front of the sentence. The doer steps back (by ...) or disappears completely.",
+  "scene": {
+   "where": "A new employee asks a coworker how things work in the office",
+   "lines": [
+    {
+     "who": "Mint",
+     "en": "Who cleans the meeting rooms?"
+    },
+    {
+     "who": "Jay",
+     "en": "No idea. They['re cleaned] every night, though."
+    },
+    {
+     "who": "Mint",
+     "en": "And the coffee machine? It's always full."
+    },
+    {
+     "who": "Jay",
+     "en": "It['s refilled] at seven. And the beans [are roasted] in Chiang Rai."
+    },
+    {
+     "who": "Mint",
+     "en": "Fancy. Is lunch [included] too?"
+    }
+   ]
+  },
+  "picture": {
+   "diagram": {
+    "type": "morph",
+    "rows": [
+     {
+      "s": "Someone cleans the_rooms every_night .",
+      "note": "camera on the doer"
+     },
+     {
+      "s": "*The_rooms *are *cleaned every_night by someone .",
+      "note": "rooms move up front"
+     },
+     {
+      "s": "*The_rooms are cleaned every_night .",
+      "note": "doer unimportant: cut"
+     },
+     {
+      "s": "*Are the_rooms cleaned every_night ?",
+      "note": "question: be jumps up"
+     }
+    ]
+   },
+   "steps": [
+    "In a normal sentence, the camera is on 'someone', the doer. But Jay doesn't even know who does it, and he doesn't care.",
+    "So the camera moves to 'the rooms', the thing that receives the action. It steps to the front. The verb becomes [are cleaned] (be + past participle), and the doer moves to the back after by.",
+    "In real life, almost nobody says 'by someone'. If the doer isn't important, just cut it. This is the main reason people use the passive.",
+    "To ask a question, do what you always do with be: move are to the front of the sentence."
+   ]
+  },
+  "contrast": [
+   {
+    "a": "Thai farmers [grow] this rice.",
+    "af": "**A story about the farmers**: what they do.",
+    "b": "This rice [is grown] in Thailand.",
+    "bf": "**A story about the rice**: where it comes from. Who grows it is not the point.",
+    "tip": "Choose by asking: who or what is this sentence about?"
+   },
+   {
+    "a": "We [include] breakfast.",
+    "af": "**The hotel talks about itself**: what we give you.",
+    "b": "Breakfast [is included].",
+    "bf": "**The focus is on breakfast.** It sounds neutral, like information on a sign."
+   },
+   {
+    "a": "My boss [checks] every report.",
+    "af": "**The focus is on the boss**: she checks every single one herself.",
+    "b": "Every report [is checked] by my boss.",
+    "bf": "**The focus is on the reports**, and 'my boss' comes last, so it stands out as new information.",
+    "tip": "Add by only when the doer is really interesting news."
+   }
+  ],
+  "notice": {
+   "examples": [
+    {
+     "en": "English [is spoken] almost everywhere in the office."
+    },
+    {
+     "en": "Your password [is stored] safely."
+    },
+    {
+     "en": "These bags [are made] from recycled plastic."
+    },
+    {
+     "en": "Tips [aren't expected] here."
+    },
+    {
+     "en": "How [is] this word [pronounced]?"
+    }
+   ],
+   "form": [
+    {
+     "label": "Picture: the receiver comes first",
+     "pattern": "thing + [am / is / are] + [past participle]"
+    },
+    {
+     "label": "If you want to name the doer",
+     "pattern": "... [by] + doer"
+    },
+    {
+     "label": "Negative / question",
+     "pattern": "is[n't] made · [Is] it made ...?"
+    }
+   ],
+   "tip": "be shows the time (is/are = now). The past participle shows 'it has received the action and is in that state'. Keep these two parts separate, and every passive tense is easy: you only change be."
+  },
+  "traps": [
+   {
+    "wrong": "This phone is make in China.",
+    "right": "This phone [is made] in China.",
+    "why": "After be, you need the past participle (made), not the base verb. Thai speakers often forget this because Thai verbs never change form."
+   },
+   {
+    "wrong": "The problem was happened yesterday.",
+    "right": "The problem [happened] yesterday.",
+    "why": "happen has no object. Nobody 'happens' something, so it can't be passive. You don't need a passive every time Thai would say 'thuuk' or 'doon'."
+   },
+   {
+    "wrong": "The office cleans every night.",
+    "right": "The office [is cleaned] every night.",
+    "why": "Without is, it sounds like the office cleans itself. Thai can say it this way, but English must show that the office receives the action."
+   }
+  ],
+  "practice": [
+   {
+    "type": "choose",
+    "q": "Explain to a foreign customer that shipping is already part of the price.",
+    "options": [
+     "Shipping includes in the price.",
+     "Shipping is include in the price.",
+     "Shipping is included in the price."
+    ],
+    "answer": 2,
+    "why": "Shipping is the thing that gets included, so use is + included."
+   },
+   {
+    "type": "feel",
+    "en": "Mistakes were made.",
+    "options": [
+     "Says there were mistakes but avoids saying who made them",
+     "Openly admits 'I made a mistake'",
+     "Says more mistakes will happen"
+    ],
+    "answer": 0,
+    "why": "The passive removes the doer. Politicians love this sentence because it avoids blame."
+   },
+   {
+    "type": "build",
+    "q": "Say that this coffee is grown in Nan.",
+    "words": [
+     "this",
+     "coffee",
+     "is",
+     "grown",
+     "in",
+     "Nan"
+    ],
+    "answer": "This coffee is grown in Nan.",
+    "why": "The sentence is about the coffee. Who grows it isn't important, so use the passive."
+   },
+   {
+    "type": "choose",
+    "q": "Ask a friend how to spell this word.",
+    "options": [
+     "How does this word spell?",
+     "How is this word spelled?",
+     "How this word is spelled?"
+    ],
+    "answer": 1,
+    "why": "A word doesn't spell itself, so it must be passive. In a question, is moves in front of the subject."
+   },
+   {
+    "type": "feel",
+    "en": "The report is checked by the CEO herself.",
+    "options": [
+     "Nobody knows who checks it",
+     "The report hasn't been checked yet",
+     "The CEO checks it personally, which is impressive"
+    ],
+    "answer": 2,
+    "why": "When by + doer comes at the end, the doer becomes the most important new information."
+   },
+   {
+    "type": "choose",
+    "q": "Say that smoking is not allowed in this room (like a sign).",
+    "options": [
+     "Smoking doesn't allow here.",
+     "Smoking isn't allowed here.",
+     "We aren't allowed smoking here."
+    ],
+    "answer": 1,
+    "why": "Smoking is the thing that is allowed or not, so use isn't allowed."
+   },
+   {
+    "type": "feel",
+    "en": "Our sofas are made by hand in Lampang.",
+    "options": [
+     "Focuses on the sofas and says they're handmade",
+     "Says people in Lampang like sofas",
+     "Says the sofas are being made right now"
+    ],
+    "answer": 0,
+    "why": "The camera is on the sofas. The present simple passive describes the normal way they are made."
+   },
+   {
+    "type": "build",
+    "q": "Say that credit cards are not accepted here.",
+    "words": [
+     "credit",
+     "cards",
+     "aren't",
+     "accepted",
+     "here"
+    ],
+    "answer": "Credit cards aren't accepted here.",
+    "why": "The cards are the thing that gets accepted, so use aren't + accepted."
+   }
+  ]
+ },
+ {
+  "id": "s4-02",
+  "title": "The passive in the past",
+  "th": "The same camera move, for things that already happened",
+  "core": "**Same passive picture, just moved back in time.** The receiver still stands in front. Only be changes to show the time: [was/were] = finished, [was being] = in progress, [has been] = done and the result is still here, [had been] = done before another past point.",
+  "scene": {
+   "where": "Ploy comes back from a trip and meets a neighbor outside her condo",
+   "lines": [
+    {
+     "who": "Ploy",
+     "en": "Why is the lobby so quiet?"
+    },
+    {
+     "who": "Mr. Lee",
+     "en": "The lifts [were being repaired] all morning."
+    },
+    {
+     "who": "Ploy",
+     "en": "Oh no. And my parcel?"
+    },
+    {
+     "who": "Mr. Lee",
+     "en": "It [was left] at the front desk yesterday."
+    },
+    {
+     "who": "Ploy",
+     "en": "Great. Oh, the hallway [has been painted]."
+    },
+    {
+     "who": "Mr. Lee",
+     "en": "Yes, but the old carpet [had been removed] before they started."
+    }
+   ]
+  },
+  "picture": {
+   "diagram": {
+    "type": "timeline",
+    "axis": {
+     "left": "past",
+     "right": "future",
+     "now": "now"
+    },
+    "items": [
+     {
+      "k": "point",
+      "t": -0.55,
+      "label": "was left",
+      "note": "one finished point",
+      "row": 0,
+      "at": 0
+     },
+     {
+      "k": "span",
+      "from": -0.45,
+      "to": -0.2,
+      "label": "were being repaired",
+      "tone": "ink",
+      "row": 1,
+      "at": 1
+     },
+     {
+      "k": "arrow",
+      "from": -0.3,
+      "to": 0,
+      "label": "has been painted",
+      "row": 2,
+      "at": 2
+     },
+     {
+      "k": "ref",
+      "t": -0.7,
+      "label": "they started",
+      "at": 3
+     },
+     {
+      "k": "point",
+      "t": -0.85,
+      "label": "had been removed",
+      "tone": "muted",
+      "row": 0,
+      "at": 3
+     }
+    ]
+   },
+   "steps": [
+    "The parcel [was left]: one point in the past, finished. Who left it doesn't matter. We care about the parcel.",
+    "The lifts [were being repaired]: the wavy line shows the repair was in progress all morning. be stretches into was/were being.",
+    "The hallway [has been painted]: it happened in the past, but you can still see the result now. That's why the arrow reaches 'now'.",
+    "The carpet [had been removed]: it happened before another past point (when the painting started). had been is the past before the past."
+   ]
+  },
+  "contrast": [
+   {
+    "a": "My bike [was stolen].",
+    "af": "**Telling a story**: it happened in the past and it's over.",
+    "b": "My bike [has been stolen].",
+    "bf": "**Fresh news**: the bike is gone right now. I just found out.",
+    "tip": "has been = the result is right in front of you. was = a story."
+   },
+   {
+    "a": "The road [was repaired] last week.",
+    "af": "**The repair is done**, seen as one complete block.",
+    "b": "The road [was being repaired] last week.",
+    "bf": "**The repair was in progress back then.** Often the background for another story."
+   },
+   {
+    "a": "The tickets [were sold] out when I arrived.",
+    "af": "**They sold out just as I arrived.** It sounds like it happened at the same time.",
+    "b": "The tickets [had been sold] out when I arrived.",
+    "bf": "**They were already gone.** I came too late."
+   }
+  ],
+  "notice": {
+   "examples": [
+    {
+     "en": "This temple [was built] in the 1700s."
+    },
+    {
+     "en": "We [were told] to wait outside."
+    },
+    {
+     "en": "I felt like I [was being watched]."
+    },
+    {
+     "en": "Your order [has been shipped]."
+    },
+    {
+     "en": "By noon, all the food [had been eaten]."
+    }
+   ],
+   "form": [
+    {
+     "label": "Finished",
+     "pattern": "[was / were] + past participle"
+    },
+    {
+     "label": "In progress (back then)",
+     "pattern": "[was / were being] + past participle"
+    },
+    {
+     "label": "Done, result still here",
+     "pattern": "[has / have been] + past participle"
+    },
+    {
+     "label": "Done before another past point",
+     "pattern": "[had been] + past participle"
+    }
+   ],
+   "tip": "The past participle never changes. Only be changes. Think of be as the 'clock' of the sentence, and pick the clock from the tenses you already know."
+  },
+  "traps": [
+   {
+    "wrong": "I was born at 1990.",
+    "right": "I [was born] in 1990.",
+    "why": "was born is a correct passive, but years take in. Also, never say 'I born', because was is missing."
+   },
+   {
+    "wrong": "The email has sent.",
+    "right": "The email [has been sent].",
+    "why": "The email didn't send itself. You need been between has and sent."
+   },
+   {
+    "wrong": "The house was building when we moved in.",
+    "right": "The house [was being built] when we moved in.",
+    "why": "The house wasn't building anything. It was being built, so say was being built."
+   }
+  ],
+  "practice": [
+   {
+    "type": "choose",
+    "q": "You just noticed your wallet is gone. Tell the police.",
+    "options": [
+     "My wallet has been stolen.",
+     "My wallet has stolen.",
+     "My wallet was stealing."
+    ],
+    "answer": 0,
+    "why": "Fresh news, and the result is still here now: use has been + past participle."
+   },
+   {
+    "type": "feel",
+    "en": "The bridge was being repaired when the storm hit.",
+    "options": [
+     "The repair was finished before the storm",
+     "They will repair it after the storm",
+     "The storm came while the bridge was under repair"
+    ],
+    "answer": 2,
+    "why": "was being = the action was in progress. It's the background for the storm."
+   },
+   {
+    "type": "build",
+    "q": "Say that you were invited to his wedding.",
+    "words": [
+     "I",
+     "was",
+     "invited",
+     "to",
+     "his",
+     "wedding"
+    ],
+    "answer": "I was invited to his wedding.",
+    "why": "You are the one who received the invitation, and it's finished: was + invited."
+   },
+   {
+    "type": "choose",
+    "q": "Explain that when you arrived, the cake had already been cut.",
+    "options": [
+     "The cake was cut when we got there.",
+     "The cake had been cut when we got there.",
+     "The cake has been cut when we got there."
+    ],
+    "answer": 1,
+    "why": "It was cut before the point when you arrived, so use had been."
+   },
+   {
+    "type": "feel",
+    "en": "Your package has been delivered.",
+    "options": [
+     "The package is on its way",
+     "The package was delivered a long time ago",
+     "The package has arrived and is at your door now"
+    ],
+    "answer": 2,
+    "why": "has been = the result is here now. That's why delivery notifications use it."
+   },
+   {
+    "type": "choose",
+    "q": "Tell the history: this picture was painted in 1889.",
+    "options": [
+     "This painting was painted in 1889.",
+     "This painting has been painted in 1889.",
+     "This painting painted in 1889."
+    ],
+    "answer": 0,
+    "why": "There's a clear past year. It's a finished story, so use was."
+   },
+   {
+    "type": "build",
+    "q": "Say that the flight was canceled last night.",
+    "words": [
+     "the",
+     "flight",
+     "was",
+     "canceled",
+     "last",
+     "night"
+    ],
+    "answer": "The flight was canceled last night.",
+    "why": "The flight received the action, and there's a clear past time: was + canceled."
+   }
+  ]
+ },
+ {
+  "id": "s4-03",
+  "title": "The passive in the future",
+  "th": "Things that will receive an action later",
+  "core": "**Same passive picture, just pointing forward.** [will be] + past participle = it will receive the action. [will have been] + past participle = by a certain point in the future, the action will **already be done**.",
+  "scene": {
+   "where": "A team leader gives an update on the office move",
+   "lines": [
+    {
+     "who": "Anan",
+     "en": "The new desks [will be delivered] on Monday."
+    },
+    {
+     "who": "Sara",
+     "en": "And our laptops?"
+    },
+    {
+     "who": "Anan",
+     "en": "They['ll be set up] by IT on Tuesday.",
+     "th": "set up = prepared and installed"
+    },
+    {
+     "who": "Sara",
+     "en": "Will everything [be finished] before the client visit?"
+    },
+    {
+     "who": "Anan",
+     "en": "Yes. By Friday, the whole floor [will have been cleaned]."
+    }
+   ]
+  },
+  "picture": {
+   "diagram": {
+    "type": "timeline",
+    "axis": {
+     "left": "past",
+     "right": "future",
+     "now": "now"
+    },
+    "items": [
+     {
+      "k": "point",
+      "t": 0.3,
+      "label": "will be delivered",
+      "row": 0,
+      "at": 0
+     },
+     {
+      "k": "point",
+      "t": 0.45,
+      "label": "will be set up",
+      "tone": "ink",
+      "row": 1,
+      "at": 1
+     },
+     {
+      "k": "ref",
+      "t": 0.8,
+      "label": "by Friday",
+      "at": 2
+     },
+     {
+      "k": "arrow",
+      "from": 0.5,
+      "to": 0.8,
+      "label": "will have been cleaned",
+      "row": 2,
+      "at": 2
+     },
+     {
+      "k": "point",
+      "t": 0.6,
+      "label": "is going to be",
+      "tone": "muted",
+      "row": 0,
+      "at": 3
+     }
+    ]
+   },
+   "steps": [
+    "The desks [will be delivered]: one point in the future. Who delivers them isn't important. The focus is on the desks.",
+    "The laptops [will be set up] by IT: you can add the doer if you want, but the laptops are still the star.",
+    "Look back from Friday: by then, the floor [will have been cleaned]. It will be finished before that point.",
+    "You can also use is going to be + past participle when there's a plan or a clear sign. But in news and announcements, will be is more common."
+   ]
+  },
+  "contrast": [
+   {
+    "a": "The results [will be announced] on Friday.",
+    "af": "**They will be announced on Friday**: an event on that day.",
+    "b": "The results [will have been announced] by Friday.",
+    "bf": "**They will already be out before Friday.** You look back from Friday.",
+    "tip": "by + a time often goes with will have been."
+   },
+   {
+    "a": "We [will fix] the bug tomorrow.",
+    "af": "**Our team is the star**: we will do it.",
+    "b": "The bug [will be fixed] tomorrow.",
+    "bf": "**The bug is the star.** The customer only cares that it will be gone, not who fixes it."
+   }
+  ],
+  "notice": {
+   "examples": [
+    {
+     "en": "You['ll be picked up] at the airport.",
+     "th": "picked up = someone will come to get you"
+    },
+    {
+     "en": "The road [will be closed] all weekend."
+    },
+    {
+     "en": "Your data [won't be shared] with anyone."
+    },
+    {
+     "en": "The old mall [is going to be turned] into condos.",
+     "th": "turned into = changed into"
+    },
+    {
+     "en": "By 2030, most cars [will have been replaced] by EVs."
+    }
+   ],
+   "form": [
+    {
+     "label": "Will receive the action",
+     "pattern": "[will be] + past participle"
+    },
+    {
+     "label": "Already planned",
+     "pattern": "[am / is / are going to be] + past participle"
+    },
+    {
+     "label": "Done before a future point",
+     "pattern": "[will have been] + past participle"
+    }
+   ],
+   "tip": "will and be never change with the subject. Everyone gets will be. The only thing you need to think about is the past participle of the verb."
+  },
+  "traps": [
+   {
+    "wrong": "You will pick up at 8.",
+    "right": "You['ll be picked up] at 8.",
+    "why": "Without be, it sounds like you will go and pick someone else up. Thai speakers often drop be because Thai can say it without any passive word."
+   },
+   {
+    "wrong": "The report will be finish by Friday.",
+    "right": "The report [will be finished] by Friday.",
+    "why": "After be, always use the past participle."
+   }
+  ],
+  "practice": [
+   {
+    "type": "choose",
+    "q": "Tell a guest that a car will come to pick them up at the hotel.",
+    "options": [
+     "You'll pick up at the hotel.",
+     "You'll be picked up at the hotel.",
+     "You'll be pick up at the hotel."
+    ],
+    "answer": 1,
+    "why": "The guest is the one being picked up: will be + picked up."
+   },
+   {
+    "type": "feel",
+    "en": "The building will have been demolished by next year.",
+    "options": [
+     "They will start tearing it down next year",
+     "The building was just torn down",
+     "Before next year, the building will already be gone"
+    ],
+    "answer": 2,
+    "why": "will have been looks back from a future point and says the action is already done."
+   },
+   {
+    "type": "build",
+    "q": "Say that the results will be sent by email.",
+    "words": [
+     "the",
+     "results",
+     "will",
+     "be",
+     "sent",
+     "by",
+     "email"
+    ],
+    "answer": "The results will be sent by email.",
+    "why": "The results are the thing being sent: will be + sent."
+   },
+   {
+    "type": "choose",
+    "q": "Promise a customer that their information will not be shared.",
+    "options": [
+     "Your details won't share.",
+     "Your details won't be shared.",
+     "Your details aren't going to share."
+    ],
+    "answer": 1,
+    "why": "Information doesn't share itself, so it must be passive."
+   },
+   {
+    "type": "feel",
+    "en": "The bug will be fixed in the next update.",
+    "options": [
+     "Focuses on the bug going away, not on who fixes it",
+     "Focuses on who will fix it",
+     "The bug is already fixed"
+    ],
+    "answer": 0,
+    "why": "The passive moves the camera to the bug, which is what users care about."
+   },
+   {
+    "type": "choose",
+    "q": "Say that the room will be ready before you arrive.",
+    "options": [
+     "The room will have been prepared before you arrive.",
+     "The room will prepare before you arrive.",
+     "The room will be preparing before you arrive."
+    ],
+    "answer": 0,
+    "why": "Done before a future point: will have been + past participle."
+   },
+   {
+    "type": "build",
+    "q": "Say that the road will be closed tomorrow.",
+    "words": [
+     "the",
+     "road",
+     "will",
+     "be",
+     "closed",
+     "tomorrow"
+    ],
+    "answer": "The road will be closed tomorrow.",
+    "why": "The road receives the action: will be closed."
+   }
+  ]
+ },
+ {
+  "id": "s4-04",
+  "title": "The passive with modals",
+  "th": "Things that must, should or might receive an action",
+  "core": "**The modal adds the feeling, the passive moves the camera.** Just put them together: modal + [be] + past participle. For example, must be signed = 'it needs to receive a signature'. For the past, use modal + [have been] + past participle.",
+  "scene": {
+   "where": "HR explains the first-day steps to a new employee",
+   "lines": [
+    {
+     "who": "HR",
+     "en": "This form [must be signed] by Friday."
+    },
+    {
+     "who": "Ken",
+     "en": "Can it [be sent] by email?"
+    },
+    {
+     "who": "HR",
+     "en": "Yes, but the original [should be kept] somewhere safe."
+    },
+    {
+     "who": "Ken",
+     "en": "And my ID card? It [should have been printed] yesterday."
+    },
+    {
+     "who": "HR",
+     "en": "Sorry, it [might have been sent] to the wrong floor."
+    }
+   ]
+  },
+  "picture": {
+   "diagram": {
+    "type": "morph",
+    "rows": [
+     {
+      "s": "You must sign the_form .",
+      "note": "active: you sign it"
+     },
+     {
+      "s": "*The_form must *be *signed .",
+      "note": "form first + be + pp"
+     },
+     {
+      "s": "The_form *can be signed online .",
+      "note": "swap the modal freely"
+     },
+     {
+      "s": "The_form *should *have *been signed .",
+      "note": "past: should, didn't"
+     }
+    ]
+   },
+   "steps": [
+    "In the active sentence, the camera is on 'you', the person who signs.",
+    "Move the camera to the form. must stays where it is. Just add [be] and the past participle. After a modal you always need the base form, so it's be, not is.",
+    "Any modal works: can, should, might, has to. The structure is exactly the same.",
+    "To talk about the past, use [have been] instead of be: should have been signed = it should have been signed already, but it wasn't."
+   ]
+  },
+  "contrast": [
+   {
+    "a": "The form [must be signed].",
+    "af": "**A rule**: it needs to be signed, now or later.",
+    "b": "The form [must have been signed].",
+    "bf": "**A guess**: I'm sure it was already signed.",
+    "tip": "have been pulls the picture back into the past."
+   },
+   {
+    "a": "It [should be fixed] soon.",
+    "af": "**An expectation**: it will probably be fixed soon.",
+    "b": "It [should have been fixed] last week.",
+    "bf": "**A complaint**: it was supposed to be fixed last week, but it still isn't."
+   },
+   {
+    "a": "This [can be done] online.",
+    "af": "**It's possible**: there's an online option.",
+    "b": "This [could have been done] online.",
+    "bf": "**A regret**: we could have done it online, but we stood in line instead."
+   }
+  ],
+  "notice": {
+   "examples": [
+    {
+     "en": "Phones [must be switched] off during the exam.",
+     "th": "switched off = turned off"
+    },
+    {
+     "en": "This dish [can be made] without meat."
+    },
+    {
+     "en": "The meeting [might be moved] to Thursday."
+    },
+    {
+     "en": "Your bag [has to be checked] at the door."
+    },
+    {
+     "en": "The mistake [could have been avoided]."
+    }
+   ],
+   "form": [
+    {
+     "label": "Now / future",
+     "pattern": "modal + [be] + past participle"
+    },
+    {
+     "label": "Looking back at the past",
+     "pattern": "modal + [have been] + past participle"
+    },
+    {
+     "label": "Negative",
+     "pattern": "must[n't] be · should[n't] be · can['t] be"
+    }
+   ],
+   "tip": "After a modal, the verb is always in its base form. be and have are base forms, so you never see is, are or has right after a modal."
+  },
+  "traps": [
+   {
+    "wrong": "It must is finished today.",
+    "right": "It [must be finished] today.",
+    "why": "After a modal, always use be, never is or are."
+   },
+   {
+    "wrong": "The car can repair tomorrow.",
+    "right": "The car [can be repaired] tomorrow.",
+    "why": "The car doesn't repair itself. In Thai you can say it with no passive word, but English needs be + repaired."
+   },
+   {
+    "wrong": "It should been done.",
+    "right": "It [should have been] done.",
+    "why": "You can't drop have. been always needs have in front of it."
+   }
+  ],
+  "practice": [
+   {
+    "type": "choose",
+    "q": "Say that this form can be filled out online.",
+    "options": [
+     "This form can fill out online.",
+     "This form can is filled out online.",
+     "This form can be filled out online."
+    ],
+    "answer": 2,
+    "why": "The form receives the action: can + be + past participle."
+   },
+   {
+    "type": "feel",
+    "en": "This should have been sent yesterday.",
+    "options": [
+     "It was sent yesterday, all good",
+     "It was supposed to go out yesterday, but it didn't",
+     "It should be sent tomorrow"
+    ],
+    "answer": 1,
+    "why": "should have been = it was supposed to happen but didn't. It often sounds like a complaint."
+   },
+   {
+    "type": "build",
+    "q": "Say that phones must be turned off in this room.",
+    "words": [
+     "phones",
+     "must",
+     "be",
+     "turned",
+     "off",
+     "in",
+     "here"
+    ],
+    "answer": "Phones must be turned off in here.",
+    "why": "Phones are the thing being turned off: must + be + turned off."
+   },
+   {
+    "type": "choose",
+    "q": "Guess that the keys were probably taken by mistake.",
+    "options": [
+     "The keys might be taken by mistake yesterday.",
+     "The keys might have taken by mistake.",
+     "The keys might have been taken by mistake."
+    ],
+    "answer": 2,
+    "why": "A guess about the past + receiving the action: might have been + past participle."
+   },
+   {
+    "type": "feel",
+    "en": "The accident could have been prevented.",
+    "options": [
+     "What a shame: it was possible to prevent it, but nobody did",
+     "The accident was successfully prevented",
+     "The accident will happen in the future"
+    ],
+    "answer": 0,
+    "why": "could have been = it was possible in the past, but it didn't happen."
+   },
+   {
+    "type": "choose",
+    "q": "A sign says no outside food is allowed inside.",
+    "options": [
+     "Food mustn't bring inside.",
+     "Food mustn't be brought inside.",
+     "Food mustn't been brought inside."
+    ],
+    "answer": 1,
+    "why": "Food is the thing being brought in: mustn't + be + brought."
+   },
+   {
+    "type": "build",
+    "q": "Say that the meeting might be canceled.",
+    "words": [
+     "the",
+     "meeting",
+     "might",
+     "be",
+     "canceled"
+    ],
+    "answer": "The meeting might be canceled.",
+    "why": "might + be + canceled."
+   }
+  ]
+ },
+ {
+  "id": "s4-05",
+  "title": "Other passive constructions",
+  "th": "Reporting rumors from a distance, and the get passive",
+  "core": "**'It is said that...' means stepping back from the news.** You don't say who said it, and you don't claim it as your own. It's great for news and writing. **get + past participle** is the spoken passive, and it often feels like a **change of state, or something that happened by accident**.",
+  "scene": {
+   "where": "Two friends talk about an old shop on their street",
+   "lines": [
+    {
+     "who": "Fah",
+     "en": "That old shophouse [is said to be] haunted."
+    },
+    {
+     "who": "Joe",
+     "en": "Really? [It's believed that] someone lived there for 80 years."
+    },
+    {
+     "who": "Fah",
+     "en": "And the owner [is thought to have left] everything to a cat.",
+     "th": "left everything to = gave everything after death"
+    },
+    {
+     "who": "Joe",
+     "en": "Ha. I went in once and [got locked] in the bathroom."
+    },
+    {
+     "who": "Fah",
+     "en": "Did you [get hurt]?"
+    }
+   ]
+  },
+  "picture": {
+   "diagram": {
+    "type": "morph",
+    "rows": [
+     {
+      "s": "People say that the_shophouse is haunted .",
+      "note": "unknown people say it"
+     },
+     {
+      "s": "*It *is *said that the_shophouse is haunted .",
+      "note": "no speaker: use It"
+     },
+     {
+      "s": "The_shophouse *is *said *to *be haunted .",
+      "note": "topic up front + to be"
+     },
+     {
+      "s": "The_shophouse is said *to *have *been haunted .",
+      "note": "past: to have + pp"
+     }
+    ]
+   },
+   "steps": [
+    "Rumors often start with 'people say'. But we don't know who these people are, and the speaker doesn't want to promise it's true.",
+    "Option one: put [It is said that] at the front. It sounds formal, like a news agency.",
+    "Option two: bring the topic (the shophouse) to the front, then add [is said to be]. It's shorter and sounds more natural in the news.",
+    "If the rumor is about the past, use [to have been] or to have + past participle. Same picture, just moved back in time."
+   ]
+  },
+  "contrast": [
+   {
+    "a": "People say he's a millionaire.",
+    "af": "**Casual chat**, like neighbors talking.",
+    "b": "He [is said to be] a millionaire.",
+    "bf": "**Stepping back**: formal, and the speaker doesn't promise it's true.",
+    "tip": "News loves is said / is believed / is thought."
+   },
+   {
+    "a": "My phone [was stolen].",
+    "af": "**Neutral**: just the fact.",
+    "b": "My phone [got stolen].",
+    "bf": "**Spoken English** with more of an 'ugh, bad luck' feeling."
+   },
+   {
+    "a": "They [were married] for 20 years.",
+    "af": "**A state**: they were married for 20 years.",
+    "b": "They [got married] in 2019.",
+    "bf": "**A turning point**: the day they became married.",
+    "tip": "get shows a change of state. be shows the state itself."
+   }
+  ],
+  "notice": {
+   "examples": [
+    {
+     "en": "[It is expected that] prices will rise."
+    },
+    {
+     "en": "The CEO [is believed to be] stepping down.",
+     "th": "stepping down = leaving the job"
+    },
+    {
+     "en": "[There are thought to be] about 200 tigers left."
+    },
+    {
+     "en": "The painting [is said to have been] stolen twice."
+    },
+    {
+     "en": "I [got stuck] in traffic for two hours."
+    },
+    {
+     "en": "He [got promoted] last month."
+    }
+   ],
+   "form": [
+    {
+     "label": "Step back from the whole idea",
+     "pattern": "[It is said / believed / thought that] + clause"
+    },
+    {
+     "label": "Topic comes first",
+     "pattern": "subject + [is said to be / to have been] ..."
+    },
+    {
+     "label": "Something exists (reportedly)",
+     "pattern": "[There is / are thought to be] ..."
+    },
+    {
+     "label": "Spoken passive",
+     "pattern": "[get / got] + past participle"
+    }
+   ],
+   "tip": "All of these come from one reason: remove the speaker, so you don't have to take responsibility for whether it's true. get comes from the meaning 'become', so it gives a picture of change."
+  },
+  "traps": [
+   {
+    "wrong": "He is said that he is rich.",
+    "right": "He [is said to be] rich.",
+    "why": "If the person comes first, continue with to be, not that. If you want that, start with It is said that."
+   },
+   {
+    "wrong": "I got hurted.",
+    "right": "I [got hurt].",
+    "why": "hurt has the same form as its past participle. There's no 'hurted'."
+   },
+   {
+    "wrong": "The president got elected by the parliament.",
+    "right": "The president [was elected] by the parliament.",
+    "why": "get is too casual for formal topics. Use be in news, reports and writing."
+   }
+  ],
+  "practice": [
+   {
+    "type": "choose",
+    "q": "Write a news line, without confirming it, that the company is selling the business.",
+    "options": [
+     "The company is believed that it sells.",
+     "The company believes to be selling.",
+     "The company is believed to be selling."
+    ],
+    "answer": 2,
+    "why": "Topic first + is believed to be."
+   },
+   {
+    "type": "feel",
+    "en": "I got lost on the way.",
+    "options": [
+     "Someone made me lose my way on purpose",
+     "I lost my way: a change that happened by accident",
+     "I like getting lost"
+    ],
+    "answer": 1,
+    "why": "get + past participle shows a change of state that happened to us."
+   },
+   {
+    "type": "build",
+    "q": "Say that people say he is the best chef in town.",
+    "words": [
+     "he",
+     "is",
+     "said",
+     "to",
+     "be",
+     "the",
+     "best",
+     "chef"
+    ],
+    "answer": "He is said to be the best chef.",
+    "why": "Person first + is said to be."
+   },
+   {
+    "type": "choose",
+    "q": "Tell a friend you got a fine yesterday (casual).",
+    "options": [
+     "I got fined yesterday.",
+     "I got a ticket fined.",
+     "I was got fined yesterday."
+    ],
+    "answer": 0,
+    "why": "get + past participle is the spoken passive. You don't need was."
+   },
+   {
+    "type": "feel",
+    "en": "It is thought that the fire started in the kitchen.",
+    "options": [
+     "A reported theory; the speaker keeps a distance",
+     "The speaker saw it and can confirm it",
+     "The fire will start in the kitchen"
+    ],
+    "answer": 0,
+    "why": "It is thought that = the speaker is removed. It's news language for something not yet confirmed."
+   },
+   {
+    "type": "choose",
+    "q": "Say that people say there is gold hidden in the cave.",
+    "options": [
+     "There says to be gold in the cave.",
+     "It is said to be gold in the cave.",
+     "There is said to be gold in the cave."
+    ],
+    "answer": 2,
+    "why": "For something that exists, use There is said to be."
+   },
+   {
+    "type": "feel",
+    "en": "They got engaged last weekend.",
+    "options": [
+     "They've been engaged for a long time",
+     "They just got engaged last weekend: a turning point",
+     "They were forced to get engaged"
+    ],
+    "answer": 1,
+    "why": "got focuses on the moment the status changed."
+   },
+   {
+    "type": "build",
+    "q": "Say that you got invited to the party (casual).",
+    "words": [
+     "I",
+     "got",
+     "invited",
+     "to",
+     "the",
+     "party"
+    ],
+    "answer": "I got invited to the party.",
+    "why": "get + past participle is relaxed, spoken English."
+   }
+  ]
+ },
+ {
+  "id": "s4-06",
+  "title": "Types of verbs",
+  "th": "Main verbs, helpers, linking verbs, and verbs that need a target",
+  "core": "**The main verb is the engine**: it tells you what happens. **Helping verbs (do, be, have, modals) are the drivers**: they control time, questions, negatives and feelings. A linking verb works like an **equals sign**. And some verbs **need a target** (an object), while others don't.",
+  "scene": {
+   "where": "Two friends talk about a new coworker",
+   "lines": [
+    {
+     "who": "Bee",
+     "en": "[Does] Nina [play] tennis?"
+    },
+    {
+     "who": "Tor",
+     "en": "She [doesn't], but she [has played] badminton for years."
+    },
+    {
+     "who": "Bee",
+     "en": "She [seems] really friendly."
+    },
+    {
+     "who": "Tor",
+     "en": "She is. She [gave] me a ride home yesterday.",
+     "th": "gave me a ride = drove me"
+    },
+    {
+     "who": "Bee",
+     "en": "Nice. I [can] ask her to join our team, then."
+    }
+   ]
+  },
+  "picture": {
+   "diagram": {
+    "type": "morph",
+    "rows": [
+     {
+      "s": "She plays tennis .",
+      "note": "one verb does it all"
+     },
+     {
+      "s": "She *doesn't play tennis .",
+      "note": "negative: do takes -s"
+     },
+     {
+      "s": "*Does she play tennis ?",
+      "note": "question: helper first"
+     },
+     {
+      "s": "She *has played tennis .",
+      "note": "have makes perfect"
+     },
+     {
+      "s": "She *can play tennis .",
+      "note": "modal adds ability"
+     }
+    ]
+   },
+   "steps": [
+    "In the basic sentence, plays works alone. It shows the action and the time (-s = present).",
+    "To make it negative, you need a driver. do comes in, holds not and takes the -s, so play goes back to its base form.",
+    "To ask a question, the helper jumps to the front. The engine, play, stays where it is.",
+    "have is another driver. It controls the time view (perfect), and the main verb changes to played.",
+    "Modals like can, should and must are drivers too. They add ability or duty, and they are always followed by the base verb."
+   ]
+  },
+  "contrast": [
+   {
+    "a": "She [is] a nurse.",
+    "af": "**be = equals**: she = a nurse.",
+    "b": "She [seems] tired.",
+    "bf": "**seems = looks equal to**: it links a person to a quality, but with some doubt.",
+    "tip": "Linking verbs (be, seem, look, feel, become, get) are followed by adjectives, not adverbs."
+   },
+   {
+    "a": "The baby [is sleeping].",
+    "af": "**Intransitive**: the action is complete by itself. No target.",
+    "b": "The baby [broke] my glasses.",
+    "bf": "**Transitive**: the action hits a target (my glasses)."
+   },
+   {
+    "a": "The door [opened].",
+    "af": "**The door opened by itself.** We don't say who did it.",
+    "b": "She [opened] the door.",
+    "bf": "**Someone opened it**, and the door is the target.",
+    "tip": "Some verbs work both ways: open, close, break, start, change."
+   },
+   {
+    "a": "I [sent] the file to Tom.",
+    "af": "**Focus on the file**, then the destination with to.",
+    "b": "I [sent] Tom the file.",
+    "bf": "**Focus on who gets it**: the person comes before the thing."
+   }
+  ],
+  "notice": {
+   "examples": [
+    {
+     "en": "We [don't] [need] a meeting for this."
+    },
+    {
+     "en": "This soup [tastes] amazing."
+    },
+    {
+     "en": "Prices [went] up again."
+    },
+    {
+     "en": "Can you [lend] me your charger?"
+    },
+    {
+     "en": "It [got] dark really fast."
+    }
+   ],
+   "form": [
+    {
+     "label": "Helper + main verb",
+     "pattern": "[do / be / have / modal] + main verb"
+    },
+    {
+     "label": "Linking verb + description",
+     "pattern": "look [tired] · feel [great] · become [famous]"
+    },
+    {
+     "label": "Needs a target (transitive)",
+     "pattern": "make [something] · buy [something]"
+    },
+    {
+     "label": "Two objects",
+     "pattern": "give [someone] [something] · give something [to] someone"
+    }
+   ],
+   "tip": "An English sentence has only one verb that shows the time. If there's a helper, the helper takes the time, so the main verb goes back to its base form or a participle."
+  },
+  "traps": [
+   {
+    "wrong": "She doesn't plays tennis.",
+    "right": "She [doesn't play] tennis.",
+    "why": "The -s has already moved to does, so the main verb is in its base form."
+   },
+   {
+    "wrong": "You look tiredly.",
+    "right": "You [look tired].",
+    "why": "look is a linking verb here, so it takes an adjective (great, tired, happy), not an adverb."
+   },
+   {
+    "wrong": "I explained him the problem.",
+    "right": "I [explained] the problem [to] him.",
+    "why": "explain doesn't take two objects like give. Use explain something to someone."
+   }
+  ],
+  "practice": [
+   {
+    "type": "choose",
+    "q": "Ask a friend if their brother works here.",
+    "options": [
+     "Does your brother works here?",
+     "Is your brother work here?",
+     "Does your brother work here?"
+    ],
+    "answer": 2,
+    "why": "does takes the -s and the time, so the main verb is in its base form."
+   },
+   {
+    "type": "feel",
+    "en": "The meeting started late.",
+    "options": [
+     "The meeting began late; it doesn't say who caused it",
+     "Someone started the meeting late on purpose",
+     "The meeting hasn't started yet"
+    ],
+    "answer": 0,
+    "why": "start can work without an object. The picture is an event that just happens."
+   },
+   {
+    "type": "choose",
+    "q": "Say that the food smells really good.",
+    "options": [
+     "This smells nicely.",
+     "This smells amazing.",
+     "This is smell amazing."
+    ],
+    "answer": 1,
+    "why": "smell is a linking verb, followed by the adjective amazing."
+   },
+   {
+    "type": "build",
+    "q": "Ask someone to send you the link.",
+    "words": [
+     "can",
+     "you",
+     "send",
+     "me",
+     "the",
+     "link"
+    ],
+    "answer": "Can you send me the link?",
+    "why": "send takes two objects: the person comes before the thing."
+   },
+   {
+    "type": "feel",
+    "en": "She seems nervous.",
+    "options": [
+     "She's definitely nervous, I know it",
+     "She makes other people nervous",
+     "From what I can see, she looks nervous"
+    ],
+    "answer": 2,
+    "why": "seem links a person to a quality the speaker notices, without being 100% sure."
+   },
+   {
+    "type": "choose",
+    "q": "Say that you explained the plan to the client.",
+    "options": [
+     "I explained the client the plan.",
+     "I explained the plan to the client.",
+     "I explained to the plan the client."
+    ],
+    "answer": 1,
+    "why": "explain uses the pattern something to someone."
+   },
+   {
+    "type": "build",
+    "q": "Say that he doesn't eat meat.",
+    "words": [
+     "he",
+     "doesn't",
+     "eat",
+     "meat"
+    ],
+    "answer": "He doesn't eat meat.",
+    "why": "does takes the -s, so eat is in its base form."
+   }
+  ]
+ },
+ {
+  "id": "s4-07",
+  "title": "Infinitives and participles",
+  "th": "The shapes of a verb: to points ahead, -ing is the activity, -ed is the result",
+  "core": "**A verb can change shape, and each shape has its own picture.** [to] + verb = pointing ahead, to something that hasn't happened yet or a goal. verb-[ing] = the activity itself, or something in progress. Past participle = the result after the action. The base form is the raw verb that comes after a modal.",
+  "scene": {
+   "where": "Pim talks with a friend about her New Year goals",
+   "lines": [
+    {
+     "who": "Pim",
+     "en": "I want [to get] fit this year."
+    },
+    {
+     "who": "Max",
+     "en": "[Running] is the easiest way to start."
+    },
+    {
+     "who": "Pim",
+     "en": "I hate running. I['m thinking] about yoga."
+    },
+    {
+     "who": "Max",
+     "en": "Good idea. You can [join] my class."
+    },
+    {
+     "who": "Pim",
+     "en": "Is it full? I don't want to feel [left] out.",
+     "th": "feel left out = feel like you don't belong"
+    }
+   ]
+  },
+  "picture": {
+   "diagram": {
+    "type": "timeline",
+    "axis": {
+     "left": "past",
+     "right": "future",
+     "now": "now"
+    },
+    "items": [
+     {
+      "k": "arrow",
+      "from": 0,
+      "to": 0.7,
+      "label": "want to get fit",
+      "note": "not yet",
+      "row": 0,
+      "at": 0
+     },
+     {
+      "k": "span",
+      "from": -0.35,
+      "to": 0.35,
+      "label": "running / thinking",
+      "tone": "ink",
+      "row": 1,
+      "at": 1
+     },
+     {
+      "k": "point",
+      "t": -0.5,
+      "label": "left out",
+      "note": "already done to",
+      "tone": "muted",
+      "row": 2,
+      "at": 2
+     },
+     {
+      "k": "point",
+      "t": 0.5,
+      "label": "can join",
+      "note": "raw verb",
+      "tone": "text",
+      "row": 2,
+      "at": 3
+     }
+    ]
+   },
+   "steps": [
+    "[to get] fit: to is an arrow pointing ahead, to something you want but don't have yet. Think of the preposition to, meaning 'toward'.",
+    "-ing has two jobs but one picture: 'the activity itself'. In [Running] is easy, it works as a noun. In I'm [thinking], you are inside the activity right now.",
+    "A past participle like [left] out is the state after something was done to you. It's the piece used to build the passive and the perfect.",
+    "The base form has no direction. It's the raw verb after a modal (can join) and after make / let."
+   ]
+  },
+  "contrast": [
+   {
+    "a": "I came here [to study].",
+    "af": "**A goal**: I came in order to study. It points ahead.",
+    "b": "I like [studying] here.",
+    "bf": "**The activity**: something I do and have feelings about.",
+    "tip": "to = in order to / going to do. -ing = the activity itself."
+   },
+   {
+    "a": "The movie was [boring].",
+    "af": "**The movie is the cause.** It sends out boredom.",
+    "b": "I was [bored].",
+    "bf": "**I received the effect.** I felt bored.",
+    "tip": "-ing = the sender. -ed = the receiver."
+   },
+   {
+    "a": "I saw a man [crossing] the road.",
+    "af": "**I saw him in the middle of crossing**, just part of it.",
+    "b": "I saw a car [parked] on the road.",
+    "bf": "**I saw a state**: a car that someone had parked there."
+   }
+  ],
+  "notice": {
+   "examples": [
+    {
+     "en": "I need [to call] my mom."
+    },
+    {
+     "en": "[Cooking] at home saves a lot of money."
+    },
+    {
+     "en": "We should [leave] now."
+    },
+    {
+     "en": "The news was [shocking]."
+    },
+    {
+     "en": "Everyone looked [confused]."
+    },
+    {
+     "en": "She's [getting] [stressed] about the deadline."
+    }
+   ],
+   "form": [
+    {
+     "label": "Pointing ahead / a goal",
+     "pattern": "[to] + base verb"
+    },
+    {
+     "label": "Raw verb",
+     "pattern": "modal / make / let + [base verb]"
+    },
+    {
+     "label": "The activity / in progress",
+     "pattern": "verb-[ing]"
+    },
+    {
+     "label": "The result",
+     "pattern": "past participle: work[ed] · [written] · [made]"
+    }
+   ],
+   "tip": "Don't memorize which verb takes what. Ask yourself: 'Am I pointing ahead, or talking about the activity itself?' The right verb shape will follow."
+  },
+  "traps": [
+   {
+    "wrong": "I'm boring in this meeting.",
+    "right": "I['m bored] in this meeting.",
+    "why": "I'm boring means 'I am a boring person'. If you feel bored, use -ed, because you are the receiver."
+   },
+   {
+    "wrong": "I can to swim.",
+    "right": "I [can swim].",
+    "why": "After a modal, use the base verb with no to."
+   },
+   {
+    "wrong": "Swim is good for you.",
+    "right": "[Swimming] is good for you.",
+    "why": "A base verb can't be the subject. Change it to -ing so it becomes the activity (a noun)."
+   }
+  ],
+  "practice": [
+   {
+    "type": "choose",
+    "q": "Say that you came to this shop to buy a gift.",
+    "options": [
+     "I came here to buy a gift.",
+     "I came here buying a gift.",
+     "I came here for buy a gift."
+    ],
+    "answer": 0,
+    "why": "A goal that points ahead: to + verb."
+   },
+   {
+    "type": "feel",
+    "en": "The lecture was so confusing.",
+    "options": [
+     "The lecture caused the audience to feel confused",
+     "The speaker was confused",
+     "Nobody was confused at all"
+    ],
+    "answer": 0,
+    "why": "-ing = the thing that sends out the feeling."
+   },
+   {
+    "type": "build",
+    "q": "Say that learning a language takes time.",
+    "words": [
+     "learning",
+     "a",
+     "language",
+     "takes",
+     "time"
+    ],
+    "answer": "Learning a language takes time.",
+    "why": "-ing works as the subject (the activity)."
+   },
+   {
+    "type": "choose",
+    "q": "Tell a friend you feel very tired right now.",
+    "options": [
+     "I'm so exhausting.",
+     "I'm so exhaust.",
+     "I'm so exhausted."
+    ],
+    "answer": 2,
+    "why": "You are the one receiving the tiredness, so use -ed."
+   },
+   {
+    "type": "feel",
+    "en": "I saw her leaving the office.",
+    "options": [
+     "I saw her whole exit from start to finish",
+     "I saw her while she was walking out",
+     "She is going to leave the office"
+    ],
+    "answer": 1,
+    "why": "-ing = you saw the activity while it was in progress."
+   },
+   {
+    "type": "choose",
+    "q": "Say that we should probably leave now.",
+    "options": [
+     "We should leaving now.",
+     "We should to leave now.",
+     "We should leave now."
+    ],
+    "answer": 2,
+    "why": "After a modal, use the base verb."
+   },
+   {
+    "type": "build",
+    "q": "Say that you're saving money to buy a car.",
+    "words": [
+     "I'm",
+     "saving",
+     "money",
+     "to",
+     "buy",
+     "a",
+     "car"
+    ],
+    "answer": "I'm saving money to buy a car.",
+    "why": "to buy = a goal ahead."
+   }
+  ]
+ },
+ {
+  "id": "s4-08",
+  "title": "Verb patterns",
+  "th": "to points ahead; -ing is something you do now or have done",
+  "core": "**to + verb points ahead** to something not done yet (want, plan, decide, promise). **-ing is an activity that is already real**: you're doing it, you've done it, or you have feelings about it (enjoy, avoid, quit, admit). Get this picture, and you don't need to memorize lists.",
+  "scene": {
+   "where": "Arm and Jenny chat after work",
+   "lines": [
+    {
+     "who": "Jenny",
+     "en": "I've decided [to quit] sugar."
+    },
+    {
+     "who": "Arm",
+     "en": "Again? You [stopped eating] sweets last year too."
+    },
+    {
+     "who": "Jenny",
+     "en": "I know. I can't [avoid buying] bubble tea."
+    },
+    {
+     "who": "Arm",
+     "en": "Did you [remember to bring] my charger, by the way?"
+    },
+    {
+     "who": "Jenny",
+     "en": "Oh no. I [remember putting] it in my bag, though."
+    }
+   ]
+  },
+  "picture": {
+   "diagram": {
+    "type": "timeline",
+    "axis": {
+     "left": "past",
+     "right": "future",
+     "now": "now"
+    },
+    "items": [
+     {
+      "k": "ref",
+      "t": 0,
+      "label": "remember",
+      "at": 0
+     },
+     {
+      "k": "point",
+      "t": 0.5,
+      "label": "to bring it",
+      "note": "not done yet",
+      "row": 0,
+      "at": 1
+     },
+     {
+      "k": "point",
+      "t": -0.5,
+      "label": "putting it",
+      "note": "already done",
+      "tone": "ink",
+      "row": 0,
+      "at": 2
+     },
+     {
+      "k": "span",
+      "from": -0.8,
+      "to": -0.1,
+      "label": "stop eating sweets",
+      "tone": "muted",
+      "row": 1,
+      "at": 3
+     },
+     {
+      "k": "arrow",
+      "from": 0,
+      "to": 0.6,
+      "label": "decide to quit",
+      "row": 2,
+      "at": 4
+     }
+    ]
+   },
+   "steps": [
+    "Stand at the point 'remember', and look at which side the activity is on.",
+    "[remember to bring]: the activity is ahead. It's not done yet. You have to remember so you can do it. That's why to points forward.",
+    "[remember putting]: the activity is behind you. It's already done, so it's a memory. -ing is an activity that already happened.",
+    "stop + -ing: an activity that was going on gets cut off. stop + to means you stop (what you're doing) in order to do something else ahead.",
+    "decide, plan, hope, promise and want all point ahead, so they take to. enjoy, avoid, finish, keep and mind talk about a real activity, so they take -ing."
+   ]
+  },
+  "contrast": [
+   {
+    "a": "I stopped [to talk] to her.",
+    "af": "**I stopped walking so I could talk to her.** to points to the talk ahead.",
+    "b": "I stopped [talking] to her.",
+    "bf": "**I don't talk to her anymore.** The talking that existed was cut off.",
+    "tip": "The meanings are opposite. Watch the direction carefully."
+   },
+   {
+    "a": "Don't forget [to lock] the door.",
+    "af": "**Don't forget to go and lock it.** It's not done yet.",
+    "b": "I'll never forget [seeing] the ocean for the first time.",
+    "bf": "**I'll never forget the experience.** It already happened."
+   },
+   {
+    "a": "Try [to open] the window.",
+    "af": "**Make an effort to open it.** It may be hard or stuck.",
+    "b": "Try [opening] the window.",
+    "bf": "**Try it as one option** and see if it helps."
+   },
+   {
+    "a": "I like [to get] up early.",
+    "af": "**I like it as a choice.** I think it's a good thing to do.",
+    "b": "I like [getting] up early.",
+    "bf": "**I like the activity itself.** I really enjoy it.",
+    "tip": "like / love / hate / start / begin take both, and the meaning is almost the same."
+   }
+  ],
+  "notice": {
+   "examples": [
+    {
+     "en": "We're planning [to move] next year."
+    },
+    {
+     "en": "He promised [to call] back."
+    },
+    {
+     "en": "Would you mind [closing] the door?",
+     "th": "Would you mind ...? = a polite request"
+    },
+    {
+     "en": "I've finished [writing] the report."
+    },
+    {
+     "en": "She kept [checking] her phone.",
+     "th": "kept checking = checked again and again"
+    },
+    {
+     "en": "I regret [saying] that."
+    }
+   ],
+   "form": [
+    {
+     "label": "Pointing ahead (not done)",
+     "pattern": "want · plan · decide · hope · promise + [to] verb"
+    },
+    {
+     "label": "The activity (doing / done)",
+     "pattern": "enjoy · avoid · finish · keep · mind + verb-[ing]"
+    },
+    {
+     "label": "Meaning changes with direction",
+     "pattern": "remember · forget · stop · try · regret"
+    },
+    {
+     "label": "Almost no difference",
+     "pattern": "like · love · hate · start · begin + to / -ing"
+    }
+   ],
+   "tip": "Ask yourself one question: is this activity ahead (not yet real), or is it something that already exists? Ahead takes to. Already real takes -ing. This works for most verbs."
+  },
+  "traps": [
+   {
+    "wrong": "I enjoy to cook.",
+    "right": "I [enjoy cooking].",
+    "why": "enjoy means having fun with an activity you do. It doesn't point ahead, so use -ing."
+   },
+   {
+    "wrong": "I want going home.",
+    "right": "I [want to go] home.",
+    "why": "want points to something you don't have yet, so use to."
+   },
+   {
+    "wrong": "I stopped to smoke last year.",
+    "right": "I [stopped smoking] last year.",
+    "why": "If you mean you quit smoking, use -ing. With to, it means you stopped in order to smoke."
+   }
+  ],
+  "practice": [
+   {
+    "type": "choose",
+    "q": "Say that you've quit drinking coffee.",
+    "options": [
+     "I've stopped drinking coffee.",
+     "I've stopped to drink coffee.",
+     "I've stopped drink coffee."
+    ],
+    "answer": 0,
+    "why": "The drinking that existed was cut off, so use -ing."
+   },
+   {
+    "type": "feel",
+    "en": "I remember meeting him at a conference.",
+    "options": [
+     "I must remember to go and meet him",
+     "I remember that I met him (it happened)",
+     "I've forgotten that I met him"
+    ],
+    "answer": 1,
+    "why": "-ing = an event that already happened. It's a memory."
+   },
+   {
+    "type": "choose",
+    "q": "Remind a friend not to forget to book the tickets.",
+    "options": [
+     "Don't forget booking the tickets.",
+     "Don't forget book the tickets.",
+     "Don't forget to book the tickets."
+    ],
+    "answer": 2,
+    "why": "The booking hasn't happened yet. It points ahead, so use to."
+   },
+   {
+    "type": "feel",
+    "en": "Try restarting your laptop.",
+    "options": [
+     "Make a big effort to restart it",
+     "Restart it as a test and see if that fixes the problem",
+     "Don't restart it"
+    ],
+    "answer": 1,
+    "why": "try + -ing = test it as a solution and see if it works."
+   },
+   {
+    "type": "build",
+    "q": "Say that he decided to take the job.",
+    "words": [
+     "he",
+     "decided",
+     "to",
+     "take",
+     "the",
+     "job"
+    ],
+    "answer": "He decided to take the job.",
+    "why": "decide points ahead, so use to."
+   },
+   {
+    "type": "choose",
+    "q": "Politely ask someone to wait a moment.",
+    "options": [
+     "Would you mind waiting a moment?",
+     "Would you mind to wait a moment?",
+     "Would you mind wait a moment?"
+    ],
+    "answer": 0,
+    "why": "mind talks about the activity itself, so use -ing."
+   },
+   {
+    "type": "feel",
+    "en": "On the way home, I stopped to buy some fruit.",
+    "options": [
+     "I stopped on the way in order to buy fruit",
+     "I quit buying fruit",
+     "I buy fruit every day"
+    ],
+    "answer": 0,
+    "why": "stop + to = stop in order to do something else next."
+   },
+   {
+    "type": "build",
+    "q": "Say that you avoid driving during rush hour.",
+    "words": [
+     "I",
+     "avoid",
+     "driving",
+     "during",
+     "rush",
+     "hour"
+    ],
+    "answer": "I avoid driving during rush hour.",
+    "why": "avoid talks about the activity itself, so use -ing."
+   }
+  ]
+ },
+ {
+  "id": "s4-09",
+  "title": "Verb patterns with objects",
+  "th": "Bring another person in: I want 'you' to do it",
+  "core": "**Put another person between the verb and the action.** I want [you to] come = the wish is mine, but the person who will act is you. make / let mean **direct control**, so they take the raw verb with no to.",
+  "scene": {
+   "where": "Two parents talk about their teenage son",
+   "lines": [
+    {
+     "who": "Mom",
+     "en": "I [want him to] study abroad."
+    },
+    {
+     "who": "Dad",
+     "en": "Don't [make him go] if he's not ready."
+    },
+    {
+     "who": "Mom",
+     "en": "I'm not. I just [asked him to] think about it."
+    },
+    {
+     "who": "Dad",
+     "en": "OK. Let's [let him decide]."
+    },
+    {
+     "who": "Mom",
+     "en": "Fine. But I can't [imagine him living] alone."
+    }
+   ]
+  },
+  "picture": {
+   "diagram": {
+    "type": "morph",
+    "rows": [
+     {
+      "s": "I want to leave .",
+      "note": "I want it, I go"
+     },
+     {
+      "s": "I want *you to leave .",
+      "note": "I want it, you go"
+     },
+     {
+      "s": "I *told you to leave .",
+      "note": "ask, tell, remind too"
+     },
+     {
+      "s": "I *made you leave .",
+      "note": "make = control, no to"
+     },
+     {
+      "s": "I *let you leave .",
+      "note": "let = allow, no to"
+     }
+    ]
+   },
+   "steps": [
+    "In the first sentence, the person who wants and the person who leaves are the same.",
+    "Put [you] in. Now the wish is mine, but the arrow to points at your action. Don't use that, as Thai speakers sometimes do when they translate directly.",
+    "Verbs that 'hand a job' to someone else, like ask, tell, remind, encourage and expect, all use the same structure.",
+    "make and let are different. They mean direct control, with no distance for the to arrow, so to disappears and only the raw verb is left.",
+    "let = allow someone to do it. make = force someone to do it. Neither has to. Same picture; only the direction of power is different."
+   ]
+  },
+  "contrast": [
+   {
+    "a": "I asked [her to] stay.",
+    "af": "**A request**: she can still choose.",
+    "b": "I made [her stay].",
+    "bf": "**Force**: she had no choice."
+   },
+   {
+    "a": "My boss let [me leave] early.",
+    "af": "**Permission**: I wanted to go anyway.",
+    "b": "My boss made [me leave] early.",
+    "bf": "**Force**: I didn't want to go."
+   },
+   {
+    "a": "I saw him [cross] the street.",
+    "af": "**I saw the whole event**, from start to the other side.",
+    "b": "I saw him [crossing] the street.",
+    "bf": "**I saw him in the middle of crossing.**",
+    "tip": "see / hear / watch + person + raw verb or -ing"
+   }
+  ],
+  "notice": {
+   "examples": [
+    {
+     "en": "Can you remind [me to] call the bank?"
+    },
+    {
+     "en": "They expect [us to] finish by Friday."
+    },
+    {
+     "en": "This song always makes [me cry]."
+    },
+    {
+     "en": "Let [me know] if you need anything.",
+     "th": "Let me know = tell me"
+    },
+    {
+     "en": "I heard [someone knocking] on the door."
+    },
+    {
+     "en": "I can't stand [people talking] in movies.",
+     "th": "can't stand = really dislike"
+    }
+   ],
+   "form": [
+    {
+     "label": "Hand the job to someone",
+     "pattern": "want / ask / tell / remind + [someone] + [to] verb"
+    },
+    {
+     "label": "Direct control",
+     "pattern": "make / let + [someone] + base verb"
+    },
+    {
+     "label": "See / hear",
+     "pattern": "see / hear / watch + someone + base / -ing"
+    },
+    {
+     "label": "Feelings about someone's activity",
+     "pattern": "imagine / mind / can't stand + someone + verb-[ing]"
+    }
+   ],
+   "tip": "The person in the middle must be in object form (me, him, her, us, them). They are the target of the first verb and, at the same time, the doer of the second verb."
+  },
+  "traps": [
+   {
+    "wrong": "I want that you come.",
+    "right": "I [want you to] come.",
+    "why": "Thai speakers often translate directly with 'that', but want doesn't take that. Use want + person + to."
+   },
+   {
+    "wrong": "She made me to wait.",
+    "right": "She [made me wait].",
+    "why": "make means direct control, so there's no to."
+   },
+   {
+    "wrong": "Let he go.",
+    "right": "Let [him] go.",
+    "why": "The person in the middle must be in object form: him, not he."
+   }
+  ],
+  "practice": [
+   {
+    "type": "choose",
+    "q": "Tell a coworker the boss wants us to submit it tomorrow.",
+    "options": [
+     "The boss wants that we submit it tomorrow.",
+     "The boss wants us submit it tomorrow.",
+     "The boss wants us to submit it tomorrow."
+    ],
+    "answer": 2,
+    "why": "want + person + to verb."
+   },
+   {
+    "type": "feel",
+    "en": "My parents made me study medicine.",
+    "options": [
+     "My parents allowed me to study medicine",
+     "My parents forced me to study medicine",
+     "My parents studied medicine themselves"
+    ],
+    "answer": 1,
+    "why": "make = force. The speaker didn't choose it."
+   },
+   {
+    "type": "build",
+    "q": "Ask someone to tell you if they can't come.",
+    "words": [
+     "let",
+     "me",
+     "know",
+     "if",
+     "you",
+     "can't",
+     "come"
+    ],
+    "answer": "Let me know if you can't come.",
+    "why": "let + me + raw verb."
+   },
+   {
+    "type": "choose",
+    "q": "Say that you asked the staff to check the room again.",
+    "options": [
+     "I asked the staff check the room again.",
+     "I asked to the staff checking the room again.",
+     "I asked the staff to check the room again."
+    ],
+    "answer": 2,
+    "why": "ask + person + to verb."
+   },
+   {
+    "type": "feel",
+    "en": "I heard her singing in the shower.",
+    "options": [
+     "I heard her while she was singing",
+     "I heard her sing the whole song from start to finish",
+     "She is going to sing"
+    ],
+    "answer": 0,
+    "why": "-ing = you heard the activity while it was going on."
+   },
+   {
+    "type": "choose",
+    "q": "Say that your parents don't allow you to stay out late.",
+    "options": [
+     "My parents don't let me to stay out late.",
+     "My parents don't let me stay out late.",
+     "My parents don't let I stay out late."
+    ],
+    "answer": 1,
+    "why": "let + me + raw verb."
+   },
+   {
+    "type": "build",
+    "q": "Ask someone to remind you to buy milk.",
+    "words": [
+     "remind",
+     "me",
+     "to",
+     "buy",
+     "milk"
+    ],
+    "answer": "Remind me to buy milk.",
+    "why": "remind + person + to verb."
+   }
+  ]
+ },
+ {
+  "id": "s4-10",
+  "title": "Verb patterns with prepositions",
+  "th": "After a preposition, a verb changes to -ing",
+  "core": "**A preposition always wants a noun after it.** If you want to put a verb there, the verb has to dress up as a noun, and that means [-ing]: think about [moving], thank you for [coming]. After a preposition, it's never to + verb.",
+  "scene": {
+   "where": "Two friends talk about work",
+   "lines": [
+    {
+     "who": "Nan",
+     "en": "I'm thinking [about quitting] my job."
+    },
+    {
+     "who": "Ice",
+     "en": "Seriously? You [talked about getting] promoted last month."
+    },
+    {
+     "who": "Nan",
+     "en": "My manager keeps [blaming me for missing] deadlines that aren't mine."
+    },
+    {
+     "who": "Ice",
+     "en": "Ugh. Don't let anyone [stop you from leaving], then."
+    },
+    {
+     "who": "Nan",
+     "en": "Thanks [for listening]."
+    }
+   ]
+  },
+  "picture": {
+   "diagram": {
+    "type": "morph",
+    "rows": [
+     {
+      "s": "We talked about the_trip .",
+      "note": "about + a noun"
+     },
+     {
+      "s": "We talked about *moving .",
+      "note": "verb as a noun = -ing"
+     },
+     {
+      "s": "We *thought about moving .",
+      "note": "new verb, same pattern"
+     },
+     {
+      "s": "She talked *us *out_of moving .",
+      "note": "talk + person + out of"
+     }
+    ]
+   },
+   "steps": [
+    "about is a preposition. It wants a noun after it, like the trip.",
+    "To talk about an action, turn the verb into a noun with -ing. The picture is 'the activity itself', just like enjoy + -ing.",
+    "think about, dream of, worry about, insist on and look forward to all follow the same rule: after the preposition, use -ing.",
+    "If another person is involved, the person goes between the verb and the preposition: talk [someone] out of, stop [someone] from, thank [someone] for."
+   ]
+  },
+  "contrast": [
+   {
+    "a": "I want [to work] abroad.",
+    "af": "**want + to**: no preposition. The to arrow points ahead.",
+    "b": "I'm thinking [about working] abroad.",
+    "bf": "**about + -ing**: there's a preposition, so you need a noun.",
+    "tip": "Check if there's a preposition before the verb. If there is, use -ing."
+   },
+   {
+    "a": "I'm used [to working] late.",
+    "af": "**I'm comfortable with it.** Here to is a preposition, so it takes -ing.",
+    "b": "I used [to work] late.",
+    "bf": "**I did it before (but not now).** Here to is part of to + verb.",
+    "tip": "to as a preposition: look forward to, be used to, object to."
+   },
+   {
+    "a": "She apologized [for being] late.",
+    "af": "**She says sorry herself** for being late.",
+    "b": "She thanked us [for waiting].",
+    "bf": "**A person is added**: she thanked us for the waiting."
+   }
+  ],
+  "notice": {
+   "examples": [
+    {
+     "en": "I'm looking forward [to seeing] you.",
+     "th": "looking forward to = happy and waiting for"
+    },
+    {
+     "en": "He insisted [on paying] for dinner."
+    },
+    {
+     "en": "Don't worry [about cleaning] up."
+    },
+    {
+     "en": "She succeeded [in getting] the visa."
+    },
+    {
+     "en": "The rain prevented us [from going] out."
+    },
+    {
+     "en": "They accused him [of lying]."
+    }
+   ],
+   "form": [
+    {
+     "label": "Verb + preposition + -ing",
+     "pattern": "think about · insist on · succeed in + verb-[ing]"
+    },
+    {
+     "label": "Verb + person + preposition + -ing",
+     "pattern": "thank / stop / accuse + [someone] + for / from / of + verb-[ing]"
+    },
+    {
+     "label": "to as a preposition",
+     "pattern": "look forward [to] · be used [to] + verb-[ing]"
+    }
+   ],
+   "tip": "Everything comes from one rule: a preposition only takes nouns, and -ing is how a verb becomes a noun. No need to memorize pairs."
+  },
+  "traps": [
+   {
+    "wrong": "I'm looking forward to meet you.",
+    "right": "I'm looking forward [to meeting] you.",
+    "why": "Here to is a preposition (toward), not to + verb, so it must take -ing."
+   },
+   {
+    "wrong": "Thank you for help me.",
+    "right": "Thank you [for helping] me.",
+    "why": "After for, you need -ing. Thai speakers often use the base verb because Thai doesn't change it."
+   },
+   {
+    "wrong": "She is good in cook.",
+    "right": "She's good [at cooking].",
+    "why": "good goes with at, and after a preposition you need -ing."
+   }
+  ],
+  "practice": [
+   {
+    "type": "choose",
+    "q": "End an email by saying you're waiting to hear from them.",
+    "options": [
+     "I look forward to hear from you.",
+     "I look forward hearing from you.",
+     "I look forward to hearing from you."
+    ],
+    "answer": 2,
+    "why": "to is a preposition here, so it takes -ing."
+   },
+   {
+    "type": "feel",
+    "en": "I'm used to waking up early.",
+    "options": [
+     "I used to wake up early, but I don't anymore",
+     "I'm comfortable waking up early; it's not hard for me",
+     "I will wake up early tomorrow"
+    ],
+    "answer": 1,
+    "why": "be used to + -ing = be comfortable with something because you do it often."
+   },
+   {
+    "type": "build",
+    "q": "Thank someone for coming.",
+    "words": [
+     "thanks",
+     "for",
+     "coming"
+    ],
+    "answer": "Thanks for coming.",
+    "why": "After for, use -ing."
+   },
+   {
+    "type": "choose",
+    "q": "Say that he's thinking about buying a condo.",
+    "options": [
+     "He's thinking about buying a condo.",
+     "He's thinking to buy a condo.",
+     "He's thinking about buy a condo."
+    ],
+    "answer": 0,
+    "why": "about + -ing."
+   },
+   {
+    "type": "feel",
+    "en": "My friend talked me out of quitting.",
+    "options": [
+     "My friend convinced me not to quit",
+     "My friend told me to quit",
+     "My friend quit"
+    ],
+    "answer": 0,
+    "why": "talk someone out of + -ing = talk to someone until they give up the idea."
+   },
+   {
+    "type": "choose",
+    "q": "Say that the noise kept you from sleeping.",
+    "options": [
+     "The noise stopped me to sleep.",
+     "The noise stopped from me sleeping.",
+     "The noise stopped me from sleeping."
+    ],
+    "answer": 2,
+    "why": "stop + person + from + -ing."
+   },
+   {
+    "type": "build",
+    "q": "Say that she apologized for being late.",
+    "words": [
+     "she",
+     "apologized",
+     "for",
+     "being",
+     "late"
+    ],
+    "answer": "She apologized for being late.",
+    "why": "for + -ing (be becomes being)."
+   }
+  ]
+ },
+ {
+  "id": "s4-11",
+  "title": "Phrasal verbs",
+  "th": "Verb + direction word: understand them from the picture of up, down, out, off, on, back",
+  "core": "**A phrasal verb is not a brand-new word to memorize.** It's a normal verb + **a direction word (particle)** with its own picture: [up] = up to full / all the way to the end, [down] = lower / settle down, [out] = come out into view / used up completely, [off] = separate, [on] = attached / continuing, [back] = return to the start.",
+  "scene": {
+   "where": "Two roommates talk on a Saturday morning",
+   "lines": [
+    {
+     "who": "Tee",
+     "en": "Can you [turn] the music [down]? I just [woke up].",
+     "th": "turn down = make quieter"
+    },
+    {
+     "who": "Lily",
+     "en": "Sorry. Also, we've [run out] of milk.",
+     "th": "run out of = have none left"
+    },
+    {
+     "who": "Tee",
+     "en": "Again? Who [used] it all [up]?",
+     "th": "used it up = used all of it"
+    },
+    {
+     "who": "Lily",
+     "en": "Your friend. He [showed up] at midnight and drank it.",
+     "th": "showed up = arrived, appeared"
+    },
+    {
+     "who": "Tee",
+     "en": "Ugh. I'll [call] him [back] later and [find out].",
+     "th": "find out = learn the truth"
+    },
+    {
+     "who": "Lily",
+     "en": "Just don't [put] it [off] like last time.",
+     "th": "put it off = delay it"
+    }
+   ]
+  },
+  "picture": {
+   "diagram": {
+    "type": "cards",
+    "items": [
+     {
+      "h": "[up]",
+      "p": "Up to full, or all the way to the end: use up (use all of it), fill up, eat up, turn up (louder), show up (appear), give up (quit, the end)",
+      "at": 0
+     },
+     {
+      "h": "[down]",
+      "p": "Lower, or down and settled: turn down (quieter / say no), slow down, calm down, write down (put on paper), break down (stop working)",
+      "at": 1
+     },
+     {
+      "h": "[out]",
+      "p": "Out into view, or used up completely: find out (learn the truth), figure out, work out (solve / exercise), run out (have none left), sold out",
+      "at": 2
+     },
+     {
+      "h": "[off]",
+      "p": "Separated: turn off (cut the power), take off (remove / a plane leaves the ground), log off, day off, put off (push away = delay), call off (cancel)",
+      "at": 3
+     },
+     {
+      "h": "[on]",
+      "p": "Attached, or continuing: turn on, put on (clothes on your body), hold on (wait), keep on, go on, carry on",
+      "at": 4
+     },
+     {
+      "h": "[back]",
+      "p": "Return to the start: call back, pay back, give back, get back (return), look back (remember the past)",
+      "at": 5
+     }
+    ]
+   },
+   "steps": [
+    "[up]: picture something filled up to the top. So it can also mean 'all gone' or 'finished'. Using all the milk = use [up]. Things that come up into view also take up, like show [up].",
+    "[down]: picture something going to a lower level. The volume goes down, the speed goes down, or words go down onto paper (write [down]).",
+    "[out]: picture something coming out from inside. The truth comes out = find [out]. Everything leaves the box until it's empty = run [out].",
+    "[off]: picture two things separating. Turning off a light cuts the power. Putting off a meeting pushes it away to later (put [off]).",
+    "[on]: picture something attached. A light that's on is connected. Clothes you put on stay on your body. It also means continuing (go [on], hold [on]).",
+    "[back]: picture returning to where you started. Call back, pay back, go back home. Once you see these pictures, you can guess most new phrasal verbs."
+   ]
+  },
+  "contrast": [
+   {
+    "a": "Turn [on] the lights.",
+    "af": "**Attached**: the light joins the circuit.",
+    "b": "Turn [off] the lights.",
+    "bf": "**Separated**: the light is cut off."
+   },
+   {
+    "a": "Turn the music [up].",
+    "af": "**Higher**: the music gets louder.",
+    "b": "Turn the music [down].",
+    "bf": "**Lower**: the music gets quieter.",
+    "tip": "turn down an offer = 'lower the offer' until you say no to it. Same picture."
+   },
+   {
+    "a": "I looked [for] my keys.",
+    "af": "**Searching**: not found yet.",
+    "b": "I found [out] the truth.",
+    "bf": "**The truth came out**: now I know.",
+    "tip": "find = find a thing. find out = learn hidden information."
+   },
+   {
+    "a": "She gave the book [back].",
+    "af": "**Returned**: the book went back to its owner.",
+    "b": "She gave [up] smoking.",
+    "bf": "**All the way to the end**: she quit for good."
+   }
+  ],
+  "notice": {
+   "examples": [
+    {
+     "en": "Can you [pick] me [up] at eight?",
+     "th": "pick me up = come and get me"
+    },
+    {
+     "en": "We [ran out of] time.",
+     "th": "ran out of = had none left"
+    },
+    {
+     "en": "The meeting got [called off].",
+     "th": "called off = canceled"
+    },
+    {
+     "en": "I can't [figure out] this app.",
+     "th": "figure out = understand"
+    },
+    {
+     "en": "[Hold on], I'll check.",
+     "th": "Hold on = wait a moment"
+    },
+    {
+     "en": "I'll [pay] you [back] tomorrow.",
+     "th": "pay back = return money"
+    }
+   ],
+   "form": [
+    {
+     "label": "Verb + particle (particle never changes)",
+     "pattern": "she pick[s] up · he [picked] up · they'll pick up"
+    },
+    {
+     "label": "Separable: object in the middle or at the end",
+     "pattern": "turn off the TV · turn the TV off"
+    },
+    {
+     "label": "Pronoun must go in the middle",
+     "pattern": "turn [it] off · pick [her] up"
+    },
+    {
+     "label": "Three words (usually not split)",
+     "pattern": "run out [of] · look forward [to] · get along [with]"
+    }
+   ],
+   "tip": "Don't memorize them one by one. Split each one into verb + direction, then ask what that direction does to the verb. Nouns from phrasal verbs use the same picture: a [breakdown], a [workout], a [takeoff]."
+  },
+  "traps": [
+   {
+    "wrong": "Turn off it, please.",
+    "right": "Turn [it] off, please.",
+    "why": "If the object is a short pronoun (it, them, him), it must go between the verb and the particle."
+   },
+   {
+    "wrong": "We run out milk.",
+    "right": "We['ve run out of] milk.",
+    "why": "run out needs of when a thing follows. For a state right now, the present perfect sounds more natural."
+   },
+   {
+    "wrong": "She picks ups the kids.",
+    "right": "She [picks up] the kids.",
+    "why": "Only the verb changes. The particle never changes form."
+   }
+  ],
+  "practice": [
+   {
+    "type": "choose",
+    "q": "Ask a friend to make the TV quieter.",
+    "options": [
+     "Can you turn the TV up?",
+     "Can you turn the TV down?",
+     "Can you turn the TV off up?"
+    ],
+    "answer": 1,
+    "why": "down = lower the level, so the sound gets quieter."
+   },
+   {
+    "type": "feel",
+    "en": "The concert sold out in five minutes.",
+    "options": [
+     "The concert ended after 5 minutes",
+     "Ticket sales for the concert started",
+     "All the tickets were gone in 5 minutes"
+    ],
+    "answer": 2,
+    "why": "out = used up completely. The tickets went out until none were left."
+   },
+   {
+    "type": "build",
+    "q": "Tell someone to turn their phone off.",
+    "words": [
+     "turn",
+     "it",
+     "off"
+    ],
+    "answer": "Turn it off.",
+    "why": "The pronoun it must go between turn and off."
+   },
+   {
+    "type": "choose",
+    "q": "Say that you just learned he changed jobs.",
+    "options": [
+     "I just found out that he changed jobs.",
+     "I just found that he changed jobs out.",
+     "I just found up that he changed jobs."
+    ],
+    "answer": 0,
+    "why": "find out = the information came out, and now you know."
+   },
+   {
+    "type": "feel",
+    "en": "We had to put off the trip.",
+    "options": [
+     "We canceled the trip completely",
+     "We pushed the trip to a later date",
+     "We already went on the trip"
+    ],
+    "answer": 1,
+    "why": "off = pushed away, so it means delayed, not canceled (canceled is call off)."
+   },
+   {
+    "type": "choose",
+    "q": "Ask the person on the phone to wait a moment.",
+    "options": [
+     "Hold off a second.",
+     "Hold up on a second.",
+     "Hold on a second."
+    ],
+    "answer": 2,
+    "why": "on = stay attached; stay on the line."
+   },
+   {
+    "type": "feel",
+    "en": "He finally gave up.",
+    "options": [
+     "He returned something",
+     "He quit; it's over, he won't keep trying",
+     "He gave someone a present"
+    ],
+    "answer": 1,
+    "why": "up = all the way to the end. give up means letting go completely."
+   },
+   {
+    "type": "build",
+    "q": "Tell someone you'll call them back.",
+    "words": [
+     "I'll",
+     "call",
+     "you",
+     "back"
+    ],
+    "answer": "I'll call you back.",
+    "why": "back = return to the start, and the pronoun you goes in the middle."
+   }
+  ]
+ },
+ {
+  "id": "s4-check",
+  "kind": "check",
+  "title": "Native Check: Verb Engine",
+  "th": "Check if you see verbs the way a native speaker does",
+  "core": "Before each answer, ask yourself: **Where is the camera?** (on the doer or on the receiver) **Which side is the activity on?** (ahead, or already real) **What is the picture of the particle?** Don't guess from what sounds familiar.",
+  "practice": [
+   {
+    "type": "choose",
+    "q": "Write on a menu that the bread is baked fresh every morning.",
+    "options": [
+     "Our bread is baked fresh every morning.",
+     "Our bread bakes fresh every morning.",
+     "Our bread is bake fresh every morning."
+    ],
+    "answer": 0,
+    "why": "The bread is the thing being baked: is + baked."
+   },
+   {
+    "type": "feel",
+    "en": "My laptop has been stolen.",
+    "options": [
+     "Fresh news: the laptop is missing right now",
+     "An old story that is already over",
+     "The laptop is going to be stolen"
+    ],
+    "answer": 0,
+    "why": "has been = the result is still here now."
+   },
+   {
+    "type": "choose",
+    "q": "Say the report should have gone out yesterday (but it didn't).",
+    "options": [
+     "The report should be sent yesterday.",
+     "The report should have sent yesterday.",
+     "The report should have been sent yesterday."
+    ],
+    "answer": 2,
+    "why": "should have been + past participle = it was supposed to happen but didn't."
+   },
+   {
+    "type": "feel",
+    "en": "The minister is said to be resigning.",
+    "options": [
+     "The minister has announced it personally",
+     "It's a rumor the speaker doesn't confirm",
+     "The minister resigned a long time ago"
+    ],
+    "answer": 1,
+    "why": "is said to be = stepping back, not promising the news is true."
+   },
+   {
+    "type": "choose",
+    "q": "Say that you've quit eating meat.",
+    "options": [
+     "I've stopped to eat meat.",
+     "I've stopped eat meat.",
+     "I've stopped eating meat."
+    ],
+    "answer": 2,
+    "why": "The eating that existed was cut off, so use -ing."
+   },
+   {
+    "type": "feel",
+    "en": "Don't forget to water the plants.",
+    "options": [
+     "You haven't watered them yet; don't forget to do it",
+     "You already watered them; don't forget the memory",
+     "Don't water the plants"
+    ],
+    "answer": 0,
+    "why": "to points ahead. The activity hasn't happened yet."
+   },
+   {
+    "type": "build",
+    "q": "Say that your boss wants you to present.",
+    "words": [
+     "my",
+     "boss",
+     "wants",
+     "me",
+     "to",
+     "present"
+    ],
+    "answer": "My boss wants me to present.",
+    "why": "want + person + to verb."
+   },
+   {
+    "type": "choose",
+    "q": "Say that your boss allowed you to go home early.",
+    "options": [
+     "My boss let me to go home early.",
+     "My boss let me go home early.",
+     "My boss made me going home early."
+    ],
+    "answer": 1,
+    "why": "let + person + raw verb."
+   },
+   {
+    "type": "choose",
+    "q": "Write in an email that you're looking forward to talking with them.",
+    "options": [
+     "I'm looking forward to talk with you.",
+     "I'm looking forward talk with you.",
+     "I'm looking forward to talking with you."
+    ],
+    "answer": 2,
+    "why": "The to in look forward to is a preposition, so it takes -ing."
+   },
+   {
+    "type": "feel",
+    "en": "The meeting was called off.",
+    "options": [
+     "The meeting was delayed",
+     "The meeting was canceled",
+     "The meeting has started"
+    ],
+    "answer": 1,
+    "why": "off = separated. call off means cutting that meeting out completely."
+   },
+   {
+    "type": "feel",
+    "en": "I was so bored in that class.",
+    "options": [
+     "I felt bored in that class",
+     "I am a boring person",
+     "That class was fun"
+    ],
+    "answer": 0,
+    "why": "-ed = the person who receives the feeling."
+   },
+   {
+    "type": "build",
+    "q": "Say that you've run out of gas.",
+    "words": [
+     "we've",
+     "run",
+     "out",
+     "of",
+     "gas"
+    ],
+    "answer": "We've run out of gas.",
+    "why": "out = used up completely. A thing follows, so you need of."
+   }
+  ]
+ }
+]

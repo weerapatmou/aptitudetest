@@ -1,0 +1,3855 @@
+[
+ {
+  "id": "s8-01",
+  "title": "'There'",
+  "th": "เปิดม่านให้ของใหม่โผล่เข้ามาในฉาก",
+  "core": "**There is / there are คือการ 'วางของใหม่ลงในฉาก'** บอกคนฟังว่ามีสิ่งนี้อยู่ ก่อนจะเล่าอะไรต่อ ตัว there ตรงนี้ไม่ได้แปลว่า 'ที่นั่น' มันแค่เปิดม่าน",
+  "scene": {
+   "where": "วันแรกที่ออฟฟิศใหม่ Mai ถาม Jake เพื่อนร่วมทีม",
+   "lines": [
+    {
+     "who": "Mai",
+     "en": "Is [there] a printer on this floor?",
+     "th": "ชั้นนี้มีปริ้นเตอร์ไหม"
+    },
+    {
+     "who": "Jake",
+     "en": "[There's] one by the kitchen, but there's usually a line.",
+     "th": "มีเครื่องนึงข้างครัว แต่คิวยาวตลอด"
+    },
+    {
+     "who": "Mai",
+     "en": "Got it. [Are there] any meetings I should join today?",
+     "th": "โอเค วันนี้มีประชุมที่ต้องเข้าไหม"
+    },
+    {
+     "who": "Jake",
+     "en": "Just the stand-up at ten. Oh, and [there'll be] cake later. It's Ann's birthday.",
+     "th": "แค่สแตนด์อัพสิบโมง อ้อ เดี๋ยวมีเค้กด้วย วันเกิด Ann"
+    },
+    {
+     "who": "Mai",
+     "en": "Nice. Anything else I should know?",
+     "th": "ดีจัง มีอะไรที่ควรรู้อีกไหม"
+    },
+    {
+     "who": "Jake",
+     "en": "[There was] a fire drill last week, so don't panic if you hear an alarm.",
+     "th": "อาทิตย์ก่อนมีซ้อมหนีไฟ ถ้าได้ยินสัญญาณก็ไม่ต้องตกใจ"
+    }
+   ]
+  },
+  "picture": {
+   "diagram": {
+    "type": "timeline",
+    "axis": {
+     "left": "อดีต",
+     "right": "อนาคต",
+     "now": "ตอนนี้"
+    },
+    "items": [
+     {
+      "k": "point",
+      "t": -0.65,
+      "label": "there was a fire drill",
+      "row": 0,
+      "at": 0
+     },
+     {
+      "k": "state",
+      "from": -0.2,
+      "to": 0.3,
+      "label": "there's a line",
+      "tone": "ink",
+      "row": 1,
+      "at": 1
+     },
+     {
+      "k": "arrow",
+      "from": -0.5,
+      "to": 0,
+      "label": "there's been a delay",
+      "tone": "muted",
+      "row": 2,
+      "at": 2
+     },
+     {
+      "k": "point",
+      "t": 0.6,
+      "label": "there'll be cake",
+      "tone": "ink",
+      "row": 0,
+      "at": 3
+     }
+    ]
+   },
+   "steps": [
+    "อดีต: เล่าว่าเคย 'มี' อะไรเกิดขึ้น ก็แค่เปลี่ยน be เป็น [was] หรือ were ตัว there อยู่ที่เดิม",
+    "ปัจจุบัน: there's a line บอกว่าตอนนี้มีคิวอยู่ ของใหม่ (a line) อยู่หลัง be เสมอ",
+    "Present perfect: [there's been] a delay คือมีเรื่องเกิดขึ้นแล้วและยังส่งผลถึงตอนนี้",
+    "อนาคต: [there'll be] cake สังเกตว่าทุกช่วงเวลาใช้โครงเดิม there + be เปลี่ยนแค่รูปของ be"
+   ]
+  },
+  "contrast": [
+   {
+    "a": "[There's] a problem with the file.",
+    "af": "**เปิดเรื่องใหม่** คนฟังยังไม่รู้ว่ามีปัญหา",
+    "b": "The problem [is] with the file.",
+    "bf": "**รู้กันแล้วว่ามีปัญหา** แค่ชี้ว่าอยู่ตรงไหน",
+    "tip": "ของใหม่ใช้ there + a/an ของที่รู้กันแล้วใช้ the เป็นประธานได้เลย"
+   },
+   {
+    "a": "[There's] a lot of traffic.",
+    "af": "traffic นับไม่ได้ จึงใช้ is",
+    "b": "[There are] a lot of cars.",
+    "bf": "cars นับได้หลายคัน จึงใช้ are"
+   },
+   {
+    "a": "[There are] two of us.",
+    "af": "**ถูกตามหลักเป๊ะ** ใช้ในงานเขียน",
+    "b": "[There's] two of us.",
+    "bf": "**ภาษาพูดจริง** เจ้าของภาษาพูดเร็วๆ มักใช้ there's กับพหูพจน์ด้วย",
+    "tip": "ฟังออกก็พอ เวลาเขียนให้ใช้ there are"
+   }
+  ],
+  "notice": {
+   "examples": [
+    {
+     "en": "[There's] a cafe on the ground floor.",
+     "th": "ชั้นล่างมีร้านกาแฟ"
+    },
+    {
+     "en": "[There were] three missed calls from my boss.",
+     "th": "มีสายที่ไม่ได้รับจากหัวหน้าสามสาย"
+    },
+    {
+     "en": "[Has there been] any update from the client?",
+     "th": "ลูกค้ามีอัปเดตอะไรมาหรือยัง"
+    },
+    {
+     "en": "[There's going to be] a system upgrade this weekend.",
+     "th": "สุดสัปดาห์นี้จะมีอัปเกรดระบบ"
+    },
+    {
+     "en": "[There must be] a mistake on the invoice.",
+     "th": "ใบแจ้งหนี้ต้องมีอะไรผิดแน่ๆ"
+    }
+   ],
+   "form": [
+    {
+     "label": "ของชิ้นเดียว / นับไม่ได้",
+     "pattern": "there [is] + a / an / some"
+    },
+    {
+     "label": "หลายชิ้น",
+     "pattern": "there [are] + plural"
+    },
+    {
+     "label": "เปลี่ยนเวลาที่ be",
+     "pattern": "there [was / were] · there['ll be] · there['s been]"
+    },
+    {
+     "label": "คำถาม",
+     "pattern": "[is there] ...? · [are there] ...?"
+    }
+   ],
+   "tip": "มอง there เป็นประธานหลอก ของจริงอยู่หลัง be เลยต้องมองคำข้างหลังว่าเป็นชิ้นเดียวหรือหลายชิ้น แล้วค่อยเลือก is หรือ are"
+  },
+  "traps": [
+   {
+    "wrong": "It has a cafe downstairs.",
+    "right": "[There's] a cafe downstairs.",
+    "why": "ภาษาไทยใช้ 'มี' คำเดียว คนไทยเลยใช้ have ผิดบ่อย ถ้าแค่บอกว่ามีอะไรอยู่ที่ไหน ใช้ there is"
+   },
+   {
+    "wrong": "In my office have many people.",
+    "right": "[There are] a lot of people in my office.",
+    "why": "แปลตรงจาก 'ในออฟฟิศมีคนเยอะ' ไม่ได้ ต้องเปิดด้วย there are"
+   },
+   {
+    "wrong": "There will have a meeting.",
+    "right": "[There will be] a meeting.",
+    "why": "โครงสร้างคือ there + be เสมอ หลัง will จึงเป็น be ไม่ใช่ have"
+   }
+  ],
+  "practice": [
+   {
+    "type": "choose",
+    "q": "บอกเพื่อนร่วมงานว่าชั้นล่างมีร้านกาแฟ",
+    "options": [
+     "It has a coffee shop downstairs.",
+     "There's a coffee shop downstairs.",
+     "Have a coffee shop downstairs."
+    ],
+    "answer": 1,
+    "why": "บอกว่ามีอะไรอยู่ที่ไหน ใช้ there is"
+   },
+   {
+    "type": "choose",
+    "q": "เล่าว่าเมื่อวานรถติดมาก",
+    "options": [
+     "There were a lot of traffic yesterday.",
+     "It had a lot of traffic yesterday.",
+     "There was a lot of traffic yesterday."
+    ],
+    "answer": 2,
+    "why": "traffic นับไม่ได้ จึงใช้ was"
+   },
+   {
+    "type": "feel",
+    "en": "There's been a change of plan.",
+    "options": [
+     "แผนเปลี่ยนแล้ว และมีผลกับตอนนี้",
+     "แผนจะเปลี่ยนพรุ่งนี้",
+     "เคยมีแผนนี้ แต่ไม่เกี่ยวกับตอนนี้"
+    ],
+    "answer": 0,
+    "why": "there's been = present perfect เพิ่งเกิดและยังส่งผลอยู่"
+   },
+   {
+    "type": "feel",
+    "en": "There must be some mistake.",
+    "options": [
+     "รู้แน่ชัดว่าผิดตรงไหน",
+     "ผลมันแปลก ผู้พูดเชื่อว่าน่าจะมีอะไรผิดพลาด",
+     "หวังว่าจะมีข้อผิดพลาด"
+    ],
+    "answer": 1,
+    "why": "must ตรงนี้คือการสรุปจากหลักฐาน ไม่ใช่การรู้แน่"
+   },
+   {
+    "type": "build",
+    "q": "จะมีประชุมตอนเก้าโมง",
+    "words": [
+     "there",
+     "will",
+     "be",
+     "a",
+     "meeting",
+     "at",
+     "nine"
+    ],
+    "answer": "There will be a meeting at nine.",
+    "also": [
+     "There'll be a meeting at nine."
+    ],
+    "why": "there + will be ไม่ใช่ will have"
+   },
+   {
+    "type": "choose",
+    "q": "ถามว่าแถวนี้มีตู้ ATM ไหม",
+    "options": [
+     "Is there an ATM near here?",
+     "Does it have an ATM near here?",
+     "There is an ATM near here?"
+    ],
+    "answer": 0,
+    "why": "คำถามสลับ is ขึ้นหน้า there"
+   },
+   {
+    "type": "build",
+    "q": "มีเวลาไม่พอสำหรับทุกอย่าง",
+    "words": [
+     "there",
+     "isn't",
+     "enough",
+     "time",
+     "for",
+     "everything"
+    ],
+    "answer": "There isn't enough time for everything.",
+    "why": "time นับไม่ได้ ใช้ isn't"
+   }
+  ]
+ },
+ {
+  "id": "s8-02",
+  "title": "Introductory 'it'",
+  "th": "it คือที่นั่งจองไว้ ของจริงตามมาท้ายประโยค",
+  "core": "**ประโยคอังกฤษห้ามช่องประธานว่าง** ถ้าไม่มีใครเป็นคนทำ หรือเนื้อหาจริงยาวเกิน ก็วาง [it] ไว้เป็น 'ที่นั่งจองไว้' แล้วค่อยเอาของจริงไปวางท้ายประโยค",
+  "scene": {
+   "where": "บ่ายวันฝนตก Ann กับ Leo ติดอยู่ในร้านกาแฟใต้ออฟฟิศ",
+   "lines": [
+    {
+     "who": "Ann",
+     "en": "[It's] pouring again. It's only three and it looks like night.",
+     "th": "ฝนตกหนักอีกแล้ว เพิ่งบ่ายสามแต่มืดเหมือนกลางคืน"
+    },
+    {
+     "who": "Leo",
+     "en": "I know. [It's] a good twenty minutes to the station.",
+     "th": "ใช่ กว่าจะถึงสถานีก็ยี่สิบนาทีเต็มๆ"
+    },
+    {
+     "who": "Ann",
+     "en": "[It's not worth] going out now. Let's wait it out.",
+     "th": "ออกไปตอนนี้ไม่คุ้ม รอให้ซาก่อนเถอะ"
+    },
+    {
+     "who": "Leo",
+     "en": "Sure. [It's nice to] have a break from emails anyway.",
+     "th": "ได้ ได้พักจากอีเมลก็ดีเหมือนกัน"
+    },
+    {
+     "who": "Ann",
+     "en": "[It seems] everyone else had the same idea.",
+     "th": "ดูเหมือนทุกคนจะคิดเหมือนกันหมด"
+    }
+   ]
+  },
+  "picture": {
+   "diagram": {
+    "type": "morph",
+    "rows": [
+     {
+      "s": "To_reply_so_fast is really_nice .",
+      "note": "ถูกไวยากรณ์ แต่หัวหนัก ฟังเหมือนข้อเขียน"
+     },
+     {
+      "s": "*It is really_nice to_reply_so_fast .",
+      "note": "it เข้ามานั่งที่ประธาน ก้อนยาวย้ายไปท้าย"
+     },
+     {
+      "s": "*It's really_nice of_you to_reply_so_fast .",
+      "note": "ย่อเป็น it's แล้วเติมว่าใคร ฟังแบบพูดจริง"
+     }
+    ]
+   },
+   "steps": [
+    "เริ่มจากประโยคที่ประธานเป็นก้อนยาว คนฟังต้องแบกข้อมูลไว้นานกว่าจะรู้ว่า 'แล้วยังไง'",
+    "ภาษาอังกฤษชอบให้ส่วนหนักอยู่ท้าย จึงวาง [it] จองที่ไว้ก่อน ความรู้สึก (really nice) มาก่อน เรื่องจริงตามมา",
+    "แบบที่เจ้าของภาษาพูดจริงคือ [It's] ... [of you to] ... สั้น ลื่น และได้อารมณ์ก่อนเนื้อหา"
+   ]
+  },
+  "contrast": [
+   {
+    "a": "[It's] hard to say no to my boss.",
+    "af": "**ฟังธรรมชาติ** บอกความรู้สึกก่อน แล้วค่อยบอกว่าเรื่องอะไร",
+    "b": "To say no to my boss is hard.",
+    "bf": "**ถูกแต่หนักหัว** ฟังเหมือนสุนทรพจน์"
+   },
+   {
+    "a": "[It's] ten minutes to the BTS.",
+    "af": "บอกระยะทางเฉยๆ ไม่มีใครเป็นประธาน",
+    "b": "The BTS [is] ten minutes away.",
+    "bf": "ยกสถานีขึ้นเป็นหัวข้อ เหมาะตอนกำลังคุยเรื่องสถานีอยู่"
+   },
+   {
+    "a": "[It seems] the client is unhappy.",
+    "af": "**มีระยะห่าง** สังเกตจากสัญญาณ ไม่ฟันธง",
+    "b": "The client [is] unhappy.",
+    "bf": "**ฟันธงตรงๆ** เป็นข้อเท็จจริง"
+   }
+  ],
+  "notice": {
+   "examples": [
+    {
+     "en": "[It's] almost noon.",
+     "th": "จะเที่ยงแล้ว"
+    },
+    {
+     "en": "[It's] so humid today.",
+     "th": "วันนี้ชื้นมาก"
+    },
+    {
+     "en": "[It's] a long way to the airport from here.",
+     "th": "จากนี่ไปสนามบินไกลมาก"
+    },
+    {
+     "en": "[It's worth] checking the contract again.",
+     "th": "คุ้มที่จะเช็กสัญญาอีกรอบ"
+    },
+    {
+     "en": "[It turns out] the meeting was canceled.",
+     "th": "กลายเป็นว่าประชุมถูกยกเลิก"
+    }
+   ],
+   "form": [
+    {
+     "label": "เวลา วัน อากาศ ระยะทาง",
+     "pattern": "[It's] 5 p.m. · [It's] raining · [It's] 2 km"
+    },
+    {
+     "label": "ความรู้สึกต่อการกระทำ",
+     "pattern": "[It's] + adj + [to] + verb"
+    },
+    {
+     "label": "ความรู้สึกต่อข้อเท็จจริง",
+     "pattern": "[It's] + adj + [that] + ประโยค"
+    },
+    {
+     "label": "วลีสำเร็จรูป",
+     "pattern": "it's [worth] -ing · it's [no use] -ing · it [turns out]"
+    }
+   ],
+   "tip": "ภาษาไทยพูด 'ฝนตก' 'สามโมงแล้ว' ได้เลยโดยไม่มีประธาน แต่ภาษาอังกฤษห้ามช่องประธานว่าง it จึงเป็นตัวอุดช่อง ไม่มีความหมายในตัวเอง"
+  },
+  "traps": [
+   {
+    "wrong": "Is raining.",
+    "right": "[It's] raining.",
+    "why": "ภาษาไทยไม่ต้องมีประธาน แต่ภาษาอังกฤษต้องมีเสมอ แม้จะไม่มีใครทำ"
+   },
+   {
+    "wrong": "This is difficult to find parking here.",
+    "right": "[It's] difficult to find parking here.",
+    "why": "ตัวอุดช่องคือ it เท่านั้น ใช้ this หรือ that แทนไม่ได้"
+   },
+   {
+    "wrong": "It's worth to try.",
+    "right": "It's worth [trying].",
+    "why": "หลัง worth ตามด้วย -ing เสมอ"
+   }
+  ],
+  "practice": [
+   {
+    "type": "choose",
+    "q": "บอกว่าจากนี่ไปสนามบินไกล",
+    "options": [
+     "It's a long way to the airport.",
+     "There's far to the airport.",
+     "Is a long way to the airport."
+    ],
+    "answer": 0,
+    "why": "ระยะทางใช้ it เป็นประธาน"
+   },
+   {
+    "type": "feel",
+    "en": "It turns out he was right.",
+    "options": [
+     "เขาเปลี่ยนใจกลับมา",
+     "สุดท้ายเพิ่งรู้ว่าเขาถูก ผิดคาด",
+     "ทุกคนรู้อยู่แล้วว่าเขาถูก"
+    ],
+    "answer": 1,
+    "why": "it turns out = กลายเป็นว่า ข้อมูลที่เพิ่งรู้ทีหลัง"
+   },
+   {
+    "type": "choose",
+    "q": "แนะนำว่าร้านนี้ควรจองล่วงหน้า",
+    "options": [
+     "It's worth to book ahead.",
+     "Is worth booking ahead.",
+     "It's worth booking ahead."
+    ],
+    "answer": 2,
+    "why": "ต้องมี it และหลัง worth ใช้ -ing"
+   },
+   {
+    "type": "feel",
+    "en": "It seems the printer is broken again.",
+    "options": [
+     "ยืนยัน 100% ว่าเสีย",
+     "ดูจากอาการแล้วน่าจะเสีย แต่ไม่ฟันธง",
+     "สั่งให้คนไปซ่อม"
+    ],
+    "answer": 1,
+    "why": "it seems ใส่ระยะห่าง พูดจากสิ่งที่เห็น"
+   },
+   {
+    "type": "build",
+    "q": "ได้เจอเธออีกดีใจจัง",
+    "words": [
+     "it's",
+     "so",
+     "good",
+     "to",
+     "see",
+     "you",
+     "again"
+    ],
+    "answer": "It's so good to see you again.",
+    "why": "It's + adj + to + verb ความรู้สึกมาก่อน"
+   },
+   {
+    "type": "choose",
+    "q": "บอกว่าฝนกำลังตกหนักมาก",
+    "options": [
+     "There's raining really hard.",
+     "Is raining really hard.",
+     "It's raining really hard."
+    ],
+    "answer": 2,
+    "why": "อากาศใช้ it เป็นประธาน"
+   },
+   {
+    "type": "build",
+    "q": "เถียงกับเขาไปก็ไม่มีประโยชน์",
+    "words": [
+     "it's",
+     "no",
+     "use",
+     "arguing",
+     "with",
+     "him"
+    ],
+    "answer": "It's no use arguing with him.",
+    "why": "it's no use + -ing เป็นวลีสำเร็จรูป"
+   }
+  ]
+ },
+ {
+  "id": "s8-03",
+  "title": "Shifting focus",
+  "th": "ประโยคเดิม แต่ย้ายสปอตไลต์ไปที่คำสำคัญ",
+  "core": "**ประโยคเดียวกัน แต่ย้ายสปอตไลต์ได้** It was ___ that... หรือ What I need is ___ คือการบอกคนฟังว่า 'ตรงนี้แหละคือประเด็น' ใช้บ่อยตอนแก้ความเข้าใจผิด",
+  "scene": {
+   "where": "เช้าวันพฤหัส หัวหน้า Kate ถาม Ton เรื่องสไลด์ที่ส่งลูกค้า",
+   "lines": [
+    {
+     "who": "Kate",
+     "en": "So you sent the deck to the client yesterday?",
+     "th": "เมื่อวานคุณส่งสไลด์ให้ลูกค้าใช่ไหม"
+    },
+    {
+     "who": "Ton",
+     "en": "Actually, [it was] Ploy [who] sent it. I was off yesterday.",
+     "th": "จริงๆ Ploy เป็นคนส่งครับ เมื่อวานผมลา"
+    },
+    {
+     "who": "Kate",
+     "en": "Ah, okay. [What I'm worried about is] the pricing slide.",
+     "th": "อ๋อ โอเค ที่ห่วงคือสไลด์ราคา"
+    },
+    {
+     "who": "Ton",
+     "en": "[The thing is], the numbers changed last night.",
+     "th": "ประเด็นคือ ตัวเลขเพิ่งเปลี่ยนเมื่อคืน"
+    },
+    {
+     "who": "Kate",
+     "en": "Right. [What we need] is a quick check before ten.",
+     "th": "นั่นแหละ ที่เราต้องการคือเช็กเร็วๆ ก่อนสิบโมง"
+    }
+   ]
+  },
+  "picture": {
+   "diagram": {
+    "type": "morph",
+    "rows": [
+     {
+      "s": "Ploy sent the_deck yesterday .",
+      "note": "ประโยคปกติ ทุกส่วนน้ำหนักพอๆ กัน"
+     },
+     {
+      "s": "It_was *Ploy who sent the_deck yesterday .",
+      "note": "เน้นคน: Ploy ไม่ใช่คนอื่น"
+     },
+     {
+      "s": "It_was *the_deck that Ploy sent yesterday .",
+      "note": "เน้นของ: ส่งสไลด์ ไม่ใช่ไฟล์อื่น"
+     },
+     {
+      "s": "It_was *yesterday that Ploy sent the_deck .",
+      "note": "เน้นเวลา: เมื่อวาน ไม่ใช่วันนี้"
+     },
+     {
+      "s": "What Ploy sent yesterday was *the_deck .",
+      "note": "what-clause ปูเรื่องก่อน ของสำคัญมาท้ายสุด"
+     }
+    ]
+   },
+   "steps": [
+    "ประโยคธรรมดาเล่าข้อเท็จจริง ยังไม่มีอะไรถูกเน้นเป็นพิเศษ",
+    "ล้อมคำที่อยากเน้นด้วย [It was] ... [who] คนฟังจะรู้ทันทีว่า 'คนนี้ ไม่ใช่คนอื่น' เหมือนคำว่า 'ต่างหาก'",
+    "คำเดิมทุกคำ แค่สลับว่าใครอยู่ในกรอบ it was ... that สปอตไลต์ก็ย้ายไปที่สไลด์",
+    "ย้ายไปที่เวลาก็ได้ ใช้แก้ความเข้าใจผิดเรื่องวัน",
+    "อีกแบบคือ [What] ... [was] ปล่อยให้คนฟังรอ แล้วเฉลยคำสำคัญตอนท้าย"
+   ]
+  },
+  "contrast": [
+   {
+    "a": "I need a break.",
+    "af": "บอกเฉยๆ",
+    "b": "[What I need] is a break.",
+    "bf": "**เน้นหนัก** ปูให้รอ แล้วปล่อยคำสำคัญท้ายประโยค ฟังเหนื่อยจริงจัง"
+   },
+   {
+    "a": "Tom called.",
+    "af": "แค่รายงานข้อเท็จจริง",
+    "b": "[It was] Tom [who] called.",
+    "bf": "**แก้ความเข้าใจ** คนที่โทรคือ Tom ไม่ใช่คนที่คุณคิด"
+   },
+   {
+    "a": "I'm never going back to [that place].",
+    "af": "เล่าตามลำดับปกติ",
+    "b": "[That place], I'm never going back to.",
+    "bf": "**ยกหัวข้อขึ้นก่อน** แบบพูดคุย ได้อารมณ์ว่า 'ร้านนั้นน่ะนะ...'"
+   }
+  ],
+  "notice": {
+   "examples": [
+    {
+     "en": "[It's] the noise [that] bothers me, not the heat.",
+     "th": "ที่กวนใจคือเสียงต่างหาก ไม่ใช่ความร้อน"
+    },
+    {
+     "en": "[What surprised me] was how fast they replied.",
+     "th": "ที่แปลกใจคือเขาตอบเร็วมาก"
+    },
+    {
+     "en": "[All I want] is a quiet weekend.",
+     "th": "ที่อยากได้มีแค่สุดสัปดาห์เงียบๆ"
+    },
+    {
+     "en": "[The reason I called] is to check the dates.",
+     "th": "ที่โทรมาก็เพื่อเช็กวัน"
+    },
+    {
+     "en": "[It wasn't until] Friday that we heard back.",
+     "th": "กว่าจะได้คำตอบก็ปาเข้าไปวันศุกร์"
+    }
+   ],
+   "form": [
+    {
+     "label": "เน้นด้วย it",
+     "pattern": "[It is / was] + ส่วนที่เน้น + [that / who] + ที่เหลือ"
+    },
+    {
+     "label": "เน้นด้วย what",
+     "pattern": "[What] + ประธาน + กริยา + [is / was] + ส่วนที่เน้น"
+    },
+    {
+     "label": "ตัวเปิดอื่นๆ",
+     "pattern": "[All I ...] is · [The thing is] · [The reason ...] is"
+    },
+    {
+     "label": "ยกหัวข้อขึ้นหน้า",
+     "pattern": "[That movie], I loved."
+    }
+   ],
+   "tip": "ภาษาอังกฤษเน้นด้วยตำแหน่ง ของสำคัญชอบอยู่ท้ายประโยคหรือในกรอบ it ... that ส่วนภาษาไทยเราใช้คำอย่าง 'ต่างหาก' หรือ 'นี่แหละ' แทน"
+  },
+  "traps": [
+   {
+    "wrong": "What I need it is more time.",
+    "right": "[What I need is] more time.",
+    "why": "what I need เป็นประธานทั้งก้อนแล้ว ไม่ต้องมี it ซ้ำ"
+   },
+   {
+    "wrong": "It was Ploy sent it.",
+    "right": "It was Ploy [who] sent it.",
+    "why": "ต้องมี who หรือ that เชื่อมส่วนที่เหลือ"
+   },
+   {
+    "wrong": "It's the noise what bothers me.",
+    "right": "It's the noise [that] bothers me.",
+    "why": "หลัง it is ... ใช้ that หรือ who ไม่ใช่ what"
+   }
+  ],
+  "practice": [
+   {
+    "type": "choose",
+    "q": "เพื่อนคิดว่าคุณลืมรหัส แต่จริงๆ ทำคีย์การ์ดหาย อยากแก้ให้ชัด",
+    "options": [
+     "It's my key card that I lost.",
+     "It's my key card what I lost.",
+     "My key card it is lost."
+    ],
+    "answer": 0,
+    "why": "It's ... that ... ชี้ว่าของที่หายคือคีย์การ์ด"
+   },
+   {
+    "type": "feel",
+    "en": "What I really need is a holiday.",
+    "options": [
+     "พูดเรื่อยๆ ไม่ได้เน้นอะไร",
+     "เน้นว่าสิ่งที่ขาดจริงๆ คือวันหยุด",
+     "ถามว่าควรลาพักไหม"
+    ],
+    "answer": 1,
+    "why": "what-clause ปูให้รอ แล้วเน้นคำท้าย"
+   },
+   {
+    "type": "feel",
+    "en": "It wasn't me who broke it.",
+    "options": [
+     "ปฏิเสธ และบอกว่าเป็นคนอื่น",
+     "ยอมรับว่าทำพัง",
+     "ไม่รู้ว่ามันพัง"
+    ],
+    "answer": 0,
+    "why": "เน้นที่ me เพื่อปฏิเสธว่าไม่ใช่ฉัน"
+   },
+   {
+    "type": "choose",
+    "q": "อยากบอกว่าที่กังวลคือไทม์ไลน์ ไม่ใช่งบ",
+    "options": [
+     "What worries me it is the timeline.",
+     "It worries me is the timeline.",
+     "What worries me is the timeline, not the budget."
+    ],
+    "answer": 2,
+    "why": "What + กริยา + is + ส่วนที่เน้น"
+   },
+   {
+    "type": "build",
+    "q": "สิ่งที่ฉันต้องการตอนนี้คือกาแฟสักแก้ว",
+    "words": [
+     "what",
+     "I",
+     "need",
+     "is",
+     "a",
+     "coffee"
+    ],
+    "answer": "What I need is a coffee.",
+    "why": "ปูด้วย what I need แล้วเฉลยท้าย"
+   },
+   {
+    "type": "choose",
+    "q": "แก้ความเข้าใจ: เราประชุมวันพฤหัส ไม่ใช่วันพุธ",
+    "options": [
+     "Thursday it is meeting.",
+     "It's Thursday that we're meeting, not Wednesday.",
+     "It's on Thursday what we meet."
+    ],
+    "answer": 1,
+    "why": "กรอบ it's ... that ล้อมวันที่อยากแก้"
+   },
+   {
+    "type": "build",
+    "q": "ร้านนั้นน่ะ ฉันไม่กลับไปอีกแล้ว",
+    "words": [
+     "that",
+     "place",
+     "I'm",
+     "never",
+     "going",
+     "back",
+     "to"
+    ],
+    "answer": "That place, I'm never going back to.",
+    "why": "ยกหัวข้อขึ้นหน้าแบบภาษาพูด"
+   },
+   {
+    "type": "feel",
+    "en": "All I said was that it looked expensive.",
+    "options": [
+     "พูดไปเยอะมาก",
+     "ย้ำว่าพูดแค่นั้นเอง ไม่ได้ว่าอะไรมากกว่านั้น",
+     "ยอมรับว่าตั้งใจดูถูก"
+    ],
+    "answer": 1,
+    "why": "All I ... was ... = มีแค่นั้นจริงๆ ใช้ปกป้องตัวเอง"
+   }
+  ]
+ },
+ {
+  "id": "s8-04",
+  "title": "Inversion",
+  "th": "สลับลำดับเพื่อดราม่า และ So do I / Neither do I",
+  "core": "**สลับประธานกับกริยาช่วย = เปิดสปอตไลต์ให้ดราม่า** เมื่อเริ่มด้วยคำปฏิเสธหรือคำจำกัด (Never, Not only, Rarely) ประโยคจะกลับลำดับเหมือนคำถาม ในชีวิตประจำวันที่ใช้บ่อยสุดคือ So do I / Neither do I",
+  "scene": {
+   "where": "Mint กับ Sam นั่งร้านกาแฟเย็นวันศุกร์ หลังสัปดาห์เปิดตัวระบบที่วุ่นมาก",
+   "lines": [
+    {
+     "who": "Mint",
+     "en": "I'm so tired. I really need this weekend.",
+     "th": "เหนื่อยมาก ต้องการวันหยุดนี้สุดๆ"
+    },
+    {
+     "who": "Sam",
+     "en": "[So do] I. [Never have I] seen a launch go this badly.",
+     "th": "เหมือนกัน ไม่เคยเห็นการเปิดตัวที่พังขนาดนี้"
+    },
+    {
+     "who": "Mint",
+     "en": "Seriously. [Not only did] the server crash, the client called twice.",
+     "th": "จริง เซิร์ฟเวอร์ล่มไม่พอ ลูกค้ายังโทรมาสองรอบ"
+    },
+    {
+     "who": "Sam",
+     "en": "And I didn't get any lunch on Wednesday.",
+     "th": "แล้ววันพุธฉันไม่ได้กินข้าวเที่ยงเลย"
+    },
+    {
+     "who": "Mint",
+     "en": "[Neither did] I. [No sooner had] I sat down than my phone rang.",
+     "th": "ฉันก็ไม่ได้กิน พอนั่งปุ๊บโทรศัพท์ก็ดังปั๊บ"
+    }
+   ]
+  },
+  "picture": {
+   "diagram": {
+    "type": "morph",
+    "rows": [
+     {
+      "s": "I have *never seen a_launch_this_bad .",
+      "note": "ลำดับปกติ: ประธาน + กริยาช่วย"
+     },
+     {
+      "s": "*Never have I seen a_launch_this_bad .",
+      "note": "never ขึ้นหน้า have กับ I สลับที่เหมือนคำถาม"
+     },
+     {
+      "s": "I *rarely see a_launch_this_bad .",
+      "note": "ประโยคที่ไม่มีกริยาช่วย"
+     },
+     {
+      "s": "*Rarely do I see a_launch_this_bad .",
+      "note": "ไม่มีกริยาช่วย ต้องเรียก do มาสลับแทน"
+     }
+    ]
+   },
+   "steps": [
+    "ประโยคปกติ คำปฏิเสธ never อยู่ตรงกลาง ไม่มีอะไรพิเศษ",
+    "ยก [Never] ขึ้นหน้าเพื่อเน้น ส่วนที่ตามมาจะกลับลำดับเหมือนคำถาม (have I) ให้ความรู้สึกดราม่า เหมือนนิยายหรือคนเล่าเรื่องเว่อร์ๆ",
+    "ถ้าประโยคมีแค่กริยาหลัก ไม่มี have หรือ can ให้สลับ",
+    "ก็ทำแบบเดียวกับตอนตั้งคำถาม คือดึง [do] มาสลับกับประธาน กริยาหลักกลับเป็นรูปปกติ"
+   ]
+  },
+  "contrast": [
+   {
+    "a": "I've never been so embarrassed.",
+    "af": "เล่าแบบธรรมดา",
+    "b": "[Never have I] been so embarrassed.",
+    "bf": "**ดราม่า เหมือนนิยาย** พูดเล่นให้ขำก็ได้"
+   },
+   {
+    "a": "[So do] I.",
+    "af": "เห็นด้วยกับประโยคบอกเล่า เช่น I love sushi.",
+    "b": "[Neither do] I.",
+    "bf": "เห็นด้วยกับประโยคปฏิเสธ เช่น I don't eat meat.",
+    "tip": "กริยาช่วยต้องตามประโยคก่อน: I can't → Neither can I · I'm tired → So am I"
+   },
+   {
+    "a": "If I had known, I'd have called.",
+    "af": "ภาษาพูดปกติ",
+    "b": "[Had I known], I'd have called.",
+    "bf": "**ทางการ** ตัด if แล้วยก had ขึ้นหน้า เจอในอีเมลหรือรายงาน"
+   }
+  ],
+  "notice": {
+   "examples": [
+    {
+     "en": "[Not only did] she finish early, she fixed my bug too.",
+     "th": "เธอไม่ได้แค่เสร็จก่อน ยังช่วยแก้บั๊กให้ฉันด้วย"
+    },
+    {
+     "en": "[Hardly had] we started when the power went out.",
+     "th": "เพิ่งเริ่มได้แป๊บเดียวไฟก็ดับ"
+    },
+    {
+     "en": "[Only then did] I realize my mic was on.",
+     "th": "ตอนนั้นแหละถึงรู้ว่าไมค์เปิดอยู่"
+    },
+    {
+     "en": "[Should you] need anything, just let me know.",
+     "th": "หากต้องการอะไร แจ้งได้เลย (สำนวนอีเมล)"
+    },
+    {
+     "en": "\"I can't make it Friday.\" \"[Neither can] I.\"",
+     "th": "ศุกร์นี้ไปไม่ได้ / ฉันก็ไปไม่ได้"
+    }
+   ],
+   "form": [
+    {
+     "label": "คำปฏิเสธ/จำกัดขึ้นหน้า",
+     "pattern": "[Never / Rarely / Not only] + กริยาช่วย + ประธาน"
+    },
+    {
+     "label": "ไม่มีกริยาช่วย",
+     "pattern": "[Rarely do] I ... · [Not only did] she ..."
+    },
+    {
+     "label": "เห็นด้วย",
+     "pattern": "[So] + aux + I · [Neither] + aux + I"
+    },
+    {
+     "label": "if แบบทางการ",
+     "pattern": "[Had I] known · [Should you] need"
+    }
+   ],
+   "tip": "ในการพูดจริง inversion แบบดราม่าไม่ได้ใช้บ่อย เจอในการเล่าเรื่องให้ขำหรืองานเขียนทางการ ที่ต้องพูดให้คล่องคือ So do I / Neither do I ส่วนแบบลำลองสุดคือ Me too / Me neither"
+  },
+  "traps": [
+   {
+    "wrong": "Never I have seen this.",
+    "right": "[Never have I] seen this.",
+    "why": "ยกคำปฏิเสธขึ้นหน้าแล้ว ต้องสลับกริยาช่วยกับประธานเสมอ"
+   },
+   {
+    "wrong": "\"I don't like it.\" \"So do I.\"",
+    "right": "\"I don't like it.\" \"[Neither do] I.\"",
+    "why": "ประโยคก่อนเป็นปฏิเสธ ต้องใช้ neither"
+   },
+   {
+    "wrong": "Not only she called, she came over.",
+    "right": "[Not only did] she call, she came over.",
+    "why": "ไม่มีกริยาช่วยต้องเติม did และ call กลับเป็นรูปปกติ"
+   }
+  ],
+  "practice": [
+   {
+    "type": "choose",
+    "q": "เพื่อนบ่น 'I can't stand this heat.' คุณก็ทนไม่ไหวเหมือนกัน",
+    "options": [
+     "So can I.",
+     "Neither can I.",
+     "Neither do I."
+    ],
+    "answer": 1,
+    "why": "ประโยคปฏิเสธที่ใช้ can จึงตอบ Neither can I"
+   },
+   {
+    "type": "choose",
+    "q": "เพื่อนพูดว่า 'I'm starving.' คุณก็หิวเหมือนกัน",
+    "options": [
+     "So am I.",
+     "So do I.",
+     "Neither am I."
+    ],
+    "answer": 0,
+    "why": "ประโยคบอกเล่าที่ใช้ am จึงตอบ So am I"
+   },
+   {
+    "type": "feel",
+    "en": "Never have I eaten so much in one night.",
+    "options": [
+     "ถามว่าเคยกินเยอะขนาดนี้ไหม",
+     "บอกว่าไม่เคยกินเลย",
+     "เล่าแบบเว่อร์ๆ ดราม่าให้ขำ ว่ากินเยอะมาก"
+    ],
+    "answer": 2,
+    "why": "inversion ให้ความรู้สึกดราม่า"
+   },
+   {
+    "type": "feel",
+    "en": "Should you have any questions, please contact me.",
+    "options": [
+     "ภาษาพูดกับเพื่อนสนิท",
+     "สำนวนอีเมลทางการ แปลว่า 'หากมีคำถาม'",
+     "ถามว่าคุณควรมีคำถามไหม"
+    ],
+    "answer": 1,
+    "why": "should ขึ้นหน้า = if แบบทางการ"
+   },
+   {
+    "type": "build",
+    "q": "เขาไม่ได้แค่มาสาย ยังลืมแล็ปท็อปมาด้วย",
+    "words": [
+     "not",
+     "only",
+     "was",
+     "he",
+     "late",
+     "he",
+     "forgot",
+     "his",
+     "laptop"
+    ],
+    "answer": "Not only was he late, he forgot his laptop.",
+    "why": "Not only + was + he สลับที่"
+   },
+   {
+    "type": "choose",
+    "q": "เขียนอีเมลทางการ: ถ้ารู้ก่อนคงแจ้งคุณไปแล้ว",
+    "options": [
+     "Had I known, I would have told you.",
+     "Have I known, I would have told you.",
+     "I had known, I would have told you."
+    ],
+    "answer": 0,
+    "why": "ตัด if แล้วยก had ขึ้นหน้า"
+   },
+   {
+    "type": "build",
+    "q": "เพื่อนบอก 'I didn't go.' ตอบว่าฉันก็ไม่ได้ไป",
+    "words": [
+     "oh",
+     "neither",
+     "did",
+     "I"
+    ],
+    "answer": "Oh, neither did I.",
+    "why": "ปฏิเสธในอดีต ใช้ neither + did + I"
+   }
+  ]
+ },
+ {
+  "id": "s8-05",
+  "title": "Ellipsis",
+  "th": "ไม่พูดซ้ำสิ่งที่คนฟังรู้อยู่แล้ว",
+  "core": "**เจ้าของภาษาไม่พูดซ้ำสิ่งที่คนฟังรู้แล้ว** ตัดคำที่ซ้ำทิ้ง เหลือแค่ตัวที่จำเป็น (มักเป็นกริยาช่วย) ประโยคจึงสั้น เร็ว และฟังเป็นกันเอง",
+  "scene": {
+   "where": "แชท Slack ตอนเกือบเที่ยง Pim ชวน Dan ไปกินข้าว",
+   "lines": [
+    {
+     "who": "Pim",
+     "en": "[Coming] to lunch?",
+     "th": "ไปกินข้าวไหม"
+    },
+    {
+     "who": "Dan",
+     "en": "[Can't], sorry. Got a call at twelve.",
+     "th": "ไปไม่ได้ ขอโทษ มีคอลเที่ยง"
+    },
+    {
+     "who": "Pim",
+     "en": "Shame. [Want] me to grab you something?",
+     "th": "เสียดาย ให้ซื้ออะไรมาฝากไหม"
+    },
+    {
+     "who": "Dan",
+     "en": "Would you? Chicken if they have it, tuna if they [don't].",
+     "th": "ได้เหรอ เอาไก่ถ้ามี ถ้าไม่มีเอาทูน่า"
+    },
+    {
+     "who": "Pim",
+     "en": "Sure. Ploy's coming, and Nat [might] too.",
+     "th": "ได้ Ploy ไปด้วย Nat ก็อาจจะไป"
+    }
+   ]
+  },
+  "picture": {
+   "diagram": {
+    "type": "morph",
+    "rows": [
+     {
+      "s": "I can't come to_lunch but Ploy can come to_lunch .",
+      "note": "พูดครบทุกคำ ถูกแต่ฟังเหมือนหุ่นยนต์"
+     },
+     {
+      "s": "I can't come to_lunch but Ploy *can .",
+      "note": "ตัดส่วนซ้ำ เหลือกริยาช่วยเป็นหมุด"
+     },
+     {
+      "s": "*Can't come to_lunch but Ploy can .",
+      "note": "แชทหรือพูดเร็ว ตัด I ต้นประโยคได้ด้วย"
+     }
+    ]
+   },
+   "steps": [
+    "ประโยคเต็ม come to lunch โผล่สองรอบ คนฟังรู้แล้วตั้งแต่รอบแรก",
+    "ตัดก้อนที่ซ้ำทิ้ง เหลือ [can] ไว้เป็นหมุด คนฟังเติมส่วนที่หายเองได้ทันที",
+    "ในแชทหรือคุยกับเพื่อน ตัดประธานต้นประโยคได้อีก เพราะรู้อยู่แล้วว่าใครพูด"
+   ]
+  },
+  "contrast": [
+   {
+    "a": "[Want] some coffee?",
+    "af": "**ลำลอง** ถามเพื่อน ตัด do you ทิ้ง",
+    "b": "Do you want some coffee?",
+    "bf": "ครบ สุภาพกลางๆ ใช้ได้ทุกที่"
+   },
+   {
+    "a": "I haven't finished, but Ken [has].",
+    "af": "ตัดซ้ำ เหลือ has ฟังลื่น",
+    "b": "I haven't finished, but Ken has finished.",
+    "bf": "พูดซ้ำ ฟังเหมือนท่องบทหรือย้ำแปลกๆ"
+   },
+   {
+    "a": "[Sounds] good.",
+    "af": "ตัด that ข้างหน้า คนพูดกันทุกวัน",
+    "b": "That sounds good.",
+    "bf": "ครบกว่า ความหมายเท่ากัน เหมาะกับอีเมล"
+   }
+  ],
+  "notice": {
+   "examples": [
+    {
+     "en": "\"Have you sent it?\" \"Not yet, but I [will].\"",
+     "th": "ส่งหรือยัง / ยัง แต่เดี๋ยวส่ง"
+    },
+    {
+     "en": "I'd like to help, but I [can't].",
+     "th": "อยากช่วยนะ แต่ช่วยไม่ได้"
+    },
+    {
+     "en": "He said he'd call, and he [did].",
+     "th": "เขาบอกว่าจะโทร แล้วเขาก็โทรจริง"
+    },
+    {
+     "en": "I called and [left] a message.",
+     "th": "ฉันโทรไปแล้วฝากข้อความไว้"
+    },
+    {
+     "en": "[Need] a hand?",
+     "th": "ให้ช่วยไหม"
+    }
+   ],
+   "form": [
+    {
+     "label": "ตัดส่วนซ้ำ เก็บกริยาช่วย",
+     "pattern": "but I [can] · and she [did] · if they [don't]"
+    },
+    {
+     "label": "ประธานเดียวกันหลัง and/but/or",
+     "pattern": "I called and [left] a message"
+    },
+    {
+     "label": "แชท/พูด ตัดต้นประโยค",
+     "pattern": "[Sounds] good · [Want] some? · [Can't]"
+    }
+   ],
+   "tip": "กริยาช่วย (can, will, did, have) คือหมุดที่ทำให้คนฟังรู้ว่าส่วนที่ตัดไปคืออะไร ตัดได้ทุกอย่างยกเว้นหมุดนี้"
+  },
+  "traps": [
+   {
+    "wrong": "\"Can you come?\" \"Yes, I can come to the meeting.\"",
+    "right": "\"Can you come?\" \"Yes, I [can].\"",
+    "why": "ตอบซ้ำทั้งประโยคฟังแข็ง ตอบแค่กริยาช่วยก็พอ"
+   },
+   {
+    "wrong": "\"Will you be there?\" \"Yes, I'll.\"",
+    "right": "\"Will you be there?\" \"Yes, I [will].\"",
+    "why": "ห้ามย่อกริยาช่วยตอนท้ายประโยค เพราะเป็นหมุดต้องออกเสียงเต็ม"
+   },
+   {
+    "wrong": "I like tea and she likes too.",
+    "right": "I like tea and she [does] too.",
+    "why": "ตัดกริยาหลักแล้วต้องมี do / does แทน"
+   }
+  ],
+  "practice": [
+   {
+    "type": "choose",
+    "q": "เพื่อนถาม 'Have you eaten?' คุณยังไม่ได้กิน แต่กำลังจะไป",
+    "options": [
+     "Not yet, but I'm going to.",
+     "Not yet, but I'm going to eat it.",
+     "Not yet, but I'm going."
+    ],
+    "answer": 0,
+    "why": "เหลือ going to เป็นหมุด คนฟังรู้ว่าหมายถึง eat"
+   },
+   {
+    "type": "choose",
+    "q": "เพื่อนถาม 'Are you coming tonight?' ตอบว่ามา",
+    "options": [
+     "Yes, I'm.",
+     "Yes, I am.",
+     "Yes, I come."
+    ],
+    "answer": 1,
+    "why": "ท้ายประโยคต้องออกเสียงเต็ม am"
+   },
+   {
+    "type": "feel",
+    "en": "Sounds good.",
+    "options": [
+     "ได้ยินเสียงชัดดี",
+     "ไม่เห็นด้วยแบบสุภาพ",
+     "ตกลง ฟังดูดี แบบลำลอง"
+    ],
+    "answer": 2,
+    "why": "ตัด that ข้างหน้า ใช้ตอบรับแบบสบายๆ"
+   },
+   {
+    "type": "feel",
+    "en": "Coffee? (เพื่อนถือกาแฟมาถาม)",
+    "options": [
+     "ถามว่าชอบกาแฟไหม",
+     "ชวนว่าจะเอากาแฟไหม แบบสั้นๆ เป็นกันเอง",
+     "บอกว่ากาแฟหมด"
+    ],
+    "answer": 1,
+    "why": "ตัด Do you want ทิ้ง เหลือแค่คำสำคัญ"
+   },
+   {
+    "type": "build",
+    "q": "เขาบอกว่าจะช่วย แล้วเขาก็ช่วยจริง",
+    "words": [
+     "he",
+     "said",
+     "he'd",
+     "help",
+     "and",
+     "he",
+     "did"
+    ],
+    "answer": "He said he'd help, and he did.",
+    "why": "did แทน helped ไม่ต้องพูดซ้ำ"
+   },
+   {
+    "type": "choose",
+    "q": "ฉันไม่ชอบอาหารเผ็ด แต่แฟนชอบ",
+    "options": [
+     "I don't like spicy food, but my partner does.",
+     "I don't like spicy food, but my partner likes.",
+     "I don't like spicy food, but my partner is."
+    ],
+    "answer": 0,
+    "why": "does แทน likes spicy food"
+   },
+   {
+    "type": "build",
+    "q": "อยากไปนะ แต่ไปไม่ได้",
+    "words": [
+     "I'd",
+     "love",
+     "to",
+     "but",
+     "I",
+     "can't"
+    ],
+    "answer": "I'd love to, but I can't.",
+    "why": "ตัดส่วนที่รู้กันแล้ว เหลือ to กับ can't"
+   }
+  ]
+ },
+ {
+  "id": "s8-06",
+  "title": "Shortening infinitives",
+  "th": "เหลือแค่ to ไว้แทนทั้งก้อน",
+  "core": "**เก็บแค่ to ไว้เป็นตัวแทนทั้งก้อน** เมื่อทั้งสองฝ่ายรู้ว่าพูดถึงการกระทำอะไร ไม่ต้องพูดซ้ำ เหลือ to ก็พอ เช่น I'd love to. / You don't have to.",
+  "scene": {
+   "where": "Gun ถาม Fern เพื่อนร่วมทีมเรื่องทริปเดินป่าของทีมวันเสาร์",
+   "lines": [
+    {
+     "who": "Gun",
+     "en": "Are you coming on the team hike on Saturday?",
+     "th": "เสาร์นี้ไปเดินป่ากับทีมไหม"
+    },
+    {
+     "who": "Fern",
+     "en": "I [want to], but I promised my mom I'd help her move.",
+     "th": "อยากไปนะ แต่สัญญากับแม่ไว้ว่าจะช่วยย้ายบ้าน"
+    },
+    {
+     "who": "Gun",
+     "en": "Oh, do you need a hand? I'm [happy to].",
+     "th": "อ้าว ให้ช่วยไหม ยินดีนะ"
+    },
+    {
+     "who": "Fern",
+     "en": "Really? You don't [have to].",
+     "th": "จริงเหรอ ไม่ต้องหรอก"
+    },
+    {
+     "who": "Gun",
+     "en": "No, I [want to]. Just tell me what time.",
+     "th": "ไม่เป็นไร อยากช่วย บอกเวลามาเลย"
+    },
+    {
+     "who": "Fern",
+     "en": "Okay. Nat said she'd come too, but she [may not be able to].",
+     "th": "โอเค Nat บอกว่าจะมาด้วย แต่อาจมาไม่ได้"
+    }
+   ]
+  },
+  "picture": {
+   "diagram": {
+    "type": "morph",
+    "rows": [
+     {
+      "s": "I'd love to join_the_hike .",
+      "note": "ตอบครบทั้งก้อน ซ้ำกับคำถาม"
+     },
+     {
+      "s": "I'd love *to .",
+      "note": "ตัด join the hike เหลือ to เป็นตัวแทน"
+     },
+     {
+      "s": "I don't *want to .",
+      "note": "ปฏิเสธก็ใช้หลักเดียวกัน"
+     },
+     {
+      "s": "I'm trying *to_be .",
+      "note": "ถ้าสิ่งที่ตัดคือ be ต้องเก็บ be ไว้"
+     }
+    ]
+   },
+   "steps": [
+    "เพื่อนเพิ่งถามว่าไปเดินป่าไหม การตอบซ้ำทั้งก้อนไม่ผิด แต่ยาว",
+    "ตัดก้อนที่รู้กันแล้วทิ้ง เหลือ [to] ไว้เป็นเศษบอกว่า 'ตรงนี้มีการกระทำที่เพิ่งพูดถึง'",
+    "ใช้กับ want, need, have, try ได้หมด ทั้งบอกเล่าและปฏิเสธ",
+    "ข้อยกเว้นเดียว: ถ้าคำถามเดิมใช้ be เช่น Are you ready? ต้องตอบ [to be] ไม่ใช่ to เฉยๆ"
+   ]
+  },
+  "contrast": [
+   {
+    "a": "I'd love [to].",
+    "af": "**ตอบรับคำชวน** สั้น อบอุ่น ธรรมชาติ",
+    "b": "I'd love to come to your party.",
+    "bf": "ครบ ไม่ผิด แต่ยาวเกินเมื่อเพิ่งถูกชวน"
+   },
+   {
+    "a": "Sure, I'd be happy [to].",
+    "af": "**ยินดีทำให้** รับปากช่วย",
+    "b": "Sure, I'd be happy.",
+    "bf": "**ความหมายเพี้ยน** กลายเป็น 'ฉันจะมีความสุข' ไม่ใช่ 'ยินดีช่วย'"
+   },
+   {
+    "a": "\"Is she the manager?\" \"She used [to be].\"",
+    "af": "เก็บ be ไว้ ฟังครบถ้วน",
+    "b": "\"Is she the manager?\" \"She used [to].\"",
+    "bf": "ได้ยินในภาษาพูดบ้าง แต่ฟังขาด ถ้าตัดคือ be ให้เก็บ be"
+   }
+  ],
+  "notice": {
+   "examples": [
+    {
+     "en": "\"Can you send it today?\" \"I'll [try to].\"",
+     "th": "ส่งวันนี้ได้ไหม / จะพยายาม"
+    },
+    {
+     "en": "I didn't [mean to]. Sorry.",
+     "th": "ไม่ได้ตั้งใจ ขอโทษนะ"
+    },
+    {
+     "en": "\"Why did you call him?\" \"My boss told me [to].\"",
+     "th": "โทรหาเขาทำไม / หัวหน้าสั่ง"
+    },
+    {
+     "en": "You can leave early if you [want].",
+     "th": "อยากกลับก่อนก็กลับได้"
+    },
+    {
+     "en": "\"Is it finished?\" \"It's supposed [to be].\"",
+     "th": "เสร็จยัง / ควรจะเสร็จแล้วนะ"
+    }
+   ],
+   "form": [
+    {
+     "label": "กริยา + to",
+     "pattern": "want [to] · need [to] · have [to] · try [to] · used [to]"
+    },
+    {
+     "label": "คุณศัพท์ + to",
+     "pattern": "happy [to] · glad [to] · afraid [to]"
+    },
+    {
+     "label": "ถ้าที่ตัดคือ be",
+     "pattern": "used [to be] · supposed [to be]"
+    },
+    {
+     "label": "ตัดทั้งก้อน",
+     "pattern": "if you [want] · I [agreed] · she [promised]"
+    }
+   ],
+   "tip": "to ที่ค้างท้ายประโยคออกเสียงเต็มว่า 'ทู' ไม่กลืนเป็น 'ทะ' เพราะมันต้องแบกความหมายของทั้งก้อนที่หายไป"
+  },
+  "traps": [
+   {
+    "wrong": "I'd love.",
+    "right": "I'd love [to].",
+    "why": "love / like ต้องมี to หรือกรรมตามหลัง ตัดหมดไม่ได้"
+   },
+   {
+    "wrong": "I'm happy. (ตั้งใจจะบอกว่ายินดีช่วย)",
+    "right": "I'm happy [to].",
+    "why": "ไม่มี to ความหมายกลายเป็นแค่ 'ฉันมีความสุข'"
+   },
+   {
+    "wrong": "\"Are you ready?\" \"I'm trying to.\"",
+    "right": "\"Are you ready?\" \"I'm trying [to be].\"",
+    "why": "ถ้ากริยาที่ตัดคือ be ต้องเก็บ be ไว้"
+   }
+  ],
+  "practice": [
+   {
+    "type": "choose",
+    "q": "หัวหน้าชวนไปกินข้าว คุณอยากไป",
+    "options": [
+     "I'd love.",
+     "I'd love to.",
+     "I'd love it to."
+    ],
+    "answer": 1,
+    "why": "เหลือ to แทน come to lunch"
+   },
+   {
+    "type": "feel",
+    "en": "You don't have to.",
+    "options": [
+     "ไม่ต้องหรอก เกรงใจ",
+     "คุณห้ามทำ",
+     "คุณต้องทำ"
+    ],
+    "answer": 0,
+    "why": "don't have to = ไม่จำเป็น ใช้ปฏิเสธน้ำใจแบบนุ่ม"
+   },
+   {
+    "type": "choose",
+    "q": "เพื่อนถามว่าส่งงานได้วันนี้ไหม คุณจะพยายาม",
+    "options": [
+     "I'll try to it.",
+     "I'll trying.",
+     "I'll try to."
+    ],
+    "answer": 2,
+    "why": "try to = พยายามทำสิ่งที่เพิ่งพูด"
+   },
+   {
+    "type": "feel",
+    "en": "I didn't mean to.",
+    "options": [
+     "ไม่อยากทำเลย",
+     "ไม่ได้ตั้งใจ (ขอโทษ)",
+     "ไม่เข้าใจความหมาย"
+    ],
+    "answer": 1,
+    "why": "mean to = ตั้งใจ ใช้ขอโทษเวลาพลาด"
+   },
+   {
+    "type": "build",
+    "q": "อยากกลับก่อนก็กลับได้นะ",
+    "words": [
+     "you",
+     "can",
+     "leave",
+     "early",
+     "if",
+     "you",
+     "want"
+    ],
+    "answer": "You can leave early if you want.",
+    "why": "หลัง if you want ตัดทั้งก้อนได้"
+   },
+   {
+    "type": "choose",
+    "q": "'Is the report ready?' ตอบว่ามันควรจะเสร็จแล้ว",
+    "options": [
+     "It's supposed to.",
+     "It's supposed to be.",
+     "It's supposed."
+    ],
+    "answer": 1,
+    "why": "คำถามใช้ be จึงเก็บ to be"
+   },
+   {
+    "type": "build",
+    "q": "หัวหน้าบอกให้ฉันทำ",
+    "words": [
+     "my",
+     "boss",
+     "told",
+     "me",
+     "to"
+    ],
+    "answer": "My boss told me to.",
+    "why": "เหลือ to แทนการกระทำที่เพิ่งพูดถึง"
+   },
+   {
+    "type": "feel",
+    "en": "I'd be happy to.",
+    "options": [
+     "ฉันจะมีความสุขในอนาคต",
+     "ไม่ค่อยอยากเท่าไร",
+     "ยินดีทำให้ รับปาก"
+    ],
+    "answer": 2,
+    "why": "happy to = ยินดีทำ"
+   }
+  ]
+ },
+ {
+  "id": "s8-07",
+  "title": "Substitution",
+  "th": "ชี้กลับด้วย one, do, so แทนการพูดซ้ำ",
+  "core": "**แทนคำซ้ำด้วยคำสั้นๆ** one/ones แทนของ, do/did แทนการกระทำ, so/not แทนทั้งประโยค เหมือนใช้นิ้วชี้กลับไปที่สิ่งที่เพิ่งพูด",
+  "scene": {
+   "where": "ออฟฟิศช่วงบ่าย Jane มายืมสายชาร์จจาก Ton",
+   "lines": [
+    {
+     "who": "Jane",
+     "en": "Can I borrow a charger? Mine's dead.",
+     "th": "ขอยืมสายชาร์จหน่อย ของฉันแบตหมด"
+    },
+    {
+     "who": "Ton",
+     "en": "Sure, take the white [one]. The black [ones] are broken.",
+     "th": "ได้ เอาเส้นขาวไป เส้นดำๆ เสียหมดแล้ว"
+    },
+    {
+     "who": "Jane",
+     "en": "Thanks. Is the meeting still at two?",
+     "th": "ขอบคุณ ประชุมยังบ่ายสองอยู่ไหม"
+    },
+    {
+     "who": "Ton",
+     "en": "I think [so]. But Nok might move it.",
+     "th": "น่าจะนะ แต่ Nok อาจเลื่อน"
+    },
+    {
+     "who": "Jane",
+     "en": "I hope [not]. I already told the client.",
+     "th": "หวังว่าจะไม่เลื่อน บอกลูกค้าไปแล้ว"
+    },
+    {
+     "who": "Ton",
+     "en": "She usually checks with everyone first. She [did] last time.",
+     "th": "ปกติเขาจะถามทุกคนก่อน ครั้งก่อนก็ถาม"
+    }
+   ]
+  },
+  "picture": {
+   "diagram": {
+    "type": "morph",
+    "rows": [
+     {
+      "s": "Is the_meeting at_two ? I think the_meeting is at_two .",
+      "note": "ตอบซ้ำทั้งประโยค ฟังแข็ง"
+     },
+     {
+      "s": "Is the_meeting at_two ? I think *so .",
+      "note": "so แทนทั้งก้อน: น่าจะใช่"
+     },
+     {
+      "s": "Is the_meeting at_two ? I hope *not .",
+      "note": "not แทนทั้งก้อน: หวังว่าไม่ใช่"
+     },
+     {
+      "s": "Is the_meeting at_two ? I *don't think so .",
+      "note": "think ปฏิเสธที่ตัว think เอง"
+     }
+    ]
+   },
+   "steps": [
+    "คำถามมีข้อมูลครบแล้ว การตอบซ้ำ the meeting is at two ไม่ผิด แต่หนัก",
+    "[so] คือนิ้วชี้กลับไปทั้งประโยค I think so = ฉันคิดว่ามันเป็นแบบนั้น",
+    "[not] คือเวอร์ชันปฏิเสธ ใช้กับ hope และ afraid",
+    "กับ think, believe, expect เจ้าของภาษาชอบปฏิเสธที่ตัวกริยา: [don't think so] ฟังนุ่มกว่า I think not มาก"
+   ]
+  },
+  "contrast": [
+   {
+    "a": "I think [so].",
+    "af": "**น่าจะใช่** เห็นด้วยแบบไม่ฟันธง",
+    "b": "I hope [so].",
+    "bf": "**อยากให้เป็นแบบนั้น** แต่ไม่รู้"
+   },
+   {
+    "a": "I hope [not].",
+    "af": "**ภาวนาว่าอย่าเลย**",
+    "b": "I [don't think so].",
+    "bf": "**คิดว่าไม่ใช่** ปฏิเสธแบบนุ่ม",
+    "tip": "think / believe ปฏิเสธที่กริยา ส่วน hope / be afraid ใช้ not ท้าย"
+   },
+   {
+    "a": "I need a pen. Do you have [one]?",
+    "af": "ด้ามไหนก็ได้ ไม่เจาะจง",
+    "b": "I need the pen. Do you have [it]?",
+    "bf": "ด้ามที่รู้กันอยู่แล้ว เจาะจง"
+   }
+  ],
+  "notice": {
+   "examples": [
+    {
+     "en": "These shoes are too tight. Do you have bigger [ones]?",
+     "th": "รองเท้าคู่นี้คับ มีคู่ใหญ่กว่าไหม"
+    },
+    {
+     "en": "\"Is it going to rain?\" \"I'm afraid [so].\"",
+     "th": "ฝนจะตกไหม / น่าเสียดาย ท่าจะตก"
+    },
+    {
+     "en": "\"Did you call the plumber?\" \"Yes, I [did].\"",
+     "th": "โทรเรียกช่างประปาหรือยัง / โทรแล้ว"
+    },
+    {
+     "en": "\"Are we out of milk?\" \"There's [some] in the fridge.\"",
+     "th": "นมหมดหรือยัง / ในตู้เย็นยังมีอยู่"
+    },
+    {
+     "en": "\"Can you work Saturday?\" \"I [suppose so].\"",
+     "th": "เสาร์ทำงานได้ไหม / ก็คงได้แหละ"
+    }
+   ],
+   "form": [
+    {
+     "label": "ของนับได้",
+     "pattern": "a / the + adj + [one] / [ones]"
+    },
+    {
+     "label": "ไม่เจาะจง / นับไม่ได้",
+     "pattern": "[some] · [any]"
+    },
+    {
+     "label": "แทนการกระทำ",
+     "pattern": "[do] · [does] · [did]"
+    },
+    {
+     "label": "แทนทั้งประโยค",
+     "pattern": "think / hope / guess [so] · hope / afraid [not] · [don't think so]"
+    }
+   ],
+   "tip": "เจ้าของภาษาไม่ชอบการพูดซ้ำมาก คำเหล่านี้คือ 'นิ้วชี้กลับ' ยิ่งชี้กลับคล่อง ยิ่งฟังลื่นเหมือนคนคุยจริง"
+  },
+  "traps": [
+   {
+    "wrong": "I think yes.",
+    "right": "I think [so].",
+    "why": "ภาษาไทยพูด 'คิดว่าใช่' แต่ภาษาอังกฤษใช้ so แทนทั้งประโยค"
+   },
+   {
+    "wrong": "I think no.",
+    "right": "I [don't think so].",
+    "why": "ปฏิเสธที่ think ไม่ใช่ต่อท้ายด้วย no"
+   },
+   {
+    "wrong": "I'll take the red.",
+    "right": "I'll take the red [one].",
+    "why": "หลัง the + คุณศัพท์ต้องมีคำนาม หรือใช้ one แทน"
+   }
+  ],
+  "practice": [
+   {
+    "type": "choose",
+    "q": "'Is the office open on Saturday?' คุณคิดว่าไม่เปิด",
+    "options": [
+     "I think not so.",
+     "I don't think so.",
+     "I think no."
+    ],
+    "answer": 1,
+    "why": "ปฏิเสธที่ think แล้วใช้ so แทน"
+   },
+   {
+    "type": "choose",
+    "q": "เลือกเสื้อ อยากได้ตัวสีน้ำเงิน",
+    "options": [
+     "I'll take the blue one.",
+     "I'll take the blue.",
+     "I'll take blue it."
+    ],
+    "answer": 0,
+    "why": "one แทน shirt"
+   },
+   {
+    "type": "feel",
+    "en": "\"Will it be expensive?\" \"I'm afraid so.\"",
+    "options": [
+     "กลัวว่าจะถูกเกินไป",
+     "ไม่แน่ใจเลย",
+     "น่าเสียดาย คงแพงจริง"
+    ],
+    "answer": 2,
+    "why": "afraid so = ใช่ แต่เป็นข่าวไม่ดี"
+   },
+   {
+    "type": "feel",
+    "en": "\"Will it rain on your wedding day?\" \"I hope not.\"",
+    "options": [
+     "หวังว่าฝนจะตก",
+     "หวังว่าจะไม่ตก",
+     "มั่นใจว่าไม่ตก"
+    ],
+    "answer": 1,
+    "why": "hope not = ภาวนาว่าอย่าเป็นแบบนั้น"
+   },
+   {
+    "type": "build",
+    "q": "'ใครกินกาแฟหมด' ตอบว่า 'น่าจะเจมส์นะ'",
+    "words": [
+     "I",
+     "think",
+     "James",
+     "did"
+    ],
+    "answer": "I think James did.",
+    "why": "did แทน finished the coffee"
+   },
+   {
+    "type": "choose",
+    "q": "'Do you need a bag?' ตอบว่าขอใบหนึ่ง",
+    "options": [
+     "Yes, please, I need it.",
+     "Yes, I'll take one, thanks.",
+     "Yes, I'll take ones."
+    ],
+    "answer": 1,
+    "why": "one แทน a bag ใบไหนก็ได้"
+   },
+   {
+    "type": "build",
+    "q": "มีคู่ที่ใหญ่กว่านี้ไหม",
+    "words": [
+     "do",
+     "you",
+     "have",
+     "bigger",
+     "ones"
+    ],
+    "answer": "Do you have bigger ones?",
+    "why": "ones แทนรองเท้าหลายข้าง"
+   }
+  ]
+ },
+ {
+  "id": "s8-08",
+  "title": "Prefixes",
+  "th": "ปุ่มปรับความหมายที่ติดหน้าคำ",
+  "core": "**prefix คือ 'ปุ่มปรับความหมาย' ติดหน้าคำ** un- = ไม่, re- = อีกครั้ง, mis- = ผิด, over- = มากไป, pre- = ก่อน รู้จักปุ่มเดียวก็เดาคำใหม่ได้เป็นสิบคำ ไม่ต้องท่องทีละคำ",
+  "scene": {
+   "where": "Nat คุยกับหัวหน้าทีมเรื่องงานที่ส่งช้า",
+   "lines": [
+    {
+     "who": "Lead",
+     "en": "Sorry, I [mis]read your email. I thought the deadline was Friday.",
+     "th": "ขอโทษนะ อ่านอีเมลผิด นึกว่าเดดไลน์วันศุกร์"
+    },
+    {
+     "who": "Nat",
+     "en": "No worries. Can you [re]send the file? The link's [un]available.",
+     "th": "ไม่เป็นไร ส่งไฟล์มาใหม่ได้ไหม ลิงก์เปิดไม่ได้"
+    },
+    {
+     "who": "Lead",
+     "en": "Sure. I think I [over]estimated how fast we'd finish.",
+     "th": "ได้ คิดว่าประเมินไว้เร็วเกินไปว่าจะเสร็จ"
+    },
+    {
+     "who": "Nat",
+     "en": "Happens. Let's [re]schedule the review.",
+     "th": "เกิดขึ้นได้ เลื่อนนัดรีวิวใหม่เถอะ"
+    },
+    {
+     "who": "Lead",
+     "en": "Good idea. I'll [pre]book the big room.",
+     "th": "ดีเลย เดี๋ยวจองห้องใหญ่ไว้ก่อน"
+    }
+   ]
+  },
+  "picture": {
+   "diagram": {
+    "type": "cards",
+    "items": [
+     {
+      "h": "[un]- · [in]- · [dis]-",
+      "p": "ไม่ / ตรงข้าม: unhappy, incorrect, disagree",
+      "at": 0
+     },
+     {
+      "h": "[re]-",
+      "p": "อีกครั้ง ทำใหม่: redo, resend, rethink",
+      "at": 1
+     },
+     {
+      "h": "[mis]-",
+      "p": "ผิด พลาด: misread, misunderstand",
+      "at": 2
+     },
+     {
+      "h": "[over]- · [under]-",
+      "p": "มากไป / น้อยไป: overpay, underestimate",
+      "at": 3
+     },
+     {
+      "h": "[pre]- · [post]- · [ex]-",
+      "p": "ก่อน / หลัง / อดีต: preview, postpone, ex-boss",
+      "at": 4
+     }
+    ]
+   },
+   "steps": [
+    "ปุ่ม 'กลับขั้ว' ใส่หน้าคำแล้วความหมายกลับเป็นตรงข้าม happy → unhappy, agree → disagree",
+    "[re]- คือกดปุ่มเล่นซ้ำ ทำอีกรอบ เห็นคำไหนขึ้นต้น re- ให้นึกถึง 'อีกครั้ง' ก่อน",
+    "[mis]- คือทำแล้ว แต่ทำผิดทาง ต่างจาก 'ไม่ได้ทำ'",
+    "over- กับ under- เหมือนเข็มที่เลยขีดหรือไม่ถึงขีด ใช้บ่อยมากกับ estimate, pay, cook",
+    "ปุ่มเรื่องเวลา: pre- ก่อน, post- หลัง, ex- อดีต พอเห็นคำใหม่อย่าง pre-order ก็เดาได้ทันที"
+   ]
+  },
+  "contrast": [
+   {
+    "a": "She's [un]happy with the result.",
+    "af": "**ไม่พอใจ** ความรู้สึกด้านลบชัดเจน",
+    "b": "She's [not] happy with the result.",
+    "bf": "**นุ่มกว่า** แค่ 'ไม่ค่อยปลื้ม'"
+   },
+   {
+    "a": "I [mis]understood.",
+    "af": "**เข้าใจผิดไปเอง** เข้าใจไปอีกทาง",
+    "b": "I didn't understand.",
+    "bf": "**ไม่เข้าใจเลย** หัวว่างเปล่า"
+   },
+   {
+    "a": "We [over]estimated the cost.",
+    "af": "ประเมินไว้สูง ใช้จริงน้อยกว่า (ข่าวดี)",
+    "b": "We [under]estimated the cost.",
+    "bf": "ประเมินต่ำไป ใช้จริงเกินงบ (ข่าวร้าย)"
+   }
+  ],
+  "notice": {
+   "examples": [
+    {
+     "en": "The server is [un]reachable right now.",
+     "th": "ตอนนี้เข้าเซิร์ฟเวอร์ไม่ได้"
+    },
+    {
+     "en": "Can we [re]think the timeline?",
+     "th": "เรามาคิดเรื่องไทม์ไลน์ใหม่ได้ไหม"
+    },
+    {
+     "en": "I [mis]pronounced her name in the meeting.",
+     "th": "ฉันออกเสียงชื่อเธอผิดในที่ประชุม"
+    },
+    {
+     "en": "Don't [over]think it.",
+     "th": "อย่าคิดมาก"
+    },
+    {
+     "en": "He's my [ex]-boss, so it's a bit awkward.",
+     "th": "เขาเป็นอดีตหัวหน้า เลยแอบอึดอัดนิดหน่อย"
+    }
+   ],
+   "form": [
+    {
+     "label": "ไม่ / ตรงข้าม",
+     "pattern": "[un]- · [in]- · [im]- · [ir]- · [dis]-"
+    },
+    {
+     "label": "ทำซ้ำ / ทำผิด",
+     "pattern": "[re]- · [mis]-"
+    },
+    {
+     "label": "ปริมาณ",
+     "pattern": "[over]- · [under]-"
+    },
+    {
+     "label": "เวลา / สถานะ",
+     "pattern": "[pre]- · [post]- · [ex]- · [co]-"
+    }
+   ],
+   "tip": "im- ใช้หน้า p และ m (impossible), ir- หน้า r (irregular), il- หน้า l (illegal) เพราะออกเสียงง่ายกว่า ลองพูด 'inpossible' ดูจะรู้สึกเองว่าลิ้นสะดุด"
+  },
+  "traps": [
+   {
+    "wrong": "I'm disagree.",
+    "right": "I [disagree].",
+    "why": "disagree เป็นกริยา ไม่ต้องมี am แบบเดียวกับ I agree"
+   },
+   {
+    "wrong": "It's unpossible.",
+    "right": "It's [im]possible.",
+    "why": "หน้า p ใช้ im- เสมอ"
+   },
+   {
+    "wrong": "Can you resend it again?",
+    "right": "Can you [re]send it?",
+    "why": "re- แปลว่าอีกครั้งอยู่แล้ว ใส่ again ซ้ำฟังเกิน"
+   }
+  ],
+  "practice": [
+   {
+    "type": "choose",
+    "q": "บอกว่าคุณเข้าใจบรีฟผิดไป",
+    "options": [
+     "I disunderstood the brief.",
+     "I misunderstood the brief.",
+     "I ununderstood the brief."
+    ],
+    "answer": 1,
+    "why": "mis- = ทำผิดทาง"
+   },
+   {
+    "type": "feel",
+    "en": "We underestimated the traffic.",
+    "options": [
+     "คิดว่ารถจะติดน้อย แต่จริงติดหนัก",
+     "คิดว่ารถจะติดหนัก แต่จริงโล่ง",
+     "ไม่ได้คิดเรื่องรถติดเลย"
+    ],
+    "answer": 0,
+    "why": "under- = ประเมินต่ำกว่าความจริง"
+   },
+   {
+    "type": "choose",
+    "q": "ขอให้ส่งไฟล์มาใหม่",
+    "options": [
+     "Could you missend the file?",
+     "Could you send again the file?",
+     "Could you resend the file?"
+    ],
+    "answer": 2,
+    "why": "re- = อีกครั้ง"
+   },
+   {
+    "type": "feel",
+    "en": "Don't overthink it.",
+    "options": [
+     "คิดให้ละเอียดกว่านี้",
+     "อย่าคิดมากเกินไป",
+     "อย่าคิดถึงมันอีก"
+    ],
+    "answer": 1,
+    "why": "over- = มากเกินไป"
+   },
+   {
+    "type": "build",
+    "q": "ฉันไม่เห็นด้วยกับแผนนี้",
+    "words": [
+     "I",
+     "disagree",
+     "with",
+     "this",
+     "plan"
+    ],
+    "answer": "I disagree with this plan.",
+    "why": "disagree เป็นกริยา ไม่ต้องมี am"
+   },
+   {
+    "type": "choose",
+    "q": "บอกว่างานนี้เสร็จภายในวันศุกร์เป็นไปไม่ได้",
+    "options": [
+     "It's unpossible by Friday.",
+     "It's inpossible by Friday.",
+     "It's impossible by Friday."
+    ],
+    "answer": 2,
+    "why": "หน้า p ใช้ im-"
+   },
+   {
+    "type": "feel",
+    "en": "She's my ex-manager.",
+    "options": [
+     "หัวหน้าคนปัจจุบัน",
+     "อดีตหัวหน้า",
+     "หัวหน้าร่วม"
+    ],
+    "answer": 1,
+    "why": "ex- = อดีต"
+   },
+   {
+    "type": "build",
+    "q": "ขอเลื่อนประชุมไปวันจันทร์ได้ไหม",
+    "words": [
+     "can",
+     "we",
+     "postpone",
+     "the",
+     "meeting",
+     "to",
+     "Monday"
+    ],
+    "answer": "Can we postpone the meeting to Monday?",
+    "why": "post- = หลัง เลื่อนไปทีหลัง"
+   }
+  ]
+ },
+ {
+  "id": "s8-09",
+  "title": "Suffixes",
+  "th": "ท้ายคำบอกว่าคำนั้นทำหน้าที่อะไร",
+  "core": "**suffix ท้ายคำบอก 'หน้าที่' ของคำ** -er คือคน, -tion/-ment/-ness คือคำนาม, -ful/-less/-able คือคุณศัพท์, -ize/-en คือกริยา ได้ยินท้ายคำก็รู้ว่าคำนั้นวางตรงไหนในประโยค",
+  "scene": {
+   "where": "Mai ถาม Jo หลังประชุมประเมินผลงานประจำปี",
+   "lines": [
+    {
+     "who": "Mai",
+     "en": "How was your review?",
+     "th": "ประเมินเป็นไงบ้าง"
+    },
+    {
+     "who": "Jo",
+     "en": "Good. My manager said I'm really reli[able] and help[ful].",
+     "th": "ดี หัวหน้าบอกว่าฉันไว้ใจได้และช่วยเหลือคนอื่นดี"
+    },
+    {
+     "who": "Mai",
+     "en": "Nice. Any feedback?",
+     "th": "ดีจัง มีฟีดแบ็กอะไรไหม"
+    },
+    {
+     "who": "Jo",
+     "en": "I need to priorit[ize] better. And my slides are wordy, so I should short[en] them.",
+     "th": "ต้องจัดลำดับความสำคัญให้ดีขึ้น แล้วสไลด์คำเยอะ ควรตัดให้สั้นลง"
+    },
+    {
+     "who": "Mai",
+     "en": "That's totally do[able]. Honestly, it sounds pretty harm[less].",
+     "th": "ทำได้สบาย จริงๆ ฟังดูไม่มีอะไรน่าห่วงเลย"
+    }
+   ]
+  },
+  "picture": {
+   "diagram": {
+    "type": "cards",
+    "items": [
+     {
+      "h": "-[er] · -[or] · -[ist]",
+      "p": "คนที่ทำ: manager, designer, translator, scientist",
+      "at": 0
+     },
+     {
+      "h": "-[tion] · -[ment] · -[ness]",
+      "p": "ทำให้เป็นคำนาม: decision, payment, kindness",
+      "at": 1
+     },
+     {
+      "h": "-[ful] · -[less]",
+      "p": "เต็มไปด้วย / ไม่มีเลย: helpful, careless",
+      "at": 2
+     },
+     {
+      "h": "-[able]",
+      "p": "ทำได้ เป็นไปได้: doable, affordable, reliable",
+      "at": 3
+     },
+     {
+      "h": "-[ize] · -[ify] · -[en]",
+      "p": "ทำให้เป็น: prioritize, simplify, shorten",
+      "at": 4
+     }
+    ]
+   },
+   "steps": [
+    "ต่อ -er หรือ -or ท้ายกริยา ได้ 'คนที่ทำสิ่งนั้น' manage → manager, design → designer",
+    "ท้ายแบบนี้เปลี่ยนการกระทำหรือคุณสมบัติให้กลายเป็น 'สิ่ง' ที่วางหลัง a / the ได้ decide → decision, kind → kindness",
+    "[ful] กับ [less] เป็นคู่ตรงข้ามกัน เต็มกับว่าง useful / useless",
+    "[able] คือ 'ทำได้' ประกอบกับกริยาเกือบทุกตัว do → doable, afford → affordable",
+    "ท้ายกลุ่มสุดท้ายเปลี่ยนคำให้เป็นกริยา short → shorten, simple → simplify"
+   ]
+  },
+  "contrast": [
+   {
+    "a": "This tool is use[ful].",
+    "af": "**มีประโยชน์**",
+    "b": "This tool is use[less].",
+    "bf": "**ไร้ประโยชน์** เปลี่ยนแค่ท้ายคำ ความหมายกลับขั้ว"
+   },
+   {
+    "a": "He's care[ful] with money.",
+    "af": "ระมัดระวังเรื่องเงิน",
+    "b": "He's care[less] with money.",
+    "bf": "ใช้เงินไม่คิด สะเพร่า"
+   },
+   {
+    "a": "The plan is work[able].",
+    "af": "แผนนี้ทำได้จริง",
+    "b": "The plan is work[ing].",
+    "bf": "แผนกำลังได้ผลอยู่ตอนนี้"
+   }
+  ],
+  "notice": {
+   "examples": [
+    {
+     "en": "We need a decis[ion] by Monday.",
+     "th": "ต้องตัดสินใจภายในวันจันทร์"
+    },
+    {
+     "en": "Our new design[er] starts next week.",
+     "th": "ดีไซเนอร์คนใหม่เริ่มงานอาทิตย์หน้า"
+    },
+    {
+     "en": "Is the price afford[able]?",
+     "th": "ราคาพอจ่ายไหวไหม"
+    },
+    {
+     "en": "Can you simpl[ify] this slide?",
+     "th": "ช่วยทำสไลด์นี้ให้เข้าใจง่ายขึ้นได้ไหม"
+    },
+    {
+     "en": "It was a pain[less] process.",
+     "th": "ขั้นตอนไม่ยุ่งยากเลย"
+    }
+   ],
+   "form": [
+    {
+     "label": "คน",
+     "pattern": "-[er] · -[or] · -[ist] · -[ant]"
+    },
+    {
+     "label": "คำนาม",
+     "pattern": "-[tion] · -[ment] · -[ness] · -[ity]"
+    },
+    {
+     "label": "คุณศัพท์",
+     "pattern": "-[ful] · -[less] · -[able] · -[ive] · -[ous]"
+    },
+    {
+     "label": "กริยา",
+     "pattern": "-[ize] · -[ify] · -[en]"
+    }
+   ],
+   "tip": "ในประโยคอังกฤษ ตำแหน่งบอกว่าต้องใช้คำชนิดไหน หลัง a / the ต้องเป็นคำนาม หลัง very ต้องเป็นคุณศัพท์ suffix คือเครื่องมือเปลี่ยนรูปคำให้เข้ากับช่องนั้น"
+  },
+  "traps": [
+   {
+    "wrong": "We need to make a decide.",
+    "right": "We need to make a decis[ion].",
+    "why": "หลัง a ต้องเป็นคำนาม ภาษาไทยใช้คำเดียวได้ทุกตำแหน่ง แต่อังกฤษต้องเปลี่ยนรูป"
+   },
+   {
+    "wrong": "She's very help.",
+    "right": "She's very help[ful].",
+    "why": "หลัง very ต้องเป็นคุณศัพท์"
+   },
+   {
+    "wrong": "Thank you for your kind.",
+    "right": "Thank you for your kind[ness].",
+    "why": "หลัง your ต้องเป็นคำนาม"
+   }
+  ],
+  "practice": [
+   {
+    "type": "choose",
+    "q": "ชมว่าเพื่อนร่วมงานช่วยเหลือดีมาก",
+    "options": [
+     "She's really help.",
+     "She's really helpful.",
+     "She's really helpless."
+    ],
+    "answer": 1,
+    "why": "-ful = เต็มไปด้วยความช่วยเหลือ helpless แปลว่าช่วยตัวเองไม่ได้"
+   },
+   {
+    "type": "feel",
+    "en": "That was a careless mistake.",
+    "options": [
+     "ผิดแบบที่หลีกเลี่ยงไม่ได้",
+     "ผิดเพราะระวังมากเกิน",
+     "ผิดเพราะสะเพร่า"
+    ],
+    "answer": 2,
+    "why": "-less = ไม่มีความระวัง"
+   },
+   {
+    "type": "choose",
+    "q": "เราต้องตัดสินใจภายในวันนี้",
+    "options": [
+     "We need a decision today.",
+     "We need a decide today.",
+     "We need a decisive today."
+    ],
+    "answer": 0,
+    "why": "หลัง a ต้องเป็นคำนาม -sion"
+   },
+   {
+    "type": "feel",
+    "en": "Is that doable by Friday?",
+    "options": [
+     "สั่งให้ทำให้เสร็จ",
+     "ถามว่าทำทันวันศุกร์ไหม",
+     "ถามว่าใครจะทำ"
+    ],
+    "answer": 1,
+    "why": "-able = ทำได้"
+   },
+   {
+    "type": "build",
+    "q": "ช่วยย่อสไลด์นี้ให้สั้นลงได้ไหม",
+    "words": [
+     "can",
+     "you",
+     "shorten",
+     "this",
+     "slide"
+    ],
+    "answer": "Can you shorten this slide?",
+    "why": "short + -en = ทำให้สั้น"
+   },
+   {
+    "type": "choose",
+    "q": "ถามว่าราคานี้พอจ่ายไหวไหม",
+    "options": [
+     "Is the price affordable?",
+     "Is the price afford?",
+     "Is the price affordless?"
+    ],
+    "answer": 0,
+    "why": "-able ทำให้เป็นคุณศัพท์"
+   },
+   {
+    "type": "build",
+    "q": "ขอบคุณที่อดทนรอนะ",
+    "words": [
+     "thanks",
+     "for",
+     "your",
+     "patience"
+    ],
+    "answer": "Thanks for your patience.",
+    "why": "หลัง your ใช้คำนาม patience ไม่ใช่ patient"
+   }
+  ]
+ },
+ {
+  "id": "s8-10",
+  "title": "Easily confused phrases",
+  "th": "used to สามหน้าตา และให้คนอื่นทำให้",
+  "core": "**used to มีสามหน้าตา แต่ภาพต่างกันชัด** used to = เมื่อก่อนเคย (ตอนนี้ไม่แล้ว), be used to = ชินแล้ว, get used to = กำลังค่อยๆ ชิน ส่วน have/get something done = ให้คนอื่นทำให้",
+  "scene": {
+   "where": "Fah เจอ Ken ที่ร้านกาแฟ หลังเขาย้ายจากเชียงใหม่มากรุงเทพฯ ได้ครึ่งปี",
+   "lines": [
+    {
+     "who": "Fah",
+     "en": "So how's Bangkok treating you?",
+     "th": "เป็นไงบ้างกับกรุงเทพฯ"
+    },
+    {
+     "who": "Ken",
+     "en": "Better now. I [used to] hate the traffic, but I['m used to] it now.",
+     "th": "ดีขึ้นแล้ว เมื่อก่อนเกลียดรถติดมาก แต่ตอนนี้ชินแล้ว"
+    },
+    {
+     "who": "Fah",
+     "en": "And the heat?",
+     "th": "แล้วความร้อนล่ะ"
+    },
+    {
+     "who": "Ken",
+     "en": "Still [getting used to] it. Chiang Mai's way cooler.",
+     "th": "ยังปรับตัวอยู่ เชียงใหม่เย็นกว่าเยอะ"
+    },
+    {
+     "who": "Fah",
+     "en": "Your hair looks different, by the way.",
+     "th": "ว่าแต่ ผมเปลี่ยนไปนะ"
+    },
+    {
+     "who": "Ken",
+     "en": "Yeah, I [got] it [cut] near the office. Way cheaper than I expected.",
+     "th": "ใช่ ไปตัดแถวออฟฟิศมา ถูกกว่าที่คิดเยอะ"
+    }
+   ]
+  },
+  "picture": {
+   "diagram": {
+    "type": "timeline",
+    "axis": {
+     "left": "อดีต",
+     "right": "อนาคต",
+     "now": "ตอนนี้"
+    },
+    "items": [
+     {
+      "k": "repeat",
+      "from": -0.95,
+      "to": -0.55,
+      "n": 5,
+      "label": "I used to drive",
+      "tone": "muted",
+      "row": 0,
+      "at": 0
+     },
+     {
+      "k": "span",
+      "from": -0.5,
+      "to": -0.05,
+      "label": "getting used to the BTS",
+      "row": 1,
+      "at": 1
+     },
+     {
+      "k": "state",
+      "from": -0.05,
+      "to": 0.95,
+      "label": "I'm used to it now",
+      "tone": "ink",
+      "row": 2,
+      "at": 2
+     },
+     {
+      "k": "point",
+      "t": 0.5,
+      "label": "get my car fixed",
+      "note": "ช่างทำให้",
+      "row": 0,
+      "at": 3
+     }
+    ]
+   },
+   "steps": [
+    "[used to] + กริยา คือภาพนิสัยในอดีตที่จบไปแล้ว เส้นซ้ำๆ หยุดก่อนถึงตอนนี้ เมื่อก่อนขับรถ ตอนนี้ไม่ขับแล้ว",
+    "[get used to] คือช่วงปรับตัว เส้นหยักที่กำลังเคลื่อน ยังไม่สบายใจเต็มที่",
+    "[be used to] คือปลายทาง สภาพที่นิ่งแล้ว ชินจนเป็นเรื่องปกติ",
+    "แยกอีกเรื่อง: [get] my car [fixed] คือรถถูกซ่อม แต่ไม่ใช่ฉันซ่อม ช่างซ่อมให้"
+   ]
+  },
+  "contrast": [
+   {
+    "a": "I [used to] work nights.",
+    "af": "**เมื่อก่อนเคย** ตอนนี้เลิกแล้ว",
+    "b": "I['m used to] working nights.",
+    "bf": "**ชินแล้ว** ตอนนี้ยังทำและไม่ลำบาก",
+    "tip": "be used to ตามด้วยคำนามหรือ -ing"
+   },
+   {
+    "a": "I['m used to] spicy food.",
+    "af": "ชินแล้ว สบายๆ",
+    "b": "I['m getting used to] spicy food.",
+    "bf": "กำลังปรับตัว ยังเผ็ดอยู่"
+   },
+   {
+    "a": "I cut my hair.",
+    "af": "**ตัดเอง** กับมือ",
+    "b": "I [had] my hair [cut].",
+    "bf": "**ช่างตัดให้**",
+    "tip": "คนไทยพูดว่า 'ไปตัดผมมา' แต่ถ้าพูด I cut my hair คนฟังอาจนึกว่าตัดเอง"
+   }
+  ],
+  "notice": {
+   "examples": [
+    {
+     "en": "I [used to] play football every weekend.",
+     "th": "เมื่อก่อนเตะบอลทุกสุดสัปดาห์"
+    },
+    {
+     "en": "She's not [used to] working from home yet.",
+     "th": "เธอยังไม่ชินกับการทำงานที่บ้าน"
+    },
+    {
+     "en": "Don't worry, you'll [get used to] the new system.",
+     "th": "ไม่ต้องห่วง เดี๋ยวก็ชินกับระบบใหม่"
+    },
+    {
+     "en": "We need to [get] the AC [fixed].",
+     "th": "ต้องเรียกช่างมาซ่อมแอร์"
+    },
+    {
+     "en": "I'm [having] my car [serviced] on Saturday.",
+     "th": "เสาร์นี้จะเอารถเข้าศูนย์"
+    }
+   ],
+   "form": [
+    {
+     "label": "เมื่อก่อนเคย",
+     "pattern": "[used to] + verb"
+    },
+    {
+     "label": "ชินแล้ว",
+     "pattern": "[be used to] + noun / verb-ing"
+    },
+    {
+     "label": "กำลังชิน",
+     "pattern": "[get used to] + noun / verb-ing"
+    },
+    {
+     "label": "ให้คนอื่นทำ",
+     "pattern": "[have / get] + ของ + V3"
+    }
+   ],
+   "tip": "ใน be used to และ get used to คำว่า to เป็นบุพบท จึงตามด้วยคำนามหรือ -ing (เหมือน look forward to) ส่วน used to แบบ 'เมื่อก่อน' to เป็นส่วนของกริยา ตามด้วยกริยาช่อง 1"
+  },
+  "traps": [
+   {
+    "wrong": "I'm used to work late.",
+    "right": "I'm used to [working] late.",
+    "why": "to ตรงนี้เป็นบุพบท ตามด้วย -ing"
+   },
+   {
+    "wrong": "I use to live in Phuket.",
+    "right": "I [used to] live in Phuket.",
+    "why": "ประโยคบอกเล่าต้องมี -d เสมอ ถึงตอนพูดเสียงจะกลืนจนแทบไม่ได้ยิน"
+   },
+   {
+    "wrong": "I cut my hair yesterday. (ไปร้าน)",
+    "right": "I [got] my hair [cut] yesterday.",
+    "why": "ถ้าคนอื่นทำให้ ใช้ get / have + ของ + V3"
+   }
+  ],
+  "practice": [
+   {
+    "type": "choose",
+    "q": "บอกว่าเมื่อก่อนเคยสูบบุหรี่ ตอนนี้เลิกแล้ว",
+    "options": [
+     "I'm used to smoking.",
+     "I used to smoke.",
+     "I'm getting used to smoking."
+    ],
+    "answer": 1,
+    "why": "used to + กริยา = นิสัยในอดีตที่จบแล้ว"
+   },
+   {
+    "type": "feel",
+    "en": "I'm used to the noise.",
+    "options": [
+     "เมื่อก่อนเคยมีเสียงดัง",
+     "กำลังพยายามชิน",
+     "ชินแล้ว ไม่รำคาญ"
+    ],
+    "answer": 2,
+    "why": "be used to = ชินแล้ว"
+   },
+   {
+    "type": "feel",
+    "en": "I'm getting used to the new office.",
+    "options": [
+     "ชินสนิทแล้ว",
+     "กำลังค่อยๆ ปรับตัว",
+     "เคยทำงานที่นั่น"
+    ],
+    "answer": 1,
+    "why": "get used to = ช่วงปรับตัว"
+   },
+   {
+    "type": "choose",
+    "q": "บอกว่าพรุ่งนี้จะเอาแล็ปท็อปไปให้ช่างซ่อม",
+    "options": [
+     "I'm getting my laptop fixed tomorrow.",
+     "I'm fixing my laptop tomorrow.",
+     "I'm getting fix my laptop tomorrow."
+    ],
+    "answer": 0,
+    "why": "get + ของ + V3 = ให้คนอื่นทำ"
+   },
+   {
+    "type": "build",
+    "q": "ฉันยังไม่ชินกับอากาศที่นี่",
+    "words": [
+     "I'm",
+     "still",
+     "not",
+     "used",
+     "to",
+     "the",
+     "weather",
+     "here"
+    ],
+    "answer": "I'm still not used to the weather here.",
+    "why": "be used to + คำนาม"
+   },
+   {
+    "type": "choose",
+    "q": "เพื่อนต่างชาติบ่นว่าอาหารไทยเผ็ด ปลอบว่าเดี๋ยวก็ชิน",
+    "options": [
+     "You used to it.",
+     "You're use to it.",
+     "You'll get used to it."
+    ],
+    "answer": 2,
+    "why": "get used to = กระบวนการที่กำลังจะเกิด"
+   },
+   {
+    "type": "build",
+    "q": "เมื่อวานฉันไปทำเล็บมา",
+    "words": [
+     "I",
+     "got",
+     "my",
+     "nails",
+     "done",
+     "yesterday"
+    ],
+    "answer": "I got my nails done yesterday.",
+    "why": "ช่างทำให้ จึงใช้ get + ของ + V3"
+   }
+  ]
+ },
+ {
+  "id": "s8-11",
+  "title": "Sequencing and organizing",
+  "th": "ป้ายบอกทางว่าตอนนี้อยู่ขั้นไหน",
+  "core": "**คำเรียงลำดับคือป้ายบอกทางในประโยค** first, then, after that, finally ช่วยให้คนฟังรู้ว่าตอนนี้อยู่ขั้นไหน และกำลังจะไปไหนต่อ อธิบายขั้นตอนหรือพรีเซนต์ได้ลื่นขึ้นทันที",
+  "scene": {
+   "where": "Ann สอนน้องใหม่ Tim เบิกค่าใช้จ่ายผ่านแอปบริษัท",
+   "lines": [
+    {
+     "who": "Tim",
+     "en": "So how do I claim expenses?",
+     "th": "เบิกค่าใช้จ่ายทำยังไงครับ"
+    },
+    {
+     "who": "Ann",
+     "en": "[First], take a photo of the receipt. [Then] upload it to the app.",
+     "th": "ขั้นแรกถ่ายรูปใบเสร็จ แล้วอัปโหลดเข้าแอป"
+    },
+    {
+     "who": "Tim",
+     "en": "Okay. Does my manager need to approve it?",
+     "th": "โอเค หัวหน้าต้องอนุมัติไหม"
+    },
+    {
+     "who": "Ann",
+     "en": "Yes. [Once] it's uploaded, she gets a notification. [After that], finance checks it.",
+     "th": "ใช่ พออัปโหลดแล้วหัวหน้าจะได้แจ้งเตือน หลังจากนั้นฝ่ายบัญชีตรวจ"
+    },
+    {
+     "who": "Tim",
+     "en": "And how long until I get paid?",
+     "th": "แล้วนานแค่ไหนกว่าจะได้เงิน"
+    },
+    {
+     "who": "Ann",
+     "en": "About two weeks. It feels slow [at first], but you get used to it.",
+     "th": "ประมาณสองอาทิตย์ ตอนแรกจะรู้สึกช้า แต่เดี๋ยวก็ชิน"
+    }
+   ]
+  },
+  "picture": {
+   "diagram": {
+    "type": "timeline",
+    "axis": {
+     "left": "เริ่ม",
+     "right": "จบ",
+     "now": ""
+    },
+    "noNow": true,
+    "items": [
+     {
+      "k": "point",
+      "t": -0.75,
+      "label": "First, take a photo",
+      "row": 0,
+      "at": 0
+     },
+     {
+      "k": "point",
+      "t": -0.3,
+      "label": "Then, upload it",
+      "row": 1,
+      "at": 1
+     },
+     {
+      "k": "point",
+      "t": 0.15,
+      "label": "After that, finance",
+      "row": 0,
+      "at": 2
+     },
+     {
+      "k": "point",
+      "t": 0.65,
+      "label": "Finally, you get paid",
+      "tone": "ink",
+      "row": 1,
+      "at": 3
+     },
+     {
+      "k": "span",
+      "from": -0.85,
+      "to": 0.75,
+      "label": "To sum up: 2 weeks",
+      "tone": "muted",
+      "row": 2,
+      "at": 4
+     }
+    ]
+   },
+   "steps": [
+    "[First] ปักหมุดแรก คนฟังรู้ทันทีว่ากำลังจะได้ยินเป็นขั้นตอน",
+    "[Then] หรือ next พาไปหมุดถัดไป ไม่ต้องบอกว่าขั้นที่สอง",
+    "[After that] ใช้ต่อได้เรื่อยๆ ทำให้ไม่ต้องพูด then ซ้ำทุกประโยค",
+    "[Finally] บอกว่านี่คือหมุดสุดท้าย คนฟังเตรียมสรุปในหัวได้",
+    "ปิดด้วยภาพรวม to sum up หรือ in short เหมือนถอยกล้องออกมาให้เห็นทั้งเส้นทาง"
+   ]
+  },
+  "contrast": [
+   {
+    "a": "[At first], I hated it.",
+    "af": "**ตอนแรก** (แต่ต่อมาเปลี่ยนไป) ใช้เล่าความรู้สึก",
+    "b": "[First], open the app.",
+    "bf": "**ขั้นแรก** เรียงขั้นตอน",
+    "tip": "at first มักตามมาด้วย but ... ในเรื่องเล่า"
+   },
+   {
+    "a": "[Finally], click save.",
+    "af": "ขั้นสุดท้ายในลำดับ",
+    "b": "We [finally] got the approval.",
+    "bf": "**ในที่สุด** หลังรอนาน มีความโล่งใจ"
+   },
+   {
+    "a": "[In the end], we chose Bangkok.",
+    "af": "สุดท้ายแล้ว หลังคิดหรือเถียงกันนาน",
+    "b": "[At the end] of the meeting, we chose Bangkok.",
+    "bf": "ตอนท้ายของ... บอกช่วงเวลา ต้องมี of ตามหลัง"
+   }
+  ],
+  "notice": {
+   "examples": [
+    {
+     "en": "[To start with], let's look at last month's numbers.",
+     "th": "เริ่มจากดูตัวเลขเดือนที่แล้วก่อน"
+    },
+    {
+     "en": "[Next], we'll go over the budget.",
+     "th": "ต่อไปเราจะดูเรื่องงบ"
+    },
+    {
+     "en": "[Meanwhile], the design team is working on mockups.",
+     "th": "ระหว่างนั้นทีมดีไซน์ทำม็อกอัปอยู่"
+    },
+    {
+     "en": "[Lastly], thanks to everyone who stayed late.",
+     "th": "สุดท้ายนี้ ขอบคุณทุกคนที่อยู่ดึก"
+    },
+    {
+     "en": "[To sum up], we're on track but tight on budget.",
+     "th": "สรุปคือเราตามแผน แต่งบตึง"
+    }
+   ],
+   "form": [
+    {
+     "label": "เริ่ม",
+     "pattern": "[first] · [first of all] · [to start with]"
+    },
+    {
+     "label": "ต่อ",
+     "pattern": "[then] · [next] · [after that] · [once] + ประโยค"
+    },
+    {
+     "label": "ระหว่างนั้น",
+     "pattern": "[meanwhile] · [in the meantime]"
+    },
+    {
+     "label": "จบ / สรุป",
+     "pattern": "[finally] · [lastly] · [to sum up] · [in the end]"
+    }
+   ],
+   "tip": "เวลาพรีเซนต์เป็นภาษาอังกฤษ การพูดป้ายพวกนี้ชัดๆ ช่วยให้คนฟังตามทันมาก แม้ไวยากรณ์ส่วนอื่นจะไม่เป๊ะ ตามด้วย comma ได้เกือบทุกตัว"
+  },
+  "traps": [
+   {
+    "wrong": "At first, open the app.",
+    "right": "[First], open the app.",
+    "why": "at first = ตอนแรก (แล้วเปลี่ยน) ไม่ใช่ขั้นแรก"
+   },
+   {
+    "wrong": "In the end of the day, we left.",
+    "right": "[At the end] of the day, we left.",
+    "why": "ตอนท้ายของอะไรสักอย่าง ใช้ at the end of"
+   },
+   {
+    "wrong": "After, we went home.",
+    "right": "[After that], we went home.",
+    "why": "after เดี่ยวๆ ต้นประโยคฟังขาด ใช้ after that หรือ afterwards"
+   }
+  ],
+  "practice": [
+   {
+    "type": "choose",
+    "q": "อธิบายขั้นตอนแรกของการใช้เครื่องถ่ายเอกสาร",
+    "options": [
+     "At first, enter your code.",
+     "First, enter your code.",
+     "In first, enter your code."
+    ],
+    "answer": 1,
+    "why": "ขั้นแรกในลำดับใช้ first"
+   },
+   {
+    "type": "feel",
+    "en": "At first I didn't like him.",
+    "options": [
+     "ไม่ชอบเขาตั้งแต่แรกจนถึงตอนนี้",
+     "ตอนแรกไม่ชอบ แต่ตอนนี้น่าจะเปลี่ยนแล้ว",
+     "ขั้นตอนแรกคือไม่ชอบเขา"
+    ],
+    "answer": 1,
+    "why": "at first บอกใบ้ว่าต่อมาเปลี่ยนไป"
+   },
+   {
+    "type": "feel",
+    "en": "We finally signed the contract.",
+    "options": [
+     "ในที่สุดก็เซ็นได้ หลังรอนาน",
+     "เซ็นเป็นข้อสุดท้ายในลิสต์",
+     "จะเซ็นพรุ่งนี้"
+    ],
+    "answer": 0,
+    "why": "finally กลางประโยค = ในที่สุด"
+   },
+   {
+    "type": "choose",
+    "q": "สรุปตอนจบพรีเซนต์",
+    "options": [
+     "In sum up, the project is on track.",
+     "At the end, the project is on track.",
+     "To sum up, the project is on track."
+    ],
+    "answer": 2,
+    "why": "to sum up = สรุปคือ"
+   },
+   {
+    "type": "build",
+    "q": "หลังจากนั้นเราก็ไปกินข้าวเย็นกัน",
+    "words": [
+     "after",
+     "that",
+     "we",
+     "went",
+     "out",
+     "for",
+     "dinner"
+    ],
+    "answer": "After that, we went out for dinner.",
+    "why": "after that เป็นป้ายต่อขั้นถัดไป"
+   },
+   {
+    "type": "choose",
+    "q": "สุดท้ายเราตัดสินใจจ้างคนนอก (หลังคุยกันนาน)",
+    "options": [
+     "At the end, we hired a contractor.",
+     "In the end, we hired a contractor.",
+     "In the end of, we hired a contractor."
+    ],
+    "answer": 1,
+    "why": "in the end = สุดท้ายแล้ว หลังกระบวนการยาว"
+   },
+   {
+    "type": "build",
+    "q": "ระหว่างนั้น อีกทีมก็ทำสไลด์ไป",
+    "words": [
+     "meanwhile",
+     "the",
+     "other",
+     "team",
+     "worked",
+     "on",
+     "the",
+     "slides"
+    ],
+    "answer": "Meanwhile, the other team worked on the slides.",
+    "why": "meanwhile = สองเรื่องเกิดพร้อมกัน"
+   }
+  ]
+ },
+ {
+  "id": "s8-12",
+  "title": "Correcting and changing the subject",
+  "th": "แก้ข้อมูลนุ่มๆ เลี้ยวออก และกลับเข้าเรื่อง",
+  "core": "**สัญญาณไฟเลี้ยวในบทสนทนา** Actually = ขอแก้นิดนึง, By the way = ขอเลี้ยวไปเรื่องอื่น, Anyway = กลับเข้าเรื่องหรือปิดเรื่อง ใช้ถูกแล้วการแก้หรือเปลี่ยนเรื่องจะนุ่ม ไม่สะดุด",
+  "scene": {
+   "where": "Joe กับ Ying คุยกันก่อนเข้าประชุมทีม",
+   "lines": [
+    {
+     "who": "Joe",
+     "en": "The client wants everything by Friday, right?",
+     "th": "ลูกค้าอยากได้ทุกอย่างภายในศุกร์นี้ใช่ไหม"
+    },
+    {
+     "who": "Ying",
+     "en": "[Actually], they moved it to next Wednesday.",
+     "th": "จริงๆ เขาเลื่อนไปพุธหน้าแล้ว"
+    },
+    {
+     "who": "Joe",
+     "en": "Oh, nice. [By the way], have you tried the new coffee machine?",
+     "th": "ดีเลย ว่าแต่ ลองเครื่องกาแฟใหม่หรือยัง"
+    },
+    {
+     "who": "Ying",
+     "en": "Yeah, it's great. [Anyway], we still need the final numbers.",
+     "th": "ลองแล้ว ดีมาก เอาล่ะ เรายังต้องได้ตัวเลขสุดท้ายอยู่นะ"
+    },
+    {
+     "who": "Joe",
+     "en": "I thought finance was sending those.",
+     "th": "นึกว่าฝ่ายบัญชีจะส่งให้"
+    },
+    {
+     "who": "Ying",
+     "en": "[Not exactly]. They check them, but we send them.",
+     "th": "ไม่เชิง เขาตรวจ แต่เราเป็นคนส่ง"
+    }
+   ]
+  },
+  "picture": {
+   "diagram": {
+    "type": "cards",
+    "items": [
+     {
+      "h": "[Actually]",
+      "p": "แก้ข้อมูลแบบสุภาพ: จริงๆ แล้ว...",
+      "at": 0
+     },
+     {
+      "h": "[Not exactly] · [I see your point, but]",
+      "p": "ไม่เห็นด้วยแบบนุ่ม",
+      "at": 1
+     },
+     {
+      "h": "[By the way] · [Speaking of]",
+      "p": "เลี้ยวไปเรื่องใหม่ที่เพิ่งนึกได้",
+      "at": 2
+     },
+     {
+      "h": "[Anyway] · [As I was saying]",
+      "p": "กลับเข้าเรื่องเดิม หรือปิดเรื่อง",
+      "at": 3
+     },
+     {
+      "h": "[Fair enough] · [Good point]",
+      "p": "ยอมรับว่าอีกฝ่ายมีเหตุผล",
+      "at": 4
+     }
+    ]
+   },
+   "steps": [
+    "[Actually] บอกว่า 'ข้อมูลกำลังจะต่างจากที่คุณคิด' ทำให้การแก้ไม่ฟังเหมือนตำหนิ",
+    "ถ้าไม่เห็นด้วย ใช้คำนุ่มๆ นำก่อน ไม่ต้องพูด No, you're wrong",
+    "[By the way] คือไฟเลี้ยวออกจากถนนเส้นหลัก บอกล่วงหน้าว่ากำลังจะเปลี่ยนเรื่อง",
+    "[Anyway] คือเลี้ยวกลับเข้าถนนเส้นเดิม หรือใช้ปิดบทสนทนาก่อนขอตัว",
+    "[Fair enough] คือยอมแบบมีศักดิ์ศรี ฟังเป็นผู้ใหญ่ ไม่ต้องเถียงต่อ"
+   ]
+  },
+  "contrast": [
+   {
+    "a": "[Actually], it's on Wednesday.",
+    "af": "**แก้แบบนุ่ม** เหมือน 'จริงๆ แล้ว...'",
+    "b": "No, you're wrong. It's on Wednesday.",
+    "bf": "**แข็ง ตรงเกิน** ฟังเหมือนตำหนิ"
+   },
+   {
+    "a": "[By the way], are you free Friday?",
+    "af": "เปลี่ยนเรื่องแบบเป็นกันเอง ส่งสัญญาณก่อน",
+    "b": "Are you free Friday?",
+    "bf": "เปลี่ยนกะทันหัน คนฟังอาจงงว่าเกี่ยวอะไรกับเรื่องเมื่อกี้"
+   },
+   {
+    "a": "[Anyway], I should get going.",
+    "af": "ปิดบทสนทนาแบบนุ่ม เตรียมขอตัว",
+    "b": "[Anyway], where was I?",
+    "bf": "กลับเข้าเรื่องเดิมหลังถูกขัด"
+   }
+  ],
+  "notice": {
+   "examples": [
+    {
+     "en": "[Actually], I'm from Korat, not Khon Kaen.",
+     "th": "จริงๆ ฉันมาจากโคราช ไม่ใช่ขอนแก่น"
+    },
+    {
+     "en": "[I see your point], but I'm not sure it'll work.",
+     "th": "เข้าใจที่พูดนะ แต่ไม่แน่ใจว่าจะเวิร์ก"
+    },
+    {
+     "en": "[Speaking of] lunch, has anyone tried the new ramen place?",
+     "th": "พูดถึงข้าวเที่ยง มีใครลองร้านราเมนใหม่ยัง"
+    },
+    {
+     "en": "[As I was saying], the budget is tight.",
+     "th": "อย่างที่พูดค้างไว้ งบตึงมาก"
+    },
+    {
+     "en": "[That reminds me], I still owe you lunch.",
+     "th": "นึกขึ้นได้ ยังติดข้าวเธออยู่มื้อนึง"
+    }
+   ],
+   "form": [
+    {
+     "label": "แก้ / ไม่เห็นด้วย",
+     "pattern": "[actually] · [not exactly] · [I see your point, but]"
+    },
+    {
+     "label": "เปลี่ยนเรื่อง",
+     "pattern": "[by the way] · [speaking of] · [that reminds me]"
+    },
+    {
+     "label": "กลับเรื่อง / ปิดเรื่อง",
+     "pattern": "[anyway] · [as I was saying]"
+    },
+    {
+     "label": "ยอมรับ",
+     "pattern": "[fair enough] · [good point] · [I guess so]"
+    }
+   ],
+   "tip": "Actually ไม่ได้แปลว่า 'จริงๆ' เฉยๆ มันคือป้าย 'ข้อมูลกำลังจะต่างจากที่คุณคิด' ถ้าลงเสียงหนักจะฟังขัดคอ พูดเบาๆ จะฟังสุภาพ"
+  },
+  "traps": [
+   {
+    "wrong": "By the way, as I said, the budget is tight.",
+    "right": "[Anyway], as I was saying, the budget is tight.",
+    "why": "by the way คือเลี้ยวออก anyway คือเลี้ยวกลับ"
+   },
+   {
+    "wrong": "You are wrong.",
+    "right": "I'm [not sure] that's right.",
+    "why": "การพูดตรงแบบนี้ในที่ทำงานฟังแรงกว่าที่คนไทยตั้งใจมาก ลดแรงด้วยคำนำก่อน"
+   },
+   {
+    "wrong": "Speaking about lunch, ...",
+    "right": "[Speaking of] lunch, ...",
+    "why": "เป็นวลีตายตัว ใช้ of"
+   }
+  ],
+  "practice": [
+   {
+    "type": "choose",
+    "q": "เพื่อนแนะนำว่าคุณมาจากเชียงใหม่ แต่จริงๆ มาจากลำปาง",
+    "options": [
+     "Actually, I'm from Lampang.",
+     "By the way, I'm from Lampang.",
+     "Anyway, I'm from Lampang."
+    ],
+    "answer": 0,
+    "why": "actually ใช้แก้ข้อมูลแบบนุ่ม"
+   },
+   {
+    "type": "choose",
+    "q": "คุยงานอยู่แล้วนึกขึ้นได้ว่าจะถามเรื่องงานแต่งเพื่อน",
+    "options": [
+     "Anyway, are you going to the wedding?",
+     "As I was saying, are you going to the wedding?",
+     "By the way, are you going to the wedding?"
+    ],
+    "answer": 2,
+    "why": "by the way = เลี้ยวไปเรื่องใหม่"
+   },
+   {
+    "type": "feel",
+    "en": "Anyway, I should let you go.",
+    "options": [
+     "ไล่ให้อีกฝ่ายไปทันที",
+     "ขอตัว ปิดบทสนทนาแบบนุ่ม",
+     "เปลี่ยนไปเรื่องใหม่"
+    ],
+    "answer": 1,
+    "why": "anyway ใช้ปิดเรื่อง ส่วน let you go คือเกรงใจเวลาอีกฝ่าย"
+   },
+   {
+    "type": "feel",
+    "en": "Fair enough.",
+    "options": [
+     "ยอมรับว่าเหตุผลเขาฟังขึ้น",
+     "ชมว่าระบบยุติธรรมดี",
+     "ไม่เห็นด้วยอย่างแรง"
+    ],
+    "answer": 0,
+    "why": "fair enough = ก็มีเหตุผล โอเค"
+   },
+   {
+    "type": "build",
+    "q": "อ้อ พูดถึงกาแฟ ใครเอาบ้าง",
+    "words": [
+     "speaking",
+     "of",
+     "coffee",
+     "who",
+     "wants",
+     "some"
+    ],
+    "answer": "Speaking of coffee, who wants some?",
+    "why": "speaking of ต่อจากคำที่เพิ่งได้ยิน"
+   },
+   {
+    "type": "choose",
+    "q": "กลับเข้าเรื่องหลังมีคนเดินมาขัดจังหวะ",
+    "options": [
+     "By the way, the launch is in May.",
+     "As I was saying, the launch is in May.",
+     "Actually, the launch is in May."
+    ],
+    "answer": 1,
+    "why": "as I was saying = กลับเข้าเรื่องที่ค้างไว้"
+   },
+   {
+    "type": "build",
+    "q": "จริงๆ แล้วประชุมย้ายไปบ่ายสามแล้วนะ",
+    "words": [
+     "actually",
+     "the",
+     "meeting",
+     "moved",
+     "to",
+     "three"
+    ],
+    "answer": "Actually, the meeting moved to three.",
+    "why": "actually นำการแก้ข้อมูล"
+   }
+  ]
+ },
+ {
+  "id": "s8-13",
+  "title": "Deciding and hedging",
+  "th": "หรี่ความแรงของประโยค และชั่งข้อดีข้อเสีย",
+  "core": "**hedging คือการหรี่เสียงของประโยค** เจ้าของภาษาไม่ค่อยฟันธง 100% โดยเฉพาะในที่ทำงาน ใส่ seem, might, probably, a bit เพื่อให้ฟังสุภาพ และเปิดทางให้อีกฝ่ายเห็นต่างได้",
+  "scene": {
+   "where": "ประชุมทีม หัวหน้าถาม Ploy เรื่องข้อเสนอของ vendor",
+   "lines": [
+    {
+     "who": "Manager",
+     "en": "So, what do you think of their proposal?",
+     "th": "คิดยังไงกับข้อเสนอของเขา"
+    },
+    {
+     "who": "Ploy",
+     "en": "[On the one hand], the price is good. [On the other hand], the timeline seems a bit tight.",
+     "th": "ด้านหนึ่งราคาดี แต่อีกด้านไทม์ไลน์ดูตึงไปหน่อย"
+    },
+    {
+     "who": "Manager",
+     "en": "Is it doable?",
+     "th": "ทำได้ไหม"
+    },
+    {
+     "who": "Ploy",
+     "en": "It [might] be, if they add more people. [I'd say] it's risky but not impossible.",
+     "th": "อาจจะได้ ถ้าเพิ่มคน ส่วนตัวว่าเสี่ยงแต่ไม่ถึงกับเป็นไปไม่ได้"
+    },
+    {
+     "who": "Manager",
+     "en": "[Apparently] they've done this for a bank before.",
+     "th": "ได้ยินมาว่าเขาเคยทำแบบนี้ให้ธนาคารมาแล้ว"
+    },
+    {
+     "who": "Ploy",
+     "en": "That's [probably] worth asking about.",
+     "th": "เรื่องนี้น่าจะถามเขาดู"
+    }
+   ]
+  },
+  "picture": {
+   "diagram": {
+    "type": "scale",
+    "left": "นุ่ม เปิดให้เถียง",
+    "right": "แรง ฟันธง",
+    "title": "หรี่ความดังของ 'มันผิด'",
+    "items": [
+     {
+      "v": 0.95,
+      "label": "It's wrong.",
+      "note": "ตรงจนแรง",
+      "at": 0
+     },
+     {
+      "v": 0.75,
+      "label": "It's probably wrong.",
+      "at": 1
+     },
+     {
+      "v": 0.55,
+      "label": "It seems a bit off.",
+      "at": 2
+     },
+     {
+      "v": 0.35,
+      "label": "It might be slightly off.",
+      "at": 3
+     },
+     {
+      "v": 0.15,
+      "label": "I wonder if it's off.",
+      "note": "นุ่มสุด",
+      "at": 4
+     }
+    ]
+   },
+   "steps": [
+    "สุดขวาคือฟันธงตรงๆ ในภาษาอังกฤษที่ทำงาน แบบนี้ฟังแรงกว่าที่คนไทยคิดมาก",
+    "ใส่ [probably] ลดลงหนึ่งขั้น ยังมั่นใจ แต่เผื่อที่ไว้",
+    "[seem] บอกว่าพูดจากสิ่งที่เห็น ไม่ใช่ตัดสิน และ a bit ลดขนาดของปัญหา",
+    "[might] กับ slightly หรี่ลงอีก ฟังเหมือนชวนกันดูมากกว่าชี้ว่าผิด",
+    "[I wonder if] แทบไม่ใช่การบอก แต่เป็นการเปิดคำถาม เหมาะกับการคุยกับหัวหน้าหรือลูกค้า"
+   ]
+  },
+  "contrast": [
+   {
+    "a": "Your plan is wrong.",
+    "af": "**ตรงจนแรง** ฟังเหมือนโจมตีตัวคน",
+    "b": "I'm not sure the plan [would] work.",
+    "bf": "**นุ่ม** วิจารณ์ที่แผน ไม่ใช่คน และเปิดให้คุยต่อ"
+   },
+   {
+    "a": "The client is angry.",
+    "af": "ฟันธงว่าโกรธ",
+    "b": "The client [seems] a bit upset.",
+    "bf": "พูดจากสิ่งที่สังเกต และลดระดับคำลง"
+   },
+   {
+    "a": "It's expensive.",
+    "af": "ตรงๆ",
+    "b": "It's [a bit] on the expensive side.",
+    "bf": "ลดแรงสองชั้น ฟังสุภาพแบบคนทำงาน"
+   },
+   {
+    "a": "I think we should wait.",
+    "af": "เสนอความเห็นเรียบๆ",
+    "b": "[I'd suggest] we wait.",
+    "bf": "would เพิ่มระยะห่าง ฟังเป็นมืออาชีพ"
+   }
+  ],
+  "notice": {
+   "examples": [
+    {
+     "en": "It [appears] there's been a mix-up.",
+     "th": "ดูเหมือนจะมีการสับสนกันนิดหน่อย"
+    },
+    {
+     "en": "That [might not] be the best option.",
+     "th": "นั่นอาจไม่ใช่ทางเลือกที่ดีที่สุด"
+    },
+    {
+     "en": "I [tend to] agree with Nok.",
+     "th": "ฉันค่อนข้างเห็นด้วยกับ Nok"
+    },
+    {
+     "en": "There [may] be a small delay.",
+     "th": "อาจมีความล่าช้าเล็กน้อย"
+    },
+    {
+     "en": "[The upside is] it's cheap. [The downside is] it's slow.",
+     "th": "ข้อดีคือถูก ข้อเสียคือช้า"
+    }
+   ],
+   "form": [
+    {
+     "label": "กริยาหรี่เสียง",
+     "pattern": "[seem] · [appear] · [tend to]"
+    },
+    {
+     "label": "modal",
+     "pattern": "[might] · [may] · [could] · [would]"
+    },
+    {
+     "label": "คำลดแรง",
+     "pattern": "[a bit] · [slightly] · [probably] · [apparently]"
+    },
+    {
+     "label": "ชั่งข้อดีข้อเสีย",
+     "pattern": "[on the one hand] ... [on the other hand] · [the downside is]"
+    }
+   ],
+   "tip": "ภาษาไทยลดความแรงด้วยคำลงท้ายอย่าง 'นะ' 'มั้ง' 'หน่อย' ภาษาอังกฤษไม่มีคำลงท้ายแบบนี้ จึงต้องใส่ hedging ไว้ในตัวประโยค มองว่ามันคือ 'นะ' ของภาษาอังกฤษ"
+  },
+  "traps": [
+   {
+    "wrong": "Your idea is bad.",
+    "right": "I'm [not sure] that idea [would] work.",
+    "why": "ในที่ทำงาน การพูดตรงแบบนี้ฟังก้าวร้าวกว่าที่คนไทยตั้งใจมาก"
+   },
+   {
+    "wrong": "It seems that is wrong.",
+    "right": "It [seems to be] wrong.",
+    "why": "seem + to + verb หรือ it seems that + ประโยคเต็ม (it seems that it's wrong)"
+   },
+   {
+    "wrong": "I like the design. On the other hand, the colors are nice.",
+    "right": "I like the design. [On top of that], the colors are nice.",
+    "why": "on the other hand ต้องเป็นอีกด้านที่ตรงข้าม ไม่ใช่การเพิ่มข้อดี"
+   }
+  ],
+  "practice": [
+   {
+    "type": "choose",
+    "q": "แจ้งลูกค้าว่าของอาจส่งช้าเล็กน้อย",
+    "options": [
+     "There will be a delay.",
+     "There may be a slight delay.",
+     "There is delay."
+    ],
+    "answer": 1,
+    "why": "may + slight หรี่ข่าวร้ายให้นุ่ม"
+   },
+   {
+    "type": "feel",
+    "en": "The timeline seems a bit tight.",
+    "options": [
+     "กังวลอย่างสุภาพว่าอาจไม่ทัน",
+     "ยืนยันว่าไม่ทันแน่",
+     "ชมว่าไทม์ไลน์ดี"
+    ],
+    "answer": 0,
+    "why": "seem + a bit = บอกปัญหาแบบนุ่ม"
+   },
+   {
+    "type": "feel",
+    "en": "Apparently, Mark is leaving.",
+    "options": [
+     "Mark บอกฉันเองว่าจะออก",
+     "Mark ดูชัดเจนว่าจะออก",
+     "ได้ยินมาว่า Mark จะลาออก ยังไม่ได้ยืนยันเอง"
+    ],
+    "answer": 2,
+    "why": "apparently = ได้ยินมาว่า"
+   },
+   {
+    "type": "choose",
+    "q": "หัวหน้าเสนอไอเดีย คุณไม่ค่อยเห็นด้วย อยากพูดนุ่มๆ",
+    "options": [
+     "That's a bad idea.",
+     "I'm not sure that would work.",
+     "Your idea is wrong."
+    ],
+    "answer": 1,
+    "why": "not sure + would หรี่ความแรง"
+   },
+   {
+    "type": "build",
+    "q": "ฉันค่อนข้างเห็นด้วยกับเธอ",
+    "words": [
+     "I",
+     "tend",
+     "to",
+     "agree",
+     "with",
+     "her"
+    ],
+    "answer": "I tend to agree with her.",
+    "why": "tend to ลดความเด็ดขาด"
+   },
+   {
+    "type": "choose",
+    "q": "ชั่งข้อดีข้อเสีย: ราคาถูก แต่ช้า",
+    "options": [
+     "On the one hand, it's cheap. On the other hand, it's slow.",
+     "On one hand, it's cheap. In other hand, it's slow.",
+     "One hand it's cheap, other hand it's slow."
+    ],
+    "answer": 0,
+    "why": "on the one hand ... on the other hand ใช้ on ทั้งคู่"
+   },
+   {
+    "type": "build",
+    "q": "ดูเหมือนจะมีความเข้าใจผิดกันนิดหน่อย",
+    "words": [
+     "there",
+     "seems",
+     "to",
+     "be",
+     "a",
+     "small",
+     "misunderstanding"
+    ],
+    "answer": "There seems to be a small misunderstanding.",
+    "why": "there seems to be ใส่ระยะห่าง ไม่โทษใคร"
+   }
+  ]
+ },
+ {
+  "id": "s8-14",
+  "title": "Making conversation",
+  "th": "น้ำมันหล่อลื่นของบทสนทนา",
+  "core": "**บทสนทนาจริงมีน้ำมันหล่อลื่น** คำเล็กๆ อย่าง right, so, I mean, uh-huh, let me think ไม่มีเนื้อหา แต่บอกว่ากำลังฟัง กำลังคิด หรือกำลังจะเปลี่ยนจังหวะ ถ้าขาดไป การคุยจะแข็งเหมือนอ่านบท",
+  "scene": {
+   "where": "เช้าวันจันทร์ที่เครื่องชงกาแฟในออฟฟิศ",
+   "lines": [
+    {
+     "who": "Liz",
+     "en": "[So], how was your weekend?",
+     "th": "แล้วสุดสัปดาห์เป็นไงบ้าง"
+    },
+    {
+     "who": "Bank",
+     "en": "Pretty good. I went to Khao Yai with some friends.",
+     "th": "ดีเลย ไปเขาใหญ่กับเพื่อนมา"
+    },
+    {
+     "who": "Liz",
+     "en": "[Oh, nice]. Was it busy?",
+     "th": "ดีจัง คนเยอะไหม"
+    },
+    {
+     "who": "Bank",
+     "en": "[Kind of]. [I mean], it was a long weekend, so everyone had the same idea.",
+     "th": "ก็นิดนึง คือมันหยุดยาว ทุกคนเลยคิดเหมือนกันหมด"
+    },
+    {
+     "who": "Liz",
+     "en": "[Right]. I just stayed home and watched a show.",
+     "th": "นั่นสิ ฉันอยู่บ้านดูซีรีส์"
+    },
+    {
+     "who": "Bank",
+     "en": "[No way], me too. Which one?",
+     "th": "เหมือนกันเลย เรื่องอะไร"
+    }
+   ]
+  },
+  "picture": {
+   "diagram": {
+    "type": "cards",
+    "items": [
+     {
+      "h": "[Uh-huh] · [Right] · [I see]",
+      "p": "ฟังอยู่นะ พูดต่อเลย",
+      "at": 0
+     },
+     {
+      "h": "[Really?] · [No way] · [Oh, nice]",
+      "p": "ตอบสนองด้วยความรู้สึก",
+      "at": 1
+     },
+     {
+      "h": "[Let me think] · [Good question]",
+      "p": "ซื้อเวลาคิด ไม่ปล่อยให้เงียบ",
+      "at": 2
+     },
+     {
+      "h": "[I mean] · [You know] · [Kind of]",
+      "p": "ขยาย แก้ หรือลดความแรงของสิ่งที่เพิ่งพูด",
+      "at": 3
+     },
+     {
+      "h": "[So] · [How about you?]",
+      "p": "เปิดเรื่อง และส่งลูกกลับ",
+      "at": 4
+     }
+    ]
+   },
+   "steps": [
+    "ตอนอีกฝ่ายเล่า เจ้าของภาษาจะส่งเสียงสั้นๆ เป็นระยะ ทางโทรศัพท์ถ้าเงียบนานเขาจะถามว่า Are you still there?",
+    "การตอบด้วยความรู้สึกทำให้คนเล่ารู้ว่าเรื่องของเขาไปถึงเรา",
+    "เจอคำถามยาก อย่าเงียบหรือ umm ยาวๆ ใช้ [Let me think] แล้วค่อยตอบ ฟังมั่นใจกว่า",
+    "[I mean] คือ 'คือแบบ...' ใช้ขยายหรือปรับสิ่งที่เพิ่งพูดให้ชัดขึ้น",
+    "[So] เปิดเรื่องอย่างนุ่ม ส่วน How about you? ส่งลูกกลับ ทำให้บทสนทนาไม่ตาย"
+   ]
+  },
+  "contrast": [
+   {
+    "a": "[That's a good question]. Let me think.",
+    "af": "**ซื้อเวลา** ดูมั่นใจ",
+    "b": "Umm... umm...",
+    "bf": "ดูประหม่า ติดขัด"
+   },
+   {
+    "a": "[I mean], it's not bad.",
+    "af": "'คือแบบ...ก็ไม่แย่นะ' มีน้ำเสียงลังเลนิดๆ",
+    "b": "It's not bad.",
+    "bf": "บอกตรงๆ ไม่มีชั้นเชิง"
+   },
+   {
+    "a": "[So], how's the new job?",
+    "af": "เปิดเรื่องอย่างเป็นธรรมชาติ",
+    "b": "How's the new job?",
+    "bf": "ถูกต้อง แต่ไม่มีตัวนำ ฟังห้วนกว่านิดหน่อย"
+   }
+  ],
+  "notice": {
+   "examples": [
+    {
+     "en": "[So], what are you up to this weekend?",
+     "th": "แล้วสุดสัปดาห์นี้ทำอะไร"
+    },
+    {
+     "en": "[Right], let's get started.",
+     "th": "เอาล่ะ เริ่มกันเลย"
+    },
+    {
+     "en": "[Let me see]... I think it was last March.",
+     "th": "ขอนึกแป๊บ น่าจะมีนาคมปีที่แล้ว"
+    },
+    {
+     "en": "[You know] that cafe near the office? It closed.",
+     "th": "รู้จักร้านกาแฟแถวออฟฟิศใช่ไหม ปิดไปแล้ว"
+    },
+    {
+     "en": "Pretty busy, actually. [How about you]?",
+     "th": "ยุ่งพอสมควรเลย แล้วเธอล่ะ"
+    }
+   ],
+   "form": [
+    {
+     "label": "ฟังอยู่",
+     "pattern": "[uh-huh] · [right] · [I see] · [yeah]"
+    },
+    {
+     "label": "ซื้อเวลา",
+     "pattern": "[let me think] · [let me see] · [good question]"
+    },
+    {
+     "label": "ขยาย / ลดแรง",
+     "pattern": "[I mean] · [you know] · [kind of]"
+    },
+    {
+     "label": "ส่งลูกกลับ",
+     "pattern": "[How about you?] · [What about you?] · [You?]"
+    }
+   ],
+   "tip": "สูตร small talk: ตอบ + เพิ่มรายละเอียดนิดหนึ่ง + ส่งคำถามกลับ (Pretty good. I went to... How about you?) ไม่ใช่ตอบคำเดียวแล้วเงียบ"
+  },
+  "traps": [
+   {
+    "wrong": "\"How was your weekend?\" \"Fine.\"",
+    "right": "\"Pretty good. I went hiking. [How about you]?\"",
+    "why": "ตอบคำเดียวฟังเหมือนไม่อยากคุย"
+   },
+   {
+    "wrong": "I'm fine, thank you, and you?",
+    "right": "[Pretty good], thanks. You?",
+    "why": "ประโยคตามตำราฟังแข็ง เจ้าของภาษาพูดสั้นและสบายกว่านี้"
+   },
+   {
+    "wrong": "Same same.",
+    "right": "[Same here]. / [Me too].",
+    "why": "same same เป็นภาษาไทยลิช เจ้าของภาษาไม่พูด"
+   }
+  ],
+  "practice": [
+   {
+    "type": "choose",
+    "q": "เพื่อนร่วมงานถาม 'How was your weekend?'",
+    "options": [
+     "Fine.",
+     "Pretty good, thanks. I went to the beach. You?",
+     "I'm fine, thank you, and you?"
+    ],
+    "answer": 1,
+    "why": "ตอบ + เพิ่มนิดหนึ่ง + ส่งลูกกลับ"
+   },
+   {
+    "type": "feel",
+    "en": "Let me think...",
+    "options": [
+     "ไม่อยากตอบ",
+     "ให้อีกฝ่ายคิดแทน",
+     "ขอเวลาคิดแป๊บ ไม่ได้เมิน"
+    ],
+    "answer": 2,
+    "why": "ซื้อเวลาโดยไม่ปล่อยให้เงียบ"
+   },
+   {
+    "type": "feel",
+    "en": "I mean, it's fine, but it could be better.",
+    "options": [
+     "ชมเต็มที่",
+     "ขยายความว่าโอเค แต่ไม่ได้ดีมาก",
+     "บอกว่าแย่มาก"
+    ],
+    "answer": 1,
+    "why": "I mean ใช้ขยายและปรับสิ่งที่พูด"
+   },
+   {
+    "type": "choose",
+    "q": "ฟังเพื่อนเล่าเรื่องทางโทรศัพท์ อยากบอกว่าฟังอยู่",
+    "options": [
+     "Uh-huh... right...",
+     "Excuse me?",
+     "So what?"
+    ],
+    "answer": 0,
+    "why": "backchannel สั้นๆ บอกว่าฟังอยู่"
+   },
+   {
+    "type": "build",
+    "q": "แล้วสุดสัปดาห์นี้ทำอะไร",
+    "words": [
+     "so",
+     "what",
+     "are",
+     "you",
+     "up",
+     "to",
+     "this",
+     "weekend"
+    ],
+    "answer": "So, what are you up to this weekend?",
+    "why": "so เปิดเรื่อง what are you up to = ทำอะไรอยู่/จะทำอะไร"
+   },
+   {
+    "type": "choose",
+    "q": "เพื่อนบอกว่าเหนื่อยมาก คุณก็เหนื่อยเหมือนกัน",
+    "options": [
+     "Same same.",
+     "Also me.",
+     "Me too. Long week."
+    ],
+    "answer": 2,
+    "why": "me too + เพิ่มนิดหนึ่ง ฟังเป็นธรรมชาติ"
+   },
+   {
+    "type": "build",
+    "q": "รู้จักร้านกาแฟใกล้ออฟฟิศใช่ไหม",
+    "words": [
+     "you",
+     "know",
+     "that",
+     "cafe",
+     "near",
+     "the",
+     "office"
+    ],
+    "answer": "You know that cafe near the office?",
+    "why": "you know ... ? ใช้เปิดเรื่องที่คิดว่าอีกฝ่ายรู้จัก"
+   }
+  ]
+ },
+ {
+  "id": "s8-15",
+  "title": "Irregular verbs by sound family",
+  "th": "กริยาอปกติจำเป็นตระกูลเสียง ไม่ใช่ตาราง",
+  "core": "**กริยาอปกติไม่ได้มั่ว มันมาเป็น 'ตระกูลเสียง'** sing-sang-sung, ring-rang-rung, buy-bought, think-thought ฟังเป็นจังหวะเหมือนเพลง แทนการท่องทีละคำ แล้วสมองจะเดาตัวใหม่ได้เอง",
+  "scene": {
+   "where": "เช้าวันจันทร์ Ou กับ Max เล่าเรื่องสุดสัปดาห์",
+   "lines": [
+    {
+     "who": "Ou",
+     "en": "What did you do this weekend?",
+     "th": "สุดสัปดาห์ทำอะไรบ้าง"
+    },
+    {
+     "who": "Max",
+     "en": "Not much. I [slept] a lot and [bought] a new chair.",
+     "th": "ไม่มีอะไร นอนเยอะแล้วก็ซื้อเก้าอี้ใหม่"
+    },
+    {
+     "who": "Ou",
+     "en": "I went to karaoke. We [sang] till 2 a.m.",
+     "th": "ฉันไปคาราโอเกะ ร้องถึงตีสอง"
+    },
+    {
+     "who": "Max",
+     "en": "No way. Have you ever [sung] in front of your boss?",
+     "th": "จริงดิ เคยร้องต่อหน้าหัวหน้าไหม"
+    },
+    {
+     "who": "Ou",
+     "en": "Once. I [kept] it short.",
+     "th": "ครั้งเดียว ร้องสั้นๆ พอ"
+    },
+    {
+     "who": "Max",
+     "en": "Smart. I [thought] you were shy.",
+     "th": "ฉลาด นึกว่าเธอขี้อายซะอีก"
+    }
+   ]
+  },
+  "picture": {
+   "diagram": {
+    "type": "cards",
+    "items": [
+     {
+      "h": "i → a → u",
+      "p": "sing sang sung · ring rang rung · drink drank drunk · swim swam swum · begin began begun",
+      "at": 0
+     },
+     {
+      "h": "-ought / -aught",
+      "p": "buy bought · think thought · bring brought · fight fought · catch caught · teach taught",
+      "at": 1
+     },
+     {
+      "h": "เสียงยาว → สั้น + t",
+      "p": "keep kept · sleep slept · feel felt · meet met · leave left",
+      "at": 2
+     },
+     {
+      "h": "ไม่เปลี่ยนเลย",
+      "p": "cut cut · put put · hit hit · let let · cost cost · shut shut",
+      "at": 3
+     },
+     {
+      "h": "-ow → -ew → -own",
+      "p": "know knew known · grow grew grown · throw threw thrown · blow blew blown",
+      "at": 4
+     },
+     {
+      "h": "d → t",
+      "p": "send sent · spend spent · lend lent · build built",
+      "at": 5
+     }
+    ]
+   },
+   "steps": [
+    "ตระกูล i-a-u ออกเสียง 'ซิง แซง ซัง' ซ้ำๆ จนเป็นจังหวะ เสียง a คืออดีต เสียง u คือหลัง have",
+    "ตระกูล -ought ไม่ว่าต้นคำจะเป็นอะไร อดีตจะลงเสียง 'อ็อท' เหมือนกันหมด buy กับ think ไม่เหมือนกันเลย แต่อดีตคล้องจองกัน",
+    "ตระกูลนี้เสียง ee ยาวๆ หดเป็น e สั้นแล้วลงท้าย t: คีพ → เคปท์, สลีพ → สเลปท์",
+    "บางคำขี้เกียจที่สุด ไม่เปลี่ยนเลยทั้งสามช่อง สังเกตว่าส่วนมากเป็นคำสั้นที่ลงท้าย t อยู่แล้ว",
+    "ตระกูล -ow เปลี่ยนเป็น -ew ในอดีต และ -own หลัง have",
+    "ตระกูลสุดท้าย d ท้ายคำกลายเป็น t: send → sent, spend → spent ฟังแข็งขึ้นนิดเดียว"
+   ]
+  },
+  "contrast": [
+   {
+    "a": "I [sang] at the party.",
+    "af": "เหตุการณ์ในอดีต จบแล้ว",
+    "b": "I've [sung] at a party before.",
+    "bf": "ประสบการณ์ติดตัว ใช้เสียง u หลัง have"
+   },
+   {
+    "a": "I [brought] snacks.",
+    "af": "**เอาขนมมา** (bring)",
+    "b": "I [bought] snacks.",
+    "bf": "**ซื้อขนม** (buy) ต่างกันแค่เสียง r ออกเสียงให้ชัด"
+   },
+   {
+    "a": "I [left] at six.",
+    "af": "ออกไปตอนหกโมง (leave)",
+    "b": "I [felt] tired at six.",
+    "bf": "รู้สึกเหนื่อย (feel) ตระกูลเดียวกัน เสียงยาวหดสั้นแล้วลง t"
+   },
+   {
+    "a": "It [cost] a lot last year.",
+    "af": "cost หน้าตาเหมือนเดิม ดูเวลาจาก last year",
+    "b": "It [costs] a lot.",
+    "bf": "ปัจจุบัน มี -s บอกชัด"
+   }
+  ],
+  "notice": {
+   "examples": [
+    {
+     "en": "My phone [rang] in the middle of the meeting.",
+     "th": "โทรศัพท์ดังกลางที่ประชุม"
+    },
+    {
+     "en": "I [caught] the last train home.",
+     "th": "ทันรถไฟเที่ยวสุดท้ายกลับบ้าน"
+    },
+    {
+     "en": "We [met] at a friend's wedding.",
+     "th": "เราเจอกันที่งานแต่งเพื่อน"
+    },
+    {
+     "en": "She [taught] me a few Excel shortcuts.",
+     "th": "เธอสอนคีย์ลัด Excel ให้ฉันนิดหน่อย"
+    },
+    {
+     "en": "I've [known] him since college.",
+     "th": "รู้จักเขาตั้งแต่มหาลัย"
+    }
+   ],
+   "form": [
+    {
+     "label": "i → a → u",
+     "pattern": "sing [sang] [sung] · drink [drank] [drunk]"
+    },
+    {
+     "label": "-ought",
+     "pattern": "buy [bought] · think [thought] · bring [brought]"
+    },
+    {
+     "label": "ยาว → สั้น + t",
+     "pattern": "keep [kept] · sleep [slept] · feel [felt]"
+    },
+    {
+     "label": "ไม่เปลี่ยน",
+     "pattern": "cut [cut] · put [put] · hit [hit] · cost [cost]"
+    }
+   ],
+   "tip": "อย่าท่องเป็นตาราง ให้พูดเป็นจังหวะสามคำออกเสียงซ้ำๆ แล้วลองเติมคำใหม่เข้าตระกูลเดียวกัน เช่น ring, swim สมองจะจับแพทเทิร์นเหมือนจำทำนองเพลง"
+  },
+  "traps": [
+   {
+    "wrong": "I buyed a new phone.",
+    "right": "I [bought] a new phone.",
+    "why": "คนไทยชอบเติม -ed กับทุกคำ ให้นึกถึงตระกูล -ought"
+   },
+   {
+    "wrong": "I have drank too much coffee.",
+    "right": "I've [drunk] too much coffee.",
+    "why": "ตระกูล i-a-u: หลัง have ใช้เสียง u"
+   },
+   {
+    "wrong": "Yesterday I think about it.",
+    "right": "Yesterday I [thought] about it.",
+    "why": "ภาษาไทยไม่ผันตามเวลา แต่ภาษาอังกฤษกริยาต้องเปลี่ยนเมื่อเป็นอดีต"
+   }
+  ],
+  "practice": [
+   {
+    "type": "choose",
+    "q": "เล่าว่าเมื่อวานโทรศัพท์ดังตอนประชุม",
+    "options": [
+     "My phone rung in the meeting.",
+     "My phone ringed in the meeting.",
+     "My phone rang in the meeting."
+    ],
+    "answer": 2,
+    "why": "ring rang rung: อดีตใช้เสียง a"
+   },
+   {
+    "type": "choose",
+    "q": "บอกว่าเคยว่ายน้ำในทะเลตอนกลางคืน",
+    "options": [
+     "I've swam in the sea at night.",
+     "I've swum in the sea at night.",
+     "I've swimmed in the sea at night."
+    ],
+    "answer": 1,
+    "why": "หลัง have ใช้เสียง u: swum"
+   },
+   {
+    "type": "feel",
+    "en": "I brought lunch today.",
+    "options": [
+     "เอาข้าวกลางวันติดตัวมาเอง",
+     "ซื้อข้าวกลางวันมา",
+     "คิดถึงข้าวกลางวัน"
+    ],
+    "answer": 0,
+    "why": "brought มาจาก bring ไม่ใช่ buy"
+   },
+   {
+    "type": "feel",
+    "en": "I've known her for years.",
+    "options": [
+     "เพิ่งรู้จักเมื่อวาน",
+     "เคยรู้จักแต่เลิกคบแล้ว",
+     "รู้จักกันมานานและยังรู้จักอยู่"
+    ],
+    "answer": 2,
+    "why": "know knew known: have + known = ต่อเนื่องถึงตอนนี้"
+   },
+   {
+    "type": "build",
+    "q": "เมื่อคืนฉันนอนไม่ค่อยหลับ",
+    "words": [
+     "I",
+     "didn't",
+     "sleep",
+     "well",
+     "last",
+     "night"
+    ],
+    "answer": "I didn't sleep well last night.",
+    "why": "หลัง didn't กริยากลับเป็นรูปปกติ"
+   },
+   {
+    "type": "choose",
+    "q": "บอกว่าเธอเป็นคนสอนฉันขับรถ",
+    "options": [
+     "She teached me to drive.",
+     "She taught me to drive.",
+     "She thought me to drive."
+    ],
+    "answer": 1,
+    "why": "teach → taught ระวังสับสนกับ thought (think)"
+   },
+   {
+    "type": "build",
+    "q": "เราเจอกันที่งานแต่งเพื่อน",
+    "words": [
+     "we",
+     "met",
+     "at",
+     "a",
+     "friend's",
+     "wedding"
+    ],
+    "answer": "We met at a friend's wedding.",
+    "why": "meet → met เสียงยาวหดสั้น"
+   },
+   {
+    "type": "choose",
+    "q": "เดือนที่แล้วใช้เงินไปเยอะมาก",
+    "options": [
+     "I spent a lot last month.",
+     "I spended a lot last month.",
+     "I spend a lot last month."
+    ],
+    "answer": 0,
+    "why": "spend → spent ตระกูล d → t"
+   }
+  ]
+ },
+ {
+  "id": "s8-check",
+  "kind": "check",
+  "title": "Native Check: Native Flow",
+  "th": "ลองดูว่าฟังเป็นธรรมชาติแค่ไหน",
+  "core": "ข้อนี้ไม่ได้วัดว่าถูกหลักไหม แต่วัดว่า **ฟังเหมือนคนพูดจริงไหม** ก่อนตอบให้ลองนึกภาพว่าอยู่ในออฟฟิศหรือร้านกาแฟ แล้วเลือกแบบที่คุณจะได้ยินจริงๆ",
+  "practice": [
+   {
+    "type": "choose",
+    "q": "บอกว่าห้องประชุมนี้ไม่มีโปรเจกเตอร์",
+    "options": [
+     "It doesn't have a projector in the room.",
+     "There isn't a projector in the room.",
+     "Isn't a projector in the room."
+    ],
+    "answer": 1,
+    "why": "บอกว่ามีหรือไม่มีอะไรอยู่ที่ไหน ใช้ there is"
+   },
+   {
+    "type": "feel",
+    "en": "It's Ploy who handles the budget, not me.",
+    "options": [
+     "เน้นแก้ความเข้าใจว่าเป็น Ploy",
+     "ถามว่าใครดูงบ",
+     "บอกว่า Ploy กับฉันทำด้วยกัน"
+    ],
+    "answer": 0,
+    "why": "It's ... who ... ย้ายสปอตไลต์ไปที่ Ploy"
+   },
+   {
+    "type": "choose",
+    "q": "เพื่อนบอก 'I don't drink coffee.' คุณก็ไม่ดื่ม",
+    "options": [
+     "So do I.",
+     "Neither don't I.",
+     "Neither do I."
+    ],
+    "answer": 2,
+    "why": "ประโยคปฏิเสธ ใช้ neither + do + I"
+   },
+   {
+    "type": "choose",
+    "q": "'Can you join the call?' อยากเข้าแต่ไม่ได้",
+    "options": [
+     "I'd love to, but I can't.",
+     "I'd love, but I can't.",
+     "I'd love to join, but I can't join."
+    ],
+    "answer": 0,
+    "why": "เหลือ to แทนก้อน join the call และตัดซ้ำหลัง can't"
+   },
+   {
+    "type": "feel",
+    "en": "\"Is the shop open?\" \"I don't think so.\"",
+    "options": [
+     "ไม่ได้คิดเรื่องนี้เลย",
+     "คิดว่าไม่เปิด",
+     "มั่นใจว่าเปิด"
+    ],
+    "answer": 1,
+    "why": "don't think so = คิดว่าไม่ แบบนุ่ม"
+   },
+   {
+    "type": "choose",
+    "q": "บอกว่าคุณเข้าใจเวลานัดผิด",
+    "options": [
+     "I disunderstood the time.",
+     "I ununderstood the time.",
+     "I misunderstood the time."
+    ],
+    "answer": 2,
+    "why": "mis- = ทำผิดทาง"
+   },
+   {
+    "type": "feel",
+    "en": "I'm getting used to the night shift.",
+    "options": [
+     "ชินสนิทแล้ว",
+     "กำลังค่อยๆ ปรับตัว",
+     "เมื่อก่อนเคยทำ"
+    ],
+    "answer": 1,
+    "why": "get used to = ช่วงปรับตัว"
+   },
+   {
+    "type": "choose",
+    "q": "กลับเข้าเรื่องงบ หลังคุยออกนอกเรื่องไปพักหนึ่ง",
+    "options": [
+     "By the way, back to the budget.",
+     "Anyway, back to the budget.",
+     "Actually, back to the budget."
+    ],
+    "answer": 1,
+    "why": "anyway = เลี้ยวกลับเข้าเรื่องเดิม"
+   },
+   {
+    "type": "feel",
+    "en": "The numbers seem a little off.",
+    "options": [
+     "บอกนุ่มๆ ว่าตัวเลขน่าจะมีอะไรแปลก",
+     "กล่าวหาว่าตัวเลขผิดแน่นอน",
+     "ชมว่าตัวเลขแม่น"
+    ],
+    "answer": 0,
+    "why": "seem + a little = hedging"
+   },
+   {
+    "type": "build",
+    "q": "แล้วช่วงหยุดไปเที่ยวไหนมา",
+    "words": [
+     "so",
+     "where",
+     "did",
+     "you",
+     "go",
+     "for",
+     "the",
+     "holidays"
+    ],
+    "answer": "So, where did you go for the holidays?",
+    "why": "so เปิดเรื่องแบบ small talk"
+   },
+   {
+    "type": "choose",
+    "q": "เมื่อคืนคิดเรื่องนี้ทั้งคืน",
+    "options": [
+     "I thinked about it all night.",
+     "I thought about it all night.",
+     "I taught about it all night."
+    ],
+    "answer": 1,
+    "why": "think → thought ตระกูล -ought"
+   },
+   {
+    "type": "build",
+    "q": "มันไม่คุ้มที่จะรอ",
+    "words": [
+     "it's",
+     "not",
+     "worth",
+     "waiting"
+    ],
+    "answer": "It's not worth waiting.",
+    "why": "it เป็นประธานจองที่ และหลัง worth ใช้ -ing"
+   }
+  ]
+ }
+]

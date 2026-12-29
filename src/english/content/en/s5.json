@@ -1,0 +1,2092 @@
+[
+ {
+  "id": "s5-01",
+  "title": "Modal verbs",
+  "th": "The speaker's attitude added to a fact",
+  "core": "**A modal is the speaker's attitude added to a fact.** The fact stays the same. But when you add can, must, might or should, you also say **how sure you are, how much pressure there is, or how polite you want to be**.",
+  "scene": {
+   "where": "It's 10 a.m. The meeting is about to start, but Jake isn't here yet.",
+   "lines": [
+    {
+     "who": "Mai",
+     "en": "Where's Jake? He [should] be here by now."
+    },
+    {
+     "who": "Leo",
+     "en": "He [might] be stuck in traffic. It's pouring out there.",
+     "th": "pouring = raining very hard"
+    },
+    {
+     "who": "Mai",
+     "en": "Or he [could] be in the other meeting room."
+    },
+    {
+     "who": "Leo",
+     "en": "No, he [can't] be. They're cleaning that room."
+    },
+    {
+     "who": "Mai",
+     "en": "OK. We [have to] start anyway. The client's waiting."
+    }
+   ]
+  },
+  "picture": {
+   "diagram": {
+    "type": "scale",
+    "left": "0% no way",
+    "right": "100% certain",
+    "title": "Jake ___ in traffic.",
+    "items": [
+     {
+      "v": 1,
+      "label": "He's",
+      "note": "a fact",
+      "at": 0
+     },
+     {
+      "v": 0.9,
+      "label": "He must be",
+      "note": "from evidence",
+      "at": 1
+     },
+     {
+      "v": 0.72,
+      "label": "He should be",
+      "note": "normally expected",
+      "at": 2
+     },
+     {
+      "v": 0.42,
+      "label": "might / could be",
+      "note": "just possible",
+      "at": 2
+     },
+     {
+      "v": 0.03,
+      "label": "He can't be",
+      "note": "ruled out",
+      "at": 3
+     }
+    ]
+   },
+   "steps": [
+    "He's in traffic is a plain fact. There's no attitude at all. It's like you saw it with your own eyes.",
+    "Add [must] be, and the speaker didn't see it. They put the evidence together and feel very sure.",
+    "[should] means 'normally, this is what we'd expect'. [might] and [could] just leave a possibility open. They don't lean either way.",
+    "[can't] be sits at the far left. The speaker is sure it's not true.",
+    "Notice that the fact is the same every time. What changes is the speaker's attitude. That is the job of every modal."
+   ]
+  },
+  "contrast": [
+   {
+    "a": "She [is] at home.",
+    "af": "**I know it.** It's a fact.",
+    "b": "She [must] be at home.",
+    "bf": "**I'm guessing from evidence,** like her lights being on.",
+    "tip": "Strange but true: must be is less certain than is, because it's a guess."
+   },
+   {
+    "a": "You [can] leave early today.",
+    "af": "**Permission.** It's fine to go.",
+    "b": "You [should] leave early today.",
+    "bf": "**Advice.** I think going early is better."
+   },
+   {
+    "a": "[Can] you check this for me?",
+    "af": "**A casual ask,** direct and friendly.",
+    "b": "[Could] you check this for me?",
+    "bf": "**One step softer.** It gives the other person some space.",
+    "tip": "Could is the past form of can. Past = distance, so it sounds more polite."
+   },
+   {
+    "a": "It['ll] rain this afternoon.",
+    "af": "**A firm prediction.** Almost certain.",
+    "b": "It [might] rain this afternoon.",
+    "bf": "**Just in case.** It may rain, or it may not."
+   }
+  ],
+  "notice": {
+   "examples": [
+    {
+     "en": "I [can] meet you after lunch."
+    },
+    {
+     "en": "You [shouldn't] reply to that email yet."
+    },
+    {
+     "en": "[Could] we move the call to Friday?"
+    },
+    {
+     "en": "That [must] be the delivery guy."
+    },
+    {
+     "en": "She [might] join us later."
+    }
+   ],
+   "form": [
+    {
+     "label": "Statement",
+     "pattern": "subject + [modal] + base verb: she [can] swim"
+    },
+    {
+     "label": "Negative: not after the modal",
+     "pattern": "[can't] · [shouldn't] · [might not] · [must not]"
+    },
+    {
+     "label": "Question: the modal jumps to the front",
+     "pattern": "[Can] she swim? · [Should] I call?"
+    },
+    {
+     "label": "Exceptions with to",
+     "pattern": "[have to] · [ought to] (have to works with do/does)"
+    }
+   ],
+   "tip": "The modal carries the whole attitude by itself. So it never changes with the subject: no -s, no do, and the verb after it is always the base form. The attitude doesn't depend on who does the action."
+  },
+  "traps": [
+   {
+    "wrong": "She cans speak French.",
+    "right": "She [can] speak French.",
+    "why": "Modals never take -s, even with she, he or it."
+   },
+   {
+    "wrong": "You must to sign here.",
+    "right": "You [must] sign here.",
+    "why": "After a modal, use the base verb with no to (except have to and ought to)."
+   },
+   {
+    "wrong": "Do you can help me?",
+    "right": "[Can] you help me?",
+    "why": "A modal makes its own question. Move it in front of the subject. You don't need do."
+   }
+  ],
+  "practice": [
+   {
+    "type": "choose",
+    "q": "Your friend's car is parked outside his house, but you haven't seen him. You want to say he's almost surely home.",
+    "options": [
+     "He's at home.",
+     "He must be at home.",
+     "He can be at home."
+    ],
+    "answer": 1,
+    "why": "You're guessing from evidence and you feel very sure, so use must be."
+   },
+   {
+    "type": "feel",
+    "en": "You should try the green curry here.",
+    "options": [
+     "Ordering you to order it",
+     "Allowing you to order it",
+     "Friendly advice"
+    ],
+    "answer": 2,
+    "why": "Should is advice, not an order."
+   },
+   {
+    "type": "choose",
+    "q": "Ask if she knows how to drive.",
+    "options": [
+     "Does she can drive?",
+     "Can she drives?",
+     "Can she drive?"
+    ],
+    "answer": 2,
+    "why": "Can moves to the front, and the verb after it is the base form."
+   },
+   {
+    "type": "feel",
+    "en": "It might be a good idea.",
+    "options": [
+     "100% sure it's good",
+     "It could be good, but no firm answer yet",
+     "Sure it's a bad idea"
+    ],
+    "answer": 1,
+    "why": "Might is in the middle of the scale. It's just possible."
+   },
+   {
+    "type": "build",
+    "q": "Say that he isn't able to speak Japanese.",
+    "words": [
+     "he",
+     "can't",
+     "speak",
+     "Japanese"
+    ],
+    "answer": "He can't speak Japanese.",
+    "why": "can't + base verb. No does needed."
+   },
+   {
+    "type": "choose",
+    "q": "Politely ask your boss to sign a document.",
+    "options": [
+     "Could you sign this, please?",
+     "You must sign this.",
+     "Do you sign this?"
+    ],
+    "answer": 0,
+    "why": "Could is softer than can because it adds distance. Good for a boss."
+   },
+   {
+    "type": "feel",
+    "en": "That can't be true.",
+    "options": [
+     "It might be true",
+     "It's definitely true",
+     "There's no way it's true"
+    ],
+    "answer": 2,
+    "why": "Can't be sits at the far left of the scale. It rules the idea out."
+   },
+   {
+    "type": "build",
+    "q": "Ask your team if leaving early is a good idea.",
+    "words": [
+     "should",
+     "we",
+     "leave",
+     "early"
+    ],
+    "answer": "Should we leave early?",
+    "why": "Modal question: move should in front of we."
+   }
+  ]
+ },
+ {
+  "id": "s5-02",
+  "title": "Ability",
+  "th": "Can or can't: past, present and future",
+  "core": "**Can is an ability you have right now.** For the past, use could (a general ability during that time). But for **one success on one occasion**, or for the **future**, you need help from be able to.",
+  "scene": {
+   "where": "Fon and Mark chat about swimming on their lunch break.",
+   "lines": [
+    {
+     "who": "Mark",
+     "en": "[Can] you swim? We're thinking of a beach trip."
+    },
+    {
+     "who": "Fon",
+     "en": "Sort of. I [could] swim really well as a kid, but I stopped.",
+     "th": "sort of = a little, not really well"
+    },
+    {
+     "who": "Mark",
+     "en": "You'll be fine. Last month I [was able to] swim a whole kilometer."
+    },
+    {
+     "who": "Fon",
+     "en": "Show-off. Give me a few lessons and I['ll be able to] keep up.",
+     "th": "show-off = someone who likes to boast; keep up = stay at the same level"
+    }
+   ]
+  },
+  "picture": {
+   "diagram": {
+    "type": "timeline",
+    "axis": {
+     "left": "past",
+     "right": "future",
+     "now": "now"
+    },
+    "items": [
+     {
+      "k": "state",
+      "from": -0.3,
+      "to": 0.3,
+      "label": "I can swim",
+      "row": 0,
+      "at": 0
+     },
+     {
+      "k": "state",
+      "from": -1,
+      "to": -0.55,
+      "label": "I could swim (as a kid)",
+      "tone": "ink",
+      "row": 1,
+      "at": 1
+     },
+     {
+      "k": "point",
+      "t": -0.25,
+      "label": "was able to swim 1 km",
+      "note": "did it that time",
+      "row": 2,
+      "at": 2
+     },
+     {
+      "k": "point",
+      "t": 0.6,
+      "label": "will be able to",
+      "note": "not yet",
+      "tone": "ink",
+      "row": 2,
+      "at": 3
+     }
+    ]
+   },
+   "steps": [
+    "Can is a band of ability around now. It's not an action. It's something you have inside you.",
+    "Go back to childhood and use [could]. It's a band of general ability during that time, not one particular occasion.",
+    "To point at 'that one time, I did it', native speakers use [was able to] or managed to. Could only sounds like potential.",
+    "You can't use can for the future, because two modals can't sit together (will can). So use [will be able to] instead."
+   ]
+  },
+  "contrast": [
+   {
+    "a": "I [could] open the jar.",
+    "af": "**Sounds like potential,** or 'I could open it if I wanted to'.",
+    "b": "I [was able to] open the jar.",
+    "bf": "**I really did it that time,** after trying hard.",
+    "tip": "For one past success, use was able to or managed to."
+   },
+   {
+    "a": "She [can] speak Korean.",
+    "af": "**She has the skill.** She speaks it.",
+    "b": "She [knows how to] speak Korean.",
+    "bf": "**Stresses that she knows the method.** Very close, but can is more common."
+   },
+   {
+    "a": "I [couldn't] sleep last night.",
+    "af": "**I tried but couldn't fall asleep.** Totally normal.",
+    "b": "I [wasn't able to] sleep last night.",
+    "bf": "**Same meaning,** just a little more formal.",
+    "tip": "In the negative, couldn't works for one occasion and for general ability."
+   }
+  ],
+  "notice": {
+   "examples": [
+    {
+     "en": "My dad [can] fix almost anything."
+    },
+    {
+     "en": "I [can't] hear you. The signal's bad."
+    },
+    {
+     "en": "She [could] read before she started school."
+    },
+    {
+     "en": "We [managed to] catch the last train."
+    },
+    {
+     "en": "You['ll be able to] work remotely after March."
+    }
+   ],
+   "form": [
+    {
+     "label": "Present",
+     "pattern": "[can] / [can't] + verb"
+    },
+    {
+     "label": "Past (general)",
+     "pattern": "[could] / [couldn't] + verb"
+    },
+    {
+     "label": "Past (one success)",
+     "pattern": "[was able to] · [managed to] + verb"
+    },
+    {
+     "label": "Future",
+     "pattern": "[will be able to] + verb"
+    }
+   ],
+   "tip": "Be able to is a normal verb, so it works in every tense. Can is a modal and can't change. When you need a tense that can can't reach, borrow be able to."
+  },
+  "traps": [
+   {
+    "wrong": "I will can come tomorrow.",
+    "right": "I['ll be able to] come tomorrow.",
+    "why": "Two modals can't go together, so the future uses will be able to."
+   },
+   {
+    "wrong": "After two hours, I could find the hotel.",
+    "right": "After two hours, I [managed to] find the hotel.",
+    "why": "For one past success, could sounds odd. Use managed to or was able to."
+   },
+   {
+    "wrong": "He can to play the piano.",
+    "right": "He [can] play the piano.",
+    "why": "Can is followed by the base verb, with no to."
+   }
+  ],
+  "practice": [
+   {
+    "type": "choose",
+    "q": "Yesterday the traffic was terrible, but in the end you got to the airport on time.",
+    "options": [
+     "I could get to the airport in time.",
+     "I can get to the airport in time.",
+     "I managed to get to the airport in time."
+    ],
+    "answer": 2,
+    "why": "One past success, so use managed to."
+   },
+   {
+    "type": "feel",
+    "en": "I could ride a bike when I was four.",
+    "options": [
+     "At four, I already knew how to ride",
+     "At four, I rode successfully one time",
+     "At four, I wanted to ride a bike"
+    ],
+    "answer": 0,
+    "why": "Could = a general ability in the past."
+   },
+   {
+    "type": "choose",
+    "q": "Tell someone that after this course, they'll be able to code on their own.",
+    "options": [
+     "You will can code on your own.",
+     "You can coding on your own.",
+     "You'll be able to code on your own."
+    ],
+    "answer": 2,
+    "why": "For the future, use will be able to."
+   },
+   {
+    "type": "build",
+    "q": "Say that you can't hear the other person's words.",
+    "words": [
+     "I",
+     "can't",
+     "hear",
+     "what",
+     "you're",
+     "saying"
+    ],
+    "answer": "I can't hear what you're saying.",
+    "why": "can't + base verb says you're unable to do it right now."
+   },
+   {
+    "type": "feel",
+    "en": "She was able to fix the bug before the demo.",
+    "options": [
+     "She is generally good at fixing bugs",
+     "She really fixed the bug before the demo",
+     "She might fix the bug"
+    ],
+    "answer": 1,
+    "why": "Was able to points to success on that occasion."
+   },
+   {
+    "type": "choose",
+    "q": "Say you didn't sleep at all last night.",
+    "options": [
+     "I couldn't sleep last night.",
+     "I can't sleep last night.",
+     "I didn't can sleep last night."
+    ],
+    "answer": 0,
+    "why": "Past and negative, so use couldn't."
+   },
+   {
+    "type": "feel",
+    "en": "Can you read this without glasses?",
+    "options": [
+     "Asking you to read it aloud",
+     "Telling you not to wear glasses",
+     "Asking if your eyes can see the text"
+    ],
+    "answer": 2,
+    "why": "It asks about an ability right now."
+   },
+   {
+    "type": "build",
+    "q": "Say that your team will be allowed to work from home starting next month.",
+    "words": [
+     "we'll",
+     "be",
+     "able",
+     "to",
+     "work",
+     "from",
+     "home",
+     "next",
+     "month"
+    ],
+    "answer": "We'll be able to work from home next month.",
+    "why": "Future, so borrow be able to."
+   }
+  ]
+ },
+ {
+  "id": "s5-03",
+  "title": "Permission, requests, and offers",
+  "th": "Asking, getting permission and offering help, with the right distance",
+  "core": "**The more you step back, the more polite you sound.** Can is standing close and speaking directly. Could and may take one step back (could is a past form, and **past = distance**). Choose based on how close you are to the other person.",
+  "scene": {
+   "where": "Ann just joined a new team. It's her first day in the office.",
+   "lines": [
+    {
+     "who": "Ann",
+     "en": "Hi, sorry. [Could] I use this desk today?"
+    },
+    {
+     "who": "Kris",
+     "en": "Sure, go ahead. [Can] I get you a coffee?",
+     "th": "go ahead = yes, please do it"
+    },
+    {
+     "who": "Ann",
+     "en": "That'd be lovely, thanks. [Would] you show me how the printer works later?"
+    },
+    {
+     "who": "Kris",
+     "en": "No problem. [Shall] I send you the Wi-Fi password too?"
+    },
+    {
+     "who": "Ann",
+     "en": "Yes, please. You're a lifesaver.",
+     "th": "= you're helping me a lot"
+    }
+   ]
+  },
+  "picture": {
+   "diagram": [
+    {
+     "type": "scale",
+     "left": "close, direct",
+     "right": "polite, distant",
+     "title": "Asking permission / help",
+     "items": [
+      {
+       "v": 0.15,
+       "label": "Can I...?",
+       "note": "friends, family",
+       "at": 0
+      },
+      {
+       "v": 0.5,
+       "label": "Could I / you...?",
+       "note": "work, strangers",
+       "at": 1
+      },
+      {
+       "v": 0.78,
+       "label": "May I...?",
+       "note": "formal, service",
+       "at": 2
+      },
+      {
+       "v": 0.95,
+       "label": "Would you mind...?",
+       "note": "very careful",
+       "at": 2
+      }
+     ]
+    },
+    {
+     "type": "scale",
+     "left": "casual offer",
+     "right": "formal offer",
+     "title": "Offering help",
+     "items": [
+      {
+       "v": 0.2,
+       "label": "Can I get you...?",
+       "at": 3
+      },
+      {
+       "v": 0.5,
+       "label": "Shall I...?",
+       "note": "do you want me to?",
+       "at": 3
+      },
+      {
+       "v": 0.8,
+       "label": "May I help you?",
+       "note": "shop staff",
+       "at": 3
+      }
+     ]
+    }
+   ],
+   "steps": [
+    "[Can] I...? stands close and speaks directly. Use it with people you know well or for small things. It's not rude. It just has no distance.",
+    "[Could] is a past form, but here it doesn't mean the past. It's one step back, so the other person can say no more easily.",
+    "[May] I...? is the most formal. You often hear it from staff or at formal events. Would you mind...? is very careful. Use it when you're really asking for a favor.",
+    "Offers use the same picture. [Shall] I...? asks 'do you want me to do it?'. It's more common in British English than American."
+   ]
+  },
+  "contrast": [
+   {
+    "a": "[Can] I borrow your pen?",
+    "af": "**A casual ask to a friend.** No big deal.",
+    "b": "[Could] I borrow your pen?",
+    "bf": "**A little more distance.** Good for people you don't know well.",
+    "tip": "Not sure how close you are? Choose could. It's always safe."
+   },
+   {
+    "a": "[Can] you close the door?",
+    "af": "**A direct request.** It can sound short without please.",
+    "b": "[Would] you mind closing the door?",
+    "bf": "**A careful request.** The other person decides.",
+    "tip": "After would you mind, use the -ing form."
+   },
+   {
+    "a": "[Shall] I open the window?",
+    "af": "**An offer.** Do you want me to open it?",
+    "b": "[Will] I open the window?",
+    "bf": "**Sounds wrong.** It's like asking if you will open it in the future."
+   }
+  ],
+  "notice": {
+   "examples": [
+    {
+     "en": "[Can] I sit here?"
+    },
+    {
+     "en": "[Could] you send me the slides after the call?"
+    },
+    {
+     "en": "[May] I ask who's calling?"
+    },
+    {
+     "en": "[Would] you mind waiting a few minutes?"
+    },
+    {
+     "en": "[Shall] I book a table for six?"
+    },
+    {
+     "en": "I'm afraid you [can't] park here.",
+     "th": "I'm afraid = a polite way to say 'sorry, but'"
+    }
+   ],
+   "form": [
+    {
+     "label": "Permission (I do it)",
+     "pattern": "[Can / Could / May] I + verb?"
+    },
+    {
+     "label": "Request (you do it)",
+     "pattern": "[Can / Could / Would] you + verb?"
+    },
+    {
+     "label": "Very careful",
+     "pattern": "[Would you mind] + verb-ing?"
+    },
+    {
+     "label": "Offer",
+     "pattern": "[Can I / Shall I] + verb? · Would you like...?"
+    }
+   ],
+   "tip": "Don't memorize which one is more polite. Picture the distance. Can is in the present, close to you. Could and would step back into the past, further away. That distance is the politeness."
+  },
+  "traps": [
+   {
+    "wrong": "May you help me?",
+    "right": "[Could] you help me?",
+    "why": "May asks permission for yourself (May I). It's not used to ask others to do something."
+   },
+   {
+    "wrong": "Would you mind to wait?",
+    "right": "[Would you mind] waiting?",
+    "why": "Mind is always followed by the -ing form."
+   },
+   {
+    "wrong": "Give me the menu.",
+    "right": "[Could] I have the menu, please?",
+    "why": "Thai speakers often translate their request directly, and it sounds like an order. Could I have ... please sounds soft right away."
+   }
+  ],
+  "practice": [
+   {
+    "type": "choose",
+    "q": "Ask a senior client manager to send you more data.",
+    "options": [
+     "Send me more data.",
+     "Could you send me a bit more data?",
+     "May you send me more data?"
+    ],
+    "answer": 1,
+    "why": "Could you adds polite distance. May you is not used to ask others to do things."
+   },
+   {
+    "type": "feel",
+    "en": "Shall I carry that for you?",
+    "options": [
+     "Asking the other person to carry it",
+     "Saying I'll carry it tomorrow",
+     "Offering to carry it and asking if they want help"
+    ],
+    "answer": 2,
+    "why": "Shall I...? is an offer."
+   },
+   {
+    "type": "choose",
+    "q": "Ask a close friend if you can taste some of their food.",
+    "options": [
+     "May I possibly try some?",
+     "Would you mind me to try?",
+     "Can I try some?"
+    ],
+    "answer": 2,
+    "why": "A close friend and a small thing, so can sounds most natural."
+   },
+   {
+    "type": "feel",
+    "en": "Would you mind turning the music down?",
+    "options": [
+     "A careful request that lets them decide",
+     "Asking if they like the music",
+     "Ordering them to turn it off now"
+    ],
+    "answer": 0,
+    "why": "Would you mind is a very careful, polite level."
+   },
+   {
+    "type": "build",
+    "q": "Politely ask if you can use the bathroom.",
+    "words": [
+     "could",
+     "I",
+     "use",
+     "your",
+     "bathroom"
+    ],
+    "answer": "Could I use your bathroom?",
+    "also": [
+     "May I use your bathroom?"
+    ],
+    "why": "Could I asks permission with some distance."
+   },
+   {
+    "type": "choose",
+    "q": "A hotel staff member greets a guest who looks lost.",
+    "options": [
+     "May I help you?",
+     "Shall you need help?",
+     "Do you can need help?"
+    ],
+    "answer": 0,
+    "why": "Service setting, so use may, the most formal."
+   },
+   {
+    "type": "feel",
+    "en": "Can I get you anything?",
+    "options": [
+     "Asking to borrow something",
+     "Offering to bring something, like water",
+     "Asking if you are able to do it"
+    ],
+    "answer": 1,
+    "why": "Can I get you...? is a casual offer."
+   },
+   {
+    "type": "build",
+    "q": "Politely ask someone to wait five minutes.",
+    "words": [
+     "would",
+     "you",
+     "mind",
+     "waiting",
+     "five",
+     "minutes"
+    ],
+    "answer": "Would you mind waiting five minutes?",
+    "why": "would you mind + -ing"
+   }
+  ]
+ },
+ {
+  "id": "s5-04",
+  "title": "Suggestions and advice",
+  "th": "From a light idea to a strong warning",
+  "core": "**Advice comes in different strengths.** Could puts an idea on the table for you to pick. Should says I think this way is right. Had better warns you: **if you don't do it, something bad will happen**.",
+  "scene": {
+   "where": "Beam asks Joe for help. His laptop is very slow, and he presents this afternoon.",
+   "lines": [
+    {
+     "who": "Beam",
+     "en": "My laptop keeps freezing. What [should] I do?",
+     "th": "freezing = the screen stops and nothing works"
+    },
+    {
+     "who": "Joe",
+     "en": "You [could] restart it, or close some of those tabs."
+    },
+    {
+     "who": "Beam",
+     "en": "I've tried that. It's still really slow."
+    },
+    {
+     "who": "Joe",
+     "en": "Then you [should] call IT. And you['d better] back up your slides now.",
+     "th": "back up = save a copy somewhere safe"
+    },
+    {
+     "who": "Joe",
+     "en": "If I were you, I['d] bring a USB stick too."
+    }
+   ]
+  },
+  "picture": {
+   "diagram": {
+    "type": "scale",
+    "left": "just an idea",
+    "right": "strong warning",
+    "title": "You ___ call IT.",
+    "items": [
+     {
+      "v": 0.15,
+      "label": "You could",
+      "note": "one option",
+      "at": 0
+     },
+     {
+      "v": 0.3,
+      "label": "Why don't you...?",
+      "note": "try this",
+      "at": 0
+     },
+     {
+      "v": 0.58,
+      "label": "You should",
+      "note": "I think you should",
+      "at": 1
+     },
+     {
+      "v": 0.66,
+      "label": "If I were you, I'd",
+      "note": "in your shoes",
+      "at": 2
+     },
+     {
+      "v": 0.92,
+      "label": "You'd better",
+      "note": "or trouble",
+      "at": 3
+     }
+    ]
+   },
+   "steps": [
+    "[could] and Why don't you...? put an idea on the table. The listener can take it or leave it. There's no pressure.",
+    "[should] gives your opinion that this way is right. It's still polite, but it has more weight. Ought to means the same, but it's more formal and less common.",
+    "If I were you, I['d]... imagines you're standing in the other person's shoes (were, because it's imaginary). It sounds soft but clear.",
+    "[had better] is at the far right. It feels like a warning: if you don't, there will be trouble. So don't use it with your boss or a client."
+   ]
+  },
+  "contrast": [
+   {
+    "a": "You [could] take a taxi.",
+    "af": "**One option.** Not saying it's the best.",
+    "b": "You [should] take a taxi.",
+    "bf": "**My advice.** I think this way is better."
+   },
+   {
+    "a": "You [should] leave now.",
+    "af": "**Advice.** Leaving now is a good idea.",
+    "b": "You['d better] leave now.",
+    "bf": "**A warning.** If you don't leave now, you'll miss your flight.",
+    "tip": "Had better is not past, even with had. It means now or the future."
+   },
+   {
+    "a": "You [should] apply for it.",
+    "af": "**I think you should apply.** Direct.",
+    "b": "If I were you, I['d] apply for it.",
+    "bf": "**If I were you, I'd apply.** Softer, and it respects their choice."
+   },
+   {
+    "a": "[Why don't] you ask Lisa?",
+    "af": "**A friendly suggestion.** Not really asking for a reason.",
+    "b": "[Why didn't] you ask Lisa?",
+    "bf": "**Asking for a reason,** or quietly blaming them for not asking."
+   }
+  ],
+  "notice": {
+   "examples": [
+    {
+     "en": "You [should] try sleeping without your phone."
+    },
+    {
+     "en": "We [could] split the task in two."
+    },
+    {
+     "en": "[Why don't] we grab lunch first?",
+     "th": "grab lunch = go and get lunch quickly"
+    },
+    {
+     "en": "You['d better] not tell Mom about this."
+    },
+    {
+     "en": "If I were you, I['d] ask for a raise.",
+     "th": "a raise = more salary"
+    },
+    {
+     "en": "You [ought to] see a doctor about that cough."
+    }
+   ],
+   "form": [
+    {
+     "label": "Light idea",
+     "pattern": "You [could] + verb · [Why don't] you + verb?"
+    },
+    {
+     "label": "Advice",
+     "pattern": "You [should / ought to] + verb"
+    },
+    {
+     "label": "In their shoes",
+     "pattern": "If I [were] you, I['d] + verb"
+    },
+    {
+     "label": "Warning",
+     "pattern": "You['d better] (not) + verb"
+    }
+   ],
+   "tip": "Could uses a past form to step back, so it's light and good for suggestions. Had better carries the picture of 'the better choice, or you'll lose something', so it's strong. Use it with close friends or for urgent things."
+  },
+  "traps": [
+   {
+    "wrong": "You had better to go.",
+    "right": "You['d better] go.",
+    "why": "Had better is followed by the base verb, with no to."
+   },
+   {
+    "wrong": "If I was you, I will call him.",
+    "right": "If I [were] you, I['d] call him.",
+    "why": "It's imaginary, so use were and would."
+   },
+   {
+    "wrong": "You'd better send me the report. (to your boss)",
+    "right": "[Could] you send me the report when you get a chance?",
+    "why": "Had better hides a threat. With seniors, it sounds rude."
+   }
+  ],
+  "practice": [
+   {
+    "type": "choose",
+    "q": "Your friend is bored and doesn't know what to do this weekend. Suggest a light idea.",
+    "options": [
+     "You'd better go to the beach.",
+     "You must go to the beach.",
+     "You could go to the beach."
+    ],
+    "answer": 2,
+    "why": "Just offering an option, so use could."
+   },
+   {
+    "type": "feel",
+    "en": "You'd better charge your phone.",
+    "options": [
+     "Just a suggestion",
+     "Asking if you charged it yet",
+     "A warning that you'll be in trouble if you don't"
+    ],
+    "answer": 2,
+    "why": "Had better = a warning. Something bad happens if you don't."
+   },
+   {
+    "type": "choose",
+    "q": "A junior teammate asks if they should take a new job. Give soft advice.",
+    "options": [
+     "If I were you, I'd take it.",
+     "If I was you, I take it.",
+     "You'd better take it."
+    ],
+    "answer": 0,
+    "why": "Putting yourself in their shoes is soft but clear."
+   },
+   {
+    "type": "feel",
+    "en": "Why don't you ask Ploy? She knows Excel.",
+    "options": [
+     "Asking why you didn't ask Ploy yesterday",
+     "Suggesting you try asking Ploy",
+     "Telling you not to ask Ploy"
+    ],
+    "answer": 1,
+    "why": "Why don't you...? is a suggestion, not a question about reasons."
+   },
+   {
+    "type": "build",
+    "q": "Advise someone to go and see a doctor.",
+    "words": [
+     "you",
+     "should",
+     "see",
+     "a",
+     "doctor"
+    ],
+    "answer": "You should see a doctor.",
+    "why": "should + base verb is advice."
+   },
+   {
+    "type": "choose",
+    "q": "Advise a friend to book tickets early (general advice).",
+    "options": [
+     "You should to book early.",
+     "You better booking early.",
+     "You should book early."
+    ],
+    "answer": 2,
+    "why": "should + base verb"
+   },
+   {
+    "type": "feel",
+    "en": "You could ask for an extension.",
+    "options": [
+     "Offering one option",
+     "Saying you were able to ask in the past",
+     "Ordering you to ask for more time"
+    ],
+    "answer": 0,
+    "why": "Could here is a suggestion, not the past."
+   },
+   {
+    "type": "build",
+    "q": "Warn someone not to be late, or there will be trouble.",
+    "words": [
+     "you'd",
+     "better",
+     "not",
+     "be",
+     "late"
+    ],
+    "answer": "You'd better not be late.",
+    "why": "had better not = a warning not to do something"
+   }
+  ]
+ },
+ {
+  "id": "s5-05",
+  "title": "Obligations",
+  "th": "Must do, don't need to, and must not",
+  "core": "**Obligation is pressure that comes from somewhere.** Must is pressure from the speaker or a written rule. Have to is pressure from the situation outside. And be careful: **don't have to = no pressure**, but **mustn't = not allowed**.",
+  "scene": {
+   "where": "Ning, a new employee, asks Dan about the office rules.",
+   "lines": [
+    {
+     "who": "Ning",
+     "en": "Do I [have to] wear a suit every day?"
+    },
+    {
+     "who": "Dan",
+     "en": "No, you [don't have to]. Smart casual is fine.",
+     "th": "smart casual = neat clothes, but not a suit"
+    },
+    {
+     "who": "Dan",
+     "en": "But you [must] wear your badge. Security's strict."
+    },
+    {
+     "who": "Ning",
+     "en": "Got it. Anything else?",
+     "th": "got it = I understand"
+    },
+    {
+     "who": "Dan",
+     "en": "You [mustn't] share client files on your personal email. Ever."
+    }
+   ]
+  },
+  "picture": {
+   "diagram": [
+    {
+     "type": "scale",
+     "left": "no pressure",
+     "right": "full pressure",
+     "title": "Obligation",
+     "items": [
+      {
+       "v": 0.05,
+       "label": "don't have to",
+       "note": "your choice",
+       "at": 0
+      },
+      {
+       "v": 0.45,
+       "label": "should",
+       "note": "good idea, optional",
+       "at": 0
+      },
+      {
+       "v": 0.85,
+       "label": "have to",
+       "note": "the situation",
+       "at": 1
+      },
+      {
+       "v": 0.95,
+       "label": "must",
+       "note": "me / the rules",
+       "at": 1
+      },
+      {
+       "v": 1,
+       "label": "mustn't",
+       "note": "not allowed",
+       "tone": "ink",
+       "at": 2
+      }
+     ]
+    },
+    {
+     "type": "timeline",
+     "axis": {
+      "left": "past",
+      "right": "future",
+      "now": "now"
+     },
+     "items": [
+      {
+       "k": "point",
+       "t": -0.55,
+       "label": "had to work late",
+       "note": "past: had to",
+       "row": 0,
+       "at": 3
+      },
+      {
+       "k": "state",
+       "from": -0.2,
+       "to": 0.2,
+       "label": "must / have to",
+       "tone": "ink",
+       "row": 1,
+       "at": 3
+      },
+      {
+       "k": "point",
+       "t": 0.6,
+       "label": "will have to",
+       "note": "future",
+       "row": 0,
+       "at": 3
+      }
+     ]
+    }
+   ],
+   "steps": [
+    "The left side is no pressure. [don't have to] means 'it's not necessary'. It doesn't mean you're not allowed. Doing it is fine too.",
+    "[have to] and [must] are about equally strong. But have to feels like a rule or the situation is forcing us. Must feels like the speaker decided, or it's a written rule.",
+    "[mustn't] is not 'don't need to'. It's full pressure in the opposite direction: 'you must not do it', or it's forbidden.",
+    "Must has no past or future form. To move in time, use have to: [had to] for the past and [will have to] for the future."
+   ]
+  },
+  "contrast": [
+   {
+    "a": "You [don't have to] come.",
+    "af": "**You don't need to come.** Come or don't, it's up to you.",
+    "b": "You [mustn't] come.",
+    "bf": "**You're not allowed to come.** Absolutely not.",
+    "tip": "Thai speakers mix up this pair the most, because one Thai phrase can mean both."
+   },
+   {
+    "a": "I [must] call my mom.",
+    "af": "**I feel I need to call,** for example, it's been a long time.",
+    "b": "I [have to] call my mom.",
+    "bf": "**Something outside forces me,** for example, she asked me to call back.",
+    "tip": "In everyday American English, have to is much more common than must."
+   },
+   {
+    "a": "We [have to] finish this today.",
+    "af": "**It must be done today.** Real pressure.",
+    "b": "We['ve got to] finish this today.",
+    "bf": "**Same meaning,** but more casual and spoken."
+   }
+  ],
+  "notice": {
+   "examples": [
+    {
+     "en": "I [have to] be at the airport by six."
+    },
+    {
+     "en": "Passengers [must] keep their seatbelts fastened."
+    },
+    {
+     "en": "You [don't have to] reply tonight."
+    },
+    {
+     "en": "You [mustn't] touch that wire."
+    },
+    {
+     "en": "We [had to] cancel the trip because of the storm."
+    },
+    {
+     "en": "She['ll have to] renew her visa next year."
+    }
+   ],
+   "form": [
+    {
+     "label": "Must do (present)",
+     "pattern": "[must] + verb · [have / has to] + verb"
+    },
+    {
+     "label": "Not necessary",
+     "pattern": "[don't / doesn't have to] + verb"
+    },
+    {
+     "label": "Not allowed",
+     "pattern": "[mustn't] + verb · [can't] + verb"
+    },
+    {
+     "label": "Past / future",
+     "pattern": "[had to] + verb · [will have to] + verb"
+    }
+   ],
+   "tip": "Have to is a normal verb (have), so it works in every tense and uses do/does/did for questions and negatives. Must is a modal, stuck in the present."
+  },
+  "traps": [
+   {
+    "wrong": "You mustn't bring food. We have plenty. (meaning 'no need to bring it')",
+    "right": "You [don't have to] bring food.",
+    "why": "Mustn't = not allowed. To say it's not necessary, use don't have to."
+   },
+   {
+    "wrong": "Yesterday I must work late.",
+    "right": "Yesterday I [had to] work late.",
+    "why": "Must has no past form. Use had to."
+   },
+   {
+    "wrong": "She have to leave early.",
+    "right": "She [has to] leave early.",
+    "why": "Have to changes with the subject. With she, it's has to."
+   }
+  ],
+  "practice": [
+   {
+    "type": "choose",
+    "q": "Tell a guest they don't need to take off their shoes.",
+    "options": [
+     "You mustn't take off your shoes.",
+     "You don't have to take off your shoes.",
+     "You must take off your shoes."
+    ],
+    "answer": 1,
+    "why": "Not necessary, so use don't have to."
+   },
+   {
+    "type": "feel",
+    "en": "You mustn't park in front of the gate.",
+    "options": [
+     "You don't need to park in front of the gate",
+     "I suggest parking somewhere else",
+     "Parking in front of the gate is not allowed"
+    ],
+    "answer": 2,
+    "why": "Mustn't = not allowed."
+   },
+   {
+    "type": "choose",
+    "q": "Say that yesterday you needed to stay at work until 10 p.m.",
+    "options": [
+     "I must stay until ten.",
+     "I've to stay until ten.",
+     "I had to stay until ten."
+    ],
+    "answer": 2,
+    "why": "For the past, use had to."
+   },
+   {
+    "type": "feel",
+    "en": "I really must get some sleep.",
+    "options": [
+     "The speaker feels they need to sleep",
+     "A doctor ordered them to sleep",
+     "Sleeping is not allowed"
+    ],
+    "answer": 0,
+    "why": "Must is often pressure from the speaker's own mind."
+   },
+   {
+    "type": "build",
+    "q": "Say that he doesn't need to work on Saturdays.",
+    "words": [
+     "he",
+     "doesn't",
+     "have",
+     "to",
+     "work",
+     "on",
+     "Saturdays"
+    ],
+    "answer": "He doesn't have to work on Saturdays.",
+    "why": "Have to uses doesn't for the negative = not necessary."
+   },
+   {
+    "type": "choose",
+    "q": "Say that next year you'll need to move to Singapore.",
+    "options": [
+     "I'll have to move to Singapore.",
+     "I will must move to Singapore.",
+     "I must to move to Singapore."
+    ],
+    "answer": 0,
+    "why": "For the future, use will have to."
+   },
+   {
+    "type": "feel",
+    "en": "You don't have to pay now.",
+    "options": [
+     "You're not allowed to pay now",
+     "You can pay now or later, it's up to you",
+     "You need to pay now"
+    ],
+    "answer": 1,
+    "why": "Don't have to = no pressure."
+   },
+   {
+    "type": "build",
+    "q": "Say that your team needs to hand in the report by Friday.",
+    "words": [
+     "we",
+     "have",
+     "to",
+     "submit",
+     "the",
+     "report",
+     "by",
+     "Friday"
+    ],
+    "answer": "We have to submit the report by Friday.",
+    "also": [
+     "We must submit the report by Friday."
+    ],
+    "why": "A deadline is outside pressure, so have to sounds natural."
+   }
+  ]
+ },
+ {
+  "id": "s5-06",
+  "title": "Making deductions",
+  "th": "A detective putting the evidence together, now and in the past",
+  "core": "**When we guess, we place ourselves on a scale of certainty.** must = the evidence is clear. might/could = still open. can't = ruled out. To guess about something that **already happened**, just add **have + V3** after the same modal.",
+  "scene": {
+   "where": "Pim gets home to her condo and finds the room in a mess. She calls Nat, her roommate.",
+   "lines": [
+    {
+     "who": "Pim",
+     "en": "The window's open and there's water everywhere."
+    },
+    {
+     "who": "Nat",
+     "en": "Oh no. It [must have rained] while we were out."
+    },
+    {
+     "who": "Pim",
+     "en": "And my plant's on the floor. The wind [might have knocked] it over.",
+     "th": "knock over = hit something so it falls"
+    },
+    {
+     "who": "Nat",
+     "en": "Or the cat. She [can't have done] it, though. She was at the vet."
+    },
+    {
+     "who": "Pim",
+     "en": "Right. You [must] be so tired from the trip. I'll clean up."
+    }
+   ]
+  },
+  "picture": {
+   "diagram": [
+    {
+     "type": "scale",
+     "left": "0% surely not",
+     "right": "100% surely yes",
+     "title": "Guessing from evidence",
+     "items": [
+      {
+       "v": 0.93,
+       "label": "must",
+       "note": "clear evidence",
+       "at": 0
+      },
+      {
+       "v": 0.45,
+       "label": "might / may / could",
+       "note": "possible",
+       "at": 1
+      },
+      {
+       "v": 0.05,
+       "label": "can't / couldn't",
+       "note": "impossible",
+       "at": 2
+      }
+     ]
+    },
+    {
+     "type": "timeline",
+     "axis": {
+      "left": "past",
+      "right": "future",
+      "now": "now (the clues)"
+     },
+     "items": [
+      {
+       "k": "ref",
+       "t": 0,
+       "label": "water on the floor",
+       "at": 3
+      },
+      {
+       "k": "point",
+       "t": -0.5,
+       "label": "must have rained",
+       "note": "guess about the past",
+       "row": 0,
+       "at": 3
+      },
+      {
+       "k": "point",
+       "t": -0.35,
+       "label": "might have knocked",
+       "tone": "ink",
+       "row": 1,
+       "at": 4
+      },
+      {
+       "k": "state",
+       "from": -0.15,
+       "to": 0.15,
+       "label": "must be tired",
+       "tone": "muted",
+       "row": 2,
+       "at": 4
+      }
+     ]
+    }
+   ],
+   "steps": [
+    "In this lesson, [must] doesn't mean 'have to'. It means 'it must be true'. The evidence is so clear there's almost no other explanation.",
+    "[might], [may] and [could] are in the middle of the scale. We still have several explanations in mind and can't pick one.",
+    "[can't] is the opposite of must. Use it when you're sure something isn't true. (Don't use mustn't for guesses.)",
+    "The guess happens now, but the event is in the past. So we keep the modal as it is and send the event back with [have] + V3: must [have rained].",
+    "The same rule works at every level: might [have knocked] is an unsure guess about the past, and must be tired is a guess about now."
+   ]
+  },
+  "contrast": [
+   {
+    "a": "He [must] be at the gym.",
+    "af": "**A guess about now.** He's at the gym, I'm very sure.",
+    "b": "He [must have been] at the gym.",
+    "bf": "**A guess about then.** It's already over."
+   },
+   {
+    "a": "She [might have] missed the bus.",
+    "af": "**Maybe she missed it.** We don't know yet.",
+    "b": "She [must have] missed the bus.",
+    "bf": "**She surely missed it,** because the bus left and she's still not here."
+   },
+   {
+    "a": "That [can't] be Tom.",
+    "af": "**No way it's Tom.** He's abroad.",
+    "b": "That [mustn't] be Tom.",
+    "bf": "**Wrong meaning.** Mustn't means 'not allowed'. It's not for guessing.",
+    "tip": "The negative of must (for guessing) is always can't."
+   },
+   {
+    "a": "You [must] be joking.",
+    "af": "**You're surely joking.** I can't believe it.",
+    "b": "You [might] be right.",
+    "bf": "**You could be right.** An open-minded reply."
+   }
+  ],
+  "notice": {
+   "examples": [
+    {
+     "en": "The lights are off. They [must] be asleep."
+    },
+    {
+     "en": "This [can't] be the right address."
+    },
+    {
+     "en": "He [could] be in a meeting. Try again later."
+    },
+    {
+     "en": "You [must have been] exhausted after the flight."
+    },
+    {
+     "en": "I [may have left] my wallet in the taxi."
+    },
+    {
+     "en": "She [couldn't have seen] us. It was too dark."
+    }
+   ],
+   "form": [
+    {
+     "label": "Guess about now",
+     "pattern": "[must / might / could / can't] + verb"
+    },
+    {
+     "label": "Guess about the past",
+     "pattern": "[must / might / may / could] + [have] + V3"
+    },
+    {
+     "label": "Sure it didn't happen",
+     "pattern": "[can't / couldn't] + [have] + V3"
+    },
+    {
+     "label": "Happening right now",
+     "pattern": "[must] be + verb-ing: He must be sleeping."
+    }
+   ],
+   "tip": "Modals have no real past form. So have + V3 carries the event back in time, while the modal stays in the present, because our certainty is happening now."
+  },
+  "traps": [
+   {
+    "wrong": "He must went home.",
+    "right": "He [must have gone] home.",
+    "why": "After a modal, use the base verb. A past guess needs have + V3."
+   },
+   {
+    "wrong": "She mustn't be hungry. She just ate.",
+    "right": "She [can't] be hungry. She just ate.",
+    "why": "For a negative guess, use can't, not mustn't."
+   },
+   {
+    "wrong": "It must have rain last night.",
+    "right": "It [must have rained] last night.",
+    "why": "After have, use V3 (rained). Thai speakers often drop it because the ending sound is soft."
+   }
+  ],
+  "practice": [
+   {
+    "type": "choose",
+    "q": "Your friend just finished a marathon. Say they must be very tired.",
+    "options": [
+     "You might be tired.",
+     "You can't be tired.",
+     "You must be exhausted."
+    ],
+    "answer": 2,
+    "why": "The evidence is clear, so use must be."
+   },
+   {
+    "type": "feel",
+    "en": "She must have forgotten about the meeting.",
+    "options": [
+     "She has to remember the meeting",
+     "I'm sure she forgot. It's already over.",
+     "She might forget in the future"
+    ],
+    "answer": 1,
+    "why": "must have + V3 = a confident guess about the past."
+   },
+   {
+    "type": "choose",
+    "q": "You see someone who looks like Ben at the mall, but you know Ben is in Japan.",
+    "options": [
+     "That mustn't be Ben.",
+     "That might be Ben.",
+     "That can't be Ben."
+    ],
+    "answer": 2,
+    "why": "You're sure it's not him, so use can't."
+   },
+   {
+    "type": "feel",
+    "en": "I might have left the stove on.",
+    "options": [
+     "Not sure, I may have left the stove on",
+     "Sure I left the stove on",
+     "I left the stove on on purpose"
+    ],
+    "answer": 0,
+    "why": "might have = an unsure guess about the past."
+   },
+   {
+    "type": "build",
+    "q": "Say you're sure he missed his flight.",
+    "words": [
+     "he",
+     "must",
+     "have",
+     "missed",
+     "his",
+     "flight"
+    ],
+    "answer": "He must have missed his flight.",
+    "why": "must have + V3 is a confident guess about the past."
+   },
+   {
+    "type": "choose",
+    "q": "Your girlfriend isn't answering her phone. You think she may be driving.",
+    "options": [
+     "She could be driving.",
+     "She must drive.",
+     "She can't be driving."
+    ],
+    "answer": 0,
+    "why": "It's possible and happening now, so use could be + -ing."
+   },
+   {
+    "type": "feel",
+    "en": "They couldn't have heard us.",
+    "options": [
+     "They refused to listen to us",
+     "They might have heard us",
+     "I'm sure they didn't hear us"
+    ],
+    "answer": 2,
+    "why": "couldn't have + V3 = sure it didn't happen."
+   },
+   {
+    "type": "build",
+    "q": "Say you're sure this isn't the right place.",
+    "words": [
+     "this",
+     "can't",
+     "be",
+     "the",
+     "right",
+     "place"
+    ],
+    "answer": "This can't be the right place.",
+    "why": "can't be = sure it's not true."
+   }
+  ]
+ },
+ {
+  "id": "s5-07",
+  "title": "Possibility",
+  "th": "A door left half open: past, present and future",
+  "core": "**Might is leaving the door half open.** We don't give a firm answer. We just say it's possible. It works for now and the future, and with **have + V3** it's **a past event we're not sure about**.",
+  "scene": {
+   "where": "Toon and Mew are planning a trip for Saturday.",
+   "lines": [
+    {
+     "who": "Mew",
+     "en": "Are you coming to Khao Yai on Saturday?"
+    },
+    {
+     "who": "Toon",
+     "en": "I [might]. I [may] have to work, though."
+    },
+    {
+     "who": "Mew",
+     "en": "Bring a jacket. It [could] get cold at night."
+    },
+    {
+     "who": "Toon",
+     "en": "Where's the map you sent? I [might have deleted] it."
+    },
+    {
+     "who": "Mew",
+     "en": "No worries. I [might not] need it anyway. I'll just drive.",
+     "th": "no worries = it's OK, don't worry"
+    }
+   ]
+  },
+  "picture": {
+   "diagram": [
+    {
+     "type": "scale",
+     "left": "almost no chance",
+     "right": "certain",
+     "title": "Toon ___ come.",
+     "items": [
+      {
+       "v": 0.98,
+       "label": "will",
+       "note": "a firm yes",
+       "at": 0
+      },
+      {
+       "v": 0.5,
+       "label": "may",
+       "note": "possible",
+       "at": 1
+      },
+      {
+       "v": 0.42,
+       "label": "might / could",
+       "note": "possible, lighter",
+       "at": 1
+      },
+      {
+       "v": 0.28,
+       "label": "might not",
+       "note": "maybe not",
+       "at": 2
+      },
+      {
+       "v": 0.02,
+       "label": "won't",
+       "note": "surely not",
+       "at": 0
+      }
+     ]
+    },
+    {
+     "type": "timeline",
+     "axis": {
+      "left": "past",
+      "right": "future",
+      "now": "now"
+     },
+     "items": [
+      {
+       "k": "point",
+       "t": -0.5,
+       "label": "might have deleted",
+       "note": "unsure past",
+       "tone": "ink",
+       "row": 0,
+       "at": 3
+      },
+      {
+       "k": "state",
+       "from": -0.15,
+       "to": 0.15,
+       "label": "might be busy",
+       "row": 1,
+       "at": 3
+      },
+      {
+       "k": "point",
+       "t": 0.55,
+       "label": "might come Saturday",
+       "row": 0,
+       "at": 3
+      }
+     ]
+    }
+   ],
+   "steps": [
+    "The two ends are will (surely yes) and won't (surely not). When we don't want to commit either way, we step back to the middle.",
+    "[may], [might] and [could] are very close. Might is the most common in speech. May is a little more formal.",
+    "[might not] opens the door toward no: it may not happen. Note that could not does not mean this. It means 'impossible'.",
+    "The same picture works at any time: the future (might come), now (might be busy), and the past with [might have] + V3."
+   ]
+  },
+  "contrast": [
+   {
+    "a": "I['ll] call you tonight.",
+    "af": "**A promise.** I'll surely call.",
+    "b": "I [might] call you tonight.",
+    "bf": "**No promise.** I may call, or I may not.",
+    "tip": "When native speakers don't want to commit, they use might a lot."
+   },
+   {
+    "a": "It [might not] be true.",
+    "af": "**It may not be true.** Still open.",
+    "b": "It [couldn't] be true.",
+    "bf": "**It's impossible.** The door is shut.",
+    "tip": "might not = maybe not / couldn't = no way"
+   },
+   {
+    "a": "He [might] know the answer.",
+    "af": "**He may know now.** Try asking him.",
+    "b": "He [might have known] the answer.",
+    "bf": "**He may have known then,** but we're not sure."
+   },
+   {
+    "a": "Maybe she's [busy].",
+    "af": "**Maybe comes first.** It's an adverb, not a modal.",
+    "b": "She [may be] busy.",
+    "bf": "**May be is two words:** modal + be. Same meaning."
+   }
+  ],
+  "notice": {
+   "examples": [
+    {
+     "en": "We [might] move to Chiang Mai next year."
+    },
+    {
+     "en": "Take an umbrella. It [could] rain later."
+    },
+    {
+     "en": "I [might not] make it to the party.",
+     "th": "make it = manage to go or arrive"
+    },
+    {
+     "en": "The package [may] arrive on Monday."
+    },
+    {
+     "en": "She [might have taken] the earlier train."
+    },
+    {
+     "en": "I'm not sure, but he [might] be on vacation."
+    }
+   ],
+   "form": [
+    {
+     "label": "Now / future",
+     "pattern": "[might / may / could] + verb"
+    },
+    {
+     "label": "Maybe not",
+     "pattern": "[might not / may not] + verb"
+    },
+    {
+     "label": "Unsure past",
+     "pattern": "[might / may / could] + [have] + V3"
+    },
+    {
+     "label": "Stress the doubt",
+     "pattern": "I'm not sure, but... · I think... + [might]"
+    }
+   ],
+   "tip": "Might is the past form of may, but it doesn't mean the past. It's may stepping back a little more, so it sounds less committed. To really talk about the past, add have + V3."
+  },
+  "traps": [
+   {
+    "wrong": "Maybe I might go.",
+    "right": "I [might] go.",
+    "why": "Maybe and might mean the same thing. One is enough."
+   },
+   {
+    "wrong": "He couldn't come. (meaning 'maybe he won't come')",
+    "right": "He [might not] come.",
+    "why": "Couldn't shuts the door completely. For 'maybe not', use might not."
+   },
+   {
+    "wrong": "She might has called.",
+    "right": "She [might have called].",
+    "why": "After a modal, always use have, never has."
+   }
+  ],
+  "practice": [
+   {
+    "type": "choose",
+    "q": "A friend invites you to an event. You're not sure yet and don't want to promise.",
+    "options": [
+     "I'll come.",
+     "I might come.",
+     "I couldn't come."
+    ],
+    "answer": 1,
+    "why": "Might leaves it open without a promise."
+   },
+   {
+    "type": "feel",
+    "en": "The meeting might not happen today.",
+    "options": [
+     "The meeting is surely canceled",
+     "Meetings are not allowed today",
+     "The meeting may not happen. It's not certain."
+    ],
+    "answer": 2,
+    "why": "might not = maybe not."
+   },
+   {
+    "type": "choose",
+    "q": "You can't find your keys. You guess you may have left them at the office.",
+    "options": [
+     "I might leave them at the office.",
+     "I might left them at the office.",
+     "I might have left them at the office."
+    ],
+    "answer": 2,
+    "why": "An unsure past, so use might have + V3."
+   },
+   {
+    "type": "feel",
+    "en": "It could snow in the mountains tonight.",
+    "options": [
+     "There may be snow in the mountains tonight",
+     "It used to snow in the mountains",
+     "There's no way it will snow in the mountains"
+    ],
+    "answer": 0,
+    "why": "Could here is a possibility in the future."
+   },
+   {
+    "type": "build",
+    "q": "Say there's a chance you'll work late tonight.",
+    "words": [
+     "I",
+     "might",
+     "work",
+     "late",
+     "tonight"
+    ],
+    "answer": "I might work late tonight.",
+    "also": [
+     "I may work late tonight."
+    ],
+    "why": "might + base verb = maybe"
+   },
+   {
+    "type": "choose",
+    "q": "Say the package may arrive tomorrow (a bit formal, like an email to a customer).",
+    "options": [
+     "Your order may arrive tomorrow.",
+     "Your order maybe arrive tomorrow.",
+     "Your order may arrives tomorrow."
+    ],
+    "answer": 0,
+    "why": "may + base verb sounds polite and formal."
+   },
+   {
+    "type": "feel",
+    "en": "He might have been asleep when you called.",
+    "options": [
+     "He was surely asleep when you called",
+     "When you called, he may have been asleep",
+     "He may be asleep tonight"
+    ],
+    "answer": 1,
+    "why": "might have been = a past event we're not sure about."
+   },
+   {
+    "type": "build",
+    "q": "Say there's a chance she won't like this idea.",
+    "words": [
+     "she",
+     "might",
+     "not",
+     "like",
+     "this",
+     "idea"
+    ],
+    "answer": "She might not like this idea.",
+    "why": "might not = maybe not"
+   }
+  ]
+ },
+ {
+  "id": "s5-check",
+  "kind": "check",
+  "title": "Native Check: Modal Attitude",
+  "th": "Can you feel the attitude of modals like a native speaker?",
+  "core": "Before you answer, ask yourself **where the speaker is on the scale**: how sure, how much pressure, how much distance they want. Then ask: is it happening now, or is it already over?",
+  "practice": [
+   {
+    "type": "choose",
+    "q": "In an email, ask a client to confirm the meeting date.",
+    "options": [
+     "Confirm the date.",
+     "You'd better confirm the date.",
+     "Could you confirm the date?"
+    ],
+    "answer": 2,
+    "why": "Could you adds polite distance. Had better hides a warning."
+   },
+   {
+    "type": "feel",
+    "en": "You don't have to finish it today.",
+    "options": [
+     "You're not allowed to finish it today",
+     "You don't need to finish it today",
+     "You should finish it today"
+    ],
+    "answer": 1,
+    "why": "don't have to = no pressure"
+   },
+   {
+    "type": "choose",
+    "q": "Your friend's car is parked outside, but the house is dark. You don't know if he's home.",
+    "options": [
+     "He might be at home.",
+     "He must be at home.",
+     "He mustn't be at home."
+    ],
+    "answer": 0,
+    "why": "The evidence isn't clear, so it's still open. Use might."
+   },
+   {
+    "type": "feel",
+    "en": "She was able to get a refund.",
+    "options": [
+     "She has the right to ask for a refund",
+     "She might get a refund",
+     "She succeeded in getting a refund"
+    ],
+    "answer": 2,
+    "why": "was able to = succeeded that time"
+   },
+   {
+    "type": "choose",
+    "q": "Warn a junior colleague that if they don't save their work now, they could lose it all.",
+    "options": [
+     "You could save it.",
+     "You might save it.",
+     "You'd better save it now."
+    ],
+    "answer": 2,
+    "why": "Something bad happens if they don't, so use had better."
+   },
+   {
+    "type": "feel",
+    "en": "You must have been so nervous.",
+    "options": [
+     "I guess you were very nervous back then",
+     "Ordering you to be nervous",
+     "You might be nervous tomorrow"
+    ],
+    "answer": 0,
+    "why": "must have been = a confident guess about the past"
+   },
+   {
+    "type": "build",
+    "q": "Say that tomorrow you'll be free to help the other person.",
+    "words": [
+     "I'll",
+     "be",
+     "able",
+     "to",
+     "help",
+     "you",
+     "tomorrow"
+    ],
+    "answer": "I'll be able to help you tomorrow.",
+    "why": "The future of can is will be able to."
+   },
+   {
+    "type": "choose",
+    "q": "A sign in a lab says eating is not allowed.",
+    "options": [
+     "You don't have to eat here.",
+     "You mustn't eat here.",
+     "You might not eat here."
+    ],
+    "answer": 1,
+    "why": "mustn't = not allowed"
+   },
+   {
+    "type": "feel",
+    "en": "Shall I order for both of us?",
+    "options": [
+     "Offering to order for both people",
+     "Saying I will surely order in the future",
+     "Asking the other person to order for me"
+    ],
+    "answer": 0,
+    "why": "Shall I...? = an offer to do something"
+   },
+   {
+    "type": "choose",
+    "q": "A friend says they saw Lisa at the mall yesterday, but you know Lisa has been in London all month.",
+    "options": [
+     "It might have been Lisa.",
+     "It must have been Lisa.",
+     "It can't have been Lisa."
+    ],
+    "answer": 2,
+    "why": "You're sure it wasn't her, and it's in the past, so use can't have been."
+   },
+   {
+    "type": "feel",
+    "en": "If I were you, I'd talk to HR.",
+    "options": [
+     "Forcing you to talk to HR",
+     "Soft advice from someone in your shoes",
+     "Saying I once talked to HR"
+    ],
+    "answer": 1,
+    "why": "If I were you, I'd = advice that respects the other person"
+   },
+   {
+    "type": "build",
+    "q": "Say you're not sure, but you may have left your phone in the car.",
+    "words": [
+     "I",
+     "might",
+     "have",
+     "left",
+     "my",
+     "phone",
+     "in",
+     "the",
+     "car"
+    ],
+    "answer": "I might have left my phone in the car.",
+    "why": "An unsure past: might have + V3"
+   }
+  ]
+ }
+]

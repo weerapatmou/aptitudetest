@@ -8,3 +8,7 @@ dist-ssr
 *.log
 .env*
 *.tsbuildinfo
+
+# Picture Grammar source site: the book PDF and extracted book text must never be committed.
+# The React port reads src/english/content (regenerate with scripts/english-import.mjs).
+/English-Grammar/

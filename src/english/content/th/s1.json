@@ -1,0 +1,4370 @@
+[
+ {
+  "id": "s1-01",
+  "title": "The present simple",
+  "th": "ภาพของ 'ความจริงประจำตัว' ที่ไม่ผูกกับวินาทีนี้",
+  "core": "**Present simple ไม่ได้แปลว่า 'ตอนนี้'** มันคือการมองจากระยะไกล เห็นเรื่องนั้นเป็น**ลักษณะประจำ** ของคนหรือของโลก: ทำเป็นนิสัย เป็นจริงเสมอ หรือเป็นตัวตน",
+  "scene": {
+   "where": "เจอเพื่อนใหม่ในงานเลี้ยงของบริษัท ต่างคนต่างแนะนำตัว",
+   "lines": [
+    {
+     "who": "Ploy",
+     "en": "So what do you [do]?",
+     "th": "แล้วคุณทำงานอะไรคะ"
+    },
+    {
+     "who": "Ben",
+     "en": "I [work] in logistics. I [plan] delivery routes.",
+     "th": "ผมทำด้านโลจิสติกส์ วางแผนเส้นทางส่งของ"
+    },
+    {
+     "who": "Ploy",
+     "en": "Oh nice. Do you [travel] a lot?",
+     "th": "ดีจัง ต้องเดินทางบ่อยไหม"
+    },
+    {
+     "who": "Ben",
+     "en": "Not really. I mostly [stay] in the office. My boss [travels] every week, though.",
+     "th": "ไม่ค่อย ส่วนใหญ่อยู่ออฟฟิศ แต่หัวหน้าผมเดินทางทุกสัปดาห์"
+    }
+   ]
+  },
+  "picture": {
+   "diagram": {
+    "type": "timeline",
+    "axis": {
+     "left": "อดีต",
+     "right": "อนาคต",
+     "now": "ตอนนี้"
+    },
+    "items": [
+     {
+      "k": "repeat",
+      "from": -0.9,
+      "to": 0.9,
+      "n": 9,
+      "label": "I work in logistics",
+      "row": 0,
+      "at": 0
+     },
+     {
+      "k": "state",
+      "from": -1,
+      "to": 1,
+      "label": "My boss travels every week",
+      "tone": "ink",
+      "row": 1,
+      "at": 1
+     },
+     {
+      "k": "state",
+      "from": -1,
+      "to": 1,
+      "label": "Water boils at 100°C",
+      "tone": "muted",
+      "row": 2,
+      "at": 2
+     }
+    ]
+   },
+   "steps": [
+    "Ben ไม่ได้บอกว่า 'วินาทีนี้ผมกำลังทำงาน' เขาบอกสิ่งที่เกิดซ้ำๆ จนกลายเป็นตัวเขา เส้นจึงยาวคลุมทั้งอดีต ปัจจุบัน และอนาคต",
+    "หัวหน้าของเขา [travels] ทุกสัปดาห์ เป็นแพทเทิร์นของชีวิต ไม่ได้หมายความว่าตอนนี้กำลังนั่งเครื่องบิน",
+    "ความจริงของโลกก็ใช้ภาพเดียวกัน คือมองไกลๆ แล้วเห็นว่ามันเป็นแบบนี้เสมอ",
+    "สังเกตว่าเส้น 'ตอนนี้' แทบไม่มีความหมายในภาพนี้ นี่คือหัวใจของ present simple: ไม่สนวินาทีนี้ สนว่า 'ปกติเป็นยังไง'"
+   ]
+  },
+  "contrast": [
+   {
+    "a": "I [drink] coffee.",
+    "af": "**ฉันเป็นคนดื่มกาแฟ** บอกนิสัย อาจไม่ได้ดื่มอยู่ตอนนี้เลย",
+    "b": "I['m drinking] coffee.",
+    "bf": "**ตอนนี้กำลังดื่มอยู่ในมือ** มองแค่ช่วงนี้",
+    "tip": "คำถาม 'Do you drink coffee?' คือถามว่าเป็นคนดื่มกาแฟไหม ไม่ได้ชวนดื่ม"
+   },
+   {
+    "a": "She [teaches] English.",
+    "af": "**อาชีพของเธอ** คือครูสอนภาษาอังกฤษ",
+    "b": "She['s teaching] English this term.",
+    "bf": "**ช่วงนี้ชั่วคราว** เทอมนี้ได้สอน ปกติอาจไม่ได้สอน"
+   },
+   {
+    "a": "The store [opens] at 9.",
+    "af": "**ตารางที่เป็นประจำ** ทุกวันเปิด 9 โมง",
+    "b": "The store [is opening] at 9.",
+    "bf": "**ฟังเหมือนเหตุการณ์พิเศษ** เช่น วันนี้/วันเปิดร้านใหม่"
+   }
+  ],
+  "notice": {
+   "examples": [
+    {
+     "en": "I [take] the BTS to work.",
+     "th": "ฉันนั่งบีทีเอสไปทำงาน (เป็นประจำ)"
+    },
+    {
+     "en": "He [lives] near Ari.",
+     "th": "เขาอยู่แถวอารีย์"
+    },
+    {
+     "en": "My phone [dies] by 4 p.m. every day.",
+     "th": "มือถือแบตหมดก่อนบ่ายสี่ทุกวัน"
+    },
+    {
+     "en": "This app [saves] me so much time.",
+     "th": "แอปนี้ช่วยประหยัดเวลาได้เยอะมาก"
+    },
+    {
+     "en": "She [watches] K-dramas to relax.",
+     "th": "เธอดูซีรีส์เกาหลีเพื่อผ่อนคลาย"
+    }
+   ],
+   "form": [
+    {
+     "label": "I / you / we / they",
+     "pattern": "I [work] · they [live]"
+    },
+    {
+     "label": "he / she / it / ชื่อคนเดียว",
+     "pattern": "she work[s] · he watch[es] · it carr[ies]"
+    },
+    {
+     "label": "ตัวช่วยความถี่ (ไม่บังคับ)",
+     "pattern": "always · usually · often · sometimes · never"
+    }
+   ],
+   "tip": "ทำไม he/she/it ต้องมี -s: ภาษาอังกฤษเก็บร่องรอยการผันกริยาไว้แค่ตรงนี้ ให้คิดว่า -s คือ 'ป้าย' บอกว่ากำลังพูดถึงคนที่สามคนเดียว ไม่ใช่ฉันหรือคุณ ออกเสียงให้ได้ยินจะติดหูเอง"
+  },
+  "traps": [
+   {
+    "wrong": "She work at a bank.",
+    "right": "She [works] at a bank.",
+    "why": "ภาษาไทยไม่มีการผันกริยา คนไทยจึงลืม -s บ่อยที่สุด ลองพูดออกเสียง 'works' ให้ได้ยินเสียง s ชัดๆ"
+   },
+   {
+    "wrong": "I am work every day.",
+    "right": "I [work] every day.",
+    "why": "ไม่ต้องมี am/is/are ข้างหน้ากริยา present simple มีกริยาตัวเดียวพอ"
+   },
+   {
+    "wrong": "Now I live with my parents, I am living here since 2020.",
+    "right": "I [live] with my parents.",
+    "why": "ถ้าเป็นสภาพที่อยู่มายาวและไม่คิดว่าชั่วคราว ใช้ present simple ฟังเป็นธรรมชาติกว่า"
+   }
+  ],
+  "practice": [
+   {
+    "type": "choose",
+    "q": "เพื่อนถามว่าปกติไปทำงานยังไง",
+    "options": [
+     "I'm taking the MRT.",
+     "I take the MRT.",
+     "I took the MRT."
+    ],
+    "answer": 1,
+    "why": "ถามถึงสิ่งที่ทำเป็นประจำ จึงใช้ภาพระยะไกล คือ present simple"
+   },
+   {
+    "type": "feel",
+    "en": "Do you smoke?",
+    "options": [
+     "ถามว่าเป็นคนสูบบุหรี่ไหม",
+     "ถามว่าตอนนี้กำลังสูบอยู่หรือเปล่า",
+     "ชวนไปสูบด้วยกัน"
+    ],
+    "answer": 0,
+    "why": "present simple ถามถึงนิสัย/ตัวตน ไม่ได้ถามถึงวินาทีนี้"
+   },
+   {
+    "type": "build",
+    "q": "พี่สาวฉันทำงานที่โรงพยาบาล",
+    "words": [
+     "my",
+     "sister",
+     "works",
+     "at",
+     "a",
+     "hospital"
+    ],
+    "answer": "My sister works at a hospital.",
+    "why": "my sister = คนที่สามคนเดียว กริยาจึงมี -s"
+   },
+   {
+    "type": "choose",
+    "q": "อธิบายข้อเท็จจริงทางวิทยาศาสตร์",
+    "options": [
+     "The sun is rising in the east.",
+     "The sun rose in the east.",
+     "The sun rises in the east."
+    ],
+    "answer": 2,
+    "why": "ความจริงที่เป็นแบบนี้เสมอ ใช้ present simple"
+   },
+   {
+    "type": "feel",
+    "en": "He plays the guitar.",
+    "options": [
+     "เขากำลังเล่นกีตาร์อยู่ตอนนี้",
+     "เขาเล่นกีตาร์เป็น (เป็นความสามารถ/งานอดิเรก)",
+     "เขาจะเล่นกีตาร์คืนนี้"
+    ],
+    "answer": 1,
+    "why": "เป็นลักษณะประจำตัว ไม่ได้ผูกกับตอนนี้"
+   },
+   {
+    "type": "choose",
+    "q": "บอกว่าร้านกาแฟหน้าออฟฟิศปิดทุกวันอาทิตย์",
+    "options": [
+     "It closes on Sundays.",
+     "It's closing on Sundays.",
+     "It close on Sundays."
+    ],
+    "answer": 0,
+    "why": "ตารางประจำ + it ต้องมี -s"
+   },
+   {
+    "type": "build",
+    "q": "ปกติฉันไม่กินข้าวเช้า (ใช้ never)",
+    "words": [
+     "I",
+     "never",
+     "eat",
+     "breakfast"
+    ],
+    "answer": "I never eat breakfast.",
+    "why": "คำบอกความถี่วางก่อนกริยาหลัก"
+   }
+  ]
+ },
+ {
+  "id": "s1-04",
+  "title": "The present continuous",
+  "th": "ซูมเข้าไปกลางเหตุการณ์ที่ยังไม่จบ",
+  "core": "**Present continuous คือการซูมกล้องเข้าไปกลางเหตุการณ์** เราอยู่ข้างในมัน มันเริ่มแล้ว ยังไม่จบ และเรารู้สึกว่ามัน**ชั่วคราว**",
+  "scene": {
+   "where": "Nok โทรหา Tom ตอนเย็นวันพุธ",
+   "lines": [
+    {
+     "who": "Nok",
+     "en": "Hey, are you free? I['m standing] outside your building.",
+     "th": "ว่างไหม ฉันยืนอยู่หน้าตึกเธอแล้ว"
+    },
+    {
+     "who": "Tom",
+     "en": "Sorry, I['m working] late tonight. We['re finishing] a big proposal.",
+     "th": "ขอโทษนะ คืนนี้ทำงานดึก กำลังปิดโปรโพสัลใหญ่"
+    },
+    {
+     "who": "Nok",
+     "en": "You['re always working] late these days.",
+     "th": "ช่วงนี้เธอทำงานดึกตลอดเลยนะ"
+    },
+    {
+     "who": "Tom",
+     "en": "I know. It['s getting] ridiculous. Next week will be better.",
+     "th": "รู้ เริ่มจะเกินไปแล้ว อาทิตย์หน้าน่าจะดีขึ้น"
+    }
+   ]
+  },
+  "picture": {
+   "diagram": {
+    "type": "timeline",
+    "axis": {
+     "left": "อดีต",
+     "right": "อนาคต",
+     "now": "ตอนนี้"
+    },
+    "items": [
+     {
+      "k": "span",
+      "from": -0.25,
+      "to": 0.25,
+      "label": "I'm standing outside",
+      "row": 0,
+      "at": 0
+     },
+     {
+      "k": "span",
+      "from": -0.55,
+      "to": 0.45,
+      "label": "We're finishing a proposal",
+      "tone": "ink",
+      "row": 1,
+      "at": 1
+     },
+     {
+      "k": "repeat",
+      "from": -0.9,
+      "to": 0.9,
+      "n": 9,
+      "label": "I work",
+      "tone": "muted",
+      "row": 2,
+      "at": 2
+     }
+    ]
+   },
+   "steps": [
+    "Nok ยืนอยู่หน้าตึก เส้นหยักคือเหตุการณ์ที่ 'กำลังเคลื่อน' เริ่มก่อนตอนนี้นิดหน่อย และยังไม่จบ",
+    "Tom ไม่ได้พิมพ์งานอยู่ทุกวินาทีก็ได้ แต่เขาอยู่ 'ในช่วง' ของการทำโปรโพสัล ภาพยังเป็นการซูมเข้าไปข้างใน แค่กรอบกว้างขึ้น",
+    "เทียบกับ present simple (เส้นเทา): นั่นคือภาพมองไกลทั้งชีวิต ส่วน continuous คือกรอบเล็กที่มีขอบ มันจะจบ",
+    "เมื่อพูดว่า [always working] ความรู้สึกคือ 'บ่นว่าช่วงนี้มันเยอะเกิน' เพราะเอาภาพชั่วคราวมาครอบเรื่องที่เกิดซ้ำ"
+   ]
+  },
+  "contrast": [
+   {
+    "a": "I [live] in Bangkok.",
+    "af": "**บ้านของฉันอยู่ที่นี่** ถาวร",
+    "b": "I['m living] in Bangkok right now.",
+    "bf": "**ช่วงนี้มาอยู่** เช่น มาทำงานชั่วคราว เดี๋ยวก็ย้าย"
+   },
+   {
+    "a": "He [is] rude.",
+    "af": "**นิสัยเขาหยาบ** ตัวตนของเขา",
+    "b": "He['s being] rude.",
+    "bf": "**ตอนนี้เขาทำตัวหยาบ** ผิดปกติจากที่เป็น",
+    "tip": "การเติม -ing ให้แม้แต่กริยา be คือการบอกว่า 'เฉพาะตอนนี้'"
+   },
+   {
+    "a": "You always [work] late.",
+    "af": "**ข้อเท็จจริงเรียบๆ** ว่าคุณทำงานดึกเป็นปกติ",
+    "b": "You['re always working] late.",
+    "bf": "**น้ำเสียงบ่น/รำคาญ** ว่ามันเยอะเกินไป"
+   }
+  ],
+  "notice": {
+   "examples": [
+    {
+     "en": "Shh, the baby['s sleeping].",
+     "th": "ชู่ ลูกหลับอยู่"
+    },
+    {
+     "en": "I['m reading] a great book about habits.",
+     "th": "ช่วงนี้อ่านหนังสือดีมากเรื่องนิสัย (ไม่ได้อ่านอยู่ในวินาทีนี้ก็ได้)"
+    },
+    {
+     "en": "Prices [are going] up every month.",
+     "th": "ราคาของขึ้นทุกเดือน (แนวโน้มที่กำลังเปลี่ยน)"
+    },
+    {
+     "en": "We['re using] a new system at work.",
+     "th": "ที่ทำงานกำลังใช้ระบบใหม่"
+    },
+    {
+     "en": "Your English [is getting] better.",
+     "th": "ภาษาอังกฤษเธอดีขึ้นเรื่อยๆ"
+    }
+   ],
+   "form": [
+    {
+     "label": "ภาพ: 'กำลังอยู่ใน'",
+     "pattern": "[am / is / are] + verb-[ing]"
+    },
+    {
+     "label": "be = ตอนนี้ / -ing = กำลังเคลื่อน",
+     "pattern": "I['m] work[ing] · she['s] travel[ing] · they['re] wait[ing]"
+    },
+    {
+     "label": "คำที่มักมาด้วย",
+     "pattern": "now · right now · these days · this week · currently"
+    }
+   ],
+   "tip": "แยกเป็นสองชิ้น: be บอกเวลา (am/is/are = ปัจจุบัน) ส่วน -ing บอกมุมมอง (อยู่กลางเหตุการณ์) ถ้าเห็นสองชิ้นนี้ past continuous กับ future continuous ก็แค่เปลี่ยน be"
+  },
+  "traps": [
+   {
+    "wrong": "I working now.",
+    "right": "I['m working] now.",
+    "why": "ขาด am ไม่ได้ เพราะ be คือชิ้นที่บอกเวลา -ing อย่างเดียวไม่รู้ว่าตอนไหน"
+   },
+   {
+    "wrong": "I'm knowing the answer.",
+    "right": "I [know] the answer.",
+    "why": "know เป็นสภาวะในหัว ไม่มีจุดเริ่ม-จบที่เคลื่อนไหว จึงไม่ซูมเป็น -ing (ดูบท Action and state verbs)"
+   },
+   {
+    "wrong": "Every morning I'm drinking coffee.",
+    "right": "Every morning I [drink] coffee.",
+    "why": "every morning คือภาพนิสัยระยะไกล ใช้ present simple"
+   }
+  ],
+  "practice": [
+   {
+    "type": "choose",
+    "q": "เพื่อนโทรมา คุณกำลังขับรถอยู่ ตอบว่าไง",
+    "options": [
+     "I drive. Can I call you back?",
+     "I'm driving. Can I call you back?",
+     "I drove. Can I call you back?"
+    ],
+    "answer": 1,
+    "why": "อยู่กลางเหตุการณ์ตอนนี้ จึงใช้ภาพซูมเข้า"
+   },
+   {
+    "type": "feel",
+    "en": "She's working from home this month.",
+    "options": [
+     "เธอทำงานที่บ้านเป็นปกติถาวร",
+     "เดือนนี้เป็นกรณีพิเศษ ชั่วคราว",
+     "เธอเคยทำงานที่บ้าน"
+    ],
+    "answer": 1,
+    "why": "this month + continuous = กรอบชั่วคราวที่มีขอบ"
+   },
+   {
+    "type": "feel",
+    "en": "He's always borrowing my charger.",
+    "options": [
+     "แค่บอกข้อเท็จจริง",
+     "ชมว่าเขาเป็นคนดี",
+     "บ่นว่ามายืมบ่อยจนรำคาญ"
+    ],
+    "answer": 2,
+    "why": "always + continuous ให้น้ำเสียงรำคาญ"
+   },
+   {
+    "type": "build",
+    "q": "ช่วงนี้ฉันกำลังเรียนภาษาญี่ปุ่น",
+    "words": [
+     "I'm",
+     "learning",
+     "Japanese",
+     "these",
+     "days"
+    ],
+    "answer": "I'm learning Japanese these days.",
+    "why": "these days = ช่วงนี้ ชั่วคราว"
+   },
+   {
+    "type": "choose",
+    "q": "บอกว่าคุณเป็นคนไทย อยู่กรุงเทพฯ มาตลอดชีวิต",
+    "options": [
+     "I live in Bangkok.",
+     "I'm living in Bangkok.",
+     "I'm live in Bangkok."
+    ],
+    "answer": 0,
+    "why": "ถาวร เป็นตัวตน ใช้ present simple"
+   },
+   {
+    "type": "choose",
+    "q": "บอกว่าอากาศกำลังร้อนขึ้นเรื่อยๆ ทุกปี",
+    "options": [
+     "It gets hotter every year.",
+     "It's getting hotter every year.",
+     "It got hotter every year."
+    ],
+    "answer": 1,
+    "why": "การเปลี่ยนแปลงที่กำลังดำเนินอยู่ ใช้ continuous (get + -ing คือแนวโน้ม)"
+   },
+   {
+    "type": "build",
+    "q": "เงียบหน่อย พ่อกำลังคุยโทรศัพท์",
+    "words": [
+     "be",
+     "quiet",
+     "Dad's",
+     "talking",
+     "on",
+     "the",
+     "phone"
+    ],
+    "answer": "Be quiet, Dad's talking on the phone.",
+    "why": "เหตุการณ์ที่เกิดอยู่ตรงหน้า ตอนนี้ จึงใช้ภาพซูมเข้า"
+   }
+  ]
+ },
+ {
+  "id": "s1-02",
+  "title": "The present simple negative",
+  "th": "ปฏิเสธนิสัย: แปะป้าย 'ไม่' ไว้หน้ากริยา",
+  "core": "**ประโยคปฏิเสธคือการแปะป้าย 'ไม่' ไว้หน้ากริยา** แต่ภาษาอังกฤษแปะตรงๆ ไม่ได้ ต้องมีตัวช่วย do/does มาถือป้าย not ให้ และตัวช่วยก็**แย่ง -s ไปถือด้วย**",
+  "scene": {
+   "where": "Mint ชวนเพื่อนร่วมงานชาวต่างชาติไปกินข้าวเที่ยง",
+   "lines": [
+    {
+     "who": "Mint",
+     "en": "Want to try the som tam place?",
+     "th": "ไปลองร้านส้มตำกันไหม"
+    },
+    {
+     "who": "Leo",
+     "en": "Sure, but I [don't eat] spicy food.",
+     "th": "ได้ แต่ผมไม่กินเผ็ดนะ"
+    },
+    {
+     "who": "Mint",
+     "en": "No problem. They [don't use] much chili if you ask.",
+     "th": "ไม่เป็นไร ถ้าบอกเขาไม่ใส่พริกเยอะ"
+    },
+    {
+     "who": "Leo",
+     "en": "And Jay? He [doesn't like] crowds.",
+     "th": "แล้ว Jay ล่ะ เขาไม่ชอบที่คนเยอะ"
+    },
+    {
+     "who": "Mint",
+     "en": "It [doesn't get] busy until 12:30. We're fine.",
+     "th": "ร้านไม่แน่นจนถึงเที่ยงครึ่ง ทันอยู่"
+    }
+   ]
+  },
+  "picture": {
+   "diagram": {
+    "type": "morph",
+    "rows": [
+     {
+      "s": "Jay likes crowds .",
+      "note": "ประโยคบอกนิสัยปกติ"
+     },
+     {
+      "s": "Jay *does like crowds .",
+      "note": "likes แตกออกเป็น does + like"
+     },
+     {
+      "s": "Jay does *not like crowds .",
+      "note": "not เข้าไปนั่งหลัง does"
+     },
+     {
+      "s": "Jay *doesn't like crowds .",
+      "note": "พูดจริงหดเป็น doesn't"
+     }
+    ]
+   },
+   "steps": [
+    "เริ่มจากประโยคบอกนิสัยธรรมดา likes มี -s เพราะ Jay เป็นคนที่สามคนเดียว",
+    "ลองคิดว่า likes ซ่อน does ไว้ข้างใน พอแตกออกมา -s ก็ย้ายไปอยู่กับ does ส่วน like กลับเป็นรูปเปล่า",
+    "ตอนนี้มีที่ให้ not เกาะแล้ว not จะเกาะตัวช่วยเสมอ ไม่เกาะกริยาหลัก",
+    "เวลาพูดจริงแทบทุกคนหดเป็น doesn't ฟังเป็นธรรมชาติกว่า does not ซึ่งจะฟังหนักแน่นหรือเป็นทางการ"
+   ]
+  },
+  "contrast": [
+   {
+    "a": "I [don't drink] coffee.",
+    "af": "**ไม่ใช่คนดื่มกาแฟ** เป็นนิสัย/ตัวตน",
+    "b": "I['m not drinking] coffee.",
+    "bf": "**ตอนนี้ไม่ได้ดื่ม** เช่น ช่วงนี้งดอยู่",
+    "tip": "ปฏิเสธก็ยังใช้ภาพเดิม: มองไกลเป็นนิสัย หรือซูมเข้าเป็นตอนนี้"
+   },
+   {
+    "a": "She [doesn't work] on Fridays.",
+    "af": "**ตารางปกติ** ศุกร์ไม่ทำงาน",
+    "b": "She [isn't] at work today.",
+    "bf": "**สถานะวันนี้** ใช้ be + not ไม่ต้องมี does"
+   },
+   {
+    "a": "It [doesn't matter].",
+    "af": "**ไม่เป็นไร ไม่สำคัญ** ประโยคติดปากที่ใช้บ่อยมาก",
+    "b": "It [does not matter].",
+    "bf": "**เน้นหนักแน่น** เหมือนพูดช้าๆ ทีละคำ"
+   }
+  ],
+  "notice": {
+   "examples": [
+    {
+     "en": "I [don't watch] the news anymore.",
+     "th": "ฉันไม่ดูข่าวแล้ว"
+    },
+    {
+     "en": "My boss [doesn't check] Slack after 6.",
+     "th": "หัวหน้าไม่เช็ก Slack หลังหกโมง"
+    },
+    {
+     "en": "This laptop [doesn't have] a USB port.",
+     "th": "โน้ตบุ๊กเครื่องนี้ไม่มีช่อง USB"
+    },
+    {
+     "en": "We [don't need] a meeting for this.",
+     "th": "เรื่องนี้ไม่ต้องประชุมหรอก"
+    },
+    {
+     "en": "I['m not] a morning person.",
+     "th": "ฉันไม่ใช่คนตื่นเช้า"
+    }
+   ],
+   "form": [
+    {
+     "label": "I / you / we / they",
+     "pattern": "[don't] + verb · I [don't] know"
+    },
+    {
+     "label": "he / she / it",
+     "pattern": "[doesn't] + verb (ไม่มี -s) · she [doesn't] know"
+    },
+    {
+     "label": "กริยา be ไม่ต้องใช้ do",
+     "pattern": "I['m not] · he [isn't] · they [aren't]"
+    }
+   ],
+   "tip": "-s มีได้ที่เดียวในประโยค ถ้า does รับ -s ไปแล้ว กริยาหลักก็ไม่ต้องมีอีก จำเป็นภาพ 'ป้าย -s ย้ายบ้าน' แทนการท่องกฎ"
+  },
+  "traps": [
+   {
+    "wrong": "He doesn't likes it.",
+    "right": "He [doesn't like] it.",
+    "why": "-s ย้ายไปอยู่กับ does แล้ว กริยาหลักจึงเป็นรูปเปล่า"
+   },
+   {
+    "wrong": "I no understand.",
+    "right": "I [don't understand].",
+    "why": "ภาษาไทยแค่ใส่ 'ไม่' หน้ากริยา แต่อังกฤษต้องมีตัวช่วย do มาถือ not"
+   },
+   {
+    "wrong": "She don't care.",
+    "right": "She [doesn't care].",
+    "why": "she ต้องใช้ doesn't ในภาษาพูดบางที่จะได้ยิน she don't แต่ถือว่าไม่ถูกในงานทั่วไป"
+   }
+  ],
+  "practice": [
+   {
+    "type": "choose",
+    "q": "บอกว่าน้องชายไม่เล่นเกมเลย",
+    "options": [
+     "My brother don't play games.",
+     "My brother doesn't plays games.",
+     "My brother doesn't play games."
+    ],
+    "answer": 2,
+    "why": "brother เป็นคนที่สามคนเดียว ใช้ doesn't + กริยารูปเปล่า"
+   },
+   {
+    "type": "feel",
+    "en": "I don't eat meat.",
+    "options": [
+     "เป็นคนไม่กินเนื้อ",
+     "มื้อนี้ไม่ได้สั่งเนื้อ",
+     "เคยไม่กินเนื้อ"
+    ],
+    "answer": 0,
+    "why": "present simple negative บอกนิสัยหรือตัวตน"
+   },
+   {
+    "type": "build",
+    "q": "หัวหน้าไม่ชอบประชุมยาวๆ",
+    "words": [
+     "my",
+     "boss",
+     "doesn't",
+     "like",
+     "long",
+     "meetings"
+    ],
+    "answer": "My boss doesn't like long meetings.",
+    "why": "does รับ -s ไป like จึงไม่มี -s"
+   },
+   {
+    "type": "choose",
+    "q": "บอกว่าตอนนี้คุณไม่หิว",
+    "options": [
+     "I don't hungry.",
+     "I'm not hungry.",
+     "I doesn't hungry."
+    ],
+    "answer": 1,
+    "why": "hungry ใช้กับ be จึงปฏิเสธด้วย not หลัง am"
+   },
+   {
+    "type": "feel",
+    "en": "It doesn't matter.",
+    "options": [
+     "ไม่เป็นไร ไม่ใช่เรื่องใหญ่",
+     "มันไม่ทำงาน",
+     "ฉันไม่รู้"
+    ],
+    "answer": 0,
+    "why": "ประโยคติดปาก แปลว่าไม่สำคัญ ไม่เป็นไร"
+   },
+   {
+    "type": "choose",
+    "q": "บอกว่าร้านนี้ไม่รับบัตรเครดิต",
+    "options": [
+     "They aren't take cards.",
+     "They doesn't take cards.",
+     "They don't take cards."
+    ],
+    "answer": 2,
+    "why": "they ใช้ don't + กริยารูปเปล่า"
+   },
+   {
+    "type": "build",
+    "q": "บอกว่าทีมของเราไม่ทำงานวันเสาร์",
+    "words": [
+     "we",
+     "don't",
+     "work",
+     "on",
+     "Saturdays"
+    ],
+    "answer": "We don't work on Saturdays.",
+    "why": "ตารางประจำ ปฏิเสธด้วย don't"
+   }
+  ]
+ },
+ {
+  "id": "s1-03",
+  "title": "Present simple questions",
+  "th": "ถามเรื่องปกติ: ส่งตัวช่วย do/does ขึ้นไปยืนหน้าสุด",
+  "core": "**คำถามในภาษาอังกฤษเริ่มด้วยสัญญาณว่า 'นี่คือคำถาม'** สำหรับ present simple สัญญาณนั้นคือ **do/does ที่วิ่งขึ้นไปหน้าประโยค** แล้วพา -s ไปด้วย",
+  "scene": {
+   "where": "Fah คุยกับเพื่อนใหม่ที่เพิ่งย้ายมาทีม",
+   "lines": [
+    {
+     "who": "Fah",
+     "en": "Where [do] you [live]?",
+     "th": "เธออยู่แถวไหน"
+    },
+    {
+     "who": "Sam",
+     "en": "In Bang Na. [Do] you [know] it?",
+     "th": "บางนา รู้จักไหม"
+    },
+    {
+     "who": "Fah",
+     "en": "Yeah. How long [does] it [take] you to get here?",
+     "th": "รู้จัก แล้วมาที่นี่ใช้เวลานานไหม"
+    },
+    {
+     "who": "Sam",
+     "en": "About an hour. [Does] the team ever [work] remotely?",
+     "th": "ประมาณชั่วโมงนึง ทีมนี้เคยทำงานจากที่บ้านบ้างไหม"
+    },
+    {
+     "who": "Fah",
+     "en": "Yes, on Fridays.",
+     "th": "ทำ วันศุกร์"
+    }
+   ]
+  },
+  "picture": {
+   "diagram": {
+    "type": "morph",
+    "rows": [
+     {
+      "s": "She works from home .",
+      "note": "ประโยคบอกเล่า"
+     },
+     {
+      "s": "She *does work from home .",
+      "note": "works แตกเป็น does + work"
+     },
+     {
+      "s": "*Does she work from home ?",
+      "note": "does ขึ้นไปยืนหน้าสุด กลายเป็นคำถาม"
+     },
+     {
+      "s": "*Where does she work ?",
+      "note": "อยากรู้ข้อมูล ใส่คำถามไว้หน้า does"
+     }
+    ]
+   },
+   "steps": [
+    "เริ่มจากประโยคบอกเล่าปกติ works มี -s",
+    "เหมือนบทปฏิเสธ คิดว่า works ซ่อน does ไว้ข้างใน แตกออกมาแล้ว -s ไปอยู่กับ does",
+    "does วิ่งขึ้นไปหน้าประโยค คนฟังได้ยินคำแรกก็รู้ทันทีว่า 'นี่คำถามนะ' ตอบได้แค่ yes หรือ no",
+    "ถ้าอยากรู้ข้อมูล ให้วางคำถามอย่าง where / what / how ไว้หน้า does ลำดับที่เหลือเหมือนเดิมทุกอย่าง"
+   ]
+  },
+  "contrast": [
+   {
+    "a": "[Do] you [drink] coffee?",
+    "af": "**ถามนิสัย** เป็นคนดื่มกาแฟไหม",
+    "b": "[Are] you [drinking] coffee?",
+    "bf": "**ถามตอนนี้** กำลังดื่มอยู่หรือเปล่า เช่น แก้วนี้ของเธอไหม"
+   },
+   {
+    "a": "What [do] you [do]?",
+    "af": "**ถามอาชีพ** ทำงานอะไร",
+    "b": "What [are] you [doing]?",
+    "bf": "**ถามตอนนี้** กำลังทำอะไรอยู่",
+    "tip": "What do you do? คือคำถามสุภาพมาตรฐานเวลาเจอคนใหม่"
+   },
+   {
+    "a": "Who [calls] you every night?",
+    "af": "**who เป็นคนทำเอง** ไม่ต้องมี does เพราะคำถามอยู่ที่ตำแหน่งประธานพอดี",
+    "b": "Who [do] you [call] every night?",
+    "bf": "**who เป็นคนถูกโทรหา** ต้องมี do"
+   }
+  ],
+  "notice": {
+   "examples": [
+    {
+     "en": "[Does] this train [stop] at Asok?",
+     "th": "รถไฟขบวนนี้จอดอโศกไหม"
+    },
+    {
+     "en": "How often [do] you [go] to the gym?",
+     "th": "ไปยิมบ่อยแค่ไหน"
+    },
+    {
+     "en": "What time [does] the meeting [start]?",
+     "th": "ประชุมเริ่มกี่โมง"
+    },
+    {
+     "en": "[Do] they [deliver] on weekends?",
+     "th": "เขาส่งของวันเสาร์อาทิตย์ไหม"
+    },
+    {
+     "en": "[Is] she new here?",
+     "th": "เธอเพิ่งมาใหม่เหรอ"
+    }
+   ],
+   "form": [
+    {
+     "label": "yes/no",
+     "pattern": "[Do / Does] + คน + verb ?"
+    },
+    {
+     "label": "ถามข้อมูล",
+     "pattern": "Where / What / How + [do / does] + คน + verb ?"
+    },
+    {
+     "label": "กริยา be สลับเองได้",
+     "pattern": "[Are] you ready? · [Is] it far?"
+    },
+    {
+     "label": "ตอบสั้น",
+     "pattern": "Yes, I [do]. · No, she [doesn't]."
+    }
+   ],
+   "tip": "do/does คือ 'ธงคำถาม' ที่ภาษาไทยไม่มี (ไทยใช้ 'ไหม' ไว้ท้าย) ภาษาอังกฤษบอกตั้งแต่คำแรกว่าเป็นคำถาม"
+  },
+  "traps": [
+   {
+    "wrong": "You like spicy food?",
+    "right": "[Do] you [like] spicy food?",
+    "why": "แปลจากไทยตรงๆ จะขาด do ในการพูดเล่นๆ พอได้ยิน แต่ประโยคเต็มต้องมี do"
+   },
+   {
+    "wrong": "Does he works here?",
+    "right": "[Does] he [work] here?",
+    "why": "-s ไปอยู่กับ does แล้ว work จึงเป็นรูปเปล่า"
+   },
+   {
+    "wrong": "Where you live?",
+    "right": "Where [do] you [live]?",
+    "why": "หลังคำถาม where/what ต้องมี do/does ก่อนคน"
+   }
+  ],
+  "practice": [
+   {
+    "type": "choose",
+    "q": "ถามเพื่อนว่าพี่สาวเขาทำงานที่ไหน",
+    "options": [
+     "Where your sister works?",
+     "Where does your sister work?",
+     "Where does your sister works?"
+    ],
+    "answer": 1,
+    "why": "where + does + คน + กริยารูปเปล่า"
+   },
+   {
+    "type": "feel",
+    "en": "What do you do?",
+    "options": [
+     "ตอนนี้ทำอะไรอยู่",
+     "ทำงานอะไร",
+     "จะทำอะไรต่อ"
+    ],
+    "answer": 1,
+    "why": "present simple ถามสิ่งที่ทำเป็นประจำ คือถามอาชีพ"
+   },
+   {
+    "type": "build",
+    "q": "ร้านนี้เปิดวันอาทิตย์ไหม",
+    "words": [
+     "does",
+     "this",
+     "shop",
+     "open",
+     "on",
+     "Sundays"
+    ],
+    "answer": "Does this shop open on Sundays?",
+    "why": "shop เป็นสิ่งเดียว ใช้ does ขึ้นหน้า"
+   },
+   {
+    "type": "choose",
+    "q": "ถามว่าใครทำอาหารเย็นที่บ้านทุกวัน (who คือคนทำ)",
+    "options": [
+     "Who does cooks dinner?",
+     "Who do cook dinner?",
+     "Who cooks dinner?"
+    ],
+    "answer": 2,
+    "why": "who เป็นประธานเอง ไม่ต้องมี does กริยามี -s ตามปกติ"
+   },
+   {
+    "type": "feel",
+    "en": "Do you take cards?",
+    "q": "ถามที่ร้านค้า หมายถึงอะไร",
+    "options": [
+     "ร้านรับบัตรไหม",
+     "คุณกำลังถือบัตรอยู่ไหม",
+     "คุณสะสมการ์ดไหม"
+    ],
+    "answer": 0,
+    "why": "ถามนโยบายประจำของร้าน"
+   },
+   {
+    "type": "choose",
+    "q": "ถามว่าปกติใช้เวลาเดินทางนานเท่าไร",
+    "options": [
+     "How long it takes?",
+     "How long is it take?",
+     "How long does it take?"
+    ],
+    "answer": 2,
+    "why": "how long + does + it + take"
+   },
+   {
+    "type": "build",
+    "q": "ถามเพื่อนว่าดื่มชาไหม",
+    "words": [
+     "do",
+     "you",
+     "drink",
+     "tea"
+    ],
+    "answer": "Do you drink tea?",
+    "why": "ถามนิสัย ใช้ do ขึ้นหน้า"
+   },
+   {
+    "type": "feel",
+    "en": "Who do you live with?",
+    "options": [
+     "เธออยู่กับใคร",
+     "ใครอยู่กับเธอ (ใครเป็นคนมาอยู่)",
+     "เธอเคยอยู่กับใคร"
+    ],
+    "answer": 0,
+    "why": "มี do แปลว่า who เป็นคนที่ถูกพูดถึง ส่วน you เป็นคนอยู่"
+   }
+  ]
+ },
+ {
+  "id": "s1-05",
+  "title": "Action and state verbs",
+  "th": "กริยาที่ 'เคลื่อน' กับกริยาที่ 'นิ่ง'",
+  "core": "**กริยาบางตัวคือการเคลื่อนไหว มีจุดเริ่มและจุดจบ ซูมเข้าไปกลางได้** บางตัวคือ**สภาวะนิ่งๆ** ในหัว ในใจ หรือการครอบครอง ซูมเข้าไปก็ไม่เจออะไรเคลื่อน จึงไม่ค่อยใช้ -ing",
+  "scene": {
+   "where": "ในครัว Ann กำลังทำแกง Pete เดินเข้ามา",
+   "lines": [
+    {
+     "who": "Pete",
+     "en": "What [are] you [making]? It [smells] amazing.",
+     "th": "ทำอะไรอยู่ หอมมาก"
+    },
+    {
+     "who": "Ann",
+     "en": "Green curry. I['m tasting] it now. Hmm, it [needs] more salt.",
+     "th": "แกงเขียวหวาน กำลังชิมอยู่ อืม ต้องเติมเกลืออีก"
+    },
+    {
+     "who": "Pete",
+     "en": "I [love] green curry. Do you [want] help?",
+     "th": "ชอบแกงเขียวหวานมาก ให้ช่วยไหม"
+    },
+    {
+     "who": "Ann",
+     "en": "I [think] I'm OK. I['m thinking] about dessert, though.",
+     "th": "คิดว่าไม่เป็นไร แต่กำลังคิดเรื่องของหวานอยู่"
+    }
+   ]
+  },
+  "picture": {
+   "diagram": {
+    "type": "timeline",
+    "axis": {
+     "left": "อดีต",
+     "right": "อนาคต",
+     "now": "ตอนนี้"
+    },
+    "items": [
+     {
+      "k": "span",
+      "from": -0.3,
+      "to": 0.2,
+      "label": "I'm tasting it",
+      "row": 0,
+      "at": 0
+     },
+     {
+      "k": "state",
+      "from": -1,
+      "to": 1,
+      "label": "I love green curry",
+      "tone": "ink",
+      "row": 1,
+      "at": 1
+     },
+     {
+      "k": "state",
+      "from": -0.6,
+      "to": 0.6,
+      "label": "It smells amazing",
+      "tone": "ink",
+      "row": 2,
+      "at": 2
+     },
+     {
+      "k": "span",
+      "from": -0.2,
+      "to": 0.3,
+      "label": "I'm thinking about",
+      "tone": "pen",
+      "row": 0,
+      "at": 3
+     }
+    ]
+   },
+   "steps": [
+    "การชิมคือการกระทำ มีจังหวะเริ่ม มีจบ เส้นหยักบอกว่ามันกำลังเคลื่อน จึงใช้ -ing ได้สบาย",
+    "love เป็นความรู้สึกที่ 'อยู่ในใจ' นิ่งๆ ไม่มีจังหวะเคลื่อน เป็นแถบเรียบ จึงพูดว่า I love ไม่ใช่ I'm loving",
+    "smell ในความหมาย 'มีกลิ่น' ก็เป็นสภาวะ เป็นคุณสมบัติของแกง ไม่ใช่การกระทำ",
+    "บางคำมีสองหน้า think ที่แปลว่า 'มีความเห็น' เป็นสภาวะ แต่ think about ที่แปลว่า 'กำลังใช้สมองคิด' เป็นการกระทำ จึงใช้ -ing ได้"
+   ]
+  },
+  "contrast": [
+   {
+    "a": "I [think] it's a good idea.",
+    "af": "**ความเห็นของฉัน** สภาวะในหัว",
+    "b": "I['m thinking] about it.",
+    "bf": "**กำลังชั่งใจอยู่** สมองกำลังทำงาน"
+   },
+   {
+    "a": "We [have] two cars.",
+    "af": "**เป็นเจ้าของ** สภาวะ",
+    "b": "We['re having] dinner.",
+    "bf": "**กำลังกิน** have ในความหมายการกระทำ",
+    "tip": "have แปลว่ามีหรือเป็นเจ้าของ ไม่ใช้ -ing แต่ have lunch / have a shower ใช้ได้"
+   },
+   {
+    "a": "The soup [tastes] great.",
+    "af": "**รสชาติของซุป** คุณสมบัติ",
+    "b": "She['s tasting] the soup.",
+    "bf": "**เธอกำลังชิม** การกระทำของคน"
+   },
+   {
+    "a": "I [love] this song.",
+    "af": "**ชอบเพลงนี้** ปกติ",
+    "b": "I['m loving] this song.",
+    "bf": "**สำนวนพูดเล่นแบบสมัยใหม่** ช่วงนี้ฟังแล้วอินมาก ฟังสบายๆ ไม่เป็นทางการ"
+   }
+  ],
+  "notice": {
+   "examples": [
+    {
+     "en": "I [don't understand] this email.",
+     "th": "ฉันไม่เข้าใจอีเมลนี้"
+    },
+    {
+     "en": "This bag [belongs] to Nina.",
+     "th": "กระเป๋าใบนี้เป็นของนีน่า"
+    },
+    {
+     "en": "She['s seeing] a client at 3.",
+     "th": "เธอนัดเจอลูกค้าตอนบ่ายสาม (see = นัดพบ เป็นการกระทำ)"
+    },
+    {
+     "en": "You [seem] tired today.",
+     "th": "วันนี้ดูเหนื่อยๆ นะ"
+    },
+    {
+     "en": "I [need] a break.",
+     "th": "ต้องการพักแล้ว"
+    }
+   ],
+   "form": [
+    {
+     "label": "ในหัว",
+     "pattern": "[know] · [understand] · [believe] · [remember] · [mean]"
+    },
+    {
+     "label": "ในใจ",
+     "pattern": "[like] · [love] · [hate] · [want] · [prefer] · [need]"
+    },
+    {
+     "label": "ครอบครอง / คุณสมบัติ",
+     "pattern": "[have] · [own] · [belong] · [seem] · [cost] · [contain]"
+    },
+    {
+     "label": "สองหน้า",
+     "pattern": "think · have · see · taste · smell · be"
+    }
+   ],
+   "tip": "ไม่ต้องท่องรายการ ให้ถามตัวเองว่า 'ถ้าถ่ายวิดีโอ จะเห็นอะไรขยับไหม' ถ้าเห็นการกระทำ ใช้ -ing ได้ ถ้าเป็นสิ่งที่อยู่ในหัวหรือในใจ มักไม่ใช้"
+  },
+  "traps": [
+   {
+    "wrong": "I'm wanting a coffee.",
+    "right": "I [want] a coffee.",
+    "why": "want คือความต้องการในใจ เป็นสภาวะ ใช้ present simple แม้หมายถึงตอนนี้"
+   },
+   {
+    "wrong": "Are you understanding me?",
+    "right": "[Do] you [understand] me?",
+    "why": "understand เป็นสภาวะในหัว ถามด้วย do"
+   },
+   {
+    "wrong": "This phone is costing 30,000 baht.",
+    "right": "This phone [costs] 30,000 baht.",
+    "why": "ราคาเป็นคุณสมบัติของของ ไม่ใช่การกระทำ"
+   }
+  ],
+  "practice": [
+   {
+    "type": "choose",
+    "q": "บอกเพื่อนว่าตอนนี้รู้คำตอบแล้ว",
+    "options": [
+     "I'm knowing the answer.",
+     "I know the answer.",
+     "I knowing the answer."
+    ],
+    "answer": 1,
+    "why": "know เป็นสภาวะในหัว แม้เป็นตอนนี้ก็ใช้ present simple"
+   },
+   {
+    "type": "feel",
+    "en": "I'm thinking about changing jobs.",
+    "options": [
+     "กำลังชั่งใจเรื่องเปลี่ยนงานอยู่",
+     "มีความเห็นว่าควรเปลี่ยนงาน",
+     "เปลี่ยนงานไปแล้ว"
+    ],
+    "answer": 0,
+    "why": "think about + -ing คือกระบวนการคิดที่ยังไม่จบ"
+   },
+   {
+    "type": "choose",
+    "q": "บอกว่าตอนนี้กำลังกินข้าวเที่ยงอยู่ โทรกลับทีหลัง",
+    "options": [
+     "I have lunch. I'll call you back.",
+     "I'm have lunch. I'll call you back.",
+     "I'm having lunch. I'll call you back."
+    ],
+    "answer": 2,
+    "why": "have lunch เป็นการกระทำ ซูมเข้าไปเป็น -ing ได้"
+   },
+   {
+    "type": "feel",
+    "en": "This soup tastes a bit salty.",
+    "options": [
+     "มีคนกำลังชิมซุป",
+     "ซุปนี้รสเค็มไปหน่อย",
+     "ซุปกำลังจะเค็ม"
+    ],
+    "answer": 1,
+    "why": "taste ในที่นี้คือคุณสมบัติของซุป เป็นสภาวะ"
+   },
+   {
+    "type": "build",
+    "q": "รถคันนี้เป็นของพ่อฉัน",
+    "words": [
+     "this",
+     "car",
+     "belongs",
+     "to",
+     "my",
+     "dad"
+    ],
+    "answer": "This car belongs to my dad.",
+    "why": "belong คือความเป็นเจ้าของ ไม่ใช้ -ing"
+   },
+   {
+    "type": "choose",
+    "q": "บอกว่าเธอดูเหนื่อยวันนี้",
+    "options": [
+     "You're seeming tired today.",
+     "You seem tired today.",
+     "You are seem tired today."
+    ],
+    "answer": 1,
+    "why": "seem เป็นสภาวะ ไม่ใช้ -ing"
+   },
+   {
+    "type": "build",
+    "q": "ฉันกำลังเจอลูกค้าตอนบ่ายนี้",
+    "words": [
+     "I'm",
+     "seeing",
+     "a",
+     "client",
+     "this",
+     "afternoon"
+    ],
+    "answer": "I'm seeing a client this afternoon.",
+    "why": "see ที่แปลว่านัดพบเป็นการกระทำ จึงใช้ -ing ได้"
+   }
+  ]
+ },
+ {
+  "id": "s1-06",
+  "title": "Present tenses overview",
+  "th": "เลือกเลนส์: มองไกลทั้งชีวิต หรือซูมเข้าช่วงนี้",
+  "core": "**ปัจจุบันมีสองเลนส์** present simple คือ**เลนส์มุมกว้าง** เห็นนิสัย ความจริง ตัวตน ส่วน present continuous คือ**เลนส์ซูม** เห็นเฉพาะสิ่งที่กำลังเกิดและจะจบ เลือกเลนส์ตามสิ่งที่อยากให้คนฟังเห็น",
+  "scene": {
+   "where": "Joy วิดีโอคอลกับแม่ที่ต่างจังหวัด",
+   "lines": [
+    {
+     "who": "Mom",
+     "en": "What [are] you [doing]? It's so noisy.",
+     "th": "ทำอะไรอยู่ ทำไมเสียงดังจัง"
+    },
+    {
+     "who": "Joy",
+     "en": "I['m waiting] for the bus. It [comes] every ten minutes, but it's late.",
+     "th": "รอรถเมล์อยู่ ปกติมาทุกสิบนาที แต่วันนี้สาย"
+    },
+    {
+     "who": "Mom",
+     "en": "Do you still [take] the bus every day?",
+     "th": "ยังนั่งรถเมล์ทุกวันอยู่เหรอ"
+    },
+    {
+     "who": "Joy",
+     "en": "Usually, yes. But this month I['m driving] my friend's car.",
+     "th": "ปกติก็ใช่ แต่เดือนนี้ขับรถของเพื่อนอยู่"
+    },
+    {
+     "who": "Mom",
+     "en": "And work? [Are] you [enjoying] it?",
+     "th": "แล้วงานล่ะ ช่วงนี้สนุกไหม"
+    }
+   ]
+  },
+  "picture": {
+   "diagram": {
+    "type": "timeline",
+    "axis": {
+     "left": "อดีต",
+     "right": "อนาคต",
+     "now": "ตอนนี้"
+    },
+    "items": [
+     {
+      "k": "repeat",
+      "from": -0.9,
+      "to": 0.9,
+      "n": 9,
+      "label": "It comes every 10 min",
+      "tone": "muted",
+      "row": 0,
+      "at": 0
+     },
+     {
+      "k": "span",
+      "from": -0.15,
+      "to": 0.15,
+      "label": "I'm waiting",
+      "row": 1,
+      "at": 1
+     },
+     {
+      "k": "repeat",
+      "from": -0.9,
+      "to": 0.9,
+      "n": 7,
+      "label": "I take the bus",
+      "tone": "ink",
+      "row": 2,
+      "at": 2
+     },
+     {
+      "k": "span",
+      "from": -0.4,
+      "to": 0.4,
+      "label": "I'm driving this month",
+      "row": 1,
+      "at": 3
+     }
+    ]
+   },
+   "steps": [
+    "รถเมล์มาทุกสิบนาที เป็นตารางประจำ มองมุมกว้างจึงใช้ present simple",
+    "Joy กำลังยืนรออยู่ตรงนี้ เส้นหยักสั้นๆ คร่อมคำว่าตอนนี้ คือเลนส์ซูม",
+    "นั่งรถเมล์ทุกวันคือนิสัยของชีวิต เป็นภาพระยะไกลอีกครั้ง",
+    "แต่เดือนนี้เปลี่ยนไปขับรถ เป็นกรอบชั่วคราวที่มีขอบ เลนส์ซูมกว้างขึ้นเป็นช่วงเดือน แต่ยังเป็นภาพ 'ชั่วคราว' เหมือนเดิม"
+   ]
+  },
+  "contrast": [
+   {
+    "a": "I [work] from home.",
+    "af": "**นี่คือรูปแบบงานของฉัน** ถาวร",
+    "b": "I['m working] from home this week.",
+    "bf": "**สัปดาห์นี้เป็นกรณีพิเศษ**"
+   },
+   {
+    "a": "The bus [leaves] at 8.",
+    "af": "**ตารางเวลา** ทุกวัน",
+    "b": "The bus [is leaving].",
+    "bf": "**รถกำลังจะออกตอนนี้** รีบเลย"
+   },
+   {
+    "a": "What [do] you [think]?",
+    "af": "**ขอความเห็น** คิดว่ายังไง",
+    "b": "What [are] you [thinking]?",
+    "bf": "**กำลังคิดอะไรอยู่** ในหัวตอนนี้ หรือน้ำเสียงว่า 'คิดอะไรของเธอ'",
+    "tip": "เลนส์ซูมกับคำว่า think ให้ภาพว่าความคิดกำลังเคลื่อน"
+   }
+  ],
+  "notice": {
+   "examples": [
+    {
+     "en": "He [runs] a small café, but he['s helping] us this week.",
+     "th": "เขาเปิดร้านกาแฟเล็กๆ แต่สัปดาห์นี้มาช่วยพวกเรา"
+    },
+    {
+     "en": "I usually [cook], but tonight we['re ordering] in.",
+     "th": "ปกติทำกับข้าวเอง แต่คืนนี้สั่งมากิน"
+    },
+    {
+     "en": "Thai food [is] getting popular everywhere.",
+     "th": "อาหารไทยกำลังดังไปทั่ว"
+    },
+    {
+     "en": "She [speaks] three languages.",
+     "th": "เธอพูดได้สามภาษา"
+    },
+    {
+     "en": "Look, it['s raining] again.",
+     "th": "ดูสิ ฝนตกอีกแล้ว"
+    }
+   ],
+   "form": [
+    {
+     "label": "มุมกว้าง: นิสัย / ความจริง / ตาราง",
+     "pattern": "I [work] · she [works] · it [leaves]"
+    },
+    {
+     "label": "ซูม: กำลังเกิด / ชั่วคราว / กำลังเปลี่ยน",
+     "pattern": "I['m working] · she['s working]"
+    },
+    {
+     "label": "สัญญาณมุมกว้าง",
+     "pattern": "usually · every day · always · on Mondays"
+    },
+    {
+     "label": "สัญญาณซูม",
+     "pattern": "now · this week · these days · at the moment"
+    }
+   ],
+   "tip": "ถ้าลังเล ถามตัวเองว่า 'อยากให้คนฟังเห็นภาพชีวิตทั้งหมด หรือเห็นแค่กรอบนี้' แค่นั้นก็เลือกได้"
+  },
+  "traps": [
+   {
+    "wrong": "Usually I'm going to work by bus.",
+    "right": "Usually I [go] to work by bus.",
+    "why": "usually คือเลนส์มุมกว้าง ใช้ present simple"
+   },
+   {
+    "wrong": "Look, it rains.",
+    "right": "Look, it['s raining].",
+    "why": "look ชี้ให้ดูสิ่งที่เกิดตรงหน้า ต้องใช้เลนส์ซูม"
+   },
+   {
+    "wrong": "I'm living in Thailand all my life.",
+    "right": "I've [lived] in Thailand all my life.",
+    "why": "เรื่องที่ยาวจากอดีตถึงตอนนี้ใช้ present perfect (บท s1-12) ไม่ใช่ continuous"
+   }
+  ],
+  "practice": [
+   {
+    "type": "choose",
+    "q": "บอกว่าปกติผู้หญิงคนนั้นทำงานที่สีลม แต่สัปดาห์นี้ไปเชียงใหม่",
+    "options": [
+     "She's working in Silom, but she works in Chiang Mai this week.",
+     "She works in Silom, but she works in Chiang Mai this week.",
+     "She works in Silom, but she's working in Chiang Mai this week."
+    ],
+    "answer": 2,
+    "why": "ปกติ = มุมกว้าง ส่วนสัปดาห์นี้ = ซูมชั่วคราว"
+   },
+   {
+    "type": "feel",
+    "en": "I'm staying with my aunt.",
+    "options": [
+     "ช่วงนี้พักกับป้าชั่วคราว",
+     "อยู่บ้านป้าถาวร",
+     "เคยอยู่กับป้า"
+    ],
+    "answer": 0,
+    "why": "continuous ให้ภาพชั่วคราว"
+   },
+   {
+    "type": "choose",
+    "q": "ชี้ให้เพื่อนดูว่าแมวของเพื่อนกำลังกินขนมของคุณ",
+    "options": [
+     "Your cat eats my snack.",
+     "Your cat eat my snack.",
+     "Your cat's eating my snack."
+    ],
+    "answer": 2,
+    "why": "เกิดตรงหน้าตอนนี้ ใช้เลนส์ซูม"
+   },
+   {
+    "type": "feel",
+    "en": "Prices are going up.",
+    "options": [
+     "ราคากำลังขึ้นในช่วงนี้",
+     "ราคาขึ้นเสมอเป็นธรรมชาติ",
+     "ราคาจะขึ้นปีหน้า"
+    ],
+    "answer": 0,
+    "why": "continuous บอกการเปลี่ยนแปลงที่กำลังเกิด"
+   },
+   {
+    "type": "build",
+    "q": "ปกติฉันตื่นหกโมง",
+    "words": [
+     "I",
+     "usually",
+     "get",
+     "up",
+     "at",
+     "six"
+    ],
+    "answer": "I usually get up at six.",
+    "why": "นิสัยประจำ ใช้มุมกว้าง"
+   },
+   {
+    "type": "choose",
+    "q": "บอกว่าพี่ชายพูดภาษาจีนได้",
+    "options": [
+     "My brother is speaking Chinese.",
+     "My brother speaks Chinese.",
+     "My brother speak Chinese."
+    ],
+    "answer": 1,
+    "why": "ความสามารถติดตัว เป็นภาพมุมกว้าง"
+   },
+   {
+    "type": "build",
+    "q": "ช่วงนี้เราใช้แอปใหม่อยู่",
+    "words": [
+     "we're",
+     "using",
+     "a",
+     "new",
+     "app",
+     "these",
+     "days"
+    ],
+    "answer": "We're using a new app these days.",
+    "why": "these days = กรอบชั่วคราว"
+   }
+  ]
+ },
+ {
+  "id": "s1-07",
+  "title": "Imperatives",
+  "th": "ยื่นคำสั่ง คำขอ คำแนะนำ ด้วยกริยาเปล่าๆ",
+  "core": "**Imperative คือการยื่นกริยาให้คนตรงหน้าโดยตรง** ไม่ต้องมี you เพราะทั้งคู่รู้อยู่แล้วว่าพูดกับใคร ความแรงขึ้นกับน้ำเสียงและคำที่เติม จาก**คำสั่งห้วนๆ** ไปจนถึง**คำเชิญอบอุ่น**",
+  "scene": {
+   "where": "เพื่อนมาเยี่ยมคอนโดใหม่ของ Pim เป็นครั้งแรก",
+   "lines": [
+    {
+     "who": "Pim",
+     "en": "Hi, [come] in. [Don't worry] about your shoes.",
+     "th": "หวัดดี เข้ามาเลย ไม่ต้องถอดรองเท้าก็ได้"
+    },
+    {
+     "who": "Kate",
+     "en": "Wow, it's so bright.",
+     "th": "ว้าว สว่างมากเลย"
+    },
+    {
+     "who": "Pim",
+     "en": "[Have] a seat. [Help] yourself to snacks.",
+     "th": "นั่งก่อน หยิบขนมกินได้เลยนะ"
+    },
+    {
+     "who": "Kate",
+     "en": "Thanks. Oh, [let's take] a photo on the balcony.",
+     "th": "ขอบคุณ เออ ไปถ่ายรูปที่ระเบียงกัน"
+    },
+    {
+     "who": "Pim",
+     "en": "Sure, but [be] careful. The floor's wet.",
+     "th": "ได้ แต่ระวังนะ พื้นเปียก"
+    }
+   ]
+  },
+  "picture": {
+   "diagram": {
+    "type": "scale",
+    "left": "ห้วน ตรง",
+    "right": "นุ่ม อบอุ่น",
+    "title": "ความแรงของคำพูดแบบสั่ง",
+    "items": [
+     {
+      "v": 0.08,
+      "label": "Sit down.",
+      "note": "สั่งตรงๆ",
+      "at": 0
+     },
+     {
+      "v": 0.35,
+      "label": "Sit down, please.",
+      "note": "สุภาพขึ้นนิด",
+      "at": 1
+     },
+     {
+      "v": 0.65,
+      "label": "Have a seat.",
+      "note": "เชิญแบบเจ้าบ้าน",
+      "at": 2
+     },
+     {
+      "v": 0.92,
+      "label": "Let's sit down.",
+      "note": "ชวนทำด้วยกัน",
+      "at": 3
+     }
+    ]
+   },
+   "steps": [
+    "กริยาเปล่าๆ ไม่มีคน ไม่มีเวลา คือรูปที่ตรงที่สุด ถ้าน้ำเสียงแข็งจะฟังเหมือนครูสั่งนักเรียน",
+    "เติม please ช่วยได้นิดหน่อย แต่ยังเป็นคำสั่งอยู่ดี",
+    "เปลี่ยนกริยาเป็นแบบ 'มอบของให้' อย่าง have a seat หรือ help yourself ฟังเป็นการเชิญ ไม่ใช่สั่ง",
+    "let's คือการพาตัวเองเข้าไปด้วย จากคำสั่งกลายเป็นคำชวน"
+   ]
+  },
+  "contrast": [
+   {
+    "a": "[Wait] here.",
+    "af": "**สั่ง** ฟังห้วน",
+    "b": "[Just wait] here a sec.",
+    "bf": "**นุ่มลง** just กับ a sec ทำให้ฟังเป็นกันเอง"
+   },
+   {
+    "a": "[Don't touch] that.",
+    "af": "**ห้าม** ตรงๆ",
+    "b": "[Don't worry] about it.",
+    "bf": "**ปลอบใจ** รูปเดียวกันแต่ให้ความรู้สึกใจดี",
+    "tip": "imperative ไม่ได้แปลว่าหยาบเสมอ ขึ้นกับกริยาที่เลือก"
+   },
+   {
+    "a": "[Call] me.",
+    "af": "**สั่งหรือขอ** สั้นๆ",
+    "b": "[Let's call] her.",
+    "bf": "**ชวน** เราไปทำด้วยกัน"
+   }
+  ],
+  "notice": {
+   "examples": [
+    {
+     "en": "[Turn] left at the second light.",
+     "th": "เลี้ยวซ้ายที่ไฟแดงที่สอง"
+    },
+    {
+     "en": "[Don't forget] your charger.",
+     "th": "อย่าลืมที่ชาร์จนะ"
+    },
+    {
+     "en": "[Enjoy] your trip.",
+     "th": "เที่ยวให้สนุกนะ"
+    },
+    {
+     "en": "[Let's grab] lunch after this.",
+     "th": "ประชุมเสร็จไปหาอะไรกินกัน"
+    },
+    {
+     "en": "[Be] honest with me.",
+     "th": "บอกฉันตรงๆ เถอะ"
+    }
+   ],
+   "form": [
+    {
+     "label": "ทำ",
+     "pattern": "[verb] ... · [Close] the door."
+    },
+    {
+     "label": "ห้าม",
+     "pattern": "[Don't] + verb · [Don't be] late."
+    },
+    {
+     "label": "ชวน",
+     "pattern": "[Let's] + verb · [Let's not] + verb"
+    },
+    {
+     "label": "นุ่มลง",
+     "pattern": "please · just · ... , will you?"
+    }
+   ],
+   "tip": "ใช้กริยารูปเปล่าเพราะไม่ต้องบอกเวลา (เป็นสิ่งที่ยังไม่เกิด) และไม่ต้องบอกคน (คนฟังอยู่ตรงหน้า) ภาษาอังกฤษตัดทุกอย่างที่รู้กันอยู่แล้ว"
+  },
+  "traps": [
+   {
+    "wrong": "Don't be worry.",
+    "right": "[Don't worry].",
+    "why": "worry เป็นกริยาอยู่แล้ว ไม่ต้องมี be ใช้ be เฉพาะกับคำคุณศัพท์ เช่น Don't be shy."
+   },
+   {
+    "wrong": "You sit here.",
+    "right": "[Sit] here.",
+    "why": "ใส่ you ข้างหน้าจะฟังเหมือนชี้หน้าสั่ง ปกติไม่ต้องมี"
+   },
+   {
+    "wrong": "Let's to go.",
+    "right": "[Let's go].",
+    "why": "หลัง let's ใช้กริยาเปล่า ไม่มี to"
+   }
+  ],
+  "practice": [
+   {
+    "type": "choose",
+    "q": "เพื่อนกังวลเรื่องงานพรีเซนต์ ปลอบเขา",
+    "options": [
+     "Don't worry.",
+     "Don't be worry.",
+     "No worry you."
+    ],
+    "answer": 0,
+    "why": "don't + กริยาเปล่า"
+   },
+   {
+    "type": "feel",
+    "en": "Help yourself.",
+    "q": "เจ้าของบ้านพูดตอนวางขนมบนโต๊ะ",
+    "options": [
+     "ช่วยตัวเองนะ ฉันไม่ช่วย",
+     "ช่วยฉันหน่อย",
+     "หยิบกินได้ตามสบาย"
+    ],
+    "answer": 2,
+    "why": "help yourself เป็นคำเชิญให้หยิบเองตามสบาย"
+   },
+   {
+    "type": "choose",
+    "q": "ชวนเพื่อนกลับบ้านกันได้แล้ว",
+    "options": [
+     "Let's going home.",
+     "Let's go home.",
+     "Let's to go home."
+    ],
+    "answer": 1,
+    "why": "let's + กริยาเปล่า"
+   },
+   {
+    "type": "feel",
+    "en": "Have a seat.",
+    "options": [
+     "ออกคำสั่งแข็งๆ",
+     "เชิญนั่งแบบสุภาพ",
+     "ถามว่ามีที่นั่งไหม"
+    ],
+    "answer": 1,
+    "why": "have a seat ฟังเหมือนมอบที่นั่งให้ จึงนุ่มกว่า sit down"
+   },
+   {
+    "type": "build",
+    "q": "อย่าลืมโทรหาแม่นะ",
+    "words": [
+     "don't",
+     "forget",
+     "to",
+     "call",
+     "Mom"
+    ],
+    "answer": "Don't forget to call Mom.",
+    "why": "ห้ามด้วย don't + กริยาเปล่า"
+   },
+   {
+    "type": "choose",
+    "q": "บอกเพื่อนที่เขินว่าไม่ต้องอาย",
+    "options": [
+     "Don't shy.",
+     "Not be shy.",
+     "Don't be shy."
+    ],
+    "answer": 2,
+    "why": "shy เป็นคำคุณศัพท์ ต้องมี be"
+   },
+   {
+    "type": "build",
+    "q": "ระวังนะ พื้นลื่น",
+    "words": [
+     "be",
+     "careful",
+     "the",
+     "floor",
+     "is",
+     "slippery"
+    ],
+    "answer": "Be careful, the floor is slippery.",
+    "why": "careful เป็นคำคุณศัพท์ จึงขึ้นต้นด้วย be"
+   }
+  ]
+ },
+ {
+  "id": "s1-08",
+  "title": "The past simple",
+  "th": "เหตุการณ์ที่จบแล้ว อยู่ห่างจากตอนนี้",
+  "core": "**Past simple คือภาพเหตุการณ์ที่จบแล้ว ตัดขาดจากตอนนี้** เรามองย้อนไปเห็นเป็น**จุดหรือก้อนที่ปิดแล้ว** มีช่องว่างคั่นกับปัจจุบัน และมักมีเวลาเฉพาะเจาะจงกำกับ",
+  "scene": {
+   "where": "เช้าวันจันทร์ เพื่อนร่วมงานคุยกันที่แพนทรี",
+   "lines": [
+    {
+     "who": "Nan",
+     "en": "How was your weekend?",
+     "th": "สุดสัปดาห์เป็นไงบ้าง"
+    },
+    {
+     "who": "Mark",
+     "en": "Great. We [drove] to Khao Yai on Saturday.",
+     "th": "ดีมาก เสาร์ขับรถไปเขาใหญ่"
+    },
+    {
+     "who": "Nan",
+     "en": "Nice. Did you stay over?",
+     "th": "ดีจัง ค้างไหม"
+    },
+    {
+     "who": "Mark",
+     "en": "Yeah, we [found] a small resort and [stayed] one night.",
+     "th": "ค้าง เจอรีสอร์ตเล็กๆ เลยพักคืนนึง"
+    },
+    {
+     "who": "Nan",
+     "en": "I [stayed] home and [slept] all day.",
+     "th": "ฉันอยู่บ้าน นอนทั้งวัน"
+    }
+   ]
+  },
+  "picture": {
+   "diagram": {
+    "type": "timeline",
+    "axis": {
+     "left": "อดีต",
+     "right": "อนาคต",
+     "now": "ตอนนี้"
+    },
+    "items": [
+     {
+      "k": "ref",
+      "t": -0.55,
+      "label": "on Saturday",
+      "at": 0
+     },
+     {
+      "k": "point",
+      "t": -0.6,
+      "label": "We drove",
+      "row": 0,
+      "at": 1
+     },
+     {
+      "k": "point",
+      "t": -0.5,
+      "label": "found a resort",
+      "row": 1,
+      "at": 2
+     },
+     {
+      "k": "span",
+      "from": -0.5,
+      "to": -0.35,
+      "label": "stayed one night",
+      "tone": "ink",
+      "row": 2,
+      "at": 2
+     },
+     {
+      "k": "state",
+      "from": -0.1,
+      "to": 0.2,
+      "label": "back at work",
+      "tone": "muted",
+      "note": "ช่วงนี้ แยกจากอดีต",
+      "row": 0,
+      "at": 3
+     }
+    ]
+   },
+   "steps": [
+    "มีเวลากำกับชัด: on Saturday เป็นจุดในอดีตที่ทั้งคู่รู้",
+    "ขับรถไปเขาใหญ่ เป็นจุดที่เกิดแล้วจบ ไม่ได้ต่อมาถึงตอนนี้",
+    "เหตุการณ์เรียงตามลำดับ เจอรีสอร์ต แล้วพักคืนนึง ช่วงพักก็จบแล้วเหมือนกัน ถึงจะเป็นช่วงก็ยังเป็นก้อนปิด",
+    "มีช่องว่างคั่นระหว่างก้อนเหล่านี้กับตอนนี้ นี่คือหัวใจของ past simple: จบแล้ว อยู่ตรงนั้น ไม่ใช่ตรงนี้"
+   ]
+  },
+  "contrast": [
+   {
+    "a": "I [lost] my wallet.",
+    "af": "**เล่าเหตุการณ์ในอดีต** อาจหาเจอแล้วก็ได้",
+    "b": "I['ve lost] my wallet.",
+    "bf": "**ตอนนี้ยังหาไม่เจอ** ผลยังอยู่ (ดูบท present perfect)"
+   },
+   {
+    "a": "She [lived] in London.",
+    "af": "**เคยอยู่ ตอนนี้ไม่อยู่แล้ว** ตัดขาด",
+    "b": "She [lives] in London.",
+    "bf": "**ยังอยู่ตอนนี้**",
+    "tip": "การใช้อดีตบอกเป็นนัยว่าเรื่องนั้นจบไปแล้ว"
+   },
+   {
+    "a": "We [met] in 2018.",
+    "af": "**จุดเดียว** เจอกันครั้งแรก",
+    "b": "We [dated] for two years.",
+    "bf": "**ช่วงที่ปิดแล้ว** สองปีนั้นจบไปแล้ว"
+   }
+  ],
+  "notice": {
+   "examples": [
+    {
+     "en": "I [finished] the report last night.",
+     "th": "เมื่อคืนทำรายงานเสร็จ"
+    },
+    {
+     "en": "We [moved] here in 2021.",
+     "th": "เราย้ายมาที่นี่ปี 2021"
+    },
+    {
+     "en": "He [quit] his job and [opened] a café.",
+     "th": "เขาลาออกแล้วเปิดร้านกาแฟ"
+    },
+    {
+     "en": "The meeting [was] too long.",
+     "th": "ประชุมยาวเกินไป"
+    },
+    {
+     "en": "I [saw] your post this morning.",
+     "th": "เห็นโพสต์ของเธอเมื่อเช้า"
+    }
+   ],
+   "form": [
+    {
+     "label": "ปกติ",
+     "pattern": "work → work[ed] · stay → stay[ed] · stop → stop[ped]"
+    },
+    {
+     "label": "ไม่ปกติ (ใช้บ่อยมาก)",
+     "pattern": "go → [went] · see → [saw] · get → [got] · buy → [bought]"
+    },
+    {
+     "label": "กริยา be",
+     "pattern": "I / he / she / it [was] · you / we / they [were]"
+    },
+    {
+     "label": "คำบอกเวลาที่จบแล้ว",
+     "pattern": "yesterday · last week · in 2020 · two days ago"
+    }
+   ],
+   "tip": "-ed คือป้าย 'ห่างออกไป' ภาษาไทยใช้คำว่า เมื่อวาน หรือ แล้ว ช่วย แต่ภาษาอังกฤษใส่ระยะห่างไว้ที่กริยาเลย กริยาไม่ปกติต้องฟังบ่อยๆ จนติดหู ไม่ต้องนั่งท่องตาราง"
+  },
+  "traps": [
+   {
+    "wrong": "Yesterday I go to the mall.",
+    "right": "Yesterday I [went] to the mall.",
+    "why": "ไทยมีคำว่าเมื่อวานแล้วก็พอ แต่อังกฤษต้องเปลี่ยนกริยาด้วย"
+   },
+   {
+    "wrong": "I have seen him yesterday.",
+    "right": "I [saw] him yesterday.",
+    "why": "มีเวลาจบแล้วที่ชัดเจน (yesterday) ต้องใช้ past simple"
+   },
+   {
+    "wrong": "She buyed a new phone.",
+    "right": "She [bought] a new phone.",
+    "why": "buy เป็นกริยาไม่ปกติ"
+   }
+  ],
+  "practice": [
+   {
+    "type": "choose",
+    "q": "เล่าว่าเมื่อวานซื้อรองเท้าใหม่",
+    "options": [
+     "I bought new shoes yesterday.",
+     "I buy new shoes yesterday.",
+     "I have bought new shoes yesterday."
+    ],
+    "answer": 0,
+    "why": "yesterday = จุดที่จบแล้ว ใช้ past simple"
+   },
+   {
+    "type": "feel",
+    "en": "I worked at a bank.",
+    "options": [
+     "ตอนนี้ทำงานธนาคาร",
+     "กำลังจะไปทำงานธนาคาร",
+     "เคยทำงานธนาคาร ตอนนี้ไม่ได้ทำแล้ว"
+    ],
+    "answer": 2,
+    "why": "past simple ให้ภาพว่าเรื่องนั้นจบไปแล้ว"
+   },
+   {
+    "type": "build",
+    "q": "เราเจอกันที่งานแต่งงานของเพื่อน",
+    "words": [
+     "we",
+     "met",
+     "at",
+     "a",
+     "friend's",
+     "wedding"
+    ],
+    "answer": "We met at a friend's wedding.",
+    "why": "เหตุการณ์จุดเดียวในอดีต"
+   },
+   {
+    "type": "choose",
+    "q": "เล่าว่าเมื่อวานอากาศร้อนมาก",
+    "options": [
+     "It was really hot yesterday.",
+     "It is really hot yesterday.",
+     "It were really hot yesterday."
+    ],
+    "answer": 0,
+    "why": "it ใช้ was"
+   },
+   {
+    "type": "feel",
+    "en": "She lived in Japan for five years.",
+    "options": [
+     "ยังอยู่ญี่ปุ่นมาห้าปีแล้ว",
+     "เคยอยู่ญี่ปุ่นห้าปี ตอนนี้ไม่ได้อยู่แล้ว",
+     "จะไปอยู่ญี่ปุ่นห้าปี"
+    ],
+    "answer": 1,
+    "why": "ช่วงห้าปีนั้นเป็นก้อนปิดในอดีต"
+   },
+   {
+    "type": "choose",
+    "q": "เล่าว่าตื่นสาย แล้วพลาดรถไฟ",
+    "options": [
+     "I woke up late and missed the train.",
+     "I wake up late and miss the train.",
+     "I woke up late and miss the train."
+    ],
+    "answer": 0,
+    "why": "เล่าเหตุการณ์ต่อเนื่องในอดีต ทุกกริยาเป็นอดีต"
+   },
+   {
+    "type": "build",
+    "q": "เขาส่งอีเมลมาเมื่อสองชั่วโมงก่อน",
+    "words": [
+     "he",
+     "sent",
+     "the",
+     "email",
+     "two",
+     "hours",
+     "ago"
+    ],
+    "answer": "He sent the email two hours ago.",
+    "why": "ago ชี้จุดในอดีต send เป็นกริยาไม่ปกติ"
+   }
+  ]
+ },
+ {
+  "id": "s1-09",
+  "title": "The past simple negative",
+  "th": "ปฏิเสธเรื่องที่ผ่านมา: did ถืออดีตไว้แทน",
+  "core": "**ปฏิเสธอดีตใช้ didn't ตัวเดียวสำหรับทุกคน** did จะ**รับความเป็นอดีตไปถือไว้** กริยาหลักจึงกลับเป็นรูปเปล่า เหมือนป้าย -s ที่ย้ายไปอยู่กับ does",
+  "scene": {
+   "where": "Bee ถามเพื่อนร่วมทีมหลังประชุมออนไลน์",
+   "lines": [
+    {
+     "who": "Bee",
+     "en": "You were quiet in the call.",
+     "th": "เมื่อกี้ในคอลเงียบจังเลย"
+    },
+    {
+     "who": "Ton",
+     "en": "Sorry, my mic [didn't work] at first.",
+     "th": "ขอโทษ ตอนแรกไมค์ใช้ไม่ได้"
+    },
+    {
+     "who": "Bee",
+     "en": "Did you hear the budget part?",
+     "th": "ได้ยินส่วนงบประมาณไหม"
+    },
+    {
+     "who": "Ton",
+     "en": "Not really. I [didn't catch] the numbers.",
+     "th": "ไม่ค่อย ไม่ทันจับตัวเลข"
+    },
+    {
+     "who": "Bee",
+     "en": "Don't worry. It [wasn't] final anyway.",
+     "th": "ไม่ต้องห่วง ยังไม่ใช่ตัวเลขสุดท้ายอยู่แล้ว"
+    }
+   ]
+  },
+  "picture": {
+   "diagram": {
+    "type": "morph",
+    "rows": [
+     {
+      "s": "My mic worked .",
+      "note": "บอกเล่าอดีต"
+     },
+     {
+      "s": "My mic *did work .",
+      "note": "worked แตกเป็น did + work"
+     },
+     {
+      "s": "My mic did *not work .",
+      "note": "not เกาะหลัง did"
+     },
+     {
+      "s": "My mic *didn't work .",
+      "note": "หดเป็น didn't เวลาพูด"
+     }
+    ]
+   },
+   "steps": [
+    "เริ่มจาก worked ที่มี -ed บอกว่าเป็นอดีต",
+    "คิดว่า worked ซ่อน did ไว้ข้างใน แตกออกมาแล้ว ความเป็นอดีตไปอยู่ที่ did ส่วน work กลับเป็นรูปเปล่า",
+    "not เกาะตัวช่วยเหมือนเดิม คราวนี้ตัวช่วยคือ did",
+    "didn't ใช้ได้กับทุกคน ไม่ต้องคิดเรื่อง -s ง่ายกว่าปัจจุบันอีก"
+   ]
+  },
+  "contrast": [
+   {
+    "a": "I [didn't see] the message.",
+    "af": "**ตอนนั้นไม่เห็น** ก้อนในอดีต",
+    "b": "I [haven't seen] the message.",
+    "bf": "**ถึงตอนนี้ยังไม่เห็น** อาจเห็นทีหลัง"
+   },
+   {
+    "a": "He [didn't come].",
+    "af": "**เขาไม่มา** ข้อเท็จจริงเรียบๆ",
+    "b": "He [did not come].",
+    "bf": "**เน้นหนัก** เหมือนยืนยันชัดๆ หรือในงานเขียน"
+   },
+   {
+    "a": "It [wasn't] easy.",
+    "af": "**ไม่ง่าย** กริยา be ใช้ wasn't ไม่ต้องมี did",
+    "b": "It [didn't look] easy.",
+    "bf": "**ดูไม่ง่าย** กริยาอื่นต้องใช้ didn't",
+    "tip": "be ไม่ต้องใช้ตัวช่วย เพราะมันเป็นตัวช่วยในตัวเองอยู่แล้ว"
+   }
+  ],
+  "notice": {
+   "examples": [
+    {
+     "en": "I [didn't sleep] well last night.",
+     "th": "เมื่อคืนนอนไม่ค่อยหลับ"
+    },
+    {
+     "en": "She [didn't reply] to my email.",
+     "th": "เธอไม่ตอบอีเมลฉัน"
+    },
+    {
+     "en": "We [didn't have] time for lunch.",
+     "th": "ไม่มีเวลากินข้าวเที่ยงเลย"
+    },
+    {
+     "en": "The hotel [wasn't] as nice as the photos.",
+     "th": "โรงแรมไม่สวยเท่าในรูป"
+    },
+    {
+     "en": "They [weren't] home when I called.",
+     "th": "ตอนที่โทรไปพวกเขาไม่อยู่บ้าน"
+    }
+   ],
+   "form": [
+    {
+     "label": "ทุกคน",
+     "pattern": "[didn't] + verb เปล่า"
+    },
+    {
+     "label": "be เอกพจน์",
+     "pattern": "I / he / she / it [wasn't]"
+    },
+    {
+     "label": "be พหูพจน์ / you",
+     "pattern": "you / we / they [weren't]"
+    }
+   ],
+   "tip": "จำภาพเดียว: ความเป็นอดีตมีได้ที่เดียว ถ้า did ถือไว้แล้ว กริยาหลักก็ปล่อยเป็นรูปเปล่า"
+  },
+  "traps": [
+   {
+    "wrong": "I didn't went there.",
+    "right": "I [didn't go] there.",
+    "why": "did ถืออดีตไปแล้ว go จึงเป็นรูปเปล่า"
+   },
+   {
+    "wrong": "I not finished it.",
+    "right": "I [didn't finish] it.",
+    "why": "ภาษาไทยใส่ 'ไม่' ได้เลย แต่อังกฤษต้องมี did มาถือ not"
+   },
+   {
+    "wrong": "She didn't happy.",
+    "right": "She [wasn't] happy.",
+    "why": "happy เป็นคำคุณศัพท์ ใช้กับ be จึงเป็น wasn't"
+   }
+  ],
+  "practice": [
+   {
+    "type": "choose",
+    "q": "บอกว่าเมื่อวานไม่ได้ไปทำงาน",
+    "options": [
+     "I didn't went to work yesterday.",
+     "I don't go to work yesterday.",
+     "I didn't go to work yesterday."
+    ],
+    "answer": 2,
+    "why": "didn't + กริยาเปล่า"
+   },
+   {
+    "type": "feel",
+    "en": "I didn't get your message.",
+    "options": [
+     "ไม่เคยได้รับข้อความจากเธอเลยตลอดชีวิต",
+     "ตอนนั้นไม่ได้รับข้อความ",
+     "จะไม่รับข้อความ"
+    ],
+    "answer": 1,
+    "why": "เป็นก้อนในอดีต พูดถึงข้อความครั้งนั้น"
+   },
+   {
+    "type": "choose",
+    "q": "บอกว่าหนังเมื่อคืนไม่สนุก",
+    "options": [
+     "The movie didn't fun.",
+     "The movie wasn't fun.",
+     "The movie weren't fun."
+    ],
+    "answer": 1,
+    "why": "fun ใช้กับ be และ movie เป็นเอกพจน์"
+   },
+   {
+    "type": "build",
+    "q": "เขาไม่ได้ล็อกประตู",
+    "words": [
+     "he",
+     "didn't",
+     "lock",
+     "the",
+     "door"
+    ],
+    "answer": "He didn't lock the door.",
+    "why": "didn't + lock รูปเปล่า"
+   },
+   {
+    "type": "feel",
+    "en": "We weren't ready.",
+    "options": [
+     "ตอนนี้ยังไม่พร้อม",
+     "จะไม่พร้อม",
+     "ตอนนั้นยังไม่พร้อม"
+    ],
+    "answer": 2,
+    "why": "weren't คือ be ในอดีต"
+   },
+   {
+    "type": "choose",
+    "q": "บอกว่าพวกเขาไม่ได้จ่ายเงิน",
+    "options": [
+     "They didn't pay.",
+     "They didn't paid.",
+     "They not paid."
+    ],
+    "answer": 0,
+    "why": "did ถืออดีตไว้ pay เป็นรูปเปล่า"
+   },
+   {
+    "type": "build",
+    "q": "ฉันไม่ได้นอนเมื่อคืน",
+    "words": [
+     "I",
+     "didn't",
+     "sleep",
+     "last",
+     "night"
+    ],
+    "answer": "I didn't sleep last night.",
+    "why": "last night ชี้อดีต ปฏิเสธด้วย didn't"
+   }
+  ]
+ },
+ {
+  "id": "s1-10",
+  "title": "Past simple questions",
+  "th": "ถามเรื่องที่ผ่านมา: did ขึ้นหน้า พาอดีตไปด้วย",
+  "core": "**ถามเรื่องอดีตใช้ภาพเดียวกับ do/does** แค่เปลี่ยนเป็น **did ที่วิ่งขึ้นไปหน้าประโยค** แล้วถือความเป็นอดีตไว้ กริยาหลักกลับเป็นรูปเปล่า",
+  "scene": {
+   "where": "Aom ถามน้องในทีมที่เพิ่งกลับจากเที่ยวญี่ปุ่น",
+   "lines": [
+    {
+     "who": "Aom",
+     "en": "Welcome back. When [did] you [land]?",
+     "th": "ยินดีต้อนรับกลับ เครื่องลงตอนไหน"
+    },
+    {
+     "who": "Ken",
+     "en": "Last night, around eleven.",
+     "th": "เมื่อคืน ประมาณห้าทุ่ม"
+    },
+    {
+     "who": "Aom",
+     "en": "[Did] you [go] to Osaka in the end?",
+     "th": "สุดท้ายได้ไปโอซาก้าไหม"
+    },
+    {
+     "who": "Ken",
+     "en": "Yes, we did. We ate so much.",
+     "th": "ไป กินเยอะมาก"
+    },
+    {
+     "who": "Aom",
+     "en": "What [did] you [like] most?",
+     "th": "ชอบอะไรที่สุด"
+    }
+   ]
+  },
+  "picture": {
+   "diagram": {
+    "type": "morph",
+    "rows": [
+     {
+      "s": "You went to Osaka .",
+      "note": "บอกเล่าอดีต"
+     },
+     {
+      "s": "You *did go to Osaka .",
+      "note": "went แตกเป็น did + go"
+     },
+     {
+      "s": "*Did you go to Osaka ?",
+      "note": "did ขึ้นหน้า กลายเป็นคำถาม"
+     },
+     {
+      "s": "*When did you go to Osaka ?",
+      "note": "ถามข้อมูล วางคำถามไว้หน้า did"
+     }
+    ]
+   },
+   "steps": [
+    "went เป็นอดีตของ go แบบไม่ปกติ",
+    "คิดว่า went = did + go พอแตกออกมา อดีตอยู่ที่ did ส่วน go กลับเป็นรูปเปล่า",
+    "did วิ่งขึ้นไปหน้าประโยค ส่งสัญญาณตั้งแต่คำแรกว่า 'นี่คำถามเรื่องอดีตนะ'",
+    "อยากรู้ว่าเมื่อไร ใส่ when ไว้หน้า did ส่วนที่เหลือเรียงเหมือนเดิม"
+   ]
+  },
+  "contrast": [
+   {
+    "a": "[Did] you [eat]?",
+    "af": "**ถามเรื่องมื้อที่ผ่านมา** กินหรือยังมื้อนั้น",
+    "b": "[Have] you [eaten]?",
+    "bf": "**ถามสถานะตอนนี้** ท้องว่างอยู่ไหม",
+    "tip": "ทั้งสองแบบใช้ได้ คนอเมริกันใช้ Did you eat? บ่อยในชีวิตประจำวัน"
+   },
+   {
+    "a": "Who [called] you?",
+    "af": "**who คือคนโทรมา** ไม่ต้องมี did",
+    "b": "Who [did] you [call]?",
+    "bf": "**who คือคนที่ถูกโทรหา** ต้องมี did"
+   },
+   {
+    "a": "[Were] you at home?",
+    "af": "**ถามสถานที่/สภาพ** ใช้ be สลับขึ้นหน้าเอง",
+    "b": "[Did] you [stay] at home?",
+    "bf": "**ถามการกระทำ** ใช้ did"
+   }
+  ],
+  "notice": {
+   "examples": [
+    {
+     "en": "[Did] you [get] my message?",
+     "th": "ได้รับข้อความฉันไหม"
+    },
+    {
+     "en": "Where [did] you [park]?",
+     "th": "จอดรถไว้ไหน"
+    },
+    {
+     "en": "How [did] the interview [go]?",
+     "th": "สัมภาษณ์งานเป็นไงบ้าง"
+    },
+    {
+     "en": "[Was] the traffic bad?",
+     "th": "รถติดไหม"
+    },
+    {
+     "en": "Why [did] they [cancel] the event?",
+     "th": "ทำไมเขายกเลิกงาน"
+    }
+   ],
+   "form": [
+    {
+     "label": "yes/no",
+     "pattern": "[Did] + คน + verb เปล่า ?"
+    },
+    {
+     "label": "ถามข้อมูล",
+     "pattern": "What / Where / When + [did] + คน + verb ?"
+    },
+    {
+     "label": "กริยา be",
+     "pattern": "[Was] it ...? · [Were] you ...?"
+    },
+    {
+     "label": "ตอบสั้น",
+     "pattern": "Yes, I [did]. · No, we [didn't]."
+    }
+   ],
+   "tip": "did ทำงานเหมือน do/does ทุกอย่าง แต่สะดวกกว่าเพราะใช้ได้กับทุกคน"
+  },
+  "traps": [
+   {
+    "wrong": "Did you went home?",
+    "right": "[Did] you [go] home?",
+    "why": "อดีตอยู่ที่ did แล้ว go เป็นรูปเปล่า"
+   },
+   {
+    "wrong": "Where you went?",
+    "right": "Where [did] you [go]?",
+    "why": "หลังคำถามต้องมี did ก่อนคน"
+   },
+   {
+    "wrong": "Did she busy?",
+    "right": "[Was] she busy?",
+    "why": "busy ใช้กับ be ถามด้วย was"
+   }
+  ],
+  "practice": [
+   {
+    "type": "choose",
+    "q": "ถามเพื่อนว่าเมื่อวานไปไหนมา",
+    "options": [
+     "Where did you went yesterday?",
+     "Where you went yesterday?",
+     "Where did you go yesterday?"
+    ],
+    "answer": 2,
+    "why": "where + did + คน + กริยาเปล่า"
+   },
+   {
+    "type": "feel",
+    "en": "How did it go?",
+    "options": [
+     "ถามว่าผลเป็นยังไงบ้าง เช่น สัมภาษณ์ ประชุม",
+     "ถามว่าไปยังไง (การเดินทาง)",
+     "ถามว่าของหายไปไหน"
+    ],
+    "answer": 0,
+    "why": "How did it go? เป็นสำนวนถามผลของเหตุการณ์ที่เพิ่งผ่านไป"
+   },
+   {
+    "type": "build",
+    "q": "ถามเพื่อนว่าดูหนังเรื่องนั้นหรือยัง (ถามเรื่องที่ผ่านมา)",
+    "words": [
+     "did",
+     "you",
+     "watch",
+     "that",
+     "movie"
+    ],
+    "answer": "Did you watch that movie?",
+    "why": "did ขึ้นหน้า watch รูปเปล่า"
+   },
+   {
+    "type": "choose",
+    "q": "ถามว่าใครกินเค้กของฉัน (who คือคนกิน)",
+    "options": [
+     "Who did eat my cake?",
+     "Who ate my cake?",
+     "Who did ate my cake?"
+    ],
+    "answer": 1,
+    "why": "who เป็นคนทำเอง ใช้กริยาอดีตตรงๆ ไม่ต้องมี did"
+   },
+   {
+    "type": "feel",
+    "en": "Who did you meet?",
+    "options": [
+     "เธอไปเจอใครมา",
+     "ใครมาเจอเธอ",
+     "เธอจะเจอใคร"
+    ],
+    "answer": 0,
+    "why": "มี did แปลว่า who เป็นคนที่ถูกพบ"
+   },
+   {
+    "type": "choose",
+    "q": "ถามเพื่อนว่าเมื่อวานเหนื่อยไหม",
+    "options": [
+     "Did you tired yesterday?",
+     "Was you tired yesterday?",
+     "Were you tired yesterday?"
+    ],
+    "answer": 2,
+    "why": "tired ใช้กับ be และ you ใช้ were"
+   },
+   {
+    "type": "build",
+    "q": "ทำไมเขาลาออก",
+    "words": [
+     "why",
+     "did",
+     "he",
+     "quit"
+    ],
+    "answer": "Why did he quit?",
+    "why": "why + did + he + quit (quit รูปเปล่าเหมือนรูปอดีต)"
+   }
+  ]
+ },
+ {
+  "id": "s1-11",
+  "title": "The past continuous",
+  "th": "ฉากที่กำลังดำเนินอยู่ ตอนที่อีกเรื่องแทรกเข้ามา",
+  "core": "**Past continuous คือการวางฉากในอดีต** ย้อนเวลาไปยืนกลางเหตุการณ์ที่ยังไม่จบ แล้วมักมี**เหตุการณ์สั้นๆ ตัดเข้ามา**กลางฉาก",
+  "scene": {
+   "where": "Ning เล่าให้เพื่อนฟังเรื่องเมื่อคืน",
+   "lines": [
+    {
+     "who": "Ning",
+     "en": "You won't believe this. I [was cooking] dinner last night...",
+     "th": "ไม่เชื่อแน่ เมื่อคืนฉันทำกับข้าวอยู่..."
+    },
+    {
+     "who": "Ning",
+     "en": "...and the power went out.",
+     "th": "...แล้วไฟก็ดับ"
+    },
+    {
+     "who": "Max",
+     "en": "Oh no. What [were] you [making]?",
+     "th": "ตายแล้ว ทำอะไรอยู่"
+    },
+    {
+     "who": "Ning",
+     "en": "Pad kra pao. My roommate [was showering], so she screamed.",
+     "th": "ผัดกะเพรา รูมเมตอาบน้ำอยู่ด้วย เลยกรี๊ดเลย"
+    },
+    {
+     "who": "Max",
+     "en": "Ha, I [was sleeping]. I didn't notice anything.",
+     "th": "ฮ่าๆ ฉันหลับอยู่ ไม่รู้เรื่องเลย"
+    }
+   ]
+  },
+  "picture": {
+   "diagram": {
+    "type": "timeline",
+    "axis": {
+     "left": "อดีต",
+     "right": "อนาคต",
+     "now": "ตอนนี้"
+    },
+    "items": [
+     {
+      "k": "span",
+      "from": -0.8,
+      "to": -0.35,
+      "label": "was cooking",
+      "row": 0,
+      "at": 0
+     },
+     {
+      "k": "point",
+      "t": -0.55,
+      "label": "the power went out",
+      "tone": "ink",
+      "row": 1,
+      "at": 1
+     },
+     {
+      "k": "span",
+      "from": -0.7,
+      "to": -0.45,
+      "label": "was showering",
+      "tone": "pen",
+      "row": 2,
+      "at": 2
+     },
+     {
+      "k": "ref",
+      "t": -0.55,
+      "label": "ตอนไฟดับ",
+      "at": 3
+     }
+    ]
+   },
+   "steps": [
+    "ทำกับข้าวคือฉากหลัง เป็นเส้นหยักในอดีต เราพาคนฟังไปยืนอยู่กลางฉากนั้น",
+    "ไฟดับเป็นจุดสั้นๆ ตัดเข้ามากลางฉาก ใช้ past simple เพราะเกิดแล้วจบทันที",
+    "รูมเมตก็อยู่กลางฉากของตัวเองพร้อมกัน สองเส้นหยักขนานกันได้",
+    "ถ้ากดหยุดภาพตรงจังหวะไฟดับ ทุกคนกำลังทำอะไรสักอย่างอยู่ นั่นคือสิ่งที่ past continuous เล่า"
+   ]
+  },
+  "contrast": [
+   {
+    "a": "When he arrived, we [were eating].",
+    "af": "**เขามาตอนกินอยู่** เรากินก่อนแล้ว เขามาแทรก",
+    "b": "When he arrived, we [ate].",
+    "bf": "**เขามาก่อน แล้วเราค่อยกิน** เป็นลำดับเหตุการณ์",
+    "tip": "continuous = ฉากที่เปิดอยู่แล้ว / simple = เหตุการณ์ถัดไป"
+   },
+   {
+    "a": "I [read] a book last night.",
+    "af": "**อ่านจบ** เป็นก้อน",
+    "b": "I [was reading] a book last night.",
+    "bf": "**อยู่ระหว่างอ่าน** ไม่บอกว่าจบหรือเปล่า"
+   },
+   {
+    "a": "It [rained] all day.",
+    "af": "**สรุปทั้งวัน** มองเป็นก้อน",
+    "b": "It [was raining] when I woke up.",
+    "bf": "**ภาพบรรยากาศ** ตอนตื่นมาฝนตกอยู่"
+   }
+  ],
+  "notice": {
+   "examples": [
+    {
+     "en": "I [was driving] when you called.",
+     "th": "ตอนเธอโทรมา ฉันขับรถอยู่"
+    },
+    {
+     "en": "What [were] you [doing] at 10 last night?",
+     "th": "เมื่อคืนสี่ทุ่มทำอะไรอยู่"
+    },
+    {
+     "en": "She [was typing] while he [was talking].",
+     "th": "เธอพิมพ์ไปตอนที่เขาพูด"
+    },
+    {
+     "en": "The sun [was setting] and the beach [was getting] quiet.",
+     "th": "พระอาทิตย์กำลังตก ชายหาดเริ่มเงียบ"
+    },
+    {
+     "en": "We [weren't paying] attention.",
+     "th": "ตอนนั้นเราไม่ได้ตั้งใจฟัง"
+    }
+   ],
+   "form": [
+    {
+     "label": "be อดีต + -ing",
+     "pattern": "I / he / she [was] + verb-[ing]"
+    },
+    {
+     "label": "พหูพจน์ / you",
+     "pattern": "you / we / they [were] + verb-[ing]"
+    },
+    {
+     "label": "ฉาก + เหตุแทรก",
+     "pattern": "I [was walking] when it [started] to rain."
+    },
+    {
+     "label": "สองฉากพร้อมกัน",
+     "pattern": "... [while] ... [was] ...-ing"
+    }
+   ],
+   "tip": "ชิ้นส่วนเหมือน present continuous ทุกอย่าง แค่เปลี่ยน am/is/are เป็น was/were เพื่อย้ายกล้องไปอยู่ในอดีต"
+  },
+  "traps": [
+   {
+    "wrong": "When you called, I cooked.",
+    "right": "When you called, I [was cooking].",
+    "why": "ถ้าการทำอาหารเริ่มก่อนโทรศัพท์ ต้องใช้ continuous ไม่งั้นจะฟังเหมือนโทรเสร็จแล้วค่อยเริ่มทำ"
+   },
+   {
+    "wrong": "I was knowing her at school.",
+    "right": "I [knew] her at school.",
+    "why": "know เป็นสภาวะ ไม่ใช้ -ing แม้ในอดีต"
+   },
+   {
+    "wrong": "Every summer we were going to Hua Hin.",
+    "right": "Every summer we [went] to Hua Hin.",
+    "why": "นิสัยในอดีตไม่ใช่ฉาก ใช้ past simple หรือ used to (บท s1-16)"
+   }
+  ],
+  "practice": [
+   {
+    "type": "choose",
+    "q": "เล่าว่ากำลังเดินกลับบ้าน แล้วฝนตก",
+    "options": [
+     "I walked home when it was starting to rain.",
+     "I was walking home when it started to rain.",
+     "I was walking home when it was start to rain."
+    ],
+    "answer": 1,
+    "why": "เดินคือฉาก ฝนตกคือเหตุแทรก"
+   },
+   {
+    "type": "feel",
+    "en": "When I got there, they were leaving.",
+    "options": [
+     "ไปถึงแล้วเขาค่อยออกไป หลังจากนั้นนาน",
+     "ไปถึงตอนเขากำลังจะออกไปพอดี",
+     "เขาออกไปนานแล้ว"
+    ],
+    "answer": 1,
+    "why": "were leaving = อยู่ระหว่างกำลังออก ไปถึงจังหวะนั้นพอดี"
+   },
+   {
+    "type": "build",
+    "q": "ถามเพื่อนว่าเมื่อคืนสามทุ่มทำอะไรอยู่",
+    "words": [
+     "what",
+     "were",
+     "you",
+     "doing",
+     "at",
+     "nine",
+     "last",
+     "night"
+    ],
+    "answer": "What were you doing at nine last night?",
+    "why": "ถามถึงกลางฉาก ณ เวลาหนึ่ง"
+   },
+   {
+    "type": "feel",
+    "en": "I was reading your report on the train.",
+    "options": [
+     "อ่านจบแล้วบนรถไฟ",
+     "จะอ่านบนรถไฟ",
+     "อ่านอยู่ระหว่างนั่งรถไฟ อาจยังไม่จบ"
+    ],
+    "answer": 2,
+    "why": "continuous ไม่บอกว่าจบ"
+   },
+   {
+    "type": "choose",
+    "q": "เล่าว่าตอนแม่กลับมา ลูกๆ กำลังเล่นเกมกันอยู่",
+    "options": [
+     "When Mom came home, the kids were playing games.",
+     "When Mom was coming home, the kids played games.",
+     "When Mom came home, the kids play games."
+    ],
+    "answer": 0,
+    "why": "แม่กลับมา = จุด / เล่นเกม = ฉากที่เปิดอยู่"
+   },
+   {
+    "type": "choose",
+    "q": "เล่าว่าเขาฟังเพลงไปด้วยระหว่างที่ทำงาน",
+    "options": [
+     "He was listen to music while he working.",
+     "He listens to music while he worked.",
+     "He listened to music while he was working."
+    ],
+    "answer": 2,
+    "why": "while + was working เป็นฉากยาว"
+   },
+   {
+    "type": "build",
+    "q": "บอกเพื่อนว่าตัวเองกำลังอาบน้ำตอนที่เพื่อนโทรมา",
+    "words": [
+     "I",
+     "was",
+     "taking",
+     "a",
+     "shower",
+     "when",
+     "you",
+     "called"
+    ],
+    "answer": "I was taking a shower when you called.",
+    "why": "ฉาก + เหตุแทรก"
+   }
+  ]
+ },
+ {
+  "id": "s1-12",
+  "title": "The present perfect simple",
+  "th": "เรื่องในอดีตที่ยังโยงมาถึงตอนนี้",
+  "core": "**Present perfect ยืนอยู่ที่ 'ตอนนี้' แล้วมองย้อนกลับไป** สิ่งที่สนใจไม่ใช่ว่าเกิดเมื่อไร แต่คือ**ผลหรือประสบการณ์ที่ยังติดตัวมาถึงตอนนี้**",
+  "scene": {
+   "where": "Gift ยืนหน้าออฟฟิศ หากุญแจไม่เจอ",
+   "lines": [
+    {
+     "who": "Gift",
+     "en": "Ugh, I['ve lost] my keys.",
+     "th": "แย่แล้ว กุญแจหาย"
+    },
+    {
+     "who": "Paul",
+     "en": "Again? [Have] you [checked] your bag?",
+     "th": "อีกแล้วเหรอ เช็กกระเป๋าหรือยัง"
+    },
+    {
+     "who": "Gift",
+     "en": "Twice. This [has happened] three times this month.",
+     "th": "สองรอบแล้ว เดือนนี้เป็นแบบนี้สามครั้งแล้ว"
+    },
+    {
+     "who": "Paul",
+     "en": "You should get one of those tracker tags. I['ve used] one for years.",
+     "th": "ซื้อพวงกุญแจติดตามสิ ฉันใช้มาหลายปีแล้ว"
+    },
+    {
+     "who": "Gift",
+     "en": "I['ve never tried] one. Is it good?",
+     "th": "ไม่เคยลองเลย ดีไหม"
+    }
+   ]
+  },
+  "picture": {
+   "diagram": {
+    "type": "timeline",
+    "axis": {
+     "left": "อดีต",
+     "right": "อนาคต",
+     "now": "ตอนนี้"
+    },
+    "items": [
+     {
+      "k": "point",
+      "t": -0.35,
+      "label": "lost my keys",
+      "note": "ไม่สนว่าตอนไหน",
+      "row": 0,
+      "at": 0
+     },
+     {
+      "k": "arrow",
+      "from": -0.35,
+      "to": 0,
+      "label": "still lost now",
+      "tone": "ink",
+      "row": 0,
+      "at": 1
+     },
+     {
+      "k": "repeat",
+      "from": -0.4,
+      "to": -0.05,
+      "n": 3,
+      "label": "three times this month",
+      "row": 1,
+      "at": 2
+     },
+     {
+      "k": "arrow",
+      "from": -0.85,
+      "to": 0,
+      "label": "used one for years",
+      "tone": "ink",
+      "row": 2,
+      "at": 3
+     }
+    ]
+   },
+   "steps": [
+    "กุญแจหายเมื่อไหร่ก็ไม่รู้ ไม่สำคัญ จุดนี้ลอยอยู่ในอดีตไม่มีเวลากำกับ",
+    "ที่สำคัญคือลูกศรที่ลากมาถึงตอนนี้: ตอนนี้ยังไม่มีกุญแจ นี่คือเหตุผลที่ใช้ present perfect",
+    "สามครั้งในเดือนนี้ เดือนยังไม่จบ กรอบเวลายังเปิดอยู่ถึงตอนนี้ จึงนับรวมได้",
+    "ใช้มาหลายปี เริ่มในอดีตแล้วยังใช้อยู่ ลูกศรยาวลากมาถึงปัจจุบัน"
+   ]
+  },
+  "contrast": [
+   {
+    "a": "I [lost] my keys yesterday.",
+    "af": "**เล่าเหตุการณ์เมื่อวาน** อาจเจอแล้ว",
+    "b": "I['ve lost] my keys.",
+    "bf": "**ตอนนี้ยังไม่มีกุญแจ** ผลยังอยู่",
+    "tip": "ถ้ามีเวลาจบแล้ว (yesterday, last week) ต้องใช้ past simple เสมอ"
+   },
+   {
+    "a": "Did you see the new Marvel movie?",
+    "af": "**ถามเหตุการณ์** ตอนที่หนังเข้า",
+    "b": "[Have] you [seen] the new Marvel movie?",
+    "bf": "**ถามประสบการณ์** ถึงตอนนี้ได้ดูหรือยัง"
+   },
+   {
+    "a": "He [worked] here for two years.",
+    "af": "**เคยทำ จบแล้ว** ไม่อยู่แล้ว",
+    "b": "He['s worked] here for two years.",
+    "bf": "**ทำมาสองปีและยังทำอยู่**"
+   },
+   {
+    "a": "I [went] to Japan in 2019.",
+    "af": "**ทริปครั้งนั้น**",
+    "b": "I['ve been] to Japan.",
+    "bf": "**ประสบการณ์ในชีวิต** เคยไปมาแล้ว"
+   }
+  ],
+  "notice": {
+   "examples": [
+    {
+     "en": "I['ve just sent] you the file.",
+     "th": "เพิ่งส่งไฟล์ให้เมื่อกี้"
+    },
+    {
+     "en": "She [hasn't replied] yet.",
+     "th": "เธอยังไม่ตอบเลย"
+    },
+    {
+     "en": "[Have] you ever [tried] durian?",
+     "th": "เคยลองทุเรียนไหม"
+    },
+    {
+     "en": "We['ve known] each other since college.",
+     "th": "เรารู้จักกันตั้งแต่สมัยมหาลัย"
+    },
+    {
+     "en": "Prices [have gone] up a lot.",
+     "th": "ราคาของขึ้นไปเยอะมาก"
+    }
+   ],
+   "form": [
+    {
+     "label": "have / has + past participle",
+     "pattern": "I [have] work[ed] · she [has] [gone]"
+    },
+    {
+     "label": "ปฏิเสธ / คำถาม",
+     "pattern": "I [haven't] seen · [Have] you seen ...?"
+    },
+    {
+     "label": "ช่วงที่ยังเปิด",
+     "pattern": "since 2020 · for 3 years · this month · today"
+    },
+    {
+     "label": "คำช่วยที่ใช้บ่อย",
+     "pattern": "just · already · yet · ever · never"
+    }
+   ],
+   "tip": "have แปลว่า 'มีอยู่ในมือตอนนี้' ภาพจึงตรงตัว: I have lost my keys = ตอนนี้ฉันมี 'การทำกุญแจหาย' ติดตัวอยู่ have เป็นปัจจุบัน ภาพทั้งก้อนจึงยึดอยู่กับตอนนี้"
+  },
+  "traps": [
+   {
+    "wrong": "I have finished it yesterday.",
+    "right": "I [finished] it yesterday.",
+    "why": "yesterday ตัดขาดจากตอนนี้ ใช้กับ present perfect ไม่ได้"
+   },
+   {
+    "wrong": "I live here since 2020.",
+    "right": "I['ve lived] here since 2020.",
+    "why": "since ลากเส้นจากอดีตมาถึงตอนนี้ ต้องใช้ present perfect"
+   },
+   {
+    "wrong": "Did you ever go to Korea?",
+    "right": "[Have] you ever [been] to Korea?",
+    "why": "ถามประสบการณ์ทั้งชีวิตจนถึงตอนนี้ ใช้ have been ฟังเป็นธรรมชาติกว่า"
+   }
+  ],
+  "practice": [
+   {
+    "type": "choose",
+    "q": "บอกว่าทำรายงานเสร็จแล้ว ส่งได้เลย",
+    "options": [
+     "I've finished the report, so you can have it.",
+     "I finished the report, so you can have it.",
+     "I finish the report, so you can have it."
+    ],
+    "answer": 0,
+    "why": "ผลอยู่ตอนนี้ (รายงานพร้อม) ใช้ present perfect"
+   },
+   {
+    "type": "feel",
+    "en": "She's gone to Phuket.",
+    "options": [
+     "เธอเคยไปภูเก็ตแล้วกลับมาแล้ว",
+     "ตอนนี้เธออยู่ภูเก็ต ยังไม่กลับ",
+     "เธอจะไปภูเก็ต"
+    ],
+    "answer": 1,
+    "why": "has gone = ไปแล้วและยังอยู่ที่นั่น ส่วน has been = ไปแล้วกลับมา"
+   },
+   {
+    "type": "build",
+    "q": "ฉันรู้จักเขามาสิบปีแล้ว",
+    "words": [
+     "I've",
+     "known",
+     "him",
+     "for",
+     "ten",
+     "years"
+    ],
+    "answer": "I've known him for ten years.",
+    "why": "ช่วงจากอดีตถึงตอนนี้ ใช้ present perfect + for"
+   },
+   {
+    "type": "choose",
+    "q": "บอกว่าเมื่อสัปดาห์ก่อนไปดูคอนเสิร์ต",
+    "options": [
+     "I went to a concert last week.",
+     "I've been to a concert last week.",
+     "I've gone to a concert last week."
+    ],
+    "answer": 0,
+    "why": "last week ปิดแล้ว ใช้ past simple"
+   },
+   {
+    "type": "feel",
+    "en": "Have you eaten?",
+    "options": [
+     "ถามว่าเมื่อวานกินอะไร",
+     "ชวนไปกินพรุ่งนี้",
+     "ถามว่าตอนนี้ท้องอิ่มหรือยัง"
+    ],
+    "answer": 2,
+    "why": "present perfect ถามสถานะที่ส่งผลมาถึงตอนนี้"
+   },
+   {
+    "type": "choose",
+    "q": "บอกว่ายังไม่ได้เช็กอีเมลเลย",
+    "options": [
+     "I didn't check my email yet.",
+     "I haven't checked my email yet.",
+     "I don't check my email yet."
+    ],
+    "answer": 1,
+    "why": "yet = จนถึงตอนนี้ ใช้คู่กับ present perfect"
+   },
+   {
+    "type": "feel",
+    "en": "He's worked here since 2018.",
+    "options": [
+     "เคยทำปี 2018 แล้วลาออก",
+     "ทำงานที่นี่ตั้งแต่ 2018 และยังทำอยู่",
+     "จะเริ่มทำงาน"
+    ],
+    "answer": 1,
+    "why": "since ลากเส้นมาถึงตอนนี้"
+   },
+   {
+    "type": "build",
+    "q": "ถามเพื่อนว่าเคยไปเกาหลีไหม",
+    "words": [
+     "have",
+     "you",
+     "ever",
+     "been",
+     "to",
+     "Korea"
+    ],
+    "answer": "Have you ever been to Korea?",
+    "why": "ถามประสบการณ์ ใช้ have + ever + been"
+   }
+  ]
+ },
+ {
+  "id": "s1-13",
+  "title": "The present perfect continuous",
+  "th": "ทำมาต่อเนื่องจนถึงตอนนี้ ยังเห็นร่องรอยอยู่",
+  "core": "**Present perfect continuous คือเส้นหยักที่ลากจากอดีตมาถึงตอนนี้** เน้น**ระยะเวลาและความต่อเนื่อง**ของการกระทำ มากกว่าผลงานที่เสร็จ และมักมีร่องรอยให้เห็นตอนนี้",
+  "scene": {
+   "where": "Ice เดินเข้าห้องประชุม เพื่อนเห็นหน้าแดงหอบ",
+   "lines": [
+    {
+     "who": "Dao",
+     "en": "Are you OK? You look exhausted.",
+     "th": "เป็นอะไรไหม ดูเหนื่อยมาก"
+    },
+    {
+     "who": "Ice",
+     "en": "I['ve been running] around all morning.",
+     "th": "วิ่งวุ่นมาทั้งเช้าเลย"
+    },
+    {
+     "who": "Dao",
+     "en": "The client again?",
+     "th": "ลูกค้าอีกแล้วเหรอ"
+    },
+    {
+     "who": "Ice",
+     "en": "Yeah. They['ve been changing] the brief since Monday.",
+     "th": "ใช่ เปลี่ยนบรีฟมาตั้งแต่วันจันทร์"
+    },
+    {
+     "who": "Dao",
+     "en": "How long [have] you [been working] on it?",
+     "th": "ทำโปรเจกต์นี้มานานแค่ไหนแล้ว"
+    },
+    {
+     "who": "Ice",
+     "en": "Three weeks. And I've only finished two slides.",
+     "th": "สามอาทิตย์ แต่ทำเสร็จแค่สองสไลด์"
+    }
+   ]
+  },
+  "picture": {
+   "diagram": {
+    "type": "timeline",
+    "axis": {
+     "left": "อดีต",
+     "right": "อนาคต",
+     "now": "ตอนนี้"
+    },
+    "items": [
+     {
+      "k": "span",
+      "from": -0.45,
+      "to": 0,
+      "label": "have been running",
+      "row": 0,
+      "at": 0
+     },
+     {
+      "k": "point",
+      "t": 0,
+      "label": "look exhausted",
+      "note": "ร่องรอยตอนนี้",
+      "tone": "ink",
+      "row": 1,
+      "at": 1
+     },
+     {
+      "k": "span",
+      "from": -0.8,
+      "to": 0.1,
+      "label": "have been working on it",
+      "row": 2,
+      "at": 2
+     },
+     {
+      "k": "point",
+      "t": -0.1,
+      "label": "finished two slides",
+      "note": "ผลงานที่นับได้",
+      "tone": "ink",
+      "row": 1,
+      "at": 3
+     }
+    ]
+   },
+   "steps": [
+    "เส้นหยักเริ่มเมื่อเช้าแล้วลากมาจนชนตอนนี้ การกระทำต่อเนื่องเพิ่งหยุด หรือยังไม่หยุด",
+    "สิ่งที่เห็นตอนนี้คือร่องรอย หน้าแดง เหนื่อยหอบ continuous บอกว่า 'นี่คือที่มาของสภาพนี้'",
+    "ทำโปรเจกต์มาสามอาทิตย์ และยังทำต่อ เน้นว่ามันยาวนานแค่ไหน",
+    "ถ้าจะบอกผลงานที่นับได้ เช่น สองสไลด์ ใช้ present perfect simple เพราะเป็นสิ่งที่เสร็จแล้ว"
+   ]
+  },
+  "contrast": [
+   {
+    "a": "I['ve painted] the room.",
+    "af": "**ห้องทาเสร็จแล้ว** ดูผลงาน",
+    "b": "I['ve been painting] the room.",
+    "bf": "**ทาสีมา** อาจยังไม่เสร็จ มือยังเปื้อนสี",
+    "tip": "simple = ผล / continuous = กิจกรรมและร่องรอย"
+   },
+   {
+    "a": "She['s written] three emails.",
+    "af": "**นับได้ สามฉบับเสร็จ**",
+    "b": "She['s been writing] emails all morning.",
+    "bf": "**ทั้งเช้าหมดไปกับการเขียน** ไม่ได้นับ"
+   },
+   {
+    "a": "I['ve lived] here for years.",
+    "af": "**ถาวร** บ้านของฉัน",
+    "b": "I['ve been living] here for a few months.",
+    "bf": "**ชั่วคราว** เพิ่งมาอยู่ไม่นาน อาจย้ายอีก"
+   }
+  ],
+  "notice": {
+   "examples": [
+    {
+     "en": "It['s been raining] since last night.",
+     "th": "ฝนตกมาตั้งแต่เมื่อคืน"
+    },
+    {
+     "en": "I['ve been trying] to call you all day.",
+     "th": "พยายามโทรหาเธอทั้งวันเลย"
+    },
+    {
+     "en": "How long [have] you [been learning] English?",
+     "th": "เรียนภาษาอังกฤษมานานแค่ไหนแล้ว"
+    },
+    {
+     "en": "Your eyes are red. [Have] you [been crying]?",
+     "th": "ตาแดงเลย ร้องไห้มาเหรอ"
+    },
+    {
+     "en": "We['ve been waiting] for 40 minutes.",
+     "th": "รอมาสี่สิบนาทีแล้ว"
+    }
+   ],
+   "form": [
+    {
+     "label": "have / has + been + -ing",
+     "pattern": "I['ve] [been] work[ing] · she['s] [been] wait[ing]"
+    },
+    {
+     "label": "ถามระยะเวลา",
+     "pattern": "How long [have] you [been] ...-ing?"
+    },
+    {
+     "label": "คำที่มาด้วย",
+     "pattern": "for · since · all day · lately · recently"
+    }
+   ],
+   "tip": "ต่อชิ้นส่วนเข้าด้วยกัน: have (ยึดกับตอนนี้) + been (ลากจากอดีต) + -ing (กำลังเคลื่อน) ได้ภาพเส้นหยักที่ลากมาถึงตอนนี้พอดี"
+  },
+  "traps": [
+   {
+    "wrong": "I'm waiting here for an hour.",
+    "right": "I['ve been waiting] here for an hour.",
+    "why": "for an hour ลากจากอดีตถึงตอนนี้ ต้องมี have been"
+   },
+   {
+    "wrong": "I've been knowing her for years.",
+    "right": "I['ve known] her for years.",
+    "why": "know เป็นสภาวะ ใช้ present perfect simple"
+   },
+   {
+    "wrong": "I've been drinking three coffees today.",
+    "right": "I['ve had] three coffees today.",
+    "why": "บอกจำนวนที่นับได้ ใช้ simple ไม่ใช่ continuous"
+   }
+  ],
+  "practice": [
+   {
+    "type": "choose",
+    "q": "เพื่อนมาสาย บอกว่ารอมาครึ่งชั่วโมงแล้ว",
+    "options": [
+     "I'm waiting for half an hour.",
+     "I waited for half an hour.",
+     "I've been waiting for half an hour."
+    ],
+    "answer": 2,
+    "why": "รอมาถึงตอนนี้และยังรออยู่"
+   },
+   {
+    "type": "feel",
+    "en": "I've been cleaning the kitchen.",
+    "options": [
+     "เพิ่งทำความสะอาดมา อาจยังไม่เสร็จ เหนื่อยอยู่",
+     "ครัวสะอาดเสร็จเรียบร้อย",
+     "จะทำความสะอาดครัว"
+    ],
+    "answer": 0,
+    "why": "continuous เน้นกิจกรรมและร่องรอย ไม่ยืนยันว่าเสร็จ"
+   },
+   {
+    "type": "choose",
+    "q": "บอกว่าวันนี้ส่งอีเมลไปห้าฉบับแล้ว",
+    "options": [
+     "I've been sending five emails today.",
+     "I'm sending five emails today.",
+     "I've sent five emails today."
+    ],
+    "answer": 2,
+    "why": "จำนวนที่นับได้ ใช้ simple"
+   },
+   {
+    "type": "feel",
+    "en": "She's been crying.",
+    "options": [
+     "เห็นร่องรอยว่าเธอเพิ่งร้องไห้มา",
+     "เธอกำลังจะร้องไห้",
+     "เธอร้องไห้เมื่อปีที่แล้ว"
+    ],
+    "answer": 0,
+    "why": "ร่องรอยตอนนี้ เช่น ตาแดง"
+   },
+   {
+    "type": "build",
+    "q": "ถามเพื่อนว่าเรียนภาษาญี่ปุ่นมานานแค่ไหนแล้ว",
+    "words": [
+     "how",
+     "long",
+     "have",
+     "you",
+     "been",
+     "learning",
+     "Japanese"
+    ],
+    "answer": "How long have you been learning Japanese?",
+    "why": "ถามระยะเวลาที่ต่อเนื่องมาถึงตอนนี้"
+   },
+   {
+    "type": "choose",
+    "q": "บอกว่าฝนตกมาตั้งแต่เช้า",
+    "options": [
+     "It rains since this morning.",
+     "It's been raining since this morning.",
+     "It's raining since this morning."
+    ],
+    "answer": 1,
+    "why": "since ลากเส้นมาถึงตอนนี้ + การกระทำต่อเนื่อง"
+   },
+   {
+    "type": "build",
+    "q": "ช่วงนี้ฉันนอนไม่ค่อยหลับ",
+    "words": [
+     "I",
+     "haven't",
+     "been",
+     "sleeping",
+     "well",
+     "lately"
+    ],
+    "answer": "I haven't been sleeping well lately.",
+    "why": "lately = ช่วงนี้จนถึงตอนนี้ ต่อเนื่อง"
+   }
+  ]
+ },
+ {
+  "id": "s1-14",
+  "title": "The past perfect simple",
+  "th": "อดีตของอดีต: เกิดก่อนจุดที่เรากำลังเล่า",
+  "core": "**Past perfect คือการยืนอยู่ที่จุดหนึ่งในอดีต แล้วมองย้อนกลับไปอีก** มันคือ present perfect ที่ถูก**ย้ายจุดยืนจาก 'ตอนนี้' ไปไว้ในอดีต** ใช้เมื่ออยากบอกชัดๆ ว่าอะไรเกิดก่อน",
+  "scene": {
+   "where": "Kwan เล่าเรื่องไปดูหนังเมื่อวานให้เพื่อนฟัง",
+   "lines": [
+    {
+     "who": "Kwan",
+     "en": "We got to the cinema at 7:15, but the movie [had] already [started].",
+     "th": "ไปถึงโรงหนังทุ่มสิบห้า แต่หนังเริ่มไปแล้ว"
+    },
+    {
+     "who": "Lin",
+     "en": "Oh no. Did you miss much?",
+     "th": "แย่จัง พลาดเยอะไหม"
+    },
+    {
+     "who": "Kwan",
+     "en": "Not much. But Jay was annoyed. He [had bought] the tickets weeks ago.",
+     "th": "ไม่เยอะ แต่ Jay หงุดหงิด เขาซื้อตั๋วไว้หลายอาทิตย์แล้ว"
+    },
+    {
+     "who": "Lin",
+     "en": "Was it good, at least?",
+     "th": "อย่างน้อยหนังสนุกไหม"
+    },
+    {
+     "who": "Kwan",
+     "en": "Amazing. I [had never seen] anything like it.",
+     "th": "สุดยอด ไม่เคยดูอะไรแบบนี้มาก่อนเลย"
+    }
+   ]
+  },
+  "picture": {
+   "diagram": {
+    "type": "timeline",
+    "axis": {
+     "left": "อดีต",
+     "right": "อนาคต",
+     "now": "ตอนนี้"
+    },
+    "items": [
+     {
+      "k": "ref",
+      "t": -0.35,
+      "label": "got there at 7:15",
+      "at": 0
+     },
+     {
+      "k": "point",
+      "t": -0.5,
+      "label": "had started",
+      "row": 0,
+      "at": 1
+     },
+     {
+      "k": "point",
+      "t": -0.85,
+      "label": "had bought tickets",
+      "tone": "ink",
+      "row": 1,
+      "at": 2
+     },
+     {
+      "k": "arrow",
+      "from": -0.95,
+      "to": -0.35,
+      "label": "had never seen",
+      "tone": "muted",
+      "row": 2,
+      "at": 3
+     }
+    ]
+   },
+   "steps": [
+    "จุดยืนของเรื่องคือตอนไปถึงโรงหนัง เส้นประสีน้ำเงินคือ 'ตอนนี้ของเรื่องเล่า'",
+    "หนังเริ่มก่อนจุดยืนนั้น เราจึงมองย้อนไปอีกชั้น ใช้ had + past participle",
+    "ซื้อตั๋วยิ่งเก่ากว่า ก็ยังเป็น had bought เพราะอยู่ก่อนจุดยืนเหมือนกัน",
+    "had never seen คือประสบการณ์ทั้งหมดจนถึงจุดยืนในอดีต เหมือน I've never seen แต่ย้ายไปไว้ในอดีต"
+   ]
+  },
+  "contrast": [
+   {
+    "a": "When I arrived, the movie [started].",
+    "af": "**ไปถึงแล้วหนังก็เริ่ม** ทันพอดี",
+    "b": "When I arrived, the movie [had started].",
+    "bf": "**หนังเริ่มไปก่อนแล้ว** มาไม่ทัน",
+    "tip": "had เปลี่ยนลำดับเหตุการณ์ทั้งหมด"
+   },
+   {
+    "a": "I [had never been] to Bali before that trip.",
+    "af": "**ก่อนทริปนั้นไม่เคยไป** มองจากอดีต",
+    "b": "I['ve never been] to Bali.",
+    "bf": "**จนถึงตอนนี้ไม่เคยไป** มองจากปัจจุบัน"
+   },
+   {
+    "a": "She left after she [finished] her coffee.",
+    "af": "**after บอกลำดับให้แล้ว** ใช้ past simple ได้เลย ฟังสบาย",
+    "b": "She left after she [had finished] her coffee.",
+    "bf": "**เน้นว่าเสร็จก่อนแน่ๆ** ถูกเหมือนกัน แต่ทางการกว่านิด"
+   }
+  ],
+  "notice": {
+   "examples": [
+    {
+     "en": "By the time we got there, everyone [had left].",
+     "th": "พอเราไปถึง ทุกคนกลับกันหมดแล้ว"
+    },
+    {
+     "en": "I realized I [had forgotten] my laptop.",
+     "th": "ฉันเพิ่งนึกได้ว่าลืมโน้ตบุ๊ก"
+    },
+    {
+     "en": "He [hadn't eaten] all day, so he was starving.",
+     "th": "เขาไม่ได้กินอะไรทั้งวัน เลยหิวมาก"
+    },
+    {
+     "en": "[Had] you [met] her before the party?",
+     "th": "เจอเธอมาก่อนงานปาร์ตี้ไหม"
+    },
+    {
+     "en": "The shop [had closed] when I finally found it.",
+     "th": "กว่าจะหาร้านเจอ ร้านก็ปิดไปแล้ว"
+    }
+   ],
+   "form": [
+    {
+     "label": "ทุกคน",
+     "pattern": "[had] + past participle"
+    },
+    {
+     "label": "ปฏิเสธ / คำถาม",
+     "pattern": "[hadn't] gone · [Had] you seen ...?"
+    },
+    {
+     "label": "คำที่พาจุดยืนมา",
+     "pattern": "by the time · when · before · already · never"
+    }
+   ],
+   "tip": "have = มีอยู่ตอนนี้ ส่วน had = มีอยู่ตอนนั้น ใช้ชิ้นส่วนเดียวกับ present perfect แค่ย้ายจุดยืนถอยไปในอดีต"
+  },
+  "traps": [
+   {
+    "wrong": "I had gone to the gym yesterday.",
+    "right": "I [went] to the gym yesterday.",
+    "why": "ถ้าไม่มีจุดยืนอีกจุดในอดีต ไม่ต้องใช้ past perfect คนไทยชอบใช้ had เพื่อบอกว่า 'แล้ว' ซึ่งไม่จำเป็น"
+   },
+   {
+    "wrong": "When I arrived, she already left.",
+    "right": "When I arrived, she [had already left].",
+    "why": "ถ้าเธอออกไปก่อนเราถึง ต้องมี had ไม่งั้นลำดับไม่ชัด"
+   },
+   {
+    "wrong": "I didn't know him because I never met him.",
+    "right": "I didn't know him because I [had never met] him.",
+    "why": "ไม่เคยเจอ 'จนถึงตอนนั้น' ต้องมองจากจุดยืนในอดีต"
+   }
+  ],
+  "practice": [
+   {
+    "type": "choose",
+    "q": "เล่าว่าไปถึงสนามบิน แต่เครื่องบินออกไปแล้ว",
+    "options": [
+     "When I got to the airport, the plane had left.",
+     "When I got to the airport, the plane left.",
+     "When I had got to the airport, the plane left."
+    ],
+    "answer": 0,
+    "why": "เครื่องออกก่อนจุดยืน (ไปถึง) จึงใช้ had left"
+   },
+   {
+    "type": "feel",
+    "en": "When I called, she had gone to bed.",
+    "options": [
+     "โทรไปแล้วเธอค่อยเข้านอน",
+     "เธอกำลังเข้านอนตอนโทร",
+     "โทรไปตอนเธอเข้านอนไปแล้ว"
+    ],
+    "answer": 2,
+    "why": "had gone เกิดก่อนการโทร"
+   },
+   {
+    "type": "build",
+    "q": "ฉันไม่เคยกินอาหารเม็กซิกันมาก่อนคืนนั้น",
+    "words": [
+     "I",
+     "had",
+     "never",
+     "tried",
+     "Mexican",
+     "food",
+     "before",
+     "that",
+     "night"
+    ],
+    "answer": "I had never tried Mexican food before that night.",
+    "why": "ประสบการณ์จนถึงจุดยืนในอดีต"
+   },
+   {
+    "type": "choose",
+    "q": "เล่าเรื่องเมื่อวานแบบเรียงลำดับธรรมดา: ตื่น อาบน้ำ ออกจากบ้าน",
+    "options": [
+     "I had woken up, had showered, and had left.",
+     "I woke up, showered, and left.",
+     "I woke up, had showered, and left."
+    ],
+    "answer": 1,
+    "why": "เล่าตามลำดับ ไม่ต้องถอยหลัง ใช้ past simple ทั้งหมด"
+   },
+   {
+    "type": "feel",
+    "en": "By the time the police came, the thief had escaped.",
+    "options": [
+     "ตำรวจมาทันจับขโมย",
+     "ขโมยหนีไปก่อนตำรวจมาถึง",
+     "ขโมยหนีตอนตำรวจกำลังมา"
+    ],
+    "answer": 1,
+    "why": "by the time + had = เกิดก่อนจุดยืน"
+   },
+   {
+    "type": "choose",
+    "q": "เล่าว่าเขาหิวมากเพราะไม่ได้กินอะไรทั้งวัน",
+    "options": [
+     "He was starving because he doesn't eat all day.",
+     "He had been starving because he didn't eat all day.",
+     "He was starving because he hadn't eaten all day."
+    ],
+    "answer": 2,
+    "why": "ไม่ได้กินเกิดก่อนและเป็นเหตุของความหิวตอนนั้น"
+   },
+   {
+    "type": "build",
+    "q": "ร้านปิดไปแล้วตอนเราไปถึง",
+    "words": [
+     "the",
+     "shop",
+     "had",
+     "closed",
+     "when",
+     "we",
+     "arrived"
+    ],
+    "answer": "The shop had closed when we arrived.",
+    "why": "ปิดก่อนจุดที่ไปถึง"
+   }
+  ]
+ },
+ {
+  "id": "s1-15",
+  "title": "The past perfect continuous",
+  "th": "ทำมาต่อเนื่อง จนถึงจุดหนึ่งในอดีต",
+  "core": "**Past perfect continuous คือเส้นหยักที่ลากมาชนจุดยืนในอดีต** เป็นภาพเดียวกับ have been -ing แต่**ถอยทั้งภาพไปไว้ในอดีต** ใช้อธิบายว่าทำไมตอนนั้นถึงเป็นแบบนั้น",
+  "scene": {
+   "where": "Arm เล่าเรื่องวันที่ขับรถกลับต่างจังหวัด",
+   "lines": [
+    {
+     "who": "Arm",
+     "en": "When we finally reached Korat, I was exhausted.",
+     "th": "กว่าจะถึงโคราช ฉันหมดแรงเลย"
+    },
+    {
+     "who": "Mai",
+     "en": "How long [had] you [been driving]?",
+     "th": "ขับมานานแค่ไหนแล้วตอนนั้น"
+    },
+    {
+     "who": "Arm",
+     "en": "Six hours. We['d been sitting] in traffic since Rangsit.",
+     "th": "หกชั่วโมง ติดมาตั้งแต่รังสิต"
+    },
+    {
+     "who": "Mai",
+     "en": "And the kids?",
+     "th": "แล้วเด็กๆ ล่ะ"
+    },
+    {
+     "who": "Arm",
+     "en": "Asleep. They['d been fighting] the whole way, so they were tired too.",
+     "th": "หลับ ทะเลาะกันมาตลอดทาง เลยเหนื่อยไปด้วย"
+    }
+   ]
+  },
+  "picture": {
+   "diagram": {
+    "type": "timeline",
+    "axis": {
+     "left": "อดีต",
+     "right": "อนาคต",
+     "now": "ตอนนี้"
+    },
+    "items": [
+     {
+      "k": "ref",
+      "t": -0.3,
+      "label": "reached Korat",
+      "at": 0
+     },
+     {
+      "k": "span",
+      "from": -0.8,
+      "to": -0.3,
+      "label": "had been driving",
+      "row": 0,
+      "at": 1
+     },
+     {
+      "k": "point",
+      "t": -0.3,
+      "label": "exhausted",
+      "note": "ร่องรอยตอนนั้น",
+      "tone": "ink",
+      "row": 1,
+      "at": 2
+     },
+     {
+      "k": "span",
+      "from": -0.75,
+      "to": -0.32,
+      "label": "had been fighting",
+      "tone": "muted",
+      "row": 2,
+      "at": 3
+     }
+    ]
+   },
+   "steps": [
+    "จุดยืนคือตอนถึงโคราช เป็น 'ตอนนี้ของเรื่องเล่า'",
+    "เส้นหยักการขับรถเริ่มก่อนนั้นนาน แล้วลากมาจนชนจุดยืน เน้นระยะเวลาว่ายาวแค่ไหน",
+    "ความเหนื่อยตอนนั้นคือร่องรอยของเส้นหยัก เหมือน I've been running แล้วเหนื่อย แต่ย้ายไปอยู่ในอดีต",
+    "เด็กๆ ทะเลาะกันมาตลอดทางก็ใช้ภาพเดียวกัน อธิบายว่าทำไมถึงหลับเป็นตาย"
+   ]
+  },
+  "contrast": [
+   {
+    "a": "She was tired because she [had been working] all night.",
+    "af": "**เน้นกิจกรรมยาวๆ** ที่ทำให้เหนื่อย",
+    "b": "She was happy because she [had finished] the report.",
+    "bf": "**เน้นผลที่เสร็จ**",
+    "tip": "เหมือนคู่ present perfect: continuous = กิจกรรม / simple = ผล"
+   },
+   {
+    "a": "I['ve been waiting] for an hour.",
+    "af": "**รอมาถึงตอนนี้** ยังรออยู่",
+    "b": "I['d been waiting] for an hour when she showed up.",
+    "bf": "**รอมาจนถึงตอนที่เธอมา** ทั้งหมดอยู่ในอดีต"
+   },
+   {
+    "a": "He [was running] when I saw him.",
+    "af": "**กำลังวิ่งอยู่** ตอนที่เห็น",
+    "b": "He [had been running] when I saw him.",
+    "bf": "**เพิ่งวิ่งมา** หอบ เหงื่อท่วม ตอนที่เห็น"
+   }
+  ],
+  "notice": {
+   "examples": [
+    {
+     "en": "The ground was wet. It [had been raining].",
+     "th": "พื้นเปียก ฝนเพิ่งตกมา"
+    },
+    {
+     "en": "We['d been dating] for five years when we got married.",
+     "th": "เราคบกันมาห้าปีก่อนแต่งงาน"
+    },
+    {
+     "en": "His eyes were red. He [had been staring] at screens all day.",
+     "th": "ตาเขาแดง จ้องจอมาทั้งวัน"
+    },
+    {
+     "en": "How long [had] they [been living] there before they moved?",
+     "th": "เขาอยู่ที่นั่นมานานแค่ไหนก่อนย้าย"
+    },
+    {
+     "en": "I [hadn't been sleeping] well, so I made mistakes.",
+     "th": "ช่วงนั้นนอนไม่ค่อยหลับ เลยทำพลาด"
+    }
+   ],
+   "form": [
+    {
+     "label": "ทุกคน",
+     "pattern": "[had been] + verb-[ing]"
+    },
+    {
+     "label": "หดในภาษาพูด",
+     "pattern": "I['d] been waiting · she['d] been crying"
+    },
+    {
+     "label": "คำที่มาด้วย",
+     "pattern": "for · since · all day · when · before"
+    }
+   ],
+   "tip": "had (ถอยไปอดีต) + been (ลากยาว) + -ing (กำลังเคลื่อน) ถ้าเข้าใจ have been -ing แล้ว แค่เปลี่ยน have เป็น had ก็ได้บทนี้ฟรี"
+  },
+  "traps": [
+   {
+    "wrong": "I was waiting for two hours when he came.",
+    "right": "I['d been waiting] for two hours when he came.",
+    "why": "for two hours ลากยาวจนถึงจุดยืน ต้องใช้ had been -ing"
+   },
+   {
+    "wrong": "She had been knowing him for years.",
+    "right": "She [had known] him for years.",
+    "why": "know เป็นสภาวะ ใช้ past perfect simple"
+   },
+   {
+    "wrong": "I had been worked there for a year.",
+    "right": "I [had been working] there for a year.",
+    "why": "หลัง had been ต้องเป็น -ing"
+   }
+  ],
+  "practice": [
+   {
+    "type": "choose",
+    "q": "เล่าว่าผู้หญิงคนนั้นหอบเพราะเพิ่งวิ่งมา",
+    "options": [
+     "She was out of breath because she had been running.",
+     "She was out of breath because she was running.",
+     "She was out of breath because she has been running."
+    ],
+    "answer": 0,
+    "why": "ร่องรอยในอดีตของกิจกรรมที่ทำมาก่อน"
+   },
+   {
+    "type": "feel",
+    "en": "We'd been driving for hours when the car broke down.",
+    "options": [
+     "รถเสียก่อนออกเดินทาง",
+     "จะขับต่ออีกหลายชั่วโมง",
+     "ขับมาหลายชั่วโมงแล้ว รถถึงเสีย"
+    ],
+    "answer": 2,
+    "why": "เส้นหยักลากมาชนจุดที่รถเสีย"
+   },
+   {
+    "type": "build",
+    "q": "ฉันรอมาหนึ่งชั่วโมงแล้วตอนที่เขามาถึง",
+    "words": [
+     "I'd",
+     "been",
+     "waiting",
+     "for",
+     "an",
+     "hour",
+     "when",
+     "he",
+     "arrived"
+    ],
+    "answer": "I'd been waiting for an hour when he arrived.",
+    "why": "ระยะเวลาที่ยาวมาจนถึงจุดยืนในอดีต"
+   },
+   {
+    "type": "choose",
+    "q": "เล่าว่าเขาดีใจเพราะทำงานชิ้นนั้นเสร็จแล้ว",
+    "options": [
+     "He was happy because he had finished the project.",
+     "He was happy because he had been finishing the project.",
+     "He was happy because he finishes the project."
+    ],
+    "answer": 0,
+    "why": "เน้นผลที่เสร็จ ใช้ simple"
+   },
+   {
+    "type": "feel",
+    "en": "The streets were wet. It had been raining.",
+    "options": [
+     "ฝนกำลังจะตก",
+     "ฝนเพิ่งตกมาก่อนหน้านั้น",
+     "ฝนตกอยู่ตลอดเวลา"
+    ],
+    "answer": 1,
+    "why": "ร่องรอยของกิจกรรมก่อนจุดยืน"
+   },
+   {
+    "type": "choose",
+    "q": "ถามว่าเขาอยู่บริษัทเก่ามานานแค่ไหนก่อนลาออก",
+    "options": [
+     "How long had he been working there before he quit?",
+     "How long has he been working there before he quit?",
+     "How long was he work there before he quit?"
+    ],
+    "answer": 0,
+    "why": "ทั้งภาพอยู่ในอดีต ถอยไปก่อนจุดลาออก"
+   },
+   {
+    "type": "build",
+    "q": "พวกเขาทะเลาะกันมา เลยไม่คุยกัน",
+    "words": [
+     "they'd",
+     "been",
+     "arguing",
+     "so",
+     "they",
+     "weren't",
+     "talking"
+    ],
+    "answer": "They'd been arguing, so they weren't talking.",
+    "why": "กิจกรรมก่อนหน้าอธิบายสภาพตอนนั้น"
+   }
+  ]
+ },
+ {
+  "id": "s1-16",
+  "title": "'Used to' and 'would'",
+  "th": "ชีวิตเมื่อก่อน ที่ตอนนี้ไม่เป็นแบบนั้นแล้ว",
+  "core": "**Used to คือการเปิดอัลบั้มรูปเก่า** เห็นนิสัยหรือสภาพที่เคยเป็นอยู่นาน แล้ว**ตัดภาพกลับมาตอนนี้ที่ไม่เป็นแบบนั้นแล้ว** ส่วน would คือเสียงเล่าความหลังเวลาพูดถึงสิ่งที่เคยทำซ้ำๆ",
+  "scene": {
+   "where": "Ploy กับพ่อนั่งดูรูปเก่าสมัยพ่อเป็นวัยรุ่น",
+   "lines": [
+    {
+     "who": "Ploy",
+     "en": "Dad, you [used to have] long hair?",
+     "th": "พ่อ เคยไว้ผมยาวเหรอ"
+    },
+    {
+     "who": "Dad",
+     "en": "Ha, yes. And I [used to play] in a band.",
+     "th": "ฮ่าๆ ใช่ แล้วพ่อเคยเล่นดนตรีในวงด้วย"
+    },
+    {
+     "who": "Dad",
+     "en": "Every Friday we['d practice] in my friend's garage.",
+     "th": "ทุกวันศุกร์พวกพ่อจะไปซ้อมกันที่โรงรถบ้านเพื่อน"
+    },
+    {
+     "who": "Ploy",
+     "en": "[Did] you [use to] write songs?",
+     "th": "พ่อเคยแต่งเพลงไหม"
+    },
+    {
+     "who": "Dad",
+     "en": "A few. I [didn't use to] care about money back then.",
+     "th": "นิดหน่อย สมัยนั้นพ่อไม่สนเรื่องเงินเลย"
+    }
+   ]
+  },
+  "picture": {
+   "diagram": {
+    "type": "timeline",
+    "axis": {
+     "left": "อดีต",
+     "right": "อนาคต",
+     "now": "ตอนนี้"
+    },
+    "items": [
+     {
+      "k": "state",
+      "from": -1,
+      "to": -0.45,
+      "label": "used to have long hair",
+      "tone": "ink",
+      "row": 0,
+      "at": 0
+     },
+     {
+      "k": "repeat",
+      "from": -0.95,
+      "to": -0.45,
+      "n": 6,
+      "label": "would practice on Fridays",
+      "row": 1,
+      "at": 1
+     },
+     {
+      "k": "ref",
+      "t": -0.4,
+      "label": "เปลี่ยนไปแล้ว",
+      "at": 2
+     },
+     {
+      "k": "state",
+      "from": -0.35,
+      "to": 0.6,
+      "label": "short hair now",
+      "tone": "muted",
+      "row": 0,
+      "at": 3
+     }
+    ]
+   },
+   "steps": [
+    "ผมยาวคือสภาพที่เป็นอยู่นานในอดีต แถบนี้อยู่ฝั่งซ้ายทั้งหมด used to ใช้กับสภาพได้",
+    "ซ้อมดนตรีทุกวันศุกร์เป็นการกระทำซ้ำๆ จะใช้ used to หรือ would ก็ได้ would ให้ความรู้สึกเล่าความหลัง",
+    "หัวใจของ used to คือเส้นแบ่งนี้ มันบอกเป็นนัยว่าตอนนี้ไม่เป็นแบบนั้นแล้ว",
+    "ตอนนี้ผมสั้น ไม่ได้เล่นดนตรีแล้ว ภาพปัจจุบันตัดกับภาพเก่าชัดๆ"
+   ]
+  },
+  "contrast": [
+   {
+    "a": "I [used to live] in Hat Yai.",
+    "af": "**เคยอยู่ ตอนนี้ไม่อยู่แล้ว** เน้นความต่างกับตอนนี้",
+    "b": "I [lived] in Hat Yai for three years.",
+    "bf": "**เล่าข้อเท็จจริงในอดีต** เป็นก้อน บอกระยะเวลาได้",
+    "tip": "used to ไม่ใช้กับจำนวนครั้งหรือระยะเวลาที่ชัด"
+   },
+   {
+    "a": "We [used to go] to the beach every summer.",
+    "af": "**เล่าทั่วไป** ใช้ได้เสมอ",
+    "b": "We['d go] to the beach every summer.",
+    "bf": "**น้ำเสียงเล่าความหลัง** อบอุ่น มักใช้ต่อจากประโยค used to"
+   },
+   {
+    "a": "I [used to work] late.",
+    "af": "**เมื่อก่อนเคยทำงานดึก** ตอนนี้ไม่แล้ว",
+    "b": "I['m used to working] late.",
+    "bf": "**ชินกับการทำงานดึก** คนละความหมาย",
+    "tip": "be used to + -ing = เคยชิน ไม่ใช่นิสัยในอดีต"
+   }
+  ],
+  "notice": {
+   "examples": [
+    {
+     "en": "This street [used to be] so quiet.",
+     "th": "ถนนเส้นนี้เคยเงียบมาก"
+    },
+    {
+     "en": "I [used to hate] vegetables. Now I love them.",
+     "th": "เมื่อก่อนเกลียดผัก ตอนนี้ชอบแล้ว"
+    },
+    {
+     "en": "My grandma [would tell] us ghost stories every night.",
+     "th": "ยายจะเล่าเรื่องผีให้ฟังทุกคืน"
+    },
+    {
+     "en": "[Did] you [use to] wear glasses?",
+     "th": "เมื่อก่อนเธอใส่แว่นไหม"
+    },
+    {
+     "en": "She [didn't use to] drink coffee.",
+     "th": "เมื่อก่อนเธอไม่ดื่มกาแฟ"
+    }
+   ],
+   "form": [
+    {
+     "label": "นิสัย/สภาพเดิม",
+     "pattern": "[used to] + verb เปล่า"
+    },
+    {
+     "label": "ปฏิเสธ / คำถาม",
+     "pattern": "[didn't use to] · [Did] you [use to] ...?"
+    },
+    {
+     "label": "นิสัยเดิม (ไม่ใช้กับสภาพ)",
+     "pattern": "[would] / ['d] + verb"
+    }
+   ],
+   "tip": "used to เป็นอดีตในตัวเอง พอมี did มาถือความเป็นอดีตแล้ว used ก็กลับเป็น use เหมือน did go ที่ไม่ใช่ did went"
+  },
+  "traps": [
+   {
+    "wrong": "I use to play football.",
+    "right": "I [used to play] football.",
+    "why": "บอกเล่าต้องเป็น used เพราะเป็นอดีต เสียงพูดฟังเหมือนกันจึงพลาดเวลาเขียน"
+   },
+   {
+    "wrong": "I would have long hair.",
+    "right": "I [used to have] long hair.",
+    "why": "would ใช้กับการกระทำซ้ำๆ เท่านั้น ไม่ใช้กับสภาพอย่าง have, be, live"
+   },
+   {
+    "wrong": "Did you used to smoke?",
+    "right": "[Did] you [use to] smoke?",
+    "why": "did ถืออดีตแล้ว ใช้ use to"
+   }
+  ],
+  "practice": [
+   {
+    "type": "choose",
+    "q": "บอกว่าเมื่อก่อนเคยอ้วน ตอนนี้ผอมแล้ว",
+    "options": [
+     "I would be fat.",
+     "I use to be overweight.",
+     "I used to be overweight."
+    ],
+    "answer": 2,
+    "why": "สภาพในอดีต ใช้ used to ได้ would ไม่ได้"
+   },
+   {
+    "type": "feel",
+    "en": "I used to live in Chiang Mai.",
+    "options": [
+     "ยังอยู่เชียงใหม่",
+     "เคยอยู่ ตอนนี้ไม่ได้อยู่แล้ว",
+     "กำลังจะย้ายไปเชียงใหม่"
+    ],
+    "answer": 1,
+    "why": "used to บอกนัยว่าตอนนี้ไม่เป็นแล้ว"
+   },
+   {
+    "type": "feel",
+    "en": "Every Sunday, Grandpa would take us fishing.",
+    "options": [
+     "คุณตาจะพาไปตกปลาวันอาทิตย์นี้",
+     "เล่าความหลังว่าคุณตาเคยพาไปตกปลาทุกอาทิตย์",
+     "คุณตาอยากพาไปตกปลา"
+    ],
+    "answer": 1,
+    "why": "would + every Sunday = นิสัยซ้ำๆ ในอดีต น้ำเสียงเล่าความหลัง"
+   },
+   {
+    "type": "build",
+    "q": "ถามเพื่อนว่าเมื่อก่อนใส่แว่นไหม",
+    "words": [
+     "did",
+     "you",
+     "use",
+     "to",
+     "wear",
+     "glasses"
+    ],
+    "answer": "Did you use to wear glasses?",
+    "why": "คำถามใช้ did + use to"
+   },
+   {
+    "type": "choose",
+    "q": "บอกว่าตอนนี้ชินกับอากาศร้อนแล้ว",
+    "options": [
+     "I used to the heat.",
+     "I use to the heat.",
+     "I'm used to the heat."
+    ],
+    "answer": 2,
+    "why": "be used to = เคยชิน"
+   },
+   {
+    "type": "choose",
+    "q": "บอกว่าเมื่อก่อนไม่ชอบซูชิ",
+    "options": [
+     "I didn't use to like sushi.",
+     "I didn't used to like sushi.",
+     "I wouldn't like sushi."
+    ],
+    "answer": 0,
+    "why": "หลัง didn't ใช้ use to และ like เป็นสภาพ ใช้ would ไม่ได้"
+   },
+   {
+    "type": "build",
+    "q": "ถนนเส้นนี้เคยมีต้นไม้เยอะ",
+    "words": [
+     "this",
+     "street",
+     "used",
+     "to",
+     "have",
+     "lots",
+     "of",
+     "trees"
+    ],
+    "answer": "This street used to have lots of trees.",
+    "why": "สภาพเดิมที่ไม่เป็นแล้ว"
+   }
+  ]
+ },
+ {
+  "id": "s1-17",
+  "title": "Past tenses overview",
+  "th": "เล่าเรื่องในอดีตให้มีมิติ: ก้อน ฉาก และย้อนหลัง",
+  "core": "**การเล่าเรื่องในอดีตเหมือนตัดต่อหนัง** past simple คือ**ฉากหลักที่เดินหน้า** past continuous คือ**บรรยากาศรอบๆ** past perfect คือ**แฟลชแบ็ก** และ used to คือ**ภาพชีวิตเมื่อก่อน**",
+  "scene": {
+   "where": "Bow เล่าเรื่องวันแรกที่ไปทำงานในต่างประเทศ",
+   "lines": [
+    {
+     "who": "Bow",
+     "en": "It [was raining] when I [landed] in London.",
+     "th": "ตอนเครื่องลงลอนดอน ฝนตกอยู่"
+    },
+    {
+     "who": "Bow",
+     "en": "I['d never been] abroad alone before.",
+     "th": "ไม่เคยไปต่างประเทศคนเดียวมาก่อน"
+    },
+    {
+     "who": "Bow",
+     "en": "I [took] a taxi, but I [realized] I['d left] my phone on the plane.",
+     "th": "นั่งแท็กซี่ แต่เพิ่งรู้ตัวว่าลืมมือถือไว้บนเครื่อง"
+    },
+    {
+     "who": "Joe",
+     "en": "Oh no. What did you do?",
+     "th": "ตายแล้ว ทำไงต่อ"
+    },
+    {
+     "who": "Bow",
+     "en": "I [used to panic] easily, but that day I just [laughed].",
+     "th": "เมื่อก่อนเป็นคนตกใจง่าย แต่วันนั้นหัวเราะอย่างเดียว"
+    }
+   ]
+  },
+  "picture": {
+   "diagram": {
+    "type": "timeline",
+    "axis": {
+     "left": "อดีต",
+     "right": "อนาคต",
+     "now": "ตอนนี้"
+    },
+    "items": [
+     {
+      "k": "point",
+      "t": -0.5,
+      "label": "I landed",
+      "row": 0,
+      "at": 0
+     },
+     {
+      "k": "point",
+      "t": -0.4,
+      "label": "took a taxi",
+      "row": 0,
+      "at": 0
+     },
+     {
+      "k": "span",
+      "from": -0.65,
+      "to": -0.3,
+      "label": "was raining",
+      "tone": "ink",
+      "row": 1,
+      "at": 1
+     },
+     {
+      "k": "point",
+      "t": -0.55,
+      "label": "had left my phone",
+      "tone": "pen",
+      "row": 2,
+      "at": 2
+     },
+     {
+      "k": "repeat",
+      "from": -0.98,
+      "to": -0.7,
+      "n": 5,
+      "label": "used to panic",
+      "tone": "muted",
+      "row": 2,
+      "at": 3
+     },
+     {
+      "k": "ref",
+      "t": -0.4,
+      "label": "realized",
+      "at": 4
+     }
+    ]
+   },
+   "steps": [
+    "ฉากหลักเดินหน้าทีละจุด เครื่องลง แล้วนั่งแท็กซี่ ใช้ past simple เพราะเป็นเหตุการณ์ที่เกิดแล้วจบ ต่อกันเป็นลำดับ",
+    "ฝนตกอยู่คือบรรยากาศรอบฉาก เป็นเส้นหยักที่คลุมเหตุการณ์หลัก ใช้ past continuous",
+    "ลืมมือถือเกิดก่อนนั่งแท็กซี่ คนเล่าจึงย้อนเวลาเป็นแฟลชแบ็ก ใช้ past perfect",
+    "เมื่อก่อนตกใจง่ายเป็นนิสัยชีวิตในอดีตที่เปลี่ยนไปแล้ว ใช้ used to",
+    "จุดที่รู้ตัวคือจุดยืนของเรื่อง ทุกอย่างจัดตำแหน่งเทียบกับจุดนี้ เลือก tense คือการบอกคนฟังว่าแต่ละชิ้นอยู่ตรงไหนของภาพ"
+   ]
+  },
+  "contrast": [
+   {
+    "a": "When she called, I [took] a shower.",
+    "af": "**เธอโทรมา แล้วฉันไปอาบน้ำ** ลำดับต่อกัน",
+    "b": "When she called, I [was taking] a shower.",
+    "bf": "**เธอโทรมาตอนกำลังอาบน้ำ** ฉากเปิดอยู่"
+   },
+   {
+    "a": "When she called, I [had taken] a shower.",
+    "af": "**อาบเสร็จก่อนเธอโทรมา** แฟลชแบ็ก",
+    "b": "When she called, I [had been taking] a shower.",
+    "bf": "**เพิ่งอาบน้ำมา** ผมยังเปียกอยู่",
+    "tip": "ประโยคเดียวกัน เปลี่ยน tense ภาพก็เปลี่ยนทั้งฉาก"
+   },
+   {
+    "a": "I [played] tennis last Sunday.",
+    "af": "**ครั้งเดียว** เมื่ออาทิตย์ที่แล้ว",
+    "b": "I [used to play] tennis.",
+    "bf": "**เคยเล่นเป็นประจำ** ตอนนี้ไม่เล่นแล้ว"
+   }
+  ],
+  "notice": {
+   "examples": [
+    {
+     "en": "We [were having] dinner when the lights [went] out.",
+     "th": "เรากำลังกินข้าวเย็นอยู่ ไฟก็ดับ"
+    },
+    {
+     "en": "By the time I [got] home, the kids [had fallen] asleep.",
+     "th": "กว่าจะถึงบ้าน ลูกๆ หลับไปแล้ว"
+    },
+    {
+     "en": "He [had been working] there for years when he [quit].",
+     "th": "เขาทำงานที่นั่นมาหลายปีก่อนลาออก"
+    },
+    {
+     "en": "We [used to live] next door to each other.",
+     "th": "เมื่อก่อนเราอยู่บ้านติดกัน"
+    },
+    {
+     "en": "She [opened] the door, [smiled], and [walked] in.",
+     "th": "เธอเปิดประตู ยิ้ม แล้วเดินเข้ามา"
+    }
+   ],
+   "form": [
+    {
+     "label": "ฉากหลัก / ลำดับ",
+     "pattern": "past simple · I [went]"
+    },
+    {
+     "label": "บรรยากาศ / ฉากที่เปิดอยู่",
+     "pattern": "past continuous · I [was going]"
+    },
+    {
+     "label": "แฟลชแบ็ก",
+     "pattern": "past perfect · I [had gone] · I [had been going]"
+    },
+    {
+     "label": "ชีวิตเมื่อก่อน",
+     "pattern": "[used to] go · [would] go"
+    }
+   ],
+   "tip": "ส่วนใหญ่ของเรื่องเล่าใช้ past simple เป็นแกน tense อื่นใช้แค่เมื่อต้องการมิติ ถ้าใช้ had ทุกประโยค เรื่องจะหนักและงง"
+  },
+  "traps": [
+   {
+    "wrong": "Yesterday I go to work, and my boss is angry.",
+    "right": "Yesterday I [went] to work, and my boss [was] angry.",
+    "why": "เล่าอดีตทั้งเรื่องต้องเป็นอดีตทุกกริยา ภาษาไทยไม่มีการผันจึงพลาดบ่อย"
+   },
+   {
+    "wrong": "I had met him at a party last year.",
+    "right": "I [met] him at a party last year.",
+    "why": "ไม่มีจุดยืนอื่นในอดีต แค่เล่าก็ใช้ past simple"
+   },
+   {
+    "wrong": "When I was a kid, I was playing outside every day.",
+    "right": "When I was a kid, I [used to play] outside every day.",
+    "why": "นิสัยซ้ำๆ ในอดีตใช้ used to หรือ past simple ไม่ใช่ continuous"
+   }
+  ],
+  "practice": [
+   {
+    "type": "choose",
+    "q": "เล่าว่าตอนแฟนมาถึง ฉันทำอาหารเสร็จแล้ว",
+    "options": [
+     "When he arrived, I cooked dinner.",
+     "When he arrived, I was cooking dinner.",
+     "When he arrived, I had cooked dinner."
+    ],
+    "answer": 2,
+    "why": "เสร็จก่อนเขามา = แฟลชแบ็ก"
+   },
+   {
+    "type": "feel",
+    "en": "When he arrived, I was cooking dinner.",
+    "options": [
+     "เขามาตอนกำลังทำอาหารอยู่",
+     "เขามาแล้วค่อยเริ่มทำ",
+     "ทำเสร็จก่อนเขามา"
+    ],
+    "answer": 0,
+    "why": "continuous = ฉากที่เปิดอยู่ตอนเขามา"
+   },
+   {
+    "type": "choose",
+    "q": "เล่าว่าเด็กๆ เมื่อก่อนเคยเล่นข้างนอกทุกวัน",
+    "options": [
+     "Kids were playing outside every day.",
+     "Kids used to play outside every day.",
+     "Kids had played outside every day."
+    ],
+    "answer": 1,
+    "why": "นิสัยในอดีตที่ตอนนี้เปลี่ยนไปแล้ว"
+   },
+   {
+    "type": "feel",
+    "en": "I'd been studying all night, so I fell asleep in the exam.",
+    "options": [
+     "อ่านหนังสือทั้งคืนก่อนสอบ เลยหลับในห้องสอบ",
+     "จะอ่านหนังสือทั้งคืน",
+     "อ่านหนังสือหลังสอบ"
+    ],
+    "answer": 0,
+    "why": "had been -ing อธิบายสาเหตุของเหตุการณ์ในอดีต"
+   },
+   {
+    "type": "build",
+    "q": "ฝนกำลังตกตอนที่เราออกจากออฟฟิศ",
+    "words": [
+     "it",
+     "was",
+     "raining",
+     "when",
+     "we",
+     "left",
+     "the",
+     "office"
+    ],
+    "answer": "It was raining when we left the office.",
+    "why": "ฝนคือบรรยากาศ ออกจากออฟฟิศคือเหตุการณ์หลัก"
+   },
+   {
+    "type": "choose",
+    "q": "เล่าว่าผู้หญิงคนนั้นเปิดอีเมล อ่าน แล้วยิ้ม",
+    "options": [
+     "She was opening the email, was reading it, and was smiling.",
+     "She had opened the email, had read it, and had smiled.",
+     "She opened the email, read it, and smiled."
+    ],
+    "answer": 2,
+    "why": "ลำดับเหตุการณ์หลักใช้ past simple ต่อกัน"
+   },
+   {
+    "type": "build",
+    "q": "ฉันไม่เคยเห็นหิมะมาก่อนทริปนั้น",
+    "words": [
+     "I",
+     "had",
+     "never",
+     "seen",
+     "snow",
+     "before",
+     "that",
+     "trip"
+    ],
+    "answer": "I had never seen snow before that trip.",
+    "why": "ประสบการณ์จนถึงจุดยืนในอดีต"
+   }
+  ]
+ },
+ {
+  "id": "s1-check",
+  "kind": "check",
+  "title": "Native Check: Core Time & Aspect",
+  "th": "ลองเลือกภาพเวลาให้ตรงกับที่เจ้าของภาษารู้สึก",
+  "core": "**อย่าถามว่า 'กฎข้อไหน'** ให้ถามว่า 'คนพูดยืนอยู่ตรงไหน และมองเหตุการณ์เป็นภาพแบบไหน' มุมกว้างหรือซูม จบแล้วหรือยังโยงมาถึงตอนนี้ ก่อนหรือหลังจุดยืน",
+  "practice": [
+   {
+    "type": "choose",
+    "q": "เพื่อนถามว่าทำไมไม่รับโทรศัพท์ คุณกำลังประชุมอยู่",
+    "options": [
+     "Sorry, I have a meeting.",
+     "Sorry, I'm in a meeting.",
+     "Sorry, I had a meeting."
+    ],
+    "answer": 1,
+    "why": "อยู่กลางเหตุการณ์ตอนนี้ ใช้ภาพซูม (in a meeting คือ be + สถานที่)"
+   },
+   {
+    "type": "feel",
+    "en": "He's always interrupting me.",
+    "options": [
+     "ชมว่าเขากระตือรือร้น",
+     "บ่นว่าเขาชอบพูดแทรกจนรำคาญ",
+     "เขาเคยพูดแทรกครั้งเดียว"
+    ],
+    "answer": 1,
+    "why": "always + continuous ให้น้ำเสียงบ่น"
+   },
+   {
+    "type": "choose",
+    "q": "บอกว่าตอนนี้เข้าใจแล้ว",
+    "options": [
+     "I'm understanding now.",
+     "I've been understanding now.",
+     "I understand now."
+    ],
+    "answer": 2,
+    "why": "understand เป็นสภาวะในหัว ไม่ใช้ -ing"
+   },
+   {
+    "type": "feel",
+    "en": "I've lost my phone.",
+    "options": [
+     "ตอนนี้ยังหาไม่เจอ",
+     "เคยทำหายแต่เจอแล้ว",
+     "กำลังจะทำหาย"
+    ],
+    "answer": 0,
+    "why": "present perfect = ผลยังอยู่ถึงตอนนี้"
+   },
+   {
+    "type": "choose",
+    "q": "เล่าว่าเจอแฟนครั้งแรกปี 2019",
+    "options": [
+     "We've met in 2019.",
+     "We had met in 2019.",
+     "We met in 2019."
+    ],
+    "answer": 2,
+    "why": "ปีที่ระบุชัดและจบแล้ว ใช้ past simple"
+   },
+   {
+    "type": "feel",
+    "en": "When I got to the station, the train had left.",
+    "options": [
+     "รถไฟออกไปก่อนฉันถึง",
+     "ฉันถึงแล้วรถไฟค่อยออก",
+     "รถไฟกำลังออกพอดี"
+    ],
+    "answer": 0,
+    "why": "had left = แฟลชแบ็ก เกิดก่อนจุดยืน"
+   },
+   {
+    "type": "choose",
+    "q": "บอกว่าทำงานที่บริษัทนี้มาห้าปีแล้ว (ยังทำอยู่)",
+    "options": [
+     "I work here for five years.",
+     "I've worked here for five years.",
+     "I worked here for five years."
+    ],
+    "answer": 1,
+    "why": "ลากจากอดีตถึงตอนนี้ ใช้ present perfect"
+   },
+   {
+    "type": "feel",
+    "en": "Your hands are dirty. Have you been gardening?",
+    "options": [
+     "ถามว่าเพิ่งไปทำสวนมาใช่ไหม เห็นร่องรอย",
+     "ถามว่าชอบทำสวนไหม",
+     "ชวนไปทำสวน"
+    ],
+    "answer": 0,
+    "why": "perfect continuous = ร่องรอยของกิจกรรมที่เพิ่งทำ"
+   },
+   {
+    "type": "choose",
+    "q": "บอกว่าเมื่อก่อนเคยเล่นเปียโน ตอนนี้ไม่เล่นแล้ว",
+    "options": [
+     "I would play the piano.",
+     "I was playing the piano.",
+     "I used to play the piano."
+    ],
+    "answer": 2,
+    "why": "used to ตัดภาพอดีตกับตอนนี้ชัด"
+   },
+   {
+    "type": "build",
+    "q": "ถามว่าผู้หญิงคนนั้นทำงานจากที่บ้านไหม (เป็นปกติ)",
+    "words": [
+     "does",
+     "she",
+     "work",
+     "from",
+     "home"
+    ],
+    "answer": "Does she work from home?",
+    "why": "ถามนิสัย ใช้ does ขึ้นหน้า work รูปเปล่า"
+   },
+   {
+    "type": "build",
+    "q": "บอกเพื่อนว่าตัวเองกำลังขับรถตอนที่เพื่อนโทรมา",
+    "words": [
+     "I",
+     "was",
+     "driving",
+     "when",
+     "you",
+     "called"
+    ],
+    "answer": "I was driving when you called.",
+    "why": "ฉากที่เปิดอยู่ + เหตุแทรก"
+   },
+   {
+    "type": "build",
+    "q": "เขาไม่ได้มาประชุมเมื่อวาน",
+    "words": [
+     "he",
+     "didn't",
+     "come",
+     "to",
+     "the",
+     "meeting",
+     "yesterday"
+    ],
+    "answer": "He didn't come to the meeting yesterday.",
+    "why": "didn't ถืออดีต come เป็นรูปเปล่า"
+   }
+  ]
+ }
+]

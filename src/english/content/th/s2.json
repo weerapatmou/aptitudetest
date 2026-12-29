@@ -1,0 +1,3161 @@
+[
+ {
+  "id": "s2-01",
+  "title": "The future with 'going to'",
+  "th": "อนาคตที่ 'ตั้งท่าไว้แล้ว' ตั้งแต่ตอนนี้",
+  "core": "**going to = อนาคตที่มีรากอยู่ในปัจจุบัน** ไม่ว่าจะเป็นแผนที่ตัดสินใจไว้แล้วในหัว หรือหลักฐานที่เห็นอยู่ตรงหน้า เรา**กำลังเดินไปหา**มันอยู่แล้ว",
+  "scene": {
+   "where": "Mint กับ Jay นั่งคุยกันตอนพักเที่ยง ข้างนอกฟ้าเริ่มมืด",
+   "lines": [
+    {
+     "who": "Mint",
+     "en": "Any plans for the long weekend?",
+     "th": "วันหยุดยาวมีแผนอะไรไหม"
+    },
+    {
+     "who": "Jay",
+     "en": "Yeah, I['m going to] visit my grandma in Lampang.",
+     "th": "มี จะกลับไปหายายที่ลำปาง"
+    },
+    {
+     "who": "Mint",
+     "en": "Nice. I['m going to] do absolutely nothing.",
+     "th": "ดีจัง ส่วนฉันจะไม่ทำอะไรเลย"
+    },
+    {
+     "who": "Jay",
+     "en": "Look at those clouds. It['s going to] pour any minute.",
+     "th": "ดูเมฆนั่นสิ ฝนกำลังจะเทลงมาแล้ว"
+    },
+    {
+     "who": "Mint",
+     "en": "Ugh, and I didn't bring an umbrella.",
+     "th": "แย่ละ ไม่ได้เอาร่มมาด้วย"
+    }
+   ]
+  },
+  "picture": {
+   "diagram": {
+    "type": "timeline",
+    "axis": {
+     "left": "อดีต",
+     "right": "อนาคต",
+     "now": "ตอนนี้"
+    },
+    "items": [
+     {
+      "k": "point",
+      "t": -0.4,
+      "label": "ตัดสินใจแล้ว",
+      "note": "ในหัว",
+      "tone": "ink",
+      "row": 0,
+      "at": 0
+     },
+     {
+      "k": "arrow",
+      "from": -0.4,
+      "to": 0.55,
+      "label": "going to visit",
+      "row": 0,
+      "at": 1
+     },
+     {
+      "k": "point",
+      "t": 0.55,
+      "label": "visit grandma",
+      "row": 0,
+      "at": 1
+     },
+     {
+      "k": "state",
+      "from": -0.15,
+      "to": 0.05,
+      "label": "dark clouds",
+      "tone": "muted",
+      "row": 1,
+      "at": 2
+     },
+     {
+      "k": "point",
+      "t": 0.2,
+      "label": "it's going to rain",
+      "row": 1,
+      "at": 3
+     }
+    ]
+   },
+   "steps": [
+    "Jay ตัดสินใจไปหายายมาก่อนแล้ว ไม่ได้คิดตอนนี้ จุดสีน้ำเงินคือการตัดสินใจที่อยู่ในอดีต",
+    "จากการตัดสินใจนั้นมีลูกศรพุ่งผ่าน 'ตอนนี้' ไปหาอนาคต คือเรากำลังอยู่บนทางที่มุ่งไปแล้ว นี่คือภาพของ [going to]",
+    "อีกแบบคือหลักฐาน: เมฆดำอยู่ตรงหน้าตอนนี้ เห็นด้วยตา",
+    "จากสิ่งที่เห็นจึงบอกได้ว่าฝน [is going to] ตก เพราะมันกำลังมาจริงๆ ไม่ได้เดาลอยๆ"
+   ]
+  },
+  "contrast": [
+   {
+    "a": "I['m going to] call her tonight.",
+    "af": "**คิดไว้แล้ว** เป็นแผนที่ตั้งใจมาก่อน",
+    "b": "I['ll] call her tonight.",
+    "bf": "**เพิ่งตัดสินใจตอนพูด** หรือรับปากว่าจะทำ",
+    "tip": "ถ้าแผนมีอยู่ก่อนแล้ว going to ฟังเป็นธรรมชาติกว่า"
+   },
+   {
+    "a": "Watch out, you['re going to] spill that.",
+    "af": "**เห็นอยู่ตรงหน้า** แก้วเอียงแล้ว ใกล้หกมาก",
+    "b": "You['ll] probably spill it.",
+    "bf": "**เดาจากความรู้สึก** ไม่ได้เห็นอะไรเจาะจง"
+   },
+   {
+    "a": "We['re going to] buy a car.",
+    "af": "**ตั้งใจแล้ว** แต่อาจยังไม่ได้นัดใคร",
+    "b": "We['re buying] a car on Saturday.",
+    "bf": "**นัดไว้แล้ว** มีวันมีเวลา เหมือนลงตารางแล้ว"
+   }
+  ],
+  "notice": {
+   "examples": [
+    {
+     "en": "I['m going to] start running again next month.",
+     "th": "เดือนหน้าจะกลับมาวิ่งอีก (ตั้งใจไว้แล้ว)"
+    },
+    {
+     "en": "She['s going to] have a baby in May.",
+     "th": "เธอจะคลอดลูกเดือนพฤษภา"
+    },
+    {
+     "en": "This meeting['s going to] run late, I can tell.",
+     "th": "ประชุมนี้ลากยาวแน่ ดูออกเลย"
+    },
+    {
+     "en": "Are you [going to] tell him?",
+     "th": "จะบอกเขาไหม"
+    },
+    {
+     "en": "I['m not going to] lie, that was rough.",
+     "th": "บอกตรงๆ นะ อันนั้นหนักเลย"
+    }
+   ],
+   "form": [
+    {
+     "label": "be = ตอนนี้",
+     "pattern": "I [am] · she [is] · they [are]"
+    },
+    {
+     "label": "going to = ทางที่มุ่งไป",
+     "pattern": "be + [going to] + verb"
+    },
+    {
+     "label": "พูดจริงแบบเร็ว",
+     "pattern": "going to → [gonna] (พูดเท่านั้น ไม่เขียนงานทางการ)"
+    }
+   ],
+   "tip": "be ตัวหน้าคือปัจจุบัน แปลว่ารากของอนาคตอยู่ตอนนี้ ส่วน going to คือภาพคนกำลังเดินไปทางนั้นแล้ว จำภาพเดินทาง ไม่ต้องจำกฎ"
+  },
+  "traps": [
+   {
+    "wrong": "I going to visit my mom.",
+    "right": "I['m going to] visit my mom.",
+    "why": "ภาษาไทยพูดแค่ 'จะ' แต่ภาษาอังกฤษต้องมี am/is/are เพราะมันคือชิ้นที่บอกว่ารากอยู่ปัจจุบัน"
+   },
+   {
+    "wrong": "She's going to visits Japan.",
+    "right": "She's going to [visit] Japan.",
+    "why": "หลัง to ใช้กริยาช่องหนึ่งเสมอ -s ไปอยู่ที่ is แล้ว"
+   },
+   {
+    "wrong": "The phone is ringing. I'm going to get it.",
+    "right": "The phone's ringing. I['ll] get it.",
+    "why": "ตัดสินใจทันทีตอนนั้นใช้ will ไม่มีแผนมาก่อน"
+   }
+  ],
+  "practice": [
+   {
+    "type": "choose",
+    "q": "เพื่อนถามว่าทำไมซื้อแป้งกับไข่มาเยอะ คุณวางแผนอบเค้กไว้แล้ว",
+    "options": [
+     "I'll bake a cake.",
+     "I bake a cake.",
+     "I'm going to bake a cake."
+    ],
+    "answer": 2,
+    "why": "แผนที่ตัดสินใจไว้ก่อนแล้ว ใช้ going to"
+   },
+   {
+    "type": "feel",
+    "en": "He's going to fall off that ladder.",
+    "options": [
+     "เดาเฉยๆ ว่าวันหนึ่งอาจตก",
+     "เห็นอยู่ว่าบันไดโยกแล้ว ใกล้ตกมาก",
+     "เขาตกไปแล้ว"
+    ],
+    "answer": 1,
+    "why": "going to จากหลักฐานตรงหน้า"
+   },
+   {
+    "type": "build",
+    "q": "ฉันจะลาออกปีหน้า (ตั้งใจไว้แล้ว)",
+    "words": [
+     "I'm",
+     "going",
+     "to",
+     "quit",
+     "next",
+     "year"
+    ],
+    "answer": "I'm going to quit next year.",
+    "why": "แผนที่อยู่ในหัวแล้ว"
+   },
+   {
+    "type": "feel",
+    "en": "We're not going to make it.",
+    "options": [
+     "มองสถานการณ์แล้วรู้ว่าไม่ทันแน่",
+     "สัญญาว่าจะไม่ทำ",
+     "ไม่อยากไป"
+    ],
+    "answer": 0,
+    "why": "make it = ไปทัน, going to จากสิ่งที่เห็น เช่น รถติดหนัก"
+   },
+   {
+    "type": "choose",
+    "q": "ดูจากคะแนนตอนนี้ ทีมเรานำห่าง เหลือ 2 นาที",
+    "options": [
+     "We're going to win.",
+     "We win.",
+     "We'd win."
+    ],
+    "answer": 0,
+    "why": "หลักฐานชัดอยู่ตรงหน้า"
+   },
+   {
+    "type": "choose",
+    "q": "ถามเพื่อนว่าตั้งใจจะทำอะไรกับเงินโบนัส",
+    "options": [
+     "What will you do with the bonus?",
+     "What are you going to do with the bonus?",
+     "What do you do with the bonus?"
+    ],
+    "answer": 1,
+    "why": "ถามถึงแผนที่เขาน่าจะคิดไว้แล้ว going to เป็นธรรมชาติที่สุด"
+   },
+   {
+    "type": "build",
+    "q": "ระวัง เธอจะทำแก้วตกนะ",
+    "words": [
+     "careful",
+     "you're",
+     "going",
+     "to",
+     "drop",
+     "it"
+    ],
+    "answer": "Careful, you're going to drop it.",
+    "why": "เห็นกำลังจะเกิดตรงหน้า"
+   }
+  ]
+ },
+ {
+  "id": "s2-02",
+  "title": "The future with 'will'",
+  "th": "อนาคตที่ตัดสินใจ สัญญา หรือเชื่อเอาเอง ณ ตอนพูด",
+  "core": "**will = อนาคตที่เกิดในหัวตอนพูด** ตัดสินใจตอนนี้ รับปาก เสนอตัว หรือเชื่อว่าจะเป็นแบบนั้น**โดยไม่มีหลักฐานตรงหน้า**",
+  "scene": {
+   "where": "ในออฟฟิศ ประชุมเพิ่งจบ ทีมกำลังแบ่งงาน",
+   "lines": [
+    {
+     "who": "Ann",
+     "en": "Someone needs to send the notes to the client.",
+     "th": "ต้องมีคนส่งสรุปให้ลูกค้า"
+    },
+    {
+     "who": "Mark",
+     "en": "I['ll] do it. I['ll] send them before lunch.",
+     "th": "ผมทำเอง จะส่งก่อนเที่ยง"
+    },
+    {
+     "who": "Ann",
+     "en": "Thanks. Do you think they['ll] like the new price?",
+     "th": "ขอบคุณ คิดว่าเขาจะโอเคกับราคาใหม่ไหม"
+    },
+    {
+     "who": "Mark",
+     "en": "Honestly, I think they['ll] push back a little.",
+     "th": "พูดตรงๆ คิดว่าเขาจะต่อรองนิดหน่อย"
+    },
+    {
+     "who": "Ann",
+     "en": "[Shall] we prepare a backup offer, then?",
+     "th": "งั้นเราเตรียมข้อเสนอสำรองไว้ไหม"
+    }
+   ]
+  },
+  "picture": {
+   "diagram": {
+    "type": "scale",
+    "left": "แค่คิดเอา",
+    "right": "เห็นหลักฐาน / มีแผน",
+    "title": "อนาคตมาจากไหน",
+    "items": [
+     {
+      "v": 0.12,
+      "label": "I'll do it",
+      "note": "ตัดสินใจตอนพูด",
+      "at": 0
+     },
+     {
+      "v": 0.3,
+      "label": "I'll send them",
+      "note": "รับปาก",
+      "at": 1
+     },
+     {
+      "v": 0.45,
+      "label": "I think they'll...",
+      "note": "ความเชื่อ",
+      "at": 2
+     },
+     {
+      "v": 0.88,
+      "label": "going to",
+      "note": "รากอยู่ในปัจจุบัน",
+      "at": 3
+     }
+    ]
+   },
+   "steps": [
+    "Mark ไม่ได้วางแผนไว้ เขาตัดสินใจตอนได้ยินว่าต้องมีคนส่ง คำว่า [I'll] จึงเกิดขึ้นเดี๋ยวนั้นเลย",
+    "พอพูดว่าจะส่งก่อนเที่ยง มันกลายเป็นคำสัญญา will คือการให้คำมั่นจากใจตอนนี้",
+    "คิดว่าลูกค้าจะต่อรอง เป็นความเชื่อในหัว ไม่มีหลักฐานตรงหน้า จึงมักมาคู่กับ I think, probably, I'm sure",
+    "ฝั่งขวาคือ going to ที่มีหลักฐานหรือแผนเป็นราก ยิ่งอนาคตมาจาก 'ความคิดตอนนี้' ล้วนๆ ยิ่งเป็นพื้นที่ของ will"
+   ]
+  },
+  "contrast": [
+   {
+    "a": "I['ll] have the pad thai.",
+    "af": "**เพิ่งเลือกตอนสั่ง** ตัดสินใจหน้าเมนู",
+    "b": "I['m going to] have the pad thai.",
+    "bf": "**คิดไว้ตั้งแต่ก่อนมาร้าน** ว่าจะสั่งอันนี้"
+   },
+   {
+    "a": "I think it['ll] rain tomorrow.",
+    "af": "**เดาเอา** ความรู้สึกหรือข้อมูลทั่วไป",
+    "b": "It['s going to] rain.",
+    "bf": "**เห็นเมฆดำตอนนี้** หลักฐานชัด"
+   },
+   {
+    "a": "The door [won't] open.",
+    "af": "**ประตูไม่ยอมเปิด** เหมือนมันดื้อ",
+    "b": "The door [doesn't] open.",
+    "bf": "**ประตูนี้เปิดไม่ได้อยู่แล้ว** เป็นลักษณะของมัน",
+    "tip": "won't ใช้กับของที่ 'ไม่ยอม' ทำงานได้ด้วย เช่น My laptop won't turn on."
+   }
+  ],
+  "notice": {
+   "examples": [
+    {
+     "en": "Don't worry, I [won't] tell anyone.",
+     "th": "ไม่ต้องห่วง ไม่บอกใครแน่นอน (สัญญา)"
+    },
+    {
+     "en": "It's heavy. I['ll] help you with that.",
+     "th": "หนักนะ เดี๋ยวช่วยถือ"
+    },
+    {
+     "en": "You['ll] love this place.",
+     "th": "เธอต้องชอบที่นี่แน่"
+    },
+    {
+     "en": "AI [will] probably change how we work.",
+     "th": "AI น่าจะเปลี่ยนวิธีทำงานของเรา"
+    },
+    {
+     "en": "[Shall] I open the window?",
+     "th": "ให้ฉันเปิดหน้าต่างไหม"
+    }
+   ],
+   "form": [
+    {
+     "label": "ทุกประธานใช้รูปเดียว",
+     "pattern": "I / she / they + [will] + verb"
+    },
+    {
+     "label": "พูดจริง",
+     "pattern": "I['ll] · you['ll] · it['ll] · [won't] = will not"
+    },
+    {
+     "label": "เสนอ / ชวน (I, we)",
+     "pattern": "[Shall] I...? · [Shall] we...?"
+    }
+   ],
+   "tip": "will เดิมแปลว่า 'ความต้องการ ความตั้งใจ' จึงเข้ากับการตัดสินใจ สัญญา และความเชื่อ ซึ่งล้วนเกิดในใจผู้พูด ณ ตอนนั้น"
+  },
+  "traps": [
+   {
+    "wrong": "I will to call you.",
+    "right": "I['ll] call you.",
+    "why": "หลัง will ใช้กริยาเปล่า ไม่มี to"
+   },
+   {
+    "wrong": "She wills come.",
+    "right": "She [will] come.",
+    "why": "will ไม่เติม -s ไม่ว่าประธานคือใคร"
+   },
+   {
+    "wrong": "A: The phone's ringing. B: I answer it.",
+    "right": "I['ll] answer it.",
+    "why": "คนไทยพูด 'เดี๋ยวรับเอง' โดยไม่มีคำบอกอนาคต แต่ภาษาอังกฤษต้องมี 'll เพื่อบอกว่าเป็นการตัดสินใจตอนนี้"
+   }
+  ],
+  "practice": [
+   {
+    "type": "choose",
+    "q": "เพื่อนบอกว่าลืมกระเป๋าตังค์ คุณเสนอตัวจ่ายให้",
+    "options": [
+     "I'm paying.",
+     "Don't worry, I'll pay.",
+     "I pay."
+    ],
+    "answer": 1,
+    "why": "ตัดสินใจเสนอตัวตอนนั้น ใช้ will"
+   },
+   {
+    "type": "feel",
+    "en": "My car won't start.",
+    "options": [
+     "รถฉันจะไม่สตาร์ทในอนาคต",
+     "รถไม่ยอมติด ลองแล้วไม่ติด",
+     "ฉันไม่อยากขับรถ"
+    ],
+    "answer": 1,
+    "why": "won't = ไม่ยอม ใช้กับเครื่องจักรได้"
+   },
+   {
+    "type": "build",
+    "q": "ฉันสัญญาว่าจะไม่มาสายอีก",
+    "words": [
+     "I",
+     "promise",
+     "I",
+     "won't",
+     "be",
+     "late",
+     "again"
+    ],
+    "answer": "I promise I won't be late again.",
+    "why": "คำสัญญาใช้ will/won't"
+   },
+   {
+    "type": "choose",
+    "q": "เดาว่าทีมของคุณน่าจะชนะเกมสัปดาห์หน้า (ยังไม่มีอะไรบ่งชี้)",
+    "options": [
+     "I think we'll win.",
+     "We're winning.",
+     "We win next week."
+    ],
+    "answer": 0,
+    "why": "ความเชื่อในหัว ไม่มีหลักฐาน ใช้ I think + will"
+   },
+   {
+    "type": "feel",
+    "en": "Shall we get started?",
+    "options": [
+     "ถามว่าจะเริ่มเมื่อไหร่",
+     "สั่งให้เริ่ม",
+     "ชวนแบบสุภาพว่าเริ่มกันเลยไหม"
+    ],
+    "answer": 2,
+    "why": "Shall we...? คือการชวนหรือเสนอ"
+   },
+   {
+    "type": "choose",
+    "q": "คุณยืนหน้าเมนูแล้วเพิ่งตัดสินใจ",
+    "options": [
+     "I'm going to get the green curry.",
+     "I'll get the green curry.",
+     "I get the green curry."
+    ],
+    "answer": 1,
+    "why": "ตัดสินใจ ณ ตอนพูด"
+   },
+   {
+    "type": "feel",
+    "en": "You'll be fine.",
+    "options": [
+     "ให้กำลังใจ เชื่อว่าเธอจะไม่เป็นไร",
+     "สั่งให้เธอทำตัวดีๆ",
+     "เธอสบายดีอยู่แล้ว"
+    ],
+    "answer": 0,
+    "why": "will = ความเชื่อของผู้พูด ใช้ปลอบบ่อยมาก"
+   },
+   {
+    "type": "build",
+    "q": "เดี๋ยวส่งไฟล์ให้ในชั่วโมงนี้",
+    "words": [
+     "I'll",
+     "send",
+     "you",
+     "the",
+     "file",
+     "within",
+     "the",
+     "hour"
+    ],
+    "answer": "I'll send you the file within the hour.",
+    "why": "รับปากตอนนั้น"
+   }
+  ]
+ },
+ {
+  "id": "s2-03",
+  "title": "The present for future events",
+  "th": "อนาคตที่ลงปฏิทินแล้ว จนเหมือนเป็นเรื่องปัจจุบัน",
+  "core": "**ถ้าอนาคตถูกล็อกไว้แน่นแล้ว เราพูดถึงมันด้วย present** ตารางที่ตายตัวใช้ present simple ส่วนนัดที่จัดไว้แล้วใช้ present continuous เหมือน**เปิดปฏิทินแล้วอ่านให้ฟัง**",
+  "scene": {
+   "where": "Fon โทรคุยกับ Nick เรื่องทริปเชียงใหม่",
+   "lines": [
+    {
+     "who": "Fon",
+     "en": "What time does our flight [leave]?",
+     "th": "เครื่องเราออกกี่โมงนะ"
+    },
+    {
+     "who": "Nick",
+     "en": "It [leaves] at 7:40, so we need to be there by six.",
+     "th": "ออก 7:40 เราต้องไปถึงก่อนหกโมง"
+    },
+    {
+     "who": "Fon",
+     "en": "Ugh, early. Are you [doing] anything tonight?",
+     "th": "เช้าจัง คืนนี้มีนัดอะไรไหม"
+    },
+    {
+     "who": "Nick",
+     "en": "I['m having] dinner with my cousins, but I['m leaving] early.",
+     "th": "นัดกินข้าวกับลูกพี่ลูกน้องไว้ แต่จะกลับเร็ว"
+    }
+   ]
+  },
+  "picture": {
+   "diagram": {
+    "type": "timeline",
+    "axis": {
+     "left": "อดีต",
+     "right": "อนาคต",
+     "now": "ตอนนี้"
+    },
+    "items": [
+     {
+      "k": "repeat",
+      "from": -0.9,
+      "to": 0.9,
+      "n": 8,
+      "label": "flights leave at 7:40",
+      "tone": "muted",
+      "row": 0,
+      "at": 0
+     },
+     {
+      "k": "point",
+      "t": 0.5,
+      "label": "it leaves at 7:40",
+      "row": 0,
+      "at": 1
+     },
+     {
+      "k": "point",
+      "t": -0.5,
+      "label": "นัดกันแล้ว",
+      "tone": "ink",
+      "row": 1,
+      "at": 2
+     },
+     {
+      "k": "point",
+      "t": 0.25,
+      "label": "I'm having dinner",
+      "row": 1,
+      "at": 3
+     }
+    ]
+   },
+   "steps": [
+    "ตารางเที่ยวบินเป็นระบบที่ตายตัว ไม่ขึ้นกับใจใคร มองเหมือนความจริงประจำของโลก",
+    "จึงพูดถึงเที่ยวบินพรุ่งนี้ด้วย present simple ได้เลย [leaves] เพราะมันอยู่ในตารางแล้ว",
+    "ส่วนมื้อเย็นเป็นนัดของคน คุยกันแล้ว จองโต๊ะแล้ว จุดนี้อยู่ในอดีต",
+    "เลยใช้ [I'm having] คือนัดนั้นเหมือนเริ่มขยับแล้ว อยู่ในปฏิทินของเรา แค่ยังมาไม่ถึง"
+   ]
+  },
+  "contrast": [
+   {
+    "a": "The class [starts] at nine.",
+    "af": "**ตารางของโรงเรียน** เป็นระบบ เป็นแบบนี้ทุกครั้ง",
+    "b": "I['m starting] a new class on Monday.",
+    "bf": "**แผนส่วนตัวที่จัดไว้แล้ว** ลงทะเบียนแล้ว"
+   },
+   {
+    "a": "I['m meeting] Tom at six.",
+    "af": "**นัดกันไว้แล้ว** Tom รู้ด้วย",
+    "b": "I['m going to] meet Tom.",
+    "bf": "**ตั้งใจไว้** อาจยังไม่ได้บอก Tom"
+   },
+   {
+    "a": "I['m seeing] the dentist tomorrow.",
+    "af": "**มีนัดหมอฟัน** ลงตารางแล้ว",
+    "b": "I['ll] see the dentist tomorrow.",
+    "bf": "**เพิ่งตัดสินใจ** หรือรับปาก ยังไม่ได้นัด"
+   }
+  ],
+  "notice": {
+   "examples": [
+    {
+     "en": "The concert [starts] at eight.",
+     "th": "คอนเสิร์ตเริ่มสองทุ่ม"
+    },
+    {
+     "en": "My contract [ends] in March.",
+     "th": "สัญญาฉันหมดเดือนมีนา"
+    },
+    {
+     "en": "We['re flying] to Seoul next Friday.",
+     "th": "ศุกร์หน้าเราบินไปโซล"
+    },
+    {
+     "en": "What are you [doing] this weekend?",
+     "th": "เสาร์อาทิตย์นี้ทำอะไร (มีนัดอะไรไหม)"
+    },
+    {
+     "en": "She['s not coming] to the party.",
+     "th": "เธอไม่มางานปาร์ตี้"
+    }
+   ],
+   "form": [
+    {
+     "label": "ตาราง / ระบบ",
+     "pattern": "the train [leaves] · the store [opens]"
+    },
+    {
+     "label": "นัดของคน",
+     "pattern": "I['m meeting] · we['re flying] + เวลาอนาคต"
+    },
+    {
+     "label": "ต้องมีคำบอกเวลา",
+     "pattern": "tomorrow · at six · next week · on Friday"
+    }
+   ],
+   "tip": "present ใช้ได้เพราะในความรู้สึกเจ้าของภาษา เรื่องพวกนี้ 'ตัดสินแล้ว' ไม่มีความไม่แน่นอนเหลือ เลยไม่ต้องใช้คำบอกอนาคต"
+  },
+  "traps": [
+   {
+    "wrong": "I'm meeting Tom.",
+    "right": "I['m meeting] Tom [tomorrow].",
+    "why": "ถ้าไม่มีคำบอกเวลาหรือบริบท คนฟังจะเข้าใจว่ากำลังเจออยู่ตอนนี้"
+   },
+   {
+    "wrong": "It's going to rain tomorrow, so I stay home.",
+    "right": "It's going to rain, so I['ll] stay home.",
+    "why": "present simple สำหรับอนาคตใช้กับตาราง ไม่ใช่กับการตัดสินใจของเรา"
+   },
+   {
+    "wrong": "Tomorrow I go to the dentist.",
+    "right": "Tomorrow I['m going] to the dentist.",
+    "why": "present simple ใช้กับตารางของระบบ ถ้าเป็นนัดส่วนตัวใช้ present continuous ฟังเป็นธรรมชาติกว่า"
+   }
+  ],
+  "practice": [
+   {
+    "type": "choose",
+    "q": "บอกเวลารถไฟเที่ยวสุดท้ายคืนนี้",
+    "options": [
+     "The last train is going to leave at 11:50.",
+     "The last train leaves at 11:50.",
+     "The last train will leaving at 11:50."
+    ],
+    "answer": 1,
+    "why": "ตารางเวลา ใช้ present simple"
+   },
+   {
+    "type": "feel",
+    "en": "I'm having lunch with Joy on Thursday.",
+    "options": [
+     "ตั้งใจจะชวน Joy",
+     "นัด Joy ไว้แล้ว",
+     "กินข้าวกับ Joy ทุกวันพฤหัส"
+    ],
+    "answer": 1,
+    "why": "present continuous + เวลาอนาคต = นัดที่จัดไว้แล้ว"
+   },
+   {
+    "type": "build",
+    "q": "หนังเริ่มกี่โมง",
+    "words": [
+     "what",
+     "time",
+     "does",
+     "the",
+     "movie",
+     "start"
+    ],
+    "answer": "What time does the movie start?",
+    "why": "ถามตารางที่ตายตัว"
+   },
+   {
+    "type": "choose",
+    "q": "บอกเพื่อนว่าเสาร์นี้คุณย้ายบ้าน (จ้างรถขนของแล้ว)",
+    "options": [
+     "I'm moving on Saturday.",
+     "I move on Saturday.",
+     "I'll move on Saturday."
+    ],
+    "answer": 0,
+    "why": "แผนที่จัดเตรียมแล้ว"
+   },
+   {
+    "type": "feel",
+    "en": "The sale ends on Sunday.",
+    "options": [
+     "เดาว่าน่าจะจบวันอาทิตย์",
+     "ลดราคาเป็นประจำทุกวันอาทิตย์",
+     "กำหนดไว้แล้วว่าจบวันอาทิตย์"
+    ],
+    "answer": 2,
+    "why": "กำหนดการตายตัว ใช้ present simple"
+   },
+   {
+    "type": "choose",
+    "q": "ถามเพื่อนว่าคืนนี้มีนัดอะไรไหม",
+    "options": [
+     "What do you do tonight?",
+     "What will you do tonight?",
+     "What are you doing tonight?"
+    ],
+    "answer": 2,
+    "why": "ถามแผนที่จัดไว้แล้ว ใช้ present continuous"
+   },
+   {
+    "type": "build",
+    "q": "พรุ่งนี้เราบินไปภูเก็ต",
+    "words": [
+     "we're",
+     "flying",
+     "to",
+     "Phuket",
+     "tomorrow"
+    ],
+    "answer": "We're flying to Phuket tomorrow.",
+    "why": "จองตั๋วแล้ว เป็นนัดที่จัดไว้"
+   }
+  ]
+ },
+ {
+  "id": "s2-04",
+  "title": "The future continuous",
+  "th": "ซูมกล้องไปกลางเหตุการณ์ในอนาคต",
+  "core": "**will be + -ing = กระโดดไปยืนที่จุดหนึ่งในอนาคต แล้วมองว่าตอนนั้นเรา 'กำลัง' ทำอะไรอยู่** และยังใช้บอกเรื่องที่จะเกิด**ตามปกติของมัน** แบบนุ่มๆ ไม่ได้ตั้งใจหรือขอร้อง",
+  "scene": {
+   "where": "Pim กับ Leo นัดคุยงานกันผ่าน Zoom",
+   "lines": [
+    {
+     "who": "Leo",
+     "en": "Can I call you at three tomorrow?",
+     "th": "พรุ่งนี้บ่ายสามโทรได้ไหม"
+    },
+    {
+     "who": "Pim",
+     "en": "At three I['ll be sitting] in a client meeting.",
+     "th": "บ่ายสามฉันนั่งประชุมกับลูกค้าอยู่"
+    },
+    {
+     "who": "Leo",
+     "en": "How about five?",
+     "th": "ห้าโมงล่ะ"
+    },
+    {
+     "who": "Pim",
+     "en": "Five's fine. I['ll be driving] home, but I can talk.",
+     "th": "ห้าโมงได้ ตอนนั้นขับรถกลับบ้านอยู่ แต่คุยได้"
+    },
+    {
+     "who": "Leo",
+     "en": "Great. Will you [be using] the slides from last week?",
+     "th": "เยี่ยม จะใช้สไลด์จากอาทิตย์ที่แล้วไหม"
+    }
+   ]
+  },
+  "picture": {
+   "diagram": {
+    "type": "timeline",
+    "axis": {
+     "left": "อดีต",
+     "right": "อนาคต",
+     "now": "ตอนนี้"
+    },
+    "items": [
+     {
+      "k": "ref",
+      "t": 0.4,
+      "label": "3 p.m. tomorrow",
+      "at": 0
+     },
+     {
+      "k": "span",
+      "from": 0.25,
+      "to": 0.6,
+      "label": "be sitting in a meeting",
+      "row": 0,
+      "at": 1
+     },
+     {
+      "k": "ref",
+      "t": 0.75,
+      "label": "5 p.m.",
+      "at": 2
+     },
+     {
+      "k": "span",
+      "from": 0.65,
+      "to": 0.9,
+      "label": "be driving home",
+      "tone": "ink",
+      "row": 1,
+      "at": 2
+     }
+    ]
+   },
+   "steps": [
+    "ก่อนอื่นปักหมุดเวลาในอนาคตก่อน คือบ่ายสามพรุ่งนี้",
+    "ณ หมุดนั้น Pim อยู่กลางการประชุม เริ่มก่อนบ่ายสามและยังไม่จบ ภาพเดียวกับ present continuous เลย แค่ย้ายกล้องไปอนาคต",
+    "ห้าโมงก็เช่นกัน เธอจะอยู่ระหว่างขับรถ เส้นหยักคลุมหมุดเวลาไว้",
+    "ถ้าถามว่า [Will you be using]...? ฟังนุ่มกว่า Will you use...? เพราะถามถึงสิ่งที่จะเกิดอยู่แล้ว ไม่ได้กดดันให้ตัดสินใจ"
+   ]
+  },
+  "contrast": [
+   {
+    "a": "At 8 tonight I['ll watch] the game.",
+    "af": "**ตัดสินใจ/ตั้งใจ** ว่าสองทุ่มจะเริ่มดู",
+    "b": "At 8 tonight I['ll be watching] the game.",
+    "bf": "**สองทุ่มตอนนั้นกำลังดูอยู่** เกมเริ่มก่อนแล้ว"
+   },
+   {
+    "a": "Will you [come] to the party?",
+    "af": "**ฟังเหมือนชวนหรือขอ** ต้องตอบรับหรือปฏิเสธ",
+    "b": "Will you [be coming] to the party?",
+    "bf": "**ถามข้อมูลเฉยๆ** ไม่กดดัน",
+    "tip": "อยากถามแผนแบบสุภาพ ใช้ will be + -ing"
+   },
+   {
+    "a": "I['ll be passing] the post office.",
+    "af": "**ผ่านอยู่แล้วตามทาง** ไม่ได้ตั้งใจไปเพื่อเรื่องนี้",
+    "b": "I['ll go] to the post office.",
+    "bf": "**ตั้งใจไป** เป็นการตัดสินใจ"
+   }
+  ],
+  "notice": {
+   "examples": [
+    {
+     "en": "This time next week, I['ll be lying] on a beach.",
+     "th": "เวลานี้อาทิตย์หน้า ฉันนอนอยู่บนชายหาดแล้ว"
+    },
+    {
+     "en": "Don't call at seven. We['ll be having] dinner.",
+     "th": "อย่าโทรตอนทุ่มนะ ตอนนั้นกินข้าวอยู่"
+    },
+    {
+     "en": "I['ll be working] from home all week.",
+     "th": "ทั้งอาทิตย์จะทำงานที่บ้าน"
+    },
+    {
+     "en": "Will you [be needing] the car tomorrow?",
+     "th": "พรุ่งนี้จะใช้รถไหม (ถามสุภาพ)"
+    },
+    {
+     "en": "The plane [will be landing] in about 20 minutes.",
+     "th": "เครื่องจะลงจอดในอีกราวยี่สิบนาที"
+    }
+   ],
+   "form": [
+    {
+     "label": "will = อนาคต",
+     "pattern": "[will] + be"
+    },
+    {
+     "label": "be + -ing = กำลังอยู่ใน",
+     "pattern": "will [be] work[ing]"
+    },
+    {
+     "label": "หมุดเวลา",
+     "pattern": "at 3 tomorrow · this time next week · when you arrive"
+    }
+   ],
+   "tip": "จำแค่ว่า continuous คือการอยู่กลางเหตุการณ์ ส่วนตัวหน้าบอกเวลา: am = ตอนนี้, was = อดีต, will be = อนาคต ประกอบกันเองได้"
+  },
+  "traps": [
+   {
+    "wrong": "Tomorrow at 3 I will working.",
+    "right": "Tomorrow at 3 I['ll be working].",
+    "why": "ต้องมี be หลัง will เพราะ -ing ต้องมี be เสมอ"
+   },
+   {
+    "wrong": "When you will arrive, I'll be cooking.",
+    "right": "When you [arrive], I'll be cooking.",
+    "why": "หลัง when ใช้ present simple แม้หมายถึงอนาคต will อยู่ฝั่งเดียวพอ"
+   },
+   {
+    "wrong": "At 9 I'll be knowing the results.",
+    "right": "At 9 I['ll know] the results.",
+    "why": "know เป็นสภาวะ ไม่ใช้รูป -ing"
+   }
+  ],
+  "practice": [
+   {
+    "type": "choose",
+    "q": "บอกว่าพรุ่งนี้สิบโมงคุณกำลังสอบอยู่ อย่าเพิ่งทัก",
+    "options": [
+     "At 10 I'll take my exam.",
+     "At 10 I'll be taking my exam.",
+     "At 10 I take my exam."
+    ],
+    "answer": 1,
+    "why": "อยู่กลางเหตุการณ์ ณ หมุดเวลาในอนาคต"
+   },
+   {
+    "type": "feel",
+    "en": "Will you be joining us for lunch?",
+    "options": [
+     "ถามแบบสุภาพว่าตั้งใจจะมาไหม",
+     "สั่งให้มากินข้าว",
+     "บ่นว่าไม่เคยมา"
+    ],
+    "answer": 0,
+    "why": "will be + -ing ฟังนุ่ม ถามข้อมูลแผน"
+   },
+   {
+    "type": "build",
+    "q": "ทุ่มนึงเรากำลังกินข้าวเย็นอยู่",
+    "words": [
+     "we'll",
+     "be",
+     "having",
+     "dinner",
+     "at",
+     "seven"
+    ],
+    "answer": "We'll be having dinner at seven.",
+    "why": "ภาพกลางเหตุการณ์ในอนาคต"
+   },
+   {
+    "type": "feel",
+    "en": "I'll be seeing Ben tomorrow, so I can give it to him.",
+    "options": [
+     "ตั้งใจไปหา Ben เพื่อเอาของให้",
+     "เจอ Ben อยู่แล้วตามปกติ ฝากได้",
+     "ไม่แน่ใจว่าจะเจอ"
+    ],
+    "answer": 1,
+    "why": "เรื่องที่จะเกิดอยู่แล้ว ไม่ได้ตั้งใจพิเศษ"
+   },
+   {
+    "type": "choose",
+    "q": "บอกเพื่อนว่าเวลานี้ปีหน้าคุณเรียนอยู่ที่ลอนดอน",
+    "options": [
+     "This time next year I'll be studying in London.",
+     "This time next year I study in London.",
+     "This time next year I'll study in London."
+    ],
+    "answer": 0,
+    "why": "ภาพตัวเองกำลังเรียนอยู่ ณ ช่วงนั้น"
+   },
+   {
+    "type": "choose",
+    "q": "ถามหัวหน้าอย่างสุภาพว่าพรุ่งนี้จะใช้ห้องประชุมไหม",
+    "options": [
+     "Do you use the meeting room tomorrow?",
+     "Will you use the meeting room tomorrow?",
+     "Will you be using the meeting room tomorrow?"
+    ],
+    "answer": 2,
+    "why": "รูปนี้ถามแผนโดยไม่ฟังเหมือนขอร้องหรือกดดัน"
+   },
+   {
+    "type": "feel",
+    "en": "Don't come at nine. I'll be sleeping.",
+    "options": [
+     "เก้าโมงจะเข้านอน",
+     "เก้าโมงยังหลับอยู่",
+     "จะนอนทั้งวัน"
+    ],
+    "answer": 1,
+    "why": "ณ เก้าโมงอยู่กลางการนอน"
+   }
+  ]
+ },
+ {
+  "id": "s2-05",
+  "title": "The future perfect",
+  "th": "ยืนที่อนาคต แล้วหันกลับมาดูว่าอะไรเสร็จไปแล้ว",
+  "core": "**will have + V3 = ยืนอยู่ที่หมุดในอนาคต แล้วหันหลังมองว่าเรื่องนั้นจบไปแล้ว** เหมือน present perfect ที่ย้ายจุดยืนไปข้างหน้า",
+  "scene": {
+   "where": "ทีมกำลังเร่งงานก่อนส่งลูกค้าวันศุกร์",
+   "lines": [
+    {
+     "who": "Boss",
+     "en": "Will the report be ready by Friday?",
+     "th": "รายงานจะเสร็จภายในศุกร์ไหม"
+    },
+    {
+     "who": "Kim",
+     "en": "Yes. We['ll have finished] the draft by Wednesday.",
+     "th": "ได้ค่ะ ภายในพุธร่างจะเสร็จแล้ว"
+    },
+    {
+     "who": "Boss",
+     "en": "And the numbers?",
+     "th": "แล้วตัวเลขล่ะ"
+    },
+    {
+     "who": "Kim",
+     "en": "Tony [will have checked] them all by then.",
+     "th": "ถึงตอนนั้น Tony ตรวจครบหมดแล้ว"
+    },
+    {
+     "who": "Boss",
+     "en": "Good. By the end of this, you['ll have earned] a long weekend.",
+     "th": "ดี จบงานนี้พวกคุณสมควรได้หยุดยาวแน่"
+    }
+   ]
+  },
+  "picture": {
+   "diagram": {
+    "type": "timeline",
+    "axis": {
+     "left": "อดีต",
+     "right": "อนาคต",
+     "now": "ตอนนี้"
+    },
+    "items": [
+     {
+      "k": "ref",
+      "t": 0.6,
+      "label": "by Wednesday",
+      "at": 0
+     },
+     {
+      "k": "span",
+      "from": 0,
+      "to": 0.4,
+      "label": "writing the draft",
+      "tone": "muted",
+      "row": 1,
+      "at": 1
+     },
+     {
+      "k": "point",
+      "t": 0.4,
+      "label": "finished",
+      "row": 1,
+      "at": 1
+     },
+     {
+      "k": "arrow",
+      "from": 0.4,
+      "to": 0.6,
+      "label": "เสร็จแล้ว ถือผลไว้",
+      "tone": "ink",
+      "row": 0,
+      "at": 2
+     },
+     {
+      "k": "point",
+      "t": 0.3,
+      "label": "checked the numbers",
+      "row": 2,
+      "at": 3
+     }
+    ]
+   },
+   "steps": [
+    "ปักหมุดในอนาคตก่อน คือวันพุธ นี่คือจุดที่เราจะไปยืน",
+    "งานเขียนร่างเริ่มตอนนี้ และจะจบก่อนหมุด ไม่สำคัญว่าจบวันไหน",
+    "ยืนที่วันพุธแล้วหันหลังมอง เห็นว่างานเสร็จไปแล้ว นี่คือ [will have finished]",
+    "ตัวเลขของ Tony ก็เช่นกัน ณ หมุดนั้นตรวจครบแล้ว คำว่า by จึงมาคู่กับรูปนี้แทบทุกครั้ง"
+   ]
+  },
+  "contrast": [
+   {
+    "a": "I['ll finish] it at 5.",
+    "af": "**จบตอนห้าโมงพอดี** ชี้จุดที่เสร็จ",
+    "b": "I['ll have finished] it by 5.",
+    "bf": "**ถึงห้าโมงก็เสร็จแล้ว** อาจเสร็จก่อนนั้นด้วย"
+   },
+   {
+    "a": "At 9 I['ll be eating].",
+    "af": "**สามทุ่มกำลังกินอยู่**",
+    "b": "At 9 I['ll have eaten].",
+    "bf": "**สามทุ่มกินเสร็จแล้ว** อิ่มแล้ว",
+    "tip": "be + -ing คืออยู่ข้างใน, have + V3 คือมองย้อนว่าจบแล้ว"
+   },
+   {
+    "a": "In June I['ll have worked] here for ten years.",
+    "af": "**ยืนที่มิถุนาแล้วนับย้อน** ครบสิบปี",
+    "b": "In June I['ll work] here.",
+    "bf": "**เดือนมิถุนาจะเริ่ม/ทำที่นี่** ไม่ได้นับระยะเวลา"
+   }
+  ],
+  "notice": {
+   "examples": [
+    {
+     "en": "By the time you get here, the movie [will have started].",
+     "th": "กว่าเธอจะมาถึง หนังก็เริ่มไปแล้ว"
+    },
+    {
+     "en": "We['ll have paid] off the condo by 2030.",
+     "th": "ภายในปี 2030 เราผ่อนคอนโดหมดแล้ว"
+    },
+    {
+     "en": "Next month, they['ll have been] married for 20 years.",
+     "th": "เดือนหน้าเขาแต่งงานกันครบยี่สิบปี"
+    },
+    {
+     "en": "Don't worry, she['ll have forgotten] about it by Monday.",
+     "th": "ไม่ต้องห่วง ถึงวันจันทร์เธอก็ลืมแล้ว"
+    },
+    {
+     "en": "[Will] you [have finished] by noon?",
+     "th": "เที่ยงจะเสร็จหรือยัง"
+    }
+   ],
+   "form": [
+    {
+     "label": "will = จุดยืนในอนาคต",
+     "pattern": "[will] + have + V3"
+    },
+    {
+     "label": "have + V3 = มองย้อนว่าจบแล้ว",
+     "pattern": "will [have finished] · will [have gone]"
+    },
+    {
+     "label": "หมุดเวลา",
+     "pattern": "by Friday · by then · by the time + present simple"
+    }
+   ],
+   "tip": "have + V3 แปลว่า 'มีผลที่จบแล้วถืออยู่ในมือ' พอใส่ will ข้างหน้า ก็คือถือผลนั้นอยู่ ณ จุดในอนาคต"
+  },
+  "traps": [
+   {
+    "wrong": "By Friday I will finished.",
+    "right": "By Friday I['ll have finished].",
+    "why": "ต้องมี have ระหว่าง will กับ V3"
+   },
+   {
+    "wrong": "By the time you will arrive, I'll have left.",
+    "right": "By the time you [arrive], I'll have left.",
+    "why": "หลัง by the time / when ใช้ present simple แม้หมายถึงอนาคต"
+   },
+   {
+    "wrong": "I'll have finished it until Friday.",
+    "right": "I'll have finished it [by] Friday.",
+    "why": "until = ทำต่อเนื่องไปจนถึง, by = ไม่เกินเวลานั้น คนไทยแปล 'ภายใน' แล้วสับสนบ่อย"
+   }
+  ],
+  "practice": [
+   {
+    "type": "choose",
+    "q": "บอกว่ากว่าเพื่อนจะมาถึงร้าน คุณกินเสร็จแล้ว",
+    "options": [
+     "By the time you come, I'll eat.",
+     "By the time you come, I'll have eaten.",
+     "By the time you come, I'll be eating."
+    ],
+    "answer": 1,
+    "why": "ยืนที่จุดที่เพื่อนมาถึง แล้วมองย้อนว่ากินจบแล้ว"
+   },
+   {
+    "type": "feel",
+    "en": "I'll have read the book by Monday.",
+    "options": [
+     "จะเริ่มอ่านวันจันทร์",
+     "ถึงวันจันทร์อ่านจบแล้ว",
+     "วันจันทร์กำลังอ่านอยู่"
+    ],
+    "answer": 1,
+    "why": "will have + V3 = จบแล้ว ณ หมุดนั้น"
+   },
+   {
+    "type": "build",
+    "q": "ภายในสิ้นปีนี้เราจะเก็บเงินได้พอแล้ว",
+    "words": [
+     "we'll",
+     "have",
+     "saved",
+     "enough",
+     "by",
+     "December"
+    ],
+    "answer": "We'll have saved enough by December.",
+    "why": "ผลสำเร็จที่ถืออยู่ ณ หมุดในอนาคต"
+   },
+   {
+    "type": "choose",
+    "q": "สิ้นเดือนนี้คุณทำงานที่นี่ครบห้าปี",
+    "options": [
+     "I'll have worked here for five years.",
+     "I'll work here for five years.",
+     "I'm working here for five years."
+    ],
+    "answer": 0,
+    "why": "ยืนที่สิ้นเดือนแล้วนับย้อนกลับ"
+   },
+   {
+    "type": "feel",
+    "en": "They'll be landing at six.",
+    "q": "เทียบกับ They'll have landed by six ประโยคนี้ให้ภาพอะไร",
+    "options": [
+     "หกโมงลงเสร็จแล้ว",
+     "หกโมงกำลังลงจอดอยู่",
+     "ไม่ลงจอด"
+    ],
+    "answer": 1,
+    "why": "be + -ing = อยู่กลางเหตุการณ์ ไม่ใช่มองย้อน"
+   },
+   {
+    "type": "choose",
+    "q": "ปลอบเพื่อนว่าเรื่องน่าอายนี้ อีกอาทิตย์ทุกคนก็ลืมแล้ว",
+    "options": [
+     "Everyone forgets by next week.",
+     "Everyone will be forgetting by next week.",
+     "Everyone will have forgotten by next week."
+    ],
+    "answer": 2,
+    "why": "ยืนที่อาทิตย์หน้าแล้วเห็นว่าลืมไปแล้ว"
+   },
+   {
+    "type": "build",
+    "q": "กว่าเธอจะตื่น ฉันก็ออกไปแล้ว",
+    "words": [
+     "by",
+     "the",
+     "time",
+     "you",
+     "wake",
+     "up",
+     "I'll",
+     "have",
+     "left"
+    ],
+    "answer": "By the time you wake up, I'll have left.",
+    "why": "หลัง by the time ใช้ present simple ส่วนผลที่จบแล้วใช้ will have"
+   }
+  ]
+ },
+ {
+  "id": "s2-06",
+  "title": "The future in the past",
+  "th": "ย้อนไปยืนในอดีต แล้วมองไปข้างหน้าจากตรงนั้น",
+  "core": "**ทุกรูปอนาคต ถ้าถอยไปหนึ่งขั้นเป็นอดีต ก็คืออนาคตที่มองจากอดีต** will → would, am going to → was going to, am meeting → was meeting ใช้เล่าว่า 'ตอนนั้นคิดว่าจะ...' ซึ่ง**บ่อยครั้งสุดท้ายไม่ได้เกิด**",
+  "scene": {
+   "where": "Ice เล่าให้ Pam ฟังเรื่องเมื่อวาน",
+   "lines": [
+    {
+     "who": "Pam",
+     "en": "I thought you [were going to] the gym yesterday.",
+     "th": "นึกว่าเมื่อวานเธอจะไปยิม"
+    },
+    {
+     "who": "Ice",
+     "en": "I [was going to] go, but it rained.",
+     "th": "ตั้งใจจะไปแล้ว แต่ฝนตก"
+    },
+    {
+     "who": "Pam",
+     "en": "And you [were meeting] Dan after that, right?",
+     "th": "แล้วหลังจากนั้นนัด Dan ไว้ใช่ไหม"
+    },
+    {
+     "who": "Ice",
+     "en": "Yeah, but he cancelled. He said he [would] call me today.",
+     "th": "ใช่ แต่เขายกเลิก บอกว่าวันนี้จะโทรมา"
+    },
+    {
+     "who": "Pam",
+     "en": "Has he?",
+     "th": "โทรมายัง"
+    },
+    {
+     "who": "Ice",
+     "en": "Nope. I knew he [wouldn't].",
+     "th": "ยัง รู้อยู่แล้วว่าเขาไม่โทรหรอก"
+    }
+   ]
+  },
+  "picture": {
+   "diagram": {
+    "type": "timeline",
+    "axis": {
+     "left": "อดีต",
+     "right": "อนาคต",
+     "now": "ตอนนี้"
+    },
+    "items": [
+     {
+      "k": "ref",
+      "t": -0.6,
+      "label": "yesterday morning",
+      "at": 0
+     },
+     {
+      "k": "arrow",
+      "from": -0.6,
+      "to": -0.3,
+      "label": "was going to go",
+      "row": 0,
+      "at": 1
+     },
+     {
+      "k": "point",
+      "t": -0.3,
+      "label": "gym (ไม่ได้ไป)",
+      "tone": "muted",
+      "row": 0,
+      "at": 2
+     },
+     {
+      "k": "arrow",
+      "from": -0.6,
+      "to": 0.1,
+      "label": "said he would call",
+      "tone": "ink",
+      "row": 1,
+      "at": 3
+     }
+    ]
+   },
+   "steps": [
+    "ย้อนกลับไปยืนที่เมื่อวานเช้า นี่คือ 'ตอนนี้' ของ Ice ในตอนนั้น",
+    "จากจุดนั้น เธอมองไปข้างหน้าว่าจะไปยิม คือ going to ที่ถอยเป็น [was going to]",
+    "แต่ฝนตก เลยไม่ได้ไป รูปนี้จึงมักแปลว่า 'ตั้งใจแล้วแต่ไม่ได้ทำ'",
+    "Dan บอกเมื่อวานว่า 'I will call' พอเล่าต่อ will ถอยเป็น [would] ลูกศรชี้ไปถึงวันนี้ ซึ่งก็ยังไม่ได้เกิด"
+   ]
+  },
+  "contrast": [
+   {
+    "a": "I['m going to] call you.",
+    "af": "**ตั้งใจจะโทร** ยังมีโอกาสทำ",
+    "b": "I [was going to] call you.",
+    "bf": "**เคยตั้งใจแต่ไม่ได้โทร** มักตามด้วย but"
+   },
+   {
+    "a": "He says he['ll] help.",
+    "af": "**ตอนนี้เขาบอกว่าจะช่วย**",
+    "b": "He said he['d] help.",
+    "bf": "**เขาเคยบอกว่าจะช่วย** มองจากอดีต อาจยังไม่ช่วยเลย",
+    "tip": "said + would ใช้บ่อยมากเวลาทวงสัญญา"
+   },
+   {
+    "a": "I [was meeting] Ann at six.",
+    "af": "**เคยมีนัดกับ Ann ไว้** (เล่าย้อน)",
+    "b": "I [met] Ann at six.",
+    "bf": "**เจอ Ann แล้วจริง** ตอนหกโมง"
+   }
+  ],
+  "notice": {
+   "examples": [
+    {
+     "en": "We [were going to] eat out, but we were too tired.",
+     "th": "ตั้งใจจะไปกินข้างนอก แต่เหนื่อยเกินไป"
+    },
+    {
+     "en": "I knew this [would] happen.",
+     "th": "รู้อยู่แล้วว่าจะต้องเป็นแบบนี้"
+    },
+    {
+     "en": "She promised she['d] be on time.",
+     "th": "เธอสัญญาว่าจะมาตรงเวลา"
+    },
+    {
+     "en": "I [was about to] leave when you called.",
+     "th": "กำลังจะออกพอดีตอนเธอโทรมา"
+    },
+    {
+     "en": "They [were flying] out the next morning, so they slept early.",
+     "th": "เขาบินเช้าวันรุ่งขึ้น เลยนอนเร็ว"
+    }
+   ],
+   "form": [
+    {
+     "label": "will → would",
+     "pattern": "he said he [would] call"
+    },
+    {
+     "label": "am going to → was going to",
+     "pattern": "I [was going to] go, but..."
+    },
+    {
+     "label": "am meeting → was meeting",
+     "pattern": "I [was meeting] her the next day"
+    }
+   ],
+   "tip": "ไม่ต้องจำสามสูตร คิดแค่ว่าเอารูปอนาคตที่รู้แล้ว ถอยตัวช่วยตัวแรกไปเป็นอดีตหนึ่งขั้น ภาพทั้งหมดก็ย้ายไปยืนในอดีต"
+  },
+  "traps": [
+   {
+    "wrong": "He said he will call me yesterday.",
+    "right": "He said he['d] call me.",
+    "why": "ถ้าเล่าว่าเคยบอก ให้ถอย will เป็น would คนไทยมักคง will ไว้เพราะภาษาไทยไม่เปลี่ยนรูป"
+   },
+   {
+    "wrong": "I was go to call you.",
+    "right": "I [was going to] call you.",
+    "why": "ต้องครบ was + going to + กริยา"
+   },
+   {
+    "wrong": "I was going to call you, and I called.",
+    "right": "I was going to call you, [but] I forgot.",
+    "why": "รูปนี้มักใช้กับเรื่องที่ไม่ได้เกิด ถ้าทำจริงแล้วพูดแค่ I called you."
+   }
+  ],
+  "practice": [
+   {
+    "type": "choose",
+    "q": "บอกเพื่อนว่าคุณตั้งใจจะทักไปแล้วแต่ลืม",
+    "options": [
+     "I'm going to text you, but I forgot.",
+     "I was going to text you, but I forgot.",
+     "I'll text you, but I forgot."
+    ],
+    "answer": 1,
+    "why": "อนาคตที่มองจากอดีต และไม่ได้เกิด"
+   },
+   {
+    "type": "feel",
+    "en": "You said you'd be here by eight.",
+    "options": [
+     "ทวงว่าเคยบอกว่าจะมาถึงก่อนสองทุ่ม",
+     "ถามว่าจะมากี่โมง",
+     "ชมว่ามาตรงเวลา"
+    ],
+    "answer": 0,
+    "why": "said + would = สัญญาในอดีต มักใช้ทวง"
+   },
+   {
+    "type": "build",
+    "q": "ฉันรู้อยู่แล้วว่าเธอจะชอบ",
+    "words": [
+     "I",
+     "knew",
+     "you'd",
+     "like",
+     "it"
+    ],
+    "answer": "I knew you'd like it.",
+    "why": "will ถอยเป็น would เพราะมองจากตอนที่รู้ในอดีต"
+   },
+   {
+    "type": "choose",
+    "q": "เล่าว่ากำลังจะเข้านอนพอดี ไฟก็ดับ",
+    "options": [
+     "I'm about to go to bed when the power went out.",
+     "I was about to go to bed when the power went out.",
+     "I will go to bed when the power went out."
+    ],
+    "answer": 1,
+    "why": "was about to = กำลังจะเกิดในไม่กี่วินาที มองจากอดีต"
+   },
+   {
+    "type": "feel",
+    "en": "We were getting married in June, but we postponed it.",
+    "options": [
+     "แต่งงานไปแล้วเดือนมิถุนา",
+     "แต่งงานทุกเดือนมิถุนา",
+     "เคยกำหนดวันแต่งไว้มิถุนา แต่เลื่อน"
+    ],
+    "answer": 2,
+    "why": "past continuous = นัดที่จัดไว้ มองจากอดีต"
+   },
+   {
+    "type": "choose",
+    "q": "เล่าว่าเพื่อนเคยสัญญาว่าจะไม่บอกใคร",
+    "options": [
+     "She promised she won't tell anyone.",
+     "She promised she wouldn't tell anyone.",
+     "She promised she doesn't tell anyone."
+    ],
+    "answer": 1,
+    "why": "สัญญาในอดีต will ถอยเป็น would"
+   },
+   {
+    "type": "build",
+    "q": "ตั้งใจจะโทรหา แต่ยุ่งมาก",
+    "words": [
+     "I",
+     "was",
+     "going",
+     "to",
+     "call",
+     "but",
+     "I",
+     "got",
+     "busy"
+    ],
+    "answer": "I was going to call, but I got busy.",
+    "why": "แผนในอดีตที่ไม่ได้ทำ"
+   }
+  ]
+ },
+ {
+  "id": "s2-07",
+  "title": "Future overview",
+  "th": "เลือกรูปอนาคตจาก 'ความแน่น' ของเรื่องนั้นในหัว",
+  "core": "**ภาษาอังกฤษไม่มีรูปอนาคตแบบเดียว** เจ้าของภาษาเลือกจากคำถามเดียว: อนาคตนี้**แน่นแค่ไหน และรากของมันอยู่ที่ไหน** ในหัวเฉยๆ ในแผน ในนัด หรือในตาราง",
+  "scene": {
+   "where": "เพื่อนร่วมงานคุยกันเย็นวันศุกร์ก่อนเลิกงาน",
+   "lines": [
+    {
+     "who": "Nat",
+     "en": "My bus [leaves] at 6:15, so I can't stay long.",
+     "th": "รถเมล์ฉันออก 6:15 อยู่นานไม่ได้"
+    },
+    {
+     "who": "Sue",
+     "en": "Are you [doing] anything fun this weekend?",
+     "th": "เสาร์อาทิตย์นี้มีนัดอะไรสนุกๆ ไหม"
+    },
+    {
+     "who": "Nat",
+     "en": "I['m going to] paint my bedroom. Finally.",
+     "th": "จะทาสีห้องนอน ซะที"
+    },
+    {
+     "who": "Sue",
+     "en": "Oh, I have extra brushes. I['ll] bring them over.",
+     "th": "ฉันมีแปรงเหลือ เดี๋ยวเอาไปให้"
+    },
+    {
+     "who": "Nat",
+     "en": "Thanks. I bet I['ll] get paint everywhere.",
+     "th": "ขอบใจ พนันได้เลยว่าสีต้องเลอะไปทั่ว"
+    }
+   ]
+  },
+  "picture": {
+   "diagram": {
+    "type": "scale",
+    "left": "คิดตอนพูด",
+    "right": "ล็อกไว้แล้ว",
+    "title": "อนาคตนี้แน่นแค่ไหน",
+    "items": [
+     {
+      "v": 0.08,
+      "label": "I'll bring them",
+      "note": "ตัดสินใจตอนนี้",
+      "at": 0
+     },
+     {
+      "v": 0.25,
+      "label": "I'll get paint...",
+      "note": "เดา / เชื่อ",
+      "at": 0
+     },
+     {
+      "v": 0.5,
+      "label": "I'm going to paint",
+      "note": "ตั้งใจไว้แล้ว",
+      "at": 1
+     },
+     {
+      "v": 0.72,
+      "label": "I'm meeting Sue",
+      "note": "นัดกับคนแล้ว",
+      "at": 2
+     },
+     {
+      "v": 0.92,
+      "label": "my bus leaves",
+      "note": "ตารางตายตัว",
+      "at": 3
+     }
+    ]
+   },
+   "steps": [
+    "ซ้ายสุดคืออนาคตที่เกิดในหัวตอนพูด ตัดสินใจทันที หรือเดาเอา ใช้ [will]",
+    "ขยับมาคือความตั้งใจที่คิดไว้ก่อนแล้ว หรือเห็นหลักฐาน ใช้ [going to]",
+    "นัดที่มีคนอื่นเกี่ยวข้องแล้ว ใช้ present continuous เหมือนเรื่องนั้นเริ่มขยับแล้ว",
+    "ขวาสุดคือตารางของระบบ ไม่ขึ้นกับใจใคร ใช้ present simple เลย",
+    "ส่วน will be + -ing และ will have + V3 คือการย้ายกล้องไปยืนที่หมุดในอนาคต แล้วดูว่าตอนนั้นกำลังทำ หรือทำเสร็จแล้ว"
+   ]
+  },
+  "contrast": [
+   {
+    "a": "I['ll] help you move.",
+    "af": "**เพิ่งเสนอตัว** ตัดสินใจตอนได้ยิน",
+    "b": "I['m helping] you move on Sunday.",
+    "bf": "**ตกลงกันไว้แล้ว** อยู่ในตาราง"
+   },
+   {
+    "a": "It['ll] be a tough year.",
+    "af": "**ความเห็นส่วนตัว** มองภาพรวม",
+    "b": "It['s going to] be a tough year.",
+    "bf": "**เห็นสัญญาณแล้ว** เช่น ยอดขายตกตั้งแต่ต้นปี"
+   },
+   {
+    "a": "At noon I['ll be presenting].",
+    "af": "**เที่ยงกำลังพรีเซนต์อยู่**",
+    "b": "By noon I['ll have presented].",
+    "bf": "**ถึงเที่ยงพรีเซนต์จบแล้ว** โล่งแล้ว"
+   }
+  ],
+  "notice": {
+   "examples": [
+    {
+     "en": "The webinar [starts] at 2 p.m. Bangkok time.",
+     "th": "เว็บบินาร์เริ่มบ่ายสองเวลากรุงเทพฯ"
+    },
+    {
+     "en": "We['re having] a team lunch on Friday.",
+     "th": "ศุกร์นี้มีนัดกินข้าวทีม"
+    },
+    {
+     "en": "I['m going to] ask for a raise.",
+     "th": "จะขอขึ้นเงินเดือน (ตั้งใจแล้ว)"
+    },
+    {
+     "en": "Hang on, I['ll] check.",
+     "th": "รอแป๊บ เดี๋ยวเช็คให้"
+    },
+    {
+     "en": "This time tomorrow, I['ll be flying] over India.",
+     "th": "เวลานี้พรุ่งนี้ ฉันบินอยู่เหนืออินเดีย"
+    }
+   ],
+   "form": [
+    {
+     "label": "ในหัวตอนพูด",
+     "pattern": "[will] + verb"
+    },
+    {
+     "label": "ตั้งใจ / มีหลักฐาน",
+     "pattern": "am/is/are [going to] + verb"
+    },
+    {
+     "label": "นัด / ตาราง",
+     "pattern": "I['m meeting] · it [leaves]"
+    },
+    {
+     "label": "ยืนที่อนาคต",
+     "pattern": "will [be] + -ing · will [have] + V3"
+    }
+   ],
+   "tip": "ถ้าลังเล ถามตัวเองว่า 'เรื่องนี้ตัดสินเมื่อไหร่ และใครล็อกไว้' คำตอบจะเลือกรูปให้เอง หลายครั้งใช้ได้มากกว่าหนึ่งรูป แค่ความรู้สึกต่างกันนิดหน่อย"
+  },
+  "traps": [
+   {
+    "wrong": "Tomorrow I go shopping with Ann.",
+    "right": "Tomorrow I['m going] shopping with Ann.",
+    "why": "แผนส่วนตัวไม่ใช้ present simple ภาษาไทยไม่เปลี่ยนรูป เลยติดพูดแบบนี้บ่อย"
+   },
+   {
+    "wrong": "Look at the traffic. We'll be late.",
+    "right": "Look at the traffic. We['re going to] be late.",
+    "why": "ไม่ถึงกับผิด แต่เมื่อมีหลักฐานตรงหน้า going to ฟังเป็นธรรมชาติกว่า"
+   },
+   {
+    "wrong": "I'm calling you when I'll get home.",
+    "right": "I['ll] call you when I [get] home.",
+    "why": "หลัง when ใช้ present simple และการรับปากใช้ will"
+   }
+  ],
+  "practice": [
+   {
+    "type": "choose",
+    "q": "ร้านปิดสามทุ่มทุกวัน บอกเพื่อนว่าคืนนี้ร้านปิดกี่โมง",
+    "options": [
+     "It's going to close at 9.",
+     "It closes at 9.",
+     "It'll be closing at 9."
+    ],
+    "answer": 1,
+    "why": "ตารางของร้าน ใช้ present simple"
+   },
+   {
+    "type": "feel",
+    "en": "I'm going to tell her the truth.",
+    "options": [
+     "เพิ่งคิดได้เดี๋ยวนี้",
+     "ตั้งใจไว้แล้ว",
+     "บอกไปแล้ว"
+    ],
+    "answer": 1,
+    "why": "going to = ความตั้งใจที่มีมาก่อน"
+   },
+   {
+    "type": "choose",
+    "q": "ไฟในห้องดับ คุณบอกว่าเดี๋ยวไปดูเบรกเกอร์ให้",
+    "options": [
+     "I'll check the breaker.",
+     "I check the breaker.",
+     "I'm checking the breaker tomorrow."
+    ],
+    "answer": 0,
+    "why": "ตัดสินใจทันที ใช้ will"
+   },
+   {
+    "type": "feel",
+    "en": "We're meeting the investors on Tuesday.",
+    "options": [
+     "อยากเจอนักลงทุนสักวัน",
+     "มีนัดกับนักลงทุนวันอังคารแล้ว",
+     "เจอนักลงทุนทุกวันอังคาร"
+    ],
+    "answer": 1,
+    "why": "present continuous + เวลาอนาคต = นัดแล้ว"
+   },
+   {
+    "type": "build",
+    "q": "พรุ่งนี้เวลานี้ ฉันกำลังนั่งสอบอยู่",
+    "words": [
+     "this",
+     "time",
+     "tomorrow",
+     "I'll",
+     "be",
+     "taking",
+     "an",
+     "exam"
+    ],
+    "answer": "This time tomorrow, I'll be taking an exam.",
+    "why": "ยืนที่หมุดอนาคตแล้วอยู่กลางเหตุการณ์"
+   },
+   {
+    "type": "choose",
+    "q": "ภายในสิ้นสัปดาห์ ทีมจะย้ายระบบเสร็จแล้ว",
+    "options": [
+     "The team will have moved the system by Friday.",
+     "The team moves the system by Friday.",
+     "The team will be moving the system by Friday."
+    ],
+    "answer": 0,
+    "why": "by + มองย้อนว่าเสร็จแล้ว"
+   },
+   {
+    "type": "build",
+    "q": "ดูท้องฟ้าสิ หิมะจะตกแล้ว",
+    "words": [
+     "look",
+     "at",
+     "the",
+     "sky",
+     "it's",
+     "going",
+     "to",
+     "snow"
+    ],
+    "answer": "Look at the sky, it's going to snow.",
+    "why": "มีหลักฐานตรงหน้า"
+   }
+  ]
+ },
+ {
+  "id": "s2-08",
+  "title": "Conditional sentences",
+  "th": "ยิ่งไกลจากความจริง ยิ่งถอยกริยาลงไปในอดีต",
+  "core": "**ในประโยค if รูปอดีตไม่ได้แปลว่า 'อดีต' แต่แปลว่า 'ห่างจากความจริง'** จริงเสมอใช้ present, เป็นไปได้จริงใช้ present + will, แค่จินตนาการใช้ past + would, เปลี่ยนอดีตไม่ได้แล้วใช้ had + V3 + would have",
+  "scene": {
+   "where": "Joe กับ May คุยกันเรื่องลอตเตอรี่ระหว่างรอกาแฟ",
+   "lines": [
+    {
+     "who": "May",
+     "en": "If you [heat] ice, it melts. If I [drink] coffee after four, I can't sleep.",
+     "th": "น้ำแข็งโดนความร้อนก็ละลาย ฉันกินกาแฟหลังสี่โมงก็นอนไม่หลับ"
+    },
+    {
+     "who": "Joe",
+     "en": "Ha. If it [rains] later, I['ll] just work from here.",
+     "th": "ถ้าเดี๋ยวฝนตก ฉันจะนั่งทำงานที่นี่เลย"
+    },
+    {
+     "who": "May",
+     "en": "If I [won] the lottery, I['d] quit tomorrow.",
+     "th": "ถ้าถูกหวยนะ พรุ่งนี้ลาออกเลย"
+    },
+    {
+     "who": "Joe",
+     "en": "If you['d bought] a ticket, you [might have] won last week.",
+     "th": "ถ้าเธอซื้อสลากไว้ อาทิตย์ที่แล้วอาจถูกก็ได้"
+    },
+    {
+     "who": "May",
+     "en": "Don't remind me.",
+     "th": "อย่าเตือนความจำเลย"
+    }
+   ]
+  },
+  "picture": {
+   "diagram": {
+    "type": "scale",
+    "left": "ความจริง",
+    "right": "ห่างจากความจริงที่สุด",
+    "title": "ระยะห่างจากโลกจริง",
+    "items": [
+     {
+      "v": 0.05,
+      "label": "If you heat ice, it melts",
+      "note": "จริงเสมอ",
+      "at": 0
+     },
+     {
+      "v": 0.3,
+      "label": "If it rains, I'll...",
+      "note": "เป็นไปได้จริง",
+      "at": 1
+     },
+     {
+      "v": 0.65,
+      "label": "If I won, I'd...",
+      "note": "แค่จินตนาการ",
+      "at": 2
+     },
+     {
+      "v": 0.95,
+      "label": "If I'd bought...",
+      "note": "อดีตที่แก้ไม่ได้",
+      "at": 3
+     },
+     {
+      "v": 0.8,
+      "label": "If I'd studied, I'd be...",
+      "note": "อดีตไม่จริง ผลถึงตอนนี้",
+      "at": 4
+     }
+    ]
+   },
+   "steps": [
+    "ซ้ายสุดคือโลกจริงทุกครั้ง ไม่ต้องสมมติอะไร ใช้ present ทั้งสองฝั่ง เรียกว่า zero conditional",
+    "ฝนอาจตกจริงก็ได้ เรายังอยู่ในโลกจริง จึงใช้ present ฝั่ง if และ [will] ฝั่งผล",
+    "ถูกหวยแทบเป็นไปไม่ได้ เราถอยกริยาลงไปหนึ่งขั้น [won] กับ [would] รูปอดีตคือสัญญาณว่า 'นี่แค่ฝัน'",
+    "ถ้าเรื่องนั้นอยู่ในอดีตและไม่ได้เกิดแล้ว ต้องถอยอีกขั้นเป็น [had bought] กับ [would have] ไกลจากความจริงที่สุด",
+    "ผสมกันได้ อดีตที่ไม่จริงแต่ผลส่งมาถึงตอนนี้: If I['d studied] law, I['d be] rich now."
+   ]
+  },
+  "contrast": [
+   {
+    "a": "If I [have] time, I['ll] call you.",
+    "af": "**มีโอกาสจริง** ถ้าว่างจะโทร",
+    "b": "If I [had] time, I['d] call you.",
+    "bf": "**จริงๆ ไม่ว่าง** แค่บอกว่าถ้าว่างก็จะโทร",
+    "tip": "had ตรงนี้ไม่ใช่อดีต มันคือระยะห่างจากความจริง"
+   },
+   {
+    "a": "If she [asks], I['ll] tell her.",
+    "af": "**เธออาจถามจริง** เตรียมใจไว้",
+    "b": "If she['d asked], I['d have told] her.",
+    "bf": "**เธอไม่ได้ถาม** เลยไม่ได้บอก จบไปแล้ว"
+   },
+   {
+    "a": "If I [were] you, I['d] take it.",
+    "af": "**ฉันเป็นเธอไม่ได้อยู่แล้ว** คือการแนะนำแบบนุ่ม",
+    "b": "If I [am] wrong, tell me.",
+    "bf": "**ฉันอาจผิดจริง** เปิดโอกาสไว้"
+   }
+  ],
+  "notice": {
+   "examples": [
+    {
+     "en": "If you [press] this, the screen [turns] off.",
+     "th": "กดตรงนี้ จอจะดับ (เป็นแบบนี้ทุกครั้ง)"
+    },
+    {
+     "en": "If we [leave] now, we['ll] beat the traffic.",
+     "th": "ถ้าออกตอนนี้ จะทันก่อนรถติด"
+    },
+    {
+     "en": "If I [lived] closer, I['d] visit more often.",
+     "th": "ถ้าบ้านอยู่ใกล้กว่านี้ คงมาบ่อยกว่านี้"
+    },
+    {
+     "en": "If I['d known], I [would have] come earlier.",
+     "th": "ถ้ารู้ก่อน คงมาเร็วกว่านี้"
+    },
+    {
+     "en": "If I hadn't missed the flight, I['d be] in Tokyo now.",
+     "th": "ถ้าไม่ตกเครื่อง ตอนนี้ฉันคงอยู่โตเกียวแล้ว"
+    }
+   ],
+   "form": [
+    {
+     "label": "จริงเสมอ",
+     "pattern": "If + present, [present]"
+    },
+    {
+     "label": "เป็นไปได้จริง",
+     "pattern": "If + present, [will] + verb"
+    },
+    {
+     "label": "จินตนาการตอนนี้",
+     "pattern": "If + [past], [would] + verb"
+    },
+    {
+     "label": "อดีตที่ไม่ได้เกิด",
+     "pattern": "If + [had] V3, [would have] + V3"
+    }
+   ],
+   "tip": "ทุกครั้งที่ถอยห่างจากความจริงหนึ่งขั้น กริยาก็ถอยลงไปหนึ่งขั้น present → past → past perfect ส่วน will → would → would have เข้าใจภาพนี้แล้วไม่ต้องนับ type 0-1-2-3"
+  },
+  "traps": [
+   {
+    "wrong": "If it will rain, I'll stay home.",
+    "right": "If it [rains], I'll stay home.",
+    "why": "ฝั่ง if ไม่ใส่ will คิดว่าฝั่ง if คือเงื่อนไขที่สมมติขึ้น ส่วน will อยู่ฝั่งผลเท่านั้น"
+   },
+   {
+    "wrong": "If I would have money, I would buy it.",
+    "right": "If I [had] money, I['d] buy it.",
+    "why": "would อยู่ฝั่งผล ฝั่ง if ใช้รูปอดีตเพื่อบอกระยะห่าง"
+   },
+   {
+    "wrong": "If I knew yesterday, I would come.",
+    "right": "If I['d known] yesterday, I['d have come].",
+    "why": "เรื่องในอดีตที่ไม่ได้เกิดต้องถอยอีกขั้น ภาษาไทยใช้ 'ถ้า...ก็คง' เหมือนกันหมด จึงพลาดบ่อย"
+   }
+  ],
+  "practice": [
+   {
+    "type": "choose",
+    "q": "แนะนำเพื่อนแบบนุ่มๆ ว่าควรรับงานนี้",
+    "options": [
+     "If I am you, I'll take it.",
+     "If I were you, I'd take it.",
+     "If I was you, I take it."
+    ],
+    "answer": 1,
+    "why": "เป็นเพื่อนไม่ได้จริง ใช้ระยะห่าง were + would"
+   },
+   {
+    "type": "feel",
+    "en": "If I had a car, I'd drive you.",
+    "options": [
+     "มีรถ เดี๋ยวขับไปส่ง",
+     "เมื่อก่อนมีรถ",
+     "ไม่มีรถ เลยส่งไม่ได้"
+    ],
+    "answer": 2,
+    "why": "past ในประโยค if = ไม่จริงตอนนี้"
+   },
+   {
+    "type": "choose",
+    "q": "บอกว่าถ้าเย็นนี้ว่าง จะแวะไป (มีโอกาสจริง)",
+    "options": [
+     "If I'm free tonight, I'll stop by.",
+     "If I were free tonight, I'd stop by.",
+     "If I'll be free tonight, I stop by."
+    ],
+    "answer": 0,
+    "why": "เป็นไปได้จริง present + will"
+   },
+   {
+    "type": "feel",
+    "en": "If you'd told me, I would have helped.",
+    "options": [
+     "เธอบอกแล้ว ฉันเลยช่วย",
+     "เธอไม่ได้บอก ฉันเลยไม่ได้ช่วย",
+     "ถ้าเธอบอก ฉันจะช่วย"
+    ],
+    "answer": 1,
+    "why": "had + V3 / would have = อดีตที่ไม่ได้เกิด"
+   },
+   {
+    "type": "build",
+    "q": "ถ้าผสมสีแดงกับสีเหลือง จะได้สีส้ม",
+    "words": [
+     "if",
+     "you",
+     "mix",
+     "red",
+     "and",
+     "yellow",
+     "you",
+     "get",
+     "orange"
+    ],
+    "answer": "If you mix red and yellow, you get orange.",
+    "why": "จริงทุกครั้ง present ทั้งสองฝั่ง"
+   },
+   {
+    "type": "choose",
+    "q": "เมื่อคืนนอนดึก ตอนนี้เลยง่วงมาก พูดถึงสิ่งที่ไม่จริง",
+    "options": [
+     "If I went to bed earlier, I won't be tired.",
+     "If I go to bed earlier, I'm not tired.",
+     "If I'd gone to bed earlier, I wouldn't be so tired."
+    ],
+    "answer": 2,
+    "why": "อดีตไม่จริง (had gone) ผลถึงตอนนี้ (wouldn't be)"
+   },
+   {
+    "type": "build",
+    "q": "ถ้ารู้ก่อน ฉันคงไม่มา",
+    "words": [
+     "if",
+     "I'd",
+     "known",
+     "I",
+     "wouldn't",
+     "have",
+     "come"
+    ],
+    "answer": "If I'd known, I wouldn't have come.",
+    "why": "ถอยสองขั้นเพราะเป็นอดีตที่แก้ไม่ได้"
+   },
+   {
+    "type": "feel",
+    "en": "If I won the lottery, I'd buy an island.",
+    "options": [
+     "มั่นใจว่าจะถูก",
+     "แค่ฝันเล่นๆ แทบเป็นไปไม่ได้",
+     "ถูกหวยไปแล้ว"
+    ],
+    "answer": 1,
+    "why": "past + would = จินตนาการ"
+   }
+  ]
+ },
+ {
+  "id": "s2-09",
+  "title": "Other conditional sentences",
+  "th": "เปลี่ยน will/would เป็น modal อื่น ปรับความแน่นของผล",
+  "core": "**ฝั่งผลของประโยค if เป็นปุ่มปรับความมั่นใจ** แทน will/would ด้วย might, could, should, can ได้ ส่วน unless คือ 'ถ้าไม่' และ Had I known... คือ if แบบทางการที่สลับคำ",
+  "scene": {
+   "where": "ทีมคุยแผนสำรองก่อนเปิดตัวสินค้า",
+   "lines": [
+    {
+     "who": "Lin",
+     "en": "If the supplier is late, we [might] miss the launch.",
+     "th": "ถ้าซัพพลายเออร์ส่งช้า เราอาจพลาดวันเปิดตัว"
+    },
+    {
+     "who": "Ray",
+     "en": "If that happens, we [could] use the backup vendor.",
+     "th": "ถ้าเป็นอย่างนั้น เราใช้เจ้าสำรองได้"
+    },
+    {
+     "who": "Lin",
+     "en": "We won't make it [unless] they confirm by Monday.",
+     "th": "ถ้าเขาไม่คอนเฟิร์มภายในวันจันทร์ เราไม่ทันแน่"
+    },
+    {
+     "who": "Ray",
+     "en": "[Had] we [known] earlier, we could have ordered more.",
+     "th": "ถ้ารู้เร็วกว่านี้ เราคงสั่งเพิ่มได้"
+    }
+   ]
+  },
+  "picture": {
+   "diagram": {
+    "type": "scale",
+    "left": "อาจจะ",
+    "right": "แน่นอน",
+    "title": "ฝั่งผล: มั่นใจแค่ไหน",
+    "items": [
+     {
+      "v": 0.95,
+      "label": "we'll miss it",
+      "note": "มั่นใจ",
+      "at": 0
+     },
+     {
+      "v": 0.7,
+      "label": "we should be fine",
+      "note": "น่าจะ",
+      "at": 1
+     },
+     {
+      "v": 0.5,
+      "label": "we could use...",
+      "note": "ทำได้ เป็นทางเลือก",
+      "at": 2
+     },
+     {
+      "v": 0.3,
+      "label": "we might miss it",
+      "note": "อาจจะ",
+      "at": 3
+     }
+    ]
+   },
+   "steps": [
+    "ประโยค if ปกติใช้ [will] ฝั่งผล คือมั่นใจว่าผลจะตามมา",
+    "เปลี่ยนเป็น [should] ก็คือ 'น่าจะ' ตามที่คาด",
+    "[could] บอกว่าเป็นไปได้หรือทำได้ ใช้เสนอทางเลือก",
+    "[might] ลดความมั่นใจลงอีก อาจเกิดหรือไม่เกิดก็ได้ ส่วนระยะห่างจากความจริงยังเหมือนเดิม: could have / might have ใช้กับอดีตที่ไม่ได้เกิด"
+   ]
+  },
+  "contrast": [
+   {
+    "a": "If we hurry, we['ll] catch it.",
+    "af": "**มั่นใจว่าทัน**",
+    "b": "If we hurry, we [might] catch it.",
+    "bf": "**มีลุ้น** อาจทันหรือไม่ทันก็ได้"
+   },
+   {
+    "a": "If you don't call, she'll worry.",
+    "af": "**ถ้าไม่โทร** พูดตรงๆ ธรรมดา",
+    "b": "[Unless] you call, she'll worry.",
+    "bf": "**ความหมายเดียวกัน** แต่เน้นว่าการโทรคือทางเดียว",
+    "tip": "unless มีความหมาย not อยู่แล้ว อย่าใส่ not ซ้ำ"
+   },
+   {
+    "a": "If I had known, I would have said something.",
+    "af": "**ภาษาพูดปกติ**",
+    "b": "[Had] I [known], I would have said something.",
+    "bf": "**ทางการ ฟังเป็นภาษาเขียน** ตัด if แล้วยก had ขึ้นหน้า"
+   }
+  ],
+  "notice": {
+   "examples": [
+    {
+     "en": "If you're free later, you [could] join us.",
+     "th": "ถ้าว่างเดี๋ยวมาด้วยกันได้นะ"
+    },
+    {
+     "en": "If the pain gets worse, you [should] see a doctor.",
+     "th": "ถ้าปวดมากขึ้น ควรไปหาหมอ"
+    },
+    {
+     "en": "If I had more time, I [might] learn the piano.",
+     "th": "ถ้ามีเวลามากกว่านี้ อาจจะเรียนเปียโน"
+    },
+    {
+     "en": "If she'd left earlier, she [could have] caught the train.",
+     "th": "ถ้าเธอออกเร็วกว่านี้ คงทันรถไฟ"
+    },
+    {
+     "en": "I won't go [unless] you come with me.",
+     "th": "ไม่ไปหรอก ถ้าเธอไม่ไปด้วย"
+    }
+   ],
+   "form": [
+    {
+     "label": "ผลแบบเป็นไปได้จริง",
+     "pattern": "If + present, [might / could / should / can] + verb"
+    },
+    {
+     "label": "ผลแบบจินตนาการ",
+     "pattern": "If + past, [could / might] + verb"
+    },
+    {
+     "label": "อดีตที่ไม่ได้เกิด",
+     "pattern": "If + had V3, [could have / might have] + V3"
+    },
+    {
+     "label": "ถ้าไม่ / ทางการ",
+     "pattern": "[unless] + present · [Had] + subject + V3"
+    }
+   ],
+   "tip": "โครงยังเหมือนเดิมทุกอย่าง ถอยกริยาตามระยะห่างจากความจริง แค่สลับตัว modal ฝั่งผลเพื่อบอกว่ามั่นใจ เป็นไปได้ หรือแนะนำ"
+  },
+  "traps": [
+   {
+    "wrong": "Unless you don't hurry, you'll be late.",
+    "right": "[Unless] you hurry, you'll be late.",
+    "why": "unless = if not อยู่แล้ว ใส่ don't ซ้ำความหมายจะกลับหัว"
+   },
+   {
+    "wrong": "If I had known, I could came.",
+    "right": "If I had known, I [could have come].",
+    "why": "อดีตที่ไม่ได้เกิดใช้ could have + V3"
+   },
+   {
+    "wrong": "Had I know, I would have helped.",
+    "right": "[Had] I [known], I would have helped.",
+    "why": "แบบสลับคำยังต้องใช้ V3 เหมือนเดิม"
+   }
+  ],
+  "practice": [
+   {
+    "type": "choose",
+    "q": "บอกว่าถ้ารีบอาจจะทัน แต่ไม่มั่นใจ",
+    "options": [
+     "If we run, we'll make it.",
+     "If we run, we might make it.",
+     "If we run, we made it."
+    ],
+    "answer": 1,
+    "why": "might = ลดความมั่นใจลง"
+   },
+   {
+    "type": "feel",
+    "en": "Unless it rains, we'll eat outside.",
+    "options": [
+     "ถ้าฝนตก จะกินข้างนอก",
+     "ถ้าฝนไม่ตก จะกินข้างนอก",
+     "กินข้างนอกแน่นอนไม่ว่าอะไร"
+    ],
+    "answer": 1,
+    "why": "unless = if not"
+   },
+   {
+    "type": "choose",
+    "q": "แนะนำเพื่อนว่าถ้ายังเจ็บคอ ควรไปหาหมอ",
+    "options": [
+     "If it still hurts, you should see a doctor.",
+     "If it still hurts, you would see a doctor.",
+     "If it still hurt, you see a doctor."
+    ],
+    "answer": 0,
+    "why": "should ฝั่งผล = คำแนะนำ"
+   },
+   {
+    "type": "feel",
+    "en": "Had I known about the traffic, I'd have taken the train.",
+    "options": [
+     "ภาษาทางการของ If I had known...",
+     "ฉันมีรถไฟ",
+     "รู้เรื่องรถติดแล้วเลยนั่งรถไฟ"
+    ],
+    "answer": 0,
+    "why": "สลับ had ขึ้นหน้าแทน if ฟังทางการ"
+   },
+   {
+    "type": "build",
+    "q": "ถ้าเธอขอ ฉันช่วยได้นะ (จินตนาการ)",
+    "words": [
+     "if",
+     "you",
+     "asked",
+     "I",
+     "could",
+     "help"
+    ],
+    "answer": "If you asked, I could help.",
+    "why": "past + could = จินตนาการ และบอกความสามารถ"
+   },
+   {
+    "type": "choose",
+    "q": "บอกว่าถ้าตอนนั้นเราซ้อมมากกว่านี้ อาจชนะก็ได้",
+    "options": [
+     "If we practiced more, we might win.",
+     "If we'd practiced more, we might have won.",
+     "If we practice more, we might won."
+    ],
+    "answer": 1,
+    "why": "อดีตที่ไม่ได้เกิด + ความไม่แน่ใจ"
+   },
+   {
+    "type": "build",
+    "q": "ไม่ต้องโทรหาฉัน ถ้าไม่ด่วน",
+    "words": [
+     "don't",
+     "call",
+     "me",
+     "unless",
+     "it's",
+     "urgent"
+    ],
+    "answer": "Don't call me unless it's urgent.",
+    "why": "unless = ยกเว้นเมื่อ / ถ้าไม่"
+   }
+  ]
+ },
+ {
+  "id": "s2-10",
+  "title": "Conditional sentences overview",
+  "th": "ภาพรวม: if สี่แบบ คือสี่ระยะห่างจากความจริง",
+  "core": "**ทุกประโยค if มีสองครึ่ง: เงื่อนไขกับผล** สลับลำดับได้ ถ้า if ขึ้นก่อนใส่ comma ถ้าผลขึ้นก่อนไม่ต้องใส่ และกริยาทั้งหมดถูกเลือกจาก**ระยะห่างจากความจริงกับเวลาที่พูดถึง**",
+  "scene": {
+   "where": "Toon สอนน้องฝึกงานใช้เครื่องชงกาแฟของออฟฟิศ",
+   "lines": [
+    {
+     "who": "Toon",
+     "en": "If the light [turns] red, the machine [needs] water.",
+     "th": "ถ้าไฟแดง แปลว่าเครื่องต้องเติมน้ำ"
+    },
+    {
+     "who": "Intern",
+     "en": "Okay. What if I [break] it?",
+     "th": "โอเค แล้วถ้าผมทำพังล่ะ"
+    },
+    {
+     "who": "Toon",
+     "en": "You['ll] be fine if you [follow] the steps.",
+     "th": "ทำตามขั้นตอนก็ไม่เป็นไร"
+    },
+    {
+     "who": "Toon",
+     "en": "If I [were] you, I['d] avoid the espresso button.",
+     "th": "ถ้าเป็นพี่นะ จะไม่กดปุ่มเอสเปรสโซ"
+    },
+    {
+     "who": "Intern",
+     "en": "If you [hadn't told] me, I['d have pressed] it first.",
+     "th": "ถ้าพี่ไม่บอก ผมคงกดปุ่มนั้นก่อนเลย"
+    }
+   ]
+  },
+  "picture": {
+   "diagram": {
+    "type": "morph",
+    "rows": [
+     {
+      "s": "If the_light_turns_red , it needs water .",
+      "note": "จริงเสมอ: present + present"
+     },
+     {
+      "s": "It needs water if the_light_turns_red .",
+      "note": "ผลขึ้นก่อน ไม่ต้องมี comma"
+     },
+     {
+      "s": "If you follow_the_steps , *you'll be_fine .",
+      "note": "เป็นไปได้จริง: ผลใช้ will"
+     },
+     {
+      "s": "If I *were you , *I'd avoid it .",
+      "note": "แค่สมมติ: ถอยเป็นอดีต + would"
+     },
+     {
+      "s": "If you *hadn't_told me , *I'd_have_pressed it .",
+      "note": "อดีตที่ไม่ได้เกิด: ถอยอีกขั้น"
+     }
+    ]
+   },
+   "steps": [
+    "เริ่มจากเงื่อนไขกับผลที่จริงทุกครั้ง ใช้ present ทั้งคู่ if อยู่หน้า มี comma คั่น",
+    "สลับเอาผลขึ้นก่อนได้เลย ความหมายเท่าเดิม แค่ไม่ต้องมี comma",
+    "ถ้าผลเป็นอนาคตที่เป็นไปได้จริง ฝั่งผลเปลี่ยนเป็น [will] ฝั่ง if ยังเป็น present",
+    "ถ้าเป็นเรื่องสมมติที่ไม่จริง ทั้งสองฝั่งถอยลงหนึ่งขั้น [were] กับ [would]",
+    "ถ้าเป็นอดีตที่ไม่ได้เกิด ถอยอีกขั้น [hadn't told] กับ [would have] ระยะห่างไกลที่สุด"
+   ]
+  },
+  "contrast": [
+   {
+    "a": "[If] I see him, I'll tell him.",
+    "af": "**อาจเจอหรือไม่เจอ** ไม่แน่",
+    "b": "[When] I see him, I'll tell him.",
+    "bf": "**เจอแน่ๆ** แค่ยังไม่ถึงเวลา",
+    "tip": "when = แน่ว่าเกิด, if = อาจเกิด"
+   },
+   {
+    "a": "If you [heat] butter, it melts.",
+    "af": "**ความจริงทั่วไป** ทุกครั้ง",
+    "b": "If you [heat] the butter, it['ll] melt.",
+    "bf": "**สถานการณ์เฉพาะตรงหน้า** เนยก้อนนี้"
+   },
+   {
+    "a": "If I [had] more money, I['d] travel.",
+    "af": "**ตอนนี้ไม่มีเงินพอ** สมมติปัจจุบัน",
+    "b": "If I['d had] more money, I['d have traveled].",
+    "bf": "**ตอนนั้นไม่มีเงินพอ** อดีตที่ผ่านไปแล้ว"
+   }
+  ],
+  "notice": {
+   "examples": [
+    {
+     "en": "If you [don't water] plants, they die.",
+     "th": "ถ้าไม่รดน้ำ ต้นไม้ก็ตาย"
+    },
+    {
+     "en": "I['ll] text you [when] I land.",
+     "th": "ลงเครื่องแล้วจะทักไป"
+    },
+    {
+     "en": "We['d] go out more if we [didn't have] kids.",
+     "th": "ถ้าไม่มีลูก เราคงออกไปเที่ยวบ่อยกว่านี้"
+    },
+    {
+     "en": "If he['d checked] the email, he [wouldn't have] missed it.",
+     "th": "ถ้าเขาเช็คอีเมล ก็คงไม่พลาด"
+    },
+    {
+     "en": "Call me if you need anything.",
+     "th": "ต้องการอะไรโทรมานะ"
+    }
+   ],
+   "form": [
+    {
+     "label": "if ขึ้นก่อน",
+     "pattern": "If + เงื่อนไข[,] ผล"
+    },
+    {
+     "label": "ผลขึ้นก่อน",
+     "pattern": "ผล + if + เงื่อนไข (ไม่มี comma)"
+    },
+    {
+     "label": "ระยะห่างจากความจริง",
+     "pattern": "present → [past] → [had] + V3"
+    },
+    {
+     "label": "ฝั่งผล",
+     "pattern": "present / [will] → [would] → [would have]"
+    }
+   ],
+   "tip": "แทนที่จะจำชื่อ zero, first, second, third ให้ถามสองข้อ: เรื่องนี้จริงหรือแค่สมมติ และพูดถึงตอนนี้หรือในอดีต สองคำตอบนี้บอกกริยาทั้งประโยค"
+  },
+  "traps": [
+   {
+    "wrong": "I'll tell him, if I see him.",
+    "right": "I'll tell him if I see him.",
+    "why": "ถ้าผลขึ้นก่อนไม่ต้องใส่ comma"
+   },
+   {
+    "wrong": "When I will see him, I'll tell him.",
+    "right": "When I [see] him, I'll tell him.",
+    "why": "หลัง when / if ใช้ present แม้หมายถึงอนาคต"
+   },
+   {
+    "wrong": "If I would be rich, I would help.",
+    "right": "If I [were] rich, I would help.",
+    "why": "would อยู่ฝั่งผลเท่านั้น ฝั่ง if ใช้ past"
+   }
+  ],
+  "practice": [
+   {
+    "type": "choose",
+    "q": "บอกว่าคุณจะโทรตอนถึงบ้าน (ถึงแน่นอน)",
+    "options": [
+     "I'll call you if I get home.",
+     "I'll call you when I get home.",
+     "I call you when I'll get home."
+    ],
+    "answer": 1,
+    "why": "เกิดแน่ใช้ when"
+   },
+   {
+    "type": "feel",
+    "en": "If I see Kate, I'll say hi.",
+    "options": [
+     "อาจเจอ Kate หรือไม่ก็ได้",
+     "เจอ Kate แน่นอน",
+     "ไม่มีทางเจอ Kate"
+    ],
+    "answer": 0,
+    "why": "if = ไม่แน่ว่าจะเกิด"
+   },
+   {
+    "type": "choose",
+    "q": "เลือกประโยคที่ใช้ comma ถูกต้อง",
+    "options": [
+     "You'll feel better, if you rest.",
+     "If you rest you'll feel, better.",
+     "If you rest, you'll feel better."
+    ],
+    "answer": 2,
+    "why": "if ขึ้นก่อนจึงใส่ comma คั่นก่อนผล"
+   },
+   {
+    "type": "feel",
+    "en": "If we'd had more time, we'd have visited the temple.",
+    "options": [
+     "มีเวลาเลยได้ไปวัด",
+     "จะไปวัดถ้ามีเวลา",
+     "ตอนนั้นเวลาไม่พอ เลยไม่ได้ไป"
+    ],
+    "answer": 2,
+    "why": "had + V3 = อดีตที่ไม่ได้เกิด"
+   },
+   {
+    "type": "build",
+    "q": "ถ้าฉันเป็นเธอ ฉันจะรอ",
+    "words": [
+     "if",
+     "I",
+     "were",
+     "you",
+     "I'd",
+     "wait"
+    ],
+    "answer": "If I were you, I'd wait.",
+    "why": "สมมติที่ไม่จริง were + would"
+   },
+   {
+    "type": "choose",
+    "q": "ความจริงทั่วไป: ถ้าไม่นอน คนเราก็หงุดหงิด",
+    "options": [
+     "If people don't sleep, they get grumpy.",
+     "If people didn't sleep, they'd got grumpy.",
+     "If people won't sleep, they get grumpy."
+    ],
+    "answer": 0,
+    "why": "จริงเสมอ present ทั้งคู่"
+   },
+   {
+    "type": "build",
+    "q": "บอกฉันนะถ้าต้องการความช่วยเหลือ",
+    "words": [
+     "let",
+     "me",
+     "know",
+     "if",
+     "you",
+     "need",
+     "help"
+    ],
+    "answer": "Let me know if you need help.",
+    "why": "ผลขึ้นก่อน ไม่ต้องใส่ comma"
+   }
+  ]
+ },
+ {
+  "id": "s2-11",
+  "title": "Future possibilities",
+  "th": "what if / suppose / in case: ลองมองอนาคตที่อาจเกิด",
+  "core": "**what if และ suppose คือการเปิดฉากสมมติ** ใช้ present = คิดว่ามีโอกาสจริง, ใช้ past = คิดว่าไม่น่าเกิด, ใช้ past perfect = อดีตที่อาจเกิดแต่ไม่ได้เกิด ส่วน **in case** คือเตรียมตัวไว้ก่อนเผื่อเกิด",
+  "scene": {
+   "where": "Bee กับ Art เตรียมตัวไปเดินป่าที่ดอยอินทนนท์",
+   "lines": [
+    {
+     "who": "Bee",
+     "en": "What if it [rains] up there?",
+     "th": "ถ้าบนนั้นฝนตกล่ะ"
+    },
+    {
+     "who": "Art",
+     "en": "I packed ponchos [in case] it does.",
+     "th": "ใส่เสื้อกันฝนไว้แล้ว เผื่อตก"
+    },
+    {
+     "who": "Bee",
+     "en": "And [suppose] we [got] lost? Like, really lost?",
+     "th": "แล้วสมมติว่าเราหลงล่ะ แบบหลงจริงๆ"
+    },
+    {
+     "who": "Art",
+     "en": "We won't. But I'm bringing a power bank, [just in case].",
+     "th": "ไม่หลงหรอก แต่จะเอาพาวเวอร์แบงค์ไปด้วย เผื่อไว้"
+    },
+    {
+     "who": "Bee",
+     "en": "What if we['d gone] last week, when it stormed?",
+     "th": "ถ้าเราไปอาทิตย์ที่แล้วตอนพายุเข้าล่ะ"
+    }
+   ]
+  },
+  "picture": {
+   "diagram": {
+    "type": "scale",
+    "left": "ไม่น่าเกิด / ไม่ได้เกิด",
+    "right": "มีโอกาสจริง",
+    "title": "คิดว่าเรื่องนี้ใกล้ความจริงแค่ไหน",
+    "items": [
+     {
+      "v": 0.85,
+      "label": "What if it rains?",
+      "note": "present",
+      "at": 0
+     },
+     {
+      "v": 0.75,
+      "label": "in case it rains",
+      "note": "เตรียมไว้ก่อน",
+      "at": 1
+     },
+     {
+      "v": 0.35,
+      "label": "Suppose we got lost",
+      "note": "past",
+      "at": 2
+     },
+     {
+      "v": 0.05,
+      "label": "What if we'd gone...",
+      "note": "past perfect",
+      "at": 3
+     }
+    ]
+   },
+   "steps": [
+    "Bee คิดว่าฝนตกบนดอยเป็นไปได้จริง จึงใช้ present [rains] หลัง what if",
+    "Art ตอบด้วย [in case] คือทำบางอย่างตอนนี้ เพื่อเตรียมรับเรื่องที่อาจเกิด ไม่ใช่ทำเพราะมันเกิดแล้ว",
+    "การหลงป่าดูไม่น่าเกิด Bee เลยถอยกริยาเป็น past [got] ระยะห่างแบบเดียวกับประโยค if",
+    "ถ้าเป็นอดีตที่รอดมาแล้ว ไม่ได้ไปตอนพายุ ถอยอีกขั้นเป็น [had gone] ไกลจากความจริงที่สุด"
+   ]
+  },
+  "contrast": [
+   {
+    "a": "What if he [says] no?",
+    "af": "**กังวลจริง** อาจปฏิเสธก็ได้",
+    "b": "What if he [said] no?",
+    "bf": "**ไม่น่าจะปฏิเสธ** แค่ลองคิดเล่นๆ"
+   },
+   {
+    "a": "Take an umbrella [in case] it rains.",
+    "af": "**พกไว้ก่อน** เผื่อฝนตก",
+    "b": "Take an umbrella [if] it rains.",
+    "bf": "**พกเฉพาะตอนฝนตก** ถ้าไม่ตกก็ไม่ต้อง",
+    "tip": "in case = ทำก่อนล่วงหน้า, if = ทำเมื่อเงื่อนไขเกิด"
+   },
+   {
+    "a": "I'll bring snacks [in case] we get hungry.",
+    "af": "**มีโอกาสหิวพอสมควร**",
+    "b": "I'll bring snacks, [just in case].",
+    "bf": "**ไม่น่าหิว** แต่เผื่อไว้นิดหน่อย"
+   }
+  ],
+  "notice": {
+   "examples": [
+    {
+     "en": "What if the client [cancels]?",
+     "th": "ถ้าลูกค้ายกเลิกล่ะ"
+    },
+    {
+     "en": "[Suppose] you [moved] abroad. Where would you go?",
+     "th": "สมมติว่าย้ายไปต่างประเทศ จะไปที่ไหน"
+    },
+    {
+     "en": "Save the file now, [in case] the app crashes.",
+     "th": "เซฟไฟล์ไว้ก่อน เผื่อแอปเด้ง"
+    },
+    {
+     "en": "I'll write it down, [just in case] I forget.",
+     "th": "จดไว้ดีกว่า เผื่อลืม"
+    },
+    {
+     "en": "What if you['d missed] the flight?",
+     "th": "ถ้าตอนนั้นตกเครื่องล่ะ (โชคดีที่ไม่ตก)"
+    }
+   ],
+   "form": [
+    {
+     "label": "มีโอกาสจริง",
+     "pattern": "What if / Suppose + [present]"
+    },
+    {
+     "label": "ไม่น่าเกิด",
+     "pattern": "What if / Suppose + [past]"
+    },
+    {
+     "label": "อดีตที่ไม่ได้เกิด",
+     "pattern": "What if + [had] + V3"
+    },
+    {
+     "label": "เตรียมไว้ก่อน",
+     "pattern": "action + [in case] + present"
+    }
+   ],
+   "tip": "กฎระยะห่างเดิมยังใช้ได้ตรงนี้ ยิ่งคิดว่าไม่น่าเกิด กริยายิ่งถอยไปทางอดีต ผู้ฟังจับความรู้สึกได้จากรูปกริยาทันที"
+  },
+  "traps": [
+   {
+    "wrong": "Bring a jacket in case it will be cold.",
+    "right": "Bring a jacket in case it['s] cold.",
+    "why": "หลัง in case ใช้ present ไม่ใส่ will"
+   },
+   {
+    "wrong": "I'll take an umbrella if it rains.",
+    "right": "I'll take an umbrella [in case] it rains.",
+    "why": "คนไทยแปล 'เผื่อ' เป็น if แต่ if แปลว่าจะเอาไปก็ต่อเมื่อฝนตก ซึ่งช้าไปแล้ว"
+   },
+   {
+    "wrong": "Suppose you win the lottery, what you would do?",
+    "right": "Suppose you won the lottery, what [would you] do?",
+    "why": "เรื่องไม่น่าเกิดใช้ past และคำถามต้องสลับ would ขึ้นหน้าประธาน"
+   }
+  ],
+  "practice": [
+   {
+    "type": "choose",
+    "q": "บอกให้เพื่อนเอาเบอร์ฉุกเฉินไป เผื่อมีอะไรเกิดขึ้น",
+    "options": [
+     "Take this number if something happens.",
+     "Take this number in case something happens.",
+     "Take this number in case something will happen."
+    ],
+    "answer": 1,
+    "why": "เตรียมตัวไว้ก่อน ใช้ in case + present"
+   },
+   {
+    "type": "feel",
+    "en": "What if we missed the last train?",
+    "options": [
+     "กังวลมากว่าจะพลาดแน่",
+     "แค่ลองคิดว่าไม่น่าจะพลาด",
+     "พลาดไปแล้ว"
+    ],
+    "answer": 1,
+    "why": "past = ไม่น่าเกิด"
+   },
+   {
+    "type": "choose",
+    "q": "ถามด้วยความกังวลจริงๆ ว่าถ้าระบบล่มระหว่างเดโมล่ะ",
+    "options": [
+     "What if the system crashed?",
+     "What if the system will crash?",
+     "What if the system crashes?"
+    ],
+    "answer": 2,
+    "why": "มีโอกาสจริงใช้ present"
+   },
+   {
+    "type": "feel",
+    "en": "What if you'd taken that job in Singapore?",
+    "options": [
+     "เขาไม่ได้รับงานนั้น ลองคิดย้อน",
+     "เขากำลังจะรับงาน",
+     "เขารับงานไปแล้ว"
+    ],
+    "answer": 0,
+    "why": "had + V3 = อดีตที่ไม่ได้เกิด"
+   },
+   {
+    "type": "build",
+    "q": "ฉันจะชาร์จมือถือไว้ เผื่อไว้ก่อน",
+    "words": [
+     "I'll",
+     "charge",
+     "my",
+     "phone",
+     "just",
+     "in",
+     "case"
+    ],
+    "answer": "I'll charge my phone, just in case.",
+    "why": "just in case = เผื่อไว้ แม้ไม่น่าจำเป็น"
+   },
+   {
+    "type": "choose",
+    "q": "ชวนเพื่อนจินตนาการว่าถ้าได้หยุดงานหนึ่งปี",
+    "options": [
+     "Suppose you had a year off. What would you do?",
+     "Suppose you have a year off. What do you do?",
+     "Suppose you'll have a year off. What will you do?"
+    ],
+    "answer": 0,
+    "why": "เรื่องที่ไม่น่าเกิด past + would"
+   },
+   {
+    "type": "build",
+    "q": "ถ้าเขาไม่มาล่ะ",
+    "words": [
+     "what",
+     "if",
+     "he",
+     "doesn't",
+     "show",
+     "up"
+    ],
+    "answer": "What if he doesn't show up?",
+    "why": "กังวลจริง ใช้ present"
+   }
+  ]
+ },
+ {
+  "id": "s2-12",
+  "title": "Wishes and regrets",
+  "th": "wish: อยากให้ความจริงเป็นอย่างอื่น จึงถอยกริยาออกจากความจริง",
+  "core": "**wish คือการชี้ไปที่ความจริงแล้วบอกว่า 'อยากให้ไม่ใช่แบบนี้'** สิ่งที่อยากได้ไม่จริง จึงใช้ระยะห่างแบบเดียวกับ if: ตอนนี้ใช้ past, อดีตใช้ past perfect, อยากให้คนอื่นเปลี่ยนใช้ would",
+  "scene": {
+   "where": "เพื่อนสองคนนั่งรถติดกลับจากงานแต่งงาน",
+   "lines": [
+    {
+     "who": "Ploy",
+     "en": "I [wish] I [lived] closer to the city.",
+     "th": "อยากอยู่ใกล้เมืองกว่านี้จัง"
+    },
+    {
+     "who": "Tee",
+     "en": "Same. I wish I['d taken] the BTS instead.",
+     "th": "เหมือนกัน รู้งี้นั่งบีทีเอสดีกว่า"
+    },
+    {
+     "who": "Ploy",
+     "en": "And I [wish] that guy [would] stop honking.",
+     "th": "แล้วก็อยากให้คนนั้นเลิกบีบแตรซะที"
+    },
+    {
+     "who": "Tee",
+     "en": "[If only] I [hadn't eaten] so much cake.",
+     "th": "ไม่น่ากินเค้กเยอะขนาดนั้นเลย"
+    },
+    {
+     "who": "Ploy",
+     "en": "I wish I [could] sleep in the car like you.",
+     "th": "อยากหลับในรถได้แบบเธอบ้าง"
+    }
+   ]
+  },
+  "picture": {
+   "diagram": {
+    "type": "timeline",
+    "axis": {
+     "left": "อดีต",
+     "right": "อนาคต",
+     "now": "ตอนนี้"
+    },
+    "items": [
+     {
+      "k": "state",
+      "from": -0.2,
+      "to": 0.2,
+      "label": "I live far away",
+      "tone": "muted",
+      "row": 0,
+      "at": 0
+     },
+     {
+      "k": "point",
+      "t": -0.2,
+      "label": "wish I lived closer",
+      "note": "ถอยหนึ่งขั้น",
+      "row": 0,
+      "at": 1
+     },
+     {
+      "k": "point",
+      "t": -0.55,
+      "label": "took a taxi",
+      "tone": "muted",
+      "row": 1,
+      "at": 2
+     },
+     {
+      "k": "point",
+      "t": -0.85,
+      "label": "wish I'd taken the BTS",
+      "note": "ถอยสองขั้น",
+      "row": 1,
+      "at": 3
+     },
+     {
+      "k": "span",
+      "from": -0.1,
+      "to": 0.4,
+      "label": "wish he would stop",
+      "tone": "ink",
+      "row": 2,
+      "at": 4
+     }
+    ]
+   },
+   "steps": [
+    "ความจริงตอนนี้: Ploy อยู่ไกลเมือง เส้นสีเทาคือโลกจริง",
+    "สิ่งที่เธออยากได้ไม่จริง จึงถอยกริยาลงหนึ่งขั้น [lived] ไม่ใช่เพราะเป็นอดีต แต่เพราะห่างจากความจริง",
+    "ความจริงในอดีต: Tee นั่งแท็กซี่มาแล้ว เปลี่ยนไม่ได้",
+    "อยากแก้อดีตจึงถอยอีกขั้นเป็น [had taken] นี่คือความเสียดาย ตรงกับภาษาไทยว่า 'รู้งี้...'",
+    "ถ้าอยากให้คนอื่นหรือสถานการณ์เปลี่ยนพฤติกรรม ใช้ [would] ซึ่งมักมีน้ำเสียงรำคาญ"
+   ]
+  },
+  "contrast": [
+   {
+    "a": "I [hope] you pass.",
+    "af": "**มีโอกาสจริง** หวังให้เกิด",
+    "b": "I [wish] you'd passed.",
+    "bf": "**สอบตกไปแล้ว** เสียดายแทน",
+    "tip": "hope = ยังเป็นไปได้, wish = ไม่จริงหรือสายไปแล้ว"
+   },
+   {
+    "a": "I wish I [had] more time.",
+    "af": "**ตอนนี้ไม่มีเวลา** อยากให้มี",
+    "b": "I wish I['d had] more time.",
+    "bf": "**ตอนนั้นไม่มีเวลา** ผ่านไปแล้ว เสียดาย"
+   },
+   {
+    "a": "I wish you [were] here.",
+    "af": "**คิดถึง** เธอไม่ได้อยู่ตรงนี้",
+    "b": "I wish you [would] listen.",
+    "bf": "**รำคาญ** อยากให้เธอเปลี่ยนนิสัยไม่ฟัง"
+   }
+  ],
+  "notice": {
+   "examples": [
+    {
+     "en": "I [wish] I [knew] how to cook.",
+     "th": "อยากทำอาหารเป็นจัง"
+    },
+    {
+     "en": "She wishes she [hadn't said] that.",
+     "th": "เธอเสียดายที่พูดแบบนั้นไป"
+    },
+    {
+     "en": "I wish it [would] stop raining.",
+     "th": "อยากให้ฝนหยุดตกซะที"
+    },
+    {
+     "en": "[If only] I['d saved] my work.",
+     "th": "รู้งี้เซฟงานไว้ก่อน"
+    },
+    {
+     "en": "I wish I [could] come, but I'm working.",
+     "th": "อยากไปจริงๆ แต่ติดงาน"
+    }
+   ],
+   "form": [
+    {
+     "label": "อยากให้ตอนนี้ต่างไป",
+     "pattern": "wish + [past] · wish I [were]"
+    },
+    {
+     "label": "เสียดายอดีต",
+     "pattern": "wish + [had] + V3"
+    },
+    {
+     "label": "อยากให้คนอื่นเปลี่ยน",
+     "pattern": "wish + someone + [would] + verb"
+    },
+    {
+     "label": "ความรู้สึกแรงกว่า",
+     "pattern": "[If only] + past / had V3"
+    }
+   ],
+   "tip": "wish ใช้กฎระยะห่างเดียวกับ if: อยากให้ไม่จริงตอนนี้ถอยหนึ่งขั้น อยากแก้อดีตถอยสองขั้น ไม่ต้องจำแยกเป็นอีกเรื่อง"
+  },
+  "traps": [
+   {
+    "wrong": "I wish I have a car.",
+    "right": "I wish I [had] a car.",
+    "why": "สิ่งที่ wish ไม่จริงตอนนี้ ต้องถอยเป็น past ภาษาไทยพูดว่า 'อยากมีรถ' ไม่ต้องเปลี่ยนรูป เลยติด have"
+   },
+   {
+    "wrong": "I wish you pass the exam.",
+    "right": "I [hope] you pass the exam.",
+    "why": "อวยพรสิ่งที่ยังเป็นไปได้ใช้ hope คำว่า wish แบบนี้ฟังเหมือนเชื่อว่าจะไม่ผ่าน"
+   },
+   {
+    "wrong": "I wish I would be taller.",
+    "right": "I wish I [were] taller.",
+    "why": "would ใช้กับคนอื่นหรือสถานการณ์ที่อยากให้เปลี่ยน ไม่ใช้กับตัวเองเรื่องที่ควบคุมไม่ได้"
+   }
+  ],
+  "practice": [
+   {
+    "type": "choose",
+    "q": "อยากพูดภาษาญี่ปุ่นได้ (ตอนนี้พูดไม่ได้)",
+    "options": [
+     "I wish I speak Japanese.",
+     "I wish I spoke Japanese.",
+     "I hope I spoke Japanese."
+    ],
+    "answer": 1,
+    "why": "ไม่จริงตอนนี้ ถอยเป็น past"
+   },
+   {
+    "type": "feel",
+    "en": "I wish I hadn't sent that email.",
+    "options": [
+     "กำลังจะส่งอีเมล",
+     "ส่งไปแล้ว และเสียดาย",
+     "ดีใจที่ส่ง"
+    ],
+    "answer": 1,
+    "why": "wish + had V3 = เสียดายอดีต"
+   },
+   {
+    "type": "choose",
+    "q": "อวยพรเพื่อนที่กำลังจะสัมภาษณ์งาน",
+    "options": [
+     "I wish you get the job.",
+     "I hope you get the job.",
+     "I wish you got the job."
+    ],
+    "answer": 1,
+    "why": "ยังเป็นไปได้ ใช้ hope"
+   },
+   {
+    "type": "feel",
+    "en": "I wish my neighbor would turn the music down.",
+    "options": [
+     "ขอบคุณเพื่อนบ้าน",
+     "เพื่อนบ้านเปิดเพลงเบาแล้ว",
+     "รำคาญ อยากให้เขาเบาเสียงลง"
+    ],
+    "answer": 2,
+    "why": "wish + would = อยากให้คนอื่นเปลี่ยน มักแฝงความรำคาญ"
+   },
+   {
+    "type": "build",
+    "q": "รู้งี้ฟังเธอตั้งแต่แรก",
+    "words": [
+     "I",
+     "wish",
+     "I'd",
+     "listened",
+     "to",
+     "you"
+    ],
+    "answer": "I wish I'd listened to you.",
+    "why": "เสียดายอดีต ถอยสองขั้น"
+   },
+   {
+    "type": "choose",
+    "q": "คิดถึงเพื่อนที่อยู่ต่างประเทศ อยากให้มาอยู่ด้วยกันตรงนี้",
+    "options": [
+     "I wish you are here.",
+     "I wish you would be here.",
+     "I wish you were here."
+    ],
+    "answer": 2,
+    "why": "ไม่จริงตอนนี้ ใช้ were"
+   },
+   {
+    "type": "build",
+    "q": "ถ้าฉันมีเวลามากกว่านี้ก็ดีสิ",
+    "words": [
+     "if",
+     "only",
+     "I",
+     "had",
+     "more",
+     "time"
+    ],
+    "answer": "If only I had more time.",
+    "why": "If only = wish แบบแรงกว่า ใช้ past"
+   },
+   {
+    "type": "feel",
+    "en": "I wish I could help, but I'm stuck in Chiang Mai.",
+    "options": [
+     "อยากช่วยจริงแต่ทำไม่ได้",
+     "ช่วยได้แน่",
+     "ไม่อยากช่วย"
+    ],
+    "answer": 0,
+    "why": "wish + could = ความสามารถที่ไม่มีตอนนี้"
+   }
+  ]
+ },
+ {
+  "id": "s2-check",
+  "kind": "check",
+  "title": "Native Check: Future & Hypothetical",
+  "th": "เช็คว่าเลือกรูปอนาคตและประโยคสมมติด้วยความรู้สึกได้ไหม",
+  "core": "**อย่านึกชื่อกฎ** ให้ถามตัวเองสองข้อ: อนาคตนี้**แน่นแค่ไหน มีรากอยู่ที่ไหน** และเรื่องนี้**ห่างจากความจริงแค่ไหน** แล้วเลือกรูปที่ตรงกับภาพนั้น",
+  "practice": [
+   {
+    "type": "choose",
+    "q": "เพื่อนบอกว่าหิวน้ำ คุณเสนอตัวไปซื้อให้",
+    "options": [
+     "I'm going to get you some water.",
+     "I'll get you some water.",
+     "I get you some water."
+    ],
+    "answer": 1,
+    "why": "ตัดสินใจตอนพูด ใช้ will"
+   },
+   {
+    "type": "feel",
+    "en": "Look at him. He's going to cry.",
+    "options": [
+     "เดาว่าวันหนึ่งเขาอาจร้องไห้",
+     "เห็นอาการแล้ว ใกล้จะร้องมาก",
+     "เขาร้องไห้ทุกวัน"
+    ],
+    "answer": 1,
+    "why": "going to จากหลักฐานตรงหน้า"
+   },
+   {
+    "type": "choose",
+    "q": "บอกเวลาเปิดของห้างพรุ่งนี้ (ตามเวลาปกติ)",
+    "options": [
+     "The mall opens at 10 tomorrow.",
+     "The mall is going to open at 10 tomorrow.",
+     "The mall will be opening at 10 tomorrow."
+    ],
+    "answer": 0,
+    "why": "ตารางของระบบ ใช้ present simple"
+   },
+   {
+    "type": "feel",
+    "en": "I'm seeing my doctor on Friday.",
+    "options": [
+     "อยากไปหาหมอ",
+     "ไปหาหมอทุกวันศุกร์",
+     "มีนัดหมอวันศุกร์แล้ว"
+    ],
+    "answer": 2,
+    "why": "present continuous + เวลาอนาคต = นัดแล้ว"
+   },
+   {
+    "type": "choose",
+    "q": "พรุ่งนี้บ่ายสองคุณกำลังพรีเซนต์อยู่ บอกเพื่อนว่าอย่าโทรมา",
+    "options": [
+     "At 2 I'll present, so don't call.",
+     "At 2 I'll be presenting, so don't call.",
+     "At 2 I'll have presented, so don't call."
+    ],
+    "answer": 1,
+    "why": "อยู่กลางเหตุการณ์ ณ หมุดอนาคต"
+   },
+   {
+    "type": "feel",
+    "en": "By the time we get there, the show will have started.",
+    "options": [
+     "ไปถึงพอดีตอนเริ่ม",
+     "ไปถึงก่อนเริ่ม",
+     "ไปถึงแล้วโชว์เริ่มไปก่อนแล้ว"
+    ],
+    "answer": 2,
+    "why": "will have + V3 = เสร็จหรือเกิดไปแล้ว ณ หมุดนั้น"
+   },
+   {
+    "type": "choose",
+    "q": "เล่าว่าตั้งใจจะไปงานเลี้ยงแต่ป่วยเลยไม่ได้ไป",
+    "options": [
+     "I'm going to go, but I got sick.",
+     "I'll go, but I got sick.",
+     "I was going to go, but I got sick."
+    ],
+    "answer": 2,
+    "why": "อนาคตที่มองจากอดีต และไม่ได้เกิด"
+   },
+   {
+    "type": "feel",
+    "en": "If I had more money, I'd buy a house.",
+    "options": [
+     "ตอนนี้เงินไม่พอ แค่สมมติ",
+     "เคยมีเงินแล้วซื้อบ้าน",
+     "กำลังจะซื้อบ้าน"
+    ],
+    "answer": 0,
+    "why": "past ในประโยค if = ห่างจากความจริงตอนนี้"
+   },
+   {
+    "type": "choose",
+    "q": "บอกว่าถ้าเมื่อวานออกเร็วกว่านี้ คงไม่ตกเครื่อง",
+    "options": [
+     "If I left earlier, I won't miss the flight.",
+     "If I'd left earlier, I wouldn't have missed the flight.",
+     "If I leave earlier, I wouldn't miss the flight."
+    ],
+    "answer": 1,
+    "why": "อดีตที่ไม่ได้เกิด ถอยสองขั้น"
+   },
+   {
+    "type": "choose",
+    "q": "บอกให้น้องพกแบตสำรองไปด้วย เผื่อแบตหมด",
+    "options": [
+     "Take a power bank if your phone dies.",
+     "Take a power bank in case your phone dies.",
+     "Take a power bank in case your phone will die."
+    ],
+    "answer": 1,
+    "why": "เตรียมไว้ก่อน ใช้ in case + present"
+   },
+   {
+    "type": "build",
+    "q": "รู้งี้จองโรงแรมไว้ก่อน",
+    "words": [
+     "I",
+     "wish",
+     "I'd",
+     "booked",
+     "a",
+     "hotel"
+    ],
+    "answer": "I wish I'd booked a hotel.",
+    "why": "เสียดายอดีต wish + had V3"
+   },
+   {
+    "type": "build",
+    "q": "ถ้าฝนไม่ตก เราจะไปทะเล",
+    "words": [
+     "we'll",
+     "go",
+     "to",
+     "the",
+     "beach",
+     "unless",
+     "it",
+     "rains"
+    ],
+    "answer": "We'll go to the beach unless it rains.",
+    "why": "unless = if not ผลขึ้นก่อนไม่ต้องใส่ comma"
+   }
+  ]
+ }
+]

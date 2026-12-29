@@ -1,0 +1,566 @@
+[
+ {
+  "stage": 1,
+  "slug": "core-time",
+  "title": "Core Time & Aspect",
+  "titleTh": "เวลา & มุมมองของกริยา",
+  "intro": "แกนของทุกอย่าง: ภาษาอังกฤษบังคับให้บอก 2 อย่างเสมอ คือ 'เวลาไหน' (now / then) และ 'มองแบบไหน' (ทั้งก้อน / กำลังดำเนิน / ต่อเนื่องมาถึงจุดหนึ่ง) ถ้าเห็นสองแกนนี้ tense ทั้ง 12 ตัวจะกลายเป็นแค่การจับคู่",
+  "introEn": "The core of everything. English always makes you say two things: when (now or then) and how you see it (as a whole, in progress, or running up to a point). See those two axes and all 12 tenses become simple combinations.",
+  "lessons": [
+   {
+    "id": "s1-01",
+    "title": "The present simple"
+   },
+   {
+    "id": "s1-02",
+    "title": "The present simple negative"
+   },
+   {
+    "id": "s1-03",
+    "title": "Present simple questions"
+   },
+   {
+    "id": "s1-04",
+    "title": "The present continuous"
+   },
+   {
+    "id": "s1-05",
+    "title": "Action and state verbs"
+   },
+   {
+    "id": "s1-06",
+    "title": "Present tenses overview"
+   },
+   {
+    "id": "s1-07",
+    "title": "Imperatives"
+   },
+   {
+    "id": "s1-08",
+    "title": "The past simple"
+   },
+   {
+    "id": "s1-09",
+    "title": "The past simple negative"
+   },
+   {
+    "id": "s1-10",
+    "title": "Past simple questions"
+   },
+   {
+    "id": "s1-11",
+    "title": "The past continuous"
+   },
+   {
+    "id": "s1-12",
+    "title": "The present perfect simple"
+   },
+   {
+    "id": "s1-13",
+    "title": "The present perfect continuous"
+   },
+   {
+    "id": "s1-14",
+    "title": "The past perfect simple"
+   },
+   {
+    "id": "s1-15",
+    "title": "The past perfect continuous"
+   },
+   {
+    "id": "s1-16",
+    "title": "'Used to' and 'would'"
+   },
+   {
+    "id": "s1-17",
+    "title": "Past tenses overview"
+   }
+  ]
+ },
+ {
+  "stage": 2,
+  "slug": "future-if",
+  "title": "Future & Hypothetical",
+  "titleTh": "อนาคต & สมมติ",
+  "intro": "อนาคตไม่มี tense ของตัวเอง เจ้าของภาษาเลือกรูปตาม 'ความมั่นใจและแผน' ส่วน if / wish ใช้ 'ระยะห่างของเวลา' (ถอยไปอดีต) เพื่อบอกว่าเรื่องนี้ห่างจากความจริง",
+  "introEn": "English has no real future tense. Native speakers pick a form by how sure they are and whether it's a plan. If and wish use distance in time (stepping back into the past) to show that something is far from reality.",
+  "lessons": [
+   {
+    "id": "s2-01",
+    "title": "The future with 'going to'"
+   },
+   {
+    "id": "s2-02",
+    "title": "The future with 'will'"
+   },
+   {
+    "id": "s2-03",
+    "title": "The present for future events"
+   },
+   {
+    "id": "s2-04",
+    "title": "The future continuous"
+   },
+   {
+    "id": "s2-05",
+    "title": "The future perfect"
+   },
+   {
+    "id": "s2-06",
+    "title": "The future in the past"
+   },
+   {
+    "id": "s2-07",
+    "title": "Future overview"
+   },
+   {
+    "id": "s2-08",
+    "title": "Conditional sentences"
+   },
+   {
+    "id": "s2-09",
+    "title": "Other conditional sentences"
+   },
+   {
+    "id": "s2-10",
+    "title": "Conditional sentences overview"
+   },
+   {
+    "id": "s2-11",
+    "title": "Future possibilities"
+   },
+   {
+    "id": "s2-12",
+    "title": "Wishes and regrets"
+   }
+  ]
+ },
+ {
+  "stage": 3,
+  "slug": "ask-report",
+  "title": "Asking & Reporting",
+  "titleTh": "ถาม & เล่าต่อ",
+  "intro": "ถาม = สลับลำดับคำให้ผู้ฟังรู้ว่าเป็นคำถาม เล่าต่อ = ถอยมุมมองเวลาไปที่จุดที่คนพูด เห็นการเคลื่อนของคำแล้วจะไม่ต้องจำสูตร",
+  "introEn": "Asking means moving words so the listener hears a question. Reporting means moving your time viewpoint back to when someone spoke. Watch the words move and you won't need formulas.",
+  "lessons": [
+   {
+    "id": "s3-01",
+    "title": "Forming questions"
+   },
+   {
+    "id": "s3-02",
+    "title": "Question words"
+   },
+   {
+    "id": "s3-03",
+    "title": "Open questions"
+   },
+   {
+    "id": "s3-04",
+    "title": "Object and subject questions"
+   },
+   {
+    "id": "s3-05",
+    "title": "Indirect questions"
+   },
+   {
+    "id": "s3-06",
+    "title": "Question tags"
+   },
+   {
+    "id": "s3-07",
+    "title": "Short questions"
+   },
+   {
+    "id": "s3-08",
+    "title": "Short answers"
+   },
+   {
+    "id": "s3-09",
+    "title": "Questions overview"
+   },
+   {
+    "id": "s3-10",
+    "title": "Reported speech"
+   },
+   {
+    "id": "s3-11",
+    "title": "Tenses in reported speech"
+   },
+   {
+    "id": "s3-12",
+    "title": "Reporting verbs"
+   },
+   {
+    "id": "s3-13",
+    "title": "Reported speech with negatives"
+   },
+   {
+    "id": "s3-14",
+    "title": "Reported questions"
+   },
+   {
+    "id": "s3-15",
+    "title": "Reported speech overview"
+   }
+  ]
+ },
+ {
+  "stage": 4,
+  "slug": "verb-engine",
+  "title": "Verb Engine",
+  "titleTh": "เครื่องยนต์กริยา",
+  "intro": "กริยาคือเครื่องยนต์ของประโยค: passive คือการเลื่อนกล้องไปที่ผู้ถูกกระทำ verb patterns คือ 'กริยานี้ชอบต่อด้วยอะไร' (to do / doing) ซึ่งมีตรรกะของมัน",
+  "introEn": "The verb is the engine of the sentence. The passive moves the camera to the thing affected. Verb patterns (to do or doing) have their own logic, and particles like up, out and off carry spatial pictures.",
+  "lessons": [
+   {
+    "id": "s4-01",
+    "title": "The passive"
+   },
+   {
+    "id": "s4-02",
+    "title": "The passive in the past"
+   },
+   {
+    "id": "s4-03",
+    "title": "The passive in the future"
+   },
+   {
+    "id": "s4-04",
+    "title": "The passive with modals"
+   },
+   {
+    "id": "s4-05",
+    "title": "Other passive constructions"
+   },
+   {
+    "id": "s4-06",
+    "title": "Types of verbs"
+   },
+   {
+    "id": "s4-07",
+    "title": "Infinitives and participles"
+   },
+   {
+    "id": "s4-08",
+    "title": "Verb patterns"
+   },
+   {
+    "id": "s4-09",
+    "title": "Verb patterns with objects"
+   },
+   {
+    "id": "s4-10",
+    "title": "Verb patterns with prepositions"
+   },
+   {
+    "id": "s4-11",
+    "title": "Phrasal verbs"
+   }
+  ]
+ },
+ {
+  "stage": 5,
+  "slug": "modals",
+  "title": "Modal Attitude",
+  "titleTh": "ทัศนคติผ่าน modal",
+  "intro": "modal ไม่ได้บอกข้อเท็จจริง แต่บอก 'ทัศนคติ' ของคนพูด: มั่นใจแค่ไหน บังคับแค่ไหน สุภาพแค่ไหน มองเป็นสเกล 0-100% แทนการท่องความหมาย",
+  "introEn": "Modals don't state facts. They show the speaker's attitude: how sure, how strong, how polite. Think of a 0 to 100% scale instead of memorizing meanings.",
+  "lessons": [
+   {
+    "id": "s5-01",
+    "title": "Modal verbs"
+   },
+   {
+    "id": "s5-02",
+    "title": "Ability"
+   },
+   {
+    "id": "s5-03",
+    "title": "Permission, requests, and offers"
+   },
+   {
+    "id": "s5-04",
+    "title": "Suggestions and advice"
+   },
+   {
+    "id": "s5-05",
+    "title": "Obligations"
+   },
+   {
+    "id": "s5-06",
+    "title": "Making deductions"
+   },
+   {
+    "id": "s5-07",
+    "title": "Possibility"
+   }
+  ]
+ },
+ {
+  "stage": 6,
+  "slug": "nouns",
+  "title": "Nouns & Pointing",
+  "titleTh": "คำนาม & การชี้",
+  "intro": "คำนามคือของที่เราชี้: a / the / this / that บอกว่า 'ผู้ฟังรู้ไหมว่าอันไหน' และ 'ใกล้หรือไกล' นับได้ไหมดูจากว่าเรามองมันเป็นชิ้นหรือเป็นเนื้อ",
+  "introEn": "Nouns are things we point at. A, the, this and that tell the listener whether they know which one, and whether it's near or far. Countable or not depends on whether we see pieces or a mass.",
+  "lessons": [
+   {
+    "id": "s6-01",
+    "title": "Articles"
+   },
+   {
+    "id": "s6-02",
+    "title": "Articles overview"
+   },
+   {
+    "id": "s6-03",
+    "title": "'This / that / these / those'"
+   },
+   {
+    "id": "s6-04",
+    "title": "'No / none'"
+   },
+   {
+    "id": "s6-05",
+    "title": "'Each / every'"
+   },
+   {
+    "id": "s6-06",
+    "title": "'Either / neither / both'"
+   },
+   {
+    "id": "s6-07",
+    "title": "Singular and plural nouns"
+   },
+   {
+    "id": "s6-08",
+    "title": "Countable and uncountable nouns"
+   },
+   {
+    "id": "s6-09",
+    "title": "Subject-verb agreement"
+   },
+   {
+    "id": "s6-10",
+    "title": "Abstract and concrete nouns"
+   },
+   {
+    "id": "s6-11",
+    "title": "Compound nouns"
+   },
+   {
+    "id": "s6-12",
+    "title": "Numbers"
+   },
+   {
+    "id": "s6-13",
+    "title": "Quantity"
+   },
+   {
+    "id": "s6-14",
+    "title": "Approximate quantity"
+   },
+   {
+    "id": "s6-15",
+    "title": "Personal pronouns"
+   },
+   {
+    "id": "s6-16",
+    "title": "Reflexive pronouns"
+   },
+   {
+    "id": "s6-17",
+    "title": "Indefinite pronouns"
+   },
+   {
+    "id": "s6-18",
+    "title": "Possession"
+   }
+  ]
+ },
+ {
+  "stage": 7,
+  "slug": "describe-link",
+  "title": "Describing & Connecting",
+  "titleTh": "บรรยาย & เชื่อมความ",
+  "intro": "เติมรายละเอียดและต่อประโยค: คุณศัพท์ / กริยาวิเศษณ์ / การเปรียบเทียบ / บุพบท (ภาพตำแหน่งในพื้นที่และเวลา) / คำเชื่อม (ความสัมพันธ์ระหว่างความคิด)",
+  "introEn": "Adding detail and connecting ideas: adjectives, adverbs, comparisons, prepositions (pictures of place that carry over to time) and linking words (how two ideas relate).",
+  "lessons": [
+   {
+    "id": "s7-01",
+    "title": "Defining relative clauses"
+   },
+   {
+    "id": "s7-02",
+    "title": "Non-defining relative clauses"
+   },
+   {
+    "id": "s7-03",
+    "title": "Other relative structures"
+   },
+   {
+    "id": "s7-04",
+    "title": "Question words with '-ever'"
+   },
+   {
+    "id": "s7-05",
+    "title": "Adjectives"
+   },
+   {
+    "id": "s7-06",
+    "title": "Gradable and non-gradable adjectives"
+   },
+   {
+    "id": "s7-07",
+    "title": "Comparative adjectives"
+   },
+   {
+    "id": "s7-08",
+    "title": "Two comparatives together"
+   },
+   {
+    "id": "s7-09",
+    "title": "'As... as' comparisons"
+   },
+   {
+    "id": "s7-10",
+    "title": "Superlative adjectives"
+   },
+   {
+    "id": "s7-11",
+    "title": "Adverbs of manner"
+   },
+   {
+    "id": "s7-12",
+    "title": "Comparative and superlative adverbs"
+   },
+   {
+    "id": "s7-13",
+    "title": "Adverbs of degree"
+   },
+   {
+    "id": "s7-14",
+    "title": "Adverbs of time"
+   },
+   {
+    "id": "s7-15",
+    "title": "Adverbs of frequency"
+   },
+   {
+    "id": "s7-16",
+    "title": "'So' and 'such'"
+   },
+   {
+    "id": "s7-17",
+    "title": "'Enough' and 'too'"
+   },
+   {
+    "id": "s7-18",
+    "title": "Prepositions"
+   },
+   {
+    "id": "s7-19",
+    "title": "Prepositions of place"
+   },
+   {
+    "id": "s7-20",
+    "title": "Prepositions of time"
+   },
+   {
+    "id": "s7-21",
+    "title": "Other prepositions"
+   },
+   {
+    "id": "s7-22",
+    "title": "Dependent prepositions"
+   },
+   {
+    "id": "s7-23",
+    "title": "Coordinating conjunctions"
+   },
+   {
+    "id": "s7-24",
+    "title": "Subordinating conjunctions"
+   },
+   {
+    "id": "s7-25",
+    "title": "More linking words"
+   },
+   {
+    "id": "s7-26",
+    "title": "Linking words overview"
+   }
+  ]
+ },
+ {
+  "stage": 8,
+  "slug": "native-flow",
+  "title": "Native Flow",
+  "titleTh": "ลื่นแบบเจ้าของภาษา",
+  "intro": "สิ่งที่ทำให้ฟังเป็นธรรมชาติ: ตัดคำซ้ำ, ย้ายจุดเน้น, inversion เพื่อความหนักแน่น, คำต่อหน้าต่อหลัง และสำนวนเวลาคุยจริง",
+  "introEn": "What makes English sound natural: dropping repeated words, shifting the focus, inversion for emphasis, prefixes and suffixes, and the moves people make in real conversation.",
+  "lessons": [
+   {
+    "id": "s8-01",
+    "title": "'There'"
+   },
+   {
+    "id": "s8-02",
+    "title": "Introductory 'it'"
+   },
+   {
+    "id": "s8-03",
+    "title": "Shifting focus"
+   },
+   {
+    "id": "s8-04",
+    "title": "Inversion"
+   },
+   {
+    "id": "s8-05",
+    "title": "Ellipsis"
+   },
+   {
+    "id": "s8-06",
+    "title": "Shortening infinitives"
+   },
+   {
+    "id": "s8-07",
+    "title": "Substitution"
+   },
+   {
+    "id": "s8-08",
+    "title": "Prefixes"
+   },
+   {
+    "id": "s8-09",
+    "title": "Suffixes"
+   },
+   {
+    "id": "s8-10",
+    "title": "Easily confused phrases"
+   },
+   {
+    "id": "s8-11",
+    "title": "Sequencing and organizing"
+   },
+   {
+    "id": "s8-12",
+    "title": "Correcting and changing the subject"
+   },
+   {
+    "id": "s8-13",
+    "title": "Deciding and hedging"
+   },
+   {
+    "id": "s8-14",
+    "title": "Making conversation"
+   },
+   {
+    "id": "s8-15",
+    "title": "Irregular verbs by sound family"
+   }
+  ]
+ }
+]

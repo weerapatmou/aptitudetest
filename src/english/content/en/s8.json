@@ -1,0 +1,3760 @@
+[
+ {
+  "id": "s8-01",
+  "title": "'There'",
+  "th": "Open the curtain and bring something new on stage",
+  "core": "**There is / there are puts something new into the scene.** It tells the listener that this thing exists before you say more. Here, there does not mean 'in that place'. It just opens the curtain.",
+  "scene": {
+   "where": "Mai's first day at a new office. She asks Jake, a teammate.",
+   "lines": [
+    {
+     "who": "Mai",
+     "en": "Is [there] a printer on this floor?"
+    },
+    {
+     "who": "Jake",
+     "en": "[There's] one by the kitchen, but there's usually a line.",
+     "th": "a line = people waiting in a queue"
+    },
+    {
+     "who": "Mai",
+     "en": "Got it. [Are there] any meetings I should join today?",
+     "th": "Got it = I understand"
+    },
+    {
+     "who": "Jake",
+     "en": "Just the stand-up at ten. Oh, and [there'll be] cake later. It's Ann's birthday.",
+     "th": "stand-up = a short daily team meeting"
+    },
+    {
+     "who": "Mai",
+     "en": "Nice. Anything else I should know?"
+    },
+    {
+     "who": "Jake",
+     "en": "[There was] a fire drill last week, so don't panic if you hear an alarm.",
+     "th": "fire drill = practice for a fire"
+    }
+   ]
+  },
+  "picture": {
+   "diagram": {
+    "type": "timeline",
+    "axis": {
+     "left": "past",
+     "right": "future",
+     "now": "now"
+    },
+    "items": [
+     {
+      "k": "point",
+      "t": -0.65,
+      "label": "there was a fire drill",
+      "row": 0,
+      "at": 0
+     },
+     {
+      "k": "state",
+      "from": -0.2,
+      "to": 0.3,
+      "label": "there's a line",
+      "tone": "ink",
+      "row": 1,
+      "at": 1
+     },
+     {
+      "k": "arrow",
+      "from": -0.5,
+      "to": 0,
+      "label": "there's been a delay",
+      "tone": "muted",
+      "row": 2,
+      "at": 2
+     },
+     {
+      "k": "point",
+      "t": 0.6,
+      "label": "there'll be cake",
+      "tone": "ink",
+      "row": 0,
+      "at": 3
+     }
+    ]
+   },
+   "steps": [
+    "Past: to say something existed or happened, just change be to [was] or were. There stays in the same place.",
+    "Present: there's a line means a line exists right now. The new thing (a line) always comes after be.",
+    "Present perfect: [there's been] a delay means something happened and still affects now.",
+    "Future: [there'll be] cake. Notice that every time uses the same frame, there + be. Only the form of be changes."
+   ]
+  },
+  "contrast": [
+   {
+    "a": "[There's] a problem with the file.",
+    "af": "**A new topic.** The listener didn't know there was a problem.",
+    "b": "The problem [is] with the file.",
+    "bf": "**We already know there's a problem.** You just point to where it is.",
+    "tip": "New things use there + a/an. Known things can be the subject with the."
+   },
+   {
+    "a": "[There's] a lot of traffic.",
+    "af": "Traffic is uncountable, so we use is.",
+    "b": "[There are] a lot of cars.",
+    "bf": "Cars are countable and many, so we use are."
+   },
+   {
+    "a": "[There are] two of us.",
+    "af": "**Correct by the rules.** Use it in writing.",
+    "b": "[There's] two of us.",
+    "bf": "**Real spoken English.** Native speakers talking fast often use there's with plurals too.",
+    "tip": "It's enough to understand it. When you write, use there are."
+   }
+  ],
+  "notice": {
+   "examples": [
+    {
+     "en": "[There's] a cafe on the ground floor."
+    },
+    {
+     "en": "[There were] three missed calls from my boss."
+    },
+    {
+     "en": "[Has there been] any update from the client?"
+    },
+    {
+     "en": "[There's going to be] a system upgrade this weekend."
+    },
+    {
+     "en": "[There must be] a mistake on the invoice.",
+     "th": "= I'm sure something is wrong"
+    }
+   ],
+   "form": [
+    {
+     "label": "One thing / uncountable",
+     "pattern": "there [is] + a / an / some"
+    },
+    {
+     "label": "Many things",
+     "pattern": "there [are] + plural"
+    },
+    {
+     "label": "Change the time on be",
+     "pattern": "there [was / were] · there['ll be] · there['s been]"
+    },
+    {
+     "label": "Questions",
+     "pattern": "[is there] ...? · [are there] ...?"
+    }
+   ],
+   "tip": "Think of there as a fake subject. The real thing comes after be, so look at the word after it. Is it one thing or many? Then choose is or are."
+  },
+  "traps": [
+   {
+    "wrong": "It has a cafe downstairs.",
+    "right": "[There's] a cafe downstairs.",
+    "why": "Thai uses one word, 'mee', for both 'have' and 'there is', so Thai speakers often use have by mistake. To say something exists somewhere, use there is."
+   },
+   {
+    "wrong": "In my office have many people.",
+    "right": "[There are] a lot of people in my office.",
+    "why": "You can't translate the Thai word order directly. Start with there are."
+   },
+   {
+    "wrong": "There will have a meeting.",
+    "right": "[There will be] a meeting.",
+    "why": "The frame is always there + be. After will, use be, not have."
+   }
+  ],
+  "practice": [
+   {
+    "type": "choose",
+    "q": "Tell a coworker there's a coffee shop downstairs.",
+    "options": [
+     "It has a coffee shop downstairs.",
+     "There's a coffee shop downstairs.",
+     "Have a coffee shop downstairs."
+    ],
+    "answer": 1,
+    "why": "To say something exists somewhere, use there is."
+   },
+   {
+    "type": "choose",
+    "q": "Say the traffic was really bad yesterday.",
+    "options": [
+     "There were a lot of traffic yesterday.",
+     "It had a lot of traffic yesterday.",
+     "There was a lot of traffic yesterday."
+    ],
+    "answer": 2,
+    "why": "Traffic is uncountable, so use was."
+   },
+   {
+    "type": "feel",
+    "en": "There's been a change of plan.",
+    "options": [
+     "The plan changed, and it matters now.",
+     "The plan will change tomorrow.",
+     "There was a plan once, but it has nothing to do with now."
+    ],
+    "answer": 0,
+    "why": "There's been is present perfect: it just happened and still matters."
+   },
+   {
+    "type": "feel",
+    "en": "There must be some mistake.",
+    "options": [
+     "The speaker knows exactly what is wrong.",
+     "The result looks strange, so the speaker believes something went wrong.",
+     "The speaker hopes there is a mistake."
+    ],
+    "answer": 1,
+    "why": "Must here is a conclusion from evidence, not certain knowledge."
+   },
+   {
+    "type": "build",
+    "q": "Say that a meeting will happen at nine.",
+    "words": [
+     "there",
+     "will",
+     "be",
+     "a",
+     "meeting",
+     "at",
+     "nine"
+    ],
+    "answer": "There will be a meeting at nine.",
+    "also": [
+     "There'll be a meeting at nine."
+    ],
+    "why": "Use there + will be, not will have."
+   },
+   {
+    "type": "choose",
+    "q": "Ask if there's an ATM near here.",
+    "options": [
+     "Is there an ATM near here?",
+     "Does it have an ATM near here?",
+     "There is an ATM near here?"
+    ],
+    "answer": 0,
+    "why": "In questions, is moves in front of there."
+   },
+   {
+    "type": "build",
+    "q": "Say you don't have enough time to do everything.",
+    "words": [
+     "there",
+     "isn't",
+     "enough",
+     "time",
+     "for",
+     "everything"
+    ],
+    "answer": "There isn't enough time for everything.",
+    "why": "Time is uncountable, so use isn't."
+   }
+  ]
+ },
+ {
+  "id": "s8-02",
+  "title": "Introductory 'it'",
+  "th": "It saves the seat; the real idea comes at the end",
+  "core": "**An English sentence can't leave the subject empty.** If nobody does the action, or the real content is too long, put [it] there to 'save the seat'. Then put the real content at the end of the sentence.",
+  "scene": {
+   "where": "A rainy afternoon. Ann and Leo are stuck in the cafe under their office.",
+   "lines": [
+    {
+     "who": "Ann",
+     "en": "[It's] pouring again. It's only three and it looks like night.",
+     "th": "pouring = raining very hard"
+    },
+    {
+     "who": "Leo",
+     "en": "I know. [It's] a good twenty minutes to the station.",
+     "th": "a good twenty minutes = at least twenty minutes"
+    },
+    {
+     "who": "Ann",
+     "en": "[It's not worth] going out now. Let's wait it out.",
+     "th": "wait it out = wait until it stops"
+    },
+    {
+     "who": "Leo",
+     "en": "Sure. [It's nice to] have a break from emails anyway."
+    },
+    {
+     "who": "Ann",
+     "en": "[It seems] everyone else had the same idea."
+    }
+   ]
+  },
+  "picture": {
+   "diagram": {
+    "type": "morph",
+    "rows": [
+     {
+      "s": "To_reply_so_fast is really_nice .",
+      "note": "Correct, but top-heavy and stiff"
+     },
+     {
+      "s": "*It is really_nice to_reply_so_fast .",
+      "note": "It takes the subject seat"
+     },
+     {
+      "s": "*It's really_nice of_you to_reply_so_fast .",
+      "note": "Short form + who: natural"
+     }
+    ]
+   },
+   "steps": [
+    "Start with a sentence whose subject is a long chunk. The listener has to hold a lot of information before learning 'so what?'.",
+    "English likes the heavy part at the end. So [it] saves the seat first. The feeling (really nice) comes first, and the real content follows.",
+    "What native speakers really say is [It's] ... [of you to] ... It's short and smooth, and the feeling comes before the content."
+   ]
+  },
+  "contrast": [
+   {
+    "a": "[It's] hard to say no to my boss.",
+    "af": "**Sounds natural.** The feeling comes first, then what it's about.",
+    "b": "To say no to my boss is hard.",
+    "bf": "**Correct but heavy.** It sounds like a speech."
+   },
+   {
+    "a": "[It's] ten minutes to the BTS.",
+    "af": "Just tells the distance. Nobody is the subject.",
+    "b": "The BTS [is] ten minutes away.",
+    "bf": "Makes the station the topic. Good when you're already talking about the station."
+   },
+   {
+    "a": "[It seems] the client is unhappy.",
+    "af": "**Some distance.** You read the signs and don't say it for sure.",
+    "b": "The client [is] unhappy.",
+    "bf": "**Says it directly.** It's a fact."
+   }
+  ],
+  "notice": {
+   "examples": [
+    {
+     "en": "[It's] almost noon."
+    },
+    {
+     "en": "[It's] so humid today."
+    },
+    {
+     "en": "[It's] a long way to the airport from here."
+    },
+    {
+     "en": "[It's worth] checking the contract again.",
+     "th": "= checking it again is a good idea"
+    },
+    {
+     "en": "[It turns out] the meeting was canceled.",
+     "th": "= we found out later that"
+    }
+   ],
+   "form": [
+    {
+     "label": "Time, day, weather, distance",
+     "pattern": "[It's] 5 p.m. · [It's] raining · [It's] 2 km"
+    },
+    {
+     "label": "Feeling about an action",
+     "pattern": "[It's] + adj + [to] + verb"
+    },
+    {
+     "label": "Feeling about a fact",
+     "pattern": "[It's] + adj + [that] + clause"
+    },
+    {
+     "label": "Fixed phrases",
+     "pattern": "it's [worth] -ing · it's [no use] -ing · it [turns out]"
+    }
+   ],
+   "tip": "In Thai you can say 'raining' or 'three o'clock already' with no subject. English never allows an empty subject, so it fills the gap. It has no meaning of its own."
+  },
+  "traps": [
+   {
+    "wrong": "Is raining.",
+    "right": "[It's] raining.",
+    "why": "Thai doesn't need a subject, but English always does, even when nobody does the action."
+   },
+   {
+    "wrong": "This is difficult to find parking here.",
+    "right": "[It's] difficult to find parking here.",
+    "why": "Only it can fill the gap. You can't use this or that instead."
+   },
+   {
+    "wrong": "It's worth to try.",
+    "right": "It's worth [trying].",
+    "why": "After worth, always use -ing."
+   }
+  ],
+  "practice": [
+   {
+    "type": "choose",
+    "q": "Say the airport is far from here.",
+    "options": [
+     "It's a long way to the airport.",
+     "There's far to the airport.",
+     "Is a long way to the airport."
+    ],
+    "answer": 0,
+    "why": "For distance, use it as the subject."
+   },
+   {
+    "type": "feel",
+    "en": "It turns out he was right.",
+    "options": [
+     "He changed his mind back.",
+     "In the end we found out he was right, which was a surprise.",
+     "Everyone already knew he was right."
+    ],
+    "answer": 1,
+    "why": "It turns out = we learned this new information later."
+   },
+   {
+    "type": "choose",
+    "q": "Recommend booking this restaurant ahead of time.",
+    "options": [
+     "It's worth to book ahead.",
+     "Is worth booking ahead.",
+     "It's worth booking ahead."
+    ],
+    "answer": 2,
+    "why": "You need it, and after worth use -ing."
+   },
+   {
+    "type": "feel",
+    "en": "It seems the printer is broken again.",
+    "options": [
+     "The speaker is 100% sure it's broken.",
+     "From the signs, it's probably broken, but the speaker isn't sure.",
+     "The speaker is telling someone to fix it."
+    ],
+    "answer": 1,
+    "why": "It seems adds distance. You speak from what you see."
+   },
+   {
+    "type": "build",
+    "q": "Tell a friend you're really happy to see them again.",
+    "words": [
+     "it's",
+     "so",
+     "good",
+     "to",
+     "see",
+     "you",
+     "again"
+    ],
+    "answer": "It's so good to see you again.",
+    "why": "It's + adj + to + verb: the feeling comes first."
+   },
+   {
+    "type": "choose",
+    "q": "Say it's raining really hard.",
+    "options": [
+     "There's raining really hard.",
+     "Is raining really hard.",
+     "It's raining really hard."
+    ],
+    "answer": 2,
+    "why": "For weather, use it as the subject."
+   },
+   {
+    "type": "build",
+    "q": "Say that arguing with him is pointless.",
+    "words": [
+     "it's",
+     "no",
+     "use",
+     "arguing",
+     "with",
+     "him"
+    ],
+    "answer": "It's no use arguing with him.",
+    "why": "It's no use + -ing is a fixed phrase."
+   }
+  ]
+ },
+ {
+  "id": "s8-03",
+  "title": "Shifting focus",
+  "th": "Same sentence, but the spotlight moves to the key word",
+  "core": "**Same sentence, but you can move the spotlight.** It was ___ that... or What I need is ___ tells the listener 'this is the point'. It's very common when you correct a misunderstanding.",
+  "scene": {
+   "where": "Thursday morning. Kate, the team lead, asks Ton about the slides sent to the client.",
+   "lines": [
+    {
+     "who": "Kate",
+     "en": "So you sent the deck to the client yesterday?",
+     "th": "deck = a set of slides"
+    },
+    {
+     "who": "Ton",
+     "en": "Actually, [it was] Ploy [who] sent it. I was off yesterday.",
+     "th": "I was off = I wasn't working"
+    },
+    {
+     "who": "Kate",
+     "en": "Ah, okay. [What I'm worried about is] the pricing slide."
+    },
+    {
+     "who": "Ton",
+     "en": "[The thing is], the numbers changed last night.",
+     "th": "The thing is = the important point is"
+    },
+    {
+     "who": "Kate",
+     "en": "Right. [What we need] is a quick check before ten."
+    }
+   ]
+  },
+  "picture": {
+   "diagram": {
+    "type": "morph",
+    "rows": [
+     {
+      "s": "Ploy sent the_deck yesterday .",
+      "note": "Normal: all parts equal"
+     },
+     {
+      "s": "It_was *Ploy who sent the_deck yesterday .",
+      "note": "Focus on the person"
+     },
+     {
+      "s": "It_was *the_deck that Ploy sent yesterday .",
+      "note": "Focus on the thing"
+     },
+     {
+      "s": "It_was *yesterday that Ploy sent the_deck .",
+      "note": "Focus on the time"
+     },
+     {
+      "s": "What Ploy sent yesterday was *the_deck .",
+      "note": "What-clause: key word last"
+     }
+    ]
+   },
+   "steps": [
+    "A normal sentence just reports a fact. Nothing gets special focus yet.",
+    "Put the word you want to stress inside [It was] ... [who]. The listener knows at once: 'this person, not someone else'.",
+    "Same words, you just change what goes inside the it was ... that frame. Now the spotlight is on the slides.",
+    "You can move it to the time too. This is useful when someone has the wrong day.",
+    "Another way is [What] ... [was]. The listener waits, and the key word comes at the end."
+   ]
+  },
+  "contrast": [
+   {
+    "a": "I need a break.",
+    "af": "Just says it.",
+    "b": "[What I need] is a break.",
+    "bf": "**Strong focus.** It builds up, then drops the key word at the end. You sound really tired."
+   },
+   {
+    "a": "Tom called.",
+    "af": "Just reports a fact.",
+    "b": "[It was] Tom [who] called.",
+    "bf": "**A correction.** The caller was Tom, not the person you thought."
+   },
+   {
+    "a": "I'm never going back to [that place].",
+    "af": "Normal word order.",
+    "b": "[That place], I'm never going back to.",
+    "bf": "**The topic comes first,** like in conversation: 'That place... well...'"
+   }
+  ],
+  "notice": {
+   "examples": [
+    {
+     "en": "[It's] the noise [that] bothers me, not the heat."
+    },
+    {
+     "en": "[What surprised me] was how fast they replied."
+    },
+    {
+     "en": "[All I want] is a quiet weekend.",
+     "th": "= I only want a quiet weekend"
+    },
+    {
+     "en": "[The reason I called] is to check the dates."
+    },
+    {
+     "en": "[It wasn't until] Friday that we heard back.",
+     "th": "= we finally got a reply on Friday"
+    }
+   ],
+   "form": [
+    {
+     "label": "Focus with it",
+     "pattern": "[It is / was] + focus + [that / who] + the rest"
+    },
+    {
+     "label": "Focus with what",
+     "pattern": "[What] + subject + verb + [is / was] + focus"
+    },
+    {
+     "label": "Other openers",
+     "pattern": "[All I ...] is · [The thing is] · [The reason ...] is"
+    },
+    {
+     "label": "Topic first",
+     "pattern": "[That movie], I loved."
+    }
+   ],
+   "tip": "English shows focus with position. Important things go at the end, or inside the it ... that frame. Thai uses small words like 'tang hak' or 'nee laek' to do the same job."
+  },
+  "traps": [
+   {
+    "wrong": "What I need it is more time.",
+    "right": "[What I need is] more time.",
+    "why": "What I need is already the whole subject. Don't add it again."
+   },
+   {
+    "wrong": "It was Ploy sent it.",
+    "right": "It was Ploy [who] sent it.",
+    "why": "You need who or that to connect the rest of the sentence."
+   },
+   {
+    "wrong": "It's the noise what bothers me.",
+    "right": "It's the noise [that] bothers me.",
+    "why": "After it is ..., use that or who, not what."
+   }
+  ],
+  "practice": [
+   {
+    "type": "choose",
+    "q": "Your friend thinks you forgot your password, but you actually lost your key card. Make it clear.",
+    "options": [
+     "It's my key card that I lost.",
+     "It's my key card what I lost.",
+     "My key card it is lost."
+    ],
+    "answer": 0,
+    "why": "It's ... that ... shows the lost thing is the key card."
+   },
+   {
+    "type": "feel",
+    "en": "What I really need is a holiday.",
+    "options": [
+     "Just chatting, no focus on anything.",
+     "Stresses that what's really missing is a holiday.",
+     "Asks whether to take time off."
+    ],
+    "answer": 1,
+    "why": "The what-clause builds up, then stresses the last word."
+   },
+   {
+    "type": "feel",
+    "en": "It wasn't me who broke it.",
+    "options": [
+     "Denies it and says someone else did it.",
+     "Admits breaking it.",
+     "Didn't know it was broken."
+    ],
+    "answer": 0,
+    "why": "The focus is on me, to deny that it was me."
+   },
+   {
+    "type": "choose",
+    "q": "Say the timeline is what worries you, not the budget.",
+    "options": [
+     "What worries me it is the timeline.",
+     "It worries me is the timeline.",
+     "What worries me is the timeline, not the budget."
+    ],
+    "answer": 2,
+    "why": "What + verb + is + focus."
+   },
+   {
+    "type": "build",
+    "q": "Say the thing you need right now is a cup of coffee.",
+    "words": [
+     "what",
+     "I",
+     "need",
+     "is",
+     "a",
+     "coffee"
+    ],
+    "answer": "What I need is a coffee.",
+    "why": "Build up with what I need, then reveal it at the end."
+   },
+   {
+    "type": "choose",
+    "q": "Correct someone: the meeting is on Thursday, not Wednesday.",
+    "options": [
+     "Thursday it is meeting.",
+     "It's Thursday that we're meeting, not Wednesday.",
+     "It's on Thursday what we meet."
+    ],
+    "answer": 1,
+    "why": "The it's ... that frame holds the day you want to correct."
+   },
+   {
+    "type": "build",
+    "q": "Say you will never go back to that restaurant (topic first).",
+    "words": [
+     "that",
+     "place",
+     "I'm",
+     "never",
+     "going",
+     "back",
+     "to"
+    ],
+    "answer": "That place, I'm never going back to.",
+    "why": "The topic comes first, like in casual speech."
+   },
+   {
+    "type": "feel",
+    "en": "All I said was that it looked expensive.",
+    "options": [
+     "The speaker said a lot.",
+     "Stresses that this was all they said, nothing more.",
+     "Admits they meant to be rude."
+    ],
+    "answer": 1,
+    "why": "All I ... was ... = that was all. People use it to defend themselves."
+   }
+  ]
+ },
+ {
+  "id": "s8-04",
+  "title": "Inversion",
+  "th": "Flip the order for drama, plus So do I / Neither do I",
+  "core": "**Swap the subject and the helper verb = turn on the drama spotlight.** When a sentence starts with a negative or limiting word (Never, Not only, Rarely), the order flips like a question. In daily life, the most common use is So do I / Neither do I.",
+  "scene": {
+   "where": "Friday evening at a cafe. Mint and Sam talk after a crazy week of a system launch.",
+   "lines": [
+    {
+     "who": "Mint",
+     "en": "I'm so tired. I really need this weekend."
+    },
+    {
+     "who": "Sam",
+     "en": "[So do] I. [Never have I] seen a launch go this badly.",
+     "th": "So do I = me too"
+    },
+    {
+     "who": "Mint",
+     "en": "Seriously. [Not only did] the server crash, the client called twice."
+    },
+    {
+     "who": "Sam",
+     "en": "And I didn't get any lunch on Wednesday."
+    },
+    {
+     "who": "Mint",
+     "en": "[Neither did] I. [No sooner had] I sat down than my phone rang.",
+     "th": "= Me neither. The moment I sat down, my phone rang."
+    }
+   ]
+  },
+  "picture": {
+   "diagram": {
+    "type": "morph",
+    "rows": [
+     {
+      "s": "I have *never seen a_launch_this_bad .",
+      "note": "Normal: subject + helper"
+     },
+     {
+      "s": "*Never have I seen a_launch_this_bad .",
+      "note": "Never first: have and I swap"
+     },
+     {
+      "s": "I *rarely see a_launch_this_bad .",
+      "note": "No helper verb here"
+     },
+     {
+      "s": "*Rarely do I see a_launch_this_bad .",
+      "note": "No helper, so bring in do"
+     }
+    ]
+   },
+   "steps": [
+    "A normal sentence. The negative word never sits in the middle. Nothing special.",
+    "Move [Never] to the front for stress. The rest flips like a question (have I). It feels dramatic, like a novel or someone telling a story in a big way.",
+    "What if the sentence has only a main verb, with no have or can to swap?",
+    "Do the same thing you do in questions: bring in [do] and swap it with the subject. The main verb goes back to its base form."
+   ]
+  },
+  "contrast": [
+   {
+    "a": "I've never been so embarrassed.",
+    "af": "Normal storytelling.",
+    "b": "[Never have I] been so embarrassed.",
+    "bf": "**Dramatic, like a novel.** You can also use it as a joke."
+   },
+   {
+    "a": "[So do] I.",
+    "af": "Agrees with a positive sentence, like I love sushi.",
+    "b": "[Neither do] I.",
+    "bf": "Agrees with a negative sentence, like I don't eat meat.",
+    "tip": "The helper verb must match the first sentence: I can't → Neither can I · I'm tired → So am I"
+   },
+   {
+    "a": "If I had known, I'd have called.",
+    "af": "Normal spoken English.",
+    "b": "[Had I known], I'd have called.",
+    "bf": "**Formal.** Drop if and move had to the front. You see it in emails and reports."
+   }
+  ],
+  "notice": {
+   "examples": [
+    {
+     "en": "[Not only did] she finish early, she fixed my bug too."
+    },
+    {
+     "en": "[Hardly had] we started when the power went out.",
+     "th": "= we had only just started"
+    },
+    {
+     "en": "[Only then did] I realize my mic was on.",
+     "th": "= at that moment I realized"
+    },
+    {
+     "en": "[Should you] need anything, just let me know.",
+     "th": "= if you need anything (formal email phrase)"
+    },
+    {
+     "en": "\"I can't make it Friday.\" \"[Neither can] I.\"",
+     "th": "make it = come; Neither can I = me neither"
+    }
+   ],
+   "form": [
+    {
+     "label": "Negative word first",
+     "pattern": "[Never / Rarely / Not only] + helper + subject"
+    },
+    {
+     "label": "No helper verb",
+     "pattern": "[Rarely do] I ... · [Not only did] she ..."
+    },
+    {
+     "label": "Agreeing",
+     "pattern": "[So] + aux + I · [Neither] + aux + I"
+    },
+    {
+     "label": "Formal if",
+     "pattern": "[Had I] known · [Should you] need"
+    }
+   ],
+   "tip": "In real speech, dramatic inversion is not common. You hear it in funny stories or see it in formal writing. What you need to say smoothly is So do I / Neither do I. The most casual version is Me too / Me neither."
+  },
+  "traps": [
+   {
+    "wrong": "Never I have seen this.",
+    "right": "[Never have I] seen this.",
+    "why": "Once the negative word is at the front, you must swap the helper verb and the subject."
+   },
+   {
+    "wrong": "\"I don't like it.\" \"So do I.\"",
+    "right": "\"I don't like it.\" \"[Neither do] I.\"",
+    "why": "The first sentence is negative, so use neither."
+   },
+   {
+    "wrong": "Not only she called, she came over.",
+    "right": "[Not only did] she call, she came over.",
+    "why": "There's no helper verb, so add did, and call goes back to its base form."
+   }
+  ],
+  "practice": [
+   {
+    "type": "choose",
+    "q": "Your friend says 'I can't stand this heat.' You can't stand it either.",
+    "options": [
+     "So can I.",
+     "Neither can I.",
+     "Neither do I."
+    ],
+    "answer": 1,
+    "why": "It's a negative sentence with can, so answer Neither can I."
+   },
+   {
+    "type": "choose",
+    "q": "Your friend says 'I'm starving.' You're hungry too.",
+    "options": [
+     "So am I.",
+     "So do I.",
+     "Neither am I."
+    ],
+    "answer": 0,
+    "why": "It's a positive sentence with am, so answer So am I."
+   },
+   {
+    "type": "feel",
+    "en": "Never have I eaten so much in one night.",
+    "options": [
+     "Asks if you've ever eaten this much.",
+     "Says they never eat at all.",
+     "Tells it in a big, dramatic way, as a joke, that they ate a lot."
+    ],
+    "answer": 2,
+    "why": "Inversion gives a dramatic feeling."
+   },
+   {
+    "type": "feel",
+    "en": "Should you have any questions, please contact me.",
+    "options": [
+     "Casual talk with a close friend.",
+     "A formal email phrase meaning 'if you have any questions'.",
+     "Asks whether you should have questions."
+    ],
+    "answer": 1,
+    "why": "Should at the front = a formal if."
+   },
+   {
+    "type": "build",
+    "q": "Say he wasn't just late, he also forgot his laptop.",
+    "words": [
+     "not",
+     "only",
+     "was",
+     "he",
+     "late",
+     "he",
+     "forgot",
+     "his",
+     "laptop"
+    ],
+    "answer": "Not only was he late, he forgot his laptop.",
+    "why": "Not only + was + he: the order flips."
+   },
+   {
+    "type": "choose",
+    "q": "In a formal email: if I had known earlier, I would have told you.",
+    "options": [
+     "Had I known, I would have told you.",
+     "Have I known, I would have told you.",
+     "I had known, I would have told you."
+    ],
+    "answer": 0,
+    "why": "Drop if and move had to the front."
+   },
+   {
+    "type": "build",
+    "q": "Your friend says 'I didn't go.' Say you didn't go either.",
+    "words": [
+     "oh",
+     "neither",
+     "did",
+     "I"
+    ],
+    "answer": "Oh, neither did I.",
+    "why": "Negative in the past: neither + did + I."
+   }
+  ]
+ },
+ {
+  "id": "s8-05",
+  "title": "Ellipsis",
+  "th": "Don't repeat what the listener already knows",
+  "core": "**Native speakers don't repeat what the listener already knows.** They cut the repeated words and keep only what's needed (often the helper verb). So sentences get short, fast and friendly.",
+  "scene": {
+   "where": "A Slack chat just before noon. Pim asks Dan to come to lunch.",
+   "lines": [
+    {
+     "who": "Pim",
+     "en": "[Coming] to lunch?",
+     "th": "= Are you coming to lunch?"
+    },
+    {
+     "who": "Dan",
+     "en": "[Can't], sorry. Got a call at twelve.",
+     "th": "= I can't. I've got a call at twelve."
+    },
+    {
+     "who": "Pim",
+     "en": "Shame. [Want] me to grab you something?",
+     "th": "Shame = too bad; grab = quickly get"
+    },
+    {
+     "who": "Dan",
+     "en": "Would you? Chicken if they have it, tuna if they [don't].",
+     "th": "Would you? = Could you really do that?"
+    },
+    {
+     "who": "Pim",
+     "en": "Sure. Ploy's coming, and Nat [might] too."
+    }
+   ]
+  },
+  "picture": {
+   "diagram": {
+    "type": "morph",
+    "rows": [
+     {
+      "s": "I can't come to_lunch but Ploy can come to_lunch .",
+      "note": "Every word: sounds robotic"
+     },
+     {
+      "s": "I can't come to_lunch but Ploy *can .",
+      "note": "Cut the repeat, keep the helper"
+     },
+     {
+      "s": "*Can't come to_lunch but Ploy can .",
+      "note": "Chat: drop the first I too"
+     }
+    ]
+   },
+   "steps": [
+    "In the full sentence, come to lunch appears twice. The listener already knew it the first time.",
+    "Cut the repeated chunk and keep [can] as an anchor. The listener fills in the missing part right away.",
+    "In chat or with friends, you can also drop the subject at the start, because everyone knows who's talking."
+   ]
+  },
+  "contrast": [
+   {
+    "a": "[Want] some coffee?",
+    "af": "**Casual.** Asking a friend, do you is dropped.",
+    "b": "Do you want some coffee?",
+    "bf": "Complete, neutral and polite. Works anywhere."
+   },
+   {
+    "a": "I haven't finished, but Ken [has].",
+    "af": "The repeat is cut, has remains. Sounds smooth.",
+    "b": "I haven't finished, but Ken has finished.",
+    "bf": "Repeats itself. Sounds like reading a script or stressing it in a strange way."
+   },
+   {
+    "a": "[Sounds] good.",
+    "af": "That is dropped at the start. People say this every day.",
+    "b": "That sounds good.",
+    "bf": "More complete, same meaning. Good for emails."
+   }
+  ],
+  "notice": {
+   "examples": [
+    {
+     "en": "\"Have you sent it?\" \"Not yet, but I [will].\""
+    },
+    {
+     "en": "I'd like to help, but I [can't]."
+    },
+    {
+     "en": "He said he'd call, and he [did]."
+    },
+    {
+     "en": "I called and [left] a message."
+    },
+    {
+     "en": "[Need] a hand?",
+     "th": "= Do you need help?"
+    }
+   ],
+   "form": [
+    {
+     "label": "Cut the repeat, keep the helper",
+     "pattern": "but I [can] · and she [did] · if they [don't]"
+    },
+    {
+     "label": "Same subject after and/but/or",
+     "pattern": "I called and [left] a message"
+    },
+    {
+     "label": "Chat/speech: drop the start",
+     "pattern": "[Sounds] good · [Want] some? · [Can't]"
+    }
+   ],
+   "tip": "Helper verbs (can, will, did, have) are the anchors that tell the listener what was cut. You can cut anything except the anchor."
+  },
+  "traps": [
+   {
+    "wrong": "\"Can you come?\" \"Yes, I can come to the meeting.\"",
+    "right": "\"Can you come?\" \"Yes, I [can].\"",
+    "why": "Repeating the whole sentence sounds stiff. The helper verb alone is enough."
+   },
+   {
+    "wrong": "\"Will you be there?\" \"Yes, I'll.\"",
+    "right": "\"Will you be there?\" \"Yes, I [will].\"",
+    "why": "Never shorten a helper verb at the end of a sentence. It's the anchor, so say it in full."
+   },
+   {
+    "wrong": "I like tea and she likes too.",
+    "right": "I like tea and she [does] too.",
+    "why": "If you cut the main verb, you need do / does in its place."
+   }
+  ],
+  "practice": [
+   {
+    "type": "choose",
+    "q": "A friend asks 'Have you eaten?' You haven't yet, but you're about to.",
+    "options": [
+     "Not yet, but I'm going to.",
+     "Not yet, but I'm going to eat it.",
+     "Not yet, but I'm going."
+    ],
+    "answer": 0,
+    "why": "Going to stays as the anchor. The listener knows it means eat."
+   },
+   {
+    "type": "choose",
+    "q": "A friend asks 'Are you coming tonight?' Say yes.",
+    "options": [
+     "Yes, I'm.",
+     "Yes, I am.",
+     "Yes, I come."
+    ],
+    "answer": 1,
+    "why": "At the end of a sentence, say am in full."
+   },
+   {
+    "type": "feel",
+    "en": "Sounds good.",
+    "options": [
+     "I can hear the sound clearly.",
+     "A polite way to disagree.",
+     "Okay, that sounds good (casual)."
+    ],
+    "answer": 2,
+    "why": "That is dropped. It's a relaxed way to say yes."
+   },
+   {
+    "type": "feel",
+    "en": "Coffee? (a friend holding coffee asks you)",
+    "options": [
+     "Asks if you like coffee.",
+     "A short, friendly offer: do you want some coffee?",
+     "Says the coffee is gone."
+    ],
+    "answer": 1,
+    "why": "Do you want is dropped. Only the key word stays."
+   },
+   {
+    "type": "build",
+    "q": "Say he promised to help, and he really did.",
+    "words": [
+     "he",
+     "said",
+     "he'd",
+     "help",
+     "and",
+     "he",
+     "did"
+    ],
+    "answer": "He said he'd help, and he did.",
+    "why": "Did replaces helped. No need to repeat it."
+   },
+   {
+    "type": "choose",
+    "q": "Say you don't like spicy food, but your partner does.",
+    "options": [
+     "I don't like spicy food, but my partner does.",
+     "I don't like spicy food, but my partner likes.",
+     "I don't like spicy food, but my partner is."
+    ],
+    "answer": 0,
+    "why": "Does replaces likes spicy food."
+   },
+   {
+    "type": "build",
+    "q": "Say you want to go, but you can't.",
+    "words": [
+     "I'd",
+     "love",
+     "to",
+     "but",
+     "I",
+     "can't"
+    ],
+    "answer": "I'd love to, but I can't.",
+    "why": "The known part is cut. Only to and can't remain."
+   }
+  ]
+ },
+ {
+  "id": "s8-06",
+  "title": "Shortening infinitives",
+  "th": "Keep just to and let it stand for the whole action",
+  "core": "**Keep just to as a stand-in for the whole chunk.** When both people know which action you mean, don't repeat it. To is enough, as in I'd love to. / You don't have to.",
+  "scene": {
+   "where": "Gun asks Fern, a teammate, about the team hike on Saturday.",
+   "lines": [
+    {
+     "who": "Gun",
+     "en": "Are you coming on the team hike on Saturday?"
+    },
+    {
+     "who": "Fern",
+     "en": "I [want to], but I promised my mom I'd help her move.",
+     "th": "help her move = help her move to a new home"
+    },
+    {
+     "who": "Gun",
+     "en": "Oh, do you need a hand? I'm [happy to].",
+     "th": "need a hand = need help"
+    },
+    {
+     "who": "Fern",
+     "en": "Really? You don't [have to]."
+    },
+    {
+     "who": "Gun",
+     "en": "No, I [want to]. Just tell me what time."
+    },
+    {
+     "who": "Fern",
+     "en": "Okay. Nat said she'd come too, but she [may not be able to]."
+    }
+   ]
+  },
+  "picture": {
+   "diagram": {
+    "type": "morph",
+    "rows": [
+     {
+      "s": "I'd love to join_the_hike .",
+      "note": "Full answer repeats the question"
+     },
+     {
+      "s": "I'd love *to .",
+      "note": "Cut the action, keep to"
+     },
+     {
+      "s": "I don't *want to .",
+      "note": "Negatives work the same way"
+     },
+     {
+      "s": "I'm trying *to_be .",
+      "note": "If you cut be, keep be"
+     }
+    ]
+   },
+   "steps": [
+    "Your friend just asked if you're going on the hike. Repeating the whole chunk isn't wrong, but it's long.",
+    "Cut the chunk you both know and keep [to]. It's a little piece that says 'the action we just talked about goes here'.",
+    "It works with want, need, have and try, in both positive and negative sentences.",
+    "One exception: if the question used be, like Are you ready?, answer with [to be], not just to."
+   ]
+  },
+  "contrast": [
+   {
+    "a": "I'd love [to].",
+    "af": "**Accepting an invitation.** Short, warm and natural.",
+    "b": "I'd love to come to your party.",
+    "bf": "Complete and not wrong, but too long when you were just invited."
+   },
+   {
+    "a": "Sure, I'd be happy [to].",
+    "af": "**Glad to do it.** You agree to help.",
+    "b": "Sure, I'd be happy.",
+    "bf": "**The meaning changes.** Now it's 'I would be a happy person', not 'I'm glad to help'."
+   },
+   {
+    "a": "\"Is she the manager?\" \"She used [to be].\"",
+    "af": "Be is kept. Sounds complete.",
+    "b": "\"Is she the manager?\" \"She used [to].\"",
+    "bf": "You hear this in speech sometimes, but it sounds cut off. If you cut be, keep be."
+   }
+  ],
+  "notice": {
+   "examples": [
+    {
+     "en": "\"Can you send it today?\" \"I'll [try to].\""
+    },
+    {
+     "en": "I didn't [mean to]. Sorry.",
+     "th": "= I didn't do it on purpose"
+    },
+    {
+     "en": "\"Why did you call him?\" \"My boss told me [to].\""
+    },
+    {
+     "en": "You can leave early if you [want]."
+    },
+    {
+     "en": "\"Is it finished?\" \"It's supposed [to be].\"",
+     "th": "= it should be finished"
+    }
+   ],
+   "form": [
+    {
+     "label": "Verb + to",
+     "pattern": "want [to] · need [to] · have [to] · try [to] · used [to]"
+    },
+    {
+     "label": "Adjective + to",
+     "pattern": "happy [to] · glad [to] · afraid [to]"
+    },
+    {
+     "label": "If the cut verb is be",
+     "pattern": "used [to be] · supposed [to be]"
+    },
+    {
+     "label": "Cut the whole chunk",
+     "pattern": "if you [want] · I [agreed] · she [promised]"
+    }
+   ],
+   "tip": "A to at the end of a sentence is said in full, 'too', not reduced to a weak 'tuh'. It carries the meaning of the whole missing chunk."
+  },
+  "traps": [
+   {
+    "wrong": "I'd love.",
+    "right": "I'd love [to].",
+    "why": "Love / like need to or an object after them. You can't cut everything."
+   },
+   {
+    "wrong": "I'm happy. (meaning: I'm glad to help)",
+    "right": "I'm happy [to].",
+    "why": "Without to, it only means 'I'm a happy person'."
+   },
+   {
+    "wrong": "\"Are you ready?\" \"I'm trying to.\"",
+    "right": "\"Are you ready?\" \"I'm trying [to be].\"",
+    "why": "If the cut verb is be, you must keep be."
+   }
+  ],
+  "practice": [
+   {
+    "type": "choose",
+    "q": "Your boss invites you to lunch. You want to go.",
+    "options": [
+     "I'd love.",
+     "I'd love to.",
+     "I'd love it to."
+    ],
+    "answer": 1,
+    "why": "To stands in for come to lunch."
+   },
+   {
+    "type": "feel",
+    "en": "You don't have to.",
+    "options": [
+     "It's okay, you don't need to (said kindly).",
+     "You must not do it.",
+     "You must do it."
+    ],
+    "answer": 0,
+    "why": "Don't have to = not necessary. A soft way to refuse someone's kind offer."
+   },
+   {
+    "type": "choose",
+    "q": "A friend asks if you can send the work today. You'll try.",
+    "options": [
+     "I'll try to it.",
+     "I'll trying.",
+     "I'll try to."
+    ],
+    "answer": 2,
+    "why": "Try to = try to do the thing just mentioned."
+   },
+   {
+    "type": "feel",
+    "en": "I didn't mean to.",
+    "options": [
+     "I didn't want to do it at all.",
+     "I didn't do it on purpose (sorry).",
+     "I don't understand the meaning."
+    ],
+    "answer": 1,
+    "why": "Mean to = do on purpose. People use it to say sorry after a mistake."
+   },
+   {
+    "type": "build",
+    "q": "Tell someone they can leave early if they like.",
+    "words": [
+     "you",
+     "can",
+     "leave",
+     "early",
+     "if",
+     "you",
+     "want"
+    ],
+    "answer": "You can leave early if you want.",
+    "why": "After if you want, you can cut the whole chunk."
+   },
+   {
+    "type": "choose",
+    "q": "'Is the report ready?' Say it should be ready by now.",
+    "options": [
+     "It's supposed to.",
+     "It's supposed to be.",
+     "It's supposed."
+    ],
+    "answer": 1,
+    "why": "The question used be, so keep to be."
+   },
+   {
+    "type": "build",
+    "q": "Say your boss told you to do it.",
+    "words": [
+     "my",
+     "boss",
+     "told",
+     "me",
+     "to"
+    ],
+    "answer": "My boss told me to.",
+    "why": "To stands in for the action just mentioned."
+   },
+   {
+    "type": "feel",
+    "en": "I'd be happy to.",
+    "options": [
+     "I will be happy in the future.",
+     "I don't really want to.",
+     "I'm glad to do it. You agree to help."
+    ],
+    "answer": 2,
+    "why": "Happy to = glad to do it."
+   }
+  ]
+ },
+ {
+  "id": "s8-07",
+  "title": "Substitution",
+  "th": "Point back with one, do and so instead of repeating",
+  "core": "**Replace repeated words with short ones.** One/ones replaces things, do/did replaces actions, and so/not replaces a whole sentence. It's like pointing back at what was just said.",
+  "scene": {
+   "where": "An afternoon at the office. Jane borrows a charger from Ton.",
+   "lines": [
+    {
+     "who": "Jane",
+     "en": "Can I borrow a charger? Mine's dead.",
+     "th": "dead = the battery is empty"
+    },
+    {
+     "who": "Ton",
+     "en": "Sure, take the white [one]. The black [ones] are broken."
+    },
+    {
+     "who": "Jane",
+     "en": "Thanks. Is the meeting still at two?"
+    },
+    {
+     "who": "Ton",
+     "en": "I think [so]. But Nok might move it."
+    },
+    {
+     "who": "Jane",
+     "en": "I hope [not]. I already told the client."
+    },
+    {
+     "who": "Ton",
+     "en": "She usually checks with everyone first. She [did] last time."
+    }
+   ]
+  },
+  "picture": {
+   "diagram": {
+    "type": "morph",
+    "rows": [
+     {
+      "s": "Is the_meeting at_two ? I think the_meeting is at_two .",
+      "note": "Repeats it all: stiff"
+     },
+     {
+      "s": "Is the_meeting at_two ? I think *so .",
+      "note": "so = probably yes"
+     },
+     {
+      "s": "Is the_meeting at_two ? I hope *not .",
+      "note": "not = I hope it isn't"
+     },
+     {
+      "s": "Is the_meeting at_two ? I *don't think so .",
+      "note": "Make think negative"
+     }
+    ]
+   },
+   "steps": [
+    "The question already has all the information. Repeating the meeting is at two isn't wrong, but it's heavy.",
+    "[so] points back at the whole sentence. I think so = I think it's like that.",
+    "[not] is the negative version. Use it with hope and afraid.",
+    "With think, believe and expect, native speakers make the verb negative: [don't think so] sounds much softer than I think not."
+   ]
+  },
+  "contrast": [
+   {
+    "a": "I think [so].",
+    "af": "**Probably yes.** You agree, but not 100%.",
+    "b": "I hope [so].",
+    "bf": "**You want it to be true,** but you don't know."
+   },
+   {
+    "a": "I hope [not].",
+    "af": "**You really hope it doesn't happen.**",
+    "b": "I [don't think so].",
+    "bf": "**You think it's not true.** A soft no.",
+    "tip": "Think / believe: make the verb negative. Hope / be afraid: put not at the end."
+   },
+   {
+    "a": "I need a pen. Do you have [one]?",
+    "af": "Any pen. Not a specific one.",
+    "b": "I need the pen. Do you have [it]?",
+    "bf": "The pen we both know about. Specific."
+   }
+  ],
+  "notice": {
+   "examples": [
+    {
+     "en": "These shoes are too tight. Do you have bigger [ones]?"
+    },
+    {
+     "en": "\"Is it going to rain?\" \"I'm afraid [so].\"",
+     "th": "= sadly, yes"
+    },
+    {
+     "en": "\"Did you call the plumber?\" \"Yes, I [did].\""
+    },
+    {
+     "en": "\"Are we out of milk?\" \"There's [some] in the fridge.\"",
+     "th": "out of milk = we have no milk left"
+    },
+    {
+     "en": "\"Can you work Saturday?\" \"I [suppose so].\"",
+     "th": "= yes, I guess I can"
+    }
+   ],
+   "form": [
+    {
+     "label": "Countable things",
+     "pattern": "a / the + adj + [one] / [ones]"
+    },
+    {
+     "label": "Not specific / uncountable",
+     "pattern": "[some] · [any]"
+    },
+    {
+     "label": "Replace an action",
+     "pattern": "[do] · [does] · [did]"
+    },
+    {
+     "label": "Replace a whole sentence",
+     "pattern": "think / hope / guess [so] · hope / afraid [not] · [don't think so]"
+    }
+   ],
+   "tip": "Native speakers really don't like repeating themselves. These words 'point back'. The more easily you point back, the more you sound like a real conversation."
+  },
+  "traps": [
+   {
+    "wrong": "I think yes.",
+    "right": "I think [so].",
+    "why": "In Thai you say 'I think yes', but English uses so to replace the whole sentence."
+   },
+   {
+    "wrong": "I think no.",
+    "right": "I [don't think so].",
+    "why": "Make think negative. Don't add no at the end."
+   },
+   {
+    "wrong": "I'll take the red.",
+    "right": "I'll take the red [one].",
+    "why": "After the + adjective you need a noun, or use one in its place."
+   }
+  ],
+  "practice": [
+   {
+    "type": "choose",
+    "q": "'Is the office open on Saturday?' You think it isn't.",
+    "options": [
+     "I think not so.",
+     "I don't think so.",
+     "I think no."
+    ],
+    "answer": 1,
+    "why": "Make think negative and use so."
+   },
+   {
+    "type": "choose",
+    "q": "You're choosing a shirt and want the blue one.",
+    "options": [
+     "I'll take the blue one.",
+     "I'll take the blue.",
+     "I'll take blue it."
+    ],
+    "answer": 0,
+    "why": "One replaces shirt."
+   },
+   {
+    "type": "feel",
+    "en": "\"Will it be expensive?\" \"I'm afraid so.\"",
+    "options": [
+     "I'm worried it will be too cheap.",
+     "I'm not sure at all.",
+     "Sadly, yes, it will be expensive."
+    ],
+    "answer": 2,
+    "why": "Afraid so = yes, but it's bad news."
+   },
+   {
+    "type": "feel",
+    "en": "\"Will it rain on your wedding day?\" \"I hope not.\"",
+    "options": [
+     "I hope it rains.",
+     "I hope it doesn't rain.",
+     "I'm sure it won't rain."
+    ],
+    "answer": 1,
+    "why": "Hope not = I really hope it doesn't happen."
+   },
+   {
+    "type": "build",
+    "q": "'Who finished the coffee?' Answer: probably James.",
+    "words": [
+     "I",
+     "think",
+     "James",
+     "did"
+    ],
+    "answer": "I think James did.",
+    "why": "Did replaces finished the coffee."
+   },
+   {
+    "type": "choose",
+    "q": "'Do you need a bag?' Say yes, you'd like one.",
+    "options": [
+     "Yes, please, I need it.",
+     "Yes, I'll take one, thanks.",
+     "Yes, I'll take ones."
+    ],
+    "answer": 1,
+    "why": "One replaces a bag, any bag."
+   },
+   {
+    "type": "build",
+    "q": "Ask the shop if they have a bigger pair.",
+    "words": [
+     "do",
+     "you",
+     "have",
+     "bigger",
+     "ones"
+    ],
+    "answer": "Do you have bigger ones?",
+    "why": "Ones replaces the shoes."
+   }
+  ]
+ },
+ {
+  "id": "s8-08",
+  "title": "Prefixes",
+  "th": "Little meaning buttons at the front of a word",
+  "core": "**A prefix is a 'meaning button' at the front of a word.** un- = not, re- = again, mis- = wrongly, over- = too much, pre- = before. Learn one button and you can guess ten new words. No need to memorize them one by one.",
+  "scene": {
+   "where": "Nat talks with the team lead about some late work.",
+   "lines": [
+    {
+     "who": "Lead",
+     "en": "Sorry, I [mis]read your email. I thought the deadline was Friday."
+    },
+    {
+     "who": "Nat",
+     "en": "No worries. Can you [re]send the file? The link's [un]available.",
+     "th": "No worries = it's okay"
+    },
+    {
+     "who": "Lead",
+     "en": "Sure. I think I [over]estimated how fast we'd finish."
+    },
+    {
+     "who": "Nat",
+     "en": "Happens. Let's [re]schedule the review.",
+     "th": "Happens = it happens, it's normal"
+    },
+    {
+     "who": "Lead",
+     "en": "Good idea. I'll [pre]book the big room."
+    }
+   ]
+  },
+  "picture": {
+   "diagram": {
+    "type": "cards",
+    "items": [
+     {
+      "h": "[un]- · [in]- · [dis]-",
+      "p": "Not / the opposite: unhappy, incorrect, disagree",
+      "at": 0
+     },
+     {
+      "h": "[re]-",
+      "p": "Again, do it over: redo, resend, rethink",
+      "at": 1
+     },
+     {
+      "h": "[mis]-",
+      "p": "Wrongly: misread, misunderstand",
+      "at": 2
+     },
+     {
+      "h": "[over]- · [under]-",
+      "p": "Too much / too little: overpay, underestimate",
+      "at": 3
+     },
+     {
+      "h": "[pre]- · [post]- · [ex]-",
+      "p": "Before / after / former: preview, postpone, ex-boss",
+      "at": 4
+     }
+    ]
+   },
+   "steps": [
+    "The 'flip' button. Put it in front and the meaning becomes the opposite: happy → unhappy, agree → disagree.",
+    "[re]- is the replay button: do it again. When a word starts with re-, think 'again' first.",
+    "[mis]- means you did it, but in the wrong way. That's different from not doing it.",
+    "Over- and under- are like a needle that goes past the line or doesn't reach it. Very common with estimate, pay and cook.",
+    "Time buttons: pre- before, post- after, ex- former. When you see a new word like pre-order, you can guess it right away."
+   ]
+  },
+  "contrast": [
+   {
+    "a": "She's [un]happy with the result.",
+    "af": "**Unhappy.** A clearly negative feeling.",
+    "b": "She's [not] happy with the result.",
+    "bf": "**Softer.** Just 'not very pleased'."
+   },
+   {
+    "a": "I [mis]understood.",
+    "af": "**I understood it wrongly.** I took it the other way.",
+    "b": "I didn't understand.",
+    "bf": "**I didn't get it at all.** My head was empty."
+   },
+   {
+    "a": "We [over]estimated the cost.",
+    "af": "We guessed high and spent less (good news).",
+    "b": "We [under]estimated the cost.",
+    "bf": "We guessed low and went over budget (bad news)."
+   }
+  ],
+  "notice": {
+   "examples": [
+    {
+     "en": "The server is [un]reachable right now."
+    },
+    {
+     "en": "Can we [re]think the timeline?"
+    },
+    {
+     "en": "I [mis]pronounced her name in the meeting."
+    },
+    {
+     "en": "Don't [over]think it.",
+     "th": "= don't worry about it too much"
+    },
+    {
+     "en": "He's my [ex]-boss, so it's a bit awkward."
+    }
+   ],
+   "form": [
+    {
+     "label": "Not / opposite",
+     "pattern": "[un]- · [in]- · [im]- · [ir]- · [dis]-"
+    },
+    {
+     "label": "Again / wrongly",
+     "pattern": "[re]- · [mis]-"
+    },
+    {
+     "label": "Amount",
+     "pattern": "[over]- · [under]-"
+    },
+    {
+     "label": "Time / status",
+     "pattern": "[pre]- · [post]- · [ex]- · [co]-"
+    }
+   ],
+   "tip": "Use im- before p and m (impossible), ir- before r (irregular), and il- before l (illegal), because they're easier to say. Try saying 'inpossible' and you'll feel your tongue trip."
+  },
+  "traps": [
+   {
+    "wrong": "I'm disagree.",
+    "right": "I [disagree].",
+    "why": "Disagree is a verb, so you don't need am, just like I agree."
+   },
+   {
+    "wrong": "It's unpossible.",
+    "right": "It's [im]possible.",
+    "why": "Before p, always use im-."
+   },
+   {
+    "wrong": "Can you resend it again?",
+    "right": "Can you [re]send it?",
+    "why": "Re- already means again. Adding again is too much."
+   }
+  ],
+  "practice": [
+   {
+    "type": "choose",
+    "q": "Say you understood the brief the wrong way.",
+    "options": [
+     "I disunderstood the brief.",
+     "I misunderstood the brief.",
+     "I ununderstood the brief."
+    ],
+    "answer": 1,
+    "why": "Mis- = done in the wrong way."
+   },
+   {
+    "type": "feel",
+    "en": "We underestimated the traffic.",
+    "options": [
+     "We thought traffic would be light, but it was heavy.",
+     "We thought traffic would be heavy, but the roads were clear.",
+     "We didn't think about traffic at all."
+    ],
+    "answer": 0,
+    "why": "Under- = we guessed lower than reality."
+   },
+   {
+    "type": "choose",
+    "q": "Ask someone to send the file again.",
+    "options": [
+     "Could you missend the file?",
+     "Could you send again the file?",
+     "Could you resend the file?"
+    ],
+    "answer": 2,
+    "why": "Re- = again."
+   },
+   {
+    "type": "feel",
+    "en": "Don't overthink it.",
+    "options": [
+     "Think about it in more detail.",
+     "Don't think about it too much.",
+     "Don't think about it ever again."
+    ],
+    "answer": 1,
+    "why": "Over- = too much."
+   },
+   {
+    "type": "build",
+    "q": "Say you don't agree with this plan.",
+    "words": [
+     "I",
+     "disagree",
+     "with",
+     "this",
+     "plan"
+    ],
+    "answer": "I disagree with this plan.",
+    "why": "Disagree is a verb. You don't need am."
+   },
+   {
+    "type": "choose",
+    "q": "Say finishing this work by Friday can't be done.",
+    "options": [
+     "It's unpossible by Friday.",
+     "It's inpossible by Friday.",
+     "It's impossible by Friday."
+    ],
+    "answer": 2,
+    "why": "Before p, use im-."
+   },
+   {
+    "type": "feel",
+    "en": "She's my ex-manager.",
+    "options": [
+     "My current manager.",
+     "My former manager.",
+     "My co-manager."
+    ],
+    "answer": 1,
+    "why": "Ex- = former."
+   },
+   {
+    "type": "build",
+    "q": "Ask if the meeting can move to Monday.",
+    "words": [
+     "can",
+     "we",
+     "postpone",
+     "the",
+     "meeting",
+     "to",
+     "Monday"
+    ],
+    "answer": "Can we postpone the meeting to Monday?",
+    "why": "Post- = after. You move it to a later time."
+   }
+  ]
+ },
+ {
+  "id": "s8-09",
+  "title": "Suffixes",
+  "th": "The end of a word tells you what job it does",
+  "core": "**A suffix at the end of a word tells you its job.** -er is a person, -tion/-ment/-ness make nouns, -ful/-less/-able make adjectives, and -ize/-en make verbs. Hear the ending and you know where the word goes in the sentence.",
+  "scene": {
+   "where": "Mai asks Jo after Jo's yearly performance review.",
+   "lines": [
+    {
+     "who": "Mai",
+     "en": "How was your review?"
+    },
+    {
+     "who": "Jo",
+     "en": "Good. My manager said I'm really reli[able] and help[ful]."
+    },
+    {
+     "who": "Mai",
+     "en": "Nice. Any feedback?"
+    },
+    {
+     "who": "Jo",
+     "en": "I need to priorit[ize] better. And my slides are wordy, so I should short[en] them.",
+     "th": "wordy = too many words"
+    },
+    {
+     "who": "Mai",
+     "en": "That's totally do[able]. Honestly, it sounds pretty harm[less].",
+     "th": "harmless = nothing to worry about"
+    }
+   ]
+  },
+  "picture": {
+   "diagram": {
+    "type": "cards",
+    "items": [
+     {
+      "h": "-[er] · -[or] · -[ist]",
+      "p": "The person who does it: manager, designer, translator, scientist",
+      "at": 0
+     },
+     {
+      "h": "-[tion] · -[ment] · -[ness]",
+      "p": "Makes a noun: decision, payment, kindness",
+      "at": 1
+     },
+     {
+      "h": "-[ful] · -[less]",
+      "p": "Full of / without: helpful, careless",
+      "at": 2
+     },
+     {
+      "h": "-[able]",
+      "p": "Can be done, possible: doable, affordable, reliable",
+      "at": 3
+     },
+     {
+      "h": "-[ize] · -[ify] · -[en]",
+      "p": "Make it become: prioritize, simplify, shorten",
+      "at": 4
+     }
+    ]
+   },
+   "steps": [
+    "Add -er or -or to a verb and you get 'the person who does it': manage → manager, design → designer.",
+    "These endings turn an action or a quality into a 'thing' that can go after a / the: decide → decision, kind → kindness.",
+    "[ful] and [less] are opposites, full and empty: useful / useless.",
+    "[able] means 'can be done'. It goes with almost any verb: do → doable, afford → affordable.",
+    "The last group turns words into verbs: short → shorten, simple → simplify."
+   ]
+  },
+  "contrast": [
+   {
+    "a": "This tool is use[ful].",
+    "af": "**It helps.**",
+    "b": "This tool is use[less].",
+    "bf": "**It doesn't help at all.** Only the ending changed, and the meaning flipped."
+   },
+   {
+    "a": "He's care[ful] with money.",
+    "af": "He's careful with money.",
+    "b": "He's care[less] with money.",
+    "bf": "He spends without thinking. Not careful."
+   },
+   {
+    "a": "The plan is work[able].",
+    "af": "The plan can really work.",
+    "b": "The plan is work[ing].",
+    "bf": "The plan is giving results right now."
+   }
+  ],
+  "notice": {
+   "examples": [
+    {
+     "en": "We need a decis[ion] by Monday."
+    },
+    {
+     "en": "Our new design[er] starts next week."
+    },
+    {
+     "en": "Is the price afford[able]?",
+     "th": "= can we pay that much?"
+    },
+    {
+     "en": "Can you simpl[ify] this slide?"
+    },
+    {
+     "en": "It was a pain[less] process.",
+     "th": "= easy, no trouble"
+    }
+   ],
+   "form": [
+    {
+     "label": "Person",
+     "pattern": "-[er] · -[or] · -[ist] · -[ant]"
+    },
+    {
+     "label": "Noun",
+     "pattern": "-[tion] · -[ment] · -[ness] · -[ity]"
+    },
+    {
+     "label": "Adjective",
+     "pattern": "-[ful] · -[less] · -[able] · -[ive] · -[ous]"
+    },
+    {
+     "label": "Verb",
+     "pattern": "-[ize] · -[ify] · -[en]"
+    }
+   ],
+   "tip": "In English, the position tells you which kind of word you need. After a / the you need a noun. After very you need an adjective. Suffixes are the tool that changes a word to fit that slot."
+  },
+  "traps": [
+   {
+    "wrong": "We need to make a decide.",
+    "right": "We need to make a decis[ion].",
+    "why": "After a you need a noun. In Thai one word works in every position, but English changes the form."
+   },
+   {
+    "wrong": "She's very help.",
+    "right": "She's very help[ful].",
+    "why": "After very you need an adjective."
+   },
+   {
+    "wrong": "Thank you for your kind.",
+    "right": "Thank you for your kind[ness].",
+    "why": "After your you need a noun."
+   }
+  ],
+  "practice": [
+   {
+    "type": "choose",
+    "q": "Say your coworker is really helpful.",
+    "options": [
+     "She's really help.",
+     "She's really helpful.",
+     "She's really helpless."
+    ],
+    "answer": 1,
+    "why": "-ful = full of help. Helpless means unable to help yourself."
+   },
+   {
+    "type": "feel",
+    "en": "That was a careless mistake.",
+    "options": [
+     "A mistake nobody could avoid.",
+     "A mistake from being too careful.",
+     "A mistake from not paying attention."
+    ],
+    "answer": 2,
+    "why": "-less = without care."
+   },
+   {
+    "type": "choose",
+    "q": "Say we need to make a decision today.",
+    "options": [
+     "We need a decision today.",
+     "We need a decide today.",
+     "We need a decisive today."
+    ],
+    "answer": 0,
+    "why": "After a you need a noun: -sion."
+   },
+   {
+    "type": "feel",
+    "en": "Is that doable by Friday?",
+    "options": [
+     "An order to finish it.",
+     "Asks if it can be done by Friday.",
+     "Asks who will do it."
+    ],
+    "answer": 1,
+    "why": "-able = can be done."
+   },
+   {
+    "type": "build",
+    "q": "Ask someone to make this slide shorter.",
+    "words": [
+     "can",
+     "you",
+     "shorten",
+     "this",
+     "slide"
+    ],
+    "answer": "Can you shorten this slide?",
+    "why": "Short + -en = make short."
+   },
+   {
+    "type": "choose",
+    "q": "Ask if the price is something you can pay.",
+    "options": [
+     "Is the price affordable?",
+     "Is the price afford?",
+     "Is the price affordless?"
+    ],
+    "answer": 0,
+    "why": "-able makes it an adjective."
+   },
+   {
+    "type": "build",
+    "q": "Thank someone for waiting patiently.",
+    "words": [
+     "thanks",
+     "for",
+     "your",
+     "patience"
+    ],
+    "answer": "Thanks for your patience.",
+    "why": "After your, use the noun patience, not patient."
+   }
+  ]
+ },
+ {
+  "id": "s8-10",
+  "title": "Easily confused phrases",
+  "th": "Three faces of used to, and getting someone to do it",
+  "core": "**Used to has three faces, but each picture is clear.** used to = I did it before (not now), be used to = it feels normal now, get used to = slowly getting comfortable. And have/get something done = someone else does it for you.",
+  "scene": {
+   "where": "Fah meets Ken at a cafe, six months after he moved from Chiang Mai to Bangkok.",
+   "lines": [
+    {
+     "who": "Fah",
+     "en": "So how's Bangkok treating you?",
+     "th": "= How is life in Bangkok for you?"
+    },
+    {
+     "who": "Ken",
+     "en": "Better now. I [used to] hate the traffic, but I['m used to] it now."
+    },
+    {
+     "who": "Fah",
+     "en": "And the heat?"
+    },
+    {
+     "who": "Ken",
+     "en": "Still [getting used to] it. Chiang Mai's way cooler.",
+     "th": "way cooler = much cooler"
+    },
+    {
+     "who": "Fah",
+     "en": "Your hair looks different, by the way."
+    },
+    {
+     "who": "Ken",
+     "en": "Yeah, I [got] it [cut] near the office. Way cheaper than I expected."
+    }
+   ]
+  },
+  "picture": {
+   "diagram": {
+    "type": "timeline",
+    "axis": {
+     "left": "past",
+     "right": "future",
+     "now": "now"
+    },
+    "items": [
+     {
+      "k": "repeat",
+      "from": -0.95,
+      "to": -0.55,
+      "n": 5,
+      "label": "I used to drive",
+      "tone": "muted",
+      "row": 0,
+      "at": 0
+     },
+     {
+      "k": "span",
+      "from": -0.5,
+      "to": -0.05,
+      "label": "getting used to the BTS",
+      "row": 1,
+      "at": 1
+     },
+     {
+      "k": "state",
+      "from": -0.05,
+      "to": 0.95,
+      "label": "I'm used to it now",
+      "tone": "ink",
+      "row": 2,
+      "at": 2
+     },
+     {
+      "k": "point",
+      "t": 0.5,
+      "label": "get my car fixed",
+      "note": "a mechanic does it",
+      "row": 0,
+      "at": 3
+     }
+    ]
+   },
+   "steps": [
+    "[used to] + verb is a past habit that's over. The repeated ticks stop before now. I drove before; I don't now.",
+    "[get used to] is the adjusting time. A wavy line still moving. You're not fully comfortable yet.",
+    "[be used to] is the end point. A calm state. It feels normal now.",
+    "A separate idea: [get] my car [fixed] means the car gets fixed, but not by me. A mechanic fixes it."
+   ]
+  },
+  "contrast": [
+   {
+    "a": "I [used to] work nights.",
+    "af": "**I did it before.** I stopped.",
+    "b": "I['m used to] working nights.",
+    "bf": "**It's normal for me.** I still do it, and it's not hard.",
+    "tip": "Be used to is followed by a noun or -ing."
+   },
+   {
+    "a": "I['m used to] spicy food.",
+    "af": "It's normal for me. No problem.",
+    "b": "I['m getting used to] spicy food.",
+    "bf": "Still adjusting. It still feels hot."
+   },
+   {
+    "a": "I cut my hair.",
+    "af": "**I cut it myself,** with my own hands.",
+    "b": "I [had] my hair [cut].",
+    "bf": "**A hairdresser cut it.**",
+    "tip": "Thai speakers say 'I went to cut my hair', but if you say I cut my hair, people may think you did it yourself."
+   }
+  ],
+  "notice": {
+   "examples": [
+    {
+     "en": "I [used to] play football every weekend."
+    },
+    {
+     "en": "She's not [used to] working from home yet."
+    },
+    {
+     "en": "Don't worry, you'll [get used to] the new system."
+    },
+    {
+     "en": "We need to [get] the AC [fixed]."
+    },
+    {
+     "en": "I'm [having] my car [serviced] on Saturday.",
+     "th": "serviced = checked and repaired"
+    }
+   ],
+   "form": [
+    {
+     "label": "I did it before",
+     "pattern": "[used to] + verb"
+    },
+    {
+     "label": "It's normal now",
+     "pattern": "[be used to] + noun / verb-ing"
+    },
+    {
+     "label": "Getting comfortable",
+     "pattern": "[get used to] + noun / verb-ing"
+    },
+    {
+     "label": "Someone else does it",
+     "pattern": "[have / get] + thing + V3"
+    }
+   ],
+   "tip": "In be used to and get used to, to is a preposition, so a noun or -ing follows (like look forward to). In used to meaning 'before', to is part of the verb, so the base verb follows."
+  },
+  "traps": [
+   {
+    "wrong": "I'm used to work late.",
+    "right": "I'm used to [working] late.",
+    "why": "Here to is a preposition, so use -ing."
+   },
+   {
+    "wrong": "I use to live in Phuket.",
+    "right": "I [used to] live in Phuket.",
+    "why": "In positive sentences you always need the -d, even though you can hardly hear it in speech."
+   },
+   {
+    "wrong": "I cut my hair yesterday. (at a salon)",
+    "right": "I [got] my hair [cut] yesterday.",
+    "why": "If someone else does it, use get / have + thing + V3."
+   }
+  ],
+  "practice": [
+   {
+    "type": "choose",
+    "q": "Say you smoked in the past but you quit.",
+    "options": [
+     "I'm used to smoking.",
+     "I used to smoke.",
+     "I'm getting used to smoking."
+    ],
+    "answer": 1,
+    "why": "Used to + verb = a past habit that's over."
+   },
+   {
+    "type": "feel",
+    "en": "I'm used to the noise.",
+    "options": [
+     "There was noise before.",
+     "I'm trying to get used to it.",
+     "It's normal for me now. It doesn't bother me."
+    ],
+    "answer": 2,
+    "why": "Be used to = it feels normal now."
+   },
+   {
+    "type": "feel",
+    "en": "I'm getting used to the new office.",
+    "options": [
+     "Completely comfortable already.",
+     "Slowly adjusting.",
+     "I worked there before."
+    ],
+    "answer": 1,
+    "why": "Get used to = the adjusting time."
+   },
+   {
+    "type": "choose",
+    "q": "Say a technician will fix your laptop tomorrow.",
+    "options": [
+     "I'm getting my laptop fixed tomorrow.",
+     "I'm fixing my laptop tomorrow.",
+     "I'm getting fix my laptop tomorrow."
+    ],
+    "answer": 0,
+    "why": "Get + thing + V3 = someone else does it."
+   },
+   {
+    "type": "build",
+    "q": "Say the weather here still doesn't feel normal to you.",
+    "words": [
+     "I'm",
+     "still",
+     "not",
+     "used",
+     "to",
+     "the",
+     "weather",
+     "here"
+    ],
+    "answer": "I'm still not used to the weather here.",
+    "why": "Be used to + noun."
+   },
+   {
+    "type": "choose",
+    "q": "A foreign friend says Thai food is too spicy. Tell them it will feel normal soon.",
+    "options": [
+     "You used to it.",
+     "You're use to it.",
+     "You'll get used to it."
+    ],
+    "answer": 2,
+    "why": "Get used to = a process that will happen."
+   },
+   {
+    "type": "build",
+    "q": "Say you had your nails done at a salon yesterday.",
+    "words": [
+     "I",
+     "got",
+     "my",
+     "nails",
+     "done",
+     "yesterday"
+    ],
+    "answer": "I got my nails done yesterday.",
+    "why": "Someone else did it, so use get + thing + V3."
+   }
+  ]
+ },
+ {
+  "id": "s8-11",
+  "title": "Sequencing and organizing",
+  "th": "Road signs that show which step you're on",
+  "core": "**Sequence words are road signs in your talk.** First, then, after that and finally tell the listener which step you're on and where you're going next. Your instructions and presentations become smoother right away.",
+  "scene": {
+   "where": "Ann shows Tim, a new hire, how to claim expenses in the company app.",
+   "lines": [
+    {
+     "who": "Tim",
+     "en": "So how do I claim expenses?",
+     "th": "claim expenses = ask the company to pay you back"
+    },
+    {
+     "who": "Ann",
+     "en": "[First], take a photo of the receipt. [Then] upload it to the app."
+    },
+    {
+     "who": "Tim",
+     "en": "Okay. Does my manager need to approve it?"
+    },
+    {
+     "who": "Ann",
+     "en": "Yes. [Once] it's uploaded, she gets a notification. [After that], finance checks it.",
+     "th": "Once = as soon as"
+    },
+    {
+     "who": "Tim",
+     "en": "And how long until I get paid?"
+    },
+    {
+     "who": "Ann",
+     "en": "About two weeks. It feels slow [at first], but you get used to it."
+    }
+   ]
+  },
+  "picture": {
+   "diagram": {
+    "type": "timeline",
+    "axis": {
+     "left": "start",
+     "right": "end",
+     "now": ""
+    },
+    "noNow": true,
+    "items": [
+     {
+      "k": "point",
+      "t": -0.75,
+      "label": "First, take a photo",
+      "row": 0,
+      "at": 0
+     },
+     {
+      "k": "point",
+      "t": -0.3,
+      "label": "Then, upload it",
+      "row": 1,
+      "at": 1
+     },
+     {
+      "k": "point",
+      "t": 0.15,
+      "label": "After that, finance",
+      "row": 0,
+      "at": 2
+     },
+     {
+      "k": "point",
+      "t": 0.65,
+      "label": "Finally, you get paid",
+      "tone": "ink",
+      "row": 1,
+      "at": 3
+     },
+     {
+      "k": "span",
+      "from": -0.85,
+      "to": 0.75,
+      "label": "To sum up: 2 weeks",
+      "tone": "muted",
+      "row": 2,
+      "at": 4
+     }
+    ]
+   },
+   "steps": [
+    "[First] sets the first pin. The listener knows right away that steps are coming.",
+    "[Then] or next takes you to the next pin. No need to say 'step two'.",
+    "[After that] lets you keep going, so you don't say then in every sentence.",
+    "[Finally] says this is the last pin. The listener can get ready to sum up.",
+    "End with the big picture: to sum up or in short. It's like the camera moving back to show the whole road."
+   ]
+  },
+  "contrast": [
+   {
+    "a": "[At first], I hated it.",
+    "af": "**In the beginning** (but it changed later). Used for feelings in stories.",
+    "b": "[First], open the app.",
+    "bf": "**Step one.** Putting steps in order.",
+    "tip": "At first is often followed by but ... in a story."
+   },
+   {
+    "a": "[Finally], click save.",
+    "af": "The last step in a list.",
+    "b": "We [finally] got the approval.",
+    "bf": "**At last,** after a long wait. You feel relief."
+   },
+   {
+    "a": "[In the end], we chose Bangkok.",
+    "af": "In the end, after a lot of thinking or arguing.",
+    "b": "[At the end] of the meeting, we chose Bangkok.",
+    "bf": "At the end of something. It tells the time and needs of after it."
+   }
+  ],
+  "notice": {
+   "examples": [
+    {
+     "en": "[To start with], let's look at last month's numbers."
+    },
+    {
+     "en": "[Next], we'll go over the budget.",
+     "th": "go over = look at and discuss"
+    },
+    {
+     "en": "[Meanwhile], the design team is working on mockups."
+    },
+    {
+     "en": "[Lastly], thanks to everyone who stayed late."
+    },
+    {
+     "en": "[To sum up], we're on track but tight on budget.",
+     "th": "on track = going as planned; tight = almost no money left"
+    }
+   ],
+   "form": [
+    {
+     "label": "Start",
+     "pattern": "[first] · [first of all] · [to start with]"
+    },
+    {
+     "label": "Continue",
+     "pattern": "[then] · [next] · [after that] · [once] + clause"
+    },
+    {
+     "label": "At the same time",
+     "pattern": "[meanwhile] · [in the meantime]"
+    },
+    {
+     "label": "End / sum up",
+     "pattern": "[finally] · [lastly] · [to sum up] · [in the end]"
+    }
+   ],
+   "tip": "When you present in English, saying these signs clearly helps people follow you a lot, even if the rest of your grammar isn't perfect. Most of them can take a comma after them."
+  },
+  "traps": [
+   {
+    "wrong": "At first, open the app.",
+    "right": "[First], open the app.",
+    "why": "At first = in the beginning (then it changed). It doesn't mean step one."
+   },
+   {
+    "wrong": "In the end of the day, we left.",
+    "right": "[At the end] of the day, we left.",
+    "why": "For the end of something, use at the end of."
+   },
+   {
+    "wrong": "After, we went home.",
+    "right": "[After that], we went home.",
+    "why": "After alone at the start sounds cut off. Use after that or afterwards."
+   }
+  ],
+  "practice": [
+   {
+    "type": "choose",
+    "q": "Explain the first step of using the copy machine.",
+    "options": [
+     "At first, enter your code.",
+     "First, enter your code.",
+     "In first, enter your code."
+    ],
+    "answer": 1,
+    "why": "For the first step in a list, use first."
+   },
+   {
+    "type": "feel",
+    "en": "At first I didn't like him.",
+    "options": [
+     "I've disliked him from the start until now.",
+     "I didn't like him in the beginning, but that probably changed.",
+     "Step one is not liking him."
+    ],
+    "answer": 1,
+    "why": "At first hints that things changed later."
+   },
+   {
+    "type": "feel",
+    "en": "We finally signed the contract.",
+    "options": [
+     "We signed it at last, after a long wait.",
+     "Signing was the last item on the list.",
+     "We'll sign it tomorrow."
+    ],
+    "answer": 0,
+    "why": "Finally in the middle of a sentence = at last."
+   },
+   {
+    "type": "choose",
+    "q": "Sum up at the end of a presentation.",
+    "options": [
+     "In sum up, the project is on track.",
+     "At the end, the project is on track.",
+     "To sum up, the project is on track."
+    ],
+    "answer": 2,
+    "why": "To sum up = in short."
+   },
+   {
+    "type": "build",
+    "q": "Say that after that, you all went out to eat dinner.",
+    "words": [
+     "after",
+     "that",
+     "we",
+     "went",
+     "out",
+     "for",
+     "dinner"
+    ],
+    "answer": "After that, we went out for dinner.",
+    "why": "After that is the sign for the next step."
+   },
+   {
+    "type": "choose",
+    "q": "Say you decided to hire someone from outside in the end (after a long discussion).",
+    "options": [
+     "At the end, we hired a contractor.",
+     "In the end, we hired a contractor.",
+     "In the end of, we hired a contractor."
+    ],
+    "answer": 1,
+    "why": "In the end = finally, after a long process."
+   },
+   {
+    "type": "build",
+    "q": "Say the other team worked on the slides at the same time.",
+    "words": [
+     "meanwhile",
+     "the",
+     "other",
+     "team",
+     "worked",
+     "on",
+     "the",
+     "slides"
+    ],
+    "answer": "Meanwhile, the other team worked on the slides.",
+    "why": "Meanwhile = two things happen at the same time."
+   }
+  ]
+ },
+ {
+  "id": "s8-12",
+  "title": "Correcting and changing the subject",
+  "th": "Correct gently, turn off, and come back on topic",
+  "core": "**Turn signals in a conversation.** Actually = let me correct that a little, By the way = let me turn to something else, Anyway = back to the topic, or let's wrap up. Use them well and your corrections and topic changes feel smooth, not sudden.",
+  "scene": {
+   "where": "Joe and Ying chat before a team meeting.",
+   "lines": [
+    {
+     "who": "Joe",
+     "en": "The client wants everything by Friday, right?"
+    },
+    {
+     "who": "Ying",
+     "en": "[Actually], they moved it to next Wednesday."
+    },
+    {
+     "who": "Joe",
+     "en": "Oh, nice. [By the way], have you tried the new coffee machine?"
+    },
+    {
+     "who": "Ying",
+     "en": "Yeah, it's great. [Anyway], we still need the final numbers."
+    },
+    {
+     "who": "Joe",
+     "en": "I thought finance was sending those."
+    },
+    {
+     "who": "Ying",
+     "en": "[Not exactly]. They check them, but we send them.",
+     "th": "Not exactly = that's not quite right"
+    }
+   ]
+  },
+  "picture": {
+   "diagram": {
+    "type": "cards",
+    "items": [
+     {
+      "h": "[Actually]",
+      "p": "Correct information politely: 'in fact...'",
+      "at": 0
+     },
+     {
+      "h": "[Not exactly] · [I see your point, but]",
+      "p": "Disagree softly",
+      "at": 1
+     },
+     {
+      "h": "[By the way] · [Speaking of]",
+      "p": "Turn to a new topic you just thought of",
+      "at": 2
+     },
+     {
+      "h": "[Anyway] · [As I was saying]",
+      "p": "Go back to the main topic, or wrap up",
+      "at": 3
+     },
+     {
+      "h": "[Fair enough] · [Good point]",
+      "p": "Accept that the other person makes sense",
+      "at": 4
+     }
+    ]
+   },
+   "steps": [
+    "[Actually] says 'the facts are about to be different from what you think'. Your correction doesn't sound like blame.",
+    "If you disagree, start with soft words. No need to say No, you're wrong.",
+    "[By the way] is the turn signal for leaving the main road. It warns that the topic is about to change.",
+    "[Anyway] turns back onto the main road, or ends the chat before you leave.",
+    "[Fair enough] lets you give in with dignity. It sounds mature, and you don't need to argue more."
+   ]
+  },
+  "contrast": [
+   {
+    "a": "[Actually], it's on Wednesday.",
+    "af": "**A soft correction,** like 'in fact...'.",
+    "b": "No, you're wrong. It's on Wednesday.",
+    "bf": "**Hard and too direct.** Sounds like blame."
+   },
+   {
+    "a": "[By the way], are you free Friday?",
+    "af": "A friendly topic change with a signal first.",
+    "b": "Are you free Friday?",
+    "bf": "A sudden change. The listener may wonder how it connects to what you just said."
+   },
+   {
+    "a": "[Anyway], I should get going.",
+    "af": "Ends the chat gently, ready to leave.",
+    "b": "[Anyway], where was I?",
+    "bf": "Goes back to the topic after an interruption."
+   }
+  ],
+  "notice": {
+   "examples": [
+    {
+     "en": "[Actually], I'm from Korat, not Khon Kaen."
+    },
+    {
+     "en": "[I see your point], but I'm not sure it'll work.",
+     "th": "= I understand what you mean"
+    },
+    {
+     "en": "[Speaking of] lunch, has anyone tried the new ramen place?"
+    },
+    {
+     "en": "[As I was saying], the budget is tight."
+    },
+    {
+     "en": "[That reminds me], I still owe you lunch.",
+     "th": "owe you lunch = I should buy you lunch"
+    }
+   ],
+   "form": [
+    {
+     "label": "Correct / disagree",
+     "pattern": "[actually] · [not exactly] · [I see your point, but]"
+    },
+    {
+     "label": "Change topic",
+     "pattern": "[by the way] · [speaking of] · [that reminds me]"
+    },
+    {
+     "label": "Back to topic / wrap up",
+     "pattern": "[anyway] · [as I was saying]"
+    },
+    {
+     "label": "Accept",
+     "pattern": "[fair enough] · [good point] · [I guess so]"
+    }
+   ],
+   "tip": "Actually doesn't just mean 'really'. It's a sign that says 'the facts are different from what you think'. Say it with heavy stress and it sounds like you're cutting in. Say it lightly and it sounds polite."
+  },
+  "traps": [
+   {
+    "wrong": "By the way, as I said, the budget is tight.",
+    "right": "[Anyway], as I was saying, the budget is tight.",
+    "why": "By the way turns off the road. Anyway turns back."
+   },
+   {
+    "wrong": "You are wrong.",
+    "right": "I'm [not sure] that's right.",
+    "why": "At work, being this direct sounds much stronger than Thai speakers mean. Soften it with a lead-in."
+   },
+   {
+    "wrong": "Speaking about lunch, ...",
+    "right": "[Speaking of] lunch, ...",
+    "why": "It's a fixed phrase. Use of."
+   }
+  ],
+  "practice": [
+   {
+    "type": "choose",
+    "q": "A friend introduces you as being from Chiang Mai, but you're really from Lampang.",
+    "options": [
+     "Actually, I'm from Lampang.",
+     "By the way, I'm from Lampang.",
+     "Anyway, I'm from Lampang."
+    ],
+    "answer": 0,
+    "why": "Actually corrects information softly."
+   },
+   {
+    "type": "choose",
+    "q": "You're talking about work, then remember you wanted to ask about a friend's wedding.",
+    "options": [
+     "Anyway, are you going to the wedding?",
+     "As I was saying, are you going to the wedding?",
+     "By the way, are you going to the wedding?"
+    ],
+    "answer": 2,
+    "why": "By the way = turn to a new topic."
+   },
+   {
+    "type": "feel",
+    "en": "Anyway, I should let you go.",
+    "options": [
+     "Tells the other person to leave right now.",
+     "Ends the chat gently and says goodbye.",
+     "Changes to a new topic."
+    ],
+    "answer": 1,
+    "why": "Anyway wraps up. Let you go shows respect for the other person's time."
+   },
+   {
+    "type": "feel",
+    "en": "Fair enough.",
+    "options": [
+     "Accepts that the other person's reason makes sense.",
+     "Says the system is fair.",
+     "Strongly disagrees."
+    ],
+    "answer": 0,
+    "why": "Fair enough = okay, that makes sense."
+   },
+   {
+    "type": "build",
+    "q": "Someone just mentioned coffee. Ask who wants some.",
+    "words": [
+     "speaking",
+     "of",
+     "coffee",
+     "who",
+     "wants",
+     "some"
+    ],
+    "answer": "Speaking of coffee, who wants some?",
+    "why": "Speaking of picks up a word you just heard."
+   },
+   {
+    "type": "choose",
+    "q": "Go back to your topic after someone walks in and interrupts.",
+    "options": [
+     "By the way, the launch is in May.",
+     "As I was saying, the launch is in May.",
+     "Actually, the launch is in May."
+    ],
+    "answer": 1,
+    "why": "As I was saying = back to the topic you left."
+   },
+   {
+    "type": "build",
+    "q": "Correct someone: the meeting has moved to three o'clock.",
+    "words": [
+     "actually",
+     "the",
+     "meeting",
+     "moved",
+     "to",
+     "three"
+    ],
+    "answer": "Actually, the meeting moved to three.",
+    "why": "Actually leads into a correction."
+   }
+  ]
+ },
+ {
+  "id": "s8-13",
+  "title": "Deciding and hedging",
+  "th": "Turn down the volume, and weigh pros and cons",
+  "core": "**Hedging turns down the volume of a sentence.** Native speakers rarely say things 100%, especially at work. They add seem, might, probably or a bit to sound polite and leave room for the other person to disagree.",
+  "scene": {
+   "where": "A team meeting. The manager asks Ploy about a vendor's proposal.",
+   "lines": [
+    {
+     "who": "Manager",
+     "en": "So, what do you think of their proposal?"
+    },
+    {
+     "who": "Ploy",
+     "en": "[On the one hand], the price is good. [On the other hand], the timeline seems a bit tight.",
+     "th": "tight = not much time"
+    },
+    {
+     "who": "Manager",
+     "en": "Is it doable?",
+     "th": "= Can it be done?"
+    },
+    {
+     "who": "Ploy",
+     "en": "It [might] be, if they add more people. [I'd say] it's risky but not impossible.",
+     "th": "I'd say = in my opinion"
+    },
+    {
+     "who": "Manager",
+     "en": "[Apparently] they've done this for a bank before.",
+     "th": "Apparently = I heard that"
+    },
+    {
+     "who": "Ploy",
+     "en": "That's [probably] worth asking about."
+    }
+   ]
+  },
+  "picture": {
+   "diagram": {
+    "type": "scale",
+    "left": "soft, open to debate",
+    "right": "strong, final",
+    "title": "Turning down 'it's wrong'",
+    "items": [
+     {
+      "v": 0.95,
+      "label": "It's wrong.",
+      "note": "too direct",
+      "at": 0
+     },
+     {
+      "v": 0.75,
+      "label": "It's probably wrong.",
+      "at": 1
+     },
+     {
+      "v": 0.55,
+      "label": "It seems a bit off.",
+      "at": 2
+     },
+     {
+      "v": 0.35,
+      "label": "It might be slightly off.",
+      "at": 3
+     },
+     {
+      "v": 0.15,
+      "label": "I wonder if it's off.",
+      "note": "softest",
+      "at": 4
+     }
+    ]
+   },
+   "steps": [
+    "Far right is saying it straight. In workplace English, this sounds much stronger than Thai speakers expect.",
+    "Add [probably] to go down one step. You're still confident, but you leave some room.",
+    "[seem] says you're talking from what you see, not judging. A bit makes the problem smaller.",
+    "[might] and slightly turn it down more. It sounds like 'let's look together', not 'you're wrong'.",
+    "[I wonder if] is hardly a statement at all. It opens a question. Good for talking to your boss or a client."
+   ]
+  },
+  "contrast": [
+   {
+    "a": "Your plan is wrong.",
+    "af": "**Too direct.** It sounds like an attack on the person.",
+    "b": "I'm not sure the plan [would] work.",
+    "bf": "**Soft.** It criticizes the plan, not the person, and keeps the talk open."
+   },
+   {
+    "a": "The client is angry.",
+    "af": "Says for sure that they're angry.",
+    "b": "The client [seems] a bit upset.",
+    "bf": "Speaks from what you notice and uses a milder word."
+   },
+   {
+    "a": "It's expensive.",
+    "af": "Direct.",
+    "b": "It's [a bit] on the expensive side.",
+    "bf": "Softened twice. Sounds polite and professional."
+   },
+   {
+    "a": "I think we should wait.",
+    "af": "A plain opinion.",
+    "b": "[I'd suggest] we wait.",
+    "bf": "Would adds distance. Sounds professional."
+   }
+  ],
+  "notice": {
+   "examples": [
+    {
+     "en": "It [appears] there's been a mix-up.",
+     "th": "mix-up = a small confusion or mistake"
+    },
+    {
+     "en": "That [might not] be the best option."
+    },
+    {
+     "en": "I [tend to] agree with Nok.",
+     "th": "= I mostly agree"
+    },
+    {
+     "en": "There [may] be a small delay."
+    },
+    {
+     "en": "[The upside is] it's cheap. [The downside is] it's slow.",
+     "th": "upside / downside = good point / bad point"
+    }
+   ],
+   "form": [
+    {
+     "label": "Softening verbs",
+     "pattern": "[seem] · [appear] · [tend to]"
+    },
+    {
+     "label": "Modals",
+     "pattern": "[might] · [may] · [could] · [would]"
+    },
+    {
+     "label": "Softening words",
+     "pattern": "[a bit] · [slightly] · [probably] · [apparently]"
+    },
+    {
+     "label": "Weighing pros and cons",
+     "pattern": "[on the one hand] ... [on the other hand] · [the downside is]"
+    }
+   ],
+   "tip": "Thai softens with ending words like 'na', 'mang' and 'noi'. English has no ending words like these, so you put hedging inside the sentence. Think of hedging as the English 'na'."
+  },
+  "traps": [
+   {
+    "wrong": "Your idea is bad.",
+    "right": "I'm [not sure] that idea [would] work.",
+    "why": "At work, being this direct sounds much more aggressive than Thai speakers mean."
+   },
+   {
+    "wrong": "It seems that is wrong.",
+    "right": "It [seems to be] wrong.",
+    "why": "Use seem + to + verb, or it seems that + a full clause (it seems that it's wrong)."
+   },
+   {
+    "wrong": "I like the design. On the other hand, the colors are nice.",
+    "right": "I like the design. [On top of that], the colors are nice.",
+    "why": "On the other hand must introduce the opposite side, not another good point."
+   }
+  ],
+  "practice": [
+   {
+    "type": "choose",
+    "q": "Tell a client the delivery may be a little late.",
+    "options": [
+     "There will be a delay.",
+     "There may be a slight delay.",
+     "There is delay."
+    ],
+    "answer": 1,
+    "why": "May + slight make bad news softer."
+   },
+   {
+    "type": "feel",
+    "en": "The timeline seems a bit tight.",
+    "options": [
+     "Politely worried it might not be finished in time.",
+     "Sure it won't be finished in time.",
+     "Praises the timeline."
+    ],
+    "answer": 0,
+    "why": "Seem + a bit = raising a problem softly."
+   },
+   {
+    "type": "feel",
+    "en": "Apparently, Mark is leaving.",
+    "options": [
+     "Mark told me himself he's leaving.",
+     "It's obvious Mark is leaving.",
+     "I heard Mark is quitting, but I haven't confirmed it myself."
+    ],
+    "answer": 2,
+    "why": "Apparently = I heard that."
+   },
+   {
+    "type": "choose",
+    "q": "Your boss shares an idea. You don't really agree and want to say it softly.",
+    "options": [
+     "That's a bad idea.",
+     "I'm not sure that would work.",
+     "Your idea is wrong."
+    ],
+    "answer": 1,
+    "why": "Not sure + would turn down the strength."
+   },
+   {
+    "type": "build",
+    "q": "Say you mostly agree with her.",
+    "words": [
+     "I",
+     "tend",
+     "to",
+     "agree",
+     "with",
+     "her"
+    ],
+    "answer": "I tend to agree with her.",
+    "why": "Tend to makes it less absolute."
+   },
+   {
+    "type": "choose",
+    "q": "Weigh the pros and cons: it's cheap, but it's slow.",
+    "options": [
+     "On the one hand, it's cheap. On the other hand, it's slow.",
+     "On one hand, it's cheap. In other hand, it's slow.",
+     "One hand it's cheap, other hand it's slow."
+    ],
+    "answer": 0,
+    "why": "On the one hand ... on the other hand: use on both times."
+   },
+   {
+    "type": "build",
+    "q": "Say there's a small misunderstanding, without blaming anyone.",
+    "words": [
+     "there",
+     "seems",
+     "to",
+     "be",
+     "a",
+     "small",
+     "misunderstanding"
+    ],
+    "answer": "There seems to be a small misunderstanding.",
+    "why": "There seems to be adds distance and blames no one."
+   }
+  ]
+ },
+ {
+  "id": "s8-14",
+  "title": "Making conversation",
+  "th": "The oil that keeps a conversation running",
+  "core": "**Real conversation needs oil.** Small words like right, so, I mean, uh-huh and let me think carry no content. They show you're listening, thinking or about to change pace. Without them, talking feels stiff, like reading a script.",
+  "scene": {
+   "where": "Monday morning at the office coffee machine.",
+   "lines": [
+    {
+     "who": "Liz",
+     "en": "[So], how was your weekend?"
+    },
+    {
+     "who": "Bank",
+     "en": "Pretty good. I went to Khao Yai with some friends."
+    },
+    {
+     "who": "Liz",
+     "en": "[Oh, nice]. Was it busy?"
+    },
+    {
+     "who": "Bank",
+     "en": "[Kind of]. [I mean], it was a long weekend, so everyone had the same idea.",
+     "th": "Kind of = a little; I mean = what I'm trying to say is"
+    },
+    {
+     "who": "Liz",
+     "en": "[Right]. I just stayed home and watched a show."
+    },
+    {
+     "who": "Bank",
+     "en": "[No way], me too. Which one?",
+     "th": "No way = really? (surprise)"
+    }
+   ]
+  },
+  "picture": {
+   "diagram": {
+    "type": "cards",
+    "items": [
+     {
+      "h": "[Uh-huh] · [Right] · [I see]",
+      "p": "I'm listening, keep going",
+      "at": 0
+     },
+     {
+      "h": "[Really?] · [No way] · [Oh, nice]",
+      "p": "React with feeling",
+      "at": 1
+     },
+     {
+      "h": "[Let me think] · [Good question]",
+      "p": "Buy time to think, so there's no silence",
+      "at": 2
+     },
+     {
+      "h": "[I mean] · [You know] · [Kind of]",
+      "p": "Explain, fix or soften what you just said",
+      "at": 3
+     },
+     {
+      "h": "[So] · [How about you?]",
+      "p": "Start a topic, and pass the ball back",
+      "at": 4
+     }
+    ]
+   },
+   "steps": [
+    "While the other person talks, native speakers make short sounds now and then. On the phone, if you're quiet too long, they ask Are you still there?",
+    "Reacting with feeling shows the speaker that their story reached you.",
+    "With a hard question, don't go silent or say umm for a long time. Say [Let me think], then answer. You sound more confident.",
+    "[I mean] is like 'what I mean is...'. Use it to explain or adjust what you just said.",
+    "[So] opens a topic gently, and How about you? passes the ball back, so the talk doesn't die."
+   ]
+  },
+  "contrast": [
+   {
+    "a": "[That's a good question]. Let me think.",
+    "af": "**Buys time.** Looks confident.",
+    "b": "Umm... umm...",
+    "bf": "Looks nervous and stuck."
+   },
+   {
+    "a": "[I mean], it's not bad.",
+    "af": "'Well... it's not bad.' A little unsure.",
+    "b": "It's not bad.",
+    "bf": "Just says it, with no extra feeling."
+   },
+   {
+    "a": "[So], how's the new job?",
+    "af": "Opens the topic naturally.",
+    "b": "How's the new job?",
+    "bf": "Correct, but no lead-in. A bit more abrupt."
+   }
+  ],
+  "notice": {
+   "examples": [
+    {
+     "en": "[So], what are you up to this weekend?",
+     "th": "what are you up to = what are you doing / planning"
+    },
+    {
+     "en": "[Right], let's get started.",
+     "th": "Right = okay (to start something)"
+    },
+    {
+     "en": "[Let me see]... I think it was last March."
+    },
+    {
+     "en": "[You know] that cafe near the office? It closed."
+    },
+    {
+     "en": "Pretty busy, actually. [How about you]?"
+    }
+   ],
+   "form": [
+    {
+     "label": "I'm listening",
+     "pattern": "[uh-huh] · [right] · [I see] · [yeah]"
+    },
+    {
+     "label": "Buying time",
+     "pattern": "[let me think] · [let me see] · [good question]"
+    },
+    {
+     "label": "Explain / soften",
+     "pattern": "[I mean] · [you know] · [kind of]"
+    },
+    {
+     "label": "Pass the ball back",
+     "pattern": "[How about you?] · [What about you?] · [You?]"
+    }
+   ],
+   "tip": "Small talk formula: answer + a small detail + a question back (Pretty good. I went to... How about you?). Don't answer with one word and go quiet."
+  },
+  "traps": [
+   {
+    "wrong": "\"How was your weekend?\" \"Fine.\"",
+    "right": "\"Pretty good. I went hiking. [How about you]?\"",
+    "why": "A one-word answer sounds like you don't want to talk."
+   },
+   {
+    "wrong": "I'm fine, thank you, and you?",
+    "right": "[Pretty good], thanks. You?",
+    "why": "The textbook sentence sounds stiff. Native speakers say something shorter and more relaxed."
+   },
+   {
+    "wrong": "Same same.",
+    "right": "[Same here]. / [Me too].",
+    "why": "Same same is Thai English. Native speakers don't say it."
+   }
+  ],
+  "practice": [
+   {
+    "type": "choose",
+    "q": "A coworker asks 'How was your weekend?'",
+    "options": [
+     "Fine.",
+     "Pretty good, thanks. I went to the beach. You?",
+     "I'm fine, thank you, and you?"
+    ],
+    "answer": 1,
+    "why": "Answer + a small detail + pass the ball back."
+   },
+   {
+    "type": "feel",
+    "en": "Let me think...",
+    "options": [
+     "I don't want to answer.",
+     "You think for me.",
+     "Give me a second to think. I'm not ignoring you."
+    ],
+    "answer": 2,
+    "why": "It buys time without leaving a silence."
+   },
+   {
+    "type": "feel",
+    "en": "I mean, it's fine, but it could be better.",
+    "options": [
+     "Full praise.",
+     "Explains that it's okay, but not great.",
+     "Says it's terrible."
+    ],
+    "answer": 1,
+    "why": "I mean explains and adjusts what you said."
+   },
+   {
+    "type": "choose",
+    "q": "A friend is telling you a story on the phone. Show you're listening.",
+    "options": [
+     "Uh-huh... right...",
+     "Excuse me?",
+     "So what?"
+    ],
+    "answer": 0,
+    "why": "Short listening sounds show you're still there."
+   },
+   {
+    "type": "build",
+    "q": "Ask a friend about their plans for this weekend.",
+    "words": [
+     "so",
+     "what",
+     "are",
+     "you",
+     "up",
+     "to",
+     "this",
+     "weekend"
+    ],
+    "answer": "So, what are you up to this weekend?",
+    "why": "So opens the topic. What are you up to = what are you doing or planning."
+   },
+   {
+    "type": "choose",
+    "q": "A friend says they're really tired. You're tired too.",
+    "options": [
+     "Same same.",
+     "Also me.",
+     "Me too. Long week."
+    ],
+    "answer": 2,
+    "why": "Me too + a small detail sounds natural."
+   },
+   {
+    "type": "build",
+    "q": "Check if your friend knows the cafe near the office.",
+    "words": [
+     "you",
+     "know",
+     "that",
+     "cafe",
+     "near",
+     "the",
+     "office"
+    ],
+    "answer": "You know that cafe near the office?",
+    "why": "You know ...? opens a topic you think the other person knows."
+   }
+  ]
+ },
+ {
+  "id": "s8-15",
+  "title": "Irregular verbs by sound family",
+  "th": "Learn irregular verbs as sound families, not tables",
+  "core": "**Irregular verbs aren't random. They come in 'sound families'.** sing-sang-sung, ring-rang-rung, buy-bought, think-thought. Hear the rhythm like a song instead of memorizing one by one, and your brain will guess new ones by itself.",
+  "scene": {
+   "where": "Monday morning. Ou and Max talk about their weekends.",
+   "lines": [
+    {
+     "who": "Ou",
+     "en": "What did you do this weekend?"
+    },
+    {
+     "who": "Max",
+     "en": "Not much. I [slept] a lot and [bought] a new chair."
+    },
+    {
+     "who": "Ou",
+     "en": "I went to karaoke. We [sang] till 2 a.m."
+    },
+    {
+     "who": "Max",
+     "en": "No way. Have you ever [sung] in front of your boss?",
+     "th": "No way = really? (surprise)"
+    },
+    {
+     "who": "Ou",
+     "en": "Once. I [kept] it short."
+    },
+    {
+     "who": "Max",
+     "en": "Smart. I [thought] you were shy."
+    }
+   ]
+  },
+  "picture": {
+   "diagram": {
+    "type": "cards",
+    "items": [
+     {
+      "h": "i → a → u",
+      "p": "sing sang sung · ring rang rung · drink drank drunk · swim swam swum · begin began begun",
+      "at": 0
+     },
+     {
+      "h": "-ought / -aught",
+      "p": "buy bought · think thought · bring brought · fight fought · catch caught · teach taught",
+      "at": 1
+     },
+     {
+      "h": "long → short + t",
+      "p": "keep kept · sleep slept · feel felt · meet met · leave left",
+      "at": 2
+     },
+     {
+      "h": "no change",
+      "p": "cut cut · put put · hit hit · let let · cost cost · shut shut",
+      "at": 3
+     },
+     {
+      "h": "-ow → -ew → -own",
+      "p": "know knew known · grow grew grown · throw threw thrown · blow blew blown",
+      "at": 4
+     },
+     {
+      "h": "d → t",
+      "p": "send sent · spend spent · lend lent · build built",
+      "at": 5
+     }
+    ]
+   },
+   "steps": [
+    "The i-a-u family: say 'sing, sang, sung' again and again until it has a rhythm. The a sound is the past. The u sound goes after have.",
+    "The -ought family: whatever the start of the word, the past ends in the same 'ought' sound. Buy and think look nothing alike, but their pasts rhyme.",
+    "In this family, the long ee sound gets short and ends in t: keep → kept, sleep → slept.",
+    "Some words are the laziest. They never change in any of the three forms. Notice most are short words that already end in t.",
+    "The -ow family changes to -ew in the past, and -own after have.",
+    "The last family: the d at the end becomes t: send → sent, spend → spent. It just sounds a little harder."
+   ]
+  },
+  "contrast": [
+   {
+    "a": "I [sang] at the party.",
+    "af": "A past event. It's over.",
+    "b": "I've [sung] at a party before.",
+    "bf": "A life experience. Use the u sound after have."
+   },
+   {
+    "a": "I [brought] snacks.",
+    "af": "**I took snacks with me** (bring).",
+    "b": "I [bought] snacks.",
+    "bf": "**I paid for snacks** (buy). The only difference is the r sound, so say it clearly."
+   },
+   {
+    "a": "I [left] at six.",
+    "af": "I went out at six (leave).",
+    "b": "I [felt] tired at six.",
+    "bf": "I was tired (feel). Same family: the long sound gets short and ends in t."
+   },
+   {
+    "a": "It [cost] a lot last year.",
+    "af": "Cost looks the same. Last year tells you the time.",
+    "b": "It [costs] a lot.",
+    "bf": "Present. The -s makes it clear."
+   }
+  ],
+  "notice": {
+   "examples": [
+    {
+     "en": "My phone [rang] in the middle of the meeting."
+    },
+    {
+     "en": "I [caught] the last train home.",
+     "th": "caught the train = got on it in time"
+    },
+    {
+     "en": "We [met] at a friend's wedding."
+    },
+    {
+     "en": "She [taught] me a few Excel shortcuts."
+    },
+    {
+     "en": "I've [known] him since college."
+    }
+   ],
+   "form": [
+    {
+     "label": "i → a → u",
+     "pattern": "sing [sang] [sung] · drink [drank] [drunk]"
+    },
+    {
+     "label": "-ought",
+     "pattern": "buy [bought] · think [thought] · bring [brought]"
+    },
+    {
+     "label": "long → short + t",
+     "pattern": "keep [kept] · sleep [slept] · feel [felt]"
+    },
+    {
+     "label": "No change",
+     "pattern": "cut [cut] · put [put] · hit [hit] · cost [cost]"
+    }
+   ],
+   "tip": "Don't memorize a table. Say the three words out loud as a rhythm, again and again. Then try adding new words to the same family, like ring or swim. Your brain catches the pattern the way it remembers a tune."
+  },
+  "traps": [
+   {
+    "wrong": "I buyed a new phone.",
+    "right": "I [bought] a new phone.",
+    "why": "Thai speakers often add -ed to every verb. Think of the -ought family."
+   },
+   {
+    "wrong": "I have drank too much coffee.",
+    "right": "I've [drunk] too much coffee.",
+    "why": "The i-a-u family: after have, use the u sound."
+   },
+   {
+    "wrong": "Yesterday I think about it.",
+    "right": "Yesterday I [thought] about it.",
+    "why": "Thai verbs don't change for time, but English verbs must change for the past."
+   }
+  ],
+  "practice": [
+   {
+    "type": "choose",
+    "q": "Say your phone rang during the meeting yesterday.",
+    "options": [
+     "My phone rung in the meeting.",
+     "My phone ringed in the meeting.",
+     "My phone rang in the meeting."
+    ],
+    "answer": 2,
+    "why": "Ring rang rung: the past uses the a sound."
+   },
+   {
+    "type": "choose",
+    "q": "Say you have swum in the sea at night before.",
+    "options": [
+     "I've swam in the sea at night.",
+     "I've swum in the sea at night.",
+     "I've swimmed in the sea at night."
+    ],
+    "answer": 1,
+    "why": "After have, use the u sound: swum."
+   },
+   {
+    "type": "feel",
+    "en": "I brought lunch today.",
+    "options": [
+     "I took my own lunch with me.",
+     "I paid for lunch at a shop.",
+     "I was thinking about lunch."
+    ],
+    "answer": 0,
+    "why": "Brought comes from bring, not buy."
+   },
+   {
+    "type": "feel",
+    "en": "I've known her for years.",
+    "options": [
+     "I just met her yesterday.",
+     "I knew her before, but we're not friends now.",
+     "We've known each other a long time, and still do."
+    ],
+    "answer": 2,
+    "why": "Know knew known: have + known = it continues until now."
+   },
+   {
+    "type": "build",
+    "q": "Say you didn't sleep well last night.",
+    "words": [
+     "I",
+     "didn't",
+     "sleep",
+     "well",
+     "last",
+     "night"
+    ],
+    "answer": "I didn't sleep well last night.",
+    "why": "After didn't, the verb goes back to its base form."
+   },
+   {
+    "type": "choose",
+    "q": "Say she was the one who taught you to drive.",
+    "options": [
+     "She teached me to drive.",
+     "She taught me to drive.",
+     "She thought me to drive."
+    ],
+    "answer": 1,
+    "why": "Teach → taught. Don't mix it up with thought (think)."
+   },
+   {
+    "type": "build",
+    "q": "Say you first met at a friend's wedding.",
+    "words": [
+     "we",
+     "met",
+     "at",
+     "a",
+     "friend's",
+     "wedding"
+    ],
+    "answer": "We met at a friend's wedding.",
+    "why": "Meet → met: the long sound gets short."
+   },
+   {
+    "type": "choose",
+    "q": "Say you spent a lot of money last month.",
+    "options": [
+     "I spent a lot last month.",
+     "I spended a lot last month.",
+     "I spend a lot last month."
+    ],
+    "answer": 0,
+    "why": "Spend → spent: the d → t family."
+   }
+  ]
+ },
+ {
+  "id": "s8-check",
+  "kind": "check",
+  "title": "Native Check: Native Flow",
+  "th": "Check how natural you sound",
+  "core": "This check isn't about the rules. It's about **whether you sound like a real speaker.** Before you answer, picture yourself in an office or a cafe, then pick what you would really hear.",
+  "practice": [
+   {
+    "type": "choose",
+    "q": "Say this meeting room doesn't have a projector.",
+    "options": [
+     "It doesn't have a projector in the room.",
+     "There isn't a projector in the room.",
+     "Isn't a projector in the room."
+    ],
+    "answer": 1,
+    "why": "To say something is or isn't somewhere, use there is."
+   },
+   {
+    "type": "feel",
+    "en": "It's Ploy who handles the budget, not me.",
+    "options": [
+     "Corrects a misunderstanding: it's Ploy.",
+     "Asks who handles the budget.",
+     "Says Ploy and I do it together."
+    ],
+    "answer": 0,
+    "why": "It's ... who ... moves the spotlight onto Ploy."
+   },
+   {
+    "type": "choose",
+    "q": "A friend says 'I don't drink coffee.' You don't either.",
+    "options": [
+     "So do I.",
+     "Neither don't I.",
+     "Neither do I."
+    ],
+    "answer": 2,
+    "why": "Negative sentence: neither + do + I."
+   },
+   {
+    "type": "choose",
+    "q": "'Can you join the call?' You want to, but you can't.",
+    "options": [
+     "I'd love to, but I can't.",
+     "I'd love, but I can't.",
+     "I'd love to join, but I can't join."
+    ],
+    "answer": 0,
+    "why": "To stands in for join the call, and the repeat after can't is cut."
+   },
+   {
+    "type": "feel",
+    "en": "\"Is the shop open?\" \"I don't think so.\"",
+    "options": [
+     "I haven't thought about it at all.",
+     "I think it's closed.",
+     "I'm sure it's open."
+    ],
+    "answer": 1,
+    "why": "Don't think so = I think not, said softly."
+   },
+   {
+    "type": "choose",
+    "q": "Say you got the meeting time wrong.",
+    "options": [
+     "I disunderstood the time.",
+     "I ununderstood the time.",
+     "I misunderstood the time."
+    ],
+    "answer": 2,
+    "why": "Mis- = done in the wrong way."
+   },
+   {
+    "type": "feel",
+    "en": "I'm getting used to the night shift.",
+    "options": [
+     "Completely comfortable already.",
+     "Slowly adjusting.",
+     "I did it before."
+    ],
+    "answer": 1,
+    "why": "Get used to = the adjusting time."
+   },
+   {
+    "type": "choose",
+    "q": "Go back to the budget after the talk went off topic for a while.",
+    "options": [
+     "By the way, back to the budget.",
+     "Anyway, back to the budget.",
+     "Actually, back to the budget."
+    ],
+    "answer": 1,
+    "why": "Anyway = turn back to the main topic."
+   },
+   {
+    "type": "feel",
+    "en": "The numbers seem a little off.",
+    "options": [
+     "Says softly that something about the numbers looks strange.",
+     "Accuses the numbers of being definitely wrong.",
+     "Praises the numbers for being accurate."
+    ],
+    "answer": 0,
+    "why": "Seem + a little = hedging."
+   },
+   {
+    "type": "build",
+    "q": "Ask a friend where they traveled for the holidays.",
+    "words": [
+     "so",
+     "where",
+     "did",
+     "you",
+     "go",
+     "for",
+     "the",
+     "holidays"
+    ],
+    "answer": "So, where did you go for the holidays?",
+    "why": "So opens a topic in small talk."
+   },
+   {
+    "type": "choose",
+    "q": "Say you thought about it all night.",
+    "options": [
+     "I thinked about it all night.",
+     "I thought about it all night.",
+     "I taught about it all night."
+    ],
+    "answer": 1,
+    "why": "Think → thought: the -ought family."
+   },
+   {
+    "type": "build",
+    "q": "Say that waiting is not worth it.",
+    "words": [
+     "it's",
+     "not",
+     "worth",
+     "waiting"
+    ],
+    "answer": "It's not worth waiting.",
+    "why": "It saves the subject seat, and after worth use -ing."
+   }
+  ]
+ }
+]
