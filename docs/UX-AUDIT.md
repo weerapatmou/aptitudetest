@@ -8,16 +8,16 @@
 | # | ปัญหา | ที่ | Sev | สถานะ |
 |---|---|---|---|---|
 | A1 | ลิงก์ `#anchor` ในหน้า (สารบัญ, ชิปที่มา) ถูก router อ่านเป็นชื่อหน้า → เด้งกลับหน้าแรก | `demo/App.tsx`, `interview/InterviewGuide.tsx` | 4 | แก้แล้ว: `shared/inPage.tsx` + router ไม่สนใจ hash ที่ไม่ขึ้นต้น `#/` |
-| A2 | หน้ายาว (คู่มือ 13 ส่วน, เวชศาสตร์ 8 ส่วน) ซ่อนสารบัญบนมือถือโดยไม่มีอะไรแทน | InterviewGuide, AvMed | 3 | |
-| A3 | หน้าทดสอบ ~34 โมดูลทำ header เองคนละแบบ ไม่มี breadcrumb ออกได้ทางเดียวคือกลับหน้าแรก | เช่น `rotation-puzzle/index.tsx` | 3 | |
-| A4 | Drill กัปตัน → Dot walking → กด "← Aptitude Practice" หลุดออกจากส่วน Interview | `interview/CaptainDrill.tsx` | 3 | |
-| A5 | แท็บย่อย Interview 8 แท็บ เลื่อนข้างไม่มีสัญญาณ ลำดับไม่ตามการเตรียมตัว ไม่มี "ขั้นต่อไป" | `interview/ui.tsx` | 2 | |
-| A6 | ลำดับรอบในคู่มือ (กัปตัน→Pro 2→Pro 3) ขัดกับแผนเตรียมตัว (Pro 2→Pro 3→กัปตัน); `CHECK_BEFORE_EXAM` ซ้ำสองหน้า | InterviewGuide, InterviewPrep | 2 | |
-| A7 | คลังคำถาม/Technical Q&A: กล่องลิงก์ซ้ำกับแท็บ ไปกองท้ายรายการยาวบนมือถือ ตัวกรอง 6 ตัว | `interview/InterviewHub.tsx`, `TechQA.tsx` | 2 | |
-| A8 | สารบัญคนละฝั่ง (คู่มือซ้าย เวชศาสตร์ขวา), Mascot ซ่อนคนละ breakpoint | InterviewGuide, AvMed | 1 | |
-| A9 | หน้าแรก: ตัวนับ "ลองแล้ว" ใช้จำนวนรวม archive + Drill กัปตัน ไม่ตรงกับจำนวนใน hero; หน้ายาวไม่มีทางลัดไปหมวด; `INTERVIEW_TOOLS` ไม่มีที่ใช้ | `demo/home/HomePage.tsx`, `catalog.tsx` | 2 | |
-| A10 | หน้า SIAP มี header ของตัวเอง ไม่มีแท็บส่วน | `demo/about/SiapPage.tsx` | 2 | |
-| A11 | เนื้อหาอ่านยาวใช้ตัว 14–16px ความกว้างบรรทัดไม่คุม | interview/*, about | 1 | |
+| A2 | หน้ายาว (คู่มือ 13 ส่วน, เวชศาสตร์ 8 ส่วน) ซ่อนสารบัญบนมือถือโดยไม่มีอะไรแทน | InterviewGuide, AvMed | 3 | แก้แล้ว: `ReadingPage` + `MobileToc` (แถบสารบัญ sticky บอกหัวข้อปัจจุบัน) |
+| A3 | หน้าทดสอบ ~34 โมดูลทำ header เองคนละแบบ ไม่มี breadcrumb ออกได้ทางเดียวคือกลับหน้าแรก | เช่น `rotation-puzzle/index.tsx` | 3 | แก้แล้ว: `BackBrand` ตัวเดียวใน ~40 โมดูล |
+| A4 | Drill กัปตัน → Dot walking → กด "← Aptitude Practice" หลุดออกจากส่วน Interview | `interview/CaptainDrill.tsx` | 3 | แก้แล้ว: App จำหน้าที่เปิดมา ปุ่มบอก "← Drill กัปตัน" และกลับไปที่นั่น |
+| A5 | แท็บย่อย Interview 8 แท็บ เลื่อนข้างไม่มีสัญญาณ ลำดับไม่ตามการเตรียมตัว ไม่มี "ขั้นต่อไป" | `interview/ui.tsx` | 2 | แก้แล้ว: เรียงตามการเตรียมตัว, `ScrollTabs` มี fade, การ์ด "ขั้นต่อไป" ท้ายทุกหน้า |
+| A6 | ลำดับรอบในคู่มือ (กัปตัน→Pro 2→Pro 3) ขัดกับแผนเตรียมตัว (Pro 2→Pro 3→กัปตัน); `CHECK_BEFORE_EXAM` ซ้ำสองหน้า | InterviewGuide, InterviewPrep | 2 | แก้แล้ว: คู่มือเรียง Pro 2→Pro 3→กัปตัน, เช็กลิสต์อยู่ที่แผนเตรียมตัวที่เดียว |
+| A7 | คลังคำถาม/Technical Q&A: กล่องลิงก์ซ้ำกับแท็บ ไปกองท้ายรายการยาวบนมือถือ ตัวกรอง 6 ตัว | `interview/InterviewHub.tsx`, `TechQA.tsx` | 2 | แก้บางส่วน: คลังคำถามเปลี่ยนกล่องลิงก์ซ้ำเป็นความคืบหน้าแต่ละรอบ; ตัวกรองยังเหมือนเดิม |
+| A8 | สารบัญคนละฝั่ง (คู่มือซ้าย เวชศาสตร์ขวา), Mascot ซ่อนคนละ breakpoint | InterviewGuide, AvMed | 1 | แก้แล้ว: สารบัญขวาทุกหน้า, `PageTitle` ซ่อน Mascot ที่ breakpoint เดียว |
+| A9 | หน้าแรก: ตัวนับ "ลองแล้ว" ใช้จำนวนรวม archive + Drill กัปตัน ไม่ตรงกับจำนวนใน hero; หน้ายาวไม่มีทางลัดไปหมวด; `INTERVIEW_TOOLS` ไม่มีที่ใช้ | `demo/home/HomePage.tsx`, `catalog.tsx` | 2 | แก้แล้ว: ตัวนับใช้ชุดเดียวกับ hero, ลบ dead code (ทางลัดหมวดใช้ชิปกรองที่มีอยู่) |
+| A10 | หน้า SIAP มี header ของตัวเอง ไม่มีแท็บส่วน | `demo/about/SiapPage.tsx` | 2 | แก้แล้ว: ใช้ `AppHeader` + `ReadingPage` พร้อมสารบัญ |
+| A11 | เนื้อหาอ่านยาวใช้ตัว 14–16px ความกว้างบรรทัดไม่คุม | interview/*, about | 1 | แก้แล้วในหน้าอ่าน (`.reading` 17px/1.75); Basic Knowledge ยังไม่ได้แตะ |
 
 แพทเทิร์นที่ดีอยู่แล้ว: บทเรียน Basic Knowledge (`basic-knowledge/LessonPage.tsx`) มีลิงก์กลับ แถบความคืบหน้าบนมือถือ และปุ่มก่อน/ถัดไป ใช้เป็นต้นแบบของหน้าอ่านอื่น
 

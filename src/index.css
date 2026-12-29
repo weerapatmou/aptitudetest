@@ -93,10 +93,11 @@ body {
 }
 
 /* In-page jumps land just under the sticky header (AppHeader sets --header-h)
-   and, below lg, under the page's contents bar. */
+   and, below lg, under the page's contents bar. :where() keeps it at zero
+   specificity so a page's own scroll-mt-* (test question lists) still wins. */
 :root { --toc-h: 0px; }
 @media (max-width: 1023px) { :root { --toc-h: 52px; } }
-section[id], [data-anchor] {
+:where(section[id], [data-anchor]) {
   scroll-margin-top: calc(var(--header-h, 112px) + var(--toc-h) + 16px);
 }
 
