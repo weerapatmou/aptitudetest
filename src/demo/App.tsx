@@ -138,7 +138,7 @@ export function App() {
   const bkNav = useCallback((s: string) => navigate('bk', s), [navigate]);
 
   if (mode === 'home') return <HomePage onSelect={nav} onOpenSiap={() => nav('about-siap')} onOpenPage={nav} />;
-  if (mode === 'about-siap') return <SiapPage onHome={home} onSelect={nav} />;
+  if (mode === 'about-siap') return <SiapPage onHome={home} onSelect={nav} onNav={nav} />;
   if (mode === 'interview-prep') return <InterviewPrep onHome={home} onNav={nav} />;
   if (mode === 'interview') return <InterviewHub onHome={home} onNav={nav} />;
   if (mode === 'interview-guide') return <InterviewGuide onHome={home} onNav={nav} />;

@@ -1,6 +1,7 @@
 import type { ReactNode } from 'react';
-import { LogoMark } from '@/shared/LogoMark';
-import type { TestId } from '../home/catalog';
+import { AppHeader } from '@/shared/AppHeader';
+import { ReadingPage, type TocGroup } from '@/shared/layout';
+import type { Mode, TestId } from '../home/catalog';
 import { PRO1_MEMORY, PRO1_PARTS, PRO1_SOURCE, pro1Line } from '@/pro1';
 import { MOCK_PARTS, MOCK_SOURCE } from '@/mock';
 
@@ -182,9 +183,9 @@ const SIAP_STAGES: { step: string; title: string; body: ReactNode }[] = [
   },
 ];
 
-function Section({ title, kicker, children }: { title: string; kicker?: string; children: ReactNode }) {
+function Section({ id, title, kicker, children }: { id?: string; title: string; kicker?: string; children: ReactNode }) {
   return (
-    <section className="space-y-4">
+    <section id={id} className="space-y-4">
       <div>
         <h2 className="font-display text-2xl font-medium text-text">{title}</h2>
         {kicker && <p className="text-sm text-text-dim mt-1">{kicker}</p>}
@@ -223,29 +224,46 @@ function SourceNote({ src }: { src: keyof typeof SOURCES }) {
   );
 }
 
-export function SiapPage({ onHome, onSelect }: { onHome: () => void; onSelect: (id: TestId) => void }) {
+const TOC: TocGroup[] = [
+  {
+    label: 'SIAP และการบินไทย',
+    items: [
+      { id: 'intro', label: 'SIAP คือใคร' },
+      { id: 'tg-process', label: 'ขั้นตอนคัดเลือกของการบินไทย' },
+      { id: 'three-steps', label: 'Pilot Aptitude Test 3 ขั้น' },
+    ],
+  },
+  {
+    label: 'ข้อสอบ',
+    items: [
+      { id: 'what-each', label: 'แต่ละแบบทดสอบวัดอะไร' },
+      { id: 'pro1-review', label: 'Pro 1 จากรีวิวผู้สอบ' },
+      { id: 'mock-files', label: 'รูปแบบจากไฟล์ข้อสอบเก่า' },
+      { id: 'scores', label: 'คะแนนและเกณฑ์ผ่าน' },
+    ],
+  },
+  {
+    label: 'เตรียมตัว',
+    items: [
+      { id: 'research', label: 'งานวิจัยพบอะไร' },
+      { id: 'prepare', label: 'ควรเตรียมตัวอย่างไร' },
+      { id: 'refs', label: 'แหล่งอ้างอิง' },
+    ],
+  },
+];
+
+export function SiapPage({ onHome, onSelect, onNav }: { onHome: () => void; onSelect: (id: TestId) => void; onNav: (m: Mode) => void }) {
   return (
     <div className="min-h-full bg-bg">
-      <header className="sticky top-0 z-20 border-b border-border bg-bg">
-        <div className="max-w-6xl mx-auto px-4 md:px-8 h-16 flex items-center gap-3">
-          <button onClick={onHome} aria-label="กลับหน้าแรก" className="shrink-0">
-            <LogoMark />
-          </button>
-          <div className="leading-tight min-w-0">
-            <div className="font-display text-lg font-medium text-text truncate">เกี่ยวกับ SIAP</div>
-            <button onClick={onHome} className="text-xs text-text-dim hover:text-accent">
-              ← หน้าแรก
-            </button>
-          </div>
-        </div>
-      </header>
+      <AppHeader section="aptitude" onNav={onNav} subtitle="เกี่ยวกับ SIAP" />
 
-      <main className="max-w-3xl mx-auto px-4 md:px-8 pt-8 md:pt-12 pb-20 space-y-12 text-text-dim leading-relaxed">
+      <main className="max-w-6xl mx-auto px-4 md:px-8 pt-6 md:pt-10 pb-20">
+        <button onClick={onHome} className="mb-6 text-sm text-text-dim hover:text-accent">
+          ← แบบทดสอบความถนัด
+        </button>
+        <ReadingPage title="SIAP คือใคร และสอบอะไรบ้าง" toc={TOC} className="text-text-dim">
         {/* ── Intro ────────────────────────────────────────────────── */}
-        <section className="space-y-4">
-          <h1 className="font-display text-3xl md:text-4xl font-medium text-text leading-tight">
-            SIAP คือใคร และสอบอะไรบ้าง
-          </h1>
+        <section id="intro" className="space-y-4">
           <p>
             <strong className="font-medium text-text">SIAP (Scandinavian Institute of Aviation Psychology)</strong>{' '}
             เป็นสถาบันจิตวิทยาการบินจากสวีเดน ทำงานประเมินและคัดเลือกบุคลากรการบิน มีทีมนักจิตวิทยาและที่ปรึกษาเฉพาะทางราว 12 คน
@@ -267,7 +285,7 @@ export function SiapPage({ onHome, onSelect }: { onHome: () => void; onSelect: (
         </section>
 
         {/* ── TG process ───────────────────────────────────────────── */}
-        <Section title="ขั้นตอนคัดเลือกนักบินฝึกหัดของการบินไทย" kicker="ตามประกาศรับสมัคร Student Pilot ปี 2017">
+        <Section id="tg-process" title="ขั้นตอนคัดเลือกนักบินฝึกหัดของการบินไทย" kicker="ตามประกาศรับสมัคร Student Pilot ปี 2017">
           <Card className="border-accent-warm/40">
             <p className="text-sm">
               ข้อมูลส่วนนี้มาจากประกาศปี 2017 คุณสมบัติและขั้นตอนของรอบปัจจุบันอาจไม่เหมือนเดิม ให้ยึดประกาศล่าสุดของการบินไทยเป็นหลัก
@@ -302,7 +320,7 @@ export function SiapPage({ onHome, onSelect }: { onHome: () => void; onSelect: (
         </Section>
 
         {/* ── SIAP stages ──────────────────────────────────────────── */}
-        <Section title="Pilot Aptitude Test ของ SIAP: 3 ขั้น" kicker="ขั้นที่ 6 ของกระบวนการ">
+        <Section id="three-steps" title="Pilot Aptitude Test ของ SIAP: 3 ขั้น" kicker="ขั้นที่ 6 ของกระบวนการ">
           <div className="space-y-3">
             {SIAP_STAGES.map((s) => (
               <Card key={s.step}>
@@ -318,7 +336,7 @@ export function SiapPage({ onHome, onSelect }: { onHome: () => void; onSelect: (
         </Section>
 
         {/* ── Battery ──────────────────────────────────────────────── */}
-        <Section
+        <Section id="what-each"
           title="แต่ละแบบทดสอบวัดอะไร"
           kicker="จากงานวิจัยที่ใช้ข้อมูลผู้สมัครจริงของ SIAP 2,743 คน (สวีเดน ปี 2009–2019)"
         >
@@ -365,7 +383,7 @@ export function SiapPage({ onHome, onSelect }: { onHome: () => void; onSelect: (
         </Section>
 
         {/* ── Pro 1 from a candidate ──────────────────────────────── */}
-        <Section
+        <Section id="pro1-review"
           title="Pro 1 จากรีวิวผู้สอบจริง"
           kicker="ผู้สอบที่ผ่านเป็นนักบินแล้วเล่าโครงสร้างข้อสอบรอบล่าสุด (สอบบนคอมพิวเตอร์ มีผู้คุมสอบ)"
         >
@@ -445,7 +463,7 @@ export function SiapPage({ onHome, onSelect }: { onHome: () => void; onSelect: (
         </Section>
 
         {/* ── Past mock-file formats ─────────────────────────────── */}
-        <Section
+        <Section id="mock-files"
           title="รูปแบบจากไฟล์ข้อสอบเก่า"
           kicker="ไฟล์ Mock ที่ผู้สอบเคยใช้เตรียมตัว มี 4 พาร์ทที่รูปแบบต่างจากแบบฝึกเดิมในเว็บนี้"
         >
@@ -503,7 +521,7 @@ export function SiapPage({ onHome, onSelect }: { onHome: () => void; onSelect: (
         </Section>
 
         {/* ── Scoring ──────────────────────────────────────────────── */}
-        <Section title="คะแนนและเกณฑ์ผ่าน" kicker="สิ่งที่แหล่งข้อมูลบอก และสิ่งที่ไม่มีใครเปิดเผย">
+        <Section id="scores" title="คะแนนและเกณฑ์ผ่าน" kicker="สิ่งที่แหล่งข้อมูลบอก และสิ่งที่ไม่มีใครเปิดเผย">
           <Card>
             <ul className="space-y-2.5 text-sm list-disc pl-5">
               <li>
@@ -527,7 +545,7 @@ export function SiapPage({ onHome, onSelect }: { onHome: () => void; onSelect: (
         </Section>
 
         {/* ── Research findings ────────────────────────────────────── */}
-        <Section title="งานวิจัยพบอะไร" kicker="Lager, Sorjonen & Melin (2024)">
+        <Section id="research" title="งานวิจัยพบอะไร" kicker="Lager, Sorjonen & Melin (2024)">
           <Card>
             <ul className="space-y-2.5 text-sm list-disc pl-5">
               <li>ผู้สมัคร 2,743 คน อายุ 18–48 ปี ชาย 84.8% หญิง 15.2%</li>
@@ -544,7 +562,7 @@ export function SiapPage({ onHome, onSelect }: { onHome: () => void; onSelect: (
         </Section>
 
         {/* ── Advice ───────────────────────────────────────────────── */}
-        <Section title="ควรเตรียมตัวอย่างไร">
+        <Section id="prepare" title="ควรเตรียมตัวอย่างไร">
           <Card>
             <p className="text-sm">คู่มือการบินไทยปี 2017 เขียนไว้ว่า:</p>
             <blockquote className="mt-3 border-l-2 border-accent pl-4 text-sm text-text">
@@ -566,7 +584,7 @@ export function SiapPage({ onHome, onSelect }: { onHome: () => void; onSelect: (
         </Section>
 
         {/* ── Sources ──────────────────────────────────────────────── */}
-        <Section title="แหล่งอ้างอิง">
+        <Section id="refs" title="แหล่งอ้างอิง">
           <ul className="space-y-2 text-sm">
             {Object.values(SOURCES).map((s) => (
               <li key={s.url}>
@@ -581,11 +599,12 @@ export function SiapPage({ onHome, onSelect }: { onHome: () => void; onSelect: (
         <div>
           <button
             onClick={onHome}
-            className="rounded-xl bg-accent px-5 py-2.5 font-medium text-bg hover:brightness-110 transition"
+            className="rounded-xl bg-accent px-5 py-2.5 font-medium text-white hover:bg-[#0b4fbf] transition-colors"
           >
             ← กลับไปฝึก
           </button>
         </div>
+        </ReadingPage>
       </main>
     </div>
   );

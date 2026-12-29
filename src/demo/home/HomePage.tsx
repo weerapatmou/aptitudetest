@@ -13,7 +13,8 @@ const EASE = [0.22, 1, 0.36, 1] as const;
 
 /** The aptitude tests: everything except the interview category, which has its own part. */
 const APTITUDE_CATEGORIES = CATEGORIES.filter((c) => c.id !== INTERVIEW_CATEGORY_ID);
-const APTITUDE_COUNT = new Set(APTITUDE_CATEGORIES.flatMap((c) => c.tests.map((t) => t.id))).size;
+const APTITUDE_IDS = new Set(APTITUDE_CATEGORIES.flatMap((c) => c.tests.map((t) => t.id)));
+const APTITUDE_COUNT = APTITUDE_IDS.size;
 
 const pct = (s: Score | undefined) => (s && s.total > 0 ? Math.round((s.correct / s.total) * 100) : null);
 
@@ -39,11 +40,14 @@ export function HomePage({
   const accuracy = pct(snap.totals);
   const goalPct = Math.min(100, Math.round((snap.todayCount / goal) * 100));
   const goalDone = goalPct >= 100;
+  // Count only the aptitude tests, the same set the hero names (the captain
+  // drill lives in Interview).
+  const triedCount = [...snap.visited].filter((id) => APTITUDE_IDS.has(id)).length;
   const earned = badges({
     bestStreak: snap.bestStreak,
     totals: snap.totals,
-    visitedCount: snap.visited.size,
-    moduleCount: TEST_IDS.length,
+    visitedCount: triedCount,
+    moduleCount: APTITUDE_COUNT,
   });
   const earnedCount = earned.filter((b) => b.earned).length;
 
@@ -200,13 +204,13 @@ export function HomePage({
               <div className="flex items-baseline justify-between text-sm mb-2">
                 <span className="text-text-dim">ลองแล้ว</span>
                 <span className="tabular-nums text-text">
-                  {snap.visited.size} / {TEST_IDS.length}
+                  {triedCount} / {APTITUDE_COUNT}
                 </span>
               </div>
               <div className="h-1 rounded-full bg-border overflow-hidden">
                 <div
                   className="h-full rounded-full bg-accent"
-                  style={{ width: `${Math.round((snap.visited.size / TEST_IDS.length) * 100)}%` }}
+                  style={{ width: `${Math.round((triedCount / APTITUDE_COUNT) * 100)}%` }}
                 />
               </div>
             </div>
