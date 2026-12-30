@@ -7,6 +7,7 @@ import type { Session } from '@/shared/progress/sessionLog';
 import { TEST_DOMAIN } from '@/shared/progress/domains';
 import { TEST_IDS } from '@/demo/home/catalog';
 import { ProgressPage } from '../ProgressPage';
+import { HomePage } from '@/demo/home/HomePage';
 
 beforeEach(() => {
   window.localStorage.clear();
@@ -91,5 +92,26 @@ describe('ProgressPage', () => {
     expect(screen.getAllByRole('row')).toHaveLength(4); // header + 3 rounds
     fireEvent.click(screen.getAllByRole('button', { name: 'ไม่นับรอบนี้' })[0]!);
     expect(readSessions().filter((s) => s.x)).toHaveLength(1);
+  });
+});
+
+describe('Home entry points', () => {
+  it('shows the progress page as a button and opens it', () => {
+    const opened: string[] = [];
+    render(<HomePage onSelect={noop} onOpenSiap={noop} onOpenPage={(m) => opened.push(m)} />);
+    const button = screen.getByRole('button', { name: 'ดูพัฒนาการรายด้าน' });
+    expect(screen.getByText('ด้านไหนควรฝึกเพิ่ม ด้านไหนรักษาระดับ')).toBeTruthy();
+    fireEvent.click(button);
+    expect(opened).toEqual(['progress']);
+  });
+
+  it('names the weakest abilities once rounds are logged', () => {
+    const now = Date.now();
+    const rounds: Session[] = [0, 1, 2].map((i) => ({
+      id: `s${i}`, t: now - (3 - i) * 3600_000, test: 'pro1-number-series', mode: 'exam', n: 20, r: 6, w: 10, b: 4, k: 5,
+    }));
+    window.localStorage.setItem(SESSIONS_KEY, JSON.stringify(rounds));
+    render(<HomePage onSelect={noop} onOpenPage={noop} />);
+    expect(screen.getByText(/^ควรเน้น: /)).toBeTruthy();
   });
 });

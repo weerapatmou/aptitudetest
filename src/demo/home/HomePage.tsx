@@ -10,6 +10,7 @@ import { useProgressData } from '../progress/useProgressData';
 import { useAccount } from '@/shared/sync/account';
 import { StatusChip } from '../progress/charts';
 import type { Status } from '@/shared/progress/analytics';
+import { domainDef } from '@/shared/progress/domains';
 
 const GOAL_PRESETS = [10, 20, 30, 50, 100];
 const TH_DAYS = ['อา', 'จ', 'อ', 'พ', 'พฤ', 'ศ', 'ส'];
@@ -56,6 +57,16 @@ export function HomePage({
     moduleCount: APTITUDE_COUNT,
   });
   const earnedCount = earned.filter((b) => b.earned).length;
+
+  // One line under the progress button: which abilities need work right now.
+  const progressHint = useMemo(() => {
+    const focus = analysis.domains
+      .filter((d) => d.status === 'focus' || d.status === 'improving')
+      .sort((a, b) => (a.level ?? 0) - (b.level ?? 0));
+    if (focus.length) return `ควรเน้น: ${focus.slice(0, 2).map((d) => domainDef(d.domain).thai).join(' · ')}`;
+    if (analysis.domains.some((d) => d.status !== 'nodata')) return 'ทุกด้านที่วัดแล้วถึงเป้า · ดูว่าอะไรควรทบทวน';
+    return 'ด้านไหนควรฝึกเพิ่ม ด้านไหนรักษาระดับ';
+  }, [analysis]);
 
   const lastTest = snap.last ? ALL_TESTS.find((t) => t.id === snap.last) : undefined;
   const recommendation = useMemo(() => {
@@ -130,9 +141,10 @@ export function HomePage({
               {onOpenSiap && (
                 <button
                   onClick={onOpenSiap}
-                  className="mt-2 self-start inline-flex items-center gap-1 text-sm font-medium text-accent hover:underline underline-offset-4"
+                  className="mt-4 self-start inline-flex items-center gap-2 rounded-lg border border-border-strong h-9 px-3 text-sm font-medium text-text hover:bg-bg-card-hover active:scale-[0.98] transition-[background-color,transform] card-focus-ring"
                 >
-                  SIAP คือใคร สอบอะไรบ้าง และขั้นตอนคัดเลือก <ArrowIcon className="w-4 h-4" />
+                  <BookIcon className="w-4 h-4 text-accent" />
+                  SIAP คือใคร สอบอะไรบ้าง
                 </button>
               )}
 
@@ -231,9 +243,18 @@ export function HomePage({
             </dl>
             <button
               onClick={() => onOpenPage?.('progress')}
-              className="-mt-2 self-start inline-flex items-center gap-1 text-sm font-medium text-accent hover:underline underline-offset-4"
+              aria-label="ดูพัฒนาการรายด้าน"
+              aria-describedby="progress-hint"
+              className="group -mt-2 flex w-full items-center gap-3 rounded-xl border border-accent/30 bg-bg-card-hover p-3 text-left hover:border-accent active:scale-[0.99] transition-[border-color,transform] card-focus-ring"
             >
-              ดูพัฒนาการรายด้าน: ควรฝึกอะไรเพิ่ม <ArrowIcon className="w-4 h-4" />
+              <span className="grid place-items-center w-10 h-10 shrink-0 rounded-lg bg-bg-card border border-border">
+                <ChartIcon className="w-5 h-5 text-accent" />
+              </span>
+              <span className="min-w-0 flex-1">
+                <span className="block font-medium text-text">ดูพัฒนาการรายด้าน</span>
+                <span id="progress-hint" className="block text-xs text-text-dim mt-0.5 leading-snug">{progressHint}</span>
+              </span>
+              <ArrowIcon className="w-5 h-5 shrink-0 text-accent transition-transform group-hover:translate-x-0.5" />
             </button>
           </div>
         </motion.section>
@@ -639,6 +660,24 @@ function ArrowIcon({ className }: { className?: string }) {
   return (
     <svg viewBox="0 0 24 24" className={className} fill="none" stroke="currentColor" strokeWidth={1.5} strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
       <path d="M5 12h14M13 6l6 6-6 6" />
+    </svg>
+  );
+}
+
+function ChartIcon({ className }: { className?: string }) {
+  return (
+    <svg viewBox="0 0 24 24" className={className} fill="none" stroke="currentColor" strokeWidth={1.75} strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+      <path d="M3 3v16a2 2 0 0 0 2 2h16" />
+      <path d="m19 9-5 5-4-4-3 3" />
+    </svg>
+  );
+}
+
+function BookIcon({ className }: { className?: string }) {
+  return (
+    <svg viewBox="0 0 24 24" className={className} fill="none" stroke="currentColor" strokeWidth={1.75} strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+      <path d="M12 7v14" />
+      <path d="M3 18a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h5a4 4 0 0 1 4 4 4 4 0 0 1 4-4h5a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1h-6a3 3 0 0 0-3 3 3 3 0 0 0-3-3z" />
     </svg>
   );
 }
