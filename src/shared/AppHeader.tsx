@@ -1,6 +1,7 @@
 import clsx from 'clsx';
 import { useEffect, useRef, type ReactNode } from 'react';
 import { LogoMark } from '@/shared/LogoMark';
+import { AccountMenu, useAccount } from '@/shared/sync/account';
 import type { Mode } from '@/demo/home/catalog';
 
 /** The four top-level parts of the site. */
@@ -43,7 +44,8 @@ export function TopNav({ current, onNav, className = 'flex' }: { current: Sectio
 
 /**
  * Sticky site header: logo and name, the section tabs, an optional right-hand
- * slot (stats, language switch) and an optional second row (sub-tabs).
+ * slot (stats, language switch), the account menu when signed in, and an
+ * optional second row (sub-tabs).
  * On phones the section tabs move to their own row under the logo.
  */
 export function AppHeader({
@@ -61,6 +63,7 @@ export function AppHeader({
   children?: ReactNode;
 }) {
   const ref = useRef<HTMLElement>(null);
+  const signedIn = useAccount() !== null;
   // Publish the header height so in-page jumps and sticky bars sit under it.
   useEffect(() => {
     const el = ref.current;
@@ -85,6 +88,11 @@ export function AppHeader({
         </div>
         <TopNav current={section} onNav={onNav} className="hidden md:flex ml-4" />
         {right && <div className="ml-auto flex items-center gap-3 text-sm text-text-dim">{right}</div>}
+        {signedIn && (
+          <div className={clsx(right ? 'ml-1' : 'ml-auto')}>
+            <AccountMenu />
+          </div>
+        )}
       </div>
       <div className="md:hidden max-w-6xl mx-auto px-4 pb-2 overflow-x-auto">
         <TopNav current={section} onNav={onNav} />

@@ -1,0 +1,16 @@
+rules_version = '2';
+
+// Each account's progress lives in users/{uid}/sections/{section}
+// (see src/shared/sync). Only the signed-in owner can read or change it.
+service cloud.firestore {
+  match /databases/{database}/documents {
+    match /users/{uid}/sections/{section} {
+      allow read, delete: if request.auth != null && request.auth.uid == uid;
+      allow create, update: if request.auth != null && request.auth.uid == uid
+        && section in ['english', 'bk', 'interview', 'scores', 'settings']
+        && request.resource.data.keys().hasOnly(['keys', 'updatedAt'])
+        && request.resource.data['keys'] is map;
+    }
+    // Everything else is closed.
+  }
+}

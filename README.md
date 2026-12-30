@@ -1,6 +1,6 @@
 # TG Aptitude Practice
 
-A self-contained, browser-based practice app for **pilot aptitude and cognitive tests** — targeting the spatial, perceptual, and numerical reasoning skills assessed in TG-series aviation selection programmes. No backend; all state persists in `localStorage`.
+A self-contained, browser-based practice app for **pilot aptitude and cognitive tests** — targeting the spatial, perceptual, and numerical reasoning skills assessed in TG-series aviation selection programmes. Progress persists in `localStorage` and, once Firebase is configured, follows a Google account across devices (see *Accounts and sync*).
 
 Inspired by the dark cockpit-instrument aesthetic of flying-geeks.com. Built with React + TypeScript + SVG, Tailwind v4, framer-motion.
 
@@ -207,10 +207,34 @@ N is set to 250–300 per difficulty to keep the suite under a minute. Bump `N` 
 | Animation | framer-motion 11 |
 | Tests | Vitest 2 + jsdom + @testing-library/react |
 | Fonts | Space Grotesk (display), JetBrains Mono (numbers/labels) |
-| Persistence | `localStorage` only — no backend |
+| Persistence | `localStorage`, mirrored to Firestore per Google account (`src/shared/sync`) |
+| Auth | Firebase Auth, Google sign-in; PIN gate while Firebase isn't configured |
+
+---
+
+## Accounts and sync
+
+Everyone signs in with Google; each account's progress is copied to Firestore so it is the same on a computer, phone and iPad.
+
+- **Pages don't change.** Every module keeps reading and writing `localStorage`. `src/shared/sync/install.ts` routes each write to the sync engine, which records when the key changed and pushes it about 2 s later (immediately when the tab is hidden or closed).
+- **What syncs.** Every key except device-only ones listed in `src/shared/sync/keys.ts` (current page, generator seeds, anti-repeat history, an exam run in progress). New modules sync without registering.
+- **Where.** `users/{uid}/sections/{english|bk|interview|scores|settings}` in Firestore, one document per section. `firestore.rules` lets only the owner read or write.
+- **Conflicts.** A three-way merge in `src/shared/sync/merge.ts`: if only one side changed since the last sync, it wins. If both changed (offline on two devices, or the first sign-in on a browser that already had progress), per-key rules combine them, for example English lessons from both devices, the best exam score, or the newest interview answer.
+- **Opening the site** pulls the cloud copy (up to 3 s) before the pages render. Coming back to a tab pulls again and offers a reload if another device made progress.
+- **Sign-out** pushes pending edits, then clears the account's data from the browser. *Delete account* removes the cloud copy and the Firebase user. The privacy policy is at `#/privacy` and opens without signing in.
+
+### Setting up Firebase
+
+1. In the Firebase console, create a project (Spark plan, free) and add a Web app. Copy its config.
+2. Authentication → Sign-in method → enable **Google**. Under Settings → Authorized domains, add the Vercel domain.
+3. Firestore → Create database (Standard edition, `asia-southeast3` Bangkok, production mode; no backups on the free plan). Paste `firestore.rules` into the Rules tab, or run `npx firebase-tools deploy --only firestore:rules`.
+4. Put the config in `.env.local` (see `.env.example`) and in Vercel → Settings → Environment Variables, then redeploy.
+5. Google Cloud console → OAuth consent screen: set the app name, the home page and `https://<site>/#/privacy`, then publish. Set `CONTACT` in `src/shared/PrivacyPage.tsx` first.
+
+Until step 4 the site keeps the old PIN gate (`src/shared/PinGate.tsx`).
 
 ---
 
 ## Out of scope (v1)
 
-No backend, no leaderboards, no timer-pressure mode, no multi-figure odd-one-out variant. Score and difficulty persist in `localStorage` only.
+No server code of our own (Firebase only), no leaderboards, no timer-pressure mode, no multi-figure odd-one-out variant. 

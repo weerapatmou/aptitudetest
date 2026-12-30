@@ -7,6 +7,7 @@ dist-ssr
 .DS_Store
 *.log
 .env*
+!.env.example
 *.tsbuildinfo
 
 # Picture Grammar source site: the book PDF and extracted book text must never be committed.
