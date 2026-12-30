@@ -6,7 +6,7 @@
 import { useCallback, useMemo, useState } from 'react';
 import { BackBrand } from '@/shared/layout';
 import { LEVEL_LABEL, PartSummary, Pro1Setup, pro1Part, type PartProps, type PartResult, type Pro1Level, type Pro1Start } from '@/pro1';
-import { reportResult } from '@/shared/progress';
+import { reportResult, roundFromPart } from '@/shared/progress';
 import { SeedBar, useSeed } from '@/shared/seed';
 import { useLocalStorage } from '@/rotation-puzzle/hooks/useLocalStorage';
 import { TEST_ID } from './types';
@@ -180,7 +180,7 @@ function RunView({ run, onHome, onSetup, onAgain }: { run: Run; onHome?: () => v
       items={items}
       badge="สอบเสมือนจริง"
       onHome={onHome}
-      onDone={(r) => reportResult(TEST_ID, r.right, r.total)}
+      onDone={(r) => reportResult(TEST_ID, r.right, r.total, { round: roundFromPart(r, SPEC.seconds) })}
       after={after}
     />
   );

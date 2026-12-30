@@ -71,7 +71,16 @@ export function SiapMultitaskTest({ onHome }: { onHome?: () => void }) {
       speech.cancel();
       const res = scoreSession(r.sched, logsRef.current, Math.min(endMs, r.sched.durationMs), r.pace);
       // Called from a timer callback / click handler, never inside a state updater.
-      reportResult('siap-multitask', res.correct, res.total);
+      reportResult('siap-multitask', res.correct, res.total, {
+        round: {
+          right: res.correct,
+          wrong: res.total - res.correct,
+          total: res.total,
+          elapsedSec: res.endMs / 1000,
+          level: r.pace,
+          extra: { ...(res.medianRt !== null ? { medianRtMs: Math.round(res.medianRt) } : {}), ...(res.balance !== null ? { balance: Math.round(res.balance * 100) } : {}) },
+        },
+      });
       setResult(res);
       setPhase('summary');
     },

@@ -18,7 +18,7 @@ import {
   type Pro1Start,
 } from '@/pro1';
 import { fmtClock } from '@/shared/exam';
-import { reportResult } from '@/shared/progress';
+import { reportResult, roundFromPart } from '@/shared/progress';
 import { generateApproxSet } from '@/pro1-approximation/generate';
 import { ApproxReviewList } from '@/pro1-approximation/ApproxRun';
 import type { ApproxItem } from '@/pro1-approximation/types';
@@ -112,8 +112,8 @@ export function Pro1MemoryPassageTest({ onHome }: { onHome?: () => void }) {
     (r: SittingResult) => {
       setResult(r);
       if (start.mode === 'exam' && sitting) {
-        const right = sitting.set.questions.filter((q, i) => r.answers[i] === q.correctIndex).length;
-        reportResult(TEST_ID, right, sitting.set.questions.length);
+        const part = memoryPartResult(sitting.set, sitting.approx, r);
+        reportResult(TEST_ID, part.right, part.total, { round: roundFromPart(part) });
       }
       setPhase('result');
       toTop();

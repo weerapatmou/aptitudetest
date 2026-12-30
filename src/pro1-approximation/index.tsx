@@ -16,7 +16,7 @@ import {
   type Pro1Level,
   type Pro1Start,
 } from '@/pro1';
-import { reportResult } from '@/shared/progress';
+import { reportResult, roundFromPart } from '@/shared/progress';
 import { generateApproxSet } from './generate';
 import { APPROX_LEVELS } from './difficulty';
 import { ApproxReviewList, ApproxRun, type ApproxRunResult } from './ApproxRun';
@@ -83,8 +83,8 @@ export function Pro1ApproximationTest({ onHome }: { onHome?: () => void }) {
     (r: ApproxRunResult) => {
       setResult(r);
       if (start.mode === 'exam') {
-        const right = items.filter((it, i) => r.answers[i] === it.correctIndex).length;
-        reportResult(TEST_ID, right, items.length);
+        const part = approxPartResult(items, r);
+        reportResult(TEST_ID, part.right, part.total, { round: roundFromPart(part, PRO1_APPROX.seconds) });
       }
       setPhase('result');
     },

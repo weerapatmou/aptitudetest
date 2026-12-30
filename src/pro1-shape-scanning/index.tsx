@@ -6,7 +6,7 @@ import { useCallback, useMemo, useRef, useState, type ReactNode } from 'react';
 import { BackBrand } from '@/shared/layout';
 import { useLocalStorage } from '@/rotation-puzzle/hooks/useLocalStorage';
 import { useSeed } from '@/shared/seed';
-import { reportResult } from '@/shared/progress';
+import { reportResult, roundFromPart } from '@/shared/progress';
 import { LEVEL_LABEL, PartSummary, Pro1Setup, type PartProps, type Pro1Level, type Pro1Start } from '@/pro1';
 import { SPEC } from './spec';
 import { generateSession } from './generate';
@@ -72,8 +72,8 @@ export function Pro1ShapeScanningTest({ onHome }: { onHome?: () => void }) {
   const finish = useCallback(
     (session: Session, mode: 'practice' | 'exam', outcome: Outcome) => {
       if (mode === 'exam') {
-        const g = gradeSession(session, outcome);
-        reportResult(TEST_ID, g.right, session.items.length);
+        const part = toPartResult(session, outcome);
+        reportResult(TEST_ID, part.right, part.total, { round: roundFromPart(part) });
       }
       setPhase({ kind: 'result', mode, session, outcome });
       if (typeof window !== 'undefined') window.scrollTo?.({ top: 0 });

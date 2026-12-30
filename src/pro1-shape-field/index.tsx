@@ -11,7 +11,7 @@ import { useCallback, useEffect, useRef, useState, type ReactNode } from 'react'
 import { BackBrand } from '@/shared/layout';
 import { useLocalStorage } from '@/rotation-puzzle/hooks/useLocalStorage';
 import { useSeed } from '@/shared/seed';
-import { reportResult } from '@/shared/progress';
+import { reportResult, roundFromPart } from '@/shared/progress';
 import { LEVEL_LABEL, PartSummary, Pro1Setup, pro1Part, type PartProps, type Pro1Level, type Pro1Start } from '@/pro1';
 import clsx from 'clsx';
 import { LAYOUT_LEVEL_HINT, LAYOUT_NOTE, LAYOUT_TH, LEVEL_HINT } from './difficulty';
@@ -168,7 +168,10 @@ export function Pro1ShapeFieldTest({ onHome }: { onHome?: () => void }) {
   const setLayout = useCallback((layout: AnswerLayout) => setStored({ level: settings.level, layout }), [setStored, settings.level]);
 
   const finish = useCallback((session: Session, mode: 'practice' | 'exam', outcome: Outcome) => {
-    if (mode === 'exam') reportResult(TEST_ID, gradeSession(session, outcome).right, session.items.length);
+    if (mode === 'exam') {
+      const part = toPartResult(session, outcome);
+      reportResult(TEST_ID, part.right, part.total, { round: roundFromPart(part, SPEC.seconds) });
+    }
     setPhase({ kind: 'result', mode, session, outcome });
     if (typeof window !== 'undefined') window.scrollTo?.({ top: 0 });
   }, []);

@@ -27,7 +27,7 @@ import {
   type Pro1Start,
 } from '@/pro1';
 import { MOCK_SOURCE } from '@/mock';
-import { reportResult } from '@/shared/progress';
+import { reportResult, roundFromPart } from '@/shared/progress';
 import { EXAM_CLOCKS, K, LEVEL_HINT, LEVEL_SPEC, PART_ID, TEST_ID, type ExamClock, type SpecId } from './difficulty';
 import { generateSession, type AsmItem } from './generate';
 import { ItemView } from './ItemView';
@@ -457,7 +457,7 @@ export function MockCubeAssemblyTest({ onHome }: { onHome?: () => void }) {
     return [];
   }, [phase]);
 
-  const onExamFinish = useCallback((r: PartResult) => reportResult(TEST_ID, r.right, r.total), []);
+  const onExamFinish = useCallback((r: PartResult) => reportResult(TEST_ID, r.right, r.total, { round: roundFromPart(r) }), []);
 
   if (phase.kind === 'practice')
     return (

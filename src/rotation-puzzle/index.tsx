@@ -18,7 +18,7 @@ import { formatDuration, useTimer } from './hooks/useTimer';
 import { SeedBar, useSeed, type UseSeed } from '@/shared/seed';
 import { pickFreshSeed, useSignatureHistory } from '@/shared/coverage';
 import { ResultHeader } from '@/shared/ResultMascot';
-import { useTestScore } from '@/shared/progress';
+import { useTestScore, roundFromTally } from '@/shared/progress';
 import { ExamModeToggle, ExamResult, fmtClock, tallyAnswers, useExamClock, type PracticeMode } from '@/shared/exam';
 
 const LETTERS = ['A', 'B', 'C', 'D'] as const;
@@ -89,7 +89,12 @@ export function RotationPuzzle({ onHome }: Props = {}) {
     if (submitted) return;
     setSubmitted(true);
     const right = puzzles.filter((p, i) => answers[i] === p.correctIndex).length;
-    reportScore(right, puzzles.length);
+    const tally = tallyAnswers(
+      puzzles.map((_, i) => answers[i] ?? null),
+      (a, i) => a === puzzles[i]!.correctIndex,
+      EXAM_K,
+    );
+    reportScore(right, puzzles.length, { round: roundFromTally(tally, undefined, limitSec) });
     setPhase('summary');
     scrollTop();
   }, [submitted, puzzles, answers, reportScore]);

@@ -12,7 +12,7 @@ import { formatDuration, useTimer } from '@/rotation-puzzle/hooks/useTimer';
 import { SeedBar, useSeed, type UseSeed } from '@/shared/seed';
 import { pickFreshSeed, useSignatureHistory } from '@/shared/coverage';
 import { ResultHeader } from '@/shared/ResultMascot';
-import { useTestScore } from '@/shared/progress';
+import { useTestScore, roundFromTally } from '@/shared/progress';
 import { ExamModeToggle, ExamResult, fmtClock, tallyAnswers, useExamClock } from '@/shared/exam';
 
 const QUESTION_COUNTS = [6, 10, 15, 20];
@@ -100,7 +100,8 @@ export function AbstractMatricesPuzzle({ onHome }: { onHome?: () => void }) {
     if (!session || submitted) return;
     if (mode === 'exam') {
       const right = session.items.filter((it, i) => answers[i] === it.answerIndex).length;
-      reportScore(right, session.items.length);
+      const tally = tallyAnswers(answers, (a, i) => a === session.items[i]!.answerIndex, K);
+      reportScore(right, session.items.length, { round: roundFromTally(tally) });
       setExamElapsed(clock.elapsed);
     }
     setSubmitted(true);

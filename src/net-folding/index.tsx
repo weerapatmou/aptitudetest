@@ -5,7 +5,7 @@ import { SeedBar, useSeed, type UseSeed } from '@/shared/seed';
 import { pickFreshSeed, useSignatureHistory } from '@/shared/coverage';
 import { LogoMark } from '@/shared/LogoMark';
 import { ResultHeader } from '@/shared/ResultMascot';
-import { useTestScore } from '@/shared/progress';
+import { useTestScore, roundFromTally } from '@/shared/progress';
 import { ExamModeToggle, ExamResult, fmtClock, tallyAnswers, useExamClock, type PracticeMode } from '@/shared/exam';
 import { DIFFICULTY_HINT, LEVELS } from './difficulty';
 import { generateItem, generateSession, itemSignature } from './generate';
@@ -73,7 +73,14 @@ export function NetFoldingPuzzle({ onHome }: { onHome?: () => void }) {
       total++;
       if (answers[i] === it.correctIndex) correct++;
     });
-    if (total > 0) reportScore(correct, total);
+    if (total > 0) {
+      const tally = tallyAnswers(
+        session.items.map((_, i) => answers[i] ?? null),
+        (a, i) => a === session.items[i]!.correctIndex,
+        4,
+      );
+      reportScore(correct, total, mode === 'exam' ? { round: roundFromTally(tally, undefined, limit ?? undefined) } : undefined);
+    }
     setRevealed(session.items.map(() => true));
     setSubmitted(true);
   }, [session, revealed, answers, reportScore]);

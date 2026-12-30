@@ -140,9 +140,13 @@ export function FindingRotatedShapesPuzzle({ onHome }: Props = {}) {
   const submitExam = useCallback(() => {
     if (submitted) return;
     setSubmitted(true);
-    setExamElapsed(Math.min(run.limitSec, Math.ceil((performance.now() - examStartRef.current) / 1000)));
+    const el = Math.min(run.limitSec, Math.ceil((performance.now() - examStartRef.current) / 1000));
+    setExamElapsed(el);
     setFocus(puzzles.map((p, i) => firstFocus(p, marks[i]!)));
-    reportResult(TEST_ID, sheetTally(puzzles, marks).exactRows, puzzles.length);
+    const exact = sheetTally(puzzles, marks).exactRows;
+    reportResult(TEST_ID, exact, puzzles.length, {
+      round: { right: exact, wrong: puzzles.length - exact, total: puzzles.length, elapsedSec: el, limitSec: run.limitSec },
+    });
     setPhase('summary');
     toTop();
   }, [submitted, run.limitSec, puzzles, marks]);

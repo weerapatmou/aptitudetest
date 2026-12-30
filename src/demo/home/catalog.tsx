@@ -3,6 +3,7 @@ import type { ReactNode } from 'react';
 export type Mode =
   | 'home'
   | 'about-siap'
+  | 'progress'
   | 'rotation'
   | 'matching'
   | 'polygon-assembly'
@@ -56,6 +57,7 @@ export type Mode =
 export type PageId =
   | 'home'
   | 'about-siap'
+  | 'progress'
   | 'interview'
   | 'interview-guide'
   | 'interview-mock'
@@ -69,6 +71,7 @@ export type PageId =
 export const PAGE_IDS: readonly PageId[] = [
   'home',
   'about-siap',
+  'progress',
   'interview',
   'interview-guide',
   'interview-mock',

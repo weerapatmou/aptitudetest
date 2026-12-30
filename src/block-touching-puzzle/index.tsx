@@ -87,6 +87,8 @@ export function BlockTouchingPuzzle({ onHome }: Props = {}) {
   const score = results.reduce((n, r) => n + r.correctBlocks, 0);
   const total = results.reduce((n, r) => n + r.totalBlocks, 0);
 
+  const examLimit = useMemo(() => (sheetMode === 'exam' ? examSeconds(puzzles) : null), [sheetMode, puzzles]);
+
   const submit = useCallback(() => {
     if (submitted) return;
     setSubmitted(true);
@@ -98,10 +100,10 @@ export function BlockTouchingPuzzle({ onHome }: Props = {}) {
       c += r.correctBlocks;
       t += r.totalBlocks;
     });
-    reportResult(TEST_ID, c, t);
-  }, [submitted, results, checked]);
+    // Free-entry counts: no guessing correction, and wrong includes left blank.
+    reportResult(TEST_ID, c, t, sheetMode === 'exam' ? { round: { right: c, wrong: t - c, total: t, limitSec: examLimit ?? undefined } } : undefined);
+  }, [submitted, results, checked, sheetMode, examLimit]);
 
-  const examLimit = useMemo(() => (sheetMode === 'exam' ? examSeconds(puzzles) : null), [sheetMode, puzzles]);
   const clock = useExamClock(examLimit, running && sheetMode === 'exam', submit);
 
   const launch = useCallback(

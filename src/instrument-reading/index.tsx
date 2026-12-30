@@ -13,7 +13,7 @@ import { formatDuration, useTimer } from '../rotation-puzzle/hooks/useTimer';
 import { SeedBar, useSeed, type UseSeed } from '@/shared/seed';
 import { pickFreshSeed, useSignatureHistory } from '@/shared/coverage';
 import { ResultBadge, ResultHeader } from '@/shared/ResultMascot';
-import { useTestScore } from '@/shared/progress';
+import { useTestScore, roundFromTally } from '@/shared/progress';
 import { ExamModeToggle, ExamResult, fmtClock, tallyAnswers, useExamClock } from '@/shared/exam';
 
 const TEST_ID = 'instrument-reading';
@@ -57,7 +57,8 @@ export function InstrumentReadingTest({ onHome }: { onHome?: () => void }) {
   const submitExam = useCallback(() => {
     if (!session || submitted) return;
     const right = session.items.filter((it, i) => answers[i] === it.correctIndex).length;
-    reportScore(right, session.items.length);
+    const tally = tallyAnswers(answers, (a, i) => a === session.items[i]!.correctIndex, K_OPTIONS);
+    reportScore(right, session.items.length, { round: roundFromTally(tally, undefined, examLimit ?? undefined) });
     setSubmitted(true);
     if (typeof window !== 'undefined') window.scrollTo({ top: 0 });
   }, [session, submitted, answers, reportScore]);

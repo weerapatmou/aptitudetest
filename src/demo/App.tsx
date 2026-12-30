@@ -39,6 +39,9 @@ import { CubePaintAssemblyTest } from '@/cube-paint-assembly';
 import { ScanMatchingTest } from '@/scan-matching';
 import { HomePage } from './home/HomePage';
 import { SiapPage } from './about/SiapPage';
+import { ProgressPage } from './progress/ProgressPage';
+import { RoundConfirm } from '@/shared/progress/RoundConfirm';
+import { closePractice } from '@/shared/progress/sessions';
 import { InterviewHub } from '@/interview/InterviewHub';
 import { InterviewGuide } from '@/interview/InterviewGuide';
 import { MockInterview } from '@/interview/MockInterview';
@@ -81,6 +84,7 @@ function readRoute(): Route {
 const SHELL_PAGES = new Set<Mode>([
   'home',
   'about-siap',
+  'progress',
   'interview-prep',
   'interview',
   'interview-guide',
@@ -97,6 +101,7 @@ const RETURN_KEY = 'puzzle:return';
 /** Name of the page a test module's Back button returns to. */
 function backLabelFor(m: Mode): string {
   if (m === 'about-siap') return 'เกี่ยวกับ SIAP';
+  if (m === 'progress') return 'พัฒนาการ';
   if (m === 'bk') return 'Basic Knowledge';
   if (m === 'english') return 'English';
   return INTERVIEW_TABS.find((t) => t.id === m)?.label ?? 'Aptitude Test';
@@ -130,6 +135,12 @@ export function App() {
     window.localStorage.setItem(SUB_KEY, sub);
     if (isTestId(mode)) recordVisit(mode);
   }, [mode, sub]);
+
+  // Practice items build up into one round per test; leaving the test (or
+  // coming back after a long break) closes that round into the log.
+  useEffect(() => {
+    closePractice(Date.now(), { keep: mode });
+  }, [mode]);
 
   // On first load, reflect a restored module in the URL without a new entry.
   // A section hash (#summary, e.g. from a new tab) is kept as a scroll target.
@@ -190,7 +201,18 @@ export function App() {
   const bkNav = useCallback((s: string) => navigate('bk', s), [navigate]);
   const enNav = useCallback((s: string) => navigate('english', s), [navigate]);
   const back = useCallback(() => navigate(returnRef.current), [navigate]);
+  const progressNav = useCallback((s: string) => navigate('progress', s), [navigate]);
+  const openProgress = useCallback(() => navigate('progress'), [navigate]);
 
+  return (
+    <>
+      {renderPage()}
+      <RoundConfirm onOpenProgress={openProgress} />
+    </>
+  );
+
+  function renderPage() {
+  if (mode === 'progress') return <ProgressPage sub={sub} onSub={progressNav} onSelect={nav} onNav={nav} />;
   if (mode === 'home') return <HomePage onSelect={nav} onOpenSiap={() => nav('about-siap')} onOpenPage={nav} />;
   if (mode === 'about-siap') return <SiapPage onHome={home} onSelect={nav} onNav={nav} />;
   if (mode === 'interview-prep') return <InterviewPrep onHome={home} onNav={nav} />;
@@ -258,6 +280,7 @@ export function App() {
     </div>
     </BackLabelContext.Provider>
   );
+  }
 }
 
 export default App;

@@ -74,7 +74,9 @@ export function PerceptualSpeedTest({ onHome }: { onHome?: () => void }) {
       const ans = final ?? answers;
       if (mode === 'exam') {
         const g = gradePage(page, ans);
-        reportScore(g.right, page.targets.length);
+        reportScore(g.right, page.targets.length, {
+          round: { right: g.right, wrong: g.wrong, blank: g.blank, total: page.targets.length },
+        });
       }
       setElapsedAtSubmit(Math.min(clock.elapsed, page.timeSec));
       setSubmitted(true);

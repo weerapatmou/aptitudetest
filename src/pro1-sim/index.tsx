@@ -13,7 +13,7 @@ import { BackBrand } from '@/shared/layout';
 import clsx from 'clsx';
 import { ResultHeader } from '@/shared/ResultMascot';
 import { fmtClock } from '@/shared/exam';
-import { reportResult } from '@/shared/progress';
+import { reportResult, roundFromPart } from '@/shared/progress';
 import type { TestId } from '@/demo/home/catalog';
 import {
   PRO1_MEMORY,
@@ -136,9 +136,18 @@ export function Pro1Simulation({ onHome, onSelect }: { onHome?: () => void; onSe
 
   useEffect(() => {
     if (run.phase !== 'report' || run.reported) return;
-    const right = run.results.reduce((s, r) => s + (r?.right ?? 0), 0);
-    const total = run.results.reduce((s, r) => s + (r?.total ?? 0), 0);
-    if (total > 0) reportResult('pro1-sim', right, total);
+    const done = run.results.filter((r): r is PartResult => !!r);
+    const sum = (f: (r: PartResult) => number) => done.reduce((s, r) => s + f(r), 0);
+    const right = sum((r) => r.right);
+    const total = sum((r) => r.total);
+    if (total > 0)
+      // One confirmation for the whole sitting; each part is also logged under its own test.
+      reportResult('pro1-sim', right, total, {
+        round: { right, wrong: sum((r) => r.wrong), blank: sum((r) => r.blank), total, elapsedSec: sum((r) => r.elapsedSec) },
+        parts: run.results.flatMap((r, i) =>
+          r ? [{ test: PRO1_PARTS[i]!.testId, round: roundFromPart(r, PRO1_PARTS[i]!.seconds) }] : [],
+        ),
+      });
     setRun((r) => ({ ...r, reported: true }));
   }, [run.phase, run.reported, run.results]);
 

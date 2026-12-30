@@ -1,7 +1,7 @@
 import { useCallback, useEffect, useState } from 'react';
 import type { TestId } from '@/demo/home/catalog';
 import { PROGRESS_EVENT, type Score } from './keys';
-import { readTestScore, reportResult, resetTestScore } from './reportResult';
+import { readTestScore, reportResult, resetTestScore, type ReportOptions } from './reportResult';
 
 /**
  * A module's cumulative score readout, backed by the same storage the home
@@ -10,7 +10,7 @@ import { readTestScore, reportResult, resetTestScore } from './reportResult';
  */
 export function useTestScore(
   testId: TestId,
-): [score: Score, report: (correct: number, total: number) => void, reset: () => void] {
+): [score: Score, report: (correct: number, total: number, opts?: ReportOptions) => void, reset: () => void] {
   const [score, setScore] = useState<Score>(() => readTestScore(testId));
 
   useEffect(() => {
@@ -24,7 +24,10 @@ export function useTestScore(
     };
   }, [testId]);
 
-  const report = useCallback((correct: number, total: number) => reportResult(testId, correct, total), [testId]);
+  const report = useCallback(
+    (correct: number, total: number, opts?: ReportOptions) => reportResult(testId, correct, total, opts),
+    [testId],
+  );
   const reset = useCallback(() => resetTestScore(testId), [testId]);
 
   return [score, report, reset];

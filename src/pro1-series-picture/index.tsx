@@ -5,7 +5,7 @@
 import { useCallback, useMemo, useState } from 'react';
 import { BackBrand } from '@/shared/layout';
 import { SeedBar, useSeed } from '@/shared/seed';
-import { reportResult } from '@/shared/progress';
+import { reportResult, roundFromPart } from '@/shared/progress';
 import { PartSummary, Pro1Setup, LEVEL_LABEL, pro1Part, type PartProps, type Pro1Level, type Pro1Start } from '@/pro1';
 import { generateSession } from './generate';
 import { ExamRun, PracticeRun, TEST_ID, PART_ID } from './Runs';
@@ -139,7 +139,7 @@ function RunView({ run, onHome, onSetup, onAgain }: { run: Run; onHome?: () => v
       limitSec={SPEC.seconds}
       badge={`สอบเสมือนจริง · #${run.seed}`}
       onHome={onHome}
-      onFinish={(r) => reportResult(TEST_ID, r.right, r.total)}
+      onFinish={(r) => reportResult(TEST_ID, r.right, r.total, { round: roundFromPart(r, SPEC.seconds) })}
       after={(r) => (
         <PartSummary
           result={r}

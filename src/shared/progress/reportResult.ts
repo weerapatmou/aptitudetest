@@ -5,8 +5,15 @@
 // adds `total` to today's answered-items log, and fires `PROGRESS_EVENT`.
 // Call it from an event handler, never from a state updater or an effect
 // body (React StrictMode runs those twice).
+//
+// For the progress page's per-round log (see ./sessions.ts):
+// - practice items (no options) build up into one practice round;
+// - a finished timed round passes `{ round }`, which asks the user whether to
+//   count it; the full simulation also passes `parts`, one per exam part.
 
 import type { TestId } from '@/demo/home/catalog';
+import { addPractice, closePractice, requestConfirm, sessionFromRound, type RoundDetail } from './sessions';
+import { newSessionId } from './sessionLog';
 import {
   DAILY_KEY,
   PROGRESS_EVENT,
@@ -57,11 +64,38 @@ export function readDailyLog(): DailyLog | null {
   return { date: raw.date, count: typeof raw.count === 'number' ? raw.count : 0 };
 }
 
-export function reportResult(testId: TestId, correct: number, total: number, now: Date = new Date()): void {
+export type ReportOptions = {
+  now?: Date;
+  /** This call is a whole finished timed round: log it as one (after the user confirms). */
+  round?: RoundDetail;
+  /** With `round` on the full simulation: each part, logged under its own test. */
+  parts?: { test: TestId; round: RoundDetail }[];
+};
+
+export function reportResult(testId: TestId, correct: number, total: number, opts: Date | ReportOptions = {}): void {
   if (typeof window === 'undefined' || !(total > 0)) return;
+  const o: ReportOptions = opts instanceof Date ? { now: opts } : opts;
+  const now = o.now ?? new Date();
   const next = addScore(readTestScore(testId), correct, total);
   writeJson(SCORE_KEYS[testId], next);
   writeJson(DAILY_KEY, bumpDaily(readDailyLog(), dayKey(now), Math.round(total)));
+  if (o.round) {
+    const t = now.getTime();
+    // Practice done just before this round is a round of its own.
+    closePractice(t, { test: testId });
+    const main = sessionFromRound(testId, { ...o.round, right: correct, total }, t, 'exam', { cum: 1 });
+    if (o.parts?.length) {
+      const sim = newSessionId(t);
+      main.sim = sim;
+      main.mode = 'sim';
+      const parts = o.parts.map((p, i) => sessionFromRound(p.test, p.round, t + i + 1, 'sim', { sim }));
+      requestConfirm([main, ...parts]);
+    } else {
+      requestConfirm([main]);
+    }
+  } else {
+    addPractice(testId, Math.max(0, Math.min(correct, total)), Math.round(total), now.getTime());
+  }
   notify(testId);
 }
 

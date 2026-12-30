@@ -24,7 +24,7 @@ import { pickFreshSeed, useSignatureHistory } from '@/shared/coverage';
 import { exportSeriesPdf } from './exportPdf';
 
 import { ResultHeader } from '@/shared/ResultMascot';
-import { reportResult } from '@/shared/progress';
+import { reportResult, roundFromTally } from '@/shared/progress';
 import { ExamModeToggle, ExamResult, tallyAnswers, type ExamTally } from '@/shared/exam';
 import { EXAM_K, ExamClockChip, ExamNotice, ExamTimeHint, confirmBlanks, examLimitSec } from './exam';
 const LETTERS = ['A', 'B', 'C', 'D'] as const;
@@ -166,9 +166,15 @@ export function NumberSeriesPuzzle({ difficulty: difficultyProp, onHome }: Props
     });
     setResults(computed);
     setSheetSubmitted(true);
-    if (isExam) setExamElapsed(Math.min(examLimit, Math.ceil((performance.now() - examStartRef.current) / 1000)));
-    reportResult('number-series', computed.filter((r) => r.correct).length, computed.length);
-  }, [questions, answers, sheetSubmitted, isExam, examLimit]);
+    const el = Math.min(examLimit, Math.ceil((performance.now() - examStartRef.current) / 1000));
+    if (isExam) setExamElapsed(el);
+    reportResult(
+      'number-series',
+      computed.filter((r) => r.correct).length,
+      computed.length,
+      examTally ? { round: roundFromTally(examTally, el, examLimit) } : undefined,
+    );
+  }, [questions, answers, sheetSubmitted, isExam, examLimit, examTally]);
 
   const handlePick = useCallback(
     (idx: number) => {

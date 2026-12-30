@@ -6,7 +6,7 @@
 import { useCallback, useState } from 'react';
 import { BackBrand } from '@/shared/layout';
 import { SeedBar, useSeed } from '@/shared/seed';
-import { reportResult } from '@/shared/progress';
+import { reportResult, roundFromPart } from '@/shared/progress';
 import { useLocalStorage } from '@/rotation-puzzle/hooks/useLocalStorage';
 import { MOCK_SOURCE } from '@/mock';
 import { MOCK_LEVEL_LABEL, PartSummary, Pro1Setup, type PartResult, type Pro1Level } from '@/pro1';
@@ -139,7 +139,7 @@ function RunPage({
   const getItem = useSessionItems(run.level, run.seed, count);
   const onFinish = useCallback(
     (r: PartResult) => {
-      if (run.mode === 'exam') reportResult(TEST_ID, r.right, r.total);
+      if (run.mode === 'exam') reportResult(TEST_ID, r.right, r.total, { round: roundFromPart(r, SPEC.seconds) });
     },
     [run.mode],
   );

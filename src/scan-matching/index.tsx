@@ -113,7 +113,9 @@ function Session({ run, onHome, onAgain, onSetup }: { run: Run; onHome?: () => v
   const board = i < seeds.length && built?.i === i ? built.board : null;
 
   const done = useCallback((r: BoardRecord) => {
-    reportResult(TEST_ID, Math.max(0, boardScore(r.entries, r.mode, r.wrongTotal).score), ITEMS);
+    // The board score already deducts wrong pairs, so the round carries no separate penalty.
+    const score = Math.max(0, boardScore(r.entries, r.mode, r.wrongTotal).score);
+    reportResult(TEST_ID, score, ITEMS, { round: { right: score, wrong: 0, total: ITEMS, elapsedSec: r.elapsedSec, extra: { wrongTries: r.wrongTotal } } });
     setRecords((rs) => [...rs, r]);
     if (typeof window !== 'undefined') window.scrollTo?.({ top: 0 });
   }, []);

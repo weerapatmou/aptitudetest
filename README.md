@@ -235,6 +235,15 @@ Until step 4 the site keeps the old PIN gate (`src/shared/PinGate.tsx`).
 
 ---
 
+## Progress analytics (`#/progress`)
+
+Every finished round goes into a per-round log (`progress:sessions`, synced with the account) and the progress page turns it into "train more" vs "maintain", per ability and per test.
+
+- **Rounds.** A timed round (`reportResult(id, right, total, { round })`) asks "count this round?" (`RoundConfirm`), so a disturbed round can be left out. Practice items build up on this device (`progress:pending`) and close into one practice round when the user leaves the test or goes idle 20 min; a toast offers "don't count". Leaving a round out also takes it out of the test's running `*:score`. The Pro 1 simulation logs each part under its own test.
+- **Domains** (`src/shared/progress/domains.ts`): nine abilities grouped after the SIAP battery (Lager et al. 2024) plus TG's instrument and numerical tests and the captain round. Every `TestId` must map to one (type-checked). Exam-format tests weigh 2, basic tests 1, archived 0.5.
+- **Scoring** (`analytics.ts`, pure): a timed round scores `(right − wrong/(k−1)) / items`, so items not reached count 0; practice scores accuracy only. Level = EWMA (α 0.4) of timed rounds (practice when there are none); trend = last 3 vs previous 3 (±5 points); status = focus / improving / maintain / refresh (at target but >7 days idle). Speed vs accuracy is diagnosed from accuracy and completion of the last 3 timed rounds.
+- **Target** defaults to 75 and is adjustable. It is a practice goal: SIAP reports standardised scores and publishes no pass mark, and the UI says so.
+
 ## Out of scope (v1)
 
 No server code of our own (Firebase only), no leaderboards, no timer-pressure mode, no multi-figure odd-one-out variant. 

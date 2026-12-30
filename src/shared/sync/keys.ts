@@ -17,6 +17,7 @@ const DEVICE_ONLY_EXACT = new Set([
   'puzzle:active', // which page this tab was on
   'puzzle:active-sub',
   'puzzle:return',
+  'progress:pending', // practice items not yet closed into a round
 ]);
 
 /** Device-only by suffix: generator seeds and the "don't repeat a question" history. */

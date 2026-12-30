@@ -17,7 +17,7 @@ import { pickFreshSeed, useSignatureHistory } from '@/shared/coverage';
 import { exportCubeCountingPdf } from './exportPdf';
 
 import { ResultHeader } from '@/shared/ResultMascot';
-import { reportResult } from '@/shared/progress';
+import { reportResult, roundFromTally } from '@/shared/progress';
 import { ExamModeToggle, ExamResult, tallyAnswers, type ExamTally, type PracticeMode } from '@/shared/exam';
 import { EXAM_K, ExamClockChip, ExamNotice, ExamTimeHint, confirmBlanks, examLimitSec } from './exam';
 const LETTERS = ['a', 'b', 'c', 'd'] as const;
@@ -149,9 +149,10 @@ export function CubeCountingPuzzle({ onHome }: Props = {}) {
   const submit = useCallback(() => {
     if (submitted) return;
     setSubmitted(true);
-    if (isExam) setExamElapsed(Math.min(examLimit, Math.ceil((performance.now() - examStartRef.current) / 1000)));
-    reportResult('cube-counting', score, total);
-  }, [submitted, score, total, isExam, examLimit]);
+    const el = Math.min(examLimit, Math.ceil((performance.now() - examStartRef.current) / 1000));
+    if (isExam) setExamElapsed(el);
+    reportResult('cube-counting', score, total, examTally ? { round: roundFromTally(examTally, el, examLimit) } : undefined);
+  }, [submitted, score, total, isExam, examLimit, examTally]);
 
   const answeredCount = useMemo(() => Object.keys(answers).length, [answers]);
   const showScore = phase === 'sheet' && submitted;

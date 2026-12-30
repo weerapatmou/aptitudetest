@@ -15,7 +15,7 @@ import {
   type Pro1Level,
   type Pro1Start,
 } from '@/pro1';
-import { reportResult } from '@/shared/progress';
+import { reportResult, roundFromPart } from '@/shared/progress';
 import { useLocalStorage } from '@/rotation-puzzle/hooks/useLocalStorage';
 import { EXAM_ITEMS, EXAM_SECONDS, K, LEVELS, LEVEL_HINT, PAGE_SIZE } from './difficulty';
 import { buildSheetAsync, cachedSheet, generateSheet } from './generate';
@@ -188,7 +188,7 @@ function TimedRun({
       const el = expired ? EXAM_SECONDS : Math.min(EXAM_SECONDS, (performance.now() - startRef.current) / 1000);
       const r = resultOf(sheet, answersRef.current, msRef.current, el);
       setResult(r);
-      if (variant === 'exam') reportResult(TEST_ID, r.right, r.total);
+      if (variant === 'exam') reportResult(TEST_ID, r.right, r.total, { round: roundFromPart(r, EXAM_SECONDS) });
       onFinish(r);
       if (typeof window !== 'undefined') window.scrollTo?.({ top: 0 });
     },

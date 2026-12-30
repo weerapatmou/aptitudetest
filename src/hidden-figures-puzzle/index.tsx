@@ -16,7 +16,7 @@ import { formatDuration, useTimer } from '../rotation-puzzle/hooks/useTimer';
 import { SeedBar, useSeed, type UseSeed } from '@/shared/seed';
 import { pickFreshSeed, useSignatureHistory } from '@/shared/coverage';
 import { ResultHeader } from '@/shared/ResultMascot';
-import { useTestScore } from '@/shared/progress';
+import { useTestScore, roundFromTally } from '@/shared/progress';
 import { ExamModeToggle, ExamResult, fmtClock, tallyAnswers, useExamClock, type PracticeMode } from '@/shared/exam';
 
 const COUNT_PRESETS = [8, 16, 24] as const;
@@ -79,7 +79,8 @@ export function HiddenFiguresPuzzle({ onHome }: Props = {}) {
     if (submitted || !session) return;
     setSubmitted(true);
     const right = session.items.filter((it, i) => answers[i] === it.answerIndex).length;
-    reportScore(right, session.items.length);
+    const tally = tallyAnswers(answers, (a, i) => a === session.items[i]!.answerIndex, EXAM_K);
+    reportScore(right, session.items.length, { round: roundFromTally(tally, undefined, limitSec) });
     setPhase('summary');
     toTop();
   }, [submitted, session, answers, reportScore]);

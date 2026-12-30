@@ -13,7 +13,7 @@ import clsx from 'clsx';
 import { useReducedMotion } from 'framer-motion';
 import { PartShell, PartSummary, Pro1Setup, makePartResult, type ItemOutcome, type PartId, type PartResult, type Pro1Start } from '@/pro1';
 import { LogoMark } from '@/shared/LogoMark';
-import { reportResult } from '@/shared/progress';
+import { reportResult, roundFromPart } from '@/shared/progress';
 import { EXAM, K, LEVEL_HINT, LEVEL_LABELS, PRACTICE_ITEMS, TEST_ID, type Level } from './difficulty';
 import { generateSession, type PaintItem } from './generate';
 import { ItemView } from './ItemView';
@@ -425,7 +425,7 @@ function PracticePhase({ seed, level, onHome, onAgain, onSetup }: { seed: number
 
 function ExamPhase({ seed, onHome, onAgain, onSetup }: { seed: number; onHome?: () => void; onAgain: () => void; onSetup: () => void }) {
   const items = useSession(seed, EXAM.items, EXAM.level);
-  const onFinish = useCallback((r: PartResult) => reportResult(TEST_ID, r.right, r.total), []);
+  const onFinish = useCallback((r: PartResult) => reportResult(TEST_ID, r.right, r.total, { round: roundFromPart(r, EXAM.seconds) }), []);
   if (!items) return <Preparing onHome={onHome} />;
   return (
     <PaintRun

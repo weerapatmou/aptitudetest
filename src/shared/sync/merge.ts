@@ -11,6 +11,8 @@
 // Combining only ever happens for real conflicts, so deleting something on
 // one device isn't undone by a union on the next pull.
 
+import { mergeSessions, normalizeSessions } from '@/shared/progress/sessionLog';
+
 /** One key's value as stored: the raw localStorage string, or null once removed. */
 export type Entry = { v: string | null; t: number };
 
@@ -82,6 +84,8 @@ function combine(key: string, a: unknown, b: unknown, localNewer: boolean): unkn
       return isObj(a) && isObj(b) ? dailyCount(a, b) : undefined;
     case 'interview:answers':
       return isObj(a) && isObj(b) ? newestPerId(a, b) : undefined;
+    case 'progress:sessions':
+      return Array.isArray(a) && Array.isArray(b) ? mergeSessions(normalizeSessions(a), normalizeSessions(b)) : undefined;
   }
   if (key.endsWith(':score') || key.endsWith(':pages')) return isObj(a) && isObj(b) ? score(newer as Obj, older as Obj) : undefined;
   return undefined;

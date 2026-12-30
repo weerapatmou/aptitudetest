@@ -17,7 +17,7 @@ import { ExamSheetNotice, ExamSetupTime } from '@/rotation-puzzle/examKit';
 import { SeedBar, useSeed, type UseSeed } from '@/shared/seed';
 import { pickFreshSeed, useSignatureHistory } from '@/shared/coverage';
 import { ResultHeader } from '@/shared/ResultMascot';
-import { useTestScore } from '@/shared/progress';
+import { useTestScore, roundFromTally } from '@/shared/progress';
 import { ExamModeToggle, ExamResult, fmtClock, tallyAnswers, useExamClock, type PracticeMode } from '@/shared/exam';
 
 const COUNT_PRESETS = [5, 10, 15, 20] as const;
@@ -100,7 +100,12 @@ export function MatchingPartsPuzzle({ difficulty: initialLevel, onHome }: Props 
     if (submitted) return;
     setSubmitted(true);
     const right = items.filter((it, i) => isAnswer(it, picks[i])).length;
-    reportScore(right, items.length);
+    const tally = tallyAnswers(
+      items.map((_, i) => picks[i] ?? null),
+      (a, i) => isAnswer(items[i]!, a),
+      items[0] ? examK(items[0].difficulty) : 10,
+    );
+    reportScore(right, items.length, { round: roundFromTally(tally, undefined, limitSec) });
     setPhase('summary');
     toTop();
   }, [submitted, items, picks, reportScore]);

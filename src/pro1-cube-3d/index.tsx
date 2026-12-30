@@ -22,7 +22,7 @@ import {
   type Pro1Level,
   type Pro1Start,
 } from '@/pro1';
-import { reportResult } from '@/shared/progress';
+import { reportResult, roundFromPart } from '@/shared/progress';
 import { K, LEVEL_HINT, PART_ID, TEST_ID } from './difficulty';
 import { generateSession, type CubeItem } from './generate';
 import { ItemView } from './ItemView';
@@ -419,7 +419,7 @@ export function Pro1Cube3dTest({ onHome }: { onHome?: () => void }) {
     return [];
   }, [phase]);
 
-  const onExamFinish = useCallback((r: PartResult) => reportResult(TEST_ID, r.right, r.total), []);
+  const onExamFinish = useCallback((r: PartResult) => reportResult(TEST_ID, r.right, r.total, { round: roundFromPart(r, SPEC.seconds) }), []);
 
   if (phase.kind === 'practice')
     return (

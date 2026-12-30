@@ -7,7 +7,7 @@ import { useCallback, useState } from 'react';
 import { BackBrand } from '@/shared/layout';
 import { MOCK_LEVEL_LABEL, PartSummary, Pro1Setup, type PartProps, type Pro1Level, type Pro1Start } from '@/pro1';
 import { MOCK_SOURCE, mockPart } from '@/mock';
-import { reportResult } from '@/shared/progress';
+import { reportResult, roundFromPart } from '@/shared/progress';
 import { SeedBar, useSeed } from '@/shared/seed';
 import { useLocalStorage } from '@/rotation-puzzle/hooks/useLocalStorage';
 import { LEVEL_NAME, TEST_ID } from './types';
@@ -201,7 +201,7 @@ function RunView({ run, onHome, onSetup, onAgain }: { run: Run; onHome?: () => v
       total={session.count}
       badge="สอบเสมือนจริง"
       onHome={onHome}
-      onDone={(e) => reportResult(TEST_ID, e.result.right, e.result.total)}
+      onDone={(e) => reportResult(TEST_ID, e.result.right, e.result.total, { round: roundFromPart(e.result, SPEC.seconds) })}
       after={after}
     />
   );

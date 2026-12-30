@@ -6,6 +6,10 @@ import { Mascot } from '@/shared/brand/Mascot';
 import { ALL_TESTS, CATEGORIES, INTERVIEW_CATEGORY_ID, TEST_IDS, type CategoryDef, type Mode, type TestDef, type TestId } from './catalog';
 import { badges, dayKey, lastDays, type Badge, type Score } from './progress';
 import { loadHome, setGoal } from './store';
+import { useProgressData } from '../progress/useProgressData';
+import { useAccount } from '@/shared/sync/account';
+import { StatusChip } from '../progress/charts';
+import type { Status } from '@/shared/progress/analytics';
 
 const GOAL_PRESETS = [10, 20, 30, 50, 100];
 const TH_DAYS = ['อา', 'จ', 'อ', 'พ', 'พฤ', 'ศ', 'ส'];
@@ -32,6 +36,8 @@ export function HomePage({
   const [goal, setGoalState] = useState(snap.goal);
   const [filter, setFilter] = useState<string>('all');
   const reduced = useReducedMotion();
+  const { analysis } = useProgressData();
+  const signedIn = useAccount() !== null;
 
   const now = new Date();
   const today = dayKey(now);
@@ -53,6 +59,10 @@ export function HomePage({
 
   const lastTest = snap.last ? ALL_TESTS.find((t) => t.id === snap.last) : undefined;
   const recommendation = useMemo(() => {
+    // Once rounds are logged, the progress page's first pick leads.
+    const top = analysis.recommendations[0];
+    const topTest = top && ALL_TESTS.find((t) => t.id === top.test);
+    if (top && topTest) return { test: topTest, reason: top.reason };
     // The archive ("· ชุดเดิม") is kept for practice but never recommended.
     const active = ALL_TESTS.filter((t) => !t.category.collapsible && t.category.id !== INTERVIEW_CATEGORY_ID);
     const fresh = active.find((t) => !snap.visited.has(t.id));
@@ -64,7 +74,7 @@ export function HomePage({
     if (fresh) return { test: fresh, reason: 'ยังไม่เคยลอง' };
     if (weak) return { test: weak.t, reason: `แม่นยำ ${weak.p}%` };
     return { test: active[0]!, reason: 'เริ่มจากตรงนี้' };
-  }, [snap]);
+  }, [snap, analysis]);
 
   const cycleGoal = () => {
     const i = GOAL_PRESETS.indexOf(goal);
@@ -219,6 +229,12 @@ export function HomePage({
               <Stat label="ข้อที่ทำทั้งหมด" value={snap.totals.total.toLocaleString()} />
               <Stat label="ความแม่นยำ" value={accuracy === null ? '—' : `${accuracy}%`} />
             </dl>
+            <button
+              onClick={() => onOpenPage?.('progress')}
+              className="-mt-2 self-start inline-flex items-center gap-1 text-sm font-medium text-accent hover:underline underline-offset-4"
+            >
+              ดูพัฒนาการรายด้าน: ควรฝึกอะไรเพิ่ม <ArrowIcon className="w-4 h-4" />
+            </button>
           </div>
         </motion.section>
 
@@ -251,6 +267,7 @@ export function HomePage({
               open={!cat.collapsible || filter === cat.id}
               scores={snap.scores}
               visited={snap.visited}
+              statusOf={(id) => analysis.byTest.get(id)?.status}
               onSelect={onSelect}
             />
           ))}
@@ -267,7 +284,7 @@ export function HomePage({
         </section>
 
         <footer className="pt-4 text-center text-xs text-text-dim">
-          ข้อมูลความคืบหน้าเก็บไว้ในเบราว์เซอร์นี้เท่านั้น · ฝึกสม่ำเสมอวันละนิด ดีกว่าหักโหมวันเดียว
+          {signedIn ? 'ความคืบหน้าบันทึกในบัญชี ใช้ต่อได้ทุกเครื่อง' : 'ข้อมูลความคืบหน้าเก็บไว้ในเบราว์เซอร์นี้เท่านั้น'} · ฝึกสม่ำเสมอวันละนิด ดีกว่าหักโหมวันเดียว
         </footer>
       </main>
     </div>
@@ -375,6 +392,7 @@ function CategoryBlock({
   open,
   scores,
   visited,
+  statusOf,
   onSelect,
 }: {
   cat: CategoryDef;
@@ -382,12 +400,13 @@ function CategoryBlock({
   open: boolean;
   scores: Partial<Record<TestId, Score>>;
   visited: Set<TestId>;
+  statusOf: (id: TestId) => Status | undefined;
   onSelect: (id: TestId) => void;
 }) {
   const grid = (
     <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
       {cat.tests.map((t) => (
-        <TestCard key={t.id} test={t} score={scores[t.id]} isNew={!visited.has(t.id)} onSelect={onSelect} />
+        <TestCard key={t.id} test={t} score={scores[t.id]} status={statusOf(t.id)} isNew={!visited.has(t.id)} onSelect={onSelect} />
       ))}
     </div>
   );
@@ -433,11 +452,14 @@ function CategoryBlock({
 function TestCard({
   test,
   score,
+  status,
   isNew,
   onSelect,
 }: {
   test: TestDef;
   score: Score | undefined;
+  /** From the progress page, once the test has logged rounds. */
+  status?: Status;
   isNew: boolean;
   onSelect: (id: TestId) => void;
 }) {
@@ -451,7 +473,9 @@ function TestCard({
         <div className="w-12 h-12 rounded-xl bg-bg border border-border text-text-dim flex items-center justify-center [&_svg]:w-7 [&_svg]:h-7 group-hover:text-accent transition-colors">
           {test.icon}
         </div>
-        {p !== null ? (
+        {status && status !== 'nodata' ? (
+          <StatusChip status={status} />
+        ) : p !== null ? (
           <span className="inline-flex items-center gap-1.5 text-xs text-text-dim tabular-nums">
             <Dot color={p >= 80 ? 'var(--correct)' : p < 50 ? 'var(--wrong)' : 'var(--border-strong)'} />
             {p}%

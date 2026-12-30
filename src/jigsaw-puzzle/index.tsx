@@ -14,7 +14,7 @@ import { formatDuration, useTimer } from '../rotation-puzzle/hooks/useTimer';
 import { SeedBar, useSeed, type UseSeed } from '@/shared/seed';
 import { pickFreshSeed, useSignatureHistory } from '@/shared/coverage';
 import { ResultBadge, ResultHeader } from '@/shared/ResultMascot';
-import { useTestScore } from '@/shared/progress';
+import { useTestScore, roundFromTally } from '@/shared/progress';
 import { ExamModeToggle, ExamResult, tallyAnswers, type ExamTally } from '@/shared/exam';
 import { EXAM_K, EXAM_SEC_PER_ITEM, examLimitEstimate, examLimitSec } from './exam';
 import {
@@ -143,13 +143,6 @@ export function JigsawPuzzle({ onHome }: Props = {}) {
   const answeredCount = Object.keys(answers).length;
   const total = puzzles.length;
 
-  const submit = useCallback(() => {
-    if (submitted) return;
-    reportScore(sheetCorrect, total);
-    setSubmitted(true);
-    if (isExam) scrollTop();
-  }, [submitted, reportScore, sheetCorrect, total, isExam]);
-
   const examTally: ExamTally | null = isExam
     ? tallyAnswers(
         puzzles.map((_, i) => answers[i] ?? null),
@@ -157,6 +150,13 @@ export function JigsawPuzzle({ onHome }: Props = {}) {
         EXAM_K,
       )
     : null;
+
+  const submit = useCallback(() => {
+    if (submitted) return;
+    reportScore(sheetCorrect, total, examTally ? { round: roundFromTally(examTally) } : undefined);
+    setSubmitted(true);
+    if (isExam) scrollTop();
+  }, [submitted, reportScore, sheetCorrect, total, isExam, examTally]);
 
   const accuracy = score.total > 0 ? Math.round((score.correct / score.total) * 100) : 0;
 

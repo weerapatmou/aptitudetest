@@ -1,7 +1,7 @@
 import { isMode, type Mode } from './home/catalog';
 
-/** Pages that own a sub path after their mode, e.g. `#/bk/tang/physics/incline`, `#/english/lesson/s1-04`. */
-const NESTED: readonly Mode[] = ['bk', 'english'];
+/** Pages that own a sub path after their mode, e.g. `#/bk/tang/physics/incline`, `#/english/lesson/s1-04`, `#/progress/rotation`. */
+const NESTED: readonly Mode[] = ['bk', 'english', 'progress'];
 
 export type Route = { mode: Mode; sub: string };
 
