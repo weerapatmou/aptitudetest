@@ -1,0 +1,372 @@
+{
+ "id": "c1-1-business",
+ "title": "Business and money 1",
+ "th": "ธุรกิจและการเงิน 1",
+ "emoji": "💼",
+ "bg": "#fff4e0",
+ "section": "c1",
+ "cards": [
+  {
+   "id": "acquisition",
+   "word": "acquisition",
+   "pos": "noun",
+   "en": "The [acquisition] of the smaller firm cost two billion baht.",
+   "def": "buying a company, or getting something",
+   "th": "การซื้อกิจการ การได้มา",
+   "col": [
+    "company acquisition",
+    "language acquisition"
+   ],
+   "you": "What new skill are you trying to gain?",
+   "emoji": "🏢",
+   "art": "m5:happy:point@l | ^building@156/104*1.1 coins@120/172*0.8 check@156/30*0.8"
+  },
+  {
+   "id": "allocate",
+   "word": "allocate",
+   "pos": "verb",
+   "en": "The school [allocated] more money to science this year.",
+   "def": "officially give something for a purpose or to a person",
+   "th": "จัดสรร",
+   "col": [
+    "allocate funds",
+    "allocate time"
+   ],
+   "you": "How do you allocate your time each day?",
+   "emoji": "💰",
+   "art": "f3:neutral:point@l | coins@118/150*0.8 arrowright@148/130*0.6 flask@178/130*0.9"
+  },
+  {
+   "id": "allocation",
+   "word": "allocation",
+   "pos": "noun",
+   "en": "Each team gets a monthly budget [allocation].",
+   "def": "an amount given for a purpose",
+   "th": "การจัดสรร ส่วนที่ได้รับจัดสรร",
+   "col": [
+    "budget allocation",
+    "time allocation"
+   ],
+   "you": "How is your monthly budget split?",
+   "emoji": "📊",
+   "art": "m2:thinking:hold@l | notepad@hC/0/-4*0.7 t:$500@152/50*1.2 coins@136/162*0.8 coins@174/162*0.8"
+  },
+  {
+   "id": "allowance",
+   "word": "allowance",
+   "pos": "noun",
+   "en": "Crew get a daily meal [allowance] on overnight trips.",
+   "def": "money given regularly for a purpose",
+   "th": "เบี้ยเลี้ยง ค่าขนม",
+   "col": [
+    "daily allowance",
+    "baggage allowance"
+   ],
+   "you": "Did you get pocket money as a child?",
+   "emoji": "💵",
+   "art": "f1:happy:holdR@l | money@hR/0/-4*0.7 meal@152/150*1.1 cap@top/0/10*0.95"
+  },
+  {
+   "id": "audit",
+   "word": "audit",
+   "pos": "noun",
+   "en": "The accountants are doing the yearly [audit] next week.",
+   "def": "an official check of a company's records",
+   "th": "การตรวจสอบบัญชี",
+   "col": [
+    "financial audit",
+    "safety audit"
+   ],
+   "you": "What would a check of your spending show?",
+   "emoji": "🔍",
+   "art": "m4:thinking:hold@l | clipboard@hC/0/-6*0.8 stack@152/150*1 check@152/76*0.9"
+  },
+  {
+   "id": "auction",
+   "word": "auction",
+   "pos": "noun",
+   "en": "The painting sold at [auction] for a record price.",
+   "def": "a public sale where people offer higher and higher prices",
+   "th": "การประมูล",
+   "col": [
+    "sell at auction",
+    "online auction"
+   ],
+   "you": "Have you ever bought anything at an auction?",
+   "emoji": "🔨",
+   "art": "f2:excited:wave@sl,m3:curious:wave@sr! | frame@100/80*1 t:$900@100/34*1.1"
+  },
+  {
+   "id": "bonus",
+   "word": "bonus",
+   "pos": "noun",
+   "en": "Everyone got a year-end [bonus] because profits were high.",
+   "def": "extra money added to your pay",
+   "th": "โบนัส",
+   "col": [
+    "year-end bonus",
+    "get a bonus"
+   ],
+   "you": "What would you do with a big bonus?",
+   "emoji": "🎁",
+   "art": "m1:excited:hold | envelope@hC/0/-6*0.8 coins@36/170 confetti@164/40"
+  },
+  {
+   "id": "booking",
+   "word": "booking",
+   "pos": "noun",
+   "en": "I made a [booking] for two at the Thai restaurant.",
+   "def": "an arrangement to keep a seat, room or ticket for you",
+   "th": "การจอง",
+   "col": [
+    "make a booking",
+    "online booking"
+   ],
+   "you": "How do you usually book hotels?",
+   "emoji": "📅",
+   "art": "f4:happy:phone@l | table@152/178*1 t:7PM@152/50*1.1 check@180/100*0.7"
+  },
+  {
+   "id": "boost",
+   "word": "boost",
+   "pos": "verb",
+   "en": "A good night's sleep can [boost] your energy.",
+   "def": "increase or improve something",
+   "th": "เพิ่ม กระตุ้น",
+   "col": [
+    "boost sales",
+    "boost confidence",
+    "a big boost"
+   ],
+   "you": "What boosts your mood quickly?",
+   "emoji": "🚀",
+   "art": "m2:excited:up@l | sun@152/40*0.8 progress@152/96*1.2 arrowup@152/150*0.9"
+  },
+  {
+   "id": "bulk",
+   "word": "bulk",
+   "pos": "noun",
+   "en": "We buy rice in [bulk] to save money.",
+   "def": "a large amount",
+   "th": "จำนวนมาก (ซื้อทีละมาก)",
+   "col": [
+    "buy in bulk",
+    "the bulk of"
+   ],
+   "you": "What do you buy in bulk?",
+   "emoji": "📦",
+   "art": "m3:happy:hold@l | box@hC/0/-6*0.9 box@152/170*1 box@152/132*1"
+  },
+  {
+   "id": "bundle",
+   "word": "bundle",
+   "pos": "noun",
+   "en": "The phone company offers a TV and internet [bundle].",
+   "def": "a group of things sold or tied together",
+   "th": "ชุดรวม แพ็กเกจ",
+   "col": [
+    "bundle deal",
+    "a bundle of"
+   ],
+   "you": "What package deals do you use?",
+   "emoji": "🎁",
+   "art": "f5:curious:point@l | tv@136/70*0.7 laptop@176/76*0.6 t:$20@156/130*1.2"
+  },
+  {
+   "id": "buffer",
+   "word": "buffer",
+   "pos": "noun",
+   "en": "I always leave an hour as a [buffer] before a flight.",
+   "def": "extra time, money or space that protects you",
+   "th": "เวลาหรือพื้นที่สำรอง กันชน",
+   "col": [
+    "time buffer",
+    "act as a buffer"
+   ],
+   "you": "How much extra time do you leave before a flight?",
+   "emoji": "⏳",
+   "art": "m4:happy:holdR@l | suitcase@hR/6/10*0.8 clock@152/60*1 t:+1h@152/116*1.1"
+  },
+  {
+   "id": "benchmark",
+   "word": "benchmark",
+   "pos": "noun",
+   "en": "Our test results are the [benchmark] for other schools.",
+   "def": "a standard used to compare others",
+   "th": "เกณฑ์มาตรฐาน",
+   "col": [
+    "set a benchmark",
+    "industry benchmark"
+   ],
+   "you": "What is a sign of success for you?",
+   "emoji": "📏",
+   "art": "f2:thinking:point@l | ruler@152/80*1.1 chart@152/150*1 star@182/40*0.6"
+  },
+  {
+   "id": "beneficiary",
+   "word": "beneficiary",
+   "pos": "noun",
+   "en": "Small farmers are the main [beneficiaries] of the new scheme.",
+   "def": "a person who gets money or help from something",
+   "th": "ผู้รับผลประโยชน์",
+   "col": [
+    "main beneficiary",
+    "named beneficiary"
+   ],
+   "you": "Who benefits most from free education?",
+   "emoji": "🎗️",
+   "art": "od:happy:holdR@l | coins@152/40*0.8 arrowdown@152/76*0.7 ^barn@156/146*0.9"
+  },
+  {
+   "id": "cancellation",
+   "word": "cancellation",
+   "pos": "noun",
+   "en": "There's no fee for [cancellation] up to 24 hours before.",
+   "def": "calling off something planned",
+   "th": "การยกเลิก",
+   "col": [
+    "flight cancellation",
+    "cancellation fee"
+   ],
+   "you": "Have you ever had a flight cancelled?",
+   "emoji": "❌",
+   "art": "f4:happy:phone@l | ticket@152/80*1.1 cross@152/80*0.8 t:$0@152/150*1.3"
+  },
+  {
+   "id": "capability",
+   "word": "capability",
+   "pos": "noun",
+   "en": "This plane has the [capability] to fly 15 hours nonstop.",
+   "def": "the power or ability to do something",
+   "th": "ความสามารถ ศักยภาพ",
+   "col": [
+    "have the capability",
+    "technical capability"
+   ],
+   "you": "What new ability would you love to have?",
+   "emoji": "✈️",
+   "art": "m2:excited:point@l | plane@152/76*1.3 t:15h@152/140*1.3"
+  },
+  {
+   "id": "availability",
+   "word": "availability",
+   "pos": "noun",
+   "en": "Please check room [availability] before you book.",
+   "def": "whether something can be used or bought now",
+   "th": "ความพร้อม การมีให้ใช้",
+   "col": [
+    "check availability",
+    "limited availability"
+   ],
+   "you": "How do you check if a hotel has rooms?",
+   "emoji": "🏨",
+   "art": "f1:curious:hold@l | laptop@hC/0/-4*0.8 ^hotel@156/100*1.1 check@182/150*0.8"
+  },
+  {
+   "id": "analytics",
+   "word": "analytics",
+   "pos": "noun",
+   "en": "We use web [analytics] to see which pages people visit.",
+   "def": "studying data to find patterns",
+   "th": "การวิเคราะห์ข้อมูล",
+   "col": [
+    "data analytics",
+    "web analytics"
+   ],
+   "you": "What data would you like to study?",
+   "emoji": "📊",
+   "art": "m3:thinking:hold@l | laptop@hC/0/-4*0.8 chart@156/60*0.9 progress@156/130*0.8"
+  },
+  {
+   "id": "catalog",
+   "word": "catalog",
+   "pos": "noun",
+   "en": "I ordered the sofa from an online [catalog].",
+   "def": "a list or book showing products for sale",
+   "th": "แคตตาล็อก",
+   "col": [
+    "online catalog",
+    "product catalog"
+   ],
+   "you": "What do you like to browse online?",
+   "emoji": "📖",
+   "art": "f3:happy:hold@l | bookopen@hC/0/-4*0.8 sofa@156/160*1"
+  },
+  {
+   "id": "cater",
+   "word": "cater",
+   "pos": "verb",
+   "en": "The hotel can [cater] for weddings of up to 300 people.",
+   "def": "provide food and drinks for an event, or provide what people need",
+   "th": "จัดเลี้ยง จัดหาให้",
+   "col": [
+    "cater for",
+    "cater to",
+    "catering service"
+   ],
+   "you": "What food would you serve at a party?",
+   "emoji": "🍱",
+   "art": "m1:happy:holdR@l | chef@top/0/10*0.9 cake@152/150*1 balloons@176/60*0.9"
+  },
+  {
+   "id": "cargo",
+   "word": "cargo",
+   "pos": "noun",
+   "en": "The plane was carrying [cargo], not passengers.",
+   "def": "goods carried by ship, plane or truck",
+   "th": "สินค้าที่บรรทุก",
+   "col": [
+    "cargo plane",
+    "cargo ship"
+   ],
+   "you": "What do cargo planes usually carry?",
+   "emoji": "📦",
+   "art": "m4:neutral:point@l | plane@152/60*1.1 box@136/162*0.8 box@176/162*0.8"
+  },
+  {
+   "id": "accumulate",
+   "word": "accumulate",
+   "pos": "verb",
+   "en": "I've [accumulated] a lot of air miles this year.",
+   "def": "slowly gather more and more of something",
+   "th": "สะสม พอกพูน",
+   "col": [
+    "accumulate wealth",
+    "accumulate dust"
+   ],
+   "you": "What have you collected too much of?",
+   "emoji": "🗄️",
+   "art": "f4:happy:point@l | plane@152/44*0.8 stars@152/100*1.1 coins@152/160*1"
+  },
+  {
+   "id": "calculation",
+   "word": "calculation",
+   "pos": "noun",
+   "en": "Let me do a quick [calculation] to check the fuel.",
+   "def": "working something out with numbers",
+   "th": "การคำนวณ",
+   "col": [
+    "quick calculation",
+    "rough calculation"
+   ],
+   "you": "When do you do sums in your head?",
+   "emoji": "🧮",
+   "art": "m2:thinking:hold@l | notepad@hC/0/-4*0.7 pump@156/150*1 t:450x2@152/50*1.1"
+  },
+  {
+   "id": "bolster",
+   "word": "bolster",
+   "pos": "verb",
+   "en": "Winning the first game [bolstered] the team's confidence.",
+   "def": "support something or make it stronger",
+   "th": "เสริม เพิ่มกำลัง",
+   "col": [
+    "bolster confidence",
+    "bolster the economy"
+   ],
+   "you": "What makes you feel more confident?",
+   "emoji": "💪",
+   "art": "f3:excited:up@l | trophy@152/150*1 arrowup@152/76*1 heart@180/40*0.6"
+  }
+ ]
+}

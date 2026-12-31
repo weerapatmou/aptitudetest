@@ -109,10 +109,17 @@ export type VocabCard = {
   th: string;
   col: string[];
   you: string;
-  jp: string;
   emoji: string;
+  /** The drawing, as a scene line (see parseScene in vocab/art.tsx). */
+  art?: string;
+  /** The pack's background, added when the pack loads. */
+  bg?: string;
+  /** Picture search words for scripts/vocab-images.mjs. */
+  jp?: string;
   img?: string;
   by?: 'irasutoya' | 'ai';
   src?: string;
 };
-export type VocabPack = { id: string; title: string; th: string; emoji: string; cards: VocabCard[] };
+export type VocabPack = { id: string; title: string; th: string; emoji: string; bg: string; section?: string; cards: VocabCard[] };
+export type CatalogPack = { id: string; title: string; th: string; emoji: string; bg: string; n: number; cover: string };
+export type Catalog = { sections: { id: string; title: string; th: string; packs: CatalogPack[] }[]; where: Record<string, string> };

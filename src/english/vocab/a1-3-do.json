@@ -1,0 +1,232 @@
+{
+ "id": "a1-3-do",
+ "title": "Everyday actions",
+ "th": "การกระทำในชีวิตประจำวัน",
+ "emoji": "👋",
+ "bg": "#eef5ea",
+ "section": "a1",
+ "cards": [
+  {
+   "id": "meet",
+   "word": "meet",
+   "pos": "verb",
+   "en": "Let's [meet] outside the station at six.",
+   "def": "come together with someone at a place",
+   "th": "พบ เจอ",
+   "col": [
+    "meet up",
+    "nice to meet you",
+    "meet friends"
+   ],
+   "you": "Where do you usually meet your friends?",
+   "emoji": "🤝",
+   "art": "f2:happy:wave@l,m4:happy:wave@r! | ^station@100/92*1.2"
+  },
+  {
+   "id": "miss",
+   "word": "miss",
+   "pos": "verb",
+   "en": "Hurry, or we'll [miss] the train!",
+   "def": "be too late for something",
+   "th": "พลาด ไม่ทัน",
+   "col": [
+    "miss the bus",
+    "miss a call",
+    "miss the train"
+   ],
+   "you": "Have you ever missed a train?",
+   "emoji": "🚆",
+   "art": "m3:worried:out@sl~8 | train@150/140*1.2 lines@104/130*0.8 exclaim@60/40"
+  },
+  {
+   "id": "move",
+   "word": "move",
+   "pos": "verb",
+   "en": "We're [moving] to a new apartment next month.",
+   "def": "go to live in a different place",
+   "th": "ย้าย (บ้าน)",
+   "col": [
+    "move house",
+    "move to",
+    "move in"
+   ],
+   "you": "How many times have you moved home?",
+   "emoji": "📦",
+   "art": "m5:happy:hold | box@hC*1.1 truck@40/160*0.9 ^house@162/120*1.1"
+  },
+  {
+   "id": "need",
+   "word": "need",
+   "pos": "verb",
+   "en": "I [need] a coffee before work.",
+   "def": "must have something",
+   "th": "ต้องการ จำเป็นต้อง",
+   "col": [
+    "need help",
+    "need to",
+    "need a break"
+   ],
+   "you": "What do you need every morning?",
+   "emoji": "☕",
+   "art": "f3:sorry:sleep | think@side*1 coffeebig@side/0/-2*0.5"
+  },
+  {
+   "id": "open",
+   "word": "open",
+   "pos": "verb",
+   "en": "Could you [open] the window, please?",
+   "def": "move something so it is not closed",
+   "th": "เปิด",
+   "col": [
+    "open the door",
+    "open a window",
+    "open a box"
+   ],
+   "you": "What do you open first when you get home?",
+   "emoji": "🪟",
+   "art": "m2:happy:up@sl | ^window@150/96*1.6 wind@60/40*0.8"
+  },
+  {
+   "id": "prefer",
+   "word": "prefer",
+   "pos": "verb",
+   "en": "I [prefer] tea to coffee.",
+   "def": "like one thing more than another",
+   "th": "ชอบ...มากกว่า",
+   "col": [
+    "prefer A to B",
+    "I'd prefer"
+   ],
+   "you": "Do you prefer the beach or the mountains?",
+   "emoji": "⚖️",
+   "art": "f1:happy:holdR | teacup@hR*0.8 heart@hR/0/-14*0.6 coffeebig@44/150*0.9 cross@44/114*0.6"
+  },
+  {
+   "id": "put",
+   "word": "put",
+   "pos": "verb",
+   "en": "[Put] your bag on the chair.",
+   "def": "move something to a place",
+   "th": "วาง ใส่",
+   "col": [
+    "put on",
+    "put away",
+    "put it here"
+   ],
+   "you": "Where do you put your keys at home?",
+   "emoji": "🗝️",
+   "art": "f5:happy:holdR | handbag@hR*0.8 chair@50/160*1.1 arrowleft@100/130*0.7"
+  },
+  {
+   "id": "remember",
+   "word": "remember",
+   "pos": "verb",
+   "en": "Do you [remember] my birthday?",
+   "def": "keep something in your mind",
+   "th": "จำ นึกออก",
+   "col": [
+    "remember to",
+    "I remember",
+    "remember me"
+   ],
+   "you": "What's your earliest memory?",
+   "emoji": "🧠",
+   "art": "m1:thinking@l,f4:happy:point@r! | think@side*1 cake@side/0/-2*0.5"
+  },
+  {
+   "id": "return",
+   "word": "return",
+   "pos": "verb",
+   "en": "I need to [return] these books to the library.",
+   "def": "bring or give something back",
+   "th": "คืน กลับ",
+   "col": [
+    "return a book",
+    "return home",
+    "return ticket"
+   ],
+   "you": "When did you last return something to a shop?",
+   "emoji": "↩️",
+   "art": "f3:happy:hold@sl | books@hC*0.8 ^library@150/110*1.5"
+  },
+  {
+   "id": "see",
+   "word": "see",
+   "pos": "verb",
+   "en": "Can you [see] the mountain from your window?",
+   "def": "notice with your eyes",
+   "th": "เห็น",
+   "col": [
+    "see you later",
+    "I see",
+    "see a doctor"
+   ],
+   "you": "What can you see from your window?",
+   "emoji": "👀",
+   "art": "m2:happy:point@sl | ^window@150/90*1.6 mountain@150/96*0.7"
+  },
+  {
+   "id": "send",
+   "word": "send",
+   "pos": "verb",
+   "en": "I'll [send] you the photos tonight.",
+   "def": "make something go to someone, like a message or a letter",
+   "th": "ส่ง",
+   "col": [
+    "send an email",
+    "send a message",
+    "send it to"
+   ],
+   "you": "Who did you last send a letter to?",
+   "emoji": "📤",
+   "art": "f5:happy:holdR | phone@hR*0.8 envelope@156/60*0.9 lines@128/70*0.7"
+  },
+  {
+   "id": "prepare",
+   "word": "prepare",
+   "pos": "verb",
+   "en": "I [prepared] everything for the trip last night.",
+   "def": "get something ready",
+   "th": "เตรียม",
+   "col": [
+    "prepare dinner",
+    "prepare for",
+    "well prepared"
+   ],
+   "you": "What do you prepare before a trip?",
+   "emoji": "🧳",
+   "art": "f2:happy:hold | clipboard@hC*0.8 suitcaseopen@46/170*1.0 check@156/56*0.9"
+  },
+  {
+   "id": "practice",
+   "word": "practice",
+   "pos": "verb",
+   "en": "I [practice] the guitar every evening.",
+   "def": "do something again and again to get better",
+   "th": "ฝึกฝน ฝึกซ้อม",
+   "col": [
+    "practice English",
+    "practice makes perfect"
+   ],
+   "you": "What do you practice every day?",
+   "emoji": "🎯",
+   "art": "m1:happy:hold | guitar@hC*1.2 note@156/60"
+  },
+  {
+   "id": "plan",
+   "word": "plan",
+   "pos": "noun",
+   "en": "What's the [plan] for tomorrow?",
+   "def": "an idea of what you are going to do",
+   "th": "แผน",
+   "col": [
+    "make a plan",
+    "change of plan",
+    "what's the plan"
+   ],
+   "you": "What's your plan for the weekend?",
+   "emoji": "📋",
+   "art": "f4:thinking:hold | clipboard@hC*1.0 calendar@156/56*0.8"
+  }
+ ]
+}

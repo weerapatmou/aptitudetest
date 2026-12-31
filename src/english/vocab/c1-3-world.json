@@ -1,0 +1,340 @@
+{
+ "id": "c1-3-world",
+ "title": "Politics and society 1",
+ "th": "การเมืองและสังคม 1",
+ "emoji": "🌍",
+ "bg": "#e9f2fc",
+ "section": "c1",
+ "cards": [
+  {
+   "id": "embassy",
+   "word": "embassy",
+   "pos": "noun",
+   "en": "I had to go to the [embassy] to get my visa.",
+   "def": "the office of a foreign government in another country",
+   "th": "สถานทูต",
+   "col": [
+    "apply at the embassy",
+    "foreign embassy"
+   ],
+   "you": "Have you ever visited an embassy?",
+   "emoji": "🏛️",
+   "art": "f1:neutral:hold@l | ^museum@150/100*1.2 flagpole@186/76*0.9 passport@hC/0/-4*0.7"
+  },
+  {
+   "id": "equality",
+   "word": "equality",
+   "pos": "noun",
+   "en": "They campaigned for [equality] between men and women.",
+   "def": "everyone having the same rights and chances",
+   "th": "ความเท่าเทียม",
+   "col": [
+    "gender equality",
+    "equality of opportunity"
+   ],
+   "you": "Where have you seen equality improve?",
+   "emoji": "🟰",
+   "art": "f4:happy@l,m2:happy@r! | scales@100/36*1.1 heart@100/130*0.6"
+  },
+  {
+   "id": "exclusion",
+   "word": "exclusion",
+   "pos": "noun",
+   "en": "She felt hurt by her [exclusion] from the planning team.",
+   "def": "being kept out of a group or activity",
+   "th": "การถูกกีดกัน การไม่ถูกนับรวม",
+   "col": [
+    "social exclusion",
+    "exclusion from"
+   ],
+   "you": "Have you ever felt left out of a group?",
+   "emoji": "🚫",
+   "art": "f2:sorry:down:gloom@sl,m1:happy@sc,m4:laugh@sr! | table@128/188*1.2"
+  },
+  {
+   "id": "inclusion",
+   "word": "inclusion",
+   "pos": "noun",
+   "en": "The school is known for the [inclusion] of children with special needs.",
+   "def": "making sure everyone is accepted and part of the group",
+   "th": "การรวมทุกคนเข้าไว้ด้วยกัน",
+   "col": [
+    "social inclusion",
+    "diversity and inclusion"
+   ],
+   "you": "How can a team make new members feel welcome?",
+   "emoji": "🤝",
+   "art": "f3:happy:wave@sl,m5:happy@sc,om:happy@sr! | heart@100/34*0.8"
+  },
+  {
+   "id": "faction",
+   "word": "faction",
+   "pos": "noun",
+   "en": "The party split into two rival [factions].",
+   "def": "a smaller group inside a bigger one that disagrees with the rest",
+   "th": "ฝ่าย กลุ่มย่อย (ที่ขัดแย้งกัน)",
+   "col": [
+    "rival factions",
+    "a breakaway faction"
+   ],
+   "you": "Have you seen a group split into two sides?",
+   "emoji": "🧩",
+   "art": "m1:annoyed:point@l,m4:annoyed:point@r! | bang@100/50*1 flagpole@20/150*0.6 flagpole@180/150*0.6"
+  },
+  {
+   "id": "inclusive",
+   "word": "inclusive",
+   "pos": "adjective",
+   "en": "We want the club to be [inclusive] and welcoming to all.",
+   "def": "open to everyone, leaving nobody out",
+   "th": "ที่เปิดรับทุกคน",
+   "col": [
+    "an inclusive culture",
+    "inclusive design"
+   ],
+   "you": "Is your workplace or school inclusive?",
+   "emoji": "🌈",
+   "art": "f5:happy:out | rainbow@100/34*1.2 hearts@36/90 hearts@164/90"
+  },
+  {
+   "id": "inequality",
+   "word": "inequality",
+   "pos": "noun",
+   "en": "Income [inequality] has grown in many countries.",
+   "def": "an unfair difference between groups, for example in money",
+   "th": "ความเหลื่อมล้ำ",
+   "col": [
+    "income inequality",
+    "reduce inequality"
+   ],
+   "you": "How could your country reduce inequality?",
+   "emoji": "📊",
+   "art": "m4:worried:point@l | coins@124/164*1.7 coins@180/178*0.5 arrowup@124/104*0.8"
+  },
+  {
+   "id": "feminist",
+   "word": "feminist",
+   "pos": "noun",
+   "en": "She became a [feminist] after reading her grandmother's diaries.",
+   "def": "a person who supports equal rights for women",
+   "th": "นักสตรีนิยม",
+   "col": [
+    "a committed feminist",
+    "feminist ideas"
+   ],
+   "you": "Who taught you about equal rights?",
+   "emoji": "♀️",
+   "art": "f4:thinking:hold | bookopen@hC/0/-4*0.9 think@164/40 scales@164/38*0.5"
+  },
+  {
+   "id": "governance",
+   "word": "governance",
+   "pos": "noun",
+   "en": "Good [governance] means clear rules and honest leaders.",
+   "def": "the way an organisation or country is run",
+   "th": "การกำกับดูแล ธรรมาภิบาล",
+   "col": [
+    "good governance",
+    "corporate governance"
+   ],
+   "you": "What makes an organisation well run?",
+   "emoji": "🏛️",
+   "art": "od:neutral:point@l | ^museum@150/100*1.1 check@150/36*1 clipboard@150/170*0.7"
+  },
+  {
+   "id": "hierarchy",
+   "word": "hierarchy",
+   "pos": "noun",
+   "en": "There's a strict [hierarchy] in our company.",
+   "def": "a system where people are ranked from top to bottom",
+   "th": "ลำดับชั้น ลำดับการบังคับบัญชา",
+   "col": [
+    "a strict hierarchy",
+    "climb the hierarchy"
+   ],
+   "you": "Is there a strict hierarchy where you work?",
+   "emoji": "🪜",
+   "art": "m1:neutral@0/100/0.5,f3:neutral@60/66/0.5,od:happy@120/32/0.5 | ^stairs@110/150*2.8 crown@top2/0/4*0.9"
+  },
+  {
+   "id": "homeland",
+   "word": "homeland",
+   "pos": "noun",
+   "en": "After thirty years abroad, she returned to her [homeland].",
+   "def": "the country where you were born",
+   "th": "บ้านเกิด มาตุภูมิ",
+   "col": [
+    "return to your homeland",
+    "native homeland"
+   ],
+   "you": "What would you miss most about your homeland?",
+   "emoji": "🏡",
+   "art": "om:happy:holdR@l | suitcase@hR/6/8 ^house@150/116*1.1 flagpole@186/96*0.8 heart@150/36*0.6"
+  },
+  {
+   "id": "humanitarian",
+   "word": "humanitarian",
+   "pos": "adjective",
+   "en": "The charity sent [humanitarian] aid to the flooded region.",
+   "def": "helping people who are suffering",
+   "th": "ด้านมนุษยธรรม",
+   "col": [
+    "humanitarian aid",
+    "a humanitarian crisis"
+   ],
+   "you": "Have you ever donated to a humanitarian cause?",
+   "emoji": "🆘",
+   "art": "m2:happy:hold@l | box@hC/0/-4*0.9 truck@150/164*1 heart@150/110*0.7"
+  },
+  {
+   "id": "humanity",
+   "word": "humanity",
+   "pos": "noun",
+   "en": "Space travel is a huge step for all of [humanity].",
+   "def": "all the people on Earth together",
+   "th": "มนุษยชาติ",
+   "col": [
+    "for all humanity",
+    "the future of humanity"
+   ],
+   "you": "What is humanity's greatest invention?",
+   "emoji": "🌍",
+   "art": "f1:excited:point@l | #e3e8f5 globe@150/120*1.3 star@140/40*0.6 moon@180/44*0.6"
+  },
+  {
+   "id": "ideology",
+   "word": "ideology",
+   "pos": "noun",
+   "en": "The two parties have very different political [ideologies].",
+   "def": "a set of beliefs about how society should work",
+   "th": "อุดมการณ์",
+   "col": [
+    "political ideology",
+    "a clash of ideologies"
+   ],
+   "you": "Do you like talking about politics, or avoid it?",
+   "emoji": "💭",
+   "art": "m1:thinking@l,f3:thinking@r! | think@38/30*0.9 star@38/28*0.4 think@162/30*0.9 heart@162/28*0.4"
+  },
+  {
+   "id": "indigenous",
+   "word": "indigenous",
+   "pos": "adjective",
+   "en": "The museum tells the story of the island's [indigenous] people.",
+   "def": "belonging to a place from the very beginning",
+   "th": "ดั้งเดิม พื้นเมือง",
+   "col": [
+    "indigenous people",
+    "indigenous plants"
+   ],
+   "you": "What do you know about the first people of your region?",
+   "emoji": "🌿",
+   "art": "f2:curious:point@l | ^museum@150/96*1.1 island@150/172*0.7"
+  },
+  {
+   "id": "heritage",
+   "word": "heritage",
+   "pos": "noun",
+   "en": "The old temple is part of our national [heritage].",
+   "def": "history, traditions and buildings passed down from the past",
+   "th": "มรดก (ทางวัฒนธรรม)",
+   "col": [
+    "cultural heritage",
+    "heritage site"
+   ],
+   "you": "Which heritage site should every visitor to your country see?",
+   "emoji": "🏯",
+   "art": "om:happy:point@l | ^temple@150/100*1.3 sparkle@186/46"
+  },
+  {
+   "id": "empower",
+   "word": "empower",
+   "pos": "verb",
+   "en": "Good managers [empower] their staff to make decisions.",
+   "def": "give someone the confidence or power to act",
+   "th": "เสริมพลัง ให้อำนาจ",
+   "col": [
+    "empower women",
+    "feel empowered"
+   ],
+   "you": "What makes you feel empowered at work?",
+   "emoji": "💪",
+   "art": "f3:happy:point@l,m2:excited:up@r! | bolt@143/34*0.9 sparkle@180/80"
+  },
+  {
+   "id": "establishment",
+   "word": "establishment",
+   "pos": "noun",
+   "en": "This [establishment] has served excellent food since 1952.",
+   "def": "a business or place such as a restaurant or hotel (formal)",
+   "th": "สถานประกอบการ",
+   "col": [
+    "a dining establishment",
+    "a well-known establishment"
+   ],
+   "you": "What's the oldest shop or restaurant you know?",
+   "emoji": "🍽️",
+   "art": "m5:happy:wave@l | ^shopfront@150/110*1.3 t:1952@150/36*1.1"
+  },
+  {
+   "id": "institutional",
+   "word": "institutional",
+   "pos": "adjective",
+   "en": "[Institutional] investors own most of the company's shares.",
+   "def": "relating to large organisations like banks, universities or governments",
+   "th": "ระดับองค์กร เชิงสถาบัน",
+   "col": [
+    "institutional investors",
+    "institutional change"
+   ],
+   "you": "Do you trust big institutions?",
+   "emoji": "🏦",
+   "art": "m4:neutral:point@l | ^bank@150/100*1.2 chart@150/172*0.6"
+  },
+  {
+   "id": "extremist",
+   "word": "extremist",
+   "pos": "noun",
+   "en": "The government banned the group and called its leaders [extremists].",
+   "def": "someone with very strong political or religious views who may use force",
+   "th": "ผู้มีแนวคิดสุดโต่ง",
+   "col": [
+    "extremist views",
+    "extremist groups"
+   ],
+   "you": "How can people learn to respect different views?",
+   "emoji": "📰",
+   "art": "m1:worried:hold | newspaper@hC/0/-6*1.1 noentry@166/40*0.9"
+  },
+  {
+   "id": "genocide",
+   "word": "genocide",
+   "pos": "noun",
+   "en": "The memorial reminds visitors of the [genocide] that happened here.",
+   "def": "the deliberate killing of a whole national or ethnic group",
+   "th": "การฆ่าล้างเผ่าพันธุ์",
+   "col": [
+    "a genocide memorial",
+    "prevent genocide"
+   ],
+   "you": "Why is it important to remember history?",
+   "emoji": "🕯️",
+   "art": "od:sorry:chest@l | ^monument@150/100*1.2 candlelit@134/172*0.7 flower@166/178*0.7"
+  },
+  {
+   "id": "hostile",
+   "word": "hostile",
+   "pos": "adjective",
+   "en": "The minister faced a [hostile] crowd at the meeting.",
+   "def": "unfriendly and ready to argue or fight",
+   "th": "เป็นปรปักษ์ ไม่เป็นมิตร",
+   "col": [
+    "a hostile crowd",
+    "hostile takeover"
+   ],
+   "you": "Have you ever faced a hostile audience?",
+   "emoji": "😠",
+   "art": "m4:worried:out@sl,f2:annoyed@sc!,m1:annoyed:point@sr! | anger@side1 anger@side2 mic@hR/0/-4*0.6"
+  }
+ ]
+}

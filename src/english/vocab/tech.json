@@ -3,6 +3,8 @@
  "title": "Phones and tech",
  "th": "มือถือและเทคโนโลยี",
  "emoji": "📱",
+ "bg": "#ecf3fb",
+ "section": "everyday",
  "cards": [
   {
    "id": "charge",
@@ -16,8 +18,9 @@
     "charger"
    ],
    "you": "How often do you charge your phone?",
-   "jp": "充電",
-   "emoji": "🔌"
+   "emoji": "🔌",
+   "art": "f1:holdR@l | phone@hR/4/-4*0.7 plug@150/168*0.9 battery@150/60",
+   "jp": "充電"
   },
   {
    "id": "die",
@@ -31,8 +34,9 @@
     "dead battery"
    ],
    "you": "When did your phone last die?",
-   "jp": "電池切れ スマホ",
-   "emoji": "🪫"
+   "emoji": "🪫",
+   "art": "m3:surprised:phone | phoneoff@hR*0.6 battery@160/56*0.9 cross@180/38*0.6",
+   "jp": "電池切れ スマホ"
   },
   {
    "id": "scroll",
@@ -46,8 +50,9 @@
     "doomscrolling"
    ],
    "you": "What app do you scroll the most?",
-   "jp": "スマホ いじる",
-   "emoji": "📲"
+   "emoji": "📲",
+   "art": "f4:hold | phone@hC/0/-8*0.8 arrowup@hC/20/-10*0.5 clock@160/52*0.7",
+   "jp": "スマホ いじる"
   },
   {
    "id": "mute",
@@ -61,8 +66,9 @@
     "you're on mute"
    ],
    "you": "Do you forget to unmute in calls?",
-   "jp": "ミュート",
-   "emoji": "🔇"
+   "emoji": "🔇",
+   "art": "m2:point@l | ^videocall@150/70*1.2 mic@150/150*0.8 noentry@150/148*1.2",
+   "jp": "ミュート"
   },
   {
    "id": "freeze",
@@ -76,8 +82,9 @@
     "frozen app"
    ],
    "you": "What do you do when your computer freezes?",
-   "jp": "パソコン フリーズ",
-   "emoji": "🧊"
+   "emoji": "🧊",
+   "art": "f2:annoyed@l | laptop@148/158*1.2 snow@148/142*0.7",
+   "jp": "パソコン フリーズ"
   },
   {
    "id": "back-up",
@@ -91,8 +98,9 @@
     "a backup"
    ],
    "you": "Do you back up your phone?",
-   "jp": "バックアップ",
-   "emoji": "💾"
+   "emoji": "💾",
+   "art": "m5:happy@l | laptop@150/162 cloud@150/62*1.2 arrowup@150/114",
+   "jp": "バックアップ"
   },
   {
    "id": "log-in",
@@ -106,8 +114,9 @@
     "log out"
    ],
    "you": "How many accounts do you log in to every day?",
-   "jp": "ログイン",
-   "emoji": "🔐"
+   "emoji": "🔐",
+   "art": "f3:curious@l | laptop@150/162*1.1 lock@150/144*0.55 cross@180/116*0.6",
+   "jp": "ログイン"
   },
   {
    "id": "password",
@@ -121,8 +130,9 @@
     "strong password"
    ],
    "you": "How do you remember your passwords?",
-   "jp": "パスワード 忘れ",
-   "emoji": "🔑"
+   "emoji": "🔑",
+   "art": "m1:thinking@l | think@150/52*0.9 t:****@150/56*1.4 lock@160/154",
+   "jp": "パスワード 忘れ"
   },
   {
    "id": "text",
@@ -136,8 +146,9 @@
     "text back"
    ],
    "you": "Who do you text the most?",
-   "jp": "メッセージ 送る スマホ",
-   "emoji": "💬"
+   "emoji": "💬",
+   "art": "f5:happy:hold | phone@hC/0/-8*0.8 bubble@158/60*0.9",
+   "jp": "メッセージ 送る スマホ"
   },
   {
    "id": "download",
@@ -151,8 +162,9 @@
     "slow download"
    ],
    "you": "What app did you download last?",
-   "jp": "ダウンロード",
-   "emoji": "⬇️"
+   "emoji": "⬇️",
+   "art": "m4@l | download@150/66*1.3 progress@150/124*1.1 dots@150/150",
+   "jp": "ダウンロード"
   },
   {
    "id": "update",
@@ -166,8 +178,9 @@
     "software update"
    ],
    "you": "Do you update your apps right away?",
-   "jp": "アップデート",
-   "emoji": "🔄"
+   "emoji": "🔄",
+   "art": "f1:worried:hold | phone@hC/0/-8*0.9 refresh@hC/0/-10*0.35",
+   "jp": "アップデート"
   },
   {
    "id": "restart",
@@ -181,8 +194,9 @@
     "turn it off and on"
    ],
    "you": "Does restarting usually fix your problems?",
-   "jp": "再起動",
-   "emoji": "🔁"
+   "emoji": "🔁",
+   "art": "m2:curious:point@l | monitor@150/120*1.2 refresh@150/114*0.6",
+   "jp": "再起動"
   },
   {
    "id": "screenshot",
@@ -196,8 +210,9 @@
     "screen grab"
    ],
    "you": "What do you usually screenshot?",
-   "jp": "スクリーンショット",
-   "emoji": "📸"
+   "emoji": "📸",
+   "art": "f4:happy:hold | phone@hC/0/-8*0.9 flash@hC/0/-10*0.9 camera@160/52*0.6",
+   "jp": "スクリーンショット"
   },
   {
    "id": "plug-in",
@@ -211,8 +226,9 @@
     "unplug"
    ],
    "you": "What's plugged in next to your bed?",
-   "jp": "コンセント 差し込む",
-   "emoji": "🔌"
+   "emoji": "🔌",
+   "art": "m3:point@l | plug@150/120*1.1",
+   "jp": "コンセント 差し込む"
   },
   {
    "id": "signal",
@@ -226,8 +242,9 @@
     "weak signal"
    ],
    "you": "Where is your signal bad?",
-   "jp": "電波 圏外",
-   "emoji": "📶"
+   "emoji": "📶",
+   "art": "f2:worried:wave | phone@hR/0/-6*0.6 signal@46/56",
+   "jp": "電波 圏外"
   },
   {
    "id": "share-screen",
@@ -241,8 +258,9 @@
     "stop sharing"
    ],
    "you": "What do you share in online meetings?",
-   "jp": "画面共有 オンライン会議",
-   "emoji": "🖥️"
+   "emoji": "🖥️",
+   "art": "m5:happy:point@l | screenshare@150/118*1.3",
+   "jp": "画面共有 オンライン会議"
   },
   {
    "id": "type",
@@ -256,8 +274,9 @@
     "typo"
    ],
    "you": "How fast do you type?",
-   "jp": "タイピング",
-   "emoji": "⌨️"
+   "emoji": "⌨️",
+   "art": "f3:hold@sc | keyboard@100/154*1.2 lines@38/148*0.7 lines@162/148*-0.7",
+   "jp": "タイピング"
   },
   {
    "id": "selfie",
@@ -271,8 +290,9 @@
     "selfie stick"
    ],
    "you": "Where did you take your last selfie?",
-   "jp": "自撮り",
-   "emoji": "🤳"
+   "emoji": "🤳",
+   "art": "m1:laugh@4/52/0.75,f1:happy:wave@56/36/0.92 | phone@hR1/0/-8*0.65~15 sparkle@30/50*0.8",
+   "jp": "自撮り"
   },
   {
    "id": "video-call",
@@ -286,8 +306,9 @@
     "turn your camera on"
    ],
    "you": "Who do you video call most?",
-   "jp": "ビデオ通話",
-   "emoji": "📹"
+   "emoji": "📹",
+   "art": "m4:happy:wave@l | videocall@150/120*1.3",
+   "jp": "ビデオ通話"
   },
   {
    "id": "delete",
@@ -301,8 +322,9 @@
     "delete by mistake"
    ],
    "you": "What did you delete and regret?",
-   "jp": "削除 パソコン",
-   "emoji": "🗑️"
+   "emoji": "🗑️",
+   "art": "f5:surprised:face@l | trash@150/162*1.1 lines@150/132*0.5~90 file@150/110*0.8~20",
+   "jp": "削除 パソコン"
   }
  ]
 }

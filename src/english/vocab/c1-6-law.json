@@ -1,0 +1,295 @@
+{
+ "id": "c1-6-law",
+ "title": "Law and justice 3",
+ "th": "กฎหมายและความยุติธรรม 3",
+ "emoji": "⚖️",
+ "bg": "#eef1f7",
+ "section": "c1",
+ "cards": [
+  {
+   "id": "spy",
+   "word": "spy",
+   "pos": "noun",
+   "en": "In the film, the hero is a [spy] working undercover in Paris.",
+   "def": "a person who secretly collects information for a government",
+   "th": "สายลับ",
+   "col": [
+    "a foreign spy",
+    "spy novel"
+   ],
+   "you": "Do you enjoy spy films?",
+   "emoji": "🕵️",
+   "art": "m4:curious:holdR | #dfe3ec sunglasses@eyes hat@top/0/2 camera@hR*0.7"
+  },
+  {
+   "id": "stab",
+   "word": "stab",
+   "pos": "verb",
+   "en": "The news said the man was [stabbed] but is now recovering.",
+   "def": "attack someone with a knife (used in news reports)",
+   "th": "แทง (ด้วยมีด)",
+   "col": [
+    "stabbed in the arm",
+    "a stabbing incident"
+   ],
+   "you": "How do you feel when you read crime news?",
+   "emoji": "📰",
+   "art": "m2:worried:hold@sl | newspaper@hC*0.9 ^hospital@152/100*1.4 exclaim@184/40"
+  },
+  {
+   "id": "sue",
+   "word": "sue",
+   "pos": "verb",
+   "en": "She [sued] the company for selling her a faulty car.",
+   "def": "take someone to court to get money for harm",
+   "th": "ฟ้องร้อง",
+   "col": [
+    "sue for damages",
+    "sue a company"
+   ],
+   "you": "Would you ever take a company to court?",
+   "emoji": "⚖️",
+   "art": "f2:annoyed:point@sl | ^courthouse@150/100*1.5 car@150/170*0.8"
+  },
+  {
+   "id": "superintendent",
+   "word": "superintendent",
+   "pos": "noun",
+   "en": "The police [superintendent] spoke to reporters outside the station.",
+   "def": "a senior officer or manager in charge of others",
+   "th": "ผู้กำกับการ ผู้ควบคุม",
+   "col": [
+    "police superintendent",
+    "school superintendent"
+   ],
+   "you": "Who is in charge of the police in your area?",
+   "emoji": "👮",
+   "art": "m5:neutral:chest@sc | police@top/0/10*0.95 mic@38/150*0.9 camera@166/160*0.8"
+  },
+  {
+   "id": "surveillance",
+   "word": "surveillance",
+   "pos": "noun",
+   "en": "The car park is under 24-hour video [surveillance].",
+   "def": "careful watching of people or places, often with cameras",
+   "th": "การสอดแนม การเฝ้าระวัง",
+   "col": [
+    "under surveillance",
+    "surveillance cameras"
+   ],
+   "you": "Are you comfortable with cameras everywhere?",
+   "emoji": "📹",
+   "art": "m1:curious@sl | camera@150/56*1.1~20 car@150/160*1.0 psign@188/130*0.6"
+  },
+  {
+   "id": "suspicion",
+   "word": "suspicion",
+   "pos": "noun",
+   "en": "The man fell under [suspicion] when he left so suddenly.",
+   "def": "a feeling that someone has done something wrong",
+   "th": "ความสงสัย ความระแวง",
+   "col": [
+    "under suspicion",
+    "raise suspicion"
+   ],
+   "you": "What raises your suspicion about an email?",
+   "emoji": "🤨",
+   "art": "f3:thinking@l,m3:worried:shrug@r! | question@side*0.9 sweat@side1"
+  },
+  {
+   "id": "suspicious",
+   "word": "suspicious",
+   "pos": "adjective",
+   "en": "Call security if you see a [suspicious] bag at the airport.",
+   "def": "making you think something is wrong or dangerous",
+   "th": "น่าสงสัย",
+   "col": [
+    "a suspicious package",
+    "look suspicious"
+   ],
+   "you": "What would you do if you saw an unattended bag?",
+   "emoji": "🧳",
+   "art": "f5:worried:point@sl | suitcase@150/162*1.0 exclaim@150/112*1.0 ^fids@150/50*1.0"
+  },
+  {
+   "id": "testify",
+   "word": "testify",
+   "pos": "verb",
+   "en": "Two witnesses agreed to [testify] in court.",
+   "def": "tell what you know as evidence in court",
+   "th": "ให้การ เป็นพยาน",
+   "col": [
+    "testify in court",
+    "testify against"
+   ],
+   "you": "Would you be nervous speaking in court?",
+   "emoji": "🗣️",
+   "art": "f1:worried:chest@sl | ^courthouse@150/100*1.5 say@side*0.8"
+  },
+  {
+   "id": "testimony",
+   "word": "testimony",
+   "pos": "noun",
+   "en": "The witness's [testimony] changed the whole case.",
+   "def": "what a witness says in court",
+   "th": "คำให้การ",
+   "col": [
+    "give testimony",
+    "witness testimony"
+   ],
+   "you": "Have you watched a court drama?",
+   "emoji": "📜",
+   "art": "m3:neutral:out@sl,od:surprised:holdR@sr! | say@side gavel@hR1*0.7 exclaim@side1"
+  },
+  {
+   "id": "torture",
+   "word": "torture",
+   "pos": "noun",
+   "en": "Waiting for the exam results was pure [torture]!",
+   "def": "causing great pain on purpose; informally, something very unpleasant",
+   "th": "การทรมาน ความทรมาน",
+   "col": [
+    "pure torture",
+    "ban torture"
+   ],
+   "you": "What feels like torture to you?",
+   "emoji": "😖",
+   "art": "f2:worried:face@sl | ^calendar@150/96*1.4 clock@150/166*0.8 sweat@side"
+  },
+  {
+   "id": "trafficking",
+   "word": "trafficking",
+   "pos": "noun",
+   "en": "Airport staff are trained to spot signs of human [trafficking].",
+   "def": "illegally buying, selling or moving people or goods",
+   "th": "การค้ามนุษย์/สิ่งผิดกฎหมาย",
+   "col": [
+    "drug trafficking",
+    "human trafficking"
+   ],
+   "you": "Why is this training important at airports?",
+   "emoji": "🛂",
+   "art": "f4:neutral:hold@sl | clipboard@hC*0.7 passport@150/80*1.1 noentry@150/154*1.0"
+  },
+  {
+   "id": "trustee",
+   "word": "trustee",
+   "pos": "noun",
+   "en": "My aunt is a [trustee] of the children's charity.",
+   "def": "a person who legally manages money or property for others",
+   "th": "ผู้ดูแลทรัพย์สิน กรรมการมูลนิธิ",
+   "col": [
+    "a board of trustees",
+    "act as trustee"
+   ],
+   "you": "Would you volunteer for a charity board?",
+   "emoji": "🤝",
+   "art": "f5:happy:hold@sl | file@hC*0.7 heart@150/70*1.1 coins@150/152*0.9"
+  },
+  {
+   "id": "unconstitutional",
+   "word": "unconstitutional",
+   "pos": "adjective",
+   "en": "The court ruled that the new law was [unconstitutional].",
+   "def": "not allowed by a country's basic set of laws",
+   "th": "ขัดต่อรัฐธรรมนูญ",
+   "col": [
+    "ruled unconstitutional",
+    "an unconstitutional law"
+   ],
+   "you": "Which law would you challenge in court?",
+   "emoji": "📜",
+   "art": "od:neutral:holdR@sl | gavel@hR*0.7 ^courthouse@150/96*1.5 cross@150/170*0.9"
+  },
+  {
+   "id": "uphold",
+   "word": "uphold",
+   "pos": "verb",
+   "en": "The judges [upheld] the earlier decision.",
+   "def": "support or confirm a decision or rule",
+   "th": "ยืนยัน (คำตัดสิน) รักษาไว้",
+   "col": [
+    "uphold the law",
+    "uphold a decision"
+   ],
+   "you": "Which value do you always uphold?",
+   "emoji": "✅",
+   "art": "m2:neutral:point@sl | scales@150/112*1.5 check@150/48*0.9"
+  },
+  {
+   "id": "verdict",
+   "word": "verdict",
+   "pos": "noun",
+   "en": "The jury will announce its [verdict] tomorrow morning.",
+   "def": "the decision in a court case",
+   "th": "คำตัดสิน",
+   "col": [
+    "reach a verdict",
+    "a guilty verdict"
+   ],
+   "you": "Have you ever followed a famous trial?",
+   "emoji": "🧑‍⚖️",
+   "art": "f1:thinking@sl,m2:thinking@sc,om:curious@sr | gavel@100/34*1.0"
+  },
+  {
+   "id": "vice",
+   "word": "vice",
+   "pos": "noun",
+   "en": "Chocolate is my only [vice].",
+   "def": "a bad habit or a weakness in someone's character",
+   "th": "นิสัยไม่ดี อบายมุข",
+   "col": [
+    "a secret vice",
+    "virtue and vice"
+   ],
+   "you": "What is your small vice?",
+   "emoji": "🍫",
+   "art": "f3:sorry:holdR | chocolate@hR/0/-4*0.8 hearts@side cheeks@head"
+  },
+  {
+   "id": "violate",
+   "word": "violate",
+   "pos": "verb",
+   "en": "Parking here [violates] the airport's safety rules.",
+   "def": "break a law, rule or agreement",
+   "th": "ละเมิด ฝ่าฝืน",
+   "col": [
+    "violate the rules",
+    "violate someone's rights"
+   ],
+   "you": "What rule do people often break?",
+   "emoji": "🚫",
+   "art": "m3:sorry:shrug@sl | car@150/166*1.0 noentry@150/76*1.2"
+  },
+  {
+   "id": "violation",
+   "word": "violation",
+   "pos": "noun",
+   "en": "He got a ticket for a traffic [violation].",
+   "def": "an act that breaks a rule or law",
+   "th": "การละเมิด การฝ่าฝืน",
+   "col": [
+    "a traffic violation",
+    "a copyright violation"
+   ],
+   "you": "Have you ever got a traffic ticket?",
+   "emoji": "⚠️",
+   "art": "m1:sorry:hold@sl,f4:annoyed:point@sr! | papers@hC*0.6 police@top1/0/10*0.95 traffic@100/110*0.8"
+  },
+  {
+   "id": "warrant",
+   "word": "warrant",
+   "pos": "noun",
+   "en": "The police need a [warrant] to search the house.",
+   "def": "an official paper from a court that allows an action",
+   "th": "หมายค้น หมายจับ",
+   "col": [
+    "a search warrant",
+    "issue a warrant"
+   ],
+   "you": "Have you seen a warrant in a TV show?",
+   "emoji": "📄",
+   "art": "m5:neutral:hold@sl | papers@hC*0.8 police@top/0/10*0.95 ^house@152/104*1.4"
+  }
+ ]
+}

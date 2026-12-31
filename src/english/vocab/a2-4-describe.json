@@ -1,0 +1,343 @@
+{
+ "id": "a2-4-describe",
+ "title": "Describing things 3",
+ "th": "คำบรรยายลักษณะ 3",
+ "emoji": "📏",
+ "bg": "#fff4e0",
+ "section": "a2",
+ "cards": [
+  {
+   "id": "safe",
+   "word": "safe",
+   "pos": "adjective",
+   "en": "Keep your passport in a [safe] place.",
+   "def": "not in danger and not likely to be lost",
+   "th": "ปลอดภัย",
+   "col": [
+    "a safe place",
+    "keep safe",
+    "stay safe"
+   ],
+   "you": "Where do you keep important things?",
+   "emoji": "🔒",
+   "art": "f1:happy:hold | passport@hC/0/-4*0.6 lock@156/56*0.8 check@180/30*0.6"
+  },
+  {
+   "id": "simple",
+   "word": "simple",
+   "pos": "adjective",
+   "en": "The instructions are short and [simple].",
+   "def": "easy to understand or do",
+   "th": "ง่าย เรียบง่าย",
+   "col": [
+    "simple question",
+    "keep it simple"
+   ],
+   "you": "What is a simple thing that makes you happy?",
+   "emoji": "👌",
+   "art": "m1:happy:hold | file@hC/0/-4*0.8 check@160/50 sparkle@40/60"
+  },
+  {
+   "id": "soft",
+   "word": "soft",
+   "pos": "adjective",
+   "en": "This pillow is so [soft].",
+   "def": "nice and not hard when you touch it",
+   "th": "นุ่ม",
+   "col": [
+    "soft pillow",
+    "soft voice"
+   ],
+   "you": "What soft things do you like?",
+   "emoji": "☁️",
+   "art": "f3:laugh:hold | pillow@hC/0/-4*0.9 hearts@156/50*0.6"
+  },
+  {
+   "id": "strange",
+   "word": "strange",
+   "pos": "adjective",
+   "en": "I heard a [strange] noise last night.",
+   "def": "unusual and hard to explain",
+   "th": "แปลก",
+   "col": [
+    "a strange noise",
+    "feel strange"
+   ],
+   "you": "Has anything strange happened to you?",
+   "emoji": "❓",
+   "art": "f2:worried:face@sl | ^windownight@150/80*1 question@160/36 note@124/40*0.6"
+  },
+  {
+   "id": "thick",
+   "word": "thick",
+   "pos": "adjective",
+   "en": "This book is really [thick].",
+   "def": "large from one side to the other",
+   "th": "หนา",
+   "col": [
+    "a thick book",
+    "thick walls"
+   ],
+   "you": "What is the thickest book you've read?",
+   "emoji": "📚",
+   "art": "f4:surprised:hold | dictionary@hC/0/-4*1.1 sweat@side"
+  },
+  {
+   "id": "thin",
+   "word": "thin",
+   "pos": "adjective",
+   "en": "This laptop is really [thin] and light.",
+   "def": "not large from one side to the other",
+   "th": "บาง",
+   "col": [
+    "a thin laptop",
+    "thin slices"
+   ],
+   "you": "Do you like thin or thick bread?",
+   "emoji": "💻",
+   "art": "m2:happy:hold | laptop@hC/0/-4*0.9 sparkle@160/60"
+  },
+  {
+   "id": "typical",
+   "word": "typical",
+   "pos": "adjective",
+   "en": "This is a [typical] Thai breakfast.",
+   "def": "usual for a person, place or thing",
+   "th": "ทั่วไป แบบฉบับ",
+   "col": [
+    "a typical day",
+    "typical of"
+   ],
+   "you": "What is a typical breakfast in your home?",
+   "emoji": "🍚",
+   "art": "om:happy:hold | ricebowl@hC/0/-4*0.8 teacup@40/172*0.6"
+  },
+  {
+   "id": "unusual",
+   "word": "unusual",
+   "pos": "adjective",
+   "en": "It's [unusual] to see snow in Bangkok.",
+   "def": "not common; different from normal",
+   "th": "ไม่ปกติ ผิดธรรมดา",
+   "col": [
+    "very unusual",
+    "something unusual"
+   ],
+   "you": "What unusual thing did you see this year?",
+   "emoji": "❄️",
+   "art": "f3:surprised:up@sc | ^city@100/110*1.6 snow@40/40 snow@160/40 exclaim@180/80"
+  },
+  {
+   "id": "usual",
+   "word": "usual",
+   "pos": "adjective",
+   "en": "Let's meet at the [usual] place.",
+   "def": "happening most of the time",
+   "th": "ตามปกติ ประจำ",
+   "col": [
+    "the usual place",
+    "as usual"
+   ],
+   "you": "What do you usually eat for lunch?",
+   "emoji": "☕",
+   "art": "f2:happy:wave@l | ^shopfront@150/100*1.3 coffeebig@150/164*0.6"
+  },
+  {
+   "id": "wide",
+   "word": "wide",
+   "pos": "adjective",
+   "en": "The river is very [wide] here.",
+   "def": "far from one side to the other",
+   "th": "กว้าง",
+   "col": [
+    "a wide road",
+    "wide open"
+   ],
+   "you": "What is the widest river you have seen?",
+   "emoji": "↔️",
+   "art": "| ^river@100/140*2.4 arrowleft@54/96 arrowright@146/96"
+  },
+  {
+   "id": "whole",
+   "word": "whole",
+   "pos": "adjective",
+   "en": "We spent the [whole] day at the beach.",
+   "def": "all of something",
+   "th": "ทั้งหมด ทั้ง...",
+   "col": [
+    "the whole day",
+    "the whole world"
+   ],
+   "you": "What would you do with a whole day free?",
+   "emoji": "🏖️",
+   "art": "f2:happy:wave@sl | ^beachset@124/130*2 sun@40/36*0.6 moon@170/36*0.6"
+  },
+  {
+   "id": "worse",
+   "word": "worse",
+   "pos": "adjective",
+   "en": "My cold is getting [worse].",
+   "def": "more bad than before",
+   "th": "แย่ลง แย่กว่า",
+   "col": [
+    "get worse",
+    "even worse"
+   ],
+   "you": "What do you do when a cold gets worse?",
+   "emoji": "🤧",
+   "art": "m3:sorry:hold | tissue@hC/0/-4*0.7 arrowdown@160/50 sweat@side"
+  },
+  {
+   "id": "worst",
+   "word": "worst",
+   "pos": "adjective",
+   "en": "That was the [worst] meal I've ever had.",
+   "def": "the most bad of all",
+   "th": "แย่ที่สุด",
+   "col": [
+    "the worst day",
+    "at worst"
+   ],
+   "you": "What was the worst meal you've had?",
+   "emoji": "🤢",
+   "art": "m4:annoyed:out | gloom@side/4/-14*0.6 bowl@150/178*0.7 t:0/10@40/40*1.4"
+  },
+  {
+   "id": "working",
+   "word": "working",
+   "pos": "adjective",
+   "en": "Our [working] hours are nine to five.",
+   "def": "connected with your job",
+   "th": "ที่เกี่ยวกับการทำงาน",
+   "col": [
+    "working hours",
+    "working day"
+   ],
+   "you": "What are your working hours?",
+   "emoji": "🕘",
+   "art": "m2:happy:hold | laptop@hC/0/-4*0.7 t:9:00-17:00@100/22*1.1"
+  },
+  {
+   "id": "shape",
+   "word": "shape",
+   "pos": "noun",
+   "en": "Kids learn [shapes] like stars and hearts.",
+   "def": "the outline form of something, like a circle",
+   "th": "รูปร่าง รูปทรง",
+   "col": [
+    "round shape",
+    "in the shape of"
+   ],
+   "you": "What shape is your favourite cup?",
+   "emoji": "🔷",
+   "art": "f3:curious:point@l | star@150/50*0.9 heart@150/100*0.9 icecube@150/150*0.9"
+  },
+  {
+   "id": "size",
+   "word": "size",
+   "pos": "noun",
+   "en": "Do you have this shirt in a bigger [size]?",
+   "def": "how big or small something is",
+   "th": "ขนาด ไซส์",
+   "col": [
+    "shoe size",
+    "a bigger size",
+    "what size"
+   ],
+   "you": "What size shoes do you wear?",
+   "emoji": "👕",
+   "art": "m1:curious:point@l | tshirt-8fb7e6@126/150*0.8 tshirt-8fb7e6@170/122*1.3 t:S@128/186*0.9 t:L@168/186*0.9"
+  },
+  {
+   "id": "weight",
+   "word": "weight",
+   "pos": "noun",
+   "en": "What's the [weight] limit for checked bags?",
+   "def": "how heavy something is",
+   "th": "น้ำหนัก",
+   "col": [
+    "weight limit",
+    "lose weight"
+   ],
+   "you": "What's the weight of your suitcase usually?",
+   "emoji": "⚖️",
+   "art": "f2:curious@l | suitcase@150/150*1.2 t:23_kg@150/90*1.4"
+  },
+  {
+   "id": "separate",
+   "word": "separate",
+   "pos": "adjective",
+   "en": "Can we have [separate] bills, please?",
+   "def": "not together; one for each",
+   "th": "แยกกัน",
+   "col": [
+    "separate bills",
+    "separate rooms"
+   ],
+   "you": "Do you share bills or pay separately?",
+   "emoji": "🧾",
+   "art": "f2:happy:hold@l,m3:happy:hold@r! | file@hC*0.5 file@hC1*0.5"
+  },
+  {
+   "id": "single",
+   "word": "single",
+   "pos": "adjective",
+   "en": "I'd like a [single] room for two nights, please.",
+   "def": "for only one person",
+   "th": "เดี่ยว สำหรับคนเดียว",
+   "col": [
+    "single room",
+    "single bed",
+    "single ticket"
+   ],
+   "you": "Do you prefer a single or double room?",
+   "emoji": "🛏️",
+   "art": "m4:happy@sl | bed@140/160*1.1 t:1@150/80*1.6"
+  },
+  {
+   "id": "specific",
+   "word": "specific",
+   "pos": "adjective",
+   "en": "Can you give me a [specific] time, like 3:15?",
+   "def": "exact and clear",
+   "th": "เจาะจง แน่นอน",
+   "col": [
+    "a specific time",
+    "be more specific"
+   ],
+   "you": "When do you need to be specific at work?",
+   "emoji": "⏱️",
+   "art": "m2:thinking:point@l | clock@150/70*1.2 t:3:15@150/140*1.6"
+  },
+  {
+   "id": "variety",
+   "word": "variety",
+   "pos": "noun",
+   "en": "The market sells a wide [variety] of fruit.",
+   "def": "many different kinds",
+   "th": "ความหลากหลาย",
+   "col": [
+    "a variety of",
+    "a wide variety"
+   ],
+   "you": "What variety of fruit do you eat?",
+   "emoji": "🍎",
+   "art": "| apple@40/160 banana@80/172 orange@120/164 vegbasket@164/160*1.0"
+  },
+  {
+   "id": "symbol",
+   "word": "symbol",
+   "pos": "noun",
+   "en": "The heart is a [symbol] of love.",
+   "def": "a sign or picture that stands for an idea",
+   "th": "สัญลักษณ์",
+   "col": [
+    "a symbol of",
+    "a national symbol"
+   ],
+   "you": "What is a symbol of your country?",
+   "emoji": "❤️",
+   "art": "f1:happy:point@l | heart@150/100*1.6 sparkle@180/50"
+  }
+ ]
+}

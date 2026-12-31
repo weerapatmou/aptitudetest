@@ -1,0 +1,340 @@
+{
+ "id": "c1-3-act",
+ "title": "Doing and changing",
+ "th": "การกระทำและการเปลี่ยนแปลง",
+ "emoji": "🛠️",
+ "bg": "#e8f3fb",
+ "section": "c1",
+ "cards": [
+  {
+   "id": "embody",
+   "word": "embody",
+   "pos": "verb",
+   "en": "For many of us, the old captain [embodied] courage and calm.",
+   "def": "be a perfect example of a quality",
+   "th": "เป็นตัวแทน เป็นแบบอย่าง",
+   "col": [
+    "embody the spirit of",
+    "embody values"
+   ],
+   "you": "Who is a perfect example of courage for you?",
+   "emoji": "🧑‍✈️",
+   "art": "od:happy:chest | cap@top/0/10*0.95 medal@belly/10/-16*0.6 star@166/50"
+  },
+  {
+   "id": "encompass",
+   "word": "encompass",
+   "pos": "verb",
+   "en": "The national park [encompasses] mountains, lakes and forests.",
+   "def": "include many things within it",
+   "th": "ครอบคลุม",
+   "col": [
+    "encompass a wide range",
+    "encompass everything"
+   ],
+   "you": "What does your job include?",
+   "emoji": "🏞️",
+   "art": "m2:happy:point@sl | ^mountain@140/96*1.2 ^river@140/170*1 tree@180/140*0.8"
+  },
+  {
+   "id": "enrich",
+   "word": "enrich",
+   "pos": "verb",
+   "en": "Travel [enriches] your life in ways you don't expect.",
+   "def": "make better or richer in quality",
+   "th": "ทำให้ดีขึ้น เสริมให้สมบูรณ์",
+   "col": [
+    "enrich your life",
+    "enrich the soil"
+   ],
+   "you": "What has made your life richer?",
+   "emoji": "🌍",
+   "art": "f1:happy:holdR | suitcase@hR/6/8 globe@166/60 sparkle@36/60"
+  },
+  {
+   "id": "enroll",
+   "word": "enroll",
+   "pos": "verb",
+   "en": "I've [enrolled] in an evening Japanese class.",
+   "def": "officially join a course or school",
+   "th": "ลงทะเบียนเรียน สมัครเรียน",
+   "col": [
+    "enroll in a course",
+    "enroll at a university"
+   ],
+   "you": "What course would you like to sign up for?",
+   "emoji": "📝",
+   "art": "m3:happy:holdR@l | pen@hR/2/-4*0.7 ^school@150/110*1 clipboard@150/170*0.6"
+  },
+  {
+   "id": "ensue",
+   "word": "ensue",
+   "pos": "verb",
+   "en": "The referee made a bad call, and a long argument [ensued].",
+   "def": "happen after something, as a result",
+   "th": "ตามมา เกิดขึ้นตามมา",
+   "col": [
+    "chaos ensued",
+    "in the ensuing weeks"
+   ],
+   "you": "What usually happens after a bad decision at work?",
+   "emoji": "💥",
+   "art": "m1:annoyed:point@l,m4:annoyed:point@r! | bang@100/50 ball@100/176*0.9"
+  },
+  {
+   "id": "erect",
+   "word": "erect",
+   "pos": "verb",
+   "en": "The town [erected] a statue of its founder in the square.",
+   "def": "build or put up a structure",
+   "th": "ตั้ง สร้าง (สิ่งปลูกสร้าง)",
+   "col": [
+    "erect a statue",
+    "erect a tent"
+   ],
+   "you": "What would you build in your town square?",
+   "emoji": "🗽",
+   "art": "m5:happy:point@l | ^statue@150/108*1.4 ladder@186/160*0.6"
+  },
+  {
+   "id": "escalate",
+   "word": "escalate",
+   "pos": "verb",
+   "en": "A small argument quickly [escalated] into a shouting match.",
+   "def": "become bigger, more serious or more intense",
+   "th": "ทวีความรุนแรง บานปลาย",
+   "col": [
+    "escalate quickly",
+    "escalating costs"
+   ],
+   "you": "How do you stop an argument from getting worse?",
+   "emoji": "📈",
+   "art": "f4:annoyed@l,m2:annoyed@r! | anger@side anger@side1 arrowup@100/46*1"
+  },
+  {
+   "id": "evacuate",
+   "word": "evacuate",
+   "pos": "verb",
+   "en": "The building was [evacuated] after the fire alarm went off.",
+   "def": "move people out of a dangerous place",
+   "th": "อพยพ",
+   "col": [
+    "evacuate the building",
+    "be evacuated"
+   ],
+   "you": "Do you know your building's emergency exit?",
+   "emoji": "🚨",
+   "art": "m4:worried:out@l~8 | ^exitdoor@160/110*1.6 exit@160/30*0.9 bell@30/40*0.7"
+  },
+  {
+   "id": "evoke",
+   "word": "evoke",
+   "pos": "verb",
+   "en": "The smell of rain [evokes] memories of my childhood.",
+   "def": "bring a feeling or memory into your mind",
+   "th": "ทำให้นึกถึง ปลุก (ความรู้สึก)",
+   "col": [
+    "evoke memories",
+    "evoke emotions"
+   ],
+   "you": "What smell brings back a strong memory?",
+   "emoji": "🌧️",
+   "art": "f3:happy:chest | rain@36/40 think@164/40 house@164/38*0.5"
+  },
+  {
+   "id": "expire",
+   "word": "expire",
+   "pos": "verb",
+   "en": "My passport [expires] next month, so I need to renew it.",
+   "def": "stop being valid after a fixed date",
+   "th": "หมดอายุ",
+   "col": [
+    "expire soon",
+    "expiry date"
+   ],
+   "you": "When does your passport run out?",
+   "emoji": "🛂",
+   "art": "m2:surprised:holdR | passport@hR/4/-6*0.9 calendar@166/60 exclaim@36/40"
+  },
+  {
+   "id": "fade",
+   "word": "fade",
+   "pos": "verb",
+   "en": "The colours on this T-shirt have [faded] after many washes.",
+   "def": "slowly lose colour, light or strength",
+   "th": "ซีดจาง จางหาย",
+   "col": [
+    "fade away",
+    "faded jeans"
+   ],
+   "you": "What memory has faded for you?",
+   "emoji": "👕",
+   "art": "f4:sorry:point@l | tshirt-e05a5a@150/66*0.9 arrowdown@150/108*0.6 tshirt-f2d4d4@150/154*0.9"
+  },
+  {
+   "id": "flee",
+   "word": "flee",
+   "pos": "verb",
+   "en": "Thousands of people [fled] the city before the storm arrived.",
+   "def": "escape from danger quickly",
+   "th": "หนี หลบหนี",
+   "col": [
+    "flee the country",
+    "flee from danger"
+   ],
+   "you": "Have you ever had to leave a place in a hurry?",
+   "emoji": "🏃",
+   "art": "m3:worried:holdR@sc~8 | suitcase@hR/6/8*0.8 ^cloudgray@36/40*1.2 rain@36/70 lines@36/140"
+  },
+  {
+   "id": "flourish",
+   "word": "flourish",
+   "pos": "verb",
+   "en": "Small cafés have really [flourished] in this neighbourhood.",
+   "def": "grow and do very well",
+   "th": "เจริญรุ่งเรือง เติบโต",
+   "col": [
+    "business flourishes",
+    "plants flourish"
+   ],
+   "you": "What helps a small business do well?",
+   "emoji": "🌱",
+   "art": "f2:happy:wave@l | ^shopfront@150/110*1.1 plant@124/172*0.7 flower@180/172*0.8 sparkle@186/40"
+  },
+  {
+   "id": "forge",
+   "word": "forge",
+   "pos": "verb",
+   "en": "The two airlines [forged] a strong partnership.",
+   "def": "create a strong relationship through effort",
+   "th": "สร้าง (ความสัมพันธ์) อย่างมั่นคง",
+   "col": [
+    "forge a relationship",
+    "forge links"
+   ],
+   "you": "Who did you build a strong friendship with?",
+   "emoji": "🤝",
+   "art": "m1:happy:out@l,f3:happy:out@r! | plane@30/40*0.5 plane@170/40*0.5 handshake@100/30*1.3"
+  },
+  {
+   "id": "foster",
+   "word": "foster",
+   "pos": "verb",
+   "en": "Our team events help [foster] good working relationships.",
+   "def": "help something develop",
+   "th": "ส่งเสริม บ่มเพาะ",
+   "col": [
+    "foster cooperation",
+    "foster creativity"
+   ],
+   "you": "How can a manager build teamwork?",
+   "emoji": "🌱",
+   "art": "m2:happy@sl,f5:happy:wave@sc,m4:happy@sr! | plant@100/36*0.7 hearts@40/60*0.6"
+  },
+  {
+   "id": "grasp",
+   "word": "grasp",
+   "pos": "verb",
+   "en": "It took me a while to [grasp] how the system works.",
+   "def": "understand something fully",
+   "th": "เข้าใจ จับใจความ",
+   "col": [
+    "grasp the idea",
+    "hard to grasp"
+   ],
+   "you": "What idea was hard for you to understand?",
+   "emoji": "💡",
+   "art": "f1:excited:up | bulb@top/0/-2*0.8 monitor@36/166*0.6"
+  },
+  {
+   "id": "grind",
+   "word": "grind",
+   "pos": "verb",
+   "en": "I [grind] fresh coffee beans every morning.",
+   "def": "crush something into small pieces or powder",
+   "th": "บด",
+   "col": [
+    "grind coffee",
+    "grind pepper"
+   ],
+   "you": "Do you make your own coffee at home?",
+   "emoji": "☕",
+   "art": "m3:happy:hold | nuts@hC/0/-4*0.6 coffeepot@166/150*0.9 steam@166/110*0.6"
+  },
+  {
+   "id": "grip",
+   "word": "grip",
+   "pos": "noun",
+   "en": "Keep a firm [grip] on your racket.",
+   "def": "a strong hold with your hand",
+   "th": "การจับ การกำ",
+   "col": [
+    "a firm grip",
+    "lose your grip"
+   ],
+   "you": "What do you hold with a firm grip?",
+   "emoji": "✊",
+   "art": "m4:neutral:holdR | racket@hR/4/-8*1.1 ball@36/60*0.6"
+  },
+  {
+   "id": "hail",
+   "word": "hail",
+   "pos": "verb",
+   "en": "We [hailed] a taxi outside the hotel.",
+   "def": "wave to call a taxi",
+   "th": "โบก (แท็กซี่)",
+   "col": [
+    "hail a taxi",
+    "hail a cab"
+   ],
+   "you": "Do you stop taxis in the street or use an app?",
+   "emoji": "🚕",
+   "art": "f2:happy:wave@l | taxi@150/164*1.2 ^hotel@150/70*0.8"
+  },
+  {
+   "id": "halt",
+   "word": "halt",
+   "pos": "verb",
+   "en": "Flights were [halted] because of the volcanic ash.",
+   "def": "stop, often suddenly",
+   "th": "หยุด ระงับ",
+   "col": [
+    "come to a halt",
+    "halt production"
+   ],
+   "you": "Has your flight ever been stopped or cancelled?",
+   "emoji": "⛔",
+   "art": "m1:worried:point@l | fids@150/56*1.1 plane@150/146*0.9 noentry@150/146*0.8"
+  },
+  {
+   "id": "hammer",
+   "word": "hammer",
+   "pos": "verb",
+   "en": "Can you help me [hammer] this nail into the wall?",
+   "def": "hit something with a hammer",
+   "th": "ตอก (ด้วยค้อน)",
+   "col": [
+    "hammer a nail",
+    "hammer home a point"
+   ],
+   "you": "When did you last use a hammer?",
+   "emoji": "🔨",
+   "art": "m3:happy:point@l | hammernail@150/84*1.3 frame@150/160*0.8"
+  },
+  {
+   "id": "heighten",
+   "word": "heighten",
+   "pos": "verb",
+   "en": "The dramatic music [heightened] the tension in the film.",
+   "def": "make a feeling stronger",
+   "th": "เพิ่ม (ความรู้สึก) ให้มากขึ้น",
+   "col": [
+    "heighten tension",
+    "heightened security"
+   ],
+   "you": "What music makes you feel excited?",
+   "emoji": "🎬",
+   "art": "f3:worried:face@l | ^tv@150/110*1.3 note@150/40 arrowup@186/60*0.6"
+  }
+ ]
+}

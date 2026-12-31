@@ -1,0 +1,355 @@
+{
+ "id": "a1-1-time-place",
+ "title": "When and where",
+ "th": "เวลาและตำแหน่ง",
+ "emoji": "📍",
+ "bg": "#fbf3dc",
+ "section": "a1",
+ "cards": [
+  {
+   "id": "after",
+   "word": "after",
+   "pos": "preposition",
+   "en": "Let's get a coffee [after] class.",
+   "def": "later than",
+   "th": "หลังจาก",
+   "col": [
+    "after class",
+    "after work"
+   ],
+   "you": "What do you do after work?",
+   "emoji": "☕",
+   "art": "f3:happy:wave@l,m1:happy@r! | book@50/36*0.7 arrowright@100/36*0.8 cup@150/36*0.7"
+  },
+  {
+   "id": "afternoon",
+   "word": "afternoon",
+   "pos": "noun",
+   "en": "I usually take a short nap in the [afternoon].",
+   "def": "the time between noon and evening",
+   "th": "ตอนบ่าย",
+   "col": [
+    "in the afternoon",
+    "this afternoon"
+   ],
+   "you": "What do you do in the afternoon?",
+   "emoji": "🌤️",
+   "art": "m2:sleep@sc | ^sofa@100/166*1.4 ^sun@164/40*0.8 t:2:00@164/80 zzz@side"
+  },
+  {
+   "id": "again",
+   "word": "again",
+   "pos": "adverb",
+   "en": "Sorry, can you say that [again]?",
+   "def": "one more time",
+   "th": "อีกครั้ง",
+   "col": [
+    "say it again",
+    "try again"
+   ],
+   "you": "What do you ask people to say again?",
+   "emoji": "🔁",
+   "art": "m4:curious:phone@l,f2:happy:out@r! | refresh@side*0.8 bubble@side1*0.8"
+  },
+  {
+   "id": "ago",
+   "word": "ago",
+   "pos": "adverb",
+   "en": "I moved to Bangkok two years [ago].",
+   "def": "before now",
+   "th": "ที่แล้ว (เวลา)",
+   "col": [
+    "two years ago",
+    "a long time ago"
+   ],
+   "you": "What were you doing five years ago?",
+   "emoji": "⏳",
+   "art": "f5:happy:holdR@sl | suitcase@hR/6/0*0.8 calendar@150/80 arrowleft@150/140"
+  },
+  {
+   "id": "always",
+   "word": "always",
+   "pos": "adverb",
+   "en": "She [always] arrives ten minutes early.",
+   "def": "every time",
+   "th": "เสมอ ตลอด",
+   "col": [
+    "always on time",
+    "as always"
+   ],
+   "you": "What do you always do in the morning?",
+   "emoji": "🔁",
+   "art": "f4:happy:wave@l | clock@150/70 check@150/140"
+  },
+  {
+   "id": "april",
+   "word": "April",
+   "pos": "noun",
+   "en": "Songkran is in [April].",
+   "def": "the fourth month of the year",
+   "th": "เมษายน",
+   "col": [
+    "in April",
+    "April 13th"
+   ],
+   "you": "What do you do in April?",
+   "emoji": "💦",
+   "art": "m1:laugh:hold@l | calendar@150/56 t:13@150/120*1.6 drops@hC/0/-10*0.9"
+  },
+  {
+   "id": "august",
+   "word": "August",
+   "pos": "noun",
+   "en": "My birthday is in [August].",
+   "def": "the eighth month of the year",
+   "th": "สิงหาคม",
+   "col": [
+    "in August",
+    "early August"
+   ],
+   "you": "When is your birthday?",
+   "emoji": "📅",
+   "art": "f2:happy:hold@l | calendar@150/60 t:08@150/120*1.6 cake@hC*0.8"
+  },
+  {
+   "id": "before",
+   "word": "before",
+   "pos": "preposition",
+   "en": "Wash your hands [before] dinner.",
+   "def": "earlier than",
+   "th": "ก่อน",
+   "col": [
+    "before dinner",
+    "before work"
+   ],
+   "you": "What do you do before bed?",
+   "emoji": "🧼",
+   "art": "m3:happy:out | puff@hC/0/-6*0.8 drops@hC/0/-20*0.7 meal@160/50*1.1"
+  },
+  {
+   "id": "beginning",
+   "word": "beginning",
+   "pos": "noun",
+   "en": "The [beginning] of the film was a bit slow.",
+   "def": "the start of something",
+   "th": "ตอนต้น จุดเริ่มต้น",
+   "col": [
+    "at the beginning",
+    "from the beginning"
+   ],
+   "you": "Do you like the beginning or the end of a film?",
+   "emoji": "🎬",
+   "art": "f1:sleep@l | ^tv@150/80*1.2 progress@150/140 zzz@side"
+  },
+  {
+   "id": "date",
+   "word": "date",
+   "pos": "noun",
+   "en": "What's the [date] today? Is it the fifth?",
+   "def": "the day of the month",
+   "th": "วันที่",
+   "col": [
+    "today's date",
+    "due date"
+   ],
+   "you": "What's the date today?",
+   "emoji": "📆",
+   "art": "m2:curious:shrug@l | calendar@150/70*1.2 question@side"
+  },
+  {
+   "id": "day",
+   "word": "day",
+   "pos": "noun",
+   "en": "Have a nice [day] and see you tomorrow!",
+   "def": "24 hours, or the time when it is light",
+   "th": "วัน",
+   "col": [
+    "have a nice day",
+    "every day"
+   ],
+   "you": "How was your day?",
+   "emoji": "☀️",
+   "art": "f4:happy:wave | ^sun@164/40 sparkle@40/60"
+  },
+  {
+   "id": "december",
+   "word": "December",
+   "pos": "noun",
+   "en": "It's cool and dry in [December].",
+   "def": "the last month of the year",
+   "th": "ธันวาคม",
+   "col": [
+    "in December",
+    "the end of December"
+   ],
+   "you": "What do you do in December?",
+   "emoji": "🎄",
+   "art": "f3:happy:chest@l | calendar@150/60 t:12@150/120*1.6"
+  },
+  {
+   "id": "above",
+   "word": "above",
+   "pos": "preposition",
+   "en": "There's a light [above] the table.",
+   "def": "higher than something",
+   "th": "เหนือ",
+   "col": [
+    "above the table",
+    "above sea level"
+   ],
+   "you": "What's above your bed?",
+   "emoji": "⬆️",
+   "art": "| table@100/170*2 bulb@100/56*1.2"
+  },
+  {
+   "id": "across",
+   "word": "across",
+   "pos": "preposition",
+   "en": "The bank is [across] the street.",
+   "def": "on the other side",
+   "th": "ฝั่งตรงข้าม",
+   "col": [
+    "across the street",
+    "across from"
+   ],
+   "you": "What's across the street from your home?",
+   "emoji": "↔️",
+   "art": "m3:happy:point@sl | ^bank@160/100*1.2 crosswalk@120/180*2"
+  },
+  {
+   "id": "around",
+   "word": "around",
+   "pos": "preposition",
+   "en": "I'd love to travel [around] the world.",
+   "def": "in a circle about something",
+   "th": "รอบ ๆ",
+   "col": [
+    "around the world",
+    "around the corner"
+   ],
+   "you": "Where would you go around the world?",
+   "emoji": "🌍",
+   "art": "m1:excited@l | globe@150/120*1.6 curve@150/70 plane@150/56*0.7"
+  },
+  {
+   "id": "at",
+   "word": "at",
+   "pos": "preposition",
+   "en": "I'll meet you [at] the station at six.",
+   "def": "shows a place or a time",
+   "th": "ที่ ตอน",
+   "col": [
+    "at the station",
+    "at six"
+   ],
+   "you": "Where shall we meet?",
+   "emoji": "📍",
+   "art": "f1:happy:wave@l | ^station@150/110*1.4 t:6:00@150/40"
+  },
+  {
+   "id": "away",
+   "word": "away",
+   "pos": "adverb",
+   "en": "Our hotel is only five minutes [away] from the beach.",
+   "def": "at a distance from a place",
+   "th": "ห่างออกไป",
+   "col": [
+    "far away",
+    "five minutes away"
+   ],
+   "you": "How far away is your office?",
+   "emoji": "🏝️",
+   "art": "| hotel@40/110*1.2 arrowright@100/110*0.9 t:5_min@100/86*0.9 beachset@160/120*1.2"
+  },
+  {
+   "id": "back",
+   "word": "back",
+   "pos": "adverb",
+   "en": "I'll be [back] in five minutes.",
+   "def": "returning to the place you were",
+   "th": "กลับมา",
+   "col": [
+    "be back",
+    "come back"
+   ],
+   "you": "When will you be back home today?",
+   "emoji": "🔙",
+   "art": "m2:happy:wave@l | ^door@156/108*2.2 arrowleft@100/36"
+  },
+  {
+   "id": "behind",
+   "word": "behind",
+   "pos": "preposition",
+   "en": "The cat is hiding [behind] the sofa.",
+   "def": "at the back of",
+   "th": "ข้างหลัง",
+   "col": [
+    "behind the sofa",
+    "behind you"
+   ],
+   "you": "What's behind your house?",
+   "emoji": "🛋️",
+   "art": "| cat@96/134*1.1 sofa@100/168*1.9"
+  },
+  {
+   "id": "below",
+   "word": "below",
+   "pos": "preposition",
+   "en": "The answer is [below] the picture.",
+   "def": "lower than",
+   "th": "ข้างล่าง ใต้",
+   "col": [
+    "below the picture",
+    "see below"
+   ],
+   "you": "What's below your apartment?",
+   "emoji": "⬇️",
+   "art": "| frame@100/56*1.4 arrowdown@100/110 notepad@100/160"
+  },
+  {
+   "id": "between",
+   "word": "between",
+   "pos": "preposition",
+   "en": "The bank is [between] the cafe and the hotel.",
+   "def": "in the space in the middle of two things",
+   "th": "ระหว่าง",
+   "col": [
+    "between A and B",
+    "in between"
+   ],
+   "you": "What's between your home and work?",
+   "emoji": "↔️",
+   "art": "| shopfront@40/120*0.9 bank@100/116*0.9 hotel@160/116*0.8 arrowdown@100/56"
+  },
+  {
+   "id": "by",
+   "word": "by",
+   "pos": "preposition",
+   "en": "I usually go to work [by] train.",
+   "def": "using a certain way to travel",
+   "th": "โดย (วิธีเดินทาง)",
+   "col": [
+    "by train",
+    "by car"
+   ],
+   "you": "How do you usually go to work?",
+   "emoji": "🚆",
+   "art": "m4:happy@sl | train@140/150*1.4"
+  },
+  {
+   "id": "down",
+   "word": "down",
+   "pos": "adverb",
+   "en": "Please sit [down] and make yourself comfortable.",
+   "def": "to a lower place",
+   "th": "ลง",
+   "col": [
+    "sit down",
+    "calm down"
+   ],
+   "you": "Where do you like to sit down and relax?",
+   "emoji": "⬇️",
+   "art": "f2:happy:point@l | chair@150/150*1.3 arrowdown@150/80"
+  }
+ ]
+}

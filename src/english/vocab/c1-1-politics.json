@@ -1,0 +1,374 @@
+{
+ "id": "c1-1-politics",
+ "title": "Politics and public life",
+ "th": "การเมืองและชีวิตสาธารณะ",
+ "emoji": "🏛️",
+ "bg": "#e9f2fc",
+ "section": "c1",
+ "cards": [
+  {
+   "id": "activist",
+   "word": "activist",
+   "pos": "noun",
+   "en": "Young [activists] marched through the city to protect the forest.",
+   "def": "someone who works hard to change society or politics",
+   "th": "นักเคลื่อนไหว",
+   "col": [
+    "climate activist",
+    "human rights activist"
+   ],
+   "you": "What cause would you campaign for?",
+   "emoji": "📣",
+   "art": "f3:excited:wave@sl,m1:excited:up@sr | megaphone@hR*1.5 ^tree@100/100*1.5"
+  },
+  {
+   "id": "advocate",
+   "word": "advocate",
+   "pos": "noun",
+   "en": "She is a strong [advocate] for women in aviation.",
+   "def": "a person who publicly supports an idea or group",
+   "th": "ผู้สนับสนุน ผู้รณรงค์",
+   "col": [
+    "a strong advocate",
+    "advocate for"
+   ],
+   "you": "What would you be an advocate for?",
+   "emoji": "🙋",
+   "art": "f2:happy:holdR@l | mic@hR/0/-6*1 plane@152/56*0.9 heart@152/132*0.9"
+  },
+  {
+   "id": "aide",
+   "word": "aide",
+   "pos": "noun",
+   "en": "The minister's [aide] answered most of the questions.",
+   "def": "an assistant to an important person, especially in politics",
+   "th": "ผู้ช่วย (นักการเมือง)",
+   "col": [
+    "a senior aide",
+    "presidential aide"
+   ],
+   "you": "Would you like to work as an aide to a leader?",
+   "emoji": "🗂️",
+   "art": "m5:neutral:chest@l,f4:happy:hold@r! | file@hC1/0/-4*0.8 mic@100/160*0.8"
+  },
+  {
+   "id": "alliance",
+   "word": "alliance",
+   "pos": "noun",
+   "en": "The two airlines formed an [alliance] to share routes.",
+   "def": "an agreement between groups to work together",
+   "th": "พันธมิตร การร่วมมือ",
+   "col": [
+    "form an alliance",
+    "a strong alliance"
+   ],
+   "you": "Which companies should form an alliance?",
+   "emoji": "🤝",
+   "art": "m2:happy:out@l,f1:happy:out@r! | plane@30/40*0.5 plane@170/40*0.5 handshake@100/30*1.3"
+  },
+  {
+   "id": "ally",
+   "word": "ally",
+   "pos": "noun",
+   "en": "She was my strongest [ally] in the meeting.",
+   "def": "a person or country that supports you",
+   "th": "พันธมิตร คนที่อยู่ข้างเดียวกัน",
+   "col": [
+    "a close ally",
+    "a strong ally"
+   ],
+   "you": "Who is your strongest ally at work?",
+   "emoji": "🫱",
+   "art": "m1:happy:out@l,f3:happy:chest@r! | table@100/186*1.6 papers@56/174*0.5 check@side1/0/-4*0.6"
+  },
+  {
+   "id": "ambassador",
+   "word": "ambassador",
+   "pos": "noun",
+   "en": "The [ambassador] met the prime minister to discuss trade.",
+   "def": "the top official sent to represent his or her country abroad",
+   "th": "เอกอัครราชทูต",
+   "col": [
+    "the ambassador to",
+    "brand ambassador"
+   ],
+   "you": "Which country would you like to be ambassador to?",
+   "emoji": "🌐",
+   "art": "m4:happy:wave@l | ^flagpole@156/96*1.3 globe@152/160*0.9"
+  },
+  {
+   "id": "asylum",
+   "word": "asylum",
+   "pos": "noun",
+   "en": "The family asked for [asylum] after fleeing the war.",
+   "def": "protection a country gives to people in danger in their own country",
+   "th": "การลี้ภัย",
+   "col": [
+    "seek asylum",
+    "asylum seeker",
+    "political asylum"
+   ],
+   "you": "Why do people seek asylum?",
+   "emoji": "🛂",
+   "art": "m3:worried:holdR@l,f4:worried:hold@r! | suitcase@hR/6/10*0.8 passport@hC1/0/-4*0.6"
+  },
+  {
+   "id": "ballot",
+   "word": "ballot",
+   "pos": "noun",
+   "en": "Voters will cast their [ballots] on Sunday.",
+   "def": "a paper or system used for secret voting",
+   "th": "บัตรลงคะแนน การลงคะแนน",
+   "col": [
+    "cast a ballot",
+    "secret ballot",
+    "ballot box"
+   ],
+   "you": "Have you ever voted in an election?",
+   "emoji": "🗳️",
+   "art": "f5:neutral:point@l | ballotbox@152/146*1.5 t:SUN@152/56*1.1"
+  },
+  {
+   "id": "cabinet",
+   "word": "cabinet",
+   "pos": "noun",
+   "en": "The prime minister announced changes to the [cabinet].",
+   "def": "the group of top ministers who lead the government",
+   "th": "คณะรัฐมนตรี",
+   "col": [
+    "cabinet minister",
+    "cabinet meeting"
+   ],
+   "you": "Who would you put in your dream cabinet?",
+   "emoji": "🏛️",
+   "art": "od:neutral@sl,f3:thinking@sc,m4:neutral@sr! | table@100/186*1.7 ^flagpole@100/34*0.6 papers@56/176*0.5"
+  },
+  {
+   "id": "chamber",
+   "word": "chamber",
+   "pos": "noun",
+   "en": "The debate continued in the upper [chamber] of parliament.",
+   "def": "a large room for official meetings, or one house of a parliament",
+   "th": "ห้องประชุมใหญ่ สภา",
+   "col": [
+    "council chamber",
+    "upper chamber"
+   ],
+   "you": "Have you ever visited a parliament building?",
+   "emoji": "🏛️",
+   "art": "m1:curious:point@sl | ^museum@142/86*1.4 rowseats@142/168*1.2"
+  },
+  {
+   "id": "citizenship",
+   "word": "citizenship",
+   "pos": "noun",
+   "en": "She got Thai [citizenship] after ten years here.",
+   "def": "being a legal member of a country",
+   "th": "การเป็นพลเมือง สัญชาติ",
+   "col": [
+    "apply for citizenship",
+    "dual citizenship"
+   ],
+   "you": "What does good citizenship mean to you?",
+   "emoji": "🪪",
+   "art": "f2:excited:hold | passport@hC/0/-6*0.9 confetti@36/40 ^flagpole@170/86*1"
+  },
+  {
+   "id": "civic",
+   "word": "civic",
+   "pos": "adjective",
+   "en": "Our club does [civic] projects like cleaning the local park.",
+   "def": "connected with a town and the duties of its people",
+   "th": "เกี่ยวกับพลเมือง หน้าที่พลเมือง",
+   "col": [
+    "civic duty",
+    "civic pride",
+    "civic centre"
+   ],
+   "you": "How do you take part in civic life?",
+   "emoji": "🏙️",
+   "art": "f1:happy:holdR@l | broom@hR/0/-10*0.9 ^park@152/124*1.2 trashbag@176/170*0.7"
+  },
+  {
+   "id": "civilian",
+   "word": "civilian",
+   "pos": "noun",
+   "en": "Thousands of [civilians] were moved to safety before the storm.",
+   "def": "a person who is not in the army or police",
+   "th": "พลเรือน",
+   "col": [
+    "innocent civilians",
+    "civilian population"
+   ],
+   "you": "How do towns prepare for big storms?",
+   "emoji": "🧳",
+   "art": "f4:worried:holdR@l,om:worried@r! | suitcase@hR/6/10*0.8 ^cloudgray@100/30*1 rain@100/56*0.8"
+  },
+  {
+   "id": "coalition",
+   "word": "coalition",
+   "pos": "noun",
+   "en": "Three small parties formed a [coalition] government.",
+   "def": "a group of parties or groups working together, often to govern",
+   "th": "รัฐบาลผสม แนวร่วม",
+   "col": [
+    "form a coalition",
+    "coalition government"
+   ],
+   "you": "Why are coalitions hard to manage?",
+   "emoji": "🤝",
+   "art": "m1:happy:up@sl,f2:happy:up@sc,m5:happy:up@sr! | balloon-e05a5a@30/40*0.8 balloon-4a90d9@100/28*0.8 balloon-f2c14e@170/40*0.8"
+  },
+  {
+   "id": "capitalism",
+   "word": "capitalism",
+   "pos": "noun",
+   "en": "Under [capitalism], most businesses are owned by private people.",
+   "def": "an economic system where private owners run businesses for profit",
+   "th": "ทุนนิยม",
+   "col": [
+    "global capitalism",
+    "free-market capitalism"
+   ],
+   "you": "What are the good and bad sides of capitalism?",
+   "emoji": "🏦",
+   "art": "m5:thinking:point@l | ^bank@152/96*1.2 coins@152/164*1"
+  },
+  {
+   "id": "capitalist",
+   "word": "capitalist",
+   "pos": "adjective",
+   "en": "The country moved to a [capitalist] economy in the 1990s.",
+   "def": "based on private ownership and profit",
+   "th": "แบบทุนนิยม",
+   "col": [
+    "capitalist economy",
+    "capitalist system"
+   ],
+   "you": "Do you think capitalist economies are fair?",
+   "emoji": "💹",
+   "art": "f3:neutral:point@l | ^board@152/104*1.2 t:1990s@152/36*1.1 shopfront@152/168*0.6"
+  },
+  {
+   "id": "administrative",
+   "word": "administrative",
+   "pos": "adjective",
+   "en": "I spend half my day on [administrative] work like emails and forms.",
+   "def": "connected with organizing and running an office",
+   "th": "ด้านธุรการ การบริหาร",
+   "col": [
+    "administrative work",
+    "administrative staff"
+   ],
+   "you": "How much paperwork do you do each week?",
+   "emoji": "🗃️",
+   "art": "f1:annoyed:out@l | stack@152/150*1 papers@176/120*0.7 mail@152/56*0.9 sweat@side/2/-2"
+  },
+  {
+   "id": "administrator",
+   "word": "administrator",
+   "pos": "noun",
+   "en": "Ask the system [administrator] to reset your password.",
+   "def": "a person whose job is to manage a system, office or organization",
+   "th": "ผู้ดูแลระบบ ผู้บริหาร",
+   "col": [
+    "system administrator",
+    "school administrator"
+   ],
+   "you": "Who is the administrator at your workplace?",
+   "emoji": "🖥️",
+   "art": "m2:happy:point@l,f4:worried@r! | lock@100/44*0.8 laptop@100/166*0.9"
+  },
+  {
+   "id": "appoint",
+   "word": "appoint",
+   "pos": "verb",
+   "en": "The board [appointed] her as the new director.",
+   "def": "officially choose someone for a job",
+   "th": "แต่งตั้ง",
+   "col": [
+    "appoint a manager",
+    "be appointed as"
+   ],
+   "you": "Who would you appoint as team leader?",
+   "emoji": "🎖️",
+   "art": "f3:excited:chest@l,od:happy:point@r! | confetti@100/30 star@top/0/-4*0.5"
+  },
+  {
+   "id": "backing",
+   "word": "backing",
+   "pos": "noun",
+   "en": "The plan has the full [backing] of the community.",
+   "def": "support, often help or money",
+   "th": "การสนับสนุน",
+   "col": [
+    "full backing",
+    "financial backing",
+    "with the backing of"
+   ],
+   "you": "Whose backing do you need for your plans?",
+   "emoji": "👍",
+   "art": "f2:happy:up@sl,m4:happy:hold@sc,m1:happy:up@sr | clipboard@hC1/0/-4*0.6 hearts@100/40"
+  },
+  {
+   "id": "behalf",
+   "word": "behalf",
+   "pos": "noun",
+   "en": "I'd like to thank you on [behalf] of the whole team.",
+   "def": "in the name of someone; representing them",
+   "th": "ในนามของ แทน",
+   "col": [
+    "on behalf of",
+    "on my behalf"
+   ],
+   "you": "When have you spoken on behalf of someone?",
+   "emoji": "🎤",
+   "art": "f5:happy:holdR@l | mic@hR*1 trophy@152/150*1 hearts@152/70"
+  },
+  {
+   "id": "collective",
+   "word": "collective",
+   "pos": "adjective",
+   "en": "It was a [collective] decision, so we all share the result.",
+   "def": "done or shared by everyone in a group",
+   "th": "ร่วมกัน ส่วนรวม",
+   "col": [
+    "collective decision",
+    "collective effort"
+   ],
+   "you": "What decisions does your family make together?",
+   "emoji": "👥",
+   "art": "m1:happy:up@sl,f3:happy:up@sc,m4:happy:up@sr | check@100/30*1.1"
+  },
+  {
+   "id": "columnist",
+   "word": "columnist",
+   "pos": "noun",
+   "en": "The newspaper's [columnist] writes about money every Sunday.",
+   "def": "a journalist who writes a regular article",
+   "th": "คอลัมนิสต์",
+   "col": [
+    "newspaper columnist",
+    "a regular columnist"
+   ],
+   "you": "Which writer do you like to read regularly?",
+   "emoji": "🖋️",
+   "art": "f4:thinking:hold@l | laptop@hC/0/-4*0.8 newspaper@154/110*1.1 coffeebig@162/166*0.6"
+  },
+  {
+   "id": "commentary",
+   "word": "commentary",
+   "pos": "noun",
+   "en": "I love listening to the radio [commentary] during the match.",
+   "def": "a spoken description of an event while it happens",
+   "th": "การบรรยาย (สด) บทวิจารณ์",
+   "col": [
+    "live commentary",
+    "sports commentary"
+   ],
+   "you": "Do you prefer TV or radio for sports?",
+   "emoji": "🎙️",
+   "art": "m3:excited:hold@l | radio@hC/0/-4*0.7 ball@152/140*0.9 say@152/70*1 note@152/68*0.4"
+  }
+ ]
+}

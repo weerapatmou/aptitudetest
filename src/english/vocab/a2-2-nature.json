@@ -1,0 +1,295 @@
+{
+ "id": "a2-2-nature",
+ "title": "Nature and the Earth",
+ "th": "ธรรมชาติและโลก",
+ "emoji": "🌳",
+ "bg": "#eef5ea",
+ "section": "a2",
+ "cards": [
+  {
+   "id": "disaster",
+   "word": "disaster",
+   "pos": "noun",
+   "en": "The flood was a [disaster] for local farmers.",
+   "def": "a sudden event that causes great damage",
+   "th": "ภัยพิบัติ หายนะ",
+   "col": [
+    "natural disaster",
+    "a total disaster"
+   ],
+   "you": "How can people prepare for natural disasters?",
+   "emoji": "🌊",
+   "art": "m4:worried@l | ^roadsign@156/120*1.1 cloudgray@156/40*1 waves@100/188*2"
+  },
+  {
+   "id": "earth",
+   "word": "earth",
+   "pos": "noun",
+   "en": "The [Earth] goes around the sun once a year.",
+   "def": "the planet we live on",
+   "th": "โลก",
+   "col": [
+    "planet Earth",
+    "on Earth"
+   ],
+   "you": "What's the most beautiful place on Earth?",
+   "emoji": "🌍",
+   "art": "| #e9f2fc globe@120/112*2.4 sun@36/40*1 curve@90/40*1"
+  },
+  {
+   "id": "environment",
+   "word": "environment",
+   "pos": "noun",
+   "en": "We can protect the [environment] by using less plastic.",
+   "def": "the natural world of land, air, water and living things",
+   "th": "สิ่งแวดล้อม",
+   "col": [
+    "protect the environment",
+    "environment-friendly"
+   ],
+   "you": "What do you do to help the environment?",
+   "emoji": "🌱",
+   "art": "f1:happy:hold | plant@hC/0/-8*1 ^tree@166/110*1.2 sun@36/40*0.7"
+  },
+  {
+   "id": "farming",
+   "word": "farming",
+   "pos": "noun",
+   "en": "[Farming] is still important in the north of Thailand.",
+   "def": "growing crops or keeping animals",
+   "th": "การทำการเกษตร",
+   "col": [
+    "rice farming",
+    "farming family"
+   ],
+   "you": "Does anyone in your family work in farming?",
+   "emoji": "🌾",
+   "art": "od:happy@l | ^barn@156/104*1.2 cow@150/170*0.9"
+  },
+  {
+   "id": "field",
+   "word": "field",
+   "pos": "noun",
+   "en": "Cows were eating grass in the [field].",
+   "def": "an open area of land, often used for farming",
+   "th": "ทุ่ง",
+   "col": [
+    "rice field",
+    "in the field"
+   ],
+   "you": "Have you ever walked through a rice field?",
+   "emoji": "🐄",
+   "art": "| ^fence@100/128*2 cow@64/162*1.2 sheep@150/166*0.9 sun@160/40"
+  },
+  {
+   "id": "forest",
+   "word": "forest",
+   "pos": "noun",
+   "en": "The [forest] is full of birds and monkeys.",
+   "def": "a large area covered with trees",
+   "th": "ป่า",
+   "col": [
+    "rain forest",
+    "in the forest"
+   ],
+   "you": "Have you ever camped in a forest?",
+   "emoji": "🌲",
+   "art": "f2:happy:wave@sc | ^tree@30/100*1.5 ^tree@170/100*1.5 ^tree@100/66*1.2 bird@160/36*0.7"
+  },
+  {
+   "id": "frog",
+   "word": "frog",
+   "pos": "noun",
+   "en": "We could hear [frogs] singing after the rain.",
+   "def": "a small green animal that jumps and lives near water",
+   "th": "กบ",
+   "col": [
+    "a little frog",
+    "frogs croak"
+   ],
+   "you": "Do you hear frogs where you live?",
+   "emoji": "🐸",
+   "art": "m1:curious@l | puddle@150/180*1.4 frog@150/160*1.3 note@140/110 note@176/96*0.8"
+  },
+  {
+   "id": "grass",
+   "word": "grass",
+   "pos": "noun",
+   "en": "We sat on the [grass] and had a picnic.",
+   "def": "short green plants that cover the ground",
+   "th": "หญ้า",
+   "col": [
+    "sit on the grass",
+    "cut the grass"
+   ],
+   "you": "Do you like sitting on the grass?",
+   "emoji": "🌿",
+   "art": "f3:happy@l | ^grass@36/176*1.1 ^grass@100/176*1.1 ^grass@164/176*1.1 sandwich@146/178*0.7 juice@180/172*0.55 sun@166/40*0.7"
+  },
+  {
+   "id": "ground",
+   "word": "ground",
+   "pos": "noun",
+   "en": "I found a coin on the [ground] outside the bank.",
+   "def": "the surface of the earth that you walk on",
+   "th": "พื้น พื้นดิน",
+   "col": [
+    "on the ground",
+    "fall to the ground"
+   ],
+   "you": "What have you found on the ground before?",
+   "emoji": "⬇️",
+   "art": "m3:surprised:point@l | coins@150/182*0.8 sparkle@150/158 arrowdown@150/124"
+  },
+  {
+   "id": "hill",
+   "word": "hill",
+   "pos": "noun",
+   "en": "Our house is at the top of a [hill].",
+   "def": "a high area of land, smaller than a mountain",
+   "th": "เนินเขา",
+   "col": [
+    "up the hill",
+    "at the top of the hill"
+   ],
+   "you": "Is there a hill near your home?",
+   "emoji": "⛰️",
+   "art": "| ^mountain@100/140*2.2 house@100/94*0.7 sun@166/34*0.7"
+  },
+  {
+   "id": "insect",
+   "word": "insect",
+   "pos": "noun",
+   "en": "There are lots of [insects] in the garden in summer.",
+   "def": "a small animal with six legs, like an ant or a fly",
+   "th": "แมลง",
+   "col": [
+    "insect bite",
+    "small insects"
+   ],
+   "you": "Which insect do you dislike most?",
+   "emoji": "🐜",
+   "art": "f4:annoyed:face@l | mosquito@150/60*1 mosquito@172/110*0.8 mosquito@140/144*0.7 plant@166/170*0.8"
+  },
+  {
+   "id": "lake",
+   "word": "lake",
+   "pos": "noun",
+   "en": "We rented a small boat on the [lake].",
+   "def": "a large area of water with land all around it",
+   "th": "ทะเลสาบ",
+   "col": [
+    "by the lake",
+    "lake view"
+   ],
+   "you": "Is there a lake near your city?",
+   "emoji": "🏞️",
+   "art": "m2:happy:wave@sl | ^mountain@150/86*1.2 waves@140/176*1.5 boat@150/156*0.7"
+  },
+  {
+   "id": "gold",
+   "word": "gold",
+   "pos": "noun",
+   "en": "She won the [gold] medal in swimming.",
+   "def": "a shiny yellow metal worth a lot of money",
+   "th": "ทอง",
+   "col": [
+    "gold medal",
+    "made of gold"
+   ],
+   "you": "Do you own anything made of gold?",
+   "emoji": "🥇",
+   "art": "f4:excited:up | medal@belly/0/-20*0.8 sparkle@40/60 sparkle@166/60"
+  },
+  {
+   "id": "dry",
+   "word": "dry",
+   "pos": "adjective",
+   "en": "The weather has been hot and [dry] for weeks.",
+   "def": "with no water or rain",
+   "th": "แห้ง แล้ง",
+   "col": [
+    "dry season",
+    "dry weather"
+   ],
+   "you": "When is the dry season where you live?",
+   "emoji": "🏜️",
+   "art": "od:worried@l | sun@156/40*1 shine@156/40*1.4 cliff@152/170*1 plant@170/150*0.6~20"
+  },
+  {
+   "id": "flat",
+   "word": "flat",
+   "pos": "adjective",
+   "en": "The land here is [flat], so it's easy to cycle.",
+   "def": "level, with no high or low parts",
+   "th": "ราบ แบน",
+   "col": [
+    "flat land",
+    "a flat surface"
+   ],
+   "you": "Is the land where you live flat or hilly?",
+   "emoji": "🚲",
+   "art": "m4:happy:wave@l | bicycle@150/172*1.1 sun@166/40*0.7 lines@150/124*0.8"
+  },
+  {
+   "id": "extreme",
+   "word": "extreme",
+   "pos": "adjective",
+   "en": "The airport closed because of [extreme] weather.",
+   "def": "very great, much more than usual",
+   "th": "รุนแรง สุดขั้ว",
+   "col": [
+    "extreme weather",
+    "extreme heat"
+   ],
+   "you": "Have you ever experienced extreme weather?",
+   "emoji": "🌪️",
+   "art": "m2:worried:face@sl | cloudgray@120/40*1.5 bolt@130/82*1 wind@164/124*1.2 rain@96/72*1.2"
+  },
+  {
+   "id": "fishing",
+   "word": "fishing",
+   "pos": "noun",
+   "en": "My grandpa goes [fishing] every Sunday.",
+   "def": "catching fish as a sport or job",
+   "th": "การตกปลา",
+   "col": [
+    "go fishing",
+    "fishing boat"
+   ],
+   "you": "Have you ever been fishing?",
+   "emoji": "🎣",
+   "art": "od:happy:holdR@l | fishy@hR/6/-6*1.3 waves@150/186*1.6 sun@160/40*0.7"
+  },
+  {
+   "id": "hike",
+   "word": "hike",
+   "pos": "verb",
+   "en": "We [hiked] up the mountain at sunrise.",
+   "def": "walk a long way in nature",
+   "th": "เดินป่า เดินขึ้นเขา",
+   "col": [
+    "go for a hike",
+    "hike up"
+   ],
+   "you": "Where would you like to go hiking?",
+   "emoji": "🥾",
+   "art": "f2:happy:out@l~6 | backpack@hL/-4/0*0.7 ^mountain@156/120*1.4 sun@170/40"
+  },
+  {
+   "id": "heat",
+   "word": "heat",
+   "pos": "noun",
+   "en": "I can't sleep in this [heat].",
+   "def": "hot weather or a high temperature",
+   "th": "ความร้อน",
+   "col": [
+    "summer heat",
+    "in the heat"
+   ],
+   "you": "How do you deal with the heat in summer?",
+   "emoji": "🥵",
+   "art": "m5:annoyed:out | sun@164/36*0.9 heat@top/0/-6*1.2 sweat@side thermohot@36/80"
+  }
+ ]
+}

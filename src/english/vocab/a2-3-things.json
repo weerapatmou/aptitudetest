@@ -1,0 +1,295 @@
+{
+ "id": "a2-3-things",
+ "title": "Things around us",
+ "th": "ข้าวของรอบตัว",
+ "emoji": "🍋",
+ "bg": "#eef5ea",
+ "section": "a2",
+ "cards": [
+  {
+   "id": "lemon",
+   "word": "lemon",
+   "pos": "noun",
+   "en": "I'd like a hot tea with [lemon], please.",
+   "def": "a sour yellow fruit",
+   "th": "มะนาวเหลือง เลมอน",
+   "col": [
+    "a slice of lemon",
+    "lemon juice"
+   ],
+   "you": "Do you like lemon in your tea?",
+   "emoji": "🍋",
+   "art": "f2:happy:hold@l | teacup@hC/0/-4*1.4 lemon@152/140*1.2 lemon@180/166*0.9"
+  },
+  {
+   "id": "mail",
+   "word": "mail",
+   "pos": "noun",
+   "en": "Is there any [mail] for me today?",
+   "def": "letters and packages sent by post",
+   "th": "จดหมาย ไปรษณีย์",
+   "col": [
+    "check the mail",
+    "junk mail"
+   ],
+   "you": "Do you still get letters in the mail?",
+   "emoji": "📬",
+   "art": "m1:curious:hold | envelope@hC*1 mail@160/50*0.7 question@40/50*0.8"
+  },
+  {
+   "id": "material",
+   "word": "material",
+   "pos": "noun",
+   "en": "What [material] is this jacket made of?",
+   "def": "what something is made from, such as cloth, wood or plastic",
+   "th": "วัสดุ เนื้อผ้า",
+   "col": [
+    "building material",
+    "soft material"
+   ],
+   "you": "What material are your favourite clothes made of?",
+   "emoji": "🧵",
+   "art": "f4:curious:point@l | jacket@152/136*1.4 swatch-9ec3ea@128/64*0.5 swatch-e07a7a@178/64*0.5 question@152/40*0.7"
+  },
+  {
+   "id": "metal",
+   "word": "metal",
+   "pos": "noun",
+   "en": "These tools are made of [metal], so they're heavy.",
+   "def": "hard, shiny stuff such as iron, steel or gold",
+   "th": "โลหะ",
+   "col": [
+    "made of metal",
+    "a metal door"
+   ],
+   "you": "What things in your room are made of metal?",
+   "emoji": "🔩",
+   "art": "m2:worried:hold | wrench@hC*1.3 shine@hC/0/-10*0.8 sweat@side"
+  },
+  {
+   "id": "mirror",
+   "word": "mirror",
+   "pos": "noun",
+   "en": "She checked her hair in the [mirror] before leaving.",
+   "def": "a piece of special glass that shows your own face when you look into it",
+   "th": "กระจกเงา",
+   "col": [
+    "look in the mirror",
+    "a bathroom mirror"
+   ],
+   "you": "How often do you look in the mirror?",
+   "emoji": "🪞",
+   "art": "f2:happy:holdR@l | ^mirror@154/106*1.9 sparkle@182/46*0.8 brush@hR*0.6"
+  },
+  {
+   "id": "motorcycle",
+   "word": "motorcycle",
+   "pos": "noun",
+   "en": "He rides his [motorcycle] to work every day.",
+   "def": "a two-wheeled road vehicle with an engine",
+   "th": "รถจักรยานยนต์ มอเตอร์ไซค์",
+   "col": [
+    "ride a motorcycle",
+    "motorcycle taxi"
+   ],
+   "you": "Can you ride a motorcycle?",
+   "emoji": "🏍️",
+   "art": "m3:happy:hold@sc | motorbike@100/160*1.9 puff@22/172*0.8 lines@20/130"
+  },
+  {
+   "id": "novel",
+   "word": "novel",
+   "pos": "noun",
+   "en": "I'm reading a great [novel] about a young pilot.",
+   "def": "a long story book about people and events that are made up",
+   "th": "นวนิยาย",
+   "col": [
+    "read a novel",
+    "a mystery novel"
+   ],
+   "you": "What's the last novel you read?",
+   "emoji": "📖",
+   "art": "f1:happy:hold | bookopen@hC*1.1 think@156/46*1.2 plane@156/42*0.4"
+  },
+  {
+   "id": "nut",
+   "word": "nut",
+   "pos": "noun",
+   "en": "I always have a handful of [nuts] as a snack.",
+   "def": "a small, hard seed from a tree that you can eat",
+   "th": "ถั่ว เมล็ดถั่ว",
+   "col": [
+    "mixed nuts",
+    "a nut allergy"
+   ],
+   "you": "Do you like nuts?",
+   "emoji": "🥜",
+   "art": "f3:happy:hold | bowl@hC/0/-2*1.4 nuts@hC/0/-14*0.9"
+  },
+  {
+   "id": "oil",
+   "word": "oil",
+   "pos": "noun",
+   "en": "Heat a little [oil] in the pan first.",
+   "def": "a thick liquid used for cooking, or to make machines run",
+   "th": "น้ำมัน",
+   "col": [
+    "cooking oil",
+    "olive oil"
+   ],
+   "you": "Do you cook with a lot of oil?",
+   "emoji": "🫗",
+   "art": "m4:happy:holdR@l | bottle@hR*0.9 pot@152/156*1.3 drops@134/112*0.7"
+  },
+  {
+   "id": "oven",
+   "word": "oven",
+   "pos": "noun",
+   "en": "Bake the cake in the [oven] for thirty minutes.",
+   "def": "a box-shaped machine you bake or roast food in",
+   "th": "เตาอบ",
+   "col": [
+    "in the oven",
+    "preheat the oven"
+   ],
+   "you": "What do you like to make in the oven?",
+   "emoji": "🍰",
+   "art": "f5:happy:point@l | stove@152/150*1.5 heat@152/100*0.8 clock@174/44*0.7"
+  },
+  {
+   "id": "penny",
+   "word": "penny",
+   "pos": "noun",
+   "en": "I saved every [penny] for my first plane ticket.",
+   "def": "a small coin; one hundredth of a pound or a dollar",
+   "th": "เพนนี เหรียญเล็ก ๆ",
+   "col": [
+    "every penny",
+    "not a penny"
+   ],
+   "you": "Do you save your coins?",
+   "emoji": "🪙",
+   "art": "m1:happy:hold | coins@hC*1 pig@160/60*0.8 ticket@40/60*0.8"
+  },
+  {
+   "id": "plastic",
+   "word": "plastic",
+   "pos": "noun",
+   "en": "This bottle is made of [plastic], so please recycle it.",
+   "def": "a light, man-made material used for bottles, bags and toys",
+   "th": "พลาสติก",
+   "col": [
+    "plastic bag",
+    "made of plastic"
+   ],
+   "you": "How can you use less plastic?",
+   "emoji": "♻️",
+   "art": "f2:thinking:holdR@l | bottle@hR*0.9 trash@152/150*1.3 refresh@152/92*0.7"
+  },
+  {
+   "id": "plate",
+   "word": "plate",
+   "pos": "noun",
+   "en": "Could you pass me a clean [plate]?",
+   "def": "a flat round dish you eat food from",
+   "th": "จาน",
+   "col": [
+    "a plate of",
+    "a clean plate"
+   ],
+   "you": "How many plates are in your kitchen?",
+   "emoji": "🍽️",
+   "art": "f3:happy:hold | plate@hC/0/-4*1.3 sparkle@160/60 sparkle@40/120*0.7"
+  },
+  {
+   "id": "pocket",
+   "word": "pocket",
+   "pos": "noun",
+   "en": "I always keep my keys in my [pocket].",
+   "def": "a small bag sewn into clothes for carrying things",
+   "th": "กระเป๋าเสื้อ กระเป๋ากางเกง",
+   "col": [
+    "in my pocket",
+    "jacket pocket"
+   ],
+   "you": "What do you usually carry in your pockets?",
+   "emoji": "👖",
+   "art": "m5:happy:point@l | jacket@152/140*1.5 key@152/84*0.8 arrowdown@152/108*0.6"
+  },
+  {
+   "id": "poster",
+   "word": "poster",
+   "pos": "noun",
+   "en": "There's a big movie [poster] on my bedroom wall.",
+   "def": "a large printed picture you put on a wall",
+   "th": "โปสเตอร์",
+   "col": [
+    "a movie poster",
+    "put up a poster"
+   ],
+   "you": "Did you have posters on your wall as a teenager?",
+   "emoji": "🖼️",
+   "art": "f1:happy:point@l | ^magazine@152/96*2.2"
+  },
+  {
+   "id": "printer",
+   "word": "printer",
+   "pos": "noun",
+   "en": "The [printer] is out of paper again.",
+   "def": "a machine that puts words and pictures from a computer onto paper",
+   "th": "เครื่องพิมพ์",
+   "col": [
+    "office printer",
+    "printer paper"
+   ],
+   "you": "Do you have a printer at home?",
+   "emoji": "🖨️",
+   "art": "m3:annoyed:out@l | printer@152/150*1.5 exclaim@176/92"
+  },
+  {
+   "id": "recipe",
+   "word": "recipe",
+   "pos": "noun",
+   "en": "Grandma's [recipe] for this soup is a family secret.",
+   "def": "instructions for cooking a dish",
+   "th": "สูตรอาหาร",
+   "col": [
+    "a family recipe",
+    "follow a recipe"
+   ],
+   "you": "Which family recipe would you like to learn?",
+   "emoji": "📝",
+   "art": "om:happy:holdR@l | notepad@hR*0.9 soup@152/150*1.3 steam@152/112*0.7"
+  },
+  {
+   "id": "refrigerator",
+   "word": "refrigerator",
+   "pos": "noun",
+   "en": "Put the milk back in the [refrigerator].",
+   "def": "a cold cupboard that keeps food fresh",
+   "th": "ตู้เย็น",
+   "col": [
+    "in the refrigerator",
+    "keep in the refrigerator"
+   ],
+   "you": "What's in your refrigerator right now?",
+   "emoji": "🧊",
+   "art": "f2:happy:holdR@l | milk@hR*0.8 fridge@152/120*1.6"
+  },
+  {
+   "id": "ring-n",
+   "word": "ring",
+   "pos": "noun",
+   "en": "He gave her a beautiful [ring] on her birthday.",
+   "def": "a small round piece of jewellery you wear on your finger",
+   "th": "แหวน",
+   "col": [
+    "a gold ring",
+    "wedding ring"
+   ],
+   "you": "Do you wear any rings?",
+   "emoji": "💍",
+   "art": "f3:surprised:face@l,m1:happy:hold@r! | gift@hC1/0/-2*0.7 jewelring@100/92*1.1 sparkle@116/72*0.7 hearts@100/36"
+  }
+ ]
+}

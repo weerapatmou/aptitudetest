@@ -1,0 +1,341 @@
+{
+ "id": "c1-1-tech",
+ "title": "Technology and science",
+ "th": "เทคโนโลยีและวิทยาศาสตร์",
+ "emoji": "💻",
+ "bg": "#e8f3fb",
+ "section": "c1",
+ "cards": [
+  {
+   "id": "algorithm",
+   "word": "algorithm",
+   "pos": "noun",
+   "en": "The app's [algorithm] picks videos you might like.",
+   "def": "a set of steps a computer follows to solve a problem",
+   "th": "อัลกอริทึม",
+   "col": [
+    "search algorithm",
+    "the algorithm"
+   ],
+   "you": "Do you like what your apps show you?",
+   "emoji": "🤖",
+   "art": "f4:curious:hold@l | phone@hC/0/-4*0.6 videocall@152/80*1.1 heart@152/146*0.6"
+  },
+  {
+   "id": "align",
+   "word": "align",
+   "pos": "verb",
+   "en": "Our goals should [align] with the company's plan.",
+   "def": "be in agreement with something; put in a straight line",
+   "th": "สอดคล้อง จัดให้ตรงแนว",
+   "col": [
+    "align with",
+    "closely aligned"
+   ],
+   "you": "Do your goals align with your family's?",
+   "emoji": "📐",
+   "art": "m4:neutral:point@l | arrowright@152/80*0.9 arrowright@152/110*0.9 arrowright@152/140*0.9"
+  },
+  {
+   "id": "alignment",
+   "word": "alignment",
+   "pos": "noun",
+   "en": "The mechanic checked the wheel [alignment].",
+   "def": "the correct line or position of parts",
+   "th": "การตั้งศูนย์ การจัดแนว",
+   "col": [
+    "wheel alignment",
+    "in alignment with"
+   ],
+   "you": "When did your car last get a check-up?",
+   "emoji": "🔧",
+   "art": "m3:neutral:holdR@l | wrench@hR*0.8 car@156/160*1.1 ruler@156/104*0.8"
+  },
+  {
+   "id": "activation",
+   "word": "activation",
+   "pos": "noun",
+   "en": "Card [activation] takes only a minute online.",
+   "def": "starting something so it works",
+   "th": "การเปิดใช้งาน",
+   "col": [
+    "card activation",
+    "account activation"
+   ],
+   "you": "What do you need to start using a new phone?",
+   "emoji": "🔌",
+   "art": "f1:happy:hold@l | card@hC/0/-4*0.7 check@152/70*1.1 phone@156/150*0.8"
+  },
+  {
+   "id": "backup",
+   "word": "backup",
+   "pos": "noun",
+   "en": "Always keep a [backup] of your important files.",
+   "def": "a copy kept in case the original is lost",
+   "th": "ข้อมูลสำรอง",
+   "col": [
+    "make a backup",
+    "backup plan",
+    "backup copy"
+   ],
+   "you": "Where do you keep a copy of your photos?",
+   "emoji": "💾",
+   "art": "m1:happy:point@l | laptop@144/152*1 download@156/60*1 file@180/110*0.7"
+  },
+  {
+   "id": "broadband",
+   "word": "broadband",
+   "pos": "noun",
+   "en": "We finally have fast [broadband] in the village.",
+   "def": "fast internet connection",
+   "th": "อินเทอร์เน็ตความเร็วสูง",
+   "col": [
+    "fast broadband",
+    "broadband connection"
+   ],
+   "you": "How fast is your internet at home?",
+   "emoji": "📶",
+   "art": "om:excited:hold@l | laptop@hC/0/-4*0.8 ^house@156/110*1.1 sparkle@180/40"
+  },
+  {
+   "id": "browser",
+   "word": "browser",
+   "pos": "noun",
+   "en": "Try opening the page in a different [browser].",
+   "def": "a program you use to look at websites",
+   "th": "เบราว์เซอร์",
+   "col": [
+    "web browser",
+    "browser tab"
+   ],
+   "you": "Which program do you use to go online?",
+   "emoji": "🌐",
+   "art": "m2:thinking:point@l | ^monitor@152/110*1.3 globe@152/100*0.5 refresh@182/40*0.7"
+  },
+  {
+   "id": "aluminum",
+   "word": "aluminum",
+   "pos": "noun",
+   "en": "Most drink cans are made of [aluminum].",
+   "def": "a light silver-coloured metal",
+   "th": "อะลูมิเนียม",
+   "col": [
+    "aluminum can",
+    "aluminum foil"
+   ],
+   "you": "What metal things do you recycle?",
+   "emoji": "🥫",
+   "art": "f3:happy:holdR@l | paintcan-c0c4cc@128/160*0.9 trash@172/160*1 refresh@150/90*1"
+  },
+  {
+   "id": "accelerate",
+   "word": "accelerate",
+   "pos": "verb",
+   "en": "The plane [accelerated] down the runway and took off.",
+   "def": "go faster",
+   "th": "เร่งความเร็ว",
+   "col": [
+    "accelerate quickly",
+    "accelerate growth"
+   ],
+   "you": "How fast does your car pick up speed?",
+   "emoji": "🛫",
+   "art": "| ^runway@100/172*1.8 plane@112/116*1.3~-10 lines@36/120*1.2"
+  },
+  {
+   "id": "array",
+   "word": "array",
+   "pos": "noun",
+   "en": "The market sells a wide [array] of fresh fruit.",
+   "def": "a large group or range of things",
+   "th": "ชุด จำนวนมากหลากหลาย",
+   "col": [
+    "a wide array of",
+    "an array of options"
+   ],
+   "you": "What range of food is in your fridge?",
+   "emoji": "🍎",
+   "art": "f2:excited:point@l | fruitbowl@152/154*1.1 apple@130/80 banana@174/80 orange@152/112"
+  },
+  {
+   "id": "beam",
+   "word": "beam",
+   "pos": "noun",
+   "en": "A [beam] of sunlight came through the window.",
+   "def": "a line of light",
+   "th": "ลำแสง",
+   "col": [
+    "a beam of light",
+    "laser beam"
+   ],
+   "you": "Where do you like to sit in the sun?",
+   "emoji": "🌞",
+   "art": "f5:happy:out@sl | ^window@150/84*1.3 sun@150/64*0.5 shine@118/140*1.6"
+  },
+  {
+   "id": "blade",
+   "word": "blade",
+   "pos": "noun",
+   "en": "Be careful – the [blade] of this knife is very sharp.",
+   "def": "the flat cutting part of a knife or tool",
+   "th": "ใบมีด",
+   "col": [
+    "a sharp blade",
+    "propeller blade"
+   ],
+   "you": "What tools with sharp edges do you use?",
+   "emoji": "🔪",
+   "art": "m3:worried:holdR@l | knife@hR/4/-6*1.5 exclaim@152/60*1.2 sparkle@160/120*0.9"
+  },
+  {
+   "id": "circulate",
+   "word": "circulate",
+   "pos": "verb",
+   "en": "Fake news [circulates] quickly on social media.",
+   "def": "move or spread around",
+   "th": "แพร่กระจาย หมุนเวียน",
+   "col": [
+    "circulate rumours",
+    "circulate a memo"
+   ],
+   "you": "How do you check news before sharing?",
+   "emoji": "🔄",
+   "art": "f4:worried:hold@l | phone@hC/0/-4*0.6 refresh@152/80*1.3 newspaper@152/80*0.5 bubble@170/150*0.8"
+  },
+  {
+   "id": "circulation",
+   "word": "circulation",
+   "pos": "noun",
+   "en": "Walking during long flights helps your blood [circulation].",
+   "def": "the movement of blood around the body; also how many copies are sold",
+   "th": "การไหลเวียน (โลหิต) ยอดจำหน่าย",
+   "col": [
+    "blood circulation",
+    "in circulation"
+   ],
+   "you": "What do you do on long flights to stay comfortable?",
+   "emoji": "❤️",
+   "art": "m1:happy:out@l~6 | refresh@152/80*1.6 heart@152/82*0.7 seat@156/164*0.8"
+  },
+  {
+   "id": "cluster",
+   "word": "cluster",
+   "pos": "noun",
+   "en": "A [cluster] of small houses sat on the hill.",
+   "def": "a group of similar things close together",
+   "th": "กลุ่ม กระจุก",
+   "col": [
+    "a cluster of",
+    "star cluster"
+   ],
+   "you": "Is your home in a group of houses?",
+   "emoji": "🏘️",
+   "art": "| ^mountain@100/140*2 house@76/112*0.6 house@104/100*0.6 house@132/114*0.6 sun@170/36*0.6"
+  },
+  {
+   "id": "classification",
+   "word": "classification",
+   "pos": "noun",
+   "en": "The library uses a simple [classification] system for books.",
+   "def": "putting things into groups",
+   "th": "การจำแนก การจัดประเภท",
+   "col": [
+    "classification system",
+    "job classification"
+   ],
+   "you": "How do you organize your files?",
+   "emoji": "🗂️",
+   "art": "f3:thinking:holdR@l | book@hR*0.7 ^library@156/100*1.1 books@156/166*0.8"
+  },
+  {
+   "id": "characterize",
+   "word": "characterize",
+   "pos": "verb",
+   "en": "How would you [characterize] your leadership style?",
+   "def": "describe the typical qualities of someone or something",
+   "th": "บรรยายลักษณะ เป็นลักษณะของ",
+   "col": [
+    "be characterized by",
+    "characterize as"
+   ],
+   "you": "How would you describe your hometown?",
+   "emoji": "🖊️",
+   "art": "f2:thinking:chest@l,m4:curious:hold@r! | clipboard@hC1/0/-4*0.7 question@top/0/-4*0.8"
+  },
+  {
+   "id": "clarity",
+   "word": "clarity",
+   "pos": "noun",
+   "en": "Her explanation had great [clarity], so everyone understood.",
+   "def": "being clear and easy to understand",
+   "th": "ความชัดเจน",
+   "col": [
+    "clarity of thought",
+    "lack of clarity"
+   ],
+   "you": "Who explains things very clearly?",
+   "emoji": "🔆",
+   "art": "f1:happy:point@l | ^board@152/100*1.2 check@182/40*0.8 bulb@120/40*0.6"
+  },
+  {
+   "id": "analogy",
+   "word": "analogy",
+   "pos": "noun",
+   "en": "He used a cooking [analogy] to explain the project.",
+   "def": "comparing two things to explain an idea",
+   "th": "การเปรียบเทียบ",
+   "col": [
+    "draw an analogy",
+    "a good analogy"
+   ],
+   "you": "What comparison helps you remember something?",
+   "emoji": "🔁",
+   "art": "m3:happy:out@l,f4:curious@r! | say@side/0/-4*0.9 pot@side/0/-6*0.4"
+  },
+  {
+   "id": "accessible",
+   "word": "accessible",
+   "pos": "adjective",
+   "en": "The new station is fully [accessible] for wheelchair users.",
+   "def": "easy to reach, enter or use",
+   "th": "เข้าถึงได้ ใช้งานได้ง่าย",
+   "col": [
+    "wheelchair accessible",
+    "easily accessible"
+   ],
+   "you": "Is your workplace easy to get into?",
+   "emoji": "♿",
+   "art": "od:happy:point@l | ^elevator@156/110*1.1 wheelchair@156/160*0.9 check@156/30*0.8"
+  },
+  {
+   "id": "auto",
+   "word": "auto",
+   "pos": "noun",
+   "en": "My uncle works in the [auto] industry.",
+   "def": "a car, used mostly in American English",
+   "th": "รถยนต์",
+   "col": [
+    "auto industry",
+    "auto parts"
+   ],
+   "you": "Would you like to work with cars?",
+   "emoji": "🚙",
+   "art": "m2:happy:holdR@l | wrench@hR*0.8 car@156/160*1.3 sparkle@170/100"
+  },
+  {
+   "id": "coincide",
+   "word": "coincide",
+   "pos": "verb",
+   "en": "My birthday [coincides] with the long weekend this year.",
+   "def": "happen at the same time",
+   "th": "เกิดขึ้นพร้อมกัน ตรงกัน",
+   "col": [
+    "coincide with",
+    "happen to coincide"
+   ],
+   "you": "Has your birthday ever fallen on a holiday?",
+   "emoji": "📆",
+   "art": "f4:excited:point@l | calendar@152/70*1.1 cake@152/152*1"
+  }
+ ]
+}

@@ -1,0 +1,310 @@
+{
+ "id": "b2-2-nature",
+ "title": "Nature, body and health",
+ "th": "ธรรมชาติ ร่างกาย และสุขภาพ",
+ "emoji": "🌿",
+ "bg": "#eef5ea",
+ "section": "b2",
+ "cards": [
+  {
+   "id": "conservation",
+   "word": "conservation",
+   "pos": "noun",
+   "en": "The park works on the [conservation] of wild elephants.",
+   "def": "protecting nature and animals",
+   "th": "การอนุรักษ์",
+   "col": [
+    "wildlife conservation",
+    "energy conservation"
+   ],
+   "you": "What animal would you like to protect?",
+   "emoji": "🐘",
+   "art": "f3:happy:point@l | elephant@150/130*1.4 tree@164/60*0.7 heart@122/70*0.6"
+  },
+  {
+   "id": "creature",
+   "word": "creature",
+   "pos": "noun",
+   "en": "We saw some strange [creatures] in the deep sea.",
+   "def": "any living animal",
+   "th": "สิ่งมีชีวิต สัตว์",
+   "col": [
+    "sea creatures",
+    "a strange creature"
+   ],
+   "you": "What's the strangest creature you've seen?",
+   "emoji": "🐙",
+   "art": "m2:surprised:face@r! | #cfe4f5 fishy@50/100*1 fishy@64/150*0.7 snake@40/50*0.6"
+  },
+  {
+   "id": "crop",
+   "word": "crop",
+   "pos": "noun",
+   "en": "Rice is the main [crop] in this area.",
+   "def": "a plant that farmers grow to eat or sell",
+   "th": "พืชผล",
+   "col": [
+    "grow crops",
+    "rice crop"
+   ],
+   "you": "What crops grow near your hometown?",
+   "emoji": "🌾",
+   "art": "od:happy:point@l | ^barn@150/90*1.1 plant@130/170*0.8 plant@170/170*0.8"
+  },
+  {
+   "id": "dairy",
+   "word": "dairy",
+   "pos": "noun",
+   "en": "I try not to eat too much [dairy].",
+   "def": "milk and foods made from milk",
+   "th": "ผลิตภัณฑ์นม",
+   "col": [
+    "dairy products",
+    "dairy-free"
+   ],
+   "you": "Do you eat a lot of dairy?",
+   "emoji": "🧀",
+   "art": "f4:thinking@l | milk@140/96*1 cheese@170/150*0.9 butter@126/160*0.8"
+  },
+  {
+   "id": "drought",
+   "word": "drought",
+   "pos": "noun",
+   "en": "The [drought] left the rice fields dry.",
+   "def": "a long time with no rain",
+   "th": "ภัยแล้ง",
+   "col": [
+    "a severe drought",
+    "a long drought"
+   ],
+   "you": "Has your area had a drought?",
+   "emoji": "🌵",
+   "art": "od:worried:out@r! | #fbe9c8 ^sun@50/40*1.2 heat@50/120 cliff@50/176*0.9"
+  },
+  {
+   "id": "ecosystem",
+   "word": "ecosystem",
+   "pos": "noun",
+   "en": "Plastic is harming the ocean [ecosystem].",
+   "def": "all the plants and animals in one area that depend on each other",
+   "th": "ระบบนิเวศ",
+   "col": [
+    "marine ecosystem",
+    "a fragile ecosystem"
+   ],
+   "you": "How can we protect local ecosystems?",
+   "emoji": "🌊",
+   "art": "| island@100/80*1.4 waves@100/150*2 fishy@60/156*0.8 bird@160/40*0.8"
+  },
+  {
+   "id": "emission",
+   "word": "emission",
+   "pos": "noun",
+   "en": "Cars produce a lot of carbon [emissions].",
+   "def": "gas sent into the air",
+   "th": "การปล่อย (ก๊าซ)",
+   "col": [
+    "carbon emissions",
+    "reduce emissions"
+   ],
+   "you": "How can we reduce emissions?",
+   "emoji": "💨",
+   "art": "| car@124/150*1.4 puff@50/150*0.9 puff@30/116*0.7 cloudgray@60/50*0.9"
+  },
+  {
+   "id": "erupt",
+   "word": "erupt",
+   "pos": "verb",
+   "en": "The volcano [erupted] last night.",
+   "def": "send out fire, smoke and rock suddenly",
+   "th": "ปะทุ",
+   "col": [
+    "a volcano erupts",
+    "erupt in anger"
+   ],
+   "you": "Have you ever seen a volcano?",
+   "emoji": "🌋",
+   "art": "| mountain@100/136*2 flame@100/66*1.2 puff@76/36 puff@126/28"
+  },
+  {
+   "id": "darkness",
+   "word": "darkness",
+   "pos": "noun",
+   "en": "The whole street was in [darkness] during the power cut.",
+   "def": "a state with no light",
+   "th": "ความมืด",
+   "col": [
+    "in darkness",
+    "total darkness"
+   ],
+   "you": "What do you do during a power cut?",
+   "emoji": "🌑",
+   "art": "m3:worried:hold | #2e3550 candle@hC/0/-8*1.3 moon@164/40*0.7"
+  },
+  {
+   "id": "depth",
+   "word": "depth",
+   "pos": "noun",
+   "en": "The pool has a [depth] of two metres.",
+   "def": "how deep something is",
+   "th": "ความลึก",
+   "col": [
+    "a depth of",
+    "in depth"
+   ],
+   "you": "How deep is the deepest pool you've swum in?",
+   "emoji": "📏",
+   "art": "| pool@100/120*2.2 ruler@168/120*1~90 t:2m@140/176*1.3"
+  },
+  {
+   "id": "deadly",
+   "word": "deadly",
+   "pos": "adjective",
+   "en": "Some snakes in this forest are [deadly].",
+   "def": "able to kill",
+   "th": "อันตรายถึงชีวิต",
+   "col": [
+    "a deadly disease",
+    "deadly serious"
+   ],
+   "you": "What animals in your country are dangerous?",
+   "emoji": "🐍",
+   "art": "m2:worried:point@l | snake@150/164*1.2 roadsign@150/90*1"
+  },
+  {
+   "id": "destruction",
+   "word": "destruction",
+   "pos": "noun",
+   "en": "The storm caused widespread [destruction].",
+   "def": "serious damage that ruins something",
+   "th": "ความเสียหาย การทำลาย",
+   "col": [
+    "cause destruction",
+    "mass destruction"
+   ],
+   "you": "What causes the most damage where you live?",
+   "emoji": "🌪️",
+   "art": "| newspaper@100/120*1.8 cloudgray@100/40*1 bolt@120/60*0.7"
+  },
+  {
+   "id": "diabetes",
+   "word": "diabetes",
+   "pos": "noun",
+   "en": "My grandfather has [diabetes], so he avoids sugar.",
+   "def": "an illness where the body can't control sugar in the blood",
+   "th": "โรคเบาหวาน",
+   "col": [
+    "type 2 diabetes",
+    "have diabetes"
+   ],
+   "you": "How can people lower the risk of diabetes?",
+   "emoji": "🩸",
+   "art": "od:neutral:point@l | sugar@150/80*1 cross@150/80*1.1 salad@150/156*0.9"
+  },
+  {
+   "id": "disability",
+   "word": "disability",
+   "pos": "noun",
+   "en": "The building has a lift for people with a [disability].",
+   "def": "a condition that makes some activities harder",
+   "th": "ความพิการ",
+   "col": [
+    "people with disabilities",
+    "a learning disability"
+   ],
+   "you": "Is your city easy for people with disabilities?",
+   "emoji": "♿",
+   "art": "om:happy:wave@l | ^elevator@150/104*1.6 check@150/32"
+  },
+  {
+   "id": "disabled",
+   "word": "disabled",
+   "pos": "adjective",
+   "en": "There's a [disabled] parking space near the door.",
+   "def": "having a condition that limits some activities",
+   "th": "พิการ (เช่น ที่จอดรถคนพิการ)",
+   "col": [
+    "disabled parking",
+    "disabled access"
+   ],
+   "you": "Does your office have disabled access?",
+   "emoji": "🅿️",
+   "art": "| psign@50/100*1.4 carc-6a8fd0@140/154*1.2 door@176/110*1"
+  },
+  {
+   "id": "elbow",
+   "word": "elbow",
+   "pos": "noun",
+   "en": "Please don't put your [elbows] on the table.",
+   "def": "the middle joint of your arm",
+   "th": "ข้อศอก",
+   "col": [
+    "elbows on the table",
+    "bend your elbow"
+   ],
+   "you": "Do you put your elbows on the table?",
+   "emoji": "💪",
+   "art": "m1:neutral:face@sc | table@100/172*1.6 pointer@148/126*0.8"
+  },
+  {
+   "id": "elderly",
+   "word": "elderly",
+   "pos": "adjective",
+   "en": "He helps his [elderly] neighbour with her shopping.",
+   "def": "old (a polite word)",
+   "th": "สูงอายุ",
+   "col": [
+    "elderly people",
+    "the elderly"
+   ],
+   "you": "How do you help older people around you?",
+   "emoji": "👵",
+   "art": "m3:happy:holdR@l,om:happy@r! | shopbag@hR/4/-2*0.8 heart@100/40*0.6"
+  },
+  {
+   "id": "cute",
+   "word": "cute",
+   "pos": "adjective",
+   "en": "Look at that [cute] little puppy!",
+   "def": "small and sweet to look at",
+   "th": "น่ารัก",
+   "col": [
+    "so cute",
+    "a cute puppy"
+   ],
+   "you": "What's the cutest animal?",
+   "emoji": "🐶",
+   "art": "f1:excited:face@l | dog@150/160*1.1 hearts@150/110"
+  },
+  {
+   "id": "dot",
+   "word": "dot",
+   "pos": "noun",
+   "en": "Her purple dress has small red [dots].",
+   "def": "a small round mark",
+   "th": "จุด",
+   "col": [
+    "polka dots",
+    "connect the dots"
+   ],
+   "you": "Do you like clothes with dots?",
+   "emoji": "🔴",
+   "art": "f2:happy:point@l | dress@150/110*2 swatch-e05a5a@140/100*0.2 swatch-e05a5a@162/120*0.2 swatch-e05a5a@144/140*0.2"
+  },
+  {
+   "id": "distant",
+   "word": "distant",
+   "pos": "adjective",
+   "en": "We could see [distant] mountains from the plane.",
+   "def": "far away",
+   "th": "ห่างไกล",
+   "col": [
+    "distant mountains",
+    "the distant past"
+   ],
+   "you": "What's the most distant place you've visited?",
+   "emoji": "🏔️",
+   "art": "m4:curious@r! | ^planewindow@64/100*2 mountain@64/104*0.45"
+  }
+ ]
+}

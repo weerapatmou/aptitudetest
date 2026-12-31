@@ -1,0 +1,325 @@
+{
+ "id": "b2-6-health",
+ "title": "Health and body",
+ "th": "สุขภาพและร่างกาย",
+ "emoji": "🩺",
+ "bg": "#e8f3fb",
+ "section": "b2",
+ "cards": [
+  {
+   "id": "stroke",
+   "word": "stroke",
+   "pos": "noun",
+   "en": "My grandpa recovered well after his [stroke].",
+   "def": "a sudden illness when blood can't reach part of the brain",
+   "th": "โรคหลอดเลือดสมอง",
+   "col": [
+    "have a stroke",
+    "a stroke patient"
+   ],
+   "you": "Do you know the warning signs of a stroke?",
+   "emoji": "🏥",
+   "art": "od:happy:wave@sl | ^hospital@150/100*1.4 heart@108/56*0.7"
+  },
+  {
+   "id": "surgery",
+   "word": "surgery",
+   "pos": "noun",
+   "en": "She needs [surgery] on her knee.",
+   "def": "an operation by a doctor",
+   "th": "การผ่าตัด",
+   "col": [
+    "knee surgery",
+    "have surgery"
+   ],
+   "you": "Have you ever had surgery?",
+   "emoji": "🦵",
+   "art": "f3:worried@sl | bandage@knee*0.8 ^hospital@150/100*1.4"
+  },
+  {
+   "id": "swallow",
+   "word": "swallow",
+   "pos": "verb",
+   "en": "These pills are too big to [swallow].",
+   "def": "make food or drink go down your throat",
+   "th": "กลืน",
+   "col": [
+    "hard to swallow",
+    "swallow a pill"
+   ],
+   "you": "Can you swallow pills easily?",
+   "emoji": "💊",
+   "art": "m2:worried:holdR@c | pills@hR/0/-6*0.8 glasswater@40/160*0.9 sweat@side"
+  },
+  {
+   "id": "thumb",
+   "word": "thumb",
+   "pos": "noun",
+   "en": "I hurt my [thumb] fixing my bike.",
+   "def": "the short thick finger on the side of your hand",
+   "th": "นิ้วโป้ง",
+   "col": [
+    "thumbs up",
+    "hurt your thumb"
+   ],
+   "you": "When do you give someone a thumbs up?",
+   "emoji": "👍",
+   "art": "m4:sorry:wave@sl | ouch@hR/0/-10*1.1 bicycle@150/160*1.2 wrench@150/110*0.7"
+  },
+  {
+   "id": "tissue",
+   "word": "tissue",
+   "pos": "noun",
+   "en": "Can you pass me a [tissue]? I've got a cold.",
+   "def": "a soft paper for wiping your nose",
+   "th": "กระดาษทิชชู่",
+   "col": [
+    "a box of tissues",
+    "tissue paper"
+   ],
+   "you": "How many tissues do you use when you have a cold?",
+   "emoji": "🤧",
+   "art": "f5:sorry:holdR@sl | tissue@150/150*1.5 cold@side"
+  },
+  {
+   "id": "wrist",
+   "word": "wrist",
+   "pos": "noun",
+   "en": "I hurt my [wrist] playing tennis.",
+   "def": "the joint between your hand and arm",
+   "th": "ข้อมือ",
+   "col": [
+    "a sprained wrist",
+    "a wrist watch"
+   ],
+   "you": "Have you ever hurt your wrist?",
+   "emoji": "🎾",
+   "art": "f1:sorry:hold@sl | bandage@hC*0.7 racket@150/150*1.2"
+  },
+  {
+   "id": "vaccinate",
+   "word": "vaccinate",
+   "pos": "verb",
+   "en": "All babies here are [vaccinated] against measles.",
+   "def": "give someone medicine to protect them from a disease",
+   "th": "ฉีดวัคซีน",
+   "col": [
+    "get vaccinated",
+    "vaccinate children"
+   ],
+   "you": "When were you last vaccinated?",
+   "emoji": "💉",
+   "art": "f2:happy:hold@sl,f3:happy:holdR@sr! | baby@hC*0.8 nurse@top1/0/10*0.9 syringe@hR1/0/-10*1.4"
+  },
+  {
+   "id": "vaccination",
+   "word": "vaccination",
+   "pos": "noun",
+   "en": "You need a yellow fever [vaccination] before the trip.",
+   "def": "getting a vaccine",
+   "th": "การฉีดวัคซีน",
+   "col": [
+    "a vaccination card",
+    "get a vaccination"
+   ],
+   "you": "What vaccinations did you need for travel?",
+   "emoji": "🌍",
+   "art": "m5:happy:hold@sl | passport@hC*0.8 globe@150/140*1.2 check@150/70"
+  },
+  {
+   "id": "vaccine",
+   "word": "vaccine",
+   "pos": "noun",
+   "en": "Scientists are working on a new flu [vaccine].",
+   "def": "a medicine that protects your body against a disease",
+   "th": "วัคซีน",
+   "col": [
+    "a flu vaccine",
+    "develop a vaccine"
+   ],
+   "you": "Do you get a flu vaccine every year?",
+   "emoji": "🧪",
+   "art": "f4:thinking:holdR@sl | flask@hR/0/-6*0.8 syringe@150/140*1.5 bulb@side"
+  },
+  {
+   "id": "vitamin",
+   "word": "vitamin",
+   "pos": "noun",
+   "en": "Oranges are full of [vitamin] C.",
+   "def": "a natural substance in food that keeps you healthy",
+   "th": "วิตามิน",
+   "col": [
+    "vitamin C",
+    "take vitamins"
+   ],
+   "you": "Do you take any vitamins?",
+   "emoji": "🍊",
+   "art": "f1:happy:holdR@sl | orange@hR/0/-6*0.9 orange@150/172 juice@176/132 t:C@150/50*2"
+  },
+  {
+   "id": "vital",
+   "word": "vital",
+   "pos": "adjective",
+   "en": "Sleep is [vital] for a pilot before a long flight.",
+   "def": "extremely important or necessary",
+   "th": "สำคัญอย่างยิ่ง จำเป็น",
+   "col": [
+    "vital for",
+    "play a vital role"
+   ],
+   "you": "What is vital for your health?",
+   "emoji": "😴",
+   "art": "m3:happy:sleep@c | zzz@side moon@36/40 plane@162/172*0.8"
+  },
+  {
+   "id": "therapy",
+   "word": "therapy",
+   "pos": "noun",
+   "en": "After the accident, she had [therapy] to walk again.",
+   "def": "treatment that helps the body or mind heal",
+   "th": "การบำบัด กายภาพบำบัด",
+   "col": [
+    "physical therapy",
+    "group therapy"
+   ],
+   "you": "Has therapy helped someone you know?",
+   "emoji": "🦿",
+   "art": "f2:worried:out@sl~-6,m4:happy:out@sr! | dumbbell@100/178*0.8 sparkle@100/60"
+  },
+  {
+   "id": "unconscious",
+   "word": "unconscious",
+   "pos": "adjective",
+   "en": "The player was [unconscious] for a few seconds after he fell.",
+   "def": "not awake and not able to see or feel",
+   "th": "หมดสติ",
+   "col": [
+    "knocked unconscious",
+    "remain unconscious"
+   ],
+   "you": "Do you know basic first aid?",
+   "emoji": "🚑",
+   "art": "m1:dizzy@40/110/0.7~-90,f3:worried:out@sr! | ball@100/182*0.7 stars@60/130*0.8"
+  },
+  {
+   "id": "undergo",
+   "word": "undergo",
+   "pos": "verb",
+   "en": "The plane will [undergo] safety checks tonight.",
+   "def": "go through a process, such as a test or treatment",
+   "th": "ผ่าน (การตรวจ การรักษา)",
+   "col": [
+    "undergo surgery",
+    "undergo tests"
+   ],
+   "you": "What checks have you had to undergo?",
+   "emoji": "🔧",
+   "art": "m2:neutral:holdR@sl | wrench@hR/0/-6*0.9 ^hangar@150/104*1.4 check@182/52*0.8"
+  },
+  {
+   "id": "well-being",
+   "word": "well-being",
+   "pos": "noun",
+   "en": "Yoga is good for your mental [well-being].",
+   "def": "being healthy, happy and comfortable",
+   "th": "ความเป็นอยู่ที่ดี สุขภาวะ",
+   "col": [
+    "mental well-being",
+    "a sense of well-being"
+   ],
+   "you": "What do you do for your well-being?",
+   "emoji": "🧘",
+   "art": "f4:happy:up:sleep@c | sparkle@36/60 heart@164/50 plant@164/170*0.9"
+  },
+  {
+   "id": "welfare",
+   "word": "welfare",
+   "pos": "noun",
+   "en": "This group works for animal [welfare].",
+   "def": "the health, safety and happiness of people or animals",
+   "th": "สวัสดิภาพ สวัสดิการ",
+   "col": [
+    "animal welfare",
+    "staff welfare"
+   ],
+   "you": "What welfare benefits does your company offer?",
+   "emoji": "🐾",
+   "art": "f5:happy:point@sl | dog@150/166*1.2 heart@150/112*0.8 house@178/100*0.6"
+  },
+  {
+   "id": "wound",
+   "word": "wound",
+   "pos": "noun",
+   "en": "Keep the [wound] clean and dry.",
+   "def": "an injury where the skin is cut",
+   "th": "บาดแผล",
+   "col": [
+    "clean a wound",
+    "a deep wound"
+   ],
+   "you": "How do you look after a small wound?",
+   "emoji": "🩹",
+   "art": "m5:neutral:wave@c | bandage@hR/0/14*0.8 soap@36/172*0.8 sparkle@40/120*0.7"
+  },
+  {
+   "id": "sufficient",
+   "word": "sufficient",
+   "pos": "adjective",
+   "en": "Two hours should be [sufficient] for the exam.",
+   "def": "enough",
+   "th": "เพียงพอ",
+   "col": [
+    "sufficient time",
+    "sufficient evidence"
+   ],
+   "you": "Is one hour sufficient for you to get ready?",
+   "emoji": "⏳",
+   "art": "m1:happy:hold@sl | clock@150/60*1.1 papers@hC*0.8 check@178/112"
+  },
+  {
+   "id": "spice",
+   "word": "spice",
+   "pos": "noun",
+   "en": "This curry needs a bit more [spice].",
+   "def": "a dried plant powder that adds flavour to food",
+   "th": "เครื่องเทศ",
+   "col": [
+    "add spice",
+    "a spice rack"
+   ],
+   "you": "What spice do you use most?",
+   "emoji": "🌶️",
+   "art": "f2:happy:holdR@sl | shaker@hR/0/-8*0.8 pot@150/162*1.2 chili@150/112*0.8"
+  },
+  {
+   "id": "sticky",
+   "word": "sticky",
+   "pos": "adjective",
+   "en": "My fingers are [sticky] from the ice cream.",
+   "def": "covered in something that holds on like glue",
+   "th": "เหนียว เหนอะหนะ",
+   "col": [
+    "sticky fingers",
+    "sticky rice"
+   ],
+   "you": "What food makes your hands sticky?",
+   "emoji": "🍦",
+   "art": "m4:annoyed:out@c | icecream@hR/0/-8*1.2 drops@hR/0/2*0.7 sweat@side"
+  },
+  {
+   "id": "steam",
+   "word": "steam",
+   "pos": "noun",
+   "en": "[Steam] rose from the bowl of hot soup.",
+   "def": "the white gas that comes from boiling water",
+   "th": "ไอน้ำ",
+   "col": [
+    "steam rises",
+    "steamed rice"
+   ],
+   "you": "Do you like steamed food?",
+   "emoji": "♨️",
+   "art": "f5:happy:hold@c | soup@hC/0/-4*0.9 steam@140/118*1.2"
+  }
+ ]
+}

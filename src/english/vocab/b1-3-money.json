@@ -1,0 +1,342 @@
+{
+ "id": "b1-3-money",
+ "title": "Money, shopping and business",
+ "th": "เงิน การซื้อของ และธุรกิจ",
+ "emoji": "💰",
+ "bg": "#fff4e0",
+ "section": "b1",
+ "cards": [
+  {
+   "id": "production",
+   "word": "production",
+   "pos": "noun",
+   "en": "The factory doubled its [production] this year.",
+   "def": "the making of goods in large numbers",
+   "th": "การผลิต",
+   "col": [
+    "car production",
+    "production line"
+   ],
+   "you": "What is made in factories near you?",
+   "emoji": "🏭",
+   "art": "m5:happy:point@l | box@130/172*0.6 box@166/172*0.6 box@148/146*0.6 chart@156/66*0.9"
+  },
+  {
+   "id": "profit",
+   "word": "profit",
+   "pos": "noun",
+   "en": "The café made a good [profit] this summer.",
+   "def": "money you earn after paying costs",
+   "th": "กำไร",
+   "col": [
+    "make a profit",
+    "profit and loss"
+   ],
+   "you": "How could a small café make more profit?",
+   "emoji": "💹",
+   "art": "f4:happy:point@l | ^board@152/90*1.2 money@152/164*0.9"
+  },
+  {
+   "id": "property",
+   "word": "property",
+   "pos": "noun",
+   "en": "They bought a [property] near the beach.",
+   "def": "a building or land that someone owns",
+   "th": "อสังหาริมทรัพย์ ทรัพย์สิน",
+   "col": [
+    "buy property",
+    "private property"
+   ],
+   "you": "Would you rather buy property or rent?",
+   "emoji": "🏡",
+   "art": "f2:happy:holdR@l | ^house@152/118*1.4 key@hR*0.8 ^waves@152/182*1.2"
+  },
+  {
+   "id": "rent",
+   "word": "rent",
+   "pos": "noun",
+   "en": "The [rent] goes up every year.",
+   "def": "money you pay to live in someone's home",
+   "th": "ค่าเช่า",
+   "col": [
+    "pay the rent",
+    "high rent"
+   ],
+   "you": "How much of your money goes on rent?",
+   "emoji": "🏢",
+   "art": "m1:worried:holdR@l | money@hR*1.1 ^building@156/110*1.2 arrowup@156/36*0.8"
+  },
+  {
+   "id": "tax",
+   "word": "tax",
+   "pos": "noun",
+   "en": "Prices here include [tax].",
+   "def": "money you pay to the government",
+   "th": "ภาษี",
+   "col": [
+    "pay tax",
+    "tax-free"
+   ],
+   "you": "Do you know how much tax you pay?",
+   "emoji": "🧾",
+   "art": "f3:curious:hold@l | papers@hC*0.6 t:+7%@152/60*1.3 coins@152/160*0.9"
+  },
+  {
+   "id": "trade",
+   "word": "trade",
+   "pos": "noun",
+   "en": "[Trade] between the two countries is growing.",
+   "def": "buying and selling goods between people or countries",
+   "th": "การค้า",
+   "col": [
+    "international trade",
+    "a trade deal"
+   ],
+   "you": "What does your country sell to other countries?",
+   "emoji": "🚢",
+   "art": "| globe@150/66*1.1 boat@62/140*1.2 arrowright@112/150*0.8 box@156/160*0.7 box@176/160*0.5"
+  },
+  {
+   "id": "spending",
+   "word": "spending",
+   "pos": "noun",
+   "en": "I'm trying to cut down on my [spending].",
+   "def": "the money you use to buy things",
+   "th": "การใช้จ่าย",
+   "col": [
+    "cut down on spending",
+    "spending money"
+   ],
+   "you": "What do you spend most of your money on?",
+   "emoji": "🛍️",
+   "art": "f2:worried:holdR@l | shopbag@hR*0.8 wallet@156/70*0.8 arrowdown@156/118*0.8"
+  },
+  {
+   "id": "supply",
+   "word": "supply",
+   "pos": "noun",
+   "en": "We have a [supply] of water for three days.",
+   "def": "an amount of something ready to use",
+   "th": "เสบียง ปริมาณที่มีให้ใช้",
+   "col": [
+    "water supply",
+    "food supply",
+    "in short supply"
+   ],
+   "you": "What supplies do you keep at home for emergencies?",
+   "emoji": "📦",
+   "art": "m3:happy:point@l | bottle@130/168*0.7 bottle@152/168*0.7 bottle@174/168*0.7 t:3_days@152/70*1.1"
+  },
+  {
+   "id": "value",
+   "word": "value",
+   "pos": "noun",
+   "en": "The [value] of the house has gone up.",
+   "def": "how much money something is worth",
+   "th": "มูลค่า คุณค่า",
+   "col": [
+    "market value",
+    "go up in value"
+   ],
+   "you": "What is the most valuable thing you own?",
+   "emoji": "💲",
+   "art": "m2:happy:point@l | ^house@152/122*1.2 arrowup@152/48*1.0 coins@180/170*0.6"
+  },
+  {
+   "id": "valuable",
+   "word": "valuable",
+   "pos": "adjective",
+   "en": "Keep your [valuable] things in the hotel safe.",
+   "def": "worth a lot of money",
+   "th": "มีค่า",
+   "col": [
+    "valuable items",
+    "valuable advice"
+   ],
+   "you": "What valuable things do you take on a trip?",
+   "emoji": "💎",
+   "art": "f3:worried:hold | ring@hC*0.8 sparkle@hC/0/-12*0.5 lock@156/150*0.9"
+  },
+  {
+   "id": "worth",
+   "word": "worth",
+   "pos": "adjective",
+   "en": "This old coin might be [worth] a lot of money.",
+   "def": "having a certain value",
+   "th": "มีค่า (เท่าไร) คุ้ม",
+   "col": [
+    "worth it",
+    "worth a lot",
+    "worth the wait"
+   ],
+   "you": "What was really worth the money you paid?",
+   "emoji": "🪙",
+   "art": "od:surprised:holdR | coins@hR*1.0 sparkle@hR/0/-14*0.6 think@side*0.8 money@side/0/-2*0.4"
+  },
+  {
+   "id": "receipt",
+   "word": "receipt",
+   "pos": "noun",
+   "en": "Keep the [receipt] in case you want to return it.",
+   "def": "the paper you get after you pay",
+   "th": "ใบเสร็จ",
+   "col": [
+    "keep the receipt",
+    "ask for a receipt"
+   ],
+   "you": "Do you keep your receipts?",
+   "emoji": "🧾",
+   "art": "f1:happy:holdR | papers@hR*0.9 shopbag@44/160*0.8"
+  },
+  {
+   "id": "reservation",
+   "word": "reservation",
+   "pos": "noun",
+   "en": "I'd like to make a [reservation] for two at seven.",
+   "def": "an arrangement to keep a table, room or seat for you",
+   "th": "การจอง",
+   "col": [
+    "make a reservation",
+    "a dinner reservation"
+   ],
+   "you": "Do you make reservations at restaurants?",
+   "emoji": "📅",
+   "art": "m4:happy:phone@l | table@152/174*0.9 candle@152/150*0.6 t:7:00@152/60*1.2"
+  },
+  {
+   "id": "resource",
+   "word": "resource",
+   "pos": "noun",
+   "en": "Water is our most important natural [resource].",
+   "def": "something useful that people can use, like water or oil",
+   "th": "ทรัพยากร",
+   "col": [
+    "natural resources",
+    "save resources"
+   ],
+   "you": "How can we save natural resources at home?",
+   "emoji": "💧",
+   "art": "f2:happy:point@l | ^river@150/176*1.4 drops@150/110*1.1 globe@160/50*0.7"
+  },
+  {
+   "id": "sample",
+   "word": "sample",
+   "pos": "noun",
+   "en": "The shop gave us a free [sample] of cheese.",
+   "def": "a small amount to try",
+   "th": "ตัวอย่าง (ของทดลอง)",
+   "col": [
+    "a free sample",
+    "try a sample"
+   ],
+   "you": "Do you love free samples at the supermarket?",
+   "emoji": "🧀",
+   "art": "m1:happy:holdR | cheese@hR*0.6 tray@156/164*1.0 t:FREE@156/60*1.1"
+  },
+  {
+   "id": "waste",
+   "word": "waste",
+   "pos": "noun",
+   "en": "Buying that bike was a [waste] of money.",
+   "def": "using something badly so it is lost",
+   "th": "การสิ้นเปลือง",
+   "col": [
+    "a waste of time",
+    "a waste of money"
+   ],
+   "you": "What was a total waste of money for you?",
+   "emoji": "🗑️",
+   "art": "m3:annoyed:shrug@l | trash@152/164*1.1 money@152/120*0.6~-20"
+  },
+  {
+   "id": "total",
+   "word": "total",
+   "pos": "noun",
+   "en": "The [total] comes to thirty dollars.",
+   "def": "all the amounts added together",
+   "th": "ยอดรวม",
+   "col": [
+    "in total",
+    "the total cost"
+   ],
+   "you": "What was the total for your last shopping trip?",
+   "emoji": "🧮",
+   "art": "f4:happy:point@l | t:$30@152/80*1.8 papers@152/150*0.8"
+  },
+  {
+   "id": "ton",
+   "word": "ton",
+   "pos": "noun",
+   "en": "This bag weighs a [ton]!",
+   "def": "a very heavy weight (often used to say something is very heavy)",
+   "th": "หนักเป็นตัน หนักมาก",
+   "col": [
+    "weighs a ton",
+    "tons of"
+   ],
+   "you": "What do you own that weighs a ton?",
+   "emoji": "🏋️",
+   "art": "m2:annoyed:holdR~8 | suitcase@hR*1.0 sweat@side sweat@side/8/10"
+  },
+  {
+   "id": "weigh",
+   "word": "weigh",
+   "pos": "verb",
+   "en": "How much does your suitcase [weigh]?",
+   "def": "have a certain heaviness",
+   "th": "ชั่งน้ำหนัก มีน้ำหนัก",
+   "col": [
+    "weigh twenty kilos",
+    "weigh yourself"
+   ],
+   "you": "How much does your suitcase usually weigh?",
+   "emoji": "⚖️",
+   "art": "f3:curious@l | suitcase@152/150*1.1 t:23_kg@152/90*1.0"
+  },
+  {
+   "id": "statistic",
+   "word": "statistic",
+   "pos": "noun",
+   "en": "One [statistic] surprised me: most people sleep only six hours.",
+   "def": "a number that shows a fact about a group",
+   "th": "สถิติ",
+   "col": [
+    "official statistics",
+    "a surprising statistic"
+   ],
+   "you": "What statistic about your country do you know?",
+   "emoji": "📊",
+   "art": "m4:surprised:point@r! | chart@52/96*1.2 exclaim@side"
+  },
+  {
+   "id": "range",
+   "word": "range",
+   "pos": "noun",
+   "en": "The shop has a wide [range] of phones.",
+   "def": "a group of different kinds of one thing",
+   "th": "ความหลากหลาย ช่วง",
+   "col": [
+    "a wide range",
+    "price range"
+   ],
+   "you": "What range of food does your local shop have?",
+   "emoji": "📱",
+   "art": "f2:curious@l | phone@122/150*0.7 phone@148/150*0.7 phone@174/150*0.7 ^counter@148/180*0.9"
+  },
+  {
+   "id": "printing",
+   "word": "printing",
+   "pos": "noun",
+   "en": "The [printing] costs ten cents a page.",
+   "def": "making copies of words or pictures on paper",
+   "th": "การพิมพ์",
+   "col": [
+    "colour printing",
+    "printing costs"
+   ],
+   "you": "Do you still print documents?",
+   "emoji": "🖨️",
+   "art": "m1:happy:holdR@l | printer@152/150*1.1 papers@hR*0.6 t:10¢@152/70*1.1"
+  }
+ ]
+}

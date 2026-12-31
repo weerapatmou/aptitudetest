@@ -1,0 +1,220 @@
+{
+ "id": "a2-1-do",
+ "title": "Action verbs",
+ "th": "คำกริยาที่ใช้บ่อย",
+ "emoji": "🏃",
+ "bg": "#e9f2fc",
+ "section": "a2",
+ "cards": [
+  {
+   "id": "accept",
+   "word": "accept",
+   "pos": "verb",
+   "en": "She [accepted] the job offer right away.",
+   "def": "say yes to something you're offered",
+   "th": "รับ ตอบตกลง",
+   "col": [
+    "accept an offer",
+    "accept a gift"
+   ],
+   "you": "What's the best offer you've ever accepted?",
+   "emoji": "🤝",
+   "art": "f2:happy:hold@l,m4:happy:holdR@r! | papers@hC/0/-6*0.8 check@100/40"
+  },
+  {
+   "id": "act",
+   "word": "act",
+   "pos": "verb",
+   "en": "In the school play, he [acted] the part of a king.",
+   "def": "play a role in a play or film",
+   "th": "แสดง (เป็นตัวละคร)",
+   "col": [
+    "act in a play",
+    "act the part"
+   ],
+   "you": "Have you ever acted in a play?",
+   "emoji": "🎭",
+   "art": "m3:excited:up | crown@top/0/10*0.9 stars@40/40 sparkle@164/60"
+  },
+  {
+   "id": "light-v",
+   "word": "light",
+   "pos": "verb",
+   "en": "Can you [light] the candles on the cake?",
+   "def": "make something start to burn",
+   "th": "จุด (ไฟ เทียน)",
+   "col": [
+    "light a candle",
+    "light a fire"
+   ],
+   "you": "When do you light candles?",
+   "emoji": "🕯️",
+   "art": "f1:happy:holdR@l | candle@154/154*1.5 sparkle@154/100*0.9"
+  },
+  {
+   "id": "affect",
+   "word": "affect",
+   "pos": "verb",
+   "en": "Bad weather can [affect] your flight.",
+   "def": "change something or have an effect on it",
+   "th": "ส่งผลกระทบ",
+   "col": [
+    "affect your health",
+    "badly affected"
+   ],
+   "you": "What affects your mood?",
+   "emoji": "🌧️",
+   "art": "m2:worried@l | ^cloudgray@154/48*1.2 ^rain@154/80*1 plane@154/150*0.8~10"
+  },
+  {
+   "id": "allow",
+   "word": "allow",
+   "pos": "verb",
+   "en": "Phones are not [allowed] in the exam room.",
+   "def": "let someone do something",
+   "th": "อนุญาต",
+   "col": [
+    "not allowed",
+    "allow me to"
+   ],
+   "you": "What's not allowed at your workplace?",
+   "emoji": "🚫",
+   "art": "f3:annoyed:point@l | phone@154/104*0.8 noentry@154/104*1.5"
+  },
+  {
+   "id": "appear",
+   "word": "appear",
+   "pos": "verb",
+   "en": "A rainbow [appeared] after the rain.",
+   "def": "start to be seen",
+   "th": "ปรากฏ โผล่",
+   "col": [
+    "suddenly appear",
+    "appear on TV"
+   ],
+   "you": "When did you last see a rainbow?",
+   "emoji": "🌈",
+   "art": "f4:surprised:point@l | rainbow@154/80*1.5 drizzle@120/40*0.6"
+  },
+  {
+   "id": "argue",
+   "word": "argue",
+   "pos": "verb",
+   "en": "My brother and I always [argue] about what to watch.",
+   "def": "speak angrily with someone who disagrees",
+   "th": "ทะเลาะ เถียง",
+   "col": [
+    "argue about",
+    "argue with"
+   ],
+   "you": "What do you argue about at home?",
+   "emoji": "😤",
+   "art": "m1:annoyed:point@l,f2:annoyed:point@r! | anger@side*0.7 anger@side1*0.7 tv@100/178*0.6"
+  },
+  {
+   "id": "arrange",
+   "word": "arrange",
+   "pos": "verb",
+   "en": "I [arranged] a meeting for Friday at ten.",
+   "def": "plan and organize something",
+   "th": "จัด นัดหมาย",
+   "col": [
+    "arrange a meeting",
+    "arrange flowers"
+   ],
+   "you": "What did you last arrange?",
+   "emoji": "📅",
+   "art": "f5:happy:phone | calendar@164/68*1 t:10:00@164/120*0.9"
+  },
+  {
+   "id": "avoid",
+   "word": "avoid",
+   "pos": "verb",
+   "en": "I try to [avoid] sugar these days.",
+   "def": "keep away from something",
+   "th": "หลีกเลี่ยง",
+   "col": [
+    "avoid sugar",
+    "avoid traffic"
+   ],
+   "you": "What foods do you try to avoid?",
+   "emoji": "↪️",
+   "art": "m4:sorry:shrug | cake@164/150*1.2 noentry@164/150*1.7"
+  },
+  {
+   "id": "behave",
+   "word": "behave",
+   "pos": "verb",
+   "en": "The kids [behaved] really well on the flight.",
+   "def": "act in a certain way, usually a good way",
+   "th": "ประพฤติ ทำตัว",
+   "col": [
+    "behave well",
+    "behave yourself"
+   ],
+   "you": "How did you behave as a child?",
+   "emoji": "😇",
+   "art": "f2:happy:point@l,m1:happy@sr | star@top1/0/-6*0.8 check@100/36 sparkle@186/90*0.6"
+  },
+  {
+   "id": "belong",
+   "word": "belong",
+   "pos": "verb",
+   "en": "Does this bag [belong] to you?",
+   "def": "be owned by someone",
+   "th": "เป็นของ",
+   "col": [
+    "belong to",
+    "where it belongs"
+   ],
+   "you": "What's the oldest thing that belongs to you?",
+   "emoji": "👜",
+   "art": "m3:curious:holdR@l,f1:surprised:chest@r! | handbag@hR/4/-4*0.9 question@100/40"
+  },
+  {
+   "id": "borrow",
+   "word": "borrow",
+   "pos": "verb",
+   "en": "Can I [borrow] your pen for a second?",
+   "def": "take something and give it back later",
+   "th": "ยืม",
+   "col": [
+    "borrow money",
+    "borrow a book"
+   ],
+   "you": "What do you often borrow?",
+   "emoji": "🖊️",
+   "art": "f2:curious:wave@l,m5:happy:holdR@r! | pen@hR1/4/-6*0.8"
+  },
+  {
+   "id": "catch",
+   "word": "catch",
+   "pos": "verb",
+   "en": "[Catch] the ball!",
+   "def": "take hold of something moving through the air",
+   "th": "รับ จับ",
+   "col": [
+    "catch a ball",
+    "catch a train"
+   ],
+   "you": "Are you good at catching things?",
+   "emoji": "⚾",
+   "art": "m1:excited:up | ball@top/0/-8*1 lines@top/-30/-30*0.5~45"
+  },
+  {
+   "id": "chat",
+   "word": "chat",
+   "pos": "verb",
+   "en": "We [chatted] for hours at the café.",
+   "def": "talk in a friendly, relaxed way",
+   "th": "คุยเล่น",
+   "col": [
+    "chat with friends",
+    "have a chat"
+   ],
+   "you": "Who do you chat with most?",
+   "emoji": "💬",
+   "art": "f1:laugh:holdR@l,f3:happy:holdR@r! | cup@hR/4/-4*0.5 cup@hR1/4/-4*0.5 bubble@100/40*0.9"
+  }
+ ]
+}

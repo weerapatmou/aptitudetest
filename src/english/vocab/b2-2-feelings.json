@@ -1,0 +1,340 @@
+{
+ "id": "b2-2-feelings",
+ "title": "Feelings and attitudes",
+ "th": "ความรู้สึกและทัศนคติ",
+ "emoji": "💭",
+ "bg": "#fbeff4",
+ "section": "b2",
+ "cards": [
+  {
+   "id": "confusing",
+   "word": "confusing",
+   "pos": "adjective",
+   "en": "This subway map is really [confusing].",
+   "def": "hard to understand",
+   "th": "งง เข้าใจยาก",
+   "col": [
+    "a confusing map",
+    "really confusing"
+   ],
+   "you": "What app do you find confusing?",
+   "emoji": "😵‍💫",
+   "art": "m2:thinking:hold@sc | map@hC/0/-8*1.1 question@156/44*1.2 question@44/56*0.9"
+  },
+  {
+   "id": "confusion",
+   "word": "confusion",
+   "pos": "noun",
+   "en": "There was some [confusion] about the meeting time.",
+   "def": "a state where people aren't sure what is right",
+   "th": "ความสับสน",
+   "col": [
+    "cause confusion",
+    "some confusion about"
+   ],
+   "you": "When was there confusion at your work?",
+   "emoji": "❓",
+   "art": "f1:thinking:shrug@l,m3:curious:shrug@r! | clock@100/36*0.9 question@44/40*0.8 question@156/40*0.8"
+  },
+  {
+   "id": "conscious",
+   "word": "conscious",
+   "pos": "adjective",
+   "en": "I'm very [conscious] of how much sugar I eat.",
+   "def": "aware of something and paying attention to it",
+   "th": "รู้ตัว ตระหนัก",
+   "col": [
+    "health-conscious",
+    "conscious of"
+   ],
+   "you": "What are you conscious of when you shop?",
+   "emoji": "🧠",
+   "art": "f3:thinking:holdR | sugar@hR/4/-4*0.8 think@160/42 cake@160/40*0.5 cross@160/40*0.6"
+  },
+  {
+   "id": "convinced",
+   "word": "convinced",
+   "pos": "adjective",
+   "en": "I'm [convinced] we took the wrong turn.",
+   "def": "completely sure about something",
+   "th": "มั่นใจ เชื่อแน่",
+   "col": [
+    "totally convinced",
+    "convinced that"
+   ],
+   "you": "What are you convinced of?",
+   "emoji": "👍",
+   "art": "m4:annoyed:point@l | roadsign@156/100*1.2 car@150/164*1 exclaim@60/34"
+  },
+  {
+   "id": "convincing",
+   "word": "convincing",
+   "pos": "adjective",
+   "en": "She gave a very [convincing] answer in the interview.",
+   "def": "making people believe it is true",
+   "th": "น่าเชื่อถือ ฟังขึ้น",
+   "col": [
+    "a convincing argument",
+    "sound convincing"
+   ],
+   "you": "Who is the most convincing person you know?",
+   "emoji": "🗣️",
+   "art": "f2:happy:point@l,m3:surprised:chest@r! | say@52/30*0.9 check@52/28*0.5 check@150/38*0.9"
+  },
+  {
+   "id": "curious",
+   "word": "curious",
+   "pos": "adjective",
+   "en": "I'm [curious] about what's inside the box.",
+   "def": "wanting to know or learn something",
+   "th": "อยากรู้อยากเห็น",
+   "col": [
+    "curious about",
+    "just curious"
+   ],
+   "you": "What are you curious about right now?",
+   "emoji": "🧐",
+   "art": "f4:curious:hold@sc | box@hC/0/-4*1.1 question@156/46"
+  },
+  {
+   "id": "courage",
+   "word": "courage",
+   "pos": "noun",
+   "en": "It took [courage] to speak in front of everyone.",
+   "def": "the strength to do something that scares you",
+   "th": "ความกล้าหาญ",
+   "col": [
+    "take courage",
+    "find the courage"
+   ],
+   "you": "When did you need courage?",
+   "emoji": "🦁",
+   "art": "m1:worried:hold@sc | ^rowseats@100/204*1.8 mic@hC/0/-8*1.1 sweat@side shine@top/0/-4*1.1"
+  },
+  {
+   "id": "determination",
+   "word": "determination",
+   "pos": "noun",
+   "en": "With [determination], she passed the test on her third try.",
+   "def": "a strong will to keep going",
+   "th": "ความมุ่งมั่น",
+   "col": [
+    "sheer determination",
+    "full of determination"
+   ],
+   "you": "What have you done with real determination?",
+   "emoji": "💪",
+   "art": "f5:excited:up@l | t:3rd_try@150/50*1.2 medal@150/116*1.4 sparkle@182/90"
+  },
+  {
+   "id": "desire",
+   "word": "desire",
+   "pos": "noun",
+   "en": "He has a strong [desire] to become a pilot.",
+   "def": "a strong wish for something",
+   "th": "ความปรารถนา",
+   "col": [
+    "a strong desire",
+    "desire to travel"
+   ],
+   "you": "What is your biggest desire?",
+   "emoji": "✈️",
+   "art": "m3:thinking@l | think@150/56*1.3 plane@150/54*0.6 hearts@182/24*0.6"
+  },
+  {
+   "id": "desperate",
+   "word": "desperate",
+   "pos": "adjective",
+   "en": "After two days without sleep, I was [desperate] for a bed.",
+   "def": "needing something very badly",
+   "th": "ต้องการอย่างมาก จนตรอก",
+   "col": [
+    "desperate for",
+    "a desperate situation"
+   ],
+   "you": "What were you last desperate for?",
+   "emoji": "😫",
+   "art": "m5:sorry:out:gloom~6 | think@158/42 bed@158/42*0.5 sweat@side/-30/0"
+  },
+  {
+   "id": "desperately",
+   "word": "desperately",
+   "pos": "adverb",
+   "en": "She was [desperately] looking for her passport.",
+   "def": "in a very worried way, needing something badly",
+   "th": "อย่างร้อนรน อย่างสิ้นหวัง",
+   "col": [
+    "desperately need",
+    "try desperately"
+   ],
+   "you": "What have you desperately looked for?",
+   "emoji": "🛂",
+   "art": "f1:worried:out | suitcaseopen@100/176*1.2 think@160/38 passport@160/36*0.5 sweat@side/-30/0"
+  },
+  {
+   "id": "eager",
+   "word": "eager",
+   "pos": "adjective",
+   "en": "The new students were [eager] to start.",
+   "def": "really wanting to do something soon",
+   "th": "กระตือรือร้น ใจจดใจจ่อ",
+   "col": [
+    "eager to learn",
+    "eager for news"
+   ],
+   "you": "What are you eager to start?",
+   "emoji": "🙋",
+   "art": "f3:excited:wave@sl,m1:excited:wave@sr | ^school@100/80*1.3 sparkle@100/26"
+  },
+  {
+   "id": "enthusiasm",
+   "word": "enthusiasm",
+   "pos": "noun",
+   "en": "He talks about planes with real [enthusiasm].",
+   "def": "great excitement and interest",
+   "th": "ความกระตือรือร้น",
+   "col": [
+    "full of enthusiasm",
+    "lose enthusiasm"
+   ],
+   "you": "What do you talk about with enthusiasm?",
+   "emoji": "🔥",
+   "art": "m2:excited:point@l | plane@150/90*1.3 sparkle@176/44 stars@side"
+  },
+  {
+   "id": "enthusiastic",
+   "word": "enthusiastic",
+   "pos": "adjective",
+   "en": "The fans were very [enthusiastic] about the new team.",
+   "def": "showing a lot of excitement",
+   "th": "กระตือรือร้น ตื่นเต้น",
+   "col": [
+    "enthusiastic about",
+    "an enthusiastic crowd"
+   ],
+   "you": "What are you enthusiastic about?",
+   "emoji": "📣",
+   "art": "f2:laugh:up@sl,m4:laugh:up@sr | flagpole@100/70*1.2 confetti@100/26"
+  },
+  {
+   "id": "dare",
+   "word": "dare",
+   "pos": "verb",
+   "en": "I didn't [dare] to look down from the cliff.",
+   "def": "be brave enough to do something scary",
+   "th": "กล้า",
+   "col": [
+    "don't you dare",
+    "dare to ask"
+   ],
+   "you": "What wouldn't you dare to do?",
+   "emoji": "😬",
+   "art": "m3:worried:face@l | ^cliff@150/150*1.8 sweat@side wind@150/50*0.8"
+  },
+  {
+   "id": "emotional",
+   "word": "emotional",
+   "pos": "adjective",
+   "en": "Everyone got [emotional] at the wedding.",
+   "def": "showing strong feelings, often by crying",
+   "th": "ซึ้ง อารมณ์อ่อนไหว",
+   "col": [
+    "get emotional",
+    "an emotional speech"
+   ],
+   "you": "What makes you emotional?",
+   "emoji": "🥲",
+   "art": "om:happy:chest:cry@l | flower@150/96*1.2 hearts@150/44 tissue@166/160*0.9"
+  },
+  {
+   "id": "depressed",
+   "word": "depressed",
+   "pos": "adjective",
+   "en": "He felt [depressed] after he lost his job.",
+   "def": "very sad for a long time",
+   "th": "ซึมเศร้า หดหู่",
+   "col": [
+    "feel depressed",
+    "get depressed"
+   ],
+   "you": "What helps you when you feel low?",
+   "emoji": "😞",
+   "art": "m1:sorry:down:gloom@sc | gloom@top/0/-4*1.1 rain@100/30*0.8"
+  },
+  {
+   "id": "depressing",
+   "word": "depressing",
+   "pos": "adjective",
+   "en": "This rainy weather is so [depressing].",
+   "def": "making you feel sad",
+   "th": "ทำให้หดหู่",
+   "col": [
+    "really depressing",
+    "depressing news"
+   ],
+   "you": "What weather do you find depressing?",
+   "emoji": "🌧️",
+   "art": "f4:sorry:down@r! | ^window@56/90*1.3 ^cloudgray@56/62*0.7 ^rain@56/96*0.9"
+  },
+  {
+   "id": "depression",
+   "word": "depression",
+   "pos": "noun",
+   "en": "Talking to a doctor can help with [depression].",
+   "def": "an illness of deep sadness that lasts a long time",
+   "th": "ภาวะซึมเศร้า",
+   "col": [
+    "suffer from depression",
+    "treat depression"
+   ],
+   "you": "Who would you talk to if you felt down?",
+   "emoji": "🩺",
+   "art": "f5:happy:hold@l,m2:sorry@r! | clipboard@hC/0/-4*0.7 stethoscope@belly/0/-14*0.6 heart@100/36*0.7"
+  },
+  {
+   "id": "disappoint",
+   "word": "disappoint",
+   "pos": "verb",
+   "en": "I don't want to [disappoint] my parents.",
+   "def": "make someone sad because you didn't do what they hoped",
+   "th": "ทำให้ผิดหวัง",
+   "col": [
+    "disappoint your fans",
+    "won't disappoint"
+   ],
+   "you": "Who would you hate to disappoint?",
+   "emoji": "😔",
+   "art": "od:neutral@sl,m3:worried:hold@sc,om:neutral@sr | file@hC1/0/-4*0.7 sweat@side1"
+  },
+  {
+   "id": "disappointment",
+   "word": "disappointment",
+   "pos": "noun",
+   "en": "The cancelled trip was a big [disappointment].",
+   "def": "a sad feeling when something isn't as good as you hoped",
+   "th": "ความผิดหวัง",
+   "col": [
+    "a big disappointment",
+    "to my disappointment"
+   ],
+   "you": "What was your biggest disappointment last year?",
+   "emoji": "💔",
+   "art": "f1:sorry:holdR:gloom | suitcase@hR/6/-4*0.9 t:CANCELLED@100/24*1.1"
+  },
+  {
+   "id": "discourage",
+   "word": "discourage",
+   "pos": "verb",
+   "en": "Don't let one bad score [discourage] you.",
+   "def": "make someone lose confidence or not want to try",
+   "th": "ทำให้ท้อ",
+   "col": [
+    "discourage someone from",
+    "easily discouraged"
+   ],
+   "you": "What discourages you from studying?",
+   "emoji": "🥀",
+   "art": "m4:sorry:hold@l,f3:happy:point@r! | file@hC/0/-4*0.7 t:4/10@57/36*1.1 heart@side1"
+  }
+ ]
+}

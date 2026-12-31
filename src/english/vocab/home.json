@@ -3,6 +3,8 @@
  "title": "Home and daily routine",
  "th": "บ้านและกิจวัตรประจำวัน",
  "emoji": "⏰",
+ "bg": "#fdf3e7",
+ "section": "everyday",
  "cards": [
   {
    "id": "oversleep",
@@ -16,8 +18,9 @@
     "overslept again"
    ],
    "you": "When did you last oversleep?",
-   "jp": "寝坊",
-   "emoji": "😴"
+   "emoji": "😴",
+   "art": "f1:surprised:up | ^headboard@100/118*1.5 ^sun@30/32*0.7 blanket@100/166*1.6 clock@166/64*0.9~10 exclaim@166/30*1.2",
+   "jp": "寝坊"
   },
   {
    "id": "hit-snooze",
@@ -31,8 +34,9 @@
     "snooze the alarm"
    ],
    "you": "How many times do you hit snooze?",
-   "jp": "目覚まし時計 止める",
-   "emoji": "⏰"
+   "emoji": "⏰",
+   "art": "m1:point:sleep | ^headboard@100/118*1.5 blanket@100/166*1.6 bang@164/116*1.3 clock@166/116*0.8 zzz@50/60",
+   "jp": "目覚まし時計 止める"
   },
   {
    "id": "make-the-bed",
@@ -46,8 +50,9 @@
     "unmade bed"
    ],
    "you": "Do you make your bed every day?",
-   "jp": "ベッドメイキング",
-   "emoji": "🛏️"
+   "emoji": "🛏️",
+   "art": "f3:happy:hold@l | bed@138/170*1.25 blanket@150/154 pillow@hC*0.9 sparkle@178/112",
+   "jp": "ベッドメイキング"
   },
   {
    "id": "brush-teeth",
@@ -61,8 +66,9 @@
     "electric toothbrush"
    ],
    "you": "When do you brush your teeth?",
-   "jp": "歯磨き",
-   "emoji": "🪥"
+   "emoji": "🪥",
+   "art": "f4:happy:phone | #e6f0fb toothbrush@110/103*1.1~-60 puff@80/114*0.5 sparkle@160/60*0.8",
+   "jp": "歯磨き"
   },
   {
    "id": "grab",
@@ -76,8 +82,9 @@
     "grab a bite"
    ],
    "you": "What do you grab on your way to work?",
-   "jp": "朝ごはん 急ぐ",
-   "emoji": "🥪"
+   "emoji": "🥪",
+   "art": "m3:happy:holdR~6 | ^lines@30/124*1.2 ^table@40/178*0.6 sandwich@hR/2/-2*0.8",
+   "jp": "朝ごはん 急ぐ"
   },
   {
    "id": "running-late",
@@ -91,8 +98,9 @@
     "running ten minutes late"
    ],
    "you": "What do you say when you're running late?",
-   "jp": "遅刻 走る",
-   "emoji": "🏃"
+   "emoji": "🏃",
+   "art": "m2:worried:out~8 | ^lines@26/132*1.3 clock@162/50*0.9~-10 exclaim@184/28",
+   "jp": "遅刻 走る"
   },
   {
    "id": "rush",
@@ -106,8 +114,9 @@
     "in a rush"
    ],
    "you": "When did you last have to rush?",
-   "jp": "急ぐ 人",
-   "emoji": "💨"
+   "emoji": "💨",
+   "art": "f2:worried:out@l~10 | ^train@168/130 lines@12/140",
+   "jp": "急ぐ 人"
   },
   {
    "id": "get-dressed",
@@ -121,8 +130,9 @@
     "get dressed up"
    ],
    "you": "How long do you take to get dressed?",
-   "jp": "着替え",
-   "emoji": "👕"
+   "emoji": "👕",
+   "art": "m5:happy:hold | shirt@hC/0/-4 clock@166/56*0.7 sparkle@40/70",
+   "jp": "着替え"
   },
   {
    "id": "iron",
@@ -136,8 +146,9 @@
     "ironing board"
    ],
    "you": "Do you iron your clothes?",
-   "jp": "アイロン",
-   "emoji": "👔"
+   "emoji": "👔",
+   "art": "f5:holdR | table@100/168*1.2 shirt@80/156*0.8~90 iron@hR/6/8",
+   "jp": "アイロン"
   },
   {
    "id": "pack-a-lunch",
@@ -151,8 +162,9 @@
     "bring a packed lunch"
    ],
    "you": "Do you ever pack a lunch?",
-   "jp": "お弁当 作る",
-   "emoji": "🍱"
+   "emoji": "🍱",
+   "art": "f1:happy:hold | bento@hC/0/-2*0.9 coins@164/166*0.8 sparkle@154/110",
+   "jp": "お弁当 作る"
   },
   {
    "id": "yawn",
@@ -166,8 +178,9 @@
     "try not to yawn"
    ],
    "you": "What makes you yawn?",
-   "jp": "あくび",
-   "emoji": "🥱"
+   "emoji": "🥱",
+   "art": "m1:sleep@r | ^board@50/96 omouth@mouth tear@eyes/-18/4 zzz@side/4/-6*0.8",
+   "jp": "あくび"
   },
   {
    "id": "stretch",
@@ -181,8 +194,9 @@
     "a good stretch"
    ],
    "you": "Do you stretch in the morning?",
-   "jp": "ストレッチ 朝",
-   "emoji": "🙆"
+   "emoji": "🙆",
+   "art": "f3:happy:up | ^window@164/78*0.7 ^sun@164/70*0.4 sparkle@44/90 sparkle@158/140*0.7",
+   "jp": "ストレッチ 朝"
   },
   {
    "id": "take-a-shower",
@@ -196,8 +210,9 @@
     "hot shower"
    ],
    "you": "Do you shower in the morning or at night?",
-   "jp": "シャワー",
-   "emoji": "🚿"
+   "emoji": "🚿",
+   "art": "m4:happy:face | #e6f0fb shower@118/34*1.4 puff@top/-12/4*0.9 puff@top/14/0*0.7",
+   "jp": "シャワー"
   },
   {
    "id": "lock-the-door",
@@ -211,8 +226,9 @@
     "double-check the lock"
    ],
    "you": "Do you ever worry you didn't lock the door?",
-   "jp": "鍵 閉める",
-   "emoji": "🔑"
+   "emoji": "🔑",
+   "art": "f2:point@l | ^door@134/108*2.2 key@hR/8/0*0.8",
+   "jp": "鍵 閉める"
   },
   {
    "id": "water-the-plants",
@@ -226,8 +242,9 @@
     "house plants"
    ],
    "you": "Do you have plants at home?",
-   "jp": "水やり",
-   "emoji": "🪴"
+   "emoji": "🪴",
+   "art": "om:happy:holdR@l | wateringcan@hR/8/-4*0.9 plant@116/160*1.1",
+   "jp": "水やり"
   },
   {
    "id": "do-the-dishes",
@@ -241,8 +258,9 @@
     "dirty dishes"
    ],
    "you": "Who does the dishes at your home?",
-   "jp": "皿洗い",
-   "emoji": "🍽️"
+   "emoji": "🍽️",
+   "art": "f5:happy:hold | counter@100/176*1.3 plate@hC/0/-4*0.8~-20 puff@hC/-16/-10*0.5 puff@hC/16/-14*0.4 dishes@158/136*0.6",
+   "jp": "皿洗い"
   },
   {
    "id": "take-out-the-trash",
@@ -256,8 +274,9 @@
     "trash day"
    ],
    "you": "Which day is trash day where you live?",
-   "jp": "ゴミ出し",
-   "emoji": "🗑️"
+   "emoji": "🗑️",
+   "art": "m3:holdR@l | trashbag@hR/6/10*0.9 trash@160/156*1.2",
+   "jp": "ゴミ出し"
   },
   {
    "id": "do-the-laundry",
@@ -271,8 +290,9 @@
     "laundry basket"
    ],
    "you": "When do you do your laundry?",
-   "jp": "洗濯",
-   "emoji": "🧺"
+   "emoji": "🧺",
+   "art": "f4:hold@l | ^washer@160/140*1.2 basket@hC/0/4*0.9",
+   "jp": "洗濯"
   },
   {
    "id": "tidy-up",
@@ -286,8 +306,9 @@
     "neat and tidy"
    ],
    "you": "Is your room tidy right now?",
-   "jp": "片付け",
-   "emoji": "🧹"
+   "emoji": "🧹",
+   "art": "m2:happy:holdR | broom@hR/2/-4 sparkle@40/90 sparkle@170/150*0.7 books@44/172*0.9",
+   "jp": "片付け"
   },
   {
    "id": "sleep-in",
@@ -301,8 +322,9 @@
     "have a lie-in"
    ],
    "you": "What time do you wake up when you sleep in?",
-   "jp": "休日 朝寝坊",
-   "emoji": "🛌"
+   "emoji": "🛌",
+   "art": "f1:happy:sleep@40/50/0.8~-90 | ^bed@102/148*1.25 ^sun@166/36*0.8 blanket@122/124 zzz@62/72",
+   "jp": "休日 朝寝坊"
   }
  ]
 }

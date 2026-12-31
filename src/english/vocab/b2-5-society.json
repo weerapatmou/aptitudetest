@@ -1,0 +1,340 @@
+{
+ "id": "b2-5-society",
+ "title": "News, law and society",
+ "th": "ข่าว กฎหมาย และสังคม",
+ "emoji": "📰",
+ "bg": "#eef1f7",
+ "section": "b2",
+ "cards": [
+  {
+   "id": "presidential",
+   "word": "presidential",
+   "pos": "adjective",
+   "en": "The [presidential] election is next month.",
+   "def": "connected with a president",
+   "th": "เกี่ยวกับประธานาธิบดี",
+   "col": [
+    "presidential election",
+    "presidential candidate"
+   ],
+   "you": "Do you follow elections in other countries?",
+   "emoji": "🗳️",
+   "art": "f3:curious@sl | ^tv@150/80*1.5 flagpole@150/74*0.6 box@150/160*0.9 t:VOTE@150/154*0.6"
+  },
+  {
+   "id": "protester",
+   "word": "protester",
+   "pos": "noun",
+   "en": "Hundreds of peaceful [protesters] marched past city hall.",
+   "def": "a person who shows publicly that they are against something",
+   "th": "ผู้ประท้วง",
+   "col": [
+    "peaceful protesters",
+    "a crowd of protesters"
+   ],
+   "you": "Have you ever seen a peaceful protest?",
+   "emoji": "🪧",
+   "art": "f1:annoyed:up@sl,m3:annoyed:up@sc,f5:annoyed:up@sr | ^museum@100/44*0.9 t:NO!@100/24*1.0"
+  },
+  {
+   "id": "racial",
+   "word": "racial",
+   "pos": "adjective",
+   "en": "Our company has a strict rule against [racial] discrimination.",
+   "def": "connected with a person's race or skin colour",
+   "th": "เกี่ยวกับเชื้อชาติ",
+   "col": [
+    "racial equality",
+    "racial discrimination"
+   ],
+   "you": "Why is racial equality important?",
+   "emoji": "🤝",
+   "art": "f2:happy@l,m1:happy@r! | globe@100/46*0.9 hearts@100/16*0.6"
+  },
+  {
+   "id": "racism",
+   "word": "racism",
+   "pos": "noun",
+   "en": "Our school runs workshops to fight [racism].",
+   "def": "unfair treatment of people because of their race",
+   "th": "การเหยียดเชื้อชาติ",
+   "col": [
+    "fight racism",
+    "stand up to racism"
+   ],
+   "you": "How can schools fight racism?",
+   "emoji": "✊",
+   "art": "f4:neutral:point@sl | ^school@150/120*1.3 noentry@150/50*1.1"
+  },
+  {
+   "id": "racist",
+   "word": "racist",
+   "pos": "adjective",
+   "en": "He lost his job after posting [racist] comments online.",
+   "def": "treating people unfairly because of their race",
+   "th": "เหยียดเชื้อชาติ",
+   "col": [
+    "racist comments",
+    "racist remarks"
+   ],
+   "you": "What should you do if you see racist comments?",
+   "emoji": "🚫",
+   "art": "m5:annoyed:holdR@sc | phone@hR/0/-6*0.8 say@side*1.0 cross@side/0/-2*0.5"
+  },
+  {
+   "id": "refugee",
+   "word": "refugee",
+   "pos": "noun",
+   "en": "The town welcomed [refugee] families from across the border.",
+   "def": "a person forced to leave their country to be safe",
+   "th": "ผู้ลี้ภัย",
+   "col": [
+    "refugee camp",
+    "refugee family"
+   ],
+   "you": "How can a town help new families?",
+   "emoji": "🏕️",
+   "art": "f3:sorry:holdR@l,od:happy:wave@r! | suitcase@hR/2/8*0.8 ^house@143/40*0.7 heart@100/56*0.6"
+  },
+  {
+   "id": "regulate",
+   "word": "regulate",
+   "pos": "verb",
+   "en": "The government [regulates] how many flights can land at night.",
+   "def": "control something with rules",
+   "th": "ควบคุม กำกับดูแล",
+   "col": [
+    "strictly regulate",
+    "regulate prices"
+   ],
+   "you": "What do you think should be regulated more?",
+   "emoji": "🌙",
+   "art": "m4:neutral:point@sl | ^windownight@150/84*1.3 plane@150/90*0.6 t:MAX_5@150/150*1.0"
+  },
+  {
+   "id": "regulation",
+   "word": "regulation",
+   "pos": "noun",
+   "en": "Safety [regulations] say passengers must wear seatbelts.",
+   "def": "an official rule",
+   "th": "กฎระเบียบ",
+   "col": [
+    "safety regulations",
+    "strict regulations"
+   ],
+   "you": "What safety regulations do you follow at work?",
+   "emoji": "📜",
+   "art": "m2:neutral:hold@sc | seatbelt@hC*1.4 ^seatsign@160/44*1.0"
+  },
+  {
+   "id": "restrict",
+   "word": "restrict",
+   "pos": "verb",
+   "en": "This app [restricts] screen time for children.",
+   "def": "limit what someone can do or have",
+   "th": "จำกัด",
+   "col": [
+    "restrict access",
+    "restrict the number"
+   ],
+   "you": "Do you restrict your own screen time?",
+   "emoji": "📵",
+   "art": "f5:neutral:holdR@sl | phone@hR/0/-6*0.8 lock@150/80*1.2 clock@150/148*0.9"
+  },
+  {
+   "id": "restriction",
+   "word": "restriction",
+   "pos": "noun",
+   "en": "There are [restrictions] on liquids in hand luggage.",
+   "def": "a rule that limits what you can do",
+   "th": "ข้อจำกัด",
+   "col": [
+    "travel restrictions",
+    "restrictions on"
+   ],
+   "you": "What travel restrictions annoy you?",
+   "emoji": "🧴",
+   "art": "m1:sorry:holdR@sl | ^scanner@150/100*1.6 bottle@hR/0/-6*1.0 noentry@104/52*0.8"
+  },
+  {
+   "id": "prohibit",
+   "word": "prohibit",
+   "pos": "verb",
+   "en": "Smoking is [prohibited] in all areas of the airport.",
+   "def": "officially forbid something",
+   "th": "ห้าม",
+   "col": [
+    "strictly prohibited",
+    "prohibit smoking"
+   ],
+   "you": "What is prohibited in your workplace?",
+   "emoji": "🚭",
+   "art": "f3:neutral:point@sl | puff@150/90*1.1 noentry@150/90*1.7"
+  },
+  {
+   "id": "revolution",
+   "word": "revolution",
+   "pos": "noun",
+   "en": "Smartphones caused a [revolution] in how we live.",
+   "def": "a huge change in the way people do things",
+   "th": "การปฏิวัติ การเปลี่ยนแปลงครั้งใหญ่",
+   "col": [
+    "technological revolution",
+    "a revolution in"
+   ],
+   "you": "What invention caused a revolution in your life?",
+   "emoji": "📱",
+   "art": "m3:excited:holdR@sl | phone@hR/0/-6*0.9 radio@116/56*0.8 arrowright@148/56*0.7 phone@180/56*0.9"
+  },
+  {
+   "id": "rob",
+   "word": "rob",
+   "pos": "verb",
+   "en": "Two men tried to [rob] the bank last night.",
+   "def": "take money or things from a person or place by force",
+   "th": "ปล้น",
+   "col": [
+    "rob a bank",
+    "get robbed"
+   ],
+   "you": "What would you do if someone tried to rob you?",
+   "emoji": "🏦",
+   "art": "m4:neutral@sl | police@top/0/10*0.95 ^bank@150/96*1.5 exclaim@182/40"
+  },
+  {
+   "id": "robbery",
+   "word": "robbery",
+   "pos": "noun",
+   "en": "The [robbery] was reported on the morning news.",
+   "def": "the crime of taking money or things by force",
+   "th": "การปล้น",
+   "col": [
+    "armed robbery",
+    "bank robbery"
+   ],
+   "you": "Do you read crime news?",
+   "emoji": "📰",
+   "art": "f2:surprised:hold@sc | newspaper@hC*1.1 exclaim@side"
+  },
+  {
+   "id": "scandal",
+   "word": "scandal",
+   "pos": "noun",
+   "en": "The bribery [scandal] was on every front page.",
+   "def": "an event that shocks people because someone behaved badly",
+   "th": "เรื่องอื้อฉาว",
+   "col": [
+    "political scandal",
+    "cause a scandal"
+   ],
+   "you": "What kind of scandal makes headlines?",
+   "emoji": "🗞️",
+   "art": "f4:surprised:face@sl | ^tv@150/84*1.5 t:NEWS@150/84*0.8 exclaim@side"
+  },
+  {
+   "id": "senate",
+   "word": "senate",
+   "pos": "noun",
+   "en": "The [senate] voted on the new law today.",
+   "def": "one of the groups that make laws in some countries",
+   "th": "วุฒิสภา",
+   "col": [
+    "the senate voted",
+    "senate vote"
+   ],
+   "you": "How are laws made in your country?",
+   "emoji": "🏛️",
+   "art": "m2:neutral@sr | ^museum@80/100*1.8 ^flagpole@80/30*0.7 check@170/60*1.0"
+  },
+  {
+   "id": "senator",
+   "word": "senator",
+   "pos": "noun",
+   "en": "The [senator] answered questions from students.",
+   "def": "a member of a senate",
+   "th": "สมาชิกวุฒิสภา",
+   "col": [
+    "a US senator",
+    "state senator"
+   ],
+   "you": "What would you ask a senator?",
+   "emoji": "🎤",
+   "art": "od:happy:point@sl,f1:curious:wave@sr! | ^flagpole@100/104*1.2 tie@belly/0/-6*0.6 question@side1*0.8"
+  },
+  {
+   "id": "shooting",
+   "word": "shooting",
+   "pos": "noun",
+   "en": "The film's [shooting] took place in Chiang Mai.",
+   "def": "filming a movie (also: firing a gun)",
+   "th": "การถ่ายทำ การยิง",
+   "col": [
+    "film shooting",
+    "shooting location"
+   ],
+   "you": "Would you like to visit a film shooting?",
+   "emoji": "🎥",
+   "art": "m5:happy:holdR@sl | camera@hR/0/-8*1.0 ^mountain@150/110*1.5"
+  },
+  {
+   "id": "reporting",
+   "word": "reporting",
+   "pos": "noun",
+   "en": "Good news [reporting] checks every fact twice.",
+   "def": "telling the public about news events",
+   "th": "การรายงานข่าว",
+   "col": [
+    "news reporting",
+    "accurate reporting"
+   ],
+   "you": "Which news source do you trust?",
+   "emoji": "🎙️",
+   "art": "f5:neutral:holdR@sl | mic@hR/0/-6*0.8 camera@162/150*1.0 check@170/60*1.0"
+  },
+  {
+   "id": "representative",
+   "word": "representative",
+   "pos": "noun",
+   "en": "A customer service [representative] will call you back.",
+   "def": "a person who acts or speaks for others",
+   "th": "ตัวแทน",
+   "col": [
+    "sales representative",
+    "elected representative"
+   ],
+   "you": "Have you ever talked to a customer service representative?",
+   "emoji": "🎧",
+   "art": "f2:happy:wave@sc | headset@head*0.9 ^monitor@160/56*0.9"
+  },
+  {
+   "id": "so-called",
+   "word": "so-called",
+   "pos": "adjective",
+   "en": "The [so-called] quick meeting lasted three hours.",
+   "def": "named this way, but you doubt it is true",
+   "th": "ที่เรียกกันว่า (แต่ไม่จริง)",
+   "col": [
+    "so-called expert",
+    "so-called friend"
+   ],
+   "you": "What so-called quick task took you ages?",
+   "emoji": "🙄",
+   "art": "m3:annoyed:shrug@sl | clock@150/80*1.2 t:3H@150/140*1.3 sweat@side"
+  },
+  {
+   "id": "privacy",
+   "word": "privacy",
+   "pos": "noun",
+   "en": "Please respect my [privacy] and knock first.",
+   "def": "being free from people watching or disturbing you",
+   "th": "ความเป็นส่วนตัว",
+   "col": [
+    "respect privacy",
+    "privacy settings"
+   ],
+   "you": "Where do you go for some privacy?",
+   "emoji": "🚪",
+   "art": "f1:annoyed:wave@sl | ^door@150/108*2.2 lock@150/110*0.7"
+  }
+ ]
+}

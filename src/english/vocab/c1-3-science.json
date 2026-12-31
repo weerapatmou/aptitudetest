@@ -1,0 +1,295 @@
+{
+ "id": "c1-3-science",
+ "title": "Science and technology 1",
+ "th": "วิทยาศาสตร์และเทคโนโลยี 1",
+ "emoji": "🔬",
+ "bg": "#eef5ea",
+ "section": "c1",
+ "cards": [
+  {
+   "id": "equation",
+   "word": "equation",
+   "pos": "noun",
+   "en": "Can you solve this [equation] for x?",
+   "def": "a maths statement showing that two things are equal",
+   "th": "สมการ",
+   "col": [
+    "solve an equation",
+    "a simple equation"
+   ],
+   "you": "Were you good at maths at school?",
+   "emoji": "➗",
+   "art": "f2:thinking:point@l | t:2x+3=11@140/56*1.2 question@170/100 notepad@160/164*0.8"
+  },
+  {
+   "id": "evolutionary",
+   "word": "evolutionary",
+   "pos": "adjective",
+   "en": "Birds and dinosaurs share an [evolutionary] history.",
+   "def": "related to how living things slowly change over millions of years",
+   "th": "ทางวิวัฒนาการ",
+   "col": [
+    "evolutionary history",
+    "evolutionary biology"
+   ],
+   "you": "Which animal do you find most interesting?",
+   "emoji": "🦖",
+   "art": "m1:curious:point@l | dragon@150/136*1.5 arrowup@150/86*0.6 bird@150/44*0.8"
+  },
+  {
+   "id": "experimental",
+   "word": "experimental",
+   "pos": "adjective",
+   "en": "The new drug is still [experimental] and not yet approved.",
+   "def": "new and still being tested",
+   "th": "อยู่ในขั้นทดลอง",
+   "col": [
+    "experimental drug",
+    "experimental design"
+   ],
+   "you": "Would you try a new treatment that is still being tested?",
+   "emoji": "🧪",
+   "art": "f3:curious:holdR | flask@hR/4/-6*0.9 pills@166/90*0.8 question@166/50"
+  },
+  {
+   "id": "fiber",
+   "word": "fiber",
+   "pos": "noun",
+   "en": "Whole grains and vegetables are high in [fiber].",
+   "def": "the part of plant food that helps your body digest",
+   "th": "ใยอาหาร",
+   "col": [
+    "high in fiber",
+    "dietary fiber"
+   ],
+   "you": "How do you get enough fiber in your diet?",
+   "emoji": "🥦",
+   "art": "m4:happy:hold | salad@hC/0/-4*0.9 bread@36/170*0.7 carrot@168/160*0.8"
+  },
+  {
+   "id": "hack",
+   "word": "hack",
+   "pos": "verb",
+   "en": "Someone [hacked] my email account last night.",
+   "def": "get into a computer system without permission",
+   "th": "แฮ็ก เจาะระบบ",
+   "col": [
+    "hack into",
+    "get hacked"
+   ],
+   "you": "What do you do to protect your accounts?",
+   "emoji": "🔓",
+   "art": "f4:surprised:face@l | laptop@150/160*1.1 exclaim@150/110 ^windownight@150/50*0.7"
+  },
+  {
+   "id": "filter",
+   "word": "filter",
+   "pos": "noun",
+   "en": "Remember to change the water [filter] every three months.",
+   "def": "a device that removes dirt from water or air",
+   "th": "ไส้กรอง ตัวกรอง",
+   "col": [
+    "water filter",
+    "air filter"
+   ],
+   "you": "What filters do you have at home?",
+   "emoji": "💧",
+   "art": "f1:neutral:holdR | glasswater@hR/4/-4*0.8 pitcher@166/110*0.9 calendar@36/56*0.7"
+  },
+  {
+   "id": "fluid",
+   "word": "fluid",
+   "pos": "noun",
+   "en": "Drink plenty of [fluids] when you have a fever.",
+   "def": "a liquid",
+   "th": "ของเหลว",
+   "col": [
+    "drink plenty of fluids",
+    "fluid intake"
+   ],
+   "you": "What do you drink when you're sick?",
+   "emoji": "🥤",
+   "art": "m2:sorry:holdR | glasswater@hR/4/-4*0.8 thermo@166/50*0.9 bottle@170/160*0.8"
+  },
+  {
+   "id": "formula",
+   "word": "formula",
+   "pos": "noun",
+   "en": "The chemist kept the [formula] secret for years.",
+   "def": "a list of ingredients, or a rule written in symbols",
+   "th": "สูตร",
+   "col": [
+    "a secret formula",
+    "the formula for success"
+   ],
+   "you": "What's your formula for a good day?",
+   "emoji": "🧪",
+   "art": "f5:wink:hold | notepad@hC/0/-4*0.8 lock@166/60*0.8 flask@36/164*0.7"
+  },
+  {
+   "id": "hydrogen",
+   "word": "hydrogen",
+   "pos": "noun",
+   "en": "These buses run on [hydrogen] instead of diesel.",
+   "def": "the lightest gas, which can be used as a clean fuel",
+   "th": "ไฮโดรเจน",
+   "col": [
+    "hydrogen fuel",
+    "hydrogen bus"
+   ],
+   "you": "Would you buy a hydrogen car?",
+   "emoji": "🚌",
+   "art": "m3:happy:point@l | bus@150/150*1 t:H2@150/76*1.6 leaves@186/40"
+  },
+  {
+   "id": "gravity",
+   "word": "gravity",
+   "pos": "noun",
+   "en": "An apple falls to the ground because of [gravity].",
+   "def": "the force that pulls things towards the Earth",
+   "th": "แรงโน้มถ่วง",
+   "col": [
+    "the force of gravity",
+    "zero gravity"
+   ],
+   "you": "What would you do in zero gravity?",
+   "emoji": "🍎",
+   "art": "od:surprised:face@sc | ^tree@100/70*1.6 apple@top/0/-6*0.6 arrowdown@150/96*0.8"
+  },
+  {
+   "id": "grid",
+   "word": "grid",
+   "pos": "noun",
+   "en": "The storm knocked out the power [grid] for two days.",
+   "def": "a network of cables that carries electricity",
+   "th": "ระบบโครงข่าย (ไฟฟ้า)",
+   "col": [
+    "power grid",
+    "off the grid"
+   ],
+   "you": "Have you ever lived through a long power cut?",
+   "emoji": "⚡",
+   "art": "m5:worried:holdR@l | candlelit@hR/4/-6*0.8 ^city@166/150*0.9 ^powerpole@150/84*1.2 cross@182/40*0.8 #dfe3ee"
+  },
+  {
+   "id": "hardware",
+   "word": "hardware",
+   "pos": "noun",
+   "en": "We need new [hardware] before we can install the software.",
+   "def": "the physical parts of a computer",
+   "th": "ฮาร์ดแวร์ อุปกรณ์คอมพิวเตอร์",
+   "col": [
+    "computer hardware",
+    "hardware upgrade"
+   ],
+   "you": "What hardware do you use every day?",
+   "emoji": "💻",
+   "art": "m1:neutral:hold | keyboard@hC/0/-4*0.9 monitor@166/100*0.8 printer@36/150*0.7"
+  },
+  {
+   "id": "hybrid",
+   "word": "hybrid",
+   "pos": "adjective",
+   "en": "Many staff now work a [hybrid] week of office and home days.",
+   "def": "a mix of two different things",
+   "th": "ผสมผสาน ลูกผสม",
+   "col": [
+    "hybrid car",
+    "hybrid working"
+   ],
+   "you": "Would you prefer hybrid work or the office every day?",
+   "emoji": "🏢",
+   "art": "m3:happy:hold@sc | laptop@hC/0/-4*0.6 building@34/110*0.7 house@166/116*0.8"
+  },
+  {
+   "id": "functional",
+   "word": "functional",
+   "pos": "adjective",
+   "en": "The kitchen is small but very [functional].",
+   "def": "practical and useful, working well",
+   "th": "ใช้งานได้ดี เน้นประโยชน์",
+   "col": [
+    "fully functional",
+    "simple and functional"
+   ],
+   "you": "Do you prefer practical or beautiful furniture?",
+   "emoji": "🍳",
+   "art": "f2:happy:point@l | stove@150/150*1 pot@150/112*0.6 check@184/60"
+  },
+  {
+   "id": "emergence",
+   "word": "emergence",
+   "pos": "noun",
+   "en": "The [emergence] of smartphones changed how we travel.",
+   "def": "the moment something new appears or becomes known",
+   "th": "การเกิดขึ้น การปรากฏ",
+   "col": [
+    "the emergence of",
+    "rapid emergence"
+   ],
+   "you": "Which new technology changed your life most?",
+   "emoji": "📱",
+   "art": "m2:surprised:point@l | phone@150/110*1.3 sparkle@120/76 sparkle@182/76 map@150/170*0.6"
+  },
+  {
+   "id": "explosive",
+   "word": "explosive",
+   "pos": "adjective",
+   "en": "The chemicals in this room are highly [explosive].",
+   "def": "able to blow up easily",
+   "th": "ระเบิดได้ ไวไฟสูง",
+   "col": [
+    "highly explosive",
+    "explosive material"
+   ],
+   "you": "What warning signs do you see at work?",
+   "emoji": "⚠️",
+   "art": "m1:worried:point@l | roadsign@150/70*1.1 flask@136/160*0.8 flask@170/164*0.7 flame@150/120*0.5"
+  },
+  {
+   "id": "integrated",
+   "word": "integrated",
+   "pos": "adjective",
+   "en": "The app has an [integrated] map and booking system.",
+   "def": "with different parts combined to work together",
+   "th": "ที่รวมกันเป็นหนึ่ง แบบบูรณาการ",
+   "col": [
+    "integrated system",
+    "fully integrated"
+   ],
+   "you": "Which app combines lots of things for you?",
+   "emoji": "📲",
+   "art": "f1:happy:hold | phone@hC/0/-4*0.9 map@36/60*0.7 ticket@166/60*0.7"
+  },
+  {
+   "id": "integration",
+   "word": "integration",
+   "pos": "noun",
+   "en": "Smooth [integration] of the two systems took several months.",
+   "def": "joining things so they work together",
+   "th": "การผสานรวม การบูรณาการ",
+   "col": [
+    "system integration",
+    "smooth integration"
+   ],
+   "you": "What's hard about combining two systems or teams?",
+   "emoji": "🔗",
+   "art": "m4:thinking:point@l | plug@150/106*1.4 monitor@120/170*0.5 monitor@180/170*0.5 check@150/40"
+  },
+  {
+   "id": "embed",
+   "word": "embed",
+   "pos": "verb",
+   "en": "You can [embed] the video directly in your presentation.",
+   "def": "fix something firmly inside something else",
+   "th": "ฝัง แทรก",
+   "col": [
+    "embed a video",
+    "deeply embedded"
+   ],
+   "you": "Do you add videos to your slides?",
+   "emoji": "🎞️",
+   "art": "f3:happy:point@l | ^monitor@150/110*1.4 videocall@150/100*0.6 sparkle@186/40"
+  }
+ ]
+}

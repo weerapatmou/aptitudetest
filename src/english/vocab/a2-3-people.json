@@ -1,0 +1,325 @@
+{
+ "id": "a2-3-people",
+ "title": "People and roles",
+ "th": "คนและบทบาท",
+ "emoji": "🧑‍💼",
+ "bg": "#fbeff4",
+ "section": "a2",
+ "cards": [
+  {
+   "id": "lawyer",
+   "word": "lawyer",
+   "pos": "noun",
+   "en": "You should talk to a [lawyer] before you sign anything.",
+   "def": "a person whose job is to give advice about the law and speak for people in court",
+   "th": "ทนายความ",
+   "col": [
+    "hire a lawyer",
+    "talk to a lawyer"
+   ],
+   "you": "Would you ever want to work as a lawyer?",
+   "emoji": "⚖️",
+   "art": "m4:happy:holdR@l,f2:worried@r! | ^courthouse@100/48*1.1 papers@hR*0.8"
+  },
+  {
+   "id": "leader",
+   "word": "leader",
+   "pos": "noun",
+   "en": "She's a natural [leader] and everyone listens to her.",
+   "def": "the person who guides a group and makes the decisions",
+   "th": "ผู้นำ หัวหน้า",
+   "col": [
+    "team leader",
+    "a natural leader"
+   ],
+   "you": "Are you more of a leader or a follower?",
+   "emoji": "🚩",
+   "art": "f3:excited:holdR@90/40/0.85,m1:happy@-4/84/0.58,m5:happy@40/84/0.58 | flagpole@180/112*1.3"
+  },
+  {
+   "id": "listener",
+   "word": "listener",
+   "pos": "noun",
+   "en": "He's a really good [listener] when you have a problem.",
+   "def": "someone who listens, often with care",
+   "th": "ผู้ฟัง คนที่ตั้งใจฟัง",
+   "col": [
+    "a good listener",
+    "radio listeners"
+   ],
+   "you": "Are you a good listener?",
+   "emoji": "👂",
+   "art": "f2:sorry:face@l,m3:thinking:chest@r! | say@side*0.8 tear@eyes/8/2*0.6 heart@side1*0.6"
+  },
+  {
+   "id": "male",
+   "word": "male",
+   "pos": "adjective",
+   "en": "Only two of the nurses in this ward are [male].",
+   "def": "being a man or a boy",
+   "th": "เพศชาย ผู้ชาย",
+   "col": [
+    "male nurse",
+    "male and female"
+   ],
+   "you": "Do you know any male nurses or female pilots?",
+   "emoji": "♂️",
+   "art": "m2:happy:wave@l,f4:happy@r! | nurse@top/0/10*0.9 nurse@top1/0/10*0.9"
+  },
+  {
+   "id": "manager",
+   "word": "manager",
+   "pos": "noun",
+   "en": "Excuse me, I'd like to speak to the [manager].",
+   "def": "the person in charge of a shop, team or office",
+   "th": "ผู้จัดการ",
+   "col": [
+    "store manager",
+    "my manager"
+   ],
+   "you": "What makes a good manager?",
+   "emoji": "👔",
+   "art": "f1:annoyed:point@l,m4:sorry:chest@r! | ^counter@150/178*1.3 clipboard@side1*0.6"
+  },
+  {
+   "id": "marry",
+   "word": "marry",
+   "pos": "verb",
+   "en": "They're getting [married] in June.",
+   "def": "become husband and wife",
+   "th": "แต่งงาน",
+   "col": [
+    "get married",
+    "marry someone"
+   ],
+   "you": "At what age do people usually get married where you live?",
+   "emoji": "💍",
+   "art": "f3:happy:hold@l,m1:happy@r! | flower@hC/0/-4*0.9 hearts@100/36*1.2 confetti@100/26"
+  },
+  {
+   "id": "mayor",
+   "word": "mayor",
+   "pos": "noun",
+   "en": "The [mayor] gave a speech outside city hall.",
+   "def": "the elected leader of a town or city",
+   "th": "นายกเทศมนตรี",
+   "col": [
+    "the city mayor",
+    "elect a mayor"
+   ],
+   "you": "What would you change if you were the mayor of your city?",
+   "emoji": "🏛️",
+   "art": "m4:happy:holdR@l | ^museum@150/94*1.3 mic@hR*0.9 flagpole@186/118*0.9"
+  },
+  {
+   "id": "musician",
+   "word": "musician",
+   "pos": "noun",
+   "en": "My neighbour is a [musician] in a jazz band.",
+   "def": "a person who plays music, often as a job",
+   "th": "นักดนตรี",
+   "col": [
+    "a street musician",
+    "a talented musician"
+   ],
+   "you": "Do you know any musicians?",
+   "emoji": "🎸",
+   "art": "m3:happy:hold | guitar@hC*1.2 note@side*0.9 note@40/60*0.7"
+  },
+  {
+   "id": "officer",
+   "word": "officer",
+   "pos": "noun",
+   "en": "A police [officer] helped me find the station.",
+   "def": "a person in uniform, for example in the police or the army",
+   "th": "เจ้าหน้าที่ ตำรวจ",
+   "col": [
+    "police officer",
+    "officer in charge"
+   ],
+   "you": "Have you ever asked a police officer for help?",
+   "emoji": "👮",
+   "art": "m5:happy:point@r!,f1:curious:holdR@l | police@top/0/10*0.9 map@hR1*0.8"
+  },
+  {
+   "id": "owner",
+   "word": "owner",
+   "pos": "noun",
+   "en": "The [owner] of this café is my old classmate.",
+   "def": "the person something belongs to",
+   "th": "เจ้าของ",
+   "col": [
+    "the owner of",
+    "shop owner"
+   ],
+   "you": "Would you like to own a shop one day?",
+   "emoji": "🔑",
+   "art": "f4:happy:holdR@r | ^shopfront@56/112*1.5 key@hR*0.8"
+  },
+  {
+   "id": "painter",
+   "word": "painter",
+   "pos": "noun",
+   "en": "The [painter] finished the picture in two days.",
+   "def": "a person who paints pictures, or paints walls as a job",
+   "th": "จิตรกร ช่างทาสี",
+   "col": [
+    "a famous painter",
+    "house painter"
+   ],
+   "you": "Do you like any painters?",
+   "emoji": "🎨",
+   "art": "f5:happy:holdR@l | brush@hR*0.9 easel@152/140*1.4"
+  },
+  {
+   "id": "passenger",
+   "word": "passenger",
+   "pos": "noun",
+   "en": "All [passengers] must fasten their seat belts now.",
+   "def": "a person travelling in a car, bus, train or plane who is not driving it",
+   "th": "ผู้โดยสาร",
+   "col": [
+    "airline passengers",
+    "passenger seat"
+   ],
+   "you": "Do you prefer the window or the aisle as a passenger?",
+   "emoji": "💺",
+   "art": "m2:happy:hold | seatbelt@belly*1.2 ^planewindow@172/70*0.9 ^planewindow@28/70*0.9"
+  },
+  {
+   "id": "patient",
+   "word": "patient",
+   "pos": "noun",
+   "en": "The doctor will see the next [patient] now.",
+   "def": "a person who is getting care from a doctor or nurse",
+   "th": "ผู้ป่วย คนไข้",
+   "col": [
+    "a hospital patient",
+    "see a patient"
+   ],
+   "you": "Have you ever stayed in hospital as a patient?",
+   "emoji": "🏥",
+   "art": "m3:happy:holdR@l,f2:sorry:chest@r! | stethoscope@hR*0.9 bandage@head1/6/-2*0.6"
+  },
+  {
+   "id": "personality",
+   "word": "personality",
+   "pos": "noun",
+   "en": "She has a warm, friendly [personality].",
+   "def": "the kind of person you are – how you think, feel and act",
+   "th": "บุคลิกภาพ นิสัย",
+   "col": [
+    "a strong personality",
+    "a friendly personality"
+   ],
+   "you": "How would you describe your personality?",
+   "emoji": "😊",
+   "art": "f4:laugh:wave | heart@side*0.9 sparkle@40/60 sparkle@160/150*0.7"
+  },
+  {
+   "id": "pilot",
+   "word": "pilot",
+   "pos": "noun",
+   "en": "The [pilot] said we'll land in twenty minutes.",
+   "def": "the person who flies a plane",
+   "th": "นักบิน",
+   "col": [
+    "airline pilot",
+    "become a pilot"
+   ],
+   "you": "Why do you want to become a pilot?",
+   "emoji": "👨‍✈️",
+   "art": "m1:happy:wave@l | cap@top/0/10 plane@150/66*1.3"
+  },
+  {
+   "id": "president",
+   "word": "president",
+   "pos": "noun",
+   "en": "The [president] will visit Japan next month.",
+   "def": "the leader of a country or of a big company",
+   "th": "ประธานาธิบดี ประธาน",
+   "col": [
+    "the president of",
+    "company president"
+   ],
+   "you": "If you were president of a company, what would you change?",
+   "emoji": "🎖️",
+   "art": "m4:happy:wave@l | plane@152/120*1.6 flagpole@170/56*0.8"
+  },
+  {
+   "id": "professor",
+   "word": "professor",
+   "pos": "noun",
+   "en": "Our [professor] gives really interesting lectures.",
+   "def": "a senior teacher at a university",
+   "th": "ศาสตราจารย์ อาจารย์มหาวิทยาลัย",
+   "col": [
+    "a university professor",
+    "professor of physics"
+   ],
+   "you": "Which teacher do you remember best?",
+   "emoji": "🎓",
+   "art": "od:happy:point@l | ^board@152/96*1.4 books@40/176*0.8"
+  },
+  {
+   "id": "queen",
+   "word": "queen",
+   "pos": "noun",
+   "en": "The [queen] waved to the crowd from the balcony.",
+   "def": "a woman who rules a country, or the wife of a king",
+   "th": "ราชินี",
+   "col": [
+    "the queen of",
+    "a beauty queen"
+   ],
+   "you": "Which famous queen in history do you know about?",
+   "emoji": "👑",
+   "art": "f5:happy:wave | crown@top/0/8*0.9 sparkle@40/60 sparkle@166/150*0.7"
+  },
+  {
+   "id": "relationship",
+   "word": "relationship",
+   "pos": "noun",
+   "en": "They have a really good [relationship] with their neighbours.",
+   "def": "the way two people or groups feel about and behave toward each other",
+   "th": "ความสัมพันธ์",
+   "col": [
+    "a close relationship",
+    "a good relationship with"
+   ],
+   "you": "Who do you have a close relationship with?",
+   "emoji": "🤝",
+   "art": "f1:happy:wave@l,m2:happy:wave@r! | ^house@100/40*0.8 heart@100/100*0.8"
+  },
+  {
+   "id": "reporter",
+   "word": "reporter",
+   "pos": "noun",
+   "en": "A [reporter] asked the coach a few questions.",
+   "def": "a person who finds news and tells it on TV, radio or in a newspaper",
+   "th": "นักข่าว ผู้สื่อข่าว",
+   "col": [
+    "a news reporter",
+    "TV reporter"
+   ],
+   "you": "Would you like to be a TV reporter?",
+   "emoji": "🎤",
+   "art": "f2:curious:holdR@l,m3:happy@r! | mic@hR/4/-6*0.9 camera@180/40*0.7"
+  },
+  {
+   "id": "researcher",
+   "word": "researcher",
+   "pos": "noun",
+   "en": "[Researchers] are testing a new medicine.",
+   "def": "a person who studies something carefully to find new facts",
+   "th": "นักวิจัย",
+   "col": [
+    "a medical researcher",
+    "university researcher"
+   ],
+   "you": "What would you like to study as a researcher?",
+   "emoji": "🔬",
+   "art": "f3:thinking:holdR | flask@hR*0.9 chart@40/70*0.8 pills@166/60*0.7"
+  }
+ ]
+}

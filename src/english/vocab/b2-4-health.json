@@ -1,0 +1,310 @@
+{
+ "id": "b2-4-health",
+ "title": "Health, feelings and challenges",
+ "th": "สุขภาพ ความรู้สึก และอุปสรรค",
+ "emoji": "💚",
+ "bg": "#eef5ea",
+ "section": "b2",
+ "cards": [
+  {
+   "id": "medication",
+   "word": "medication",
+   "pos": "noun",
+   "en": "Take this [medication] twice a day after meals.",
+   "def": "medicine a doctor gives you",
+   "th": "ยา",
+   "col": [
+    "take medication",
+    "on medication"
+   ],
+   "you": "Do you take any medicine regularly?",
+   "emoji": "💊",
+   "art": "m1:neutral:holdR@sl | pills@hR*0.8 glasswater@150/150*1.2 t:2x@150/76*1.4"
+  },
+  {
+   "id": "organ",
+   "word": "organ",
+   "pos": "noun",
+   "en": "The heart is one of the body's most important [organs].",
+   "def": "a part of the body like the heart, lungs or liver",
+   "th": "อวัยวะ",
+   "col": [
+    "internal organ",
+    "organ donor"
+   ],
+   "you": "Which organ do you think is most important?",
+   "emoji": "🫀",
+   "art": "f2:neutral:chest@sl | heart@150/90*1.6 stethoscope@150/162*1.0"
+  },
+  {
+   "id": "organic",
+   "word": "organic",
+   "pos": "adjective",
+   "en": "We buy [organic] vegetables from a local farm.",
+   "def": "grown without chemicals",
+   "th": "ออร์แกนิก ปลอดสารเคมี",
+   "col": [
+    "organic food",
+    "organic farm"
+   ],
+   "you": "Do you buy organic food?",
+   "emoji": "🥬",
+   "art": "om:happy:hold@sl | vegbasket@hC*1.0 ^barn@150/110*1.3 leaves@180/50*0.8"
+  },
+  {
+   "id": "nutrition",
+   "word": "nutrition",
+   "pos": "noun",
+   "en": "Good [nutrition] helps children grow strong.",
+   "def": "the food your body needs to be healthy",
+   "th": "โภชนาการ",
+   "col": [
+    "good nutrition",
+    "nutrition facts"
+   ],
+   "you": "How do you think about nutrition when you eat?",
+   "emoji": "🥗",
+   "art": "f5:happy:hold@sl | salad@hC*0.9 apple@130/80*1.0 carrot@170/80*1.0 milk@150/150*1.0"
+  },
+  {
+   "id": "obesity",
+   "word": "obesity",
+   "pos": "noun",
+   "en": "Too much sugar can lead to [obesity].",
+   "def": "being very overweight in an unhealthy way",
+   "th": "โรคอ้วน",
+   "col": [
+    "childhood obesity",
+    "cause obesity"
+   ],
+   "you": "What do you think causes obesity?",
+   "emoji": "⚖️",
+   "art": "| sugar@46/80*1.3 cake@46/140*1.3 arrowright@100/112*1.2 chart@156/112*1.8 exclaim@180/40*1.0"
+  },
+  {
+   "id": "nursing",
+   "word": "nursing",
+   "pos": "adjective",
+   "en": "My sister works in a [nursing] home for older people.",
+   "def": "connected with caring for sick or old people",
+   "th": "การพยาบาล",
+   "col": [
+    "nursing home",
+    "nursing staff"
+   ],
+   "you": "Do you know anyone who works in nursing?",
+   "emoji": "🏥",
+   "art": "f3:happy:hold@l,om:happy@r! | nurse@top/0/10*0.95 teacup@hC*0.6 heart@100/40*0.7"
+  },
+  {
+   "id": "pandemic",
+   "word": "pandemic",
+   "pos": "noun",
+   "en": "During the [pandemic], we all worked from home.",
+   "def": "a disease that spreads across many countries",
+   "th": "โรคระบาดใหญ่",
+   "col": [
+    "a global pandemic",
+    "during the pandemic"
+   ],
+   "you": "How did your life change during the pandemic?",
+   "emoji": "🌍",
+   "art": "m4:neutral:hold@sl | laptop@hC*0.8 globe@150/90*1.5 ^house@150/160*0.8"
+  },
+  {
+   "id": "panic",
+   "word": "panic",
+   "pos": "noun",
+   "en": "I was in a [panic] when I couldn't find my passport.",
+   "def": "sudden strong fear",
+   "th": "ตื่นตระหนก",
+   "col": [
+    "in a panic",
+    "don't panic"
+   ],
+   "you": "When did you last panic?",
+   "emoji": "😱",
+   "art": "f2:worried:face@sl | think@150/56*1.4 passport@150/54*0.6 sweat@side exclaim@184/20*0.9"
+  },
+  {
+   "id": "pause",
+   "word": "pause",
+   "pos": "verb",
+   "en": "Can you [pause] the movie? I need the bathroom.",
+   "def": "stop for a short time",
+   "th": "หยุดชั่วคราว",
+   "col": [
+    "pause the video",
+    "pause for a moment"
+   ],
+   "you": "When do you pause a movie?",
+   "emoji": "⏸️",
+   "art": "m2:sorry:wave@sl | ^tv@150/96*1.6 t:II@150/92*1.6"
+  },
+  {
+   "id": "overcome",
+   "word": "overcome",
+   "pos": "verb",
+   "en": "She [overcame] her fear of flying.",
+   "def": "deal with and get past a problem",
+   "th": "เอาชนะ ก้าวข้าม",
+   "col": [
+    "overcome fear",
+    "overcome a problem"
+   ],
+   "you": "What fear have you overcome?",
+   "emoji": "💪",
+   "art": "f4:excited:up@sl | plane@150/80*1.4 check@182/40*1.0 sparkle@120/40*0.9"
+  },
+  {
+   "id": "nightmare",
+   "word": "nightmare",
+   "pos": "noun",
+   "en": "I had a [nightmare] about missing my flight.",
+   "def": "a very bad dream",
+   "th": "ฝันร้าย",
+   "col": [
+    "have a nightmare",
+    "a total nightmare"
+   ],
+   "you": "Do you remember a recent nightmare?",
+   "emoji": "😨",
+   "art": "m1:worried:down:sleep | ^headboard@100/118*1.5 blanket@100/166*1.6 think@160/40*1.0 plane@160/38*0.5 sweat@side"
+  },
+  {
+   "id": "obstacle",
+   "word": "obstacle",
+   "pos": "noun",
+   "en": "Money was the biggest [obstacle] to studying abroad.",
+   "def": "something that stops you from moving forward",
+   "th": "อุปสรรค",
+   "col": [
+    "overcome an obstacle",
+    "a major obstacle"
+   ],
+   "you": "What obstacles have you faced in your career?",
+   "emoji": "🚧",
+   "art": "m3:worried:shrug@sl | ^fence@150/160*1.8 coins@150/122*1.0 plane@170/50*0.8"
+  },
+  {
+   "id": "mission",
+   "word": "mission",
+   "pos": "noun",
+   "en": "Our [mission] is to help every student pass the exam.",
+   "def": "an important goal or job",
+   "th": "ภารกิจ พันธกิจ",
+   "col": [
+    "on a mission",
+    "mission statement"
+   ],
+   "you": "What is your mission this year?",
+   "emoji": "🎯",
+   "art": "f1:excited:point@sl | ^mountain@150/124*1.8 flagpole@158/48*0.8"
+  },
+  {
+   "id": "physician",
+   "word": "physician",
+   "pos": "noun",
+   "en": "Ask your [physician] before taking this medicine.",
+   "def": "a medical doctor",
+   "th": "แพทย์",
+   "col": [
+    "family physician",
+    "see a physician"
+   ],
+   "you": "How often do you see a doctor?",
+   "emoji": "🩺",
+   "art": "m4:happy:hold@sl | stethoscope@belly/0/-14*0.7 clipboard@hC*0.8 ^hospital@154/102*1.3"
+  },
+  {
+   "id": "patience",
+   "word": "patience",
+   "pos": "noun",
+   "en": "Learning a language takes a lot of [patience].",
+   "def": "the ability to wait calmly",
+   "th": "ความอดทน",
+   "col": [
+    "lose patience",
+    "have patience"
+   ],
+   "you": "When do you lose your patience?",
+   "emoji": "⌛",
+   "art": "f3:happy:chest@sl | clock@150/70*1.0 book@150/152*1.0 dots@150/110*1.0"
+  },
+  {
+   "id": "nerve",
+   "word": "nerve",
+   "pos": "noun",
+   "en": "It takes [nerve] to speak in front of two hundred people.",
+   "def": "courage to do something difficult",
+   "th": "ความกล้า",
+   "col": [
+    "lose your nerve",
+    "nerves of steel"
+   ],
+   "you": "When did you need nerve to do something?",
+   "emoji": "🎤",
+   "art": "m2:worried:hold@sl | mic@hC*0.8 ^rowseats@150/154*1.5 sweat@side t:200@150/80*1.2"
+  },
+  {
+   "id": "miserable",
+   "word": "miserable",
+   "pos": "adjective",
+   "en": "Rainy Mondays make me feel [miserable].",
+   "def": "very unhappy",
+   "th": "ทุกข์ใจ หดหู่มาก",
+   "col": [
+    "feel miserable",
+    "miserable weather"
+   ],
+   "you": "What makes you feel miserable?",
+   "emoji": "🌧️",
+   "art": "m3:sorry:down:gloom@sl | cloudgray@150/40*1.4 rain@150/76*1.3 puddle@150/176*1.0"
+  },
+  {
+   "id": "optimistic",
+   "word": "optimistic",
+   "pos": "adjective",
+   "en": "I'm [optimistic] about the interview tomorrow.",
+   "def": "hopeful that good things will happen",
+   "th": "มองโลกในแง่ดี",
+   "col": [
+    "stay optimistic",
+    "optimistic about"
+   ],
+   "you": "What are you optimistic about?",
+   "emoji": "🌈",
+   "art": "f5:happy:wave@sl | rainbow@150/84*1.7 sun@176/40*0.8 sparkle@150/150*1.0"
+  },
+  {
+   "id": "joy",
+   "word": "joy",
+   "pos": "noun",
+   "en": "Her face was full of [joy] when she saw the puppy.",
+   "def": "great happiness",
+   "th": "ความสุข ความปิติ",
+   "col": [
+    "full of joy",
+    "tears of joy"
+   ],
+   "you": "What brings you joy?",
+   "emoji": "😊",
+   "art": "f1:excited:face@sl | dog@146/166*1.1 hearts@150/100*1.0"
+  },
+  {
+   "id": "mixed",
+   "word": "mixed",
+   "pos": "adjective",
+   "en": "I have [mixed] feelings about moving abroad.",
+   "def": "partly good and partly bad",
+   "th": "ผสม ปนเป",
+   "col": [
+    "mixed feelings",
+    "mixed results"
+   ],
+   "you": "What do you have mixed feelings about?",
+   "emoji": "🎭",
+   "art": "m4:thinking:shrug@sl | think@150/56*1.4 heart@138/56*0.5 tear@164/56*0.6"
+  }
+ ]
+}

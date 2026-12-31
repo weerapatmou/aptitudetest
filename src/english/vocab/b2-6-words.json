@@ -1,0 +1,325 @@
+{
+ "id": "b2-6-words",
+ "title": "Linking and describing words",
+ "th": "คำเชื่อมและคำบรรยาย",
+ "emoji": "🔗",
+ "bg": "#eef1f7",
+ "section": "b2",
+ "cards": [
+  {
+   "id": "subsequent",
+   "word": "subsequent",
+   "pos": "adjective",
+   "en": "The first test was hard, but [subsequent] tests were easier.",
+   "def": "coming after something else",
+   "th": "ที่ตามมา ต่อมา",
+   "col": [
+    "subsequent years",
+    "subsequent events"
+   ],
+   "you": "Did later tries get easier for you?",
+   "emoji": "📝",
+   "art": "m1:happy@sl | papers@116/90*0.8 papers@148/100*0.8 papers@180/110*0.8 cross@116/60*0.6 check@148/70*0.6 check@180/80*0.6"
+  },
+  {
+   "id": "subsequently",
+   "word": "subsequently",
+   "pos": "adverb",
+   "en": "He missed the bus and [subsequently] arrived late.",
+   "def": "after that",
+   "th": "ภายหลัง ต่อมา",
+   "col": [
+    "and subsequently",
+    "subsequently became"
+   ],
+   "you": "What happened after your last missed bus or train?",
+   "emoji": "⏰",
+   "art": "m2:worried:out@sl~8 | bus@154/152*1.0 lines@112/150*0.6 clock@170/40*0.8"
+  },
+  {
+   "id": "thus",
+   "word": "thus",
+   "pos": "adverb",
+   "en": "The road was closed, and [thus] we took the train.",
+   "def": "as a result; so (formal)",
+   "th": "ดังนั้น",
+   "col": [
+    "and thus",
+    "thus far"
+   ],
+   "you": "What do you do if your road is closed?",
+   "emoji": "➡️",
+   "art": "f3:thinking:point@sl | noentry@120/80*0.9 arrowright@150/80*0.6 train@176/150*0.9"
+  },
+  {
+   "id": "thorough",
+   "word": "thorough",
+   "pos": "adjective",
+   "en": "The mechanic did a [thorough] check of the plane.",
+   "def": "careful and complete, checking every detail",
+   "th": "ละเอียดถี่ถ้วน",
+   "col": [
+    "a thorough check",
+    "a thorough cleaning"
+   ],
+   "you": "Who is the most thorough person you know?",
+   "emoji": "🔍",
+   "art": "m4:neutral:hold@sl | clipboard@hC*0.8 plane@150/120*1.3 check@176/60"
+  },
+  {
+   "id": "thoroughly",
+   "word": "thoroughly",
+   "pos": "adverb",
+   "en": "Wash your hands [thoroughly] before cooking.",
+   "def": "completely and carefully",
+   "th": "อย่างทั่วถึง อย่างละเอียด",
+   "col": [
+    "clean thoroughly",
+    "thoroughly enjoy"
+   ],
+   "you": "What do you clean thoroughly every week?",
+   "emoji": "🧼",
+   "art": "f2:happy:hold@c | soap@hC*0.8 puff@hC/-18/-12*0.5 puff@hC/18/-16*0.4 sparkle@40/70"
+  },
+  {
+   "id": "strict",
+   "word": "strict",
+   "pos": "adjective",
+   "en": "My first flight instructor was very [strict].",
+   "def": "making people obey rules exactly",
+   "th": "เข้มงวด",
+   "col": [
+    "strict rules",
+    "a strict teacher"
+   ],
+   "you": "Who was your strictest teacher?",
+   "emoji": "📏",
+   "art": "od:annoyed:point@l,m1:sorry@r! | cap@top/0/10*0.9 exclaim@side sweat@side1"
+  },
+  {
+   "id": "strictly",
+   "word": "strictly",
+   "pos": "adverb",
+   "en": "Smoking is [strictly] forbidden on the plane.",
+   "def": "completely, with no exceptions",
+   "th": "อย่างเคร่งครัด",
+   "col": [
+    "strictly forbidden",
+    "strictly speaking"
+   ],
+   "you": "What is strictly forbidden at your workplace?",
+   "emoji": "🚭",
+   "art": "f5:neutral:point@sl | ^planewindow@170/80*0.8 puff@144/120*0.9 noentry@144/120*1.2"
+  },
+  {
+   "id": "temporary",
+   "word": "temporary",
+   "pos": "adjective",
+   "en": "I have a [temporary] job for the summer.",
+   "def": "lasting only a short time",
+   "th": "ชั่วคราว",
+   "col": [
+    "a temporary job",
+    "a temporary solution"
+   ],
+   "you": "Have you had a temporary job?",
+   "emoji": "🏖️",
+   "art": "m3:happy:hold@sl | icecream@hC*0.8 ^calendar@150/100*1.5 sun@150/40*0.8"
+  },
+  {
+   "id": "temporarily",
+   "word": "temporarily",
+   "pos": "adverb",
+   "en": "The shop is [temporarily] closed for repairs.",
+   "def": "for a short time only",
+   "th": "ชั่วคราว",
+   "col": [
+    "temporarily closed",
+    "temporarily unavailable"
+   ],
+   "you": "Has your favourite place been closed for a while?",
+   "emoji": "🔧",
+   "art": "| ^shopfront@100/110*1.8 t:CLOSED@100/60*1.0 wrench@164/172*0.9 cone@40/176*0.8"
+  },
+  {
+   "id": "ultimate",
+   "word": "ultimate",
+   "pos": "adjective",
+   "en": "My [ultimate] goal is to become a captain.",
+   "def": "most important, final",
+   "th": "สูงสุด ขั้นสุดท้าย",
+   "col": [
+    "the ultimate goal",
+    "the ultimate dream"
+   ],
+   "you": "What is your ultimate goal in life?",
+   "emoji": "🎯",
+   "art": "m5:excited:point@sl | ^stairs@150/134*1.6 cap@182/70*0.9 star@182/40*0.8"
+  },
+  {
+   "id": "ultimately",
+   "word": "ultimately",
+   "pos": "adverb",
+   "en": "[Ultimately], the final decision is up to you.",
+   "def": "in the end, finally",
+   "th": "ในที่สุด ท้ายที่สุดแล้ว",
+   "col": [
+    "ultimately decide",
+    "ultimately responsible"
+   ],
+   "you": "Who ultimately decides big things in your family?",
+   "emoji": "🤲",
+   "art": "f4:neutral:out@l,m2:thinking@r! | think@side1*0.9 check@side1/0/-2*0.5"
+  },
+  {
+   "id": "upon",
+   "word": "upon",
+   "pos": "preposition",
+   "en": "[Upon] arrival, please show your passport.",
+   "def": "on, or right after (formal)",
+   "th": "เมื่อ ทันทีที่",
+   "col": [
+    "upon arrival",
+    "once upon a time"
+   ],
+   "you": "What do you do upon arrival at a hotel?",
+   "emoji": "🛬",
+   "art": "m1:happy:holdR@sl,f5:neutral@sr! | passport@hR*0.8 ^booth@153/120*1.4"
+  },
+  {
+   "id": "upper",
+   "word": "upper",
+   "pos": "adjective",
+   "en": "My office is on the [upper] floor.",
+   "def": "higher in position",
+   "th": "ชั้นบน ด้านบน",
+   "col": [
+    "the upper floor",
+    "upper body"
+   ],
+   "you": "Do you prefer upper or lower floors?",
+   "emoji": "🏢",
+   "art": "f3:happy:point@sl | ^building@150/104*1.6 arrowup@150/30*0.8"
+  },
+  {
+   "id": "upward",
+   "word": "upward",
+   "pos": "adverb",
+   "en": "The plane climbed [upward] through the clouds.",
+   "def": "toward a higher place",
+   "th": "ขึ้นไปข้างบน",
+   "col": [
+    "move upward",
+    "look upward"
+   ],
+   "you": "What makes you look upward?",
+   "emoji": "⬆️",
+   "art": "m4:excited:point@sl | plane@150/80*1.2~-30 cloud@150/150*1.2 arrowup@182/50"
+  },
+  {
+   "id": "vertical",
+   "word": "vertical",
+   "pos": "adjective",
+   "en": "Draw a [vertical] line down the middle of the page.",
+   "def": "going straight up and down",
+   "th": "แนวตั้ง",
+   "col": [
+    "a vertical line",
+    "vertical stripes"
+   ],
+   "you": "Do you prefer vertical or horizontal photos?",
+   "emoji": "📏",
+   "art": "f1:happy:holdR@sl | ^papers@150/100*2.0 ruler@150/100*1.2~90 pencil@hR/0/-6*0.7"
+  },
+  {
+   "id": "whereas",
+   "word": "whereas",
+   "pos": "conjunction",
+   "en": "I love coffee, [whereas] my wife prefers tea.",
+   "def": "but, in contrast",
+   "th": "ในขณะที่ (ตรงข้ามกัน)",
+   "col": [
+    "whereas others",
+    "whereas I"
+   ],
+   "you": "What do you like that your family doesn't?",
+   "emoji": "☕",
+   "art": "m3:happy:holdR@l,f2:happy:holdR@r! | cup@hR*0.7 teacup@hR1*0.7"
+  },
+  {
+   "id": "wherever",
+   "word": "wherever",
+   "pos": "conjunction",
+   "en": "My dog follows me [wherever] I go.",
+   "def": "to or in any place",
+   "th": "ไม่ว่าที่ไหนก็ตาม",
+   "col": [
+    "wherever you go",
+    "wherever possible"
+   ],
+   "you": "What do you take wherever you go?",
+   "emoji": "🐕",
+   "art": "f4:happy:out@sl~6 | dog@140/170*1.0 hearts@140/130*0.7"
+  },
+  {
+   "id": "widely",
+   "word": "widely",
+   "pos": "adverb",
+   "en": "English is [widely] spoken in aviation.",
+   "def": "by many people or in many places",
+   "th": "อย่างแพร่หลาย",
+   "col": [
+    "widely used",
+    "widely known"
+   ],
+   "you": "What language is widely spoken in your country?",
+   "emoji": "🌍",
+   "art": "m2:happy@sc | globe@100/36*0.9 say@36/60*0.7 say@164/60*0.7 plane@164/58*0.3"
+  },
+  {
+   "id": "widespread",
+   "word": "widespread",
+   "pos": "adjective",
+   "en": "There is [widespread] flooding in the north.",
+   "def": "happening in many places",
+   "th": "แพร่หลาย เป็นวงกว้าง",
+   "col": [
+    "widespread flooding",
+    "widespread support"
+   ],
+   "you": "What problem is widespread in your city?",
+   "emoji": "🌧️",
+   "art": "f5:worried@sl | ^map@150/104*1.6 rain@150/70*1.2 drops@130/120*0.8 drops@170/130*0.8"
+  },
+  {
+   "id": "unknown",
+   "word": "unknown",
+   "pos": "adjective",
+   "en": "The cause of the fire is still [unknown].",
+   "def": "not known",
+   "th": "ไม่ทราบ ไม่เป็นที่รู้จัก",
+   "col": [
+    "an unknown cause",
+    "the unknown"
+   ],
+   "you": "What unknown place would you like to explore?",
+   "emoji": "❔",
+   "art": "m5:thinking:shrug@sl | newspaper@150/116*1.4 question@172/50"
+  },
+  {
+   "id": "visible",
+   "word": "visible",
+   "pos": "adjective",
+   "en": "On a clear day, the mountains are [visible] from my window.",
+   "def": "able to be seen",
+   "th": "มองเห็นได้",
+   "col": [
+    "clearly visible",
+    "visible from"
+   ],
+   "you": "What is visible from your window?",
+   "emoji": "🪟",
+   "art": "f3:happy:point@sl | ^window@150/90*1.4 mountain@150/98*0.5"
+  }
+ ]
+}

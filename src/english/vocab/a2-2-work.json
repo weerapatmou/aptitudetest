@@ -1,0 +1,310 @@
+{
+ "id": "a2-2-work",
+ "title": "Work and jobs",
+ "th": "งานและอาชีพ",
+ "emoji": "💼",
+ "bg": "#eef1f7",
+ "section": "a2",
+ "cards": [
+  {
+   "id": "earn",
+   "word": "earn",
+   "pos": "verb",
+   "en": "She [earns] about 30,000 baht a month.",
+   "def": "get money for the work you do",
+   "th": "หาเงินได้ มีรายได้",
+   "col": [
+    "earn money",
+    "earn a living"
+   ],
+   "you": "How would you like to earn money in the future?",
+   "emoji": "💰",
+   "art": "f5:happy:hold | money@hC/0/-6*1 coins@160/172*0.8 sparkle@164/60"
+  },
+  {
+   "id": "employ",
+   "word": "employ",
+   "pos": "verb",
+   "en": "The hotel [employs] over two hundred people.",
+   "def": "give someone a paid job",
+   "th": "จ้าง ว่าจ้าง",
+   "col": [
+    "employ staff",
+    "be employed by"
+   ],
+   "you": "How many people does your company employ?",
+   "emoji": "🏨",
+   "art": "m1:happy@sl,f2:happy@sc,m4:happy@sr! | ^hotel@100/72*1.3"
+  },
+  {
+   "id": "employee",
+   "word": "employee",
+   "pos": "noun",
+   "en": "Every new [employee] gets a name card on the first day.",
+   "def": "a person who works for a company and gets paid",
+   "th": "พนักงาน ลูกจ้าง",
+   "col": [
+    "new employee",
+    "full-time employee"
+   ],
+   "you": "What makes a good employee?",
+   "emoji": "🪪",
+   "art": "f1:happy:hold | card@hC/0/-6*1 ^building@166/96*1 sparkle@36/60"
+  },
+  {
+   "id": "employer",
+   "word": "employer",
+   "pos": "noun",
+   "en": "My [employer] pays for my English classes.",
+   "def": "the person or company you work for",
+   "th": "นายจ้าง",
+   "col": [
+    "a good employer",
+    "my employer"
+   ],
+   "you": "What would you want from an employer?",
+   "emoji": "🏢",
+   "art": "m4:happy:holdR@l,f3:excited@r! | ^building@100/52*0.9 money@hR/6/-8*1.1"
+  },
+  {
+   "id": "engineer",
+   "word": "engineer",
+   "pos": "noun",
+   "en": "The [engineer] checked the plane's engine before take-off.",
+   "def": "a person who designs, builds or repairs machines",
+   "th": "วิศวกร ช่าง",
+   "col": [
+    "aircraft engineer",
+    "software engineer"
+   ],
+   "you": "What kind of engineer would you like to be?",
+   "emoji": "🔧",
+   "art": "m2:happy:holdR@l | wrench@hR/6/-6*1.4 ^hangar@150/92*1.2 plane@150/156*0.9"
+  },
+  {
+   "id": "expert",
+   "word": "expert",
+   "pos": "noun",
+   "en": "She's an [expert] on Thai history.",
+   "def": "someone who knows a lot about one subject",
+   "th": "ผู้เชี่ยวชาญ",
+   "col": [
+    "an expert on",
+    "ask an expert"
+   ],
+   "you": "What are you an expert in?",
+   "emoji": "🎓",
+   "art": "f5:happy:point@l | ^museum@150/94*1 books@150/170*0.9 stars@top"
+  },
+  {
+   "id": "experience",
+   "word": "experience",
+   "pos": "noun",
+   "en": "Do you have any [experience] working with children?",
+   "def": "skill and knowledge you get from doing something",
+   "th": "ประสบการณ์",
+   "col": [
+    "work experience",
+    "years of experience"
+   ],
+   "you": "What work experience do you have?",
+   "emoji": "📋",
+   "art": "m3:curious:holdR@l,f2:happy@r! | clipboard@hR/4/-6*0.8 table@100/186*1"
+  },
+  {
+   "id": "factory",
+   "word": "factory",
+   "pos": "noun",
+   "en": "My uncle works in a car [factory].",
+   "def": "a building where things are made by machines",
+   "th": "โรงงาน",
+   "col": [
+    "car factory",
+    "factory worker"
+   ],
+   "you": "What is made in factories near you?",
+   "emoji": "🏭",
+   "art": "m4:happy:point@l | ^building@150/96*1.3 puff@150/34*0.9 puff@170/22*0.6 car@150/172*0.8"
+  },
+  {
+   "id": "industry",
+   "word": "industry",
+   "pos": "noun",
+   "en": "Tourism is a big [industry] in Thailand.",
+   "def": "all the businesses that make or sell one kind of thing",
+   "th": "อุตสาหกรรม",
+   "col": [
+    "tourism industry",
+    "airline industry"
+   ],
+   "you": "Which industry would you like to work in?",
+   "emoji": "🏗️",
+   "art": "f2:happy:point@l | ^chart@150/86*1.2 suitcase@150/160*0.7 plane@166/36*0.6"
+  },
+  {
+   "id": "goal",
+   "word": "goal",
+   "pos": "noun",
+   "en": "My [goal] is to become a pilot within five years.",
+   "def": "something you want to achieve",
+   "th": "เป้าหมาย",
+   "col": [
+    "set a goal",
+    "reach your goal"
+   ],
+   "you": "What is your main goal this year?",
+   "emoji": "🎯",
+   "art": "m1:excited:up@sl | ^stairs@140/150*1.4 flagpole@170/76*0.9 star@150/30*0.6"
+  },
+  {
+   "id": "document",
+   "word": "document",
+   "pos": "noun",
+   "en": "Please sign this [document] and bring it back tomorrow.",
+   "def": "an official paper with information on it",
+   "th": "เอกสาร",
+   "col": [
+    "sign a document",
+    "important documents"
+   ],
+   "you": "What documents do you need for a passport?",
+   "emoji": "📄",
+   "art": "m3:happy:hold | file@hC/0/-6*1.1 pen@hC/18/-6*0.6~30"
+  },
+  {
+   "id": "equipment",
+   "word": "equipment",
+   "pos": "noun",
+   "en": "The gym has a lot of new [equipment].",
+   "def": "the tools or machines you need for an activity",
+   "th": "อุปกรณ์",
+   "col": [
+    "sports equipment",
+    "safety equipment"
+   ],
+   "you": "What equipment do you use for exercise?",
+   "emoji": "🏋️",
+   "art": "m5:happy:hold@l | dumbbell@hC/0/-2*0.8 racket@156/120 basketball@150/176*1"
+  },
+  {
+   "id": "figure",
+   "word": "figure",
+   "pos": "noun",
+   "en": "Sales [figures] went up again this month.",
+   "def": "a number, especially in official data",
+   "th": "ตัวเลข",
+   "col": [
+    "sales figures",
+    "the latest figures"
+   ],
+   "you": "Are you good with figures?",
+   "emoji": "📈",
+   "art": "f3:happy:point@l | ^board@150/96*1.3 t:+12%@150/154*1.2"
+  },
+  {
+   "id": "increase",
+   "word": "increase",
+   "pos": "verb",
+   "en": "The price of fuel has [increased] a lot this year.",
+   "def": "become bigger in amount or number",
+   "th": "เพิ่มขึ้น",
+   "col": [
+    "increase by 10%",
+    "prices increase"
+   ],
+   "you": "What prices have increased where you live?",
+   "emoji": "📈",
+   "art": "m2:worried:face@l | ^pump@150/124*1.2 arrowup@178/50*1.2 coins@178/94*0.6"
+  },
+  {
+   "id": "involve",
+   "word": "involve",
+   "pos": "verb",
+   "en": "The job [involves] a lot of travel abroad.",
+   "def": "have something as a necessary part",
+   "th": "เกี่ยวข้อง ต้องมี",
+   "col": [
+    "involve travel",
+    "be involved in"
+   ],
+   "you": "What does your job or study involve?",
+   "emoji": "🧳",
+   "art": "f4:happy:holdR | suitcase@hR/6/12*0.9 globe@160/56*0.9 plane@40/50*0.6"
+  },
+  {
+   "id": "feature",
+   "word": "feature",
+   "pos": "noun",
+   "en": "The best [feature] of this phone is its camera.",
+   "def": "an important or interesting part of something",
+   "th": "คุณสมบัติ จุดเด่น",
+   "col": [
+    "a key feature",
+    "new features"
+   ],
+   "you": "What feature do you like most on your phone?",
+   "emoji": "📱",
+   "art": "m1:excited:hold | phone@hC/0/-6*1 camera@160/56*0.8 sparkle@178/30"
+  },
+  {
+   "id": "identify",
+   "word": "identify",
+   "pos": "verb",
+   "en": "Can you [identify] the bird in this photo?",
+   "def": "recognise and say who or what something is",
+   "th": "ระบุ บอกได้ว่าเป็นอะไร",
+   "col": [
+    "identify the problem",
+    "identify a person"
+   ],
+   "you": "Can you identify birds by their song?",
+   "emoji": "🔍",
+   "art": "f2:thinking@l | ^frame@150/72*1.3 bird@150/72*0.6 question@side"
+  },
+  {
+   "id": "effect",
+   "word": "effect",
+   "pos": "noun",
+   "en": "Too much coffee has a bad [effect] on my sleep.",
+   "def": "a change caused by something",
+   "th": "ผลกระทบ ผล",
+   "col": [
+    "have an effect on",
+    "side effects"
+   ],
+   "you": "What effect does coffee have on you?",
+   "emoji": "☕",
+   "art": "m3:worried@r | coffeebig@40/150*1.2 arrowright@50/104*1 ^windownight@50/50*0.6"
+  },
+  {
+   "id": "government",
+   "word": "government",
+   "pos": "noun",
+   "en": "The [government] is building a new airport near the city.",
+   "def": "the group of people who run a country",
+   "th": "รัฐบาล",
+   "col": [
+    "the government",
+    "local government"
+   ],
+   "you": "What should the government do for your city?",
+   "emoji": "🏛️",
+   "art": "m2:happy:point@l | ^museum@150/100*1.2 flagpole@182/60*0.8 plane@150/170*0.6"
+  },
+  {
+   "id": "habit",
+   "word": "habit",
+   "pos": "noun",
+   "en": "Checking my phone in bed is a bad [habit].",
+   "def": "something you do often, almost without thinking",
+   "th": "นิสัย ความเคยชิน",
+   "col": [
+    "a bad habit",
+    "break a habit"
+   ],
+   "you": "What habit would you like to change?",
+   "emoji": "📱",
+   "art": "f5:sorry:phone@sc | ^headboard@100/118*1.5 blanket@100/166*1.6 phone@hR/0/2*0.7 ^windownight@170/50*0.6"
+  }
+ ]
+}

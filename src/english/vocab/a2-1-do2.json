@@ -1,0 +1,220 @@
+{
+ "id": "a2-1-do2",
+ "title": "More action verbs",
+ "th": "คำกริยาที่ใช้บ่อย (2)",
+ "emoji": "🛠️",
+ "bg": "#f5efe6",
+ "section": "a2",
+ "cards": [
+  {
+   "id": "collect",
+   "word": "collect",
+   "pos": "verb",
+   "en": "My dad [collects] old coins.",
+   "def": "get and keep many things of one kind as a hobby",
+   "th": "สะสม",
+   "col": [
+    "collect stamps",
+    "collect money"
+   ],
+   "you": "Do you collect anything?",
+   "emoji": "🪙",
+   "art": "od:happy:hold | box@hC/0/-4*0.8 coins@hC/0/-20*0.7 sparkle@164/60"
+  },
+  {
+   "id": "communicate",
+   "word": "communicate",
+   "pos": "verb",
+   "en": "Pilots [communicate] with the tower by radio.",
+   "def": "share information with someone",
+   "th": "สื่อสาร",
+   "col": [
+    "communicate clearly",
+    "communicate with"
+   ],
+   "you": "How do you usually communicate with friends?",
+   "emoji": "📡",
+   "art": "m2:happy:phone@l | tower@158/112*1.3 say@110/36*0.8"
+  },
+  {
+   "id": "compete",
+   "word": "compete",
+   "pos": "verb",
+   "en": "Twenty runners [competed] in the final race.",
+   "def": "try to win against others",
+   "th": "แข่งขัน",
+   "col": [
+    "compete against",
+    "compete for"
+   ],
+   "you": "Have you ever competed in a race?",
+   "emoji": "🏁",
+   "art": "m1:excited:out@l~10,f2:excited:out@r~10 | lines@14/140*0.8 lines@100/140*0.8"
+  },
+  {
+   "id": "complain",
+   "word": "complain",
+   "pos": "verb",
+   "en": "He [complained] that his soup was cold.",
+   "def": "say you are not happy about something",
+   "th": "บ่น ร้องเรียน",
+   "col": [
+    "complain about",
+    "make a complaint"
+   ],
+   "you": "What do people complain about most?",
+   "emoji": "😠",
+   "art": "m4:annoyed:point@l,f5:sorry@r! | table@57/186*0.6 soup@57/168*0.7 cold@57/150*0.6"
+  },
+  {
+   "id": "connect",
+   "word": "connect",
+   "pos": "verb",
+   "en": "[Connect] your laptop to the Wi-Fi.",
+   "def": "join two things together",
+   "th": "เชื่อมต่อ",
+   "col": [
+    "connect to the internet",
+    "connect two cables"
+   ],
+   "you": "How many devices are connected to your Wi-Fi?",
+   "emoji": "🔌",
+   "art": "f2:happy:point@l | laptop@154/164*1.1 plug@154/104*1"
+  },
+  {
+   "id": "consider",
+   "word": "consider",
+   "pos": "verb",
+   "en": "I'm [considering] a career as a pilot.",
+   "def": "think carefully about something before deciding",
+   "th": "พิจารณา คิดถึง",
+   "col": [
+    "consider a job",
+    "consider moving"
+   ],
+   "you": "What job have you considered?",
+   "emoji": "🤔",
+   "art": "m3:thinking | think@162/40 plane@162/38*0.6"
+  },
+  {
+   "id": "contain",
+   "word": "contain",
+   "pos": "verb",
+   "en": "This drink [contains] a lot of sugar.",
+   "def": "have something inside",
+   "th": "มี...อยู่ข้างใน",
+   "col": [
+    "contain sugar",
+    "contain information"
+   ],
+   "you": "What does your bag contain right now?",
+   "emoji": "🧃",
+   "art": "f4:surprised:holdR | juice@hR/2/-8*0.9 sugar@164/60*0.9 exclaim@40/50"
+  },
+  {
+   "id": "continue",
+   "word": "continue",
+   "pos": "verb",
+   "en": "After a short break, we [continued] the meeting.",
+   "def": "keep doing something",
+   "th": "ดำเนินต่อ ทำต่อ",
+   "col": [
+    "continue working",
+    "to be continued"
+   ],
+   "you": "What hobby do you want to continue?",
+   "emoji": "▶️",
+   "art": "m1:happy@sl,f2:happy@sr | table@100/186*1.2 arrowright@100/50*1.2 cup@100/164*0.5"
+  },
+  {
+   "id": "control",
+   "word": "control",
+   "pos": "noun",
+   "en": "The pilot took [control] of the plane.",
+   "def": "the power to make something do what you want",
+   "th": "การควบคุม",
+   "col": [
+    "take control",
+    "out of control"
+   ],
+   "you": "What do you have control over?",
+   "emoji": "🕹️",
+   "art": "m2:happy:hold@sc | cap@top/0/10*0.95 panel@hC/0/-2*1.2 ^planewindow@170/50*0.6"
+  },
+  {
+   "id": "count",
+   "word": "count",
+   "pos": "verb",
+   "en": "Let's [count] how many people are coming.",
+   "def": "say numbers in order to find how many",
+   "th": "นับ",
+   "col": [
+    "count to ten",
+    "count the money"
+   ],
+   "you": "Can you count to ten in another language?",
+   "emoji": "🔢",
+   "art": "f3:happy:point@l | t:1_2_3@154/80*1.4 dots@154/120"
+  },
+  {
+   "id": "deal",
+   "word": "deal",
+   "pos": "verb",
+   "en": "She [deals] with angry customers every day.",
+   "def": "handle a problem or a difficult situation",
+   "th": "จัดการ รับมือ",
+   "col": [
+    "deal with a problem",
+    "deal with stress"
+   ],
+   "you": "How do you deal with stress?",
+   "emoji": "🧘",
+   "art": "f2:happy:chest@l,m4:annoyed:point@r! | anger@side1*0.8"
+  },
+  {
+   "id": "depend",
+   "word": "depend",
+   "pos": "verb",
+   "en": "Our trip [depends] on the weather.",
+   "def": "change because of something else",
+   "th": "ขึ้นอยู่กับ",
+   "col": [
+    "it depends",
+    "depend on"
+   ],
+   "you": "What does your weekend plan depend on?",
+   "emoji": "🌦️",
+   "art": "m5:thinking:shrug | sun@36/40*0.8 cloudgray@164/40*0.9 question@100/22*0.8"
+  },
+  {
+   "id": "destroy",
+   "word": "destroy",
+   "pos": "verb",
+   "en": "My dog [destroyed] my new shoes!",
+   "def": "damage something so badly it can't be used",
+   "th": "ทำลาย ทำพัง",
+   "col": [
+    "completely destroyed",
+    "destroy a building"
+   ],
+   "you": "What has a pet destroyed in your home?",
+   "emoji": "🐶",
+   "art": "m3:annoyed:point@l | dog@158/162*1.3 shoe@116/180*1.1~30 bang@136/130*0.8"
+  },
+  {
+   "id": "develop",
+   "word": "develop",
+   "pos": "verb",
+   "en": "This app helps you [develop] good habits.",
+   "def": "grow or make something better over time",
+   "th": "พัฒนา",
+   "col": [
+    "develop a skill",
+    "develop an app"
+   ],
+   "you": "What skill do you want to develop?",
+   "emoji": "📈",
+   "art": "f5:happy:point@r! | ^board@60/96*1.4"
+  }
+ ]
+}

@@ -1,0 +1,295 @@
+{
+ "id": "a1-3-places",
+ "title": "Places and nature",
+ "th": "สถานที่และธรรมชาติ",
+ "emoji": "🗺️",
+ "bg": "#e8f3fb",
+ "section": "a1",
+ "cards": [
+  {
+   "id": "map",
+   "word": "map",
+   "pos": "noun",
+   "en": "Let's check the [map] before we go.",
+   "def": "a drawing of an area that shows roads, towns and places",
+   "th": "แผนที่",
+   "col": [
+    "look at a map",
+    "road map",
+    "on the map"
+   ],
+   "you": "Do you use paper maps or phone maps?",
+   "emoji": "🗺️",
+   "art": "f2:curious:hold@l,m1:happy:point@r! | map@hC*1.2"
+  },
+  {
+   "id": "mountain",
+   "word": "mountain",
+   "pos": "noun",
+   "en": "We climbed a [mountain] last summer.",
+   "def": "a very high hill",
+   "th": "ภูเขา",
+   "col": [
+    "climb a mountain",
+    "the top of the mountain",
+    "in the mountains"
+   ],
+   "you": "Have you ever climbed a mountain?",
+   "emoji": "⛰️",
+   "art": "m3:excited:up@sl | ^mountain@140/116*1.8 sun@178/34*0.7"
+  },
+  {
+   "id": "museum",
+   "word": "museum",
+   "pos": "noun",
+   "en": "The science [museum] is free on Sundays.",
+   "def": "a building where you can look at old or interesting things",
+   "th": "พิพิธภัณฑ์",
+   "col": [
+    "art museum",
+    "visit a museum"
+   ],
+   "you": "What's the best museum you've been to?",
+   "emoji": "🏛️",
+   "art": "f4:happy:point@sl | ^museum@146/112*1.7 t:FREE@146/50*1.0"
+  },
+  {
+   "id": "neighborhood",
+   "word": "neighborhood",
+   "pos": "noun",
+   "en": "It's a quiet [neighborhood] with lots of trees.",
+   "def": "the area around your home",
+   "th": "ย่าน ละแวกบ้าน",
+   "col": [
+    "my neighborhood",
+    "a quiet neighborhood"
+   ],
+   "you": "What do you like about your neighborhood?",
+   "emoji": "🏘️",
+   "art": "m2:happy:wave@sc | ^house@36/122*1.1 ^house@164/122*1.1 ^tree@70/82*0.7 ^tree@130/82*0.7"
+  },
+  {
+   "id": "north",
+   "word": "north",
+   "pos": "noun",
+   "en": "Chiang Mai is in the [north] of Thailand.",
+   "def": "the direction towards the top of a map",
+   "th": "ทิศเหนือ",
+   "col": [
+    "the north",
+    "north of",
+    "up north"
+   ],
+   "you": "What's in the north of your country?",
+   "emoji": "🧭",
+   "art": "m4:happy:point@sl | compass@146/96*2.0"
+  },
+  {
+   "id": "ocean",
+   "word": "ocean",
+   "pos": "noun",
+   "en": "Our hotel room looks out over the [ocean].",
+   "def": "a very big sea",
+   "th": "มหาสมุทร",
+   "col": [
+    "ocean view",
+    "swim in the ocean",
+    "across the ocean"
+   ],
+   "you": "Have you ever swum in the ocean?",
+   "emoji": "🌊",
+   "art": "f1:happy:out@sc | ^waves@100/146*3 sun@162/38 boat@38/112*0.8"
+  },
+  {
+   "id": "office",
+   "word": "office",
+   "pos": "noun",
+   "en": "I get to the [office] at eight.",
+   "def": "a room or building where people work at desks",
+   "th": "สำนักงาน ที่ทำงาน",
+   "col": [
+    "at the office",
+    "office worker",
+    "go to the office"
+   ],
+   "you": "How do you get to the office?",
+   "emoji": "🏢",
+   "art": "m5:happy:holdR@sl | ^building@146/100*1.8 backpack@hR*0.6 clock@56/40*0.7"
+  },
+  {
+   "id": "pool",
+   "word": "pool",
+   "pos": "noun",
+   "en": "The hotel has a big outdoor [pool].",
+   "def": "a large area of water for swimming",
+   "th": "สระว่ายน้ำ",
+   "col": [
+    "swimming pool",
+    "by the pool",
+    "pool party"
+   ],
+   "you": "Do you like swimming in a pool?",
+   "emoji": "🏊",
+   "art": "f3:happy:wave@sc | pool@100/176*2.2 sun@166/40*0.8"
+  },
+  {
+   "id": "river",
+   "word": "river",
+   "pos": "noun",
+   "en": "We had a picnic by the [river].",
+   "def": "water that flows across the land to the sea",
+   "th": "แม่น้ำ",
+   "col": [
+    "by the river",
+    "across the river",
+    "river bank"
+   ],
+   "you": "Is there a river near your home?",
+   "emoji": "🏞️",
+   "art": "f2:happy@l,m3:happy@r! | river@100/184*2.6 basket@100/152*0.8"
+  },
+  {
+   "id": "road",
+   "word": "road",
+   "pos": "noun",
+   "en": "Be careful when you cross the [road].",
+   "def": "a hard way for cars to drive on",
+   "th": "ถนน",
+   "col": [
+    "cross the road",
+    "main road",
+    "on the road"
+   ],
+   "you": "Is the road outside your home busy?",
+   "emoji": "🛣️",
+   "art": "m1:worried:point@sl | crosswalk@142/174*1.5 car@172/146*0.9"
+  },
+  {
+   "id": "room",
+   "word": "room",
+   "pos": "noun",
+   "en": "My [room] is small but very bright.",
+   "def": "a space inside a building with walls and a door",
+   "th": "ห้อง",
+   "col": [
+    "my room",
+    "living room",
+    "room service"
+   ],
+   "you": "What's your favourite room at home?",
+   "emoji": "🛏️",
+   "art": "f5:happy:out | ^window@156/74*1.1 lamp@40/150*1.0 bed@150/176*1.0"
+  },
+  {
+   "id": "school",
+   "word": "school",
+   "pos": "noun",
+   "en": "My son walks to [school] every day.",
+   "def": "a place where children go to learn",
+   "th": "โรงเรียน",
+   "col": [
+    "go to school",
+    "high school",
+    "after school"
+   ],
+   "you": "How did you get to school as a child?",
+   "emoji": "🏫",
+   "art": "m3:happy:wave@sl,f1:happy@92/98/0.55 | ^school@156/110*1.5"
+  },
+  {
+   "id": "place",
+   "word": "place",
+   "pos": "noun",
+   "en": "This is a great [place] for coffee.",
+   "def": "a certain area, building or spot",
+   "th": "สถานที่ ที่",
+   "col": [
+    "a nice place",
+    "my place",
+    "take place"
+   ],
+   "you": "What's your favourite place in your city?",
+   "emoji": "📍",
+   "art": "m2:happy:holdR@sl | ^shopfront@146/116*1.7 cup@hR*0.8 heart@172/50"
+  },
+  {
+   "id": "plane",
+   "word": "plane",
+   "pos": "noun",
+   "en": "Our [plane] leaves at seven in the morning.",
+   "def": "a machine with wings that flies people through the air",
+   "th": "เครื่องบิน",
+   "col": [
+    "take a plane",
+    "by plane",
+    "the plane lands"
+   ],
+   "you": "How often do you travel by plane?",
+   "emoji": "✈️",
+   "art": "m4:happy:point@sl | plane@146/80*1.7 ^runway@146/170*1.4"
+  },
+  {
+   "id": "plant",
+   "word": "plant",
+   "pos": "noun",
+   "en": "I keep a small [plant] on my desk.",
+   "def": "a living green thing that grows in soil",
+   "th": "ต้นไม้ พืช",
+   "col": [
+    "house plant",
+    "water a plant",
+    "green plants"
+   ],
+   "you": "Do you have plants at home?",
+   "emoji": "🪴",
+   "art": "f4:happy:point@sl | table@146/178*1.4 plant@146/140*1.0"
+  },
+  {
+   "id": "natural",
+   "word": "natural",
+   "pos": "adjective",
+   "en": "I love the [natural] light in this room.",
+   "def": "coming from nature, not made by people",
+   "th": "ธรรมชาติ เป็นธรรมชาติ",
+   "col": [
+    "natural light",
+    "natural food",
+    "natural beauty"
+   ],
+   "you": "Do you prefer natural light or lamps?",
+   "emoji": "🌿",
+   "art": "f2:happy:out@sl | ^window@146/90*1.5 sun@146/80*0.7 shine@118/120 plant@176/160*0.8"
+  },
+  {
+   "id": "rain",
+   "word": "rain",
+   "pos": "noun",
+   "en": "We stayed home because of the [rain].",
+   "def": "water that falls from clouds",
+   "th": "ฝน",
+   "col": [
+    "heavy rain",
+    "in the rain",
+    "the rain stops"
+   ],
+   "you": "What do you do on rainy days?",
+   "emoji": "🌧️",
+   "art": "m3:sorry@sl | ^window@146/90*1.6 cloudgray@146/62*0.7 rain@146/90*0.9"
+  },
+  {
+   "id": "passport",
+   "word": "passport",
+   "pos": "noun",
+   "en": "Don't forget your [passport]!",
+   "def": "the official little book you need to travel to other countries",
+   "th": "หนังสือเดินทาง",
+   "col": [
+    "passport control",
+    "renew your passport"
+   ],
+   "you": "When does your passport expire?",
+   "emoji": "🛂",
+   "art": "f1:happy:holdR | passport@hR*0.9 plane@156/54*0.8 suitcase@44/160*1.0"
+  }
+ ]
+}

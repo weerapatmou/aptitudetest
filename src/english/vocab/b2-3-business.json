@@ -1,0 +1,361 @@
+{
+ "id": "b2-3-business",
+ "title": "Money and business 1",
+ "th": "เงินและธุรกิจ 1",
+ "emoji": "💼",
+ "bg": "#eef1f7",
+ "section": "b2",
+ "cards": [
+  {
+   "id": "executive",
+   "word": "executive",
+   "pos": "noun",
+   "en": "She became a senior [executive] at a big bank.",
+   "def": "a person with a top job who makes big decisions in a company",
+   "th": "ผู้บริหาร",
+   "col": [
+    "senior executive",
+    "chief executive",
+    "sales executive"
+   ],
+   "you": "Would you like to be an executive one day?",
+   "emoji": "👔",
+   "art": "f3:happy:chest@l | ^building@150/112*1.5 chart@150/164*0.7 star@100/36*0.7"
+  },
+  {
+   "id": "expense",
+   "word": "expense",
+   "pos": "noun",
+   "en": "Hotels are our biggest [expense] when we travel.",
+   "def": "money you have to spend on something",
+   "th": "ค่าใช้จ่าย",
+   "col": [
+    "travel expenses",
+    "a big expense",
+    "at my own expense"
+   ],
+   "you": "What is your biggest monthly expense?",
+   "emoji": "💸",
+   "art": "f2:worried:holdR@l | ^hotel@150/110*1.4 money@hR*1.2 arrowdown@100/36*0.7"
+  },
+  {
+   "id": "expertise",
+   "word": "expertise",
+   "pos": "noun",
+   "en": "We need someone with [expertise] in engine repair.",
+   "def": "special skill and knowledge in one area",
+   "th": "ความเชี่ยวชาญ",
+   "col": [
+    "technical expertise",
+    "expertise in",
+    "share your expertise"
+   ],
+   "you": "What area do you have expertise in?",
+   "emoji": "🔧",
+   "art": "m4:happy:holdR@l | wrench@hR*1.3 car@150/160*1.1 star@150/90*0.8 sparkle@124/60"
+  },
+  {
+   "id": "fee",
+   "word": "fee",
+   "pos": "noun",
+   "en": "The entrance [fee] for the museum is ten dollars.",
+   "def": "money you pay to enter, join or get a service",
+   "th": "ค่าธรรมเนียม ค่าเข้า",
+   "col": [
+    "entrance fee",
+    "school fees",
+    "a small fee"
+   ],
+   "you": "How much is the fee at your gym?",
+   "emoji": "🎟️",
+   "art": "f1:happy:holdR@l | ^museum@150/112*1.3 coins@hR*1.3 t:$10@150/40*1.4"
+  },
+  {
+   "id": "finance",
+   "word": "finance",
+   "pos": "noun",
+   "en": "My brother works in [finance] in Bangkok.",
+   "def": "the work of managing money, banks and investments",
+   "th": "การเงิน",
+   "col": [
+    "work in finance",
+    "personal finance",
+    "finance department"
+   ],
+   "you": "Are you good at personal finance?",
+   "emoji": "🏦",
+   "art": "m3:happy:point@l | ^bank@150/116*1.4 chart@150/40*0.7 coins@180/172*1.0"
+  },
+  {
+   "id": "firm-company",
+   "word": "firm",
+   "pos": "noun",
+   "en": "He joined a law [firm] after university.",
+   "def": "a company, especially one that gives professional services",
+   "th": "บริษัท สำนักงาน",
+   "col": [
+    "law firm",
+    "a small firm",
+    "accounting firm"
+   ],
+   "you": "What kind of firm would you like to work for?",
+   "emoji": "🏢",
+   "art": "m1:happy:holdR@l | ^building@150/112*1.5 file@hR*0.7 sparkle@96/40"
+  },
+  {
+   "id": "found",
+   "word": "found",
+   "pos": "verb",
+   "en": "Her grandfather [founded] the company in 1960.",
+   "def": "start a company, school or group",
+   "th": "ก่อตั้ง",
+   "col": [
+    "found a company",
+    "founded in",
+    "help found"
+   ],
+   "you": "If you founded a company, what would it do?",
+   "emoji": "🏗️",
+   "art": "od:happy:point@l | ^shopfront@150/122*1.3 t:1960@150/50*1.4 sparkle@186/90"
+  },
+  {
+   "id": "founder",
+   "word": "founder",
+   "pos": "noun",
+   "en": "The [founder] still visits the office every week.",
+   "def": "the person who started a company or group",
+   "th": "ผู้ก่อตั้ง",
+   "col": [
+    "company founder",
+    "co-founder",
+    "the founder of"
+   ],
+   "you": "Do you know the founder of a famous company?",
+   "emoji": "🧑‍💼",
+   "art": "od:happy:wave@r!,f2:happy:hold@l | ^building@100/100*1.3 star@top*0.6"
+  },
+  {
+   "id": "fraud",
+   "word": "fraud",
+   "pos": "noun",
+   "en": "The bank warned customers about phone [fraud].",
+   "def": "tricking people to get money illegally",
+   "th": "การฉ้อโกง",
+   "col": [
+    "bank fraud",
+    "phone fraud",
+    "commit fraud"
+   ],
+   "you": "How do you protect yourself from online fraud?",
+   "emoji": "⚠️",
+   "art": "f4:worried:phone@l | roadsign@150/70*1.0 money@150/150*1.4 cross@150/150*1.3"
+  },
+  {
+   "id": "full-time",
+   "word": "full-time",
+   "pos": "adjective",
+   "en": "After graduation, she got a [full-time] job.",
+   "def": "working the whole normal working week",
+   "th": "เต็มเวลา",
+   "col": [
+    "full-time job",
+    "work full-time",
+    "full-time student"
+   ],
+   "you": "Have you ever had a full-time job?",
+   "emoji": "🕘",
+   "art": "f5:happy:holdR@l | ^desk@150/156*1.2 clock@150/56*0.9 t:9-5@150/100*1.0"
+  },
+  {
+   "id": "fund",
+   "word": "fund",
+   "pos": "noun",
+   "en": "We started a [fund] to help the village school.",
+   "def": "money collected for a special purpose",
+   "th": "กองทุน",
+   "col": [
+    "raise funds",
+    "a school fund",
+    "emergency fund"
+   ],
+   "you": "Have you ever given money to a fund?",
+   "emoji": "💰",
+   "art": "f1:happy:hold@l,m2:happy:hold@r! | coins@100/150*1.3 school@100/38*1.0 heart@100/110*0.5"
+  },
+  {
+   "id": "funding",
+   "word": "funding",
+   "pos": "noun",
+   "en": "The project lost its [funding] last year.",
+   "def": "money given by a government or group for a project",
+   "th": "เงินทุนสนับสนุน",
+   "col": [
+    "get funding",
+    "government funding",
+    "lack of funding"
+   ],
+   "you": "Who should give funding to schools?",
+   "emoji": "📉",
+   "art": "m3:sorry:shrug@l | ^boarddown@150/90*1.2 coins@150/164*1.2 gloom@57/30*0.8"
+  },
+  {
+   "id": "globalization",
+   "word": "globalization",
+   "pos": "noun",
+   "en": "[Globalization] means we buy goods from all over the world.",
+   "def": "the way countries become more connected through trade and culture",
+   "th": "โลกาภิวัตน์",
+   "col": [
+    "effects of globalization",
+    "economic globalization"
+   ],
+   "you": "Is globalization good for your country?",
+   "emoji": "🌐",
+   "art": "f3:happy:point@l | globe@150/112*1.5 plane@150/40*0.8"
+  },
+  {
+   "id": "goods",
+   "word": "goods",
+   "pos": "noun",
+   "en": "The truck delivers [goods] to stores every morning.",
+   "def": "things that are made to be sold",
+   "th": "สินค้า",
+   "col": [
+    "consumer goods",
+    "deliver goods",
+    "sports goods"
+   ],
+   "you": "What goods does your country export?",
+   "emoji": "📦",
+   "art": "m4:happy:hold@l | box@hC*0.8 truck@150/156*1.4"
+  },
+  {
+   "id": "grant",
+   "word": "grant",
+   "pos": "noun",
+   "en": "She won a [grant] to study in Japan.",
+   "def": "money given for study or research that you don't pay back",
+   "th": "ทุน เงินอุดหนุน",
+   "col": [
+    "research grant",
+    "apply for a grant",
+    "win a grant"
+   ],
+   "you": "What would you do with a study grant?",
+   "emoji": "🎓",
+   "art": "f2:excited:hold | envelope@hC*0.9 sparkle@46/50 plane@160/50*0.7"
+  },
+  {
+   "id": "guarantee",
+   "word": "guarantee",
+   "pos": "noun",
+   "en": "The laptop comes with a two-year [guarantee].",
+   "def": "a promise that something will be repaired or replaced if it breaks",
+   "th": "การรับประกัน",
+   "col": [
+    "money-back guarantee",
+    "two-year guarantee",
+    "under guarantee"
+   ],
+   "you": "What did you buy that came with a guarantee?",
+   "emoji": "✅",
+   "art": "m5:happy:point@l | laptop@150/136*1.4 check@150/80*1.0 t:2_YEARS@150/40*0.9"
+  },
+  {
+   "id": "headquarters",
+   "word": "headquarters",
+   "pos": "noun",
+   "en": "The company's [headquarters] are in Singapore.",
+   "def": "the main office of a big organization",
+   "th": "สำนักงานใหญ่",
+   "col": [
+    "company headquarters",
+    "police headquarters",
+    "based at headquarters"
+   ],
+   "you": "Where is the headquarters of the company you know best?",
+   "emoji": "🏢",
+   "art": "f4:happy:point@l | ^building@150/104*1.7 star@150/26*0.7 flagpole@188/130*0.7"
+  },
+  {
+   "id": "incentive",
+   "word": "incentive",
+   "pos": "noun",
+   "en": "We get a cash [incentive] if we hit our targets.",
+   "def": "something that encourages you to work harder",
+   "th": "สิ่งจูงใจ แรงจูงใจ",
+   "col": [
+    "cash incentive",
+    "tax incentive",
+    "an incentive to"
+   ],
+   "you": "What incentive makes you work harder?",
+   "emoji": "🎯",
+   "art": "m1:excited:up@l | ^board@150/92*1.2 money@150/160*1.4 sparkle@184/130"
+  },
+  {
+   "id": "income",
+   "word": "income",
+   "pos": "noun",
+   "en": "Rent takes half of my monthly [income].",
+   "def": "money you receive regularly from work",
+   "th": "รายได้",
+   "col": [
+    "monthly income",
+    "low income",
+    "source of income"
+   ],
+   "you": "What is a good source of extra income?",
+   "emoji": "💵",
+   "art": "f1:thinking:holdR@l | money@hR*1.2 ^house@150/116*1.2 t:1/2@150/40*1.4"
+  },
+  {
+   "id": "inflation",
+   "word": "inflation",
+   "pos": "noun",
+   "en": "With [inflation], a coffee costs much more than before.",
+   "def": "prices rising over time so money buys less",
+   "th": "เงินเฟ้อ",
+   "col": [
+    "high inflation",
+    "rate of inflation",
+    "inflation rises"
+   ],
+   "you": "What has become more expensive in your area recently?",
+   "emoji": "📈",
+   "art": "m2:surprised:holdR@l | coffeebig@hR*0.7 ^board@150/90*1.2 t:$8@150/156*1.4"
+  },
+  {
+   "id": "insurance",
+   "word": "insurance",
+   "pos": "noun",
+   "en": "Don't forget to buy travel [insurance] before your trip.",
+   "def": "paying a company so it helps you if something bad happens",
+   "th": "ประกัน",
+   "col": [
+    "travel insurance",
+    "health insurance",
+    "car insurance"
+   ],
+   "you": "Do you buy travel insurance?",
+   "emoji": "🛡️",
+   "art": "f5:happy:holdR@l | papers@hR*0.7 suitcase@150/156*1.1 umbrella@150/76*1.0"
+  },
+  {
+   "id": "expansion",
+   "word": "expansion",
+   "pos": "noun",
+   "en": "The airport [expansion] will add a new terminal.",
+   "def": "making something bigger",
+   "th": "การขยาย",
+   "col": [
+    "rapid expansion",
+    "business expansion",
+    "expansion plans"
+   ],
+   "you": "What place near you needs an expansion?",
+   "emoji": "🏗️",
+   "art": "m3:happy:point@l | ^tower@136/110*1.3 ^hangar@176/142*0.9 arrowright@150/36*0.9"
+  }
+ ]
+}

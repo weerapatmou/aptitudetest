@@ -1,0 +1,355 @@
+{
+ "id": "a1-1-food",
+ "title": "Food and drinks",
+ "th": "อาหารและเครื่องดื่ม",
+ "emoji": "🍎",
+ "bg": "#fff4e0",
+ "section": "a1",
+ "cards": [
+  {
+   "id": "apple",
+   "word": "apple",
+   "pos": "noun",
+   "en": "I eat an [apple] every day as a snack.",
+   "def": "a round fruit, red or green",
+   "th": "แอปเปิ้ล",
+   "col": [
+    "an apple a day",
+    "apple juice"
+   ],
+   "you": "Do you prefer red or green apples?",
+   "emoji": "🍎",
+   "art": "f3:happy:holdR | apple@hR/2/-6*0.9 sparkle@160/60"
+  },
+  {
+   "id": "banana",
+   "word": "banana",
+   "pos": "noun",
+   "en": "I had a [banana] before my run.",
+   "def": "a long yellow fruit",
+   "th": "กล้วย",
+   "col": [
+    "a bunch of bananas",
+    "banana smoothie"
+   ],
+   "you": "What do you eat before exercise?",
+   "emoji": "🍌",
+   "art": "m1:happy:holdR | banana@hR/2/-8*1 lines@40/120*0.9"
+  },
+  {
+   "id": "beer",
+   "word": "beer",
+   "pos": "noun",
+   "en": "Let's have a cold [beer] after work.",
+   "def": "an alcoholic drink made from grain",
+   "th": "เบียร์",
+   "col": [
+    "a cold beer",
+    "a glass of beer"
+   ],
+   "you": "Do you drink beer?",
+   "emoji": "🍺",
+   "art": "m3:happy:holdR@l,m5:happy:holdR@r! | beer@hR*0.7 beer@hR1*0.7 sparkle@100/40"
+  },
+  {
+   "id": "bread",
+   "word": "bread",
+   "pos": "noun",
+   "en": "Can you buy a loaf of [bread] on your way home?",
+   "def": "a basic food baked from flour",
+   "th": "ขนมปัง",
+   "col": [
+    "a loaf of bread",
+    "bread and butter"
+   ],
+   "you": "Do you eat bread for breakfast?",
+   "emoji": "🍞",
+   "art": "f4:happy:hold | bread@hC/0/-6*1.1 sparkle@164/60"
+  },
+  {
+   "id": "breakfast",
+   "word": "breakfast",
+   "pos": "noun",
+   "en": "I never skip [breakfast], even on busy days.",
+   "def": "the first meal of the day",
+   "th": "อาหารเช้า",
+   "col": [
+    "eat breakfast",
+    "skip breakfast"
+   ],
+   "you": "What did you have for breakfast today?",
+   "emoji": "🍳",
+   "art": "m2:happy@sc | ^window@164/50*0.7 ^sun@164/44*0.4 table@100/182*1.4 egg@80/162*0.7 toast@120/158*0.6"
+  },
+  {
+   "id": "butter",
+   "word": "butter",
+   "pos": "noun",
+   "en": "Could you pass the [butter], please?",
+   "def": "a soft yellow food made from milk",
+   "th": "เนย",
+   "col": [
+    "bread and butter",
+    "spread butter"
+   ],
+   "you": "Do you put butter on your toast?",
+   "emoji": "🧈",
+   "art": "f1:happy:holdR@l,m3:happy:out@r! | butter@hR/8/-4*0.9"
+  },
+  {
+   "id": "cake",
+   "word": "cake",
+   "pos": "noun",
+   "en": "I baked a chocolate [cake] for my mum.",
+   "def": "a sweet baked food, often for celebrations",
+   "th": "เค้ก",
+   "col": [
+    "a piece of cake",
+    "birthday cake"
+   ],
+   "you": "What's your favourite kind of cake?",
+   "emoji": "🍰",
+   "art": "f5:happy:hold | cake@hC/0/-8*1 hearts@side*0.8"
+  },
+  {
+   "id": "carrot",
+   "word": "carrot",
+   "pos": "noun",
+   "en": "Can you cut the [carrots] into small pieces?",
+   "def": "a long orange vegetable",
+   "th": "แครอท",
+   "col": [
+    "carrot cake",
+    "raw carrots"
+   ],
+   "you": "Do you like carrots?",
+   "emoji": "🥕",
+   "art": "m4:happy@sc | counter@100/184*1.3 carrot@74/150*1.4~90 knife@136/152*0.9"
+  },
+  {
+   "id": "cheese",
+   "word": "cheese",
+   "pos": "noun",
+   "en": "I'd like extra [cheese] on my pizza, please.",
+   "def": "a food made from milk, often yellow",
+   "th": "ชีส",
+   "col": [
+    "cheese sandwich",
+    "a slice of cheese"
+   ],
+   "you": "What's your favourite cheese?",
+   "emoji": "🧀",
+   "art": "f2:excited:hold | pizza@hC/0/-6*1 cheese@164/72*1.2"
+  },
+  {
+   "id": "chicken",
+   "word": "chicken",
+   "pos": "noun",
+   "en": "I'll have the grilled [chicken] with rice.",
+   "def": "meat from a farm bird",
+   "th": "ไก่ (เนื้อไก่)",
+   "col": [
+    "fried chicken",
+    "chicken and rice"
+   ],
+   "you": "How do you like your chicken cooked?",
+   "emoji": "🍗",
+   "art": "m5:happy:holdR | drumstick@hR/2/-6*1 ricebowl@40/160*0.8"
+  },
+  {
+   "id": "chocolate",
+   "word": "chocolate",
+   "pos": "noun",
+   "en": "I can't stop eating this [chocolate].",
+   "def": "a sweet brown food made from cocoa",
+   "th": "ช็อกโกแลต",
+   "col": [
+    "a bar of chocolate",
+    "hot chocolate"
+   ],
+   "you": "Do you like dark or milk chocolate?",
+   "emoji": "🍫",
+   "art": "f4:laugh:holdR | chocolate@hR/2/-6*0.9 hearts@side*0.8"
+  },
+  {
+   "id": "coffee",
+   "word": "coffee",
+   "pos": "noun",
+   "en": "I need a [coffee] before my first meeting.",
+   "def": "a hot brown drink that helps you wake up",
+   "th": "กาแฟ",
+   "col": [
+    "a cup of coffee",
+    "iced coffee"
+   ],
+   "you": "How many coffees do you drink a day?",
+   "emoji": "☕",
+   "art": "m3:hold:sleep | coffeebig@hC/0/-6*1 steam@hC/0/-26*0.7"
+  },
+  {
+   "id": "cream",
+   "word": "cream",
+   "pos": "noun",
+   "en": "Do you take [cream] in your coffee?",
+   "def": "the thick fatty part of milk",
+   "th": "ครีม",
+   "col": [
+    "cream and sugar",
+    "whipped cream"
+   ],
+   "you": "How do you take your coffee?",
+   "emoji": "🥛",
+   "art": "f3:curious:holdR@l,m2:happy:hold@r! | milk@hR/6/-6*0.8 cup@hC1/0/-4*0.7"
+  },
+  {
+   "id": "cup",
+   "word": "cup",
+   "pos": "noun",
+   "en": "Would you like a [cup] of tea?",
+   "def": "a small container with a handle for hot drinks",
+   "th": "ถ้วย แก้ว",
+   "col": [
+    "a cup of tea",
+    "coffee cup"
+   ],
+   "you": "How many cups of tea do you drink a day?",
+   "emoji": "🍵",
+   "art": "f5:happy:holdR@l,m4:happy@r! | teacup@hR/6/-4*0.9 steam@hR/6/-20*0.6"
+  },
+  {
+   "id": "delicious",
+   "word": "delicious",
+   "pos": "adjective",
+   "en": "Wow, this soup is [delicious]!",
+   "def": "tastes very good",
+   "th": "อร่อยมาก",
+   "col": [
+    "absolutely delicious",
+    "smells delicious"
+   ],
+   "you": "What's the most delicious thing you've eaten?",
+   "emoji": "😋",
+   "art": "m1:excited:hold | soup@hC/0/-4*0.9 hearts@side sparkle@40/60"
+  },
+  {
+   "id": "diet",
+   "word": "diet",
+   "pos": "noun",
+   "en": "I'm on a [diet], so no dessert for me.",
+   "def": "eating less or only certain foods to be healthy or lose weight",
+   "th": "ไดเอท ควบคุมอาหาร",
+   "col": [
+    "go on a diet",
+    "a healthy diet"
+   ],
+   "you": "Have you ever been on a diet?",
+   "emoji": "🥗",
+   "art": "f2:happy:hold@l | salad@hC/0/-4*0.8 cake@158/150*0.9 cross@158/150*1.2"
+  },
+  {
+   "id": "dinner",
+   "word": "dinner",
+   "pos": "noun",
+   "en": "We usually have [dinner] at seven.",
+   "def": "the main meal in the evening",
+   "th": "อาหารเย็น",
+   "col": [
+    "have dinner",
+    "dinner time"
+   ],
+   "you": "What time do you have dinner?",
+   "emoji": "🍽️",
+   "art": "f4:happy@l,m3:happy@r! | ^windownight@100/40*0.7 table@100/184*1.6 meal@100/168*0.8"
+  },
+  {
+   "id": "dish",
+   "word": "dish",
+   "pos": "noun",
+   "en": "Pad thai is my favourite Thai [dish].",
+   "def": "food cooked in a certain way",
+   "th": "อาหาร (จาน)",
+   "col": [
+    "a main dish",
+    "a side dish"
+   ],
+   "you": "What's your favourite dish?",
+   "emoji": "🍜",
+   "art": "m2:happy:hold | bowl@hC/0/-6*1 hearts@side*0.8"
+  },
+  {
+   "id": "drink",
+   "word": "drink",
+   "pos": "verb",
+   "en": "Try to [drink] eight glasses of water a day.",
+   "def": "take liquid into your mouth and swallow",
+   "th": "ดื่ม",
+   "col": [
+    "drink water",
+    "have a drink"
+   ],
+   "you": "How much water do you drink a day?",
+   "emoji": "🥤",
+   "art": "f1:happy:phone | glasswater@112/104*0.8 t:x8@164/50*1.4 drops@164/150"
+  },
+  {
+   "id": "bottle",
+   "word": "bottle",
+   "pos": "noun",
+   "en": "Don't forget your water [bottle].",
+   "def": "a container with a narrow neck for drinks",
+   "th": "ขวด",
+   "col": [
+    "a bottle of water",
+    "plastic bottle"
+   ],
+   "you": "Do you carry a water bottle?",
+   "emoji": "🍼",
+   "art": "m4:happy:holdR | bottle@hR/2/-8*1.1 backpack@40/164*0.8"
+  },
+  {
+   "id": "cook",
+   "word": "cook",
+   "pos": "verb",
+   "en": "My mum [cooks] the best green curry.",
+   "def": "make food hot and ready to eat",
+   "th": "ทำอาหาร",
+   "col": [
+    "cook dinner",
+    "cook rice"
+   ],
+   "you": "What can you cook well?",
+   "emoji": "🍲",
+   "art": "f5:happy:holdR@l | stove@150/166*1 pot@150/136*0.9 steam@150/108*0.7"
+  },
+  {
+   "id": "cooking",
+   "word": "cooking",
+   "pos": "noun",
+   "en": "[Cooking] is my favourite way to relax.",
+   "def": "making food as a hobby or job",
+   "th": "การทำอาหาร",
+   "col": [
+    "home cooking",
+    "cooking class"
+   ],
+   "you": "Do you enjoy cooking?",
+   "emoji": "🍳",
+   "art": "m3:laugh:hold | chef@top/0/8*0.9 pot@hC/0/-2*0.8 steam@hC/0/-26*0.6 note@164/50"
+  },
+  {
+   "id": "cafe",
+   "word": "cafe",
+   "pos": "noun",
+   "en": "Let's meet at the [cafe] near the station.",
+   "def": "a small place for drinks and light meals",
+   "th": "คาเฟ่ ร้านกาแฟ",
+   "col": [
+    "a cosy cafe",
+    "meet at a cafe"
+   ],
+   "you": "Is there a nice cafe near your home?",
+   "emoji": "☕",
+   "art": "f2:happy:wave@l | ^shopfront@146/108*1.6 cup@146/52*0.8"
+  }
+ ]
+}

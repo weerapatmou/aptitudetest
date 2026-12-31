@@ -1,0 +1,346 @@
+{
+ "id": "b1-2-arts",
+ "title": "Stories and the arts",
+ "th": "เรื่องเล่าและศิลปะ",
+ "emoji": "🎭",
+ "bg": "#fbf0e6",
+ "section": "b1",
+ "cards": [
+  {
+   "id": "ghost",
+   "word": "ghost",
+   "pos": "noun",
+   "en": "My brother says there's a [ghost] in the old house.",
+   "def": "the spirit of a dead person that some people believe they can see",
+   "th": "ผี",
+   "col": [
+    "ghost story",
+    "see a ghost",
+    "like a ghost"
+   ],
+   "you": "Do you believe in ghosts?",
+   "emoji": "👻",
+   "art": "f1:worried:face@l | #e1e5f0 ^house@152/114*1.3 puff@156/56*1.2 dots@side*0.6"
+  },
+  {
+   "id": "horror",
+   "word": "horror",
+   "pos": "noun",
+   "en": "I can't watch [horror] films alone.",
+   "def": "a feeling of great fear; a kind of film or story made to scare you",
+   "th": "สยองขวัญ ความสยอง",
+   "col": [
+    "horror film",
+    "horror story",
+    "in horror"
+   ],
+   "you": "Do you like horror films?",
+   "emoji": "😱",
+   "art": "m3:worried:face@l | ^tv@152/96*1.2 puff@152/92*0.6 popcorn@120/172*0.6"
+  },
+  {
+   "id": "imaginary",
+   "word": "imaginary",
+   "pos": "adjective",
+   "en": "When I was little, I had an [imaginary] friend.",
+   "def": "existing only in your mind, not real",
+   "th": "ในจินตนาการ",
+   "col": [
+    "an imaginary friend",
+    "an imaginary world",
+    "an imaginary line"
+   ],
+   "you": "Did you have an imaginary friend as a child?",
+   "emoji": "🦄",
+   "art": "f3:happy:wave@l | think@152/62*1.3 lion@152/58*0.5"
+  },
+  {
+   "id": "magic",
+   "word": "magic",
+   "pos": "noun",
+   "en": "My uncle can do card [magic] tricks.",
+   "def": "tricks that seem impossible, done to entertain people",
+   "th": "มายากล เวทมนตร์",
+   "col": [
+    "a magic trick",
+    "like magic",
+    "do magic"
+   ],
+   "you": "Can you do any magic tricks?",
+   "emoji": "🎩",
+   "art": "m4:happy:holdR | card@hR/2/-6*0.7 sparkle@side stars@40/60*0.7"
+  },
+  {
+   "id": "mystery",
+   "word": "mystery",
+   "pos": "noun",
+   "en": "Where my keys went is a total [mystery].",
+   "def": "something strange that nobody can explain",
+   "th": "ความลึกลับ ปริศนา",
+   "col": [
+    "a mystery",
+    "solve the mystery",
+    "a murder mystery"
+   ],
+   "you": "What's a mystery you'd like to solve?",
+   "emoji": "❓",
+   "art": "m1:curious:shrug | key@side*0.6 question@166/50*1 question@40/60*0.7"
+  },
+  {
+   "id": "plot",
+   "word": "plot",
+   "pos": "noun",
+   "en": "The film had a really confusing [plot].",
+   "def": "the story of a book or film; what happens in it",
+   "th": "โครงเรื่อง พล็อต",
+   "col": [
+    "the main plot",
+    "a plot twist",
+    "follow the plot"
+   ],
+   "you": "What film has the best plot?",
+   "emoji": "🎬",
+   "art": "f2:thinking:shrug@l | ^tv@152/96*1.1 zigzag@152/92*0.6 question@side*0.7"
+  },
+  {
+   "id": "pretend",
+   "word": "pretend",
+   "pos": "verb",
+   "en": "He [pretended] to be asleep when I called him.",
+   "def": "act as if something is true when it isn't",
+   "th": "แกล้งทำ เสแสร้ง",
+   "col": [
+    "pretend to be",
+    "just pretending",
+    "pretend not to"
+   ],
+   "you": "Have you ever pretended to be sick?",
+   "emoji": "😴",
+   "art": "m2:happy:wink@40/50/0.8~-90 | blanket@110/164*1.4 zzz@60/80*0.8 phone@170/60*0.6"
+  },
+  {
+   "id": "narrative",
+   "word": "narrative",
+   "pos": "noun",
+   "en": "Grandma's [narrative] of her trip made everyone laugh.",
+   "def": "a story or description of events",
+   "th": "เรื่องเล่า การเล่าเรื่อง",
+   "col": [
+    "a personal narrative",
+    "the main narrative",
+    "narrative style"
+   ],
+   "you": "What's a story from your childhood that you often tell?",
+   "emoji": "📖",
+   "art": "om:happy:hold@l,m3:laugh@r! | bookopen@hC/0/-6*0.8 say@100/40*0.8"
+  },
+  {
+   "id": "literature",
+   "word": "literature",
+   "pos": "noun",
+   "en": "She studied English [literature] at university.",
+   "def": "books, plays and poems, especially good ones",
+   "th": "วรรณกรรม",
+   "col": [
+    "English literature",
+    "classic literature",
+    "study literature"
+   ],
+   "you": "Who is your favourite writer?",
+   "emoji": "📚",
+   "art": "f4:happy:hold@r | ^library@52/110*1.3 books@hC/0/-6*0.8"
+  },
+  {
+   "id": "poem",
+   "word": "poem",
+   "pos": "noun",
+   "en": "He wrote a short [poem] for her birthday.",
+   "def": "a piece of writing with short lines that often rhyme",
+   "th": "บทกวี กลอน",
+   "col": [
+    "write a poem",
+    "a love poem",
+    "read a poem"
+   ],
+   "you": "Have you ever written a poem?",
+   "emoji": "📝",
+   "art": "m5:happy:holdR | papers@hR/2/-8*0.8 hearts@side*0.6 cake@40/170*0.6"
+  },
+  {
+   "id": "poet",
+   "word": "poet",
+   "pos": "noun",
+   "en": "My grandfather was a [poet] who loved words.",
+   "def": "a person who writes poems",
+   "th": "กวี",
+   "col": [
+    "a famous poet",
+    "national poet",
+    "a young poet"
+   ],
+   "you": "Do you know any famous poets?",
+   "emoji": "🪶",
+   "art": "od:thinking:holdR | pen@hR/2/-6*0.7 papers@40/170*0.7 stars@side*0.6"
+  },
+  {
+   "id": "poetry",
+   "word": "poetry",
+   "pos": "noun",
+   "en": "I don't read much [poetry], but I like song lyrics.",
+   "def": "poems in general",
+   "th": "กวีนิพนธ์ บทกวี",
+   "col": [
+    "read poetry",
+    "love poetry",
+    "a poetry book"
+   ],
+   "you": "Do you prefer poetry or stories?",
+   "emoji": "🎶",
+   "art": "f2:happy:hold | bookopen@hC/0/-6*0.9 note@side*0.6 note@side/10/8*0.5"
+  },
+  {
+   "id": "portrait",
+   "word": "portrait",
+   "pos": "noun",
+   "en": "The artist painted a [portrait] of my grandma.",
+   "def": "a picture of a person, especially of their face",
+   "th": "ภาพเหมือน ภาพบุคคล",
+   "col": [
+    "paint a portrait",
+    "a family portrait",
+    "self-portrait"
+   ],
+   "you": "Would you like someone to paint your portrait?",
+   "emoji": "🖼️",
+   "art": "m3:happy:holdR@l | brush@hR/2/-6*0.8 ^easel@152/130*1.4 magazine@152/112*0.6"
+  },
+  {
+   "id": "photographer",
+   "word": "photographer",
+   "pos": "noun",
+   "en": "The [photographer] asked us all to smile.",
+   "def": "a person who takes photos, often as a job",
+   "th": "ช่างภาพ",
+   "col": [
+    "wedding photographer",
+    "a professional photographer",
+    "news photographer"
+   ],
+   "you": "Have you ever worked with a photographer?",
+   "emoji": "📷",
+   "art": "f5:happy:hold@l,m2:laugh@r! | camera@hC/0/-6*0.8 flash@hC/8/-16*0.6"
+  },
+  {
+   "id": "photography",
+   "word": "photography",
+   "pos": "noun",
+   "en": "[Photography] is my favourite hobby.",
+   "def": "the art or work of taking photos",
+   "th": "การถ่ายภาพ",
+   "col": [
+    "landscape photography",
+    "a photography class",
+    "digital photography"
+   ],
+   "you": "What do you like to take photos of?",
+   "emoji": "📸",
+   "art": "m1:happy:hold@l | ^mountain@152/110*1.1 camera@hC/0/-6*0.8"
+  },
+  {
+   "id": "performance",
+   "word": "performance",
+   "pos": "noun",
+   "en": "The band's [performance] last night was amazing.",
+   "def": "showing a play, music or dance to an audience; also how well you do something",
+   "th": "การแสดง ผลงาน",
+   "col": [
+    "a great performance",
+    "live performance",
+    "performance review"
+   ],
+   "you": "What's the best live performance you've seen?",
+   "emoji": "🎸",
+   "art": "m4:excited:hold | guitar@hC/0/-2*1 note@side*0.7 stars@40/40*0.7"
+  },
+  {
+   "id": "folk",
+   "word": "folk",
+   "pos": "adjective",
+   "en": "We danced to traditional Thai [folk] music.",
+   "def": "traditional, coming from ordinary people of a country",
+   "th": "พื้นบ้าน",
+   "col": [
+    "folk music",
+    "folk song",
+    "folk dance"
+   ],
+   "you": "Do you know any folk songs?",
+   "emoji": "🪕",
+   "art": "f3:happy:up@l,m5:happy:up@r! | note@96/40*0.8 note@116/62*0.6"
+  },
+  {
+   "id": "historic",
+   "word": "historic",
+   "pos": "adjective",
+   "en": "Ayutthaya is a [historic] city full of old temples.",
+   "def": "important in history",
+   "th": "ที่มีความสำคัญทางประวัติศาสตร์",
+   "col": [
+    "a historic city",
+    "a historic moment",
+    "historic building"
+   ],
+   "you": "What historic place would you like to visit?",
+   "emoji": "🏯",
+   "art": "m2:happy:point@l | ^museum@152/110*1.3 camera@152/170*0.5"
+  },
+  {
+   "id": "historical",
+   "word": "historical",
+   "pos": "adjective",
+   "en": "I enjoy [historical] dramas about old kings.",
+   "def": "connected with the past or history",
+   "th": "เกี่ยวกับประวัติศาสตร์ อิงประวัติศาสตร์",
+   "col": [
+    "historical drama",
+    "historical fact",
+    "historical novel"
+   ],
+   "you": "Do you like historical films?",
+   "emoji": "📜",
+   "art": "f4:happy@l | ^tv@152/96*1.2 crown@152/88*0.6"
+  },
+  {
+   "id": "pray",
+   "word": "pray",
+   "pos": "verb",
+   "en": "My grandma [prays] at the temple every morning.",
+   "def": "speak to God or a god, to ask for help or say thanks",
+   "th": "สวดมนต์ อธิษฐาน",
+   "col": [
+    "pray for",
+    "pray every day",
+    "pray that"
+   ],
+   "you": "Do you pray or make wishes?",
+   "emoji": "🙏",
+   "art": "om:happy:hold:sleep | candle@40/168*0.8 flower@164/170*0.8"
+  },
+  {
+   "id": "prayer",
+   "word": "prayer",
+   "pos": "noun",
+   "en": "We say a short [prayer] before we eat.",
+   "def": "the words you say when you pray",
+   "th": "คำอธิษฐาน บทสวด",
+   "col": [
+    "say a prayer",
+    "morning prayer",
+    "prayers for"
+   ],
+   "you": "Does your family have any traditions before meals?",
+   "emoji": "🕯️",
+   "art": "m3:happy:hold:sleep@l,f2:happy:hold:sleep@r! | table@100/184*1.3 meal@100/172*0.7"
+  }
+ ]
+}

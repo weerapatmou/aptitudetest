@@ -1,0 +1,385 @@
+{
+ "id": "c1-4-linking",
+ "title": "Linking and degree words",
+ "th": "คำเชื่อมและคำบอกระดับ",
+ "emoji": "🔗",
+ "bg": "#f3eefb",
+ "section": "c1",
+ "cards": [
+  {
+   "id": "latter",
+   "word": "latter",
+   "pos": "noun",
+   "en": "I was offered tea or coffee and chose the [latter].",
+   "def": "the second of two things just mentioned",
+   "th": "อย่างหลัง",
+   "col": [
+    "the latter",
+    "the former and the latter"
+   ],
+   "you": "Tea or coffee: which do you prefer?",
+   "emoji": "2️⃣",
+   "art": "f2:happy:point@sc | teacup@34/92*1.2 coffeebig@166/92*1.2 check@166/46*0.9"
+  },
+  {
+   "id": "lesser",
+   "word": "lesser",
+   "pos": "adjective",
+   "en": "Taking the bus was the [lesser] of two evils.",
+   "def": "smaller or less bad than the other one",
+   "th": "น้อยกว่า ด้อยกว่า",
+   "col": [
+    "the lesser of two evils",
+    "to a lesser extent"
+   ],
+   "you": "When did you choose the less bad option?",
+   "emoji": "⚖️",
+   "art": "m3:thinking:shrug@sc | traffic@32/84*1.1 car@32/150*0.7 bus@166/84*0.9 check@166/40*0.8"
+  },
+  {
+   "id": "mere",
+   "word": "mere",
+   "pos": "adjective",
+   "en": "The tickets sold out in a [mere] ten minutes.",
+   "def": "only, and not more than",
+   "th": "เพียงแค่",
+   "col": [
+    "a mere detail",
+    "a mere five minutes"
+   ],
+   "you": "What sold out very quickly recently?",
+   "emoji": "🎫",
+   "art": "f1:surprised:face@sc | ticket@36/80*0.9 clock@164/70*1.0 t:10_min@164/120*0.9"
+  },
+  {
+   "id": "merely",
+   "word": "merely",
+   "pos": "adverb",
+   "en": "I'm not angry; I'm [merely] asking a question.",
+   "def": "only; just",
+   "th": "เพียงแค่ แค่",
+   "col": [
+    "merely a suggestion",
+    "not merely"
+   ],
+   "you": "When do people misunderstand your questions?",
+   "emoji": "❓",
+   "art": "m2:happy:shrug@l,f4:annoyed@r! | question@side*0.8 anger@side1*0.8"
+  },
+  {
+   "id": "namely",
+   "word": "namely",
+   "pos": "adverb",
+   "en": "Two people were absent, [namely] Tom and Lisa.",
+   "def": "used to give the exact names or details",
+   "th": "กล่าวคือ ได้แก่",
+   "col": [
+    "namely that",
+    "namely the following"
+   ],
+   "you": "Who in your team is often away?",
+   "emoji": "📋",
+   "art": "f3:neutral:point@sl | clipboard@150/104*1.6 t:TOM@150/96*0.6 t:LISA@150/116*0.6"
+  },
+  {
+   "id": "nonetheless",
+   "word": "nonetheless",
+   "pos": "adverb",
+   "en": "The test was hard; [nonetheless], she passed with a good score.",
+   "def": "despite what has just been said",
+   "th": "อย่างไรก็ตาม ถึงกระนั้น",
+   "col": [
+    "but nonetheless",
+    "nonetheless important"
+   ],
+   "you": "When did you succeed even though it was hard?",
+   "emoji": "💪",
+   "art": "f5:excited:up@sc | papers@36/152*0.8 t:A@164/60*1.8 sweat@side"
+  },
+  {
+   "id": "notable",
+   "word": "notable",
+   "pos": "adjective",
+   "en": "The city has several [notable] buildings from the 1900s.",
+   "def": "important or interesting enough to notice",
+   "th": "น่าสังเกต โดดเด่น",
+   "col": [
+    "a notable exception",
+    "notable for"
+   ],
+   "you": "What famous buildings does your city have?",
+   "emoji": "🏛️",
+   "art": "m4:happy:point@sl | ^museum@150/104*1.5 star@184/40*0.7 sparkle@118/46*0.6"
+  },
+  {
+   "id": "notably",
+   "word": "notably",
+   "pos": "adverb",
+   "en": "Prices rose in many areas, [notably] food and energy.",
+   "def": "especially; most importantly",
+   "th": "โดยเฉพาะอย่างยิ่ง",
+   "col": [
+    "most notably",
+    "notably absent"
+   ],
+   "you": "Which prices have risen most where you live?",
+   "emoji": "🍞",
+   "art": "f2:worried@sl | arrowup@156/40*0.9 bread@140/110*0.8 ring@140/110*1.4 bulb@184/110*0.7"
+  },
+  {
+   "id": "overly",
+   "word": "overly",
+   "pos": "adverb",
+   "en": "Don't be [overly] worried about small mistakes.",
+   "def": "too much; more than is needed",
+   "th": "มากเกินไป",
+   "col": [
+    "overly worried",
+    "not overly impressed"
+   ],
+   "you": "What do you worry about too much?",
+   "emoji": "😟",
+   "art": "m1:worried:face@sc | sweat@side sweat@36/70 papers@164/160*0.8 cross@164/140*0.5"
+  },
+  {
+   "id": "partial",
+   "word": "partial",
+   "pos": "adjective",
+   "en": "We only got a [partial] refund for the cancelled concert.",
+   "def": "not complete; only some",
+   "th": "บางส่วน",
+   "col": [
+    "a partial refund",
+    "partial success"
+   ],
+   "you": "Have you ever got your money back for something?",
+   "emoji": "💵",
+   "art": "f4:annoyed:hold@sl | money@hC*0.6 ticket@150/104*1.1 t:50%@150/50*1.3"
+  },
+  {
+   "id": "partially",
+   "word": "partially",
+   "pos": "adverb",
+   "en": "The road is [partially] closed for repairs this week.",
+   "def": "in part, not completely",
+   "th": "บางส่วน",
+   "col": [
+    "partially closed",
+    "partially true"
+   ],
+   "you": "Which road near you is being repaired?",
+   "emoji": "🚧",
+   "art": "m3:neutral:point@sl | roadsign@150/90*1.1 cone@136/172*0.8 cone@172/172*0.8"
+  },
+  {
+   "id": "minimal",
+   "word": "minimal",
+   "pos": "adjective",
+   "en": "The apartment has [minimal] furniture, just a bed and a lamp.",
+   "def": "very small in amount; as little as possible",
+   "th": "น้อยที่สุด เล็กน้อย",
+   "col": [
+    "minimal effort",
+    "minimal cost"
+   ],
+   "you": "Do you like simple or cosy rooms?",
+   "emoji": "🛏️",
+   "art": "f1:happy:out@sl | ^bed@150/152*1.0 lamp@184/124*0.6"
+  },
+  {
+   "id": "marginal",
+   "word": "marginal",
+   "pos": "adjective",
+   "en": "There was only a [marginal] improvement in sales this month.",
+   "def": "very small and not important",
+   "th": "เล็กน้อยมาก ไม่มีนัยสำคัญ",
+   "col": [
+    "a marginal difference",
+    "a marginal improvement"
+   ],
+   "you": "Have your results improved a lot or just a little?",
+   "emoji": "📊",
+   "art": "m2:sorry:shrug@sl | ^chart@150/104*1.5 t:+0.5%@150/40*1.2"
+  },
+  {
+   "id": "moderate",
+   "word": "moderate",
+   "pos": "adjective",
+   "en": "Do [moderate] exercise, like walking, for thirty minutes a day.",
+   "def": "not too much and not too little",
+   "th": "ปานกลาง พอประมาณ",
+   "col": [
+    "moderate exercise",
+    "moderate prices"
+   ],
+   "you": "How much exercise do you do a week?",
+   "emoji": "🚶",
+   "art": "om:happy:out@sc~4 | lines@30/130*0.8 sun@170/40*0.7 clock@166/112*0.8"
+  },
+  {
+   "id": "occasional",
+   "word": "occasional",
+   "pos": "adjective",
+   "en": "I don't drink much, just the [occasional] glass of wine.",
+   "def": "happening sometimes but not often",
+   "th": "เป็นครั้งคราว",
+   "col": [
+    "the occasional coffee",
+    "occasional visits"
+   ],
+   "you": "What treat do you have now and then?",
+   "emoji": "🍷",
+   "art": "f3:happy:holdR@sl | wine@hR*0.7 ^calendar@150/80*1.2"
+  },
+  {
+   "id": "likelihood",
+   "word": "likelihood",
+   "pos": "noun",
+   "en": "There's a high [likelihood] of rain this afternoon.",
+   "def": "how probable something is",
+   "th": "ความเป็นไปได้ โอกาส",
+   "col": [
+    "a high likelihood",
+    "in all likelihood"
+   ],
+   "you": "What's the chance you'll travel this year?",
+   "emoji": "🌧️",
+   "art": "m4:thinking@sl | cloudgray@150/48*1.0 rain@150/78*0.8 t:80%@150/132*1.4"
+  },
+  {
+   "id": "odds",
+   "word": "odds",
+   "pos": "noun",
+   "en": "The [odds] of winning the lottery are tiny.",
+   "def": "the chance that something will happen",
+   "th": "โอกาส ความน่าจะเป็น",
+   "col": [
+    "the odds are",
+    "against all odds"
+   ],
+   "you": "Have you ever won against the odds?",
+   "emoji": "🎲",
+   "art": "m1:curious:holdR@sl | ticket@hR*0.6 t:1_in_10M@150/70*1.0 coins@150/140*0.9"
+  },
+  {
+   "id": "occurrence",
+   "word": "occurrence",
+   "pos": "noun",
+   "en": "Power cuts are a common [occurrence] here in the rainy season.",
+   "def": "something that happens",
+   "th": "เหตุการณ์ สิ่งที่เกิดขึ้น",
+   "col": [
+    "a common occurrence",
+    "a rare occurrence"
+   ],
+   "you": "What happens often in your city?",
+   "emoji": "🔌",
+   "art": "f2:annoyed@sc | #d9dceb ^windownight@40/56*0.9 rain@40/60*0.6 bulb@164/44*0.8 cross@164/44*0.7 candlelit@164/130*1.0"
+  },
+  {
+   "id": "meantime",
+   "word": "meantime",
+   "pos": "noun",
+   "en": "Dinner will be ready soon. In the [meantime], set the table.",
+   "def": "the time between now and something else happening",
+   "th": "ระหว่างนี้ ในระหว่างนั้น",
+   "col": [
+    "in the meantime",
+    "for the meantime"
+   ],
+   "you": "What do you do while you're waiting?",
+   "emoji": "⏳",
+   "art": "f4:happy:point@l,m3:happy:hold@r! | plate@hC1*0.8 clock@100/30*0.8 pot@24/168*1.0"
+  },
+  {
+   "id": "midst",
+   "word": "midst",
+   "pos": "noun",
+   "en": "He got a phone call in the [midst] of the meeting.",
+   "def": "the middle of something",
+   "th": "ท่ามกลาง ระหว่าง (กลางทาง)",
+   "col": [
+    "in the midst of",
+    "in our midst"
+   ],
+   "you": "Who calls you at bad times?",
+   "emoji": "📱",
+   "art": "f1:neutral@sl,m5:surprised:phone@sc,m2:annoyed@sr | exclaim@side1 ^board@100/28*0.8"
+  },
+  {
+   "id": "large-scale",
+   "word": "large-scale",
+   "pos": "adjective",
+   "en": "The city is planning a [large-scale] cleanup of the river.",
+   "def": "involving many people or a big area",
+   "th": "ขนาดใหญ่ ในวงกว้าง",
+   "col": [
+    "a large-scale project",
+    "on a large scale"
+   ],
+   "you": "What big project is happening near you?",
+   "emoji": "🏗️",
+   "art": "f3:happy:holdR@sl,m2:happy:holdR@sc,od:happy:holdR@sr | trashbag@hR*0.6 trashbag@hR1*0.6 trashbag@hR2*0.6 ^river@100/80*2.0"
+  },
+  {
+   "id": "lengthy",
+   "word": "lengthy",
+   "pos": "adjective",
+   "en": "After a [lengthy] discussion, we finally agreed on a plan.",
+   "def": "long and sometimes boring",
+   "th": "ยาว ยืดยาว",
+   "col": [
+    "a lengthy process",
+    "a lengthy meeting"
+   ],
+   "you": "What was your longest meeting?",
+   "emoji": "🕰️",
+   "art": "m4:neutral:sleep@l,f2:annoyed:out@r! | clock@100/30*0.8 zzz@side dots@side1"
+  },
+  {
+   "id": "long-standing",
+   "word": "long-standing",
+   "pos": "adjective",
+   "en": "Sunday dinner with grandma is a [long-standing] family tradition.",
+   "def": "having existed for a long time",
+   "th": "ที่มีมานาน",
+   "col": [
+    "a long-standing tradition",
+    "a long-standing problem"
+   ],
+   "you": "What tradition has your family kept for years?",
+   "emoji": "🍲",
+   "art": "f1:happy:hold@l,om:happy:wave@r! | ricebowl@hC*0.6 calendar@100/30*0.7 hearts@side1*0.6"
+  },
+  {
+   "id": "longtime",
+   "word": "longtime",
+   "pos": "adjective",
+   "en": "She's a [longtime] customer, so we know her order by heart.",
+   "def": "having been something for a long time",
+   "th": "มานาน ประจำ",
+   "col": [
+    "a longtime friend",
+    "a longtime fan"
+   ],
+   "you": "Where are you a regular customer?",
+   "emoji": "☕",
+   "art": "f2:happy@l,m4:happy:hold@r! | cup@hC1*0.6 t:10_yrs@100/30*1.0"
+  },
+  {
+   "id": "momentum",
+   "word": "momentum",
+   "pos": "noun",
+   "en": "The team gained [momentum] after the first win.",
+   "def": "the force that keeps something moving forward",
+   "th": "แรงขับเคลื่อน โมเมนตัม",
+   "col": [
+    "gain momentum",
+    "lose momentum"
+   ],
+   "you": "When did a project of yours start moving fast?",
+   "emoji": "🚀",
+   "art": "m3:excited:out@sc~8 | lines@30/120*1.2 arrowright@172/124*1.1 trophy@172/58*1.1"
+  }
+ ]
+}

@@ -1,0 +1,358 @@
+{
+ "id": "c1-1-arts",
+ "title": "Arts, style and leisure",
+ "th": "ศิลปะ สไตล์ และการพักผ่อน",
+ "emoji": "🎨",
+ "bg": "#fff0ea",
+ "section": "c1",
+ "cards": [
+  {
+   "id": "aesthetic",
+   "word": "aesthetic",
+   "pos": "adjective",
+   "en": "I chose this cafe for [aesthetic] reasons – it looks amazing.",
+   "def": "connected with beauty and how things look",
+   "th": "ด้านความงาม สุนทรียะ",
+   "col": [
+    "aesthetic appeal",
+    "for aesthetic reasons"
+   ],
+   "you": "What place do you love just for its look?",
+   "emoji": "🎨",
+   "art": "f2:happy:holdR@l | coffeebig@hR*0.6 frame@156/70*1 plant@156/154*1 sparkle@184/30"
+  },
+  {
+   "id": "architectural",
+   "word": "architectural",
+   "pos": "adjective",
+   "en": "The new airport tower has a bold [architectural] design.",
+   "def": "connected with the design of buildings",
+   "th": "ด้านสถาปัตยกรรม",
+   "col": [
+    "architectural design",
+    "architectural style"
+   ],
+   "you": "Which building do you love for its design?",
+   "emoji": "🏗️",
+   "art": "m4:excited:point@l | ^tower@154/104*1.4 sparkle@184/36"
+  },
+  {
+   "id": "arena",
+   "word": "arena",
+   "pos": "noun",
+   "en": "The concert was held in a huge indoor [arena].",
+   "def": "a large place for sport or shows with seats all around",
+   "th": "สนามกีฬา ลานแสดง",
+   "col": [
+    "sports arena",
+    "indoor arena"
+   ],
+   "you": "Have you been to a concert in a big venue?",
+   "emoji": "🏟️",
+   "art": "f4:excited:up@sl,m1:excited:up@sc,f2:excited:wave@sr | stars@100/30*1.3 flash@36/50 flash@164/50"
+  },
+  {
+   "id": "backdrop",
+   "word": "backdrop",
+   "pos": "noun",
+   "en": "We took photos with the mountains as a [backdrop].",
+   "def": "the scene or view behind something",
+   "th": "ฉากหลัง",
+   "col": [
+    "against a backdrop of",
+    "a beautiful backdrop"
+   ],
+   "you": "What view would you choose behind a photo of you?",
+   "emoji": "🏔️",
+   "art": "f2:happy:wave@l,m3:happy:holdR@r! | ^mountain@100/92*2.2 camera@hR1/0/-6*0.7"
+  },
+  {
+   "id": "banner",
+   "word": "banner",
+   "pos": "noun",
+   "en": "Fans held up a huge [banner] with the team's name.",
+   "def": "a long piece of cloth with words or pictures",
+   "th": "ป้ายผ้า แบนเนอร์",
+   "col": [
+    "hold up a banner",
+    "welcome banner"
+   ],
+   "you": "What would you write on a welcome sign?",
+   "emoji": "🎌",
+   "art": "f1:excited:up@l,m2:excited:up@r! | banner@100/50*2 t:GO_TEAM!@100/50*0.9 confetti@100/20"
+  },
+  {
+   "id": "canvas",
+   "word": "canvas",
+   "pos": "noun",
+   "en": "She paints with oils on large [canvases].",
+   "def": "strong cloth that artists paint on",
+   "th": "ผ้าใบ (วาดภาพ)",
+   "col": [
+    "on canvas",
+    "a blank canvas"
+   ],
+   "you": "What would you paint on a blank canvas?",
+   "emoji": "🖼️",
+   "art": "f3:happy:holdR@l | brush@hR*0.8 easel@156/126*1.4"
+  },
+  {
+   "id": "carve",
+   "word": "carve",
+   "pos": "verb",
+   "en": "My grandfather [carved] this bird from a piece of wood.",
+   "def": "cut wood or stone into a shape",
+   "th": "แกะสลัก",
+   "col": [
+    "carve wood",
+    "carve a statue"
+   ],
+   "you": "Have you ever made something from wood?",
+   "emoji": "🪵",
+   "art": "od:happy:holdR@l | knife@hR*0.6 bird@156/150*1.1 sparkle@182/110"
+  },
+  {
+   "id": "choir",
+   "word": "choir",
+   "pos": "noun",
+   "en": "My sister sings in the school [choir].",
+   "def": "a group of people who sing together",
+   "th": "คณะนักร้องประสานเสียง",
+   "col": [
+    "sing in a choir",
+    "church choir"
+   ],
+   "you": "Have you ever sung in a group?",
+   "emoji": "🎶",
+   "art": "f1:happy@sl,f3:laugh@sc,m1:happy@sr | note@40/40 note@100/30 note@160/40"
+  },
+  {
+   "id": "bass",
+   "word": "bass",
+   "pos": "noun",
+   "en": "He plays [bass] in a jazz band.",
+   "def": "the lowest part in music; a large guitar with deep notes",
+   "th": "เบส",
+   "col": [
+    "bass guitar",
+    "play bass",
+    "bass player"
+   ],
+   "you": "What instrument would you like to learn?",
+   "emoji": "🎸",
+   "art": "m2:happy:hold | guitar@hC/0/-4*1.1 note@170/40 note@30/60*0.8"
+  },
+  {
+   "id": "apparel",
+   "word": "apparel",
+   "pos": "noun",
+   "en": "The store sells sports [apparel] and shoes.",
+   "def": "clothing, used in business",
+   "th": "เครื่องแต่งกาย เสื้อผ้า",
+   "col": [
+    "sports apparel",
+    "apparel brand"
+   ],
+   "you": "What do you wear for exercise?",
+   "emoji": "👕",
+   "art": "f4:happy:point@l | ^shopfront@154/90*1.1 tshirt-4a90d9@140/164*0.8 shoe@178/172*0.8"
+  },
+  {
+   "id": "accessory",
+   "word": "accessory",
+   "pos": "noun",
+   "en": "Sunglasses are my favourite summer [accessory].",
+   "def": "an extra item like a bag, belt or jewellery that goes with clothes",
+   "th": "เครื่องประดับ ของตกแต่ง",
+   "col": [
+    "fashion accessory",
+    "phone accessories"
+   ],
+   "you": "What's your favourite accessory?",
+   "emoji": "🕶️",
+   "art": "f2:happy:holdR@l | handbag@hR*0.8 sunglasses@eyes*0.9 sun@156/40*0.7 sparkle@156/110"
+  },
+  {
+   "id": "appealing",
+   "word": "appealing",
+   "pos": "adjective",
+   "en": "The idea of working from home is very [appealing].",
+   "def": "attractive or interesting",
+   "th": "น่าดึงดูด น่าสนใจ",
+   "col": [
+    "very appealing",
+    "visually appealing"
+   ],
+   "you": "What kind of job sounds attractive to you?",
+   "emoji": "😍",
+   "art": "m1:excited:face@l | think@152/56*1.1 laptop@152/54*0.4 sofa@152/162*0.9"
+  },
+  {
+   "id": "authentic",
+   "word": "authentic",
+   "pos": "adjective",
+   "en": "This restaurant serves [authentic] northern Thai food.",
+   "def": "real and true to its origin, not fake",
+   "th": "ของแท้ ดั้งเดิม",
+   "col": [
+    "authentic food",
+    "authentic experience"
+   ],
+   "you": "Where can you find real local food?",
+   "emoji": "🍜",
+   "art": "f3:happy:hold@l | ricebowl@hC/0/-4*0.7 ^shopfront@156/104*1.1 check@182/50*0.8"
+  },
+  {
+   "id": "charm",
+   "word": "charm",
+   "pos": "noun",
+   "en": "The old town has a lot of [charm].",
+   "def": "a pleasant quality that attracts people",
+   "th": "เสน่ห์",
+   "col": [
+    "lots of charm",
+    "old-world charm"
+   ],
+   "you": "Which town do you think is lovely?",
+   "emoji": "✨",
+   "art": "f1:happy:out@l | ^house@156/110*1.3 flower@140/172*0.6 sparkle@184/50 sparkle@124/40"
+  },
+  {
+   "id": "charming",
+   "word": "charming",
+   "pos": "adjective",
+   "en": "Our host was a [charming] old man who told great stories.",
+   "def": "very pleasant and likable",
+   "th": "มีเสน่ห์ น่ารัก",
+   "col": [
+    "absolutely charming",
+    "a charming smile"
+   ],
+   "you": "Who is the most likable person you know?",
+   "emoji": "😊",
+   "art": "od:laugh:out@l,f3:happy@r! | hearts@side1/0/-4*0.6 teacup@100/170*0.6"
+  },
+  {
+   "id": "bizarre",
+   "word": "bizarre",
+   "pos": "adjective",
+   "en": "I had a [bizarre] dream about a flying cow.",
+   "def": "very strange and unusual",
+   "th": "แปลกประหลาด",
+   "col": [
+    "a bizarre dream",
+    "a bizarre story"
+   ],
+   "you": "What's the strangest dream you've had?",
+   "emoji": "🤪",
+   "art": "f4:neutral:down:sleep@sl | think@140/60*1.3 cow@140/56*0.5 zzz@90/90*0.7"
+  },
+  {
+   "id": "absurd",
+   "word": "absurd",
+   "pos": "adjective",
+   "en": "It's [absurd] to pay 300 baht for a bottle of water.",
+   "def": "silly and unreasonable",
+   "th": "ไร้สาระ ไม่สมเหตุสมผล",
+   "col": [
+    "absolutely absurd",
+    "an absurd idea"
+   ],
+   "you": "What price have you seen that seemed crazy?",
+   "emoji": "🙄",
+   "art": "m2:annoyed:shrug@l | bottle@156/150*1 t:300!@156/80*1.3"
+  },
+  {
+   "id": "anonymous",
+   "word": "anonymous",
+   "pos": "adjective",
+   "en": "The money was given by an [anonymous] donor.",
+   "def": "with a name that is not known",
+   "th": "ไม่ระบุชื่อ นิรนาม",
+   "col": [
+    "remain anonymous",
+    "anonymous donor",
+    "anonymous letter"
+   ],
+   "you": "Would you give money without your name?",
+   "emoji": "🕵️",
+   "art": "| envelope@100/140*1.4 question_mark@100/60*1.2 coins@160/170*0.8"
+  },
+  {
+   "id": "blend",
+   "word": "blend",
+   "pos": "verb",
+   "en": "[Blend] the bananas with milk for a quick smoothie.",
+   "def": "mix things together well",
+   "th": "ผสม ปั่น",
+   "col": [
+    "blend together",
+    "a blend of",
+    "blend in"
+   ],
+   "you": "What's your favourite fruit mix?",
+   "emoji": "🍌",
+   "art": "f5:happy:hold@l | banana@136/60*0.8 milk@176/64*0.8 juice@156/150*1.1"
+  },
+  {
+   "id": "cocktail",
+   "word": "cocktail",
+   "pos": "noun",
+   "en": "We had [cocktails] on the hotel roof at sunset.",
+   "def": "a mixed drink, often with alcohol",
+   "th": "ค็อกเทล",
+   "col": [
+    "order a cocktail",
+    "cocktail party"
+   ],
+   "you": "What's your favourite drink at a party?",
+   "emoji": "🍸",
+   "art": "f2:happy:holdR@l,m4:happy:holdR@r! | fan@hR*0.7 fan@hR1*0.7 sun@100/56*0.8 #fdeee0"
+  },
+  {
+   "id": "beverage",
+   "word": "beverage",
+   "pos": "noun",
+   "en": "Hot and cold [beverages] are served on the plane.",
+   "def": "a drink, used formally",
+   "th": "เครื่องดื่ม",
+   "col": [
+    "hot beverages",
+    "beverage service"
+   ],
+   "you": "What do you usually drink on a flight?",
+   "emoji": "☕",
+   "art": "f3:happy:point@l | cart@156/160*1.1 coffeebig@146/116*0.6 juice@172/116*0.5"
+  },
+  {
+   "id": "casino",
+   "word": "casino",
+   "pos": "noun",
+   "en": "The hotel has a [casino] on the ground floor.",
+   "def": "a building where people play games for money",
+   "th": "คาสิโน",
+   "col": [
+    "casino hotel",
+    "go to a casino"
+   ],
+   "you": "Would you ever visit a casino?",
+   "emoji": "🎰",
+   "art": "m3:curious:point@l | ^hotel@156/100*1.1 card@150/166*0.8 coins@180/172*0.6"
+  },
+  {
+   "id": "adaptation",
+   "word": "adaptation",
+   "pos": "noun",
+   "en": "The movie is an [adaptation] of a famous novel.",
+   "def": "a film or play made from a book; also changing to fit new conditions",
+   "th": "การดัดแปลง การปรับตัว",
+   "col": [
+    "film adaptation",
+    "adaptation to climate"
+   ],
+   "you": "What's the best book-to-film you've seen?",
+   "emoji": "🎬",
+   "art": "f4:happy:hold@l | book@hC/0/-4*0.7 ^tv@154/96*1.2 arrowright@154/150*0.8"
+  }
+ ]
+}

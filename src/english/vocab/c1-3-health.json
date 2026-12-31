@@ -1,0 +1,295 @@
+{
+ "id": "c1-3-health",
+ "title": "Health and loss",
+ "th": "สุขภาพและการสูญเสีย",
+ "emoji": "🩺",
+ "bg": "#fbeff4",
+ "section": "c1",
+ "cards": [
+  {
+   "id": "epidemic",
+   "word": "epidemic",
+   "pos": "noun",
+   "en": "Health officials are trying to stop the flu [epidemic] from spreading.",
+   "def": "a disease that spreads to many people quickly",
+   "th": "โรคระบาด",
+   "col": [
+    "flu epidemic",
+    "an epidemic of"
+   ],
+   "you": "How did your city cope with a disease outbreak?",
+   "emoji": "🦠",
+   "art": "m3:neutral:point@l | ^hospital@150/100*1.2 arrowup@186/36*0.8"
+  },
+  {
+   "id": "immunity",
+   "word": "immunity",
+   "pos": "noun",
+   "en": "Vaccines help your body build [immunity] to the virus.",
+   "def": "the body's ability to fight off a disease",
+   "th": "ภูมิคุ้มกัน",
+   "col": [
+    "build immunity",
+    "natural immunity"
+   ],
+   "you": "How do you keep your body strong against illness?",
+   "emoji": "🛡️",
+   "art": "f1:happy:out | bandage@hL/0/-14*0.6 check@166/50 sparkle@36/60 heart@side/2/-4*0.5"
+  },
+  {
+   "id": "infect",
+   "word": "infect",
+   "pos": "verb",
+   "en": "Wash your hands so you don't [infect] other people.",
+   "def": "pass a disease to someone",
+   "th": "ทำให้ติดเชื้อ แพร่เชื้อ",
+   "col": [
+    "infect others",
+    "get infected"
+   ],
+   "you": "What do you do to avoid catching colds?",
+   "emoji": "🧼",
+   "art": "m1:happy:hold@sc | soap@hC/0/-4*0.7 bubbles@50/80 bubbles@150/80"
+  },
+  {
+   "id": "infectious",
+   "word": "infectious",
+   "pos": "adjective",
+   "en": "Her laugh is so [infectious] that everyone starts laughing too.",
+   "def": "spreading easily to other people",
+   "th": "ติดต่อได้ ทำให้คนอื่นติดตาม",
+   "col": [
+    "infectious disease",
+    "an infectious laugh"
+   ],
+   "you": "Who has the most infectious laugh you know?",
+   "emoji": "😂",
+   "art": "f2:laugh@sl,m4:laugh@sc!,om:laugh@sr! | note@100/36 sparkle@30/50"
+  },
+  {
+   "id": "inject",
+   "word": "inject",
+   "pos": "verb",
+   "en": "The government [injected] billions into the economy last year.",
+   "def": "put something in, such as money into a system or medicine into the body",
+   "th": "อัด (เงิน) ฉีด (ยา)",
+   "col": [
+    "inject money into",
+    "inject a drug"
+   ],
+   "you": "What would you put more money into if you were the government?",
+   "emoji": "💉",
+   "art": "m3:neutral:point@l | arrowdown@150/56*0.9 coins@150/96*1 ^bank@150/150*1"
+  },
+  {
+   "id": "infant",
+   "word": "infant",
+   "pos": "noun",
+   "en": "The seats at the front are for passengers with [infants].",
+   "def": "a baby or very young child",
+   "th": "ทารก",
+   "col": [
+    "newborn infant",
+    "infant care"
+   ],
+   "you": "Have you ever travelled with a baby?",
+   "emoji": "👶",
+   "art": "f4:happy:hold | baby@hC/0/-6*1 ^planewindow@166/70*0.8"
+  },
+  {
+   "id": "injection",
+   "word": "injection",
+   "pos": "noun",
+   "en": "The doctor gave me an [injection] for the pain.",
+   "def": "a shot of medicine given with a needle",
+   "th": "การฉีดยา",
+   "col": [
+    "give an injection",
+    "flu injection"
+   ],
+   "you": "When did you last have an injection?",
+   "emoji": "💉",
+   "art": "m4:sorry:chest@l,f5:neutral@r! | nurse@top1/0/10*0.9 bandage@hR/0/-6*0.6 doctorbag@100/176*0.6"
+  },
+  {
+   "id": "flesh",
+   "word": "flesh",
+   "pos": "noun",
+   "en": "The [flesh] of this orange is really juicy.",
+   "def": "the soft inside part of fruit, or the soft part of a body",
+   "th": "เนื้อ (ผลไม้)",
+   "col": [
+    "the flesh of the fruit",
+    "in the flesh"
+   ],
+   "you": "Which fruit has the sweetest flesh?",
+   "emoji": "🍊",
+   "art": "f3:happy:holdR | orange@hR/4/-6*1 drops@hR/4/-24*0.8 hearts@side"
+  },
+  {
+   "id": "intake",
+   "word": "intake",
+   "pos": "noun",
+   "en": "Try to reduce your daily sugar [intake].",
+   "def": "the amount of food or drink that you take in",
+   "th": "ปริมาณที่ได้รับ (อาหาร น้ำ)",
+   "col": [
+    "sugar intake",
+    "daily intake"
+   ],
+   "you": "How could you cut down on sugar?",
+   "emoji": "🍬",
+   "art": "f2:neutral:point@l | sugar@150/96*1.3 arrowdown@186/96*0.8 cake@150/160*0.7"
+  },
+  {
+   "id": "induce",
+   "word": "induce",
+   "pos": "verb",
+   "en": "This medicine can [induce] sleepiness, so don't drive.",
+   "def": "cause something to happen",
+   "th": "ทำให้เกิด ชักนำ",
+   "col": [
+    "induce sleep",
+    "induce labour"
+   ],
+   "you": "What helps you fall asleep?",
+   "emoji": "💊",
+   "art": "m5:sleep:holdR | pills@hR/4/-4*0.7 zzz@side/4/-6 car@36/170*0.6 cross@36/150*0.6"
+  },
+  {
+   "id": "incidence",
+   "word": "incidence",
+   "pos": "noun",
+   "en": "The [incidence] of heart disease is falling in many countries.",
+   "def": "how often something happens",
+   "th": "อุบัติการณ์ อัตราการเกิด",
+   "col": [
+    "high incidence",
+    "the incidence of"
+   ],
+   "you": "What health problem is common where you live?",
+   "emoji": "📉",
+   "art": "f5:neutral:point@l | ^boarddown@150/90*1.3 heart@150/160*0.7"
+  },
+  {
+   "id": "intensive",
+   "word": "intensive",
+   "pos": "adjective",
+   "en": "The hospital's [intensive] care unit is on the third floor.",
+   "def": "very careful, strong and concentrated",
+   "th": "เข้มข้น อย่างใกล้ชิด",
+   "col": [
+    "intensive care",
+    "an intensive course"
+   ],
+   "you": "Have you ever taken an intensive course?",
+   "emoji": "🏥",
+   "art": "f1:neutral:point@l | ^hospital@150/100*1.2 t:3F@150/170*1.2"
+  },
+  {
+   "id": "hazard",
+   "word": "hazard",
+   "pos": "noun",
+   "en": "Wet floors are a common [hazard] in hospitals.",
+   "def": "something that could cause harm",
+   "th": "อันตราย สิ่งที่อาจเป็นอันตราย",
+   "col": [
+    "a safety hazard",
+    "health hazard"
+   ],
+   "you": "What hazards are there where you work?",
+   "emoji": "⚠️",
+   "art": "m2:worried:point@l | wetsign@150/136*1.7 puddle@150/184"
+  },
+  {
+   "id": "endure",
+   "word": "endure",
+   "pos": "verb",
+   "en": "The climbers [endured] freezing temperatures for three days.",
+   "def": "suffer something hard for a long time without giving up",
+   "th": "อดทน ทนทาน",
+   "col": [
+    "endure pain",
+    "endure hardship"
+   ],
+   "you": "What is the hardest thing you have endured?",
+   "emoji": "🏔️",
+   "art": "m4:worried:hold@sc | ^mountain@100/110*1.6 snow@36/40 snow@164/50 cold@side"
+  },
+  {
+   "id": "fatal",
+   "word": "fatal",
+   "pos": "adjective",
+   "en": "Forgetting your passport would be a [fatal] mistake.",
+   "def": "causing death or complete failure",
+   "th": "ร้ายแรงถึงชีวิต ร้ายแรงจนพังหมด",
+   "col": [
+    "a fatal mistake",
+    "fatal accident"
+   ],
+   "you": "What would be a fatal mistake on a trip?",
+   "emoji": "❌",
+   "art": "m1:surprised:face | passport@156/84*1.2 cross@180/54*0.8 suitcase@36/166*0.8"
+  },
+  {
+   "id": "gut",
+   "word": "gut",
+   "pos": "noun",
+   "en": "My [gut] tells me this deal is a bad idea.",
+   "def": "your feeling of what is right, without thinking it through",
+   "th": "สัญชาตญาณ ความรู้สึกลึก ๆ",
+   "col": [
+    "gut feeling",
+    "trust your gut"
+   ],
+   "you": "Do you trust your gut when you decide?",
+   "emoji": "🤔",
+   "art": "m2:worried:chest@l | papers@150/160*0.8 cross@150/110*0.9 zigzag@belly/0/8*0.7"
+  },
+  {
+   "id": "funeral",
+   "word": "funeral",
+   "pos": "noun",
+   "en": "Many old friends came to the [funeral] to say goodbye.",
+   "def": "a ceremony held after someone has died",
+   "th": "งานศพ",
+   "col": [
+    "attend a funeral",
+    "funeral service"
+   ],
+   "you": "How are funerals held in your culture?",
+   "emoji": "🕊️",
+   "art": "om:sorry:hold@l,od:sorry@r! | #e8e8ee flower@hC/0/-4*0.6 ^church@100/52*0.9 candlelit@100/170*0.7"
+  },
+  {
+   "id": "grave-dead",
+   "word": "grave",
+   "pos": "noun",
+   "en": "We visit my grandfather's [grave] every April.",
+   "def": "the place in the ground where a dead person is buried",
+   "th": "หลุมศพ",
+   "col": [
+    "visit a grave",
+    "flowers on the grave"
+   ],
+   "you": "How do people remember their family in your culture?",
+   "emoji": "🪦",
+   "art": "m3:sorry:hold@l | ^gravestone@150/136*1.2 flower@150/180*0.6 flower@hC/0/-4*0.5"
+  },
+  {
+   "id": "grief",
+   "word": "grief",
+   "pos": "noun",
+   "en": "It took her a long time to recover from her [grief].",
+   "def": "deep sadness, especially after someone dies",
+   "th": "ความโศกเศร้า",
+   "col": [
+    "deal with grief",
+    "overcome grief"
+   ],
+   "you": "Who helps you when you're very sad?",
+   "emoji": "😢",
+   "art": "f3:sorry:face:cry@l,om:sorry:out@r! | gloom@top/0/0*0.6 candlelit@100/168*0.7"
+  }
+ ]
+}

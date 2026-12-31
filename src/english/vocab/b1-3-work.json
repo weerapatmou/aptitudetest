@@ -1,0 +1,371 @@
+{
+ "id": "b1-3-work",
+ "title": "Work and study 2",
+ "th": "งานและการเรียน 2",
+ "emoji": "💼",
+ "bg": "#e9f2fc",
+ "section": "b1",
+ "cards": [
+  {
+   "id": "profession",
+   "word": "profession",
+   "pos": "noun",
+   "en": "Teaching is a hard but rewarding [profession].",
+   "def": "a job that needs special training",
+   "th": "อาชีพ (ที่ต้องเรียนมา)",
+   "col": [
+    "the teaching profession",
+    "the medical profession"
+   ],
+   "you": "Which profession would you choose if you could start again?",
+   "emoji": "🎓",
+   "art": "f3:happy:point@r! | ^board@56/96*1.3"
+  },
+  {
+   "id": "promote",
+   "word": "promote",
+   "pos": "verb",
+   "en": "She got [promoted] to manager last month.",
+   "def": "give someone a higher job",
+   "th": "เลื่อนตำแหน่ง",
+   "col": [
+    "get promoted",
+    "promote someone to manager"
+   ],
+   "you": "Have you ever been promoted?",
+   "emoji": "📈",
+   "art": "f4:excited:up | ^stairs@156/160*1.2 arrowup@170/60 confetti@44/40"
+  },
+  {
+   "id": "qualification",
+   "word": "qualification",
+   "pos": "noun",
+   "en": "You need a teaching [qualification] for this job.",
+   "def": "an exam pass, degree or certificate that shows you can do something",
+   "th": "วุฒิการศึกษา คุณสมบัติ",
+   "col": [
+    "a teaching qualification",
+    "professional qualifications"
+   ],
+   "you": "What qualifications do you have?",
+   "emoji": "📜",
+   "art": "m3:happy:hold | file@hC*1.0 medal@160/56*0.9"
+  },
+  {
+   "id": "qualified",
+   "word": "qualified",
+   "pos": "adjective",
+   "en": "She's a fully [qualified] nurse.",
+   "def": "having passed the training needed for a job",
+   "th": "มีคุณวุฒิ ผ่านการรับรอง",
+   "col": [
+    "fully qualified",
+    "a qualified teacher"
+   ],
+   "you": "What are you qualified to do?",
+   "emoji": "✅",
+   "art": "f2:happy:chest | nurse@top*0.8 check@160/60 file@44/150*0.8"
+  },
+  {
+   "id": "qualify",
+   "word": "qualify",
+   "pos": "verb",
+   "en": "Our team [qualified] for the final.",
+   "def": "reach the level needed to enter the next stage",
+   "th": "ผ่านเข้ารอบ มีสิทธิ์",
+   "col": [
+    "qualify for the final",
+    "qualify for a discount"
+   ],
+   "you": "Has your favourite team qualified for anything big?",
+   "emoji": "🏆",
+   "art": "m4:excited:up@l | trophy@150/140*1.2 confetti@100/36"
+  },
+  {
+   "id": "quit",
+   "word": "quit",
+   "pos": "verb",
+   "en": "He [quit] his job to start his own café.",
+   "def": "stop doing something, especially a job",
+   "th": "ลาออก เลิก",
+   "col": [
+    "quit your job",
+    "quit smoking"
+   ],
+   "you": "Have you ever quit something you didn't enjoy?",
+   "emoji": "🚪",
+   "art": "m2:happy:hold | box@hC*0.9 ^exit@160/44*0.9"
+  },
+  {
+   "id": "retire",
+   "word": "retire",
+   "pos": "verb",
+   "en": "My mum wants to [retire] at sixty.",
+   "def": "stop working, usually because of age",
+   "th": "เกษียณ",
+   "col": [
+    "retire early",
+    "retire at sixty"
+   ],
+   "you": "At what age would you like to retire?",
+   "emoji": "🎉",
+   "art": "om:happy:wave | cake@156/164*1.0 t:60@156/120*1.4 confetti@46/40"
+  },
+  {
+   "id": "responsibility",
+   "word": "responsibility",
+   "pos": "noun",
+   "en": "Looking after the dog is your [responsibility].",
+   "def": "a duty you must take care of",
+   "th": "ความรับผิดชอบ",
+   "col": [
+    "take responsibility",
+    "my responsibility"
+   ],
+   "you": "What are your responsibilities at home?",
+   "emoji": "🐕",
+   "art": "m1:sorry@l,f5:neutral:point@r! | dog@100/168*0.8"
+  },
+  {
+   "id": "responsible",
+   "word": "responsible",
+   "pos": "adjective",
+   "en": "Who is [responsible] for this mess?",
+   "def": "being the one who caused something or must deal with it",
+   "th": "รับผิดชอบ เป็นต้นเหตุ",
+   "col": [
+    "responsible for",
+    "feel responsible"
+   ],
+   "you": "What are you responsible for at work?",
+   "emoji": "🫵",
+   "art": "m2:sorry:shrug@l,f3:annoyed:point@r! | stain@100/180*1.2 question@side*0.8"
+  },
+  {
+   "id": "unemployed",
+   "word": "unemployed",
+   "pos": "adjective",
+   "en": "He's been [unemployed] since the factory closed.",
+   "def": "without a paid job",
+   "th": "ตกงาน ว่างงาน",
+   "col": [
+    "long-term unemployed",
+    "become unemployed"
+   ],
+   "you": "What would you do if you were unemployed for a month?",
+   "emoji": "📰",
+   "art": "m5:worried:hold | newspaper@hC*1.0 think@side*0.8 building@side/0/-2*0.3"
+  },
+  {
+   "id": "unemployment",
+   "word": "unemployment",
+   "pos": "noun",
+   "en": "[Unemployment] went down last year.",
+   "def": "the number of people without work",
+   "th": "การว่างงาน",
+   "col": [
+    "high unemployment",
+    "the unemployment rate"
+   ],
+   "you": "Is unemployment high where you live?",
+   "emoji": "📉",
+   "art": "m3:happy:point@r! | ^boarddown@56/96*1.4"
+  },
+  {
+   "id": "shift",
+   "word": "shift",
+   "pos": "noun",
+   "en": "I'm working the night [shift] this week.",
+   "def": "a set period of work time, like day or night",
+   "th": "กะ (การทำงาน)",
+   "col": [
+    "night shift",
+    "early shift"
+   ],
+   "you": "Would you rather work the early or the late shift?",
+   "emoji": "🌙",
+   "art": "f4:sleep:holdR | ^windownight@160/56*0.9 coffeebig@hR*0.6 clock@40/50*0.7"
+  },
+  {
+   "id": "specialize",
+   "word": "specialize",
+   "pos": "verb",
+   "en": "This restaurant [specializes] in seafood.",
+   "def": "focus on one kind of work or product",
+   "th": "เชี่ยวชาญเฉพาะด้าน",
+   "col": [
+    "specialize in seafood",
+    "a specialist"
+   ],
+   "you": "What would you like to specialize in?",
+   "emoji": "🦐",
+   "art": "m3:happy:hold | chef@top/0/8*0.8 plate@hC*0.9 fishy@hC/0/-6*0.6"
+  },
+  {
+   "id": "technique",
+   "word": "technique",
+   "pos": "noun",
+   "en": "My art teacher showed me a new [technique] for drawing faces.",
+   "def": "a special way of doing something",
+   "th": "เทคนิค วิธีการ",
+   "col": [
+    "a new technique",
+    "breathing technique"
+   ],
+   "you": "What study technique works best for you?",
+   "emoji": "🎨",
+   "art": "f3:happy:holdR@l | brush@hR*0.8 easel@152/140*1.2"
+  },
+  {
+   "id": "technical",
+   "word": "technical",
+   "pos": "adjective",
+   "en": "Sorry, we're having some [technical] problems.",
+   "def": "about machines, computers or how they work",
+   "th": "ทางเทคนิค",
+   "col": [
+    "technical problems",
+    "technical support"
+   ],
+   "you": "Who do you ask when you have technical problems?",
+   "emoji": "🛠️",
+   "art": "m2:sorry:shrug@l | ^monitor@150/110*1.2 zigzag@150/100*0.6 exclaim@178/60"
+  },
+  {
+   "id": "talent",
+   "word": "talent",
+   "pos": "noun",
+   "en": "She has a real [talent] for music.",
+   "def": "a natural ability to do something well",
+   "th": "พรสวรรค์",
+   "col": [
+    "a talent for",
+    "natural talent",
+    "talent show"
+   ],
+   "you": "What hidden talent do you have?",
+   "emoji": "🎹",
+   "art": "f1:happy | piano@100/170*1.3 note@40/50 note@166/56 sparkle@150/30"
+  },
+  {
+   "id": "studio",
+   "word": "studio",
+   "pos": "noun",
+   "en": "The band is recording a new song in the [studio].",
+   "def": "a room where music, films or photos are made",
+   "th": "สตูดิโอ",
+   "col": [
+    "recording studio",
+    "photo studio"
+   ],
+   "you": "Have you ever been inside a studio?",
+   "emoji": "🎙️",
+   "art": "m5:happy@l | headphones@top/0/18*1.0 mic@150/130*1.1 note@160/60"
+  },
+  {
+   "id": "script",
+   "word": "script",
+   "pos": "noun",
+   "en": "The actors are reading the [script] together.",
+   "def": "the written words of a film or play",
+   "th": "บท (ละคร ภาพยนตร์)",
+   "col": [
+    "film script",
+    "read the script"
+   ],
+   "you": "Have you ever acted from a script?",
+   "emoji": "🎭",
+   "art": "f3:happy:hold@l,m4:laugh:hold@r! | papers@hC*0.7 papers@hC1*0.7"
+  },
+  {
+   "id": "revise",
+   "word": "revise",
+   "pos": "verb",
+   "en": "I need to [revise] my essay before Friday.",
+   "def": "change something to make it better or correct",
+   "th": "แก้ไข ปรับปรุง",
+   "col": [
+    "revise an essay",
+    "revise a plan"
+   ],
+   "you": "How often do you revise your writing?",
+   "emoji": "✏️",
+   "art": "f2:thinking:holdR | pencil@hR*0.8 papers@44/160*0.8 cross@44/124*0.6 check@160/60*0.8"
+  },
+  {
+   "id": "summary",
+   "word": "summary",
+   "pos": "noun",
+   "en": "Can you give me a quick [summary] of the meeting?",
+   "def": "a short version with only the main points",
+   "th": "สรุป บทสรุป",
+   "col": [
+    "a short summary",
+    "in summary"
+   ],
+   "you": "Can you give a summary of your day in one sentence?",
+   "emoji": "📝",
+   "art": "m1:curious@l,f4:happy:holdR@r! | notepad@hR1*0.8 table@100/186*1.6"
+  },
+  {
+   "id": "summarize",
+   "word": "summarize",
+   "pos": "verb",
+   "en": "Let me [summarize] the main points.",
+   "def": "say the main ideas in a short way",
+   "th": "สรุปประเด็น",
+   "col": [
+    "to summarize",
+    "summarize the main points"
+   ],
+   "you": "Can you summarize your favourite film in ten words?",
+   "emoji": "📋",
+   "art": "m4:happy:point@r! | ^board@56/96*1.3 t:1_2_3@56/60*0.9"
+  },
+  {
+   "id": "primary",
+   "word": "primary",
+   "pos": "adjective",
+   "en": "My sister teaches at a [primary] school.",
+   "def": "first in order; for young children (school)",
+   "th": "ชั้นประถม หลัก",
+   "col": [
+    "primary school",
+    "the primary reason"
+   ],
+   "you": "What do you remember about primary school?",
+   "emoji": "🎒",
+   "art": "f3:happy:wave@l,m1:happy:wave@112/98/0.5! | ^school@156/64*1.0 backpack@belly1*0.5"
+  },
+  {
+   "id": "secondary",
+   "word": "secondary",
+   "pos": "adjective",
+   "en": "I learned English at [secondary] school.",
+   "def": "second in order; for teenagers (school)",
+   "th": "ชั้นมัธยม รอง",
+   "col": [
+    "secondary school",
+    "of secondary importance"
+   ],
+   "you": "What was your favourite subject at secondary school?",
+   "emoji": "📚",
+   "art": "m2:happy:hold | books@hC*0.8 ^school@160/56*0.8"
+  },
+  {
+   "id": "successfully",
+   "word": "successfully",
+   "pos": "adverb",
+   "en": "The plane landed [successfully] in the storm.",
+   "def": "in a way that works well",
+   "th": "อย่างประสบความสำเร็จ",
+   "col": [
+    "successfully complete",
+    "land successfully"
+   ],
+   "you": "What have you done successfully this year?",
+   "emoji": "🛬",
+   "art": "m3:happy:up@l | plane@150/80*0.9~10 runway@150/170*1.1 check@166/40"
+  }
+ ]
+}

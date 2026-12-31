@@ -1,0 +1,244 @@
+{
+ "id": "a1-2-where",
+ "title": "Greetings and where",
+ "th": "คำทักทายและตำแหน่ง",
+ "emoji": "👋",
+ "bg": "#fbf3e9",
+ "section": "a1",
+ "cards": [
+  {
+   "id": "hello",
+   "word": "hello",
+   "pos": "exclamation",
+   "en": "[Hello], my name is Mai. Nice to meet you.",
+   "def": "what you say when you meet someone or answer the phone",
+   "th": "สวัสดี ฮัลโหล",
+   "col": [
+    "say hello",
+    "hello there"
+   ],
+   "you": "How do you introduce yourself?",
+   "emoji": "☎️",
+   "art": "f3:happy:wave | say@160/46 heart@160/44*0.4"
+  },
+  {
+   "id": "hi",
+   "word": "hi",
+   "pos": "exclamation",
+   "en": "[Hi], how are you doing?",
+   "def": "a friendly, informal hello",
+   "th": "หวัดดี",
+   "col": [
+    "hi there",
+    "say hi"
+   ],
+   "you": "Who do you say hi to every morning?",
+   "emoji": "👋",
+   "art": "m2:happy:wave@l,f5:happy:wave@r! |"
+  },
+  {
+   "id": "hey",
+   "word": "hey",
+   "pos": "exclamation",
+   "en": "[Hey]! Wait for me, I'm coming too!",
+   "def": "used to get someone's attention",
+   "th": "เฮ้ เดี๋ยว",
+   "col": [
+    "hey there",
+    "hey, guys"
+   ],
+   "you": "How do you call a friend across the street?",
+   "emoji": "🙋",
+   "art": "f1:excited:wave@l~8,m4:neutral@r | exclaim@side lines@4/130"
+  },
+  {
+   "id": "goodbye",
+   "word": "goodbye",
+   "pos": "exclamation",
+   "en": "We said [goodbye] at the airport.",
+   "def": "what you say when someone leaves",
+   "th": "ลาก่อน บ๊ายบาย",
+   "col": [
+    "say goodbye",
+    "goodbye party"
+   ],
+   "you": "Who did you last say goodbye to at an airport?",
+   "emoji": "👋",
+   "art": "f2:sorry:wave@l,m3:happy:wave@r! | suitcase@184/170*0.6 tear@eyes/12/4"
+  },
+  {
+   "id": "here",
+   "word": "here",
+   "pos": "adverb",
+   "en": "Sit [here], next to me.",
+   "def": "in or to this place",
+   "th": "ที่นี่ ตรงนี้",
+   "col": [
+    "over here",
+    "come here",
+    "here you are"
+   ],
+   "you": "Who is here with you right now?",
+   "emoji": "📍",
+   "art": "m1:happy:point@sl | bench@138/170*1.4 arrowdown@150/120*0.9"
+  },
+  {
+   "id": "from",
+   "word": "from",
+   "pos": "preposition",
+   "en": "I'm [from] Chiang Mai. Where are you from?",
+   "def": "showing where someone or something started",
+   "th": "จาก มาจาก",
+   "col": [
+    "come from",
+    "from home",
+    "from A to B"
+   ],
+   "you": "Where are you from?",
+   "emoji": "🗺️",
+   "art": "f5:happy:chest@l | map@150/110*1.4"
+  },
+  {
+   "id": "front",
+   "word": "front",
+   "pos": "noun",
+   "en": "Let's meet in [front] of the station.",
+   "def": "the side that faces forward; the place just before something",
+   "th": "ด้านหน้า",
+   "col": [
+    "in front of",
+    "the front door",
+    "front seat"
+   ],
+   "you": "What's in front of your home?",
+   "emoji": "🚉",
+   "art": "m2:happy:wave@sc | ^station@100/80*1.6"
+  },
+  {
+   "id": "in",
+   "word": "in",
+   "pos": "preposition",
+   "en": "The cat is sleeping [in] the basket.",
+   "def": "inside something",
+   "th": "ใน",
+   "col": [
+    "in the box",
+    "in Bangkok",
+    "in May"
+   ],
+   "you": "What's in your bag right now?",
+   "emoji": "🧺",
+   "art": "f3:happy:point@l | cat@150/136*1.1 basket@150/160*1.6 zzz@180/100*0.7"
+  },
+  {
+   "id": "into",
+   "word": "into",
+   "pos": "preposition",
+   "en": "He jumped [into] the pool.",
+   "def": "moving to the inside of something",
+   "th": "เข้าไปใน",
+   "col": [
+    "into the water",
+    "get into a car"
+   ],
+   "you": "Do you like jumping into a pool?",
+   "emoji": "🏊",
+   "art": "m4:excited:up@40/0/0.7~30 | pool@120/176*1.6 drops@130/150*1"
+  },
+  {
+   "id": "for",
+   "word": "for",
+   "pos": "preposition",
+   "en": "I bought this present [for] you.",
+   "def": "showing who gets something",
+   "th": "สำหรับ ให้",
+   "col": [
+    "for you",
+    "thank you for",
+    "for a week"
+   ],
+   "you": "What did you last buy for someone else?",
+   "emoji": "🎁",
+   "art": "m3:happy:hold@l,f1:surprised:face@r! | gift@hC/0/-4*0.8 heart@100/40*0.5"
+  },
+  {
+   "id": "left",
+   "word": "left",
+   "pos": "adverb",
+   "en": "Turn [left] at the traffic lights.",
+   "def": "toward the side of your body where your heart is",
+   "th": "ซ้าย",
+   "col": [
+    "turn left",
+    "on the left"
+   ],
+   "you": "Which way do you turn when you leave home?",
+   "emoji": "⬅️",
+   "art": "f4:happy@sl | arrowleft@110/56*1.4 ^traffic@160/120*1"
+  },
+  {
+   "id": "line",
+   "word": "line",
+   "pos": "noun",
+   "en": "There's a long [line] at the coffee shop.",
+   "def": "people waiting one behind another",
+   "th": "แถว คิว",
+   "col": [
+    "wait in line",
+    "a long line",
+    "cut in line"
+   ],
+   "you": "How long do you wait in line for lunch?",
+   "emoji": "🚶",
+   "art": "f1:neutral@sl!,m2:neutral@sc!,f4:worried@sr! | ^shopfront@30/100*0.9"
+  },
+  {
+   "id": "east",
+   "word": "east",
+   "pos": "noun",
+   "en": "The sun comes up in the [east].",
+   "def": "the direction where the sun rises",
+   "th": "ทิศตะวันออก",
+   "col": [
+    "in the east",
+    "east coast",
+    "north-east"
+   ],
+   "you": "Which direction does your window face?",
+   "emoji": "🧭",
+   "art": "| ^mountain@140/150*1.4 ^sun@150/88*0.9 compass@44/160*1"
+  },
+  {
+   "id": "far",
+   "word": "far",
+   "pos": "adverb",
+   "en": "Is the airport [far] from here?",
+   "def": "a long distance away",
+   "th": "ไกล",
+   "col": [
+    "too far",
+    "how far",
+    "far away"
+   ],
+   "you": "How far is your home from work?",
+   "emoji": "🛣️",
+   "art": "m3:curious:point@sl | ^tower@176/120*0.5 plane@176/50*0.4 dots@130/140*0.8"
+  },
+  {
+   "id": "high",
+   "word": "high",
+   "pos": "adjective",
+   "en": "That mountain is really [high].",
+   "def": "far above the ground",
+   "th": "สูง",
+   "col": [
+    "high up",
+    "high price",
+    "how high"
+   ],
+   "you": "What's the highest place you've been?",
+   "emoji": "⛰️",
+   "art": "m1:surprised:point@sl | ^mountain@130/110*1.8 arrowup@182/56*1"
+  }
+ ]
+}

@@ -1,0 +1,385 @@
+{
+ "id": "c1-3-describe",
+ "title": "Describing things",
+ "th": "การบรรยายลักษณะ",
+ "emoji": "🔎",
+ "bg": "#fff4e0",
+ "section": "c1",
+ "cards": [
+  {
+   "id": "endless",
+   "word": "endless",
+   "pos": "adjective",
+   "en": "The meeting felt [endless]; it went on for four hours.",
+   "def": "seeming to never stop",
+   "th": "ไม่มีที่สิ้นสุด",
+   "col": [
+    "endless meetings",
+    "endless possibilities"
+   ],
+   "you": "What feels like it never ends?",
+   "emoji": "♾️",
+   "art": "m2:sleep@sl,f3:gloom@sc,m4:annoyed@sr | table@100/188*1.7 clock@100/36*0.8 zzz@side"
+  },
+  {
+   "id": "exceptional",
+   "word": "exceptional",
+   "pos": "adjective",
+   "en": "She's an [exceptional] student; she got perfect marks in every exam.",
+   "def": "much better than usual",
+   "th": "โดดเด่น ยอดเยี่ยมเป็นพิเศษ",
+   "col": [
+    "exceptional talent",
+    "exceptional circumstances"
+   ],
+   "you": "Who is the most talented person you know?",
+   "emoji": "🌟",
+   "art": "f2:excited:hold | file@hC/0/-6*0.8 t:100@166/50*1.4 star@36/50"
+  },
+  {
+   "id": "excellence",
+   "word": "excellence",
+   "pos": "noun",
+   "en": "The hotel won an award for [excellence] in customer service.",
+   "def": "very high quality",
+   "th": "ความเป็นเลิศ",
+   "col": [
+    "award for excellence",
+    "centre of excellence"
+   ],
+   "you": "Which business near you is famous for quality?",
+   "emoji": "🏆",
+   "art": "m5:happy:hold@l | trophy@hC/0/-6*0.9 ^hotel@150/100*1.1"
+  },
+  {
+   "id": "explicit",
+   "word": "explicit",
+   "pos": "adjective",
+   "en": "The instructions were [explicit]: no phones in the exam room.",
+   "def": "clear and direct, leaving no doubt",
+   "th": "ชัดเจน แจ้งชัด",
+   "col": [
+    "explicit instructions",
+    "make it explicit"
+   ],
+   "you": "When do you need very clear instructions?",
+   "emoji": "📵",
+   "art": "od:neutral:point@l | phone@150/86*0.8 noentry@150/86*1.3 desk@150/178*0.8"
+  },
+  {
+   "id": "favorable",
+   "word": "favorable",
+   "pos": "adjective",
+   "en": "The weather looks [favorable] for flying tomorrow.",
+   "def": "good and likely to help you succeed",
+   "th": "เป็นใจ เอื้ออำนวย",
+   "col": [
+    "favorable conditions",
+    "a favorable review"
+   ],
+   "you": "What conditions are best for your hobby?",
+   "emoji": "☀️",
+   "art": "m3:happy:point@l | sun@150/40*1 plane@150/106*1 windsock@180/166*0.8"
+  },
+  {
+   "id": "flaw",
+   "word": "flaw",
+   "pos": "noun",
+   "en": "There's a tiny [flaw] in this diamond.",
+   "def": "a small mistake or weak point",
+   "th": "ตำหนิ จุดบกพร่อง",
+   "col": [
+    "a minor flaw",
+    "a fatal flaw"
+   ],
+   "you": "What's your biggest weakness?",
+   "emoji": "💎",
+   "art": "m1:curious:point@l | jewelring@150/104*1.6 zigzag@166/70*0.6 question@166/36*0.7"
+  },
+  {
+   "id": "flawed",
+   "word": "flawed",
+   "pos": "adjective",
+   "en": "The study was [flawed] because the sample was too small.",
+   "def": "having a mistake or weakness",
+   "th": "มีข้อบกพร่อง",
+   "col": [
+    "deeply flawed",
+    "a flawed argument"
+   ],
+   "you": "Have you ever spotted a mistake in a report?",
+   "emoji": "🔍",
+   "art": "f4:thinking:point@l | chart@150/90*1.2 cross@150/36 papers@150/170*0.6"
+  },
+  {
+   "id": "generic",
+   "word": "generic",
+   "pos": "adjective",
+   "en": "[Generic] medicines are much cheaper than brand-name ones.",
+   "def": "not made by a famous brand; general",
+   "th": "ทั่วไป ไม่มียี่ห้อ ยาสามัญ",
+   "col": [
+    "generic drugs",
+    "a generic answer"
+   ],
+   "you": "Do you buy cheaper no-brand products?",
+   "emoji": "💊",
+   "art": "f5:happy:point@l | pills@150/120*1.3 t:$2@150/60*1.3"
+  },
+  {
+   "id": "gross",
+   "word": "gross",
+   "pos": "adjective",
+   "en": "My [gross] salary looks good, but taxes take a lot.",
+   "def": "total, before anything is taken away",
+   "th": "รวม (ก่อนหักภาษี)",
+   "col": [
+    "gross income",
+    "gross profit"
+   ],
+   "you": "Do you know the difference between gross and net pay?",
+   "emoji": "💵",
+   "art": "m4:neutral:point@l | money@150/76*1.2 arrowdown@150/116*0.7 coins@150/160*0.7"
+  },
+  {
+   "id": "grave-serious",
+   "word": "grave",
+   "pos": "adjective",
+   "en": "The report raises [grave] concerns about safety.",
+   "def": "very serious and worrying",
+   "th": "ร้ายแรง น่าวิตก",
+   "col": [
+    "grave concern",
+    "grave danger"
+   ],
+   "you": "What news makes you seriously worried?",
+   "emoji": "⚠️",
+   "art": "od:worried:hold | file@hC/0/-6*0.8 roadsign@166/60*0.9"
+  },
+  {
+   "id": "handy",
+   "word": "handy",
+   "pos": "adjective",
+   "en": "A spare phone charger always comes in [handy].",
+   "def": "useful and easy to use",
+   "th": "มีประโยชน์ สะดวก",
+   "col": [
+    "come in handy",
+    "keep it handy"
+   ],
+   "you": "What small thing is always useful in your bag?",
+   "emoji": "🔌",
+   "art": "m2:happy:holdR | plug@hR/4/-4*0.8 battery@166/60*0.9 sparkle@36/60"
+  },
+  {
+   "id": "immense",
+   "word": "immense",
+   "pos": "adjective",
+   "en": "The new airport terminal is [immense].",
+   "def": "extremely large",
+   "th": "ใหญ่โตมหาศาล",
+   "col": [
+    "immense pressure",
+    "of immense value"
+   ],
+   "you": "What's the biggest building you've seen?",
+   "emoji": "🏗️",
+   "art": "f1:surprised:up@0/96/0.55 | ^hangar@132/110*1.6"
+  },
+  {
+   "id": "imminent",
+   "word": "imminent",
+   "pos": "adjective",
+   "en": "Dark clouds told us a storm was [imminent].",
+   "def": "about to happen very soon",
+   "th": "ใกล้จะเกิดขึ้น",
+   "col": [
+    "imminent danger",
+    "an imminent storm"
+   ],
+   "you": "What signs tell you rain is coming?",
+   "emoji": "⛈️",
+   "art": "m3:worried:point@l | ^cloudgray@150/50*1.4 bolt@150/92 wind@150/150"
+  },
+  {
+   "id": "inadequate",
+   "word": "inadequate",
+   "pos": "adjective",
+   "en": "The heating in our flat is [inadequate] for the winter.",
+   "def": "not good enough or not enough",
+   "th": "ไม่เพียงพอ ไม่ได้มาตรฐาน",
+   "col": [
+    "inadequate training",
+    "feel inadequate"
+   ],
+   "you": "Have you ever had to work with poor equipment?",
+   "emoji": "🥶",
+   "art": "f3:sorry:chest | cold@side snow@36/40 thermo@166/110*0.9"
+  },
+  {
+   "id": "inappropriate",
+   "word": "inappropriate",
+   "pos": "adjective",
+   "en": "Shorts are [inappropriate] for a job interview.",
+   "def": "not suitable for a situation",
+   "th": "ไม่เหมาะสม",
+   "col": [
+    "inappropriate behaviour",
+    "totally inappropriate"
+   ],
+   "you": "What clothes are not OK at your workplace?",
+   "emoji": "🩳",
+   "art": "m1:surprised@l | jeans@150/120*1.1 cross@150/50 tie@180/170*0.6"
+  },
+  {
+   "id": "insufficient",
+   "word": "insufficient",
+   "pos": "adjective",
+   "en": "The payment failed because of [insufficient] funds.",
+   "def": "not enough",
+   "th": "ไม่เพียงพอ",
+   "col": [
+    "insufficient funds",
+    "insufficient evidence"
+   ],
+   "you": "Has your card ever been declined?",
+   "emoji": "💳",
+   "art": "m2:worried:holdR | card@hR/4/-6*0.8 coins@166/100*0.5 cross@166/60"
+  },
+  {
+   "id": "intact",
+   "word": "intact",
+   "pos": "adjective",
+   "en": "Amazingly, all the plates arrived [intact] after the move.",
+   "def": "not damaged or broken",
+   "th": "สมบูรณ์ ไม่เสียหาย",
+   "col": [
+    "remain intact",
+    "fully intact"
+   ],
+   "you": "What have you kept in perfect condition for years?",
+   "emoji": "🍽️",
+   "art": "f4:happy:hold | dishes@hC/0/-6*0.9 box@166/160*0.8 check@166/60 sparkle@36/60"
+  },
+  {
+   "id": "integral",
+   "word": "integral",
+   "pos": "adjective",
+   "en": "Teamwork is an [integral] part of flying an airliner.",
+   "def": "necessary and important as part of a whole",
+   "th": "เป็นส่วนสำคัญ ขาดไม่ได้",
+   "col": [
+    "an integral part",
+    "integral to"
+   ],
+   "you": "What is an essential part of your daily routine?",
+   "emoji": "🧩",
+   "art": "m3:happy:point@l,f2:happy:point@r! | cap@top/0/10*0.9 cap@top1/0/10*0.9 panel@100/176*1.1"
+  },
+  {
+   "id": "influential",
+   "word": "influential",
+   "pos": "adjective",
+   "en": "She's one of the most [influential] scientists of her generation.",
+   "def": "having a lot of power to change what people think or do",
+   "th": "มีอิทธิพล",
+   "col": [
+    "highly influential",
+    "an influential figure"
+   ],
+   "you": "Who is the most influential person in your life?",
+   "emoji": "🌟",
+   "art": "m1:curious@sl,f4:happy:wave@sc,od:curious@sr! | flask@hL1*0.5 star@100/36*0.8"
+  },
+  {
+   "id": "infamous",
+   "word": "infamous",
+   "pos": "adjective",
+   "en": "This road is [infamous] for its traffic jams.",
+   "def": "famous for something bad",
+   "th": "มีชื่อเสียงในทางไม่ดี ฉาวโฉ่",
+   "col": [
+    "infamous for",
+    "the infamous case of"
+   ],
+   "you": "What is your city famous for, in a bad way?",
+   "emoji": "🚗",
+   "art": "m4:annoyed:shrug@l | car@130/164*0.9 car2@180/164*0.7 traffic@176/80*0.8"
+  },
+  {
+   "id": "instrumental",
+   "word": "instrumental",
+   "pos": "adjective",
+   "en": "Her research was [instrumental] in developing the vaccine.",
+   "def": "very important in making something happen",
+   "th": "มีบทบาทสำคัญ",
+   "col": [
+    "instrumental in",
+    "play an instrumental role"
+   ],
+   "you": "Who played a big part in your success?",
+   "emoji": "🔑",
+   "art": "f3:happy:holdR | flask@hR/4/-6 key@166/60*0.9 check@36/60"
+  },
+  {
+   "id": "fragile",
+   "word": "fragile",
+   "pos": "adjective",
+   "en": "Be careful with that box. The glasses inside are [fragile].",
+   "def": "easily broken",
+   "th": "เปราะบาง แตกง่าย",
+   "col": [
+    "fragile glass",
+    "handle with care"
+   ],
+   "you": "What fragile things do you own?",
+   "emoji": "📦",
+   "art": "f2:worried:hold | box@hC/0/-6*1 glass@166/60*0.8 exclaim@166/26"
+  },
+  {
+   "id": "engaging",
+   "word": "engaging",
+   "pos": "adjective",
+   "en": "She's a really [engaging] speaker; nobody looked at their phone.",
+   "def": "interesting and holding your attention",
+   "th": "น่าสนใจ ดึงดูดความสนใจ",
+   "col": [
+    "an engaging speaker",
+    "engaging content"
+   ],
+   "you": "Who is the most engaging teacher you've had?",
+   "emoji": "🎤",
+   "art": "m1:curious@sl,f4:happy:wave@sc,od:happy@sr! | mic@hR1/0/-4*0.6 hearts@40/70*0.6 sparkle@164/50"
+  },
+  {
+   "id": "glorious",
+   "word": "glorious",
+   "pos": "adjective",
+   "en": "We had a [glorious] day at the beach.",
+   "def": "wonderful, especially with bright sunny weather",
+   "th": "งดงาม สดใสมาก",
+   "col": [
+    "glorious sunshine",
+    "a glorious day"
+   ],
+   "you": "Describe a perfect day you remember.",
+   "emoji": "🏖️",
+   "art": "f5:happy:up | ^beachset@100/140*1.7 sun@170/34"
+  },
+  {
+   "id": "glory",
+   "word": "glory",
+   "pos": "noun",
+   "en": "The team came home in [glory] after winning the cup.",
+   "def": "great fame and praise",
+   "th": "เกียรติยศ ความรุ่งโรจน์",
+   "col": [
+    "in glory",
+    "moment of glory"
+   ],
+   "you": "What was your moment of glory?",
+   "emoji": "🏆",
+   "art": "m1:excited:up | trophy@100/28*0.9 confetti@36/50 confetti@164/50"
+  }
+ ]
+}

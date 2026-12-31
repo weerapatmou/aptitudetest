@@ -1,0 +1,378 @@
+{
+ "id": "b1-1-money",
+ "title": "Money and business 1",
+ "th": "เงินและธุรกิจ 1",
+ "emoji": "💰",
+ "bg": "#fff4e0",
+ "section": "b1",
+ "cards": [
+  {
+   "id": "account",
+   "word": "account",
+   "pos": "noun",
+   "en": "I opened a savings [account] at the bank.",
+   "def": "an arrangement to keep your money in a bank",
+   "th": "บัญชี (ธนาคาร)",
+   "col": [
+    "bank account",
+    "savings account",
+    "open an account"
+   ],
+   "you": "Do you have a savings account?",
+   "emoji": "🏦",
+   "art": "f2:happy:hold@sl | card@hC*0.8 ^bank@152/108*1.4"
+  },
+  {
+   "id": "ad",
+   "word": "ad",
+   "pos": "noun",
+   "en": "I saw an [ad] for cheap flights on my phone.",
+   "def": "a short message trying to sell something",
+   "th": "โฆษณา",
+   "col": [
+    "see an ad",
+    "online ad",
+    "put an ad"
+   ],
+   "you": "What kind of ads annoy you?",
+   "emoji": "📱",
+   "art": "m3:curious:hold@sl | phone@hC/0/-4*0.7 ^monitor@150/90*1.5 plane@150/80*0.6 t:$49@150/140*1.4"
+  },
+  {
+   "id": "afford",
+   "word": "afford",
+   "pos": "verb",
+   "en": "I can't [afford] a new car right now.",
+   "def": "have enough money to pay for something",
+   "th": "มีเงินพอจ่าย",
+   "col": [
+    "can't afford",
+    "afford to",
+    "can afford"
+   ],
+   "you": "What would you buy if you could afford it?",
+   "emoji": "💸",
+   "art": "m2:sorry:shrug@sl | car@150/152*1.3 t:$30,000@150/90*1.1 wallet@150/186*0.6"
+  },
+  {
+   "id": "agreement",
+   "word": "agreement",
+   "pos": "noun",
+   "en": "Both sides signed the [agreement] this morning.",
+   "def": "a deal or promise made between people",
+   "th": "ข้อตกลง สัญญา",
+   "col": [
+    "sign an agreement",
+    "reach an agreement",
+    "in agreement"
+   ],
+   "you": "Have you ever signed a big agreement?",
+   "emoji": "🤝",
+   "art": "m4:happy:wave@l,f3:happy:wave@r! | table@100/184*1.2 papers@100/166*0.6 pen@116/162*0.5 check@100/30"
+  },
+  {
+   "id": "brand",
+   "word": "brand",
+   "pos": "noun",
+   "en": "Which [brand] of running shoes do you like?",
+   "def": "the name a company puts on its products",
+   "th": "ยี่ห้อ แบรนด์",
+   "col": [
+    "famous brand",
+    "brand name",
+    "favorite brand"
+   ],
+   "you": "What is your favorite brand of shoes?",
+   "emoji": "👟",
+   "art": "f4:thinking@sl | shoe@148/90*1.2 shoe@148/156*1.2 question@184/40*0.8"
+  },
+  {
+   "id": "campaign",
+   "word": "campaign",
+   "pos": "noun",
+   "en": "The city started a [campaign] to keep the streets clean.",
+   "def": "a planned set of actions to reach a goal",
+   "th": "การรณรงค์ แคมเปญ",
+   "col": [
+    "advertising campaign",
+    "election campaign",
+    "launch a campaign"
+   ],
+   "you": "What campaign would you start in your town?",
+   "emoji": "📣",
+   "art": "m1:happy:holdR@sl | horn@hR/6/-10*0.7 trash@150/160*1.1 sparkle@150/104 broom@184/160*0.8"
+  },
+  {
+   "id": "claim",
+   "word": "claim",
+   "pos": "verb",
+   "en": "He [claims] he saw a strange light in the sky.",
+   "def": "say something is true without proof",
+   "th": "อ้างว่า",
+   "col": [
+    "claim that",
+    "claim to be",
+    "make a claim"
+   ],
+   "you": "Have you heard anyone claim something strange?",
+   "emoji": "🛸",
+   "art": "m4:excited:point@l,f1:thinking@r! | #e1e5f0 flash@100/34*0.9 star@150/30*0.5 question@side1"
+  },
+  {
+   "id": "coin",
+   "word": "coin",
+   "pos": "noun",
+   "en": "Do you have a [coin] for the parking machine?",
+   "def": "a small round piece of metal money",
+   "th": "เหรียญ",
+   "col": [
+    "a ten-baht coin",
+    "coin machine",
+    "toss a coin"
+   ],
+   "you": "Do you still carry coins?",
+   "emoji": "🪙",
+   "art": "m3:happy:holdR@sl | coins@hR/4/-4*1.1 ^psign@152/100*1.2 car@156/168*1.1"
+  },
+  {
+   "id": "commercial",
+   "word": "commercial",
+   "pos": "adjective",
+   "en": "I want to fly for a [commercial] airline one day.",
+   "def": "connected with business and earning money",
+   "th": "เชิงพาณิชย์",
+   "col": [
+    "commercial airline",
+    "commercial area",
+    "commercial success"
+   ],
+   "you": "Would you like to fly for a commercial airline?",
+   "emoji": "🏢",
+   "art": "m2:excited:point@sl | ^runway@150/170*1.2 plane@150/96*1.5"
+  },
+  {
+   "id": "competitive",
+   "word": "competitive",
+   "pos": "adjective",
+   "en": "Getting a pilot job is very [competitive].",
+   "def": "with many people trying to win the same thing",
+   "th": "มีการแข่งขันสูง",
+   "col": [
+    "highly competitive",
+    "competitive price",
+    "competitive sport"
+   ],
+   "you": "Is the job market competitive where you live?",
+   "emoji": "🏁",
+   "art": "m2:annoyed:out@sl~8,m4:worried:out@sc~8 | trophy@176/150*1 lines@20/150"
+  },
+  {
+   "id": "complaint",
+   "word": "complaint",
+   "pos": "noun",
+   "en": "I made a [complaint] about the cold food.",
+   "def": "words saying you are not happy with something",
+   "th": "การร้องเรียน คำบ่น",
+   "col": [
+    "make a complaint",
+    "customer complaint",
+    "complaint about"
+   ],
+   "you": "Have you ever made a complaint at a restaurant?",
+   "emoji": "😠",
+   "art": "m3:annoyed:point@l,f2:sorry@r! | table@100/186*1.2 soup@100/166*0.7 cold@100/146*0.9"
+  },
+  {
+   "id": "consume",
+   "word": "consume",
+   "pos": "verb",
+   "en": "Big cars [consume] a lot of fuel.",
+   "def": "use up energy, fuel or food",
+   "th": "บริโภค ใช้ (พลังงาน)",
+   "col": [
+    "consume energy",
+    "consume fuel",
+    "consume less"
+   ],
+   "you": "How can we consume less energy at home?",
+   "emoji": "⛽",
+   "art": "| ^pump@46/120*1.4 car@138/166*1.5 coins@178/106*0.7 sweat@170/130"
+  },
+  {
+   "id": "contact",
+   "word": "contact",
+   "pos": "verb",
+   "en": "Please [contact] me if you have any questions.",
+   "def": "call, email or message someone",
+   "th": "ติดต่อ",
+   "col": [
+    "contact me",
+    "get in contact",
+    "keep in contact"
+   ],
+   "you": "How do people usually contact you?",
+   "emoji": "📞",
+   "art": "f1:happy:phone@sl | mail@150/70*1.1 phone@150/146*1"
+  },
+  {
+   "id": "currency",
+   "word": "currency",
+   "pos": "noun",
+   "en": "What [currency] do they use in Japan?",
+   "def": "the type of money a country uses",
+   "th": "สกุลเงิน",
+   "col": [
+    "foreign currency",
+    "local currency",
+    "currency exchange"
+   ],
+   "you": "How many currencies have you used?",
+   "emoji": "💱",
+   "art": "m4:curious@sl | money@146/70*1.3 coins@170/124*1 globe@126/150*0.8"
+  },
+  {
+   "id": "deliver",
+   "word": "deliver",
+   "pos": "verb",
+   "en": "They [deliver] pizza until midnight.",
+   "def": "bring something to someone's place",
+   "th": "ส่ง จัดส่ง",
+   "col": [
+    "deliver a package",
+    "deliver food",
+    "free delivery"
+   ],
+   "you": "What do you get delivered most often?",
+   "emoji": "🛵",
+   "art": "m2:happy:hold@sl | #e1e5f0 box@hC*0.8 ^house@152/114*1.3 moon@182/30*0.7"
+  },
+  {
+   "id": "discount",
+   "word": "discount",
+   "pos": "noun",
+   "en": "Students get a ten percent [discount] here.",
+   "def": "a lower price than usual",
+   "th": "ส่วนลด",
+   "col": [
+    "get a discount",
+    "student discount",
+    "a big discount"
+   ],
+   "you": "Where do you get a student discount?",
+   "emoji": "🏷️",
+   "art": "f3:happy:holdR@sl | card@hR/4/-4*0.6 ^shopfront@150/114*1.3 t:-10%@150/40*1.4"
+  },
+  {
+   "id": "donate",
+   "word": "donate",
+   "pos": "verb",
+   "en": "I [donate] old clothes to charity every year.",
+   "def": "give something to help people",
+   "th": "บริจาค",
+   "col": [
+    "donate money",
+    "donate blood",
+    "donate to charity"
+   ],
+   "you": "Have you ever donated anything?",
+   "emoji": "🎁",
+   "art": "f5:happy:hold@sl | box@hC*0.9 shirt@hC/0/-14*0.5 heart@150/60"
+  },
+  {
+   "id": "economic",
+   "word": "economic",
+   "pos": "adjective",
+   "en": "The country is going through [economic] problems.",
+   "def": "connected with money, trade and business in a country",
+   "th": "ทางเศรษฐกิจ",
+   "col": [
+    "economic growth",
+    "economic problems",
+    "economic crisis"
+   ],
+   "you": "What economic problems affect your country?",
+   "emoji": "📉",
+   "art": "m1:worried@sl | ^boarddown@150/96*1.5 coins@150/176*0.7"
+  },
+  {
+   "id": "economy",
+   "word": "economy",
+   "pos": "noun",
+   "en": "Tourism is a big part of Thailand's [economy].",
+   "def": "the money, trade and jobs of a country",
+   "th": "เศรษฐกิจ",
+   "col": [
+    "the economy",
+    "strong economy",
+    "global economy"
+   ],
+   "you": "What helps your country's economy most?",
+   "emoji": "🌏",
+   "art": "f2:happy:point@sl | island@150/140*1.1 plane@150/50*0.8 coins@182/174*0.6"
+  },
+  {
+   "id": "effective",
+   "word": "effective",
+   "pos": "adjective",
+   "en": "This cream is very [effective] for mosquito bites.",
+   "def": "working well and giving the result you want",
+   "th": "ได้ผล มีประสิทธิภาพ",
+   "col": [
+    "very effective",
+    "effective way",
+    "highly effective"
+   ],
+   "you": "What is an effective way to learn words?",
+   "emoji": "✅",
+   "art": "m4:happy:hold@sl | sunscreen@hC*0.8 mosquito@150/80*1 cross@150/80*1.2"
+  },
+  {
+   "id": "effectively",
+   "word": "effectively",
+   "pos": "adverb",
+   "en": "She manages her time very [effectively].",
+   "def": "in a way that works well",
+   "th": "อย่างมีประสิทธิภาพ",
+   "col": [
+    "work effectively",
+    "use time effectively",
+    "communicate effectively"
+   ],
+   "you": "How effectively do you use your time?",
+   "emoji": "⏱️",
+   "art": "f1:happy:point@sl | ^calendar@150/124*1.2 clock@150/52*0.8 check@182/96"
+  },
+  {
+   "id": "exchange",
+   "word": "exchange",
+   "pos": "verb",
+   "en": "Can I [exchange] this shirt for a bigger size?",
+   "def": "give something and get something else back",
+   "th": "แลกเปลี่ยน",
+   "col": [
+    "exchange money",
+    "exchange for",
+    "exchange ideas"
+   ],
+   "you": "Have you ever exchanged something you bought?",
+   "emoji": "🔁",
+   "art": "f4:curious:hold@l,m3:happy@r! | shirt@hC*0.7 refresh@100/36*0.9"
+  },
+  {
+   "id": "export",
+   "word": "export",
+   "pos": "verb",
+   "en": "Thailand [exports] a lot of rice.",
+   "def": "sell goods to another country",
+   "th": "ส่งออก",
+   "col": [
+    "export goods",
+    "export to",
+    "major export"
+   ],
+   "you": "What does your country export?",
+   "emoji": "🚢",
+   "art": "| ricebowl@50/60*1 arrowright@100/60 globe@150/60*0.9 boat@100/150*1.6"
+  }
+ ]
+}

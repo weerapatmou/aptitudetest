@@ -1,0 +1,283 @@
+{
+ "id": "c1-1-health",
+ "title": "Health and the mind",
+ "th": "สุขภาพและจิตใจ",
+ "emoji": "🩺",
+ "bg": "#eef5ea",
+ "section": "c1",
+ "cards": [
+  {
+   "id": "abortion",
+   "word": "abortion",
+   "pos": "noun",
+   "en": "[Abortion] laws are very different from country to country.",
+   "def": "ending a pregnancy on purpose with medical help",
+   "th": "การทำแท้ง",
+   "col": [
+    "abortion law",
+    "abortion rights"
+   ],
+   "you": "How do health laws differ between countries?",
+   "emoji": "🏥",
+   "art": "m4:thinking:hold@l | newspaper@hC/0/-6*0.8 ^hospital@154/100*1.1 globe@170/166*0.6"
+  },
+  {
+   "id": "acute",
+   "word": "acute",
+   "pos": "adjective",
+   "en": "He was taken to hospital with [acute] stomach pain.",
+   "def": "very serious and sudden, used for illness or problems",
+   "th": "เฉียบพลัน รุนแรง",
+   "col": [
+    "acute pain",
+    "acute shortage"
+   ],
+   "you": "What would you do in a medical emergency?",
+   "emoji": "🚨",
+   "art": "m3:worried:chest@l | ouch@belly/0/0*0.9 ^hospital@154/96*1.1 sweat@side/2/-2"
+  },
+  {
+   "id": "adverse",
+   "word": "adverse",
+   "pos": "adjective",
+   "en": "The flight was cancelled because of [adverse] weather.",
+   "def": "harmful or negative",
+   "th": "ไม่เอื้ออำนวย เป็นผลเสีย",
+   "col": [
+    "adverse weather",
+    "adverse effects"
+   ],
+   "you": "Have you ever had a trip ruined by bad weather?",
+   "emoji": "⛈️",
+   "art": "m1:annoyed:out@l | ^cloudgray@152/44*1.1 bolt@152/76*0.8 plane@152/146*0.9 cross@180/170*0.6"
+  },
+  {
+   "id": "chronic",
+   "word": "chronic",
+   "pos": "adjective",
+   "en": "My dad has [chronic] back pain from years of lifting.",
+   "def": "lasting a long time, often used for illness",
+   "th": "เรื้อรัง",
+   "col": [
+    "chronic pain",
+    "chronic illness"
+   ],
+   "you": "How can people live well with long-term pain?",
+   "emoji": "🩹",
+   "art": "od:sorry:chest@l~8 | ouch@24/120*0.9 calendar@152/60*0.9 pills@152/152*0.9"
+  },
+  {
+   "id": "clinical",
+   "word": "clinical",
+   "pos": "adjective",
+   "en": "The new medicine is now in [clinical] trials.",
+   "def": "connected with treating or testing on real patients",
+   "th": "ทางคลินิก",
+   "col": [
+    "clinical trials",
+    "clinical research"
+   ],
+   "you": "Would you volunteer for a clinical trial?",
+   "emoji": "🧪",
+   "art": "f5:neutral:hold@l | clipboard@hC/0/-6*0.8 flask@152/150*1 pills@152/80*0.9"
+  },
+  {
+   "id": "cognitive",
+   "word": "cognitive",
+   "pos": "adjective",
+   "en": "Puzzles may help keep your [cognitive] skills sharp as you age.",
+   "def": "connected with thinking, learning and memory",
+   "th": "ด้านความคิด การรับรู้",
+   "col": [
+    "cognitive skills",
+    "cognitive development"
+   ],
+   "you": "What do you do to keep your mind sharp?",
+   "emoji": "🧠",
+   "art": "om:thinking:hold@l | notepad@hC/0/-4*0.7 think@152/56*1.1 bulb@152/52*0.5"
+  },
+  {
+   "id": "bleed",
+   "word": "bleed",
+   "pos": "verb",
+   "en": "Press here to stop the cut from [bleeding].",
+   "def": "lose blood from your body",
+   "th": "เลือดออก",
+   "col": [
+    "stop bleeding",
+    "bleed heavily",
+    "a nosebleed"
+   ],
+   "you": "What do you do when you cut your finger?",
+   "emoji": "🩸",
+   "art": "f3:neutral:hold@l,m2:sorry@r! | bandage@hC/0/-4*0.6 doctorbag@100/172*0.7"
+  },
+  {
+   "id": "administer",
+   "word": "administer",
+   "pos": "verb",
+   "en": "Only trained staff may [administer] the medicine.",
+   "def": "give medicine, or manage something officially",
+   "th": "ให้ (ยา) บริหารจัดการ",
+   "col": [
+    "administer medicine",
+    "administer a test"
+   ],
+   "you": "Who administers tests at your school?",
+   "emoji": "💉",
+   "art": "f1:neutral:holdR@l | nurse@top/0/10*0.8 pills@hR/0/-4*0.6 ^hospital@154/96*1"
+  },
+  {
+   "id": "appetite",
+   "word": "appetite",
+   "pos": "noun",
+   "en": "I've lost my [appetite] since I got sick.",
+   "def": "the wish to eat",
+   "th": "ความอยากอาหาร",
+   "col": [
+    "lose your appetite",
+    "a big appetite"
+   ],
+   "you": "What spoils your appetite?",
+   "emoji": "🍽️",
+   "art": "m1:sorry:down@l | meal@152/160*1.1 cross@152/100*0.8 dots@side/2/-2"
+  },
+  {
+   "id": "adolescent",
+   "word": "adolescent",
+   "pos": "noun",
+   "en": "Many [adolescents] don't get enough sleep.",
+   "def": "a young person between child and adult; a teenager",
+   "th": "วัยรุ่น",
+   "col": [
+    "adolescent years",
+    "troubled adolescent"
+   ],
+   "you": "What was hardest about being a teenager?",
+   "emoji": "🧑",
+   "art": "f4:neutral:hold:sleep@l | phone@hC/0/-4*0.6 zzz@side/2/-4 ^windownight@154/90*1.1 backpack@158/164*0.7"
+  },
+  {
+   "id": "behavioral",
+   "word": "behavioral",
+   "pos": "adjective",
+   "en": "Small [behavioral] changes, like walking daily, can improve your health.",
+   "def": "connected with the way someone acts",
+   "th": "ด้านพฤติกรรม",
+   "col": [
+    "behavioral change",
+    "behavioral problems"
+   ],
+   "you": "What small habit would you like to change?",
+   "emoji": "🧩",
+   "art": "m3:happy:wave@l | shoe@152/160*1 check@152/64*1 heart@178/104*0.6"
+  },
+  {
+   "id": "caution",
+   "word": "caution",
+   "pos": "noun",
+   "en": "Drivers should use [caution] on icy roads.",
+   "def": "great care to avoid danger",
+   "th": "ความระมัดระวัง",
+   "col": [
+    "use caution",
+    "with caution",
+    "proceed with caution"
+   ],
+   "you": "When do you take extra care on the road?",
+   "emoji": "⚠️",
+   "art": "f1:worried:out@l | roadsign@152/110*1.3 snow@152/40 icecube@176/170*0.6"
+  },
+  {
+   "id": "cautious",
+   "word": "cautious",
+   "pos": "adjective",
+   "en": "She's very [cautious] with money and never borrows.",
+   "def": "careful to avoid risks",
+   "th": "ระมัดระวัง",
+   "col": [
+    "cautious about",
+    "a cautious approach"
+   ],
+   "you": "Are you cautious or adventurous with money?",
+   "emoji": "🐢",
+   "art": "f3:thinking:hold@l | wallet@hC/0/-4*0.7 lock@152/80*1 coins@152/160*0.9"
+  },
+  {
+   "id": "chill",
+   "word": "chill",
+   "pos": "noun",
+   "en": "There was a [chill] in the air this morning.",
+   "def": "an unpleasant coldness",
+   "th": "ความหนาวเย็น",
+   "col": [
+    "a chill in the air",
+    "catch a chill"
+   ],
+   "you": "What do you wear when there's a chill in the air?",
+   "emoji": "🥶",
+   "art": "f2:surprised:chest@l | scarf@152/150*1 wind@152/70*1 cold@side/2/0 leaves@176/110*0.7"
+  },
+  {
+   "id": "bout",
+   "word": "bout",
+   "pos": "noun",
+   "en": "I had a bad [bout] of flu last winter.",
+   "def": "a short period of illness or of an activity",
+   "th": "ช่วงสั้น ๆ (ของอาการป่วย)",
+   "col": [
+    "a bout of flu",
+    "a bout of coughing"
+   ],
+   "you": "When did you last have a bout of flu?",
+   "emoji": "🤧",
+   "art": "m4:sorry:hold@l | tissue@hC/0/-4*0.7 thermo@152/80*1 snow@152/34*0.7 puff@mouth/12/0*0.6"
+  },
+  {
+   "id": "adjustment",
+   "word": "adjustment",
+   "pos": "noun",
+   "en": "Moving to a new country takes some [adjustment].",
+   "def": "a small change to fit something new, or getting used to it",
+   "th": "การปรับตัว การปรับแต่ง",
+   "col": [
+    "make adjustments",
+    "minor adjustment"
+   ],
+   "you": "What adjustments did you make at a new job?",
+   "emoji": "🔧",
+   "art": "m1:thinking:holdR@l | suitcase@hR/6/10*0.8 globe@152/80*1 dots@side/2/-2"
+  },
+  {
+   "id": "burden",
+   "word": "burden",
+   "pos": "noun",
+   "en": "He didn't want to be a [burden] to his children.",
+   "def": "something heavy or difficult you have to carry or deal with",
+   "th": "ภาระ",
+   "col": [
+    "a heavy burden",
+    "a financial burden"
+   ],
+   "you": "What feels like a burden to you right now?",
+   "emoji": "🎒",
+   "art": "od:sorry:hold@l~8 | box@hC/0/-8*1.1 sweat@side/2/-2"
+  },
+  {
+   "id": "alert",
+   "word": "alert",
+   "pos": "adjective",
+   "en": "Pilots must stay [alert] during long night flights.",
+   "def": "awake, watching and ready to act",
+   "th": "ตื่นตัว ระวัง",
+   "col": [
+    "stay alert",
+    "keep alert",
+    "alert to danger"
+   ],
+   "you": "What helps you stay alert when you're tired?",
+   "emoji": "👀",
+   "art": "m2:curious:point@l | cap@top/0/10*0.95 ^windownight@154/90*1.2 coffeebig@154/164*0.7 exclaim@side/2/-6*0.8"
+  }
+ ]
+}

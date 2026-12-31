@@ -1,0 +1,345 @@
+{
+ "id": "a2-4-body",
+ "title": "Body and feelings",
+ "th": "ร่างกายและความรู้สึก",
+ "emoji": "💓",
+ "bg": "#fbeff4",
+ "section": "a2",
+ "cards": [
+  {
+   "id": "shoulder",
+   "word": "shoulder",
+   "pos": "noun",
+   "en": "My [shoulder] hurts after carrying that bag.",
+   "def": "the part of your body between your neck and your arm",
+   "th": "ไหล่",
+   "col": [
+    "left shoulder",
+    "shoulder pain",
+    "over your shoulder"
+   ],
+   "you": "Do your shoulders hurt after work?",
+   "emoji": "💪",
+   "art": "m2:worried:holdR | ouch@70/112*0.9 suitcase@hR/10/14*0.8"
+  },
+  {
+   "id": "skin",
+   "word": "skin",
+   "pos": "noun",
+   "en": "Use sunscreen to protect your [skin].",
+   "def": "the outside cover of your body",
+   "th": "ผิว ผิวหนัง",
+   "col": [
+    "dry skin",
+    "skin care",
+    "sensitive skin"
+   ],
+   "you": "How do you take care of your skin?",
+   "emoji": "🧴",
+   "art": "f1:happy:holdR | sunscreen@hR/2/-6*0.8 ^sun@164/40*0.8 sparkle@46/90"
+  },
+  {
+   "id": "stomach",
+   "word": "stomach",
+   "pos": "noun",
+   "en": "I've got a [stomach] ache from eating too much.",
+   "def": "the part inside your body where food goes",
+   "th": "ท้อง กระเพาะ",
+   "col": [
+    "stomach ache",
+    "on an empty stomach"
+   ],
+   "you": "What do you do when you have a stomach ache?",
+   "emoji": "🤢",
+   "art": "m4:sorry:hold | zigzag@belly/0/14*0.7 plateempty@164/178*0.7 plateempty@164/170*0.7 sweat@side"
+  },
+  {
+   "id": "smell",
+   "word": "smell",
+   "pos": "verb",
+   "en": "That soup [smells] amazing!",
+   "def": "have a certain smell, nice or bad",
+   "th": "มีกลิ่น ได้กลิ่น",
+   "col": [
+    "smell good",
+    "smell like",
+    "smell bad"
+   ],
+   "you": "What food smells the best to you?",
+   "emoji": "👃",
+   "art": "f2:happy:face | pot@100/176 steam@96/146*0.8 hearts@156/60*0.7"
+  },
+  {
+   "id": "shake",
+   "word": "shake",
+   "pos": "verb",
+   "en": "[Shake] the bottle before you drink it.",
+   "def": "move something quickly up and down",
+   "th": "เขย่า",
+   "col": [
+    "shake well",
+    "shake hands",
+    "shake your head"
+   ],
+   "you": "What do you need to shake before using?",
+   "emoji": "🥤",
+   "art": "m1:happy:holdR | bottle@hR/2/-8*0.8 shake@hR/2/-8*1.1"
+  },
+  {
+   "id": "touch",
+   "word": "touch",
+   "pos": "verb",
+   "en": "Please don't [touch] the paintings.",
+   "def": "put your hand on something",
+   "th": "แตะ จับ สัมผัส",
+   "col": [
+    "don't touch",
+    "touch the screen"
+   ],
+   "you": "What do people often touch in a museum?",
+   "emoji": "🖐️",
+   "art": "f3:curious:point@l | ^frame@150/80*1.4 noentry@160/150*0.8"
+  },
+  {
+   "id": "worried",
+   "word": "worried",
+   "pos": "adjective",
+   "en": "She looks [worried] about her exam tomorrow.",
+   "def": "feeling that something bad might happen",
+   "th": "กังวล",
+   "col": [
+    "worried about",
+    "look worried"
+   ],
+   "you": "What are you worried about these days?",
+   "emoji": "😟",
+   "art": "f4:worried:face | think@158/44 papers@158/42*0.5 sweat@side/-4/10"
+  },
+  {
+   "id": "worry",
+   "word": "worry",
+   "pos": "verb",
+   "en": "Don't [worry], everything will be fine.",
+   "def": "keep thinking about bad things that might happen",
+   "th": "กังวล เป็นห่วง",
+   "col": [
+    "don't worry",
+    "worry about"
+   ],
+   "you": "What do you worry about before a test?",
+   "emoji": "🤗",
+   "art": "f2:happy:chest@l,m3:worried@r! | say@side*0.9 check@side/0/-2*0.6 heart@100/30*0.6"
+  },
+  {
+   "id": "unhappy",
+   "word": "unhappy",
+   "pos": "adjective",
+   "en": "He looked [unhappy] all day.",
+   "def": "not happy; sad or not pleased",
+   "th": "ไม่มีความสุข ไม่พอใจ",
+   "col": [
+    "unhappy with",
+    "look unhappy"
+   ],
+   "you": "What makes you unhappy at work?",
+   "emoji": "🙁",
+   "art": "m5:sorry:out:gloom | gloom@side/4/-14*0.6"
+  },
+  {
+   "id": "surprise",
+   "word": "surprise",
+   "pos": "noun",
+   "en": "We're planning a [surprise] party for Dad.",
+   "def": "something you did not expect",
+   "th": "เซอร์ไพรส์ สิ่งที่ไม่คาดคิด",
+   "col": [
+    "a surprise party",
+    "what a surprise"
+   ],
+   "you": "What was the best surprise you ever had?",
+   "emoji": "🎉",
+   "art": "f1:happy:hold@l,m2:surprised:up@r! | gift@hC*0.7 balloons@100/40*0.9 confetti@100/26"
+  },
+  {
+   "id": "surprised",
+   "word": "surprised",
+   "pos": "adjective",
+   "en": "I was [surprised] to see him at the airport.",
+   "def": "feeling something unexpected just happened",
+   "th": "แปลกใจ ประหลาดใจ",
+   "col": [
+    "surprised to see",
+    "a bit surprised"
+   ],
+   "you": "When were you last surprised?",
+   "emoji": "😮",
+   "art": "m3:surprised:face | exclaim@164/40*1.2 ^plane@40/40*0.6"
+  },
+  {
+   "id": "surprising",
+   "word": "surprising",
+   "pos": "adjective",
+   "en": "The results were quite [surprising].",
+   "def": "making you feel surprised",
+   "th": "น่าแปลกใจ",
+   "col": [
+    "surprising news",
+    "not surprising"
+   ],
+   "you": "What surprising thing did you learn this week?",
+   "emoji": "📈",
+   "art": "f3:surprised:hold | chart@hC/0/-4*0.7 exclaim@160/40*1.1"
+  },
+  {
+   "id": "scary",
+   "word": "scary",
+   "pos": "adjective",
+   "en": "That movie was really [scary]!",
+   "def": "making you feel afraid",
+   "th": "น่ากลัว",
+   "col": [
+    "a scary movie",
+    "a bit scary"
+   ],
+   "you": "What is the scariest movie you've seen?",
+   "emoji": "👻",
+   "art": "m1:worried:face@sl | ^tv@140/100*1.5 snake@140/96*0.6 sweat@70/60"
+  },
+  {
+   "id": "stress",
+   "word": "stress",
+   "pos": "noun",
+   "en": "Too much work causes a lot of [stress].",
+   "def": "a worried, tense feeling from pressure",
+   "th": "ความเครียด",
+   "col": [
+    "under stress",
+    "reduce stress",
+    "stress at work"
+   ],
+   "you": "How do you deal with stress?",
+   "emoji": "😫",
+   "art": "m2:worried:face | stack@164/162*1.2 papers@40/172*0.7 zigzag@top/0/-4*0.8 sweat@side"
+  },
+  {
+   "id": "rude",
+   "word": "rude",
+   "pos": "adjective",
+   "en": "It's [rude] to talk on the phone during dinner.",
+   "def": "not polite",
+   "th": "หยาบคาย ไม่สุภาพ",
+   "col": [
+    "so rude",
+    "rude to someone"
+   ],
+   "you": "What do you think is rude at dinner?",
+   "emoji": "😠",
+   "art": "m1:happy:phone@l,f2:annoyed@r! | table@100/182*1.2 anger@side1"
+  },
+  {
+   "id": "stupid",
+   "word": "stupid",
+   "pos": "adjective",
+   "en": "It was a [stupid] mistake, I'm sorry.",
+   "def": "not clever or sensible",
+   "th": "โง่ ไม่ได้เรื่อง",
+   "col": [
+    "a stupid mistake",
+    "feel stupid"
+   ],
+   "you": "What silly mistake have you made recently?",
+   "emoji": "🤦",
+   "art": "f5:sorry:face | cross@160/48*1.1 sweat@side/-6/12"
+  },
+  {
+   "id": "serious",
+   "word": "serious",
+   "pos": "adjective",
+   "en": "This is a [serious] problem, we need to fix it.",
+   "def": "important and possibly dangerous",
+   "th": "ร้ายแรง จริงจัง",
+   "col": [
+    "a serious problem",
+    "take it seriously"
+   ],
+   "you": "What serious problem did you solve at work?",
+   "emoji": "⚠️",
+   "art": "m4:annoyed:point@l | ^boarddown@150/96*1.3 exclaim@180/40"
+  },
+  {
+   "id": "weak",
+   "word": "weak",
+   "pos": "adjective",
+   "en": "I felt [weak] after being sick.",
+   "def": "not having much strength",
+   "th": "อ่อนแรง",
+   "col": [
+    "feel weak",
+    "a weak signal"
+   ],
+   "you": "When do you feel weak?",
+   "emoji": "🪫",
+   "art": "f1:sorry:down:dizzy | battery@side/2/-4*0.8 sweat@50/70"
+  },
+  {
+   "id": "smoke",
+   "word": "smoke",
+   "pos": "noun",
+   "en": "There's [smoke] coming from the kitchen!",
+   "def": "the grey cloud that comes from something burning",
+   "th": "ควัน",
+   "col": [
+    "black smoke",
+    "smoke alarm"
+   ],
+   "you": "What should you do if you see smoke?",
+   "emoji": "💨",
+   "art": "f2:surprised:point@l | stove@150/170*0.9 puff@150/120*1.1 puff@166/90*0.9 exclaim@40/36"
+  },
+  {
+   "id": "smoking",
+   "word": "smoking",
+   "pos": "noun",
+   "en": "[Smoking] is not allowed on the plane.",
+   "def": "the habit of breathing in smoke from a cigarette",
+   "th": "การสูบบุหรี่",
+   "col": [
+    "no smoking",
+    "stop smoking"
+   ],
+   "you": "Where is smoking not allowed in your city?",
+   "emoji": "🚭",
+   "art": "| ^seat@100/150*1.6 puff@100/60*0.6 noentry@100/60*1.4"
+  },
+  {
+   "id": "virus",
+   "word": "virus",
+   "pos": "noun",
+   "en": "A [virus] is going around the office.",
+   "def": "a tiny living thing that makes people sick",
+   "th": "ไวรัส เชื้อโรค",
+   "col": [
+    "catch a virus",
+    "a computer virus"
+   ],
+   "you": "What do you do to stay healthy?",
+   "emoji": "🦠",
+   "art": "m1:sorry:hold | tissue@hC/0/-4*0.7 sweat@side thermo@164/150*0.9"
+  },
+  {
+   "id": "temperature",
+   "word": "temperature",
+   "pos": "noun",
+   "en": "What's the [temperature] outside today?",
+   "def": "how hot or cold something is",
+   "th": "อุณหภูมิ",
+   "col": [
+    "high temperature",
+    "take your temperature"
+   ],
+   "you": "What's the temperature in your city today?",
+   "emoji": "🌡️",
+   "art": "f3:curious:point@l | thermohot@150/110*1.6 ^sun@174/36*0.6 t:32°C@150/176*1.2"
+  }
+ ]
+}

@@ -1,0 +1,373 @@
+{
+ "id": "a1-3-people",
+ "title": "People and the body",
+ "th": "ผู้คนและร่างกาย",
+ "emoji": "👨‍👩‍👧",
+ "bg": "#fbeff4",
+ "section": "a1",
+ "cards": [
+  {
+   "id": "man",
+   "word": "man",
+   "pos": "noun",
+   "en": "That [man] over there is my uncle.",
+   "def": "an adult male person",
+   "th": "ผู้ชาย",
+   "col": [
+    "a young man",
+    "an old man",
+    "the man next door"
+   ],
+   "you": "Who is the funniest man in your family?",
+   "emoji": "👨",
+   "art": "f2:happy:point@l,m3:happy:wave@r! | arrowright@100/70*0.7"
+  },
+  {
+   "id": "married",
+   "word": "married",
+   "pos": "adjective",
+   "en": "My sister got [married] last spring.",
+   "def": "having a husband or a wife",
+   "th": "แต่งงานแล้ว",
+   "col": [
+    "get married",
+    "a married couple",
+    "married to"
+   ],
+   "you": "Do you know a couple who got married recently?",
+   "emoji": "💍",
+   "art": "f3:happy@l,m2:happy@r! | ring@100/124*1.3 hearts@100/40 confetti@100/40*1.4"
+  },
+  {
+   "id": "me",
+   "word": "me",
+   "pos": "pronoun",
+   "en": "Can you send [me] the photos later?",
+   "def": "the word for yourself when someone does something to or for you",
+   "th": "ฉัน (เป็นผู้รับ)",
+   "col": [
+    "for me",
+    "with me",
+    "give me"
+   ],
+   "you": "What can a good friend do for me?",
+   "emoji": "🙋",
+   "art": "m1:happy:chest | phone@160/62*1.2 arrowleft@156/108*1.0 sparkle@46/52"
+  },
+  {
+   "id": "member",
+   "word": "member",
+   "pos": "noun",
+   "en": "She's a [member] of the swimming club.",
+   "def": "someone who belongs to a group",
+   "th": "สมาชิก",
+   "col": [
+    "club member",
+    "team member",
+    "family member"
+   ],
+   "you": "Are you a member of any club?",
+   "emoji": "🪪",
+   "art": "f4:happy:holdR | ^pool@100/176*1.8 card@hR/0/-2*0.9 sparkle@160/50"
+  },
+  {
+   "id": "mom",
+   "word": "mom",
+   "pos": "noun",
+   "en": "My [mom] calls me every Sunday.",
+   "def": "an everyday word for your mother",
+   "th": "แม่",
+   "col": [
+    "my mom",
+    "call your mom",
+    "mom and dad"
+   ],
+   "you": "How often do you talk to your mom?",
+   "emoji": "👩",
+   "art": "f5:happy:phone@l,m1:happy:phone@r! | heart@100/60*0.9"
+  },
+  {
+   "id": "mother",
+   "word": "mother",
+   "pos": "noun",
+   "en": "Her [mother] walks her to school every day.",
+   "def": "a woman who has a child",
+   "th": "มารดา แม่",
+   "col": [
+    "mother and father",
+    "a young mother",
+    "mother of two"
+   ],
+   "you": "What does your mother like to do?",
+   "emoji": "👩‍👧",
+   "art": "f5:happy@l,f1:happy:wave@100/90/0.55! | heart@100/62 ^school@168/118*1.0"
+  },
+  {
+   "id": "my",
+   "word": "my",
+   "pos": "determiner",
+   "en": "This is [my] new bike.",
+   "def": "belonging to me",
+   "th": "ของฉัน",
+   "col": [
+    "my friend",
+    "my house",
+    "my turn"
+   ],
+   "you": "What is your favourite thing that you own?",
+   "emoji": "🚲",
+   "art": "m4:happy:chest@l | bicycle@142/150*1.3 sparkle@172/90"
+  },
+  {
+   "id": "our",
+   "word": "our",
+   "pos": "determiner",
+   "en": "Welcome to [our] new home!",
+   "def": "belonging to us",
+   "th": "ของพวกเรา",
+   "col": [
+    "our family",
+    "our house",
+    "our team"
+   ],
+   "you": "What does your family do together on weekends?",
+   "emoji": "🏠",
+   "art": "f2:happy:wave@sl,m5:happy:wave@sr! | ^house@100/112*1.5 sparkle@100/40"
+  },
+  {
+   "id": "own",
+   "word": "own",
+   "pos": "adjective",
+   "en": "I finally have my [own] room.",
+   "def": "belonging to you and nobody else",
+   "th": "ของตัวเอง",
+   "col": [
+    "my own",
+    "on your own",
+    "your own room"
+   ],
+   "you": "Did you have your own room as a child?",
+   "emoji": "🔑",
+   "art": "f1:excited:up | ^door@156/118*1.6 key@hR*0.8 sparkle@46/52"
+  },
+  {
+   "id": "name",
+   "word": "name",
+   "pos": "noun",
+   "en": "Sorry, what was your [name] again?",
+   "def": "the word that people call you by",
+   "th": "ชื่อ",
+   "col": [
+    "first name",
+    "last name",
+    "what's your name"
+   ],
+   "you": "What does your name mean?",
+   "emoji": "📛",
+   "art": "m2:curious:point@l,f3:happy:chest@r! | say@side*0.9 question@side/0/-2*0.5"
+  },
+  {
+   "id": "neighbor",
+   "word": "neighbor",
+   "pos": "noun",
+   "en": "Our [neighbor] waters our plants when we're away.",
+   "def": "a person who lives next to you",
+   "th": "เพื่อนบ้าน",
+   "col": [
+    "next-door neighbor",
+    "a friendly neighbor"
+   ],
+   "you": "Do you know your neighbors well?",
+   "emoji": "🏡",
+   "art": "od:happy:holdR@l,f2:happy:wave@r! | ^fence@100/160*2.2 ^house@172/86*1.0 wateringcan@hR*0.8"
+  },
+  {
+   "id": "nurse",
+   "word": "nurse",
+   "pos": "noun",
+   "en": "The [nurse] checked my temperature.",
+   "def": "someone whose job is to care for sick people",
+   "th": "พยาบาล",
+   "col": [
+    "a hospital nurse",
+    "the night nurse"
+   ],
+   "you": "Would you like to work as a nurse?",
+   "emoji": "🧑‍⚕️",
+   "art": "f4:happy:holdR@sl | nurse@top*0.8 thermo@hR*0.8 ^hospital@150/110*1.4"
+  },
+  {
+   "id": "parent",
+   "word": "parent",
+   "pos": "noun",
+   "en": "My [parents] are visiting this weekend.",
+   "def": "a mother or a father",
+   "th": "พ่อแม่ ผู้ปกครอง",
+   "col": [
+    "my parents",
+    "new parents",
+    "single parent"
+   ],
+   "you": "Where do your parents live?",
+   "emoji": "👪",
+   "art": "om:happy:wave@l,od:happy:holdR@r! | suitcase@hR1*0.9 heart@100/40"
+  },
+  {
+   "id": "partner",
+   "word": "partner",
+   "pos": "noun",
+   "en": "I'm going to the party with my [partner].",
+   "def": "the person you love and share your life with; also someone you work or play with",
+   "th": "คู่ชีวิต แฟน คู่หู",
+   "col": [
+    "my partner",
+    "business partner",
+    "dance partner"
+   ],
+   "you": "Who would be your best partner for a trip?",
+   "emoji": "🤝",
+   "art": "m3:happy@l,f1:happy@r! | hearts@100/50 partyhat@top*0.6 partyhat@top1*0.6"
+  },
+  {
+   "id": "people",
+   "word": "people",
+   "pos": "noun",
+   "en": "There were so many [people] at the station.",
+   "def": "more than one person",
+   "th": "ผู้คน",
+   "col": [
+    "lots of people",
+    "young people",
+    "people say"
+   ],
+   "you": "Do you like places with lots of people?",
+   "emoji": "👥",
+   "art": "m1:worried@sl,f2:happy@sc,m4:annoyed@sr! | ^station@100/74*1.5"
+  },
+  {
+   "id": "person",
+   "word": "person",
+   "pos": "noun",
+   "en": "She's the kindest [person] I know.",
+   "def": "one man, woman or child",
+   "th": "คน (หนึ่งคน)",
+   "col": [
+    "a nice person",
+    "one person",
+    "in person"
+   ],
+   "you": "Who is the kindest person you know?",
+   "emoji": "🧑",
+   "art": "f3:happy:chest | heart@152/60 sparkle@48/60 star@162/120*0.6"
+  },
+  {
+   "id": "personal",
+   "word": "personal",
+   "pos": "adjective",
+   "en": "Sorry, that's a [personal] question.",
+   "def": "about your own private life",
+   "th": "ส่วนตัว",
+   "col": [
+    "personal life",
+    "personal question",
+    "personal information"
+   ],
+   "you": "What do you prefer to keep personal?",
+   "emoji": "🤫",
+   "art": "f2:sorry:chest@l,m4:curious@r! | say@side1*0.9 question@side1/0/-2*0.5 lock@100/150*0.7"
+  },
+  {
+   "id": "police",
+   "word": "police",
+   "pos": "noun",
+   "en": "Call the [police] if you see anything strange.",
+   "def": "the people whose job is to keep order and stop crime",
+   "th": "ตำรวจ",
+   "col": [
+    "call the police",
+    "police officer",
+    "police station"
+   ],
+   "you": "What is the police phone number in your country?",
+   "emoji": "👮",
+   "art": "m5:happy:wave | police@top*0.9 phone@46/150*0.8"
+  },
+  {
+   "id": "reader",
+   "word": "reader",
+   "pos": "noun",
+   "en": "My grandma is a big [reader] of mystery books.",
+   "def": "someone who reads, often a lot",
+   "th": "นักอ่าน ผู้อ่าน",
+   "col": [
+    "a keen reader",
+    "a fast reader"
+   ],
+   "you": "Are you a big reader?",
+   "emoji": "📚",
+   "art": "om:happy:hold | bookopen@hC*0.9 books@162/160*1.1 heart@152/50*0.7"
+  },
+  {
+   "id": "scientist",
+   "word": "scientist",
+   "pos": "noun",
+   "en": "The [scientist] is testing the water in her lab.",
+   "def": "a person who studies nature and how things work",
+   "th": "นักวิทยาศาสตร์",
+   "col": [
+    "a young scientist",
+    "a famous scientist"
+   ],
+   "you": "Would you like to be a scientist?",
+   "emoji": "🔬",
+   "art": "f5:curious:holdR | flask@hR*0.9 sparkle@hR/0/-12*0.6 bulb@160/50*0.8"
+  },
+  {
+   "id": "model",
+   "word": "model",
+   "pos": "noun",
+   "en": "He builds [model] planes in his free time.",
+   "def": "a small copy of something bigger",
+   "th": "โมเดล แบบจำลอง",
+   "col": [
+    "model plane",
+    "model car",
+    "build a model"
+   ],
+   "you": "Did you make models as a child?",
+   "emoji": "✈️",
+   "art": "m4:happy:hold | plane@hC/0/-8*1.4 sparkle@160/50"
+  },
+  {
+   "id": "mouth",
+   "word": "mouth",
+   "pos": "noun",
+   "en": "Don't talk with your [mouth] full!",
+   "def": "the part of your face you eat and speak with",
+   "th": "ปาก",
+   "col": [
+    "open your mouth",
+    "mouth full",
+    "a big mouth"
+   ],
+   "you": "Do you ever talk with your mouth full?",
+   "emoji": "👄",
+   "art": "f1:surprised:holdR | sandwich@hR*0.8 pointer@132/104*0.6"
+  },
+  {
+   "id": "nose",
+   "word": "nose",
+   "pos": "noun",
+   "en": "My [nose] is red because of this cold.",
+   "def": "the part of your face you smell and breathe with",
+   "th": "จมูก",
+   "col": [
+    "runny nose",
+    "blow your nose"
+   ],
+   "you": "Does your nose run when you have a cold?",
+   "emoji": "👃",
+   "art": "m3:sorry:holdR | tissue@hR*0.8 pointer@130/96*0.6 cold@156/58 snow@44/46*0.7"
+  }
+ ]
+}

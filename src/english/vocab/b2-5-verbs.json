@@ -1,0 +1,355 @@
+{
+ "id": "b2-5-verbs",
+ "title": "Doing and handling",
+ "th": "การกระทำและการจัดการ",
+ "emoji": "🔧",
+ "bg": "#fff4e0",
+ "section": "b2",
+ "cards": [
+  {
+   "id": "pose",
+   "word": "pose",
+   "pos": "verb",
+   "en": "Can you [pose] for a quick photo next to the plane?",
+   "def": "stand still in a certain way for a photo",
+   "th": "โพสท่า",
+   "col": [
+    "pose for a photo",
+    "strike a pose"
+   ],
+   "you": "Do you like to pose for photos?",
+   "emoji": "📸",
+   "art": "f1:laugh:up@sl | ^plane@140/60*1.2 camera@172/150*1.0 flash@172/120*0.8"
+  },
+  {
+   "id": "possess",
+   "word": "possess",
+   "pos": "verb",
+   "en": "He doesn't [possess] a car, so he cycles everywhere.",
+   "def": "own or have something",
+   "th": "ครอบครอง เป็นเจ้าของ",
+   "col": [
+    "possess skills",
+    "possess a licence"
+   ],
+   "you": "What important skill do you possess?",
+   "emoji": "🚲",
+   "art": "m3:happy@sl | bicycle@150/160*1.2 car@150/66*0.7 cross@150/66*1.0"
+  },
+  {
+   "id": "precede",
+   "word": "precede",
+   "pos": "verb",
+   "en": "A short safety video [precedes] every flight.",
+   "def": "come before something",
+   "th": "มาก่อน นำหน้า",
+   "col": [
+    "precede the meeting",
+    "in the week preceding"
+   ],
+   "you": "What usually comes before a flight?",
+   "emoji": "🎬",
+   "art": "f2:neutral@sl | screenshare@112/58*0.9 arrowright@146/58*0.7 plane@178/58*0.6"
+  },
+  {
+   "id": "preserve",
+   "word": "preserve",
+   "pos": "verb",
+   "en": "The town works hard to [preserve] its old temples.",
+   "def": "keep something in its original good condition",
+   "th": "อนุรักษ์ รักษา",
+   "col": [
+    "preserve history",
+    "preserve food"
+   ],
+   "you": "What should your town preserve?",
+   "emoji": "🏯",
+   "art": "f1:happy:point@sl | ^museum@150/96*1.5 sparkle@180/40 sparkle@120/160*0.7"
+  },
+  {
+   "id": "pursue",
+   "word": "pursue",
+   "pos": "verb",
+   "en": "She left her office job to [pursue] her dream of flying.",
+   "def": "try hard to achieve something over a long time",
+   "th": "ไล่ตาม มุ่งมั่นทำ",
+   "col": [
+    "pursue a dream",
+    "pursue a career"
+   ],
+   "you": "What dream would you like to pursue?",
+   "emoji": "✈️",
+   "art": "f3:excited:point@sl~6 | ^plane@150/56*1.4 lines@16/130*1.0 star@182/110*0.8"
+  },
+  {
+   "id": "pursuit",
+   "word": "pursuit",
+   "pos": "noun",
+   "en": "Climbing is his favourite outdoor [pursuit].",
+   "def": "an activity you spend time doing for fun",
+   "th": "กิจกรรมยามว่าง การไล่ตาม",
+   "col": [
+    "outdoor pursuits",
+    "the pursuit of happiness"
+   ],
+   "you": "What's your favourite outdoor pursuit?",
+   "emoji": "🧗",
+   "art": "m5:happy:up@sc | ^cliff@100/110*2.4 backpack@166/170*0.7"
+  },
+  {
+   "id": "rebuild",
+   "word": "rebuild",
+   "pos": "verb",
+   "en": "After the flood, they [rebuilt] the bridge in six months.",
+   "def": "build something again after it was damaged",
+   "th": "สร้างใหม่ บูรณะ",
+   "col": [
+    "rebuild a house",
+    "rebuild trust"
+   ],
+   "you": "What would you rebuild in your town?",
+   "emoji": "🏗️",
+   "art": "m2:happy:holdR@sl | wrench@hR/2/-4*0.8 ^bridge@150/116*1.6 cone@182/170*0.6"
+  },
+  {
+   "id": "recall",
+   "word": "recall",
+   "pos": "verb",
+   "en": "I can't [recall] where I parked the car.",
+   "def": "remember something from the past",
+   "th": "นึกออก จำได้",
+   "col": [
+    "recall a name",
+    "as I recall"
+   ],
+   "you": "What's the earliest memory you can recall?",
+   "emoji": "🅿️",
+   "art": "f5:thinking:shrug@sl | think@150/56*1.5 car@150/54*0.6 question@184/22*0.8"
+  },
+  {
+   "id": "recovery",
+   "word": "recovery",
+   "pos": "noun",
+   "en": "He made a quick [recovery] after his knee operation.",
+   "def": "getting better after an illness or injury",
+   "th": "การฟื้นตัว",
+   "col": [
+    "make a full recovery",
+    "quick recovery"
+   ],
+   "you": "How do you speed up your recovery when you're sick?",
+   "emoji": "🩹",
+   "art": "m1:happy:out@sc | bandage@knee*0.7 arrowup@170/60*1.0 heart@36/60*0.7"
+  },
+  {
+   "id": "reinforce",
+   "word": "reinforce",
+   "pos": "verb",
+   "en": "Saying new words out loud [reinforces] your memory.",
+   "def": "make something stronger",
+   "th": "เสริมให้แข็งแรง ตอกย้ำ",
+   "col": [
+    "reinforce learning",
+    "reinforce a wall"
+   ],
+   "you": "How do you reinforce new words?",
+   "emoji": "🔁",
+   "art": "f4:happy@sl | say@side*0.9 t:ABC@side/0/-2*0.5 refresh@150/150*1.0"
+  },
+  {
+   "id": "resist",
+   "word": "resist",
+   "pos": "verb",
+   "en": "I couldn't [resist] another slice of cake.",
+   "def": "stop yourself from doing something you want to do",
+   "th": "อดใจ ต้านทาน",
+   "col": [
+    "resist temptation",
+    "can't resist"
+   ],
+   "you": "What food can't you resist?",
+   "emoji": "🍰",
+   "art": "m4:sorry:holdR@sc | cake@hR/0/-4*1.1 hearts@side sweat@top/-14/6"
+  },
+  {
+   "id": "resolve",
+   "word": "resolve",
+   "pos": "verb",
+   "en": "We [resolved] the problem with one quick phone call.",
+   "def": "find an answer to a problem",
+   "th": "แก้ปัญหา คลี่คลาย",
+   "col": [
+    "resolve a problem",
+    "resolve a dispute"
+   ],
+   "you": "How do you resolve arguments with friends?",
+   "emoji": "✅",
+   "art": "f2:happy:phone@sl | question@130/60*1.0 arrowright@152/60*0.6 check@176/60*1.2"
+  },
+  {
+   "id": "resolution",
+   "word": "resolution",
+   "pos": "noun",
+   "en": "My New Year's [resolution] is to exercise every day.",
+   "def": "a firm promise to yourself to do something",
+   "th": "ความตั้งใจ ปณิธาน",
+   "col": [
+    "New Year's resolution",
+    "make a resolution"
+   ],
+   "you": "What's your New Year's resolution?",
+   "emoji": "🎆",
+   "art": "m3:excited:up@sl | ^calendar@150/64*1.0 dumbbell@150/150*1.0 confetti@150/24"
+  },
+  {
+   "id": "restore",
+   "word": "restore",
+   "pos": "verb",
+   "en": "It took a year to [restore] the old aircraft.",
+   "def": "repair something old so it looks like new again",
+   "th": "ฟื้นฟู บูรณะ",
+   "col": [
+    "restore an old car",
+    "restore power"
+   ],
+   "you": "What old thing would you like to restore?",
+   "emoji": "🛩️",
+   "art": "od:happy:holdR@sl | brush@hR/2/-6*0.7 ^plane@150/100*1.4 sparkle@182/60"
+  },
+  {
+   "id": "retain",
+   "word": "retain",
+   "pos": "verb",
+   "en": "It's hard to [retain] new words without practice.",
+   "def": "keep or continue to have something",
+   "th": "เก็บรักษา คงไว้",
+   "col": [
+    "retain information",
+    "retain staff"
+   ],
+   "you": "How do you retain what you learn?",
+   "emoji": "🧠",
+   "art": "m5:thinking@sc | think@162/40*1.2 book@162/38*0.5"
+  },
+  {
+   "id": "rid",
+   "word": "rid",
+   "pos": "verb",
+   "en": "I finally got [rid] of my old sofa.",
+   "def": "remove something you don't want (usually get rid of)",
+   "th": "กำจัด เอาออกไป",
+   "col": [
+    "get rid of",
+    "get rid of junk"
+   ],
+   "you": "What would you like to get rid of?",
+   "emoji": "🛋️",
+   "art": "f3:happy:point@sl | sofa@150/162*1.1 arrowright@150/110*0.9 trash@184/110*0.7 sparkle@120/60"
+  },
+  {
+   "id": "rub",
+   "word": "rub",
+   "pos": "verb",
+   "en": "He [rubbed] his eyes and yawned.",
+   "def": "press and move your hand over something",
+   "th": "ถู ขยี้",
+   "col": [
+    "rub your eyes",
+    "rub your hands"
+   ],
+   "you": "When do you rub your eyes?",
+   "emoji": "😪",
+   "art": "m1:neutral:face:sleep@sc | zzz@side*0.8 omouth@mouth"
+  },
+  {
+   "id": "ruin",
+   "word": "ruin",
+   "pos": "verb",
+   "en": "The rain [ruined] our picnic.",
+   "def": "spoil or damage something completely",
+   "th": "ทำลาย ทำให้พัง",
+   "col": [
+    "ruin a day",
+    "ruin the plan"
+   ],
+   "you": "What has ruined your plans before?",
+   "emoji": "🌧️",
+   "art": "f4:annoyed:out@sc | ^cloudgray@100/26*1.5 ^rain@100/52*1.4 basket@156/172*0.8 sandwich@50/178*0.6"
+  },
+  {
+   "id": "scratch",
+   "word": "scratch",
+   "pos": "verb",
+   "en": "Try not to [scratch] your mosquito bites.",
+   "def": "rub your skin with your nails",
+   "th": "เกา",
+   "col": [
+    "scratch an itch",
+    "scratch your head"
+   ],
+   "you": "What makes you scratch?",
+   "emoji": "🦟",
+   "art": "m2:annoyed:face@sc | mosquito@164/50*1.0 zigzag@side*0.6"
+  },
+  {
+   "id": "secure",
+   "word": "secure",
+   "pos": "verb",
+   "en": "We [secured] the last two seats on the flight.",
+   "def": "get something important after effort",
+   "th": "ได้มา คว้าไว้",
+   "col": [
+    "secure a deal",
+    "secure a place"
+   ],
+   "you": "What did you secure after a lot of effort?",
+   "emoji": "🎫",
+   "art": "f5:excited:hold@sl | ticket@hC*0.8 ^rowseats@150/110*1.4 check@176/50*1.0"
+  },
+  {
+   "id": "seek",
+   "word": "seek",
+   "pos": "verb",
+   "en": "You should [seek] advice before making a big decision.",
+   "def": "look for or try to get something",
+   "th": "แสวงหา ขอ",
+   "col": [
+    "seek advice",
+    "seek help"
+   ],
+   "you": "Who do you seek advice from?",
+   "emoji": "🧭",
+   "art": "m4:thinking@l,om:happy:point@r! | question@side bulb@side1*0.7"
+  },
+  {
+   "id": "seeker",
+   "word": "seeker",
+   "pos": "noun",
+   "en": "Job [seekers] can get free help at the library.",
+   "def": "a person who is looking for something",
+   "th": "ผู้แสวงหา ผู้หา",
+   "col": [
+    "job seeker",
+    "thrill seeker"
+   ],
+   "you": "Where can job seekers get help where you live?",
+   "emoji": "🔎",
+   "art": "m1:thinking:hold@sl | file@hC*0.8 ^library@150/96*1.5"
+  },
+  {
+   "id": "slide",
+   "word": "slide",
+   "pos": "verb",
+   "en": "The kids [slid] down the snowy hill on a tray.",
+   "def": "move smoothly over a surface",
+   "th": "ไถล เลื่อน",
+   "col": [
+    "slide down",
+    "slide across"
+   ],
+   "you": "Did you play on slides as a child?",
+   "emoji": "🛷",
+   "art": "f1:excited:up@sc~-15 | ^mountain@100/130*2.4 sled@feet/0/2*1.4 snow@40/40 snow@170/50 lines@170/120*0.8"
+  }
+ ]
+}

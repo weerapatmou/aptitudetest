@@ -84,7 +84,7 @@ const TH = {
   reveal: 'เฉลย', yourTurn: 'ตาคุณ', thHint: 'คำใบ้ภาษาไทย', partners: 'มักใช้คู่กับ',
   gradeAgain: 'ลืม', gradeAlmost: 'เกือบ', gradeGood: 'จำได้', playAgain: 'ฟังอีกครั้ง', pictureOf: 'ภาพที่',
   dueCards: (n: number) => `ถึงรอบทวน ${n} ใบ`, reviewNow: 'ทวนเลย', noDue: 'วันนี้ยังไม่มีใบที่ถึงรอบทวน เลือกชุดแล้วลอง "ดูภาพแล้วพูด" เพื่อเริ่มนับรอบ',
-  learnedOf: (n: number, total: number) => `ฝึกแล้ว ${n} / ${total}`, cardsN: (n: number) => `${n} คำ`, allPacks: 'ทุกชุด', reviewTitle: 'ทวนคำศัพท์วันนี้',
+  learnedOf: (n: number, total: number) => `ฝึกแล้ว ${n} / ${total}`, cardsN: (n: number) => `${n} คำ`, packsN: (n: number) => `${n} ชุด`, allPacks: 'ทุกชุด', reviewTitle: 'ทวนคำศัพท์วันนี้',
   roundDone: 'จบรอบแล้ว', anotherRound: 'อีกรอบ',
   creditDrawn: 'ภาพวาดขึ้นใหม่สำหรับเว็บนี้ ด้วยตัวละครชุดเดียวกับ Picture Grammar', creditIrasutoya: 'ภาพประกอบ: いらすとや (irasutoya.com)', creditAi: 'บางภาพสร้างด้วย AI', creditEmoji: 'คำที่ยังไม่มีภาพใช้ emoji แทนชั่วคราว',
 };
@@ -166,7 +166,7 @@ const EN: Strings = {
   reveal: 'Reveal', yourTurn: 'Your turn', thHint: 'Thai hint', partners: 'Goes with',
   gradeAgain: 'Forgot', gradeAlmost: 'Almost', gradeGood: 'Got it', playAgain: 'Play again', pictureOf: 'Picture',
   dueCards: (n) => `${n} card${n === 1 ? '' : 's'} due`, reviewNow: 'Review now', noDue: 'Nothing due today. Pick a pack and try "See → Say" to start the review clock.',
-  learnedOf: (n, total) => `${n} / ${total} practised`, cardsN: (n) => `${n} words`, allPacks: 'All packs', reviewTitle: "Today's vocab review",
+  learnedOf: (n, total) => `${n} / ${total} practised`, cardsN: (n) => `${n} words`, packsN: (n) => `${n} packs`, allPacks: 'All packs', reviewTitle: "Today's vocab review",
   roundDone: 'Round complete', anotherRound: 'Another round',
   creditDrawn: 'Pictures drawn for this site with the Picture Grammar characters', creditIrasutoya: 'Illustrations: いらすとや (irasutoya.com)', creditAi: 'some pictures AI-generated', creditEmoji: 'emoji stand in until a picture is chosen',
 };

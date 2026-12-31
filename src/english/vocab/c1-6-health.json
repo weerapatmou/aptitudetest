@@ -1,0 +1,250 @@
+{
+ "id": "c1-6-health",
+ "title": "Body and health",
+ "th": "ร่างกายและสุขภาพ",
+ "emoji": "🩺",
+ "bg": "#fbeff4",
+ "section": "c1",
+ "cards": [
+  {
+   "id": "spine",
+   "word": "spine",
+   "pos": "noun",
+   "en": "Sit up straight to protect your [spine].",
+   "def": "the line of bones down the middle of your back",
+   "th": "กระดูกสันหลัง",
+   "col": [
+    "straighten your spine",
+    "a spine injury"
+   ],
+   "you": "How is your posture right now?",
+   "emoji": "🧍",
+   "art": "f1:sorry@l~14,m3:happy:chest@r! | cross@57/34*0.7 check@143/34*0.7"
+  },
+  {
+   "id": "strain",
+   "word": "strain",
+   "pos": "noun",
+   "en": "Working long hours puts a lot of [strain] on your eyes.",
+   "def": "pressure or stress that can cause harm",
+   "th": "ความตึงเครียด ภาระหนัก",
+   "col": [
+    "eye strain",
+    "under strain"
+   ],
+   "you": "What puts pressure on you at work?",
+   "emoji": "😵",
+   "art": "m2:sorry:down:dizzy@sl | monitor@152/124*1.4 sweat@side clock@182/40*0.6"
+  },
+  {
+   "id": "suicide",
+   "word": "suicide",
+   "pos": "noun",
+   "en": "The charity runs a free [suicide] prevention hotline.",
+   "def": "killing yourself (a sensitive word, used here in a health context)",
+   "th": "การฆ่าตัวตาย",
+   "col": [
+    "suicide prevention",
+    "a helpline"
+   ],
+   "you": "Do you know a helpline number in your country?",
+   "emoji": "📞",
+   "art": "f5:happy:phone@sl | phone@hR/0/2*0.7 heart@150/80*1.2 t:24/7@150/140*1.2"
+  },
+  {
+   "id": "supplement",
+   "word": "supplement",
+   "pos": "noun",
+   "en": "The doctor suggested a vitamin D [supplement].",
+   "def": "an extra pill or food you take for health",
+   "th": "อาหารเสริม",
+   "col": [
+    "vitamin supplements",
+    "take a supplement"
+   ],
+   "you": "Do you take any vitamins?",
+   "emoji": "💊",
+   "art": "m4:happy:holdR@sl | pills@hR*0.7 sun@150/60*1.0 glasswater@170/154*0.8"
+  },
+  {
+   "id": "surgical",
+   "word": "surgical",
+   "pos": "adjective",
+   "en": "The nurse wore a [surgical] mask and gloves.",
+   "def": "used in or connected with medical operations",
+   "th": "เกี่ยวกับการผ่าตัด",
+   "col": [
+    "a surgical mask",
+    "a surgical team"
+   ],
+   "you": "Have you ever worn a medical mask?",
+   "emoji": "😷",
+   "art": "f2:neutral | nurse@top/0/12*0.9 facemask@mouth*0.8 ^hospital@166/60*0.7"
+  },
+  {
+   "id": "syndrome",
+   "word": "syndrome",
+   "pos": "noun",
+   "en": "Impostor [syndrome] makes her doubt her own success.",
+   "def": "a set of signs that show a condition or pattern",
+   "th": "กลุ่มอาการ",
+   "col": [
+    "impostor syndrome",
+    "a rare syndrome"
+   ],
+   "you": "Do you ever feel you don't deserve your success?",
+   "emoji": "😟",
+   "art": "f3:worried:chest@sl | trophy@150/154*1.0 think@150/60*1.2 question@150/58*0.8"
+  },
+  {
+   "id": "tobacco",
+   "word": "tobacco",
+   "pos": "noun",
+   "en": "The government raised the tax on [tobacco] again.",
+   "def": "the dried leaves used in cigarettes",
+   "th": "ยาสูบ",
+   "col": [
+    "tobacco products",
+    "a tobacco tax"
+   ],
+   "you": "Should smoking be banned in public places?",
+   "emoji": "🚭",
+   "art": "m5:neutral:point@sl | cigarette@150/100*1.3 noentry@150/100*1.4 t:+TAX@150/164*1.0"
+  },
+  {
+   "id": "tolerance",
+   "word": "tolerance",
+   "pos": "noun",
+   "en": "I have a very low [tolerance] for spicy food.",
+   "def": "how much of something you can bear",
+   "th": "ความทนทาน ความอดกลั้น",
+   "col": [
+    "low tolerance",
+    "zero tolerance"
+   ],
+   "you": "What do you have a low tolerance for?",
+   "emoji": "🌶️",
+   "art": "m1:surprised:face@sl | chili@150/120*1.6 heat@top/0/-6 sweat@side"
+  },
+  {
+   "id": "trauma",
+   "word": "trauma",
+   "pos": "noun",
+   "en": "Some people need therapy after the [trauma] of a car accident.",
+   "def": "deep shock or emotional hurt after a bad event",
+   "th": "บาดแผลทางใจ",
+   "col": [
+    "emotional trauma",
+    "childhood trauma"
+   ],
+   "you": "How can friends help after a shock?",
+   "emoji": "💔",
+   "art": "f1:sorry:hold:gloom@l,f5:neutral:chest@r! | tissue@hC*0.6 heart@100/40*0.7"
+  },
+  {
+   "id": "tumor",
+   "word": "tumor",
+   "pos": "noun",
+   "en": "The scan showed the [tumor] was not dangerous.",
+   "def": "an unusual lump growing in the body",
+   "th": "เนื้องอก",
+   "col": [
+    "a benign tumor",
+    "remove a tumor"
+   ],
+   "you": "How often do you have a health check?",
+   "emoji": "🩻",
+   "art": "om:happy:chest@l,m4:neutral:hold@r! | clipboard@hC1*0.6 stethoscope@belly1/0/-14*0.6 check@100/40*0.8"
+  },
+  {
+   "id": "vegan",
+   "word": "vegan",
+   "pos": "noun",
+   "en": "My sister is a [vegan], so we cooked a vegetable curry.",
+   "def": "a person who eats no animal products",
+   "th": "คนกินวีแกน (ไม่กินผลิตภัณฑ์จากสัตว์)",
+   "col": [
+    "a strict vegan",
+    "vegan food"
+   ],
+   "you": "Could you eat no animal products for a month?",
+   "emoji": "🥗",
+   "art": "f3:happy:hold | salad@hC/0/-4*0.9 steak@160/56*1.1 cross@160/56*1.2"
+  },
+  {
+   "id": "vein",
+   "word": "vein",
+   "pos": "noun",
+   "en": "The nurse found a [vein] in my arm for the injection.",
+   "def": "a tube that carries blood back to your heart",
+   "th": "เส้นเลือดดำ",
+   "col": [
+    "find a vein",
+    "varicose veins"
+   ],
+   "you": "Are you scared of injections?",
+   "emoji": "💉",
+   "art": "m2:worried:out@l,f2:happy:point@r! | nurse@top1/0/10*0.9 bandage@hR*0.6 sweat@side"
+  },
+  {
+   "id": "vulnerability",
+   "word": "vulnerability",
+   "pos": "noun",
+   "en": "Showing [vulnerability] can make a leader more trusted.",
+   "def": "being open about your weak points or feelings",
+   "th": "ความเปราะบาง จุดอ่อน",
+   "col": [
+    "show vulnerability",
+    "a security vulnerability"
+   ],
+   "you": "Is it easy for you to admit a weakness?",
+   "emoji": "🫶",
+   "art": "m3:sorry:chest@l,f4:happy:chest@r! | heart@100/40*0.8 hearts@side1"
+  },
+  {
+   "id": "vulnerable",
+   "word": "vulnerable",
+   "pos": "adjective",
+   "en": "Older people are more [vulnerable] to the flu in winter.",
+   "def": "easily hurt or harmed",
+   "th": "เปราะบาง เสี่ยงต่อ",
+   "col": [
+    "vulnerable to",
+    "feel vulnerable"
+   ],
+   "you": "When do you feel vulnerable?",
+   "emoji": "🤧",
+   "art": "od:sorry:hold@sl | tissue@hC*0.6 snow@150/60*1.0 thermohot@172/150*0.9"
+  },
+  {
+   "id": "ward",
+   "word": "ward",
+   "pos": "noun",
+   "en": "Grandma is recovering in [ward] 7 on the third floor.",
+   "def": "a room in a hospital with beds for patients",
+   "th": "หอผู้ป่วย วอร์ด",
+   "col": [
+    "a hospital ward",
+    "the children's ward"
+   ],
+   "you": "Have you ever visited someone in hospital?",
+   "emoji": "🏥",
+   "art": "om:happy:wave@sl | ^hospital@150/96*1.4 t:No._7@150/166*1.0"
+  },
+  {
+   "id": "workout",
+   "word": "workout",
+   "pos": "noun",
+   "en": "I do a twenty-minute [workout] before breakfast.",
+   "def": "a session of physical exercise",
+   "th": "การออกกำลังกาย",
+   "col": [
+    "a quick workout",
+    "a morning workout"
+   ],
+   "you": "What's your favourite kind of exercise?",
+   "emoji": "🏋️",
+   "art": "m5:excited:up | dumbbell@hR*0.6 dumbbell@hL*0.6 sweat@side"
+  }
+ ]
+}

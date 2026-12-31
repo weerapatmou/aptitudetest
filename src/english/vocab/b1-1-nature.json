@@ -1,0 +1,330 @@
+{
+ "id": "b1-1-nature",
+ "title": "Nature and the body",
+ "th": "ธรรมชาติและร่างกาย",
+ "emoji": "🌿",
+ "bg": "#f0f6ea",
+ "section": "b1",
+ "cards": [
+  {
+   "id": "bank-river",
+   "word": "bank",
+   "pos": "noun",
+   "en": "We had a picnic on the river [bank].",
+   "def": "the land along the side of a river",
+   "th": "ริมฝั่งแม่น้ำ",
+   "col": [
+    "river bank",
+    "on the bank",
+    "along the bank"
+   ],
+   "you": "Is there a river bank near your home?",
+   "emoji": "🏞️",
+   "art": "f2:happy@l,m3:happy@r! | ^tree@100/110*1 river@100/192*2.2 basket@100/170*0.7"
+  },
+  {
+   "id": "bee",
+   "word": "bee",
+   "pos": "noun",
+   "en": "A [bee] landed on my flower.",
+   "def": "a flying insect that makes honey",
+   "th": "ผึ้ง",
+   "col": [
+    "bee sting",
+    "busy as a bee",
+    "honey bee"
+   ],
+   "you": "Are you afraid of bees?",
+   "emoji": "🐝",
+   "art": "f4:surprised@sl | flowerc-f2c14e@150/144*1.6 bee@156/104*1.0 t:bzz@178/70*1"
+  },
+  {
+   "id": "branch",
+   "word": "branch",
+   "pos": "noun",
+   "en": "A little bird is sitting on the [branch].",
+   "def": "a part of a tree that grows out from the trunk",
+   "th": "กิ่งไม้",
+   "col": [
+    "tree branch",
+    "on a branch",
+    "bank branch"
+   ],
+   "you": "What birds do you see near your home?",
+   "emoji": "🌳",
+   "art": "| tree@90/122*2.4 bird@140/70*0.9"
+  },
+  {
+   "id": "beauty",
+   "word": "beauty",
+   "pos": "noun",
+   "en": "We stopped to enjoy the [beauty] of the sunset.",
+   "def": "the quality of being very nice to look at",
+   "th": "ความงาม",
+   "col": [
+    "natural beauty",
+    "the beauty of",
+    "beauty salon"
+   ],
+   "you": "Where have you seen great natural beauty?",
+   "emoji": "🌅",
+   "art": "f1:happy:chest@l,m2:happy@r! | #fde8d7 ^sun@100/84*1.1 ^waves@100/118*2.4"
+  },
+  {
+   "id": "chest",
+   "word": "chest",
+   "pos": "noun",
+   "en": "I felt a pain in my [chest] after running.",
+   "def": "the front of your body between neck and stomach",
+   "th": "หน้าอก",
+   "col": [
+    "chest pain",
+    "broad chest",
+    "chest X-ray"
+   ],
+   "you": "What exercise is good for your chest?",
+   "emoji": "🫁",
+   "art": "m4:worried:chest@c | ouch@belly/0/-24*0.9 sweat@side"
+  },
+  {
+   "id": "bite",
+   "word": "bite",
+   "pos": "verb",
+   "en": "She [bit] into a big red apple.",
+   "def": "cut into something with your teeth",
+   "th": "กัด",
+   "col": [
+    "take a bite",
+    "bite your nails",
+    "mosquito bite"
+   ],
+   "you": "What fruit do you like to bite into?",
+   "emoji": "🍎",
+   "art": "f3:happy:holdR@c | apple@mouth/12/6*0.7 sparkle@160/60"
+  },
+  {
+   "id": "bend",
+   "word": "bend",
+   "pos": "verb",
+   "en": "[Bend] your knees when you lift something heavy.",
+   "def": "move your body so it is not straight",
+   "th": "งอ ก้ม",
+   "col": [
+    "bend your knees",
+    "bend down",
+    "bend over"
+   ],
+   "you": "Can you touch your toes without bending your knees?",
+   "emoji": "🏋️",
+   "art": "m3:neutral:hold@c~10 | box@hC/0/4*1 arrowdown@168/120 exclaim@36/50"
+  },
+  {
+   "id": "beat",
+   "word": "beat",
+   "pos": "verb",
+   "en": "Thailand [beat] Japan two to one last night.",
+   "def": "win against someone in a game",
+   "th": "ชนะ",
+   "col": [
+    "beat someone at",
+    "beat the record",
+    "easily beat"
+   ],
+   "you": "Who can you beat at chess?",
+   "emoji": "⚽",
+   "art": "m2:excited:up@l,f1:annoyed@r! | t:2-1@100/32*1.6 ball@100/182*0.7"
+  },
+  {
+   "id": "balance",
+   "word": "balance",
+   "pos": "noun",
+   "en": "I lost my [balance] and fell off my bike.",
+   "def": "being steady without falling",
+   "th": "การทรงตัว สมดุล",
+   "col": [
+    "lose your balance",
+    "keep your balance",
+    "work-life balance"
+   ],
+   "you": "What helps you keep your balance in life?",
+   "emoji": "⚖️",
+   "art": "f4:surprised:up@c~-16 | ^bicycle@110/170*1.6 exclaim@170/40"
+  },
+  {
+   "id": "chemical",
+   "word": "chemical",
+   "pos": "noun",
+   "en": "Wear gloves when you use cleaning [chemicals].",
+   "def": "a substance made or used in science or industry",
+   "th": "สารเคมี",
+   "col": [
+    "chemical reaction",
+    "harmful chemicals",
+    "cleaning chemicals"
+   ],
+   "you": "What chemicals do you use at home?",
+   "emoji": "🧪",
+   "art": "f5:neutral:hold@sl | flask@hC*0.9 bottle@150/150*1.2 exclaim@178/80"
+  },
+  {
+   "id": "element",
+   "word": "element",
+   "pos": "noun",
+   "en": "Trust is a key [element] of good teamwork.",
+   "def": "one part of something",
+   "th": "องค์ประกอบ ธาตุ",
+   "col": [
+    "key element",
+    "an element of",
+    "chemical element"
+   ],
+   "you": "What is the most important element of a good team?",
+   "emoji": "🧩",
+   "art": "f1:happy:hold@l,m2:happy:hold@r! | heart@100/36 check@100/150*0.8"
+  },
+  {
+   "id": "edge",
+   "word": "edge",
+   "pos": "noun",
+   "en": "Don't stand too close to the [edge] of the cliff.",
+   "def": "the outside line or end of something",
+   "th": "ขอบ ริม",
+   "col": [
+    "the edge of",
+    "on the edge",
+    "cutting edge"
+   ],
+   "you": "Are you scared of standing near the edge of high places?",
+   "emoji": "⛰️",
+   "art": "m3:worried:out@sl | ^cliff@80/190*2 exclaim@side"
+  },
+  {
+   "id": "base",
+   "word": "base",
+   "pos": "noun",
+   "en": "The airline's main [base] is in Bangkok.",
+   "def": "the main place where an organization works from",
+   "th": "ฐาน ที่ตั้ง",
+   "col": [
+    "air base",
+    "home base",
+    "main base"
+   ],
+   "you": "Where is your company's base?",
+   "emoji": "🛩️",
+   "art": "| ^hangar@100/112*1.8 plane@100/150*1"
+  },
+  {
+   "id": "expand",
+   "word": "expand",
+   "pos": "verb",
+   "en": "The company plans to [expand] into Vietnam.",
+   "def": "become bigger or make something bigger",
+   "th": "ขยาย",
+   "col": [
+    "expand into",
+    "expand quickly",
+    "expand the business"
+   ],
+   "you": "How would you expand a small business?",
+   "emoji": "📈",
+   "art": "m4:happy:point@sl | globe@150/112*1.3 arrowup@182/60"
+  },
+  {
+   "id": "divide",
+   "word": "divide",
+   "pos": "verb",
+   "en": "Let's [divide] the pizza into eight pieces.",
+   "def": "split something into parts",
+   "th": "แบ่ง",
+   "col": [
+    "divide into",
+    "divide by",
+    "divide equally"
+   ],
+   "you": "How do you divide chores at home?",
+   "emoji": "🍕",
+   "art": "f2:happy:holdR@sl | table@150/184*1 pizzaslice@128/152*1.2 pizzaslice@172/152*1.2~180 knife@hR/4/-4*1"
+  },
+  {
+   "id": "breathe",
+   "word": "breathe",
+   "pos": "verb",
+   "en": "[Breathe] in slowly through your nose.",
+   "def": "take air into your body and let it out",
+   "th": "หายใจ",
+   "col": [
+    "breathe in",
+    "breathe out",
+    "breathe deeply"
+   ],
+   "you": "When do you stop to breathe deeply?",
+   "emoji": "😮‍💨",
+   "art": "f3:happy:chest:sleep@c | wind@40/80*0.8 puff@mouth/20/0*0.5 sparkle@170/60"
+  },
+  {
+   "id": "breathing",
+   "word": "breathing",
+   "pos": "noun",
+   "en": "Slow [breathing] helps me relax before an exam.",
+   "def": "the action of taking air in and out",
+   "th": "การหายใจ",
+   "col": [
+    "deep breathing",
+    "breathing exercise",
+    "heavy breathing"
+   ],
+   "you": "Do you ever do breathing exercises?",
+   "emoji": "🧘",
+   "art": "m2:neutral:out:sleep@sc | puff@mouth/20/0*0.5 papers@172/172*0.7 sparkle@36/80"
+  },
+  {
+   "id": "dust",
+   "word": "dust",
+   "pos": "noun",
+   "en": "The old books were covered in [dust].",
+   "def": "very small dry dirt in the air or on things",
+   "th": "ฝุ่น",
+   "col": [
+    "covered in dust",
+    "dust off",
+    "house dust"
+   ],
+   "you": "How often do you clean the dust at home?",
+   "emoji": "🧹",
+   "art": "f1:sorry:holdR@sl | books@150/152*1.3 puff@150/112*0.9 puff@172/132*0.6"
+  },
+  {
+   "id": "dirt",
+   "word": "dirt",
+   "pos": "noun",
+   "en": "Wipe the [dirt] off your shoes before you come in.",
+   "def": "soil, mud or dust that makes things not clean",
+   "th": "ดิน สิ่งสกปรก",
+   "col": [
+    "covered in dirt",
+    "dirt road",
+    "wipe off the dirt"
+   ],
+   "you": "What gets dirtiest in your home?",
+   "emoji": "👟",
+   "art": "m3:sorry:point@sl | shoe@150/160*1.5 stain@160/170*0.6 stain@140/156*0.5"
+  },
+  {
+   "id": "coal",
+   "word": "coal",
+   "pos": "noun",
+   "en": "This power station still burns [coal].",
+   "def": "a black rock that is burned for heat or power",
+   "th": "ถ่านหิน",
+   "col": [
+    "burn coal",
+    "coal mine",
+    "coal power"
+   ],
+   "you": "Where does your electricity come from?",
+   "emoji": "⛏️",
+   "art": "| ^building@60/112*1.4 puff@60/34*1 puff@82/20*0.7 flame@150/130*1.2 stain@140/176 stain@160/176 stain@150/166"
+  }
+ ]
+}

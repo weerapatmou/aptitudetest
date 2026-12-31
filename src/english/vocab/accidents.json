@@ -3,6 +3,8 @@
  "title": "Little accidents",
  "th": "อุบัติเหตุเล็ก ๆ ในชีวิตประจำวัน",
  "emoji": "💥",
+ "bg": "#fdeeee",
+ "section": "everyday",
  "cards": [
   {
    "id": "spill",
@@ -16,8 +18,9 @@
     "spill the beans (tell a secret)"
    ],
    "you": "What did you last spill?",
-   "jp": "コーヒー こぼす",
-   "emoji": "☕"
+   "emoji": "☕",
+   "art": "m5:surprised:up@l | table@146/168 laptop@156/150 cup@116/154*0.9~85 coffeesplash@138/156",
+   "jp": "コーヒー こぼす"
   },
   {
    "id": "drop",
@@ -31,8 +34,9 @@
     "drop something on the floor"
    ],
    "you": "Have you ever dropped your phone?",
-   "jp": "スマホ 落とす",
-   "emoji": "📱"
+   "emoji": "📱",
+   "art": "f1:surprised:out | bang@152/174*1.2 phonecrack@152/174*1.1~25 lines@152/140*0.7~90",
+   "jp": "スマホ 落とす"
   },
   {
    "id": "trip-over",
@@ -46,8 +50,9 @@
     "trip and fall"
    ],
    "you": "What did you last trip over?",
-   "jp": "つまずく",
-   "emoji": "🦶"
+   "emoji": "🦶",
+   "art": "m1:surprised:up~30 | cable@100/184 exclaim@166/48",
+   "jp": "つまずく"
   },
   {
    "id": "bump-into",
@@ -61,8 +66,9 @@
     "bump into an old friend"
    ],
    "you": "Who did you last bump into by chance?",
-   "jp": "ぶつかる",
-   "emoji": "💫"
+   "emoji": "💫",
+   "art": "m3:dizzy@l~-6 | #d9dceb ^door@128/108*2.2 bang@90/84*1.1 stars@top/0/6",
+   "jp": "ぶつかる"
   },
   {
    "id": "slip",
@@ -76,8 +82,9 @@
     "slip and fall"
    ],
    "you": "Where is it easy to slip?",
-   "jp": "滑る 転ぶ",
-   "emoji": "⚠️"
+   "emoji": "⚠️",
+   "art": "f3:surprised:up~-28 | puddle@96/186*0.9 wetsign@168/150*1.2",
+   "jp": "滑る 転ぶ"
   },
   {
    "id": "break",
@@ -91,8 +98,9 @@
     "broken screen"
    ],
    "you": "What was the last thing you broke?",
-   "jp": "メガネ 壊れる",
-   "emoji": "👓"
+   "emoji": "👓",
+   "art": "m2:sorry:hold | glassesbroken@hC/0/-8*1.3",
+   "jp": "メガネ 壊れる"
   },
   {
    "id": "lock-yourself-out",
@@ -106,8 +114,9 @@
     "call a locksmith"
    ],
    "you": "Have you ever locked yourself out?",
-   "jp": "締め出し 鍵",
-   "emoji": "🚪"
+   "emoji": "🚪",
+   "art": "f4:worried:shrug@l | ^door@156/108*2.2 think@150/38 key@150/36*0.6 cross@152/36*0.8",
+   "jp": "締め出し 鍵"
   },
   {
    "id": "run-out-of",
@@ -121,8 +130,9 @@
     "run out of battery"
    ],
    "you": "What do you often run out of?",
-   "jp": "牛乳 空っぽ",
-   "emoji": "🥛"
+   "emoji": "🥛",
+   "art": "m4:sorry:holdR | milk@hR/6/-14*1.3~180 tear@hR/6/14",
+   "jp": "牛乳 空っぽ"
   },
   {
    "id": "lose",
@@ -136,8 +146,9 @@
     "lost and found"
    ],
    "you": "What did you last lose?",
-   "jp": "財布 なくす",
-   "emoji": "👛"
+   "emoji": "👛",
+   "art": "m3:worried:shrug | think@160/40 wallet@160/38*0.6 question@182/18*0.8",
+   "jp": "財布 なくす"
   },
   {
    "id": "forget",
@@ -151,8 +162,9 @@
     "I totally forgot"
    ],
    "you": "What do you often forget?",
-   "jp": "忘れ物 傘",
-   "emoji": "🌂"
+   "emoji": "🌂",
+   "art": "f2:surprised:face | ^cloudgray@100/26*1.5 ^rain@90/52*1.4 think@166/100 umbrellaclosed@166/98*0.5",
+   "jp": "忘れ物 傘"
   },
   {
    "id": "burn",
@@ -166,8 +178,9 @@
     "burnt food"
    ],
    "you": "What have you burned while cooking?",
-   "jp": "焦げる パン",
-   "emoji": "🍞"
+   "emoji": "🍞",
+   "art": "m1:sorry:face@l | table@150/178*0.7 toast@150/154*1.1 puff@150/106*0.8",
+   "jp": "焦げる パン"
   },
   {
    "id": "cut-yourself",
@@ -181,8 +194,9 @@
     "a small cut"
    ],
    "you": "Have you ever cut yourself cooking?",
-   "jp": "指 切る 料理",
-   "emoji": "🔪"
+   "emoji": "🔪",
+   "art": "f5:worried:wave@r! | ouch@hR/0/-14*1.2 table@46/176*0.9 knife@48/152*1.2",
+   "jp": "指 切る 料理"
   },
   {
    "id": "stain",
@@ -196,8 +210,9 @@
     "get a stain out"
    ],
    "you": "How do you remove a stain?",
-   "jp": "シミ 服",
-   "emoji": "👕"
+   "emoji": "👕",
+   "art": "m2:annoyed:holdR | cup@hR/4/-2*0.6 stain@belly/-8/-8*0.7 exclaim@160/60",
+   "jp": "シミ 服"
   },
   {
    "id": "rip",
@@ -211,8 +226,9 @@
     "ripped paper"
    ],
    "you": "Have you ever ripped your clothes?",
-   "jp": "ズボン 破れる",
-   "emoji": "👖"
+   "emoji": "👖",
+   "art": "f3:surprised@l | jeans@152/122*1.6",
+   "jp": "ズボン 破れる"
   },
   {
    "id": "get-stuck",
@@ -226,8 +242,9 @@
     "stuck in the lift"
    ],
    "you": "Have you ever got stuck somewhere?",
-   "jp": "エレベーター 閉じ込め",
-   "emoji": "🛗"
+   "emoji": "🛗",
+   "art": "m5:worried@sc | #e4e6ec ^elevator@100/104*2 t:1h@176/30*1.1",
+   "jp": "エレベーター 閉じ込め"
   },
   {
    "id": "mess-up",
@@ -241,8 +258,9 @@
     "messed up"
    ],
    "you": "When did you last mess something up?",
-   "jp": "失敗 プレゼン",
-   "emoji": "😖"
+   "emoji": "😖",
+   "art": "f2:sorry:face@r | ^boarddown@50/98*1.3 papers@150/182*0.7~30",
+   "jp": "失敗 プレゼン"
   },
   {
    "id": "bang",
@@ -256,8 +274,9 @@
     "bang your knee"
    ],
    "you": "What did you last bang your head on?",
-   "jp": "膝 ぶつける",
-   "emoji": "🤕"
+   "emoji": "🤕",
+   "art": "m4:sorry:cry@r | table@96/150*0.7 bang@knee/-8/0*0.9",
+   "jp": "膝 ぶつける"
   },
   {
    "id": "fall-asleep",
@@ -271,8 +290,9 @@
     "doze off"
    ],
    "you": "Where do you fall asleep easily?",
-   "jp": "電車 居眠り",
-   "emoji": "💤"
+   "emoji": "💤",
+   "art": "f1:sleep~12 | #eef1f7 ^window@154/60*0.7 ^seat@100/150*1.6 zzz@side/4/-4",
+   "jp": "電車 居眠り"
   },
   {
    "id": "splash",
@@ -286,8 +306,9 @@
     "splash through puddles"
    ],
    "you": "Has a car ever splashed you?",
-   "jp": "水たまり 車 はねる",
-   "emoji": "💦"
+   "emoji": "💦",
+   "art": "m2:surprised:up@l | puddle@136/186 car@158/158*1.2 drops@106/128*2.4",
+   "jp": "水たまり 車 はねる"
   }
  ]
 }

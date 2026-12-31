@@ -1,0 +1,374 @@
+{
+ "id": "a1-3-time",
+ "title": "Time and days",
+ "th": "เวลาและวัน",
+ "emoji": "⏰",
+ "bg": "#e9f2fc",
+ "section": "a1",
+ "cards": [
+  {
+   "id": "march",
+   "word": "March",
+   "pos": "noun",
+   "en": "My birthday is in [March].",
+   "def": "the third month of the year",
+   "th": "เดือนมีนาคม",
+   "col": [
+    "in March",
+    "early March",
+    "March 3rd"
+   ],
+   "you": "What's the weather like in March where you live?",
+   "emoji": "📅",
+   "art": "f1:happy:point@sl | partyhat@top*0.7 calendar@150/80*1.8 t:03@150/145*1.4"
+  },
+  {
+   "id": "may",
+   "word": "May",
+   "pos": "noun",
+   "en": "The flowers in our garden open in [May].",
+   "def": "the fifth month of the year",
+   "th": "เดือนพฤษภาคม",
+   "col": [
+    "in May",
+    "early May",
+    "the end of May"
+   ],
+   "you": "What's the weather like in May?",
+   "emoji": "🌸",
+   "art": "f3:happy:holdR@sl | flower@hR*0.8 calendar@150/80*1.8 t:05@150/145*1.4"
+  },
+  {
+   "id": "monday",
+   "word": "Monday",
+   "pos": "noun",
+   "en": "I always feel tired on [Monday] mornings.",
+   "def": "the day after Sunday",
+   "th": "วันจันทร์",
+   "col": [
+    "on Monday",
+    "next Monday",
+    "Monday morning"
+   ],
+   "you": "How do you feel on Monday mornings?",
+   "emoji": "😩",
+   "art": "m1:sorry:holdR@sl | coffeebig@hR*0.8 calendar@150/80*1.8 t:MON@150/145*1.4"
+  },
+  {
+   "id": "november",
+   "word": "November",
+   "pos": "noun",
+   "en": "We're going to Japan in [November].",
+   "def": "the eleventh month of the year",
+   "th": "เดือนพฤศจิกายน",
+   "col": [
+    "in November",
+    "last November"
+   ],
+   "you": "What do you usually do in November?",
+   "emoji": "🍂",
+   "art": "m4:happy:holdR@sl | suitcase@hR*0.8 calendar@150/80*1.8 t:11@150/145*1.4"
+  },
+  {
+   "id": "october",
+   "word": "October",
+   "pos": "noun",
+   "en": "The leaves start to change colour in [October].",
+   "def": "the tenth month of the year",
+   "th": "เดือนตุลาคม",
+   "col": [
+    "in October",
+    "mid-October"
+   ],
+   "you": "What's your favourite thing about October?",
+   "emoji": "🍁",
+   "art": "f5:happy:out@sl | leaves@56/40*1.0 calendar@150/80*1.8 t:10@150/145*1.4"
+  },
+  {
+   "id": "saturday",
+   "word": "Saturday",
+   "pos": "noun",
+   "en": "On [Saturday] I sleep late and see friends.",
+   "def": "the day after Friday",
+   "th": "วันเสาร์",
+   "col": [
+    "on Saturday",
+    "Saturday night",
+    "this Saturday"
+   ],
+   "you": "What do you usually do on Saturday?",
+   "emoji": "🛌",
+   "art": "m3:happy:up@sl | sun@182/30*0.6 calendar@150/80*1.8 t:SAT@150/145*1.4"
+  },
+  {
+   "id": "september",
+   "word": "September",
+   "pos": "noun",
+   "en": "School starts again in [September].",
+   "def": "the ninth month of the year",
+   "th": "เดือนกันยายน",
+   "col": [
+    "in September",
+    "early September"
+   ],
+   "you": "What happens in September where you live?",
+   "emoji": "🎒",
+   "art": "m2:happy:holdR@sl | backpack@hR*0.8 calendar@150/80*1.8 t:09@150/145*1.4"
+  },
+  {
+   "id": "midnight",
+   "word": "midnight",
+   "pos": "noun",
+   "en": "The party ended at [midnight].",
+   "def": "twelve o'clock at night",
+   "th": "เที่ยงคืน",
+   "col": [
+    "at midnight",
+    "after midnight",
+    "until midnight"
+   ],
+   "you": "Have you ever stayed up past midnight?",
+   "emoji": "🕛",
+   "art": "m3:sleep@sl | zzz@70/50 ^windownight@148/78*1.5 clock@148/150*1.0 t:12:00@148/182*0.9"
+  },
+  {
+   "id": "minute",
+   "word": "minute",
+   "pos": "noun",
+   "en": "I'll be there in five [minutes].",
+   "def": "sixty seconds",
+   "th": "นาที",
+   "col": [
+    "five minutes",
+    "wait a minute",
+    "last minute"
+   ],
+   "you": "What can you do in five minutes?",
+   "emoji": "⏱️",
+   "art": "f2:happy:phone | clock@156/68*1.1 t:5@156/114*1.4"
+  },
+  {
+   "id": "moment",
+   "word": "moment",
+   "pos": "noun",
+   "en": "Just a [moment], I'll get my keys.",
+   "def": "a very short time",
+   "th": "สักครู่ ช่วงเวลาหนึ่ง",
+   "col": [
+    "just a moment",
+    "at the moment",
+    "one moment please"
+   ],
+   "you": "Who often asks you to wait a moment?",
+   "emoji": "⏳",
+   "art": "m1:sorry:holdR@l,f3:happy@r! | key@hR*0.8 say@side*0.8 clock@side/0/-2*0.4"
+  },
+  {
+   "id": "month",
+   "word": "month",
+   "pos": "noun",
+   "en": "We go to the dentist every six [months].",
+   "def": "one of the twelve parts of a year",
+   "th": "เดือน",
+   "col": [
+    "next month",
+    "every month",
+    "a month ago"
+   ],
+   "you": "What's your favourite month?",
+   "emoji": "🗓️",
+   "art": "f5:happy:point@sl | calendar@148/96*1.8 arrowright@148/162*1.0"
+  },
+  {
+   "id": "morning",
+   "word": "morning",
+   "pos": "noun",
+   "en": "I like to go for a walk in the [morning].",
+   "def": "the early part of the day, before twelve",
+   "th": "ตอนเช้า",
+   "col": [
+    "good morning",
+    "in the morning",
+    "this morning"
+   ],
+   "you": "What do you do first in the morning?",
+   "emoji": "🌅",
+   "art": "m2:happy:up | sun@160/48*1.1 shine@160/48*1.4 clock@40/60*0.7"
+  },
+  {
+   "id": "night",
+   "word": "night",
+   "pos": "noun",
+   "en": "The city looks beautiful at [night].",
+   "def": "the time when it is dark outside",
+   "th": "กลางคืน",
+   "col": [
+    "at night",
+    "last night",
+    "good night"
+   ],
+   "you": "What do you like to do at night?",
+   "emoji": "🌙",
+   "art": "m3:happy@sl | ^city@142/112*1.6 moon@168/36*0.9 stars@60/36*0.8 #dfe6f5"
+  },
+  {
+   "id": "o-clock",
+   "word": "o’clock",
+   "pos": "adverb",
+   "en": "The meeting starts at nine [o’clock].",
+   "def": "used after a number to say an exact hour",
+   "th": "นาฬิกา (ตรง)",
+   "col": [
+    "at six o'clock",
+    "ten o'clock sharp"
+   ],
+   "you": "What time do you get up on weekdays?",
+   "emoji": "🕘",
+   "art": "m4:happy:point@sl | clock@146/96*2.0 t:9:00@146/166*1.2"
+  },
+  {
+   "id": "quarter",
+   "word": "quarter",
+   "pos": "noun",
+   "en": "The train leaves at a [quarter] past six.",
+   "def": "one of four equal parts; fifteen minutes",
+   "th": "หนึ่งในสี่ สิบห้านาที",
+   "col": [
+    "a quarter past",
+    "a quarter to",
+    "a quarter of"
+   ],
+   "you": "What do you usually do at a quarter to eight?",
+   "emoji": "🕡",
+   "art": "f2:worried:point@sl | t:6:15@148/36*1.2 clock@148/90*1.6 train@148/162*1.0"
+  },
+  {
+   "id": "second-time",
+   "word": "second",
+   "pos": "noun",
+   "en": "Wait a [second], I'll be right there.",
+   "def": "a very short unit of time; sixty make a minute",
+   "th": "วินาที แป๊บเดียว",
+   "col": [
+    "just a second",
+    "in a second",
+    "ten seconds"
+   ],
+   "you": "How many seconds can you hold your breath?",
+   "emoji": "⏱️",
+   "art": "f1:happy:point@sl | clock@146/82*1.6 t:3_2_1@146/146*1.4"
+  },
+  {
+   "id": "now",
+   "word": "now",
+   "pos": "adverb",
+   "en": "I'm busy right [now]. Can I call you back?",
+   "def": "at this time",
+   "th": "ตอนนี้",
+   "col": [
+    "right now",
+    "just now",
+    "from now on"
+   ],
+   "you": "What are you doing right now?",
+   "emoji": "⏰",
+   "art": "m5:worried:phone | laptop@46/166*1.0 papers@164/160*0.9 sweat@side*0.7"
+  },
+  {
+   "id": "once",
+   "word": "once",
+   "pos": "adverb",
+   "en": "I go to the gym [once] a week.",
+   "def": "one time",
+   "th": "ครั้งหนึ่ง",
+   "col": [
+    "once a week",
+    "only once",
+    "once more"
+   ],
+   "you": "What do you do once a week?",
+   "emoji": "1️⃣",
+   "art": "f3:happy:holdR | dumbbell@hR*0.8 calendar@154/60*1.1 check@154/96*0.8"
+  },
+  {
+   "id": "past",
+   "word": "past",
+   "pos": "preposition",
+   "en": "It's ten [past] eight.",
+   "def": "after the hour (when telling the time); also: going by something",
+   "th": "ผ่าน เลย (บอกเวลา)",
+   "col": [
+    "half past",
+    "ten past",
+    "walk past"
+   ],
+   "you": "What time do you leave home in the morning?",
+   "emoji": "🕗",
+   "art": "m1:happy:point@sl | clock@146/90*1.8 t:8:10@146/160*1.3"
+  },
+  {
+   "id": "period",
+   "word": "period",
+   "pos": "noun",
+   "en": "We had a long [period] of rainy weather.",
+   "def": "a length of time",
+   "th": "ช่วงเวลา ระยะเวลา",
+   "col": [
+    "a short period",
+    "a period of time",
+    "trial period"
+   ],
+   "you": "What was a happy period of your life?",
+   "emoji": "📆",
+   "art": "f4:sorry@sl | cloudgray@60/34*1.1 rain@60/60*0.9 calendar@150/118*1.5"
+  },
+  {
+   "id": "routine",
+   "word": "routine",
+   "pos": "noun",
+   "en": "Walking the dog is part of my morning [routine].",
+   "def": "the things you usually do in the same order every day",
+   "th": "กิจวัตร",
+   "col": [
+    "daily routine",
+    "morning routine",
+    "part of my routine"
+   ],
+   "you": "What's your morning routine?",
+   "emoji": "🔁",
+   "art": "m2:happy:holdR | dog@152/166*0.9 refresh@152/60*1 clock@46/60*0.7"
+  },
+  {
+   "id": "often",
+   "word": "often",
+   "pos": "adverb",
+   "en": "How [often] do you go swimming?",
+   "def": "many times",
+   "th": "บ่อย",
+   "col": [
+    "how often",
+    "quite often",
+    "not often"
+   ],
+   "you": "How often do you exercise?",
+   "emoji": "🔄",
+   "art": "f1:curious@l,m4:happy@r! | say@side*0.9 calendar@side/0/-2*0.4"
+  },
+  {
+   "id": "never",
+   "word": "never",
+   "pos": "adverb",
+   "en": "I've [never] been on a plane.",
+   "def": "not at any time",
+   "th": "ไม่เคย",
+   "col": [
+    "never ever",
+    "never mind",
+    "never again"
+   ],
+   "you": "What's something you've never tried?",
+   "emoji": "🚫",
+   "art": "m3:sorry:shrug | plane@154/60*0.9 noentry@154/60*1.3"
+  }
+ ]
+}

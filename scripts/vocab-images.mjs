@@ -25,7 +25,7 @@ const FEED = 'https://www.irasutoya.com/feeds/posts/summary';
 const UA = 'Mozilla/5.0 (vocab picture picker; personal study site)';
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 
-const packFiles = () => fs.readdirSync(vocabDir).filter((f) => f.endsWith('.json'));
+const packFiles = () => fs.readdirSync(vocabDir).filter((f) => f.endsWith('.json') && f !== 'catalog.json');
 const readPack = (f) => JSON.parse(fs.readFileSync(path.join(vocabDir, f), 'utf8'));
 const writePack = (f, data) => fs.writeFileSync(path.join(vocabDir, f), JSON.stringify(data, null, 1) + '\n');
 const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]);

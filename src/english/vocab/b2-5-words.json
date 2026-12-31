@@ -1,0 +1,280 @@
+{
+ "id": "b2-5-words",
+ "title": "How sure, how much, when",
+ "th": "คำบอกระดับ ความมั่นใจ และเวลา",
+ "emoji": "💬",
+ "bg": "#eef1f7",
+ "section": "b2",
+ "cards": [
+  {
+   "id": "potentially",
+   "word": "potentially",
+   "pos": "adverb",
+   "en": "This storm could [potentially] delay all flights.",
+   "def": "possibly, in the future",
+   "th": "อาจจะ ที่อาจเป็นไปได้",
+   "col": [
+    "potentially dangerous",
+    "potentially useful"
+   ],
+   "you": "What could potentially change your plans this week?",
+   "emoji": "🌀",
+   "art": "f2:worried:hold@sl | cloudgray@150/50*1.4 plane@150/130*0.9 question@182/96*0.8"
+  },
+  {
+   "id": "precisely",
+   "word": "precisely",
+   "pos": "adverb",
+   "en": "The train left at [precisely] 7:15.",
+   "def": "exactly",
+   "th": "อย่างแม่นยำ พอดีเป๊ะ",
+   "col": [
+    "precisely on time",
+    "precisely because"
+   ],
+   "you": "What do you do at precisely the same time each day?",
+   "emoji": "🕖",
+   "art": "m1:surprised:out@sl | ^train@150/150*1.2 t:7:15@150/56*1.6"
+  },
+  {
+   "id": "primarily",
+   "word": "primarily",
+   "pos": "adverb",
+   "en": "The app is [primarily] for students, but anyone can use it.",
+   "def": "mainly",
+   "th": "เป็นหลัก ส่วนใหญ่",
+   "col": [
+    "primarily because",
+    "primarily for"
+   ],
+   "you": "What do you primarily use your phone for?",
+   "emoji": "📱",
+   "art": "f4:happy:holdR@sl | phone@hR/0/-6*0.8 ^school@150/100*1.3"
+  },
+  {
+   "id": "relatively",
+   "word": "relatively",
+   "pos": "adverb",
+   "en": "The test was [relatively] easy compared with last year.",
+   "def": "compared with others; fairly",
+   "th": "ค่อนข้าง เมื่อเทียบกัน",
+   "col": [
+    "relatively easy",
+    "relatively cheap"
+   ],
+   "you": "What's relatively cheap where you live?",
+   "emoji": "📝",
+   "art": "m3:happy:hold@sc | papers@hC*0.8 check@side*0.8"
+  },
+  {
+   "id": "reasonably",
+   "word": "reasonably",
+   "pos": "adverb",
+   "en": "I speak English [reasonably] well, but my grammar needs work.",
+   "def": "fairly; to quite a good level",
+   "th": "พอสมควร ค่อนข้างดี",
+   "col": [
+    "reasonably well",
+    "reasonably priced"
+   ],
+   "you": "What can you do reasonably well?",
+   "emoji": "🙂",
+   "art": "f1:happy:shrug@sl | say@side*0.9 t:ABC@side/0/-2*0.4 progress@150/150*1.4"
+  },
+  {
+   "id": "roughly",
+   "word": "roughly",
+   "pos": "adverb",
+   "en": "It takes [roughly] an hour to get to the airport.",
+   "def": "about; not exactly",
+   "th": "ประมาณ คร่าว ๆ",
+   "col": [
+    "roughly speaking",
+    "roughly an hour"
+   ],
+   "you": "Roughly how long is your commute?",
+   "emoji": "⏳",
+   "art": "m4:neutral:shrug@sl | taxi@150/156*1.2 clock@150/66*1.0 question@180/40*0.6"
+  },
+  {
+   "id": "severely",
+   "word": "severely",
+   "pos": "adverb",
+   "en": "The roads were [severely] damaged by the floods.",
+   "def": "very badly",
+   "th": "อย่างรุนแรง",
+   "col": [
+    "severely damaged",
+    "severely injured"
+   ],
+   "you": "Have floods ever affected your area?",
+   "emoji": "🌊",
+   "art": "m2:worried@sl | roadsign@150/90*1.2 puddle@150/174*2.0 cone@112/168*0.6"
+  },
+  {
+   "id": "significantly",
+   "word": "significantly",
+   "pos": "adverb",
+   "en": "My English has improved [significantly] this year.",
+   "def": "by a large amount",
+   "th": "อย่างมีนัยสำคัญ อย่างมาก",
+   "col": [
+    "significantly better",
+    "increase significantly"
+   ],
+   "you": "What has improved a lot in your life?",
+   "emoji": "📈",
+   "art": "f3:excited:up@sl | arrowup@150/70*1.6 progress@150/150*1.4 sparkle@182/40"
+  },
+  {
+   "id": "shortly",
+   "word": "shortly",
+   "pos": "adverb",
+   "en": "We will be landing [shortly], so please fasten your seatbelts.",
+   "def": "very soon",
+   "th": "ในไม่ช้า อีกสักครู่",
+   "col": [
+    "shortly after",
+    "arriving shortly"
+   ],
+   "you": "What will you do shortly after this lesson?",
+   "emoji": "🛬",
+   "art": "f5:happy:holdR@sl | ^planewindow@150/96*1.6 clock@182/36*0.6"
+  },
+  {
+   "id": "somehow",
+   "word": "somehow",
+   "pos": "adverb",
+   "en": "I don't know how, but I [somehow] passed the test.",
+   "def": "in some way you don't know or understand",
+   "th": "ยังไงก็ไม่รู้ ด้วยวิธีใดก็ตาม",
+   "col": [
+    "somehow managed",
+    "somehow or other"
+   ],
+   "you": "When did you somehow manage something hard?",
+   "emoji": "🤷",
+   "art": "m5:surprised:shrug@sc | check@side*0.9 question@40/60*0.9"
+  },
+  {
+   "id": "sometime",
+   "word": "sometime",
+   "pos": "adverb",
+   "en": "Let's have coffee [sometime] next week.",
+   "def": "at a time not decided yet",
+   "th": "สักวัน สักครั้ง",
+   "col": [
+    "sometime soon",
+    "sometime next week"
+   ],
+   "you": "Who would you like to meet sometime soon?",
+   "emoji": "☕",
+   "art": "f2:happy:wave@l,m1:happy@r! | ^calendar@100/36*0.9 coffeebig@100/76*0.5"
+  },
+  {
+   "id": "somewhat",
+   "word": "somewhat",
+   "pos": "adverb",
+   "en": "I was [somewhat] nervous before my first flying lesson.",
+   "def": "a little; to some degree",
+   "th": "ค่อนข้าง นิดหน่อย",
+   "col": [
+    "somewhat nervous",
+    "somewhat surprised"
+   ],
+   "you": "What makes you somewhat nervous?",
+   "emoji": "😬",
+   "art": "m3:worried:chest@sl | ^plane@150/90*1.4 sweat@side"
+  },
+  {
+   "id": "rapidly",
+   "word": "rapidly",
+   "pos": "adverb",
+   "en": "The ice cream melted [rapidly] in the hot sun.",
+   "def": "very quickly",
+   "th": "อย่างรวดเร็ว",
+   "col": [
+    "grow rapidly",
+    "rapidly changing"
+   ],
+   "you": "What melts quickly in your country?",
+   "emoji": "🍦",
+   "art": "f1:surprised:holdR@sc | icecream@hR/0/-6*1.2 sun@170/36*1.0 drops@hR/0/8*0.6"
+  },
+  {
+   "id": "shall",
+   "word": "shall",
+   "pos": "modal verb",
+   "en": "[Shall] we take a taxi or the train?",
+   "def": "used to make offers or suggestions",
+   "th": "...ดีไหม (ใช้เสนอแนะ)",
+   "col": [
+    "shall we",
+    "shall I"
+   ],
+   "you": "What shall we do this weekend?",
+   "emoji": "🚕",
+   "art": "f4:curious@l,m2:thinking@r! | taxi@64/40*0.7 question@100/40*0.8 train@136/40*0.7"
+  },
+  {
+   "id": "rely",
+   "word": "rely",
+   "pos": "verb",
+   "en": "You can always [rely] on Ann to be on time.",
+   "def": "trust someone to do what you need",
+   "th": "พึ่งพา ไว้ใจ",
+   "col": [
+    "rely on",
+    "rely heavily on"
+   ],
+   "you": "Who do you rely on?",
+   "emoji": "🤝",
+   "art": "m4:happy:point@l,f3:happy:chest@r! | clock@side1*0.6 check@100/40*0.8"
+  },
+  {
+   "id": "regard",
+   "word": "regard",
+   "pos": "verb",
+   "en": "I [regard] her as my best friend.",
+   "def": "think of someone or something in a certain way",
+   "th": "ถือว่า มองว่า",
+   "col": [
+    "regard as",
+    "highly regarded"
+   ],
+   "you": "Who do you regard as a role model?",
+   "emoji": "💛",
+   "art": "f2:happy:point@l,f5:happy:chest@r! | heart@side*0.8 star@side1*0.7"
+  },
+  {
+   "id": "reckon",
+   "word": "reckon",
+   "pos": "verb",
+   "en": "I [reckon] it'll rain later, so take an umbrella.",
+   "def": "think or believe (casual)",
+   "th": "คิดว่า (ภาษาพูด)",
+   "col": [
+    "I reckon so",
+    "what do you reckon?"
+   ],
+   "you": "What do you reckon will happen this weekend?",
+   "emoji": "☂️",
+   "art": "m1:thinking:point@l,f4:curious:holdR@r! | think@side*0.9 cloudgray@side/0/-2*0.4 umbrellaclosed@hR1*0.7"
+  },
+  {
+   "id": "reveal",
+   "word": "reveal",
+   "pos": "verb",
+   "en": "She finally [revealed] the name of her new café.",
+   "def": "show or tell something that was hidden or secret",
+   "th": "เปิดเผย",
+   "col": [
+    "reveal a secret",
+    "reveal the truth"
+   ],
+   "you": "What's a secret you could reveal?",
+   "emoji": "🎉",
+   "art": "f1:excited:out@sl | ^shopfront@150/100*1.4 confetti@150/36 sparkle@182/150"
+  }
+ ]
+}

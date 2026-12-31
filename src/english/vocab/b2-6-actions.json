@@ -1,0 +1,325 @@
+{
+ "id": "b2-6-actions",
+ "title": "Actions and stories",
+ "th": "การกระทำและเรื่องเล่า",
+ "emoji": "🎬",
+ "bg": "#fdeee8",
+ "section": "b2",
+ "cards": [
+  {
+   "id": "spare",
+   "word": "spare",
+   "pos": "adjective",
+   "en": "Do you have a [spare] pen I can borrow?",
+   "def": "extra; not being used",
+   "th": "สำรอง ที่เหลือ",
+   "col": [
+    "a spare key",
+    "spare time"
+   ],
+   "you": "What do you do in your spare time?",
+   "emoji": "🖊️",
+   "art": "m1:curious:point@l,f2:happy:holdR@r! | pen@hR1*0.7 pen@143/180*0.6"
+  },
+  {
+   "id": "split",
+   "word": "split",
+   "pos": "verb",
+   "en": "Let's [split] the bill three ways.",
+   "def": "divide something between people",
+   "th": "แบ่ง หาร",
+   "col": [
+    "split the bill",
+    "split up"
+   ],
+   "you": "Do you usually split the bill with friends?",
+   "emoji": "🧾",
+   "art": "m3:happy:point@l,f4:happy@r! | ^table@100/180*1.4 papers@100/150*0.7 coins@70/152*0.7 coins@130/152*0.7"
+  },
+  {
+   "id": "spoil",
+   "word": "spoil",
+   "pos": "verb",
+   "en": "Don't tell me the ending! You'll [spoil] the film.",
+   "def": "ruin something good",
+   "th": "ทำให้เสีย ทำให้หมดสนุก",
+   "col": [
+    "spoil the fun",
+    "spoil the ending"
+   ],
+   "you": "Has anyone spoiled a film for you?",
+   "emoji": "🙉",
+   "art": "f3:annoyed:up@l,m4:laugh:phone@r! | tv@100/40*0.8 anger@side"
+  },
+  {
+   "id": "stimulate",
+   "word": "stimulate",
+   "pos": "verb",
+   "en": "Puzzles and books [stimulate] your brain.",
+   "def": "make something more active",
+   "th": "กระตุ้น",
+   "col": [
+    "stimulate the brain",
+    "stimulate growth"
+   ],
+   "you": "What stimulates your brain?",
+   "emoji": "🧩",
+   "art": "f5:thinking:hold@c | puzzle@hC/0/-4*0.9 bulb@side shine@side/0/-4*0.6"
+  },
+  {
+   "id": "strengthen",
+   "word": "strengthen",
+   "pos": "verb",
+   "en": "Lifting weights helps to [strengthen] your arms.",
+   "def": "make something stronger",
+   "th": "เสริมความแข็งแรง",
+   "col": [
+    "strengthen muscles",
+    "strengthen a relationship"
+   ],
+   "you": "What exercise strengthens your body?",
+   "emoji": "💪",
+   "art": "m4:excited:holdR@c | dumbbell@hR/0/-6*0.9 sparkle@side"
+  },
+  {
+   "id": "sweep",
+   "word": "sweep",
+   "pos": "verb",
+   "en": "Grandma [sweeps] the leaves every morning.",
+   "def": "clean the ground with a broom",
+   "th": "กวาด",
+   "col": [
+    "sweep the floor",
+    "sweep up"
+   ],
+   "you": "How often do you sweep your room?",
+   "emoji": "🧹",
+   "art": "om:happy:holdR@sc | broom@hR/2/-4 leaves@150/178*1.0 leaves@46/178*0.8 sun@164/36*0.7"
+  },
+  {
+   "id": "wind-v",
+   "word": "wind",
+   "pos": "verb",
+   "en": "The road [winds] up the mountain like a snake.",
+   "def": "turn and bend many times",
+   "th": "คดเคี้ยว",
+   "col": [
+    "a winding road",
+    "wind up the hill"
+   ],
+   "you": "Do you know a winding road you like?",
+   "emoji": "🛣️",
+   "art": "| ^mountain@100/120*2.2 windingroad@100/150*1.8 car@124/150*0.5"
+  },
+  {
+   "id": "wrap",
+   "word": "wrap",
+   "pos": "verb",
+   "en": "I need to [wrap] this present before the party.",
+   "def": "cover something with paper",
+   "th": "ห่อ",
+   "col": [
+    "wrap a present",
+    "wrap up"
+   ],
+   "you": "Do you wrap gifts nicely?",
+   "emoji": "🎁",
+   "art": "f1:happy:hold@c | gift@hC*1.0 sparkle@side partyhat@36/60*0.8"
+  },
+  {
+   "id": "trace",
+   "word": "trace",
+   "pos": "verb",
+   "en": "The police [traced] the call to a hotel.",
+   "def": "find where something came from",
+   "th": "ติดตาม สืบหา",
+   "col": [
+    "trace a call",
+    "trace back"
+   ],
+   "you": "Have you ever traced your family history?",
+   "emoji": "📞",
+   "art": "m5:neutral:point@sl | police@top/0/10*0.95 phone@118/60*0.7 curve@146/64 hotel@176/122*0.9"
+  },
+  {
+   "id": "trigger",
+   "word": "trigger",
+   "pos": "verb",
+   "en": "The smoke from the toast [triggered] the fire alarm.",
+   "def": "cause something to start",
+   "th": "ทำให้เกิด กระตุ้น",
+   "col": [
+    "trigger an alarm",
+    "trigger a reaction"
+   ],
+   "you": "What triggers your bad mood?",
+   "emoji": "🚨",
+   "art": "f2:surprised:up@sl | toast@150/170*0.9 puff@150/132 bang@150/48*1.2 exclaim@178/40"
+  },
+  {
+   "id": "tune",
+   "word": "tune",
+   "pos": "noun",
+   "en": "I can't get that [tune] out of my head.",
+   "def": "a short piece of music; a melody",
+   "th": "ทำนอง เพลง",
+   "col": [
+    "a catchy tune",
+    "hum a tune"
+   ],
+   "you": "What tune is stuck in your head?",
+   "emoji": "🎶",
+   "art": "m3:happy@c | note@side note@top/-16/0*0.8 note@40/80*0.9"
+  },
+  {
+   "id": "treasure",
+   "word": "treasure",
+   "pos": "noun",
+   "en": "The pirates buried their [treasure] on the island.",
+   "def": "valuable things like gold and jewels",
+   "th": "สมบัติ",
+   "col": [
+    "buried treasure",
+    "a treasure hunt"
+   ],
+   "you": "What is your greatest treasure?",
+   "emoji": "💰",
+   "art": "m1:excited:hold@sl | box@hC*0.8 crown@hC/0/-16*0.6 ^island@150/150*1.2 sparkle@120/60"
+  },
+  {
+   "id": "tale",
+   "word": "tale",
+   "pos": "noun",
+   "en": "Grandma told us an old [tale] about a magic river.",
+   "def": "a story, often old or imaginative",
+   "th": "นิทาน เรื่องเล่า",
+   "col": [
+    "a fairy tale",
+    "tell a tale"
+   ],
+   "you": "What tale did you love as a child?",
+   "emoji": "📖",
+   "art": "om:happy:hold@l,f1:curious@r! | bookopen@hC*0.8 sparkle@100/50"
+  },
+  {
+   "id": "tear-rip",
+   "word": "tear",
+   "pos": "verb",
+   "en": "Be careful not to [tear] the page.",
+   "def": "pull paper or cloth apart",
+   "th": "ฉีก",
+   "col": [
+    "tear a page",
+    "tear open"
+   ],
+   "you": "What did you last tear by accident?",
+   "emoji": "📄",
+   "art": "f3:worried:hold@c | papers@hC/0/-4*0.9 zigzag@hC/0/-4*0.6"
+  },
+  {
+   "id": "unite",
+   "word": "unite",
+   "pos": "verb",
+   "en": "The final match [united] the whole country.",
+   "def": "bring people together",
+   "th": "รวมกัน รวมใจ",
+   "col": [
+    "unite people",
+    "a united team"
+   ],
+   "you": "What unites people in your country?",
+   "emoji": "🤝",
+   "art": "f1:happy:up@sl,m2:happy:up@sc,om:happy:up@sr | flagpole@100/36*0.9 confetti@40/40"
+  },
+  {
+   "id": "unity",
+   "word": "unity",
+   "pos": "noun",
+   "en": "The team showed great [unity] after the loss.",
+   "def": "being together and agreeing",
+   "th": "ความสามัคคี",
+   "col": [
+    "show unity",
+    "a sense of unity"
+   ],
+   "you": "When did your team show real unity?",
+   "emoji": "🫶",
+   "art": "m3:happy:chest@sl,m4:happy:chest@sc,f5:happy:chest@sr | heart@100/40 hearts@40/50*0.7"
+  },
+  {
+   "id": "variation",
+   "word": "variation",
+   "pos": "noun",
+   "en": "There's a big [variation] in prices between shops.",
+   "def": "a difference in amount or type",
+   "th": "ความแตกต่าง ความผันแปร",
+   "col": [
+    "a wide variation",
+    "price variation"
+   ],
+   "you": "Where do you see big price differences?",
+   "emoji": "🏷️",
+   "art": "m1:curious@sl | shopfront@120/150*0.6 shopfront@176/150*0.6 t:$2@120/104 t:$5@176/104"
+  },
+  {
+   "id": "vary",
+   "word": "vary",
+   "pos": "verb",
+   "en": "Flight prices [vary] a lot from month to month.",
+   "def": "be different in different situations",
+   "th": "แตกต่างกันไป",
+   "col": [
+    "vary a lot",
+    "prices vary"
+   ],
+   "you": "What prices vary a lot where you live?",
+   "emoji": "📊",
+   "art": "f4:thinking:point@sl | ^chart@150/104*1.4 plane@150/40*0.7"
+  },
+  {
+   "id": "thesis",
+   "word": "thesis",
+   "pos": "noun",
+   "en": "She's writing her [thesis] on airline safety.",
+   "def": "a long piece of writing for a university degree",
+   "th": "วิทยานิพนธ์",
+   "col": [
+    "write a thesis",
+    "a master's thesis"
+   ],
+   "you": "What topic would you choose for a thesis?",
+   "emoji": "🎓",
+   "art": "f2:thinking:hold@sc | laptop@hC*0.8 stack@36/170*0.9 books@164/170*0.9 plane@164/50*0.6"
+  },
+  {
+   "id": "tournament",
+   "word": "tournament",
+   "pos": "noun",
+   "en": "Our school won the tennis [tournament].",
+   "def": "a competition with many games",
+   "th": "การแข่งขัน ทัวร์นาเมนต์",
+   "col": [
+    "win a tournament",
+    "a tennis tournament"
+   ],
+   "you": "Have you ever played in a tournament?",
+   "emoji": "🏸",
+   "art": "m5:excited:up@sl | medal@belly/0/-14*0.7 trophy@150/120*1.2 confetti@150/50"
+  },
+  {
+   "id": "tone",
+   "word": "tone",
+   "pos": "noun",
+   "en": "Don't speak to me in that [tone] of voice!",
+   "def": "the way your voice sounds, showing your feelings",
+   "th": "น้ำเสียง",
+   "col": [
+    "tone of voice",
+    "an angry tone"
+   ],
+   "you": "How does your tone change when you're tired?",
+   "emoji": "🗣️",
+   "art": "f5:annoyed:point@l,m1:annoyed:out@r! | zigzag@100/60 anger@side1"
+  }
+ ]
+}

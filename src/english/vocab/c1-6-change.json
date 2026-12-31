@@ -1,0 +1,265 @@
+{
+ "id": "c1-6-change",
+ "title": "Verbs of change and effort",
+ "th": "กริยาการเปลี่ยนแปลงและความพยายาม",
+ "emoji": "📈",
+ "bg": "#eef7f0",
+ "section": "c1",
+ "cards": [
+  {
+   "id": "span",
+   "word": "span",
+   "pos": "verb",
+   "en": "His flying career [spanned] forty years.",
+   "def": "last for or cover a period or distance",
+   "th": "ครอบคลุม (ช่วงเวลา/ระยะทาง)",
+   "col": [
+    "span forty years",
+    "span the river"
+   ],
+   "you": "How many years does your career cover so far?",
+   "emoji": "🌉",
+   "art": "od:happy:chest@sl | cap@top/0/10*0.9 plane@150/60*0.9 t:1985-2025@150/120*0.9"
+  },
+  {
+   "id": "spark",
+   "word": "spark",
+   "pos": "verb",
+   "en": "A visit to the airport [sparked] my interest in flying.",
+   "def": "cause something to start suddenly",
+   "th": "จุดประกาย ก่อให้เกิด",
+   "col": [
+    "spark a debate",
+    "spark interest"
+   ],
+   "you": "What started your interest in flying?",
+   "emoji": "✨",
+   "art": "m1:excited:point@sl | plane@150/66*1.1 sparkle@120/40 sparkle@182/100"
+  },
+  {
+   "id": "strive",
+   "word": "strive",
+   "pos": "verb",
+   "en": "She [strives] to be the best pilot in her class.",
+   "def": "try very hard to achieve something",
+   "th": "มุ่งมั่น พยายามอย่างหนัก",
+   "col": [
+    "strive for excellence",
+    "strive to improve"
+   ],
+   "you": "What do you work hard for?",
+   "emoji": "💪",
+   "art": "f4:excited:out@sl~8 | ^mountain@150/110*1.6 star@150/48*0.8 sweat@side"
+  },
+  {
+   "id": "stun",
+   "word": "stun",
+   "pos": "verb",
+   "en": "The news of his resignation [stunned] everyone.",
+   "def": "shock or surprise someone very much",
+   "th": "ทำให้ตะลึง",
+   "col": [
+    "stunned silence",
+    "be stunned by"
+   ],
+   "you": "What news shocked you recently?",
+   "emoji": "😲",
+   "art": "f1:surprised:face@sl,m2:surprised@sc,f3:surprised:face@sr | exclaim@100/40*1.2"
+  },
+  {
+   "id": "surge",
+   "word": "surge",
+   "pos": "noun",
+   "en": "There's been a [surge] in demand for flights to Japan.",
+   "def": "a sudden large increase",
+   "th": "การเพิ่มขึ้นอย่างฉับพลัน",
+   "col": [
+    "a surge in demand",
+    "a power surge"
+   ],
+   "you": "What has suddenly become popular recently?",
+   "emoji": "🌊",
+   "art": "m3:surprised:point@sl | linechart@150/112*1.5 arrowup@184/64*0.9 plane@150/40*0.8"
+  },
+  {
+   "id": "surpass",
+   "word": "surpass",
+   "pos": "verb",
+   "en": "Sales this year [surpassed] all our expectations.",
+   "def": "go beyond or become better than",
+   "th": "เหนือกว่า แซงหน้า",
+   "col": [
+    "surpass expectations",
+    "surpass a record"
+   ],
+   "you": "Has anything gone better than you expected?",
+   "emoji": "🚀",
+   "art": "f2:excited:up@sl | ^board@150/96*1.6 star@180/36*0.8"
+  },
+  {
+   "id": "sustain",
+   "word": "sustain",
+   "pos": "verb",
+   "en": "It's hard to [sustain] your energy on a long night flight.",
+   "def": "keep something going over time",
+   "th": "รักษาไว้ ประคับประคอง",
+   "col": [
+    "sustain growth",
+    "sustain an effort"
+   ],
+   "you": "How do you keep your energy up at work?",
+   "emoji": "🔋",
+   "art": "m4:neutral:holdR@sl | cup@hR*0.6 battery@150/100*1.4 moon@172/40*0.7"
+  },
+  {
+   "id": "tempt",
+   "word": "tempt",
+   "pos": "verb",
+   "en": "The smell of fresh bread [tempted] me into the bakery.",
+   "def": "make you want to do something, often unwise",
+   "th": "ล่อใจ ยั่วยวน",
+   "col": [
+    "be tempted to",
+    "tempt fate"
+   ],
+   "you": "What food is hard for you to resist?",
+   "emoji": "🥐",
+   "art": "f3:curious:point@sl | ^shopfront@150/104*1.4 bread@150/164*0.9 steam@150/136*0.6"
+  },
+  {
+   "id": "thrive",
+   "word": "thrive",
+   "pos": "verb",
+   "en": "These plants [thrive] in hot, sunny weather.",
+   "def": "grow or develop very well",
+   "th": "เจริญเติบโต รุ่งเรือง",
+   "col": [
+    "thrive on",
+    "thrive in"
+   ],
+   "you": "Do you do well under pressure?",
+   "emoji": "🌱",
+   "art": "om:happy:point@sl | plant@150/140*1.5 sun@172/40*0.8 sparkle@120/80"
+  },
+  {
+   "id": "tolerate",
+   "word": "tolerate",
+   "pos": "verb",
+   "en": "I can't [tolerate] people talking during a film.",
+   "def": "accept something you don't like",
+   "th": "ทน อดทนต่อ",
+   "col": [
+    "can't tolerate",
+    "tolerate noise"
+   ],
+   "you": "What can't you stand?",
+   "emoji": "😤",
+   "art": "m5:annoyed:chest@l,f2:happy@r! | say@side1*0.8 dots@side1/0/-2*0.4 anger@side"
+  },
+  {
+   "id": "top-v",
+   "word": "top",
+   "pos": "verb",
+   "en": "Our team [topped] the sales chart this month.",
+   "def": "be in the highest position",
+   "th": "ขึ้นอันดับหนึ่ง ครองอันดับ",
+   "col": [
+    "top the chart",
+    "top the list"
+   ],
+   "you": "What's number one on your list of dream jobs?",
+   "emoji": "🥇",
+   "art": "m2:excited:up@sl | ^chart@150/106*1.6 crown@168/48*0.8"
+  },
+  {
+   "id": "total-v",
+   "word": "total",
+   "pos": "verb",
+   "en": "My shopping [totalled] fifty dollars.",
+   "def": "add up to an amount",
+   "th": "รวมเป็น ยอดรวม",
+   "col": [
+    "total $50",
+    "totalling"
+   ],
+   "you": "How much did your shopping come to this week?",
+   "emoji": "🧮",
+   "art": "f4:sorry:holdR@sl | notepad@hR*0.6 shopbag@150/160*1.0 t:$50@150/80*1.4"
+  },
+  {
+   "id": "undermine",
+   "word": "undermine",
+   "pos": "verb",
+   "en": "Constant criticism can [undermine] your confidence.",
+   "def": "make something weaker gradually",
+   "th": "บ่อนทำลาย ทำให้อ่อนแอลง",
+   "col": [
+    "undermine confidence",
+    "undermine trust"
+   ],
+   "you": "What makes you lose confidence?",
+   "emoji": "📉",
+   "art": "m3:sorry:chest:gloom@l,f2:annoyed:point@r! | say@side1*0.8 cross@side1/0/-2*0.4 arrowdown@side*0.7"
+  },
+  {
+   "id": "verify",
+   "word": "verify",
+   "pos": "verb",
+   "en": "Please [verify] your email address before logging in.",
+   "def": "check that something is true or correct",
+   "th": "ยืนยัน ตรวจสอบ",
+   "col": [
+    "verify your identity",
+    "verify the facts"
+   ],
+   "you": "How do you check news before sharing it?",
+   "emoji": "✔️",
+   "art": "m1:neutral:holdR@sl | phone@hR*0.6 envelope@150/90*1.2 check@150/150*1.0"
+  },
+  {
+   "id": "weaken",
+   "word": "weaken",
+   "pos": "verb",
+   "en": "The storm [weakened] as it moved over land.",
+   "def": "become less strong",
+   "th": "อ่อนกำลังลง ทำให้อ่อนลง",
+   "col": [
+    "weaken the economy",
+    "weakened by"
+   ],
+   "you": "What makes you feel weak?",
+   "emoji": "🌬️",
+   "art": "| cloudgray@50/60*1.0 bolt@50/96*0.6 arrowright@100/70*0.8 cloud@152/60*1.0 tree@100/160*1.0"
+  },
+  {
+   "id": "widen",
+   "word": "widen",
+   "pos": "verb",
+   "en": "They're [widening] the road to reduce traffic jams.",
+   "def": "make or become wider",
+   "th": "ขยายให้กว้างขึ้น",
+   "col": [
+    "widen the road",
+    "widen the gap"
+   ],
+   "you": "Which road near you needs to be bigger?",
+   "emoji": "↔️",
+   "art": "m4:neutral:point@sl | cone@124/172*0.7 cone@176/172*0.7 arrowleft@132/112*0.8 arrowright@170/112*0.8"
+  },
+  {
+   "id": "yield",
+   "word": "yield",
+   "pos": "noun",
+   "en": "This year's rice [yield] was better than expected.",
+   "def": "the amount of a crop or profit produced",
+   "th": "ผลผลิต ผลตอบแทน",
+   "col": [
+    "crop yield",
+    "a high yield"
+   ],
+   "you": "What would you grow if you had a farm?",
+   "emoji": "🌾",
+   "art": "od:happy:hold@sl | ricebowl@hC*0.7 vegbasket@150/162*1.0 arrowup@150/80*1.0"
+  }
+ ]
+}

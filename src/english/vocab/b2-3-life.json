@@ -1,0 +1,297 @@
+{
+ "id": "b2-3-life",
+ "title": "Fun, fame and fortune",
+ "th": "ความบันเทิง ชื่อเสียงและโชคลาภ",
+ "emoji": "🎮",
+ "bg": "#fff4e0",
+ "section": "b2",
+ "cards": [
+  {
+   "id": "failure",
+   "word": "failure",
+   "pos": "noun",
+   "en": "Don't be afraid of [failure]; everyone fails sometimes.",
+   "def": "not succeeding at something",
+   "th": "ความล้มเหลว",
+   "col": [
+    "fear of failure",
+    "a complete failure",
+    "engine failure"
+   ],
+   "you": "What did you learn from a failure?",
+   "emoji": "📉",
+   "art": "m2:sorry@l | ^boarddown@150/90*1.3 cross@150/162*0.8"
+  },
+  {
+   "id": "fame",
+   "word": "fame",
+   "pos": "noun",
+   "en": "She found [fame] after her video went viral.",
+   "def": "being known by many people",
+   "th": "ชื่อเสียง",
+   "col": [
+    "rise to fame",
+    "fame and fortune",
+    "find fame"
+   ],
+   "you": "Would you like to have fame?",
+   "emoji": "🌟",
+   "art": "f3:excited:wave@l | camera@150/60*0.9 star@150/122*1.0 heart@182/90*0.6"
+  },
+  {
+   "id": "flash",
+   "word": "flash",
+   "pos": "noun",
+   "en": "The camera [flash] made everyone blink.",
+   "def": "a quick bright light, for example from a camera",
+   "th": "แฟลช แสงวาบ",
+   "col": [
+    "camera flash",
+    "a flash of lightning",
+    "in a flash"
+   ],
+   "you": "Do you use the flash when you take photos?",
+   "emoji": "📸",
+   "art": "f1:happy:hold@l,m3:happy:down:sleep@r! | camera@hC*0.8 flash@hC/12/-8*1.0"
+  },
+  {
+   "id": "follower",
+   "word": "follower",
+   "pos": "noun",
+   "en": "Her travel account has a million [followers].",
+   "def": "a person who follows someone online or supports them",
+   "th": "ผู้ติดตาม",
+   "col": [
+    "followers online",
+    "a loyal follower",
+    "gain followers"
+   ],
+   "you": "How many followers do you have online?",
+   "emoji": "📱",
+   "art": "f5:excited:holdR@l | phone@hR*0.8 heart@150/60*0.9 t:1M@150/112*1.4"
+  },
+  {
+   "id": "fortune",
+   "word": "fortune",
+   "pos": "noun",
+   "en": "That car must have cost a [fortune]!",
+   "def": "a very large amount of money; also luck",
+   "th": "เงินจำนวนมหาศาล โชคชะตา",
+   "col": [
+    "cost a fortune",
+    "make a fortune",
+    "good fortune"
+   ],
+   "you": "What would you buy if you had a fortune?",
+   "emoji": "💰",
+   "art": "m4:surprised:face@l | carc-e05a5a@150/150*1.2 money@150/80*0.9 coins@180/110*0.7"
+  },
+  {
+   "id": "gain",
+   "word": "gain",
+   "pos": "verb",
+   "en": "I [gained] three kilos during the holidays.",
+   "def": "get more of something",
+   "th": "เพิ่มขึ้น ได้รับ",
+   "col": [
+    "gain weight",
+    "gain experience",
+    "gain confidence"
+   ],
+   "you": "What skill have you gained this year?",
+   "emoji": "⚖️",
+   "art": "m3:sorry:shrug@l | t:+3_kg@150/60*1.2 cake@150/140*1.0"
+  },
+  {
+   "id": "gaming",
+   "word": "gaming",
+   "pos": "noun",
+   "en": "He spends hours on [gaming] every weekend.",
+   "def": "playing video games",
+   "th": "การเล่นเกม",
+   "col": [
+    "online gaming",
+    "a gaming laptop",
+    "gaming chair"
+   ],
+   "you": "How much time do you spend on gaming?",
+   "emoji": "🎮",
+   "art": "m1:excited:hold@l | ^monitor@150/100*1.3 keyboard@150/150*0.8 stars@150/40*0.7"
+  },
+  {
+   "id": "genre",
+   "word": "genre",
+   "pos": "noun",
+   "en": "What [genre] of music do you listen to most?",
+   "def": "a type of film, music or book",
+   "th": "ประเภท แนว",
+   "col": [
+    "music genre",
+    "film genre",
+    "favourite genre"
+   ],
+   "you": "What's your favourite film genre?",
+   "emoji": "🎵",
+   "art": "f2:thinking@l | guitar@130/72*0.8 piano@170/112*0.8 headphones@130/152*0.7 question@57/30*0.6"
+  },
+  {
+   "id": "gesture",
+   "word": "gesture",
+   "pos": "noun",
+   "en": "Waving is a friendly [gesture] in most countries.",
+   "def": "a movement of your hands or head that shows a meaning",
+   "th": "ท่าทาง",
+   "col": [
+    "a friendly gesture",
+    "a kind gesture",
+    "hand gesture"
+   ],
+   "you": "What gestures do Thai people use?",
+   "emoji": "👋",
+   "art": "f4:happy:wave@l,m5:happy:wave@r! | hearts@100/40*0.6"
+  },
+  {
+   "id": "graphics",
+   "word": "graphics",
+   "pos": "noun",
+   "en": "The [graphics] in this new game look so real.",
+   "def": "pictures and images made on a computer",
+   "th": "กราฟิก ภาพ",
+   "col": [
+    "computer graphics",
+    "game graphics",
+    "stunning graphics"
+   ],
+   "you": "Do good graphics matter to you in a game?",
+   "emoji": "🖥️",
+   "art": "f3:surprised:face@l | ^monitor@150/96*1.4 mountain@150/88*0.6 sparkle@182/50"
+  },
+  {
+   "id": "handle",
+   "word": "handle",
+   "pos": "verb",
+   "en": "She [handles] stressful situations very calmly.",
+   "def": "deal with a problem or task",
+   "th": "จัดการ รับมือ",
+   "col": [
+    "handle stress",
+    "handle a problem",
+    "handle with care"
+   ],
+   "you": "How do you handle stress?",
+   "emoji": "🧘",
+   "art": "f5:happy:chest | mail@40/60*0.7 phone@164/60*0.7 bang@170/124*0.6 exclaim@34/112*0.7"
+  },
+  {
+   "id": "heaven",
+   "word": "heaven",
+   "pos": "noun",
+   "en": "This quiet beach is [heaven] on earth.",
+   "def": "a perfect, wonderful place; in religion, where good souls go",
+   "th": "สวรรค์",
+   "col": [
+    "heaven on earth",
+    "in heaven",
+    "thank heaven"
+   ],
+   "you": "What place feels like heaven to you?",
+   "emoji": "🏖️",
+   "art": "m2:happy:chest@sl | ^beachset@124/140*1.6 sun@172/40*0.8 sparkle@60/40"
+  },
+  {
+   "id": "hell",
+   "word": "hell",
+   "pos": "noun",
+   "en": "The traffic this morning was absolute [hell].",
+   "def": "a terrible place or situation; in religion, a place of punishment",
+   "th": "นรก (สถานการณ์แย่มาก)",
+   "col": [
+    "a living hell",
+    "go through hell"
+   ],
+   "you": "What was the worst trip you've had?",
+   "emoji": "😫",
+   "art": "m4:annoyed:face@l | car2@150/166*0.9 car@150/120*0.8 anger@57/30*0.8"
+  },
+  {
+   "id": "holy",
+   "word": "holy",
+   "pos": "adjective",
+   "en": "The river is [holy] to many people in the region.",
+   "def": "connected with God or religion; very respected",
+   "th": "ศักดิ์สิทธิ์",
+   "col": [
+    "holy place",
+    "holy water",
+    "holy book"
+   ],
+   "you": "Is there a holy place you have visited?",
+   "emoji": "🕯️",
+   "art": "f1:happy:chest@l | ^river@150/170*1.4 flowerc-f2c14e@150/158*0.8 shine@150/96*1.8"
+  },
+  {
+   "id": "honor",
+   "word": "honor",
+   "pos": "noun",
+   "en": "It's an [honor] to meet you, sir.",
+   "def": "great respect, or something that makes you proud",
+   "th": "เกียรติ",
+   "col": [
+    "an honor",
+    "in honor of",
+    "a great honor"
+   ],
+   "you": "Who would it be an honor to meet?",
+   "emoji": "🎖️",
+   "art": "m3:happy:chest@l~10,od:happy@r! | star@100/40*0.6"
+  },
+  {
+   "id": "icon",
+   "word": "icon",
+   "pos": "noun",
+   "en": "Tap the camera [icon] to take a photo.",
+   "def": "a small picture on a screen that you click on",
+   "th": "ไอคอน สัญลักษณ์",
+   "col": [
+    "tap the icon",
+    "app icon",
+    "a fashion icon"
+   ],
+   "you": "Which app icon do you tap most?",
+   "emoji": "📷",
+   "art": "f2:happy:holdR@l | phone@hR*0.9 camera@150/70*1.0 pointer@150/116*0.7~-90"
+  },
+  {
+   "id": "id",
+   "word": "ID",
+   "pos": "noun",
+   "en": "Please show your [ID] at the gate.",
+   "def": "a card or document that shows who you are",
+   "th": "บัตรประจำตัว",
+   "col": [
+    "show your ID",
+    "photo ID",
+    "ID card"
+   ],
+   "you": "Where do you need to show your ID?",
+   "emoji": "🪪",
+   "art": "m5:happy:holdR@l | card@hR*1.2 gate@150/110*1.2"
+  },
+  {
+   "id": "inherit",
+   "word": "inherit",
+   "pos": "verb",
+   "en": "She [inherited] her grandmother's house.",
+   "def": "get money or things from someone after they die",
+   "th": "ได้รับมรดก",
+   "col": [
+    "inherit a house",
+    "inherit money",
+    "inherit from"
+   ],
+   "you": "What would you like to inherit from your family?",
+   "emoji": "🏡",
+   "art": "f4:happy:holdR@l | key@hR*1.1 ^house@150/114*1.3 frame@150/40*0.9"
+  }
+ ]
+}

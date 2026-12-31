@@ -1,0 +1,359 @@
+{
+ "id": "a1-2-feelings",
+ "title": "Feelings and opinions",
+ "th": "ความรู้สึกและความคิดเห็น",
+ "emoji": "😊",
+ "bg": "#f3eefb",
+ "section": "a1",
+ "cards": [
+  {
+   "id": "feel",
+   "word": "feel",
+   "pos": "verb",
+   "en": "I [feel] much better today.",
+   "def": "have a feeling in your body or mind",
+   "th": "รู้สึก",
+   "col": [
+    "feel good",
+    "feel tired",
+    "feel better"
+   ],
+   "you": "How do you feel right now?",
+   "emoji": "🙂",
+   "art": "f2:happy:up | sun@164/40*0.6 sparkle@40/70 sparkle@160/120*0.7"
+  },
+  {
+   "id": "feeling",
+   "word": "feeling",
+   "pos": "noun",
+   "en": "I have a [feeling] it's going to rain.",
+   "def": "something you sense inside you, like an idea or emotion",
+   "th": "ความรู้สึก ลางสังหรณ์",
+   "col": [
+    "a feeling that",
+    "a good feeling",
+    "hurt someone's feelings"
+   ],
+   "you": "Do you trust your feelings?",
+   "emoji": "💭",
+   "art": "m3:thinking | think@156/44 cloudgray@156/42*0.5"
+  },
+  {
+   "id": "happy",
+   "word": "happy",
+   "pos": "adjective",
+   "en": "I'm so [happy] you could come!",
+   "def": "feeling good and pleased",
+   "th": "มีความสุข ดีใจ",
+   "col": [
+    "really happy",
+    "happy birthday"
+   ],
+   "you": "What makes you happy?",
+   "emoji": "😄",
+   "art": "f1:excited:wave@l,m4:happy:wave@r! | hearts@100/40"
+  },
+  {
+   "id": "hate",
+   "word": "hate",
+   "pos": "verb",
+   "en": "I [hate] getting up early.",
+   "def": "dislike something very much",
+   "th": "เกลียด ไม่ชอบมาก",
+   "col": [
+    "hate waiting",
+    "I hate it when"
+   ],
+   "you": "What do you hate doing?",
+   "emoji": "😤",
+   "art": "m5:annoyed:face | clock@164/56*0.8 anger@side bang@164/56*1.1"
+  },
+  {
+   "id": "love",
+   "word": "love",
+   "pos": "verb",
+   "en": "I [love] the smell of fresh coffee.",
+   "def": "like something very much",
+   "th": "รัก ชอบมาก",
+   "col": [
+    "love it",
+    "fall in love"
+   ],
+   "you": "What smell do you love?",
+   "emoji": "❤️",
+   "art": "f3:happy:hold | coffeebig@hC/0/-4*0.6 steam@hC/0/-26*0.5 hearts@160/50"
+  },
+  {
+   "id": "like-enjoy",
+   "word": "like",
+   "pos": "verb",
+   "en": "Do you [like] spicy food?",
+   "def": "think something is nice or good",
+   "th": "ชอบ",
+   "col": [
+    "really like",
+    "I'd like"
+   ],
+   "you": "What food do you really like?",
+   "emoji": "👍",
+   "art": "m2:curious:point@l,f5:happy@r! | chili@100/54*1.4"
+  },
+  {
+   "id": "laugh",
+   "word": "laugh",
+   "pos": "verb",
+   "en": "That video made me [laugh] so hard.",
+   "def": "make sounds because something is funny",
+   "th": "หัวเราะ",
+   "col": [
+    "laugh at",
+    "make someone laugh"
+   ],
+   "you": "What made you laugh today?",
+   "emoji": "😂",
+   "art": "m1:laugh:holdR | phone@hR/0/-6*0.7 tear@eyes/14/0"
+  },
+  {
+   "id": "fun",
+   "word": "fun",
+   "pos": "noun",
+   "en": "We had so much [fun] at the beach.",
+   "def": "a good, enjoyable time",
+   "th": "ความสนุก",
+   "col": [
+    "have fun",
+    "so much fun"
+   ],
+   "you": "What did you do for fun last weekend?",
+   "emoji": "🎈",
+   "art": "f4:laugh:up@l,m3:laugh:up@r! | ^beachset@100/140*1.6 ^sun@174/28*0.5"
+  },
+  {
+   "id": "funny",
+   "word": "funny",
+   "pos": "adjective",
+   "en": "My brother tells really [funny] jokes.",
+   "def": "making you laugh",
+   "th": "ตลก",
+   "col": [
+    "really funny",
+    "a funny story"
+   ],
+   "you": "Who is the funniest person you know?",
+   "emoji": "🤣",
+   "art": "m4:happy:out@l,f1:laugh@r! | tear@eyes1/14/0 sparkle@100/40"
+  },
+  {
+   "id": "enjoy",
+   "word": "enjoy",
+   "pos": "verb",
+   "en": "I really [enjoyed] the trip.",
+   "def": "like doing or having something",
+   "th": "สนุกกับ ชอบ",
+   "col": [
+    "enjoy yourself",
+    "enjoy the view"
+   ],
+   "you": "What did you enjoy most this year?",
+   "emoji": "😊",
+   "art": "f5:happy:out@l | ^mountain@150/130*1.2 ^sun@172/40*0.6 suitcase@150/176*0.6"
+  },
+  {
+   "id": "exciting",
+   "word": "exciting",
+   "pos": "adjective",
+   "en": "My first flying lesson was so [exciting]!",
+   "def": "making you feel happy and full of energy",
+   "th": "น่าตื่นเต้น",
+   "col": [
+    "really exciting",
+    "an exciting game"
+   ],
+   "you": "What's the most exciting thing you've done?",
+   "emoji": "🤩",
+   "art": "m2:excited:up | plane@162/50*0.8 sparkle@40/60 sparkle@170/130*0.7"
+  },
+  {
+   "id": "fantastic",
+   "word": "fantastic",
+   "pos": "adjective",
+   "en": "The food at this place is [fantastic]!",
+   "def": "very, very good",
+   "th": "ยอดเยี่ยม สุดยอด",
+   "col": [
+    "fantastic view",
+    "that's fantastic"
+   ],
+   "you": "What's a fantastic place you've eaten at?",
+   "emoji": "🍽️",
+   "art": "f2:excited:face@l | table@150/184*1.3 steak@150/158*1.4 sparkle@150/112 stars@124/76*0.8"
+  },
+  {
+   "id": "great",
+   "word": "great",
+   "pos": "adjective",
+   "en": "\"I got the job!\" \"That's [great]!\"",
+   "def": "very good",
+   "th": "เยี่ยม ดีมาก",
+   "col": [
+    "that's great",
+    "a great idea",
+    "great job"
+   ],
+   "you": "What great news have you had recently?",
+   "emoji": "🎉",
+   "art": "m3:happy:up@l,f4:excited:up@r! | confetti@100/36"
+  },
+  {
+   "id": "good",
+   "word": "good",
+   "pos": "adjective",
+   "en": "This is a really [good] book.",
+   "def": "nice; of high quality",
+   "th": "ดี",
+   "col": [
+    "good idea",
+    "good at",
+    "so good"
+   ],
+   "you": "What's a good book or show you'd recommend?",
+   "emoji": "👍",
+   "art": "m5:happy:hold | bookopen@hC/0/-6*0.8 sparkle@40/60 star@160/56*0.7"
+  },
+  {
+   "id": "interest",
+   "word": "interest",
+   "pos": "noun",
+   "en": "I have a strong [interest] in airplanes.",
+   "def": "a feeling of wanting to know more about something",
+   "th": "ความสนใจ",
+   "col": [
+    "interest in",
+    "show interest"
+   ],
+   "you": "What do you have an interest in?",
+   "emoji": "✈️",
+   "art": "f3:curious | think@156/46 plane@156/44*0.6"
+  },
+  {
+   "id": "interested",
+   "word": "interested",
+   "pos": "adjective",
+   "en": "Are you [interested] in joining our club?",
+   "def": "wanting to know or do more about something",
+   "th": "สนใจ",
+   "col": [
+    "interested in",
+    "very interested"
+   ],
+   "you": "What are you interested in learning?",
+   "emoji": "🤔",
+   "art": "m2:happy:holdR@l,f1:curious@r! | clipboard@hR/4/-4*0.6 question@side1"
+  },
+  {
+   "id": "interesting",
+   "word": "interesting",
+   "pos": "adjective",
+   "en": "That's an [interesting] idea!",
+   "def": "making you want to know more",
+   "th": "น่าสนใจ",
+   "col": [
+    "really interesting",
+    "an interesting story"
+   ],
+   "you": "What's the most interesting thing you learned this week?",
+   "emoji": "💡",
+   "art": "f4:curious@l,m4:happy:point@r! | bulb@top1/0/-16*0.7"
+  },
+  {
+   "id": "favorite",
+   "word": "favorite",
+   "pos": "adjective",
+   "en": "Pizza is my [favorite] food.",
+   "def": "liked more than all the others",
+   "th": "ที่ชอบที่สุด",
+   "col": [
+    "my favorite",
+    "favorite song"
+   ],
+   "you": "What's your favorite food?",
+   "emoji": "⭐",
+   "art": "m1:happy:holdR | pizzaslice@hR/0/-8*1.2 hearts@160/50 star@40/50"
+  },
+  {
+   "id": "hope",
+   "word": "hope",
+   "pos": "verb",
+   "en": "I [hope] it doesn't rain tomorrow.",
+   "def": "want something to happen",
+   "th": "หวังว่า",
+   "col": [
+    "I hope so",
+    "hope to"
+   ],
+   "you": "What do you hope will happen this year?",
+   "emoji": "🤞",
+   "art": "f5:worried:hold | think@156/46 sun@156/44*0.5 cloudgray@40/36*0.8"
+  },
+  {
+   "id": "imagine",
+   "word": "imagine",
+   "pos": "verb",
+   "en": "[Imagine] living on a beach!",
+   "def": "make a picture in your mind",
+   "th": "ลองนึกภาพ จินตนาการ",
+   "col": [
+    "just imagine",
+    "can you imagine"
+   ],
+   "you": "Where do you imagine living in ten years?",
+   "emoji": "💭",
+   "art": "m4:happy@l | think@150/60*1.4 island@150/56*0.6"
+  },
+  {
+   "id": "important",
+   "word": "important",
+   "pos": "adjective",
+   "en": "This meeting is very [important].",
+   "def": "mattering a lot",
+   "th": "สำคัญ",
+   "col": [
+    "very important",
+    "an important meeting"
+   ],
+   "you": "What is important to you in a job?",
+   "emoji": "❗",
+   "art": "f2:neutral:point@l | ^board@150/96*1.2 exclaim@150/40*1.4"
+  },
+  {
+   "id": "easy",
+   "word": "easy",
+   "pos": "adjective",
+   "en": "The test was really [easy].",
+   "def": "not difficult",
+   "th": "ง่าย",
+   "col": [
+    "really easy",
+    "easy to use"
+   ],
+   "you": "What's easy for you but hard for others?",
+   "emoji": "😌",
+   "art": "m3:happy:hold | papers@hC/0/-4*0.7 check@160/56*1.1 sparkle@40/60"
+  },
+  {
+   "id": "hard",
+   "word": "hard",
+   "pos": "adjective",
+   "en": "This math problem is too [hard].",
+   "def": "difficult",
+   "th": "ยาก",
+   "col": [
+    "hard to",
+    "really hard"
+   ],
+   "you": "What's the hardest subject for you?",
+   "emoji": "😣",
+   "art": "f1:worried:face@l | ^board@150/96*1.2 question@150/92*0.9 sweat@side"
+  }
+ ]
+}

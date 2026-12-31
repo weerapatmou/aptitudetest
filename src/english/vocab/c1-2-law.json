@@ -1,0 +1,340 @@
+{
+ "id": "c1-2-law",
+ "title": "Law and rules",
+ "th": "กฎหมายและกฎระเบียบ",
+ "emoji": "⚖️",
+ "bg": "#f3eefb",
+ "section": "c1",
+ "cards": [
+  {
+   "id": "compliance",
+   "word": "compliance",
+   "pos": "noun",
+   "en": "All airlines must be in full [compliance] with the new safety rules.",
+   "def": "the act of obeying rules or laws",
+   "th": "การปฏิบัติตาม (กฎ)",
+   "col": [
+    "in compliance with",
+    "safety compliance"
+   ],
+   "you": "What rules do you have to follow at work?",
+   "emoji": "✅",
+   "art": "m3:neutral:hold@l | clipboard@hC/0/-6*0.8 plane@152/70*0.9 check@170/140*1"
+  },
+  {
+   "id": "comply",
+   "word": "comply",
+   "pos": "verb",
+   "en": "Passengers must [comply] with the crew's instructions.",
+   "def": "do what a rule or a person in charge tells you",
+   "th": "ปฏิบัติตาม",
+   "col": [
+    "comply with the rules",
+    "refuse to comply"
+   ],
+   "you": "Is it ever OK not to comply with a rule?",
+   "emoji": "👌",
+   "art": "f2:neutral:point@l,m1:sorry:chest@r! | seatsign@100/36*0.8 seatbelt@143/150*0.8"
+  },
+  {
+   "id": "confess",
+   "word": "confess",
+   "pos": "verb",
+   "en": "I have to [confess] that I ate the last piece of cake.",
+   "def": "admit that you did something wrong",
+   "th": "สารภาพ",
+   "col": [
+    "confess to a crime",
+    "I must confess"
+   ],
+   "you": "What small thing have you had to confess?",
+   "emoji": "🙇",
+   "art": "m4:sorry:chest@l,f3:annoyed@r! | plateempty@100/176*0.7 sweat@side/0/0"
+  },
+  {
+   "id": "confession",
+   "word": "confession",
+   "pos": "noun",
+   "en": "The suspect made a full [confession] to the police.",
+   "def": "a statement admitting that you did something wrong",
+   "th": "คำสารภาพ",
+   "col": [
+    "make a confession",
+    "full confession"
+   ],
+   "you": "Why might someone confess to something they didn't do?",
+   "emoji": "📝",
+   "art": "m1:sorry:chest@l,f4:neutral:hold@r! | police@top1/0/10*0.9 notepad@hC1/0/-4*0.7 table@100/188*1.4"
+  },
+  {
+   "id": "convict",
+   "word": "convict",
+   "pos": "verb",
+   "en": "He was [convicted] of fraud and sent to prison.",
+   "def": "decide officially in court that someone is guilty",
+   "th": "ตัดสินว่ามีความผิด",
+   "col": [
+    "be convicted of",
+    "wrongly convicted"
+   ],
+   "you": "Should a court convict without strong evidence?",
+   "emoji": "⚖️",
+   "art": "m3:sorry:down:gloom@l | ^courthouse@152/100*1.2 gavel@152/168*0.9"
+  },
+  {
+   "id": "conviction",
+   "word": "conviction",
+   "pos": "noun",
+   "en": "She spoke with real [conviction] about the need for change.",
+   "def": "a strong belief, and the confidence that comes with it",
+   "th": "ความเชื่อมั่นแรงกล้า",
+   "col": [
+    "with conviction",
+    "strong conviction"
+   ],
+   "you": "What do you believe in with real conviction?",
+   "emoji": "💪",
+   "art": "f2:excited:point@l | mic@100/130*0.8 heart@side/0/-8*0.5 exclaim@170/50"
+  },
+  {
+   "id": "corrupt",
+   "word": "corrupt",
+   "pos": "adjective",
+   "en": "The [corrupt] official took money in exchange for contracts.",
+   "def": "dishonest, using power for money or personal gain",
+   "th": "ทุจริต ฉ้อฉล",
+   "col": [
+    "corrupt officials",
+    "deeply corrupt"
+   ],
+   "you": "How can a country fight corrupt officials?",
+   "emoji": "💰",
+   "art": "m5:happy:holdR:wink@l,m2:neutral:holdR@r! | money@hR/6/-6*0.7 papers@hR1/6/-6*0.6 dots@100/40"
+  },
+  {
+   "id": "corruption",
+   "word": "corruption",
+   "pos": "noun",
+   "en": "The TV report exposed [corruption] at the highest levels.",
+   "def": "dishonest or illegal behaviour by people in power",
+   "th": "การทุจริต คอร์รัปชัน",
+   "col": [
+    "fight corruption",
+    "political corruption"
+   ],
+   "you": "What can ordinary people do about corruption?",
+   "emoji": "🕵️",
+   "art": "f3:surprised:face@l | ^tv@152/104*1.3 money@152/96*0.6 exclaim@184/44"
+  },
+  {
+   "id": "custody",
+   "word": "custody",
+   "pos": "noun",
+   "en": "After the divorce, the mother got [custody] of the children.",
+   "def": "the legal right to look after a child, or being held by police",
+   "th": "สิทธิ์ดูแลบุตร การควบคุมตัว",
+   "col": [
+    "in custody",
+    "joint custody"
+   ],
+   "you": "Who looked after you most when you were small?",
+   "emoji": "👪",
+   "art": "f1:happy:hold@l | baby@hC/0/-6*0.8 ^house@154/110*1.1 heart@side/0/-8*0.5"
+  },
+  {
+   "id": "detain",
+   "word": "detain",
+   "pos": "verb",
+   "en": "Two men were [detained] at the airport for questioning.",
+   "def": "officially keep someone and not let them leave",
+   "th": "ควบคุมตัว กักตัว",
+   "col": [
+    "detained for questioning",
+    "detained by police"
+   ],
+   "you": "Have you ever been stopped at airport security?",
+   "emoji": "🛂",
+   "art": "m3:worried@l,f4:neutral:point@r! | police@top1/0/10*0.9 suitcase@36/172*0.7 ^scanner@100/100*0.9"
+  },
+  {
+   "id": "detention",
+   "word": "detention",
+   "pos": "noun",
+   "en": "He got an hour of [detention] for talking in class.",
+   "def": "being kept somewhere as a punishment, e.g. at school after lessons",
+   "th": "การกักบริเวณ การกักตัว",
+   "col": [
+    "after-school detention",
+    "in detention"
+   ],
+   "you": "Did you ever get detention at school?",
+   "emoji": "🏫",
+   "art": "m1:sorry:down:gloom@l | ^school@152/108*1.2 clock@152/40*0.7"
+  },
+  {
+   "id": "copyright",
+   "word": "copyright",
+   "pos": "noun",
+   "en": "You can't use that song in your video without [copyright] permission.",
+   "def": "the legal right to control copies of a creative work",
+   "th": "ลิขสิทธิ์",
+   "col": [
+    "copyright law",
+    "break copyright"
+   ],
+   "you": "Has a video of yours ever been blocked for music?",
+   "emoji": "©️",
+   "art": "f5:annoyed:shrug@l | laptop@152/164*1 note@152/114*0.8 noentry@152/50*0.9"
+  },
+  {
+   "id": "consent",
+   "word": "consent",
+   "pos": "noun",
+   "en": "You need the owner's written [consent] before you can film here.",
+   "def": "permission or agreement to do something",
+   "th": "ความยินยอม",
+   "col": [
+    "written consent",
+    "give consent"
+   ],
+   "you": "When do you need someone's permission to take a photo?",
+   "emoji": "✍️",
+   "art": "m2:happy:holdR@l,om:happy:hold@r! | camera@hR/4/-4*0.6 papers@hC1/0/-4*0.6 check@100/40*1"
+  },
+  {
+   "id": "discrimination",
+   "word": "discrimination",
+   "pos": "noun",
+   "en": "The company has a strict policy against [discrimination].",
+   "def": "treating some people worse because of who they are",
+   "th": "การเลือกปฏิบัติ",
+   "col": [
+    "racial discrimination",
+    "age discrimination"
+   ],
+   "you": "How can a workplace stop unfair treatment?",
+   "emoji": "🚫",
+   "art": "f3:neutral@sl,m5:neutral@sc,f2:neutral@sr | noentry@100/30*0.8 hearts@40/40*0.7"
+  },
+  {
+   "id": "disclosure",
+   "word": "disclosure",
+   "pos": "noun",
+   "en": "The new rules require full [disclosure] of all fees.",
+   "def": "making information public that was hidden",
+   "th": "การเปิดเผยข้อมูล",
+   "col": [
+    "full disclosure",
+    "public disclosure"
+   ],
+   "you": "What should companies always tell their customers?",
+   "emoji": "📂",
+   "art": "m4:neutral:hold@l | file@hC/0/-6*0.9 t:FEES@152/48*1.2 papers@152/150*0.8"
+  },
+  {
+   "id": "disclose",
+   "word": "disclose",
+   "pos": "verb",
+   "en": "The hospital cannot [disclose] patient information to anyone.",
+   "def": "tell people something that was secret",
+   "th": "เปิดเผย",
+   "col": [
+    "disclose information",
+    "refuse to disclose"
+   ],
+   "you": "What information would you never share online?",
+   "emoji": "🤐",
+   "art": "f4:sorry:shrug@l | ^hospital@152/104*1.1 file@152/172*0.7 lock@168/160*0.6"
+  },
+  {
+   "id": "conceal",
+   "word": "conceal",
+   "pos": "verb",
+   "en": "She tried to [conceal] her disappointment with a smile.",
+   "def": "hide something so that others can't see or know it",
+   "th": "ซ่อน ปกปิด",
+   "col": [
+    "conceal your feelings",
+    "conceal the truth"
+   ],
+   "you": "Are you good at hiding your feelings?",
+   "emoji": "🙂",
+   "art": "f2:happy:hold@l | tear@eyes/-16/2 think@152/48*1.1 gloom@152/46*0.6"
+  },
+  {
+   "id": "deed",
+   "word": "deed",
+   "pos": "noun",
+   "en": "Helping that old man was a really good [deed].",
+   "def": "something that someone does, especially something very good or bad",
+   "th": "การกระทำ (ความดี)",
+   "col": [
+    "a good deed",
+    "do your good deed"
+   ],
+   "you": "What good deed did you do this week?",
+   "emoji": "😇",
+   "art": "m3:happy:holdR@l,od:happy@r! | shopbag@hR/6/8*0.8 heart@100/40*0.8 sparkle@180/40"
+  },
+  {
+   "id": "deem",
+   "word": "deem",
+   "pos": "verb",
+   "en": "The bridge was [deemed] unsafe after the storm.",
+   "def": "officially consider something to be a certain way",
+   "th": "ถือว่า พิจารณาว่า",
+   "col": [
+    "deemed unsafe",
+    "as you deem fit"
+   ],
+   "you": "What skill do you consider most important for a pilot?",
+   "emoji": "🚧",
+   "art": "m1:neutral:point@l | ^bridge@152/140*1.2 cone@152/178*0.8 cross@152/52*1"
+  },
+  {
+   "id": "defy",
+   "word": "defy",
+   "pos": "verb",
+   "en": "The teenagers [defied] their parents and stayed out late.",
+   "def": "refuse to obey a person or a rule openly",
+   "th": "ฝ่าฝืน ขัดขืน",
+   "col": [
+    "defy the rules",
+    "defy expectations"
+   ],
+   "you": "Did you ever defy your parents as a teenager?",
+   "emoji": "😤",
+   "art": "f5:happy:wave@l,om:annoyed:point@r! | moon@100/32*0.8 clock@100/80*0.6"
+  },
+  {
+   "id": "dismissal",
+   "word": "dismissal",
+   "pos": "noun",
+   "en": "He's taking the company to court over his unfair [dismissal].",
+   "def": "the act of firing someone from their job",
+   "th": "การไล่ออก การเลิกจ้าง",
+   "col": [
+    "unfair dismissal",
+    "dismissal from work"
+   ],
+   "you": "What is a fair reason to fire someone?",
+   "emoji": "📦",
+   "art": "m2:sorry:hold@l | box@hC/0/-4*0.9 plant@hC/0/-24*0.5 ^building@156/96*1"
+  },
+  {
+   "id": "dignity",
+   "word": "dignity",
+   "pos": "noun",
+   "en": "Every person deserves to be treated with [dignity].",
+   "def": "the respect every person should have, and self-respect",
+   "th": "ศักดิ์ศรี",
+   "col": [
+    "treat with dignity",
+    "human dignity"
+   ],
+   "you": "How can we treat older people with more respect?",
+   "emoji": "🙏",
+   "art": "od:happy:chest | star@40/50*0.8 sparkle@160/50 heart@164/90*0.6"
+  }
+ ]
+}

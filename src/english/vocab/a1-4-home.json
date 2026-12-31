@@ -1,0 +1,346 @@
+{
+ "id": "a1-4-home",
+ "title": "Home and daily life",
+ "th": "บ้านและชีวิตประจำวัน",
+ "emoji": "🏠",
+ "bg": "#eef5ea",
+ "section": "a1",
+ "cards": [
+  {
+   "id": "shower",
+   "word": "shower",
+   "pos": "noun",
+   "en": "I have a quick [shower] every morning.",
+   "def": "washing your body under falling water",
+   "th": "อาบน้ำฝักบัว",
+   "col": [
+    "take a shower",
+    "have a shower"
+   ],
+   "you": "Do you shower in the morning or at night?",
+   "emoji": "🚿",
+   "art": "m3:happy:face@c | #e6f0fb shower@120/34*1.4 drops@60/80 puff@top/-12/4*0.9"
+  },
+  {
+   "id": "sleep",
+   "word": "sleep",
+   "pos": "verb",
+   "en": "I need to [sleep] at least seven hours.",
+   "def": "rest with your eyes closed",
+   "th": "นอนหลับ",
+   "col": [
+    "sleep well",
+    "go to sleep",
+    "sleep late"
+   ],
+   "you": "How many hours do you sleep?",
+   "emoji": "😴",
+   "art": "f3:neutral:down:sleep@c | ^headboard@100/118*1.5 ^moon@40/36*0.6 blanket@100/166*1.6 zzz@side"
+  },
+  {
+   "id": "sit",
+   "word": "sit",
+   "pos": "verb",
+   "en": "Please [sit] down and relax.",
+   "def": "rest your body on a chair",
+   "th": "นั่ง",
+   "col": [
+    "sit down",
+    "sit next to"
+   ],
+   "you": "Where do you like to sit in a café?",
+   "emoji": "🪑",
+   "art": "m4:happy:point@sl | chair@150/160*1.2 sparkle@176/100*0.7"
+  },
+  {
+   "id": "stand",
+   "word": "stand",
+   "pos": "verb",
+   "en": "We had to [stand] on the train all the way.",
+   "def": "be on your feet",
+   "th": "ยืน",
+   "col": [
+    "stand up",
+    "stand in line"
+   ],
+   "you": "How long can you stand without getting tired?",
+   "emoji": "🧍",
+   "art": "m2:annoyed@c | ^train@100/112*1.7 sweat@side"
+  },
+  {
+   "id": "table",
+   "word": "table",
+   "pos": "noun",
+   "en": "Dinner is on the [table]!",
+   "def": "furniture with a flat top and legs",
+   "th": "โต๊ะ",
+   "col": [
+    "kitchen table",
+    "set the table"
+   ],
+   "you": "Where do you eat at home?",
+   "emoji": "🍽️",
+   "art": "om:happy:out@sl | table@142/176*1.2 meal@142/150*1.4"
+  },
+  {
+   "id": "toilet",
+   "word": "toilet",
+   "pos": "noun",
+   "en": "Excuse me, where is the [toilet]?",
+   "def": "the place you go to use the bathroom",
+   "th": "ห้องน้ำ ส้วม",
+   "col": [
+    "go to the toilet",
+    "public toilet"
+   ],
+   "you": "How do you ask for the toilet in a new country?",
+   "emoji": "🚻",
+   "art": "m1:worried:chest@sl | toilet@150/150*1.2 question@side"
+  },
+  {
+   "id": "wall",
+   "word": "wall",
+   "pos": "noun",
+   "en": "There's a nice picture on the [wall].",
+   "def": "the flat side of a room or building",
+   "th": "ผนัง กำแพง",
+   "col": [
+    "on the wall",
+    "wall clock"
+   ],
+   "you": "What's on the wall of your room?",
+   "emoji": "🖼️",
+   "art": "f4:happy:point@sl | #efe6d6 ^frame@150/80*1.3"
+  },
+  {
+   "id": "window",
+   "word": "window",
+   "pos": "noun",
+   "en": "Can I open the [window]? It's hot in here.",
+   "def": "a glass opening in a wall that lets in light",
+   "th": "หน้าต่าง",
+   "col": [
+    "open the window",
+    "window seat"
+   ],
+   "you": "What can you see from your window?",
+   "emoji": "🪟",
+   "art": "m3:worried:out@sl | ^window@150/80*1.5 sweat@side heat@top"
+  },
+  {
+   "id": "wash",
+   "word": "wash",
+   "pos": "verb",
+   "en": "[Wash] your hands before you eat.",
+   "def": "clean with water and soap",
+   "th": "ล้าง",
+   "col": [
+    "wash your hands",
+    "wash the car",
+    "wash up"
+   ],
+   "you": "How often do you wash your car?",
+   "emoji": "🧼",
+   "art": "f5:happy:hold@c | drops@hC/0/-8 puff@hC/-14/-10*0.6 puff@hC/14/-12*0.5 sparkle@160/70"
+  },
+  {
+   "id": "upstairs",
+   "word": "upstairs",
+   "pos": "adverb",
+   "en": "My bedroom is [upstairs], next to the bathroom.",
+   "def": "on a higher floor of a building",
+   "th": "ชั้นบน",
+   "col": [
+    "go upstairs",
+    "live upstairs"
+   ],
+   "you": "Where is your bedroom?",
+   "emoji": "⬆️",
+   "art": "m4:happy:point@sl | ^stairs@150/132*1.6 arrowup@170/40"
+  },
+  {
+   "id": "yard",
+   "word": "yard",
+   "pos": "noun",
+   "en": "The kids are playing in the [yard].",
+   "def": "the area of grass around a house",
+   "th": "สนามหญ้า ลานบ้าน",
+   "col": [
+    "back yard",
+    "front yard"
+   ],
+   "you": "Do you have a yard at home?",
+   "emoji": "🏡",
+   "art": "f2:happy:wave@sl | ^house@160/96*1.2 ^fence@140/158*1.6 ball@120/178*0.6"
+  },
+  {
+   "id": "telephone",
+   "word": "telephone",
+   "pos": "noun",
+   "en": "The [telephone] is ringing. Can you get it?",
+   "def": "a device for talking to people far away",
+   "th": "โทรศัพท์",
+   "col": [
+    "answer the telephone",
+    "telephone number"
+   ],
+   "you": "Do you still have a home telephone?",
+   "emoji": "☎️",
+   "art": "f3:curious@sl | table@150/182*0.9 phone@150/154*1.4 bang@150/112*1.1"
+  },
+  {
+   "id": "television",
+   "word": "television",
+   "pos": "noun",
+   "en": "My grandfather watches [television] every evening.",
+   "def": "a box that shows programs with moving pictures",
+   "th": "โทรทัศน์",
+   "col": [
+    "on television",
+    "television show"
+   ],
+   "you": "What do you watch on television?",
+   "emoji": "📺",
+   "art": "od:happy@sl | ^windownight@150/40*0.6 tv@150/124*1.6"
+  },
+  {
+   "id": "tv",
+   "word": "TV",
+   "pos": "noun",
+   "en": "Let's watch [TV] after dinner.",
+   "def": "short for television",
+   "th": "ทีวี",
+   "col": [
+    "watch TV",
+    "on TV",
+    "turn on the TV"
+   ],
+   "you": "How many hours of TV do you watch?",
+   "emoji": "📺",
+   "art": "m2:happy@l,f4:happy@r! | ^sofa@100/152*1.5 tv@100/40*0.9"
+  },
+  {
+   "id": "video",
+   "word": "video",
+   "pos": "noun",
+   "en": "I took a funny [video] of my cat.",
+   "def": "moving pictures you record and watch on a screen",
+   "th": "วิดีโอ",
+   "col": [
+    "watch a video",
+    "make a video"
+   ],
+   "you": "What kind of videos do you watch?",
+   "emoji": "🎥",
+   "art": "m3:happy:hold@sl | camera@hC*1.1 cat@150/168*1.1"
+  },
+  {
+   "id": "website",
+   "word": "website",
+   "pos": "noun",
+   "en": "You can book tickets on our [website].",
+   "def": "pages on the internet about one thing",
+   "th": "เว็บไซต์",
+   "col": [
+    "visit the website",
+    "on the website"
+   ],
+   "you": "What website do you use most?",
+   "emoji": "💻",
+   "art": "m4:happy@sl | laptop@150/160*1.6 ticket@150/100*1.1"
+  },
+  {
+   "id": "watch",
+   "word": "watch",
+   "pos": "verb",
+   "en": "I [watch] basketball on TV every weekend.",
+   "def": "look at something for a while",
+   "th": "ดู",
+   "col": [
+    "watch TV",
+    "watch a movie",
+    "watch out"
+   ],
+   "you": "What do you watch in the evening?",
+   "emoji": "👀",
+   "art": "m1:excited:up@sl | tv@150/122*1.4 basketball@150/116*0.5"
+  },
+  {
+   "id": "tooth",
+   "word": "tooth",
+   "pos": "noun",
+   "en": "I have a bad [tooth] and need a dentist.",
+   "def": "one of the hard white things in your mouth",
+   "th": "ฟัน (ซี่เดียว)",
+   "col": [
+    "a bad tooth",
+    "a broken tooth"
+   ],
+   "you": "When did you last see the dentist?",
+   "emoji": "🦷",
+   "art": "m2:sorry:face@c | ouch@side*0.9 tear@eyes/-18/4"
+  },
+  {
+   "id": "sick",
+   "word": "sick",
+   "pos": "adjective",
+   "en": "I stayed home because I was [sick].",
+   "def": "ill; not healthy",
+   "th": "ป่วย ไม่สบาย",
+   "col": [
+    "feel sick",
+    "call in sick",
+    "get sick"
+   ],
+   "you": "What do you do when you feel sick?",
+   "emoji": "🤒",
+   "art": "f3:sorry:chest@c | #f0f0f5 thermo@mouth/12/2*0.6~40 sweat@side"
+  },
+  {
+   "id": "tired",
+   "word": "tired",
+   "pos": "adjective",
+   "en": "I'm so [tired] after work.",
+   "def": "needing rest or sleep",
+   "th": "เหนื่อย",
+   "col": [
+    "feel tired",
+    "tired of",
+    "so tired"
+   ],
+   "you": "What makes you feel tired?",
+   "emoji": "🥱",
+   "art": "m1:neutral:down:gloom@c | ^windownight@40/50*0.6 zzz@side*0.8"
+  },
+  {
+   "id": "use",
+   "word": "use",
+   "pos": "verb",
+   "en": "Can I [use] your phone for a minute?",
+   "def": "do something with a thing for a purpose",
+   "th": "ใช้",
+   "col": [
+    "use a computer",
+    "easy to use"
+   ],
+   "you": "What do you use every day?",
+   "emoji": "📱",
+   "art": "f2:curious:out@l,m2:happy:holdR@r! | phone@hR1/2/-8*1.1 question@side"
+  },
+  {
+   "id": "useful",
+   "word": "useful",
+   "pos": "adjective",
+   "en": "This app is really [useful] for learning words.",
+   "def": "helping you do something",
+   "th": "มีประโยชน์",
+   "col": [
+    "very useful",
+    "useful tips"
+   ],
+   "you": "What's the most useful thing in your bag?",
+   "emoji": "👍",
+   "art": "f4:happy:hold@c | phone@hC*0.9 check@160/60*1.2"
+  }
+ ]
+}

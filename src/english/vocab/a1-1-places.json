@@ -1,0 +1,325 @@
+{
+ "id": "a1-1-places",
+ "title": "Places and transport",
+ "th": "สถานที่และการเดินทาง",
+ "emoji": "🚌",
+ "bg": "#e9f2fc",
+ "section": "a1",
+ "cards": [
+  {
+   "id": "air",
+   "word": "air",
+   "pos": "noun",
+   "en": "Let's open the window and get some fresh [air].",
+   "def": "what we breathe",
+   "th": "อากาศ",
+   "col": [
+    "fresh air",
+    "open air"
+   ],
+   "you": "Where do you go for fresh air?",
+   "emoji": "🌬️",
+   "art": "f1:happy:up@l | ^window@150/80*1 wind@150/80*0.8 sparkle@40/40"
+  },
+  {
+   "id": "airport",
+   "word": "airport",
+   "pos": "noun",
+   "en": "We need to be at the [airport] two hours early.",
+   "def": "a place where planes take off and land",
+   "th": "สนามบิน",
+   "col": [
+    "at the airport",
+    "airport security"
+   ],
+   "you": "How do you get to the airport?",
+   "emoji": "🛫",
+   "art": "m3:happy:holdR@l | suitcase@hR/6/0*0.9 ^tower@156/100*1.4 plane@150/36*1"
+  },
+  {
+   "id": "area",
+   "word": "area",
+   "pos": "noun",
+   "en": "There are lots of good restaurants in this [area].",
+   "def": "a part of a city or place",
+   "th": "ย่าน บริเวณ",
+   "col": [
+    "in this area",
+    "local area"
+   ],
+   "you": "What's your area famous for?",
+   "emoji": "🗺️",
+   "art": "f3:happy:hold | map@hC/0/-6*1.2"
+  },
+  {
+   "id": "bank",
+   "word": "bank",
+   "pos": "noun",
+   "en": "I need to go to the [bank] to open an account.",
+   "def": "a place that keeps and lends money",
+   "th": "ธนาคาร",
+   "col": [
+    "go to the bank",
+    "bank account"
+   ],
+   "you": "How often do you go to the bank?",
+   "emoji": "🏦",
+   "art": "m4:happy:point@l | ^bank@150/104*1.6"
+  },
+  {
+   "id": "bar",
+   "word": "bar",
+   "pos": "noun",
+   "en": "We met at a small [bar] near the river.",
+   "def": "a place where people buy drinks, often alcohol",
+   "th": "บาร์ ร้านเหล้า",
+   "col": [
+    "a wine bar",
+    "sports bar"
+   ],
+   "you": "Do you ever go to bars?",
+   "emoji": "🍸",
+   "art": "f2:happy:holdR@l,m1:happy:holdR@r! | counter@100/186*2 wine@hR*0.7 beer@hR1*0.6"
+  },
+  {
+   "id": "beach",
+   "word": "beach",
+   "pos": "noun",
+   "en": "We spent the whole day at the [beach].",
+   "def": "the sandy land next to the sea",
+   "th": "ชายหาด",
+   "col": [
+    "go to the beach",
+    "on the beach"
+   ],
+   "you": "What's your favourite beach?",
+   "emoji": "🏖️",
+   "art": "m5:happy:up@sc | ^beachset@100/130*2 ^sun@166/30*0.8"
+  },
+  {
+   "id": "building",
+   "word": "building",
+   "pos": "noun",
+   "en": "My office is in that tall [building].",
+   "def": "a structure with walls and a roof",
+   "th": "อาคาร ตึก",
+   "col": [
+    "a tall building",
+    "office building"
+   ],
+   "you": "What's the tallest building you've been in?",
+   "emoji": "🏢",
+   "art": "m2:happy:point@sl | ^building@140/100*2"
+  },
+  {
+   "id": "city",
+   "word": "city",
+   "pos": "noun",
+   "en": "Bangkok is a busy [city].",
+   "def": "a large town",
+   "th": "เมือง",
+   "col": [
+    "city centre",
+    "big city"
+   ],
+   "you": "Do you prefer the city or the countryside?",
+   "emoji": "🏙️",
+   "art": "f4:happy:wave@sl | ^city@130/116*1.6"
+  },
+  {
+   "id": "country",
+   "word": "country",
+   "pos": "noun",
+   "en": "Japan is the [country] I most want to visit.",
+   "def": "a nation with its own land and government",
+   "th": "ประเทศ",
+   "col": [
+    "a foreign country",
+    "my home country"
+   ],
+   "you": "Which country would you like to visit?",
+   "emoji": "🌏",
+   "art": "m1:thinking@l | think@150/50 plane@150/48*0.5 globe@150/160*1.2"
+  },
+  {
+   "id": "capital",
+   "word": "capital",
+   "pos": "noun",
+   "en": "Bangkok is the [capital] of Thailand.",
+   "def": "the main city, where the government is",
+   "th": "เมืองหลวง",
+   "col": [
+    "capital city",
+    "the capital of"
+   ],
+   "you": "What's the capital of Japan?",
+   "emoji": "🏛️",
+   "art": "f2:happy:point@l | map@150/130*1.4 star@150/124*0.5"
+  },
+  {
+   "id": "center",
+   "word": "center",
+   "pos": "noun",
+   "en": "The hotel is right in the [center] of the city.",
+   "def": "the middle of something",
+   "th": "ศูนย์กลาง ใจกลาง",
+   "col": [
+    "city center",
+    "in the center"
+   ],
+   "you": "Do you live near the city center?",
+   "emoji": "🎯",
+   "art": "| ^city@100/130*1.8 hotel@100/140*1 arrowdown@100/50*1.2"
+  },
+  {
+   "id": "club",
+   "word": "club",
+   "pos": "noun",
+   "en": "I joined a running [club] last year.",
+   "def": "a group of people who meet for a hobby or sport",
+   "th": "ชมรม สโมสร",
+   "col": [
+    "join a club",
+    "book club"
+   ],
+   "you": "Are you in any clubs?",
+   "emoji": "🏃",
+   "art": "f1:happy@l~8,m2:happy@r~8 | lines@14/130"
+  },
+  {
+   "id": "company",
+   "word": "company",
+   "pos": "noun",
+   "en": "She works for a big tech [company].",
+   "def": "a business that makes or sells things",
+   "th": "บริษัท",
+   "col": [
+    "work for a company",
+    "a small company"
+   ],
+   "you": "What company would you like to work for?",
+   "emoji": "🏢",
+   "art": "f5:happy:holdR@l | ^building@150/100*1.8 handbag@hR/4/0*0.8"
+  },
+  {
+   "id": "bus",
+   "word": "bus",
+   "pos": "noun",
+   "en": "I take the [bus] to work every day.",
+   "def": "a big vehicle that carries many passengers",
+   "th": "รถเมล์ รถบัส",
+   "col": [
+    "take the bus",
+    "miss the bus"
+   ],
+   "you": "How do you get to work?",
+   "emoji": "🚌",
+   "art": "m3:happy:wave@sl | ^bus_stop@20/120*1.2 bus@140/150*1.6"
+  },
+  {
+   "id": "car",
+   "word": "car",
+   "pos": "noun",
+   "en": "My dad washes his [car] every Sunday.",
+   "def": "a vehicle with four wheels for a few people",
+   "th": "รถยนต์",
+   "col": [
+    "drive a car",
+    "car park"
+   ],
+   "you": "Do you have a car?",
+   "emoji": "🚗",
+   "art": "m4:happy:holdR@l | car@150/164*1.7 puff@128/132*0.6 sparkle@180/110"
+  },
+  {
+   "id": "bicycle",
+   "word": "bicycle",
+   "pos": "noun",
+   "en": "My son is learning to ride a [bicycle].",
+   "def": "a two-wheeled vehicle you pedal",
+   "th": "จักรยาน",
+   "col": [
+    "ride a bicycle",
+    "bicycle lane"
+   ],
+   "you": "Can you ride a bicycle?",
+   "emoji": "🚲",
+   "art": "m1:excited:out@sc | bicycle@100/164*1.6"
+  },
+  {
+   "id": "bike",
+   "word": "bike",
+   "pos": "noun",
+   "en": "I ride my [bike] to the market.",
+   "def": "a bicycle (short, casual)",
+   "th": "จักรยาน (คำพูด)",
+   "col": [
+    "ride a bike",
+    "bike ride"
+   ],
+   "you": "Do you ride a bike?",
+   "emoji": "🚴",
+   "art": "f3:happy:wave@l | bicycle@146/166*1.6 vegbasket@150/118*0.8"
+  },
+  {
+   "id": "boat",
+   "word": "boat",
+   "pos": "noun",
+   "en": "We took a [boat] to the island.",
+   "def": "a small vehicle that travels on water",
+   "th": "เรือ",
+   "col": [
+    "by boat",
+    "a fishing boat"
+   ],
+   "you": "Have you ever been on a boat?",
+   "emoji": "⛵",
+   "art": "| ^sun@166/36*0.7 island@150/150*1.4 boat@64/150*1.4"
+  },
+  {
+   "id": "drive",
+   "word": "drive",
+   "pos": "verb",
+   "en": "Can you [drive] me to the station?",
+   "def": "control a car and make it go",
+   "th": "ขับรถ",
+   "col": [
+    "drive to work",
+    "drive a car"
+   ],
+   "you": "Can you drive?",
+   "emoji": "🚗",
+   "art": "m3:happy@sc | car@100/172*2.2"
+  },
+  {
+   "id": "arrive",
+   "word": "arrive",
+   "pos": "verb",
+   "en": "What time does the train [arrive]?",
+   "def": "reach a place at the end of a trip",
+   "th": "มาถึง",
+   "col": [
+    "arrive at",
+    "arrive on time"
+   ],
+   "you": "What time did you arrive at work today?",
+   "emoji": "🚆",
+   "art": "f2:curious@l | train@146/160*1.3 clock@150/56*0.8"
+  },
+  {
+   "id": "address",
+   "word": "address",
+   "pos": "noun",
+   "en": "What's your home [address]?",
+   "def": "where someone lives or gets mail",
+   "th": "ที่อยู่",
+   "col": [
+    "home address",
+    "email address"
+   ],
+   "you": "Do you know your postcode?",
+   "emoji": "📮",
+   "art": "m2:curious:holdR@l | envelope@hR/6/-6*1.3 house@156/70*1.4"
+  }
+ ]
+}

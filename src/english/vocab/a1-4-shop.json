@@ -1,0 +1,342 @@
+{
+ "id": "a1-4-shop",
+ "title": "Shopping, clothes and food",
+ "th": "ช้อปปิ้ง เสื้อผ้า อาหาร",
+ "emoji": "🛍️",
+ "bg": "#fff4e0",
+ "section": "a1",
+ "cards": [
+  {
+   "id": "shirt",
+   "word": "shirt",
+   "pos": "noun",
+   "en": "I need a clean [shirt] for work tomorrow.",
+   "def": "clothing with buttons and a collar for the top of your body",
+   "th": "เสื้อเชิ้ต",
+   "col": [
+    "wear a shirt",
+    "a white shirt"
+   ],
+   "you": "What colour shirt do you wear most?",
+   "emoji": "👔",
+   "art": "m2:thinking:hold@c | shirt@hC/0/-4*1.1 sparkle@160/70"
+  },
+  {
+   "id": "shoe",
+   "word": "shoe",
+   "pos": "noun",
+   "en": "These [shoes] are too small for me.",
+   "def": "something you wear on your foot",
+   "th": "รองเท้า",
+   "col": [
+    "a pair of shoes",
+    "take off your shoes"
+   ],
+   "you": "How many pairs of shoes do you have?",
+   "emoji": "👞",
+   "art": "f4:worried:hold@c | shoe@hC*1.0 sweat@side"
+  },
+  {
+   "id": "skirt",
+   "word": "skirt",
+   "pos": "noun",
+   "en": "She bought a new [skirt] for the party.",
+   "def": "clothing for women that hangs from the waist",
+   "th": "กระโปรง",
+   "col": [
+    "a long skirt",
+    "a short skirt"
+   ],
+   "you": "Which do you like more, skirts or trousers?",
+   "emoji": "👗",
+   "art": "f2:happy:hold@c | skirt@hC*1.0 sparkle@160/70"
+  },
+  {
+   "id": "sweater",
+   "word": "sweater",
+   "pos": "noun",
+   "en": "Take a [sweater], it gets cold at night.",
+   "def": "a warm knitted top with long sleeves",
+   "th": "เสื้อไหมพรม เสื้อกันหนาว",
+   "col": [
+    "wear a sweater",
+    "a warm sweater"
+   ],
+   "you": "Do you have a favourite sweater?",
+   "emoji": "🧶",
+   "art": "om:happy:hold@l,m4:happy@r! | sweater@hC*0.8 moon@100/30*0.6"
+  },
+  {
+   "id": "t-shirt",
+   "word": "T-shirt",
+   "pos": "noun",
+   "en": "I'll just wear jeans and a [T-shirt].",
+   "def": "a simple cotton top with short sleeves",
+   "th": "เสื้อยืด",
+   "col": [
+    "a white T-shirt",
+    "T-shirt and jeans"
+   ],
+   "you": "What's printed on your favourite T-shirt?",
+   "emoji": "👕",
+   "art": "m1:happy:hold@c | tshirt-5ab0e0@hC*1.1 jeans@170/150*0.8"
+  },
+  {
+   "id": "wear",
+   "word": "wear",
+   "pos": "verb",
+   "en": "I always [wear] a hat in the sun.",
+   "def": "have clothes or glasses on your body",
+   "th": "สวม ใส่",
+   "col": [
+    "wear glasses",
+    "wear a uniform"
+   ],
+   "you": "What do you usually wear on weekends?",
+   "emoji": "👒",
+   "art": "f3:happy@c | hat@top/0/12*1.2 sun@165/40*0.8"
+  },
+  {
+   "id": "style",
+   "word": "style",
+   "pos": "noun",
+   "en": "I love your [style]. Where did you get those glasses?",
+   "def": "a way of dressing or doing things",
+   "th": "สไตล์ สไตล์การแต่งตัว",
+   "col": [
+    "my style",
+    "in style",
+    "hair style"
+   ],
+   "you": "How would you describe your style?",
+   "emoji": "😎",
+   "art": "f4:excited:face@l,m3:happy@r! | sunglasses@eyes1*0.8 sparkle@side1 hearts@side"
+  },
+  {
+   "id": "white",
+   "word": "white",
+   "pos": "adjective",
+   "en": "Do you have this shirt in [white]?",
+   "def": "the colour of snow and milk",
+   "th": "สีขาว",
+   "col": [
+    "white shirt",
+    "black and white"
+   ],
+   "you": "What white things do you have in your room?",
+   "emoji": "⚪",
+   "art": "f2:curious:point@sl | tshirt-ffffff@150/110*1.4 question@side"
+  },
+  {
+   "id": "yellow",
+   "word": "yellow",
+   "pos": "adjective",
+   "en": "I love [yellow] flowers.",
+   "def": "the colour of a banana or the sun",
+   "th": "สีเหลือง",
+   "col": [
+    "bright yellow",
+    "yellow flowers"
+   ],
+   "you": "What's something yellow near you?",
+   "emoji": "🌼",
+   "art": "f5:happy:hold@c | flowerc-f5c842@hC*1.1 flowerc-f5c842@40/165*0.8 flowerc-f5c842@165/165*0.8"
+  },
+  {
+   "id": "shop",
+   "word": "shop",
+   "pos": "noun",
+   "en": "There's a small [shop] on the corner.",
+   "def": "a place where you buy things",
+   "th": "ร้าน",
+   "col": [
+    "a coffee shop",
+    "shop assistant"
+   ],
+   "you": "What's your favourite shop?",
+   "emoji": "🏪",
+   "art": "m4:happy:point@sl | ^shopfront@150/118*1.6"
+  },
+  {
+   "id": "shopping",
+   "word": "shopping",
+   "pos": "noun",
+   "en": "Let's go [shopping] on Saturday.",
+   "def": "buying things in shops",
+   "th": "การช้อปปิ้ง",
+   "col": [
+    "go shopping",
+    "shopping mall",
+    "shopping list"
+   ],
+   "you": "How often do you go shopping?",
+   "emoji": "🛍️",
+   "art": "f1:excited:holdR@c | shopbag@hR*0.9 shopbag@54/170*0.8 sparkle@160/70"
+  },
+  {
+   "id": "store",
+   "word": "store",
+   "pos": "noun",
+   "en": "Sorry, the [store] closes at nine.",
+   "def": "a shop",
+   "th": "ร้านค้า",
+   "col": [
+    "grocery store",
+    "the store opens"
+   ],
+   "you": "What store do you go to most?",
+   "emoji": "🏬",
+   "art": "m2:sorry:shrug@sl | #e1e5f0 ^shopfront@150/118*1.6 moon@172/30*0.7 t:9_PM@124/34*1.2"
+  },
+  {
+   "id": "supermarket",
+   "word": "supermarket",
+   "pos": "noun",
+   "en": "I buy food at the [supermarket] near my home.",
+   "def": "a big shop that sells food and things for the home",
+   "th": "ซูเปอร์มาร์เก็ต",
+   "col": [
+    "go to the supermarket",
+    "supermarket bag"
+   ],
+   "you": "What do you always buy at the supermarket?",
+   "emoji": "🛒",
+   "art": "f3:happy@sl | cart@142/160*1.4 milk@130/124*0.6 apple@154/128*0.6"
+  },
+  {
+   "id": "spend",
+   "word": "spend",
+   "pos": "verb",
+   "en": "I [spend] too much money on coffee.",
+   "def": "use money or time",
+   "th": "ใช้ (เงิน เวลา)",
+   "col": [
+    "spend money",
+    "spend time"
+   ],
+   "you": "What do you spend most money on?",
+   "emoji": "💸",
+   "art": "m1:worried:hold@c | wallet@hC*1.1 coffeebig@40/140*0.9 coins@162/162*0.8 sweat@side"
+  },
+  {
+   "id": "sugar",
+   "word": "sugar",
+   "pos": "noun",
+   "en": "Do you take [sugar] in your tea?",
+   "def": "sweet white stuff added to food and drinks",
+   "th": "น้ำตาล",
+   "col": [
+    "a spoon of sugar",
+    "no sugar"
+   ],
+   "you": "Do you take sugar in your coffee?",
+   "emoji": "🍬",
+   "art": "f2:curious:hold@l,m1:happy@r! | table@100/182*0.8 teacup@100/160*0.6 sugar@hC*1.0"
+  },
+  {
+   "id": "soup",
+   "word": "soup",
+   "pos": "noun",
+   "en": "A hot bowl of [soup] is perfect on a cold day.",
+   "def": "liquid food made by cooking vegetables or meat in water",
+   "th": "ซุป",
+   "col": [
+    "chicken soup",
+    "a bowl of soup"
+   ],
+   "you": "What's your favourite soup?",
+   "emoji": "🍲",
+   "art": "m5:happy:hold@c | soup@hC*1.0 snow@40/50*0.6"
+  },
+  {
+   "id": "tea",
+   "word": "tea",
+   "pos": "noun",
+   "en": "Let's have a cup of [tea].",
+   "def": "a hot drink made from dried leaves",
+   "th": "ชา",
+   "col": [
+    "a cup of tea",
+    "green tea"
+   ],
+   "you": "Do you drink tea or coffee?",
+   "emoji": "🍵",
+   "art": "om:happy:hold@c | teacup@hC*1.2 steam@hC/0/-28*0.7"
+  },
+  {
+   "id": "tomato",
+   "word": "tomato",
+   "pos": "noun",
+   "en": "Add a [tomato] to the salad.",
+   "def": "a soft red fruit used like a vegetable",
+   "th": "มะเขือเทศ",
+   "col": [
+    "tomato sauce",
+    "a ripe tomato"
+   ],
+   "you": "Do you like tomatoes?",
+   "emoji": "🍅",
+   "art": "f4:happy:holdR@c | tomato@hR/0/-6*0.8 salad@40/160*0.9"
+  },
+  {
+   "id": "vegetable",
+   "word": "vegetable",
+   "pos": "noun",
+   "en": "You should eat more fresh [vegetables].",
+   "def": "a plant like a carrot or onion that you eat",
+   "th": "ผัก",
+   "col": [
+    "fresh vegetables",
+    "vegetable soup"
+   ],
+   "you": "What vegetable do you like best?",
+   "emoji": "🥕",
+   "art": "m3:happy:hold@c | vegbasket@hC*1.0 carrot@40/150*0.9"
+  },
+  {
+   "id": "water",
+   "word": "water",
+   "pos": "noun",
+   "en": "Can I have a glass of [water], please?",
+   "def": "the clear liquid in rivers and rain",
+   "th": "น้ำ",
+   "col": [
+    "a glass of water",
+    "drink water"
+   ],
+   "you": "How much water do you drink a day?",
+   "emoji": "💧",
+   "art": "f1:happy:hold@c | glasswater@hC*1.2 drops@160/70"
+  },
+  {
+   "id": "wine",
+   "word": "wine",
+   "pos": "noun",
+   "en": "Would you like red or white [wine]?",
+   "def": "an alcoholic drink made from grapes",
+   "th": "ไวน์",
+   "col": [
+    "a glass of wine",
+    "red wine"
+   ],
+   "you": "Do you prefer wine or juice with dinner?",
+   "emoji": "🍷",
+   "art": "m3:happy:hold@c | wine@hC*1.3 sparkle@160/70"
+  },
+  {
+   "id": "thirsty",
+   "word": "thirsty",
+   "pos": "adjective",
+   "en": "I'm so [thirsty]. I really need a drink.",
+   "def": "wanting to drink something",
+   "th": "กระหายน้ำ หิวน้ำ",
+   "col": [
+    "feel thirsty",
+    "very thirsty"
+   ],
+   "you": "What do you drink when you're thirsty?",
+   "emoji": "🥤",
+   "art": "m2:worried:out@sl | sun@40/36*0.8 sweat@side think@150/60*1.4 glasswater@150/56*1.0"
+  }
+ ]
+}

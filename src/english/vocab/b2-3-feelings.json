@@ -1,0 +1,378 @@
+{
+ "id": "b2-3-feelings",
+ "title": "Feelings and character 2",
+ "th": "ความรู้สึกและนิสัย 2",
+ "emoji": "💗",
+ "bg": "#fbeff4",
+ "section": "b2",
+ "cards": [
+  {
+   "id": "excuse",
+   "word": "excuse",
+   "pos": "noun",
+   "en": "He always has an [excuse] for being late.",
+   "def": "a reason you give to explain a mistake, often not true",
+   "th": "ข้ออ้าง",
+   "col": [
+    "make an excuse",
+    "a good excuse",
+    "no excuse"
+   ],
+   "you": "What's the funniest excuse you've heard?",
+   "emoji": "🙄",
+   "art": "m2:sorry:shrug@l,f4:annoyed@r! | clock@100/36*0.8 sweat@side*0.6"
+  },
+  {
+   "id": "expectation",
+   "word": "expectation",
+   "pos": "noun",
+   "en": "The hotel was beautiful and beat all our [expectations].",
+   "def": "a belief about what will happen or how good something will be",
+   "th": "ความคาดหวัง",
+   "col": [
+    "high expectations",
+    "beyond expectations",
+    "meet expectations"
+   ],
+   "you": "Did your last holiday meet your expectations?",
+   "emoji": "🌟",
+   "art": "f2:excited:up@l | ^hotel@150/112*1.3 stars@150/34*1.0 sparkle@20/50"
+  },
+  {
+   "id": "faith",
+   "word": "faith",
+   "pos": "noun",
+   "en": "I have [faith] in you; you'll pass the test.",
+   "def": "strong trust in someone or something",
+   "th": "ความเชื่อมั่น ศรัทธา",
+   "col": [
+    "have faith in",
+    "lose faith",
+    "keep the faith"
+   ],
+   "you": "Who has always had faith in you?",
+   "emoji": "🙏",
+   "art": "om:happy:chest@l,m1:worried@r! | heart@100/56*0.8 notepad@184/160*0.6"
+  },
+  {
+   "id": "fault",
+   "word": "fault",
+   "pos": "noun",
+   "en": "Sorry, the mistake was my [fault].",
+   "def": "responsibility for something bad that happened",
+   "th": "ความผิด",
+   "col": [
+    "my fault",
+    "not your fault",
+    "whose fault"
+   ],
+   "you": "When did you last say sorry for your fault?",
+   "emoji": "😓",
+   "art": "m4:sorry:chest | coffeesplash@156/172*1.4 cup@170/146*0.9~90 sweat@side*0.7"
+  },
+  {
+   "id": "fond",
+   "word": "fond",
+   "pos": "adjective",
+   "en": "I'm very [fond] of my old neighbourhood.",
+   "def": "liking someone or something a lot",
+   "th": "ชอบ ผูกพัน",
+   "col": [
+    "fond of",
+    "fond memories",
+    "grow fond of"
+   ],
+   "you": "What place are you fond of?",
+   "emoji": "🥰",
+   "art": "f5:happy:chest@l | ^house@150/114*1.3 hearts@150/40*0.9"
+  },
+  {
+   "id": "fool",
+   "word": "fool",
+   "pos": "noun",
+   "en": "I felt like a [fool] when I called her by the wrong name.",
+   "def": "a silly person, or someone who did something silly",
+   "th": "คนโง่ คนเปิ่น",
+   "col": [
+    "feel like a fool",
+    "make a fool of yourself",
+    "don't be a fool"
+   ],
+   "you": "When did you feel like a fool?",
+   "emoji": "🤦",
+   "art": "m3:sorry:face@l,f1:surprised@r! | sweat@side*0.7 say@side1*0.8 question@side1/0/-2*0.4"
+  },
+  {
+   "id": "forgive",
+   "word": "forgive",
+   "pos": "verb",
+   "en": "Please [forgive] me for missing your birthday.",
+   "def": "stop being angry with someone for what they did",
+   "th": "ให้อภัย",
+   "col": [
+    "forgive me",
+    "forgive and forget",
+    "never forgive"
+   ],
+   "you": "Is it easy for you to forgive people?",
+   "emoji": "🤗",
+   "art": "m1:sorry:hold@l,f3:happy@r! | gift@hC*0.7 heart@100/40*0.7"
+  },
+  {
+   "id": "fulfill",
+   "word": "fulfill",
+   "pos": "verb",
+   "en": "Becoming a pilot would [fulfill] my childhood dream.",
+   "def": "make a hope or promise come true",
+   "th": "ทำให้สำเร็จ บรรลุ",
+   "col": [
+    "fulfill a dream",
+    "fulfill a promise",
+    "fulfill requirements"
+   ],
+   "you": "What dream do you want to fulfill?",
+   "emoji": "✈️",
+   "art": "m5:excited:up | cap@top/0/6*0.9 plane@162/40*0.7 stars@38/50*0.8"
+  },
+  {
+   "id": "furious",
+   "word": "furious",
+   "pos": "adjective",
+   "en": "Dad was [furious] when he saw the broken window.",
+   "def": "extremely angry",
+   "th": "โกรธจัด",
+   "col": [
+    "absolutely furious",
+    "furious with",
+    "furious about"
+   ],
+   "you": "What makes you furious?",
+   "emoji": "😡",
+   "art": "od:annoyed:point@l | ^window@150/90*1.2 zigzag@150/90*1.4 anger@57/36*0.9 ball@150/168*1.0"
+  },
+  {
+   "id": "genuine",
+   "word": "genuine",
+   "pos": "adjective",
+   "en": "Is this a [genuine] leather bag?",
+   "def": "real, not fake",
+   "th": "แท้ ของจริง",
+   "col": [
+    "genuine leather",
+    "a genuine smile",
+    "genuine interest"
+   ],
+   "you": "How do you know if a product is genuine?",
+   "emoji": "👜",
+   "art": "f4:curious:holdR@l | handbag@hR*1.0 check@150/56*1.0 sparkle@172/110"
+  },
+  {
+   "id": "genuinely",
+   "word": "genuinely",
+   "pos": "adverb",
+   "en": "I was [genuinely] surprised by the party.",
+   "def": "truly, really",
+   "th": "อย่างแท้จริง",
+   "col": [
+    "genuinely surprised",
+    "genuinely sorry",
+    "genuinely interested"
+   ],
+   "you": "When were you genuinely surprised?",
+   "emoji": "🎉",
+   "art": "m2:surprised:face | confetti@100/36*1.4 partyhat@38/150*0.8 balloons@166/110*1.0"
+  },
+  {
+   "id": "goodness",
+   "word": "goodness",
+   "pos": "noun",
+   "en": "She helps everyone out of pure [goodness].",
+   "def": "the quality of being kind and good",
+   "th": "ความดี",
+   "col": [
+    "out of goodness",
+    "my goodness",
+    "human goodness"
+   ],
+   "you": "Who is the kindest person you know?",
+   "emoji": "💖",
+   "art": "f1:happy:hold@l,om:happy@r! | shopbag@hC*0.8 heart@100/40*0.8"
+  },
+  {
+   "id": "hesitate",
+   "word": "hesitate",
+   "pos": "verb",
+   "en": "Don't [hesitate] to call me if you need help.",
+   "def": "stop for a moment because you aren't sure",
+   "th": "ลังเล",
+   "col": [
+    "don't hesitate",
+    "hesitate to",
+    "without hesitating"
+   ],
+   "you": "When do you hesitate before speaking English?",
+   "emoji": "🤔",
+   "art": "f3:thinking:holdR | phone@hR*0.8 dots@side*0.8 question@40/60*0.7"
+  },
+  {
+   "id": "hilarious",
+   "word": "hilarious",
+   "pos": "adjective",
+   "en": "That comedy show was absolutely [hilarious].",
+   "def": "extremely funny",
+   "th": "ตลกมาก ฮามาก",
+   "col": [
+    "absolutely hilarious",
+    "a hilarious story",
+    "find it hilarious"
+   ],
+   "you": "What's the most hilarious film you've seen?",
+   "emoji": "😂",
+   "art": "m1:laugh:chest@l,f2:laugh:face@r! | ^tv@100/36*0.9"
+  },
+  {
+   "id": "honesty",
+   "word": "honesty",
+   "pos": "noun",
+   "en": "Thank you for your [honesty] in returning my wallet.",
+   "def": "telling the truth and not cheating",
+   "th": "ความซื่อสัตย์",
+   "col": [
+    "value honesty",
+    "total honesty",
+    "honesty is the best policy"
+   ],
+   "you": "Is honesty always the best policy?",
+   "emoji": "🤝",
+   "art": "m3:happy:holdR@l,f5:surprised@r! | wallet@hR*0.7 heart@100/40*0.7"
+  },
+  {
+   "id": "humor",
+   "word": "humor",
+   "pos": "noun",
+   "en": "My grandpa has a great sense of [humor].",
+   "def": "the ability to be funny or enjoy funny things",
+   "th": "อารมณ์ขัน",
+   "col": [
+    "sense of humor",
+    "dry humor",
+    "good humor"
+   ],
+   "you": "Who has the best sense of humor in your family?",
+   "emoji": "😄",
+   "art": "od:laugh:wave@l,f2:laugh@r! | say@100/36*1.0 t:Ha!@100/32*0.8"
+  },
+  {
+   "id": "humorous",
+   "word": "humorous",
+   "pos": "adjective",
+   "en": "He gave a short, [humorous] speech at the wedding.",
+   "def": "funny and entertaining",
+   "th": "ขบขัน มีอารมณ์ขัน",
+   "col": [
+    "humorous speech",
+    "a humorous story",
+    "humorous tone"
+   ],
+   "you": "Do you like humorous speeches at weddings?",
+   "emoji": "🎤",
+   "art": "m4:happy:phone | mic@hR*1.0 hearts@40/50*0.9 cake@164/150*1.0"
+  },
+  {
+   "id": "impatient",
+   "word": "impatient",
+   "pos": "adjective",
+   "en": "Passengers got [impatient] after waiting two hours.",
+   "def": "unable to wait calmly",
+   "th": "ใจร้อน หมดความอดทน",
+   "col": [
+    "get impatient",
+    "impatient with",
+    "an impatient person"
+   ],
+   "you": "What makes you impatient?",
+   "emoji": "⏳",
+   "art": "m2:annoyed:out@l,f4:annoyed@r! | fids@100/34*0.9 anger@side*0.6"
+  },
+  {
+   "id": "impress",
+   "word": "impress",
+   "pos": "verb",
+   "en": "He cooked dinner to [impress] his girlfriend's parents.",
+   "def": "make someone admire you",
+   "th": "ทำให้ประทับใจ",
+   "col": [
+    "impress someone",
+    "try to impress",
+    "impress with"
+   ],
+   "you": "Who did you try to impress recently?",
+   "emoji": "🍝",
+   "art": "m1:happy:hold@l,od:surprised@r! | steak@hC*0.8 sparkle@100/40"
+  },
+  {
+   "id": "impressed",
+   "word": "impressed",
+   "pos": "adjective",
+   "en": "I was [impressed] by how well she speaks English.",
+   "def": "feeling admiration for someone",
+   "th": "ประทับใจ",
+   "col": [
+    "very impressed",
+    "impressed by",
+    "impressed with"
+   ],
+   "you": "Who impressed you this week?",
+   "emoji": "👏",
+   "art": "m3:surprised:face@l,f3:happy@r! | say@124/36*1.0 t:Hello!@124/32*0.6 sparkle@30/50"
+  },
+  {
+   "id": "insist",
+   "word": "insist",
+   "pos": "verb",
+   "en": "She [insisted] on paying for dinner.",
+   "def": "say firmly that you will do something or that it must happen",
+   "th": "ยืนกราน",
+   "col": [
+    "insist on",
+    "insist that",
+    "if you insist"
+   ],
+   "you": "Do you insist on paying when you eat with friends?",
+   "emoji": "💳",
+   "art": "f1:annoyed:holdR@l,m4:surprised:out@r! | card@hR*0.8 ^table@100/176*0.9 exclaim@57/30*0.7"
+  },
+  {
+   "id": "inspire",
+   "word": "inspire",
+   "pos": "verb",
+   "en": "My first flight [inspired] me to become a pilot.",
+   "def": "give someone the wish or idea to do something",
+   "th": "สร้างแรงบันดาลใจ",
+   "col": [
+    "inspire someone",
+    "inspired by",
+    "inspire others"
+   ],
+   "you": "Who inspires you?",
+   "emoji": "✈️",
+   "art": "f2:excited:point@l | ^planewindow@150/96*1.4 cloud@150/96*0.5 bulb@57/30*0.7"
+  },
+  {
+   "id": "intense",
+   "word": "intense",
+   "pos": "adjective",
+   "en": "The training for pilots is long and [intense].",
+   "def": "very strong, serious or extreme",
+   "th": "เข้มข้น หนักหน่วง",
+   "col": [
+    "intense training",
+    "intense heat",
+    "intense pressure"
+   ],
+   "you": "What's the most intense thing you've done?",
+   "emoji": "🔥",
+   "art": "m5:worried@l | ^simulator@150/112*1.3 sweat@side*0.7 flame@150/36*0.6"
+  }
+ ]
+}

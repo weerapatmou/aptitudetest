@@ -1,0 +1,310 @@
+{
+ "id": "c1-6-life",
+ "title": "People and daily life",
+ "th": "ผู้คนและชีวิตประจำวัน",
+ "emoji": "🏠",
+ "bg": "#f3eefb",
+ "section": "c1",
+ "cards": [
+  {
+   "id": "sophomore",
+   "word": "sophomore",
+   "pos": "noun",
+   "en": "My brother is a [sophomore] at a university in Ohio.",
+   "def": "a student in the second year of high school or college (US)",
+   "th": "นักศึกษาปีสอง",
+   "col": [
+    "a college sophomore",
+    "sophomore year"
+   ],
+   "you": "What do you remember from your second year of study?",
+   "emoji": "🎓",
+   "art": "m1:happy:hold@sl | books@hC*0.7 ^school@150/100*1.4 t:YEAR_2@150/166*1.0"
+  },
+  {
+   "id": "spouse",
+   "word": "spouse",
+   "pos": "noun",
+   "en": "Employees and their [spouses] are invited to the dinner.",
+   "def": "a husband or wife (formal)",
+   "th": "คู่สมรส",
+   "col": [
+    "your spouse",
+    "spouse visa"
+   ],
+   "you": "Where would you take your partner for a special dinner?",
+   "emoji": "💍",
+   "art": "f4:happy:holdR@l,m2:happy:wave@r! | jewelring@hR*0.6 wine@100/150*0.7 hearts@100/40*0.7"
+  },
+  {
+   "id": "stereotype",
+   "word": "stereotype",
+   "pos": "noun",
+   "en": "It's a [stereotype] that all engineers are bad at talking.",
+   "def": "a fixed, oversimplified idea about a group of people",
+   "th": "ภาพเหมารวม",
+   "col": [
+    "a gender stereotype",
+    "break the stereotype"
+   ],
+   "you": "What stereotype about your job is wrong?",
+   "emoji": "🙅",
+   "art": "m4:annoyed:shrug@sl | wrench@150/156*0.9 say@150/60*1.2 cross@150/58*0.8"
+  },
+  {
+   "id": "strip-n",
+   "word": "strip",
+   "pos": "noun",
+   "en": "The small plane landed on a narrow grass [strip].",
+   "def": "a long narrow piece of land or material",
+   "th": "แถบ ชิ้นยาว",
+   "col": [
+    "a landing strip",
+    "a strip of paper"
+   ],
+   "you": "Have you seen a tiny airfield?",
+   "emoji": "✂️",
+   "art": "m3:happy:point@sl | runway@150/162*1.4 plane@150/80*1.0 grass@150/188*1.4"
+  },
+  {
+   "id": "substitute",
+   "word": "substitute",
+   "pos": "noun",
+   "en": "Our teacher was sick, so we had a [substitute] today.",
+   "def": "a person or thing used instead of another",
+   "th": "ตัวแทน ตัวสำรอง",
+   "col": [
+    "a substitute teacher",
+    "no substitute for"
+   ],
+   "you": "Did you ever have a stand-in teacher?",
+   "emoji": "🔄",
+   "art": "m4:happy:wave@sl | ^board@150/96*1.6 refresh@184/40*0.7"
+  },
+  {
+   "id": "substitution",
+   "word": "substitution",
+   "pos": "noun",
+   "en": "The coach made a [substitution] in the second half.",
+   "def": "putting one person or thing in place of another",
+   "th": "การเปลี่ยนตัว การแทนที่",
+   "col": [
+    "make a substitution",
+    "a late substitution"
+   ],
+   "you": "What do you use instead when you lack an ingredient?",
+   "emoji": "🔁",
+   "art": "m1:sorry@l,m3:excited:wave@r! | arrowright@100/56*0.8 arrowleft@100/76*0.8 ball@100/176*0.5"
+  },
+  {
+   "id": "suite",
+   "word": "suite",
+   "pos": "noun",
+   "en": "We booked a [suite] with a sea view for our anniversary.",
+   "def": "a set of connected rooms in a hotel",
+   "th": "ห้องชุด (โรงแรม)",
+   "col": [
+    "a hotel suite",
+    "honeymoon suite"
+   ],
+   "you": "Have you ever stayed in a really nice hotel room?",
+   "emoji": "🏨",
+   "art": "f3:excited:up@sl | ^window@150/66*1.1 bed@150/166*1.1 sparkle@186/110"
+  },
+  {
+   "id": "suspension",
+   "word": "suspension",
+   "pos": "noun",
+   "en": "The player got a three-match [suspension] for fighting.",
+   "def": "being stopped from working, playing or studying for a time",
+   "th": "การพักงาน การห้ามลงแข่ง",
+   "col": [
+    "a three-match suspension",
+    "suspension from school"
+   ],
+   "you": "What should get a player banned?",
+   "emoji": "🟥",
+   "art": "m2:sorry:hold@sl | whistle@150/70*1.4 t:3_GAMES@150/122*0.8 ball@150/164*0.7"
+  },
+  {
+   "id": "tenant",
+   "word": "tenant",
+   "pos": "noun",
+   "en": "The new [tenants] moved into the flat upstairs.",
+   "def": "a person who pays rent to live somewhere",
+   "th": "ผู้เช่า",
+   "col": [
+    "a new tenant",
+    "landlord and tenant"
+   ],
+   "you": "Have you ever rented a room or flat?",
+   "emoji": "🏠",
+   "art": "f5:happy:hold@sl | box@hC*0.8 ^building@150/100*1.5 key@150/172*0.8"
+  },
+  {
+   "id": "thread",
+   "word": "thread",
+   "pos": "noun",
+   "en": "I need a needle and [thread] to fix this button.",
+   "def": "a long thin string used for sewing",
+   "th": "ด้าย",
+   "col": [
+    "needle and thread",
+    "a piece of thread"
+   ],
+   "you": "Can you sew a button?",
+   "emoji": "🧵",
+   "art": "om:happy:hold | shirt@hC/0/-4*0.9 cable@160/50*1.3"
+  },
+  {
+   "id": "toll",
+   "word": "toll",
+   "pos": "noun",
+   "en": "We paid a [toll] to cross the new bridge.",
+   "def": "money you pay to use a road or bridge",
+   "th": "ค่าผ่านทาง",
+   "col": [
+    "a toll road",
+    "pay a toll"
+   ],
+   "you": "Do you use roads you have to pay for?",
+   "emoji": "🛣️",
+   "art": "| ^bridge@100/100*1.8 car@100/156*1.4 coins@164/56*0.8"
+  },
+  {
+   "id": "trans",
+   "word": "trans",
+   "pos": "adjective",
+   "en": "The film tells the story of a young [trans] woman finding her place.",
+   "def": "having a gender identity different from the sex given at birth",
+   "th": "ข้ามเพศ (ทรานส์)",
+   "col": [
+    "a trans woman",
+    "trans rights"
+   ],
+   "you": "What films have you seen about identity?",
+   "emoji": "🎬",
+   "art": "f2:happy:chest@sl | ^tv@150/100*1.4 heart@150/96*0.7"
+  },
+  {
+   "id": "transit",
+   "word": "transit",
+   "pos": "noun",
+   "en": "The city is investing in public [transit] like buses and trams.",
+   "def": "the system of moving people around a city",
+   "th": "การขนส่ง (สาธารณะ)",
+   "col": [
+    "public transit",
+    "in transit"
+   ],
+   "you": "How often do you use public transport?",
+   "emoji": "🚇",
+   "art": "m3:happy:point@sl | bus@150/130*1.2 metro@150/60*0.8"
+  },
+  {
+   "id": "trio",
+   "word": "trio",
+   "pos": "noun",
+   "en": "A jazz [trio] played at the hotel bar.",
+   "def": "a group of three people",
+   "th": "กลุ่มสามคน",
+   "col": [
+    "a jazz trio",
+    "a trio of"
+   ],
+   "you": "What's your favourite group of three?",
+   "emoji": "🎷",
+   "art": "f1:happy:holdR@sl,m2:happy:hold@sc,m4:happy:holdR@sr | mic@hR*0.6 guitar@hC1*0.7 drum@hR2/0/4*0.6 note@100/40"
+  },
+  {
+   "id": "tuition",
+   "word": "tuition",
+   "pos": "noun",
+   "en": "University [tuition] has gone up again this year.",
+   "def": "money paid for teaching at a school or university",
+   "th": "ค่าเล่าเรียน",
+   "col": [
+    "tuition fees",
+    "pay tuition"
+   ],
+   "you": "Who paid for your studies?",
+   "emoji": "🎓",
+   "art": "m5:worried:hold@sl | money@hC*0.8 ^school@150/100*1.4 arrowup@184/48*0.9"
+  },
+  {
+   "id": "virtue",
+   "word": "virtue",
+   "pos": "noun",
+   "en": "Patience is a [virtue], especially in traffic.",
+   "def": "a good quality in someone's character",
+   "th": "คุณธรรม คุณความดี",
+   "col": [
+    "patience is a virtue",
+    "by virtue of"
+   ],
+   "you": "What good quality do you admire most?",
+   "emoji": "😇",
+   "art": "f4:happy:chest@sl | car@146/162*1.0 traffic@184/100*0.8 sparkle@top/0/-2"
+  },
+  {
+   "id": "widow",
+   "word": "widow",
+   "pos": "noun",
+   "en": "His grandmother has been a [widow] for ten years.",
+   "def": "a woman whose husband has died",
+   "th": "หญิงม่าย",
+   "col": [
+    "a widow and a widower",
+    "left a widow"
+   ],
+   "you": "Who looks after the older people in your family?",
+   "emoji": "🕊️",
+   "art": "om:neutral:hold | frame@hC/0/-4*0.9 flower@40/152*0.8"
+  },
+  {
+   "id": "willingness",
+   "word": "willingness",
+   "pos": "noun",
+   "en": "We liked her [willingness] to learn new things.",
+   "def": "being happy and ready to do something",
+   "th": "ความเต็มใจ",
+   "col": [
+    "willingness to learn",
+    "show willingness"
+   ],
+   "you": "What are you ready to learn this year?",
+   "emoji": "🙋",
+   "art": "f3:excited:up@sl | books@150/164*1.0 bulb@150/70*1.0"
+  },
+  {
+   "id": "withdrawal",
+   "word": "withdrawal",
+   "pos": "noun",
+   "en": "There's a limit on cash [withdrawals] at this machine.",
+   "def": "taking money out of a bank account",
+   "th": "การถอนเงิน",
+   "col": [
+    "cash withdrawal",
+    "make a withdrawal"
+   ],
+   "you": "How much cash do you usually carry?",
+   "emoji": "🏧",
+   "art": "m2:neutral:holdR@sl | money@hR*0.7 wallet@150/150*1.0 t:MAX_$500@150/60*1.0"
+  },
+  {
+   "id": "worship",
+   "word": "worship",
+   "pos": "verb",
+   "en": "Thousands of people [worship] at the old temple every day.",
+   "def": "show love and respect to a god, often by praying",
+   "th": "บูชา สักการะ",
+   "col": [
+    "a place of worship",
+    "worship at a temple"
+   ],
+   "you": "What places of worship have you visited?",
+   "emoji": "🙏",
+   "art": "om:happy:chest@sl | ^temple@150/100*1.6 candlelit@150/172*0.7"
+  }
+ ]
+}

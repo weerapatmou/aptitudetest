@@ -1,0 +1,325 @@
+{
+ "id": "b2-2-society",
+ "title": "Politics and society",
+ "th": "การเมืองและสังคม",
+ "emoji": "🏛️",
+ "bg": "#eef1f7",
+ "section": "b2",
+ "cards": [
+  {
+   "id": "congress",
+   "word": "congress",
+   "pos": "noun",
+   "en": "[Congress] will vote on the new law next week.",
+   "def": "a group of elected people who make laws in some countries",
+   "th": "รัฐสภา (สหรัฐฯ)",
+   "col": [
+    "vote in Congress",
+    "a member of Congress"
+   ],
+   "you": "Does your country have a congress or a parliament?",
+   "emoji": "🏛️",
+   "art": "m4:neutral@sl,f5:neutral@sr | ^museum@100/86*1.5 flagpole@176/36*0.7"
+  },
+  {
+   "id": "conservative",
+   "word": "conservative",
+   "pos": "adjective",
+   "en": "My grandmother has quite [conservative] ideas about clothes.",
+   "def": "liking traditional ways and slow change",
+   "th": "หัวโบราณ อนุรักษ์นิยม",
+   "col": [
+    "conservative views",
+    "a conservative estimate"
+   ],
+   "you": "Are your parents conservative or modern?",
+   "emoji": "👘",
+   "art": "om:annoyed:point@l,f2:sorry@r! | say@52/32*0.9 skirt@52/30*0.4 cross@52/30*0.5"
+  },
+  {
+   "id": "council",
+   "word": "council",
+   "pos": "noun",
+   "en": "The city [council] decided to build a new park.",
+   "def": "a group of people elected to run a town or city",
+   "th": "สภาเมือง เทศบาล",
+   "col": [
+    "city council",
+    "council meeting"
+   ],
+   "you": "What would you ask your city council to fix?",
+   "emoji": "🏙️",
+   "art": "m2:point@sl,f3:happy@sc,od:happy@sr | ^city@100/56*1.1 table@100/184*1.8 tree@176/40*0.5"
+  },
+  {
+   "id": "county",
+   "word": "county",
+   "pos": "noun",
+   "en": "She lives in a quiet [county] in the north of England.",
+   "def": "an area of a country with its own local government",
+   "th": "มณฑล เขตปกครอง",
+   "col": [
+    "county council",
+    "a rural county"
+   ],
+   "you": "Which area of your country do you like most?",
+   "emoji": "🗺️",
+   "art": "f1:happy:point@l | map@150/90*1.8 sheep@160/166*0.7"
+  },
+  {
+   "id": "democracy",
+   "word": "democracy",
+   "pos": "noun",
+   "en": "In a [democracy], people choose their leaders.",
+   "def": "a system where people vote for their government",
+   "th": "ประชาธิปไตย",
+   "col": [
+    "live in a democracy",
+    "a healthy democracy"
+   ],
+   "you": "Why is voting important?",
+   "emoji": "🗳️",
+   "art": "f2:happy:holdR@l,m3:happy@r! | box@100/172*0.9 mail@hR/6/-6*0.5 flagpole@100/40*0.8"
+  },
+  {
+   "id": "democratic",
+   "word": "democratic",
+   "pos": "adjective",
+   "en": "The club made a [democratic] decision by voting.",
+   "def": "where everyone has an equal say",
+   "th": "เป็นประชาธิปไตย",
+   "col": [
+    "a democratic vote",
+    "democratic process"
+   ],
+   "you": "How does your family make decisions?",
+   "emoji": "✋",
+   "art": "f3:happy:up@sl,m1:happy:up@sc,f4:happy:up@sr | check@100/28*1.2"
+  },
+  {
+   "id": "elect",
+   "word": "elect",
+   "pos": "verb",
+   "en": "We [elected] a new class president.",
+   "def": "choose someone by voting",
+   "th": "เลือกตั้ง",
+   "col": [
+    "elect a leader",
+    "newly elected"
+   ],
+   "you": "Have you ever been elected for anything?",
+   "emoji": "🎉",
+   "art": "m5:excited:wave@sc | box@40/172*0.8 mail@40/150*0.5 confetti@100/30 medal@belly/0/-14*0.6"
+  },
+  {
+   "id": "declare",
+   "word": "declare",
+   "pos": "verb",
+   "en": "Do you have anything to [declare] at customs?",
+   "def": "officially tell someone about something",
+   "th": "สำแดง ประกาศ",
+   "col": [
+    "declare goods",
+    "declare war"
+   ],
+   "you": "What do you have to declare at customs?",
+   "emoji": "🛃",
+   "art": "f1:worried:holdR@l,m2:neutral:point@r! | suitcase@hR/6/-4*0.8 police@top1/0/8*0.8 t:CUSTOMS@100/24*1"
+  },
+  {
+   "id": "debate",
+   "word": "debate",
+   "pos": "noun",
+   "en": "We had a long [debate] about school uniforms.",
+   "def": "a discussion where people give different opinions",
+   "th": "การโต้วาที การถกเถียง",
+   "col": [
+    "a heated debate",
+    "public debate"
+   ],
+   "you": "What topic do you like to debate?",
+   "emoji": "🎤",
+   "art": "f5:annoyed:point@l,m4:annoyed:point@r! | say@52/32*0.8 tshirt-6a8fd0@52/30*0.4 say@150/32*0.8 cross@150/30*0.5"
+  },
+  {
+   "id": "controversy",
+   "word": "controversy",
+   "pos": "noun",
+   "en": "The new tax caused a lot of [controversy].",
+   "def": "public disagreement and argument",
+   "th": "ข้อถกเถียง ความขัดแย้ง",
+   "col": [
+    "cause controversy",
+    "political controversy"
+   ],
+   "you": "What news story caused controversy recently?",
+   "emoji": "📰",
+   "art": "m1:surprised:hold@sc | newspaper@hC/0/-6*1.1 anger@40/50 zigzag@160/50"
+  },
+  {
+   "id": "controversial",
+   "word": "controversial",
+   "pos": "adjective",
+   "en": "Cutting the night buses was a [controversial] decision.",
+   "def": "causing strong disagreement",
+   "th": "เป็นที่ถกเถียง",
+   "col": [
+    "a controversial topic",
+    "highly controversial"
+   ],
+   "you": "What is a controversial topic in your country?",
+   "emoji": "⚖️",
+   "art": "f2:annoyed:point@l,od:annoyed:out@r! | bus@100/34*0.8 cross@100/34*0.7 anger@side1"
+  },
+  {
+   "id": "conspiracy",
+   "word": "conspiracy",
+   "pos": "noun",
+   "en": "My uncle loves [conspiracy] theories about aliens.",
+   "def": "a secret plan, or the belief that one exists",
+   "th": "การสมคบคิด ทฤษฎีสมคบคิด",
+   "col": [
+    "conspiracy theory",
+    "a conspiracy to"
+   ],
+   "you": "Do you know anyone who loves conspiracy theories?",
+   "emoji": "🕵️",
+   "art": "m3:curious:point@l | moon@150/46*1.1 question@156/112*1.1 sunglasses@eyes*0.8"
+  },
+  {
+   "id": "empire",
+   "word": "empire",
+   "pos": "noun",
+   "en": "The Roman [Empire] lasted for hundreds of years.",
+   "def": "a group of countries ruled by one ruler or state",
+   "th": "จักรวรรดิ",
+   "col": [
+    "the Roman Empire",
+    "build an empire"
+   ],
+   "you": "Which old empire interests you?",
+   "emoji": "👑",
+   "art": "m4:neutral:point@l | crown@150/46*1.3 museum@150/134*1.1"
+  },
+  {
+   "id": "era",
+   "word": "era",
+   "pos": "noun",
+   "en": "We live in the [era] of social media.",
+   "def": "a long period of history with special features",
+   "th": "ยุค สมัย",
+   "col": [
+    "a new era",
+    "the digital era"
+   ],
+   "you": "How has social media changed your life?",
+   "emoji": "📱",
+   "art": "f3:happy:hold@sc | phone@hC/0/-6*0.7 bubble@40/56 hearts@160/56 bubble@170/110*0.6"
+  },
+  {
+   "id": "ethnic",
+   "word": "ethnic",
+   "pos": "adjective",
+   "en": "Our street has many [ethnic] restaurants.",
+   "def": "connected to a group with a shared culture",
+   "th": "ชาติพันธุ์",
+   "col": [
+    "ethnic food",
+    "ethnic groups"
+   ],
+   "you": "What ethnic food do you like?",
+   "emoji": "🍜",
+   "art": "m2:happy:point@l | shopfront@150/110*1.3 ricebowl@150/170*0.7 globe@176/40*0.6"
+  },
+  {
+   "id": "diversity",
+   "word": "diversity",
+   "pos": "noun",
+   "en": "Our team's [diversity] brings lots of fresh ideas.",
+   "def": "having many different kinds of people or things",
+   "th": "ความหลากหลาย",
+   "col": [
+    "cultural diversity",
+    "celebrate diversity"
+   ],
+   "you": "What diversity do you see in your city?",
+   "emoji": "🌍",
+   "art": "f2:happy@sl,m5:happy@sc,om:happy@sr | globe@100/36*0.9 bulb@40/40*0.6 sparkle@160/40"
+  },
+  {
+   "id": "diverse",
+   "word": "diverse",
+   "pos": "adjective",
+   "en": "Bangkok has a very [diverse] food scene.",
+   "def": "including many different kinds",
+   "th": "หลากหลาย",
+   "col": [
+    "culturally diverse",
+    "a diverse range"
+   ],
+   "you": "How diverse is your hometown?",
+   "emoji": "🍱",
+   "art": "f4:happy:out | ricebowl@36/150*0.8 pizzaslice@164/150*0.8 salad@36/70*0.7 cake@164/70*0.7"
+  },
+  {
+   "id": "domestic",
+   "word": "domestic",
+   "pos": "adjective",
+   "en": "[Domestic] flights leave from Terminal 1.",
+   "def": "inside one country, not international",
+   "th": "ภายในประเทศ",
+   "col": [
+    "domestic flights",
+    "domestic market"
+   ],
+   "you": "Have you taken a domestic flight?",
+   "emoji": "🛫",
+   "art": "m3:happy:point@l | t:Terminal_1@150/40*1 plane@150/100*1.3 map@150/160*0.8"
+  },
+  {
+   "id": "dominant",
+   "word": "dominant",
+   "pos": "adjective",
+   "en": "Red is the [dominant] colour in her room.",
+   "def": "strongest or most noticeable",
+   "th": "โดดเด่น เด่นที่สุด",
+   "col": [
+    "the dominant colour",
+    "a dominant role"
+   ],
+   "you": "What's the dominant colour in your room?",
+   "emoji": "🟥",
+   "art": "f5:curious:point@l | swatch-e05a5a@150/96*2.2 swatch-6a8fd0@176/158*0.5 swatch-6fbf73@140/160*0.4"
+  },
+  {
+   "id": "dominate",
+   "word": "dominate",
+   "pos": "verb",
+   "en": "A few big companies [dominate] the phone market.",
+   "def": "have the most power or control over something",
+   "th": "ครอบงำ ครองตลาด",
+   "col": [
+    "dominate the market",
+    "dominate the game"
+   ],
+   "you": "Which companies dominate your country's market?",
+   "emoji": "📊",
+   "art": "m1:neutral:point@l | chart@150/110*1.6 crown@150/48*0.8"
+  },
+  {
+   "id": "convention",
+   "word": "convention",
+   "pos": "noun",
+   "en": "The hotel hosts a big travel [convention] every June.",
+   "def": "a large meeting of people with the same job or interest",
+   "th": "การประชุมใหญ่ งานประชุม",
+   "col": [
+    "a sales convention",
+    "convention centre"
+   ],
+   "you": "Have you been to a big convention?",
+   "emoji": "🎫",
+   "art": "f2:happy:hold@sl,m4:happy@sr | ^hotel@100/74*1.2 ticket@hC/0/-4*0.6 t:JUNE@36/30*0.9"
+  }
+ ]
+}

@@ -1,0 +1,370 @@
+{
+ "id": "b2-4-ideas",
+ "title": "Ideas and thinking",
+ "th": "ความคิดและมุมมอง",
+ "emoji": "💡",
+ "bg": "#f3eefb",
+ "section": "b2",
+ "cards": [
+  {
+   "id": "interpret",
+   "word": "interpret",
+   "pos": "verb",
+   "en": "How do you [interpret] this painting?",
+   "def": "decide what something means",
+   "th": "ตีความ",
+   "col": [
+    "interpret a dream",
+    "interpret the data"
+   ],
+   "you": "How do you interpret your dreams?",
+   "emoji": "🖼️",
+   "art": "f1:thinking:chest@sl | ^frame@150/92*1.8 question@182/36*1.0"
+  },
+  {
+   "id": "interpretation",
+   "word": "interpretation",
+   "pos": "noun",
+   "en": "We each had a different [interpretation] of the story.",
+   "def": "your own idea of what something means",
+   "th": "การตีความ",
+   "col": [
+    "my interpretation",
+    "a different interpretation"
+   ],
+   "you": "When did you and a friend understand something differently?",
+   "emoji": "📖",
+   "art": "m3:thinking@l,f2:thinking@r! | think@side*0.8 sun@side/0/-2*0.4 think@side1*0.8 moon@side1/0/-2*0.4 bookopen@100/176*0.7"
+  },
+  {
+   "id": "logical",
+   "word": "logical",
+   "pos": "adjective",
+   "en": "The most [logical] answer is to take the train.",
+   "def": "sensible and based on clear thinking",
+   "th": "มีเหตุผล",
+   "col": [
+    "a logical choice",
+    "logical thinking"
+   ],
+   "you": "Are you a logical or an emotional thinker?",
+   "emoji": "🧠",
+   "art": "m2:thinking:point@sl | train@150/144*1.4 check@150/80*1.2 bulb@side*0.7"
+  },
+  {
+   "id": "metaphor",
+   "word": "metaphor",
+   "pos": "noun",
+   "en": "\"Time is money\" is a common [metaphor].",
+   "def": "describing something as if it were something else",
+   "th": "อุปมา คำเปรียบเปรย",
+   "col": [
+    "use a metaphor",
+    "a common metaphor"
+   ],
+   "you": "What metaphor do you use often?",
+   "emoji": "⏳",
+   "art": "f4:happy:point@sl | clock@126/84*1.1 t:=@156/84*1.8 money@182/84*0.8"
+  },
+  {
+   "id": "notion",
+   "word": "notion",
+   "pos": "noun",
+   "en": "The [notion] of a four-day work week is getting popular.",
+   "def": "an idea or belief",
+   "th": "ความคิด แนวคิด",
+   "col": [
+    "the notion that",
+    "a vague notion"
+   ],
+   "you": "What do you think of a four-day work week?",
+   "emoji": "💭",
+   "art": "m4:thinking@sl | think@150/56*1.4 calendar@150/54*0.6 t:4_DAYS@150/100*0.9"
+  },
+  {
+   "id": "perceive",
+   "word": "perceive",
+   "pos": "verb",
+   "en": "Many people [perceive] flying as more dangerous than driving.",
+   "def": "see or understand something in a certain way",
+   "th": "รับรู้ มองว่า",
+   "col": [
+    "perceive as",
+    "be perceived as"
+   ],
+   "you": "How do people perceive your job?",
+   "emoji": "✈️",
+   "art": "f2:worried:chest@sl | think@150/56*1.4 plane@150/54*0.6 exclaim@184/22*0.8"
+  },
+  {
+   "id": "perception",
+   "word": "perception",
+   "pos": "noun",
+   "en": "Our [perception] of time changes when we're having fun.",
+   "def": "the way you notice or understand something",
+   "th": "การรับรู้ มุมมอง",
+   "col": [
+    "public perception",
+    "perception of time"
+   ],
+   "you": "When does time feel fast for you?",
+   "emoji": "⏱️",
+   "art": "f5:laugh:up@sl | clock@150/80*1.4 lines@150/140*1.1 confetti@150/30*0.9"
+  },
+  {
+   "id": "perspective",
+   "word": "perspective",
+   "pos": "noun",
+   "en": "Living abroad gave me a new [perspective] on life.",
+   "def": "a way of thinking about something",
+   "th": "มุมมอง",
+   "col": [
+    "a new perspective",
+    "from my perspective"
+   ],
+   "you": "What changed your perspective on life?",
+   "emoji": "🌏",
+   "art": "m1:happy:chest@sl | globe@150/124*1.6 sparkle@180/60*1.0 plane@126/50*0.7"
+  },
+  {
+   "id": "philosophy",
+   "word": "philosophy",
+   "pos": "noun",
+   "en": "My [philosophy] is simple: work hard and be kind.",
+   "def": "your basic beliefs about how to live",
+   "th": "ปรัชญา หลักการใช้ชีวิต",
+   "col": [
+    "life philosophy",
+    "study philosophy"
+   ],
+   "you": "What is your philosophy of life?",
+   "emoji": "📚",
+   "art": "od:thinking:chest@sl | think@150/56*1.4 heart@138/56*0.5 dumbbell@164/56*0.4 books@150/160*1.0"
+  },
+  {
+   "id": "phenomenon",
+   "word": "phenomenon",
+   "pos": "noun",
+   "en": "The northern lights are an amazing natural [phenomenon].",
+   "def": "something that happens and can be seen, often unusual",
+   "th": "ปรากฏการณ์",
+   "col": [
+    "natural phenomenon",
+    "a global phenomenon"
+   ],
+   "you": "What natural phenomenon would you love to see?",
+   "emoji": "🌌",
+   "art": "f3:surprised:face@sl | #dde4f2 ^stars@150/40*1.2 ^rainbow@150/80*1.5 ^mountain@150/150*1.5"
+  },
+  {
+   "id": "observation",
+   "word": "observation",
+   "pos": "noun",
+   "en": "Write down every [observation] during the experiment.",
+   "def": "something you notice by watching carefully",
+   "th": "การสังเกต ข้อสังเกต",
+   "col": [
+    "make an observation",
+    "careful observation"
+   ],
+   "you": "What did you observe in science class at school?",
+   "emoji": "🔬",
+   "art": "f1:curious:hold@sl | notepad@hC*0.8 flask@150/140*1.5 steam@150/96*0.8"
+  },
+  {
+   "id": "observe",
+   "word": "observe",
+   "pos": "verb",
+   "en": "We sat quietly and [observed] the birds in the park.",
+   "def": "watch something carefully",
+   "th": "สังเกต เฝ้าดู",
+   "col": [
+    "observe closely",
+    "observe the birds"
+   ],
+   "you": "What do you like to observe in nature?",
+   "emoji": "🐦",
+   "art": "m2:curious:point@sl | tree@150/120*1.7 bird@146/74*0.8 bird@176/100*0.7"
+  },
+  {
+   "id": "objective",
+   "word": "objective",
+   "pos": "noun",
+   "en": "Our main [objective] this month is to win ten new clients.",
+   "def": "a goal you are trying to reach",
+   "th": "เป้าหมาย วัตถุประสงค์",
+   "col": [
+    "main objective",
+    "achieve an objective"
+   ],
+   "you": "What's your main objective this year?",
+   "emoji": "🎯",
+   "art": "f5:excited:point@sl | ^board@150/98*1.7 t:10@178/40*1.8"
+  },
+  {
+   "id": "myth",
+   "word": "myth",
+   "pos": "noun",
+   "en": "It's a [myth] that we only use ten percent of our brain.",
+   "def": "a common belief that is not true",
+   "th": "ความเชื่อผิด ๆ",
+   "col": [
+    "a common myth",
+    "myth and reality"
+   ],
+   "you": "What myth did you believe as a child?",
+   "emoji": "🧠",
+   "art": "m4:laugh:shrug@sl | think@150/56*1.4 t:10%@150/56*1.0 cross@180/30*0.9"
+  },
+  {
+   "id": "legend",
+   "word": "legend",
+   "pos": "noun",
+   "en": "[Legend] says a dragon lives in this lake.",
+   "def": "an old story that may not be true",
+   "th": "ตำนาน",
+   "col": [
+    "local legend",
+    "legend has it"
+   ],
+   "you": "What local legend do you know?",
+   "emoji": "🐉",
+   "art": "om:thinking:point@sl | ^river@150/160*1.8 dragon@150/136*1.4 question@176/84*0.9"
+  },
+  {
+   "id": "mysterious",
+   "word": "mysterious",
+   "pos": "adjective",
+   "en": "A [mysterious] parcel arrived with no name on it.",
+   "def": "strange and hard to explain",
+   "th": "ลึกลับ",
+   "col": [
+    "a mysterious parcel",
+    "a mysterious stranger"
+   ],
+   "you": "Have you ever received something mysterious?",
+   "emoji": "📦",
+   "art": "f2:curious:hold@sl | box@hC*1.1 question@side*1.0 question@150/60*0.8"
+  },
+  {
+   "id": "motivate",
+   "word": "motivate",
+   "pos": "verb",
+   "en": "My coach [motivates] me to keep going.",
+   "def": "make someone want to do something",
+   "th": "สร้างแรงจูงใจ กระตุ้น",
+   "col": [
+    "motivate students",
+    "highly motivated"
+   ],
+   "you": "Who motivates you the most?",
+   "emoji": "💪",
+   "art": "m3:excited:up@l,f1:happy:point@r! | dumbbell@top/0/4*0.9 say@side1*0.8 star@side1/0/-2*0.4"
+  },
+  {
+   "id": "motivation",
+   "word": "motivation",
+   "pos": "noun",
+   "en": "I've lost all [motivation] to study this week.",
+   "def": "the wish to do something",
+   "th": "แรงจูงใจ",
+   "col": [
+    "lack of motivation",
+    "motivation to study"
+   ],
+   "you": "What gives you motivation to study?",
+   "emoji": "📉",
+   "art": "m1:sorry:down:gloom@sl | books@150/162*1.2 progress@150/90*1.5 gloom@top"
+  },
+  {
+   "id": "origin",
+   "word": "origin",
+   "pos": "noun",
+   "en": "The [origin] of this tea is the mountains of northern Thailand.",
+   "def": "the place or point where something starts",
+   "th": "ต้นกำเนิด แหล่งที่มา",
+   "col": [
+    "country of origin",
+    "the origin of"
+   ],
+   "you": "Where does your favourite food come from?",
+   "emoji": "🍵",
+   "art": "f3:happy:hold@sl | teacup@hC*0.8 ^map@150/92*1.6 mountain@150/90*0.5"
+  },
+  {
+   "id": "outcome",
+   "word": "outcome",
+   "pos": "noun",
+   "en": "We're still waiting for the [outcome] of the interview.",
+   "def": "the result of something",
+   "th": "ผลลัพธ์",
+   "col": [
+    "the final outcome",
+    "a positive outcome"
+   ],
+   "you": "What outcome are you waiting for?",
+   "emoji": "⏳",
+   "art": "m2:worried:phone@sl | phone@hR*0.6 mail@150/76*1.3 question@178/50*0.8 clock@150/150*0.9"
+  },
+  {
+   "id": "outline",
+   "word": "outline",
+   "pos": "noun",
+   "en": "Can you send me a quick [outline] of your plan?",
+   "def": "the main points without the details",
+   "th": "โครงร่าง สรุปย่อ",
+   "col": [
+    "a brief outline",
+    "outline a plan"
+   ],
+   "you": "Do you make an outline before you write?",
+   "emoji": "📝",
+   "art": "f4:neutral:point@sl | ^file@150/100*2.4 t:1._2._3.@150/100*1.0"
+  },
+  {
+   "id": "mechanism",
+   "word": "mechanism",
+   "pos": "noun",
+   "en": "The lock has a simple [mechanism] inside.",
+   "def": "the moving parts of a machine that do a job",
+   "th": "กลไก",
+   "col": [
+    "a simple mechanism",
+    "safety mechanism"
+   ],
+   "you": "Have you ever opened a machine to see how it works?",
+   "emoji": "⚙️",
+   "art": "m5:curious:hold@sl | lock@hC*1.0 wrench@150/150*1.2 key@150/80*1.0"
+  },
+  {
+   "id": "neutral",
+   "word": "neutral",
+   "pos": "adjective",
+   "en": "I try to stay [neutral] when my friends argue.",
+   "def": "not supporting either side",
+   "th": "เป็นกลาง",
+   "col": [
+    "stay neutral",
+    "neutral colour"
+   ],
+   "you": "Do you stay neutral when friends argue?",
+   "emoji": "😐",
+   "art": "m1:annoyed:point@sl,f4:neutral:shrug@sc,m3:annoyed:point@sr! | anger@side anger@side2 dots@100/50*1.0"
+  },
+  {
+   "id": "necessity",
+   "word": "necessity",
+   "pos": "noun",
+   "en": "A car is a [necessity] if you live in the countryside.",
+   "def": "something you really need",
+   "th": "สิ่งจำเป็น",
+   "col": [
+    "a basic necessity",
+    "out of necessity"
+   ],
+   "you": "What is a necessity for you every day?",
+   "emoji": "🚗",
+   "art": "m2:happy:holdR@sl | key@hR*0.6 car@150/164*1.3 ^barn@150/92*1.1"
+  }
+ ]
+}

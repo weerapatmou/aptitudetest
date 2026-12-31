@@ -3,6 +3,8 @@
  "title": "Getting around",
  "th": "การเดินทางในเมือง",
  "emoji": "🚇",
+ "bg": "#eef5ea",
+ "section": "everyday",
  "cards": [
   {
    "id": "commute",
@@ -16,8 +18,9 @@
     "long commute"
    ],
    "you": "How long is your commute?",
-   "jp": "通勤 電車",
-   "emoji": "🚆"
+   "emoji": "🚆",
+   "art": "m2:phone@sc | ^train@100/112*1.6 phone@hR*0.7",
+   "jp": "通勤 電車"
   },
   {
    "id": "traffic-jam",
@@ -31,8 +34,9 @@
     "heavy traffic"
    ],
    "you": "What's the worst traffic jam you've been in?",
-   "jp": "渋滞",
-   "emoji": "🚗"
+   "emoji": "🚗",
+   "art": "m1:annoyed@55/40/0.75 | ^car@34/118*0.6 ^car@166/118*0.6 car@100/165*1.6",
+   "jp": "渋滞"
   },
   {
    "id": "miss-the-bus",
@@ -46,8 +50,9 @@
     "catch the bus"
    ],
    "you": "What do you do when you miss the bus?",
-   "jp": "バス 乗り遅れ",
-   "emoji": "🚌"
+   "emoji": "🚌",
+   "art": "f1:worried:out@l~8 | ^bus@158/128 ^lines@110/124",
+   "jp": "バス 乗り遅れ"
   },
   {
    "id": "give-a-ride",
@@ -61,8 +66,9 @@
     "need a ride"
    ],
    "you": "Who gives you a ride when you need one?",
-   "jp": "車 送る 友達",
-   "emoji": "🚙"
+   "emoji": "🚙",
+   "art": "m4:happy@20/40/0.7,f3:happy@94/40/0.7 | car2@100/168*1.9",
+   "jp": "車 送る 友達"
   },
   {
    "id": "pick-up",
@@ -76,8 +82,9 @@
     "pick-up time"
    ],
    "you": "Who picks you up from the airport?",
-   "jp": "車 迎え",
-   "emoji": "👋"
+   "emoji": "👋",
+   "art": "f5:happy:wave@l | car@150/166 clock@160/52*0.7",
+   "jp": "車 迎え"
   },
   {
    "id": "drop-off",
@@ -91,8 +98,9 @@
     "drop-off point"
    ],
    "you": "Where do you want to be dropped off?",
-   "jp": "車 降りる",
-   "emoji": "📍"
+   "emoji": "📍",
+   "art": "m3:happy:wave@r! | ^roadsign@26/120*0.8 car@70/166",
+   "jp": "車 降りる"
   },
   {
    "id": "get-off",
@@ -106,8 +114,9 @@
     "get on the bus"
    ],
    "you": "Where do you get off on your way home?",
-   "jp": "電車 降りる",
-   "emoji": "🚉"
+   "emoji": "🚉",
+   "art": "f4:happy@r | ^bus@56/120*1.2 arrowright@124/180",
+   "jp": "電車 降りる"
   },
   {
    "id": "crowded",
@@ -121,8 +130,9 @@
     "crowded place"
    ],
    "you": "What's the most crowded place you've been?",
-   "jp": "満員電車",
-   "emoji": "👥"
+   "emoji": "👥",
+   "art": "m1:worried@10/30/0.62,f2:annoyed@70/22/0.62!,m3:sorry@130/30/0.62,f4:worried@38/66/0.62!,m5:annoyed@100/64/0.62 | #eef1f7 sweat@60/90 sweat@168/96",
+   "jp": "満員電車"
   },
   {
    "id": "transfer",
@@ -136,8 +146,9 @@
     "change trains"
    ],
    "you": "Where do you usually transfer?",
-   "jp": "乗り換え",
-   "emoji": "🔀"
+   "emoji": "🔀",
+   "art": "m5:curious:point@l | ^metro@140/66*1.3",
+   "jp": "乗り換え"
   },
   {
    "id": "pull-over",
@@ -151,8 +162,9 @@
     "get pulled over"
    ],
    "you": "When would you pull over?",
-   "jp": "パトカー 停止",
-   "emoji": "🚓"
+   "emoji": "🚓",
+   "art": "m4:wave@r! | cap@top/0/10*0.95 car@56/164",
+   "jp": "パトカー 停止"
   },
   {
    "id": "park",
@@ -166,8 +178,9 @@
     "parking lot"
    ],
    "you": "Is it easy to park near your home?",
-   "jp": "駐車",
-   "emoji": "🅿️"
+   "emoji": "🅿️",
+   "art": "f2:annoyed@l | ^psign@160/86 ^t:FULL@160/54*0.9 car@150/172*0.8",
+   "jp": "駐車"
   },
   {
    "id": "fill-up",
@@ -181,8 +194,9 @@
     "gas station"
    ],
    "you": "How often do you fill up?",
-   "jp": "ガソリンスタンド 給油",
-   "emoji": "⛽"
+   "emoji": "⛽",
+   "art": "m3:holdR@l | ^pump@168/130*1.3 car@116/172*0.8",
+   "jp": "ガソリンスタンド 給油"
   },
   {
    "id": "honk",
@@ -196,8 +210,9 @@
     "stop honking"
    ],
    "you": "Do drivers honk a lot in your city?",
-   "jp": "クラクション",
-   "emoji": "📯"
+   "emoji": "📯",
+   "art": "f1:annoyed:face@l | car@150/162 bang@168/118*0.9 horn@168/118*0.6~180",
+   "jp": "クラクション"
   },
   {
    "id": "cross-the-street",
@@ -211,8 +226,9 @@
     "zebra crossing"
    ],
    "you": "Do people wait for the green light where you live?",
-   "jp": "横断歩道 渡る",
-   "emoji": "🚸"
+   "emoji": "🚸",
+   "art": "f3:happy@30/24/0.95 | ^crosswalk@100/182*1.4 ^traffic@172/106*0.9",
+   "jp": "横断歩道 渡る"
   },
   {
    "id": "get-lost",
@@ -226,8 +242,9 @@
     "lost my way"
    ],
    "you": "Where did you last get lost?",
-   "jp": "迷子 地図",
-   "emoji": "🗺️"
+   "emoji": "🗺️",
+   "art": "m1:curious:hold | map@hC/0/-6",
+   "jp": "迷子 地図"
   },
   {
    "id": "walk",
@@ -241,8 +258,9 @@
     "within walking distance"
    ],
    "you": "What's a ten-minute walk from your home?",
-   "jp": "歩く 人",
-   "emoji": "🚶"
+   "emoji": "🚶",
+   "art": "f5:happy@l~4 | ^tree@162/122*1.2 ^t:10_min@150/40 lines@4/120*0.8",
+   "jp": "歩く 人"
   },
   {
    "id": "rush-hour",
@@ -256,8 +274,9 @@
     "rush-hour traffic"
    ],
    "you": "When is rush hour in your city?",
-   "jp": "ラッシュアワー",
-   "emoji": "⏱️"
+   "emoji": "⏱️",
+   "art": "m2:worried@0/70/0.56,f1@36/62/0.56!,m4:annoyed@72/70/0.56,f5:worried@108/62/0.56!,m1@144/70/0.56 | ^clock@100/30*0.8",
+   "jp": "ラッシュアワー"
   },
   {
    "id": "fare",
@@ -271,8 +290,9 @@
     "taxi fare"
    ],
    "you": "What's the fare from your home to work?",
-   "jp": "運賃 切符",
-   "emoji": "💳"
+   "emoji": "💳",
+   "art": "m2:curious:holdR@l | coins@hR/4/-2*0.7 plane@150/60*0.7 ticket@150/130*0.9",
+   "jp": "運賃 切符"
   },
   {
    "id": "flat-tire",
@@ -286,8 +306,9 @@
     "change a tire"
    ],
    "you": "Have you ever had a flat tire?",
-   "jp": "パンク タイヤ",
-   "emoji": "🛞"
+   "emoji": "🛞",
+   "art": "f4:worried:face@r! | car@56/150*1.1~6 tireflat@36/166*0.55",
+   "jp": "パンク タイヤ"
   },
   {
    "id": "detour",
@@ -301,8 +322,9 @@
     "roadwork"
    ],
    "you": "What do you do when there's a detour?",
-   "jp": "迂回 工事",
-   "emoji": "🚧"
+   "emoji": "🚧",
+   "art": "| ^cone@40/168*0.8 ^cone@84/168*0.8 ^roadsign@154/118*1.1 curve@100/104*2 car@150/176*0.6",
+   "jp": "迂回 工事"
   }
  ]
 }

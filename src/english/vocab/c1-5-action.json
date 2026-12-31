@@ -1,0 +1,379 @@
+{
+ "id": "c1-5-action",
+ "title": "Strong action verbs",
+ "th": "กริยาท่าทางที่มีพลัง",
+ "emoji": "💥",
+ "bg": "#fdeeee",
+ "section": "c1",
+ "cards": [
+  {
+   "id": "plug",
+   "word": "plug",
+   "pos": "noun",
+   "en": "The [plug] on my laptop charger doesn't fit sockets here.",
+   "def": "the part at the end of a cable that you push into the wall",
+   "th": "ปลั๊ก",
+   "col": [
+    "pull the plug",
+    "plug in",
+    "plug socket"
+   ],
+   "you": "What adapters do you carry when you travel?",
+   "emoji": "🔌",
+   "art": "m2:annoyed:shrug@l | plug@150/96*1.6 cross@184/52*0.8 laptop@150/166*0.8"
+  },
+  {
+   "id": "plunge",
+   "word": "plunge",
+   "pos": "verb",
+   "en": "Share prices [plunged] after the bad news.",
+   "def": "fall suddenly and by a lot; also dive",
+   "th": "ดิ่ง ลดลงฮวบ",
+   "col": [
+    "prices plunged",
+    "plunge into water"
+   ],
+   "you": "What would you do if prices of things you own plunged?",
+   "emoji": "📉",
+   "art": "f4:surprised:face@l | ^boarddown@150/96*1.3 arrowdown@182/152*1 sweat@side"
+  },
+  {
+   "id": "pop-v",
+   "word": "pop",
+   "pos": "verb",
+   "en": "I'll [pop] into the shop for some milk.",
+   "def": "go somewhere quickly for a short time",
+   "th": "แวบไป แวะแป๊บ",
+   "col": [
+    "pop in",
+    "pop out",
+    "pop over"
+   ],
+   "you": "Where do you pop out to at lunchtime?",
+   "emoji": "🏃",
+   "art": "m1:happy:wave@l | ^shopfront@150/110*1.2 milk@150/172*0.6 lines@20/130"
+  },
+  {
+   "id": "pump",
+   "word": "pump",
+   "pos": "noun",
+   "en": "We stopped at the first petrol [pump] we saw.",
+   "def": "a machine that pushes liquid or air into something",
+   "th": "ปั๊ม",
+   "col": [
+    "petrol pump",
+    "water pump",
+    "bike pump"
+   ],
+   "you": "How often do you fill up your car?",
+   "emoji": "⛽",
+   "art": "m3:happy:point@sl | pump@168/128*1.1 car@112/164*0.8"
+  },
+  {
+   "id": "punch",
+   "word": "punch",
+   "pos": "noun",
+   "en": "This tiny chilli really packs a [punch]!",
+   "def": "a hard hit with the fist; a strong effect",
+   "th": "หมัด ความแรง",
+   "col": [
+    "pack a punch",
+    "throw a punch"
+   ],
+   "you": "What food packs a punch for you?",
+   "emoji": "🌶️",
+   "art": "m5:surprised@l | chili@150/124*1.8 heat@top cheeks@head bang@172/60"
+  },
+  {
+   "id": "rock",
+   "word": "rock",
+   "pos": "verb",
+   "en": "The little boat [rocked] gently on the waves.",
+   "def": "move gently from side to side",
+   "th": "โยก โคลง แกว่ง",
+   "col": [
+    "rock a baby",
+    "rock the boat"
+   ],
+   "you": "What helps you relax, gentle movement or silence?",
+   "emoji": "🛶",
+   "art": "f1:happy@sc~8 | boat@100/172*1.6~8 waves@100/188*1.6"
+  },
+  {
+   "id": "scrap",
+   "word": "scrap",
+   "pos": "verb",
+   "en": "The council [scrapped] plans for a new shopping mall.",
+   "def": "cancel or get rid of something",
+   "th": "ยกเลิก ทิ้ง",
+   "col": [
+    "scrap a plan",
+    "scrap metal"
+   ],
+   "you": "What plan have you had to scrap?",
+   "emoji": "🗑️",
+   "art": "m4:annoyed:holdR@l | papers@hR*0.6 trash@150/160*1.1 cross@150/80*0.9"
+  },
+  {
+   "id": "screw",
+   "word": "screw",
+   "pos": "verb",
+   "en": "Can you [screw] the lid back on the jar?",
+   "def": "turn something to close or fix it tightly",
+   "th": "ขัน หมุนปิด",
+   "col": [
+    "screw on",
+    "screw in",
+    "screw the lid on"
+   ],
+   "you": "What do you find hard to open?",
+   "emoji": "🔩",
+   "art": "m1:happy:hold@l | jamjar@hC/0/-6*0.9 curve@hC/0/-26*0.6"
+  },
+  {
+   "id": "seal",
+   "word": "seal",
+   "pos": "verb",
+   "en": "[Seal] the envelope and write the address on the front.",
+   "def": "close something tightly",
+   "th": "ปิดผนึก",
+   "col": [
+    "seal an envelope",
+    "seal a deal",
+    "sealed bag"
+   ],
+   "you": "What do you keep in sealed bags?",
+   "emoji": "✉️",
+   "art": "f3:happy:hold@l | envelope@hC/0/-6*0.9 check@150/80*0.8 pen@150/150*0.7"
+  },
+  {
+   "id": "shatter",
+   "word": "shatter",
+   "pos": "verb",
+   "en": "The ball [shattered] the kitchen window.",
+   "def": "break suddenly into many small pieces",
+   "th": "แตกละเอียด",
+   "col": [
+    "shatter into pieces",
+    "shattered glass",
+    "shatter a dream"
+   ],
+   "you": "Have you ever broken a window by accident?",
+   "emoji": "🪟",
+   "art": "m1:surprised:face@l | ^window@150/80*1 bang@150/80*1.2 ball@164/150*0.6"
+  },
+  {
+   "id": "shed",
+   "word": "shed",
+   "pos": "verb",
+   "en": "Trees [shed] their leaves in autumn.",
+   "def": "lose something naturally, like leaves, hair or skin",
+   "th": "ผลัด (ใบ ขน) สลัดทิ้ง",
+   "col": [
+    "shed leaves",
+    "shed hair",
+    "shed weight"
+   ],
+   "you": "Do trees shed their leaves where you live?",
+   "emoji": "🍂",
+   "art": "om:happy:point@l | tree@150/104*1.4 leaves@150/172*1 leaves@120/150*0.8 wind@176/50*0.7"
+  },
+  {
+   "id": "shrink",
+   "word": "shrink",
+   "pos": "verb",
+   "en": "My favourite T-shirt [shrank] in the wash.",
+   "def": "become smaller",
+   "th": "หด",
+   "col": [
+    "shrink in the wash",
+    "shrinking budget"
+   ],
+   "you": "Has anything of yours shrunk in the wash?",
+   "emoji": "👕",
+   "art": "m2:sorry:hold@l | tshirt-6fa8dc@hC/0/-4*0.75 washer@150/140*1"
+  },
+  {
+   "id": "sigh",
+   "word": "sigh",
+   "pos": "verb",
+   "en": "She [sighed] and closed her laptop.",
+   "def": "breathe out slowly and loudly, often when tired or sad",
+   "th": "ถอนหายใจ",
+   "col": [
+    "sigh with relief",
+    "sigh deeply"
+   ],
+   "you": "When did you last sigh with relief?",
+   "emoji": "😮‍💨",
+   "art": "f4:sorry@l | laptop@150/170*1 puff@mouth/24/0*0.6 gloom@side"
+  },
+  {
+   "id": "skip",
+   "word": "skip",
+   "pos": "verb",
+   "en": "I [skipped] breakfast and now I'm starving.",
+   "def": "not do something you usually do",
+   "th": "ข้าม งด",
+   "col": [
+    "skip breakfast",
+    "skip class",
+    "skip a meal"
+   ],
+   "you": "Do you ever skip breakfast?",
+   "emoji": "🍳",
+   "art": "m3:sorry:chest@l | egg@150/100*1.4 cross@150/100*1.2 zigzag@belly/0/14*0.7"
+  },
+  {
+   "id": "slam",
+   "word": "slam",
+   "pos": "verb",
+   "en": "He [slammed] the door and walked out.",
+   "def": "shut something hard and loudly",
+   "th": "ปิดแรง ๆ กระแทก",
+   "col": [
+    "slam the door",
+    "slam on the brakes"
+   ],
+   "you": "What makes people slam doors?",
+   "emoji": "🚪",
+   "art": "m4:annoyed@r | ^door@56/108*2 bang@82/66*1.2 anger@side"
+  },
+  {
+   "id": "slap",
+   "word": "slap",
+   "pos": "verb",
+   "en": "Grandpa [slapped] the table and laughed loudly.",
+   "def": "hit something with a flat hand",
+   "th": "ตบ",
+   "col": [
+    "slap the table",
+    "slap on the back"
+   ],
+   "you": "What makes you laugh out loud?",
+   "emoji": "👋",
+   "art": "od:laugh:wave@l | table@150/170*1 bang@136/140*0.8"
+  },
+  {
+   "id": "slash",
+   "word": "slash",
+   "pos": "verb",
+   "en": "The shop has [slashed] prices by fifty percent.",
+   "def": "cut something by a lot",
+   "th": "ลด (ราคา) ลงฮวบ ฟัน",
+   "col": [
+    "slash prices",
+    "slash costs"
+   ],
+   "you": "Where do you find big discounts?",
+   "emoji": "✂️",
+   "art": "f1:excited:point@l | ^shopfront@150/110*1.2 t:-50%@150/46*1.5"
+  },
+  {
+   "id": "smash",
+   "word": "smash",
+   "pos": "verb",
+   "en": "He [smashed] the ball over the net and won the point.",
+   "def": "hit very hard; break into pieces",
+   "th": "ตบลูก ทุบแตก",
+   "col": [
+    "smash a window",
+    "smash a record"
+   ],
+   "you": "What sport do you love watching?",
+   "emoji": "🎾",
+   "art": "m5:excited:wave@l | racket@hR*0.9 lines@140/90 ball@176/60*0.5 bang@176/60*0.8"
+  },
+  {
+   "id": "snap",
+   "word": "snap",
+   "pos": "verb",
+   "en": "Sorry I [snapped] at you earlier. I was just tired.",
+   "def": "speak suddenly in an angry way; break with a sharp sound",
+   "th": "ตะคอก หักดังเป๊าะ",
+   "col": [
+    "snap at someone",
+    "snap in half"
+   ],
+   "you": "When did you last snap at someone?",
+   "emoji": "😣",
+   "art": "f2:annoyed:out@l,m1:surprised@r! | anger@side*0.9 bang@100/60*0.7"
+  },
+  {
+   "id": "soak",
+   "word": "soak",
+   "pos": "verb",
+   "en": "[Soak] the beans overnight before cooking them.",
+   "def": "leave something in liquid for a long time",
+   "th": "แช่",
+   "col": [
+    "soak overnight",
+    "soaked to the skin"
+   ],
+   "you": "What do you soak before cooking?",
+   "emoji": "🫘",
+   "art": "om:happy:point@l | bowl@150/160*1.1 ^windownight@150/70*0.9"
+  },
+  {
+   "id": "soar",
+   "word": "soar",
+   "pos": "verb",
+   "en": "The eagle [soared] high above the mountains.",
+   "def": "fly high in the air; also rise quickly",
+   "th": "ทะยาน พุ่งสูง",
+   "col": [
+    "soar into the sky",
+    "prices soar"
+   ],
+   "you": "What makes your spirits soar?",
+   "emoji": "🦅",
+   "art": "m2:excited:point@l | bird@150/50*1 mountain@150/150*1.3 wind@176/86*0.6"
+  },
+  {
+   "id": "render",
+   "word": "render",
+   "pos": "verb",
+   "en": "The storm [rendered] the runway unusable for hours.",
+   "def": "cause something to be in a certain state (formal)",
+   "th": "ทำให้ (กลายเป็น)",
+   "col": [
+    "render useless",
+    "render a service"
+   ],
+   "you": "What could render your phone useless?",
+   "emoji": "⛈️",
+   "art": "m3:annoyed:shrug@l | ^runway@150/164*1 ^cloudgray@150/46*1.1 bolt@150/80*0.8 noentry@150/150*0.7"
+  },
+  {
+   "id": "retrieve",
+   "word": "retrieve",
+   "pos": "verb",
+   "en": "The dog [retrieved] the ball from the lake.",
+   "def": "go and get something back",
+   "th": "นำกลับมา กู้คืน",
+   "col": [
+    "retrieve data",
+    "retrieve your luggage"
+   ],
+   "you": "Have you ever had to retrieve a lost file?",
+   "emoji": "🐕",
+   "art": "f5:happy:point@l | puddle@150/186*1.4 dog@150/162*1.1 ball@174/150*0.4"
+  },
+  {
+   "id": "reverse",
+   "word": "reverse",
+   "pos": "verb",
+   "en": "She [reversed] the car into a tiny parking space.",
+   "def": "drive backwards",
+   "th": "ถอยหลัง กลับทิศ",
+   "col": [
+    "reverse into",
+    "reverse a decision",
+    "in reverse"
+   ],
+   "you": "Are you good at reversing into parking spaces?",
+   "emoji": "🚗",
+   "art": "f1:worried@l | car@150/150*1.1 arrowleft@150/100*0.8 psign@180/60*0.7"
+  }
+ ]
+}

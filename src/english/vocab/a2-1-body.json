@@ -1,0 +1,310 @@
+{
+ "id": "a2-1-body",
+ "title": "Body, life and safety",
+ "th": "ร่างกาย ชีวิต และความปลอดภัย",
+ "emoji": "🩺",
+ "bg": "#eaf6f1",
+ "section": "a2",
+ "cards": [
+  {
+   "id": "accident",
+   "word": "accident",
+   "pos": "noun",
+   "en": "He had a small car [accident], but he's OK.",
+   "def": "something bad that happens by chance",
+   "th": "อุบัติเหตุ",
+   "col": [
+    "car accident",
+    "by accident"
+   ],
+   "you": "Have you ever had an accident?",
+   "emoji": "🚗",
+   "art": "m2:sorry:chest@l | car@152/162*1.1~-8 bang@172/126*0.9 bandage@head/-14/-20*0.6"
+  },
+  {
+   "id": "alive",
+   "word": "alive",
+   "pos": "adjective",
+   "en": "The plant is still [alive] after a week with no water.",
+   "def": "living, not dead",
+   "th": "ยังมีชีวิตอยู่",
+   "col": [
+    "still alive",
+    "keep something alive"
+   ],
+   "you": "What keeps a plant alive?",
+   "emoji": "🌱",
+   "art": "f3:happy:holdR@l | wateringcan@hR/8/-4*0.9 plant@152/160*1.2 sparkle@174/108"
+  },
+  {
+   "id": "ankle",
+   "word": "ankle",
+   "pos": "noun",
+   "en": "I twisted my [ankle] playing basketball.",
+   "def": "the joint between your foot and your leg",
+   "th": "ข้อเท้า",
+   "col": [
+    "twist your ankle",
+    "ankle boots"
+   ],
+   "you": "Have you ever hurt your ankle?",
+   "emoji": "🦶",
+   "art": "m1:sorry:out | basketball@164/170*0.8 bandage@feet/10/-8*0.6 ouch@feet/16/-26*0.8"
+  },
+  {
+   "id": "asleep",
+   "word": "asleep",
+   "pos": "adjective",
+   "en": "Shh, the baby is fast [asleep].",
+   "def": "sleeping",
+   "th": "หลับอยู่",
+   "col": [
+    "fall asleep",
+    "fast asleep"
+   ],
+   "you": "How fast do you fall asleep at night?",
+   "emoji": "😴",
+   "art": "f2:happy:hold | baby@hC/0/-6*1.1 zzz@hC/22/-28*0.6 moon@170/36*0.6"
+  },
+  {
+   "id": "attack",
+   "word": "attack",
+   "pos": "noun",
+   "en": "The company's computers were hit by an [attack] last night.",
+   "def": "an act of trying to hurt or damage something",
+   "th": "การโจมตี",
+   "col": [
+    "cyber attack",
+    "heart attack"
+   ],
+   "you": "How do you keep your phone safe?",
+   "emoji": "🛡️",
+   "art": "m2:worried:face@l | laptop@152/160*1.5 lock@152/100*1.1 exclaim@178/60"
+  },
+  {
+   "id": "birth",
+   "word": "birth",
+   "pos": "noun",
+   "en": "The [birth] of their first baby made them so happy.",
+   "def": "the moment a baby is born",
+   "th": "การเกิด การคลอด",
+   "col": [
+    "date of birth",
+    "give birth"
+   ],
+   "you": "What's your date of birth?",
+   "emoji": "🍼",
+   "art": "f2:happy:hold@l,m4:excited@r! | baby@hC/0/-6*1 hearts@100/40"
+  },
+  {
+   "id": "blood",
+   "word": "blood",
+   "pos": "noun",
+   "en": "I'm going to give [blood] at the hospital today.",
+   "def": "the red liquid inside your body",
+   "th": "เลือด",
+   "col": [
+    "give blood",
+    "blood test"
+   ],
+   "you": "Have you ever given blood?",
+   "emoji": "🩸",
+   "art": "m3:happy:chest@l | ^hospital@156/92*1 heart@156/160*0.9"
+  },
+  {
+   "id": "bone",
+   "word": "bone",
+   "pos": "noun",
+   "en": "Milk is good for your [bones].",
+   "def": "the hard parts inside your body",
+   "th": "กระดูก",
+   "col": [
+    "break a bone",
+    "strong bones"
+   ],
+   "you": "What do you eat for strong bones?",
+   "emoji": "🦴",
+   "art": "f4:happy:holdR | milk@hR/4/-8*0.9 dumbbell@44/170*0.7 sparkle@164/60"
+  },
+  {
+   "id": "brain",
+   "word": "brain",
+   "pos": "noun",
+   "en": "Reading is good exercise for your [brain].",
+   "def": "the part inside your head that thinks",
+   "th": "สมอง",
+   "col": [
+    "use your brain",
+    "brain power"
+   ],
+   "you": "What do you do to keep your brain active?",
+   "emoji": "🧠",
+   "art": "f1:thinking:hold | bookopen@hC/0/-6*0.9 bulb@top/0/-10*0.8 sparkle@164/40*0.7"
+  },
+  {
+   "id": "care",
+   "word": "care",
+   "pos": "noun",
+   "en": "She takes good [care] of her grandmother.",
+   "def": "looking after someone so they are safe and well",
+   "th": "การดูแล",
+   "col": [
+    "take care of",
+    "health care"
+   ],
+   "you": "Who do you take care of?",
+   "emoji": "🤲",
+   "art": "f3:happy:holdR@l,om:happy@r! | teacup@hR/6/-4*0.6 hearts@100/40"
+  },
+  {
+   "id": "careful",
+   "word": "careful",
+   "pos": "adjective",
+   "en": "Be [careful], the floor is wet.",
+   "def": "paying attention so nothing bad happens",
+   "th": "ระวัง",
+   "col": [
+    "be careful",
+    "careful with"
+   ],
+   "you": "When do you need to be extra careful?",
+   "emoji": "⚠️",
+   "art": "m2:worried:out@l | wetsign@158/140*2 puddle@110/186*1.1"
+  },
+  {
+   "id": "carefully",
+   "word": "carefully",
+   "pos": "adverb",
+   "en": "Please read the instructions [carefully].",
+   "def": "with a lot of attention",
+   "th": "อย่างระมัดระวัง อย่างละเอียด",
+   "col": [
+    "read carefully",
+    "drive carefully"
+   ],
+   "you": "What do you always read carefully?",
+   "emoji": "🧐",
+   "art": "f5:curious:hold | papers@hC/0/-6*0.9 dots@side*0.7"
+  },
+  {
+   "id": "cause",
+   "word": "cause",
+   "pos": "noun",
+   "en": "Bad weather was the [cause] of the delay.",
+   "def": "the thing that makes something happen",
+   "th": "สาเหตุ",
+   "col": [
+    "the main cause",
+    "cause and effect"
+   ],
+   "you": "What causes you stress?",
+   "emoji": "❓",
+   "art": "m4:annoyed@l | ^cloudgray@152/46*1.2 ^rain@152/78*1 plane@152/156*0.8 clock@180/120*0.5"
+  },
+  {
+   "id": "cigarette",
+   "word": "cigarette",
+   "pos": "noun",
+   "en": "You can't smoke a [cigarette] inside the airport.",
+   "def": "a thin paper roll of tobacco that people smoke",
+   "th": "บุหรี่",
+   "col": [
+    "smoke a cigarette",
+    "a pack of cigarettes"
+   ],
+   "you": "Where is smoking not allowed in your country?",
+   "emoji": "🚭",
+   "art": "m3:neutral:point@l | noentry@152/108*1.6 puff@152/56*0.6"
+  },
+  {
+   "id": "condition",
+   "word": "condition",
+   "pos": "noun",
+   "en": "This old car is still in great [condition].",
+   "def": "the state something is in",
+   "th": "สภาพ",
+   "col": [
+    "in good condition",
+    "weather conditions"
+   ],
+   "you": "What's in the best condition in your home?",
+   "emoji": "🔧",
+   "art": "od:happy:point@l | car2@152/162*1.1 sparkle@178/120 check@152/100"
+  },
+  {
+   "id": "crime",
+   "word": "crime",
+   "pos": "noun",
+   "en": "[Crime] in this area has gone down.",
+   "def": "an act that is against the law",
+   "th": "อาชญากรรม",
+   "col": [
+    "commit a crime",
+    "crime rate"
+   ],
+   "you": "Is your city safe at night?",
+   "emoji": "🚨",
+   "art": "f2:curious:hold | newspaper@hC/0/-8*1.3 police@side*0.8 arrowdown@40/50"
+  },
+  {
+   "id": "cry",
+   "word": "cry",
+   "pos": "verb",
+   "en": "The movie was so sad that I [cried].",
+   "def": "have tears coming from your eyes",
+   "th": "ร้องไห้",
+   "col": [
+    "cry at movies",
+    "start crying"
+   ],
+   "you": "What movie made you cry?",
+   "emoji": "😢",
+   "art": "f1:sorry:hold:cry | tissue@hC/0/-6*0.8 ^tv@162/56*0.8"
+  },
+  {
+   "id": "danger",
+   "word": "danger",
+   "pos": "noun",
+   "en": "This sign warns of [danger] near the water.",
+   "def": "the chance that something bad will happen",
+   "th": "อันตราย",
+   "col": [
+    "in danger",
+    "danger sign"
+   ],
+   "you": "What dangers do pilots face?",
+   "emoji": "⚠️",
+   "art": "m5:surprised:out@l | roadsign@152/112*1.6 waves@152/184*1.2"
+  },
+  {
+   "id": "dead",
+   "word": "dead",
+   "pos": "adjective",
+   "en": "My phone is [dead]. Can I borrow your charger?",
+   "def": "not living; also (phone) with no battery",
+   "th": "ตาย, (แบต) หมด",
+   "col": [
+    "completely dead",
+    "a dead battery"
+   ],
+   "you": "How often does your phone die?",
+   "emoji": "🔋",
+   "art": "m1:annoyed:hold | phoneoff@hC/0/-8*1 battery@168/44*1 gloom@side*0.7"
+  },
+  {
+   "id": "death",
+   "word": "death",
+   "pos": "noun",
+   "en": "For pilots, safety is a matter of life and [death].",
+   "def": "the end of a life",
+   "th": "ความตาย การเสียชีวิต",
+   "col": [
+    "life and death",
+    "sudden death"
+   ],
+   "you": "What jobs deal with life and death?",
+   "emoji": "🛡️",
+   "art": "m4:neutral:chest | cap@top/0/10*0.95 check@40/60 plane@164/56*0.8"
+  }
+ ]
+}

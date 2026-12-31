@@ -1,0 +1,234 @@
+{
+ "id": "b1-2-news",
+ "title": "News and law",
+ "th": "ข่าวและกฎหมาย",
+ "emoji": "📰",
+ "bg": "#f1eef7",
+ "section": "b1",
+ "cards": [
+  {
+   "id": "headline",
+   "word": "headline",
+   "pos": "noun",
+   "en": "Did you see today's [headlines]?",
+   "def": "the title of a news story, printed in large letters",
+   "th": "พาดหัวข่าว",
+   "col": [
+    "front-page headline",
+    "make the headlines",
+    "news headlines"
+   ],
+   "you": "What was in the headlines today?",
+   "emoji": "📰",
+   "art": "m3:surprised:hold | newspaper@hC/0/-6*1.2 exclaim@side*0.7"
+  },
+  {
+   "id": "fighting",
+   "word": "fighting",
+   "pos": "noun",
+   "en": "The news says the [fighting] has finally stopped.",
+   "def": "a situation where people fight, or there is war",
+   "th": "การต่อสู้ การปะทะ",
+   "col": [
+    "stop the fighting",
+    "heavy fighting",
+    "fighting broke out"
+   ],
+   "you": "Why do you think people start fighting?",
+   "emoji": "🕊️",
+   "art": "od:happy:hold | newspaper@hC/0/-6*1.1 bird@side*0.7"
+  },
+  {
+   "id": "guard",
+   "word": "guard",
+   "pos": "noun",
+   "en": "A security [guard] checked our bags at the door.",
+   "def": "a person whose job is to protect a place or people",
+   "th": "ยาม ผู้รักษาความปลอดภัย",
+   "col": [
+    "security guard",
+    "on guard",
+    "guard dog"
+   ],
+   "you": "Is there a guard at your building?",
+   "emoji": "💂",
+   "art": "m4:happy:point@l,f2:happy:holdR@r! | police@top/0/10*0.9 shopbag@hR1/4/12*0.7"
+  },
+  {
+   "id": "illegal",
+   "word": "illegal",
+   "pos": "adjective",
+   "en": "It's [illegal] to use your phone while driving.",
+   "def": "not allowed by law",
+   "th": "ผิดกฎหมาย",
+   "col": [
+    "illegal parking",
+    "it's illegal to",
+    "an illegal copy"
+   ],
+   "you": "What's illegal in your country but legal somewhere else?",
+   "emoji": "🚫",
+   "art": "| car@100/156*1.4 noentry@150/56*1 phone@150/56*0.5"
+  },
+  {
+   "id": "innocent",
+   "word": "innocent",
+   "pos": "adjective",
+   "en": "The court decided he was [innocent].",
+   "def": "not guilty of a crime",
+   "th": "บริสุทธิ์ ไม่มีความผิด",
+   "col": [
+    "innocent people",
+    "prove someone innocent",
+    "innocent until proven guilty"
+   ],
+   "you": "What does \"innocent until proven guilty\" mean to you?",
+   "emoji": "⚖️",
+   "art": "m2:happy:chest@l | ^courthouse@150/100*1.2 check@150/36*0.8"
+  },
+  {
+   "id": "investigate",
+   "word": "investigate",
+   "pos": "verb",
+   "en": "The police are [investigating] the accident.",
+   "def": "try to find out the facts about something",
+   "th": "สืบสวน ตรวจสอบ",
+   "col": [
+    "investigate a crime",
+    "investigate the cause",
+    "fully investigate"
+   ],
+   "you": "Would you like to be a detective?",
+   "emoji": "🔍",
+   "art": "m5:thinking:holdR | police@top/0/10*0.9 notepad@hR/2/-6*0.7 question@side*0.7"
+  },
+  {
+   "id": "judge",
+   "word": "judge",
+   "pos": "noun",
+   "en": "The [judges] gave her a perfect score.",
+   "def": "a person who decides cases in a court, or who decides who wins a competition",
+   "th": "ผู้พิพากษา กรรมการตัดสิน",
+   "col": [
+    "a fair judge",
+    "the judges",
+    "judge a competition"
+   ],
+   "you": "Have you ever been a judge in a competition?",
+   "emoji": "👩‍⚖️",
+   "art": "m4:happy:holdR@l,f2:excited:up@r! | t:10@hR/2/-14*1.4 star@top1*0.6"
+  },
+  {
+   "id": "killing",
+   "word": "killing",
+   "pos": "noun",
+   "en": "Police are investigating the [killing] of a man in the city.",
+   "def": "when a person is killed",
+   "th": "การฆาตกรรม การสังหาร",
+   "col": [
+    "report a killing",
+    "the killing of",
+    "stop the killing"
+   ],
+   "you": "How do sad news reports make you feel?",
+   "emoji": "📰",
+   "art": "m3:worried:hold | newspaper@hC/0/-6*1.1 police@166/50*0.8"
+  },
+  {
+   "id": "legal",
+   "word": "legal",
+   "pos": "adjective",
+   "en": "You need a [legal] contract to rent a flat.",
+   "def": "allowed by law, or connected with the law",
+   "th": "ถูกกฎหมาย ทางกฎหมาย",
+   "col": [
+    "legal advice",
+    "legal age",
+    "perfectly legal"
+   ],
+   "you": "At what age is it legal to drive in your country?",
+   "emoji": "📄",
+   "art": "f3:happy:holdR@l | papers@hR/4/-6*0.8 check@150/60*0.9 house@156/150*0.9"
+  },
+  {
+   "id": "murder",
+   "word": "murder",
+   "pos": "noun",
+   "en": "She loves reading [murder] mysteries.",
+   "def": "the crime of killing someone on purpose",
+   "th": "ฆาตกรรม",
+   "col": [
+    "murder mystery",
+    "a murder case",
+    "solve a murder"
+   ],
+   "you": "Do you like crime stories?",
+   "emoji": "🔎",
+   "art": "f2:happy:hold | book@hC/0/-4*0.9 question@side*0.7"
+  },
+  {
+   "id": "latest",
+   "word": "latest",
+   "pos": "adjective",
+   "en": "Have you seen her [latest] video?",
+   "def": "newest, most recent",
+   "th": "ล่าสุด",
+   "col": [
+    "the latest news",
+    "the latest version",
+    "the latest model"
+   ],
+   "you": "What's the latest app you downloaded?",
+   "emoji": "🆕",
+   "art": "m1:excited:holdR | phone@hR/0/-6*0.8 sparkle@side*0.8"
+  },
+  {
+   "id": "live-broadcast",
+   "word": "live",
+   "pos": "adverb",
+   "en": "The final is being shown [live] on TV tonight.",
+   "def": "shown at the same time as it happens",
+   "th": "ถ่ายทอดสด สด ๆ",
+   "col": [
+    "live on TV",
+    "live music",
+    "watch live"
+   ],
+   "you": "Do you watch sport live?",
+   "emoji": "📡",
+   "art": "od:excited:up@l | ^tv@152/96*1.2 ball@152/92*0.4 tower@182/40*0.5"
+  },
+  {
+   "id": "podcast",
+   "word": "podcast",
+   "pos": "noun",
+   "en": "I listen to a [podcast] on my way to work.",
+   "def": "a recorded show you can download and listen to",
+   "th": "พอดแคสต์",
+   "col": [
+    "listen to a podcast",
+    "start a podcast",
+    "a podcast episode"
+   ],
+   "you": "What podcasts do you listen to?",
+   "emoji": "🎧",
+   "art": "f4:happy:holdR | headphones@head/0/-2*1 phone@hR/2/-4*0.6 note@side*0.6"
+  },
+  {
+   "id": "journal",
+   "word": "journal",
+   "pos": "noun",
+   "en": "I write in my [journal] every night before bed.",
+   "def": "a book where you write about your day; also a serious magazine",
+   "th": "บันทึกประจำวัน วารสาร",
+   "col": [
+    "keep a journal",
+    "a daily journal",
+    "science journal"
+   ],
+   "you": "Do you keep a journal?",
+   "emoji": "📓",
+   "art": "m2:happy:holdR@l | notepad@hR/2/-6*0.8 lamp@154/150*0.9 moon@160/40*0.6"
+  }
+ ]
+}

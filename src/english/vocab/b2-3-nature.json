@@ -1,0 +1,341 @@
+{
+ "id": "b2-3-nature",
+ "title": "Nature and things around us",
+ "th": "ธรรมชาติและสิ่งรอบตัว",
+ "emoji": "🌿",
+ "bg": "#eaf5ec",
+ "section": "b2",
+ "cards": [
+  {
+   "id": "fabric",
+   "word": "fabric",
+   "pos": "noun",
+   "en": "This shirt is made from a soft cotton [fabric].",
+   "def": "cloth used to make clothes, curtains and so on",
+   "th": "ผ้า เนื้อผ้า",
+   "col": [
+    "cotton fabric",
+    "soft fabric",
+    "fabric shop"
+   ],
+   "you": "What fabric do you like to wear in hot weather?",
+   "emoji": "🧵",
+   "art": "f4:happy:holdR@l | swatch-9ec3ea@hR*1.1 shirt@150/90*1.2"
+  },
+  {
+   "id": "feather",
+   "word": "feather",
+   "pos": "noun",
+   "en": "Birds clean their [feathers] every morning.",
+   "def": "one of the soft light parts covering a bird's body",
+   "th": "ขนนก",
+   "col": [
+    "as light as a feather",
+    "feather pillow",
+    "bird feathers"
+   ],
+   "you": "Do you have a feather pillow?",
+   "emoji": "🪶",
+   "art": "f1:happy:point@l | bird@150/110*2.2 sparkle@182/60"
+  },
+  {
+   "id": "firefighter",
+   "word": "firefighter",
+   "pos": "noun",
+   "en": "The [firefighter] rescued a cat from the tree.",
+   "def": "a person whose job is to stop fires and help in emergencies",
+   "th": "นักดับเพลิง",
+   "col": [
+    "a brave firefighter",
+    "volunteer firefighter"
+   ],
+   "you": "Would you like to be a firefighter?",
+   "emoji": "🚒",
+   "art": "m3:happy:hold@l | cat@hC*1.1 ^tree@152/100*1.6 ladder@176/150*1.0"
+  },
+  {
+   "id": "firework",
+   "word": "firework",
+   "pos": "noun",
+   "en": "We watched the [fireworks] over the river at midnight.",
+   "def": "a small explosive that makes colourful lights in the sky",
+   "th": "ดอกไม้ไฟ",
+   "col": [
+    "watch fireworks",
+    "fireworks display",
+    "set off fireworks"
+   ],
+   "you": "Where do you like to watch fireworks?",
+   "emoji": "🎆",
+   "art": "f2:excited:up@sl,m4:happy:wave@sr! | #3a4a6e bang@60/40*1.0 confetti@140/40*1.4 star@100/28*0.8 ^river@100/182*1.6"
+  },
+  {
+   "id": "flame",
+   "word": "flame",
+   "pos": "noun",
+   "en": "Keep the [flame] low when you cook rice.",
+   "def": "the hot bright light of a fire",
+   "th": "เปลวไฟ",
+   "col": [
+    "a small flame",
+    "an open flame",
+    "low flame"
+   ],
+   "you": "Do you cook with a gas flame?",
+   "emoji": "🔥",
+   "art": "f5:happy:point@l | stove@150/154*1.2 pot@150/106*0.8 flame@150/126*0.6"
+  },
+  {
+   "id": "footprint",
+   "word": "footprint",
+   "pos": "noun",
+   "en": "We followed the [footprints] in the snow.",
+   "def": "the mark left by a foot or shoe",
+   "th": "รอยเท้า",
+   "col": [
+    "leave footprints",
+    "carbon footprint",
+    "footprints in the snow"
+   ],
+   "you": "Have you ever walked in snow?",
+   "emoji": "👣",
+   "art": "m2:curious:point@l | #eef4fa snow@150/44*0.9 swatch-8a7a6a@126/178*0.3 swatch-8a7a6a@146/162*0.3 swatch-8a7a6a@166/148*0.3 swatch-8a7a6a@186/134*0.3"
+  },
+  {
+   "id": "globe",
+   "word": "globe",
+   "pos": "noun",
+   "en": "Dad spun the [globe] and pointed to Peru.",
+   "def": "a round model of the Earth",
+   "th": "ลูกโลก",
+   "col": [
+    "spin the globe",
+    "around the globe",
+    "a desk globe"
+   ],
+   "you": "Which country would you point to on a globe?",
+   "emoji": "🌍",
+   "art": "od:happy:point@l | globe@150/140*1.6"
+  },
+  {
+   "id": "greenhouse",
+   "word": "greenhouse",
+   "pos": "noun",
+   "en": "My grandma grows tomatoes in a [greenhouse].",
+   "def": "a glass building for growing plants",
+   "th": "เรือนกระจก",
+   "col": [
+    "greenhouse gases",
+    "greenhouse effect"
+   ],
+   "you": "What would you grow in a greenhouse?",
+   "emoji": "🍅",
+   "art": "om:happy:holdR@l | tomato@hR*0.7 ^window@150/122*1.6 plant@150/152*0.9"
+  },
+  {
+   "id": "habitat",
+   "word": "habitat",
+   "pos": "noun",
+   "en": "Forests are the natural [habitat] of many birds.",
+   "def": "the natural home of an animal or plant",
+   "th": "ถิ่นที่อยู่ตามธรรมชาติ",
+   "col": [
+    "natural habitat",
+    "habitat loss",
+    "protect habitats"
+   ],
+   "you": "What animals live in the habitats near you?",
+   "emoji": "🌲",
+   "art": "f3:happy:point@l | ^tree@138/100*1.4 ^tree@178/112*1.1 bird@138/70*0.6 bird@180/92*0.5"
+  },
+  {
+   "id": "harbor",
+   "word": "harbor",
+   "pos": "noun",
+   "en": "Fishing boats come back to the [harbor] every evening.",
+   "def": "a protected area of water where ships stay",
+   "th": "ท่าเรือ",
+   "col": [
+    "fishing harbor",
+    "in the harbor"
+   ],
+   "you": "Is there a harbor near where you live?",
+   "emoji": "⚓",
+   "art": "m4:happy:point@sl | ^waves@130/172*2.0 boat@122/142*1.0 boat@172/150*0.8 sun@172/40*0.7"
+  },
+  {
+   "id": "helmet",
+   "word": "helmet",
+   "pos": "noun",
+   "en": "Always wear a [helmet] when you ride a bike.",
+   "def": "a hard hat that protects your head",
+   "th": "หมวกกันน็อก",
+   "col": [
+    "wear a helmet",
+    "bike helmet",
+    "safety helmet"
+   ],
+   "you": "Do you always wear a helmet?",
+   "emoji": "⛑️",
+   "art": "m1:happy:point@l | bicycle@150/150*1.3 swatch-e05a5a@top/0/10*1.2"
+  },
+  {
+   "id": "herb",
+   "word": "herb",
+   "pos": "noun",
+   "en": "Add some fresh [herbs] to the soup at the end.",
+   "def": "a plant used to add flavour to food or as medicine",
+   "th": "สมุนไพร",
+   "col": [
+    "fresh herbs",
+    "herb garden",
+    "dried herbs"
+   ],
+   "you": "Which herbs do you like in your food?",
+   "emoji": "🌿",
+   "art": "f1:happy:holdR@l | leaves@hR*1.2 pot@150/152*1.2 steam@150/112*0.8"
+  },
+  {
+   "id": "honey",
+   "word": "honey",
+   "pos": "noun",
+   "en": "I put a spoon of [honey] in my tea.",
+   "def": "the sweet thick liquid that bees make",
+   "th": "น้ำผึ้ง",
+   "col": [
+    "a spoon of honey",
+    "honey and lemon"
+   ],
+   "you": "Do you like honey in your tea?",
+   "emoji": "🍯",
+   "art": "m5:happy:holdR@l | spoon@hR*0.8 teacup@150/160*1.1 flowerc-f2c14e@150/90*0.9 sparkle@182/60"
+  },
+  {
+   "id": "hunting",
+   "word": "hunting",
+   "pos": "noun",
+   "en": "[Hunting] is not allowed in the national park.",
+   "def": "chasing and killing wild animals",
+   "th": "การล่าสัตว์",
+   "col": [
+    "hunting season",
+    "go hunting",
+    "ban on hunting"
+   ],
+   "you": "Should hunting be allowed?",
+   "emoji": "🚫",
+   "art": "f3:happy:point@l | elephant@150/152*1.1 noentry@150/60*1.1"
+  },
+  {
+   "id": "ink",
+   "word": "ink",
+   "pos": "noun",
+   "en": "The printer is out of [ink] again.",
+   "def": "coloured liquid in a pen or printer",
+   "th": "หมึก",
+   "col": [
+    "run out of ink",
+    "printer ink",
+    "black ink"
+   ],
+   "you": "How often do you buy printer ink?",
+   "emoji": "🖨️",
+   "art": "m2:annoyed:point@l | printer@150/140*1.3 exclaim@150/80*0.8"
+  },
+  {
+   "id": "extract",
+   "word": "extract",
+   "pos": "noun",
+   "en": "Add a few drops of vanilla [extract] to the cake mix.",
+   "def": "a strong liquid taken from a plant to give flavour",
+   "th": "สารสกัด",
+   "col": [
+    "vanilla extract",
+    "plant extract",
+    "an extract from"
+   ],
+   "you": "What flavours do you add when you bake?",
+   "emoji": "🧁",
+   "art": "f4:happy:holdR@l | bottle@hR*1.0 bowl@150/152*1.1 drops@150/112*0.8 cake@176/80*0.9"
+  },
+  {
+   "id": "flavor",
+   "word": "flavor",
+   "pos": "noun",
+   "en": "Which ice cream [flavor] do you like best?",
+   "def": "the taste of food or drink",
+   "th": "รสชาติ",
+   "col": [
+    "ice cream flavor",
+    "strong flavor",
+    "add flavor"
+   ],
+   "you": "What's your favourite ice cream flavor?",
+   "emoji": "🍦",
+   "art": "m3:curious:holdR@l | icecream@hR*1.0 icecream@136/80*1.0 icecream@174/80*1.0"
+  },
+  {
+   "id": "float",
+   "word": "float",
+   "pos": "verb",
+   "en": "The balloon [floated] away into the sky.",
+   "def": "move slowly on water or in the air without sinking",
+   "th": "ลอย",
+   "col": [
+    "float on water",
+    "float away",
+    "float in the air"
+   ],
+   "you": "Can you float on your back in water?",
+   "emoji": "🎈",
+   "art": "f1:surprised:point@l | balloon-e05a5a@150/50*1.2 cloud@170/110*0.7"
+  },
+  {
+   "id": "gallon",
+   "word": "gallon",
+   "pos": "noun",
+   "en": "Gas costs about four dollars a [gallon] here.",
+   "def": "a unit for measuring liquid, about 3.8 litres in the US",
+   "th": "แกลลอน",
+   "col": [
+    "a gallon of milk",
+    "per gallon"
+   ],
+   "you": "How much does fuel cost where you live?",
+   "emoji": "⛽",
+   "art": "m4:happy:point@l | pump@150/130*1.3 t:3.8_L@150/50*1.0"
+  },
+  {
+   "id": "hook",
+   "word": "hook",
+   "pos": "noun",
+   "en": "Hang your coat on the [hook] behind the door.",
+   "def": "a curved piece of metal for hanging things",
+   "th": "ตะขอ ที่แขวน",
+   "col": [
+    "coat hook",
+    "on the hook",
+    "hook and line"
+   ],
+   "you": "Where do you hang your keys at home?",
+   "emoji": "🪝",
+   "art": "f2:happy:point@l | ^door@150/116*1.6 coat@150/90*0.8"
+  },
+  {
+   "id": "inch",
+   "word": "inch",
+   "pos": "noun",
+   "en": "Our new TV is fifty [inches] wide.",
+   "def": "a unit of length, about 2.5 centimetres",
+   "th": "นิ้ว (หน่วยวัด)",
+   "col": [
+    "an inch tall",
+    "inch by inch",
+    "every inch"
+   ],
+   "you": "How big is the TV in your home?",
+   "emoji": "📏",
+   "art": "m1:excited:point@l | tv@150/90*1.6 t:50@150/88*1.4 ruler@150/152*1.2"
+  }
+ ]
+}

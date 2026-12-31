@@ -3,6 +3,8 @@
  "title": "Weather",
  "th": "อากาศ",
  "emoji": "🌦️",
+ "bg": "#e8f3fb",
+ "section": "everyday",
  "cards": [
   {
    "id": "pouring",
@@ -16,8 +18,9 @@
     "it's pouring"
    ],
    "you": "What do you do when it's pouring?",
-   "jp": "大雨",
-   "emoji": "🌧️"
+   "emoji": "🌧️",
+   "art": "f1:worried@60/100/0.55 | ^window@100/82*1.4 ^cloudgray@100/50 ^rain@80/76*1.3 ^rain@112/100*1.3",
+   "jp": "大雨"
   },
   {
    "id": "drizzle",
@@ -31,8 +34,9 @@
     "just drizzling"
    ],
    "you": "Do you use an umbrella in a drizzle?",
-   "jp": "小雨",
-   "emoji": "🌦️"
+   "emoji": "🌦️",
+   "art": "m1:happy:out | ^cloud@100/26*1.3 drizzle@100/50*1.6 drizzle@56/76*1.2 drizzle@150/80*1.2",
+   "jp": "小雨"
   },
   {
    "id": "chilly",
@@ -46,8 +50,9 @@
     "feel chilly"
    ],
    "you": "When does it get chilly where you live?",
-   "jp": "肌寒い",
-   "emoji": "🧥"
+   "emoji": "🧥",
+   "art": "f2:worried:chest | scarfon@mouth/0/14*0.9 wind@36/60*0.8 cold@head",
+   "jp": "肌寒い"
   },
   {
    "id": "humid",
@@ -61,8 +66,9 @@
     "humidity"
    ],
    "you": "How do you deal with humid weather?",
-   "jp": "蒸し暑い",
-   "emoji": "💧"
+   "emoji": "💧",
+   "art": "m3:sorry:holdR | ^sun@166/36*0.9 fan@hR/0/-6*0.8 sweat@side/-34/-6 sweat@side/0/22 drops@38/104*0.8",
+   "jp": "蒸し暑い"
   },
   {
    "id": "freezing",
@@ -76,8 +82,9 @@
     "below freezing"
    ],
    "you": "Where have you felt freezing cold?",
-   "jp": "寒い 震える",
-   "emoji": "🥶"
+   "emoji": "🥶",
+   "art": "f4:worried:chest | #dde9f6 snow@40/50*0.8 snow@162/40 snow@156/124*0.6 snow@36/130*0.6 shake@head scarfon@mouth/0/14*0.9",
+   "jp": "寒い 震える"
   },
   {
    "id": "boiling",
@@ -91,8 +98,9 @@
     "scorching"
    ],
    "you": "What do you do when it's boiling?",
-   "jp": "暑い 汗",
-   "emoji": "🥵"
+   "emoji": "🥵",
+   "art": "m2:sorry@40/44/0.9 | #fdf0dc ^sun@100/30*1.2 heat@top/-36/8 heat@top/36/8 thermohot@172/140*1.2",
+   "jp": "暑い 汗"
   },
   {
    "id": "breeze",
@@ -106,8 +114,9 @@
     "sea breeze"
    ],
    "you": "Where do you go for a nice breeze?",
-   "jp": "そよ風",
-   "emoji": "🍃"
+   "emoji": "🍃",
+   "art": "f5:happy:sleep@40/20/1 | ^waves@100/178*2 wind@162/80*0.8 leaves@172/56",
+   "jp": "そよ風"
   },
   {
    "id": "storm",
@@ -121,8 +130,9 @@
     "stormy"
    ],
    "you": "Are you scared of storms?",
-   "jp": "嵐",
-   "emoji": "⛈️"
+   "emoji": "⛈️",
+   "art": "m4:worried@40/44/0.9 | #d6dbe6 ^cloudgray@56/34*1.3 ^cloudgray@150/30*1.2 ^rain@56/62*1.2 ^bolt@110/62*1.2",
+   "jp": "嵐"
   },
   {
    "id": "thunder",
@@ -136,8 +146,9 @@
     "a clap of thunder"
    ],
    "you": "Do you like the sound of thunder?",
-   "jp": "雷",
-   "emoji": "🌩️"
+   "emoji": "🌩️",
+   "art": "f3:surprised:face | ^cloudgray@100/26*1.3 bolt@162/56*0.9 bang@38/64 bang@168/96*0.7",
+   "jp": "雷"
   },
   {
    "id": "lightning",
@@ -151,8 +162,9 @@
     "struck by lightning"
    ],
    "you": "Have you seen lightning up close?",
-   "jp": "落雷",
-   "emoji": "⚡"
+   "emoji": "⚡",
+   "art": "m1:surprised@sl | ^cloudgray@124/24*1.3 ^tree@140/138*1.3 ^bang@138/104*1.1 ^bolt@132/62*1.3",
+   "jp": "落雷"
   },
   {
    "id": "foggy",
@@ -166,8 +178,9 @@
     "foggy morning"
    ],
    "you": "When is it foggy where you live?",
-   "jp": "霧",
-   "emoji": "🌫️"
+   "emoji": "🌫️",
+   "art": "| ^car@100/154*1.4 ^roadsign@168/120*0.8 fog@100/72*1.6 fog@100/146*1.6",
+   "jp": "霧"
   },
   {
    "id": "sunny",
@@ -181,8 +194,9 @@
     "bright and sunny"
    ],
    "you": "What do you do on a sunny day?",
-   "jp": "晴れ",
-   "emoji": "☀️"
+   "emoji": "☀️",
+   "art": "f1:happy:wave | ^sun@162/40*1.1 sunglasses@eyes*1.1",
+   "jp": "晴れ"
   },
   {
    "id": "cloudy",
@@ -196,8 +210,9 @@
     "overcast"
    ],
    "you": "Do you like cloudy days?",
-   "jp": "曇り",
-   "emoji": "☁️"
+   "emoji": "☁️",
+   "art": "m5@40/44/0.9 | ^cloud@56/40*1.2 ^cloudgray@150/34*1.3 ^cloud@110/62*0.9",
+   "jp": "曇り"
   },
   {
    "id": "soaked",
@@ -211,8 +226,9 @@
     "get soaked"
    ],
    "you": "When did you last get soaked?",
-   "jp": "びしょ濡れ",
-   "emoji": "💦"
+   "emoji": "💦",
+   "art": "m2:sorry | ^rain@100/22*1.4 drops@top/-28/10 drops@belly/22/0 drops@knee/-12/0*0.8 puddle@100/186*0.9",
+   "jp": "びしょ濡れ"
   },
   {
    "id": "umbrella",
@@ -226,8 +242,9 @@
     "folding umbrella"
    ],
    "you": "Do you always carry an umbrella?",
-   "jp": "傘 さす",
-   "emoji": "☂️"
+   "emoji": "☂️",
+   "art": "f4:happy:wave | ^rain@30/60*1.2 ^rain@170/70*1.2 umbrella@hR/-14/-38*1.7~-14",
+   "jp": "傘 さす"
   },
   {
    "id": "forecast",
@@ -241,8 +258,9 @@
     "check the forecast"
    ],
    "you": "Do you check the forecast every day?",
-   "jp": "天気予報",
-   "emoji": "📺"
+   "emoji": "📺",
+   "art": "f2:happy:point@l | tv_weather@150/100*1.4",
+   "jp": "天気予報"
   },
   {
    "id": "heat-wave",
@@ -256,8 +274,9 @@
     "record heat"
    ],
    "you": "How do you stay cool in a heat wave?",
-   "jp": "猛暑",
-   "emoji": "🌡️"
+   "emoji": "🌡️",
+   "art": "m3:sorry:dizzy | #fdf0dc ^sun@162/36*1.2 thermohot@38/122*1.3 heat@top/0/-8*1.2",
+   "jp": "猛暑"
   },
   {
    "id": "rainbow",
@@ -271,8 +290,9 @@
     "after the rain"
    ],
    "you": "When did you last see a rainbow?",
-   "jp": "虹",
-   "emoji": "🌈"
+   "emoji": "🌈",
+   "art": "f3:excited:point@30/54/0.8 | ^rainbow@100/82*1.6 ^cloud@42/88*0.7 ^cloud@160/88*0.7",
+   "jp": "虹"
   },
   {
    "id": "windy",
@@ -286,8 +306,9 @@
     "strong wind"
    ],
    "you": "What happens to your hair on a windy day?",
-   "jp": "強風",
-   "emoji": "💨"
+   "emoji": "💨",
+   "art": "m1:worried:holdR~-10 | umbrella@hR/10/-10*0.9~150 wind@36/70 leaves@160/80*1.2 leaves@40/146",
+   "jp": "強風"
   },
   {
    "id": "flood",
@@ -301,8 +322,9 @@
     "flash flood"
    ],
    "you": "Does your area flood in the rainy season?",
-   "jp": "洪水 道路",
-   "emoji": "🌊"
+   "emoji": "🌊",
+   "art": "m5:worried | waves@100/166*2.2 car@40/160*0.6~-10",
+   "jp": "洪水 道路"
   }
  ]
 }

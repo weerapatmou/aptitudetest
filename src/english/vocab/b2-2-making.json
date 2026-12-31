@@ -1,0 +1,355 @@
+{
+ "id": "b2-2-making",
+ "title": "Making and changing things",
+ "th": "การสร้างและการเปลี่ยนแปลง",
+ "emoji": "🔨",
+ "bg": "#fff4e0",
+ "section": "b2",
+ "cards": [
+  {
+   "id": "construct",
+   "word": "construct",
+   "pos": "verb",
+   "en": "They plan to [construct] a new bridge over the river.",
+   "def": "build something big",
+   "th": "ก่อสร้าง",
+   "col": [
+    "construct a bridge",
+    "construct a building"
+   ],
+   "you": "What would you like your city to construct?",
+   "emoji": "🌉",
+   "art": "m4:happy:point@l | bridge@150/130*1.4 cone@120/178*0.6"
+  },
+  {
+   "id": "construction",
+   "word": "construction",
+   "pos": "noun",
+   "en": "The road is closed because of [construction].",
+   "def": "the work of building something",
+   "th": "การก่อสร้าง",
+   "col": [
+    "under construction",
+    "a construction site"
+   ],
+   "you": "Is there construction near your home?",
+   "emoji": "🚧",
+   "art": "m3:neutral:holdR | wrench@hR/4/-6*0.8 cone@36/170*0.9 cone@170/176*0.7 noentry@160/50*0.9"
+  },
+  {
+   "id": "contribute",
+   "word": "contribute",
+   "pos": "verb",
+   "en": "Everyone [contributed] some money for her gift.",
+   "def": "give something to help along with others",
+   "th": "ร่วมสมทบ มีส่วนร่วม",
+   "col": [
+    "contribute to",
+    "contribute ideas"
+   ],
+   "you": "What have you contributed to recently?",
+   "emoji": "🤝",
+   "art": "f1:happy:holdR@sl,m5:happy:holdR@sr | gift@100/170*0.9 coins@hR/4/-4*0.5 coins@hR1/4/-4*0.5"
+  },
+  {
+   "id": "contribution",
+   "word": "contribution",
+   "pos": "noun",
+   "en": "Thanks for your [contribution] to the project.",
+   "def": "something you give or do to help",
+   "th": "การมีส่วนร่วม เงินบริจาค",
+   "col": [
+    "make a contribution",
+    "a big contribution"
+   ],
+   "you": "What contribution do you make at work?",
+   "emoji": "🙌",
+   "art": "f2:happy:point@l,m1:happy:chest@r! | star@top1/0/2*0.6 papers@100/174*0.7"
+  },
+  {
+   "id": "convert",
+   "word": "convert",
+   "pos": "verb",
+   "en": "Can you [convert] this file to a PDF?",
+   "def": "change something into a different form",
+   "th": "แปลง เปลี่ยน",
+   "col": [
+    "convert to",
+    "convert dollars to baht"
+   ],
+   "you": "What do you often convert?",
+   "emoji": "🔄",
+   "art": "m2:curious:point@l | file@124/110*0.9 arrowright@154/110*0.6 t:PDF@182/110*0.8"
+  },
+  {
+   "id": "cope",
+   "word": "cope",
+   "pos": "verb",
+   "en": "How do you [cope] with stress at work?",
+   "def": "deal with something difficult",
+   "th": "รับมือ จัดการ",
+   "col": [
+    "cope with stress",
+    "hard to cope"
+   ],
+   "you": "How do you cope with stress?",
+   "emoji": "🧘",
+   "art": "f3:happy:out:sleep | papers@36/170*0.8 bubble@170/50*0.8 sparkle@170/120"
+  },
+  {
+   "id": "crack",
+   "word": "crack",
+   "pos": "noun",
+   "en": "There's a [crack] in my phone screen.",
+   "def": "a thin line where something has broken",
+   "th": "รอยร้าว รอยแตก",
+   "col": [
+    "a crack in the wall",
+    "crack a joke"
+   ],
+   "you": "Have you ever cracked your screen?",
+   "emoji": "📱",
+   "art": "m1:sorry:hold | phonecrack@hC/0/-8*1.2 sweat@side"
+  },
+  {
+   "id": "craft",
+   "word": "craft",
+   "pos": "noun",
+   "en": "My aunt sells her [crafts] at the weekend market.",
+   "def": "things made by hand with skill",
+   "th": "งานฝีมือ",
+   "col": [
+    "arts and crafts",
+    "a craft market"
+   ],
+   "you": "Can you make any crafts?",
+   "emoji": "🧶",
+   "art": "om:happy:point@l | table@150/178*1 basket@136/152*0.8 flowerc-e88ba8@170/150*0.8"
+  },
+  {
+   "id": "crash",
+   "word": "crash",
+   "pos": "noun",
+   "en": "There was a [crash] on the highway this morning.",
+   "def": "an accident where vehicles hit something",
+   "th": "อุบัติเหตุชน",
+   "col": [
+    "car crash",
+    "crash into"
+   ],
+   "you": "What should you do after a car crash?",
+   "emoji": "🚨",
+   "art": "| cone@44/166*0.9 police@150/56*1 car@140/150*1.2"
+  },
+  {
+   "id": "creation",
+   "word": "creation",
+   "pos": "noun",
+   "en": "This dish is the chef's own [creation].",
+   "def": "something new that someone has made",
+   "th": "สิ่งที่สร้างสรรค์ขึ้น",
+   "col": [
+    "a new creation",
+    "the creation of"
+   ],
+   "you": "What's something you created yourself?",
+   "emoji": "👨‍🍳",
+   "art": "m5:excited:hold | chef@top/0/6*0.9 plate@hC/0/-6*0.9 sparkle@162/60"
+  },
+  {
+   "id": "creativity",
+   "word": "creativity",
+   "pos": "noun",
+   "en": "This job needs a lot of [creativity].",
+   "def": "the ability to make new ideas or things",
+   "th": "ความคิดสร้างสรรค์",
+   "col": [
+    "show creativity",
+    "encourage creativity"
+   ],
+   "you": "When do you feel most creative?",
+   "emoji": "🎨",
+   "art": "f4:happy:holdR | ^easel@44/120*1.1 brush@hR/2/-6*0.8 bulb@side"
+  },
+  {
+   "id": "cure",
+   "word": "cure",
+   "pos": "noun",
+   "en": "Scientists are still looking for a [cure] for the common cold.",
+   "def": "a medicine or treatment that makes an illness go away",
+   "th": "วิธีรักษา ยารักษา",
+   "col": [
+    "find a cure",
+    "a cure for"
+   ],
+   "you": "What's your home cure for a cold?",
+   "emoji": "💊",
+   "art": "f5:thinking:holdR | flask@hR/4/-6*0.9 pills@162/56 thermo@40/64*0.9"
+  },
+  {
+   "id": "curve",
+   "word": "curve",
+   "pos": "noun",
+   "en": "Slow down. There's a sharp [curve] ahead.",
+   "def": "a line or road that bends",
+   "th": "ทางโค้ง เส้นโค้ง",
+   "col": [
+    "a sharp curve",
+    "learning curve"
+   ],
+   "you": "Is there a dangerous curve near you?",
+   "emoji": "↪️",
+   "art": "m2:worried:point@l | roadsign@150/116*1.3 curve@150/56*1.1"
+  },
+  {
+   "id": "curved",
+   "word": "curved",
+   "pos": "adjective",
+   "en": "The new airport has a beautiful [curved] roof.",
+   "def": "shaped like a gentle bend, not straight",
+   "th": "โค้ง",
+   "col": [
+    "a curved line",
+    "a curved roof"
+   ],
+   "you": "What curved buildings do you know?",
+   "emoji": "🌈",
+   "art": "f1:happy:point@l | hangar@150/120*1.4 plane@150/50*0.6"
+  },
+  {
+   "id": "decorate",
+   "word": "decorate",
+   "pos": "verb",
+   "en": "We [decorated] the room with balloons.",
+   "def": "make a place look nice for an event",
+   "th": "ตกแต่ง",
+   "col": [
+    "decorate a cake",
+    "decorate the house"
+   ],
+   "you": "How do you decorate for New Year?",
+   "emoji": "🎈",
+   "art": "f2:happy:up | balloons@36/70*1 balloon-e88ba8@166/60*1 confetti@100/26"
+  },
+  {
+   "id": "decoration",
+   "word": "decoration",
+   "pos": "noun",
+   "en": "The Christmas [decorations] in the mall look amazing.",
+   "def": "things that make a place look pretty",
+   "th": "ของตกแต่ง",
+   "col": [
+    "Christmas decorations",
+    "party decorations"
+   ],
+   "you": "What decorations do you put up at festivals?",
+   "emoji": "🎄",
+   "art": "m4:excited:point@l | tree@150/124*1.3 star@150/60*0.8 sparkle@176/100*0.7 gift@176/172*0.7"
+  },
+  {
+   "id": "delay",
+   "word": "delay",
+   "pos": "noun",
+   "en": "There's a two-hour [delay] on our flight.",
+   "def": "a time when something happens later than planned",
+   "th": "ความล่าช้า",
+   "col": [
+    "a long delay",
+    "without delay"
+   ],
+   "you": "What's the longest delay you've had?",
+   "emoji": "⏳",
+   "art": "f3:annoyed:holdR | suitcase@hR/6/-4 clock@40/50 t:+2h@40/92*1.2"
+  },
+  {
+   "id": "demonstrate",
+   "word": "demonstrate",
+   "pos": "verb",
+   "en": "The flight attendant [demonstrated] how to use the life vest.",
+   "def": "show how something works",
+   "th": "สาธิต",
+   "col": [
+    "demonstrate how to",
+    "demonstrate a skill"
+   ],
+   "you": "What could you demonstrate to a friend?",
+   "emoji": "🦺",
+   "art": "f5:happy:out@sc | lifevest@belly/0/-8*1.6 seatsign@160/36*0.8"
+  },
+  {
+   "id": "demonstration",
+   "word": "demonstration",
+   "pos": "noun",
+   "en": "Thousands joined a peaceful [demonstration] downtown.",
+   "def": "a public event where people show they support or oppose something",
+   "th": "การชุมนุม การเดินขบวน",
+   "col": [
+    "a peaceful demonstration",
+    "hold a demonstration"
+   ],
+   "you": "Have you ever joined a demonstration?",
+   "emoji": "🪧",
+   "art": "f1:neutral:up@sl,m3:neutral:up@sc,od:neutral:up@sr | flagpole@36/50 flagpole@170/50*0.9"
+  },
+  {
+   "id": "deny",
+   "word": "deny",
+   "pos": "verb",
+   "en": "He [denied] eating the last piece of cake.",
+   "def": "say that something is not true",
+   "th": "ปฏิเสธ",
+   "col": [
+    "deny everything",
+    "deny it"
+   ],
+   "you": "Have you ever denied something you did?",
+   "emoji": "🙅",
+   "art": "m1:thinking:shrug@r! | plateempty@50/168*0.9 say@50/50*0.8 cross@50/48*0.5"
+  },
+  {
+   "id": "depart",
+   "word": "depart",
+   "pos": "verb",
+   "en": "The train [departs] at 7:30 from platform 4.",
+   "def": "leave a place to start a trip",
+   "th": "ออกเดินทาง",
+   "col": [
+    "depart from",
+    "depart on time"
+   ],
+   "you": "What time does your train or bus depart?",
+   "emoji": "🚆",
+   "art": "m2:neutral:holdR@l | train@150/140*1.2 t:7:30@150/50*1.4"
+  },
+  {
+   "id": "derive",
+   "word": "derive",
+   "pos": "verb",
+   "en": "Many English words [derive] from Latin.",
+   "def": "come from something",
+   "th": "มาจาก ได้มาจาก",
+   "col": [
+    "derive from",
+    "derived from"
+   ],
+   "you": "Do you know where your name comes from?",
+   "emoji": "🌳",
+   "art": "f4:thinking:point@l | t:aqua@150/40*1.1 arrowdown@150/80*0.9 t:aquarium@150/122*1"
+  },
+  {
+   "id": "detect",
+   "word": "detect",
+   "pos": "verb",
+   "en": "The scanner [detects] metal in your bag.",
+   "def": "notice or find something hard to see",
+   "th": "ตรวจจับ ตรวจพบ",
+   "col": [
+    "detect smoke",
+    "detect a problem"
+   ],
+   "you": "What can airport scanners detect?",
+   "emoji": "🔎",
+   "art": "m3:surprised:out@r! | scanner@60/110*1.4 exclaim@60/36"
+  }
+ ]
+}

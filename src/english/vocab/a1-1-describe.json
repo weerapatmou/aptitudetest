@@ -1,0 +1,355 @@
+{
+ "id": "a1-1-describe",
+ "title": "Describing things 1",
+ "th": "คำบรรยายลักษณะ 1",
+ "emoji": "🎨",
+ "bg": "#eef1f7",
+ "section": "a1",
+ "cards": [
+  {
+   "id": "afraid",
+   "word": "afraid",
+   "pos": "adjective",
+   "en": "My sister is [afraid] of snakes.",
+   "def": "feeling scared",
+   "th": "กลัว",
+   "col": [
+    "afraid of",
+    "don't be afraid"
+   ],
+   "you": "What are you afraid of?",
+   "emoji": "😨",
+   "art": "f2:worried:face@l | snake@150/170*1.3 exclaim@side*0.9"
+  },
+  {
+   "id": "amazing",
+   "word": "amazing",
+   "pos": "adjective",
+   "en": "The view from the top was [amazing].",
+   "def": "very surprising and wonderful",
+   "th": "สุดยอด น่าทึ่ง",
+   "col": [
+    "an amazing view",
+    "it was amazing"
+   ],
+   "you": "What's the most amazing place you've been?",
+   "emoji": "🤩",
+   "art": "m1:excited:up@sc | ^mountain@100/140*2.4 sparkle@30/60 sparkle@170/60"
+  },
+  {
+   "id": "angry",
+   "word": "angry",
+   "pos": "adjective",
+   "en": "My boss was [angry] because I was late.",
+   "def": "feeling very annoyed",
+   "th": "โกรธ",
+   "col": [
+    "get angry",
+    "angry with someone"
+   ],
+   "you": "What makes you angry?",
+   "emoji": "😠",
+   "art": "m4:annoyed:point@l,m2:sorry@r! | anger@side clock@150/36*0.6"
+  },
+  {
+   "id": "awesome",
+   "word": "awesome",
+   "pos": "adjective",
+   "en": "Your new haircut looks [awesome]!",
+   "def": "really great (casual)",
+   "th": "เจ๋งมาก",
+   "col": [
+    "that's awesome",
+    "look awesome"
+   ],
+   "you": "What's something awesome that happened this week?",
+   "emoji": "🤘",
+   "art": "f3:excited:point@l,m3:happy:chest@r! | sparkle@side1 stars@100/40"
+  },
+  {
+   "id": "bad",
+   "word": "bad",
+   "pos": "adjective",
+   "en": "The traffic is really [bad] this morning.",
+   "def": "not good",
+   "th": "แย่",
+   "col": [
+    "bad traffic",
+    "bad news"
+   ],
+   "you": "Is traffic bad where you live?",
+   "emoji": "🚗",
+   "art": "m2:annoyed:shrug@sl | ^traffic@180/90*0.9 car@110/176*1 car2@160/164*1"
+  },
+  {
+   "id": "beautiful",
+   "word": "beautiful",
+   "pos": "adjective",
+   "en": "What a [beautiful] sunset over the sea!",
+   "def": "very nice to look at",
+   "th": "สวยงาม",
+   "col": [
+    "a beautiful day",
+    "a beautiful view"
+   ],
+   "you": "What's the most beautiful place you've seen?",
+   "emoji": "🌅",
+   "art": "f4:happy:chest@sl | #fde7d9 ^sun@140/130*1.4 waves@120/180*2"
+  },
+  {
+   "id": "best",
+   "word": "best",
+   "pos": "adjective",
+   "en": "This is the [best] pizza in town.",
+   "def": "better than all the others",
+   "th": "ดีที่สุด",
+   "col": [
+    "the best",
+    "best friend"
+   ],
+   "you": "Where's the best food in your city?",
+   "emoji": "🏆",
+   "art": "m1:excited:hold | pizza@hC/0/-4*1 crown@top/0/6*0.8 trophy@166/56*0.8"
+  },
+  {
+   "id": "better",
+   "word": "better",
+   "pos": "adjective",
+   "en": "I feel much [better] today, thanks.",
+   "def": "more good than before",
+   "th": "ดีขึ้น ดีกว่า",
+   "col": [
+    "feel better",
+    "get better"
+   ],
+   "you": "What helps you feel better when you're sick?",
+   "emoji": "🙂",
+   "art": "f2:happy:chest | arrowup@166/70*1.2 sparkle@40/60"
+  },
+  {
+   "id": "big",
+   "word": "big",
+   "pos": "adjective",
+   "en": "That's a really [big] dog!",
+   "def": "large in size",
+   "th": "ใหญ่",
+   "col": [
+    "a big house",
+    "big and small"
+   ],
+   "you": "What's the biggest animal you've seen?",
+   "emoji": "🐘",
+   "art": "f1:surprised:face@sl | dog@140/140*2.4 exclaim@side"
+  },
+  {
+   "id": "black",
+   "word": "black",
+   "pos": "adjective",
+   "en": "I usually wear a [black] T-shirt to work.",
+   "def": "the darkest colour, like night",
+   "th": "สีดำ",
+   "col": [
+    "black coffee",
+    "black and white"
+   ],
+   "you": "Do you have a lot of black clothes?",
+   "emoji": "⚫",
+   "art": "m3:happy:hold | tshirt-333333@hC/0/-4*1.1"
+  },
+  {
+   "id": "blue",
+   "word": "blue",
+   "pos": "adjective",
+   "en": "The sky is so [blue] today.",
+   "def": "the colour of a clear sky",
+   "th": "สีฟ้า สีน้ำเงิน",
+   "col": [
+    "blue sky",
+    "dark blue"
+   ],
+   "you": "What's your favourite colour?",
+   "emoji": "🔵",
+   "art": "f3:happy:up@sc | #cfe6fb ^sun@160/40*0.9 ^cloud@46/40*0.8"
+  },
+  {
+   "id": "boring",
+   "word": "boring",
+   "pos": "adjective",
+   "en": "The film was so [boring] that I fell asleep.",
+   "def": "not interesting",
+   "th": "น่าเบื่อ",
+   "col": [
+    "a boring movie",
+    "really boring"
+   ],
+   "you": "What do you find boring?",
+   "emoji": "🥱",
+   "art": "m2:sleep@l | ^tv@150/80*1.3 zzz@side/4/-4"
+  },
+  {
+   "id": "brown",
+   "word": "brown",
+   "pos": "adjective",
+   "en": "I bought a [brown] coat for the winter.",
+   "def": "the colour of chocolate or coffee",
+   "th": "สีน้ำตาล",
+   "col": [
+    "brown eyes",
+    "light brown"
+   ],
+   "you": "What colour are your eyes?",
+   "emoji": "🟤",
+   "art": "f4:happy:hold | coat@hC/0/-4*1.1 swatch-8b5a2b@164/56*0.8"
+  },
+  {
+   "id": "busy",
+   "word": "busy",
+   "pos": "adjective",
+   "en": "Sorry, I'm really [busy] right now.",
+   "def": "having a lot to do",
+   "th": "ยุ่ง",
+   "col": [
+    "a busy day",
+    "busy at work"
+   ],
+   "you": "What's your busiest day of the week?",
+   "emoji": "📚",
+   "art": "m4:worried:phone | stack@40/160 sweat@side clock@166/50*0.7"
+  },
+  {
+   "id": "cheap",
+   "word": "cheap",
+   "pos": "adjective",
+   "en": "This shirt was really [cheap], only 99 baht.",
+   "def": "not costing much money",
+   "th": "ถูก ราคาถูก",
+   "col": [
+    "really cheap",
+    "cheap and cheerful"
+   ],
+   "you": "What's the cheapest thing you bought this week?",
+   "emoji": "💸",
+   "art": "f1:excited:hold | shirt@hC/0/-4*1 t:99@164/50*1.6"
+  },
+  {
+   "id": "cold",
+   "word": "cold",
+   "pos": "adjective",
+   "en": "It's really [cold] in this office.",
+   "def": "having a low temperature",
+   "th": "หนาว เย็น",
+   "col": [
+    "freezing cold",
+    "cold weather"
+   ],
+   "you": "Do you prefer hot or cold weather?",
+   "emoji": "🥶",
+   "art": "m3:worried:chest | cold@head*1.3 snow@166/50*0.9"
+  },
+  {
+   "id": "color",
+   "word": "color",
+   "pos": "noun",
+   "en": "What [color] is your new car?",
+   "def": "red, blue, green and so on",
+   "th": "สี",
+   "col": [
+    "favourite color",
+    "bright colors"
+   ],
+   "you": "What color is your phone?",
+   "emoji": "🎨",
+   "art": "f2:curious@l | carc-e05a5a@150/110 carc-4a8fe0@150/166 question@side"
+  },
+  {
+   "id": "common",
+   "word": "common",
+   "pos": "adjective",
+   "en": "Rain is very [common] here in September.",
+   "def": "happening or found often",
+   "th": "ทั่วไป พบบ่อย",
+   "col": [
+    "very common",
+    "a common mistake"
+   ],
+   "you": "What's common weather in your city?",
+   "emoji": "🌧️",
+   "art": "f3:happy:shrug@l | ^cloudgray@150/50*1.2 ^rain@150/80 calendar@150/150"
+  },
+  {
+   "id": "cool",
+   "word": "cool",
+   "pos": "adjective",
+   "en": "Those sunglasses look really [cool]!",
+   "def": "very good or stylish (casual)",
+   "th": "เท่ เจ๋ง",
+   "col": [
+    "look cool",
+    "so cool"
+   ],
+   "you": "What's the coolest thing you own?",
+   "emoji": "😎",
+   "art": "f2:excited:point@l,m5:happy:chest@r! | sunglasses@eyes1*0.9 sparkle@side1"
+  },
+  {
+   "id": "dangerous",
+   "word": "dangerous",
+   "pos": "adjective",
+   "en": "It's [dangerous] to swim here.",
+   "def": "likely to hurt you",
+   "th": "อันตราย",
+   "col": [
+    "really dangerous",
+    "a dangerous road"
+   ],
+   "you": "What's something dangerous you've done?",
+   "emoji": "⚠️",
+   "art": "m2:worried:point@l | waves@150/180*2.2 roadsign@150/110*1.2"
+  },
+  {
+   "id": "dark",
+   "word": "dark",
+   "pos": "adjective",
+   "en": "It gets [dark] at six in winter.",
+   "def": "with little or no light",
+   "th": "มืด",
+   "col": [
+    "get dark",
+    "dark outside"
+   ],
+   "you": "What time does it get dark where you live?",
+   "emoji": "🌙",
+   "art": "f1:worried@sc | #3b4366 ^moon@160/40*0.9 stars@40/40"
+  },
+  {
+   "id": "different",
+   "word": "different",
+   "pos": "adjective",
+   "en": "My sister and I look very [different].",
+   "def": "not the same",
+   "th": "แตกต่าง",
+   "col": [
+    "very different",
+    "different from"
+   ],
+   "you": "How are you different from your brother or sister?",
+   "emoji": "↔️",
+   "art": "f2:happy@l,f4:laugh@r!"
+  },
+  {
+   "id": "difficult",
+   "word": "difficult",
+   "pos": "adjective",
+   "en": "This exam is really [difficult].",
+   "def": "hard to do or understand",
+   "th": "ยาก",
+   "col": [
+    "very difficult",
+    "a difficult question"
+   ],
+   "you": "What's the most difficult subject for you?",
+   "emoji": "😣",
+   "art": "m1:worried:face@sc | table@100/186*1.4 papers@100/168*0.8 sweat@side question@40/50"
+  }
+ ]
+}

@@ -3,6 +3,8 @@
  "title": "Friends and social life",
  "th": "เพื่อนและสังคม",
  "emoji": "🎉",
+ "bg": "#f8f0fb",
+ "section": "everyday",
  "cards": [
   {
    "id": "hang-out",
@@ -16,8 +18,9 @@
     "a place to hang out"
    ],
    "you": "Where do you hang out with friends?",
-   "jp": "友達 遊ぶ",
-   "emoji": "🛋️"
+   "emoji": "🛋️",
+   "art": "f1:happy:holdR@l,f3:laugh:holdR@r! | shopbag@hR/4/12*0.6 coffeebig@hR1/4/-2*-0.5 note@100/46*1.2",
+   "jp": "友達 遊ぶ"
   },
   {
    "id": "show-up",
@@ -31,8 +34,9 @@
     "didn't show up"
    ],
    "you": "What do you do when friends don't show up?",
-   "jp": "来ない 待つ",
-   "emoji": "⌛"
+   "emoji": "⌛",
+   "art": "f2:worried:hold@l | ^balloons@164/84*1.2 gift@hC/0/-2*0.6 clock@160/150*0.6 question@116/50",
+   "jp": "来ない 待つ"
   },
   {
    "id": "bail",
@@ -46,8 +50,9 @@
     "last-minute cancel"
    ],
    "you": "Have you ever bailed on a plan?",
-   "jp": "ドタキャン",
-   "emoji": "🙅"
+   "emoji": "🙅",
+   "art": "m1:sorry:wave@r~8 | ^balloons@36/80 lines@86/140",
+   "jp": "ドタキャン"
   },
   {
    "id": "rain-check",
@@ -61,8 +66,9 @@
     "maybe next time"
    ],
    "you": "How do you say no politely?",
-   "jp": "断る 謝る",
-   "emoji": "🌧️"
+   "emoji": "🌧️",
+   "art": "f4:sorry:chest@l,m2:happy@r! | calendar@100/46*0.8 curve@100/18*0.7",
+   "jp": "断る 謝る"
   },
   {
    "id": "invite",
@@ -76,8 +82,9 @@
     "an invitation"
    ],
    "you": "Who did you last invite to your home?",
-   "jp": "招待",
-   "emoji": "💌"
+   "emoji": "💌",
+   "art": "f3:excited:hold | envelope@hC/0/-6 sparkle@40/70 hearts@160/60",
+   "jp": "招待"
   },
   {
    "id": "host",
@@ -91,8 +98,9 @@
     "the host"
    ],
    "you": "Do you like hosting?",
-   "jp": "ホームパーティー",
-   "emoji": "🏡"
+   "emoji": "🏡",
+   "art": "om:happy:out@62/40/0.85 | ^door@150/110*2.2 ^balloons@44/60*0.9",
+   "jp": "ホームパーティー"
   },
   {
    "id": "toast",
@@ -106,8 +114,9 @@
     "cheers"
    ],
    "you": "Who would you make a toast to?",
-   "jp": "乾杯",
-   "emoji": "🥂"
+   "emoji": "🥂",
+   "art": "m4:happy:wave@l,f2:laugh:wave@r! | glass@hR/4/-6*0.7 glass@hR1/4/-6*0.7 sparkle@100/64*1.2",
+   "jp": "乾杯"
   },
   {
    "id": "cheer-up",
@@ -121,8 +130,9 @@
     "cheer up!"
    ],
    "you": "What cheers you up?",
-   "jp": "励ます",
-   "emoji": "🌻"
+   "emoji": "🌻",
+   "art": "f1:sorry:cry@l,m3:happy:hold@r! | cake@hC1/0/-6*0.7 hearts@150/40*0.8",
+   "jp": "励ます"
   },
   {
    "id": "get-along",
@@ -136,8 +146,9 @@
     "get on well (UK)"
    ],
    "you": "Who do you get along with best?",
-   "jp": "仲良し",
-   "emoji": "🤜"
+   "emoji": "🤜",
+   "art": "m1:laugh@18/40/0.85,m5:laugh@80/40/0.85! | hearts@100/40 note@176/60",
+   "jp": "仲良し"
   },
   {
    "id": "make-friends",
@@ -151,8 +162,9 @@
     "make friends with"
    ],
    "you": "How do adults make friends?",
-   "jp": "友達 作る",
-   "emoji": "🫶"
+   "emoji": "🫶",
+   "art": "f3:happy:wave@l,f5:happy:wave@r! | say@50/30*0.8 t:Hi!@50/26 heart@100/76*0.6",
+   "jp": "友達 作る"
   },
   {
    "id": "introduce",
@@ -166,8 +178,9 @@
     "introduce someone to"
    ],
    "you": "How do you introduce yourself?",
-   "jp": "紹介",
-   "emoji": "🙋"
+   "emoji": "🙋",
+   "art": "m2:happy@0/56/0.7,f2:happy:point@62/46/0.75,m3:curious@124/56/0.7! |",
+   "jp": "紹介"
   },
   {
    "id": "celebrate",
@@ -181,8 +194,9 @@
     "celebration"
    ],
    "you": "How do you celebrate your birthday?",
-   "jp": "お祝い",
-   "emoji": "🎂"
+   "emoji": "🎂",
+   "art": "f4:excited:up@r | candle@56/160*1.4 confetti@40/50*1.2 confetti@150/30 partyhat@top/0/-6*0.9",
+   "jp": "お祝い"
   },
   {
    "id": "gossip",
@@ -196,8 +210,9 @@
     "office gossip"
    ],
    "you": "Is there a lot of gossip where you work?",
-   "jp": "噂話",
-   "emoji": "🗣️"
+   "emoji": "🗣️",
+   "art": "m1@150/86/0.5!,f1:curious:phone@l,f5:surprised@72/44/0.85 |",
+   "jp": "噂話"
   },
   {
    "id": "small-talk",
@@ -211,8 +226,9 @@
     "chit-chat"
    ],
    "you": "What's your go-to small talk topic?",
-   "jp": "世間話",
-   "emoji": "💬"
+   "emoji": "💬",
+   "art": "m2@l,f2:happy@r! | say@56/30*0.8 cloud@56/26*0.4 say@148/32*-0.8 sun@148/28*0.45 sweat@side/-6/6",
+   "jp": "世間話"
   },
   {
    "id": "keep-in-touch",
@@ -226,8 +242,9 @@
     "lose touch"
    ],
    "you": "Who do you keep in touch with from school?",
-   "jp": "連絡 取り合う",
-   "emoji": "📞"
+   "emoji": "📞",
+   "art": "f3:happy:phone@sl,m1:happy:phone@sr! | bubble@100/46*0.8 heart@100/96*0.5",
+   "jp": "連絡 取り合う"
   },
   {
    "id": "run-into",
@@ -241,8 +258,9 @@
     "bump into"
    ],
    "you": "Who did you last run into?",
-   "jp": "偶然 会う",
-   "emoji": "😮"
+   "emoji": "😮",
+   "art": "f2:surprised@l,od:surprised@r! | exclaim@top/0/-10 exclaim@top1/0/-10 shopbag@22/164*0.8",
+   "jp": "偶然 会う"
   },
   {
    "id": "treat",
@@ -256,8 +274,9 @@
     "treat someone to"
    ],
    "you": "Who did you last treat to dinner?",
-   "jp": "おごる",
-   "emoji": "💸"
+   "emoji": "💸",
+   "art": "m4:happy:holdR@l,f4:excited@r! | card@hR/8/-4*0.9 money@108/66*0.8~-10 hearts@150/40*0.7",
+   "jp": "おごる"
   },
   {
    "id": "dress-up",
@@ -271,8 +290,9 @@
     "dress code"
    ],
    "you": "When do you dress up?",
-   "jp": "正装 おしゃれ",
-   "emoji": "👗"
+   "emoji": "👗",
+   "art": "m2:happy@l,f5:happy@r! | dress@belly1/0/4*1.2 sparkle@100/40 sparkle@30/60*0.7 sparkle@172/60*0.7",
+   "jp": "正装 おしゃれ"
   },
   {
    "id": "wave",
@@ -286,8 +306,9 @@
     "wave goodbye"
    ],
    "you": "Who waves at you every day?",
-   "jp": "手を振る",
-   "emoji": "👋"
+   "emoji": "👋",
+   "art": "f1:happy:wave@sl,m3:happy:wave@sr! | ^crosswalk@100/182*1.4",
+   "jp": "手を振る"
   },
   {
    "id": "hug",
@@ -301,8 +322,9 @@
     "a big hug"
    ],
    "you": "Who do you hug when you say goodbye?",
-   "jp": "ハグ",
-   "emoji": "🤗"
+   "emoji": "🤗",
+   "art": "f3:happy:hold@24/40/0.85,m1:happy:hold@74/40/0.85! | hearts@100/40 suitcase@178/160*0.7",
+   "jp": "ハグ"
   }
  ]
 }

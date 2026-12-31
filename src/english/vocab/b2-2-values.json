@@ -1,0 +1,325 @@
+{
+ "id": "b2-2-values",
+ "title": "Study, values and qualities",
+ "th": "การเรียน ค่านิยม และคุณสมบัติ",
+ "emoji": "🎓",
+ "bg": "#f3eefb",
+ "section": "b2",
+ "cards": [
+  {
+   "id": "curriculum",
+   "word": "curriculum",
+   "pos": "noun",
+   "en": "Coding is now part of the school [curriculum].",
+   "def": "all the subjects taught at a school",
+   "th": "หลักสูตร",
+   "col": [
+    "school curriculum",
+    "national curriculum"
+   ],
+   "you": "What would you add to the school curriculum?",
+   "emoji": "📚",
+   "art": "f5:happy:point@l | ^school@150/96*1.2 laptop@150/164*0.8"
+  },
+  {
+   "id": "criterion",
+   "word": "criterion",
+   "pos": "noun",
+   "en": "Price is my main [criterion] when I buy a phone.",
+   "def": "a standard you use to judge or choose",
+   "th": "เกณฑ์",
+   "col": [
+    "main criterion",
+    "meet the criteria"
+   ],
+   "you": "What is your main criterion when you choose a job?",
+   "emoji": "📏",
+   "art": "m3:thinking:point@l | phone@128/104*0.8 phone@170/104*0.8 t:$@150/46*1.8"
+  },
+  {
+   "id": "discipline",
+   "word": "discipline",
+   "pos": "noun",
+   "en": "Learning to fly takes a lot of [discipline].",
+   "def": "controlling yourself to follow rules and keep training",
+   "th": "วินัย",
+   "col": [
+    "self-discipline",
+    "strict discipline"
+   ],
+   "you": "In what area do you have good discipline?",
+   "emoji": "🎖️",
+   "art": "m1:neutral:down | cap@top/0/8*0.9 calendar@40/60*0.8 check@160/60"
+  },
+  {
+   "id": "elementary",
+   "word": "elementary",
+   "pos": "adjective",
+   "en": "My sister teaches at an [elementary] school.",
+   "def": "for the first years of school",
+   "th": "ระดับประถม",
+   "col": [
+    "elementary school",
+    "elementary level"
+   ],
+   "you": "What do you remember from elementary school?",
+   "emoji": "🏫",
+   "art": "f2:happy:point@l,m1:happy@120/96/0.5! | t:A_B_C@150/50*1.4"
+  },
+  {
+   "id": "ethic",
+   "word": "ethic",
+   "pos": "noun",
+   "en": "She has a strong work [ethic].",
+   "def": "a belief about how someone should behave or work",
+   "th": "จรรยาบรรณ หลักจริยธรรม",
+   "col": [
+    "work ethic",
+    "a strong ethic"
+   ],
+   "you": "How would you describe your work ethic?",
+   "emoji": "💼",
+   "art": "f4:happy:hold | laptop@hC/0/-4*0.9 ^windownight@40/66*0.8 clock@164/50*0.7"
+  },
+  {
+   "id": "ethical",
+   "word": "ethical",
+   "pos": "adjective",
+   "en": "Is it [ethical] to test products on animals?",
+   "def": "morally right",
+   "th": "มีจริยธรรม ถูกศีลธรรม",
+   "col": [
+    "ethical issues",
+    "an ethical company"
+   ],
+   "you": "Do you buy from ethical companies?",
+   "emoji": "⚖️",
+   "art": "f3:thinking@l | mousey@150/156*1 flask@150/100*0.9 question@172/48"
+  },
+  {
+   "id": "evil",
+   "word": "evil",
+   "pos": "adjective",
+   "en": "The [evil] queen in the story wanted the girl's crown.",
+   "def": "very bad and cruel",
+   "th": "ชั่วร้าย",
+   "col": [
+    "an evil villain",
+    "good and evil"
+   ],
+   "you": "Who is your favourite villain in a story?",
+   "emoji": "😈",
+   "art": "f1:curious:hold | bookopen@hC/0/-6*1 think@160/40 crown@160/38*0.4 anger@182/18*0.6"
+  },
+  {
+   "id": "dishonest",
+   "word": "dishonest",
+   "pos": "adjective",
+   "en": "It's [dishonest] to copy someone else's homework.",
+   "def": "not telling the truth; cheating",
+   "th": "ไม่ซื่อสัตย์",
+   "col": [
+    "dishonest behaviour",
+    "a dishonest seller"
+   ],
+   "you": "Have you ever met a dishonest seller?",
+   "emoji": "🤥",
+   "art": "m2:worried:hold@l,f4:neutral:hold@r! | papers@hC/0/-4*0.6 papers@hC1/0/-4*0.6 sweat@side"
+  },
+  {
+   "id": "disagreement",
+   "word": "disagreement",
+   "pos": "noun",
+   "en": "We had a small [disagreement] about where to eat.",
+   "def": "a situation where people have different opinions",
+   "th": "ความเห็นไม่ตรงกัน",
+   "col": [
+    "have a disagreement",
+    "in disagreement"
+   ],
+   "you": "What did you last disagree about?",
+   "emoji": "🙅",
+   "art": "f1:annoyed:point@l,m4:annoyed:point@r! | think@52/30*0.7 pizza@52/28*0.35 think@150/30*0.7 ricebowl@150/28*0.35"
+  },
+  {
+   "id": "divorce",
+   "word": "divorce",
+   "pos": "noun",
+   "en": "Her parents got a [divorce] when she was ten.",
+   "def": "the legal end of a marriage",
+   "th": "การหย่าร้าง",
+   "col": [
+    "get a divorce",
+    "file for divorce"
+   ],
+   "you": "How common is divorce in your country?",
+   "emoji": "📄",
+   "art": "f4:sorry:down@l!,m2:sorry:down@r | papers@100/172*0.9 arrowleft@20/60*0.8 arrowright@180/60*0.8"
+  },
+  {
+   "id": "donation",
+   "word": "donation",
+   "pos": "noun",
+   "en": "We made a [donation] to the local hospital.",
+   "def": "money or things given to help others",
+   "th": "การบริจาค",
+   "col": [
+    "make a donation",
+    "blood donation"
+   ],
+   "you": "Where would you give a donation?",
+   "emoji": "💝",
+   "art": "f2:happy:holdR@l | money@hR/4/-6*0.8 hospital@150/116*1.3 heart@150/40"
+  },
+  {
+   "id": "dependent",
+   "word": "dependent",
+   "pos": "adjective",
+   "en": "Many young people are [dependent] on their phones.",
+   "def": "needing something or someone to live or work",
+   "th": "พึ่งพา ติด",
+   "col": [
+    "dependent on",
+    "financially dependent"
+   ],
+   "you": "What are you dependent on every day?",
+   "emoji": "📱",
+   "art": "m1:excited:hold@sc | phone@hC/0/-6*0.7 hearts@side battery@40/56*0.8"
+  },
+  {
+   "id": "disorder",
+   "word": "disorder",
+   "pos": "noun",
+   "en": "He has a sleep [disorder] and often wakes up at night.",
+   "def": "an illness that stops part of the body or mind working normally",
+   "th": "ความผิดปกติ (ทางร่างกาย/จิตใจ)",
+   "col": [
+    "sleep disorder",
+    "eating disorder"
+   ],
+   "you": "How many hours do you usually sleep?",
+   "emoji": "🌙",
+   "art": "m3:worried:up | ^headboard@100/118*1.5 blanket@100/166*1.6 clock@166/64*0.9 moon@36/40*0.8"
+  },
+  {
+   "id": "division",
+   "word": "division",
+   "pos": "noun",
+   "en": "She works in the sales [division] of the company.",
+   "def": "a part of a large organization",
+   "th": "แผนก ฝ่าย",
+   "col": [
+    "sales division",
+    "a division of"
+   ],
+   "you": "Which department would you like to work in?",
+   "emoji": "🏢",
+   "art": "f3:happy:wave@l | ^building@150/104*1.6 t:SALES@150/30*1"
+  },
+  {
+   "id": "duration",
+   "word": "duration",
+   "pos": "noun",
+   "en": "The [duration] of the flight is about nine hours.",
+   "def": "how long something lasts",
+   "th": "ระยะเวลา",
+   "col": [
+    "for the duration of",
+    "flight duration"
+   ],
+   "you": "What's the longest flight you've taken?",
+   "emoji": "⏱️",
+   "art": "| plane@100/80*1.6 clock@50/160*0.8 t:9h@140/160*1.4"
+  },
+  {
+   "id": "efficient",
+   "word": "efficient",
+   "pos": "adjective",
+   "en": "This new washing machine is very [efficient].",
+   "def": "working well without wasting time or energy",
+   "th": "มีประสิทธิภาพ",
+   "col": [
+    "energy efficient",
+    "an efficient system"
+   ],
+   "you": "What's the fastest way for you to get to work?",
+   "emoji": "⚡",
+   "art": "f4:happy:point@l | washer@150/130*1.2 bolt@150/56*0.9 sparkle@180/96"
+  },
+  {
+   "id": "efficiently",
+   "word": "efficiently",
+   "pos": "adverb",
+   "en": "She works fast and [efficiently].",
+   "def": "in a quick, well-organized way",
+   "th": "อย่างมีประสิทธิภาพ",
+   "col": [
+    "work efficiently",
+    "run efficiently"
+   ],
+   "you": "How do you study well in a short time?",
+   "emoji": "🗂️",
+   "art": "m5:happy:holdR | clipboard@hR/4/-6*0.8 clock@40/56*0.8 sparkle@160/50"
+  },
+  {
+   "id": "elegant",
+   "word": "elegant",
+   "pos": "adjective",
+   "en": "She looked very [elegant] in her long dress.",
+   "def": "beautiful and stylish in a simple way",
+   "th": "สง่างาม หรูหรา",
+   "col": [
+    "an elegant dress",
+    "elegant design"
+   ],
+   "you": "Who is the most elegant person you know?",
+   "emoji": "👗",
+   "art": "f3:happy:chest@l | dress@150/110*2 sparkle@176/50 sparkle@side"
+  },
+  {
+   "id": "dynamic",
+   "word": "dynamic",
+   "pos": "adjective",
+   "en": "Our new manager is young and [dynamic].",
+   "def": "full of energy and new ideas",
+   "th": "กระตือรือร้น มีพลัง",
+   "col": [
+    "a dynamic leader",
+    "a dynamic team"
+   ],
+   "you": "Do you prefer a calm or a lively workplace?",
+   "emoji": "⚡",
+   "art": "m2:excited:point~6 | bolt@side lines@30/124 bulb@170/120*0.8"
+  },
+  {
+   "id": "convenience",
+   "word": "convenience",
+   "pos": "noun",
+   "en": "I love the [convenience] of shopping online.",
+   "def": "being easy and saving time",
+   "th": "ความสะดวก",
+   "col": [
+    "for convenience",
+    "convenience store"
+   ],
+   "you": "What do you buy online?",
+   "emoji": "🛒",
+   "art": "f1:happy:hold@sc | ^sofa@100/166*1.3 laptop@hC/0/-4*0.8 box@170/176*0.7 check@170/60"
+  },
+  {
+   "id": "conventional",
+   "word": "conventional",
+   "pos": "adjective",
+   "en": "I prefer [conventional] ovens to microwaves.",
+   "def": "normal and traditional; the usual kind",
+   "th": "แบบดั้งเดิม ทั่วไป",
+   "col": [
+    "conventional methods",
+    "conventional wisdom"
+   ],
+   "you": "Do you prefer traditional or modern methods?",
+   "emoji": "🍳",
+   "art": "om:happy:point@l | stove@150/150*1.2 heart@150/90*0.8"
+  }
+ ]
+}

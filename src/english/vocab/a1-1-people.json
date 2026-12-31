@@ -1,0 +1,355 @@
+{
+ "id": "a1-1-people",
+ "title": "People and family 1",
+ "th": "คนและครอบครัว 1",
+ "emoji": "👪",
+ "bg": "#fbeff4",
+ "section": "a1",
+ "cards": [
+  {
+   "id": "actor",
+   "word": "actor",
+   "pos": "noun",
+   "en": "My cousin is an [actor] in a TV drama.",
+   "def": "a person who plays a role in a film, show or play",
+   "th": "นักแสดง",
+   "col": [
+    "a famous actor",
+    "a TV actor"
+   ],
+   "you": "Who is your favourite actor?",
+   "emoji": "🎭",
+   "art": "m3:excited:wave@l | camera@156/112*1.3 star@40/34*0.8 sparkle@180/60"
+  },
+  {
+   "id": "actress",
+   "word": "actress",
+   "pos": "noun",
+   "en": "She became a famous [actress] at twenty.",
+   "def": "a woman who acts in films or plays",
+   "th": "นักแสดงหญิง",
+   "col": [
+    "a famous actress",
+    "best actress award"
+   ],
+   "you": "Which actress do you like?",
+   "emoji": "🎬",
+   "art": "f4:happy:hold@l | trophy@hC/0/-8*1.2 camera@158/112*1.2 stars@top/0/4"
+  },
+  {
+   "id": "adult",
+   "word": "adult",
+   "pos": "noun",
+   "en": "Tickets are 200 baht for [adults] and 100 for kids.",
+   "def": "a grown-up person, not a child",
+   "th": "ผู้ใหญ่",
+   "col": [
+    "adults only",
+    "young adult"
+   ],
+   "you": "At what age do you become an adult in Thailand?",
+   "emoji": "🧑",
+   "art": "m2:happy@l,f3:happy@120/84/0.6 | t:200@57/40*1.2 t:100@156/86*1.2"
+  },
+  {
+   "id": "aunt",
+   "word": "aunt",
+   "pos": "noun",
+   "en": "My [aunt] lives in Chiang Mai with her two cats.",
+   "def": "your mother's or father's sister",
+   "th": "ป้า น้า อา (ผู้หญิง)",
+   "col": [
+    "my aunt and uncle",
+    "favourite aunt"
+   ],
+   "you": "Do you have an aunt you're close to?",
+   "emoji": "👩",
+   "art": "f5:happy:wave@l | ^house@150/110*1.3 cat@140/166*0.9 cat@176/172*0.7"
+  },
+  {
+   "id": "baby",
+   "word": "baby",
+   "pos": "noun",
+   "en": "The [baby] is finally asleep.",
+   "def": "a very young child",
+   "th": "ทารก เด็กอ่อน",
+   "col": [
+    "a newborn baby",
+    "have a baby"
+   ],
+   "you": "Is there a baby in your family?",
+   "emoji": "👶",
+   "art": "f2:happy:hold | baby@hC/0/-6*1.1 zzz@side*0.7"
+  },
+  {
+   "id": "boy",
+   "word": "boy",
+   "pos": "noun",
+   "en": "A little [boy] was playing with a ball in the park.",
+   "def": "a male child",
+   "th": "เด็กผู้ชาย",
+   "col": [
+    "a little boy",
+    "a good boy"
+   ],
+   "you": "What games did you play as a child?",
+   "emoji": "👦",
+   "art": "m1:laugh:up@sc | ^park@160/130*1.3 ball@44/170*1.3"
+  },
+  {
+   "id": "boyfriend",
+   "word": "boyfriend",
+   "pos": "noun",
+   "en": "Her [boyfriend] gave her flowers for her birthday.",
+   "def": "a man someone is in a romantic relationship with",
+   "th": "แฟน (ผู้ชาย)",
+   "col": [
+    "her new boyfriend",
+    "boyfriend and girlfriend"
+   ],
+   "you": "What's a nice gift from a boyfriend or girlfriend?",
+   "emoji": "💐",
+   "art": "f2:happy:hold@l,m3:happy@r! | flower@hC/0/-6*0.9 hearts@100/40"
+  },
+  {
+   "id": "brother",
+   "word": "brother",
+   "pos": "noun",
+   "en": "My older [brother] taught me how to ride a bike.",
+   "def": "a boy or man with the same parents as you",
+   "th": "พี่ชาย น้องชาย",
+   "col": [
+    "older brother",
+    "little brother"
+   ],
+   "you": "Do you have any brothers or sisters?",
+   "emoji": "👦",
+   "art": "m4:happy:point@l,m1:excited@sr | bicycle@154/170*1.3"
+  },
+  {
+   "id": "child",
+   "word": "child",
+   "pos": "noun",
+   "en": "Every [child] in the class got a small gift.",
+   "def": "a young boy or girl",
+   "th": "เด็ก",
+   "col": [
+    "only child",
+    "a young child"
+   ],
+   "you": "Are you an only child?",
+   "emoji": "🧒",
+   "art": "f3:excited:hold@sc | gift@hC/0/-4*0.9 confetti@100/40"
+  },
+  {
+   "id": "cousin",
+   "word": "cousin",
+   "pos": "noun",
+   "en": "I'm meeting my [cousin] for lunch this weekend.",
+   "def": "the child of your aunt or uncle",
+   "th": "ลูกพี่ลูกน้อง",
+   "col": [
+    "my cousin",
+    "a distant cousin"
+   ],
+   "you": "How many cousins do you have?",
+   "emoji": "👫",
+   "art": "f1:happy:wave@l,m2:happy:wave@r! | table@100/188*1.2 ricebowl@84/170*0.6 soup@118/170*0.6"
+  },
+  {
+   "id": "customer",
+   "word": "customer",
+   "pos": "noun",
+   "en": "The shop gives [customers] a free coffee on Mondays.",
+   "def": "a person who buys from a shop or business",
+   "th": "ลูกค้า",
+   "col": [
+    "a regular customer",
+    "customer service"
+   ],
+   "you": "Which shop are you a regular customer at?",
+   "emoji": "🛍️",
+   "art": "m5:happy:holdR@l,f4:happy:hold@r! | shopbag@hR/6/0*0.9 cup@hC1/0/-6*0.8 t:FREE@100/36*1.2"
+  },
+  {
+   "id": "dad",
+   "word": "dad",
+   "pos": "noun",
+   "en": "My [dad] always makes breakfast on Sundays.",
+   "def": "father (friendly word)",
+   "th": "พ่อ",
+   "col": [
+    "my mum and dad",
+    "ask your dad"
+   ],
+   "you": "What does your dad like to cook?",
+   "emoji": "👨",
+   "art": "m4:happy:hold@l,m1:excited@sr | plate@hC/0/-4*0.8 egg@hC/0/-6*0.5"
+  },
+  {
+   "id": "dancer",
+   "word": "dancer",
+   "pos": "noun",
+   "en": "She's a professional [dancer] in a big show.",
+   "def": "a person who dances, often as a job",
+   "th": "นักเต้น",
+   "col": [
+    "a ballet dancer",
+    "a great dancer"
+   ],
+   "you": "Can you dance well?",
+   "emoji": "💃",
+   "art": "f2:excited:up~-10 | note@40/50 note@166/40*0.8 sparkle@170/120"
+  },
+  {
+   "id": "daughter",
+   "word": "daughter",
+   "pos": "noun",
+   "en": "Their [daughter] just started school.",
+   "def": "someone's female child",
+   "th": "ลูกสาว",
+   "col": [
+    "our daughter",
+    "mother and daughter"
+   ],
+   "you": "Do you want a son or a daughter one day?",
+   "emoji": "👧",
+   "art": "f5:happy:chest@l,f1:excited:holdR@sr | backpack@hR1/4/-8*1.3"
+  },
+  {
+   "id": "doctor",
+   "word": "doctor",
+   "pos": "noun",
+   "en": "You should see a [doctor] about that cough.",
+   "def": "a person whose job is to treat sick people",
+   "th": "หมอ แพทย์",
+   "col": [
+    "see a doctor",
+    "go to the doctor"
+   ],
+   "you": "When did you last see a doctor?",
+   "emoji": "🩺",
+   "art": "m2:happy:chest | stethoscope@belly/0/-14*0.9 doctorbag@160/164*0.9"
+  },
+  {
+   "id": "driver",
+   "word": "driver",
+   "pos": "noun",
+   "en": "The bus [driver] said good morning to everyone.",
+   "def": "a person who drives a car, bus or taxi",
+   "th": "คนขับรถ",
+   "col": [
+    "bus driver",
+    "taxi driver"
+   ],
+   "you": "Would you like to be a driver?",
+   "emoji": "🚌",
+   "art": "m3:happy:wave@l | ^bus@146/134*1.5"
+  },
+  {
+   "id": "anyone",
+   "word": "anyone",
+   "pos": "pronoun",
+   "en": "Does [anyone] have a pen I can borrow?",
+   "def": "any person at all",
+   "th": "ใครก็ได้ ใครบ้าง",
+   "col": [
+    "anyone else",
+    "anyone at all"
+   ],
+   "you": "Is there anyone you call every day?",
+   "emoji": "🙋",
+   "art": "f3:curious:wave | think@160/46 pen@160/44*0.6 question@184/20*0.8"
+  },
+  {
+   "id": "artist",
+   "word": "artist",
+   "pos": "noun",
+   "en": "My friend is an [artist] who paints the sea.",
+   "def": "a person who paints, draws or makes art",
+   "th": "ศิลปิน",
+   "col": [
+    "a young artist",
+    "street artist"
+   ],
+   "you": "Do you know any artists?",
+   "emoji": "🎨",
+   "art": "m5:happy:holdR@l | easel@150/150*1.3 brush@hR/6/-6*0.9 waves@150/176*0.6"
+  },
+  {
+   "id": "age",
+   "word": "age",
+   "pos": "noun",
+   "en": "My grandma is still very active at the [age] of ninety.",
+   "def": "how old someone is",
+   "th": "อายุ",
+   "col": [
+    "at the age of",
+    "the same age"
+   ],
+   "you": "At what age did you learn to swim?",
+   "emoji": "🎂",
+   "art": "om:laugh:up | t:90@164/44*2 candle@160/156*1.7"
+  },
+  {
+   "id": "born",
+   "word": "born",
+   "pos": "verb",
+   "en": "I was [born] in Bangkok in 2001.",
+   "def": "came into the world as a baby",
+   "th": "เกิด",
+   "col": [
+    "be born in",
+    "born and raised"
+   ],
+   "you": "Where were you born?",
+   "emoji": "🍼",
+   "art": "f2:happy:hold | baby@hC/0/-6*1.1 hearts@side*0.8 ^hospital@166/80*0.8"
+  },
+  {
+   "id": "body",
+   "word": "body",
+   "pos": "noun",
+   "en": "Swimming is good for your whole [body].",
+   "def": "all the physical parts of a person",
+   "th": "ร่างกาย",
+   "col": [
+    "whole body",
+    "body and mind"
+   ],
+   "you": "What do you do to keep your body healthy?",
+   "emoji": "🏊",
+   "art": "m2:happy:up | ^pool@100/176*1.6 sparkle@40/60 sparkle@164/70*0.7"
+  },
+  {
+   "id": "arm",
+   "word": "arm",
+   "pos": "noun",
+   "en": "I hurt my [arm] playing football.",
+   "def": "the part of your body from the shoulder to the hand",
+   "th": "แขน",
+   "col": [
+    "left arm",
+    "arm in arm"
+   ],
+   "you": "Have you ever broken your arm?",
+   "emoji": "💪",
+   "art": "m4:sorry:hold | bandage@hC/-10/-14*0.9 ball@164/172*0.8 ouch@side*0.8"
+  },
+  {
+   "id": "blond",
+   "word": "blond",
+   "pos": "adjective",
+   "en": "I want to dye my hair [blond] this summer.",
+   "def": "light yellow in colour (hair)",
+   "th": "ผมบลอนด์ สีทอง",
+   "col": [
+    "blond hair",
+    "dyed blond"
+   ],
+   "you": "Would you ever dye your hair blond?",
+   "emoji": "👱",
+   "art": "f2:thinking@l | think@150/50 swatch-f3d36b@150/48*0.6"
+  }
+ ]
+}

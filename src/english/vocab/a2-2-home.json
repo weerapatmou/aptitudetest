@@ -1,0 +1,250 @@
+{
+ "id": "a2-2-home",
+ "title": "Home and shopping",
+ "th": "บ้านและการซื้อของ",
+ "emoji": "🏠",
+ "bg": "#fdf3e7",
+ "section": "a2",
+ "cards": [
+  {
+   "id": "fork",
+   "word": "fork",
+   "pos": "noun",
+   "en": "Could I have a [fork]? I'm not good with chopsticks.",
+   "def": "a tool with points for picking up food",
+   "th": "ส้อม",
+   "col": [
+    "knife and fork",
+    "a plastic fork"
+   ],
+   "you": "Do you eat with a fork or chopsticks?",
+   "emoji": "🍴",
+   "art": "f2:happy:point@l | meal@150/178*1.4 say@side/2/-2*1.3 fork@side/2/-4*0.8"
+  },
+  {
+   "id": "knife",
+   "word": "knife",
+   "pos": "noun",
+   "en": "Use this [knife] to cut the bread.",
+   "def": "a tool with a sharp edge for cutting",
+   "th": "มีด",
+   "col": [
+    "a sharp knife",
+    "bread knife"
+   ],
+   "you": "What do you usually cut with a knife?",
+   "emoji": "🔪",
+   "art": "f5:happy:holdR | table@150/188*0.8 bread@150/172*0.8 knife@hR/0/-20*0.9"
+  },
+  {
+   "id": "jam",
+   "word": "jam",
+   "pos": "noun",
+   "en": "I like toast with strawberry [jam] for breakfast.",
+   "def": "sweet food made from fruit and sugar",
+   "th": "แยม",
+   "col": [
+    "strawberry jam",
+    "bread and jam"
+   ],
+   "you": "What do you put on your toast?",
+   "emoji": "🍓",
+   "art": "f1:happy:hold | toast@hC/0/-6*0.9 jamjar@164/150*1.1 knife@184/120*0.8"
+  },
+  {
+   "id": "furniture",
+   "word": "furniture",
+   "pos": "noun",
+   "en": "We bought new [furniture] for the living room.",
+   "def": "tables, chairs, sofas, beds and so on",
+   "th": "เฟอร์นิเจอร์",
+   "col": [
+    "a piece of furniture",
+    "new furniture"
+   ],
+   "you": "What furniture would you like to buy?",
+   "emoji": "🛋️",
+   "art": "f3:happy:point@sl | sofa@140/172*1.1 lamp@186/150*0.8 chair@84/176*0.7"
+  },
+  {
+   "id": "garbage",
+   "word": "garbage",
+   "pos": "noun",
+   "en": "Can you take the [garbage] out tonight?",
+   "def": "things you throw away (American English)",
+   "th": "ขยะ",
+   "col": [
+    "take out the garbage",
+    "garbage truck"
+   ],
+   "you": "Who takes out the garbage at your home?",
+   "emoji": "🗑️",
+   "art": "m2:annoyed:point@l | trash@150/160*1.2 trashbag@180/178*0.7 trashbag@126/180*0.6"
+  },
+  {
+   "id": "grocery",
+   "word": "grocery",
+   "pos": "noun",
+   "en": "I go [grocery] shopping every Saturday morning.",
+   "def": "food and things for the home that you buy in a shop",
+   "th": "ของชำ ของใช้ในบ้าน",
+   "col": [
+    "grocery shopping",
+    "grocery store"
+   ],
+   "you": "Where do you buy your groceries?",
+   "emoji": "🛒",
+   "art": "f4:happy:holdR@l | ^shopfront@150/100*1.3 shopbag@hR/4/10*0.9 milk@160/170*0.6"
+  },
+  {
+   "id": "gift",
+   "word": "gift",
+   "pos": "noun",
+   "en": "Thank you so much for the lovely [gift]!",
+   "def": "something you give to someone, a present",
+   "th": "ของขวัญ",
+   "col": [
+    "a birthday gift",
+    "a small gift"
+   ],
+   "you": "What's the best gift you've ever got?",
+   "emoji": "🎁",
+   "art": "f1:excited:hold@l,m4:happy@r! | gift@hC/0/-4*0.9 hearts@100/40*0.8"
+  },
+  {
+   "id": "invitation",
+   "word": "invitation",
+   "pos": "noun",
+   "en": "We got an [invitation] to their wedding.",
+   "def": "a card or message asking you to come to an event",
+   "th": "บัตรเชิญ คำเชิญ",
+   "col": [
+    "wedding invitation",
+    "accept an invitation"
+   ],
+   "you": "When did you last get an invitation?",
+   "emoji": "💌",
+   "art": "f2:happy:hold | envelope@hC/0/-6*1 hearts@top"
+  },
+  {
+   "id": "item",
+   "word": "item",
+   "pos": "noun",
+   "en": "There are ten [items] on my shopping list.",
+   "def": "one thing in a list or group",
+   "th": "รายการ ชิ้น",
+   "col": [
+    "an item on the list",
+    "each item"
+   ],
+   "you": "What items are always on your shopping list?",
+   "emoji": "📝",
+   "art": "m5:thinking:hold | clipboard@hC/0/-6*1 apple@164/56*0.9 milk@36/56*0.9"
+  },
+  {
+   "id": "hall",
+   "word": "hall",
+   "pos": "noun",
+   "en": "The concert is in the main [hall] of the university.",
+   "def": "a big room for meetings or events",
+   "th": "ห้องโถง หอประชุม",
+   "col": [
+    "concert hall",
+    "main hall"
+   ],
+   "you": "Have you been to a concert hall?",
+   "emoji": "🏛️",
+   "art": "f1:happy@sl,m2:happy@sr! | ^museum@100/92*1.5 note@100/28*0.8"
+  },
+  {
+   "id": "hole",
+   "word": "hole",
+   "pos": "noun",
+   "en": "There's a big [hole] in my old jeans.",
+   "def": "an empty space or opening in something",
+   "th": "รู",
+   "col": [
+    "a hole in",
+    "dig a hole"
+   ],
+   "you": "Have you ever had a hole in your clothes?",
+   "emoji": "👖",
+   "art": "m3:sorry@l | jeans@150/124*1.6 exclaim@180/36"
+  },
+  {
+   "id": "jewelry",
+   "word": "jewelry",
+   "pos": "noun",
+   "en": "She keeps her [jewelry] in a small box.",
+   "def": "rings, necklaces and other things you wear to look nice",
+   "th": "เครื่องประดับ",
+   "col": [
+    "gold jewelry",
+    "wear jewelry"
+   ],
+   "you": "Do you wear any jewelry?",
+   "emoji": "💍",
+   "art": "f3:happy:hold | box@hC/0/-2*0.8 ring@162/110*1.1 crown@40/60*0.9 sparkle@164/56"
+  },
+  {
+   "id": "empty",
+   "word": "empty",
+   "pos": "adjective",
+   "en": "My glass is [empty] – can I have some more water?",
+   "def": "with nothing inside",
+   "th": "ว่างเปล่า",
+   "col": [
+    "completely empty",
+    "an empty room"
+   ],
+   "you": "What do you do when the fridge is empty?",
+   "emoji": "🥛",
+   "art": "m2:sorry:hold | glassempty@hC/0/-10*1.1 question@side"
+  },
+  {
+   "id": "fresh",
+   "word": "fresh",
+   "pos": "adjective",
+   "en": "I buy [fresh] vegetables at the market every morning.",
+   "def": "just picked or made, not old",
+   "th": "สด",
+   "col": [
+    "fresh fruit",
+    "fresh air"
+   ],
+   "you": "Where can you buy fresh fruit near you?",
+   "emoji": "🥬",
+   "art": "f5:happy:hold | vegbasket@hC/0/-4*1 sparkle@164/56 sparkle@36/90*0.7"
+  },
+  {
+   "id": "heavy",
+   "word": "heavy",
+   "pos": "adjective",
+   "en": "This suitcase is too [heavy] to carry upstairs.",
+   "def": "weighing a lot",
+   "th": "หนัก",
+   "col": [
+    "too heavy",
+    "heavy bag"
+   ],
+   "you": "What's the heaviest thing you've ever carried?",
+   "emoji": "🧳",
+   "art": "m1:worried:holdR~-6 | suitcase@hR/6/10*1.1 sweat@side"
+  },
+  {
+   "id": "included",
+   "word": "included",
+   "pos": "adjective",
+   "en": "Breakfast is [included] in the price of the room.",
+   "def": "part of something, at no extra cost",
+   "th": "รวมอยู่ด้วย",
+   "col": [
+    "breakfast included",
+    "service included"
+   ],
+   "you": "Is breakfast included when you stay at hotels?",
+   "emoji": "🍳",
+   "art": "f2:happy:point@l | ^hotel@156/90*1.1 egg@156/164*1.1 check@182/132*0.8"
+  }
+ ]
+}

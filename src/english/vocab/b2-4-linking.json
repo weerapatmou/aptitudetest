@@ -1,0 +1,310 @@
+{
+ "id": "b2-4-linking",
+ "title": "Linking and time words",
+ "th": "คำเชื่อมและคำบอกเวลา",
+ "emoji": "🔗",
+ "bg": "#e9f2fc",
+ "section": "b2",
+ "cards": [
+  {
+   "id": "largely",
+   "word": "largely",
+   "pos": "adverb",
+   "en": "The trip was [largely] fine, apart from one rainy day.",
+   "def": "mostly",
+   "th": "ส่วนใหญ่ โดยหลัก",
+   "col": [
+    "largely due to",
+    "largely successful"
+   ],
+   "you": "Was your last trip largely good or bad?",
+   "emoji": "🌦️",
+   "art": "f1:happy:hold@sl | suitcase@hC*0.7 sun@140/60*1.5 cloudgray@182/40*0.6 drizzle@182/64*0.5"
+  },
+  {
+   "id": "lately",
+   "word": "lately",
+   "pos": "adverb",
+   "en": "I've been really tired [lately].",
+   "def": "recently, in the last few weeks",
+   "th": "ช่วงนี้",
+   "col": [
+    "lately I've been",
+    "not much lately"
+   ],
+   "you": "What have you been doing lately?",
+   "emoji": "😪",
+   "art": "m4:sorry:down:sleep@sl | ^calendar@150/94*1.4 zzz@side coffeebig@150/162*0.9"
+  },
+  {
+   "id": "likewise",
+   "word": "likewise",
+   "pos": "adverb",
+   "en": "\"Nice to meet you.\" \"[Likewise]!\"",
+   "def": "the same to you, in the same way",
+   "th": "เช่นกัน",
+   "col": [
+    "likewise to you",
+    "do likewise"
+   ],
+   "you": "What do you say when someone says \"Nice to meet you\"?",
+   "emoji": "🤝",
+   "art": "f2:happy:out@l,m3:happy:out@r! | say@side*0.8 heart@side/0/-2*0.4 say@side1*0.8 heart@side1/0/-2*0.4"
+  },
+  {
+   "id": "literally",
+   "word": "literally",
+   "pos": "adverb",
+   "en": "I [literally] ran to the gate and just made it.",
+   "def": "really, exactly as the words say",
+   "th": "จริง ๆ ตามตัวอักษร",
+   "col": [
+    "literally ran",
+    "literally nothing"
+   ],
+   "you": "When did you literally run to catch something?",
+   "emoji": "🏃",
+   "art": "m2:worried:out@sl~8 | ^lines@4/130*1.0 ^gate@156/104*1.3 sweat@side"
+  },
+  {
+   "id": "moreover",
+   "word": "moreover",
+   "pos": "adverb",
+   "en": "The flat is cheap; [moreover], it's close to work.",
+   "def": "also, and more importantly",
+   "th": "นอกจากนี้",
+   "col": [
+    "moreover it is",
+    "and moreover"
+   ],
+   "you": "What's good about your home? Give two points.",
+   "emoji": "➕",
+   "art": "f3:happy:point@sl | ^house@136/110*1.2 ^building@184/104*0.8 coins@136/162*0.8 t:+@180/40*2.0"
+  },
+  {
+   "id": "nevertheless",
+   "word": "nevertheless",
+   "pos": "adverb",
+   "en": "It was raining; [nevertheless], we went for a walk.",
+   "def": "despite that",
+   "th": "อย่างไรก็ตาม ถึงกระนั้น",
+   "col": [
+    "but nevertheless",
+    "nevertheless important"
+   ],
+   "you": "What did you do even though the weather was bad?",
+   "emoji": "☔",
+   "art": "f1:happy:wave@l,m2:happy@r! | ^cloudgray@100/26*1.5 ^rain@100/52*1.3 puddle@100/176*1.2"
+  },
+  {
+   "id": "newly",
+   "word": "newly",
+   "pos": "adverb",
+   "en": "The [newly] opened café is already busy.",
+   "def": "recently, not long ago",
+   "th": "เพิ่งจะ ใหม่ ๆ",
+   "col": [
+    "newly opened",
+    "newly married"
+   ],
+   "you": "What newly opened place have you visited?",
+   "emoji": "🆕",
+   "art": "f4:happy:point@sl | ^shopfront@150/108*1.5 balloons@186/124*0.9 sparkle@150/40*1.0"
+  },
+  {
+   "id": "nowadays",
+   "word": "nowadays",
+   "pos": "adverb",
+   "en": "[Nowadays], almost everyone pays with their phone.",
+   "def": "at the present time",
+   "th": "ทุกวันนี้ สมัยนี้",
+   "col": [
+    "nowadays people",
+    "these days"
+   ],
+   "you": "What do people do differently nowadays?",
+   "emoji": "📱",
+   "art": "m4:happy:holdR@sl | phone@hR*0.7 ^counter@150/178*1.2 coins@150/76*1.4 cross@150/76*1.7"
+  },
+  {
+   "id": "occasionally",
+   "word": "occasionally",
+   "pos": "adverb",
+   "en": "I [occasionally] eat fast food, maybe once a month.",
+   "def": "sometimes, but not often",
+   "th": "เป็นครั้งคราว",
+   "col": [
+    "only occasionally",
+    "very occasionally"
+   ],
+   "you": "What do you do only occasionally?",
+   "emoji": "🍔",
+   "art": "f2:happy:hold@sl | takeout@hC*0.8 ^calendar@150/96*1.4 t:1x@150/160*1.4"
+  },
+  {
+   "id": "openly",
+   "word": "openly",
+   "pos": "adverb",
+   "en": "We talk [openly] about money in our family.",
+   "def": "honestly, without hiding anything",
+   "th": "อย่างเปิดเผย",
+   "col": [
+    "talk openly",
+    "openly admit"
+   ],
+   "you": "What topics do you talk about openly?",
+   "emoji": "💬",
+   "art": "f1:happy:out@l,m3:happy:out@r! | ^table@100/172*1.6 coins@100/154*0.8 bubble@100/40*1.0"
+  },
+  {
+   "id": "otherwise",
+   "word": "otherwise",
+   "pos": "adverb",
+   "en": "Leave now; [otherwise] you'll miss the flight.",
+   "def": "if not, or else",
+   "th": "มิฉะนั้น",
+   "col": [
+    "or otherwise",
+    "otherwise you'll"
+   ],
+   "you": "What happens if you leave late for the airport?",
+   "emoji": "⏰",
+   "art": "m1:worried:point@sl | clock@150/56*1.1 plane@150/140*1.3 exclaim@182/30*1.0"
+  },
+  {
+   "id": "overnight",
+   "word": "overnight",
+   "pos": "adverb",
+   "en": "We stayed [overnight] in a small hotel.",
+   "def": "for the whole night",
+   "th": "ค้างคืน ข้ามคืน",
+   "col": [
+    "stay overnight",
+    "overnight flight"
+   ],
+   "you": "Where did you last stay overnight?",
+   "emoji": "🏨",
+   "art": "f3:happy:holdR@sl | suitcase@hR*0.7 ^hotel@150/100*1.5 moon@184/30*0.9 #e1e5f0"
+  },
+  {
+   "id": "partly",
+   "word": "partly",
+   "pos": "adverb",
+   "en": "It's [partly] my fault that we're late.",
+   "def": "in some way but not completely",
+   "th": "ส่วนหนึ่ง บางส่วน",
+   "col": [
+    "partly cloudy",
+    "partly true"
+   ],
+   "you": "What was partly your fault recently?",
+   "emoji": "🤷",
+   "art": "m2:sorry:shrug@l,f4:annoyed:out@r! | clock@100/34*0.9 sweat@side"
+  },
+  {
+   "id": "permanently",
+   "word": "permanently",
+   "pos": "adverb",
+   "en": "They moved to Japan [permanently] last year.",
+   "def": "forever, not for a short time",
+   "th": "ถาวร",
+   "col": [
+    "permanently closed",
+    "live permanently"
+   ],
+   "you": "Would you move abroad permanently?",
+   "emoji": "📦",
+   "art": "f1:happy:wave@l,m4:happy:wave@r! | plane@100/34*1.0 box@100/172*0.9"
+  },
+  {
+   "id": "overall",
+   "word": "overall",
+   "pos": "adverb",
+   "en": "[Overall], I think the course was really useful.",
+   "def": "thinking about everything together",
+   "th": "โดยรวม",
+   "col": [
+    "overall result",
+    "overall cost"
+   ],
+   "you": "Overall, how was your week?",
+   "emoji": "👍",
+   "art": "f5:happy:chest@sl | star@124/70*0.8 star@152/70*0.8 star@180/70*0.8 check@152/140*1.3"
+  },
+  {
+   "id": "long-term",
+   "word": "long-term",
+   "pos": "adjective",
+   "en": "Our [long-term] plan is to start a small farm.",
+   "def": "lasting or planned for many years",
+   "th": "ระยะยาว",
+   "col": [
+    "long-term plan",
+    "long-term goal"
+   ],
+   "you": "What's your long-term goal?",
+   "emoji": "🎯",
+   "art": "m3:happy@l,f2:happy@r! | think@100/36*1.1 barn@100/34*0.6"
+  },
+  {
+   "id": "ongoing",
+   "word": "ongoing",
+   "pos": "adjective",
+   "en": "The road work is [ongoing], so expect delays.",
+   "def": "still happening",
+   "th": "ที่กำลังดำเนินอยู่",
+   "col": [
+    "ongoing work",
+    "ongoing problem"
+   ],
+   "you": "What ongoing project are you working on?",
+   "emoji": "🚧",
+   "art": "m5:neutral:point@sl | cone@120/170*1.1 cone@176/170*1.1 roadsign@148/100*1.4"
+  },
+  {
+   "id": "permanent",
+   "word": "permanent",
+   "pos": "adjective",
+   "en": "She finally got a [permanent] job after two short contracts.",
+   "def": "lasting for a long time or forever",
+   "th": "ถาวร",
+   "col": [
+    "permanent job",
+    "permanent address"
+   ],
+   "you": "Do you prefer a permanent job or short contracts?",
+   "emoji": "💼",
+   "art": "f2:excited:up@sl | ^building@150/104*1.4 check@182/56*1.0 confetti@150/30*1.0"
+  },
+  {
+   "id": "numerous",
+   "word": "numerous",
+   "pos": "adjective",
+   "en": "I've told him [numerous] times to lock the door.",
+   "def": "very many",
+   "th": "มากมาย หลายครั้ง",
+   "col": [
+    "numerous times",
+    "numerous reasons"
+   ],
+   "you": "What have you been told numerous times?",
+   "emoji": "🔁",
+   "art": "f4:annoyed:point@l,m2:sorry:shrug@r! | say@side*0.9 lock@side/0/-2*0.5 t:x10@100/30*1.4"
+  },
+  {
+   "id": "multiple",
+   "word": "multiple",
+   "pos": "adjective",
+   "en": "You can choose [multiple] answers in this quiz.",
+   "def": "more than one",
+   "th": "หลาย ๆ",
+   "col": [
+    "multiple choice",
+    "multiple times"
+   ],
+   "you": "Do you like multiple-choice tests?",
+   "emoji": "☑️",
+   "art": "m1:thinking:holdR@sl | pencil@hR*0.7 ^clipboard@150/100*2.0 check@182/56*0.8 check@182/86*0.8"
+  }
+ ]
+}

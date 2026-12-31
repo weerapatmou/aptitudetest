@@ -1,0 +1,260 @@
+{
+ "id": "a1-3-fun",
+ "title": "Fun and free time",
+ "th": "ความสนุกและเวลาว่าง",
+ "emoji": "🎵",
+ "bg": "#fdf0f0",
+ "section": "a1",
+ "cards": [
+  {
+   "id": "movie",
+   "word": "movie",
+   "pos": "noun",
+   "en": "Do you want to see a [movie] tonight?",
+   "def": "a story shown on a screen at the cinema or on TV",
+   "th": "ภาพยนตร์ หนัง",
+   "col": [
+    "watch a movie",
+    "go to the movies",
+    "movie night"
+   ],
+   "you": "What's the last movie you saw?",
+   "emoji": "🎬",
+   "art": "f2:happy@l,m3:happy:holdR@r! | popcorn@hR1*0.8 ticket@100/50*0.9"
+  },
+  {
+   "id": "music",
+   "word": "music",
+   "pos": "noun",
+   "en": "I listen to [music] on the way to work.",
+   "def": "sounds made by singing or playing instruments",
+   "th": "ดนตรี เพลง",
+   "col": [
+    "listen to music",
+    "pop music",
+    "music lover"
+   ],
+   "you": "What music do you listen to?",
+   "emoji": "🎵",
+   "art": "m2:happy | headphones@head*1.0 note@154/60 note@46/70*0.8"
+  },
+  {
+   "id": "piano",
+   "word": "piano",
+   "pos": "noun",
+   "en": "She has played the [piano] since she was five.",
+   "def": "a large instrument with black and white keys",
+   "th": "เปียโน",
+   "col": [
+    "play the piano",
+    "piano lessons"
+   ],
+   "you": "Can you play the piano?",
+   "emoji": "🎹",
+   "art": "f4:happy@sl | piano@146/150*1.6 note@150/80 note@176/96*0.7"
+  },
+  {
+   "id": "party",
+   "word": "party",
+   "pos": "noun",
+   "en": "Are you coming to my birthday [party]?",
+   "def": "a time when people meet to eat, drink and have fun",
+   "th": "งานปาร์ตี้",
+   "col": [
+    "birthday party",
+    "have a party",
+    "party hat"
+   ],
+   "you": "What was the best party you've been to?",
+   "emoji": "🎉",
+   "art": "f1:excited:up@l,m4:laugh:up@r! | partyhat@top*0.7 partyhat@top1*0.7 confetti@100/40*1.5 balloons@100/120*1.0"
+  },
+  {
+   "id": "painting",
+   "word": "painting",
+   "pos": "noun",
+   "en": "There's a beautiful [painting] above the sofa.",
+   "def": "a picture made with paint",
+   "th": "ภาพวาด",
+   "col": [
+    "oil painting",
+    "a painting of",
+    "hang a painting"
+   ],
+   "you": "Do you have a painting at home?",
+   "emoji": "🖼️",
+   "art": "f3:happy:point@sl | ^frame@150/70*1.4 ^sofa@150/160*1.6"
+  },
+  {
+   "id": "mouse",
+   "word": "mouse",
+   "pos": "noun",
+   "en": "I saw a tiny [mouse] in the kitchen!",
+   "def": "a small grey animal with a long tail",
+   "th": "หนู",
+   "col": [
+    "a little mouse",
+    "a mouse hole"
+   ],
+   "you": "Are you scared of mice?",
+   "emoji": "🐭",
+   "art": "m1:surprised:up | mousey@156/172*0.9 exclaim@152/48"
+  },
+  {
+   "id": "photo",
+   "word": "photo",
+   "pos": "noun",
+   "en": "Can you take a [photo] of us?",
+   "def": "a picture made with a camera",
+   "th": "รูปถ่าย",
+   "col": [
+    "take a photo",
+    "photo album",
+    "a nice photo"
+   ],
+   "you": "Who do you take photos of most?",
+   "emoji": "📷",
+   "art": "f2:happy:wave@l,m5:happy:wave@r! | camera@100/150*1.0 sparkle@100/40"
+  },
+  {
+   "id": "photograph",
+   "word": "photograph",
+   "pos": "noun",
+   "en": "This old [photograph] shows my grandparents' wedding.",
+   "def": "a picture taken with a camera (a more formal word than photo)",
+   "th": "ภาพถ่าย",
+   "col": [
+    "an old photograph",
+    "a black-and-white photograph"
+   ],
+   "you": "Do you keep old photographs?",
+   "emoji": "🖼️",
+   "art": "om:happy:hold | frame@hC*0.9 hearts@154/56"
+  },
+  {
+   "id": "picture",
+   "word": "picture",
+   "pos": "noun",
+   "en": "My son drew a [picture] of our cat.",
+   "def": "a drawing, painting or photo",
+   "th": "รูปภาพ",
+   "col": [
+    "draw a picture",
+    "take a picture"
+   ],
+   "you": "Did you like drawing pictures as a child?",
+   "emoji": "🖍️",
+   "art": "m4:happy:point@sl | ^frame@150/100*1.5 cat@150/100*0.6 pencil@150/160*0.8"
+  },
+  {
+   "id": "radio",
+   "word": "radio",
+   "pos": "noun",
+   "en": "My grandpa listens to the [radio] every morning.",
+   "def": "a device you use to listen to programs and music",
+   "th": "วิทยุ",
+   "col": [
+    "on the radio",
+    "turn on the radio",
+    "radio station"
+   ],
+   "you": "Do you listen to the radio?",
+   "emoji": "📻",
+   "art": "od:happy:holdR | radio@hR*0.9 note@154/60 note@172/82*0.7"
+  },
+  {
+   "id": "play",
+   "word": "play",
+   "pos": "verb",
+   "en": "The kids [play] football after school.",
+   "def": "do a sport or game for fun",
+   "th": "เล่น",
+   "col": [
+    "play football",
+    "play games",
+    "play the guitar"
+   ],
+   "you": "What did you play as a kid?",
+   "emoji": "⚽",
+   "art": "m3:happy@sl~6,f1:excited:up@sr! | ball@100/170*0.9"
+  },
+  {
+   "id": "player",
+   "word": "player",
+   "pos": "noun",
+   "en": "He's the best [player] on our team.",
+   "def": "someone who plays a sport or game",
+   "th": "ผู้เล่น นักกีฬา",
+   "col": [
+    "football player",
+    "team player",
+    "best player"
+   ],
+   "you": "Who's the best player you know?",
+   "emoji": "🏅",
+   "art": "m5:excited:holdR | basketball@hR*0.9 trophy@46/150*0.9 star@154/50"
+  },
+  {
+   "id": "paint",
+   "word": "paint",
+   "pos": "verb",
+   "en": "We're going to [paint] the kitchen yellow.",
+   "def": "put colour on something with a brush",
+   "th": "ทาสี วาดสี",
+   "col": [
+    "paint a wall",
+    "paint a picture"
+   ],
+   "you": "What colour would you paint your room?",
+   "emoji": "🖌️",
+   "art": "f4:happy:holdR@sl | brush@hR*1.0 paintcan-f6d55c@84/176*0.7 swatch-f6d55c@150/100*1.6"
+  },
+  {
+   "id": "ride",
+   "word": "ride",
+   "pos": "verb",
+   "en": "I [ride] my bike to work.",
+   "def": "sit on a bike or horse and make it move",
+   "th": "ขี่",
+   "col": [
+    "ride a bike",
+    "ride a horse",
+    "go for a ride"
+   ],
+   "you": "Can you ride a horse?",
+   "emoji": "🚲",
+   "art": "m2:happy | bicycle@100/152*1.6 lines@24/120"
+  },
+  {
+   "id": "relax",
+   "word": "relax",
+   "pos": "verb",
+   "en": "I like to [relax] on the sofa after work.",
+   "def": "rest and stop worrying",
+   "th": "ผ่อนคลาย พักผ่อน",
+   "col": [
+    "relax at home",
+    "just relax"
+   ],
+   "you": "How do you relax after work?",
+   "emoji": "🛋️",
+   "art": "f5:happy:chest:sleep@sc | ^sofa@100/150*2.2 note@160/60 teacup@166/172*0.6"
+  },
+  {
+   "id": "run",
+   "word": "run",
+   "pos": "verb",
+   "en": "I [run] in the park every morning.",
+   "def": "move fast on your feet",
+   "th": "วิ่ง",
+   "col": [
+    "go for a run",
+    "run fast",
+    "run a marathon"
+   ],
+   "you": "How far can you run?",
+   "emoji": "🏃",
+   "art": "m1:happy:out~8 | lines@28/120*1.2 ^park@162/120*1.2"
+  }
+ ]
+}

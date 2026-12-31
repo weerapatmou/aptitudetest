@@ -1,0 +1,370 @@
+{
+ "id": "b2-1-describe",
+ "title": "Describing and measuring",
+ "th": "คำบรรยายและการวัด",
+ "emoji": "📏",
+ "bg": "#fdf3e7",
+ "section": "b2",
+ "cards": [
+  {
+   "id": "accuracy",
+   "word": "accuracy",
+   "pos": "noun",
+   "en": "Darts is all about [accuracy], not strength.",
+   "def": "being exactly correct, without mistakes",
+   "th": "ความแม่นยำ",
+   "col": [
+    "with accuracy",
+    "improve accuracy"
+   ],
+   "you": "In what activity is accuracy most important?",
+   "emoji": "🎯",
+   "art": "m2:thinking:holdR@l | ring@150/90*1.8 ring@150/90*0.9 pointer@170/90*0.9"
+  },
+  {
+   "id": "accurate",
+   "word": "accurate",
+   "pos": "adjective",
+   "en": "Is this clock [accurate]? It says 9:15.",
+   "def": "correct and exact",
+   "th": "แม่นยำ ถูกต้อง",
+   "col": [
+    "accurate information",
+    "100% accurate"
+   ],
+   "you": "Is your watch accurate?",
+   "emoji": "⏱️",
+   "art": "f1:curious:point@l | clock@150/96*1.4 t:9:15@150/40*1.2"
+  },
+  {
+   "id": "accurately",
+   "word": "accurately",
+   "pos": "adverb",
+   "en": "Measure the wall [accurately] before you buy the shelf.",
+   "def": "in a correct and exact way",
+   "th": "อย่างแม่นยำ",
+   "col": [
+    "measure accurately",
+    "describe accurately"
+   ],
+   "you": "What do you need to measure accurately?",
+   "emoji": "📏",
+   "art": "m4:thinking:hold | ruler@hC/0/-4*1.3 frame@164/50*0.7"
+  },
+  {
+   "id": "acceptable",
+   "word": "acceptable",
+   "pos": "adjective",
+   "en": "Is it [acceptable] to wear jeans to the office?",
+   "def": "good enough or allowed",
+   "th": "ยอมรับได้",
+   "col": [
+    "socially acceptable",
+    "perfectly acceptable"
+   ],
+   "you": "What is acceptable to wear at your workplace?",
+   "emoji": "🙆",
+   "art": "m1:curious:shrug@l | jeans@150/124*1 question@150/50"
+  },
+  {
+   "id": "adequate",
+   "word": "adequate",
+   "pos": "adjective",
+   "en": "Make sure you get [adequate] sleep before the test.",
+   "def": "enough for what you need",
+   "th": "เพียงพอ",
+   "col": [
+    "adequate sleep",
+    "adequate time"
+   ],
+   "you": "How much sleep is adequate for you?",
+   "emoji": "😴",
+   "art": "f1:happy:sleep@40/50/0.8~-90 | ^bed@102/148*1.25 blanket@122/124 zzz@62/72 t:8h@166/40*1.3"
+  },
+  {
+   "id": "actual",
+   "word": "actual",
+   "pos": "adjective",
+   "en": "The [actual] cost was much higher than we expected.",
+   "def": "real, not guessed",
+   "th": "ที่เป็นจริง",
+   "col": [
+    "the actual cost",
+    "in actual fact"
+   ],
+   "you": "Was a price ever higher than you expected?",
+   "emoji": "💸",
+   "art": "m3:surprised:hold@l | papers@hC/0/-4*0.7 t:$500@150/60*1.4 arrowup@180/104*0.8"
+  },
+  {
+   "id": "additional",
+   "word": "additional",
+   "pos": "adjective",
+   "en": "There's an [additional] fee for extra luggage.",
+   "def": "extra; added",
+   "th": "เพิ่มเติม",
+   "col": [
+    "additional cost",
+    "additional information"
+   ],
+   "you": "Have you ever paid an extra fee?",
+   "emoji": "➕",
+   "art": "m2:annoyed:holdR@l | suitcase@hR/6/10*0.8 suitcase@150/160*0.9 t:+$40@150/84*1.3"
+  },
+  {
+   "id": "additionally",
+   "word": "additionally",
+   "pos": "adverb",
+   "en": "The room is cheap. [Additionally], breakfast is free.",
+   "def": "also; as an extra point",
+   "th": "นอกจากนี้",
+   "col": [
+    "and additionally",
+    "additionally, we"
+   ],
+   "you": "What extra things do you like in a hotel?",
+   "emoji": "➕",
+   "art": "f1:happy:point@l | bed@150/172*0.9 bread@140/80*0.6 coffeebig@176/80*0.5 t:+@112/80*1.4"
+  },
+  {
+   "id": "appropriate",
+   "word": "appropriate",
+   "pos": "adjective",
+   "en": "Shorts aren't [appropriate] for a job interview.",
+   "def": "right or suitable for the situation",
+   "th": "เหมาะสม",
+   "col": [
+    "appropriate clothes",
+    "appropriate for"
+   ],
+   "you": "What is appropriate to wear to an interview?",
+   "emoji": "👔",
+   "art": "m1:happy:point@l | tie@134/86*1.2 check@134/40*0.8 jeans@178/140*0.6 cross@178/96*0.6"
+  },
+  {
+   "id": "associated",
+   "word": "associated",
+   "pos": "adjective",
+   "en": "Stress is often [associated] with a lack of sleep.",
+   "def": "connected with something",
+   "th": "ที่เกี่ยวข้องกับ",
+   "col": [
+    "associated with",
+    "closely associated"
+   ],
+   "you": "What do you associate with stress?",
+   "emoji": "🔗",
+   "art": "m2:worried:face:dizzy@l | stack@150/170*1 moon@150/50*0.8 zigzag@184/96*0.6"
+  },
+  {
+   "id": "balanced",
+   "word": "balanced",
+   "pos": "adjective",
+   "en": "Try to eat a [balanced] diet with plenty of vegetables.",
+   "def": "with the right amount of each part",
+   "th": "สมดุล",
+   "col": [
+    "a balanced diet",
+    "well balanced"
+   ],
+   "you": "Do you eat a balanced diet?",
+   "emoji": "🥗",
+   "art": "f3:happy:hold | salad@hC/0/-6*0.9 fruitbowl@36/172*0.8 fishy@166/172*0.7"
+  },
+  {
+   "id": "beneficial",
+   "word": "beneficial",
+   "pos": "adjective",
+   "en": "Regular exercise is [beneficial] for your mood.",
+   "def": "good for you; helpful",
+   "th": "เป็นประโยชน์",
+   "col": [
+    "beneficial for",
+    "mutually beneficial"
+   ],
+   "you": "What habit is beneficial for you?",
+   "emoji": "🌱",
+   "art": "m1:laugh:up@l | dumbbell@150/164*1 hearts@150/60 sparkle@184/110"
+  },
+  {
+   "id": "brief",
+   "word": "brief",
+   "pos": "adjective",
+   "en": "The meeting was [brief], only ten minutes.",
+   "def": "short in time",
+   "th": "สั้น ๆ กระชับ",
+   "col": [
+    "a brief meeting",
+    "keep it brief"
+   ],
+   "you": "What do you prefer to keep brief?",
+   "emoji": "⏱️",
+   "art": "m3:happy:wave@l,f2:happy@r! | clock@150/34*0.6 t:10_min@60/34*0.9"
+  },
+  {
+   "id": "briefly",
+   "word": "briefly",
+   "pos": "adverb",
+   "en": "Could you [briefly] explain the plan?",
+   "def": "in a few words or for a short time",
+   "th": "อย่างย่อ ๆ",
+   "col": [
+    "briefly explain",
+    "speak briefly"
+   ],
+   "you": "Can you briefly describe your hometown?",
+   "emoji": "🗨️",
+   "art": "f4:happy:point@l | ^board@150/96*1.4 clock@176/36*0.5"
+  },
+  {
+   "id": "broad",
+   "word": "broad",
+   "pos": "adjective",
+   "en": "The river is very [broad] here.",
+   "def": "wide",
+   "th": "กว้าง",
+   "col": [
+    "broad shoulders",
+    "a broad river"
+   ],
+   "you": "What's the widest river you've seen?",
+   "emoji": "↔️",
+   "art": "m2:surprised:point@sl | ^river@120/150*2.2 arrowleft@100/110*0.6 arrowright@170/110*0.6 boat@140/150*0.6"
+  },
+  {
+   "id": "broadly",
+   "word": "broadly",
+   "pos": "adverb",
+   "en": "[Broadly] speaking, people here are very friendly.",
+   "def": "in a general way, without details",
+   "th": "โดยทั่วไป กว้าง ๆ",
+   "col": [
+    "broadly speaking",
+    "broadly similar"
+   ],
+   "you": "Broadly speaking, what are people like in your city?",
+   "emoji": "🌏",
+   "art": "m5:happy:wave@sl,f3:happy:wave@sc,m1:laugh:wave@sr! | ^city@100/100*1.4 hearts@100/30*0.6"
+  },
+  {
+   "id": "comprehensive",
+   "word": "comprehensive",
+   "pos": "adjective",
+   "en": "This guide has a [comprehensive] list of local restaurants.",
+   "def": "including everything that's needed",
+   "th": "ครอบคลุม ครบถ้วน",
+   "col": [
+    "comprehensive guide",
+    "comprehensive insurance"
+   ],
+   "you": "What would a full guide to your city include?",
+   "emoji": "📖",
+   "art": "f2:happy:hold | bookopen@hC/0/-6*1 pizza@36/60*0.6 ricebowl@164/60*0.6 soup@164/120*0.6"
+  },
+  {
+   "id": "complicated",
+   "word": "complicated",
+   "pos": "adjective",
+   "en": "The new form is so [complicated]. I don't understand it.",
+   "def": "difficult because it has many parts",
+   "th": "ซับซ้อน ยุ่งยาก",
+   "col": [
+    "a complicated process",
+    "it's complicated"
+   ],
+   "you": "What do you find complicated?",
+   "emoji": "😵",
+   "art": "m1:worried:hold:dizzy | papers@hC/0/-4*0.8 question@36/50 question@164/40*0.8"
+  },
+  {
+   "id": "challenging",
+   "word": "challenging",
+   "pos": "adjective",
+   "en": "Landing in strong wind is very [challenging].",
+   "def": "difficult in a way that tests your skill",
+   "th": "ท้าทาย",
+   "col": [
+    "a challenging job",
+    "challenging task"
+   ],
+   "you": "What's the most challenging thing you've learned?",
+   "emoji": "🧗",
+   "art": "m4:worried:hold@sc | cap@top/0/10*0.95 windsock@168/110*1 wind@36/60*1 plane@36/130*0.6~15"
+  },
+  {
+   "id": "compulsory",
+   "word": "compulsory",
+   "pos": "adjective",
+   "en": "Wearing a seat belt is [compulsory] in Thailand.",
+   "def": "required by a rule or law",
+   "th": "ภาคบังคับ",
+   "col": [
+    "compulsory for",
+    "compulsory subject"
+   ],
+   "you": "What was compulsory at your school?",
+   "emoji": "📛",
+   "art": "f1:neutral:point@l | ^seat@150/134*1.2 seatbelt@150/144*0.9 exclaim@150/50"
+  },
+  {
+   "id": "commonly",
+   "word": "commonly",
+   "pos": "adverb",
+   "en": "This mistake is [commonly] made by beginners.",
+   "def": "often; by many people",
+   "th": "โดยทั่วไป บ่อย ๆ",
+   "col": [
+    "commonly used",
+    "commonly known"
+   ],
+   "you": "What English mistake do you commonly make?",
+   "emoji": "🔁",
+   "art": "m1:sorry:hold@sl,f2:sorry:hold@sc,m3:sorry:hold@sr | cross@top/0/-6*0.6 cross@top1/0/-6*0.6 cross@top2/0/-6*0.6"
+  },
+  {
+   "id": "closely",
+   "word": "closely",
+   "pos": "adverb",
+   "en": "Watch [closely] and copy what I do.",
+   "def": "carefully, paying attention",
+   "th": "อย่างใกล้ชิด อย่างละเอียด",
+   "col": [
+    "watch closely",
+    "closely related"
+   ],
+   "you": "Who do you watch closely to learn?",
+   "emoji": "👁️",
+   "art": "f5:happy:holdR@l,m1:curious@r! | pot@100/178*0.9 spoon@hR/2/-6*0.6 steam@100/148*0.6"
+  },
+  {
+   "id": "basically",
+   "word": "basically",
+   "pos": "adverb",
+   "en": "[Basically], we need more time and more money.",
+   "def": "used to give the main point simply",
+   "th": "โดยพื้นฐาน พูดง่าย ๆ คือ",
+   "col": [
+    "basically, it's",
+    "basically the same"
+   ],
+   "you": "What do you basically do every day?",
+   "emoji": "👌",
+   "art": "m3:neutral:out@l,f3:thinking@r! | say@side/0/-6*0.8 clock@side/-6/-8*0.3 coins@side/6/-8*0.3"
+  },
+  {
+   "id": "barely",
+   "word": "barely",
+   "pos": "adverb",
+   "en": "I [barely] slept last night because of the noise.",
+   "def": "almost not",
+   "th": "แทบจะไม่",
+   "col": [
+    "barely slept",
+    "barely enough"
+   ],
+   "you": "When did you barely sleep?",
+   "emoji": "😩",
+   "art": "m2:worried:face:dizzy | ^windownight@36/60*0.8 bang@164/60 note@172/96"
+  }
+ ]
+}

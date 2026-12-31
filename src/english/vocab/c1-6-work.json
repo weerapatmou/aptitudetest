@@ -1,0 +1,385 @@
+{
+ "id": "c1-6-work",
+ "title": "Work and business",
+ "th": "งานและธุรกิจ",
+ "emoji": "💼",
+ "bg": "#fdf3e7",
+ "section": "c1",
+ "cards": [
+  {
+   "id": "specialized",
+   "word": "specialized",
+   "pos": "adjective",
+   "en": "She works in a [specialized] unit for heart patients.",
+   "def": "focused on one narrow area and needing expert skill",
+   "th": "เฉพาะทาง",
+   "col": [
+    "specialized knowledge",
+    "highly specialized"
+   ],
+   "you": "What specialized skill would you like to learn?",
+   "emoji": "🩺",
+   "art": "f4:happy:holdR@sl | stethoscope@hR*0.8 ^hospital@150/100*1.5 heart@150/40*0.7"
+  },
+  {
+   "id": "specification",
+   "word": "specification",
+   "pos": "noun",
+   "en": "The engineers checked every part against the [specification].",
+   "def": "a detailed description of how something must be made",
+   "th": "ข้อกำหนด สเปก",
+   "col": [
+    "technical specifications",
+    "meet the specification"
+   ],
+   "you": "What specifications matter when you buy a phone?",
+   "emoji": "📐",
+   "art": "m2:thinking:hold@sl | clipboard@hC*0.8 ^board@150/96*1.6 wrench@150/160*0.8 check@182/150*0.6"
+  },
+  {
+   "id": "stake",
+   "word": "stake",
+   "pos": "noun",
+   "en": "She owns a fifty percent [stake] in the family business.",
+   "def": "a share of a company that you own",
+   "th": "หุ้นส่วน ส่วนได้เสีย",
+   "col": [
+    "a stake in the company",
+    "a controlling stake"
+   ],
+   "you": "Would you like a stake in a small business?",
+   "emoji": "📊",
+   "art": "f2:happy:point@sl | ^shopfront@150/108*1.5 t:50%@150/40*1.5"
+  },
+  {
+   "id": "start-up",
+   "word": "start-up",
+   "pos": "noun",
+   "en": "My cousin left the bank to join a tech [start-up].",
+   "def": "a new small company, often in technology",
+   "th": "บริษัทสตาร์ทอัพ",
+   "col": [
+    "a tech start-up",
+    "launch a start-up"
+   ],
+   "you": "Would you work for a start-up?",
+   "emoji": "🚀",
+   "art": "m1:excited:up@l,f3:happy:point@r! | laptop@100/164*0.9 bulb@100/36*1.0 sparkle@170/40*0.8"
+  },
+  {
+   "id": "storage",
+   "word": "storage",
+   "pos": "noun",
+   "en": "We need more [storage] space in this tiny flat.",
+   "def": "room or a place for keeping things until you need them",
+   "th": "ที่เก็บของ การจัดเก็บ",
+   "col": [
+    "storage space",
+    "cloud storage"
+   ],
+   "you": "Where do you keep things you rarely use?",
+   "emoji": "📦",
+   "art": "m3:worried:hold@sl | box@hC*0.8 ^cupboard@152/110*1.6 box@138/172*0.6 box@170/172*0.6"
+  },
+  {
+   "id": "strategic",
+   "word": "strategic",
+   "pos": "adjective",
+   "en": "Opening a branch near the airport was a [strategic] decision.",
+   "def": "planned carefully to reach a long-term goal",
+   "th": "เชิงกลยุทธ์",
+   "col": [
+    "a strategic decision",
+    "strategic planning"
+   ],
+   "you": "What strategic choice have you made for your career?",
+   "emoji": "♟️",
+   "art": "m4:thinking:point@sl | ^map@150/100*1.8 plane@170/72*0.6 shopfront@134/120*0.5"
+  },
+  {
+   "id": "submission",
+   "word": "submission",
+   "pos": "noun",
+   "en": "The deadline for [submissions] is Friday at noon.",
+   "def": "handing in work or a document to be judged",
+   "th": "การส่ง (งาน/เอกสาร)",
+   "col": [
+    "the deadline for submissions",
+    "online submission"
+   ],
+   "you": "When was your last submission deadline?",
+   "emoji": "📨",
+   "art": "f1:worried:hold@sl | file@hC*0.8 ^calendar@150/86*1.4 t:FRI_12:00@150/162*1.0"
+  },
+  {
+   "id": "subscribe",
+   "word": "subscribe",
+   "pos": "verb",
+   "en": "I [subscribe] to a cooking channel with weekly videos.",
+   "def": "sign up to receive something regularly",
+   "th": "สมัครรับ ติดตาม",
+   "col": [
+    "subscribe to a channel",
+    "subscribe to a newsletter"
+   ],
+   "you": "What channels do you subscribe to?",
+   "emoji": "🔔",
+   "art": "f5:happy:point@sl | ^monitor@150/100*1.6 chef@150/88*0.6 bell@182/46*0.7"
+  },
+  {
+   "id": "subscriber",
+   "word": "subscriber",
+   "pos": "noun",
+   "en": "The channel just reached one million [subscribers].",
+   "def": "a person who signs up to get something regularly",
+   "th": "ผู้ติดตาม สมาชิก",
+   "col": [
+    "a million subscribers",
+    "paying subscribers"
+   ],
+   "you": "How many subscribers would make you proud?",
+   "emoji": "🎉",
+   "art": "m5:excited:up | t:1,000,000@100/28*1.5 confetti@36/70 confetti@164/70"
+  },
+  {
+   "id": "subscription",
+   "word": "subscription",
+   "pos": "noun",
+   "en": "I cancelled my gym [subscription] because I never went.",
+   "def": "a regular payment to receive a service",
+   "th": "ค่าสมาชิก การสมัครสมาชิก",
+   "col": [
+    "cancel a subscription",
+    "monthly subscription"
+   ],
+   "you": "What subscriptions do you pay for?",
+   "emoji": "💳",
+   "art": "m2:sorry:holdR@sl | card@hR*0.7 dumbbell@150/120*1.2 cross@150/120*1.4 t:$30/month@150/50*0.9"
+  },
+  {
+   "id": "subsidy",
+   "word": "subsidy",
+   "pos": "noun",
+   "en": "Farmers get a government [subsidy] to grow rice.",
+   "def": "money the government gives to lower costs",
+   "th": "เงินอุดหนุน",
+   "col": [
+    "a government subsidy",
+    "farm subsidies"
+   ],
+   "you": "What should the government give subsidies for?",
+   "emoji": "🌾",
+   "art": "od:happy:hold@sl | money@hC*0.8 ^barn@152/100*1.4 ricebowl@150/166*0.8"
+  },
+  {
+   "id": "supervise",
+   "word": "supervise",
+   "pos": "verb",
+   "en": "A senior engineer [supervises] the new mechanics.",
+   "def": "watch people work to make sure they do it correctly",
+   "th": "ดูแล ควบคุมงาน",
+   "col": [
+    "supervise staff",
+    "closely supervise"
+   ],
+   "you": "Have you ever supervised anyone?",
+   "emoji": "👀",
+   "art": "m4:neutral:hold@l,f1:worried:holdR@r! | clipboard@hC*0.7 wrench@hR1*0.7"
+  },
+  {
+   "id": "supervision",
+   "word": "supervision",
+   "pos": "noun",
+   "en": "Young children shouldn't swim without adult [supervision].",
+   "def": "watching over someone to keep them safe or correct",
+   "th": "การดูแลควบคุม",
+   "col": [
+    "under supervision",
+    "close supervision"
+   ],
+   "you": "What did you need supervision for as a child?",
+   "emoji": "🏊",
+   "art": "om:neutral:chest@sl | ^pool@140/178*1.6 lifevest@176/120*0.7 ball@140/160*0.5"
+  },
+  {
+   "id": "supervisor",
+   "word": "supervisor",
+   "pos": "noun",
+   "en": "Ask your [supervisor] if you can leave early.",
+   "def": "the person in charge of you at work",
+   "th": "หัวหน้างาน",
+   "col": [
+    "my supervisor",
+    "report to your supervisor"
+   ],
+   "you": "What is a good supervisor like?",
+   "emoji": "🧑‍💼",
+   "art": "f2:neutral:hold@l,m3:curious@r! | clipboard@hC*0.7 clock@100/36*0.7 question@side1"
+  },
+  {
+   "id": "surplus",
+   "word": "surplus",
+   "pos": "noun",
+   "en": "The company had a cash [surplus] at the end of the year.",
+   "def": "an amount left over after needs are met",
+   "th": "ส่วนเกิน เงินเกิน",
+   "col": [
+    "a budget surplus",
+    "a trade surplus"
+   ],
+   "you": "What do you do with surplus money?",
+   "emoji": "💰",
+   "art": "m5:happy:chest@sl | ^chart@150/96*1.6 arrowup@182/46*0.9 coins@150/170*1.0"
+  },
+  {
+   "id": "tenure",
+   "word": "tenure",
+   "pos": "noun",
+   "en": "During her [tenure] as manager, sales doubled.",
+   "def": "the period of time someone holds a job or position",
+   "th": "วาระการดำรงตำแหน่ง",
+   "col": [
+    "her tenure as CEO",
+    "long tenure"
+   ],
+   "you": "How long would you like to stay in one job?",
+   "emoji": "📅",
+   "art": "f5:happy:point@sl | ^board@150/98*1.6 t:2019-2026@150/36*0.9"
+  },
+  {
+   "id": "terminate",
+   "word": "terminate",
+   "pos": "verb",
+   "en": "The landlord can [terminate] the contract with one month's notice.",
+   "def": "officially end something",
+   "th": "ยุติ ยกเลิก",
+   "col": [
+    "terminate a contract",
+    "terminate employment"
+   ],
+   "you": "Have you ever ended a contract early?",
+   "emoji": "📄",
+   "art": "m2:annoyed:point@sl | papers@150/110*1.5 cross@150/110*1.4"
+  },
+  {
+   "id": "trademark",
+   "word": "trademark",
+   "pos": "noun",
+   "en": "The company registered its owl logo as a [trademark].",
+   "def": "a name or symbol that legally belongs to a company",
+   "th": "เครื่องหมายการค้า",
+   "col": [
+    "registered trademark",
+    "trademark law"
+   ],
+   "you": "Which logo would you recognise anywhere?",
+   "emoji": "™️",
+   "art": "f1:happy:point@sl | ^frame@150/96*1.6 bird@150/96*1.0 t:TM@184/56*0.7"
+  },
+  {
+   "id": "transaction",
+   "word": "transaction",
+   "pos": "noun",
+   "en": "Every card [transaction] shows up in the banking app.",
+   "def": "one act of buying, selling or paying",
+   "th": "ธุรกรรม",
+   "col": [
+    "a cash transaction",
+    "online transactions"
+   ],
+   "you": "How many payments do you make in a day?",
+   "emoji": "💳",
+   "art": "m1:neutral:holdR@sl | phone@hR*0.6 card@150/110*1.4 check@180/150*0.8"
+  },
+  {
+   "id": "turnover",
+   "word": "turnover",
+   "pos": "noun",
+   "en": "Staff [turnover] is high because the pay is low.",
+   "def": "how often workers leave and are replaced",
+   "th": "อัตราการลาออกของพนักงาน",
+   "col": [
+    "staff turnover",
+    "high turnover"
+   ],
+   "you": "Why do people leave jobs quickly?",
+   "emoji": "🔄",
+   "art": "m4:worried:out@sl | exitdoor@154/124*1.4 refresh@154/40*0.9"
+  },
+  {
+   "id": "upgrade",
+   "word": "upgrade",
+   "pos": "verb",
+   "en": "We got [upgraded] to business class for free!",
+   "def": "move to a better or newer version or level",
+   "th": "อัปเกรด",
+   "col": [
+    "upgrade your phone",
+    "a free upgrade"
+   ],
+   "you": "Have you ever been upgraded?",
+   "emoji": "✈️",
+   "art": "f3:excited:up@sl | ^seat@152/150*1.4 arrowup@152/60*1.0 sparkle@184/90"
+  },
+  {
+   "id": "utility",
+   "word": "utility",
+   "pos": "noun",
+   "en": "The rent includes water, electricity and other [utilities].",
+   "def": "a basic service like water, gas or power",
+   "th": "สาธารณูปโภค (น้ำ ไฟ)",
+   "col": [
+    "utility bills",
+    "pay the utilities"
+   ],
+   "you": "How much are your utility bills?",
+   "emoji": "💡",
+   "art": "m3:neutral:hold@sl | papers@hC*0.7 bulb@140/60*0.9 drops@178/66*1.0 plug@158/150*0.9"
+  },
+  {
+   "id": "utilize",
+   "word": "utilize",
+   "pos": "verb",
+   "en": "We should [utilize] the empty meeting room as a training space.",
+   "def": "use something in an effective way",
+   "th": "ใช้ประโยชน์",
+   "col": [
+    "utilize resources",
+    "fully utilize"
+   ],
+   "you": "What unused space at home could you use better?",
+   "emoji": "🏢",
+   "art": "f4:happy:point@sl | ^board@150/94*1.6 chair@128/172*0.6 chair@172/172*0.6"
+  },
+  {
+   "id": "venture",
+   "word": "venture",
+   "pos": "noun",
+   "en": "Opening a café was a risky [venture], but it worked.",
+   "def": "a new business activity that involves risk",
+   "th": "กิจการเสี่ยง การลงทุนใหม่",
+   "col": [
+    "a joint venture",
+    "a business venture"
+   ],
+   "you": "What business venture would you try?",
+   "emoji": "☕",
+   "art": "m5:happy:chest@sl | ^shopfront@150/106*1.5 coffeebig@150/166*0.7 sparkle@184/52"
+  },
+  {
+   "id": "warehouse",
+   "word": "warehouse",
+   "pos": "noun",
+   "en": "The parcels are packed in a huge [warehouse] near the port.",
+   "def": "a big building where goods are stored",
+   "th": "โกดังสินค้า",
+   "col": [
+    "a warehouse worker",
+    "distribution warehouse"
+   ],
+   "you": "Would you like to work in a warehouse?",
+   "emoji": "🏭",
+   "art": "m2:neutral:hold@sl | box@hC*0.8 box@136/172*0.8 box@172/172*0.8 box@154/138*0.8 truck@160/60*0.8"
+  }
+ ]
+}

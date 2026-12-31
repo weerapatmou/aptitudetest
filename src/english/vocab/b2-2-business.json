@@ -1,0 +1,340 @@
+{
+ "id": "b2-2-business",
+ "title": "Business and money",
+ "th": "ธุรกิจและการเงิน",
+ "emoji": "💼",
+ "bg": "#fdf3e7",
+ "section": "b2",
+ "cards": [
+  {
+   "id": "consult",
+   "word": "consult",
+   "pos": "verb",
+   "en": "You should [consult] a doctor about that cough.",
+   "def": "ask an expert for advice",
+   "th": "ปรึกษา",
+   "col": [
+    "consult a doctor",
+    "consult a lawyer"
+   ],
+   "you": "Who do you consult before big decisions?",
+   "emoji": "👩‍⚕️",
+   "art": "m3:sorry:chest@l,f5:happy:point@r! | stethoscope@belly1/0/-12*0.6 doctorbag@100/176*0.7 sweat@side"
+  },
+  {
+   "id": "consultant",
+   "word": "consultant",
+   "pos": "noun",
+   "en": "The company hired a [consultant] to improve sales.",
+   "def": "an expert who is paid to give advice",
+   "th": "ที่ปรึกษา",
+   "col": [
+    "a management consultant",
+    "IT consultant"
+   ],
+   "you": "Would you like to be a consultant?",
+   "emoji": "💼",
+   "art": "m5:happy:point@l | ^board@150/96*1.4 tie@belly/0/-24*0.6"
+  },
+  {
+   "id": "consumption",
+   "word": "consumption",
+   "pos": "noun",
+   "en": "We need to cut our energy [consumption].",
+   "def": "how much of something is used",
+   "th": "การบริโภค การใช้",
+   "col": [
+    "energy consumption",
+    "reduce consumption"
+   ],
+   "you": "How can you reduce your electricity use?",
+   "emoji": "🔌",
+   "art": "f1:thinking:point@l | bulb@146/60*1.1 plug@146/140*1 arrowdown@180/100*0.9"
+  },
+  {
+   "id": "contract",
+   "word": "contract",
+   "pos": "noun",
+   "en": "Please read the [contract] before you sign it.",
+   "def": "a written legal agreement",
+   "th": "สัญญา",
+   "col": [
+    "sign a contract",
+    "a two-year contract"
+   ],
+   "you": "Have you ever signed a contract?",
+   "emoji": "📝",
+   "art": "m2:neutral:holdR@l,f4:thinking:hold@r! | pen@hR/4/-6*0.7 papers@hC1/0/-4*0.8"
+  },
+  {
+   "id": "corporate",
+   "word": "corporate",
+   "pos": "adjective",
+   "en": "He works in [corporate] finance at a big bank.",
+   "def": "related to large companies",
+   "th": "เกี่ยวกับบริษัท องค์กร",
+   "col": [
+    "the corporate world",
+    "corporate culture"
+   ],
+   "you": "Would you like a corporate job?",
+   "emoji": "🏦",
+   "art": "m4:neutral:holdR@r | ^bank@54/100*1.5 tie@belly/0/-24*0.7 file@hR/4/-4*0.6"
+  },
+  {
+   "id": "corporation",
+   "word": "corporation",
+   "pos": "noun",
+   "en": "She works for a large international [corporation].",
+   "def": "a big company",
+   "th": "บริษัท บรรษัท",
+   "col": [
+    "a multinational corporation",
+    "a big corporation"
+   ],
+   "you": "Which corporation would you like to work for?",
+   "emoji": "🏢",
+   "art": "f3:happy:wave@l | ^city@150/104*1.6 globe@176/36*0.7"
+  },
+  {
+   "id": "entrepreneur",
+   "word": "entrepreneur",
+   "pos": "noun",
+   "en": "My friend is an [entrepreneur] who runs three cafés.",
+   "def": "someone who starts and runs their own business",
+   "th": "ผู้ประกอบการ",
+   "col": [
+    "a young entrepreneur",
+    "a successful entrepreneur"
+   ],
+   "you": "What business would you start?",
+   "emoji": "🚀",
+   "art": "f2:excited:point@l | shopfront@150/116*1.3 cup@150/48*0.8 sparkle@182/80"
+  },
+  {
+   "id": "dealer",
+   "word": "dealer",
+   "pos": "noun",
+   "en": "We bought our car from a local [dealer].",
+   "def": "a person or company that buys and sells something",
+   "th": "ตัวแทนจำหน่าย ผู้ค้า",
+   "col": [
+    "a car dealer",
+    "an art dealer"
+   ],
+   "you": "Where would you buy a used car?",
+   "emoji": "🚗",
+   "art": "m3:happy:holdR@l | key@hR/6/-4*0.7 carc-5a9fd0@148/160*1.3 t:SALE@148/100*1.1"
+  },
+  {
+   "id": "debt",
+   "word": "debt",
+   "pos": "noun",
+   "en": "He's working two jobs to pay off his [debt].",
+   "def": "money you owe to someone",
+   "th": "หนี้",
+   "col": [
+    "pay off debt",
+    "in debt"
+   ],
+   "you": "What helps people avoid debt?",
+   "emoji": "💳",
+   "art": "m2:sorry:shrug | card@160/56*1 coins@40/170*0.8 sweat@side/-30/0"
+  },
+  {
+   "id": "deposit",
+   "word": "deposit",
+   "pos": "noun",
+   "en": "We paid a [deposit] to rent the apartment.",
+   "def": "money you pay first to hold something",
+   "th": "เงินมัดจำ",
+   "col": [
+    "pay a deposit",
+    "get your deposit back"
+   ],
+   "you": "Have you ever lost a deposit?",
+   "emoji": "🏠",
+   "art": "f4:happy:holdR@l | money@hR/6/-4*0.8 house@150/104*1.2 key@150/168*0.7"
+  },
+  {
+   "id": "economics",
+   "word": "economics",
+   "pos": "noun",
+   "en": "She's studying [economics] at university.",
+   "def": "the study of money, trade and jobs",
+   "th": "เศรษฐศาสตร์",
+   "col": [
+    "study economics",
+    "a degree in economics"
+   ],
+   "you": "Would you like to study economics?",
+   "emoji": "📚",
+   "art": "f1:thinking:hold | book@hC/0/-6*0.9 chart@162/50*0.9 coins@38/60*0.7"
+  },
+  {
+   "id": "economist",
+   "word": "economist",
+   "pos": "noun",
+   "en": "An [economist] on TV said prices will rise.",
+   "def": "an expert in how money and trade work",
+   "th": "นักเศรษฐศาสตร์",
+   "col": [
+    "a leading economist",
+    "economists predict"
+   ],
+   "you": "Do you trust economists' predictions?",
+   "emoji": "📈",
+   "art": "m4:neutral:point@l | tv@150/100*1.5 arrowup@150/94*0.7 coins@150/160*0.6"
+  },
+  {
+   "id": "database",
+   "word": "database",
+   "pos": "noun",
+   "en": "All customer details are kept in a [database].",
+   "def": "organized information stored on a computer",
+   "th": "ฐานข้อมูล",
+   "col": [
+    "customer database",
+    "update the database"
+   ],
+   "you": "What information would you put in a database?",
+   "emoji": "🗄️",
+   "art": "f5:neutral:point@r! | stack@50/120*1.4 monitor@50/60*0.8"
+  },
+  {
+   "id": "delivery",
+   "word": "delivery",
+   "pos": "noun",
+   "en": "The [delivery] should arrive before noon.",
+   "def": "bringing goods to someone's home",
+   "th": "การจัดส่ง",
+   "col": [
+    "free delivery",
+    "delivery driver"
+   ],
+   "you": "What was your last delivery?",
+   "emoji": "📦",
+   "art": "m1:happy:hold@l | box@hC/0/-6*1 truck@150/150*1.2 clock@160/50*0.7"
+  },
+  {
+   "id": "distribute",
+   "word": "distribute",
+   "pos": "verb",
+   "en": "Volunteers [distributed] food to the families.",
+   "def": "give things out to many people",
+   "th": "แจกจ่าย",
+   "col": [
+    "distribute leaflets",
+    "distribute food"
+   ],
+   "you": "Have you ever distributed things as a volunteer?",
+   "emoji": "🤲",
+   "art": "f3:happy:holdR@l,m5:happy:out@r! | bread@hR/6/-4*0.7 box@100/176*0.8 heart@100/40*0.7"
+  },
+  {
+   "id": "distribution",
+   "word": "distribution",
+   "pos": "noun",
+   "en": "The company handles [distribution] across Asia.",
+   "def": "moving goods to shops and customers",
+   "th": "การกระจายสินค้า",
+   "col": [
+    "distribution centre",
+    "food distribution"
+   ],
+   "you": "How do products get to your local shop?",
+   "emoji": "🚚",
+   "art": "| truck@100/130*1.6 box@36/176*0.7 box@166/176*0.7 map@100/40*0.9"
+  },
+  {
+   "id": "demand",
+   "word": "demand",
+   "pos": "noun",
+   "en": "There's huge [demand] for air conditioners in April.",
+   "def": "how much people want to buy something",
+   "th": "ความต้องการ อุปสงค์",
+   "col": [
+    "high demand",
+    "in demand"
+   ],
+   "you": "What's in high demand where you live?",
+   "emoji": "🔥",
+   "art": "m2:surprised:out@sc | ^sun@166/34*0.9 thermohot@36/90*1 arrowup@166/110*1 sweat@side"
+  },
+  {
+   "id": "decline",
+   "word": "decline",
+   "pos": "verb",
+   "en": "Sales [declined] sharply last year.",
+   "def": "become less or worse",
+   "th": "ลดลง ถดถอย",
+   "col": [
+    "decline sharply",
+    "in decline"
+   ],
+   "you": "What do you think has declined in quality?",
+   "emoji": "📉",
+   "art": "m4:worried:point@l | ^boarddown@150/96*1.4 sweat@side"
+  },
+  {
+   "id": "decrease",
+   "word": "decrease",
+   "pos": "noun",
+   "en": "There was a small [decrease] in prices this month.",
+   "def": "a fall in amount or number",
+   "th": "การลดลง",
+   "col": [
+    "a decrease in",
+    "decrease by 5%"
+   ],
+   "you": "What would you like to decrease in your life?",
+   "emoji": "⬇️",
+   "art": "f2:happy:holdR@l | shopbag@hR/4/-2*0.8 t:$10@150/40*1.3 arrowdown@150/82*1 t:$8@150/124*1.3"
+  },
+  {
+   "id": "estimate",
+   "word": "estimate",
+   "pos": "noun",
+   "en": "The builder gave us an [estimate] of two weeks.",
+   "def": "a careful guess about cost, size or time",
+   "th": "การประเมิน การประมาณ",
+   "col": [
+    "a rough estimate",
+    "estimate the cost"
+   ],
+   "you": "How long do you estimate your trip will take?",
+   "emoji": "📋",
+   "art": "m5:thinking:hold@l | clipboard@hC/0/-4*0.8 calendar@150/90*1.2 t:2_weeks@150/146*1"
+  },
+  {
+   "id": "estate",
+   "word": "estate",
+   "pos": "noun",
+   "en": "They live on a huge [estate] with a lake.",
+   "def": "a large area of land with a big house",
+   "th": "ที่ดินผืนใหญ่ คฤหาสน์",
+   "col": [
+    "a country estate",
+    "real estate"
+   ],
+   "you": "Would you like to live on a big estate?",
+   "emoji": "🏰",
+   "art": "| ^house@100/96*1.8 tree@28/120*1.2 tree@174/122*1 waves@100/178*1.6"
+  },
+  {
+   "id": "dime",
+   "word": "dime",
+   "pos": "noun",
+   "en": "The parking meter only takes [dimes] and quarters.",
+   "def": "a US coin worth ten cents",
+   "th": "เหรียญสิบเซ็นต์ (สหรัฐฯ)",
+   "col": [
+    "a dime a dozen",
+    "not worth a dime"
+   ],
+   "you": "What coins do you use most?",
+   "emoji": "🪙",
+   "art": "m3:curious:holdR@l | coins@hR/2/-4*0.7 t:10¢@150/60*1.6 psign@150/140*1"
+  }
+ ]
+}

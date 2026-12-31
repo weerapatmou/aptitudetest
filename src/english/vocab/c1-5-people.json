@@ -1,0 +1,357 @@
+{
+ "id": "c1-5-people",
+ "title": "People and attitudes",
+ "th": "ผู้คนและทัศนคติ",
+ "emoji": "🧑‍🤝‍🧑",
+ "bg": "#fbeff4",
+ "section": "c1",
+ "cards": [
+  {
+   "id": "predecessor",
+   "word": "predecessor",
+   "pos": "noun",
+   "en": "My [predecessor] left very clear notes about the job.",
+   "def": "the person who had a job before you",
+   "th": "ผู้ดำรงตำแหน่งก่อนหน้า",
+   "col": [
+    "my predecessor",
+    "unlike his predecessor"
+   ],
+   "you": "What did the person before you leave you?",
+   "emoji": "🗂️",
+   "art": "od:happy:wave@l,f3:happy:hold@r! | notepad@hC1/0/-4*0.7 arrowleft@100/40*0.7"
+  },
+  {
+   "id": "prejudice",
+   "word": "prejudice",
+   "pos": "noun",
+   "en": "Older job seekers often face [prejudice] from employers.",
+   "def": "an unfair opinion formed without knowing the facts",
+   "th": "อคติ",
+   "col": [
+    "racial prejudice",
+    "face prejudice",
+    "without prejudice"
+   ],
+   "you": "How can we reduce prejudice?",
+   "emoji": "🙅",
+   "art": "od:sorry:hold@l,m2:annoyed:shrug@r! | file@hC/0/-4*0.7 cross@side1/0/-6*0.7"
+  },
+  {
+   "id": "prestigious",
+   "word": "prestigious",
+   "pos": "adjective",
+   "en": "She won a place at a very [prestigious] university.",
+   "def": "respected and admired by many people",
+   "th": "มีชื่อเสียง ทรงเกียรติ",
+   "col": [
+    "prestigious award",
+    "prestigious school"
+   ],
+   "you": "What is the most prestigious job in your country?",
+   "emoji": "🎓",
+   "art": "f2:excited:up@l | ^school@150/100*1.1 star@150/40*0.6 sparkle@182/150"
+  },
+  {
+   "id": "prominent",
+   "word": "prominent",
+   "pos": "adjective",
+   "en": "A [prominent] scientist gave the opening speech.",
+   "def": "important and well known",
+   "th": "มีชื่อเสียง โดดเด่น",
+   "col": [
+    "prominent figure",
+    "play a prominent role"
+   ],
+   "you": "Who is a well-known person from your hometown?",
+   "emoji": "🎤",
+   "art": "od:happy:wave@sc | mic@154/136*1.3 flask@40/150*1 star@top/0/4*0.6"
+  },
+  {
+   "id": "renowned",
+   "word": "renowned",
+   "pos": "adjective",
+   "en": "The town is [renowned] for its silk and handicrafts.",
+   "def": "famous for something good",
+   "th": "ขึ้นชื่อ มีชื่อเสียง",
+   "col": [
+    "renowned for",
+    "world-renowned"
+   ],
+   "you": "What is your hometown renowned for?",
+   "emoji": "🏆",
+   "art": "f4:happy:point@l | ^shopfront@150/110*1.2 scarf@150/170*0.8 star@180/40*0.6"
+  },
+  {
+   "id": "privilege",
+   "word": "privilege",
+   "pos": "noun",
+   "en": "It was a [privilege] to work with such talented people.",
+   "def": "a special honour or advantage",
+   "th": "เกียรติ สิทธิพิเศษ",
+   "col": [
+    "a privilege to",
+    "special privileges"
+   ],
+   "you": "What has been a privilege in your life?",
+   "emoji": "🌟",
+   "art": "m3:happy:chest@l,f5:happy@r! | sparkle@100/40 hearts@100/64*0.6"
+  },
+  {
+   "id": "prioritize",
+   "word": "prioritize",
+   "pos": "verb",
+   "en": "You need to [prioritize] your tasks and do the urgent ones first.",
+   "def": "decide what is most important and do it first",
+   "th": "จัดลำดับความสำคัญ",
+   "col": [
+    "prioritize tasks",
+    "prioritize safety"
+   ],
+   "you": "How do you prioritize your day?",
+   "emoji": "📋",
+   "art": "f1:thinking:hold@l | clipboard@hC/0/-6*0.8 t:1@140/56*1.6 exclaim@170/56"
+  },
+  {
+   "id": "provoke",
+   "word": "provoke",
+   "pos": "verb",
+   "en": "His comment [provoked] an angry reaction from the audience.",
+   "def": "cause a strong reaction, often anger",
+   "th": "ยั่วยุ กระตุ้นให้เกิด",
+   "col": [
+    "provoke a reaction",
+    "provoke debate"
+   ],
+   "you": "What topics provoke debates in your family?",
+   "emoji": "😡",
+   "art": "m2:neutral:wave@l,m4:annoyed@r! | mic@hR/4/-4*0.6 anger@side1 bang@100/60*0.6"
+  },
+  {
+   "id": "rage",
+   "word": "rage",
+   "pos": "noun",
+   "en": "Road [rage] is common in rush-hour traffic.",
+   "def": "very strong anger that is hard to control",
+   "th": "ความโกรธเกรี้ยว",
+   "col": [
+    "road rage",
+    "fly into a rage"
+   ],
+   "you": "What makes you angry on the road?",
+   "emoji": "🤬",
+   "art": "m5:annoyed:out@l | traffic@150/96*1 car@150/170*0.9 anger@side heat@top"
+  },
+  {
+   "id": "reassure",
+   "word": "reassure",
+   "pos": "verb",
+   "en": "The captain [reassured] passengers that the bumps were normal.",
+   "def": "say something to make someone feel less worried",
+   "th": "ทำให้มั่นใจ ปลอบใจ",
+   "col": [
+    "reassure someone",
+    "feel reassured"
+   ],
+   "you": "How do you calm a nervous friend?",
+   "emoji": "😌",
+   "art": "m4:happy:chest@l,f2:worried@r! | cap@top/0/10*0.9 seatbelt@100/170*0.7 sweat@side1"
+  },
+  {
+   "id": "reluctant",
+   "word": "reluctant",
+   "pos": "adjective",
+   "en": "He was [reluctant] to leave his family for the overseas job.",
+   "def": "not wanting to do something",
+   "th": "ลังเล ไม่เต็มใจ",
+   "col": [
+    "reluctant to",
+    "a reluctant hero"
+   ],
+   "you": "What are you reluctant to do?",
+   "emoji": "😕",
+   "art": "m1:worried:holdR@l | suitcase@hR*0.8 plane@150/50*0.7 ^house@150/140*0.9"
+  },
+  {
+   "id": "rejection",
+   "word": "rejection",
+   "pos": "noun",
+   "en": "Dealing with [rejection] is part of applying for jobs.",
+   "def": "being told no or not being accepted",
+   "th": "การปฏิเสธ",
+   "col": [
+    "fear of rejection",
+    "rejection letter"
+   ],
+   "you": "How do you deal with rejection?",
+   "emoji": "📩",
+   "art": "f5:sorry:hold@l | envelope@hC/0/-6*0.8 cross@150/80*1 tear@eyes/-12/4"
+  },
+  {
+   "id": "refusal",
+   "word": "refusal",
+   "pos": "noun",
+   "en": "His [refusal] to apologise made things much worse.",
+   "def": "saying no to doing something",
+   "th": "การปฏิเสธ (ไม่ยอม)",
+   "col": [
+    "flat refusal",
+    "refusal to"
+   ],
+   "you": "When did you give someone a flat refusal?",
+   "emoji": "🙅",
+   "art": "m2:annoyed@l,f3:worried:out@r! | noentry@side*0.8 sweat@side1"
+  },
+  {
+   "id": "regain",
+   "word": "regain",
+   "pos": "verb",
+   "en": "She took a deep breath and [regained] her confidence.",
+   "def": "get back something you had lost",
+   "th": "ได้คืน ฟื้นคืน",
+   "col": [
+    "regain control",
+    "regain consciousness",
+    "regain confidence"
+   ],
+   "you": "How do you get your focus back?",
+   "emoji": "💪",
+   "art": "f4:excited:up@sc | progress@164/50*0.9 arrowup@36/80*0.8"
+  },
+  {
+   "id": "resilience",
+   "word": "resilience",
+   "pos": "noun",
+   "en": "Pilots need [resilience] to handle stress and setbacks.",
+   "def": "the ability to recover quickly from difficulties",
+   "th": "ความยืดหยุ่น ความสามารถในการฟื้นตัว",
+   "col": [
+    "build resilience",
+    "mental resilience"
+   ],
+   "you": "What builds your resilience?",
+   "emoji": "🌱",
+   "art": "m3:happy:chest@l | plant@150/160*1.1 ^cloudgray@150/50*1 drops@150/90*0.8"
+  },
+  {
+   "id": "resistance",
+   "word": "resistance",
+   "pos": "noun",
+   "en": "The plan met strong [resistance] from local farmers.",
+   "def": "refusing to accept something; also fighting against it",
+   "th": "การต่อต้าน",
+   "col": [
+    "meet resistance",
+    "resistance to change"
+   ],
+   "you": "What changes do people resist at work?",
+   "emoji": "✋",
+   "art": "od:annoyed:out@sl,om:annoyed@sc,m4:annoyed:wave@sr | noentry@100/36*0.9"
+  },
+  {
+   "id": "resemble",
+   "word": "resemble",
+   "pos": "verb",
+   "en": "She really [resembles] her mother.",
+   "def": "look like someone or something",
+   "th": "คล้ายกับ",
+   "col": [
+    "closely resemble",
+    "resemble each other"
+   ],
+   "you": "Who do you look like in your family?",
+   "emoji": "👩‍👧",
+   "art": "f2:happy@l,om:happy@r! | t:=@100/90*1.6 hearts@100/50*0.6"
+  },
+  {
+   "id": "sacrifice",
+   "word": "sacrifice",
+   "pos": "noun",
+   "en": "My parents made many [sacrifices] to send me to school.",
+   "def": "giving up something you value for something more important",
+   "th": "การเสียสละ",
+   "col": [
+    "make sacrifices",
+    "personal sacrifice"
+   ],
+   "you": "What sacrifices have you made for your goals?",
+   "emoji": "🙏",
+   "art": "od:happy@sl,m1:excited:hold@sc,om:happy@sr! | book@hC1/0/-4*0.6 heart@100/40*0.6"
+  },
+  {
+   "id": "sake",
+   "word": "sake",
+   "pos": "noun",
+   "en": "Please drive slowly, for the [sake] of the children.",
+   "def": "for the good or benefit of someone or something",
+   "th": "เพื่อ (ประโยชน์ของ)",
+   "col": [
+    "for the sake of",
+    "for goodness' sake"
+   ],
+   "you": "What do you do for the sake of your health?",
+   "emoji": "🚸",
+   "art": "f1:neutral:point@l | ^school@150/80*0.8 car@140/166*0.8 heart@182/40*0.5"
+  },
+  {
+   "id": "separation",
+   "word": "separation",
+   "pos": "noun",
+   "en": "After months of [separation], the couple were finally together again.",
+   "def": "being apart from someone",
+   "th": "การแยกจากกัน",
+   "col": [
+    "separation from",
+    "long separation"
+   ],
+   "you": "How do you stay in touch when you're apart?",
+   "emoji": "💞",
+   "art": "f3:excited:up@l,m2:excited:up@r! | plane@100/30*0.6 hearts@100/70*0.7"
+  },
+  {
+   "id": "sexuality",
+   "word": "sexuality",
+   "pos": "noun",
+   "en": "The health class covered relationships, respect and [sexuality].",
+   "def": "a person's feelings and identity related to attraction and sex",
+   "th": "เพศวิถี",
+   "col": [
+    "human sexuality",
+    "sexual identity"
+   ],
+   "you": "What topics should health classes cover?",
+   "emoji": "📘",
+   "art": "f5:neutral:point@l | book@150/160*0.9 heart@150/76*0.8"
+  },
+  {
+   "id": "rumor",
+   "word": "rumor",
+   "pos": "noun",
+   "en": "There's a [rumor] that the company is moving to Singapore.",
+   "def": "a story passed between people that may not be true",
+   "th": "ข่าวลือ",
+   "col": [
+    "spread a rumor",
+    "rumor has it"
+   ],
+   "you": "Have you ever believed a false rumor?",
+   "emoji": "🤫",
+   "art": "f1:curious@l,m3:happy:face@r! | say@side1*0.8 dots@side1/0/-2*0.5"
+  },
+  {
+   "id": "rookie",
+   "word": "rookie",
+   "pos": "noun",
+   "en": "The [rookie] scored in his very first game.",
+   "def": "a new person with little experience, especially in sport",
+   "th": "มือใหม่ น้องใหม่",
+   "col": [
+    "rookie mistake",
+    "rookie season"
+   ],
+   "you": "What rookie mistake did you make in your first job?",
+   "emoji": "🌱",
+   "art": "m1:excited:up@l | ^hoop@150/70*1.2 basketball@150/112*0.7 star@top/0/4*0.5"
+  }
+ ]
+}

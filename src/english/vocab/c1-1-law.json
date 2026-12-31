@@ -1,0 +1,344 @@
+{
+ "id": "c1-1-law",
+ "title": "Law and justice 1",
+ "th": "กฎหมายและความยุติธรรม 1",
+ "emoji": "⚖️",
+ "bg": "#eef1f7",
+ "section": "c1",
+ "cards": [
+  {
+   "id": "abolish",
+   "word": "abolish",
+   "pos": "verb",
+   "en": "The government plans to [abolish] the tax on school books.",
+   "def": "officially end a law, rule or system",
+   "th": "ยกเลิก (กฎหมาย ระบบ)",
+   "col": [
+    "abolish a law",
+    "abolish a tax"
+   ],
+   "you": "Which old rule would you like to abolish?",
+   "emoji": "🚫",
+   "art": "m4:happy:point@l | books@152/162*1.1 t:TAX@152/52*1.2 noentry@152/96*1.2"
+  },
+  {
+   "id": "abuse",
+   "word": "abuse",
+   "pos": "noun",
+   "en": "The report showed a clear [abuse] of public money by officials.",
+   "def": "using something in a wrong or harmful way, or treating someone cruelly",
+   "th": "การใช้ในทางที่ผิด การทารุณ",
+   "col": [
+    "abuse of power",
+    "abuse of trust",
+    "alcohol abuse"
+   ],
+   "you": "What is an example of the abuse of power?",
+   "emoji": "⚠️",
+   "art": "f2:annoyed:hold@l | newspaper@hC/0/-6*0.8 coins@152/160*1 exclaim@152/96*1.3"
+  },
+  {
+   "id": "accountability",
+   "word": "accountability",
+   "pos": "noun",
+   "en": "Voters want more [accountability] from their leaders.",
+   "def": "the duty to explain and take responsibility for your actions",
+   "th": "ความรับผิดชอบที่ตรวจสอบได้",
+   "col": [
+    "demand accountability",
+    "public accountability"
+   ],
+   "you": "Who should show more accountability in your city?",
+   "emoji": "🧾",
+   "art": "f3:annoyed:point@l,m5:sorry:chest@r! | mic@100/164*0.8 question@100/40*0.9"
+  },
+  {
+   "id": "accountable",
+   "word": "accountable",
+   "pos": "adjective",
+   "en": "The manager is [accountable] for the team's mistakes.",
+   "def": "responsible and expected to explain what happened",
+   "th": "ต้องรับผิดชอบ",
+   "col": [
+    "be held accountable",
+    "accountable to"
+   ],
+   "you": "Who are you accountable to at work?",
+   "emoji": "👔",
+   "art": "m2:sorry:chest@l | ^boarddown@152/100*1.3 sweat@side/2/-2"
+  },
+  {
+   "id": "accusation",
+   "word": "accusation",
+   "pos": "noun",
+   "en": "He denied every [accusation] made against him.",
+   "def": "a statement saying that someone did something wrong",
+   "th": "การกล่าวหา",
+   "col": [
+    "make an accusation",
+    "deny an accusation",
+    "false accusation"
+   ],
+   "you": "How would you react to a false accusation?",
+   "emoji": "👉",
+   "art": "f4:annoyed:point@l,m3:surprised:chest@r! | exclaim@top1/0/-4"
+  },
+  {
+   "id": "accused",
+   "word": "accused",
+   "pos": "noun",
+   "en": "The [accused] will appear in court on Monday.",
+   "def": "the person who is said to have done a crime, in a court case",
+   "th": "ผู้ถูกกล่าวหา จำเลย",
+   "col": [
+    "the accused",
+    "the accused man"
+   ],
+   "you": "What rights should the accused have?",
+   "emoji": "🧑‍⚖️",
+   "art": "m1:worried:down@sc | ^courthouse@100/52*1.1 police@34/166*0.9 t:MON@168/168*1"
+  },
+  {
+   "id": "allegation",
+   "word": "allegation",
+   "pos": "noun",
+   "en": "The company says the [allegations] are completely false.",
+   "def": "a claim that someone did something wrong, not yet proven",
+   "th": "ข้อกล่าวหา (ที่ยังไม่พิสูจน์)",
+   "col": [
+    "serious allegations",
+    "deny the allegations"
+   ],
+   "you": "Why should we be careful with allegations online?",
+   "emoji": "📰",
+   "art": "m5:annoyed:out@l | ^tv@152/96*1.4 newspaper@152/92*0.6 cross@180/150*0.9"
+  },
+  {
+   "id": "allege",
+   "word": "allege",
+   "pos": "verb",
+   "en": "Police [allege] that the man stole two cars.",
+   "def": "say someone did something wrong without proving it yet",
+   "th": "กล่าวหา อ้างว่า",
+   "col": [
+    "it is alleged that",
+    "allege fraud"
+   ],
+   "you": "Why do news reports say \"alleged\"?",
+   "emoji": "🗣️",
+   "art": "f1:neutral:point@l | police@top/0/10*0.95 car@152/150*0.9 car2@152/180*0.7 question@152/70*1"
+  },
+  {
+   "id": "allegedly",
+   "word": "allegedly",
+   "pos": "adverb",
+   "en": "The thief [allegedly] got in through an open window.",
+   "def": "according to what people say, but not proven",
+   "th": "ว่ากันว่า (ยังไม่ยืนยัน)",
+   "col": [
+    "was allegedly seen",
+    "allegedly stolen"
+   ],
+   "you": "Have you ever heard a rumour that turned out false?",
+   "emoji": "🤫",
+   "art": "f5:curious:point@l | ^window@152/90*1.2 question@152/36*1 police@top/0/10*0.95"
+  },
+  {
+   "id": "assault",
+   "word": "assault",
+   "pos": "noun",
+   "en": "The man was arrested for [assault] after the match.",
+   "def": "a violent attack on a person, as a crime",
+   "th": "การทำร้ายร่างกาย",
+   "col": [
+    "charged with assault",
+    "physical assault"
+   ],
+   "you": "What should you do if you see a fight?",
+   "emoji": "🚓",
+   "art": "m3:neutral:hold@l | police@top/0/10*0.95 newspaper@hC/0/-6*0.8 ^courthouse@154/100*1"
+  },
+  {
+   "id": "assassination",
+   "word": "assassination",
+   "pos": "noun",
+   "en": "The [assassination] attempt failed, and the president was unhurt.",
+   "def": "the murder of an important person, often for political reasons",
+   "th": "การลอบสังหาร",
+   "col": [
+    "assassination attempt",
+    "political assassination"
+   ],
+   "you": "What historical event shocked the world most?",
+   "emoji": "📜",
+   "art": "m4:surprised:hold@l | newspaper@hC/0/-6*0.9 ^flagpole@156/100*1.3 check@170/160*0.9"
+  },
+  {
+   "id": "authorize",
+   "word": "authorize",
+   "pos": "verb",
+   "en": "Only the captain can [authorize] a change of route.",
+   "def": "officially allow someone to do something",
+   "th": "อนุญาต ให้อำนาจ",
+   "col": [
+    "authorize a payment",
+    "authorized staff only"
+   ],
+   "you": "Who authorizes your leave at work?",
+   "emoji": "✍️",
+   "art": "m4:neutral:hold@l | cap@top/0/10*0.95 map@hC/0/-6*0.8 check@152/60*1.3 plane@152/140*0.8"
+  },
+  {
+   "id": "breach",
+   "word": "breach",
+   "pos": "noun",
+   "en": "Sharing customer data was a serious [breach] of the rules.",
+   "def": "breaking a rule, law, promise or agreement",
+   "th": "การละเมิด",
+   "col": [
+    "data breach",
+    "a breach of contract",
+    "security breach"
+   ],
+   "you": "How can people protect themselves from data breaches?",
+   "emoji": "🔓",
+   "art": "m2:worried:face@l | ^monitor@152/110*1.3 lock@152/100*0.6 exclaim@182/40*1.1"
+  },
+  {
+   "id": "betray",
+   "word": "betray",
+   "pos": "verb",
+   "en": "I felt [betrayed] when he told everyone my secret.",
+   "def": "hurt someone who trusted you by being disloyal",
+   "th": "ทรยศ หักหลัง",
+   "col": [
+    "betray someone's trust",
+    "feel betrayed"
+   ],
+   "you": "How would you feel if a friend betrayed you?",
+   "emoji": "💔",
+   "art": "f1:sorry:chest:cry@l,m3:laugh:phone@r! | heart@side/0/-6*0.5 zigzag@side/0/-6*0.5"
+  },
+  {
+   "id": "amend",
+   "word": "amend",
+   "pos": "verb",
+   "en": "The committee voted to [amend] the club's rules.",
+   "def": "change a law or document a little to improve it",
+   "th": "แก้ไข (ข้อความ กฎ)",
+   "col": [
+    "amend a law",
+    "amend the contract"
+   ],
+   "you": "What rule would you like to amend at your school?",
+   "emoji": "📝",
+   "art": "f5:thinking:hold@l | clipboard@hC/0/-6*0.8 ^board@152/96*1.2 pen@170/156*0.9"
+  },
+  {
+   "id": "amendment",
+   "word": "amendment",
+   "pos": "noun",
+   "en": "Parliament passed an [amendment] to the election law.",
+   "def": "a change made to a law or an official document",
+   "th": "การแก้ไขเพิ่มเติม (กฎหมาย)",
+   "col": [
+    "pass an amendment",
+    "propose an amendment"
+   ],
+   "you": "What amendment would make your city better?",
+   "emoji": "📜",
+   "art": "od:neutral:point@sl,f3:happy:up@sc,m1:happy:up@sr! | ^museum@100/44*0.8 check@30/36*0.9"
+  },
+  {
+   "id": "applicable",
+   "word": "applicable",
+   "pos": "adjective",
+   "en": "The discount is only [applicable] to students.",
+   "def": "relevant to someone or valid for them",
+   "th": "ใช้ได้ (กับ) เกี่ยวข้อง",
+   "col": [
+    "applicable to",
+    "where applicable",
+    "applicable rules"
+   ],
+   "you": "Which student discounts are applicable to you?",
+   "emoji": "🎟️",
+   "art": "f4:happy:holdR@l | card@hR/0/-6*0.7 ticket@152/90*1.1 t:-20%@152/42*1.2 check@172/140*0.8"
+  },
+  {
+   "id": "charter",
+   "word": "charter",
+   "pos": "noun",
+   "en": "We took a [charter] flight straight to the island.",
+   "def": "a plane or boat hired for a special trip; also an official founding document",
+   "th": "เที่ยวบินเช่าเหมา กฎบัตร",
+   "col": [
+    "charter flight",
+    "charter a boat"
+   ],
+   "you": "Where would you go on a charter flight?",
+   "emoji": "🛩️",
+   "art": "f3:excited:wave@l | plane@152/54*1.1~-10 island@152/156*1.2"
+  },
+  {
+   "id": "adhere",
+   "word": "adhere",
+   "pos": "verb",
+   "en": "All pilots must [adhere] to strict safety rules.",
+   "def": "follow a rule or agreement exactly",
+   "th": "ปฏิบัติตาม ยึดมั่น",
+   "col": [
+    "adhere to the rules",
+    "strictly adhere"
+   ],
+   "you": "Which rules do you always adhere to?",
+   "emoji": "📏",
+   "art": "m2:neutral:hold@l | cap@top/0/10*0.95 clipboard@hC/0/-6*0.8 ^plane@152/56*0.9 check@160/140*1"
+  },
+  {
+   "id": "assert",
+   "word": "assert",
+   "pos": "verb",
+   "en": "She calmly [asserted] that she had done nothing wrong.",
+   "def": "say something firmly and confidently",
+   "th": "ยืนยัน กล่าวอย่างหนักแน่น",
+   "col": [
+    "assert your rights",
+    "assert yourself"
+   ],
+   "you": "When do you need to assert yourself?",
+   "emoji": "💪",
+   "art": "f2:neutral:chest@l,m4:curious@r! | say@side/0/-4*0.9 check@side/0/-6*0.4"
+  },
+  {
+   "id": "assertion",
+   "word": "assertion",
+   "pos": "noun",
+   "en": "There's no evidence to support his [assertion].",
+   "def": "a strong statement that something is true",
+   "th": "การยืนยัน คำกล่าวอ้าง",
+   "col": [
+    "make an assertion",
+    "support an assertion"
+   ],
+   "you": "How do you check a strong claim online?",
+   "emoji": "❓",
+   "art": "m1:excited:point@l,f4:thinking@r! | say@side/0/-4*0.9 exclaim@side/0/-6*0.5 question@top1/0/-4*0.9"
+  },
+  {
+   "id": "bind",
+   "word": "bind",
+   "pos": "verb",
+   "en": "The contract [binds] both companies for five years.",
+   "def": "force someone by law or a promise to do something; also tie together",
+   "th": "ผูกมัด ผูกพัน",
+   "col": [
+    "legally binding",
+    "bind together"
+   ],
+   "you": "Have you ever signed a contract that bound you for years?",
+   "emoji": "📃",
+   "art": "m4:neutral:hold@l,f2:neutral:hold@r! | file@hC/0/-4*0.7 file@hC1/0/-4*0.7 lock@100/50*0.9 t:5_YEARS@100/170*0.9"
+  }
+ ]
+}

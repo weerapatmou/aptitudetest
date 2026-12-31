@@ -1,0 +1,175 @@
+{
+ "id": "c1-6-small",
+ "title": "Formal linking and stance words",
+ "th": "คำเชื่อมและคำแสดงท่าทีแบบทางการ",
+ "emoji": "🔗",
+ "bg": "#f6f0e8",
+ "section": "c1",
+ "cards": [
+  {
+   "id": "substantially",
+   "word": "substantially",
+   "pos": "adverb",
+   "en": "Prices have risen [substantially] since last year.",
+   "def": "by a large amount",
+   "th": "อย่างมาก อย่างมีนัยสำคัญ",
+   "col": [
+    "substantially higher",
+    "substantially reduce"
+   ],
+   "you": "What has changed a lot in your life?",
+   "emoji": "📈",
+   "art": "m2:surprised:hold@sl | shopbag@hC*0.7 t:$5@128/134*1.0 arrowup@152/104*0.9 t:$9@180/66*1.4"
+  },
+  {
+   "id": "supposedly",
+   "word": "supposedly",
+   "pos": "adverb",
+   "en": "This café is [supposedly] the best in town, but I'm not sure.",
+   "def": "according to what people say, though it may not be true",
+   "th": "ว่ากันว่า (แต่ไม่แน่ใจ)",
+   "col": [
+    "supposedly the best",
+    "supposedly safe"
+   ],
+   "you": "What was said to be great but disappointed you?",
+   "emoji": "🤨",
+   "art": "f3:thinking:shrug@sl | ^shopfront@150/106*1.4 star@150/48*0.8 question@184/40*0.8"
+  },
+  {
+   "id": "thankfully",
+   "word": "thankfully",
+   "pos": "adverb",
+   "en": "[Thankfully], the rain stopped before the wedding.",
+   "def": "used to say you're glad about something",
+   "th": "โชคดีที่",
+   "col": [
+    "thankfully, no one",
+    "thankfully it stopped"
+   ],
+   "you": "What lucky thing happened to you recently?",
+   "emoji": "😮‍💨",
+   "art": "f4:happy:chest@sl | cloud@138/50*1.1 sun@172/40*0.8 umbrellaclosed@182/150*0.7"
+  },
+  {
+   "id": "thereafter",
+   "word": "thereafter",
+   "pos": "adverb",
+   "en": "He joined the airline in 2015 and became a captain shortly [thereafter].",
+   "def": "after that time",
+   "th": "หลังจากนั้น",
+   "col": [
+    "shortly thereafter",
+    "soon thereafter"
+   ],
+   "you": "What did you do soon after finishing school?",
+   "emoji": "➡️",
+   "art": "m3:happy@sl | cap@top/0/10*0.9 t:2015@124/70*0.9 arrowright@150/70*0.7 t:2018@178/70*0.9"
+  },
+  {
+   "id": "thereby",
+   "word": "thereby",
+   "pos": "adverb",
+   "en": "The new route avoids the mountains, [thereby] saving fuel.",
+   "def": "as a result of this action",
+   "th": "ด้วยเหตุนี้ จึงเป็นผลให้",
+   "col": [
+    "thereby reducing",
+    "thereby saving time"
+   ],
+   "you": "What habit saves you time?",
+   "emoji": "⛽",
+   "art": "| mountain@100/156*1.6 curve@100/60*1.8 plane@168/66*0.8 pump@36/166*0.6"
+  },
+  {
+   "id": "undoubtedly",
+   "word": "undoubtedly",
+   "pos": "adverb",
+   "en": "She is [undoubtedly] the best player on the team.",
+   "def": "certainly, without any doubt",
+   "th": "อย่างไม่ต้องสงสัย",
+   "col": [
+    "undoubtedly the best",
+    "undoubtedly true"
+   ],
+   "you": "Who is clearly the best at something you know?",
+   "emoji": "💯",
+   "art": "f1:excited:up@sl,m2:happy:point@sr! | star@top*0.8 check@side1"
+  },
+  {
+   "id": "utterly",
+   "word": "utterly",
+   "pos": "adverb",
+   "en": "After the long-haul flight, I was [utterly] exhausted.",
+   "def": "completely, totally",
+   "th": "อย่างสิ้นเชิง สุด ๆ",
+   "col": [
+    "utterly exhausted",
+    "utterly ridiculous"
+   ],
+   "you": "When were you completely exhausted?",
+   "emoji": "😩",
+   "art": "m4:sorry:out:sleep@sc~10 | suitcase@162/166*0.9 zzz@side"
+  },
+  {
+   "id": "versus",
+   "word": "versus",
+   "pos": "preposition",
+   "en": "It's Thailand [versus] Japan in tonight's final.",
+   "def": "against; used for teams or choices being compared",
+   "th": "ปะทะ เทียบกับ",
+   "col": [
+    "home versus away",
+    "cost versus quality"
+   ],
+   "you": "Which match would you love to watch live?",
+   "emoji": "🆚",
+   "art": "m1:excited:up@l,m3:excited:up@r! | bang@100/60*1.0 ball@100/176*0.6"
+  },
+  {
+   "id": "whatsoever",
+   "word": "whatsoever",
+   "pos": "adverb",
+   "en": "I have no idea [whatsoever] where my keys are.",
+   "def": "at all (used after no or none for emphasis)",
+   "th": "เลย แม้แต่น้อย",
+   "col": [
+    "no idea whatsoever",
+    "nothing whatsoever"
+   ],
+   "you": "What do you have no interest in at all?",
+   "emoji": "🤷",
+   "art": "f2:worried:shrug | think@164/40*0.9 key@164/38*0.5 question@36/50*1.0"
+  },
+  {
+   "id": "whereby",
+   "word": "whereby",
+   "pos": "adverb",
+   "en": "We have a system [whereby] staff can work from home on Fridays.",
+   "def": "by which; through which",
+   "th": "โดยที่ ซึ่งทำให้",
+   "col": [
+    "a system whereby",
+    "an agreement whereby"
+   ],
+   "you": "What rule at work would you like to change?",
+   "emoji": "🏠",
+   "art": "m5:happy:point@sl | ^house@150/102*1.3 laptop@150/166*0.8 t:FRI@150/40*1.0"
+  },
+  {
+   "id": "wholly",
+   "word": "wholly",
+   "pos": "adverb",
+   "en": "I'm not [wholly] convinced by his excuse.",
+   "def": "completely, entirely",
+   "th": "โดยสิ้นเชิง ทั้งหมด",
+   "col": [
+    "wholly responsible",
+    "not wholly convinced"
+   ],
+   "you": "What are you not completely sure about?",
+   "emoji": "🤔",
+   "art": "f5:annoyed:chest@l,m2:sorry:shrug@r! | question@side sweat@side1"
+  }
+ ]
+}

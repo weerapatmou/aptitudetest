@@ -1,0 +1,325 @@
+{
+ "id": "b2-6-people",
+ "title": "People and roles",
+ "th": "คนและบทบาทหน้าที่",
+ "emoji": "🧑‍💼",
+ "bg": "#e9f2fc",
+ "section": "b2",
+ "cards": [
+  {
+   "id": "specialist",
+   "word": "specialist",
+   "pos": "noun",
+   "en": "My doctor sent me to a skin [specialist].",
+   "def": "an expert in one narrow area",
+   "th": "ผู้เชี่ยวชาญเฉพาะทาง",
+   "col": [
+    "a skin specialist",
+    "see a specialist"
+   ],
+   "you": "Have you ever needed to see a specialist?",
+   "emoji": "🩺",
+   "art": "f3:happy:point@sl,m2:curious@sr! | stethoscope@belly/0/-10*0.8 ^hospital@100/46*0.8"
+  },
+  {
+   "id": "spectator",
+   "word": "spectator",
+   "pos": "noun",
+   "en": "Thousands of [spectators] cheered when the plane flew over.",
+   "def": "someone who watches an event",
+   "th": "ผู้ชม",
+   "col": [
+    "spectators cheered",
+    "a crowd of spectators"
+   ],
+   "you": "What event would you love to watch as a spectator?",
+   "emoji": "👀",
+   "art": "f1:excited:up@sl,m3:excited:up@sc,f4:happy:wave@sr | plane@100/30*1.1 confetti@36/40 confetti@164/40"
+  },
+  {
+   "id": "spokesman",
+   "word": "spokesman",
+   "pos": "noun",
+   "en": "A [spokesman] for the airline answered questions about the delay.",
+   "def": "a man who speaks officially for a group",
+   "th": "โฆษก (ชาย)",
+   "col": [
+    "a company spokesman",
+    "a government spokesman"
+   ],
+   "you": "Would you like to speak for a company on TV?",
+   "emoji": "🎙️",
+   "art": "m4:neutral:chest@sl | ^fids@144/60*1.1 mic@104/150*1.0 camera@172/162*0.8"
+  },
+  {
+   "id": "spokesperson",
+   "word": "spokesperson",
+   "pos": "noun",
+   "en": "The school's [spokesperson] read a short statement to parents.",
+   "def": "a person chosen to speak for an organization",
+   "th": "โฆษก ผู้แถลงข่าว",
+   "col": [
+    "an official spokesperson",
+    "act as spokesperson"
+   ],
+   "you": "Who acts as the spokesperson in your team?",
+   "emoji": "📢",
+   "art": "f5:neutral:hold@sr | ^school@50/84*1.1 papers@hC*0.8 mic@104/150*1.0"
+  },
+  {
+   "id": "spokeswoman",
+   "word": "spokeswoman",
+   "pos": "noun",
+   "en": "A police [spokeswoman] said the road would reopen tonight.",
+   "def": "a woman who speaks officially for a group",
+   "th": "โฆษก (หญิง)",
+   "col": [
+    "a police spokeswoman",
+    "a spokeswoman said"
+   ],
+   "you": "What news story have you heard a spokeswoman explain?",
+   "emoji": "👮‍♀️",
+   "art": "f2:neutral:point@sl | police@top/0/10*0.95 roadsign@150/110*1.4 cone@120/172*0.8 cone@180/172*0.8"
+  },
+  {
+   "id": "sponsor",
+   "word": "sponsor",
+   "pos": "verb",
+   "en": "A local bank [sponsors] our football team.",
+   "def": "pay for an event or team, often to advertise itself",
+   "th": "สนับสนุนทางการเงิน เป็นสปอนเซอร์",
+   "col": [
+    "sponsor an event",
+    "sponsored by"
+   ],
+   "you": "Which company would you like to sponsor you?",
+   "emoji": "🤝",
+   "art": "m1:excited:up@sl | ^bank@150/96*1.4 ball@100/178*0.9 coins@150/168*0.9 arrowleft@108/150*0.8"
+  },
+  {
+   "id": "sponsorship",
+   "word": "sponsorship",
+   "pos": "noun",
+   "en": "We're looking for [sponsorship] for the charity run.",
+   "def": "money given by a company to support an event",
+   "th": "การสนับสนุน (ทางการเงิน)",
+   "col": [
+    "get sponsorship",
+    "a sponsorship deal"
+   ],
+   "you": "What event would you look for sponsorship for?",
+   "emoji": "🏃",
+   "art": "f4:happy:hold@sl,m5:happy:holdR@sr! | clipboard@hC*0.8 money@hR1*0.8 t:RUN@100/34*1.3"
+  },
+  {
+   "id": "surgeon",
+   "word": "surgeon",
+   "pos": "noun",
+   "en": "The [surgeon] explained the operation before it started.",
+   "def": "a doctor who operates on people",
+   "th": "ศัลยแพทย์",
+   "col": [
+    "a heart surgeon",
+    "a brain surgeon"
+   ],
+   "you": "Would you be calm enough to be a surgeon?",
+   "emoji": "👨‍⚕️",
+   "art": "m3:neutral:point@l,om:worried:chest@r! | stethoscope@belly/0/-8*0.8 ^hospital@100/36*0.6"
+  },
+  {
+   "id": "survivor",
+   "word": "survivor",
+   "pos": "noun",
+   "en": "All the [survivors] of the boat accident were taken to hospital.",
+   "def": "someone who is still alive after a danger",
+   "th": "ผู้รอดชีวิต",
+   "col": [
+    "the only survivor",
+    "a cancer survivor"
+   ],
+   "you": "What survival story have you read or watched?",
+   "emoji": "🛟",
+   "art": "m2:sorry:hold@sl | lifevest@belly/0/-6*0.9 ^boat@150/140*1.3 waves@150/180*1.6"
+  },
+  {
+   "id": "therapist",
+   "word": "therapist",
+   "pos": "noun",
+   "en": "Talking to a [therapist] really helped me after a hard year.",
+   "def": "a trained person who helps you with problems, often by talking",
+   "th": "นักบำบัด",
+   "col": [
+    "see a therapist",
+    "a speech therapist"
+   ],
+   "you": "Do you think talking to a therapist is helpful?",
+   "emoji": "🛋️",
+   "art": "f3:neutral:hold@l,m4:sorry:chest@r! | ^sofa@143/160*1.0 notepad@hC*0.7 heart@100/40*0.8"
+  },
+  {
+   "id": "teen",
+   "word": "teen",
+   "pos": "noun",
+   "en": "My cousin is a [teen] who lives on her phone.",
+   "def": "a person aged 13 to 19",
+   "th": "วัยรุ่น",
+   "col": [
+    "in her teens",
+    "the teen years"
+   ],
+   "you": "What did you love doing as a teen?",
+   "emoji": "📱",
+   "art": "f1:laugh:holdR@c | phone@hR/0/-6*0.8 hearts@side t:15@40/50*1.6"
+  },
+  {
+   "id": "tribe",
+   "word": "tribe",
+   "pos": "noun",
+   "en": "The [tribe] has lived in this forest for centuries.",
+   "def": "a group of families sharing language and customs",
+   "th": "ชนเผ่า",
+   "col": [
+    "a local tribe",
+    "tribal customs"
+   ],
+   "you": "Have you ever visited a village of a hill tribe?",
+   "emoji": "🌿",
+   "art": "od:happy@sl,f2:happy@sc,m5:happy@sr | ^tree@26/80*1.3 ^tree@174/80*1.3 flame@100/180*0.6"
+  },
+  {
+   "id": "troop",
+   "word": "troop",
+   "pos": "noun",
+   "en": "[Troops] were sent to help after the flood.",
+   "def": "soldiers in organized groups",
+   "th": "ทหาร กองกำลัง",
+   "col": [
+    "send troops",
+    "troops arrive"
+   ],
+   "you": "Have you seen soldiers help after a disaster?",
+   "emoji": "🪖",
+   "art": "m1:neutral:hold@sl,m3:neutral:hold@sr | cap@top/0/10*0.9 cap@top1/0/10*0.9 box@hC*0.6 box@hC1*0.6 waves@100/188*2.2"
+  },
+  {
+   "id": "villain",
+   "word": "villain",
+   "pos": "noun",
+   "en": "The [villain] in this film is scarier than the monster.",
+   "def": "the bad character in a story",
+   "th": "ตัวร้าย",
+   "col": [
+    "the main villain",
+    "play the villain"
+   ],
+   "you": "Who is your favourite film villain?",
+   "emoji": "🦹",
+   "art": "m5:annoyed:out@c | #dcd8e8 hat@top/0/8*1.0 anger@side popcorn@30/170*0.8"
+  },
+  {
+   "id": "witness",
+   "word": "witness",
+   "pos": "noun",
+   "en": "A [witness] saw the car drive through the red light.",
+   "def": "a person who sees something happen",
+   "th": "พยาน ผู้เห็นเหตุการณ์",
+   "col": [
+    "an eyewitness",
+    "a witness saw"
+   ],
+   "you": "Have you ever seen an accident happen?",
+   "emoji": "👁️",
+   "art": "f4:surprised:point@sl | traffic@122/110*1.2 car@168/172*1.0 exclaim@side"
+  },
+  {
+   "id": "workforce",
+   "word": "workforce",
+   "pos": "noun",
+   "en": "Women now make up half of the [workforce] here.",
+   "def": "all the people who work in a company or country",
+   "th": "แรงงาน กำลังคน",
+   "col": [
+    "the workforce",
+    "a skilled workforce"
+   ],
+   "you": "How big is the workforce at your company?",
+   "emoji": "👷",
+   "art": "f1:happy@sl,m2:happy@sc,f5:happy@sr | ^building@100/40*0.7"
+  },
+  {
+   "id": "workplace",
+   "word": "workplace",
+   "pos": "noun",
+   "en": "A friendly [workplace] makes Mondays much easier.",
+   "def": "the place where you do your job",
+   "th": "ที่ทำงาน",
+   "col": [
+    "a safe workplace",
+    "workplace culture"
+   ],
+   "you": "What makes a workplace friendly?",
+   "emoji": "🏢",
+   "art": "f3:happy:wave@l,m4:happy@r! | desk@100/182*1.6 cup@150/154*0.6 hearts@100/40*0.8"
+  },
+  {
+   "id": "workshop",
+   "word": "workshop",
+   "pos": "noun",
+   "en": "I joined a one-day [workshop] on public speaking.",
+   "def": "a short class where people learn by doing",
+   "th": "เวิร์กช็อป การอบรมเชิงปฏิบัติ",
+   "col": [
+    "attend a workshop",
+    "run a workshop"
+   ],
+   "you": "What workshop would you like to join?",
+   "emoji": "🧑‍🏫",
+   "art": "m3:happy:point@sl,f2:curious@sc,m1:curious@sr | ^board@100/40*1.1"
+  },
+  {
+   "id": "whoever",
+   "word": "whoever",
+   "pos": "pronoun",
+   "en": "[Whoever] gets there first can choose the music.",
+   "def": "any person who",
+   "th": "ใครก็ตามที่",
+   "col": [
+    "whoever wins",
+    "whoever you like"
+   ],
+   "you": "At home, does whoever cooks also wash up?",
+   "emoji": "🏁",
+   "art": "f1:excited:out@sl~8,m2:excited:out@sr~8 | ^lines@14/140*1.0 radio@100/44*0.8 note@132/26*0.7 question@68/26*0.8"
+  },
+  {
+   "id": "whom",
+   "word": "whom",
+   "pos": "pronoun",
+   "en": "To [whom] should I send the report?",
+   "def": "which person (formal, often after to, with, for)",
+   "th": "ถึงใคร แก่ใคร (ทางการ)",
+   "col": [
+    "to whom",
+    "with whom"
+   ],
+   "you": "With whom do you share good news first?",
+   "emoji": "✉️",
+   "art": "m4:thinking:hold@c | envelope@hC*0.9 think@162/42 question@162/40*0.8"
+  },
+  {
+   "id": "status",
+   "word": "status",
+   "pos": "noun",
+   "en": "Please check the [status] of your flight before you leave.",
+   "def": "the current situation or condition of something",
+   "th": "สถานะ",
+   "col": [
+    "flight status",
+    "check the status"
+   ],
+   "you": "What app do you use to check a flight status?",
+   "emoji": "✈️",
+   "art": "f5:curious:holdR@sl | phone@hR/0/-6*0.7 ^fids@140/80*1.2"
+  }
+ ]
+}

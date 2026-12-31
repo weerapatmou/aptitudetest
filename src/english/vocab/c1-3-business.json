@@ -1,0 +1,370 @@
+{
+ "id": "c1-3-business",
+ "title": "Business and money 3",
+ "th": "ธุรกิจและการเงิน 3",
+ "emoji": "💼",
+ "bg": "#fdf3e7",
+ "section": "c1",
+ "cards": [
+  {
+   "id": "enterprise",
+   "word": "enterprise",
+   "pos": "noun",
+   "en": "She runs a small [enterprise] selling handmade soap.",
+   "def": "a company or business",
+   "th": "กิจการ วิสาหกิจ",
+   "col": [
+    "small enterprise",
+    "private enterprise"
+   ],
+   "you": "Would you like to run your own enterprise?",
+   "emoji": "🏪",
+   "art": "f5:happy:holdR@l | soap@hR/4/-4*0.8 ^shopfront@150/110*1.2"
+  },
+  {
+   "id": "endorse",
+   "word": "endorse",
+   "pos": "verb",
+   "en": "Several well-known doctors have [endorsed] the new health campaign.",
+   "def": "say publicly that you support someone or something",
+   "th": "สนับสนุน รับรอง",
+   "col": [
+    "endorse a candidate",
+    "publicly endorse"
+   ],
+   "you": "What product would you be happy to recommend publicly?",
+   "emoji": "👍",
+   "art": "m4:happy:holdR@l | doctorbag@hR/4/2*0.8 ^board@150/96*1.2 check@150/86*1.1"
+  },
+  {
+   "id": "endorsement",
+   "word": "endorsement",
+   "pos": "noun",
+   "en": "The athlete earns millions from sports shoe [endorsements].",
+   "def": "money paid to a famous person for promoting a product",
+   "th": "การเป็นพรีเซนเตอร์ สัญญาโฆษณา",
+   "col": [
+    "celebrity endorsement",
+    "endorsement deal"
+   ],
+   "you": "Do adverts with famous people make you buy things?",
+   "emoji": "👟",
+   "art": "m2:happy:holdR | shoe@hR/4/-6*1 camera@40/60*0.8 flash@30/36 money@166/56*0.9"
+  },
+  {
+   "id": "entity",
+   "word": "entity",
+   "pos": "noun",
+   "en": "The two companies will merge to form a single [entity].",
+   "def": "something that exists on its own, such as a company (formal)",
+   "th": "หน่วยงาน นิติบุคคล",
+   "col": [
+    "legal entity",
+    "a separate entity"
+   ],
+   "you": "Do you know any companies that merged?",
+   "emoji": "🏢",
+   "art": "| building@30/120*0.6 building@70/120*0.6 arrowright@108/120*0.9 building@162/110*1.1"
+  },
+  {
+   "id": "expenditure",
+   "word": "expenditure",
+   "pos": "noun",
+   "en": "The government plans to cut public [expenditure] next year.",
+   "def": "the amount of money that is spent",
+   "th": "รายจ่าย ค่าใช้จ่าย",
+   "col": [
+    "public expenditure",
+    "cut expenditure"
+   ],
+   "you": "What is your biggest monthly expense?",
+   "emoji": "💸",
+   "art": "od:neutral:point@l | ^boarddown@150/96*1.2 coins@150/172*0.9"
+  },
+  {
+   "id": "fiscal",
+   "word": "fiscal",
+   "pos": "adjective",
+   "en": "The company's [fiscal] year ends in March.",
+   "def": "relating to money, taxes and budgets",
+   "th": "ทางการเงิน การคลัง",
+   "col": [
+    "fiscal year",
+    "fiscal policy"
+   ],
+   "you": "When does the financial year end where you work?",
+   "emoji": "🗓️",
+   "art": "f4:neutral:point@l | calendar@150/64*1.3 t:MAR@150/128*1.2 coins@182/176*0.7"
+  },
+  {
+   "id": "equity",
+   "word": "equity",
+   "pos": "noun",
+   "en": "The firm sold some [equity] to raise money for expansion.",
+   "def": "part ownership of a company, in shares",
+   "th": "ส่วนของผู้ถือหุ้น หุ้นทุน",
+   "col": [
+    "sell equity",
+    "an equity stake"
+   ],
+   "you": "Would you like to own part of a start-up?",
+   "emoji": "📈",
+   "art": "m3:happy:point@l | chart@150/60*1.1 building@150/150*0.8 coins@186/176*0.6"
+  },
+  {
+   "id": "franchise",
+   "word": "franchise",
+   "pos": "noun",
+   "en": "He bought a coffee shop [franchise] in the city centre.",
+   "def": "the right to run a shop using a big company's name and system",
+   "th": "แฟรนไชส์",
+   "col": [
+    "buy a franchise",
+    "franchise owner"
+   ],
+   "you": "Would you rather start a business or buy a franchise?",
+   "emoji": "☕",
+   "art": "m1:happy:hold@l | key@hC/0/-4*0.7 ^shopfront@150/110*1.2 coffeebig@150/40*0.9"
+  },
+  {
+   "id": "fundraising",
+   "word": "fundraising",
+   "pos": "noun",
+   "en": "The school held a [fundraising] event for the new library.",
+   "def": "collecting money for a good cause",
+   "th": "การระดมทุน",
+   "col": [
+    "a fundraising event",
+    "fundraising campaign"
+   ],
+   "you": "Have you ever helped raise money for something?",
+   "emoji": "🎗️",
+   "art": "f2:happy:hold@l | box@hC/0/-4*0.8 coins@hC/0/-18*0.5 ^library@150/116*1.1 progress@150/36*1"
+  },
+  {
+   "id": "incur",
+   "word": "incur",
+   "pos": "verb",
+   "en": "You may [incur] extra charges if you change your flight.",
+   "def": "have to pay or suffer something because of what you did",
+   "th": "ต้องเสีย (ค่าใช้จ่าย)",
+   "col": [
+    "incur costs",
+    "incur a fee"
+   ],
+   "you": "Have you ever had to pay a late fee?",
+   "emoji": "💳",
+   "art": "m3:worried:holdR@l,f1:neutral:point@r! | ticket@hR/4/-6*0.8 t:+$80@100/36*1.2"
+  },
+  {
+   "id": "indicator",
+   "word": "indicator",
+   "pos": "noun",
+   "en": "Rising house prices are often an [indicator] of a strong economy.",
+   "def": "a sign that shows the state of something",
+   "th": "ตัวชี้วัด สัญญาณบ่งชี้",
+   "col": [
+    "a key indicator",
+    "economic indicators"
+   ],
+   "you": "What tells you that a city is growing?",
+   "emoji": "📈",
+   "art": "f3:thinking:point@l | ^board@150/90*1.2 house@140/160*0.8 arrowup@180/156*0.7"
+  },
+  {
+   "id": "high-profile",
+   "word": "high-profile",
+   "pos": "adjective",
+   "en": "It was a [high-profile] visit, so reporters followed her everywhere.",
+   "def": "very well known and getting lots of public attention",
+   "th": "เป็นที่จับตามอง โด่งดัง",
+   "col": [
+    "a high-profile case",
+    "high-profile visitor"
+   ],
+   "you": "What high-profile event has happened in your city?",
+   "emoji": "📸",
+   "art": "f5:happy:wave@sc | camera@28/90*0.8 camera@172/90*0.8 flash@30/56 flash@170/56 mic@156/150*0.6"
+  },
+  {
+   "id": "insider",
+   "word": "insider",
+   "pos": "noun",
+   "en": "An industry [insider] told us the deal would go ahead.",
+   "def": "someone in a group who knows private information",
+   "th": "คนวงใน",
+   "col": [
+    "industry insider",
+    "insider information"
+   ],
+   "you": "Who would you ask for insider tips about a job?",
+   "emoji": "🤫",
+   "art": "m2:wink:point@l,f4:surprised@r! | say@100/36*0.9 file@100/34*0.4"
+  },
+  {
+   "id": "implementation",
+   "word": "implementation",
+   "pos": "noun",
+   "en": "[Implementation] of the new software will take six months.",
+   "def": "the process of putting a plan or system into action",
+   "th": "การนำไปปฏิบัติ การดำเนินการ",
+   "col": [
+    "full implementation",
+    "implementation plan"
+   ],
+   "you": "What change at work or school took a long time?",
+   "emoji": "⚙️",
+   "art": "f1:neutral:point@l | monitor@150/116*1.1 progress@150/40*1.1 wrench@186/170*0.6"
+  },
+  {
+   "id": "initiate",
+   "word": "initiate",
+   "pos": "verb",
+   "en": "The city has [initiated] a programme to plant ten thousand trees.",
+   "def": "start something important",
+   "th": "ริเริ่ม เริ่มต้น",
+   "col": [
+    "initiate a project",
+    "initiate talks"
+   ],
+   "you": "What project would you like to start?",
+   "emoji": "🌳",
+   "art": "od:happy:holdR@l | plant@hR/4/-4*0.8 tree@150/126*1.1 tree@186/150*0.6"
+  },
+  {
+   "id": "facilitate",
+   "word": "facilitate",
+   "pos": "verb",
+   "en": "She was hired to [facilitate] the workshop and keep things moving.",
+   "def": "make a process easier or help it happen",
+   "th": "อำนวยความสะดวก ช่วยให้ราบรื่น",
+   "col": [
+    "facilitate a discussion",
+    "facilitate learning"
+   ],
+   "you": "Have you ever led a workshop or discussion?",
+   "emoji": "🗣️",
+   "art": "m1:curious@sl,f3:happy:out@sc,m4:happy@sr! | ^board@100/40*1.1 notepad@hR1/0/-4*0.5"
+  },
+  {
+   "id": "formulate",
+   "word": "formulate",
+   "pos": "verb",
+   "en": "We need to [formulate] a clear plan before the meeting.",
+   "def": "create and express a plan or idea carefully",
+   "th": "กำหนด วางแผน",
+   "col": [
+    "formulate a plan",
+    "formulate a policy"
+   ],
+   "you": "How do you plan a big task?",
+   "emoji": "📝",
+   "art": "m3:thinking:holdR | pen@hR/2/-4*0.7 think@166/40 bulb@166/38*0.5 notepad@36/166*0.8"
+  },
+  {
+   "id": "engagement",
+   "word": "engagement",
+   "pos": "noun",
+   "en": "Employee [engagement] went up after the new training programme.",
+   "def": "how involved and interested people are",
+   "th": "การมีส่วนร่วม ความผูกพัน",
+   "col": [
+    "employee engagement",
+    "customer engagement"
+   ],
+   "you": "What makes you feel involved at work?",
+   "emoji": "📊",
+   "art": "f2:happy:point@l | chart@150/76*1.2 hearts@150/150*1.3"
+  },
+  {
+   "id": "exclusive",
+   "word": "exclusive",
+   "pos": "adjective",
+   "en": "The magazine printed an [exclusive] interview with the singer.",
+   "def": "only available in one place or to one group",
+   "th": "เฉพาะ พิเศษเฉพาะ",
+   "col": [
+    "an exclusive interview",
+    "exclusive offer"
+   ],
+   "you": "Have you ever been to an exclusive event?",
+   "emoji": "⭐",
+   "art": "m5:excited:hold | magazine@hC/0/-6*1 star@166/50*0.8 sparkle@36/50"
+  },
+  {
+   "id": "exclusively",
+   "word": "exclusively",
+   "pos": "adverb",
+   "en": "This lounge is [exclusively] for first-class passengers.",
+   "def": "only, and for no one else",
+   "th": "เฉพาะ อย่างเดียว",
+   "col": [
+    "exclusively for members",
+    "available exclusively"
+   ],
+   "you": "What members-only place would you like to visit?",
+   "emoji": "🛋️",
+   "art": "f1:neutral:point@l | ^sofa@150/164*1.4 crown@150/110*0.7 t:1ST_CLASS@150/46*0.8"
+  },
+  {
+   "id": "excess",
+   "word": "excess",
+   "pos": "adjective",
+   "en": "You'll have to pay for [excess] baggage at the check-in desk.",
+   "def": "more than is allowed or needed",
+   "th": "ส่วนเกิน เกินกำหนด",
+   "col": [
+    "excess baggage",
+    "in excess of"
+   ],
+   "you": "Have you ever paid for extra baggage?",
+   "emoji": "🧳",
+   "art": "m2:worried:point@l | suitcase@150/156*1.1 suitcase@150/114*0.9 suitcase@150/80*0.7 t:+$90@150/40*1"
+  },
+  {
+   "id": "flexibility",
+   "word": "flexibility",
+   "pos": "noun",
+   "en": "I love the [flexibility] of choosing my own working hours.",
+   "def": "being able to change easily to suit new situations",
+   "th": "ความยืดหยุ่น",
+   "col": [
+    "flexibility at work",
+    "flexible hours"
+   ],
+   "you": "How much flexibility do you have in your schedule?",
+   "emoji": "🕰️",
+   "art": "f3:happy:out@l | clock@150/70*1.1 arrowleft@120/130*0.7 arrowright@180/130*0.7 laptop@150/172*0.6"
+  },
+  {
+   "id": "execute",
+   "word": "execute",
+   "pos": "verb",
+   "en": "The pilots [executed] a perfect landing in strong winds.",
+   "def": "carry out a plan or action skilfully",
+   "th": "ปฏิบัติ ดำเนินการ (อย่างชำนาญ)",
+   "col": [
+    "execute a plan",
+    "execute a manoeuvre"
+   ],
+   "you": "What skill would you like to perform perfectly?",
+   "emoji": "🛬",
+   "art": "m3:happy:up@sl | ^runway@120/178*1.4 plane@146/110*1~8 wind@150/50 check@186/30*0.8"
+  },
+  {
+   "id": "execution",
+   "word": "execution",
+   "pos": "noun",
+   "en": "The plan was good, but the [execution] was poor.",
+   "def": "the way something is actually carried out",
+   "th": "การลงมือทำ การดำเนินการ",
+   "col": [
+    "flawless execution",
+    "poor execution"
+   ],
+   "you": "Which is harder for you: planning or doing?",
+   "emoji": "🛠️",
+   "art": "m1:sorry:shrug@l | ^boarddown@150/96*1.2 check@124/34*0.8 cross@176/34*0.8"
+  }
+ ]
+}

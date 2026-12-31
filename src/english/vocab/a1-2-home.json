@@ -1,0 +1,347 @@
+{
+ "id": "a1-2-home",
+ "title": "Food and home",
+ "th": "อาหารและบ้าน",
+ "emoji": "🍳",
+ "bg": "#fff4e0",
+ "section": "a1",
+ "cards": [
+  {
+   "id": "eat",
+   "word": "eat",
+   "pos": "verb",
+   "en": "We usually [eat] dinner at seven.",
+   "def": "put food in your mouth and swallow it",
+   "th": "กิน",
+   "col": [
+    "eat dinner",
+    "eat out",
+    "something to eat"
+   ],
+   "you": "What do you usually eat for dinner?",
+   "emoji": "🍽️",
+   "art": "m2:happy:hold | ricebowl@hC/0/-4*0.8 clock@164/56*0.7"
+  },
+  {
+   "id": "egg",
+   "word": "egg",
+   "pos": "noun",
+   "en": "I had two fried [eggs] for breakfast.",
+   "def": "food that a hen lays, with a shell",
+   "th": "ไข่",
+   "col": [
+    "fried egg",
+    "boiled egg"
+   ],
+   "you": "How do you like your eggs?",
+   "emoji": "🍳",
+   "art": "f4:happy@l | table@150/180 egg@136/160*0.7 egg@166/160*0.7"
+  },
+  {
+   "id": "fish",
+   "word": "fish",
+   "pos": "noun",
+   "en": "We had grilled [fish] at the night market.",
+   "def": "an animal that lives in water; its meat as food",
+   "th": "ปลา",
+   "col": [
+    "grilled fish",
+    "fish and rice"
+   ],
+   "you": "Do you like eating fish?",
+   "emoji": "🐟",
+   "art": "od:happy@l | plate@150/170*1.4 fishy@150/156*1.4 steam@150/118*0.8"
+  },
+  {
+   "id": "food",
+   "word": "food",
+   "pos": "noun",
+   "en": "Thai street [food] is cheap and delicious.",
+   "def": "things people eat",
+   "th": "อาหาร",
+   "col": [
+    "street food",
+    "fast food",
+    "Thai food"
+   ],
+   "you": "What's your favorite street food?",
+   "emoji": "🍜",
+   "art": "m4:happy:hold@l | ricebowl@hC/0/-4*0.6 counter@150/184*1.2 soup@132/144*0.9 drumstick@174/144*0.9"
+  },
+  {
+   "id": "fruit",
+   "word": "fruit",
+   "pos": "noun",
+   "en": "I eat some [fruit] every day.",
+   "def": "food like apples, bananas and oranges",
+   "th": "ผลไม้",
+   "col": [
+    "fresh fruit",
+    "fruit juice"
+   ],
+   "you": "What fruit do you eat most?",
+   "emoji": "🍎",
+   "art": "f2:happy:hold | fruitbowl@hC/0/-4*1 apple@162/60*0.6 banana@40/70*0.6"
+  },
+  {
+   "id": "ice",
+   "word": "ice",
+   "pos": "noun",
+   "en": "Can I have my drink with no [ice]?",
+   "def": "frozen water",
+   "th": "น้ำแข็ง",
+   "col": [
+    "no ice",
+    "ice cubes",
+    "a lot of ice"
+   ],
+   "you": "Do you like a lot of ice in your drinks?",
+   "emoji": "🧊",
+   "art": "m3:neutral:point@l | glasswater@150/160*1.5 icecube@150/94*1.1 cross@150/94*1.3"
+  },
+  {
+   "id": "ice-cream",
+   "word": "ice cream",
+   "pos": "noun",
+   "en": "Let's get some [ice cream] after dinner.",
+   "def": "a sweet frozen food made from milk",
+   "th": "ไอศกรีม",
+   "col": [
+    "chocolate ice cream",
+    "an ice cream cone"
+   ],
+   "you": "What's your favorite ice cream flavor?",
+   "emoji": "🍦",
+   "art": "f1:happy:holdR | icecream@hR/0/-12*0.9 hearts@160/50"
+  },
+  {
+   "id": "juice",
+   "word": "juice",
+   "pos": "noun",
+   "en": "I'll have an orange [juice], please.",
+   "def": "a drink made from fruit",
+   "th": "น้ำผลไม้",
+   "col": [
+    "orange juice",
+    "fresh juice"
+   ],
+   "you": "What juice do you like?",
+   "emoji": "🧃",
+   "art": "m5:happy:holdR | juice@hR/0/-8*0.8 orange@162/60*0.7"
+  },
+  {
+   "id": "lunch",
+   "word": "lunch",
+   "pos": "noun",
+   "en": "Do you want to have [lunch] together?",
+   "def": "the meal in the middle of the day",
+   "th": "อาหารกลางวัน",
+   "col": [
+    "have lunch",
+    "lunch break"
+   ],
+   "you": "What did you have for lunch today?",
+   "emoji": "🍱",
+   "art": "f3:happy:point@l,m1:happy@r! | bento@100/170*1.1 clock@100/36*0.7"
+  },
+  {
+   "id": "kitchen",
+   "word": "kitchen",
+   "pos": "noun",
+   "en": "Mom is cooking in the [kitchen].",
+   "def": "the room where you cook",
+   "th": "ห้องครัว",
+   "col": [
+    "in the kitchen",
+    "kitchen table"
+   ],
+   "you": "Who cooks most in your home?",
+   "emoji": "🍳",
+   "art": "om:happy:hold@sc | ^fridge@30/130*1.1 ^stove@170/150*1.1 pot@hC*0.7 steam@hC/0/-26*0.5"
+  },
+  {
+   "id": "glass",
+   "word": "glass",
+   "pos": "noun",
+   "en": "Can I have a [glass] of water, please?",
+   "def": "a cup made of clear glass",
+   "th": "แก้ว",
+   "col": [
+    "a glass of water",
+    "a glass of milk"
+   ],
+   "you": "How many glasses of water do you drink a day?",
+   "emoji": "🥛",
+   "art": "m2:happy:holdR | glasswater@hR/0/-8*1"
+  },
+  {
+   "id": "home",
+   "word": "home",
+   "pos": "adverb",
+   "en": "I'm going [home] now. See you tomorrow!",
+   "def": "to or at the place where you live",
+   "th": "กลับบ้าน ที่บ้าน",
+   "col": [
+    "go home",
+    "at home",
+    "get home"
+   ],
+   "you": "What time do you usually get home?",
+   "emoji": "🏠",
+   "art": "m4:happy:wave@l | ^house@150/116*1.2 ^moon@180/30*0.4"
+  },
+  {
+   "id": "house",
+   "word": "house",
+   "pos": "noun",
+   "en": "They live in a big [house] with a garden.",
+   "def": "a building where a family lives",
+   "th": "บ้าน",
+   "col": [
+    "big house",
+    "my house",
+    "house party"
+   ],
+   "you": "What's your dream house like?",
+   "emoji": "🏡",
+   "art": "f2:happy:point@l | ^house@150/110*1.3 ^tree@188/130*0.8 flower@120/176*0.6"
+  },
+  {
+   "id": "garden",
+   "word": "garden",
+   "pos": "noun",
+   "en": "My grandma grows vegetables in her [garden].",
+   "def": "land next to a house where plants grow",
+   "th": "สวน",
+   "col": [
+    "in the garden",
+    "vegetable garden"
+   ],
+   "you": "Do you have a garden or plants at home?",
+   "emoji": "🌻",
+   "art": "om:happy:holdR | ^fence@100/150*1.6 wateringcan@hR/8/-4*0.9 flower@164/168*0.8 vegbasket@40/170*0.7"
+  },
+  {
+   "id": "floor",
+   "word": "floor",
+   "pos": "noun",
+   "en": "Don't leave your clothes on the [floor]!",
+   "def": "the part of a room you walk on",
+   "th": "พื้น",
+   "col": [
+    "on the floor",
+    "clean the floor"
+   ],
+   "you": "What's on your bedroom floor right now?",
+   "emoji": "🧹",
+   "art": "f4:annoyed:point@l | shirt@146/176*1.2~20 pants@180/174*0.9~80"
+  },
+  {
+   "id": "key",
+   "word": "key",
+   "pos": "noun",
+   "en": "I can't find my car [keys].",
+   "def": "a small metal thing that opens a lock",
+   "th": "กุญแจ",
+   "col": [
+    "car keys",
+    "lost my keys"
+   ],
+   "you": "Where do you keep your keys?",
+   "emoji": "🔑",
+   "art": "m1:worried:shrug | think@156/44 key@156/42*0.6 question@182/20*0.7"
+  },
+  {
+   "id": "light",
+   "word": "light",
+   "pos": "noun",
+   "en": "Can you turn on the [light]? It's dark.",
+   "def": "the brightness from the sun or a lamp",
+   "th": "ไฟ แสง",
+   "col": [
+    "turn on the light",
+    "bright light"
+   ],
+   "you": "Do you sleep with the light on or off?",
+   "emoji": "💡",
+   "art": "f2:worried:point@l | #c9cde0 lamp@150/150*1.4 bulb@150/70*0.8"
+  },
+  {
+   "id": "flower",
+   "word": "flower",
+   "pos": "noun",
+   "en": "He bought her [flowers] for her birthday.",
+   "def": "the colorful part of a plant",
+   "th": "ดอกไม้",
+   "col": [
+    "a bunch of flowers",
+    "flower shop"
+   ],
+   "you": "What flowers do you like?",
+   "emoji": "💐",
+   "art": "m3:happy:hold@l,f5:surprised:face@r! | flowerc-e05a5a@hC/0/-6*0.9 heart@100/40*0.6"
+  },
+  {
+   "id": "machine",
+   "word": "machine",
+   "pos": "noun",
+   "en": "Our washing [machine] is making a strange noise.",
+   "def": "a thing with moving parts that does a job using power",
+   "th": "เครื่อง เครื่องจักร",
+   "col": [
+    "washing machine",
+    "coffee machine"
+   ],
+   "you": "What machine do you use every day?",
+   "emoji": "⚙️",
+   "art": "f3:worried@l | washer@150/150*1.3 shake@150/150*1.4"
+  },
+  {
+   "id": "fire",
+   "word": "fire",
+   "pos": "noun",
+   "en": "We sat around the [fire] and told stories.",
+   "def": "the hot, bright flames that burn",
+   "th": "ไฟ กองไฟ",
+   "col": [
+    "sit by the fire",
+    "make a fire"
+   ],
+   "you": "Have you ever sat around a campfire?",
+   "emoji": "🔥",
+   "art": "m1:happy@sl,f2:happy@sr! | #e1e5f0 ^moon@172/28*0.5 flame@100/160*1.4"
+  },
+  {
+   "id": "live",
+   "word": "live",
+   "pos": "verb",
+   "en": "I [live] in a small apartment near the airport.",
+   "def": "have your home in a place",
+   "th": "อาศัยอยู่",
+   "col": [
+    "live in",
+    "live with",
+    "live alone"
+   ],
+   "you": "Where do you live?",
+   "emoji": "🏢",
+   "art": "f5:happy:point@l | ^building@150/110*1.2 plane@172/36*0.6"
+  },
+  {
+   "id": "fill",
+   "word": "fill",
+   "pos": "verb",
+   "en": "Can you [fill] the bottle with water?",
+   "def": "make something full",
+   "th": "เติมให้เต็ม",
+   "col": [
+    "fill up",
+    "fill with",
+    "fill in a form"
+   ],
+   "you": "What do you fill up every morning?",
+   "emoji": "🚰",
+   "art": "m2:happy:holdR | bottle@hR/0/-10*0.8 stream@146/124*0.6 pitcher@158/94*0.8~80"
+  }
+ ]
+}

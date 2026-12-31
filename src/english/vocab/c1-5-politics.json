@@ -1,0 +1,400 @@
+{
+ "id": "c1-5-politics",
+ "title": "Politics and society 2",
+ "th": "การเมืองและสังคม 2",
+ "emoji": "🗳️",
+ "bg": "#e9f2fc",
+ "section": "c1",
+ "cards": [
+  {
+   "id": "pledge",
+   "word": "pledge",
+   "pos": "verb",
+   "en": "The government has [pledged] to cut emissions by half.",
+   "def": "promise seriously and publicly",
+   "th": "ให้คำมั่นสัญญา",
+   "col": [
+    "pledge support",
+    "pledge money",
+    "make a pledge"
+   ],
+   "you": "What would you pledge to do this year?",
+   "emoji": "🤝",
+   "art": "m4:happy:chest@l | ^flagpole@182/110*1.2 cloudgray@140/56*0.8 arrowdown@140/104*0.8 t:-50%@140/150*1.2"
+  },
+  {
+   "id": "poll",
+   "word": "poll",
+   "pos": "noun",
+   "en": "The latest [poll] shows the two parties neck and neck.",
+   "def": "a survey that asks many people their opinion",
+   "th": "โพลสำรวจความคิดเห็น",
+   "col": [
+    "opinion poll",
+    "the latest poll",
+    "conduct a poll"
+   ],
+   "you": "Do you trust opinion polls?",
+   "emoji": "📊",
+   "art": "f3:curious:point@l | piechart@150/84*1.4 t:49%_vs_51%@150/160*0.9"
+  },
+  {
+   "id": "presidency",
+   "word": "presidency",
+   "pos": "noun",
+   "en": "During her [presidency], the club doubled its membership.",
+   "def": "the time someone is president, or the job itself",
+   "th": "ตำแหน่ง/วาระประธาน",
+   "col": [
+    "during his presidency",
+    "run for the presidency"
+   ],
+   "you": "Would you ever run for the presidency of a club?",
+   "emoji": "🏛️",
+   "art": "f4:excited:wave@sc,m1:happy@sl,f2:happy@sr! | medal@belly/0/-14*0.7 t:x2@100/34*1.4"
+  },
+  {
+   "id": "prevail",
+   "word": "prevail",
+   "pos": "verb",
+   "en": "In the end, common sense [prevailed] and the plan was dropped.",
+   "def": "win, or become the accepted view, after a struggle",
+   "th": "ชนะ มีชัย เป็นที่ยอมรับในที่สุด",
+   "col": [
+    "common sense prevailed",
+    "justice will prevail"
+   ],
+   "you": "When has common sense prevailed in your life?",
+   "emoji": "🏆",
+   "art": "m2:excited:up@c | bulb@36/50*0.9 trophy@166/150*0.9 sparkle@166/104*0.7"
+  },
+  {
+   "id": "proclaim",
+   "word": "proclaim",
+   "pos": "verb",
+   "en": "The new ruler [proclaimed] a national holiday.",
+   "def": "announce something publicly and officially",
+   "th": "ประกาศ (อย่างเป็นทางการ)",
+   "col": [
+    "proclaim independence",
+    "proclaim victory"
+   ],
+   "you": "What would you proclaim if you ruled for a day?",
+   "emoji": "📣",
+   "art": "od:excited:wave@l | crown@top/0/8*0.6 megaphone@hR/6/-2*0.9 calendar@150/120*0.9 confetti@150/56"
+  },
+  {
+   "id": "propaganda",
+   "word": "propaganda",
+   "pos": "noun",
+   "en": "The poster was pure wartime [propaganda].",
+   "def": "one-sided information used to push political ideas",
+   "th": "การโฆษณาชวนเชื่อ",
+   "col": [
+    "political propaganda",
+    "spread propaganda",
+    "propaganda machine"
+   ],
+   "you": "How can you recognise propaganda?",
+   "emoji": "📢",
+   "art": "m1:thinking@l | ^frame@150/96*1.4 megaphone@150/94*0.7 star@178/66*0.4 question@side/2/-4*0.7"
+  },
+  {
+   "id": "province",
+   "word": "province",
+   "pos": "noun",
+   "en": "Chiang Mai is the largest [province] in northern Thailand.",
+   "def": "one of the large areas a country is divided into",
+   "th": "จังหวัด",
+   "col": [
+    "a northern province",
+    "in the province of"
+   ],
+   "you": "Which province were you born in?",
+   "emoji": "🗺️",
+   "art": "f2:happy:point@l | map@150/104*1.5 star@150/80*0.4 mountain@150/172*0.6"
+  },
+  {
+   "id": "provincial",
+   "word": "provincial",
+   "pos": "adjective",
+   "en": "She left a small [provincial] town to study in Bangkok.",
+   "def": "from or about the areas outside the capital",
+   "th": "ต่างจังหวัด ประจำจังหวัด",
+   "col": [
+    "provincial town",
+    "provincial government"
+   ],
+   "you": "Did you grow up in the capital or a provincial town?",
+   "emoji": "🏡",
+   "art": "f5:happy:holdR@sc | ^house@36/130*0.8 ^city@166/120*0.8 arrowright@100/40*1 suitcase@hR/6/6*0.8"
+  },
+  {
+   "id": "radical",
+   "word": "radical",
+   "pos": "adjective",
+   "en": "The new director wants [radical] changes to the way we work.",
+   "def": "very big and basic, changing the core of something",
+   "th": "ขั้นรุนแรง ถอนรากถอนโคน",
+   "col": [
+    "radical change",
+    "radical idea",
+    "radical reform"
+   ],
+   "you": "What radical change would you make at work?",
+   "emoji": "🔄",
+   "art": "m3:excited:out@l | ^boarddown@150/96*1.3 refresh@150/94*0.7 exclaim@180/40"
+  },
+  {
+   "id": "rally",
+   "word": "rally",
+   "pos": "noun",
+   "en": "Thousands joined the climate [rally] in the city centre.",
+   "def": "a large public meeting to support or protest something",
+   "th": "การชุมนุม การเดินขบวน",
+   "col": [
+    "a rally against",
+    "hold a rally",
+    "political rally"
+   ],
+   "you": "Have you ever been to a rally?",
+   "emoji": "✊",
+   "art": "f1:excited:wave@sl,m4:excited:up@sc,f3:happy:wave@sr | ^city@100/50*1.1 flagpole@hR/4/-10*0.6 megaphone@hR2/4/-6*1.1"
+  },
+  {
+   "id": "referendum",
+   "word": "referendum",
+   "pos": "noun",
+   "en": "The country will hold a [referendum] on the new constitution.",
+   "def": "a vote in which all citizens decide one question",
+   "th": "การลงประชามติ",
+   "col": [
+    "hold a referendum",
+    "referendum on",
+    "vote in a referendum"
+   ],
+   "you": "Should big decisions be made by referendum?",
+   "emoji": "🗳️",
+   "art": "m2:thinking:holdR@l | card@hR/4/-6*0.6 ballotbox@150/154*1.3 check@134/92*0.7 cross@168/92*0.7"
+  },
+  {
+   "id": "reform",
+   "word": "reform",
+   "pos": "noun",
+   "en": "The government promised a major tax [reform].",
+   "def": "a change that improves a system",
+   "th": "การปฏิรูป",
+   "col": [
+    "tax reform",
+    "education reform",
+    "carry out reforms"
+   ],
+   "you": "What reform does your country need?",
+   "emoji": "🔧",
+   "art": "f4:neutral:point@l | ^building@150/96*1 wrench@140/164*1 coins@180/172*0.7"
+  },
+  {
+   "id": "regime",
+   "word": "regime",
+   "pos": "noun",
+   "en": "The old [regime] controlled the newspapers and television.",
+   "def": "a government, especially a strict one that was not freely chosen",
+   "th": "ระบอบ รัฐบาล (มักเผด็จการ)",
+   "col": [
+    "military regime",
+    "the old regime",
+    "regime change"
+   ],
+   "you": "Why do strict regimes control the media?",
+   "emoji": "🏰",
+   "art": "m1:worried@l | ^castle@150/96*1.1 newspaper@136/172*0.7 lock@174/164*0.6"
+  },
+  {
+   "id": "rebel",
+   "word": "rebel",
+   "pos": "noun",
+   "en": "My brother was a bit of a [rebel] at school.",
+   "def": "someone who refuses to follow rules or fights against people in power",
+   "th": "กบฏ คนหัวขบถ",
+   "col": [
+    "a teenage rebel",
+    "rebel forces",
+    "rebel group"
+   ],
+   "you": "Were you a rebel as a teenager?",
+   "emoji": "🎸",
+   "art": "m1:annoyed:shrug@l,od:annoyed:point@r! | ^school@100/40*0.6 sunglasses@eyes*0.9 anger@side1"
+  },
+  {
+   "id": "rebellion",
+   "word": "rebellion",
+   "pos": "noun",
+   "en": "The book describes a farmers' [rebellion] in the 1500s.",
+   "def": "an organised fight against the people in power",
+   "th": "การกบฏ การลุกฮือ",
+   "col": [
+    "lead a rebellion",
+    "rise in rebellion",
+    "teenage rebellion"
+   ],
+   "you": "What do you know about rebellions in history?",
+   "emoji": "🏴",
+   "art": "f2:thinking:hold@l | book@hC/0/-4*0.8 crown@150/44*0.9 flagpole@122/150*0.9 flagpole@178/150*0.9"
+  },
+  {
+   "id": "republic",
+   "word": "republic",
+   "pos": "noun",
+   "en": "France became a [republic] after the revolution.",
+   "def": "a country with an elected leader and no king or queen",
+   "th": "สาธารณรัฐ",
+   "col": [
+    "a republic",
+    "become a republic"
+   ],
+   "you": "Is your country a republic or a monarchy?",
+   "emoji": "🏛️",
+   "art": "f3:curious:point@l | globe@150/150*0.9 flagpole@140/76*1 crown@180/40*0.5 cross@180/40*0.8"
+  },
+  {
+   "id": "revolutionary",
+   "word": "revolutionary",
+   "pos": "adjective",
+   "en": "The smartphone was a truly [revolutionary] invention.",
+   "def": "completely new and changing everything",
+   "th": "ปฏิวัติวงการ ล้ำยุค",
+   "col": [
+    "revolutionary idea",
+    "revolutionary technology"
+   ],
+   "you": "What do you think was the most revolutionary invention?",
+   "emoji": "💡",
+   "art": "m4:excited:holdR@sc | phone@hR/0/-4*0.6 bulb@170/50*0.9 sparkle@36/60 sparkle@36/140*0.7"
+  },
+  {
+   "id": "rhetoric",
+   "word": "rhetoric",
+   "pos": "noun",
+   "en": "Voters are tired of empty [rhetoric] and want real action.",
+   "def": "impressive speech that may not be honest or useful",
+   "th": "วาทศิลป์ คำพูดสวยหรู",
+   "col": [
+    "political rhetoric",
+    "empty rhetoric",
+    "campaign rhetoric"
+   ],
+   "you": "Do politicians' speeches persuade you?",
+   "emoji": "🗣️",
+   "art": "m2:excited:wave@l,f4:annoyed:shrug@r! | mic@hR/4/-4*0.7 say@side/0/-6*0.9 star@side/0/-8*0.4 gloom@side1"
+  },
+  {
+   "id": "riot",
+   "word": "riot",
+   "pos": "noun",
+   "en": "The match was stopped after a [riot] broke out in the stands.",
+   "def": "violent, noisy disorder by a crowd in a public place",
+   "th": "การจลาจล",
+   "col": [
+    "riot police",
+    "a riot broke out",
+    "start a riot"
+   ],
+   "you": "Why do riots sometimes happen after football matches?",
+   "emoji": "🚨",
+   "art": "m3:surprised:hold@l | newspaper@hC/0/-4*0.9 police@150/60*1 ball@150/156*1 exclaim@180/36"
+  },
+  {
+   "id": "rifle",
+   "word": "rifle",
+   "pos": "noun",
+   "en": "Guards carried their [rifles] during the parade.",
+   "def": "a long gun held against the shoulder",
+   "th": "ปืนไรเฟิล",
+   "col": [
+    "hunting rifle",
+    "carry a rifle"
+   ],
+   "you": "Have you ever watched a military parade?",
+   "emoji": "🎖️",
+   "art": "m5:neutral:chest@sc | cap@top/0/8*0.8 flagpole@36/120*1 flagpole@164/120*1 medal@belly/0/-14*0.6"
+  },
+  {
+   "id": "socialist",
+   "word": "socialist",
+   "pos": "adjective",
+   "en": "The party has a [socialist] tradition of free health care.",
+   "def": "believing the state should share wealth and run key services",
+   "th": "สังคมนิยม",
+   "col": [
+    "socialist party",
+    "socialist policies"
+   ],
+   "you": "What do you think the state should provide for free?",
+   "emoji": "🌹",
+   "art": "f1:neutral:point@l | ^hospital@150/110*1.1 heart@150/46*0.7 flowerc-e05a5a@180/170*0.8"
+  },
+  {
+   "id": "solidarity",
+   "word": "solidarity",
+   "pos": "noun",
+   "en": "Workers wore red hearts in [solidarity] with the nurses.",
+   "def": "support among people who share the same aim",
+   "th": "ความเป็นน้ำหนึ่งใจเดียว ความสมานฉันท์",
+   "col": [
+    "in solidarity with",
+    "show solidarity"
+   ],
+   "you": "How do people show solidarity in your country?",
+   "emoji": "🤝",
+   "art": "f2:happy:chest@sl,m3:happy:chest@sc,f5:happy:chest@sr | heart@belly/-10/-16*0.35 heart@belly1/-10/-16*0.35 nurse@top2/0/10*0.7 handshake@100/30*1.3"
+  },
+  {
+   "id": "secular",
+   "word": "secular",
+   "pos": "adjective",
+   "en": "The country has a [secular] constitution that protects all religions.",
+   "def": "not connected with religion",
+   "th": "ทางโลก ไม่เกี่ยวกับศาสนา",
+   "col": [
+    "secular state",
+    "secular education",
+    "secular society"
+   ],
+   "you": "Did you go to a religious or a secular school?",
+   "emoji": "🏫",
+   "art": "f3:neutral:point@sc | ^temple@36/110*0.7 ^church@100/44*0.6 ^mosque@164/110*0.7"
+  },
+  {
+   "id": "sentiment",
+   "word": "sentiment",
+   "pos": "noun",
+   "en": "Public [sentiment] has turned against the new airport.",
+   "def": "a general feeling or opinion that people have",
+   "th": "ความรู้สึก ทัศนคติ (ของสาธารณะ)",
+   "col": [
+    "public sentiment",
+    "anti-war sentiment",
+    "share the sentiment"
+   ],
+   "you": "How is public sentiment measured?",
+   "emoji": "💭",
+   "art": "m1:annoyed@sl,f4:annoyed@sc,m2:annoyed@sr | think@100/32*1 plane@100/30*0.5 cross@100/30*0.7"
+  },
+  {
+   "id": "say-n",
+   "word": "say",
+   "pos": "noun",
+   "en": "Local residents want more [say] in how the land is used.",
+   "def": "the right to give your opinion and influence a decision",
+   "th": "สิทธิ์ออกเสียง สิทธิ์มีส่วนร่วมตัดสินใจ",
+   "col": [
+    "have a say",
+    "have no say in",
+    "the final say"
+   ],
+   "you": "Who has the final say at home?",
+   "emoji": "🙋",
+   "art": "f1:happy:wave@l,od:neutral:hold@r! | file@hC1/0/-4*0.7 say@side/0/-6*0.9 tree@side/0/-8*0.4"
+  }
+ ]
+}

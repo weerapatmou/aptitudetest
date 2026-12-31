@@ -1,0 +1,341 @@
+{
+ "id": "b1-3-people",
+ "title": "People and roles",
+ "th": "ผู้คนและบทบาท",
+ "emoji": "👥",
+ "bg": "#fbeff4",
+ "section": "b1",
+ "cards": [
+  {
+   "id": "priest",
+   "word": "priest",
+   "pos": "noun",
+   "en": "The [priest] gave a short talk at the wedding.",
+   "def": "a person who leads religious services",
+   "th": "นักบวช บาทหลวง",
+   "col": [
+    "the local priest",
+    "a parish priest"
+   ],
+   "you": "Have you ever been to a wedding in a church?",
+   "emoji": "⛪",
+   "art": "f2:happy@sl,od:happy:hold@sc,m3:happy@sr! | bookopen@hC1*0.8 hearts@100/40*0.8"
+  },
+  {
+   "id": "prince",
+   "word": "prince",
+   "pos": "noun",
+   "en": "The young [prince] waved to the crowd.",
+   "def": "the son of a king or queen",
+   "th": "เจ้าชาย",
+   "col": [
+    "a young prince",
+    "a fairy-tale prince"
+   ],
+   "you": "Which fairy-tale prince do you remember?",
+   "emoji": "🤴",
+   "art": "m1:happy:wave | crown@top/0/10*0.8 ^flagpole@170/110*1.1 confetti@40/50"
+  },
+  {
+   "id": "princess",
+   "word": "princess",
+   "pos": "noun",
+   "en": "My niece wants to dress up as a [princess].",
+   "def": "the daughter of a king or queen",
+   "th": "เจ้าหญิง",
+   "col": [
+    "dress up as a princess",
+    "a fairy-tale princess"
+   ],
+   "you": "Did you have a favourite princess story as a child?",
+   "emoji": "👸",
+   "art": "f5:excited:up | crown@top/0/10*0.7 dress@162/150*1.1 sparkle@40/60"
+  },
+  {
+   "id": "principal",
+   "word": "principal",
+   "pos": "noun",
+   "en": "The [principal] wants to see you in her office.",
+   "def": "the head of a school",
+   "th": "ครูใหญ่ ผู้อำนวยการโรงเรียน",
+   "col": [
+    "school principal",
+    "the principal's office"
+   ],
+   "you": "What was your school principal like?",
+   "emoji": "🏫",
+   "art": "m1:worried@l,f4:neutral:point@r! | ^school@100/56*0.8 sweat@side"
+  },
+  {
+   "id": "producer",
+   "word": "producer",
+   "pos": "noun",
+   "en": "The [producer] decides how much money the film can spend.",
+   "def": "the person in charge of making a film, show or record",
+   "th": "โปรดิวเซอร์ ผู้อำนวยการสร้าง",
+   "col": [
+    "film producer",
+    "music producer"
+   ],
+   "you": "Would you like to be a film producer?",
+   "emoji": "🎬",
+   "art": "m4:happy:holdR@l | clipboard@hR*0.8 camera@152/130*1.1 money@156/62*0.9"
+  },
+  {
+   "id": "sailor",
+   "word": "sailor",
+   "pos": "noun",
+   "en": "My grandfather was a [sailor] for twenty years.",
+   "def": "a person who works on a ship",
+   "th": "กะลาสี ลูกเรือ",
+   "col": [
+    "an old sailor",
+    "a young sailor"
+   ],
+   "you": "Would you enjoy life as a sailor?",
+   "emoji": "⚓",
+   "art": "od:happy:wave@l | boat@150/146*1.3 waves@150/180*1.4 bird@170/50*0.6"
+  },
+  {
+   "id": "servant",
+   "word": "servant",
+   "pos": "noun",
+   "en": "In the old story, the [servant] brings the king his dinner.",
+   "def": "someone who works in another person's house, cooking or cleaning",
+   "th": "คนรับใช้",
+   "col": [
+    "a loyal servant",
+    "house servant"
+   ],
+   "you": "Would you like to have someone to cook and clean for you?",
+   "emoji": "🫖",
+   "art": "m3:happy:hold@l,od:happy@r! | tray@hC*0.9 soup@hC/0/-8*0.6 crown@top1/0/10*0.7"
+  },
+  {
+   "id": "stranger",
+   "word": "stranger",
+   "pos": "noun",
+   "en": "Never get into a car with a [stranger].",
+   "def": "a person you do not know",
+   "th": "คนแปลกหน้า",
+   "col": [
+    "talk to strangers",
+    "a total stranger"
+   ],
+   "you": "Do you talk to strangers on trains?",
+   "emoji": "🕵️",
+   "art": "f2:worried@l,m5:neutral:wave@r! | question@side*0.8 car@100/178*0.6"
+  },
+  {
+   "id": "supporter",
+   "word": "supporter",
+   "pos": "noun",
+   "en": "He's been a [supporter] of the local team for years.",
+   "def": "a fan of a team, or someone who backs an idea",
+   "th": "แฟนคลับ ผู้สนับสนุน",
+   "col": [
+    "football supporter",
+    "a loyal supporter"
+   ],
+   "you": "Which team are you a supporter of?",
+   "emoji": "📣",
+   "art": "m2:excited:up | horn@160/120*0.9 ball@42/172*0.8 confetti@100/36*1.2"
+  },
+  {
+   "id": "trainer",
+   "word": "trainer",
+   "pos": "noun",
+   "en": "My [trainer] makes me run five kilometres every morning.",
+   "def": "a person who teaches you a sport or a skill",
+   "th": "เทรนเนอร์ ผู้ฝึกสอน",
+   "col": [
+    "personal trainer",
+    "fitness trainer"
+   ],
+   "you": "Have you ever worked with a personal trainer?",
+   "emoji": "🏋️",
+   "art": "m3:happy:point@l,f2:worried:hold@r! | dumbbell@hC1*0.8 sweat@side1"
+  },
+  {
+   "id": "viewer",
+   "word": "viewer",
+   "pos": "noun",
+   "en": "The show has millions of [viewers] every week.",
+   "def": "a person who watches TV or videos",
+   "th": "ผู้ชม",
+   "col": [
+    "TV viewers",
+    "millions of viewers"
+   ],
+   "you": "What show do you watch every week?",
+   "emoji": "📺",
+   "art": "f3:happy@sl,m1:laugh@sr! | ^tv@100/68*1.2 popcorn@100/170*0.7"
+  },
+  {
+   "id": "volunteer",
+   "word": "volunteer",
+   "pos": "noun",
+   "en": "She works as a [volunteer] at the animal shelter.",
+   "def": "someone who helps without being paid",
+   "th": "อาสาสมัคร",
+   "col": [
+    "volunteer work",
+    "a hospital volunteer"
+   ],
+   "you": "Have you ever worked as a volunteer?",
+   "emoji": "🙋",
+   "art": "f4:happy:holdR | bowl@hR*0.7 dog@46/164*0.9 heart@150/50"
+  },
+  {
+   "id": "youth",
+   "word": "youth",
+   "pos": "noun",
+   "en": "My grandpa likes to tell stories about his [youth].",
+   "def": "the time of life when you are young",
+   "th": "วัยหนุ่มสาว",
+   "col": [
+    "in my youth",
+    "youth club"
+   ],
+   "you": "What did you love doing in your youth?",
+   "emoji": "🧒",
+   "art": "od:happy@l | think@150/56*1.1 bicycle@150/54*0.45"
+  },
+  {
+   "id": "relative",
+   "word": "relative",
+   "pos": "noun",
+   "en": "All our [relatives] come to our house for New Year.",
+   "def": "a member of your family",
+   "th": "ญาติ",
+   "col": [
+    "close relatives",
+    "a distant relative"
+   ],
+   "you": "How many relatives do you see at New Year?",
+   "emoji": "👪",
+   "art": "om:happy@sl,f2:happy:wave@sc,m4:happy@sr! | ^house@100/58*1.0 confetti@100/30"
+  },
+  {
+   "id": "staff",
+   "word": "staff",
+   "pos": "noun",
+   "en": "The hotel [staff] were really friendly.",
+   "def": "the people who work for a company or place",
+   "th": "พนักงาน",
+   "col": [
+    "hotel staff",
+    "staff room",
+    "members of staff"
+   ],
+   "you": "Which staff were friendly on your last trip?",
+   "emoji": "🧑‍💼",
+   "art": "f3:happy:wave@l,m5:happy:wave@r! | ^hotel@100/66*1.0 tie@belly1*0.6"
+  },
+  {
+   "id": "union",
+   "word": "union",
+   "pos": "noun",
+   "en": "The [union] asked for better pay for the drivers.",
+   "def": "a group of workers who join together to protect their rights",
+   "th": "สหภาพแรงงาน",
+   "col": [
+    "trade union",
+    "join a union"
+   ],
+   "you": "Is there a union where you work?",
+   "emoji": "✊",
+   "art": "m1:annoyed:up@sl,f2:annoyed:up@sc,m4:annoyed:up@sr | t:MORE_PAY@100/36*1.1"
+  },
+  {
+   "id": "royal",
+   "word": "royal",
+   "pos": "adjective",
+   "en": "We visited the old [royal] palace on our trip.",
+   "def": "connected with a king or queen",
+   "th": "ของราชวงศ์ หลวง",
+   "col": [
+    "the royal family",
+    "a royal palace"
+   ],
+   "you": "Have you visited a royal palace?",
+   "emoji": "👑",
+   "art": "f2:happy:point@l | ^museum@152/134*1.3 crown@152/62*1.1"
+  },
+  {
+   "id": "retired",
+   "word": "retired",
+   "pos": "adjective",
+   "en": "My dad is [retired] now and goes fishing every day.",
+   "def": "no longer working because of age",
+   "th": "เกษียณแล้ว",
+   "col": [
+    "a retired teacher",
+    "newly retired"
+   ],
+   "you": "What will you do when you're retired?",
+   "emoji": "🎣",
+   "art": "od:happy:holdR@l | ^river@156/178*1.1 fishy@150/150*0.8 sun@170/40*0.7"
+  },
+  {
+   "id": "shy",
+   "word": "shy",
+   "pos": "adjective",
+   "en": "He's a bit [shy] when he meets new people.",
+   "def": "nervous and quiet with people you don't know",
+   "th": "ขี้อาย",
+   "col": [
+    "a bit shy",
+    "too shy to speak"
+   ],
+   "you": "Were you shy as a child?",
+   "emoji": "😳",
+   "art": "m2:sorry:chest@l,f3:happy:wave@r! | cheeks@eyes/0/8 sweat@side"
+  },
+  {
+   "id": "talented",
+   "word": "talented",
+   "pos": "adjective",
+   "en": "She's a really [talented] singer.",
+   "def": "very good at something naturally",
+   "th": "มีพรสวรรค์",
+   "col": [
+    "a talented player",
+    "highly talented"
+   ],
+   "you": "Who is the most talented person you know?",
+   "emoji": "🌟",
+   "art": "f5:happy:holdR | mic@hR*0.8 note@44/50 star@160/50 note@166/100*0.7"
+  },
+  {
+   "id": "sensible",
+   "word": "sensible",
+   "pos": "adjective",
+   "en": "Wear [sensible] shoes for the long walk.",
+   "def": "practical and showing good judgement",
+   "th": "มีเหตุผล เหมาะสม",
+   "col": [
+    "sensible shoes",
+    "a sensible idea"
+   ],
+   "you": "What is the most sensible thing you did this week?",
+   "emoji": "👟",
+   "art": "f2:happy:point | shoe@156/170*1.1 check@156/136*0.8"
+  },
+  {
+   "id": "silly",
+   "word": "silly",
+   "pos": "adjective",
+   "en": "Stop being [silly] and eat your dinner!",
+   "def": "acting in a funny, not serious way",
+   "th": "ทำตัวไร้สาระ ตลก ๆ",
+   "col": [
+    "a silly mistake",
+    "don't be silly"
+   ],
+   "you": "What silly thing did you do as a kid?",
+   "emoji": "🤪",
+   "art": "m1:laugh:up@l,om:annoyed:point@r! | partyhat@top*0.6 plate@100/180*0.7"
+  }
+ ]
+}

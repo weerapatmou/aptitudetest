@@ -1,0 +1,325 @@
+{
+ "id": "b2-6-feel",
+ "title": "Feelings and impressions",
+ "th": "ความรู้สึกและความประทับใจ",
+ "emoji": "😮",
+ "bg": "#fbeff4",
+ "section": "b2",
+ "cards": [
+  {
+   "id": "stare",
+   "word": "stare",
+   "pos": "verb",
+   "en": "Why is that man [staring] at me?",
+   "def": "look at someone for a long time",
+   "th": "จ้องมอง",
+   "col": [
+    "stare at",
+    "stop staring"
+   ],
+   "you": "What do you do when someone stares at you?",
+   "emoji": "👀",
+   "art": "f2:worried@l,m3:neutral@r! | dots@100/90*0.8 sweat@side"
+  },
+  {
+   "id": "struggle",
+   "word": "struggle",
+   "pos": "verb",
+   "en": "I [struggled] to carry my suitcase up the stairs.",
+   "def": "try very hard to do something difficult",
+   "th": "ดิ้นรน พยายามอย่างหนัก",
+   "col": [
+    "struggle to",
+    "a real struggle"
+   ],
+   "you": "What did you struggle with this year?",
+   "emoji": "😓",
+   "art": "m1:worried:holdR@sl~-8 | ^stairs@150/150*1.4 suitcase@hR/4/-4*0.9 sweat@side sweat@top/-10/0"
+  },
+  {
+   "id": "suffering",
+   "word": "suffering",
+   "pos": "noun",
+   "en": "The new medicine reduced his [suffering] a lot.",
+   "def": "pain or great sadness",
+   "th": "ความทุกข์ทรมาน",
+   "col": [
+    "reduce suffering",
+    "human suffering"
+   ],
+   "you": "What helps people deal with suffering?",
+   "emoji": "💊",
+   "art": "od:sorry:chest@sl | pills@150/150*1.2 thermo@176/90*0.9 heart@130/80*0.7"
+  },
+  {
+   "id": "tension",
+   "word": "tension",
+   "pos": "noun",
+   "en": "You could feel the [tension] in the room before the results.",
+   "def": "a nervous, worried feeling between people",
+   "th": "ความตึงเครียด",
+   "col": [
+    "tension in the room",
+    "ease the tension"
+   ],
+   "you": "When do you feel tension at work?",
+   "emoji": "😬",
+   "art": "f1:worried@sl,m2:worried@sc,f4:worried@sr | envelope@100/36*0.8 zigzag@56/50 zigzag@144/50 sweat@side1"
+  },
+  {
+   "id": "terrify",
+   "word": "terrify",
+   "pos": "verb",
+   "en": "Big spiders [terrify] my sister.",
+   "def": "make someone extremely afraid",
+   "th": "ทำให้กลัวมาก",
+   "col": [
+    "terrify me",
+    "absolutely terrified"
+   ],
+   "you": "What terrifies you?",
+   "emoji": "🕷️",
+   "art": "f3:surprised:face@sl | spider@150/120*1.6 exclaim@side sweat@top/-12/0"
+  },
+  {
+   "id": "tease",
+   "word": "tease",
+   "pos": "verb",
+   "en": "My brothers always [tease] me about my haircut.",
+   "def": "laugh at someone in a playful, sometimes unkind way",
+   "th": "ล้อเลียน แซว",
+   "col": [
+    "tease someone about",
+    "just teasing"
+   ],
+   "you": "Did your family tease you as a kid?",
+   "emoji": "😜",
+   "art": "m3:laugh:point@l,m1:annoyed@r! | cheeks@head1 anger@side1"
+  },
+  {
+   "id": "swear",
+   "word": "swear",
+   "pos": "verb",
+   "en": "I [swear] I didn't eat your cake!",
+   "def": "promise that something is really true",
+   "th": "สาบาน",
+   "col": [
+    "I swear",
+    "swear to tell the truth"
+   ],
+   "you": "Have you ever sworn to keep a secret?",
+   "emoji": "🤞",
+   "art": "m4:sorry:wave@l,f5:annoyed:out@r! | plateempty@100/172*0.8 question@side1"
+  },
+  {
+   "id": "whisper",
+   "word": "whisper",
+   "pos": "verb",
+   "en": "She [whispered] the answer so the teacher wouldn't hear.",
+   "def": "speak very quietly",
+   "th": "กระซิบ",
+   "col": [
+    "whisper something",
+    "in a whisper"
+   ],
+   "you": "When do you whisper?",
+   "emoji": "🤫",
+   "art": "f1:happy:phone@l,f4:curious@r! | say@100/56*0.6 dots@100/54*0.4"
+  },
+  {
+   "id": "weakness",
+   "word": "weakness",
+   "pos": "noun",
+   "en": "My biggest [weakness] is chocolate.",
+   "def": "something you are not good at or can't resist",
+   "th": "จุดอ่อน",
+   "col": [
+    "my biggest weakness",
+    "strengths and weaknesses"
+   ],
+   "you": "What's your biggest weakness?",
+   "emoji": "🍫",
+   "art": "f2:sorry:hold@c | chocolate@hC*0.9 heart@40/60 heart@160/50"
+  },
+  {
+   "id": "tough",
+   "word": "tough",
+   "pos": "adjective",
+   "en": "It was a [tough] decision to leave my hometown.",
+   "def": "difficult and hard to deal with",
+   "th": "ยาก ลำบาก",
+   "col": [
+    "a tough decision",
+    "tough times"
+   ],
+   "you": "What was your toughest decision?",
+   "emoji": "💪",
+   "art": "m5:thinking:chest@sl | think@150/56*1.4 house@136/54*0.4 city@166/54*0.4 sweat@side"
+  },
+  {
+   "id": "unfortunate",
+   "word": "unfortunate",
+   "pos": "adjective",
+   "en": "It was [unfortunate] that it rained on their wedding day.",
+   "def": "unlucky or sad",
+   "th": "โชคร้าย น่าเสียดาย",
+   "col": [
+    "unfortunate timing",
+    "an unfortunate accident"
+   ],
+   "you": "What unfortunate thing happened at an event you went to?",
+   "emoji": "🌧️",
+   "art": "f3:sorry@l,m2:sorry@r! | cloudgray@100/26*1.4 rain@100/54*1.3 gloom@top1"
+  },
+  {
+   "id": "unexpected",
+   "word": "unexpected",
+   "pos": "adjective",
+   "en": "We had an [unexpected] visitor this morning.",
+   "def": "surprising because you didn't think it would happen",
+   "th": "ไม่คาดคิด",
+   "col": [
+    "an unexpected guest",
+    "totally unexpected"
+   ],
+   "you": "What unexpected thing happened to you this week?",
+   "emoji": "🚪",
+   "art": "m1:surprised:up@l,om:happy:wave@r! | ^door@143/106*2.2 exclaim@side"
+  },
+  {
+   "id": "uncertainty",
+   "word": "uncertainty",
+   "pos": "noun",
+   "en": "There's a lot of [uncertainty] about jobs right now.",
+   "def": "not knowing what will happen",
+   "th": "ความไม่แน่นอน",
+   "col": [
+    "economic uncertainty",
+    "a time of uncertainty"
+   ],
+   "you": "What gives you uncertainty about the future?",
+   "emoji": "❓",
+   "art": "m4:worried:shrug@c | question@36/50 question@164/40*1.3 question@170/124*0.8"
+  },
+  {
+   "id": "unacceptable",
+   "word": "unacceptable",
+   "pos": "adjective",
+   "en": "Being two hours late without calling is [unacceptable].",
+   "def": "too bad to be allowed",
+   "th": "ยอมรับไม่ได้",
+   "col": [
+    "totally unacceptable",
+    "unacceptable behaviour"
+   ],
+   "you": "What behaviour is unacceptable at work?",
+   "emoji": "🚫",
+   "art": "f5:annoyed:out@l,m3:sorry@r! | clock@100/40*0.9 anger@side sweat@side1"
+  },
+  {
+   "id": "terribly",
+   "word": "terribly",
+   "pos": "adverb",
+   "en": "The soup was [terribly] salty.",
+   "def": "very badly; extremely",
+   "th": "อย่างมาก แย่มาก",
+   "col": [
+    "terribly sorry",
+    "go terribly wrong"
+   ],
+   "you": "When did something go terribly wrong for you?",
+   "emoji": "🧂",
+   "art": "m2:surprised:holdR@sl | spoon@hR/0/-6*0.7 soup@150/160*1.2 shaker@178/120*0.9 exclaim@side"
+  },
+  {
+   "id": "tear-cry",
+   "word": "tear",
+   "pos": "noun",
+   "en": "A [tear] ran down her face at the end of the film.",
+   "def": "a drop of water from your eye when you cry",
+   "th": "น้ำตา",
+   "col": [
+    "in tears",
+    "burst into tears"
+   ],
+   "you": "Which film made you cry?",
+   "emoji": "😢",
+   "art": "f4:sorry:cry@c | tear@eyes/-16/6 popcorn@164/172*0.8"
+  },
+  {
+   "id": "urge",
+   "word": "urge",
+   "pos": "verb",
+   "en": "Doctors [urge] people to drink more water.",
+   "def": "strongly advise someone to do something",
+   "th": "เรียกร้อง กระตุ้น",
+   "col": [
+    "strongly urge",
+    "urge someone to"
+   ],
+   "you": "What do your parents urge you to do?",
+   "emoji": "💧",
+   "art": "f3:neutral:point@sl | stethoscope@belly/0/-8*0.8 glasswater@150/130*1.3 exclaim@172/60"
+  },
+  {
+   "id": "striking",
+   "word": "striking",
+   "pos": "adjective",
+   "en": "That tall glass building is really [striking].",
+   "def": "very noticeable and attractive",
+   "th": "โดดเด่น สะดุดตา",
+   "col": [
+    "a striking colour",
+    "a striking difference"
+   ],
+   "you": "What's the most striking building you've seen?",
+   "emoji": "🏙️",
+   "art": "m1:surprised:point@sl | ^building@152/100*1.8 sparkle@184/36 sparkle@120/50*0.7"
+  },
+  {
+   "id": "stunning",
+   "word": "stunning",
+   "pos": "adjective",
+   "en": "The view from the plane was [stunning].",
+   "def": "extremely beautiful",
+   "th": "สวยงามมาก น่าตะลึง",
+   "col": [
+    "a stunning view",
+    "look stunning"
+   ],
+   "you": "What's the most stunning view you've seen?",
+   "emoji": "🏔️",
+   "art": "f1:excited:face@sl | ^planewindow@150/100*1.6 mountain@150/104*0.5 sparkle@184/40"
+  },
+  {
+   "id": "spectacular",
+   "word": "spectacular",
+   "pos": "adjective",
+   "en": "The fireworks on New Year's Eve were [spectacular].",
+   "def": "very exciting and impressive to look at",
+   "th": "ตระการตา น่าตื่นตาตื่นใจ",
+   "col": [
+    "a spectacular show",
+    "spectacular views"
+   ],
+   "you": "What spectacular event have you seen?",
+   "emoji": "🎆",
+   "art": "m3:excited:up@sl,f4:excited@sr | #e6e3f3 bang@100/40*1.3 shine@56/30 confetti@150/30 stars@130/64"
+  },
+  {
+   "id": "super",
+   "word": "super",
+   "pos": "adjective",
+   "en": "Thanks, that's [super] helpful!",
+   "def": "very, or very good (informal)",
+   "th": "สุดยอด มาก ๆ",
+   "col": [
+    "super helpful",
+    "super easy"
+   ],
+   "you": "What's super easy for you to cook?",
+   "emoji": "👍",
+   "art": "f5:excited:hold@l,m2:happy:holdR@r! | papers@hC*0.7 sparkle@side check@100/40"
+  }
+ ]
+}

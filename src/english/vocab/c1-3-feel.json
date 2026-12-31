@@ -1,0 +1,340 @@
+{
+ "id": "c1-3-feel",
+ "title": "Feelings and reactions",
+ "th": "ความรู้สึกและปฏิกิริยา",
+ "emoji": "💭",
+ "bg": "#f3eefb",
+ "section": "c1",
+ "cards": [
+  {
+   "id": "encouragement",
+   "word": "encouragement",
+   "pos": "noun",
+   "en": "Thanks for all your [encouragement] before my exam.",
+   "def": "words or actions that give someone confidence",
+   "th": "กำลังใจ",
+   "col": [
+    "words of encouragement",
+    "a lot of encouragement"
+   ],
+   "you": "Who gives you the most encouragement?",
+   "emoji": "📣",
+   "art": "f4:happy:wave@l,m1:happy:chest@r! | heart@100/46*0.7 book@100/182*0.5"
+  },
+  {
+   "id": "encouraging",
+   "word": "encouraging",
+   "pos": "adjective",
+   "en": "The first test results are very [encouraging].",
+   "def": "giving hope that things will go well",
+   "th": "น่ายินดี ให้ความหวัง",
+   "col": [
+    "encouraging results",
+    "an encouraging sign"
+   ],
+   "you": "What good news did you hear recently?",
+   "emoji": "📈",
+   "art": "m3:excited:point@l | ^board@150/96*1.2 sparkle@186/46 check@150/160*0.8"
+  },
+  {
+   "id": "frustrated",
+   "word": "frustrated",
+   "pos": "adjective",
+   "en": "I get so [frustrated] when my computer freezes.",
+   "def": "annoyed because you can't do what you want",
+   "th": "หงุดหงิด คับข้องใจ",
+   "col": [
+    "feel frustrated",
+    "get frustrated with"
+   ],
+   "you": "What makes you frustrated?",
+   "emoji": "😤",
+   "art": "m2:annoyed:face@l | laptop@150/160*1.1 refresh@150/106*0.8 anger@side/2/-6"
+  },
+  {
+   "id": "humble",
+   "word": "humble",
+   "pos": "adjective",
+   "en": "Despite her success, she stayed [humble] and kind.",
+   "def": "not thinking you're better than other people",
+   "th": "ถ่อมตัว",
+   "col": [
+    "stay humble",
+    "a humble person"
+   ],
+   "you": "Who is the most humble person you know?",
+   "emoji": "🙇",
+   "art": "f5:happy:chest | trophy@36/166*0.9 sparkle@36/130 heart@166/60*0.6"
+  },
+  {
+   "id": "frustrating",
+   "word": "frustrating",
+   "pos": "adjective",
+   "en": "Waiting on hold for an hour is so [frustrating].",
+   "def": "making you feel annoyed and impatient",
+   "th": "น่าหงุดหงิด",
+   "col": [
+    "really frustrating",
+    "a frustrating experience"
+   ],
+   "you": "What's the most frustrating thing about travelling?",
+   "emoji": "☎️",
+   "art": "f1:annoyed:phone | clock@166/56*0.9 note@36/60 dots@side/6/4"
+  },
+  {
+   "id": "hopeful",
+   "word": "hopeful",
+   "pos": "adjective",
+   "en": "We're [hopeful] that the weather will clear by the weekend.",
+   "def": "feeling that something good will probably happen",
+   "th": "มีความหวัง",
+   "col": [
+    "feel hopeful",
+    "remain hopeful"
+   ],
+   "you": "What are you hopeful about this year?",
+   "emoji": "🌤️",
+   "art": "f2:happy:chest | ^cloudgray@40/40*1 sun@160/40*1 rainbow@160/150*0.7"
+  },
+  {
+   "id": "frustration",
+   "word": "frustration",
+   "pos": "noun",
+   "en": "He threw his pen down in [frustration].",
+   "def": "the feeling of being annoyed when you can't succeed",
+   "th": "ความหงุดหงิด ความคับข้องใจ",
+   "col": [
+    "in frustration",
+    "sheer frustration"
+   ],
+   "you": "How do you deal with frustration?",
+   "emoji": "😫",
+   "art": "m4:annoyed:up | pen@150/182*0.7~40 papers@40/178*0.7 anger@side steam@top/0/-4"
+  },
+  {
+   "id": "guilt",
+   "word": "guilt",
+   "pos": "noun",
+   "en": "I felt a lot of [guilt] after forgetting her birthday.",
+   "def": "a bad feeling because you did something wrong",
+   "th": "ความรู้สึกผิด",
+   "col": [
+    "feel guilt",
+    "a sense of guilt"
+   ],
+   "you": "When did you last feel guilty?",
+   "emoji": "😔",
+   "art": "m1:sorry:chest@l,f3:annoyed@r! | calendar@100/36*0.7 cake@143/176*0.5 sweat@side"
+  },
+  {
+   "id": "fierce",
+   "word": "fierce",
+   "pos": "adjective",
+   "en": "There's [fierce] competition for places on the pilot programme.",
+   "def": "very strong and intense",
+   "th": "ดุเดือด รุนแรง",
+   "col": [
+    "fierce competition",
+    "a fierce storm"
+   ],
+   "you": "What's the toughest competition you've been in?",
+   "emoji": "🔥",
+   "art": "m1:annoyed@sl,f4:annoyed@sc,m5:annoyed@sr | flame@100/30*0.9"
+  },
+  {
+   "id": "hatred",
+   "word": "hatred",
+   "pos": "noun",
+   "en": "The film shows how [hatred] can divide a community.",
+   "def": "a very strong feeling of not liking someone",
+   "th": "ความเกลียดชัง",
+   "col": [
+    "deep hatred",
+    "hatred of"
+   ],
+   "you": "Which film made you think about how people treat each other?",
+   "emoji": "🎬",
+   "art": "f2:worried@l | ^tv@150/110*1.4 anger@138/100*0.6 anger@164/96*0.6"
+  },
+  {
+   "id": "haunt",
+   "word": "haunt",
+   "pos": "verb",
+   "en": "That sad story [haunted] me for weeks.",
+   "def": "stay in your mind and keep troubling you",
+   "th": "ตามหลอกหลอน ตามรบกวนจิตใจ",
+   "col": [
+    "haunt your dreams",
+    "haunted by memories"
+   ],
+   "you": "What memory still stays with you?",
+   "emoji": "👻",
+   "art": "f3:worried:face | ^windownight@166/56*0.8 think@36/44 bookopen@36/42*0.5 dots@side"
+  },
+  {
+   "id": "inclined",
+   "word": "inclined",
+   "pos": "adjective",
+   "en": "I'm [inclined] to agree with you on this one.",
+   "def": "wanting to do or believe something",
+   "th": "โน้มเอียง มีแนวโน้ม",
+   "col": [
+    "inclined to agree",
+    "be inclined to"
+   ],
+   "you": "What are you inclined to do on a rainy weekend?",
+   "emoji": "🤔",
+   "art": "od:thinking@l,f2:happy:point@r! | check@100/46*0.8 dots@side/6/0"
+  },
+  {
+   "id": "indulge",
+   "word": "indulge",
+   "pos": "verb",
+   "en": "On my birthday, I [indulge] in a big slice of chocolate cake.",
+   "def": "let yourself enjoy something special",
+   "th": "ตามใจตัวเอง",
+   "col": [
+    "indulge in",
+    "indulge yourself"
+   ],
+   "you": "How do you treat yourself after a long week?",
+   "emoji": "🍰",
+   "art": "f1:excited:holdR | cake@hR/4/-4*0.8 hearts@side partyhat@top/0/10*0.8"
+  },
+  {
+   "id": "instinct",
+   "word": "instinct",
+   "pos": "noun",
+   "en": "My first [instinct] was to run, but I stayed calm.",
+   "def": "a natural feeling that makes you act without thinking",
+   "th": "สัญชาตญาณ",
+   "col": [
+    "first instinct",
+    "follow your instincts"
+   ],
+   "you": "Do you usually follow your instincts?",
+   "emoji": "⚡",
+   "art": "m3:surprised:up | exclaim@side/4/-4 lines@36/140*0.8 spider@166/170*0.7"
+  },
+  {
+   "id": "inspiration",
+   "word": "inspiration",
+   "pos": "noun",
+   "en": "The ocean is my biggest [inspiration] for painting.",
+   "def": "something that gives you new ideas",
+   "th": "แรงบันดาลใจ",
+   "col": [
+    "a source of inspiration",
+    "draw inspiration from"
+   ],
+   "you": "Where do you find inspiration?",
+   "emoji": "🎨",
+   "art": "f4:happy:holdR@l | brush@hR/2/-4 easel@150/146*1.1 ^waves@100/194*2"
+  },
+  {
+   "id": "ignorance",
+   "word": "ignorance",
+   "pos": "noun",
+   "en": "Many mistakes come from [ignorance], not bad intentions.",
+   "def": "not knowing facts that you should know",
+   "th": "ความไม่รู้",
+   "col": [
+    "out of ignorance",
+    "ignorance is bliss"
+   ],
+   "you": "What did you learn recently that surprised you?",
+   "emoji": "❓",
+   "art": "m1:shrug@sc | question@50/50 question@150/56 dictionary@170/170*0.6"
+  },
+  {
+   "id": "inability",
+   "word": "inability",
+   "pos": "noun",
+   "en": "His [inability] to say no means he's always too busy.",
+   "def": "not being able to do something",
+   "th": "ความไม่สามารถ",
+   "col": [
+    "an inability to",
+    "an inability to focus"
+   ],
+   "you": "What do you find hard to refuse?",
+   "emoji": "🙅",
+   "art": "m4:worried:hold | stack@hC/0/-8*1 sweat@side"
+  },
+  {
+   "id": "grace",
+   "word": "grace",
+   "pos": "noun",
+   "en": "She moves across the stage with real [grace].",
+   "def": "smooth and beautiful movement",
+   "th": "ความสง่างาม",
+   "col": [
+    "with grace",
+    "grace under pressure"
+   ],
+   "you": "Who do you know who moves beautifully?",
+   "emoji": "🩰",
+   "art": "f2:happy:up | ^curtain@100/80*1.6 note@36/60 sparkle@164/60"
+  },
+  {
+   "id": "harsh",
+   "word": "harsh",
+   "pos": "adjective",
+   "en": "That was a bit [harsh]. He was only trying to help.",
+   "def": "too strong, cruel or unkind",
+   "th": "รุนแรง แรงเกินไป",
+   "col": [
+    "harsh words",
+    "harsh criticism"
+   ],
+   "you": "Have you ever said something too harsh?",
+   "emoji": "😬",
+   "art": "f5:annoyed:point@l,m2:sorry@r! | bolt@100/50 tear@eyes1/-14/4"
+  },
+  {
+   "id": "insult",
+   "word": "insult",
+   "pos": "noun",
+   "en": "Asking for a discount felt like an [insult] to the chef.",
+   "def": "something rude that hurts someone's feelings",
+   "th": "คำดูถูก การดูหมิ่น",
+   "col": [
+    "a personal insult",
+    "take it as an insult"
+   ],
+   "you": "What do you find insulting?",
+   "emoji": "😠",
+   "art": "m1:neutral:point@l,m4:annoyed@r! | chef@top1/0/10*0.9 anger@side1 t:-50%@100/36*1"
+  },
+  {
+   "id": "exaggerate",
+   "word": "exaggerate",
+   "pos": "verb",
+   "en": "Don't [exaggerate], it wasn't that big a fish!",
+   "def": "make something sound bigger or better than it really is",
+   "th": "พูดเกินจริง",
+   "col": [
+    "exaggerate the truth",
+    "slightly exaggerate"
+   ],
+   "you": "Do you ever make your stories sound bigger?",
+   "emoji": "🎣",
+   "art": "m3:excited:out@l,f1:annoyed:holdR@r! | fishy@hR1/4/-6*0.4 say@40/30 fishy@40/28*0.6"
+  },
+  {
+   "id": "frankly",
+   "word": "frankly",
+   "pos": "adverb",
+   "en": "[Frankly], I don't think the plan will work.",
+   "def": "said honestly and directly",
+   "th": "พูดตรง ๆ",
+   "col": [
+    "quite frankly",
+    "to put it frankly"
+   ],
+   "you": "When do you speak very honestly?",
+   "emoji": "🗣️",
+   "art": "f4:annoyed:shrug@l,m2:surprised@r! | cross@100/46 file@100/170*0.6"
+  }
+ ]
+}

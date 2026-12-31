@@ -1,0 +1,295 @@
+{
+ "id": "a1-1-small",
+ "title": "Small words 1",
+ "th": "คำเล็ก ๆ ที่ใช้บ่อย 1",
+ "emoji": "💬",
+ "bg": "#eaf4f4",
+ "section": "a1",
+ "cards": [
+  {
+   "id": "a-an",
+   "word": "a, an",
+   "pos": "determiner",
+   "en": "I'd like [a] coffee and an apple, please.",
+   "def": "one (used before a singular noun)",
+   "th": "หนึ่ง (คำนำหน้านาม)",
+   "col": [
+    "a cup",
+    "an apple"
+   ],
+   "you": "What did you eat today? Use a or an.",
+   "emoji": "☝️",
+   "art": "f1:happy:holdR | cup@hR/4/-4*0.8 apple@164/60*0.8 t:1@40/50*2"
+  },
+  {
+   "id": "an",
+   "word": "an",
+   "pos": "determiner",
+   "en": "I waited for [an] hour at the airport.",
+   "def": "the form of a used before a vowel sound",
+   "th": "หนึ่ง (ใช้หน้าเสียงสระ)",
+   "col": [
+    "an hour",
+    "an egg"
+   ],
+   "you": "What takes you an hour every day?",
+   "emoji": "⏰",
+   "art": "m2:annoyed@l | clock@150/70*1.1 t:1h@150/130*1.4"
+  },
+  {
+   "id": "about",
+   "word": "about",
+   "pos": "preposition",
+   "en": "This book is [about] a young pilot.",
+   "def": "on the subject of",
+   "th": "เกี่ยวกับ",
+   "col": [
+    "talk about",
+    "a film about"
+   ],
+   "you": "What's your favourite book about?",
+   "emoji": "📘",
+   "art": "f3:happy:hold | bookopen@hC/0/-6 think@164/44 plane@164/42*0.6"
+  },
+  {
+   "id": "all",
+   "word": "all",
+   "pos": "determiner",
+   "en": "[All] my friends came to the party.",
+   "def": "every one of a group",
+   "th": "ทั้งหมด ทุก",
+   "col": [
+    "all of us",
+    "all day"
+   ],
+   "you": "Do all your friends know each other?",
+   "emoji": "👥",
+   "art": "f1:happy:up@sl,m3:happy:up@sc,f4:happy:up@sr | confetti@100/30"
+  },
+  {
+   "id": "also",
+   "word": "also",
+   "pos": "adverb",
+   "en": "I speak Thai, and I [also] speak English.",
+   "def": "as well, too",
+   "th": "ด้วย เช่นกัน",
+   "col": [
+    "also known as",
+    "and also"
+   ],
+   "you": "What other language do you speak?",
+   "emoji": "➕",
+   "art": "m4:happy:chest | t:TH@36/50*1.4 t:+@100/22*1.4 t:EN@164/50*1.4"
+  },
+  {
+   "id": "and",
+   "word": "and",
+   "pos": "conjunction",
+   "en": "I'd like rice [and] chicken, please.",
+   "def": "joins two words or ideas",
+   "th": "และ",
+   "col": [
+    "you and me",
+    "and then"
+   ],
+   "you": "What do you usually have for lunch?",
+   "emoji": "➕",
+   "art": "f2:happy:point@l | ricebowl@128/130*0.9 t:+@156/130*1.4 drumstick@182/130*0.8"
+  },
+  {
+   "id": "another",
+   "word": "another",
+   "pos": "determiner",
+   "en": "Can I have [another] cup of tea?",
+   "def": "one more",
+   "th": "อีก (อันหนึ่ง)",
+   "col": [
+    "another one",
+    "another day"
+   ],
+   "you": "When do you want another holiday?",
+   "emoji": "➕",
+   "art": "m1:happy:holdR | teacup@hR/4/-6*0.8 teacup@40/150*0.8 t:+1@164/50*1.4"
+  },
+  {
+   "id": "any",
+   "word": "any",
+   "pos": "determiner",
+   "en": "Do you have [any] questions?",
+   "def": "some, even a small amount (in questions)",
+   "th": "ใด ๆ บ้าง",
+   "col": [
+    "any questions",
+    "any time"
+   ],
+   "you": "Do you have any plans tonight?",
+   "emoji": "❓",
+   "art": "m3:happy:out@l,f2:curious:wave@r! | question@side1"
+  },
+  {
+   "id": "anything",
+   "word": "anything",
+   "pos": "pronoun",
+   "en": "Do you need [anything] from the shop?",
+   "def": "any thing at all",
+   "th": "อะไรก็ได้ อะไรบ้าง",
+   "col": [
+    "anything else",
+    "anything at all"
+   ],
+   "you": "Is there anything you need right now?",
+   "emoji": "🛒",
+   "art": "f4:curious:phone@l | shopbag@150/150*1.2 question@150/90"
+  },
+  {
+   "id": "as",
+   "word": "as",
+   "pos": "preposition",
+   "en": "She works [as] a nurse.",
+   "def": "in the job or role of",
+   "th": "ในฐานะ เป็น",
+   "col": [
+    "work as",
+    "as a child"
+   ],
+   "you": "What do you work as?",
+   "emoji": "👩‍⚕️",
+   "art": "f3:happy:chest | nurse@top/0/8*0.8 hospital@164/60*0.7"
+  },
+  {
+   "id": "because",
+   "word": "because",
+   "pos": "conjunction",
+   "en": "I'm tired [because] I worked late.",
+   "def": "for the reason that",
+   "th": "เพราะว่า",
+   "col": [
+    "because I",
+    "just because"
+   ],
+   "you": "Why are you tired today?",
+   "emoji": "💤",
+   "art": "m2:hold:sleep | ^windownight@164/44*0.8 laptop@hC/0/-6*0.8 zzz@side*0.8"
+  },
+  {
+   "id": "because-of",
+   "word": "because of",
+   "pos": "preposition",
+   "en": "The flight was late [because of] the rain.",
+   "def": "as a result of",
+   "th": "เนื่องจาก เพราะ",
+   "col": [
+    "because of the weather",
+    "because of you"
+   ],
+   "you": "Have you ever been late because of the weather?",
+   "emoji": "🌧️",
+   "art": "f1:annoyed@sl | ^cloudgray@150/40*1.2 ^rain@150/70 plane@150/140"
+  },
+  {
+   "id": "both",
+   "word": "both",
+   "pos": "determiner",
+   "en": "[Both] my parents are teachers.",
+   "def": "the two, not just one",
+   "th": "ทั้งสอง",
+   "col": [
+    "both of us",
+    "both sides"
+   ],
+   "you": "Do both your parents work?",
+   "emoji": "👫",
+   "art": "m4:happy@l,f5:happy@r! | ^board@100/46*1.1 hearts@100/120*0.8"
+  },
+  {
+   "id": "but",
+   "word": "but",
+   "pos": "conjunction",
+   "en": "It's small [but] really comfortable.",
+   "def": "used to show a different idea",
+   "th": "แต่",
+   "col": [
+    "but also",
+    "yes, but"
+   ],
+   "you": "What's small but useful in your bag?",
+   "emoji": "🛋️",
+   "art": "f2:happy:chest@l | sofa@150/160 sparkle@150/120"
+  },
+  {
+   "id": "can",
+   "word": "can",
+   "pos": "modal verb",
+   "en": "I [can] swim, but not very fast.",
+   "def": "be able to",
+   "th": "สามารถ ได้",
+   "col": [
+    "can you",
+    "I can"
+   ],
+   "you": "What can you do well?",
+   "emoji": "💪",
+   "art": "m1:excited:up@sc | waves@100/184*2 sparkle@40/60"
+  },
+  {
+   "id": "cannot",
+   "word": "cannot",
+   "pos": "verb",
+   "en": "I [cannot] find my keys anywhere.",
+   "def": "am not able to",
+   "th": "ไม่สามารถ",
+   "col": [
+    "cannot find",
+    "cannot wait"
+   ],
+   "you": "What can't you live without?",
+   "emoji": "🔑",
+   "art": "m2:worried:shrug | think@164/44 key@164/42*0.5 question@40/60"
+  },
+  {
+   "id": "could",
+   "word": "could",
+   "pos": "modal verb",
+   "en": "[Could] you help me with this bag?",
+   "def": "a polite way to ask for something",
+   "th": "ช่วย...ได้ไหม (สุภาพ)",
+   "col": [
+    "could you",
+    "could I"
+   ],
+   "you": "How do you ask for help politely?",
+   "emoji": "🙏",
+   "art": "om:sorry:holdR@l,m3:happy:out@r! | suitcase@hR/6/0 sweat@side"
+  },
+  {
+   "id": "bye",
+   "word": "bye",
+   "pos": "exclamation",
+   "en": "[Bye]! See you at work tomorrow.",
+   "def": "a short word for goodbye",
+   "th": "บาย ลาก่อน",
+   "col": [
+    "bye for now",
+    "say bye"
+   ],
+   "you": "How do you say bye to friends?",
+   "emoji": "👋",
+   "art": "f4:happy:wave@l,m2:happy:wave@r! | sparkle@100/40"
+  },
+  {
+   "id": "dear",
+   "word": "dear",
+   "pos": "adjective",
+   "en": "[Dear] Mr Smith, thank you for your email.",
+   "def": "a word used at the start of a letter",
+   "th": "เรียน (ขึ้นต้นจดหมาย)",
+   "col": [
+    "Dear Sir",
+    "Dear Ann"
+   ],
+   "you": "Who did you last write a letter or email to?",
+   "emoji": "✉️",
+   "art": "m4:happy:holdR | envelope@hR/4/-6 pen@40/140*0.8"
+  }
+ ]
+}

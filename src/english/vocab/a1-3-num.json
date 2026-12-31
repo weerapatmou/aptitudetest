@@ -1,0 +1,261 @@
+{
+ "id": "a1-3-num",
+ "title": "Numbers and amounts",
+ "th": "ตัวเลขและปริมาณ",
+ "emoji": "🔢",
+ "bg": "#f3eefb",
+ "section": "a1",
+ "cards": [
+  {
+   "id": "nine",
+   "word": "nine",
+   "pos": "number",
+   "en": "The shop opens at [nine].",
+   "def": "the number 9",
+   "th": "เก้า",
+   "col": [
+    "nine o'clock",
+    "nine years old"
+   ],
+   "you": "What were you doing at nine this morning?",
+   "emoji": "9️⃣",
+   "art": "f2:happy:point@sl | t:9@146/80*3 clock@146/160*0.9"
+  },
+  {
+   "id": "nineteen",
+   "word": "nineteen",
+   "pos": "number",
+   "en": "My little brother is [nineteen] today.",
+   "def": "the number 19",
+   "th": "สิบเก้า",
+   "col": [
+    "nineteen years old",
+    "at nineteen"
+   ],
+   "you": "What did you do when you were nineteen?",
+   "emoji": "🎂",
+   "art": "m1:excited:up@sl | t:19@146/76*2.6 cake@146/156*1.2 partyhat@top*0.6"
+  },
+  {
+   "id": "ninety",
+   "word": "ninety",
+   "pos": "number",
+   "en": "My grandpa is almost [ninety].",
+   "def": "the number 90",
+   "th": "เก้าสิบ",
+   "col": [
+    "ninety years old",
+    "ninety percent"
+   ],
+   "you": "Do you know anyone who is over ninety?",
+   "emoji": "👴",
+   "art": "od:happy@sl | t:90@146/76*2.6 candle@146/156*1.1"
+  },
+  {
+   "id": "one",
+   "word": "one",
+   "pos": "number",
+   "en": "Can I have [one] coffee, please?",
+   "def": "the number 1",
+   "th": "หนึ่ง",
+   "col": [
+    "one more",
+    "one day",
+    "one of"
+   ],
+   "you": "What's one thing you can't live without?",
+   "emoji": "☝️",
+   "art": "f1:happy:wave@sl | t:1@146/66*2.4 coffeebig@146/140*1.3"
+  },
+  {
+   "id": "seven",
+   "word": "seven",
+   "pos": "number",
+   "en": "We have dinner at [seven] every evening.",
+   "def": "the number 7",
+   "th": "เจ็ด",
+   "col": [
+    "seven o'clock",
+    "seven days a week"
+   ],
+   "you": "What do you do at seven in the evening?",
+   "emoji": "7️⃣",
+   "art": "m4:happy@sl | t:7@146/66*2.6 meal@146/150*1.1"
+  },
+  {
+   "id": "seventeen",
+   "word": "seventeen",
+   "pos": "number",
+   "en": "She was [seventeen] when she learned to drive.",
+   "def": "the number 17",
+   "th": "สิบเจ็ด",
+   "col": [
+    "seventeen years old",
+    "at seventeen"
+   ],
+   "you": "What could you do at seventeen?",
+   "emoji": "🚗",
+   "art": "f3:happy:wave@sl | t:17@146/60*2.4 car@146/156*1.2"
+  },
+  {
+   "id": "second-next",
+   "word": "second",
+   "pos": "number",
+   "en": "Our office is on the [second] floor.",
+   "def": "next after the first",
+   "th": "ที่สอง",
+   "col": [
+    "second floor",
+    "second time",
+    "second place"
+   ],
+   "you": "What did you do on your second day at work?",
+   "emoji": "🥈",
+   "art": "m2:happy:point@sl | stairs@150/146*1.6 t:2@168/62*1.8"
+  },
+  {
+   "id": "meter",
+   "word": "meter",
+   "pos": "noun",
+   "en": "The water is only one [meter] deep here.",
+   "def": "a unit of length; 100 centimeters",
+   "th": "เมตร",
+   "col": [
+    "one meter",
+    "meters long",
+    "square meters"
+   ],
+   "you": "How tall are you in meters?",
+   "emoji": "📏",
+   "art": "m3:happy:hold | ruler@hC*1.2 t:1_m@158/56*1.2"
+  },
+  {
+   "id": "mile",
+   "word": "mile",
+   "pos": "noun",
+   "en": "I walk two [miles] to work every day.",
+   "def": "a unit of distance, about 1.6 kilometers",
+   "th": "ไมล์",
+   "col": [
+    "a mile away",
+    "miles per hour",
+    "walk a mile"
+   ],
+   "you": "How far is your home from work?",
+   "emoji": "🛣️",
+   "art": "f5:happy@sl~4 | roadsign@150/118*1.4 arrowright@150/170*1.0 lines@14/130"
+  },
+  {
+   "id": "number",
+   "word": "number",
+   "pos": "noun",
+   "en": "Can I have your phone [number]?",
+   "def": "a set of digits you use to call someone; also 1, 2, 3 …",
+   "th": "หมายเลข เบอร์",
+   "col": [
+    "phone number",
+    "wrong number",
+    "a large number of"
+   ],
+   "you": "Do you remember your best friend's number?",
+   "emoji": "🔢",
+   "art": "m1:curious:holdR@l,f4:happy@r! | phone@hR*0.8 say@side1*0.9 t:123@side1/0/-2*0.8"
+  },
+  {
+   "id": "part",
+   "word": "part",
+   "pos": "noun",
+   "en": "The best [part] of the trip was the beach.",
+   "def": "one piece of something bigger",
+   "th": "ส่วน ตอน",
+   "col": [
+    "part of",
+    "the best part",
+    "part one"
+   ],
+   "you": "What's the best part of your day?",
+   "emoji": "🧩",
+   "art": "f3:happy:point@sl | ^beachset@146/120*1.6 heart@176/58"
+  },
+  {
+   "id": "only",
+   "word": "only",
+   "pos": "adverb",
+   "en": "There's [only] one cookie left!",
+   "def": "no more than; just",
+   "th": "เท่านั้น แค่",
+   "col": [
+    "only one",
+    "the only",
+    "only just"
+   ],
+   "you": "What's the only food you can't eat?",
+   "emoji": "☝️",
+   "art": "m2:surprised:point@sl | plateempty@146/150*1.4 cookie@146/142*0.6 exclaim@172/80"
+  },
+  {
+   "id": "quite",
+   "word": "quite",
+   "pos": "adverb",
+   "en": "It's [quite] cold today, isn't it?",
+   "def": "fairly; more than a little",
+   "th": "ค่อนข้าง",
+   "col": [
+    "quite good",
+    "quite a lot",
+    "quite big"
+   ],
+   "you": "Is it quite hot where you live?",
+   "emoji": "🧣",
+   "art": "f1:sorry:chest | snow@44/50*1.4 snow@164/60*1.0 cold@152/100*1.2 scarf@40/150*1.1"
+  },
+  {
+   "id": "next",
+   "word": "next",
+   "pos": "adjective",
+   "en": "See you [next] week!",
+   "def": "coming right after this one",
+   "th": "ถัดไป หน้า",
+   "col": [
+    "next week",
+    "next time",
+    "next door"
+   ],
+   "you": "What are you doing next weekend?",
+   "emoji": "➡️",
+   "art": "m4:happy:wave@l,f2:happy:wave@r! | calendar@100/50*0.9 arrowright@100/88*0.8"
+  },
+  {
+   "id": "same",
+   "word": "same",
+   "pos": "adjective",
+   "en": "We're wearing the [same] shirt!",
+   "def": "exactly like another one, not different",
+   "th": "เหมือนกัน เดียวกัน",
+   "col": [
+    "the same",
+    "at the same time",
+    "same as"
+   ],
+   "you": "Have you ever worn the same clothes as a friend?",
+   "emoji": "👯",
+   "art": "f2:surprised:hold@l,f5:laugh:hold@r! | tshirt-6fa8dc@hC*1.3 tshirt-6fa8dc@hC1*1.3 exclaim@100/40"
+  },
+  {
+   "id": "other",
+   "word": "other",
+   "pos": "adjective",
+   "en": "Do you have this shirt in [other] colours?",
+   "def": "different from the one you just talked about",
+   "th": "อื่น ๆ",
+   "col": [
+    "the other",
+    "other people",
+    "each other"
+   ],
+   "you": "What other languages would you like to learn?",
+   "emoji": "🎨",
+   "art": "m3:curious:holdR | shirt@hR*0.9 swatch-e05a5a@150/48*0.6 swatch-5a9ee0@172/70*0.6 swatch-6ac46a@150/92*0.6"
+  }
+ ]
+}

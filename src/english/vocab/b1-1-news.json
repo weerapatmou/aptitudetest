@@ -1,0 +1,394 @@
+{
+ "id": "b1-1-news",
+ "title": "News and society 1",
+ "th": "ข่าวและสังคม 1",
+ "emoji": "📰",
+ "bg": "#eef1f7",
+ "section": "b1",
+ "cards": [
+  {
+   "id": "alcohol",
+   "word": "alcohol",
+   "pos": "noun",
+   "en": "I don't drink [alcohol], so I'll just have water.",
+   "def": "drinks like beer and wine that can make you drunk",
+   "th": "แอลกอฮอล์ เหล้า",
+   "col": [
+    "drink alcohol",
+    "no alcohol",
+    "alcohol-free"
+   ],
+   "you": "Do you drink alcohol?",
+   "emoji": "🍷",
+   "art": "f2:happy:wave@sl | beer@138/150*0.9 wine@172/150*0.9 cross@155/150*1.6"
+  },
+  {
+   "id": "alcoholic",
+   "word": "alcoholic",
+   "pos": "adjective",
+   "en": "Is this drink [alcoholic], or is it just juice?",
+   "def": "containing alcohol",
+   "th": "มีแอลกอฮอล์",
+   "col": [
+    "alcoholic drink",
+    "non-alcoholic",
+    "alcoholic beverage"
+   ],
+   "you": "What is your favorite non-alcoholic drink?",
+   "emoji": "🍹",
+   "art": "m3:curious:hold@sl | juice@hC*1.1 question@side/6/-4 wine@150/150*1"
+  },
+  {
+   "id": "announce",
+   "word": "announce",
+   "pos": "verb",
+   "en": "The captain [announced] that we would land soon.",
+   "def": "tell many people something officially",
+   "th": "ประกาศ",
+   "col": [
+    "announce that",
+    "officially announce",
+    "announce a decision"
+   ],
+   "you": "What big news would you like to announce?",
+   "emoji": "📢",
+   "art": "m2:happy:holdR@sl | mic@hR/2/-10*0.7 cap@top/0/10*0.95 plane@152/90*1~10"
+  },
+  {
+   "id": "announcement",
+   "word": "announcement",
+   "pos": "noun",
+   "en": "Please listen carefully to the following [announcement].",
+   "def": "an official message for many people",
+   "th": "ประกาศ คำประกาศ",
+   "col": [
+    "make an announcement",
+    "public announcement",
+    "final announcement"
+   ],
+   "you": "What announcements do you hear at the airport?",
+   "emoji": "🔊",
+   "art": "f3:curious@sl | horn@158/70*1.3 lines@122/70*0.6"
+  },
+  {
+   "id": "arrest",
+   "word": "arrest",
+   "pos": "verb",
+   "en": "Police [arrested] two men near the bank last night.",
+   "def": "take someone away because the police think they broke the law",
+   "th": "จับกุม",
+   "col": [
+    "be arrested",
+    "arrest someone for",
+    "under arrest"
+   ],
+   "you": "Should people be arrested for littering?",
+   "emoji": "🚓",
+   "art": "| newspaper@100/116*2 police@160/48*1.2"
+  },
+  {
+   "id": "ban",
+   "word": "ban",
+   "pos": "verb",
+   "en": "Many cities [ban] smoking in restaurants.",
+   "def": "officially not allow something",
+   "th": "ห้าม สั่งห้าม",
+   "col": [
+    "ban smoking",
+    "banned from",
+    "a ban on"
+   ],
+   "you": "What would you ban in your city?",
+   "emoji": "🚫",
+   "art": "| table@100/184*1 puff@100/100*1.6 noentry@100/100*2.5"
+  },
+  {
+   "id": "battle",
+   "word": "battle",
+   "pos": "noun",
+   "en": "The film is about a famous sea [battle].",
+   "def": "a fight between armies, ships or planes",
+   "th": "การรบ สงคราม",
+   "col": [
+    "famous battle",
+    "lose a battle",
+    "battle against"
+   ],
+   "you": "Do you enjoy history films about battles?",
+   "emoji": "⚔️",
+   "art": "m4:excited:hold@l,f1:curious@r! | ^tv@100/46*1.3 boat@92/48*0.5 flash@114/38*0.5 popcorn@hC*0.6"
+  },
+  {
+   "id": "bomb",
+   "word": "bomb",
+   "pos": "noun",
+   "en": "Police closed the street after an old [bomb] was found.",
+   "def": "a weapon that explodes",
+   "th": "ระเบิด",
+   "col": [
+    "bomb scare",
+    "old bomb",
+    "bomb squad"
+   ],
+   "you": "What would you do if police closed your street?",
+   "emoji": "🚧",
+   "art": "| cone@40/168*0.9 cone@160/168*0.9 police@100/150*1.3 noentry@100/70*1.4"
+  },
+  {
+   "id": "bury",
+   "word": "bury",
+   "pos": "verb",
+   "en": "My dog likes to [bury] his toys in the garden.",
+   "def": "put something in the ground and cover it",
+   "th": "ฝัง",
+   "col": [
+    "bury a bone",
+    "buried treasure",
+    "bury your face"
+   ],
+   "you": "Did you ever bury anything as a child?",
+   "emoji": "🐕",
+   "art": "| dog@118/150*1.4 stain@60/184*1.2 ball@60/178*0.5"
+  },
+  {
+   "id": "celebration",
+   "word": "celebration",
+   "pos": "noun",
+   "en": "We had a big [celebration] for Dad's birthday.",
+   "def": "a party or special event for something happy",
+   "th": "การเฉลิมฉลอง",
+   "col": [
+    "birthday celebration",
+    "have a celebration",
+    "New Year celebrations"
+   ],
+   "you": "How do you celebrate your birthday?",
+   "emoji": "🎉",
+   "art": "f2:laugh:up@l,od:happy@r! | cake@100/172*1 confetti@100/40 partyhat@top/0/2*0.7"
+  },
+  {
+   "id": "ceremony",
+   "word": "ceremony",
+   "pos": "noun",
+   "en": "The graduation [ceremony] starts at nine.",
+   "def": "a formal event for an important day",
+   "th": "พิธี",
+   "col": [
+    "wedding ceremony",
+    "graduation ceremony",
+    "opening ceremony"
+   ],
+   "you": "What ceremony do you remember most?",
+   "emoji": "🎓",
+   "art": "f3:happy:hold@sl | papers@hC*0.7 ^school@150/112*1.3 confetti@150/40"
+  },
+  {
+   "id": "cheat",
+   "word": "cheat",
+   "pos": "verb",
+   "en": "He was caught trying to [cheat] on the test.",
+   "def": "break the rules to win or pass",
+   "th": "โกง ลอกข้อสอบ",
+   "col": [
+    "cheat on a test",
+    "cheat at cards",
+    "caught cheating"
+   ],
+   "you": "Why do people cheat on tests?",
+   "emoji": "📝",
+   "art": "m2:sorry@l,f1:annoyed:point@r! | desk@57/184*0.8 papers@57/168*0.5 exclaim@side1"
+  },
+  {
+   "id": "commit",
+   "word": "commit",
+   "pos": "verb",
+   "en": "Most crimes in the area are [committed] at night.",
+   "def": "do something wrong or against the law",
+   "th": "กระทำ (ความผิด)",
+   "col": [
+    "commit a crime",
+    "commit an offence",
+    "commit to"
+   ],
+   "you": "What can a city do so fewer crimes are committed?",
+   "emoji": "⚖️",
+   "art": "| #e1e5f0 newspaper@100/116*2 moon@166/36*0.9 police@40/40*0.9"
+  },
+  {
+   "id": "court",
+   "word": "court",
+   "pos": "noun",
+   "en": "The case will go to [court] next month.",
+   "def": "the place where a judge decides legal cases",
+   "th": "ศาล",
+   "col": [
+    "go to court",
+    "in court",
+    "court case"
+   ],
+   "you": "Have you ever been inside a court?",
+   "emoji": "⚖️",
+   "art": "| ^museum@100/104*2 ^calendar@170/170*0.6"
+  },
+  {
+   "id": "cultural",
+   "word": "cultural",
+   "pos": "adjective",
+   "en": "Songkran is an important [cultural] festival in Thailand.",
+   "def": "connected with the traditions and arts of a group",
+   "th": "ทางวัฒนธรรม",
+   "col": [
+    "cultural festival",
+    "cultural differences",
+    "cultural heritage"
+   ],
+   "you": "What cultural festival do you like most?",
+   "emoji": "🎎",
+   "art": "f2:laugh:up@sl | drops@140/70*2 bowl@150/154*1 flowerc-f4a7b9@180/172*0.7"
+  },
+  {
+   "id": "custom",
+   "word": "custom",
+   "pos": "noun",
+   "en": "It's a [custom] here to take off your shoes inside.",
+   "def": "something people usually do in a culture",
+   "th": "ธรรมเนียม ประเพณี",
+   "col": [
+    "local custom",
+    "old custom",
+    "follow the custom"
+   ],
+   "you": "What custom from your country surprises visitors?",
+   "emoji": "👞",
+   "art": "f4:happy:point@sl | ^door@150/112*1.6 shoe@130/182*0.8 shoe@166/182*0.8"
+  },
+  {
+   "id": "damage",
+   "word": "damage",
+   "pos": "noun",
+   "en": "The storm caused serious [damage] to the roof.",
+   "def": "harm that makes something broken or less useful",
+   "th": "ความเสียหาย",
+   "col": [
+    "cause damage",
+    "serious damage",
+    "water damage"
+   ],
+   "you": "Has a storm ever damaged your home?",
+   "emoji": "🏚️",
+   "art": "m3:worried:face@sl | ^house@150/126*1.3~8 cloudgray@150/40*1.1 bolt@150/70*0.8"
+  },
+  {
+   "id": "earthquake",
+   "word": "earthquake",
+   "pos": "noun",
+   "en": "We felt a small [earthquake] in the night.",
+   "def": "a sudden shaking of the ground",
+   "th": "แผ่นดินไหว",
+   "col": [
+    "small earthquake",
+    "strong earthquake",
+    "earthquake hit"
+   ],
+   "you": "Have you ever felt an earthquake?",
+   "emoji": "🌏",
+   "art": "f1:surprised:out@sl | ^building@150/112*1.4~6 shake@150/112*1.4 zigzag@150/186*1.2"
+  },
+  {
+   "id": "election",
+   "word": "election",
+   "pos": "noun",
+   "en": "Who did you vote for in the last [election]?",
+   "def": "when people vote to choose leaders",
+   "th": "การเลือกตั้ง",
+   "col": [
+    "general election",
+    "win an election",
+    "vote in an election"
+   ],
+   "you": "At what age can people vote in your country?",
+   "emoji": "🗳️",
+   "art": "m2:neutral:hold@sl | envelope@hC*0.7 box@150/162*1.2 check@150/112*0.9 flagpole@184/80*0.8"
+  },
+  {
+   "id": "emergency",
+   "word": "emergency",
+   "pos": "noun",
+   "en": "In an [emergency], call 191.",
+   "def": "a sudden dangerous situation that needs fast action",
+   "th": "เหตุฉุกเฉิน",
+   "col": [
+    "in an emergency",
+    "emergency exit",
+    "emergency number"
+   ],
+   "you": "Do you know the emergency number in your country?",
+   "emoji": "🚑",
+   "art": "f3:worried:phone@sl | ^hospital@150/108*1.3 t:191@150/36*1.4"
+  },
+  {
+   "id": "environmental",
+   "word": "environmental",
+   "pos": "adjective",
+   "en": "Plastic waste is a big [environmental] problem.",
+   "def": "connected with nature and the natural world",
+   "th": "เกี่ยวกับสิ่งแวดล้อม",
+   "col": [
+    "environmental problem",
+    "environmental protection",
+    "environmental impact"
+   ],
+   "you": "What environmental problem worries you most?",
+   "emoji": "🌍",
+   "art": "m4:worried@sl | globe@150/80*1.3 trashbag@150/162*1 bottle@182/172*0.6"
+  },
+  {
+   "id": "escape",
+   "word": "escape",
+   "pos": "verb",
+   "en": "Our cat [escaped] through the open window.",
+   "def": "get away from a place",
+   "th": "หนี หลบหนี",
+   "col": [
+    "escape from",
+    "narrow escape",
+    "escape the heat"
+   ],
+   "you": "Has a pet of yours ever escaped?",
+   "emoji": "🐈",
+   "art": "f2:surprised:face@sl | ^window@150/84*1.4 cat@150/106*0.9 lines@112/106*0.6"
+  },
+  {
+   "id": "explode",
+   "word": "explode",
+   "pos": "verb",
+   "en": "The balloon [exploded] with a loud bang.",
+   "def": "burst suddenly with a lot of force",
+   "th": "ระเบิด แตก",
+   "col": [
+    "explode with",
+    "suddenly explode",
+    "almost explode"
+   ],
+   "you": "Have you ever popped a balloon by accident?",
+   "emoji": "🎈",
+   "art": "m3:surprised:face@sl | bang@150/80*1.6 confetti@150/80*1"
+  },
+  {
+   "id": "explosion",
+   "word": "explosion",
+   "pos": "noun",
+   "en": "We heard a loud [explosion] from the factory.",
+   "def": "a sudden loud burst with fire or force",
+   "th": "การระเบิด",
+   "col": [
+    "loud explosion",
+    "gas explosion",
+    "cause an explosion"
+   ],
+   "you": "What would you do if you heard an explosion?",
+   "emoji": "💥",
+   "art": "f4:surprised:face@sl | ^building@150/122*1.3 bang@150/60*1.4 puff@172/40*0.8"
+  }
+ ]
+}

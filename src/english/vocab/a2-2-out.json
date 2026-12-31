@@ -1,0 +1,325 @@
+{
+ "id": "a2-2-out",
+ "title": "Free time and travel",
+ "th": "เวลาว่างและการเดินทาง",
+ "emoji": "🎬",
+ "bg": "#f3eefb",
+ "section": "a2",
+ "cards": [
+  {
+   "id": "drama",
+   "word": "drama",
+   "pos": "noun",
+   "en": "I'm watching a Korean [drama] every night this month.",
+   "def": "a serious story on TV or on stage",
+   "th": "ละคร ซีรีส์",
+   "col": [
+    "TV drama",
+    "Korean drama"
+   ],
+   "you": "What's the last drama you watched?",
+   "emoji": "📺",
+   "art": "f2:sorry:face:cry@sl | tv@150/126*1.2 tissue@172/176*0.6"
+  },
+  {
+   "id": "ending",
+   "word": "ending",
+   "pos": "noun",
+   "en": "I didn't like the [ending] of the film.",
+   "def": "the last part of a story",
+   "th": "ตอนจบ",
+   "col": [
+    "a happy ending",
+    "a sad ending"
+   ],
+   "you": "What's a film with a great ending?",
+   "emoji": "🎞️",
+   "art": "m1:annoyed@sl | ^tv@152/100*1.3 t:THE_END@152/96*0.6"
+  },
+  {
+   "id": "fan",
+   "word": "fan",
+   "pos": "noun",
+   "en": "I'm a big [fan] of that football team.",
+   "def": "someone who really likes a team, star or hobby",
+   "th": "แฟนคลับ ผู้ชื่นชอบ",
+   "col": [
+    "a big fan",
+    "football fans"
+   ],
+   "you": "What are you a fan of?",
+   "emoji": "📣",
+   "art": "m3:excited:wave | flagpole@hR/0/-12*0.9 confetti@top/0/-10 ball@40/176*0.7"
+  },
+  {
+   "id": "fashion",
+   "word": "fashion",
+   "pos": "noun",
+   "en": "She works in [fashion] and travels to Paris a lot.",
+   "def": "the popular style of clothes at a time",
+   "th": "แฟชั่น",
+   "col": [
+    "fashion show",
+    "in fashion"
+   ],
+   "you": "Do you follow fashion?",
+   "emoji": "👗",
+   "art": "f4:happy:wave@l | dress@152/118*1.4 handbag@178/170*0.6 sparkle@178/50"
+  },
+  {
+   "id": "film",
+   "word": "film",
+   "pos": "noun",
+   "en": "Let's watch a [film] tonight.",
+   "def": "a movie",
+   "th": "ภาพยนตร์",
+   "col": [
+    "watch a film",
+    "a horror film"
+   ],
+   "you": "What film did you enjoy recently?",
+   "emoji": "🎬",
+   "art": "f1:happy@sl,m2:happy@sr! | ^tv@100/50*1.5 popcorn@100/172*0.9"
+  },
+  {
+   "id": "gallery",
+   "word": "gallery",
+   "pos": "noun",
+   "en": "We spent the afternoon at an art [gallery].",
+   "def": "a room or building where art is shown",
+   "th": "หอศิลป์ แกลเลอรี",
+   "col": [
+    "art gallery",
+    "photo gallery"
+   ],
+   "you": "Do you ever visit art galleries?",
+   "emoji": "🖼️",
+   "art": "f5:curious@sc | ^frame@36/76*1 ^frame@164/76*1 ^frame@100/38*0.8"
+  },
+  {
+   "id": "golf",
+   "word": "golf",
+   "pos": "noun",
+   "en": "My boss plays [golf] every weekend.",
+   "def": "a game where you hit a small ball into holes",
+   "th": "กอล์ฟ",
+   "col": [
+    "play golf",
+    "golf course"
+   ],
+   "you": "Have you ever tried golf?",
+   "emoji": "⛳",
+   "art": "m4:happy:holdR@l | golfclub@134/134*1.9 sun@178/32*0.6"
+  },
+  {
+   "id": "hockey",
+   "word": "hockey",
+   "pos": "noun",
+   "en": "Ice [hockey] is very popular in Canada.",
+   "def": "a fast team game played on ice or grass with sticks",
+   "th": "ฮอกกี้",
+   "col": [
+    "ice hockey",
+    "hockey team"
+   ],
+   "you": "Do you like watching hockey?",
+   "emoji": "🏒",
+   "art": "m2:excited:holdR@l~8 | #e4f1fb hockeystick@146/146*1.8 cold@side snow@170/40*0.8"
+  },
+  {
+   "id": "holiday",
+   "word": "holiday",
+   "pos": "noun",
+   "en": "We're going to the beach for our summer [holiday].",
+   "def": "time off work or school for rest or travel",
+   "th": "วันหยุด การไปเที่ยว",
+   "col": [
+    "summer holiday",
+    "on holiday"
+   ],
+   "you": "Where did you go on your last holiday?",
+   "emoji": "🏖️",
+   "art": "f1:happy:wave@l | ^beachset@150/150*1.4 sun@170/36*0.8"
+  },
+  {
+   "id": "instrument",
+   "word": "instrument",
+   "pos": "noun",
+   "en": "Can you play a musical [instrument]?",
+   "def": "a thing you play to make music",
+   "th": "เครื่องดนตรี",
+   "col": [
+    "musical instrument",
+    "play an instrument"
+   ],
+   "you": "Which instrument would you like to learn?",
+   "emoji": "🎸",
+   "art": "m1:happy:hold@l | guitar@hC/0/-2*0.9 piano@156/166*1 note@160/80*0.8"
+  },
+  {
+   "id": "jazz",
+   "word": "jazz",
+   "pos": "noun",
+   "en": "We listened to live [jazz] at a small bar.",
+   "def": "a kind of music with strong rhythms, often made up as it's played",
+   "th": "แจ๊ส",
+   "col": [
+    "live jazz",
+    "jazz band"
+   ],
+   "you": "Do you like jazz?",
+   "emoji": "🎷",
+   "art": "m5:happy@l | piano@152/162*1.2 note@140/80 note@170/60*0.8 #d6d9ee"
+  },
+  {
+   "id": "direction",
+   "word": "direction",
+   "pos": "noun",
+   "en": "Excuse me, which [direction] is the station?",
+   "def": "the way you go or face",
+   "th": "ทิศทาง",
+   "col": [
+    "in the direction of",
+    "the wrong direction"
+   ],
+   "you": "Are you good with directions?",
+   "emoji": "🧭",
+   "art": "m4:happy:point@l | compass@152/150*1 ^station@156/66*0.9"
+  },
+  {
+   "id": "distance",
+   "word": "distance",
+   "pos": "noun",
+   "en": "The [distance] from my home to school is 5 kilometres.",
+   "def": "how far it is between two places",
+   "th": "ระยะทาง",
+   "col": [
+    "a long distance",
+    "walking distance"
+   ],
+   "you": "What's the distance from your home to work?",
+   "emoji": "📏",
+   "art": "| house@36/152*0.9 school@166/140*0.9 arrowleft@82/110 arrowright@118/110 t:5@100/80*1.4"
+  },
+  {
+   "id": "downtown",
+   "word": "downtown",
+   "pos": "adverb",
+   "en": "Let's take the train [downtown] and have dinner.",
+   "def": "to or in the centre of a city",
+   "th": "ในเมือง ใจกลางเมือง",
+   "col": [
+    "go downtown",
+    "downtown area"
+   ],
+   "you": "What do you like to do downtown?",
+   "emoji": "🏙️",
+   "art": "f1:happy:point@l | ^city@150/100*1.4 train@150/176*0.6"
+  },
+  {
+   "id": "driving",
+   "word": "driving",
+   "pos": "noun",
+   "en": "I passed my [driving] test today!",
+   "def": "controlling a car",
+   "th": "การขับรถ",
+   "col": [
+    "driving test",
+    "driving lessons"
+   ],
+   "you": "When did you learn to drive?",
+   "emoji": "🚙",
+   "art": "m1:excited:up@l | car@150/168 check@166/60*1.2"
+  },
+  {
+   "id": "flying",
+   "word": "flying",
+   "pos": "noun",
+   "en": "[Flying] is the fastest way to get to Phuket.",
+   "def": "travelling by plane",
+   "th": "การบิน การเดินทางโดยเครื่องบิน",
+   "col": [
+    "fear of flying",
+    "flying lessons"
+   ],
+   "you": "Do you enjoy flying?",
+   "emoji": "✈️",
+   "art": "m3:happy:point@l | plane@150/76*1.3 lines@108/84 cloud@164/150*0.8"
+  },
+  {
+   "id": "foreign",
+   "word": "foreign",
+   "pos": "adjective",
+   "en": "Learning a [foreign] language takes time.",
+   "def": "from another country",
+   "th": "ต่างประเทศ",
+   "col": [
+    "foreign language",
+    "foreign country"
+   ],
+   "you": "What foreign languages do you speak?",
+   "emoji": "🌐",
+   "art": "f2:thinking:hold | book@hC/0/-4*0.8 say@side*0.9 globe@side/0/-2*0.4"
+  },
+  {
+   "id": "international",
+   "word": "international",
+   "pos": "adjective",
+   "en": "This is an [international] flight, so bring your passport.",
+   "def": "between two or more countries",
+   "th": "ระหว่างประเทศ",
+   "col": [
+    "international flight",
+    "international school"
+   ],
+   "you": "Have you taken an international flight?",
+   "emoji": "🛂",
+   "art": "m4:happy:wave | passport@hR/0/-10*0.8 globe@40/70*0.9 plane@164/150*0.7"
+  },
+  {
+   "id": "kilometer",
+   "word": "kilometer",
+   "pos": "noun",
+   "en": "I run five [kilometers] every morning.",
+   "def": "one thousand metres",
+   "th": "กิโลเมตร",
+   "col": [
+    "five kilometers",
+    "kilometers per hour"
+   ],
+   "you": "How many kilometers can you run?",
+   "emoji": "🏃",
+   "art": "f3:happy:out@l~8 | ^lines@4/130*1 t:5@160/60*2.4 ^roadsign@160/150*0.8"
+  },
+  {
+   "id": "gap",
+   "word": "gap",
+   "pos": "noun",
+   "en": "Mind the [gap] between the train and the platform.",
+   "def": "a space between two things",
+   "th": "ช่องว่าง",
+   "col": [
+    "mind the gap",
+    "a gap between"
+   ],
+   "you": "What do you do in the gap between classes?",
+   "emoji": "🚇",
+   "art": "f3:worried:out@sl | ^train@140/106*1.3 arrowdown@120/158*0.8 exclaim@182/30"
+  },
+  {
+   "id": "forward",
+   "word": "forward",
+   "pos": "adverb",
+   "en": "Please move [forward] – there's space at the front.",
+   "def": "towards the front",
+   "th": "ไปข้างหน้า",
+   "col": [
+    "move forward",
+    "look forward to"
+   ],
+   "you": "What are you looking forward to this month?",
+   "emoji": "⏩",
+   "art": "m1:happy:out@l~8 | arrowright@140/120*1.4 lines@10/130*0.8"
+  }
+ ]
+}

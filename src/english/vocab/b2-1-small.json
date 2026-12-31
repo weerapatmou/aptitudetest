@@ -1,0 +1,250 @@
+{
+ "id": "b2-1-small",
+ "title": "Linking words and more",
+ "th": "คำเชื่อมและคำอื่น ๆ",
+ "emoji": "🔗",
+ "bg": "#eaf4f4",
+ "section": "b2",
+ "cards": [
+  {
+   "id": "afterward",
+   "word": "afterward",
+   "pos": "adverb",
+   "en": "We watched a movie and went for dinner [afterward].",
+   "def": "later; after something else happened",
+   "th": "หลังจากนั้น",
+   "col": [
+    "soon afterward",
+    "shortly afterward"
+   ],
+   "you": "What did you do afterward last Saturday?",
+   "emoji": "⏭️",
+   "art": "f3:happy@l,m2:happy@r! | popcorn@40/40*0.6 arrowright@100/40*0.7 pizza@160/40*0.6"
+  },
+  {
+   "id": "alongside",
+   "word": "alongside",
+   "pos": "preposition",
+   "en": "I worked [alongside] experienced pilots for two years.",
+   "def": "next to; together with",
+   "th": "เคียงข้าง ร่วมกับ",
+   "col": [
+    "work alongside",
+    "alongside each other"
+   ],
+   "you": "Who do you work alongside?",
+   "emoji": "👥",
+   "art": "m1:happy@l,m5:happy:wave@r | cap@top/0/10*0.95 cap@top1/0/10*0.95 plane@100/36*0.6"
+  },
+  {
+   "id": "beside",
+   "word": "beside",
+   "pos": "preposition",
+   "en": "Come and sit [beside] me.",
+   "def": "next to; at the side of",
+   "th": "ข้าง ๆ",
+   "col": [
+    "sit beside",
+    "right beside"
+   ],
+   "you": "Who usually sits beside you?",
+   "emoji": "🪑",
+   "art": "f2:happy:point@sl | ^bench@110/170*1.8 arrowdown@150/120*0.8"
+  },
+  {
+   "id": "besides",
+   "word": "besides",
+   "pos": "adverb",
+   "en": "I don't want to go out. [Besides], it's raining.",
+   "def": "also; as another reason",
+   "th": "นอกจากนี้ อีกอย่าง",
+   "col": [
+    "besides that",
+    "and besides"
+   ],
+   "you": "What do you do besides work or study?",
+   "emoji": "➕",
+   "art": "m3:sorry:shrug@l | ^window@150/80*1 ^rain@150/70*0.8 sofa@150/170*0.9"
+  },
+  {
+   "id": "beyond",
+   "word": "beyond",
+   "pos": "preposition",
+   "en": "The village is just [beyond] that hill.",
+   "def": "on the other side of; further than",
+   "th": "เลยไป ถัดไปจาก",
+   "col": [
+    "beyond the hill",
+    "beyond belief"
+   ],
+   "you": "What's beyond the hill near your home?",
+   "emoji": "⛰️",
+   "art": "m2:happy:point@sl | ^house@168/104*0.5 ^mountain@120/150*1.6"
+  },
+  {
+   "id": "altogether",
+   "word": "altogether",
+   "pos": "adverb",
+   "en": "That's 450 baht [altogether].",
+   "def": "in total; including everything",
+   "th": "ทั้งหมด รวมทั้งหมด",
+   "col": [
+    "how much altogether",
+    "altogether different"
+   ],
+   "you": "How much did you spend last weekend in total?",
+   "emoji": "🧾",
+   "art": "f1:happy:point@r! | counter@60/182*1 coins@60/150*0.8 t:450@60/80*1.6"
+  },
+  {
+   "id": "accidentally",
+   "word": "accidentally",
+   "pos": "adverb",
+   "en": "I [accidentally] deleted all my photos.",
+   "def": "by mistake, not on purpose",
+   "th": "โดยบังเอิญ โดยไม่ตั้งใจ",
+   "col": [
+    "accidentally delete",
+    "accidentally break"
+   ],
+   "you": "What have you broken by mistake?",
+   "emoji": "😬",
+   "art": "m1:surprised:face | phone@36/150*0.8 trash@164/160*1 file@164/120*0.6~20"
+  },
+  {
+   "id": "annual",
+   "word": "annual",
+   "pos": "adjective",
+   "en": "The company holds an [annual] party every December.",
+   "def": "happening once a year",
+   "th": "ประจำปี",
+   "col": [
+    "annual leave",
+    "annual meeting"
+   ],
+   "you": "What yearly event do you look forward to?",
+   "emoji": "📅",
+   "art": "f4:happy:wave@l | ^calendar@150/84*1.3 confetti@150/30"
+  },
+  {
+   "id": "annually",
+   "word": "annually",
+   "pos": "adverb",
+   "en": "The water festival takes place [annually] in April.",
+   "def": "once every year",
+   "th": "เป็นประจำทุกปี",
+   "col": [
+    "held annually",
+    "updated annually"
+   ],
+   "you": "What happens every year in your town?",
+   "emoji": "🔁",
+   "art": "m1:laugh:up@sc | drops@36/60*1.4 drops@164/60*1.4 refresh@100/30*0.6"
+  },
+  {
+   "id": "anniversary",
+   "word": "anniversary",
+   "pos": "noun",
+   "en": "My parents are celebrating their 30th wedding [anniversary].",
+   "def": "the same date each year when something special happened",
+   "th": "วันครบรอบ",
+   "col": [
+    "wedding anniversary",
+    "30th anniversary"
+   ],
+   "you": "What anniversary do you celebrate?",
+   "emoji": "💍",
+   "art": "od:happy@l,om:happy@r! | cake@100/172*1 t:30@100/50*1.4 hearts@100/90*0.6"
+  },
+  {
+   "id": "advance",
+   "word": "advance",
+   "pos": "noun",
+   "en": "You need to book tickets in [advance].",
+   "def": "before the time something happens (in advance)",
+   "th": "ล่วงหน้า",
+   "col": [
+    "in advance",
+    "book in advance"
+   ],
+   "you": "What do you always book in advance?",
+   "emoji": "📆",
+   "art": "f2:happy:phone@l | phone@hR*0.7 calendar@150/80*1.1 ticket@150/150*0.9"
+  },
+  {
+   "id": "bound",
+   "word": "bound",
+   "pos": "adjective",
+   "en": "You're [bound] to feel nervous on your first day.",
+   "def": "very likely; certain to happen",
+   "th": "ต้อง...แน่ ๆ",
+   "col": [
+    "bound to",
+    "bound to happen"
+   ],
+   "you": "What are you bound to feel on your first flight?",
+   "emoji": "🎯",
+   "art": "m1:worried:hold@l,f2:happy:wave@r! | sweat@side/-10/16 backpack@hC/0/-4*0.6"
+  },
+  {
+   "id": "angle",
+   "word": "angle",
+   "pos": "noun",
+   "en": "Try taking the photo from a different [angle].",
+   "def": "the direction you look at something from",
+   "th": "มุม",
+   "col": [
+    "from a different angle",
+    "camera angle"
+   ],
+   "you": "What's your best angle in photos?",
+   "emoji": "📐",
+   "art": "f1:happy:holdR@l | camera@hR/4/-8*0.7~-30 flower@150/160*1.1 curve@140/90*0.9"
+  },
+  {
+   "id": "bunch",
+   "word": "bunch",
+   "pos": "noun",
+   "en": "He bought her a [bunch] of flowers.",
+   "def": "a group of things held together",
+   "th": "ช่อ พวง",
+   "col": [
+    "a bunch of flowers",
+    "a bunch of keys"
+   ],
+   "you": "When did you last buy flowers for someone?",
+   "emoji": "💐",
+   "art": "m3:happy:hold@l,f4:excited@r! | flower@hC/-6/-6*0.7 flower@hC/0/-10*0.7 flower@hC/6/-6*0.7 hearts@143/40*0.6"
+  },
+  {
+   "id": "attachment",
+   "word": "attachment",
+   "pos": "noun",
+   "en": "I've sent you the report as an [attachment].",
+   "def": "a file sent together with an email",
+   "th": "ไฟล์แนบ",
+   "col": [
+    "email attachment",
+    "open an attachment"
+   ],
+   "you": "What was the last file you sent by email?",
+   "emoji": "📎",
+   "art": "f2:happy:point@l | laptop@150/166*1 mail@150/66*1 file@176/100*0.6"
+  },
+  {
+   "id": "characteristic",
+   "word": "characteristic",
+   "pos": "noun",
+   "en": "Patience is an important [characteristic] of a good teacher.",
+   "def": "a typical quality of a person or thing",
+   "th": "ลักษณะเฉพาะ คุณลักษณะ",
+   "col": [
+    "a key characteristic",
+    "typical characteristic"
+   ],
+   "you": "What quality do you admire in people?",
+   "emoji": "🧩",
+   "art": "f5:happy:point@l,m1:worried:hold@r! | heart@top/0/-4*0.6 notepad@hC1/0/-4*0.6 clock@100/40*0.5"
+  }
+ ]
+}

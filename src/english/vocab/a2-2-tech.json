@@ -1,0 +1,205 @@
+{
+ "id": "a2-2-tech",
+ "title": "Power and machines",
+ "th": "ไฟฟ้าและเครื่องจักร",
+ "emoji": "⚡",
+ "bg": "#fff4e0",
+ "section": "a2",
+ "cards": [
+  {
+   "id": "digital",
+   "word": "digital",
+   "pos": "adjective",
+   "en": "I take all my photos with a [digital] camera.",
+   "def": "using computer technology, not paper or film",
+   "th": "ดิจิทัล",
+   "col": [
+    "digital camera",
+    "digital world"
+   ],
+   "you": "Do you prefer digital books or paper books?",
+   "emoji": "📷",
+   "art": "f3:happy:hold | camera@hC/0/-6*1 t:0101@164/50*1.1"
+  },
+  {
+   "id": "electric",
+   "word": "electric",
+   "pos": "adjective",
+   "en": "More people are buying [electric] cars these days.",
+   "def": "working with electricity",
+   "th": "ไฟฟ้า ใช้ไฟฟ้า",
+   "col": [
+    "electric car",
+    "electric guitar"
+   ],
+   "you": "Would you buy an electric car?",
+   "emoji": "🔌",
+   "art": "m1:happy:point@l | car2@150/162*1.1 plug@150/108*0.8 bolt@178/50*0.8"
+  },
+  {
+   "id": "electrical",
+   "word": "electrical",
+   "pos": "adjective",
+   "en": "The lights went off because of an [electrical] problem.",
+   "def": "connected with electricity",
+   "th": "เกี่ยวกับไฟฟ้า",
+   "col": [
+    "electrical problem",
+    "electrical engineer"
+   ],
+   "you": "Can you fix electrical things at home?",
+   "emoji": "⚡",
+   "art": "m5:worried:shrug@l | lamp@150/150*1.2 plug@170/184*0.7 bolt@150/80*0.9"
+  },
+  {
+   "id": "electricity",
+   "word": "electricity",
+   "pos": "noun",
+   "en": "The storm cut off the [electricity] for three hours.",
+   "def": "power that makes lights and machines work",
+   "th": "ไฟฟ้า",
+   "col": [
+    "save electricity",
+    "the electricity bill"
+   ],
+   "you": "How much is your electricity bill?",
+   "emoji": "💡",
+   "art": "f2:surprised:face@sc | #e1e5f0 ^windownight@164/40*0.6 candle@160/170*0.9 bulb@40/60*0.7 cross@40/60*0.8"
+  },
+  {
+   "id": "electronic",
+   "word": "electronic",
+   "pos": "adjective",
+   "en": "Please turn off all [electronic] devices during take-off.",
+   "def": "using small chips and circuits to work",
+   "th": "อิเล็กทรอนิกส์",
+   "col": [
+    "electronic devices",
+    "electronic music"
+   ],
+   "you": "How many electronic devices do you own?",
+   "emoji": "📱",
+   "art": "f5:happy:point@l | phoneoff@150/130*1 laptop@150/178*0.8 seatsign@156/50*0.7"
+  },
+  {
+   "id": "elevator",
+   "word": "elevator",
+   "pos": "noun",
+   "en": "Let's take the [elevator] – I don't want to walk up ten floors.",
+   "def": "a small room that carries people up and down a building",
+   "th": "ลิฟต์",
+   "col": [
+    "take the elevator",
+    "the elevator is broken"
+   ],
+   "you": "Do you take the elevator or the stairs?",
+   "emoji": "🛗",
+   "art": "m3:happy:point@l | ^elevator@150/104*2"
+  },
+  {
+   "id": "energy",
+   "word": "energy",
+   "pos": "noun",
+   "en": "I have no [energy] today – I need coffee.",
+   "def": "the strength to be active",
+   "th": "พลังงาน แรง",
+   "col": [
+    "full of energy",
+    "no energy"
+   ],
+   "you": "What gives you energy in the morning?",
+   "emoji": "🔋",
+   "art": "m2:sorry:down:gloom@l | battery@150/76*1.1 coffeebig@150/152*0.7"
+  },
+  {
+   "id": "engine",
+   "word": "engine",
+   "pos": "noun",
+   "en": "The car [engine] won't start in cold weather.",
+   "def": "the machine that makes a vehicle move",
+   "th": "เครื่องยนต์",
+   "col": [
+    "start the engine",
+    "engine noise"
+   ],
+   "you": "Do you know how a car engine works?",
+   "emoji": "🚗",
+   "art": "m4:annoyed:shrug@l | car@150/164*1.2 puff@176/134*0.6 snow@150/40*0.8"
+  },
+  {
+   "id": "error",
+   "word": "error",
+   "pos": "noun",
+   "en": "The computer keeps showing an [error] message.",
+   "def": "a mistake",
+   "th": "ข้อผิดพลาด",
+   "col": [
+    "error message",
+    "human error"
+   ],
+   "you": "What do you do when your computer shows an error?",
+   "emoji": "⚠️",
+   "art": "f1:annoyed@l | ^monitor@150/96*1.3 cross@150/90*0.9 exclaim@178/40"
+  },
+  {
+   "id": "gas",
+   "word": "gas",
+   "pos": "noun",
+   "en": "We need to stop for [gas] before the highway.",
+   "def": "fuel for a car (American English)",
+   "th": "น้ำมันรถ",
+   "col": [
+    "run out of gas",
+    "gas station"
+   ],
+   "you": "How much does gas cost where you live?",
+   "emoji": "⛽",
+   "art": "m1:point@l | ^pump@152/122*1.3 coins@180/176*0.6"
+  },
+  {
+   "id": "laptop",
+   "word": "laptop",
+   "pos": "noun",
+   "en": "I always carry my [laptop] in my backpack.",
+   "def": "a small computer you can carry",
+   "th": "แล็ปท็อป โน้ตบุ๊ก",
+   "col": [
+    "open my laptop",
+    "laptop bag"
+   ],
+   "you": "What do you use your laptop for?",
+   "emoji": "💻",
+   "art": "f4:happy:hold | laptop@hC/0/-4*1 backpack@160/170*0.8"
+  },
+  {
+   "id": "lamp",
+   "word": "lamp",
+   "pos": "noun",
+   "en": "Can you turn on the [lamp]? It's dark in here.",
+   "def": "a light that stands on a table or the floor",
+   "th": "โคมไฟ",
+   "col": [
+    "turn on the lamp",
+    "desk lamp"
+   ],
+   "you": "Do you read with a lamp at night?",
+   "emoji": "🛋️",
+   "art": "m2:point@l | #e1e5f0 lamp@150/150*1.3 ^windownight@160/50*0.6"
+  },
+  {
+   "id": "fix",
+   "word": "fix",
+   "pos": "verb",
+   "en": "My dad [fixed] my bike in ten minutes.",
+   "def": "repair something that is broken",
+   "th": "ซ่อม",
+   "col": [
+    "fix a bike",
+    "get it fixed"
+   ],
+   "you": "What can you fix yourself?",
+   "emoji": "🔧",
+   "art": "od:happy:holdR@l | wrench@hR/6/-8*1.4 bicycle@150/162*1.2"
+  }
+ ]
+}

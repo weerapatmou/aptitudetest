@@ -1,0 +1,370 @@
+{
+ "id": "b2-1-work",
+ "title": "Work and money 1",
+ "th": "งานและการเงิน 1",
+ "emoji": "💼",
+ "bg": "#eef1f7",
+ "section": "b2",
+ "cards": [
+  {
+   "id": "accountant",
+   "word": "accountant",
+   "pos": "noun",
+   "en": "Our [accountant] helps us with our taxes every April.",
+   "def": "a person whose job is to keep and check money records",
+   "th": "นักบัญชี",
+   "col": [
+    "hire an accountant",
+    "a qualified accountant"
+   ],
+   "you": "Would you like to work as an accountant?",
+   "emoji": "🧮",
+   "art": "m4:thinking:hold | ^desk@100/182*1.3 papers@hC/0/-4*0.7 coins@30/170*0.8 chart@164/50*0.8"
+  },
+  {
+   "id": "agency",
+   "word": "agency",
+   "pos": "noun",
+   "en": "We booked the whole trip through a travel [agency].",
+   "def": "a company that does a service for other people or companies",
+   "th": "บริษัทตัวแทน เอเจนซี่",
+   "col": [
+    "travel agency",
+    "employment agency"
+   ],
+   "you": "Have you ever used a travel agency?",
+   "emoji": "🏢",
+   "art": "f4:happy:point@l,m1:curious@r! | counter@100/184*1.3 globe@100/150*0.6 plane@100/40*0.7"
+  },
+  {
+   "id": "agenda",
+   "word": "agenda",
+   "pos": "noun",
+   "en": "The first item on the [agenda] is the new budget.",
+   "def": "the list of things to talk about at a meeting",
+   "th": "วาระการประชุม",
+   "col": [
+    "on the agenda",
+    "meeting agenda"
+   ],
+   "you": "What's on your agenda for today?",
+   "emoji": "📋",
+   "art": "f1:neutral:hold@l | clipboard@hC/0/-6*1 table@150/182*0.9 coffeebig@150/160*0.5 t:9:00@150/50*1.3"
+  },
+  {
+   "id": "analyst",
+   "word": "analyst",
+   "pos": "noun",
+   "en": "She works as a data [analyst] for a bank.",
+   "def": "someone whose job is to study information and explain it",
+   "th": "นักวิเคราะห์",
+   "col": [
+    "data analyst",
+    "financial analyst"
+   ],
+   "you": "What kind of data would you like to study?",
+   "emoji": "📊",
+   "art": "f2:thinking:point@l | ^monitor@152/114*1.4 chart@152/106*0.6 dots@side/4/-6*0.7"
+  },
+  {
+   "id": "applicant",
+   "word": "applicant",
+   "pos": "noun",
+   "en": "There were over fifty [applicants] for the job.",
+   "def": "a person who formally asks for a job or a place",
+   "th": "ผู้สมัคร",
+   "col": [
+    "job applicant",
+    "successful applicant"
+   ],
+   "you": "Have you ever been a job applicant?",
+   "emoji": "📝",
+   "art": "m1:worried:hold@sl,f3:neutral:hold@sc,m4:thinking:hold@sr | file@hC/0/-4*0.8 file@hC1/0/-4*0.8 file@hC2/0/-4*0.8 t:50+@100/34*1.4"
+  },
+  {
+   "id": "approval",
+   "word": "approval",
+   "pos": "noun",
+   "en": "We need the manager's [approval] before we can start.",
+   "def": "official permission to do something",
+   "th": "การอนุมัติ ความเห็นชอบ",
+   "col": [
+    "get approval",
+    "need approval"
+   ],
+   "you": "Whose approval do you need at work?",
+   "emoji": "✅",
+   "art": "od:happy:point@l,f1:excited:hold@r! | file@hC1/0/-4*0.8 check@100/44*1.5"
+  },
+  {
+   "id": "approve",
+   "word": "approve",
+   "pos": "verb",
+   "en": "The bank finally [approved] our loan.",
+   "def": "say officially that something is OK",
+   "th": "อนุมัติ",
+   "col": [
+    "approve a plan",
+    "approve a loan"
+   ],
+   "you": "What would you like your boss to approve?",
+   "emoji": "👍",
+   "art": "f3:excited:up@l | ^bank@150/100*1.2 check@150/36*1.2 coins@160/170*0.9"
+  },
+  {
+   "id": "asset",
+   "word": "asset",
+   "pos": "noun",
+   "en": "Her language skills are a real [asset] to the team.",
+   "def": "a person or thing that is useful and valuable",
+   "th": "ทรัพย์สิน สิ่งที่มีค่า",
+   "col": [
+    "a valuable asset",
+    "a great asset"
+   ],
+   "you": "What is your biggest asset at work?",
+   "emoji": "💎",
+   "art": "f4:happy:out@l,m2:excited@r! | say@side/0/-6*0.9 globe@side/0/-8*0.4 star@100/150*0.9"
+  },
+  {
+   "id": "assign",
+   "word": "assign",
+   "pos": "verb",
+   "en": "The teacher [assigned] each of us a different topic.",
+   "def": "give someone a job or task to do",
+   "th": "มอบหมาย",
+   "col": [
+    "assign a task",
+    "be assigned to"
+   ],
+   "you": "What tasks are you usually assigned?",
+   "emoji": "📌",
+   "art": "f5:neutral:point@l,m1:surprised:hold@r! | file@hC1/0/-4*0.8 arrowright@100/70*0.9 t:Topic_3@143/40*0.9"
+  },
+  {
+   "id": "assistance",
+   "word": "assistance",
+   "pos": "noun",
+   "en": "Please ask our staff if you need any [assistance].",
+   "def": "help",
+   "th": "ความช่วยเหลือ",
+   "col": [
+    "need assistance",
+    "provide assistance"
+   ],
+   "you": "When did you last ask for assistance?",
+   "emoji": "🙋",
+   "art": "m2:worried:holdR@l,f3:happy:point@r! | suitcase@hR/6/10*0.8 question@40/36*0.9 counter@150/188*0.9"
+  },
+  {
+   "id": "attorney",
+   "word": "attorney",
+   "pos": "noun",
+   "en": "She hired an [attorney] to check the contract.",
+   "def": "a lawyer",
+   "th": "ทนายความ",
+   "col": [
+    "hire an attorney",
+    "defense attorney"
+   ],
+   "you": "When might someone need an attorney?",
+   "emoji": "⚖️",
+   "art": "m4:neutral:hold@l,f2:worried@r! | ^courthouse@100/42*0.8 papers@hC/0/-4*0.7"
+  },
+  {
+   "id": "budget",
+   "word": "budget",
+   "pos": "noun",
+   "en": "We're on a small [budget], so we're staying in hostels.",
+   "def": "the amount of money you plan to spend",
+   "th": "งบประมาณ",
+   "col": [
+    "on a budget",
+    "a tight budget"
+   ],
+   "you": "How do you plan a budget for a trip?",
+   "emoji": "💰",
+   "art": "f1:thinking:hold | notepad@hC/0/-6*0.8 coins@28/170*0.9 t:$300@160/44*1.3"
+  },
+  {
+   "id": "buck",
+   "word": "buck",
+   "pos": "noun",
+   "en": "Can you lend me ten [bucks] until Friday?",
+   "def": "a dollar (informal)",
+   "th": "ดอลลาร์ (ภาษาพูด)",
+   "col": [
+    "ten bucks",
+    "make a quick buck"
+   ],
+   "you": "What can you buy for ten bucks?",
+   "emoji": "💵",
+   "art": "m1:sorry:chest@l,m3:happy:holdR@r! | money@hR1/4/-4*0.7 t:$10@100/50*1.4"
+  },
+  {
+   "id": "billionaire",
+   "word": "billionaire",
+   "pos": "noun",
+   "en": "The [billionaire] paid to build three new schools.",
+   "def": "a person who has at least a thousand million dollars",
+   "th": "มหาเศรษฐีพันล้าน",
+   "col": [
+    "a tech billionaire",
+    "become a billionaire"
+   ],
+   "you": "What would you do if you were a billionaire?",
+   "emoji": "🤑",
+   "art": "m5:happy:wave@l | ^school@154/112*1.2 money@140/172*0.9 coins@180/172*0.8 sparkle@184/50"
+  },
+  {
+   "id": "bid",
+   "word": "bid",
+   "pos": "noun",
+   "en": "He made a [bid] of 5,000 baht for the old guitar.",
+   "def": "an offer of money to buy something, often at an auction",
+   "th": "การประมูล ราคาเสนอ",
+   "col": [
+    "make a bid",
+    "the highest bid"
+   ],
+   "you": "Have you ever bid on anything online?",
+   "emoji": "🔨",
+   "art": "m2:excited:wave@l,f4:curious@r! | card@hR/0/-12*0.7 guitar@100/150*0.9 t:5,000@100/36*1.2"
+  },
+  {
+   "id": "certificate",
+   "word": "certificate",
+   "pos": "noun",
+   "en": "You'll get a [certificate] when you finish the course.",
+   "def": "an official paper that shows you did or passed something",
+   "th": "ใบประกาศนียบัตร",
+   "col": [
+    "a certificate of completion",
+    "get a certificate"
+   ],
+   "you": "What certificates do you have?",
+   "emoji": "📜",
+   "art": "f2:excited:hold | frame@hC/0/-6*0.9 star@hC/12/-14*0.4 confetti@36/40 confetti@164/40"
+  },
+  {
+   "id": "commission",
+   "word": "commission",
+   "pos": "noun",
+   "en": "Salespeople here earn a [commission] on every car they sell.",
+   "def": "money a seller gets as a part of each sale",
+   "th": "ค่าคอมมิชชั่น",
+   "col": [
+    "earn a commission",
+    "on commission"
+   ],
+   "you": "Would you prefer a salary or commission?",
+   "emoji": "💸",
+   "art": "m3:happy:point@l | car@150/164*1.2 t:+5%@150/56*1.6 coins@180/108*0.7"
+  },
+  {
+   "id": "committee",
+   "word": "committee",
+   "pos": "noun",
+   "en": "The [committee] meets once a month to plan events.",
+   "def": "a small group chosen to make decisions for a bigger group",
+   "th": "คณะกรรมการ",
+   "col": [
+    "join a committee",
+    "committee meeting"
+   ],
+   "you": "Have you ever been on a committee?",
+   "emoji": "👥",
+   "art": "od:neutral@sl,f5:thinking:point@sc,m4:neutral@sr! | table@100/186*1.7 papers@60/174*0.5 calendar@100/36*0.7"
+  },
+  {
+   "id": "commitment",
+   "word": "commitment",
+   "pos": "noun",
+   "en": "Learning to fly takes time, money and real [commitment].",
+   "def": "a promise to give your time and energy to something",
+   "th": "ความทุ่มเท การผูกมัด",
+   "col": [
+    "make a commitment",
+    "long-term commitment"
+   ],
+   "you": "What is your biggest commitment right now?",
+   "emoji": "🤝",
+   "art": "m2:excited:chest@l | cap@top/0/10*0.95 plane@150/60*1 book@150/150*0.8 heart@side/0/-8*0.5"
+  },
+  {
+   "id": "completion",
+   "word": "completion",
+   "pos": "noun",
+   "en": "The new control tower is near [completion].",
+   "def": "the moment when something is finished",
+   "th": "การเสร็จสมบูรณ์",
+   "col": [
+    "near completion",
+    "on completion"
+   ],
+   "you": "What project are you close to finishing?",
+   "emoji": "🏁",
+   "art": "m4:happy:point@l | ^tower@152/120*1.2 progress@150/32*1.1 ladder@184/162*0.7"
+  },
+  {
+   "id": "chief",
+   "word": "chief",
+   "pos": "adjective",
+   "en": "The [chief] reason I moved here was the job.",
+   "def": "most important; main",
+   "th": "หลัก สำคัญที่สุด",
+   "col": [
+    "the chief reason",
+    "chief executive"
+   ],
+   "you": "What is the chief reason you want to fly?",
+   "emoji": "⭐",
+   "art": "f3:neutral:point@l | think@150/56*1.1 file@150/54*0.5 star@168/40*0.4 ^city@150/150*0.9"
+  },
+  {
+   "id": "affordable",
+   "word": "affordable",
+   "pos": "adjective",
+   "en": "We finally found an [affordable] flat near the station.",
+   "def": "cheap enough for people to pay",
+   "th": "ราคาไม่แพง พอจ่ายได้",
+   "col": [
+    "affordable housing",
+    "affordable prices"
+   ],
+   "you": "What is affordable in your area?",
+   "emoji": "🏠",
+   "art": "f1:happy:point@l | ^house@150/116*1.2 t:$300@150/40*1.2 check@184/68*0.7"
+  },
+  {
+   "id": "bargain",
+   "word": "bargain",
+   "pos": "noun",
+   "en": "This jacket was only 300 baht. What a [bargain]!",
+   "def": "something you buy for much less than its usual price",
+   "th": "ของถูกคุ้มค่า",
+   "col": [
+    "a real bargain",
+    "bargain price"
+   ],
+   "you": "What's the best bargain you've ever found?",
+   "emoji": "🛍️",
+   "art": "f4:excited:hold | jacket@hC/0/-6*0.9 t:SALE@160/40*1.2 sparkle@36/60"
+  },
+  {
+   "id": "acquire",
+   "word": "acquire",
+   "pos": "verb",
+   "en": "The company plans to [acquire] two smaller airlines.",
+   "def": "get or buy something, often something big",
+   "th": "ได้มา ซื้อกิจการ",
+   "col": [
+    "acquire a company",
+    "acquire skills"
+   ],
+   "you": "What skill would you like to acquire this year?",
+   "emoji": "🏢",
+   "art": "m5:happy:holdR@l | plane@150/56*0.8 plane@150/104*0.8 coins@hR/4/-2*0.7 check@180/150*0.8"
+  }
+ ]
+}

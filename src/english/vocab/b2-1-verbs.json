@@ -1,0 +1,385 @@
+{
+ "id": "b2-1-verbs",
+ "title": "Action verbs",
+ "th": "คำกริยาแสดงการกระทำ",
+ "emoji": "🏃",
+ "bg": "#eef5ea",
+ "section": "b2",
+ "cards": [
+  {
+   "id": "abandon",
+   "word": "abandon",
+   "pos": "verb",
+   "en": "They had to [abandon] the car in the snow.",
+   "def": "leave something or someone and not come back",
+   "th": "ละทิ้ง ทิ้งไว้",
+   "col": [
+    "abandon a plan",
+    "an abandoned building"
+   ],
+   "you": "Have you ever given up on a plan halfway?",
+   "emoji": "🚗",
+   "art": "m1:worried:down@r~6! | car@56/166*1.1 snow@30/50 snow@90/36*0.7 snow@180/40*0.8"
+  },
+  {
+   "id": "absorb",
+   "word": "absorb",
+   "pos": "verb",
+   "en": "Plants [absorb] light and water to grow.",
+   "def": "take in a liquid, light or information",
+   "th": "ดูดซับ",
+   "col": [
+    "absorb water",
+    "absorb information"
+   ],
+   "you": "How do you best take in new information?",
+   "emoji": "🌱",
+   "art": "f3:curious:point@l | plant@150/160*1.3 sun@150/40*0.8 drops@150/104*0.8"
+  },
+  {
+   "id": "accommodate",
+   "word": "accommodate",
+   "pos": "verb",
+   "en": "The hall can [accommodate] two hundred guests.",
+   "def": "have enough space for people",
+   "th": "รองรับ จุคนได้",
+   "col": [
+    "accommodate guests",
+    "can accommodate"
+   ],
+   "you": "How many people can your home accommodate?",
+   "emoji": "🏨",
+   "art": "m2:happy:point@l | rowseats@146/164*1.5 t:200@146/60*1.6"
+  },
+  {
+   "id": "accompany",
+   "word": "accompany",
+   "pos": "verb",
+   "en": "Children must be [accompanied] by an adult.",
+   "def": "go somewhere with someone",
+   "th": "ไปเป็นเพื่อน ร่วมทาง",
+   "col": [
+    "accompanied by",
+    "accompany someone"
+   ],
+   "you": "Who usually goes with you on trips?",
+   "emoji": "👨‍👧",
+   "art": "f5:happy:holdR@l,m1:happy:wave@112/84/0.55 | ticket@hR/4/-4*0.6 ^park@168/120*0.8"
+  },
+  {
+   "id": "accomplish",
+   "word": "accomplish",
+   "pos": "verb",
+   "en": "We [accomplished] everything on our list today.",
+   "def": "succeed in doing something",
+   "th": "ทำสำเร็จ",
+   "col": [
+    "accomplish a goal",
+    "accomplish a lot"
+   ],
+   "you": "What did you accomplish this week?",
+   "emoji": "🏆",
+   "art": "f2:excited:up | clipboard@36/160*0.9 check@164/60 confetti@100/26"
+  },
+  {
+   "id": "activate",
+   "word": "activate",
+   "pos": "verb",
+   "en": "You need to [activate] your new card before using it.",
+   "def": "make something start working",
+   "th": "เปิดใช้งาน",
+   "col": [
+    "activate a card",
+    "activate an account"
+   ],
+   "you": "What did you last have to activate?",
+   "emoji": "🔛",
+   "art": "m3:curious:phone@l | phone@hR*0.7 card@150/120*1.2 check@180/70*0.8"
+  },
+  {
+   "id": "adapt",
+   "word": "adapt",
+   "pos": "verb",
+   "en": "It took me months to [adapt] to life in a new country.",
+   "def": "change your habits to fit a new situation",
+   "th": "ปรับตัว",
+   "col": [
+    "adapt to",
+    "adapt quickly"
+   ],
+   "you": "How fast do you adapt to new places?",
+   "emoji": "🦎",
+   "art": "f1:worried:holdR@l | ^city@150/110*1.2 suitcase@hR/6/10*0.7 question@150/30*0.7"
+  },
+  {
+   "id": "adjust",
+   "word": "adjust",
+   "pos": "verb",
+   "en": "You can [adjust] the seat to make it more comfortable.",
+   "def": "change something a little to make it better",
+   "th": "ปรับ",
+   "col": [
+    "adjust the seat",
+    "adjust to"
+   ],
+   "you": "What do you adjust in a car before driving?",
+   "emoji": "🔧",
+   "art": "m2:happy:point@l | ^seat@136/146*1.1 arrowup@184/116*0.6 arrowdown@184/170*0.6"
+  },
+  {
+   "id": "adopt",
+   "word": "adopt",
+   "pos": "verb",
+   "en": "We [adopted] a cat from the animal shelter.",
+   "def": "take an animal or child into your family",
+   "th": "รับเลี้ยง รับเป็นบุตรบุญธรรม",
+   "col": [
+    "adopt a pet",
+    "adopt a child"
+   ],
+   "you": "Would you like to adopt a pet?",
+   "emoji": "🐈",
+   "art": "f4:happy:hold | cat@hC/0/-4*0.8 hearts@100/36*0.8 house@164/150*0.6"
+  },
+  {
+   "id": "alter",
+   "word": "alter",
+   "pos": "verb",
+   "en": "I had the trousers [altered] because they were too long.",
+   "def": "change something a little",
+   "th": "เปลี่ยนแปลง แก้ไข",
+   "col": [
+    "alter clothes",
+    "alter a plan"
+   ],
+   "you": "Have you ever had clothes altered?",
+   "emoji": "✂️",
+   "art": "f5:thinking:point@l | pants@150/140*1.2 ruler@150/76*1"
+  },
+  {
+   "id": "arise",
+   "word": "arise",
+   "pos": "verb",
+   "en": "Call me if any problems [arise] while I'm away.",
+   "def": "start to happen",
+   "th": "เกิดขึ้น",
+   "col": [
+    "problems arise",
+    "if the need arises"
+   ],
+   "you": "What problems might arise on a trip?",
+   "emoji": "⚡",
+   "art": "m3:happy:phone@l | phone@hR*0.7 think@150/56 exclaim@150/54*0.7"
+  },
+  {
+   "id": "attempt",
+   "word": "attempt",
+   "pos": "noun",
+   "en": "He passed the driving test on his first [attempt].",
+   "def": "a try at doing something",
+   "th": "ความพยายาม ครั้งที่ลอง",
+   "col": [
+    "first attempt",
+    "make an attempt"
+   ],
+   "you": "What did you pass on your first attempt?",
+   "emoji": "🎯",
+   "art": "m1:excited:up@l | car@150/160*1.1 t:1st@150/70*1.6"
+  },
+  {
+   "id": "associate",
+   "word": "associate",
+   "pos": "verb",
+   "en": "I always [associate] the smell of rain with my childhood.",
+   "def": "connect two things in your mind",
+   "th": "เชื่อมโยง นึกถึง",
+   "col": [
+    "associate with",
+    "closely associated"
+   ],
+   "you": "What smell do you associate with home?",
+   "emoji": "🔗",
+   "art": "f2:happy:chest@l | ^rain@40/34*0.8 think@150/56 house@150/54*0.6"
+  },
+  {
+   "id": "calculate",
+   "word": "calculate",
+   "pos": "verb",
+   "en": "Can you [calculate] how much fuel we need?",
+   "def": "use numbers to find an answer",
+   "th": "คำนวณ",
+   "col": [
+    "calculate the cost",
+    "calculate the distance"
+   ],
+   "you": "How do you calculate a tip?",
+   "emoji": "🧮",
+   "art": "m4:thinking:holdR@l | notepad@hR/4/-6*0.7 pump@150/150*1 t:+_−_×_÷@150/44*1.1"
+  },
+  {
+   "id": "cancel",
+   "word": "cancel",
+   "pos": "verb",
+   "en": "Our flight was [cancelled] because of the storm.",
+   "def": "stop something planned from happening",
+   "th": "ยกเลิก",
+   "col": [
+    "cancel a flight",
+    "cancel a meeting"
+   ],
+   "you": "Have you ever had a flight cancelled?",
+   "emoji": "❌",
+   "art": "f1:sorry:out@l | ^cloudgray@150/36*0.9 bolt@150/62*0.6 plane@150/124*0.8 cross@150/124*1.1"
+  },
+  {
+   "id": "capture",
+   "word": "capture",
+   "pos": "verb",
+   "en": "This photo really [captures] the feeling of the festival.",
+   "def": "show or record something so it feels real",
+   "th": "เก็บภาพ ถ่ายทอด",
+   "col": [
+    "capture a moment",
+    "capture the feeling"
+   ],
+   "you": "What moment would you like to capture?",
+   "emoji": "📸",
+   "art": "f3:happy:hold | camera@hC/0/-8*0.8 flash@hC/0/-30*0.6 confetti@36/40 confetti@164/40"
+  },
+  {
+   "id": "chase",
+   "word": "chase",
+   "pos": "verb",
+   "en": "The dog [chased] the cat around the garden.",
+   "def": "run after something to catch it",
+   "th": "ไล่ตาม",
+   "col": [
+    "chase after",
+    "chase a dream"
+   ],
+   "you": "Did you chase anything as a child?",
+   "emoji": "🐕",
+   "art": "| ^tree@100/110*1.2 cat@48/160*1 dog@138/158*1.2 lines@188/150*0.8"
+  },
+  {
+   "id": "chop",
+   "word": "chop",
+   "pos": "verb",
+   "en": "Could you [chop] the onions for me?",
+   "def": "cut into small pieces with a knife",
+   "th": "สับ หั่น",
+   "col": [
+    "chop onions",
+    "chop wood"
+   ],
+   "you": "What do you chop when you cook?",
+   "emoji": "🔪",
+   "art": "m2:happy:holdR | table@100/186*1.2 onion@56/164*0.7 knife@hR/2/-6*0.8 tear@eyes/-18/4"
+  },
+  {
+   "id": "collapse",
+   "word": "collapse",
+   "pos": "verb",
+   "en": "The old bridge [collapsed] after the heavy rain.",
+   "def": "fall down suddenly",
+   "th": "พังทลาย ล้มลง",
+   "col": [
+    "collapse suddenly",
+    "the building collapsed"
+   ],
+   "you": "What old buildings in your city need repair?",
+   "emoji": "🌉",
+   "art": "| ^rain@100/40*1.4 bridge@100/130*1.6~10 cone@36/172*0.8 cone@164/172*0.8"
+  },
+  {
+   "id": "compose",
+   "word": "compose",
+   "pos": "verb",
+   "en": "She [composed] the music for the school play.",
+   "def": "write music or a poem",
+   "th": "แต่ง (เพลง บทกวี)",
+   "col": [
+    "compose music",
+    "compose a song"
+   ],
+   "you": "Have you ever written a song?",
+   "emoji": "🎼",
+   "art": "f2:thinking:holdR@l | piano@150/150*1 note@150/70 note@176/90*0.7"
+  },
+  {
+   "id": "comprise",
+   "word": "comprise",
+   "pos": "verb",
+   "en": "The team [comprises] five pilots and two engineers.",
+   "def": "be made up of parts or members",
+   "th": "ประกอบด้วย",
+   "col": [
+    "be comprised of",
+    "comprise mainly"
+   ],
+   "you": "Who does your family comprise?",
+   "emoji": "🧩",
+   "art": "m4:happy@sl,f2:happy@sc,m2:happy:holdR@sr | cap@top/0/10*0.95 cap@top1/0/10*0.95 wrench@hR2/4/-6*0.8"
+  },
+  {
+   "id": "conduct",
+   "word": "conduct",
+   "pos": "verb",
+   "en": "We [conducted] a survey of five hundred passengers.",
+   "def": "organise and do an activity",
+   "th": "ดำเนินการ",
+   "col": [
+    "conduct a survey",
+    "conduct research"
+   ],
+   "you": "Have you ever done a survey?",
+   "emoji": "📋",
+   "art": "f4:happy:hold@l,m1:neutral@r! | clipboard@hC/0/-6*0.8 suitcase@hL1/-4/8*0.6"
+  },
+  {
+   "id": "bear-v",
+   "word": "bear",
+   "pos": "verb",
+   "en": "I can't [bear] waiting in long queues.",
+   "def": "deal with or accept something unpleasant",
+   "th": "ทน",
+   "col": [
+    "can't bear",
+    "bear the pain"
+   ],
+   "you": "What can't you bear?",
+   "emoji": "😖",
+   "art": "m4:neutral@sl!,f1:neutral@sc!,m2:annoyed:out@sr! | anger@side2/4/-4 clock@100/30*0.6"
+  },
+  {
+   "id": "bet",
+   "word": "bet",
+   "pos": "verb",
+   "en": "I [bet] he'll be late again.",
+   "def": "feel sure something will happen",
+   "th": "พนันได้เลย มั่นใจว่า",
+   "col": [
+    "I bet",
+    "you bet"
+   ],
+   "you": "What do you bet will happen tomorrow?",
+   "emoji": "🤞",
+   "art": "f3:happy:point:wink@l | clock@150/80*1.2 t:9:15@150/136*0.9"
+  },
+  {
+   "id": "accuse",
+   "word": "accuse",
+   "pos": "verb",
+   "en": "She [accused] me of eating her cake.",
+   "def": "say that someone did something wrong",
+   "th": "กล่าวหา",
+   "col": [
+    "accuse of",
+    "be accused of"
+   ],
+   "you": "Have you ever been blamed for something you didn't do?",
+   "emoji": "☝️",
+   "art": "f2:annoyed:point@l,m3:surprised:hold@r! | plateempty@100/180*0.8 cake@143/38*0.5 question@180/60*0.7"
+  }
+ ]
+}

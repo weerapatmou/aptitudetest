@@ -1,0 +1,310 @@
+{
+ "id": "b2-1-arts",
+ "title": "Arts and media",
+ "th": "ศิลปะและสื่อ",
+ "emoji": "🎨",
+ "bg": "#fbf3dc",
+ "section": "b2",
+ "cards": [
+  {
+   "id": "animation",
+   "word": "animation",
+   "pos": "noun",
+   "en": "My nephew wants to study [animation] and make cartoons.",
+   "def": "making moving pictures from drawings",
+   "th": "แอนิเมชัน",
+   "col": [
+    "computer animation",
+    "animation studio"
+   ],
+   "you": "What's your favourite cartoon?",
+   "emoji": "🎞️",
+   "art": "m1:excited:point@l | ^monitor@150/116*1.4 cat@150/104*0.5 stars@150/36*0.6"
+  },
+  {
+   "id": "artwork",
+   "word": "artwork",
+   "pos": "noun",
+   "en": "The hotel lobby is full of local [artwork].",
+   "def": "paintings, drawings or other pieces of art",
+   "th": "ผลงานศิลปะ",
+   "col": [
+    "original artwork",
+    "display artwork"
+   ],
+   "you": "What artwork do you have at home?",
+   "emoji": "🖼️",
+   "art": "f4:curious:hold | ^frame@36/60*1 ^frame@164/70*1.1 sparkle@100/26"
+  },
+  {
+   "id": "artistic",
+   "word": "artistic",
+   "pos": "adjective",
+   "en": "My sister is very [artistic]. She paints and makes pottery.",
+   "def": "good at art and creative things",
+   "th": "มีหัวศิลปะ",
+   "col": [
+    "artistic talent",
+    "artistic skills"
+   ],
+   "you": "Are you artistic?",
+   "emoji": "🎨",
+   "art": "f2:happy:holdR@l | brush@hR/2/-6*0.8 easel@150/140*1.2 paintcan-e05a5a@184/176*0.5"
+  },
+  {
+   "id": "ballet",
+   "word": "ballet",
+   "pos": "noun",
+   "en": "My daughter takes [ballet] lessons twice a week.",
+   "def": "a type of dance with graceful moves that tells a story",
+   "th": "บัลเลต์",
+   "col": [
+    "ballet class",
+    "ballet dancer"
+   ],
+   "you": "Have you ever watched a ballet?",
+   "emoji": "🩰",
+   "art": "f1:happy:up~-10 | note@36/50 note@164/60 sparkle@170/130"
+  },
+  {
+   "id": "broadcast",
+   "word": "broadcast",
+   "pos": "verb",
+   "en": "The match will be [broadcast] live on TV.",
+   "def": "send out a programme on TV or radio",
+   "th": "ออกอากาศ",
+   "col": [
+    "broadcast live",
+    "broadcast on TV"
+   ],
+   "you": "What do you like to watch live?",
+   "emoji": "📡",
+   "art": "m2:excited:point@l | ^tv@150/92*1.4 ball@150/88*0.5 signal@180/36*0.6"
+  },
+  {
+   "id": "broadcaster",
+   "word": "broadcaster",
+   "pos": "noun",
+   "en": "She works as a news [broadcaster] on the radio.",
+   "def": "a person or company that presents radio or TV programmes",
+   "th": "ผู้ประกาศข่าว สถานีโทรทัศน์",
+   "col": [
+    "news broadcaster",
+    "public broadcaster"
+   ],
+   "you": "Would you like to work on the radio?",
+   "emoji": "🎙️",
+   "art": "f3:happy:hold@sc | mic@hC/0/-16*1.2 table@100/186*1.3 radio@36/40*0.7"
+  },
+  {
+   "id": "caption",
+   "word": "caption",
+   "pos": "noun",
+   "en": "I always add a funny [caption] to my photos.",
+   "def": "a short text under a picture",
+   "th": "คำบรรยายใต้ภาพ แคปชั่น",
+   "col": [
+    "add a caption",
+    "write a caption"
+   ],
+   "you": "What caption would you put on your last photo?",
+   "emoji": "💬",
+   "art": "m1:laugh:point@l | frame@150/70*1.1 t:LOL@150/112*1.1"
+  },
+  {
+   "id": "clip",
+   "word": "clip",
+   "pos": "noun",
+   "en": "He sent me a short video [clip] of his cat.",
+   "def": "a short part of a film or video",
+   "th": "คลิป",
+   "col": [
+    "video clip",
+    "short clip"
+   ],
+   "you": "What was the last clip you watched?",
+   "emoji": "🎬",
+   "art": "f2:laugh@l | phone@150/100*2 cat@150/100*0.6"
+  },
+  {
+   "id": "cast",
+   "word": "cast",
+   "pos": "noun",
+   "en": "The whole [cast] came on stage at the end of the play.",
+   "def": "all the actors in a play or film",
+   "th": "นักแสดงทั้งหมด",
+   "col": [
+    "the cast",
+    "a great cast"
+   ],
+   "you": "Who was in the cast of your favourite film?",
+   "emoji": "🎭",
+   "art": "f1:happy:wave@sl,m2:laugh:wave@sc,f4:happy:wave@sr | stars@100/30 flower@36/180*0.6 flower@164/180*0.6"
+  },
+  {
+   "id": "classic",
+   "word": "classic",
+   "pos": "adjective",
+   "en": "We watched a [classic] film from the 1960s.",
+   "def": "old but still loved; the best of its kind",
+   "th": "คลาสสิก",
+   "col": [
+    "a classic film",
+    "a classic car"
+   ],
+   "you": "What's your favourite old film?",
+   "emoji": "🎬",
+   "art": "od:happy:hold@sl | ^tv@140/80*1.4 popcorn@hC/0/-4*0.8 t:1965@140/30*1"
+  },
+  {
+   "id": "composer",
+   "word": "composer",
+   "pos": "noun",
+   "en": "My favourite film [composer] writes very emotional music.",
+   "def": "a person who writes music",
+   "th": "นักแต่งเพลง",
+   "col": [
+    "film composer",
+    "a famous composer"
+   ],
+   "you": "What film music do you like?",
+   "emoji": "🎹",
+   "art": "m4:thinking:holdR@l | notepad@hR/4/-6*0.8 note@150/60*1.2 note@172/96 headphones@150/150*0.8"
+  },
+  {
+   "id": "collector",
+   "word": "collector",
+   "pos": "noun",
+   "en": "My uncle is a coin [collector] with thousands of coins.",
+   "def": "someone who collects things as a hobby",
+   "th": "นักสะสม",
+   "col": [
+    "stamp collector",
+    "art collector"
+   ],
+   "you": "Do you collect anything?",
+   "emoji": "🪙",
+   "art": "od:happy:hold | coins@hC/0/-4*0.8 coins@30/172 coins@170/172 sparkle@164/60"
+  },
+  {
+   "id": "colorful",
+   "word": "colorful",
+   "pos": "adjective",
+   "en": "The market is full of [colorful] flowers.",
+   "def": "having many bright colours",
+   "th": "สีสันสดใส",
+   "col": [
+    "colorful clothes",
+    "bright and colorful"
+   ],
+   "you": "What is the most colorful place you know?",
+   "emoji": "🌈",
+   "art": "f3:happy:hold | flowerc-e05a5a@30/160 flowerc-5a8ee0@56/168 flowerc-f0c040@170/160 flowerc-9e5ae0@144/168 rainbow@100/30"
+  },
+  {
+   "id": "combination",
+   "word": "combination",
+   "pos": "noun",
+   "en": "Chocolate and chili is a strange [combination].",
+   "def": "two or more things mixed together",
+   "th": "การผสมผสาน การรวมกัน",
+   "col": [
+    "a strange combination",
+    "in combination with"
+   ],
+   "you": "What food combination do you love?",
+   "emoji": "🍫",
+   "art": "m1:curious@l | chocolate@128/100*0.9 t:+@154/100*1.2 chili@178/100*0.6 question@150/40"
+  },
+  {
+   "id": "comedian",
+   "word": "comedian",
+   "pos": "noun",
+   "en": "The [comedian] made the whole audience laugh.",
+   "def": "a person whose job is making people laugh",
+   "th": "นักแสดงตลก",
+   "col": [
+    "stand-up comedian",
+    "a famous comedian"
+   ],
+   "you": "Who is the funniest person you know?",
+   "emoji": "🎤",
+   "art": "m3:excited:hold@sc,f1:laugh@sl!,m1:laugh@sr | mic@hC/0/-16*1.2 note@100/30"
+  },
+  {
+   "id": "comic",
+   "word": "comic",
+   "pos": "noun",
+   "en": "He reads [comics] on the train every morning.",
+   "def": "a magazine that tells a story with drawings",
+   "th": "การ์ตูน คอมมิก",
+   "col": [
+    "comic book",
+    "read comics"
+   ],
+   "you": "Did you read comics as a child?",
+   "emoji": "📚",
+   "art": "m2:laugh:hold@sc | ^train@100/100*1.8 magazine@hC/0/-6*0.8"
+  },
+  {
+   "id": "balloon",
+   "word": "balloon",
+   "pos": "noun",
+   "en": "The kids each got a [balloon] at the party.",
+   "def": "a thin rubber bag filled with air",
+   "th": "ลูกโป่ง",
+   "col": [
+    "blow up a balloon",
+    "hot-air balloon"
+   ],
+   "you": "When did you last get a balloon?",
+   "emoji": "🎈",
+   "art": "m1:excited:holdR@sc | balloon-e05a5a@150/60*1.4 partyhat@top/0/6*0.7 confetti@40/40"
+  },
+  {
+   "id": "candle",
+   "word": "candle",
+   "pos": "noun",
+   "en": "We lit a [candle] on the cake and sang happy birthday.",
+   "def": "a stick of wax that gives light when it burns",
+   "th": "เทียน",
+   "col": [
+    "light a candle",
+    "blow out the candles"
+   ],
+   "you": "How do you celebrate birthdays?",
+   "emoji": "🕯️",
+   "art": "f2:happy:hold@sc | #d9dceb ^windownight@36/56*0.8 candle@hC/0/-6*0.9 shine@hC/0/-28*0.8"
+  },
+  {
+   "id": "basket",
+   "word": "basket",
+   "pos": "noun",
+   "en": "She carried a [basket] of fruit to her grandma's house.",
+   "def": "a container made of woven material",
+   "th": "ตะกร้า",
+   "col": [
+    "a basket of",
+    "shopping basket"
+   ],
+   "you": "What do you carry in a basket?",
+   "emoji": "🧺",
+   "art": "f1:happy:hold@l | basket@hC/0/4*0.9 apple@hC/0/-10*0.4 ^house@150/112*1.2"
+  },
+  {
+   "id": "blanket",
+   "word": "blanket",
+   "pos": "noun",
+   "en": "It's cold. Do you want an extra [blanket]?",
+   "def": "a thick cover that keeps you warm in bed",
+   "th": "ผ้าห่ม",
+   "col": [
+    "an extra blanket",
+    "wrap in a blanket"
+   ],
+   "you": "How many blankets do you sleep with?",
+   "emoji": "🛏️",
+   "art": "f3:happy:hold@l,m2:worried:chest@r! | blanket@hC/0/0*0.8 snow@143/40*0.7 cold@143/92"
+  }
+ ]
+}

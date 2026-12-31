@@ -1,0 +1,325 @@
+{
+ "id": "a1-1-verbs",
+ "title": "Everyday verbs",
+ "th": "คำกริยาที่ใช้บ่อย",
+ "emoji": "🏃",
+ "bg": "#eef5ea",
+ "section": "a1",
+ "cards": [
+  {
+   "id": "add",
+   "word": "add",
+   "pos": "verb",
+   "en": "Can you [add] a little more sugar?",
+   "def": "put one thing with another",
+   "th": "เติม เพิ่ม",
+   "col": [
+    "add sugar",
+    "add salt"
+   ],
+   "you": "What do you add to your coffee?",
+   "emoji": "➕",
+   "art": "f3:happy:hold | teacup@hC/0/-2*0.9 sugar@hC/0/-34*0.9 arrowdown@hC/24/-30*0.6"
+  },
+  {
+   "id": "agree",
+   "word": "agree",
+   "pos": "verb",
+   "en": "I totally [agree] with you.",
+   "def": "have the same opinion",
+   "th": "เห็นด้วย",
+   "col": [
+    "agree with",
+    "I agree"
+   ],
+   "you": "What's something you and your friends agree on?",
+   "emoji": "🤝",
+   "art": "f1:happy:chest@l,m3:happy:point@r! | check@100/40*1.2"
+  },
+  {
+   "id": "ask",
+   "word": "ask",
+   "pos": "verb",
+   "en": "Can I [ask] you a question?",
+   "def": "say something to get an answer or help",
+   "th": "ถาม",
+   "col": [
+    "ask a question",
+    "ask for help"
+   ],
+   "you": "Who do you ask when you need help?",
+   "emoji": "🙋",
+   "art": "m4:curious:wave@l,f2:happy@r! | question@side*0.9"
+  },
+  {
+   "id": "be",
+   "word": "be",
+   "pos": "verb",
+   "en": "I want to [be] a pilot one day.",
+   "def": "exist, or say who or what someone is",
+   "th": "เป็น อยู่ คือ",
+   "col": [
+    "be a pilot",
+    "be careful"
+   ],
+   "you": "What do you want to be in five years?",
+   "emoji": "🧑‍✈️",
+   "art": "m3:excited:chest | cap@top/0/8*0.9 plane@164/50*0.8"
+  },
+  {
+   "id": "become",
+   "word": "become",
+   "pos": "verb",
+   "en": "She [became] a manager last year.",
+   "def": "start to be something",
+   "th": "กลายเป็น ได้เป็น",
+   "col": [
+    "become a doctor",
+    "become friends"
+   ],
+   "you": "What would you like to become?",
+   "emoji": "📈",
+   "art": "f4:excited:up | arrowup@40/80*1.2 star@top*0.8 confetti@164/50"
+  },
+  {
+   "id": "begin",
+   "word": "begin",
+   "pos": "verb",
+   "en": "The meeting will [begin] at ten.",
+   "def": "start",
+   "th": "เริ่ม",
+   "col": [
+    "begin at",
+    "begin to"
+   ],
+   "you": "What time does your workday begin?",
+   "emoji": "▶️",
+   "art": "m2:happy:point@l | clock@150/70*1.2 t:10:00@150/130*1.2"
+  },
+  {
+   "id": "believe",
+   "word": "believe",
+   "pos": "verb",
+   "en": "I can't [believe] it's already December!",
+   "def": "think something is true",
+   "th": "เชื่อ",
+   "col": [
+    "I can't believe",
+    "believe in"
+   ],
+   "you": "What's hard to believe about your life now?",
+   "emoji": "😲",
+   "art": "f2:surprised:face | calendar@164/56*0.9 exclaim@40/40"
+  },
+  {
+   "id": "bring",
+   "word": "bring",
+   "pos": "verb",
+   "en": "Don't forget to [bring] an umbrella.",
+   "def": "take something with you to a place",
+   "th": "นำมา เอามา",
+   "col": [
+    "bring an umbrella",
+    "bring a friend"
+   ],
+   "you": "What do you always bring to work?",
+   "emoji": "☂️",
+   "art": "m1:happy:holdR | ^cloudgray@50/30*1 umbrellaclosed@hR/4/-10*1"
+  },
+  {
+   "id": "build",
+   "word": "build",
+   "pos": "verb",
+   "en": "They're [building] a new hospital near my house.",
+   "def": "make something by putting parts together",
+   "th": "สร้าง",
+   "col": [
+    "build a house",
+    "build a bridge"
+   ],
+   "you": "What are they building near you?",
+   "emoji": "🏗️",
+   "art": "m5:happy:point@sl | ^hospital@140/110*1.4 ladder@180/150*0.9 cone@110/180*0.6"
+  },
+  {
+   "id": "call",
+   "word": "call",
+   "pos": "verb",
+   "en": "I'll [call] you tonight after work.",
+   "def": "phone someone",
+   "th": "โทร",
+   "col": [
+    "call me",
+    "give someone a call"
+   ],
+   "you": "Who do you call most often?",
+   "emoji": "📞",
+   "art": "f3:happy:phone | phone@126/88*0.6 moon@164/40*0.7"
+  },
+  {
+   "id": "carry",
+   "word": "carry",
+   "pos": "verb",
+   "en": "Can you help me [carry] these boxes?",
+   "def": "hold something and take it somewhere",
+   "th": "ถือ แบก ขน",
+   "col": [
+    "carry a bag",
+    "carry boxes"
+   ],
+   "you": "What do you carry every day?",
+   "emoji": "📦",
+   "art": "m2:worried:hold | box@hC/0/-6 box@hC/0/-30*0.9 sweat@side"
+  },
+  {
+   "id": "change",
+   "word": "change",
+   "pos": "verb",
+   "en": "I need to [change] my password.",
+   "def": "make something different",
+   "th": "เปลี่ยน",
+   "col": [
+    "change your password",
+    "change your mind"
+   ],
+   "you": "How often do you change your password?",
+   "emoji": "🔄",
+   "art": "f1:thinking:hold | phone@hC/0/-6*0.8 refresh@164/56 lock@164/110*0.7"
+  },
+  {
+   "id": "choose",
+   "word": "choose",
+   "pos": "verb",
+   "en": "I can't [choose] between these two shirts.",
+   "def": "pick one from many",
+   "th": "เลือก",
+   "col": [
+    "choose between",
+    "hard to choose"
+   ],
+   "you": "Is it easy for you to choose what to wear?",
+   "emoji": "🤔",
+   "art": "f5:thinking:shrug | tshirt-e05a5a@36/90 tshirt-4a8fe0@164/90 question@100/24"
+  },
+  {
+   "id": "close",
+   "word": "close",
+   "pos": "verb",
+   "en": "Can you [close] the window? It's cold.",
+   "def": "shut",
+   "th": "ปิด",
+   "col": [
+    "close the door",
+    "close your eyes"
+   ],
+   "you": "Do you sleep with the window closed?",
+   "emoji": "🪟",
+   "art": "m4:happy:up@l | ^window@150/80*1.2 wind@150/140*0.8"
+  },
+  {
+   "id": "come",
+   "word": "come",
+   "pos": "verb",
+   "en": "Can you [come] to my party on Friday?",
+   "def": "move towards the speaker, or join them",
+   "th": "มา",
+   "col": [
+    "come over",
+    "come to a party"
+   ],
+   "you": "Who came to your last party?",
+   "emoji": "🎉",
+   "art": "f2:excited:wave@l,m1:happy@r! | partyhat@top/0/6*0.8 balloons@100/50"
+  },
+  {
+   "id": "compare",
+   "word": "compare",
+   "pos": "verb",
+   "en": "Let's [compare] prices before we buy.",
+   "def": "look at things to see how they are alike or different",
+   "th": "เปรียบเทียบ",
+   "col": [
+    "compare prices",
+    "compare with"
+   ],
+   "you": "Do you compare prices online?",
+   "emoji": "⚖️",
+   "art": "m3:thinking@sc | phone@40/110*1.2 phone@160/110*1.2 t:$99@40/62 t:$89@160/62"
+  },
+  {
+   "id": "cut",
+   "word": "cut",
+   "pos": "verb",
+   "en": "Can you [cut] the cake?",
+   "def": "divide with a knife or scissors",
+   "th": "ตัด หั่น",
+   "col": [
+    "cut the cake",
+    "cut your hair"
+   ],
+   "you": "Who cuts your hair?",
+   "emoji": "🍰",
+   "art": "f4:happy:holdR | table@100/186*1.4 cake@96/166 knife@hR/2/-8*0.9"
+  },
+  {
+   "id": "decide",
+   "word": "decide",
+   "pos": "verb",
+   "en": "I can't [decide] what to eat.",
+   "def": "make a choice after thinking",
+   "th": "ตัดสินใจ",
+   "col": [
+    "decide to",
+    "hard to decide"
+   ],
+   "you": "How do you decide what to eat?",
+   "emoji": "🤷",
+   "art": "m2:thinking:shrug | think@160/46*1.3 pizzaslice@146/44*0.6 ricebowl@174/44*0.6"
+  },
+  {
+   "id": "describe",
+   "word": "describe",
+   "pos": "verb",
+   "en": "Can you [describe] the man you saw?",
+   "def": "say what someone or something is like",
+   "th": "บรรยาย อธิบายลักษณะ",
+   "col": [
+    "describe a person",
+    "describe in detail"
+   ],
+   "you": "How would you describe yourself?",
+   "emoji": "🗣️",
+   "art": "f3:thinking:out@l,m2:curious:hold@r! | think@side*1.1 hat@side/0/-2*0.6 notepad@hC1*0.7"
+  },
+  {
+   "id": "discuss",
+   "word": "discuss",
+   "pos": "verb",
+   "en": "Let's [discuss] it at the meeting tomorrow.",
+   "def": "talk about something seriously",
+   "th": "หารือ พูดคุย",
+   "col": [
+    "discuss a problem",
+    "discuss with"
+   ],
+   "you": "What do you discuss with your team?",
+   "emoji": "💬",
+   "art": "m3:thinking:point@l,f4:curious@r! | ^board@100/46*1 bubble@100/120*0.7"
+  },
+  {
+   "id": "do",
+   "word": "do",
+   "pos": "verb",
+   "en": "What are you [doing] this weekend?",
+   "def": "act or perform something",
+   "th": "ทำ",
+   "col": [
+    "do homework",
+    "what do you do"
+   ],
+   "you": "What are you doing this weekend?",
+   "emoji": "❓",
+   "art": "f2:curious:out@l,m4:happy@r! | question@side calendar@100/36*0.9"
+  }
+ ]
+}

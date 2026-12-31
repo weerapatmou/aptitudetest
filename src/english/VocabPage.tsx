@@ -9,44 +9,64 @@ import { enPath } from './route';
 import { AccentPicker, LoopButton, RecordPanel } from './Speak';
 import { say } from './speech';
 import { itemStatus, review, useBook, VOCAB_KEY, type SrsBook } from './store';
-import type { VocabCard, VocabPack } from './types';
+import type { VocabCard } from './types';
 import { btnGhost, btnPrimary, btnSecondary, Card, SayButton, Steps } from './ui';
 import { useRecorder } from './useRecorder';
-import { blanked, distractors, imgUrl, loadVocab, markedForm, shuffle } from './vocab';
-import { ART, VocabArt } from './vocab/art';
+import { blanked, distractors, imgUrl, loadCatalog, loadPack, loadPacks, markedForm, shuffle, type Catalog } from './vocab';
+import { CardArt } from './vocab/art';
 
-function useVocab(): VocabPack[] | null {
-  const [packs, setPacks] = useState<VocabPack[] | null>(null);
+/** A promise's value once it settles (null until then, and while `key` changes). */
+function useLoad<T>(key: string, load: () => Promise<T>): T | null {
+  const [got, setGot] = useState<{ key: string; value: T } | null>(null);
   useEffect(() => {
     let live = true;
-    loadVocab().then((p) => live && setPacks(p));
+    load().then((value) => live && setGot({ key, value }));
     return () => {
       live = false;
     };
-  }, []);
-  return packs;
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [key]);
+  return got && got.key === key ? got.value : null;
 }
 
 const REVIEW = 'review';
 const ROUND = 10;
 
+/** Card ids due for review today, among the cards that still exist. */
+const dueIds = (book: SrsBook, catalog: Catalog) => Object.keys(book.items).filter((id) => catalog.where[id] && itemStatus(book, id) === 'due');
+
 /** Picture Vocab: the packs, one pack's practice modes, or today's review. */
 export function VocabPage({ pack, nav }: { pack?: string; nav: EnNav }) {
   const { t } = useT();
-  const packs = useVocab();
+  const catalog = useLoad('catalog', loadCatalog);
   const book = useBook(VOCAB_KEY);
   useEffect(() => {
     window.scrollTo?.(0, 0);
   }, [pack]);
+  if (!catalog) return <p className="py-20 text-center text-text-dim">{t.loading}</p>;
+  if (pack === REVIEW) return <ReviewView catalog={catalog} book={book} nav={nav} />;
+  const known = pack && catalog.sections.some((s) => s.packs.some((p) => p.id === pack));
+  if (pack && known) return <OnePack id={pack} nav={nav} />;
+  return <PackList catalog={catalog} book={book} nav={nav} missing={!!pack} />;
+}
+
+function OnePack({ id, nav }: { id: string; nav: EnNav }) {
+  const { t } = useT();
+  const p = useLoad(id, () => loadPack(id));
+  if (!p) return <p className="py-20 text-center text-text-dim">{t.loading}</p>;
+  return <PackView key={p.id} title={p.title} sub={p.th} cards={p.cards} all={p.cards} nav={nav} />;
+}
+
+function ReviewView({ catalog, book, nav }: { catalog: Catalog; book: SrsBook; nav: EnNav }) {
+  const { t } = useT();
+  // Fixed when the review opens, so grading a card does not reshuffle the round.
+  const [ids] = useState(() => dueIds(book, catalog));
+  const packIds = [...new Set(ids.map((id) => catalog.where[id]))];
+  const packs = useLoad(`review:${packIds.join(',')}`, () => loadPacks(packIds));
   if (!packs) return <p className="py-20 text-center text-text-dim">{t.loading}</p>;
   const all = packs.flatMap((p) => p.cards);
-  if (pack === REVIEW) {
-    const due = all.filter((c) => itemStatus(book, c.id) === 'due');
-    return <PackView key={REVIEW} title={t.reviewTitle} cards={due} all={all} nav={nav} review />;
-  }
-  const p = pack ? packs.find((x) => x.id === pack) : undefined;
-  if (p) return <PackView key={p.id} title={p.title} sub={p.th} cards={p.cards} all={all} nav={nav} />;
-  return <PackList packs={packs} all={all} book={book} nav={nav} missing={!!pack} />;
+  const want = new Set(ids);
+  return <PackView key={REVIEW} title={t.reviewTitle} cards={all.filter((c) => want.has(c.id))} all={all} nav={nav} review />;
 }
 
 /** The card's picture: a chosen image, else its drawing, else its emoji. */
@@ -56,8 +76,8 @@ export function Picture({ card, className }: { card: VocabCard; className?: stri
     <div className={clsx('aspect-square rounded-2xl border border-border bg-white flex items-center justify-center overflow-hidden', className)}>
       {url ? (
         <img src={url} alt="" loading="lazy" className="w-full h-full object-contain p-[6%]" />
-      ) : ART[card.id] ? (
-        <VocabArt id={card.id} className="w-full h-full" />
+      ) : card.art ? (
+        <CardArt art={card.art} bg={card.bg} className="w-full h-full" />
       ) : (
         <span aria-hidden="true" className="leading-none select-none" style={{ fontSize: 'clamp(3rem, 18vw, 7rem)' }}>
           {card.emoji}
@@ -70,17 +90,27 @@ export function Picture({ card, className }: { card: VocabCard; className?: stri
 function Credits({ cards }: { cards: VocabCard[] }) {
   const { t } = useT();
   const parts = [
-    cards.some((c) => !c.img && ART[c.id]) && t.creditDrawn,
+    cards.some((c) => !c.img && c.art) && t.creditDrawn,
     cards.some((c) => c.by === 'irasutoya') && t.creditIrasutoya,
     cards.some((c) => c.by === 'ai') && t.creditAi,
-    cards.some((c) => !c.img && !ART[c.id]) && t.creditEmoji,
+    cards.some((c) => !c.img && !c.art) && t.creditEmoji,
   ].filter(Boolean);
   return parts.length ? <p className="mt-12 text-xs text-text-dim">{parts.join(' · ')}</p> : null;
 }
 
-function PackList({ packs, all, book, nav, missing }: { packs: VocabPack[]; all: VocabCard[]; book: SrsBook; nav: EnNav; missing: boolean }) {
+function PackList({ catalog, book, nav, missing }: { catalog: Catalog; book: SrsBook; nav: EnNav; missing: boolean }) {
   const { lang, t } = useT();
-  const due = all.filter((c) => itemStatus(book, c.id) === 'due').length;
+  const due = dueIds(book, catalog).length;
+  const learned = (packId: string) => Object.keys(book.items).filter((id) => catalog.where[id] === packId).length;
+  const [open, setOpen] = useState(() => {
+    // Open the first section that is started but not finished, else the first.
+    const started = catalog.sections.find((s) => {
+      const n = s.packs.reduce((a, p) => a + p.n, 0);
+      const seen = s.packs.reduce((a, p) => a + learned(p.id), 0);
+      return seen > 0 && seen < n;
+    });
+    return (started ?? catalog.sections[0])?.id ?? '';
+  });
   return (
     <div>
       <PageTitle title={t.vocabTitle} lead={t.vocabLead} />
@@ -97,37 +127,67 @@ function PackList({ packs, all, book, nav, missing }: { packs: VocabPack[]; all:
           </button>
         )}
       </Card>
-      <div className="mt-8 grid gap-3 grid-cols-2 sm:grid-cols-3 lg:grid-cols-4">
-        {packs.map((p) => {
-          const seen = p.cards.filter((c) => book.items[c.id]).length;
-          const cover = p.cards.find((c) => c.img || ART[c.id]) ?? p.cards[0];
+      <div className="mt-8 space-y-3">
+        {catalog.sections.map((s) => {
+          const total = s.packs.reduce((a, p) => a + p.n, 0);
+          const seen = s.packs.reduce((a, p) => a + learned(p.id), 0);
+          const isOpen = open === s.id;
           return (
-            <button
-              key={p.id}
-              type="button"
-              onClick={() => nav.go(enPath.vocab(p.id))}
-              className="text-left rounded-2xl border border-border bg-bg-card p-3 hover:border-border-strong hover:bg-bg-card-hover transition-colors"
-            >
-              {cover && (cover.img || ART[cover.id]) ? (
-                <Picture card={cover} className="!rounded-xl" />
-              ) : (
-                <div className="aspect-[4/3] rounded-xl bg-white border border-border flex items-center justify-center text-5xl" aria-hidden="true">
-                  {p.emoji}
+            <section key={s.id} className="rounded-2xl border border-border bg-bg-card">
+              <button
+                type="button"
+                aria-expanded={isOpen}
+                onClick={() => setOpen(isOpen ? '' : s.id)}
+                className="w-full flex items-center gap-4 p-4 text-left hover:bg-bg-card-hover rounded-2xl transition-colors"
+              >
+                <div className="min-w-0 flex-1">
+                  <h2 className="font-medium text-text">{lang === 'th' ? s.th : s.title}</h2>
+                  <div className="mt-0.5 text-xs text-text-dim tabular-nums">
+                    {lang === 'th' && <span>{s.title} · </span>}
+                    {t.packsN(s.packs.length)} · {seen ? t.learnedOf(seen, total) : t.cardsN(total)}
+                  </div>
+                  <div className="mt-2 h-1 max-w-xs rounded-full bg-border overflow-hidden" aria-hidden="true">
+                    <div className="h-full bg-accent" style={{ width: `${(seen / Math.max(1, total)) * 100}%` }} />
+                  </div>
+                </div>
+                <Icon name="chevron-right" className={clsx('shrink-0 transition-transform', isOpen && 'rotate-90')} />
+              </button>
+              {isOpen && (
+                <div className="px-4 pb-4 grid gap-3 grid-cols-2 sm:grid-cols-3 lg:grid-cols-4">
+                  {s.packs.map((p) => {
+                    const n = learned(p.id);
+                    return (
+                      <button
+                        key={p.id}
+                        type="button"
+                        onClick={() => nav.go(enPath.vocab(p.id))}
+                        className="text-left rounded-2xl border border-border bg-bg p-3 hover:border-border-strong hover:bg-bg-card-hover transition-colors"
+                      >
+                        {p.cover ? (
+                          <div className="aspect-square rounded-xl border border-border overflow-hidden">
+                            <CardArt art={p.cover} bg={p.bg} className="w-full h-full" />
+                          </div>
+                        ) : (
+                          <div className="aspect-square rounded-xl bg-white border border-border flex items-center justify-center text-5xl" aria-hidden="true">
+                            {p.emoji}
+                          </div>
+                        )}
+                        <div className="mt-3 font-medium text-text">{lang === 'th' ? p.th : p.title}</div>
+                        {lang === 'th' && <div className="text-xs text-text-dim">{p.title}</div>}
+                        <div className="mt-2 text-xs text-text-dim tabular-nums">{n ? t.learnedOf(n, p.n) : t.cardsN(p.n)}</div>
+                        <div className="mt-1.5 h-1 rounded-full bg-border overflow-hidden" aria-hidden="true">
+                          <div className="h-full bg-accent" style={{ width: `${(n / p.n) * 100}%` }} />
+                        </div>
+                      </button>
+                    );
+                  })}
                 </div>
               )}
-              <div className="mt-3 font-medium text-text">{lang === 'th' ? p.th : p.title}</div>
-              {lang === 'th' && <div className="text-xs text-text-dim">{p.title}</div>}
-              <div className="mt-2 text-xs text-text-dim tabular-nums">
-                {seen ? t.learnedOf(seen, p.cards.length) : t.cardsN(p.cards.length)}
-              </div>
-              <div className="mt-1.5 h-1 rounded-full bg-border overflow-hidden" aria-hidden="true">
-                <div className="h-full bg-accent" style={{ width: `${(seen / p.cards.length) * 100}%` }} />
-              </div>
-            </button>
+            </section>
           );
         })}
       </div>
-      <Credits cards={all} />
+      <p className="mt-12 text-xs text-text-dim">{t.creditDrawn}</p>
     </div>
   );
 }

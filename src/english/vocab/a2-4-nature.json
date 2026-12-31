@@ -1,0 +1,285 @@
+{
+ "id": "a2-4-nature",
+ "title": "Nature and places",
+ "th": "ธรรมชาติและสถานที่",
+ "emoji": "⛰️",
+ "bg": "#eef5ea",
+ "section": "a2",
+ "cards": [
+  {
+   "id": "rock-stone",
+   "word": "rock",
+   "pos": "noun",
+   "en": "We climbed onto a big [rock] by the sea.",
+   "def": "a large hard piece of the ground",
+   "th": "ก้อนหิน โขดหิน",
+   "col": [
+    "a big rock",
+    "climb a rock"
+   ],
+   "you": "Have you ever climbed a big rock?",
+   "emoji": "🪨",
+   "art": "f2:happy:wave@48/0/0.85 | ^waves@100/178*2.6 ^swatch-9b958c@100/166*2"
+  },
+  {
+   "id": "stone",
+   "word": "stone",
+   "pos": "noun",
+   "en": "Mum found a smooth [stone] on the beach.",
+   "def": "a small piece of rock",
+   "th": "หิน ก้อนหินเล็ก",
+   "col": [
+    "a small stone",
+    "a stone wall"
+   ],
+   "you": "Do you collect anything from the beach?",
+   "emoji": "🪨",
+   "art": "f4:happy:hold | swatch-b8b2a6@hC/0/-4*0.7 ^waves@100/186*2.6 sparkle@160/60"
+  },
+  {
+   "id": "sea",
+   "word": "sea",
+   "pos": "noun",
+   "en": "I love swimming in the [sea].",
+   "def": "a very big area of salt water",
+   "th": "ทะเล",
+   "col": [
+    "by the sea",
+    "swim in the sea",
+    "sea view"
+   ],
+   "you": "When did you last swim in the sea?",
+   "emoji": "🌊",
+   "art": "m1:happy:wave@sc | waves@100/184*2.6 ^sun@164/40*0.7"
+  },
+  {
+   "id": "sky",
+   "word": "sky",
+   "pos": "noun",
+   "en": "The [sky] is so blue today.",
+   "def": "the space above the earth where clouds are",
+   "th": "ท้องฟ้า",
+   "col": [
+    "blue sky",
+    "in the sky",
+    "clear sky"
+   ],
+   "you": "What colour is the sky right now?",
+   "emoji": "🌤️",
+   "art": "f3:happy:point@sl | #dcecfb ^cloud@146/56*1.1 ^sun@176/34*0.7 bird@112/44*0.6"
+  },
+  {
+   "id": "season",
+   "word": "season",
+   "pos": "noun",
+   "en": "Which [season] do you like best?",
+   "def": "one of the parts of the year, like summer or winter",
+   "th": "ฤดู ฤดูกาล",
+   "col": [
+    "rainy season",
+    "hot season",
+    "the holiday season"
+   ],
+   "you": "Which season do you like best?",
+   "emoji": "🍂",
+   "art": "f2:happy:wave@sc | sun@40/40*0.7 snow@160/40*0.7 leaves@40/110*0.8 flower@160/110*0.8"
+  },
+  {
+   "id": "valley",
+   "word": "valley",
+   "pos": "noun",
+   "en": "The village sits in a green [valley].",
+   "def": "low land between hills or mountains",
+   "th": "หุบเขา",
+   "col": [
+    "a green valley",
+    "down in the valley"
+   ],
+   "you": "Have you visited a valley in the mountains?",
+   "emoji": "🏞️",
+   "art": "| ^mountain@40/110*1.5 ^mountain@160/110*1.5 ^river@100/170*2 house@100/150*0.6"
+  },
+  {
+   "id": "wind",
+   "word": "wind",
+   "pos": "noun",
+   "en": "The [wind] blew my umbrella away.",
+   "def": "air moving fast outside",
+   "th": "ลม",
+   "col": [
+    "strong wind",
+    "cold wind"
+   ],
+   "you": "Is it windy where you are today?",
+   "emoji": "🌬️",
+   "art": "f1:surprised:up | wind@54/90*1.2 umbrella@160/40*0.8~30"
+  },
+  {
+   "id": "wood",
+   "word": "wood",
+   "pos": "noun",
+   "en": "This table is made of [wood] from an old tree.",
+   "def": "the hard material trees are made of",
+   "th": "ไม้ เนื้อไม้",
+   "col": [
+    "made of wood",
+    "a piece of wood"
+   ],
+   "you": "What is made of wood in your room?",
+   "emoji": "🪵",
+   "art": "| ^tree@44/116*1.3 arrowright@100/130 table@160/170*0.9"
+  },
+  {
+   "id": "wooden",
+   "word": "wooden",
+   "pos": "adjective",
+   "en": "We have an old [wooden] chair in the garden.",
+   "def": "made of wood",
+   "th": "ทำจากไม้",
+   "col": [
+    "a wooden chair",
+    "a wooden house"
+   ],
+   "you": "Do you have any wooden furniture?",
+   "emoji": "🪑",
+   "art": "om:happy:point@l | chair@150/146*1.6 sparkle@182/96"
+  },
+  {
+   "id": "wild",
+   "word": "wild",
+   "pos": "adjective",
+   "en": "You can see [wild] elephants in the national park.",
+   "def": "living in nature, not kept by people",
+   "th": "ป่า (สัตว์ป่า) ตามธรรมชาติ",
+   "col": [
+    "wild animals",
+    "in the wild"
+   ],
+   "you": "What wild animals have you seen?",
+   "emoji": "🐘",
+   "art": "f5:excited:point@sl | ^tree@174/106*1.2 elephant@140/160*1.4"
+  },
+  {
+   "id": "spider",
+   "word": "spider",
+   "pos": "noun",
+   "en": "There's a big [spider] on the ceiling!",
+   "def": "a small animal with eight legs that makes webs",
+   "th": "แมงมุม",
+   "col": [
+    "a big spider",
+    "afraid of spiders"
+   ],
+   "you": "Are you afraid of spiders?",
+   "emoji": "🕷️",
+   "art": "f2:worried:face@sl | spider@150/70*1.5 sweat@side"
+  },
+  {
+   "id": "view",
+   "word": "view",
+   "pos": "noun",
+   "en": "The room has a great [view] of the sea.",
+   "def": "what you can see from a place",
+   "th": "วิว ทิวทัศน์",
+   "col": [
+    "a great view",
+    "sea view",
+    "enjoy the view"
+   ],
+   "you": "What can you see from your window?",
+   "emoji": "🪟",
+   "art": "f3:happy@l | ^window@150/90*1.3 waves@150/104*0.55 sun@150/80*0.35"
+  },
+  {
+   "id": "village",
+   "word": "village",
+   "pos": "noun",
+   "en": "My grandma lives in a small [village].",
+   "def": "a very small town in the countryside",
+   "th": "หมู่บ้าน",
+   "col": [
+    "a small village",
+    "village life"
+   ],
+   "you": "Have you ever lived in a village?",
+   "emoji": "🏡",
+   "art": "om:happy:wave@sl | ^tree@104/130*0.9 ^house@140/120*1 ^house@180/132*0.8"
+  },
+  {
+   "id": "tower",
+   "word": "tower",
+   "pos": "noun",
+   "en": "You can see the airport from the [tower].",
+   "def": "a tall narrow building",
+   "th": "หอคอย",
+   "col": [
+    "a tall tower",
+    "clock tower",
+    "control tower"
+   ],
+   "you": "Have you been up a tall tower?",
+   "emoji": "🗼",
+   "art": "| ^city@100/130*1.6 tower@150/100*1.6 plane@50/40*0.6"
+  },
+  {
+   "id": "roof",
+   "word": "roof",
+   "pos": "noun",
+   "en": "There's a cat on the [roof].",
+   "def": "the top cover of a building",
+   "th": "หลังคา",
+   "col": [
+    "on the roof",
+    "roof garden"
+   ],
+   "you": "What colour is the roof of your home?",
+   "emoji": "🏠",
+   "art": "| house@100/140*2 cat@100/80*1.1"
+  },
+  {
+   "id": "rise",
+   "word": "rise",
+   "pos": "verb",
+   "en": "The sun [rises] at six in the morning.",
+   "def": "go up",
+   "th": "ขึ้น (ดวงอาทิตย์) เพิ่มขึ้น",
+   "col": [
+    "the sun rises",
+    "prices rise"
+   ],
+   "you": "What time does the sun rise where you live?",
+   "emoji": "🌅",
+   "art": "| ^sun@100/112*1.1 ^mountain@100/150*2.4 arrowup@164/80*0.8 t:6:00@40/36*1.2"
+  },
+  {
+   "id": "underground",
+   "word": "underground",
+   "pos": "adjective",
+   "en": "There's an [underground] car park below the mall.",
+   "def": "under the ground",
+   "th": "ใต้ดิน",
+   "col": [
+    "underground car park",
+    "underground train"
+   ],
+   "you": "Is there an underground train in your city?",
+   "emoji": "🅿️",
+   "art": "| ^psign@50/90*1 arrowdown@100/100*1.2 car@142/170*0.9"
+  },
+  {
+   "id": "wet",
+   "word": "wet",
+   "pos": "adjective",
+   "en": "My shoes got [wet] in the rain.",
+   "def": "covered with water",
+   "th": "เปียก",
+   "col": [
+    "get wet",
+    "wet clothes"
+   ],
+   "you": "What do you do when you get wet in the rain?",
+   "emoji": "💧",
+   "art": "f1:sorry:down | ^rain@100/40*1.6 puddle@100/186 drops@side"
+  }
+ ]
+}

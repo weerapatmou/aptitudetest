@@ -1,0 +1,385 @@
+{
+ "id": "c1-4-mind",
+ "title": "Thoughts and feelings",
+ "th": "ความคิดและความรู้สึก",
+ "emoji": "💭",
+ "bg": "#fbeff4",
+ "section": "c1",
+ "cards": [
+  {
+   "id": "intimate",
+   "word": "intimate",
+   "pos": "adjective",
+   "en": "We had an [intimate] wedding with just twenty guests.",
+   "def": "small, private and friendly",
+   "th": "เป็นกันเอง ใกล้ชิด",
+   "col": [
+    "an intimate dinner",
+    "an intimate setting"
+   ],
+   "you": "Would you prefer a big or a small wedding?",
+   "emoji": "💒",
+   "art": "f2:happy@l,m3:happy@r! | heart@100/40*0.8 cake@100/152*0.7"
+  },
+  {
+   "id": "intriguing",
+   "word": "intriguing",
+   "pos": "adjective",
+   "en": "That's an [intriguing] idea. Tell me more.",
+   "def": "very interesting because it's unusual",
+   "th": "น่าสนใจ ชวนให้อยากรู้",
+   "col": [
+    "an intriguing question",
+    "find it intriguing"
+   ],
+   "you": "What interesting fact have you learned lately?",
+   "emoji": "🤔",
+   "art": "f4:curious:chest@l,m2:excited:point@r! | bulb@side1*0.8 question@side*0.8"
+  },
+  {
+   "id": "ironically",
+   "word": "ironically",
+   "pos": "adverb",
+   "en": "[Ironically], the time management talk started thirty minutes late.",
+   "def": "in a way that is the opposite of what you'd expect",
+   "th": "อย่างน่าขัน ช่างย้อนแย้ง",
+   "col": [
+    "ironically enough",
+    "rather ironically"
+   ],
+   "you": "Has something ever happened that was the opposite of what you expected?",
+   "emoji": "🙃",
+   "art": "m3:annoyed:shrug@sl | ^board@150/80*1.3 clock@150/76*0.8 t:+30_min@150/140*1.0"
+  },
+  {
+   "id": "irony",
+   "word": "irony",
+   "pos": "noun",
+   "en": "The [irony] is that I bought an umbrella and it didn't rain all week.",
+   "def": "a situation that is funny or strange because it's the opposite of what you expected",
+   "th": "ความย้อนแย้ง ความตลกร้าย",
+   "col": [
+    "the irony is",
+    "a touch of irony"
+   ],
+   "you": "What's a funny irony in your life?",
+   "emoji": "☂️",
+   "art": "f5:annoyed:shrug@sl | umbrellatall@150/128*1.2 sun@150/40*1.0 sweat@side"
+  },
+  {
+   "id": "irrelevant",
+   "word": "irrelevant",
+   "pos": "adjective",
+   "en": "Your age is [irrelevant]; what matters is your skills.",
+   "def": "not connected with the subject, so not important",
+   "th": "ไม่เกี่ยวข้อง",
+   "col": [
+    "completely irrelevant",
+    "irrelevant to"
+   ],
+   "you": "What details do people focus on that don't matter?",
+   "emoji": "🙅",
+   "art": "f1:happy:point@l,m4:curious@r! | t:AGE@84/28*1.1 cross@124/28*0.9"
+  },
+  {
+   "id": "keen",
+   "word": "keen",
+   "pos": "adjective",
+   "en": "He's very [keen] to learn how to fly.",
+   "def": "wanting to do something very much",
+   "th": "กระตือรือร้น อยากมาก",
+   "col": [
+    "keen on",
+    "keen to learn"
+   ],
+   "you": "What are you keen to learn this year?",
+   "emoji": "✈️",
+   "art": "m5:excited:up@sl | plane@150/60*1.2 sparkle@182/110 sparkle@120/110*0.7"
+  },
+  {
+   "id": "linger",
+   "word": "linger",
+   "pos": "verb",
+   "en": "The smell of curry [lingered] in the kitchen all evening.",
+   "def": "stay longer than expected",
+   "th": "อ้อยอิ่ง ยังคงอยู่",
+   "col": [
+    "linger in the air",
+    "linger over coffee"
+   ],
+   "you": "What smell lingers in your home?",
+   "emoji": "🍛",
+   "art": "f3:curious:face@sl | pot@150/160*1.3 steam@146/112*1.1 steam@172/70*0.9"
+  },
+  {
+   "id": "loom",
+   "word": "loom",
+   "pos": "verb",
+   "en": "With exams [looming], the library is full every night.",
+   "def": "appear close, often in a worrying way",
+   "th": "ใกล้เข้ามา (อย่างน่ากังวล)",
+   "col": [
+    "deadline looming",
+    "loom large"
+   ],
+   "you": "What deadline is coming up for you?",
+   "emoji": "📅",
+   "art": "m2:worried:hold@sl | book@hC*0.6 ^calendar@150/80*1.6 sweat@side exclaim@182/34"
+  },
+  {
+   "id": "magical",
+   "word": "magical",
+   "pos": "adjective",
+   "en": "Watching the sunrise from the mountain was [magical].",
+   "def": "special, exciting and beautiful",
+   "th": "มหัศจรรย์ วิเศษ",
+   "col": [
+    "a magical moment",
+    "a magical evening"
+   ],
+   "you": "What was the most special moment of your last trip?",
+   "emoji": "✨",
+   "art": "f2:excited:face@sl | ^mountain@150/124*1.5 ^sun@150/84*0.9 sparkle@184/40 sparkle@112/50*0.7"
+  },
+  {
+   "id": "meaningful",
+   "word": "meaningful",
+   "pos": "adjective",
+   "en": "Volunteering gives me a sense of doing something [meaningful].",
+   "def": "important and worth doing",
+   "th": "มีความหมาย",
+   "col": [
+    "meaningful work",
+    "a meaningful conversation"
+   ],
+   "you": "What feels truly worthwhile in your life?",
+   "emoji": "💗",
+   "art": "m3:happy:hold@l,om:happy:chest@r! | vegbasket@hC*0.7 heart@100/36*0.8"
+  },
+  {
+   "id": "mindset",
+   "word": "mindset",
+   "pos": "noun",
+   "en": "With the right [mindset], every mistake is a lesson.",
+   "def": "your usual way of thinking about things",
+   "th": "กรอบความคิด ทัศนคติ",
+   "col": [
+    "growth mindset",
+    "a positive mindset"
+   ],
+   "you": "How would you describe your way of thinking?",
+   "emoji": "🧠",
+   "art": "f4:happy:chest@sl | think@150/60*1.4 bulb@150/56*0.6 arrowup@184/120*0.8"
+  },
+  {
+   "id": "misery",
+   "word": "misery",
+   "pos": "noun",
+   "en": "The heat and the long queue made the trip pure [misery].",
+   "def": "great unhappiness or suffering",
+   "th": "ความทุกข์ทรมาน",
+   "col": [
+    "pure misery",
+    "put someone out of their misery"
+   ],
+   "you": "What makes a journey awful for you?",
+   "emoji": "😩",
+   "art": "m1:sorry:down:cry@sl | sun@168/40*1.0 heat@150/112*1.2 sweat@side"
+  },
+  {
+   "id": "misleading",
+   "word": "misleading",
+   "pos": "adjective",
+   "en": "The ad was [misleading]; the hotel wasn't near the beach at all.",
+   "def": "giving people a wrong idea",
+   "th": "ทำให้เข้าใจผิด",
+   "col": [
+    "misleading information",
+    "highly misleading"
+   ],
+   "you": "Have you ever seen an ad that wasn't true?",
+   "emoji": "🏨",
+   "art": "f5:annoyed:point@sl | ^frame@150/58*1.3 island@150/58*0.7 hotel@150/150*1.1 cross@184/150*0.7"
+  },
+  {
+   "id": "motive",
+   "word": "motive",
+   "pos": "noun",
+   "en": "What was your [motive] for becoming a pilot?",
+   "def": "the reason someone does something",
+   "th": "แรงจูงใจ มูลเหตุ",
+   "col": [
+    "a motive for",
+    "a hidden motive"
+   ],
+   "you": "What's your main reason for learning English?",
+   "emoji": "🎯",
+   "art": "f2:curious:hold@l,m3:happy:point@r! | clipboard@hC*0.8 plane@100/30*0.9"
+  },
+  {
+   "id": "nonsense",
+   "word": "nonsense",
+   "pos": "noun",
+   "en": "That's complete [nonsense]. Carrots won't help you see in the dark.",
+   "def": "silly ideas or words that aren't true",
+   "th": "เรื่องไร้สาระ",
+   "col": [
+    "complete nonsense",
+    "talk nonsense"
+   ],
+   "you": "What popular belief do you think is silly?",
+   "emoji": "🥕",
+   "art": "m3:annoyed:out@l,f1:curious:holdR@r! | carrot@hR1*1.1 cross@100/36*1.0"
+  },
+  {
+   "id": "obsess",
+   "word": "obsess",
+   "pos": "verb",
+   "en": "He [obsesses] over every tiny detail of his slides.",
+   "def": "think about something far too much",
+   "th": "หมกมุ่น คิดวนเวียน",
+   "col": [
+    "obsess over details",
+    "stop obsessing"
+   ],
+   "you": "What do you tend to worry about too much?",
+   "emoji": "🔍",
+   "art": "m2:worried:point@sl | ^monitor@150/96*1.4 ring@146/88*0.8 sweat@side dots@182/40*0.7"
+  },
+  {
+   "id": "obsession",
+   "word": "obsession",
+   "pos": "noun",
+   "en": "Her [obsession] with cats started when she was five.",
+   "def": "something you think about far too much",
+   "th": "ความหลงใหล ความหมกมุ่น",
+   "col": [
+    "an obsession with",
+    "an unhealthy obsession"
+   ],
+   "you": "What was your childhood passion?",
+   "emoji": "🐱",
+   "art": "f1:excited:hold@sl | cat@hC*0.7 cat@150/166*0.9 cat@182/130*0.7 hearts@150/60*0.8"
+  },
+  {
+   "id": "optimism",
+   "word": "optimism",
+   "pos": "noun",
+   "en": "She faced the bad news with her usual [optimism].",
+   "def": "the feeling that good things will happen",
+   "th": "การมองโลกในแง่ดี ความหวัง",
+   "col": [
+    "cautious optimism",
+    "a sense of optimism"
+   ],
+   "you": "What gives you hope about the future?",
+   "emoji": "🌈",
+   "art": "f3:happy:wave@sc | cloudgray@44/38*1.0 rain@44/66*0.8 rainbow@160/52*0.9"
+  },
+  {
+   "id": "outlook",
+   "word": "outlook",
+   "pos": "noun",
+   "en": "The weather [outlook] for the weekend is sunny and dry.",
+   "def": "what is expected to happen in the future",
+   "th": "แนวโน้ม คาดการณ์",
+   "col": [
+    "economic outlook",
+    "a positive outlook"
+   ],
+   "you": "What's the plan for your weekend?",
+   "emoji": "🌤️",
+   "art": "f5:happy:point@sl | ^tv_weather@150/96*1.5 sun@150/90*0.6"
+  },
+  {
+   "id": "overwhelm",
+   "word": "overwhelm",
+   "pos": "verb",
+   "en": "Don't let the amount of work [overwhelm] you; take it step by step.",
+   "def": "be too much for someone to deal with",
+   "th": "ท่วมท้น รับมือไม่ไหว",
+   "col": [
+    "feel overwhelmed",
+    "overwhelm someone"
+   ],
+   "you": "What makes you feel there's too much to do?",
+   "emoji": "😵",
+   "art": "m3:worried:face:dizzy@sc | papers@36/170*1.0 stack@164/160*1.2 papers@156/60*0.8 sweat@side"
+  },
+  {
+   "id": "overwhelming",
+   "word": "overwhelming",
+   "pos": "adjective",
+   "en": "The response to our charity appeal was [overwhelming].",
+   "def": "very great or strong",
+   "th": "ท่วมท้น มากมายมหาศาล",
+   "col": [
+    "overwhelming support",
+    "an overwhelming majority"
+   ],
+   "you": "When did you get huge support from others?",
+   "emoji": "💌",
+   "art": "f2:excited:face@sc | envelope@36/80*0.8 mail@164/70*0.8 envelope@170/130*0.8 envelope@30/140*0.7 hearts@100/30"
+  },
+  {
+   "id": "miracle",
+   "word": "miracle",
+   "pos": "noun",
+   "en": "It's a [miracle] we caught the flight after all that traffic.",
+   "def": "a lucky event that seems almost impossible",
+   "th": "ปาฏิหาริย์",
+   "col": [
+    "a small miracle",
+    "work miracles"
+   ],
+   "you": "What lucky escape have you had?",
+   "emoji": "🙏",
+   "art": "m1:happy:chest@sl | plane@150/60*1.1 clock@150/132*0.9 sparkle@184/100 sweat@side"
+  },
+  {
+   "id": "mutual",
+   "word": "mutual",
+   "pos": "adjective",
+   "en": "We met through a [mutual] friend at a party.",
+   "def": "shared by two or more people",
+   "th": "ร่วมกัน ซึ่งกันและกัน",
+   "col": [
+    "a mutual friend",
+    "mutual respect"
+   ],
+   "you": "How did you meet your best friend?",
+   "emoji": "🤝",
+   "art": "f1:happy:wave@sl,m4:happy@sc,f3:happy:wave@sr! | confetti@100/40*0.8"
+  },
+  {
+   "id": "mercy",
+   "word": "mercy",
+   "pos": "noun",
+   "en": "The judge showed [mercy] because it was his first offence.",
+   "def": "kindness to someone you could punish",
+   "th": "ความเมตตา การให้อภัย",
+   "col": [
+    "show mercy",
+    "beg for mercy"
+   ],
+   "you": "When have you forgiven someone?",
+   "emoji": "🙏",
+   "art": "od:neutral:chest@sl,m5:sorry:chest@sr! | gavel@100/156*0.8 heart@100/56*0.8"
+  },
+  {
+   "id": "loyalty",
+   "word": "loyalty",
+   "pos": "noun",
+   "en": "I got a free coffee with my [loyalty] card.",
+   "def": "staying faithful to a person, group or shop",
+   "th": "ความภักดี",
+   "col": [
+    "loyalty card",
+    "brand loyalty"
+   ],
+   "you": "Which shop or brand are you loyal to?",
+   "emoji": "💳",
+   "art": "f4:happy:holdR@sl | card@hR*1.0 coffeebig@150/120*1.3 star@182/50*0.8"
+  }
+ ]
+}

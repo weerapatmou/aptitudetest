@@ -1,0 +1,362 @@
+{
+ "id": "b1-1-talk",
+ "title": "Useful words for talking",
+ "th": "คำใช้บ่อยในบทสนทนา",
+ "emoji": "💬",
+ "bg": "#fff8e1",
+ "section": "b1",
+ "cards": [
+  {
+   "id": "absolutely",
+   "word": "absolutely",
+   "pos": "adverb",
+   "en": "[Absolutely], you can borrow my pen anytime.",
+   "def": "completely; also a strong way to say yes",
+   "th": "แน่นอน ได้เลย อย่างยิ่ง",
+   "col": [
+    "absolutely right",
+    "absolutely sure",
+    "absolutely not"
+   ],
+   "you": "What are you absolutely sure about?",
+   "emoji": "👌",
+   "art": "m3:curious@l,f2:laugh:holdR@r! | pen@hR1/4/-4*0.7 say@side1*0.9 check@side1/0/-2*0.4"
+  },
+  {
+   "id": "addition",
+   "word": "addition",
+   "pos": "noun",
+   "en": "In [addition] to English, she speaks Japanese.",
+   "def": "something added; also, as well",
+   "th": "นอกจากนี้ การเพิ่ม",
+   "col": [
+    "in addition",
+    "in addition to",
+    "a new addition"
+   ],
+   "you": "What languages do you speak in addition to Thai?",
+   "emoji": "➕",
+   "art": "f4:happy:wave@sl | say@150/60*1.3 t:EN_+_JP@150/56*0.7"
+  },
+  {
+   "id": "advise",
+   "word": "advise",
+   "pos": "verb",
+   "en": "The doctor [advised] me to drink more water.",
+   "def": "tell someone what you think they should do",
+   "th": "แนะนำ ให้คำแนะนำ",
+   "col": [
+    "advise someone to",
+    "strongly advise",
+    "advise against"
+   ],
+   "you": "What would you advise a new student?",
+   "emoji": "🩺",
+   "art": "f3:happy:point@l,m2:neutral@r! | glasswater@100/40*1"
+  },
+  {
+   "id": "aim",
+   "word": "aim",
+   "pos": "noun",
+   "en": "My [aim] is to pass the English test in June.",
+   "def": "what you hope to achieve",
+   "th": "เป้าหมาย",
+   "col": [
+    "main aim",
+    "aim to",
+    "with the aim of"
+   ],
+   "you": "What is your aim for this year?",
+   "emoji": "🎯",
+   "art": "m4:neutral:point@sl | ^calendar@150/104*1.4 t:JUNE@150/40*1.2"
+  },
+  {
+   "id": "basic",
+   "word": "basic",
+   "pos": "adjective",
+   "en": "I can speak some [basic] Japanese.",
+   "def": "simple and first-level",
+   "th": "พื้นฐาน",
+   "col": [
+    "basic knowledge",
+    "basic skills",
+    "the basics"
+   ],
+   "you": "What basic skills should everyone have?",
+   "emoji": "🔤",
+   "art": "f1:happy:wave@sl | say@150/60*1.3 t:Hello@150/56*0.8 book@150/150*0.9"
+  },
+  {
+   "id": "basis",
+   "word": "basis",
+   "pos": "noun",
+   "en": "I go to the gym on a regular [basis].",
+   "def": "the way something is done, like how often",
+   "th": "เป็นประจำ หลักเกณฑ์",
+   "col": [
+    "on a regular basis",
+    "on a daily basis",
+    "the basis of"
+   ],
+   "you": "What do you do on a daily basis?",
+   "emoji": "🏋️",
+   "art": "m3:happy:hold@sl | dumbbell@hC*1 ^calendar@150/104*1.3"
+  },
+  {
+   "id": "challenge",
+   "word": "challenge",
+   "pos": "noun",
+   "en": "Learning to fly is a real [challenge].",
+   "def": "something hard that tests your skill",
+   "th": "ความท้าทาย",
+   "col": [
+    "big challenge",
+    "face a challenge",
+    "take on a challenge"
+   ],
+   "you": "What is the biggest challenge in your life right now?",
+   "emoji": "🧗",
+   "art": "m2:neutral:chest@sl | ^mountain@150/124*1.5 flagpole@160/70*0.7"
+  },
+  {
+   "id": "clue",
+   "word": "clue",
+   "pos": "noun",
+   "en": "Can you give me a [clue]? I can't guess it.",
+   "def": "a small piece of information that helps you find an answer",
+   "th": "เบาะแส คำใบ้",
+   "col": [
+    "give a clue",
+    "no clue",
+    "find a clue"
+   ],
+   "you": "Do you like puzzles with clues?",
+   "emoji": "🔍",
+   "art": "f2:thinking@l,m4:happy:point@r! | question@side bulb@side1*0.7"
+  },
+  {
+   "id": "confirm",
+   "word": "confirm",
+   "pos": "verb",
+   "en": "Please [confirm] your booking by email.",
+   "def": "say or show that something is true or fixed",
+   "th": "ยืนยัน",
+   "col": [
+    "confirm a booking",
+    "confirm that",
+    "please confirm"
+   ],
+   "you": "How do you confirm a hotel booking?",
+   "emoji": "✅",
+   "art": "f5:happy:point@sl | laptop@150/152*1.3 mail@150/80 check@178/60"
+  },
+  {
+   "id": "convenient",
+   "word": "convenient",
+   "pos": "adjective",
+   "en": "Is Monday morning [convenient] for you?",
+   "def": "easy and suitable for your plans",
+   "th": "สะดวก",
+   "col": [
+    "convenient for",
+    "convenient time",
+    "very convenient"
+   ],
+   "you": "What time is most convenient for you to study?",
+   "emoji": "🗓️",
+   "art": "m2:curious:phone@l,f1:happy:phone@r! | ^calendar@100/36*0.8 check@side1*0.8"
+  },
+  {
+   "id": "despite",
+   "word": "despite",
+   "pos": "preposition",
+   "en": "We went to the beach [despite] the rain.",
+   "def": "without being stopped by something",
+   "th": "ทั้งๆ ที่ แม้ว่า",
+   "col": [
+    "despite the rain",
+    "despite this",
+    "despite being"
+   ],
+   "you": "What do you still do despite bad weather?",
+   "emoji": "☔",
+   "art": "f2:laugh:holdR@sl | umbrella@hR/0/-40 cloudgray@150/40 rain@150/80 waves@150/182*1.4"
+  },
+  {
+   "id": "due",
+   "word": "due",
+   "pos": "adjective",
+   "en": "The report is [due] on Friday.",
+   "def": "expected or planned to happen or be given",
+   "th": "ถึงกำหนด ครบกำหนด",
+   "col": [
+    "due on",
+    "due date",
+    "due to"
+   ],
+   "you": "When is your next piece of work due?",
+   "emoji": "📅",
+   "art": "m3:worried:hold@sl | papers@hC*0.7 ^calendar@150/104*1.4 t:FRI@150/40*1.2"
+  },
+  {
+   "id": "equal",
+   "word": "equal",
+   "pos": "adjective",
+   "en": "Men and women should get [equal] pay.",
+   "def": "the same in size, number or value",
+   "th": "เท่ากัน",
+   "col": [
+    "equal pay",
+    "equal rights",
+    "equal to"
+   ],
+   "you": "Do men and women get equal chances in your job?",
+   "emoji": "🟰",
+   "art": "f1:happy:hold@l,m2:happy:hold@r! | coins@hC*0.7 coins@hC1*0.7 t:=@100/40*2.2"
+  },
+  {
+   "id": "equally",
+   "word": "equally",
+   "pos": "adverb",
+   "en": "We split the bill [equally] between the three of us.",
+   "def": "in the same amount for everyone",
+   "th": "เท่าๆ กัน",
+   "col": [
+    "share equally",
+    "equally important",
+    "divide equally"
+   ],
+   "you": "Do you split bills equally with friends?",
+   "emoji": "💵",
+   "art": "f1:happy@sl,m2:happy@sc,m4:happy@sr | t:$20@47/56 t:$20@100/56 t:$20@153/56"
+  },
+  {
+   "id": "examine",
+   "word": "examine",
+   "pos": "verb",
+   "en": "The doctor [examined] my throat.",
+   "def": "look at something carefully",
+   "th": "ตรวจ ตรวจสอบ",
+   "col": [
+    "examine carefully",
+    "examine a patient",
+    "examine the evidence"
+   ],
+   "you": "How often do you get your eyes examined?",
+   "emoji": "🩺",
+   "art": "m4:neutral:holdR@l,f2:neutral@r! | stethoscope@hR/6/-4*1.3 omouth@mouth1*1.4"
+  },
+  {
+   "id": "fairly",
+   "word": "fairly",
+   "pos": "adverb",
+   "en": "The test was [fairly] easy, I think I passed.",
+   "def": "quite, but not very",
+   "th": "ค่อนข้าง",
+   "col": [
+    "fairly easy",
+    "fairly good",
+    "fairly sure"
+   ],
+   "you": "Is your cooking fairly good or very good?",
+   "emoji": "👌",
+   "art": "m3:happy:hold@sl | papers@hC*0.7 t:B+@150/60*1.6 check@150/120"
+  },
+  {
+   "id": "familiar",
+   "word": "familiar",
+   "pos": "adjective",
+   "en": "Your face looks [familiar], have we met before?",
+   "def": "known to you because you have seen it before",
+   "th": "คุ้นเคย คุ้นหน้า",
+   "col": [
+    "look familiar",
+    "familiar with",
+    "sound familiar"
+   ],
+   "you": "Have you ever met someone whose face looked familiar?",
+   "emoji": "🤔",
+   "art": "f2:thinking:point@l,m3:surprised@r! | question@side/2/-2"
+  },
+  {
+   "id": "advanced",
+   "word": "advanced",
+   "pos": "adjective",
+   "en": "She's in the [advanced] class for English.",
+   "def": "at a high level, not for beginners",
+   "th": "ขั้นสูง",
+   "col": [
+    "advanced level",
+    "advanced course",
+    "advanced technology"
+   ],
+   "you": "Would you like to take an advanced course?",
+   "emoji": "📈",
+   "art": "f4:happy:hold@sl | book@hC*0.8 stairs@150/152*1.4 star@178/90*0.8"
+  },
+  {
+   "id": "definite",
+   "word": "definite",
+   "pos": "adjective",
+   "en": "We need a [definite] answer by Friday.",
+   "def": "clear and sure, not going to change",
+   "th": "แน่นอน ชัดเจน",
+   "col": [
+    "definite answer",
+    "definite plan",
+    "nothing definite"
+   ],
+   "you": "Do you have definite plans for next weekend?",
+   "emoji": "✔️",
+   "art": "m2:neutral:point@l,f3:thinking@r! | ^calendar@100/36*0.8 check@side1"
+  },
+  {
+   "id": "eventually",
+   "word": "eventually",
+   "pos": "adverb",
+   "en": "After an hour of waiting, the bus [eventually] arrived.",
+   "def": "in the end, after a long time",
+   "th": "ในที่สุด",
+   "col": [
+    "eventually arrive",
+    "eventually find",
+    "eventually agree"
+   ],
+   "you": "What did you eventually get good at?",
+   "emoji": "🚌",
+   "art": "f1:happy:wave@sl | bus@152/160*1.1 clock@150/60*0.8 t:+1h@178/40*1"
+  },
+  {
+   "id": "expected",
+   "word": "expected",
+   "pos": "adjective",
+   "en": "The [expected] arrival time is 6:45.",
+   "def": "thought likely to happen",
+   "th": "ที่คาดไว้",
+   "col": [
+    "expected time",
+    "than expected",
+    "as expected"
+   ],
+   "you": "Did anything happen differently than expected this week?",
+   "emoji": "⏱️",
+   "art": "m3:neutral:point@sl | clock@150/84*1.2 t:6:45@150/134*1.4 plane@150/36*0.7"
+  },
+  {
+   "id": "currently",
+   "word": "currently",
+   "pos": "adverb",
+   "en": "I'm [currently] studying for my pilot exams.",
+   "def": "now, at this time",
+   "th": "ปัจจุบันนี้ ตอนนี้",
+   "col": [
+    "currently working",
+    "currently studying",
+    "currently available"
+   ],
+   "you": "What are you currently learning?",
+   "emoji": "📚",
+   "art": "f2:neutral:hold@sl | books@hC*0.8 think@150/56*1.3 plane@150/54*0.6"
+  }
+ ]
+}

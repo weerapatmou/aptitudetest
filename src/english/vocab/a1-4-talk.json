@@ -1,0 +1,381 @@
+{
+ "id": "a1-4-talk",
+ "title": "Questions and replies",
+ "th": "คำถามและการตอบรับ",
+ "emoji": "💬",
+ "bg": "#f3eefb",
+ "section": "a1",
+ "cards": [
+  {
+   "id": "who",
+   "word": "who",
+   "pos": "pronoun",
+   "en": "[Who] wants another piece of cake?",
+   "def": "asks which person",
+   "th": "ใคร",
+   "col": [
+    "who is",
+    "who knows"
+   ],
+   "you": "Who do you talk to most every day?",
+   "emoji": "❓",
+   "art": "om:happy:hold@sl,m1:excited:up@sr! | cake@hC*1.2 question@100/40"
+  },
+  {
+   "id": "what",
+   "word": "what",
+   "pos": "pronoun",
+   "en": "[What] are you cooking? It smells great!",
+   "def": "asks about a thing",
+   "th": "อะไร",
+   "col": [
+    "what is",
+    "what about",
+    "what time"
+   ],
+   "you": "What did you have for dinner last night?",
+   "emoji": "🍲",
+   "art": "f4:happy:hold@l,m2:curious@r! | pot@hC*1.1 steam@hC/0/-28*0.7 question@side1"
+  },
+  {
+   "id": "when",
+   "word": "when",
+   "pos": "adverb",
+   "en": "[When] does the next train leave?",
+   "def": "asks about the time",
+   "th": "เมื่อไร",
+   "col": [
+    "when is",
+    "since when"
+   ],
+   "you": "When is your next holiday?",
+   "emoji": "🕐",
+   "art": "m1:curious@sl | ^train@150/124*1.2 clock@150/50*0.8 question@side"
+  },
+  {
+   "id": "where",
+   "word": "where",
+   "pos": "adverb",
+   "en": "Excuse me, [where] is the station?",
+   "def": "asks about the place",
+   "th": "ที่ไหน",
+   "col": [
+    "where is",
+    "where are you from"
+   ],
+   "you": "Where do you live?",
+   "emoji": "🗺️",
+   "art": "f2:curious:hold@sl | map@hC*0.8 question@side ^station@156/112*1.2"
+  },
+  {
+   "id": "which",
+   "word": "which",
+   "pos": "determiner",
+   "en": "[Which] one do you like, the red or the blue?",
+   "def": "asks someone to choose from a few things",
+   "th": "อันไหน",
+   "col": [
+    "which one",
+    "which way"
+   ],
+   "you": "Which colour do you like best?",
+   "emoji": "🤔",
+   "art": "f5:thinking@sc | tshirt-e05a5a@36/124*1 tshirt-5a8ee0@164/124*1 question@top"
+  },
+  {
+   "id": "why",
+   "word": "why",
+   "pos": "adverb",
+   "en": "[Why] are you so late?",
+   "def": "asks for the reason",
+   "th": "ทำไม",
+   "col": [
+    "why not",
+    "that's why"
+   ],
+   "you": "Why are you learning English?",
+   "emoji": "🤷",
+   "art": "m3:annoyed:out@l,f1:sorry:chest@r! | clock@100/36*0.8 question@side"
+  },
+  {
+   "id": "yes",
+   "word": "yes",
+   "pos": "exclamation",
+   "en": "[Yes], I'd love some tea, thank you.",
+   "def": "a word to agree or accept",
+   "th": "ใช่ ค่ะ ครับ",
+   "col": [
+    "yes please",
+    "say yes"
+   ],
+   "you": "What is something you always say yes to?",
+   "emoji": "✅",
+   "art": "m2:happy:hold@l,f1:happy@r! | teacup@hC*1.0 check@side1*1.1"
+  },
+  {
+   "id": "yeah",
+   "word": "yeah",
+   "pos": "exclamation",
+   "en": "[Yeah], that sounds good to me.",
+   "def": "an informal way to say yes",
+   "th": "อือ ใช่ ได้เลย (ภาษาพูด)",
+   "col": [
+    "oh yeah",
+    "yeah sure"
+   ],
+   "you": "What do you say yeah to without thinking?",
+   "emoji": "👍",
+   "art": "f2:curious@l,m4:laugh:up@r! | say@side*0.9 pizzaslice@side/0/-2*0.4 check@side1*0.8"
+  },
+  {
+   "id": "sorry",
+   "word": "sorry",
+   "pos": "exclamation",
+   "en": "[Sorry], I didn't hear you.",
+   "def": "said when you feel bad about something",
+   "th": "ขอโทษ",
+   "col": [
+    "I'm sorry",
+    "sorry about that"
+   ],
+   "you": "When did you last say sorry?",
+   "emoji": "🙇",
+   "art": "m2:sorry:phone@l,f3:happy@r! | dots@side1*0.8 question@side"
+  },
+  {
+   "id": "thank",
+   "word": "thank",
+   "pos": "verb",
+   "en": "I want to [thank] you for your help.",
+   "def": "tell someone you are pleased about what they did",
+   "th": "ขอบคุณ",
+   "col": [
+    "thank you",
+    "thank you for"
+   ],
+   "you": "Who do you want to thank this week?",
+   "emoji": "🙏",
+   "art": "f4:happy:chest@l,m3:happy@r! | hearts@side*0.8 box@100/170*0.8"
+  },
+  {
+   "id": "thanks",
+   "word": "thanks",
+   "pos": "exclamation",
+   "en": "[Thanks] for the coffee, it's delicious!",
+   "def": "an informal way to say thank you",
+   "th": "ขอบใจ ขอบคุณนะ",
+   "col": [
+    "thanks a lot",
+    "thanks for"
+   ],
+   "you": "What did someone do for you that made you say thanks?",
+   "emoji": "☕",
+   "art": "m1:happy:hold@l,f2:happy@r! | coffeebig@hC*1.0 hearts@side"
+  },
+  {
+   "id": "welcome",
+   "word": "welcome",
+   "pos": "exclamation",
+   "en": "[Welcome] to our home, come in!",
+   "def": "said to greet someone who arrives",
+   "th": "ยินดีต้อนรับ",
+   "col": [
+    "welcome to",
+    "you're welcome",
+    "welcome back"
+   ],
+   "you": "How do you welcome guests at home?",
+   "emoji": "🏠",
+   "art": "om:happy:out@l,m3:happy:holdR@r! | ^door@40/100*2 suitcase@hR1/6/10*0.7 hearts@100/40*0.7"
+  },
+  {
+   "id": "well",
+   "word": "well",
+   "pos": "adverb",
+   "en": "She speaks English really [well].",
+   "def": "in a good way",
+   "th": "ดี เก่ง",
+   "col": [
+    "very well",
+    "speak well",
+    "well done"
+   ],
+   "you": "What can you do really well?",
+   "emoji": "🌟",
+   "art": "f1:happy:wave@sl | say@150/56*1.5 t:Hi!@150/52*1 star@178/120*0.7 star@156/142*0.5"
+  },
+  {
+   "id": "sure",
+   "word": "sure",
+   "pos": "adjective",
+   "en": "Are you [sure] the shop is open?",
+   "def": "certain; with no doubt",
+   "th": "แน่ใจ",
+   "col": [
+    "I'm sure",
+    "make sure",
+    "not sure"
+   ],
+   "you": "What are you sure about?",
+   "emoji": "🤔",
+   "art": "m3:curious@l,f4:happy:shrug@r! | ^shopfront@100/38*0.8 question@side"
+  },
+  {
+   "id": "true",
+   "word": "true",
+   "pos": "adjective",
+   "en": "Is it [true] that you're moving to Japan?",
+   "def": "real and correct, not made up",
+   "th": "จริง",
+   "col": [
+    "it's true",
+    "come true",
+    "a true story"
+   ],
+   "you": "What's a fun fact that's true about you?",
+   "emoji": "✔️",
+   "art": "f1:surprised:face@l,m2:happy@r! | plane@100/40*0.7 question@side"
+  },
+  {
+   "id": "wrong",
+   "word": "wrong",
+   "pos": "adjective",
+   "en": "Sorry, I think you have the [wrong] number.",
+   "def": "not correct",
+   "th": "ผิด",
+   "col": [
+    "wrong number",
+    "something's wrong",
+    "go wrong"
+   ],
+   "you": "What do you say when you call the wrong number?",
+   "emoji": "❌",
+   "art": "m4:sorry:phone@c | phone@hR*0.6 cross@160/60*1.2"
+  },
+  {
+   "id": "should",
+   "word": "should",
+   "pos": "modal verb",
+   "en": "You [should] see a doctor about that cough.",
+   "def": "used to give advice",
+   "th": "ควรจะ",
+   "col": [
+    "you should",
+    "should I"
+   ],
+   "you": "What should someone do when they feel sick?",
+   "emoji": "🩺",
+   "art": "f2:worried:point@l,m1:sorry:chest@r! | ^hospital@100/40*0.8 sweat@side1"
+  },
+  {
+   "id": "will",
+   "word": "will",
+   "pos": "modal verb",
+   "en": "I [will] call you tomorrow.",
+   "def": "used to talk about the future",
+   "th": "จะ",
+   "col": [
+    "I will",
+    "will you",
+    "it will rain"
+   ],
+   "you": "What will you do this weekend?",
+   "emoji": "📞",
+   "art": "m2:happy:wave@l,f5:happy@r! | phone@100/40*0.8 arrowright@100/72*0.8"
+  },
+  {
+   "id": "would",
+   "word": "would",
+   "pos": "modal verb",
+   "en": "[Would] you like some more coffee?",
+   "def": "used to ask or offer politely",
+   "th": "จะ...ไหม (สุภาพ)",
+   "col": [
+    "would you like",
+    "I would love to"
+   ],
+   "you": "What would you like to do this weekend?",
+   "emoji": "☕",
+   "art": "m3:happy:hold@l,f2:happy@r! | coffeepot@hC*1.1 question@side1"
+  },
+  {
+   "id": "think",
+   "word": "think",
+   "pos": "verb",
+   "en": "I [think] it's going to rain.",
+   "def": "have an idea or opinion in your mind",
+   "th": "คิดว่า",
+   "col": [
+    "I think so",
+    "think about",
+    "think of"
+   ],
+   "you": "What do you think about the weather today?",
+   "emoji": "💭",
+   "art": "f4:thinking@sl | think@150/56*1.4 cloudgray@150/50*0.6 rain@150/70*0.5"
+  },
+  {
+   "id": "understand",
+   "word": "understand",
+   "pos": "verb",
+   "en": "Sorry, I don't [understand] the question.",
+   "def": "know what something means",
+   "th": "เข้าใจ",
+   "col": [
+    "understand English",
+    "I don't understand"
+   ],
+   "you": "What's hard for you to understand in English?",
+   "emoji": "❓",
+   "art": "m1:sorry:shrug@sl | ^board@150/92*1.4 question@side question@top/10/-10*0.6"
+  },
+  {
+   "id": "tell",
+   "word": "tell",
+   "pos": "verb",
+   "en": "Can you [tell] me the way to the station?",
+   "def": "give information to someone by speaking",
+   "th": "บอก",
+   "col": [
+    "tell me",
+    "tell a story",
+    "tell the truth"
+   ],
+   "you": "Who do you tell your good news to first?",
+   "emoji": "🗣️",
+   "art": "f2:curious@l,m3:happy:point@r! | ^station@100/40*0.8"
+  },
+  {
+   "id": "talk",
+   "word": "talk",
+   "pos": "verb",
+   "en": "We [talked] on the phone for an hour.",
+   "def": "speak with someone",
+   "th": "คุย พูดคุย",
+   "col": [
+    "talk to",
+    "talk about",
+    "have a talk"
+   ],
+   "you": "Who do you talk to on the phone most?",
+   "emoji": "📞",
+   "art": "f1:happy:phone@l,m2:laugh:phone@r! | clock@100/36*0.7 phone@hR*0.6 phone@hR1*0.6"
+  },
+  {
+   "id": "speak",
+   "word": "speak",
+   "pos": "verb",
+   "en": "Do you [speak] any other languages?",
+   "def": "use your voice to say words in a language",
+   "th": "พูด (ภาษา)",
+   "col": [
+    "speak English",
+    "speak to",
+    "speak up"
+   ],
+   "you": "How many languages do you speak?",
+   "emoji": "🗣️",
+   "art": "m3:curious@l,f4:happy@r! | say@side*0.9 globe@side/0/-2*0.7"
+  }
+ ]
+}

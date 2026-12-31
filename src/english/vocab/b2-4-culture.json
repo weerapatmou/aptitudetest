@@ -1,0 +1,280 @@
+{
+ "id": "b2-4-culture",
+ "title": "Culture, media and sport",
+ "th": "วัฒนธรรม สื่อ และกีฬา",
+ "emoji": "🎭",
+ "bg": "#fff4e0",
+ "section": "b2",
+ "cards": [
+  {
+   "id": "marathon",
+   "word": "marathon",
+   "pos": "noun",
+   "en": "She ran her first [marathon] in under four hours.",
+   "def": "a running race of about 42 kilometres",
+   "th": "มาราธอน",
+   "col": [
+    "run a marathon",
+    "marathon runner"
+   ],
+   "you": "Could you run a marathon?",
+   "emoji": "🏃‍♀️",
+   "art": "f2:excited:out@sl~8 | ^lines@4/130*1.0 t:42_KM@150/60*1.6 flagpole@166/140*1.2"
+  },
+  {
+   "id": "opera",
+   "word": "opera",
+   "pos": "noun",
+   "en": "We saw an [opera] in Italian last night.",
+   "def": "a play where the actors sing everything",
+   "th": "โอเปร่า",
+   "col": [
+    "go to the opera",
+    "opera singer"
+   ],
+   "you": "Have you ever been to the opera?",
+   "emoji": "🎭",
+   "art": "f4:laugh:out@sc | note@36/50*1.0 note@164/40*1.0 ^museum@100/56*1.2 #f3e2c8"
+  },
+  {
+   "id": "orchestra",
+   "word": "orchestra",
+   "pos": "noun",
+   "en": "My cousin plays in the city [orchestra].",
+   "def": "a large group of musicians playing together",
+   "th": "วงออร์เคสตรา",
+   "col": [
+    "symphony orchestra",
+    "play in an orchestra"
+   ],
+   "you": "What instrument would you play in an orchestra?",
+   "emoji": "🎻",
+   "art": "m1:happy:wave@sl,f3:happy:hold@sc,m4:happy:hold@sr | guitar@hC1*0.8 horn@hC2*0.7 note@100/40*1.0"
+  },
+  {
+   "id": "lyric",
+   "word": "lyric",
+   "pos": "noun",
+   "en": "I can never remember the [lyrics] to this song.",
+   "def": "the words of a song",
+   "th": "เนื้อเพลง",
+   "col": [
+    "song lyrics",
+    "write lyrics"
+   ],
+   "you": "What song lyrics do you know by heart?",
+   "emoji": "🎤",
+   "art": "m3:sorry:hold@sl | mic@hC*0.9 note@150/60*1.0 question@176/90*1.0"
+  },
+  {
+   "id": "literary",
+   "word": "literary",
+   "pos": "adjective",
+   "en": "She won a [literary] prize for her first novel.",
+   "def": "connected with books and writing",
+   "th": "ทางวรรณกรรม",
+   "col": [
+    "literary prize",
+    "literary festival"
+   ],
+   "you": "Who is your favourite writer?",
+   "emoji": "🏆",
+   "art": "f5:happy:hold@sl | trophy@hC*0.9 books@150/156*1.3 bookopen@150/90*1.0"
+  },
+  {
+   "id": "journalism",
+   "word": "journalism",
+   "pos": "noun",
+   "en": "He studied [journalism] and now writes for a newspaper.",
+   "def": "the work of collecting and writing news",
+   "th": "วารสารศาสตร์ งานข่าว",
+   "col": [
+    "study journalism",
+    "online journalism"
+   ],
+   "you": "Would you enjoy a job in journalism?",
+   "emoji": "📰",
+   "art": "m2:happy:hold@sl | newspaper@hC*1.0 mic@150/96*1.0 notepad@150/150*1.0"
+  },
+  {
+   "id": "league",
+   "word": "league",
+   "pos": "noun",
+   "en": "Our team is top of the [league] this season.",
+   "def": "a group of teams that play against each other",
+   "th": "ลีก",
+   "col": [
+    "football league",
+    "top of the league"
+   ],
+   "you": "Which sports league do you follow?",
+   "emoji": "⚽",
+   "art": "m4:excited:up@sl | trophy@150/84*1.5 ball@150/162*0.9 t:1st@180/40*1.1"
+  },
+  {
+   "id": "medal",
+   "word": "medal",
+   "pos": "noun",
+   "en": "She won a gold [medal] at the swimming championship.",
+   "def": "a metal disc given as a prize",
+   "th": "เหรียญรางวัล",
+   "col": [
+    "gold medal",
+    "win a medal"
+   ],
+   "you": "Have you ever won a medal?",
+   "emoji": "🥇",
+   "art": "f1:excited:hold@c | medal@hC*1.2 sparkle@164/56*1.0 #e8f3fb"
+  },
+  {
+   "id": "monster",
+   "word": "monster",
+   "pos": "noun",
+   "en": "I loved [monster] movies when I was a kid.",
+   "def": "a big scary imaginary creature",
+   "th": "สัตว์ประหลาด",
+   "col": [
+    "scary monster",
+    "monster movie"
+   ],
+   "you": "Were you scared of monsters as a child?",
+   "emoji": "👾",
+   "art": "m5:excited:hold@sl | popcorn@hC*0.7 ^tv@150/92*1.6 snake@150/90*0.7 exclaim@182/34*0.9"
+  },
+  {
+   "id": "lord",
+   "word": "lord",
+   "pos": "noun",
+   "en": "The old castle once belonged to a rich [lord].",
+   "def": "a man of high rank in old times",
+   "th": "ขุนนาง ท่านลอร์ด",
+   "col": [
+    "lord of the castle",
+    "the lords"
+   ],
+   "you": "Would you like to visit an old castle?",
+   "emoji": "🏰",
+   "art": "od:happy:chest@sc | crown@top/0/10*0.9 ^museum@100/60*1.3"
+  },
+  {
+   "id": "making",
+   "word": "making",
+   "pos": "noun",
+   "en": "That young singer is a star in the [making].",
+   "def": "the process of becoming or producing something",
+   "th": "การสร้าง กำลังจะเป็น",
+   "col": [
+    "in the making",
+    "the making of"
+   ],
+   "you": "Who do you think is a star in the making?",
+   "emoji": "🎬",
+   "art": "f3:happy:hold@sl | mic@hC*0.8 star@150/60*1.4 arrowup@176/110*0.9"
+  },
+  {
+   "id": "makeup",
+   "word": "makeup",
+   "pos": "noun",
+   "en": "She doesn't wear much [makeup] to work.",
+   "def": "creams and colours put on the face",
+   "th": "เครื่องสำอาง การแต่งหน้า",
+   "col": [
+    "wear makeup",
+    "put on makeup"
+   ],
+   "you": "How long does it take you to get ready in the morning?",
+   "emoji": "💄",
+   "art": "f4:happy:holdR@sl | brush@hR*0.8 ^frame@150/92*1.5 sparkle@178/50*0.8"
+  },
+  {
+   "id": "outfit",
+   "word": "outfit",
+   "pos": "noun",
+   "en": "I love your [outfit]; where did you buy it?",
+   "def": "a set of clothes worn together",
+   "th": "ชุด การแต่งกาย",
+   "col": [
+    "a new outfit",
+    "party outfit"
+   ],
+   "you": "What's your favourite outfit?",
+   "emoji": "👗",
+   "art": "f2:happy:point@l,f5:happy:chest@r! | sparkle@side1 hearts@side*0.8"
+  },
+  {
+   "id": "opening",
+   "word": "opening",
+   "pos": "noun",
+   "en": "We were invited to the [opening] of the new gallery.",
+   "def": "the first day or event when something starts",
+   "th": "การเปิด พิธีเปิด",
+   "col": [
+    "grand opening",
+    "the opening night"
+   ],
+   "you": "Have you been to the opening of a shop or gallery?",
+   "emoji": "🎀",
+   "art": "m1:happy:holdR@sl | wine@hR*0.6 ^museum@150/108*1.5 balloons@186/124*0.9"
+  },
+  {
+   "id": "master",
+   "word": "master",
+   "pos": "verb",
+   "en": "It takes years to [master] the piano.",
+   "def": "learn to do something very well",
+   "th": "เชี่ยวชาญ ฝึกจนชำนาญ",
+   "col": [
+    "master a skill",
+    "master a language"
+   ],
+   "you": "What skill do you want to master?",
+   "emoji": "🎹",
+   "art": "f1:happy:out@sl | piano@150/150*1.5 note@150/70*1.0 star@182/50*0.7"
+  },
+  {
+   "id": "pace",
+   "word": "pace",
+   "pos": "noun",
+   "en": "Run at a steady [pace] and don't stop.",
+   "def": "the speed of moving or doing something",
+   "th": "จังหวะ ความเร็ว",
+   "col": [
+    "a steady pace",
+    "keep pace"
+   ],
+   "you": "What pace do you walk at?",
+   "emoji": "⏱️",
+   "art": "m3:happy:out@sl~6 | ^lines@4/130*0.9 clock@150/60*1.1 t:6_min/km@150/110*1.0"
+  },
+  {
+   "id": "lighting",
+   "word": "lighting",
+   "pos": "noun",
+   "en": "The [lighting] in this restaurant is soft and warm.",
+   "def": "the type of light in a place",
+   "th": "แสงไฟ การจัดแสง",
+   "col": [
+    "soft lighting",
+    "stage lighting"
+   ],
+   "you": "What kind of lighting do you like at home?",
+   "emoji": "💡",
+   "art": "f3:happy@l,m2:happy@r! | lamp@100/44*1.1 shine@100/40*1.5 ^table@100/172*1.4 teacup@100/154*0.6 #fdf0d8"
+  },
+  {
+   "id": "lens",
+   "word": "lens",
+   "pos": "noun",
+   "en": "I need a new [lens] for my camera.",
+   "def": "curved glass that makes things look bigger or clearer",
+   "th": "เลนส์",
+   "col": [
+    "camera lens",
+    "contact lens"
+   ],
+   "you": "Do you wear glasses or contact lenses?",
+   "emoji": "📷",
+   "art": "m4:curious:hold@sl | camera@hC*1.2 camera@150/100*2.0 sparkle@172/80*0.8"
+  }
+ ]
+}

@@ -1,0 +1,396 @@
+{
+ "id": "c1-5-thinking",
+ "title": "Ideas and arguments",
+ "th": "ความคิดและการให้เหตุผล",
+ "emoji": "💭",
+ "bg": "#f3eefb",
+ "section": "c1",
+ "cards": [
+  {
+   "id": "premise",
+   "word": "premise",
+   "pos": "noun",
+   "en": "The whole argument rests on a false [premise].",
+   "def": "an idea that an argument or plan is built on",
+   "th": "ข้อตั้ง ข้อสันนิษฐานพื้นฐาน",
+   "col": [
+    "false premise",
+    "the basic premise",
+    "on the premise that"
+   ],
+   "you": "What is the premise of your favourite film?",
+   "emoji": "🧱",
+   "art": "f2:thinking:point@l | box@150/172*0.8 box@150/140*0.8 box@150/108*0.8 cross@150/172*0.8"
+  },
+  {
+   "id": "preliminary",
+   "word": "preliminary",
+   "pos": "adjective",
+   "en": "[Preliminary] results suggest the new drug is safe.",
+   "def": "coming first, before the full or final version",
+   "th": "เบื้องต้น ขั้นต้น",
+   "col": [
+    "preliminary results",
+    "preliminary report",
+    "preliminary round"
+   ],
+   "you": "What preliminary steps do you take before a big trip?",
+   "emoji": "📋",
+   "art": "m4:curious:hold@l | clipboard@hC/0/-6*0.8 ^board@150/86*1.2 progress@150/162*0.9"
+  },
+  {
+   "id": "presumably",
+   "word": "presumably",
+   "pos": "adverb",
+   "en": "The office is dark, so [presumably] everyone has gone home.",
+   "def": "probably, judging from what you can see or know",
+   "th": "คงจะ น่าจะ",
+   "col": [
+    "presumably because",
+    "presumably not"
+   ],
+   "you": "Where is your boss, presumably, right now?",
+   "emoji": "🤔",
+   "art": "f1:thinking:shrug@l | ^windownight@150/80*1.1 dots@side/0/-4*0.7 clock@150/164*0.6"
+  },
+  {
+   "id": "presume",
+   "word": "presume",
+   "pos": "verb",
+   "en": "I [presume] you've already met our new manager?",
+   "def": "think something is true without being sure",
+   "th": "สันนิษฐาน คิดว่า",
+   "col": [
+    "I presume",
+    "presume that",
+    "presumed innocent"
+   ],
+   "you": "What do you presume about people you've just met?",
+   "emoji": "🤝",
+   "art": "m2:happy:point@l,f3:curious@r! | question@side1/0/-4*0.8 tie@belly/0/-24*0.7"
+  },
+  {
+   "id": "proposition",
+   "word": "proposition",
+   "pos": "noun",
+   "en": "Selling the old office is an attractive [proposition].",
+   "def": "an idea or offer for someone to consider",
+   "th": "ข้อเสนอ",
+   "col": [
+    "an attractive proposition",
+    "a business proposition"
+   ],
+   "you": "What business offer would you accept?",
+   "emoji": "📃",
+   "art": "m3:happy:point@l,f5:thinking@r! | file@hR/4/-4*0.6 think@side1*0.9 coins@side1/0/-2*0.4"
+  },
+  {
+   "id": "rational",
+   "word": "rational",
+   "pos": "adjective",
+   "en": "Try to make a [rational] decision, not an emotional one.",
+   "def": "based on clear thinking and facts",
+   "th": "มีเหตุผล",
+   "col": [
+    "rational decision",
+    "rational choice",
+    "rational thought"
+   ],
+   "you": "Are you more rational or emotional?",
+   "emoji": "🧠",
+   "art": "f4:thinking@sc | bulb@36/60*0.9 heart@164/60*0.8 check@36/110*0.6 cross@164/110*0.6"
+  },
+  {
+   "id": "reasoning",
+   "word": "reasoning",
+   "pos": "noun",
+   "en": "Can you explain the [reasoning] behind your decision?",
+   "def": "the way you think to reach a conclusion",
+   "th": "การให้เหตุผล",
+   "col": [
+    "logical reasoning",
+    "the reasoning behind",
+    "sound reasoning"
+   ],
+   "you": "Can you explain the reasoning behind a big choice you made?",
+   "emoji": "🧩",
+   "art": "m1:curious:point@l,f2:thinking:out@r! | think@side1*0.9 dots@side1/0/-2*0.5"
+  },
+  {
+   "id": "realization",
+   "word": "realization",
+   "pos": "noun",
+   "en": "The [realization] that I'd left my passport at home hit me at the airport.",
+   "def": "the moment you suddenly understand something",
+   "th": "การตระหนักรู้ การรู้ตัว",
+   "col": [
+    "come to the realization",
+    "sudden realization"
+   ],
+   "you": "What sudden realization surprised you recently?",
+   "emoji": "💡",
+   "art": "m5:surprised:face@l | ^fids@150/56*1 think@150/124*0.9 passport@150/122*0.6 exclaim@top/0/4"
+  },
+  {
+   "id": "reflection",
+   "word": "reflection",
+   "pos": "noun",
+   "en": "After some [reflection], I decided to accept the job.",
+   "def": "careful thinking about something; also an image in a mirror",
+   "th": "การไตร่ตรอง เงาสะท้อน",
+   "col": [
+    "on reflection",
+    "self-reflection",
+    "a reflection in the mirror"
+   ],
+   "you": "When do you have time for quiet reflection?",
+   "emoji": "🪞",
+   "art": "f3:thinking:chest@l | think@150/56*1.2 file@150/54*0.6 teacup@150/170*0.8"
+  },
+  {
+   "id": "relevance",
+   "word": "relevance",
+   "pos": "noun",
+   "en": "I don't see the [relevance] of this question to the job.",
+   "def": "how closely something is connected to the subject",
+   "th": "ความเกี่ยวข้อง",
+   "col": [
+    "the relevance of",
+    "relevance to",
+    "no relevance"
+   ],
+   "you": "What school subject was most useful for your job?",
+   "emoji": "🔗",
+   "art": "m4:annoyed:shrug@l,f1:neutral:hold@r! | question@side/0/-6*0.8 clipboard@hC1/0/-4*0.7"
+  },
+  {
+   "id": "revelation",
+   "word": "revelation",
+   "pos": "noun",
+   "en": "Her talk on sleep science was a real [revelation] to me.",
+   "def": "a surprising fact you discover; something that amazes you",
+   "th": "การเปิดเผย สิ่งที่ทำให้ตาสว่าง",
+   "col": [
+    "a revelation to",
+    "shocking revelations"
+   ],
+   "you": "What has been a revelation to you this year?",
+   "emoji": "✨",
+   "art": "m2:surprised:up@l | ^screenshare@150/96*1.3 zzz@150/150*0.8 shine@top/0/4"
+  },
+  {
+   "id": "problematic",
+   "word": "problematic",
+   "pos": "adjective",
+   "en": "Booking flights with three connections can be [problematic].",
+   "def": "causing difficulties",
+   "th": "เป็นปัญหา ยุ่งยาก",
+   "col": [
+    "highly problematic",
+    "problematic for"
+   ],
+   "you": "What part of travelling is problematic for you?",
+   "emoji": "⚠️",
+   "art": "f5:worried:shrug@l | roadsign@150/150*1 plane@150/56*0.7 sweat@side"
+  },
+  {
+   "id": "skeptical",
+   "word": "skeptical",
+   "pos": "adjective",
+   "en": "I'm a bit [skeptical] about diets that promise quick results.",
+   "def": "not easily believing something",
+   "th": "ไม่ค่อยเชื่อ สงสัย",
+   "col": [
+    "skeptical about",
+    "deeply skeptical"
+   ],
+   "you": "What are you skeptical about?",
+   "emoji": "🤨",
+   "art": "m3:annoyed:shrug@l | magazine@150/120*1 t:-10kg@150/64*1.1 question@side/0/-6*0.8"
+  },
+  {
+   "id": "seemingly",
+   "word": "seemingly",
+   "pos": "adverb",
+   "en": "It was a [seemingly] simple question, but nobody could answer it.",
+   "def": "appearing to be true, though maybe it isn't",
+   "th": "ดูเหมือนจะ",
+   "col": [
+    "seemingly simple",
+    "seemingly endless",
+    "seemingly impossible"
+   ],
+   "you": "What seemingly simple task is actually hard?",
+   "emoji": "😅",
+   "art": "f1:surprised@sl,m2:thinking@sc,f4:worried@sr | question_mark@100/34*1 sweat@side2 dots@side1/0/-4*0.6"
+  },
+  {
+   "id": "purely",
+   "word": "purely",
+   "pos": "adverb",
+   "en": "We met [purely] by chance at the airport.",
+   "def": "only, and for no other reason",
+   "th": "เพียงแค่ ล้วน ๆ",
+   "col": [
+    "purely by chance",
+    "purely for fun",
+    "purely business"
+   ],
+   "you": "What do you do purely for fun?",
+   "emoji": "🍀",
+   "art": "f2:surprised:wave@l,m5:surprised:wave@r! | ^fids@100/40*0.9 suitcase@100/170*0.7 exclaim@100/90*0.8"
+  },
+  {
+   "id": "readily",
+   "word": "readily",
+   "pos": "adverb",
+   "en": "Fresh fruit is [readily] available at every market here.",
+   "def": "easily and quickly",
+   "th": "ได้อย่างง่ายดาย อย่างเต็มใจ",
+   "col": [
+    "readily available",
+    "readily accept",
+    "readily admit"
+   ],
+   "you": "What food is easy to find where you live?",
+   "emoji": "🍍",
+   "art": "m1:happy:point@l | ^shopfront@150/110*1.2 fruitbowl@150/170*0.8 check@182/50*0.7"
+  },
+  {
+   "id": "regardless",
+   "word": "regardless",
+   "pos": "adverb",
+   "en": "We're flying tomorrow [regardless] of the weather.",
+   "def": "without being affected by something",
+   "th": "ไม่ว่าอย่างไรก็ตาม โดยไม่คำนึงถึง",
+   "col": [
+    "regardless of",
+    "carry on regardless"
+   ],
+   "you": "What do you do regardless of the weather?",
+   "emoji": "🌧️",
+   "art": "m4:happy:holdR@l | ^cloudgray@150/40*1.2 ^rain@150/70*1 suitcase@hR/6/8*0.8 plane@150/150*0.7"
+  },
+  {
+   "id": "respective",
+   "word": "respective",
+   "pos": "adjective",
+   "en": "After the meeting, we all went back to our [respective] offices.",
+   "def": "belonging to each of the people mentioned",
+   "th": "ของแต่ละคน",
+   "col": [
+    "their respective roles",
+    "respective countries"
+   ],
+   "you": "What are your and your partner's respective jobs?",
+   "emoji": "🚪",
+   "art": "m1:happy:wave@sl!,f3:happy:wave@sr | ^door@40/108*2 ^door@160/108*2 arrowleft@80/40*0.7 arrowright@120/40*0.7"
+  },
+  {
+   "id": "respectively",
+   "word": "respectively",
+   "pos": "adverb",
+   "en": "Anna and Ben are 25 and 30 [respectively].",
+   "def": "in the same order as the things you just mentioned",
+   "th": "ตามลำดับ",
+   "col": [
+    "aged 20 and 25 respectively",
+    "first and second respectively"
+   ],
+   "you": "How old are you and your siblings?",
+   "emoji": "🔢",
+   "art": "f2:happy@l,m4:happy@r! | t:25@57/36*1.6 t:30@143/36*1.6"
+  },
+  {
+   "id": "secondly",
+   "word": "secondly",
+   "pos": "adverb",
+   "en": "Firstly, it's too expensive, and [secondly], it's too far away.",
+   "def": "used to introduce the second point in a list",
+   "th": "ประการที่สอง",
+   "col": [
+    "firstly and secondly",
+    "secondly, I'd like to"
+   ],
+   "you": "What are two reasons you want to fly?",
+   "emoji": "2️⃣",
+   "art": "m3:thinking:point@l | t:1@124/56*1.4 coins@162/56*0.6 t:2@124/116*1.4 map@162/116*0.7"
+  },
+  {
+   "id": "solely",
+   "word": "solely",
+   "pos": "adverb",
+   "en": "The decision was made [solely] on the basis of cost.",
+   "def": "only, and nothing else",
+   "th": "เพียงอย่างเดียว แต่เพียงผู้เดียว",
+   "col": [
+    "solely responsible",
+    "based solely on"
+   ],
+   "you": "Which things do you choose only on price?",
+   "emoji": "☝️",
+   "art": "f4:neutral:point@l | coins@130/150*1 check@130/110*0.6 star@178/150*0.8 cross@178/110*0.6"
+  },
+  {
+   "id": "sole",
+   "word": "sole",
+   "pos": "adjective",
+   "en": "She is the [sole] owner of the bakery on our street.",
+   "def": "only; belonging to one person or group alone",
+   "th": "แต่เพียงผู้เดียว เดียว",
+   "col": [
+    "sole owner",
+    "sole purpose",
+    "sole responsibility"
+   ],
+   "you": "What would you like to be the sole owner of?",
+   "emoji": "🥐",
+   "art": "f5:happy:chest@l | ^shopfront@150/110*1.2 bread@150/170*0.7 key@150/48*0.7"
+  },
+  {
+   "id": "simultaneously",
+   "word": "simultaneously",
+   "pos": "adverb",
+   "en": "Interpreters listen and speak [simultaneously].",
+   "def": "at exactly the same time",
+   "th": "พร้อมกัน ในเวลาเดียวกัน",
+   "col": [
+    "happen simultaneously",
+    "work simultaneously"
+   ],
+   "you": "Can you listen and type simultaneously?",
+   "emoji": "🎧",
+   "art": "f3:neutral:hold@sc | headset@head*1 say@36/50*0.8 say@164/50*0.8"
+  },
+  {
+   "id": "predominantly",
+   "word": "predominantly",
+   "pos": "adverb",
+   "en": "The audience was [predominantly] young people in their twenties.",
+   "def": "mostly; mainly",
+   "th": "ส่วนใหญ่ โดยส่วนใหญ่",
+   "col": [
+    "predominantly female",
+    "predominantly rural"
+   ],
+   "you": "Is your workplace predominantly young or old?",
+   "emoji": "📊",
+   "art": "f1:happy@sl,m1:happy@sc,om:neutral@sr | t:20s@57/40*1.2 t:20s@100/40*1.2"
+  },
+  {
+   "id": "presently",
+   "word": "presently",
+   "pos": "adverb",
+   "en": "The manager is [presently] in a meeting, but she'll call you back.",
+   "def": "at the moment; now (formal)",
+   "th": "ขณะนี้ ในปัจจุบัน",
+   "col": [
+    "presently working",
+    "presently available"
+   ],
+   "you": "What are you presently working on?",
+   "emoji": "⏳",
+   "art": "f2:neutral:phone@l | ^door@150/108*2 t:MEETING@150/40*0.9"
+  }
+ ]
+}

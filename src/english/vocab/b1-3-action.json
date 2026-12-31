@@ -1,0 +1,370 @@
+{
+ "id": "b1-3-action",
+ "title": "Action verbs and tech",
+ "th": "คำกริยาและเทคโนโลยี",
+ "emoji": "🤖",
+ "bg": "#f3f8ee",
+ "section": "b1",
+ "cards": [
+  {
+   "id": "roll",
+   "word": "roll",
+   "pos": "verb",
+   "en": "The ball [rolled] under the sofa.",
+   "def": "move by turning over and over",
+   "th": "กลิ้ง",
+   "col": [
+    "roll down",
+    "roll over"
+   ],
+   "you": "What's the last thing that rolled under your sofa?",
+   "emoji": "⚽",
+   "art": "f2:surprised:point@l | sofa@152/160*1.0 ball@112/184*0.6 lines@84/184*0.6"
+  },
+  {
+   "id": "scan",
+   "word": "scan",
+   "pos": "verb",
+   "en": "Please [scan] your boarding pass here.",
+   "def": "use a machine to read a code or picture",
+   "th": "สแกน",
+   "col": [
+    "scan a code",
+    "scan a document"
+   ],
+   "you": "What do you scan most often?",
+   "emoji": "📲",
+   "art": "m3:happy:holdR@l | ^gate@156/56*0.9 ticket@hR*0.7 flash@hR/0/-10*0.5"
+  },
+  {
+   "id": "set-put",
+   "word": "set",
+   "pos": "verb",
+   "en": "Can you [set] the table for dinner?",
+   "def": "put something somewhere, ready to use",
+   "th": "วาง จัด",
+   "col": [
+    "set the table",
+    "set it down"
+   ],
+   "you": "Who sets the table at your home?",
+   "emoji": "🍴",
+   "art": "f4:happy:hold | plate@hC*0.8 table@100/188*1.6"
+  },
+  {
+   "id": "shine",
+   "word": "shine",
+   "pos": "verb",
+   "en": "The sun is [shining]. Let's go to the beach!",
+   "def": "give out bright light",
+   "th": "ส่องแสง",
+   "col": [
+    "the sun is shining",
+    "shine a light"
+   ],
+   "you": "What do you do when the sun is shining?",
+   "emoji": "☀️",
+   "art": "m3:happy:up | sun@162/40*1.1 shine@162/40*1.6"
+  },
+  {
+   "id": "shoot",
+   "word": "shoot",
+   "pos": "verb",
+   "en": "He [shot] the ball and scored!",
+   "def": "kick or throw a ball toward the goal",
+   "th": "ยิง (ประตู) ชู้ต",
+   "col": [
+    "shoot the ball",
+    "shoot a film"
+   ],
+   "you": "Are you good at shooting baskets?",
+   "emoji": "🏀",
+   "art": "m4:happy:up@l | hoop@162/80*1.2 basketball@140/40*0.7"
+  },
+  {
+   "id": "sink",
+   "word": "sink",
+   "pos": "verb",
+   "en": "The old boat slowly [sank] to the bottom of the lake.",
+   "def": "go down below the surface of water",
+   "th": "จม",
+   "col": [
+    "sink to the bottom",
+    "sink or swim"
+   ],
+   "you": "Can you float, or do you sink?",
+   "emoji": "⚓",
+   "art": "| ^waves@100/70*2.0 boat@100/136*1.0~25 arrowdown@156/150"
+  },
+  {
+   "id": "spread",
+   "word": "spread",
+   "pos": "verb",
+   "en": "She [spread] butter on her toast.",
+   "def": "put a thin layer over a surface",
+   "th": "ทา ทาให้ทั่ว",
+   "col": [
+    "spread butter",
+    "spread the news"
+   ],
+   "you": "What do you spread on toast?",
+   "emoji": "🧈",
+   "art": "f1:happy:holdR | knife@hR*0.7 toast@44/150*0.8 butter@44/180*0.6"
+  },
+  {
+   "id": "stick-push",
+   "word": "stick",
+   "pos": "verb",
+   "en": "[Stick] the note on the fridge so we remember.",
+   "def": "attach something with glue or tape",
+   "th": "ติด แปะ",
+   "col": [
+    "stick it on",
+    "stick a note"
+   ],
+   "you": "What do you stick on your fridge?",
+   "emoji": "📝",
+   "art": "m4:happy:point@l | fridge@152/140*1.1 notepad@156/100*0.5"
+  },
+  {
+   "id": "suffer",
+   "word": "suffer",
+   "pos": "verb",
+   "en": "Many people [suffer] from hay fever in spring.",
+   "def": "feel pain or have a problem for a time",
+   "th": "ทนทุกข์ ป่วยเป็น",
+   "col": [
+    "suffer from",
+    "suffer a lot"
+   ],
+   "you": "What do you suffer from in hot weather?",
+   "emoji": "🤧",
+   "art": "f2:sorry:holdR | tissue@hR*0.7 flower@36/164*0.9 flower@170/170*0.8"
+  },
+  {
+   "id": "survive",
+   "word": "survive",
+   "pos": "verb",
+   "en": "The little plant [survived] the cold winter.",
+   "def": "stay alive through something hard",
+   "th": "รอด อยู่รอด",
+   "col": [
+    "survive the winter",
+    "survive a crash"
+   ],
+   "you": "How do plants survive the winter?",
+   "emoji": "🌱",
+   "art": "| plant@100/150*1.4 snow@40/50 snow@160/40 sparkle@140/100"
+  },
+  {
+   "id": "switch",
+   "word": "switch",
+   "pos": "verb",
+   "en": "Can we [switch] seats? I'd like the window.",
+   "def": "change from one thing to another; swap",
+   "th": "สลับ เปลี่ยน",
+   "col": [
+    "switch seats",
+    "switch off"
+   ],
+   "you": "Would you switch seats with a stranger?",
+   "emoji": "🔁",
+   "art": "m4:happy:point@l,f2:happy@r! | ^rowseats@100/176*1.5 refresh@100/40*0.8"
+  },
+  {
+   "id": "translate",
+   "word": "translate",
+   "pos": "verb",
+   "en": "Can you [translate] this menu into English?",
+   "def": "change words into another language",
+   "th": "แปล",
+   "col": [
+    "translate into English",
+    "translate a word"
+   ],
+   "you": "What would you like to translate?",
+   "emoji": "🈳",
+   "art": "f3:curious:hold | dictionary@hC*0.8 say@side*0.8 t:ABC@side/0/-2*0.5"
+  },
+  {
+   "id": "translation",
+   "word": "translation",
+   "pos": "noun",
+   "en": "The English [translation] on the sign was really funny.",
+   "def": "words changed into another language",
+   "th": "คำแปล",
+   "col": [
+    "a bad translation",
+    "a translation app"
+   ],
+   "you": "Have you seen a funny translation?",
+   "emoji": "🔤",
+   "art": "m2:laugh:point@l | roadsign@152/124*1.2 t:ABC?@152/60*1.0"
+  },
+  {
+   "id": "transport",
+   "word": "transport",
+   "pos": "verb",
+   "en": "Trucks [transport] the fruit to the city.",
+   "def": "carry goods or people from one place to another",
+   "th": "ขนส่ง",
+   "col": [
+    "transport goods",
+    "public transport"
+   ],
+   "you": "How is food transported to your town?",
+   "emoji": "🚚",
+   "art": "| ^city@160/80*0.9 truck@80/150*1.3 lines@14/150 orange@60/114*0.5"
+  },
+  {
+   "id": "trick",
+   "word": "trick",
+   "pos": "noun",
+   "en": "My uncle showed us a cool card [trick].",
+   "def": "a clever thing that seems like magic",
+   "th": "กล ทริก",
+   "col": [
+    "a magic trick",
+    "a card trick"
+   ],
+   "you": "Can you do any magic tricks?",
+   "emoji": "🎩",
+   "art": "m4:happy:holdR@l,f1:surprised:face@r! | card@hR*0.6 sparkle@hR/0/-14*0.6"
+  },
+  {
+   "id": "remain",
+   "word": "remain",
+   "pos": "verb",
+   "en": "Please [remain] seated until the plane stops.",
+   "def": "stay in the same place or state",
+   "th": "คงอยู่ อยู่กับที่",
+   "col": [
+    "remain seated",
+    "remain calm"
+   ],
+   "you": "When is it hard to remain calm?",
+   "emoji": "💺",
+   "art": "f2:neutral@sc | ^seat@100/150*1.6 seatsign@40/36*0.8 seatbelt@hC*0.8"
+  },
+  {
+   "id": "release",
+   "word": "release",
+   "pos": "verb",
+   "en": "The band will [release] a new song on Friday.",
+   "def": "make something available to the public",
+   "th": "ปล่อย ออก (ผลงาน)",
+   "col": [
+    "release a song",
+    "release date"
+   ],
+   "you": "What new release are you waiting for?",
+   "emoji": "🎵",
+   "art": "m3:excited:holdR | headphones@hR*0.6 note@156/50 calendar@156/110*0.8"
+  },
+  {
+   "id": "respect",
+   "word": "respect",
+   "pos": "verb",
+   "en": "I really [respect] my grandmother. She's so wise.",
+   "def": "think highly of someone",
+   "th": "เคารพ นับถือ",
+   "col": [
+    "respect your elders",
+    "show respect"
+   ],
+   "you": "Who do you respect the most?",
+   "emoji": "🙇",
+   "art": "m1:happy:chest@l,om:happy@r! | heart@100/50 star@side1*0.5"
+  },
+  {
+   "id": "racing",
+   "word": "racing",
+   "pos": "noun",
+   "en": "My brother loves car [racing].",
+   "def": "competing to see who is fastest",
+   "th": "การแข่งรถ",
+   "col": [
+    "car racing",
+    "horse racing"
+   ],
+   "you": "Do you watch any racing on TV?",
+   "emoji": "🏎️",
+   "art": "m2:excited:up@sl | car@140/164*1.2 lines@94/160*0.8 ^flagpole@176/90*0.9"
+  },
+  {
+   "id": "robot",
+   "word": "robot",
+   "pos": "noun",
+   "en": "A small [robot] cleans the floor in our house.",
+   "def": "a machine that can do work by itself",
+   "th": "หุ่นยนต์",
+   "col": [
+    "a cleaning robot",
+    "a robot arm"
+   ],
+   "you": "Would you like a robot at home?",
+   "emoji": "🤖",
+   "art": "f3:happy:point@l | robot@152/146*1.5 lines@116/176*0.6 sparkle@180/110"
+  },
+  {
+   "id": "software",
+   "word": "software",
+   "pos": "noun",
+   "en": "I need to update the [software] on my laptop.",
+   "def": "the programs that run on a computer",
+   "th": "ซอฟต์แวร์",
+   "col": [
+    "update the software",
+    "software engineer"
+   ],
+   "you": "What software do you use every day?",
+   "emoji": "💻",
+   "art": "m4:neutral@l | laptop@152/154*1.0 download@152/80*0.9 progress@152/116*0.7"
+  },
+  {
+   "id": "wi-fi",
+   "word": "Wi-Fi™",
+   "pos": "noun",
+   "en": "The [Wi-Fi] isn't working again!",
+   "def": "a way of connecting to the internet without wires",
+   "th": "ไวไฟ",
+   "col": [
+    "free Wi-Fi",
+    "the Wi-Fi password"
+   ],
+   "you": "Do you ask for the Wi-Fi password in cafés?",
+   "emoji": "📶",
+   "art": "f2:annoyed:holdR | phone@hR*0.7 signal@156/56*1.0"
+  },
+  {
+   "id": "strength",
+   "word": "strength",
+   "pos": "noun",
+   "en": "You need a lot of [strength] to lift that box.",
+   "def": "how strong your body is",
+   "th": "ความแข็งแรง พละกำลัง",
+   "col": [
+    "physical strength",
+    "build strength"
+   ],
+   "you": "How do you build your strength?",
+   "emoji": "💪",
+   "art": "m4:excited:hold | box@hC/0/-6*1.1 sweat@side lines@40/100*0.7"
+  },
+  {
+   "id": "tend",
+   "word": "tend",
+   "pos": "verb",
+   "en": "I [tend] to eat too much when I'm stressed.",
+   "def": "usually do something",
+   "th": "มักจะ",
+   "col": [
+    "tend to",
+    "tend to forget"
+   ],
+   "you": "What do you tend to do on Sunday mornings?",
+   "emoji": "🍪",
+   "art": "m1:worried:holdR | sandwich@hR*0.7 cookie@40/164*0.7 cake@40/130*0.6"
+  }
+ ]
+}

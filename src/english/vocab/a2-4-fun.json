@@ -1,0 +1,269 @@
+{
+ "id": "a2-4-fun",
+ "title": "Sport and shows",
+ "th": "กีฬาและการแสดง",
+ "emoji": "⚽",
+ "bg": "#f3eefb",
+ "section": "a2",
+ "cards": [
+  {
+   "id": "running",
+   "word": "running",
+   "pos": "noun",
+   "en": "I go [running] in the park every morning.",
+   "def": "the sport of running",
+   "th": "การวิ่ง",
+   "col": [
+    "go running",
+    "running shoes"
+   ],
+   "you": "Do you go running?",
+   "emoji": "👟",
+   "art": "m2:happy:out~8 | ^tree@164/122*1.2 ^sun@36/36*0.6 lines@20/130"
+  },
+  {
+   "id": "ski",
+   "word": "ski",
+   "pos": "verb",
+   "en": "We went to Japan to [ski] last winter.",
+   "def": "move over snow on two long boards",
+   "th": "เล่นสกี",
+   "col": [
+    "go skiing",
+    "learn to ski"
+   ],
+   "you": "Would you like to learn to ski?",
+   "emoji": "⛷️",
+   "art": "m1:happy:out~10 | ^mountain@100/110*2 snow@40/40 snow@160/50 scarfon@head*1"
+  },
+  {
+   "id": "skiing",
+   "word": "skiing",
+   "pos": "noun",
+   "en": "I fell over many times when I tried [skiing].",
+   "def": "the sport of moving over snow on skis",
+   "th": "การเล่นสกี",
+   "col": [
+    "go skiing",
+    "a skiing trip"
+   ],
+   "you": "Have you ever tried skiing?",
+   "emoji": "🎿",
+   "art": "f2:laugh:out:dizzy@sc~-25 | ^mountain@100/120*2 snow@50/40 stars@top"
+  },
+  {
+   "id": "soccer",
+   "word": "soccer",
+   "pos": "noun",
+   "en": "Do you want to play [soccer] after school?",
+   "def": "a game where two teams kick a ball into a goal",
+   "th": "ฟุตบอล",
+   "col": [
+    "play soccer",
+    "soccer team"
+   ],
+   "you": "Do you play or watch soccer?",
+   "emoji": "⚽",
+   "art": "m5:happy:out | ball@142/172*1.2 lines@178/172*0.6"
+  },
+  {
+   "id": "score",
+   "word": "score",
+   "pos": "verb",
+   "en": "She [scored] two goals in the game.",
+   "def": "get a point or goal in a game",
+   "th": "ทำคะแนน ยิงประตู",
+   "col": [
+    "score a goal",
+    "score points"
+   ],
+   "you": "Have you ever scored a goal?",
+   "emoji": "🥅",
+   "art": "f5:excited:up@sl | t:2-0@150/60*2.2 ball@150/150*0.9 confetti@100/30"
+  },
+  {
+   "id": "rock-music",
+   "word": "rock",
+   "pos": "noun",
+   "en": "My dad loves [rock] music.",
+   "def": "loud music with electric guitars and drums",
+   "th": "เพลงร็อก",
+   "col": [
+    "rock music",
+    "rock band",
+    "rock star"
+   ],
+   "you": "What kind of music did you like as a teenager?",
+   "emoji": "🎸",
+   "art": "od:excited:hold | guitar@hC*1.1 note@40/60 note@160/50*0.8"
+  },
+  {
+   "id": "stage",
+   "word": "stage",
+   "pos": "noun",
+   "en": "The singer walked onto the [stage].",
+   "def": "a raised area where people perform",
+   "th": "เวที",
+   "col": [
+    "on stage",
+    "go on stage"
+   ],
+   "you": "Have you ever been on a stage?",
+   "emoji": "🎤",
+   "art": "m1:happy:wave@58/6/0.7 | counter@100/168*2.4 shine@40/40 shine@160/40"
+  },
+  {
+   "id": "scene",
+   "word": "scene",
+   "pos": "noun",
+   "en": "The last [scene] of the movie made me cry.",
+   "def": "one part of a film or play",
+   "th": "ฉาก",
+   "col": [
+    "the last scene",
+    "a funny scene"
+   ],
+   "you": "What movie scene do you remember most?",
+   "emoji": "🎬",
+   "art": "f2:sorry:face:cry@sl | ^tv@140/100*1.4 heart@140/96*0.5"
+  },
+  {
+   "id": "series",
+   "word": "series",
+   "pos": "noun",
+   "en": "I watched a whole TV [series] this weekend.",
+   "def": "a set of shows with the same story or people",
+   "th": "ซีรีส์",
+   "col": [
+    "TV series",
+    "a new series"
+   ],
+   "you": "What series are you watching now?",
+   "emoji": "📺",
+   "art": "m2:happy:hold@sl | ^tv@145/90*1.3 popcorn@hC*0.6 t:Ep_1-10@145/150*1"
+  },
+  {
+   "id": "training",
+   "word": "training",
+   "pos": "noun",
+   "en": "Pilot [training] takes about two years.",
+   "def": "learning the skills for a job",
+   "th": "การฝึกอบรม",
+   "col": [
+    "pilot training",
+    "training course"
+   ],
+   "you": "What training have you done for your job?",
+   "emoji": "🛩️",
+   "art": "m1:happy:point@l | simulator@150/130*1.6"
+  },
+  {
+   "id": "target",
+   "word": "target",
+   "pos": "noun",
+   "en": "My [target] is to save ten thousand baht this year.",
+   "def": "a result you want to reach",
+   "th": "เป้าหมาย",
+   "col": [
+    "reach a target",
+    "set a target",
+    "sales target"
+   ],
+   "you": "What is your target for this year?",
+   "emoji": "🎯",
+   "art": "f1:happy:point@l | progress@150/100*1.4 t:10,000@150/60*1.2 flagpole@180/150*0.7"
+  },
+  {
+   "id": "throw",
+   "word": "throw",
+   "pos": "verb",
+   "en": "[Throw] me the ball!",
+   "def": "send something through the air with your hand",
+   "th": "โยน ขว้าง",
+   "col": [
+    "throw a ball",
+    "throw away"
+   ],
+   "you": "Can you throw a ball far?",
+   "emoji": "🤾",
+   "art": "m2:happy:wave@l,f2:happy:up@r! | ball@100/52*1 curve@100/70*1.3"
+  },
+  {
+   "id": "top",
+   "word": "top",
+   "pos": "noun",
+   "en": "We climbed to the [top] of the mountain.",
+   "def": "the highest part of something",
+   "th": "ยอด ส่วนบนสุด",
+   "col": [
+    "at the top",
+    "top of the mountain",
+    "top floor"
+   ],
+   "you": "What's the highest place you've climbed?",
+   "emoji": "🏔️",
+   "art": "| ^mountain@100/140*2.4 flagpole@104/70*0.8 sparkle@150/40"
+  },
+  {
+   "id": "tip",
+   "word": "tip",
+   "pos": "noun",
+   "en": "Here's a [tip]: drink lots of water on long flights.",
+   "def": "a short piece of useful advice",
+   "th": "เคล็ดลับ คำแนะนำ",
+   "col": [
+    "a useful tip",
+    "travel tips"
+   ],
+   "you": "What's your best travel tip?",
+   "emoji": "💡",
+   "art": "f2:happy:wave@l | say@side*0.9 bulb@side/0/-2*0.5 glasswater@150/150*1.1"
+  },
+  {
+   "id": "singing",
+   "word": "singing",
+   "pos": "noun",
+   "en": "She took [singing] lessons for three years.",
+   "def": "making music with your voice",
+   "th": "การร้องเพลง",
+   "col": [
+    "singing lessons",
+    "good at singing"
+   ],
+   "you": "Do you like singing karaoke?",
+   "emoji": "🎶",
+   "art": "f3:happy:chest | note@150/50 note@170/80*0.7 note@40/60*0.8 omouth@mouth"
+  },
+  {
+   "id": "wow",
+   "word": "wow",
+   "pos": "exclamation",
+   "en": "[Wow]! Look at that rainbow!",
+   "def": "a word to show you are very surprised or impressed",
+   "th": "ว้าว",
+   "col": [
+    "wow, amazing",
+    "oh wow"
+   ],
+   "you": "What made you say wow recently?",
+   "emoji": "🌈",
+   "art": "f4:surprised:face | rainbow@150/50*1.2 sparkle@40/60"
+  },
+  {
+   "id": "secret",
+   "word": "secret",
+   "pos": "noun",
+   "en": "Can you keep a [secret]?",
+   "def": "something you do not tell other people",
+   "th": "ความลับ",
+   "col": [
+    "keep a secret",
+    "tell a secret",
+    "a big secret"
+   ],
+   "you": "Are you good at keeping secrets?",
+   "emoji": "🤫",
+   "art": "f1:happy:chest:wink@l,f3:curious@r! | say@side*0.8 dots@side/0/-2*0.6 lock@100/26*0.6"
+  }
+ ]
+}

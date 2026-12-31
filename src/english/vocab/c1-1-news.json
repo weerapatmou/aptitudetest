@@ -1,0 +1,327 @@
+{
+ "id": "c1-1-news",
+ "title": "News and big events",
+ "th": "ข่าวและเหตุการณ์สำคัญ",
+ "emoji": "📰",
+ "bg": "#fdf3e7",
+ "section": "c1",
+ "cards": [
+  {
+   "id": "aftermath",
+   "word": "aftermath",
+   "pos": "noun",
+   "en": "In the [aftermath] of the storm, neighbours helped each other clean up.",
+   "def": "the period after something bad and its effects",
+   "th": "ผลพวง ช่วงหลังเหตุการณ์",
+   "col": [
+    "in the aftermath of",
+    "immediate aftermath"
+   ],
+   "you": "How do people help each other after a big storm?",
+   "emoji": "🧹",
+   "art": "f1:happy:holdR@l,m3:happy:hold@r! | broom@hR/0/-10*0.9 trashbag@hC1/0/-2*0.7 ^cloudgray@100/30*0.8 leaves@100/176"
+  },
+  {
+   "id": "aggression",
+   "word": "aggression",
+   "pos": "noun",
+   "en": "Some dogs show [aggression] when they feel scared.",
+   "def": "angry, attacking behaviour",
+   "th": "ความก้าวร้าว",
+   "col": [
+    "show aggression",
+    "acts of aggression"
+   ],
+   "you": "How can you calm an angry dog?",
+   "emoji": "😾",
+   "art": "m2:worried:out@l | dog@152/160*1.6 anger@156/108*1.3"
+  },
+  {
+   "id": "arm-v",
+   "word": "arm",
+   "pos": "verb",
+   "en": "She [armed] herself with facts before the debate.",
+   "def": "give yourself or others weapons, or the tools you need",
+   "th": "ติดอาวุธ เตรียมพร้อม",
+   "col": [
+    "armed with",
+    "arm yourself with"
+   ],
+   "you": "What do you arm yourself with before an interview?",
+   "emoji": "📚",
+   "art": "f4:excited:hold@l | books@hC/0/-4*0.7 chart@152/60*1 star@152/140*0.8"
+  },
+  {
+   "id": "battlefield",
+   "word": "battlefield",
+   "pos": "noun",
+   "en": "My grandfather visited the old [battlefield] where his father fought.",
+   "def": "a place where a battle was fought",
+   "th": "สนามรบ",
+   "col": [
+    "on the battlefield",
+    "old battlefield"
+   ],
+   "you": "Have you ever visited a historical site?",
+   "emoji": "🎖️",
+   "art": "od:sorry:hold@l | flower@hC/0/-4*0.7 ^mountain@152/108*1.3 flagpole@168/146*0.9"
+  },
+  {
+   "id": "blast",
+   "word": "blast",
+   "pos": "noun",
+   "en": "A [blast] of cold air hit us when we opened the door.",
+   "def": "a sudden strong rush of air, or a loud explosion",
+   "th": "ลมกระโชกแรง แรงระเบิด",
+   "col": [
+    "a blast of air",
+    "a loud blast"
+   ],
+   "you": "When did you feel a blast of cold air?",
+   "emoji": "🌬️",
+   "art": "f2:surprised:face@l | ^door@156/110*1.3 wind@130/90*1.1 snow@156/40 cold@side/2/0"
+  },
+  {
+   "id": "brutal",
+   "word": "brutal",
+   "pos": "adjective",
+   "en": "The training was [brutal], but we all passed.",
+   "def": "very hard, cruel or unpleasant",
+   "th": "โหดร้าย หนักหน่วง",
+   "col": [
+    "brutal honesty",
+    "a brutal schedule"
+   ],
+   "you": "What was the toughest training you've done?",
+   "emoji": "🥵",
+   "art": "m1:worried:holdR@l | dumbbell@hR*0.8 sweat@side heat@top/0/-6 stairs@156/150*1"
+  },
+  {
+   "id": "casualty",
+   "word": "casualty",
+   "pos": "noun",
+   "en": "Luckily, there were no [casualties] in the train accident.",
+   "def": "a person hurt or killed in an accident or war",
+   "th": "ผู้บาดเจ็บหรือเสียชีวิต",
+   "col": [
+    "no casualties",
+    "heavy casualties"
+   ],
+   "you": "How do news reports describe accidents?",
+   "emoji": "🚑",
+   "art": "m4:happy:chest@l | ^train@152/100*1.2 check@164/156*1 newspaper@36/176*0.6"
+  },
+  {
+   "id": "burial",
+   "word": "burial",
+   "pos": "noun",
+   "en": "The [burial] took place in the family's home village.",
+   "def": "putting a dead body in the ground",
+   "th": "การฝังศพ",
+   "col": [
+    "burial ground",
+    "burial site"
+   ],
+   "you": "What funeral customs are common in Thailand?",
+   "emoji": "🕊️",
+   "art": "om:sorry:hold@l,m4:sorry@r! | gravestone@100/150*1.05 flowerc-ffffff@100/182*0.5 bird@100/40*0.7"
+  },
+  {
+   "id": "cemetery",
+   "word": "cemetery",
+   "pos": "noun",
+   "en": "There's a quiet [cemetery] behind the old church.",
+   "def": "a place where dead people are buried",
+   "th": "สุสาน",
+   "col": [
+    "a quiet cemetery",
+    "an old cemetery"
+   ],
+   "you": "Are there cemeteries near where you live?",
+   "emoji": "🪦",
+   "art": "| ^tree@46/110*1.3 ^tree@156/104*1.4 gravestone@70/160*0.9 gravestone@130/160*0.9 flowerc-f4a6c0@100/182*0.6 moon@100/36*0.6"
+  },
+  {
+   "id": "chaos",
+   "word": "chaos",
+   "pos": "noun",
+   "en": "The airport was in total [chaos] after the system crashed.",
+   "def": "complete confusion with no order",
+   "th": "ความโกลาหล วุ่นวาย",
+   "col": [
+    "total chaos",
+    "cause chaos"
+   ],
+   "you": "When did you last see chaos at an airport?",
+   "emoji": "🌀",
+   "art": "m2:worried:face@sl,f4:annoyed:out@sr! | ^fids@100/44*1 zigzag@100/96*0.8 suitcase@100/172*0.6"
+  },
+  {
+   "id": "clash",
+   "word": "clash",
+   "pos": "noun",
+   "en": "There's a [clash] between my exam and the job interview.",
+   "def": "two events at the same time; also a fight or strong disagreement",
+   "th": "การชนกัน (ของเวลา) ความขัดแย้ง",
+   "col": [
+    "a schedule clash",
+    "a clash of ideas"
+   ],
+   "you": "What do you do when two plans clash?",
+   "emoji": "📅",
+   "art": "f1:worried:face@l | calendar@152/60*1.1 bang@152/100*1 t:9:00@152/150*1.1"
+  },
+  {
+   "id": "combat",
+   "word": "combat",
+   "pos": "verb",
+   "en": "The city is planting trees to [combat] air pollution.",
+   "def": "fight against something bad",
+   "th": "ต่อสู้ ต่อต้าน",
+   "col": [
+    "combat pollution",
+    "combat crime"
+   ],
+   "you": "What can people do to combat pollution?",
+   "emoji": "🌳",
+   "art": "f3:happy:holdR@l | plant@hR*0.8 ^city@152/110*1.1 fog@152/60*1"
+  },
+  {
+   "id": "collision",
+   "word": "collision",
+   "pos": "noun",
+   "en": "Two cars were involved in a minor [collision] at the junction.",
+   "def": "a crash when two things hit each other",
+   "th": "การชนกัน",
+   "col": [
+    "minor collision",
+    "head-on collision"
+   ],
+   "you": "What causes most road collisions?",
+   "emoji": "💥",
+   "art": "| ^traffic@100/76*1.2 car@58/160*1 car2@146/160*1 bang@102/140*1.1"
+  },
+  {
+   "id": "cease",
+   "word": "cease",
+   "pos": "verb",
+   "en": "The factory [ceased] production last year.",
+   "def": "stop, used in formal language",
+   "th": "ยุติ หยุด",
+   "col": [
+    "cease to exist",
+    "cease operations"
+   ],
+   "you": "What habit would you like to cease?",
+   "emoji": "⛔",
+   "art": "m4:sorry:out@l | ^building@152/104*1.2 t:CLOSED@152/50*1 noentry@152/160*0.8"
+  },
+  {
+   "id": "closure",
+   "word": "closure",
+   "pos": "noun",
+   "en": "The road [closure] caused long traffic jams this morning.",
+   "def": "the closing of a road, school or business",
+   "th": "การปิด (ถนน กิจการ)",
+   "col": [
+    "road closure",
+    "school closure",
+    "face closure"
+   ],
+   "you": "How do you get to work when a road is closed?",
+   "emoji": "🚧",
+   "art": "m3:annoyed:out@sl | cone@120/172*0.8 cone@176/172*0.8 noentry@148/96*1.3 car@148/150*0.6"
+  },
+  {
+   "id": "amid",
+   "word": "amid",
+   "pos": "preposition",
+   "en": "The minister resigned [amid] growing criticism.",
+   "def": "in the middle of a situation; during",
+   "th": "ท่ามกลาง",
+   "col": [
+    "amid fears",
+    "amid concerns"
+   ],
+   "you": "Have you made a decision amid a lot of pressure?",
+   "emoji": "🗞️",
+   "art": "m4:sorry:shrug@sc | say@36/50*0.9 say@164/50*0.9 anger@36/48*0.6 anger@164/48*0.6 newspaper@34/166*0.6"
+  },
+  {
+   "id": "bankruptcy",
+   "word": "bankruptcy",
+   "pos": "noun",
+   "en": "The airline filed for [bankruptcy] last spring.",
+   "def": "the legal state when a person or company cannot pay their debts",
+   "th": "การล้มละลาย",
+   "col": [
+    "file for bankruptcy",
+    "go into bankruptcy"
+   ],
+   "you": "What can cause a company's bankruptcy?",
+   "emoji": "📉",
+   "art": "m5:sorry:out:gloom@l | ^boarddown@152/100*1.2 wallet@152/162*0.8 gloom@top/0/-4"
+  },
+  {
+   "id": "boom",
+   "word": "boom",
+   "pos": "noun",
+   "en": "There's been a [boom] in online shopping over the last few years.",
+   "def": "a time of sudden fast growth",
+   "th": "การเติบโตอย่างรวดเร็ว บูม",
+   "col": [
+    "economic boom",
+    "a boom in"
+   ],
+   "you": "What business is having a boom right now?",
+   "emoji": "📈",
+   "art": "f3:excited:point@l | ^board@152/100*1.2 shopbag@152/164*0.9 arrowup@184/50*0.8"
+  },
+  {
+   "id": "breakthrough",
+   "word": "breakthrough",
+   "pos": "noun",
+   "en": "Scientists made a major [breakthrough] in cancer research.",
+   "def": "an important new discovery or success",
+   "th": "ความก้าวหน้าครั้งสำคัญ",
+   "col": [
+    "major breakthrough",
+    "make a breakthrough"
+   ],
+   "you": "What breakthrough would change the world most?",
+   "emoji": "💡",
+   "art": "f2:excited:up@l | flask@152/150*1.1 bulb@152/64*1.1 sparkle@182/40"
+  },
+  {
+   "id": "all-time",
+   "word": "all-time",
+   "pos": "adjective",
+   "en": "Sales hit an [all-time] high this month.",
+   "def": "the highest or lowest ever recorded",
+   "th": "ตลอดกาล",
+   "col": [
+    "all-time high",
+    "all-time low",
+    "all-time favourite"
+   ],
+   "you": "What's your all-time favourite movie?",
+   "emoji": "🏆",
+   "art": "m3:excited:up@l | ^chart@152/104*1.3 arrowup@180/44*0.9 star@124/50*0.7"
+  },
+  {
+   "id": "comeback",
+   "word": "comeback",
+   "pos": "noun",
+   "en": "After two years of injury, she made an amazing [comeback].",
+   "def": "a return to success after a bad time",
+   "th": "การกลับมา (ประสบความสำเร็จอีกครั้ง)",
+   "col": [
+    "make a comeback",
+    "stage a comeback"
+   ],
+   "you": "Who made a great comeback in sports?",
+   "emoji": "🔁",
+   "art": "f4:excited:hold@l | trophy@hC/0/-6*0.8 refresh@152/60*1 bandage@156/150*0.8"
+  }
+ ]
+}

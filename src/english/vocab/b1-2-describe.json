@@ -1,0 +1,346 @@
+{
+ "id": "b1-2-describe",
+ "title": "Describing and thinking",
+ "th": "บรรยายและความคิด",
+ "emoji": "💭",
+ "bg": "#f0f4fa",
+ "section": "b1",
+ "cards": [
+  {
+   "id": "fancy",
+   "word": "fancy",
+   "pos": "adjective",
+   "en": "We went to a [fancy] restaurant for her birthday.",
+   "def": "expensive and stylish",
+   "th": "หรู ไฮโซ",
+   "col": [
+    "a fancy restaurant",
+    "fancy dress",
+    "nothing fancy"
+   ],
+   "you": "What's the fanciest place you've eaten?",
+   "emoji": "🍷",
+   "art": "f2:happy@l,m4:happy@r! | table@100/184*1.2 wine@84/162*0.6 candle@116/162*0.6 sparkle@100/40"
+  },
+  {
+   "id": "fashionable",
+   "word": "fashionable",
+   "pos": "adjective",
+   "en": "Big jackets are really [fashionable] this year.",
+   "def": "popular and stylish at the moment",
+   "th": "ทันสมัย ตามแฟชั่น",
+   "col": [
+    "very fashionable",
+    "fashionable clothes",
+    "a fashionable area"
+   ],
+   "you": "What's fashionable among your friends?",
+   "emoji": "🧥",
+   "art": "f5:happy:out | sunglasses@eyes*0.7 sparkle@side shopbag@40/170*0.7"
+  },
+  {
+   "id": "old-fashioned",
+   "word": "old-fashioned",
+   "pos": "adjective",
+   "en": "My grandpa still uses an [old-fashioned] radio.",
+   "def": "from the past; not modern any more",
+   "th": "ล้าสมัย โบราณ",
+   "col": [
+    "old-fashioned ideas",
+    "a bit old-fashioned",
+    "old-fashioned style"
+   ],
+   "you": "What old-fashioned thing do you still like?",
+   "emoji": "📻",
+   "art": "od:happy:hold | radio@hC/0/-4*1 note@side*0.6"
+  },
+  {
+   "id": "immediate",
+   "word": "immediate",
+   "pos": "adjective",
+   "en": "We need an [immediate] answer, please.",
+   "def": "happening now, without waiting",
+   "th": "ทันที",
+   "col": [
+    "an immediate reply",
+    "immediate action",
+    "with immediate effect"
+   ],
+   "you": "What needs your immediate attention today?",
+   "emoji": "⚡",
+   "art": "m2:worried:phone | phone@hR*0.6 exclaim@166/50*1 clock@36/50*0.7"
+  },
+  {
+   "id": "importance",
+   "word": "importance",
+   "pos": "noun",
+   "en": "My parents taught me the [importance] of saving money.",
+   "def": "how much something matters",
+   "th": "ความสำคัญ",
+   "col": [
+    "the importance of",
+    "of great importance",
+    "understand the importance"
+   ],
+   "you": "What did your parents teach you the importance of?",
+   "emoji": "⭐",
+   "art": "om:happy:point@l | coins@152/160*1.3 star@152/80*1"
+  },
+  {
+   "id": "indirect",
+   "word": "indirect",
+   "pos": "adjective",
+   "en": "We took an [indirect] flight with a stop in Dubai.",
+   "def": "not going straight; going through another place first",
+   "th": "ไม่ตรง อ้อม",
+   "col": [
+    "an indirect flight",
+    "an indirect route",
+    "an indirect answer"
+   ],
+   "you": "Do you prefer direct or indirect flights?",
+   "emoji": "🔀",
+   "art": "m5:thinking@sl | curve@140/96*1.4 plane@140/60*0.6 suitcase@150/170*0.6"
+  },
+  {
+   "id": "obvious",
+   "word": "obvious",
+   "pos": "adjective",
+   "en": "The answer is so [obvious]!",
+   "def": "very easy to see or understand",
+   "th": "ชัดเจน เห็นได้ชัด",
+   "col": [
+    "it's obvious",
+    "an obvious mistake",
+    "for obvious reasons"
+   ],
+   "you": "What's an obvious mistake people make in English?",
+   "emoji": "💡",
+   "art": "f1:laugh:point@l | t:2+2=4@152/80*1.3 bulb@152/140*0.8"
+  },
+  {
+   "id": "odd",
+   "word": "odd",
+   "pos": "adjective",
+   "en": "There's an [odd] smell in the kitchen.",
+   "def": "strange, unusual",
+   "th": "แปลก ๆ",
+   "col": [
+    "an odd smell",
+    "the odd one out",
+    "that's odd"
+   ],
+   "you": "Have you noticed anything odd today?",
+   "emoji": "🤨",
+   "art": "m3:curious@l | fridge@152/130*1.2 zigzag@152/52*1.1 question@182/34*0.7"
+  },
+  {
+   "id": "powerful",
+   "word": "powerful",
+   "pos": "adjective",
+   "en": "This new laptop is very [powerful] and fast.",
+   "def": "having a lot of strength or power",
+   "th": "ทรงพลัง มีอำนาจ",
+   "col": [
+    "a powerful engine",
+    "powerful people",
+    "very powerful"
+   ],
+   "you": "What's the most powerful machine you've used?",
+   "emoji": "💪",
+   "art": "m1:excited:point@l | laptop@152/150*1.1 bolt@152/90*0.9"
+  },
+  {
+   "id": "practical",
+   "word": "practical",
+   "pos": "adjective",
+   "en": "Flat shoes are more [practical] for travelling.",
+   "def": "useful and sensible for real life",
+   "th": "ใช้งานได้จริง",
+   "col": [
+    "practical advice",
+    "a practical solution",
+    "practical skills"
+   ],
+   "you": "What's the most practical thing you own?",
+   "emoji": "👟",
+   "art": "f4:happy:point@l | shoe@152/150*1 check@152/108*0.7"
+  },
+  {
+   "id": "occur",
+   "word": "occur",
+   "pos": "verb",
+   "en": "It didn't [occur] to me to check the date.",
+   "def": "happen; or (occur to) come into your mind",
+   "th": "เกิดขึ้น นึกขึ้นได้",
+   "col": [
+    "occur to me",
+    "it occurred",
+    "problems occur"
+   ],
+   "you": "What idea occurred to you recently?",
+   "emoji": "💡",
+   "art": "m3:surprised:face | bulb@top/0/-14*0.8 calendar@36/60*0.8"
+  },
+  {
+   "id": "occasion",
+   "word": "occasion",
+   "pos": "noun",
+   "en": "I only wear this suit on special [occasions].",
+   "def": "a particular time or event",
+   "th": "โอกาส (พิเศษ) งาน",
+   "col": [
+    "a special occasion",
+    "on this occasion",
+    "for the occasion"
+   ],
+   "you": "What do you wear for special occasions?",
+   "emoji": "🎉",
+   "art": "m4:happy:out | confetti@40/40 confetti@160/40 gift@164/164*0.7"
+  },
+  {
+   "id": "indicate",
+   "word": "indicate",
+   "pos": "verb",
+   "en": "The sign [indicates] the way to the exit.",
+   "def": "show or point to something",
+   "th": "ชี้ บ่งบอก แสดง",
+   "col": [
+    "indicate that",
+    "as indicated",
+    "indicate the way"
+   ],
+   "you": "What do the signs at an airport indicate?",
+   "emoji": "➡️",
+   "art": "m2:happy:point@l | ^exit@150/60*1 arrowright@150/120*1.1"
+  },
+  {
+   "id": "prediction",
+   "word": "prediction",
+   "pos": "noun",
+   "en": "My [prediction] is that it will rain tomorrow.",
+   "def": "saying what you think will happen in the future",
+   "th": "การทำนาย การคาดการณ์",
+   "col": [
+    "make a prediction",
+    "weather prediction",
+    "my prediction"
+   ],
+   "you": "What's your prediction for next year?",
+   "emoji": "🔮",
+   "art": "f3:thinking@l | think@152/60*1.3 rain@152/54*0.5"
+  },
+  {
+   "id": "intend",
+   "word": "intend",
+   "pos": "verb",
+   "en": "I [intend] to apply to flight school next year.",
+   "def": "plan to do something",
+   "th": "ตั้งใจ มีแผนจะ",
+   "col": [
+    "intend to",
+    "fully intend",
+    "intended for"
+   ],
+   "you": "What do you intend to do next year?",
+   "emoji": "🎯",
+   "art": "m5:excited:point@l | plane@150/60*1 school@152/150*0.9"
+  },
+  {
+   "id": "intention",
+   "word": "intention",
+   "pos": "noun",
+   "en": "I had no [intention] of hurting your feelings.",
+   "def": "what you plan or want to do",
+   "th": "เจตนา ความตั้งใจ",
+   "col": [
+    "good intentions",
+    "no intention of",
+    "my intention is"
+   ],
+   "you": "Have you ever upset someone without meaning to?",
+   "emoji": "💭",
+   "art": "m1:sorry:chest@l,f2:sorry@r! | heart@100/50*0.6 sweat@side*0.6"
+  },
+  {
+   "id": "nor",
+   "word": "nor",
+   "pos": "conjunction",
+   "en": "I don't like coffee, and [nor] does my wife.",
+   "def": "and not (used after a negative)",
+   "th": "และ...ก็ไม่ ไม่...เช่นกัน",
+   "col": [
+    "neither ... nor",
+    "nor do I",
+    "nor can I"
+   ],
+   "you": "What food do neither you nor your friends like?",
+   "emoji": "🙅",
+   "art": "m3:annoyed:out@l,f3:annoyed:out@r! | coffeebig@100/154*1 cross@100/154*1.2"
+  },
+  {
+   "id": "ought",
+   "word": "ought",
+   "pos": "modal verb",
+   "en": "You [ought] to see a doctor about that cough.",
+   "def": "should; it's the right thing to do",
+   "th": "ควรจะ",
+   "col": [
+    "ought to",
+    "ought not to",
+    "you ought to know"
+   ],
+   "you": "What ought you to do more often?",
+   "emoji": "☝️",
+   "art": "f1:worried:point@l,m2:sorry:chest@r! | stethoscope@100/172*0.6 sweat@side1*0.6"
+  },
+  {
+   "id": "plenty",
+   "word": "plenty",
+   "pos": "pronoun",
+   "en": "Don't worry, we have [plenty] of time.",
+   "def": "a lot; more than enough",
+   "th": "เยอะ มากพอ",
+   "col": [
+    "plenty of time",
+    "plenty of room",
+    "plenty more"
+   ],
+   "you": "Do you have plenty of free time?",
+   "emoji": "👌",
+   "art": "m4:happy:holdR@l | clock@152/90*1.2 check@180/50*0.7"
+  },
+  {
+   "id": "hurry",
+   "word": "hurry",
+   "pos": "verb",
+   "en": "[Hurry] up! The bus is leaving!",
+   "def": "move or do something quickly",
+   "th": "รีบ",
+   "col": [
+    "hurry up",
+    "in a hurry",
+    "no hurry"
+   ],
+   "you": "When were you last in a hurry?",
+   "emoji": "🏃",
+   "art": "m5:worried:wave@l~8 | bus@156/130*1 lines@16/130 exclaim@156/70"
+  },
+  {
+   "id": "press",
+   "word": "press",
+   "pos": "verb",
+   "en": "[Press] the green button to start.",
+   "def": "push something with your finger",
+   "th": "กด",
+   "col": [
+    "press the button",
+    "press hard",
+    "press enter"
+   ],
+   "you": "What buttons do you press every day?",
+   "emoji": "🔘",
+   "art": "f3:happy:point@l | ^panel@152/110*1.2 swatch-5fbf6a@152/150*0.5"
+  }
+ ]
+}

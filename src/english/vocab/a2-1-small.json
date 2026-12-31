@@ -1,0 +1,325 @@
+{
+ "id": "a2-1-small",
+ "title": "Small words in conversation 1",
+ "th": "คำเล็ก ๆ ในบทสนทนา 1",
+ "emoji": "💬",
+ "bg": "#eaf4f4",
+ "section": "a2",
+ "cards": [
+  {
+   "id": "according-to",
+   "word": "according to",
+   "pos": "preposition",
+   "en": "[According to] the weather app, it'll rain at three.",
+   "def": "as said by someone or something",
+   "th": "ตามที่...บอก",
+   "col": [
+    "according to the news",
+    "according to my boss"
+   ],
+   "you": "What's the weather according to your phone today?",
+   "emoji": "📰",
+   "art": "m2:curious:hold | phone@hC/0/-6*0.9 cloudgray@164/36*0.8 rain@164/64*0.7 t:3:00@40/50*0.9"
+  },
+  {
+   "id": "actually",
+   "word": "actually",
+   "pos": "adverb",
+   "en": "I thought she was thirty, but she's [actually] forty-five.",
+   "def": "in fact (often something surprising)",
+   "th": "จริง ๆ แล้ว",
+   "col": [
+    "well, actually",
+    "I actually like it"
+   ],
+   "you": "What surprised you when you actually tried it?",
+   "emoji": "😮",
+   "art": "m4:surprised@l,f2:happy:wave@r! | t:45@100/36*1.6"
+  },
+  {
+   "id": "against",
+   "word": "against",
+   "pos": "preposition",
+   "en": "Thailand is playing [against] Japan tonight.",
+   "def": "on the opposite side in a game or fight",
+   "th": "แข่งกับ ต่อต้าน",
+   "col": [
+    "play against",
+    "against the rules"
+   ],
+   "you": "Which team would you like to play against?",
+   "emoji": "⚽",
+   "art": "m1:excited:out@l,m3:excited:out@r! | ball@100/174*0.9 bang@100/50*0.8"
+  },
+  {
+   "id": "ah",
+   "word": "ah",
+   "pos": "exclamation",
+   "en": "[Ah], now I understand!",
+   "def": "a sound you make when you suddenly understand",
+   "th": "อ๋อ อา",
+   "col": [
+    "ah, I see",
+    "ah, right"
+   ],
+   "you": "What did you finally understand recently?",
+   "emoji": "💡",
+   "art": "f2:surprised:point | bulb@top/0/-12*1 sparkle@164/60"
+  },
+  {
+   "id": "all-right",
+   "word": "all right",
+   "pos": "adjective",
+   "en": "Are you [all right]? You look tired.",
+   "def": "OK; not hurt or upset",
+   "th": "โอเค สบายดี",
+   "col": [
+    "are you all right",
+    "it's all right"
+   ],
+   "you": "What do you say when a friend looks sad?",
+   "emoji": "👌",
+   "art": "f3:worried:out@l,m2:sorry@r! | sweat@side1*0.8 question@57/40*0.7"
+  },
+  {
+   "id": "almost",
+   "word": "almost",
+   "pos": "adverb",
+   "en": "My homework is [almost] done.",
+   "def": "very nearly",
+   "th": "เกือบ",
+   "col": [
+    "almost ready",
+    "almost there"
+   ],
+   "you": "What are you almost finished with?",
+   "emoji": "⏳",
+   "art": "f1:happy:point@l | ^progress@154/80*1.5 t:95%@154/124*1.1"
+  },
+  {
+   "id": "alone",
+   "word": "alone",
+   "pos": "adverb",
+   "en": "She lives [alone] in a small apartment.",
+   "def": "without other people",
+   "th": "คนเดียว ลำพัง",
+   "col": [
+    "live alone",
+    "be alone"
+   ],
+   "you": "Do you like being alone sometimes?",
+   "emoji": "🧍",
+   "art": "f4:neutral:hold | #e1e5f0 ^windownight@160/60*0.8 teacup@hC/0/-4*0.6"
+  },
+  {
+   "id": "along",
+   "word": "along",
+   "pos": "preposition",
+   "en": "We walked [along] the beach at sunset.",
+   "def": "following the length of something",
+   "th": "ไปตาม เลียบ",
+   "col": [
+    "walk along",
+    "along the road"
+   ],
+   "you": "Where do you like walking?",
+   "emoji": "🏖️",
+   "art": "f2:happy@l~4,m1:happy@r~4 | ^waves@100/192*2 arrowright@100/40 sun@176/40*0.7"
+  },
+  {
+   "id": "already",
+   "word": "already",
+   "pos": "adverb",
+   "en": "I've [already] eaten, thanks.",
+   "def": "before now, or sooner than expected",
+   "th": "แล้ว (ทำไปแล้ว)",
+   "col": [
+    "already done",
+    "I've already seen it"
+   ],
+   "you": "What have you already done today?",
+   "emoji": "✅",
+   "art": "m3:happy:chest@l,f1:happy:hold@r! | plate@hC1/0/-4*0.8 plateempty@57/180*0.7"
+  },
+  {
+   "id": "although",
+   "word": "although",
+   "pos": "conjunction",
+   "en": "[Although] it was raining, we went for a walk.",
+   "def": "even though",
+   "th": "ถึงแม้ว่า",
+   "col": [
+    "although it's late",
+    "although I'm tired"
+   ],
+   "you": "What do you do even though it's hard?",
+   "emoji": "🌧️",
+   "art": "m2:happy:holdR | umbrella@top/8/-6*1.3 rain@34/50*1 rain@170/50*1"
+  },
+  {
+   "id": "among",
+   "word": "among",
+   "pos": "preposition",
+   "en": "I found my keys [among] the papers on my desk.",
+   "def": "in the middle of a group of things",
+   "th": "ท่ามกลาง ในหมู่",
+   "col": [
+    "among friends",
+    "among the papers"
+   ],
+   "you": "Who are you most relaxed among?",
+   "emoji": "🔍",
+   "art": "f3:surprised:point@l | desk@156/186*1 papers@140/160*0.8 papers@172/162*0.8~20 key@156/158*0.6"
+  },
+  {
+   "id": "anymore",
+   "word": "anymore",
+   "pos": "adverb",
+   "en": "I don't drink coffee [anymore].",
+   "def": "not now, though it was true before",
+   "th": "ไม่...อีกแล้ว",
+   "col": [
+    "not anymore",
+    "don't do it anymore"
+   ],
+   "you": "What don't you do anymore?",
+   "emoji": "🚫",
+   "art": "m4:happy:shrug | coffeebig@164/150*1.2 cross@164/150*1.5"
+  },
+  {
+   "id": "anyway",
+   "word": "anyway",
+   "pos": "adverb",
+   "en": "I didn't win, but I had fun [anyway].",
+   "def": "even so; it doesn't matter",
+   "th": "ยังไงก็ตาม อยู่ดี",
+   "col": [
+    "do it anyway",
+    "thanks anyway"
+   ],
+   "you": "What did you enjoy anyway, even when it went wrong?",
+   "emoji": "🤷",
+   "art": "m3:laugh:up | trophy@162/156*1.2 cross@162/150*1.2 hearts@top*0.7"
+  },
+  {
+   "id": "anywhere",
+   "word": "anywhere",
+   "pos": "adverb",
+   "en": "I can't find my glasses [anywhere].",
+   "def": "in or to any place",
+   "th": "ที่ไหนก็ (ไม่)",
+   "col": [
+    "anywhere else",
+    "not anywhere"
+   ],
+   "you": "Where would you go if you could go anywhere?",
+   "emoji": "❓",
+   "art": "m2:worried:shrug | question@36/50 question@164/50 sofa@164/176*0.6"
+  },
+  {
+   "id": "badly",
+   "word": "badly",
+   "pos": "adverb",
+   "en": "I slept really [badly] last night.",
+   "def": "in a bad way",
+   "th": "แย่ ไม่ดี",
+   "col": [
+    "sleep badly",
+    "badly hurt"
+   ],
+   "you": "What do you do when you sleep badly?",
+   "emoji": "😫",
+   "art": "f2:sorry:dizzy | moon@164/36*0.7 gloom@side*0.7 pillow@40/170*0.8"
+  },
+  {
+   "id": "bit",
+   "word": "bit",
+   "pos": "noun",
+   "en": "Can I have a [bit] of your cake?",
+   "def": "a small amount or piece",
+   "th": "นิดหน่อย ชิ้นเล็ก",
+   "col": [
+    "a bit of",
+    "a little bit"
+   ],
+   "you": "What would you like a bit more of?",
+   "emoji": "🍰",
+   "art": "m1:happy:point@l,f3:happy:hold@r! | cake@hC1/0/-6*0.8"
+  },
+  {
+   "id": "certainly",
+   "word": "certainly",
+   "pos": "adverb",
+   "en": "Can you help me with this? [Certainly]!",
+   "def": "of course, yes",
+   "th": "แน่นอน ได้เลย",
+   "col": [
+    "certainly not",
+    "I certainly will"
+   ],
+   "you": "When do you say certainly at work?",
+   "emoji": "👍",
+   "art": "m2:curious:holdR@l,f3:happy:chest@r! | box@hR/4/-4*0.7 check@143/40"
+  },
+  {
+   "id": "clearly",
+   "word": "clearly",
+   "pos": "adverb",
+   "en": "Please speak [clearly] on the radio.",
+   "def": "in a way that is easy to hear or understand",
+   "th": "อย่างชัดเจน",
+   "col": [
+    "speak clearly",
+    "see clearly"
+   ],
+   "you": "Who speaks most clearly at your work?",
+   "emoji": "🎙️",
+   "art": "m4:happy:holdR | mic@hR/2/-10*0.9 say@side*0.9"
+  },
+  {
+   "id": "completely",
+   "word": "completely",
+   "pos": "adverb",
+   "en": "I [completely] forgot about the meeting!",
+   "def": "totally",
+   "th": "โดยสิ้นเชิง (ลืมสนิท)",
+   "col": [
+    "completely different",
+    "completely forgot"
+   ],
+   "you": "What have you completely forgotten before?",
+   "emoji": "😱",
+   "art": "f2:surprised:face | calendar@164/60*0.8 exclaim@36/40"
+  },
+  {
+   "id": "correctly",
+   "word": "correctly",
+   "pos": "adverb",
+   "en": "She answered every question [correctly].",
+   "def": "in the right way, with no mistakes",
+   "th": "อย่างถูกต้อง",
+   "col": [
+    "answer correctly",
+    "spell correctly"
+   ],
+   "you": "What do you always spell correctly?",
+   "emoji": "✔️",
+   "art": "m1:happy:holdR | clipboard@hR/4/-8*1 check@164/50 star@36/60*0.7"
+  },
+  {
+   "id": "definitely",
+   "word": "definitely",
+   "pos": "adverb",
+   "en": "I'm [definitely] coming to your party!",
+   "def": "for sure, with no doubt",
+   "th": "แน่นอน ชัวร์",
+   "col": [
+    "definitely not",
+    "I'll definitely be there"
+   ],
+   "you": "What will you definitely do next year?",
+   "emoji": "💯",
+   "art": "f4:excited:up | balloons@164/80*1 confetti@100/26 partyhat@top/0/6*0.7"
+  }
+ ]
+}

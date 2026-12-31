@@ -1,0 +1,362 @@
+{
+ "id": "b1-1-media",
+ "title": "Media and ideas",
+ "th": "สื่อและความคิด",
+ "emoji": "📺",
+ "bg": "#e8f3fb",
+ "section": "b1",
+ "cards": [
+  {
+   "id": "attach",
+   "word": "attach",
+   "pos": "verb",
+   "en": "I'll [attach] the photos to the email.",
+   "def": "add a file to an email, or join one thing to another",
+   "th": "แนบ ติด",
+   "col": [
+    "attach a file",
+    "attach to",
+    "attached file"
+   ],
+   "you": "What do you usually attach to emails?",
+   "emoji": "📎",
+   "art": "m2:happy:point@sl | laptop@150/154*1.3 mail@140/70*1.1 frame@178/96*0.6"
+  },
+  {
+   "id": "channel",
+   "word": "channel",
+   "pos": "noun",
+   "en": "What [channel] is the football match on?",
+   "def": "a TV station",
+   "th": "ช่อง (ทีวี)",
+   "col": [
+    "TV channel",
+    "change the channel",
+    "news channel"
+   ],
+   "you": "What TV channel do you watch most?",
+   "emoji": "📺",
+   "art": "f1:curious:holdR@l,m3:happy@r! | ^tv@100/46*1.3 ball@100/48*0.5 question@side"
+  },
+  {
+   "id": "click",
+   "word": "click",
+   "pos": "verb",
+   "en": "[Click] the blue button to start.",
+   "def": "press a button on a computer mouse or screen",
+   "th": "คลิก",
+   "col": [
+    "click on",
+    "click here",
+    "double-click"
+   ],
+   "you": "What website do you click on first every day?",
+   "emoji": "🖱️",
+   "art": "m4:neutral:holdR@sl | monitor@150/112*1.5 pointer@162/106*0.8"
+  },
+  {
+   "id": "combine",
+   "word": "combine",
+   "pos": "verb",
+   "en": "[Combine] the eggs and sugar in a bowl.",
+   "def": "mix or join things together",
+   "th": "ผสม รวม",
+   "col": [
+    "combine with",
+    "combine A and B",
+    "combined with"
+   ],
+   "you": "What two hobbies would you like to combine?",
+   "emoji": "🥣",
+   "art": "f3:happy:hold@sl | bowl@hC*0.9 eggwhole@140/70*0.9 sugar@176/70*0.8 arrowdown@158/116"
+  },
+  {
+   "id": "communication",
+   "word": "communication",
+   "pos": "noun",
+   "en": "Good [communication] is important in the cockpit.",
+   "def": "sharing information between people",
+   "th": "การสื่อสาร",
+   "col": [
+    "good communication",
+    "communication skills",
+    "lack of communication"
+   ],
+   "you": "How do you keep good communication in a team?",
+   "emoji": "📡",
+   "art": "m2:happy:phone@l,f3:happy:point@r! | bubble@100/36*1.1"
+  },
+  {
+   "id": "comparison",
+   "word": "comparison",
+   "pos": "noun",
+   "en": "Do a quick price [comparison] before you buy.",
+   "def": "looking at how things are the same or different",
+   "th": "การเปรียบเทียบ",
+   "col": [
+    "make a comparison",
+    "in comparison",
+    "price comparison"
+   ],
+   "you": "What do you compare before buying something?",
+   "emoji": "⚖️",
+   "art": "f5:thinking@sc | phone@36/120*1 phone@164/120*1 t:$99@36/70 t:$89@164/70"
+  },
+  {
+   "id": "complex",
+   "word": "complex",
+   "pos": "adjective",
+   "en": "The instructions were too [complex] to understand.",
+   "def": "having many parts and hard to understand",
+   "th": "ซับซ้อน",
+   "col": [
+    "complex problem",
+    "highly complex",
+    "complex system"
+   ],
+   "you": "What is the most complex thing you've learned?",
+   "emoji": "🧩",
+   "art": "m1:worried:face@sl | ^board@150/96*1.4 curve@150/90*0.8 zigzag@150/110*0.9 question@184/40"
+  },
+  {
+   "id": "connection",
+   "word": "connection",
+   "pos": "noun",
+   "en": "The internet [connection] here is really slow.",
+   "def": "a link that joins things, like phone or internet",
+   "th": "การเชื่อมต่อ",
+   "col": [
+    "internet connection",
+    "bad connection",
+    "in connection with"
+   ],
+   "you": "How fast is your internet connection?",
+   "emoji": "📶",
+   "art": "m3:annoyed:hold@sl | laptop@hC*0.8 signal@150/80*1.4 refresh@150/144*0.9"
+  },
+  {
+   "id": "consequence",
+   "word": "consequence",
+   "pos": "noun",
+   "en": "Staying up late has [consequences] the next morning.",
+   "def": "a result, often bad, of something you did",
+   "th": "ผลที่ตามมา",
+   "col": [
+    "serious consequences",
+    "as a consequence",
+    "face the consequences"
+   ],
+   "you": "What happens when you don't sleep enough?",
+   "emoji": "⚠️",
+   "art": "f1:sorry:down:gloom@sc | ^windownight@36/44*0.6 arrowright@100/40*0.9 sun@164/40*0.6 zzz@side/6/0*0.8"
+  },
+  {
+   "id": "consist",
+   "word": "consist",
+   "pos": "verb",
+   "en": "The team [consists] of three pilots and two engineers.",
+   "def": "be made of certain parts or people",
+   "th": "ประกอบด้วย",
+   "col": [
+    "consist of",
+    "mainly consist of",
+    "consisting of"
+   ],
+   "you": "What does a good breakfast consist of?",
+   "emoji": "👥",
+   "art": "f1:happy@sl,m2:happy@sc,m4:happy@sr | cap@top/0/10*0.8 cap@top1/0/10*0.8 wrench@hR2*0.6"
+  },
+  {
+   "id": "content",
+   "word": "content",
+   "pos": "noun",
+   "en": "The [content] of the course is very useful.",
+   "def": "what is inside something, like topics or text",
+   "th": "เนื้อหา",
+   "col": [
+    "course content",
+    "online content",
+    "table of contents"
+   ],
+   "you": "What kind of online content do you watch?",
+   "emoji": "📑",
+   "art": "m4:happy:point@sl | bookopen@150/114*1.6 check@150/60"
+  },
+  {
+   "id": "continuous",
+   "word": "continuous",
+   "pos": "adjective",
+   "en": "There's been [continuous] rain since Monday.",
+   "def": "going on without stopping",
+   "th": "ต่อเนื่อง ไม่หยุด",
+   "col": [
+    "continuous rain",
+    "continuous noise",
+    "continuous improvement"
+   ],
+   "you": "What continuous noise annoys you?",
+   "emoji": "🌧️",
+   "art": "m3:sorry:holdR@sl | umbrella@hR/0/-40 cloudgray@150/34*1.1 rain@150/72*1.1 ^calendar@160/160*0.8"
+  },
+  {
+   "id": "contrast",
+   "word": "contrast",
+   "pos": "noun",
+   "en": "There's a big [contrast] between summer and winter here.",
+   "def": "a clear difference between two things",
+   "th": "ความแตกต่าง",
+   "col": [
+    "in contrast",
+    "sharp contrast",
+    "contrast between"
+   ],
+   "you": "What contrast surprised you in another country?",
+   "emoji": "🌗",
+   "art": "| sun@56/70*1.4 snow@144/70*1.6 thermohot@56/150*1 thermo@144/150*1"
+  },
+  {
+   "id": "current",
+   "word": "current",
+   "pos": "adjective",
+   "en": "What is your [current] address?",
+   "def": "happening or existing now",
+   "th": "ปัจจุบัน",
+   "col": [
+    "current address",
+    "current job",
+    "current situation"
+   ],
+   "you": "What is your current job?",
+   "emoji": "🏠",
+   "art": "f2:curious:hold@l,m4:neutral@r! | clipboard@hC*0.7 house@100/40*0.8 question@side"
+  },
+  {
+   "id": "decade",
+   "word": "decade",
+   "pos": "noun",
+   "en": "They have lived in Bangkok for a [decade].",
+   "def": "a period of ten years",
+   "th": "ทศวรรษ ช่วงสิบปี",
+   "col": [
+    "a decade ago",
+    "for a decade",
+    "the past decade"
+   ],
+   "you": "How has your city changed in the last decade?",
+   "emoji": "📆",
+   "art": "om:happy@sl,od:happy@sr! | ^house@100/128*1.3 t:10_years@100/30*1.2"
+  },
+  {
+   "id": "determine",
+   "word": "determine",
+   "pos": "verb",
+   "en": "The weather will [determine] whether we fly today.",
+   "def": "decide or have an effect on what happens",
+   "th": "กำหนด ตัดสิน",
+   "col": [
+    "determine whether",
+    "determine the cause",
+    "help determine"
+   ],
+   "you": "What determines your mood in the morning?",
+   "emoji": "🌦️",
+   "art": "m2:thinking@sl | plane@150/132*1.1 cloudgray@150/50*1 question@182/90"
+  },
+  {
+   "id": "disadvantage",
+   "word": "disadvantage",
+   "pos": "noun",
+   "en": "The only [disadvantage] of this flat is the noise.",
+   "def": "something that makes a situation worse",
+   "th": "ข้อเสีย",
+   "col": [
+    "main disadvantage",
+    "advantages and disadvantages",
+    "at a disadvantage"
+   ],
+   "you": "What is a disadvantage of living in a big city?",
+   "emoji": "👎",
+   "art": "f4:annoyed:face@sl | ^building@150/110*1.3 note@140/50*0.8 zigzag@172/50 car@150/172*0.8"
+  },
+  {
+   "id": "documentary",
+   "word": "documentary",
+   "pos": "noun",
+   "en": "We watched a [documentary] about elephants last night.",
+   "def": "a film that shows real facts about something",
+   "th": "สารคดี",
+   "col": [
+    "watch a documentary",
+    "nature documentary",
+    "make a documentary"
+   ],
+   "you": "What was the last documentary you watched?",
+   "emoji": "🐘",
+   "art": "m3:curious@l,f1:happy@r! | ^tv@100/46*1.3 elephant@100/46*0.5 popcorn@100/172*0.6"
+  },
+  {
+   "id": "entertain",
+   "word": "entertain",
+   "pos": "verb",
+   "en": "The clown [entertained] the kids for an hour.",
+   "def": "keep people interested and having fun",
+   "th": "ให้ความบันเทิง",
+   "col": [
+    "entertain guests",
+    "entertain the kids",
+    "keep someone entertained"
+   ],
+   "you": "How do you entertain guests at home?",
+   "emoji": "🤹",
+   "art": "m4:laugh:up@sl | partyhat@top/0/2*0.8 balloons@150/104*1.3 confetti@150/40"
+  },
+  {
+   "id": "entertainment",
+   "word": "entertainment",
+   "pos": "noun",
+   "en": "There's live music and other [entertainment] on the ship.",
+   "def": "shows, music and games people enjoy",
+   "th": "ความบันเทิง",
+   "col": [
+    "live entertainment",
+    "home entertainment",
+    "entertainment industry"
+   ],
+   "you": "What is your favorite kind of entertainment?",
+   "emoji": "🎶",
+   "art": "f2:excited:wave@sl | boat@150/150*1.4 note@140/70 note@172/50*0.8"
+  },
+  {
+   "id": "episode",
+   "word": "episode",
+   "pos": "noun",
+   "en": "Let's watch one more [episode] before bed.",
+   "def": "one part of a TV series",
+   "th": "ตอน (ของซีรีส์)",
+   "col": [
+    "next episode",
+    "last episode",
+    "new episode"
+   ],
+   "you": "How many episodes do you watch in a row?",
+   "emoji": "📺",
+   "art": "f1:happy:hold@l,m2:happy:down:sleep@r! | ^tv@100/44*1.3 t:5@100/42*1.4 popcorn@hC*0.6"
+  },
+  {
+   "id": "exhibition",
+   "word": "exhibition",
+   "pos": "noun",
+   "en": "There's a photo [exhibition] at the museum this week.",
+   "def": "a public show of art or objects",
+   "th": "นิทรรศการ",
+   "col": [
+    "art exhibition",
+    "photo exhibition",
+    "exhibition hall"
+   ],
+   "you": "What was the last exhibition you went to?",
+   "emoji": "🖼️",
+   "art": "f3:curious@sl | ^frame@122/66*1 ^frame@176/90*0.9 ^easel@150/142*1"
+  }
+ ]
+}

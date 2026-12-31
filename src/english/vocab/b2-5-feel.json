@@ -1,0 +1,340 @@
+{
+ "id": "b2-5-feel",
+ "title": "Feelings and reactions",
+ "th": "ความรู้สึกและปฏิกิริยา",
+ "emoji": "😮",
+ "bg": "#fbeff4",
+ "section": "b2",
+ "cards": [
+  {
+   "id": "pity",
+   "word": "pity",
+   "pos": "noun",
+   "en": "It's a [pity] you can't come to the party.",
+   "def": "a sad or disappointing situation",
+   "th": "น่าเสียดาย",
+   "col": [
+    "what a pity",
+    "it's a pity that"
+   ],
+   "you": "What did you miss recently that was a pity?",
+   "emoji": "😞",
+   "art": "f2:sorry:phone@sl | think@150/56*1.5 partyhat@150/52*1.0"
+  },
+  {
+   "id": "pride",
+   "word": "pride",
+   "pos": "noun",
+   "en": "She showed us her certificate with great [pride].",
+   "def": "a happy feeling about something good you did",
+   "th": "ความภาคภูมิใจ",
+   "col": [
+    "take pride in",
+    "with pride"
+   ],
+   "you": "What do you take pride in?",
+   "emoji": "🏅",
+   "art": "f5:excited:hold@sc | papers@hC*0.9 star@side sparkle@40/70"
+  },
+  {
+   "id": "shame",
+   "word": "shame",
+   "pos": "noun",
+   "en": "It's a [shame] the museum is closed today.",
+   "def": "a disappointing situation (also: feeling bad about what you did)",
+   "th": "น่าเสียดาย ความอับอาย",
+   "col": [
+    "what a shame",
+    "such a shame"
+   ],
+   "you": "What's a shame about your city?",
+   "emoji": "🏛️",
+   "art": "m3:sorry:shrug@sl | ^museum@150/96*1.5 t:CLOSED@150/156*0.9"
+  },
+  {
+   "id": "shock",
+   "word": "shock",
+   "pos": "noun",
+   "en": "The news of the factory closing was a big [shock].",
+   "def": "a sudden, surprising and usually bad event",
+   "th": "ความตกใจ ช็อก",
+   "col": [
+    "a big shock",
+    "in shock"
+   ],
+   "you": "What news was a shock to you?",
+   "emoji": "⚡",
+   "art": "m4:surprised:face@sl | ^building@150/96*1.4 bolt@120/40*1.0 exclaim@side"
+  },
+  {
+   "id": "shocked",
+   "word": "shocked",
+   "pos": "adjective",
+   "en": "I was [shocked] when I saw the ticket prices.",
+   "def": "very surprised and upset",
+   "th": "ตกใจ",
+   "col": [
+    "shocked and upset",
+    "deeply shocked"
+   ],
+   "you": "When were you last shocked by a price?",
+   "emoji": "😱",
+   "art": "f1:surprised:face@sl | ticket@150/124*1.3 t:$999@150/60*1.3 exclaim@side"
+  },
+  {
+   "id": "shocking",
+   "word": "shocking",
+   "pos": "adjective",
+   "en": "The traffic this morning was [shocking].",
+   "def": "very bad or very surprising",
+   "th": "น่าตกใจ แย่มาก",
+   "col": [
+    "shocking news",
+    "absolutely shocking"
+   ],
+   "you": "What's the most shocking thing you've seen in the news?",
+   "emoji": "🚗",
+   "art": "m2:annoyed:out@sl | traffic@170/56*0.8 car@130/156*0.9 car2@176/126*0.9"
+  },
+  {
+   "id": "scare",
+   "word": "scare",
+   "pos": "verb",
+   "en": "Sorry, I didn't mean to [scare] you!",
+   "def": "make someone feel afraid",
+   "th": "ทำให้กลัว ทำให้ตกใจ",
+   "col": [
+    "scare someone",
+    "scare away"
+   ],
+   "you": "What scares you?",
+   "emoji": "😨",
+   "art": "f3:surprised:up@l,m1:laugh:wave@r! | exclaim@side bang@100/60*0.8"
+  },
+  {
+   "id": "scream",
+   "word": "scream",
+   "pos": "verb",
+   "en": "Everyone [screamed] on the roller coaster.",
+   "def": "shout in a loud, high voice from fear or excitement",
+   "th": "กรีดร้อง",
+   "col": [
+    "scream loudly",
+    "scream with joy"
+   ],
+   "you": "When did you last scream?",
+   "emoji": "😱",
+   "art": "f2:excited:up@l,m3:surprised:up@r! | ^curve@100/36*2.2 omouth@mouth omouth@mouth1"
+  },
+  {
+   "id": "regret",
+   "word": "regret",
+   "pos": "verb",
+   "en": "I [regret] not studying harder at school.",
+   "def": "feel sorry about something you did or didn't do",
+   "th": "เสียใจ (ที่ทำหรือไม่ได้ทำ)",
+   "col": [
+    "no regrets",
+    "deeply regret"
+   ],
+   "you": "What do you regret not doing?",
+   "emoji": "😔",
+   "art": "m5:sorry:chest:gloom@sc | think@162/40*1.1 books@162/38*0.5"
+  },
+  {
+   "id": "relief",
+   "word": "relief",
+   "pos": "noun",
+   "en": "What a [relief]! I found my passport.",
+   "def": "the good feeling when a worry ends",
+   "th": "ความโล่งใจ",
+   "col": [
+    "what a relief",
+    "a sense of relief"
+   ],
+   "you": "When did you last feel huge relief?",
+   "emoji": "😮‍💨",
+   "art": "f4:happy:hold@sc | passport@hC*1.0 puff@mouth/16/0*0.5 sparkle@side"
+  },
+  {
+   "id": "relieve",
+   "word": "relieve",
+   "pos": "verb",
+   "en": "A short walk can [relieve] stress after work.",
+   "def": "make pain or worry less",
+   "th": "บรรเทา ผ่อนคลาย",
+   "col": [
+    "relieve stress",
+    "relieve pain"
+   ],
+   "you": "How do you relieve stress?",
+   "emoji": "🚶",
+   "art": "m1:happy:out@sl | ^park@150/120*1.5 sparkle@170/50"
+  },
+  {
+   "id": "sincere",
+   "word": "sincere",
+   "pos": "adjective",
+   "en": "Please accept my [sincere] apologies for the delay.",
+   "def": "honest and truly meant",
+   "th": "จริงใจ",
+   "col": [
+    "sincere apology",
+    "sincere thanks"
+   ],
+   "you": "When did someone give you a sincere apology?",
+   "emoji": "🙏",
+   "art": "m4:sorry:chest@l,f1:neutral@r! | heart@side*0.8 clock@100/40*0.7"
+  },
+  {
+   "id": "sensitive",
+   "word": "sensitive",
+   "pos": "adjective",
+   "en": "My skin is very [sensitive] to the sun.",
+   "def": "easily affected or hurt",
+   "th": "อ่อนไหว ระคายเคืองง่าย",
+   "col": [
+    "sensitive skin",
+    "sensitive topic"
+   ],
+   "you": "What are you sensitive to?",
+   "emoji": "☀️",
+   "art": "f3:sorry:face@sc | sun@170/40*1.1 cheeks@head heat@top/0/-4"
+  },
+  {
+   "id": "ridiculous",
+   "word": "ridiculous",
+   "pos": "adjective",
+   "en": "Ten dollars for a small coffee is [ridiculous]!",
+   "def": "silly and unreasonable",
+   "th": "ไร้สาระ ไม่สมเหตุสมผล",
+   "col": [
+    "absolutely ridiculous",
+    "sounds ridiculous"
+   ],
+   "you": "What price seems ridiculous to you?",
+   "emoji": "🙄",
+   "art": "m3:laugh:shrug@sl | cup@150/136*1.4 t:$10@150/66*1.4"
+  },
+  {
+   "id": "sexy",
+   "word": "sexy",
+   "pos": "adjective",
+   "en": "That new sports car looks really [sexy].",
+   "def": "attractive (often said about cars, clothes or people)",
+   "th": "เซ็กซี่ ดึงดูดใจ",
+   "col": [
+    "sexy car",
+    "look sexy"
+   ],
+   "you": "What car do you think looks sexy?",
+   "emoji": "🏎️",
+   "art": "m2:excited:point@sl | carc-e05a5a@150/156*1.3 sparkle@150/108 hearts@176/80*0.7"
+  },
+  {
+   "id": "praise",
+   "word": "praise",
+   "pos": "noun",
+   "en": "The captain got lots of [praise] for the smooth landing.",
+   "def": "words saying someone did well",
+   "th": "คำชม",
+   "col": [
+    "high praise",
+    "praise for"
+   ],
+   "you": "Who gave you praise recently?",
+   "emoji": "👏",
+   "art": "f2:happy:wave@l,m4:happy:chest@r! | cap@top1/0/10*0.8 hearts@side*0.8"
+  },
+  {
+   "id": "satisfaction",
+   "word": "satisfaction",
+   "pos": "noun",
+   "en": "Customer [satisfaction] is our main goal.",
+   "def": "the pleasant feeling when your wishes are met",
+   "th": "ความพึงพอใจ",
+   "col": [
+    "customer satisfaction",
+    "job satisfaction"
+   ],
+   "you": "What gives you job satisfaction?",
+   "emoji": "😊",
+   "art": "f5:happy:holdR@sl | heart@150/60*1.2 check@150/132*1.0 sparkle@180/40"
+  },
+  {
+   "id": "satisfied",
+   "word": "satisfied",
+   "pos": "adjective",
+   "en": "Are you [satisfied] with your meal?",
+   "def": "happy because something is good enough",
+   "th": "พอใจ",
+   "col": [
+    "fully satisfied",
+    "satisfied customers"
+   ],
+   "you": "Are you satisfied with your phone?",
+   "emoji": "😌",
+   "art": "f4:curious:hold@l,m1:happy:chest@r! | notepad@hC*0.7 ^table@143/184*1.0 plateempty@143/168*0.9 check@side1*0.8"
+  },
+  {
+   "id": "satisfy",
+   "word": "satisfy",
+   "pos": "verb",
+   "en": "This banana should [satisfy] your hunger until dinner.",
+   "def": "give someone what they need or want",
+   "th": "ทำให้พอใจ ตอบสนอง",
+   "col": [
+    "satisfy hunger",
+    "satisfy customers"
+   ],
+   "you": "What snack satisfies your hunger?",
+   "emoji": "🍌",
+   "art": "f3:happy:holdR@sc | banana@hR/0/-4*1.0 clock@170/40*0.8"
+  },
+  {
+   "id": "silence",
+   "word": "silence",
+   "pos": "noun",
+   "en": "The room fell into [silence] when the teacher walked in.",
+   "def": "no sound at all",
+   "th": "ความเงียบ",
+   "col": [
+    "in silence",
+    "a moment of silence"
+   ],
+   "you": "When do you enjoy silence?",
+   "emoji": "🤫",
+   "art": "m2:surprised@sl,f1:surprised@sc,m4:surprised@sr | dots@100/40*1.4"
+  },
+  {
+   "id": "remark",
+   "word": "remark",
+   "pos": "noun",
+   "en": "He made a funny [remark] about my haircut.",
+   "def": "something you say about someone or something",
+   "th": "ความเห็น คำพูด",
+   "col": [
+    "make a remark",
+    "a rude remark"
+   ],
+   "you": "What remark made you laugh recently?",
+   "emoji": "💬",
+   "art": "m3:laugh:point@l,f2:annoyed:face@r! | say@side*0.9 dots@side/0/-2*0.4"
+  },
+  {
+   "id": "remarkable",
+   "word": "remarkable",
+   "pos": "adjective",
+   "en": "The view from the mountain top was [remarkable].",
+   "def": "unusual and very impressive",
+   "th": "น่าทึ่ง โดดเด่น",
+   "col": [
+    "remarkable view",
+    "remarkable achievement"
+   ],
+   "you": "What's the most remarkable place you've visited?",
+   "emoji": "🏔️",
+   "art": "f4:excited:up@sl | ^mountain@150/100*1.8 sparkle@120/40 sparkle@180/60*0.8"
+  }
+ ]
+}

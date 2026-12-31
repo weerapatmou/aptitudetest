@@ -1,0 +1,280 @@
+{
+ "id": "b2-5-describe",
+ "title": "Describing things 2",
+ "th": "คำบรรยายลักษณะ 2",
+ "emoji": "🔍",
+ "bg": "#f6f1e7",
+ "section": "b2",
+ "cards": [
+  {
+   "id": "plain",
+   "word": "plain",
+   "pos": "adjective",
+   "en": "I prefer a [plain] white shirt to a busy pattern.",
+   "def": "simple, with no decoration or pattern",
+   "th": "เรียบ ๆ ไม่มีลวดลาย",
+   "col": [
+    "plain white",
+    "plain and simple"
+   ],
+   "you": "Do you prefer plain or patterned clothes?",
+   "emoji": "👕",
+   "art": "f2:happy:point@sl | tshirt-ffffff@150/110*1.5 check@182/60*0.9"
+  },
+  {
+   "id": "pointed",
+   "word": "pointed",
+   "pos": "adjective",
+   "en": "The cat has small [pointed] ears.",
+   "def": "ending in a sharp tip",
+   "th": "แหลม",
+   "col": [
+    "pointed ears",
+    "pointed shoes"
+   ],
+   "you": "What animal has pointed ears?",
+   "emoji": "🐱",
+   "art": "om:happy:point@sl | cat@150/146*1.6"
+  },
+  {
+   "id": "precise",
+   "word": "precise",
+   "pos": "adjective",
+   "en": "Pilots need [precise] information about the wind.",
+   "def": "exact and accurate",
+   "th": "แม่นยำ ชัดเจน",
+   "col": [
+    "precise details",
+    "to be precise"
+   ],
+   "you": "When do you need precise information?",
+   "emoji": "🎯",
+   "art": "m4:neutral:point@sl | ^windsock@150/104*1.4 t:12_KNOTS@150/40*0.8"
+  },
+  {
+   "id": "predictable",
+   "word": "predictable",
+   "pos": "adjective",
+   "en": "The ending of the film was so [predictable].",
+   "def": "easy to guess before it happens",
+   "th": "คาดเดาได้",
+   "col": [
+    "totally predictable",
+    "predictable ending"
+   ],
+   "you": "What film had a predictable ending?",
+   "emoji": "🥱",
+   "art": "m2:annoyed@l,f4:neutral:down:sleep@r! | ^tv@100/36*1.0 zzz@side1*0.8"
+  },
+  {
+   "id": "preference",
+   "word": "preference",
+   "pos": "noun",
+   "en": "Do you have a [preference] for a window or an aisle seat?",
+   "def": "liking one thing more than another",
+   "th": "ความชอบ สิ่งที่ชอบมากกว่า",
+   "col": [
+    "have a preference",
+    "personal preference"
+   ],
+   "you": "What's your seat preference on a plane?",
+   "emoji": "💺",
+   "art": "f1:curious:point@l,m3:thinking@r! | think@side1*1.0 planewindow@side1/0/-2*0.4"
+  },
+  {
+   "id": "prior",
+   "word": "prior",
+   "pos": "adjective",
+   "en": "No [prior] experience is needed for this course.",
+   "def": "coming before; earlier",
+   "th": "ก่อนหน้า",
+   "col": [
+    "prior experience",
+    "prior to"
+   ],
+   "you": "What course would you take with no prior experience?",
+   "emoji": "🆕",
+   "art": "f3:happy:point@sl | clipboard@150/116*1.4 t:0_YEARS@150/50*1.0 check@182/150*0.8"
+  },
+  {
+   "id": "random",
+   "word": "random",
+   "pos": "adjective",
+   "en": "A [random] stranger helped me carry my bags.",
+   "def": "chosen or happening without any plan",
+   "th": "สุ่ม ไม่ได้ตั้งใจ",
+   "col": [
+    "at random",
+    "random stranger"
+   ],
+   "you": "Has a random stranger ever helped you?",
+   "emoji": "🎲",
+   "art": "f5:surprised@l,m4:happy:holdR@r! | suitcase@hR1/2/8*0.8 question@side"
+  },
+  {
+   "id": "realistic",
+   "word": "realistic",
+   "pos": "adjective",
+   "en": "Set [realistic] goals, like one chapter a day.",
+   "def": "sensible and possible to achieve",
+   "th": "สมจริง เป็นไปได้",
+   "col": [
+    "realistic goal",
+    "be realistic"
+   ],
+   "you": "Are your goals for next year realistic?",
+   "emoji": "🎯",
+   "art": "m1:thinking:point@sl | ^calendar@150/90*1.4 book@150/160*0.8 check@182/140*0.7"
+  },
+  {
+   "id": "reasonable",
+   "word": "reasonable",
+   "pos": "adjective",
+   "en": "The hotel is clean and the price is [reasonable].",
+   "def": "fair and not too expensive",
+   "th": "สมเหตุสมผล ราคาไม่แพง",
+   "col": [
+    "reasonable price",
+    "sounds reasonable"
+   ],
+   "you": "What's a reasonable price for lunch?",
+   "emoji": "👍",
+   "art": "f4:happy:point@sl | ^hotel@150/96*1.4 t:$40@150/166*1.2"
+  },
+  {
+   "id": "risky",
+   "word": "risky",
+   "pos": "adjective",
+   "en": "Flying into a big storm is far too [risky].",
+   "def": "possibly dangerous",
+   "th": "เสี่ยง",
+   "col": [
+    "too risky",
+    "a risky decision"
+   ],
+   "you": "What risky thing have you done?",
+   "emoji": "⛈️",
+   "art": "m3:worried:shrug@sl | cloudgray@164/40*1.2 bolt@160/76*0.9 plane@118/64*0.7 roadsign@150/164*0.8"
+  },
+  {
+   "id": "severe",
+   "word": "severe",
+   "pos": "adjective",
+   "en": "[Severe] weather closed the airport for a whole day.",
+   "def": "very bad or serious",
+   "th": "รุนแรง หนัก",
+   "col": [
+    "severe weather",
+    "severe pain"
+   ],
+   "you": "What severe weather have you experienced?",
+   "emoji": "🌪️",
+   "art": "f2:worried@sc | ^fids@100/40*1.2 wind@36/110*1.0 snow@166/104*1.0"
+  },
+  {
+   "id": "slight",
+   "word": "slight",
+   "pos": "adjective",
+   "en": "There's a [slight] delay of about five minutes.",
+   "def": "small; not much",
+   "th": "เล็กน้อย",
+   "col": [
+    "a slight delay",
+    "slight change"
+   ],
+   "you": "What slight change would improve your day?",
+   "emoji": "⏱️",
+   "art": "m5:neutral:shrug@sl | clock@150/96*1.4 t:+5_MIN@150/160*1.0"
+  },
+  {
+   "id": "significant",
+   "word": "significant",
+   "pos": "adjective",
+   "en": "There's been a [significant] increase in ticket prices.",
+   "def": "large or important enough to notice",
+   "th": "สำคัญ มีนัยสำคัญ",
+   "col": [
+    "significant change",
+    "significant amount"
+   ],
+   "you": "What significant change happened in your life?",
+   "emoji": "📊",
+   "art": "f1:surprised:point@sl | ^chart@150/104*1.6 arrowup@182/48*1.2 ticket@120/44*0.6"
+  },
+  {
+   "id": "significance",
+   "word": "significance",
+   "pos": "noun",
+   "en": "This old temple has great historical [significance].",
+   "def": "importance or special meaning",
+   "th": "ความสำคัญ",
+   "col": [
+    "historical significance",
+    "of great significance"
+   ],
+   "you": "What place has special meaning for you?",
+   "emoji": "🏛️",
+   "art": "om:happy:chest@sl | ^museum@150/104*1.5 star@150/40*1.0"
+  },
+  {
+   "id": "shaped",
+   "word": "shaped",
+   "pos": "adjective",
+   "en": "She made heart-[shaped] cookies for her friends.",
+   "def": "having a certain form",
+   "th": "มีรูปร่าง (เป็น...)",
+   "col": [
+    "heart-shaped",
+    "star-shaped"
+   ],
+   "you": "What heart-shaped thing have you seen?",
+   "emoji": "❤️",
+   "art": "f3:happy:hold@sc | plate@hC*1.1 heart@hC/-7/-9*0.7 heart@hC/7/-9*0.7 sparkle@side"
+  },
+  {
+   "id": "potential",
+   "word": "potential",
+   "pos": "noun",
+   "en": "This small business has huge [potential].",
+   "def": "ability that can grow and develop in the future",
+   "th": "ศักยภาพ",
+   "col": [
+    "huge potential",
+    "reach your potential"
+   ],
+   "you": "What potential do you see in yourself?",
+   "emoji": "🌱",
+   "art": "m2:happy@sl | ^shopfront@150/80*1.0 plant@150/156*1.0 arrowup@182/130*1.0"
+  },
+  {
+   "id": "progressive",
+   "word": "progressive",
+   "pos": "adjective",
+   "en": "The company has [progressive] ideas about working from home.",
+   "def": "supporting new, modern ideas and change",
+   "th": "ก้าวหน้า หัวก้าวหน้า",
+   "col": [
+    "progressive ideas",
+    "progressive policies"
+   ],
+   "you": "Is your workplace progressive?",
+   "emoji": "🏡",
+   "art": "f5:happy:point@sl | ^building@116/96*1.0 arrowright@148/96*0.7 house@180/96*0.7 laptop@180/140*0.6"
+  },
+  {
+   "id": "rapid",
+   "word": "rapid",
+   "pos": "adjective",
+   "en": "The city has seen [rapid] growth in the last ten years.",
+   "def": "happening very fast",
+   "th": "รวดเร็ว",
+   "col": [
+    "rapid growth",
+    "rapid change"
+   ],
+   "you": "What has changed fast in your city?",
+   "emoji": "🏙️",
+   "art": "m4:surprised:point@sl | ^city@150/116*1.3 arrowup@182/40*1.0"
+  }
+ ]
+}

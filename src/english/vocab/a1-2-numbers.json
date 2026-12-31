@@ -1,0 +1,300 @@
+{
+ "id": "a1-2-numbers",
+ "title": "Numbers and money",
+ "th": "ตัวเลขและเงิน",
+ "emoji": "🔢",
+ "bg": "#e9f2fc",
+ "section": "a1",
+ "cards": [
+  {
+   "id": "eight",
+   "word": "eight",
+   "pos": "number",
+   "en": "My flight leaves at [eight] tomorrow morning.",
+   "def": "the number 8",
+   "th": "แปด",
+   "col": [
+    "eight o'clock",
+    "eight years old"
+   ],
+   "you": "What time do you usually wake up?",
+   "emoji": "8️⃣",
+   "art": "m2:happy:point@l | t:8@150/66*3 clock@150/140*0.9"
+  },
+  {
+   "id": "eighteen",
+   "word": "eighteen",
+   "pos": "number",
+   "en": "You can get a driving license at [eighteen].",
+   "def": "the number 18",
+   "th": "สิบแปด",
+   "col": [
+    "eighteen years old",
+    "turn eighteen"
+   ],
+   "you": "What did you do when you turned eighteen?",
+   "emoji": "🎂",
+   "art": "f2:excited:up@l | t:18@150/66*2.4 cake@150/148*1.5 confetti@176/28"
+  },
+  {
+   "id": "eighty",
+   "word": "eighty",
+   "pos": "number",
+   "en": "My grandma turns [eighty] next week.",
+   "def": "the number 80",
+   "th": "แปดสิบ",
+   "col": [
+    "eighty years old",
+    "in her eighties"
+   ],
+   "you": "Do you know anyone who is over eighty?",
+   "emoji": "🎂",
+   "art": "om:happy:hold@l | candle@hC/0/-4*0.9 t:80@150/66*2.4 sparkle@172/134"
+  },
+  {
+   "id": "eleven",
+   "word": "eleven",
+   "pos": "number",
+   "en": "There are [eleven] players on a football team.",
+   "def": "the number 11",
+   "th": "สิบเอ็ด",
+   "col": [
+    "eleven players",
+    "eleven o'clock"
+   ],
+   "you": "What do you usually do at eleven at night?",
+   "emoji": "⚽",
+   "art": "m4:happy:point@l | t:11@150/66*2.6 ball@150/156*1.6"
+  },
+  {
+   "id": "fifteen",
+   "word": "fifteen",
+   "pos": "number",
+   "en": "The bus comes every [fifteen] minutes.",
+   "def": "the number 15",
+   "th": "สิบห้า",
+   "col": [
+    "fifteen minutes",
+    "fifteen years old"
+   ],
+   "you": "How long does it take you to get ready in the morning?",
+   "emoji": "🚌",
+   "art": "f3:neutral@l | ^bus@150/146*1.1 t:15_min@150/60*1.6"
+  },
+  {
+   "id": "fifth",
+   "word": "fifth",
+   "pos": "number",
+   "en": "Our office is on the [fifth] floor.",
+   "def": "number 5 in order",
+   "th": "ที่ห้า ลำดับที่ 5",
+   "col": [
+    "the fifth floor",
+    "for the fifth time"
+   ],
+   "you": "What floor do you live or work on?",
+   "emoji": "🏢",
+   "art": "m3:happy:point@l | ^elevator@150/116*1.5 t:5F@150/32*1.4"
+  },
+  {
+   "id": "fifty",
+   "word": "fifty",
+   "pos": "number",
+   "en": "This jacket was only [fifty] dollars.",
+   "def": "the number 50",
+   "th": "ห้าสิบ",
+   "col": [
+    "fifty dollars",
+    "fifty percent"
+   ],
+   "you": "What did you last buy for about fifty dollars?",
+   "emoji": "💵",
+   "art": "f1:happy:hold@l | jacket@hC/0/-4*0.8 t:$50@150/70*2.2 sparkle@172/134"
+  },
+  {
+   "id": "first",
+   "word": "first",
+   "pos": "determiner",
+   "en": "This is my [first] time abroad.",
+   "def": "coming before all the others",
+   "th": "ครั้งแรก ที่หนึ่ง",
+   "col": [
+    "first time",
+    "first day",
+    "at first"
+   ],
+   "you": "Where did you go on your first trip abroad?",
+   "emoji": "🥇",
+   "art": "f4:excited:up@l | ^mountain@150/130*1.2 plane@150/46*0.7 t:1st@60/30*1.2"
+  },
+  {
+   "id": "five",
+   "word": "five",
+   "pos": "number",
+   "en": "Give me [five] minutes, I'm almost ready.",
+   "def": "the number 5",
+   "th": "ห้า",
+   "col": [
+    "five minutes",
+    "five days a week"
+   ],
+   "you": "What can you do in five minutes?",
+   "emoji": "🖐️",
+   "art": "m5:sorry:wave@l | t:5@150/62*2.6 clock@150/140*1"
+  },
+  {
+   "id": "forty",
+   "word": "forty",
+   "pos": "number",
+   "en": "It's [forty] degrees outside today!",
+   "def": "the number 40",
+   "th": "สี่สิบ",
+   "col": [
+    "forty degrees",
+    "forty minutes"
+   ],
+   "you": "What's the hottest day you remember?",
+   "emoji": "🌡️",
+   "art": "m2:worried@l | ^sun@166/36*0.8 thermohot@150/136*1.2 t:40°@120/84*1.8 sweat@side"
+  },
+  {
+   "id": "four",
+   "word": "four",
+   "pos": "number",
+   "en": "I drink [four] cups of coffee a day.",
+   "def": "the number 4",
+   "th": "สี่",
+   "col": [
+    "four cups",
+    "four times",
+    "four seasons"
+   ],
+   "you": "How many cups of coffee do you drink a day?",
+   "emoji": "☕",
+   "art": "m1:laugh@l | t:4@150/66*2.4 cup@114/168*0.7 cup@138/168*0.7 cup@162/168*0.7 cup@186/168*0.7"
+  },
+  {
+   "id": "fourteen",
+   "word": "fourteen",
+   "pos": "number",
+   "en": "The trip takes [fourteen] hours by plane.",
+   "def": "the number 14",
+   "th": "สิบสี่",
+   "col": [
+    "fourteen hours",
+    "fourteen days"
+   ],
+   "you": "What's the longest trip you've ever taken?",
+   "emoji": "✈️",
+   "art": "f4:sleep@l | plane@150/130*1.1 t:14h@150/60*1.8"
+  },
+  {
+   "id": "fourth",
+   "word": "fourth",
+   "pos": "number",
+   "en": "Wait, that's your [fourth] coffee today!",
+   "def": "number 4 in order",
+   "th": "ที่สี่ ลำดับที่ 4",
+   "col": [
+    "the fourth time",
+    "the fourth floor"
+   ],
+   "you": "What do you do for the fourth time this week?",
+   "emoji": "4️⃣",
+   "art": "f2:surprised:point@l,m1:sorry:holdR@r! | coffeebig@hR1/0/-4*0.6 t:4th@100/36*1.6"
+  },
+  {
+   "id": "hundred",
+   "word": "hundred",
+   "pos": "number",
+   "en": "There were about a [hundred] people at the party.",
+   "def": "the number 100",
+   "th": "ร้อย",
+   "col": [
+    "a hundred people",
+    "hundreds of"
+   ],
+   "you": "Have you been to a party with a hundred people?",
+   "emoji": "💯",
+   "art": "f3:excited:up@sc | t:100@100/34*2.2 confetti@40/70 confetti@164/70 balloons@26/140*0.9 balloons@176/140*0.9"
+  },
+  {
+   "id": "half",
+   "word": "half",
+   "pos": "noun",
+   "en": "Can I have [half] of your sandwich?",
+   "def": "one of two equal parts",
+   "th": "ครึ่ง",
+   "col": [
+    "half an hour",
+    "cut in half",
+    "half price"
+   ],
+   "you": "Do you ever share food half and half?",
+   "emoji": "🥪",
+   "art": "m2:happy:point@l,f1:happy:hold@r! | sandwich@hC1/0/-4*0.9"
+  },
+  {
+   "id": "euro",
+   "word": "euro",
+   "pos": "noun",
+   "en": "A coffee in Paris costs about three [euros].",
+   "def": "the money used in many European countries",
+   "th": "ยูโร (สกุลเงิน)",
+   "col": [
+    "three euros",
+    "pay in euros"
+   ],
+   "you": "Have you ever paid in euros?",
+   "emoji": "💶",
+   "art": "f5:happy:holdR@l | coins@hR*0.7 coffeebig@150/150*1.2 t:€3@150/66*2"
+  },
+  {
+   "id": "expensive",
+   "word": "expensive",
+   "pos": "adjective",
+   "en": "Wow, this ring is really [expensive]!",
+   "def": "costing a lot of money",
+   "th": "แพง",
+   "col": [
+    "too expensive",
+    "really expensive"
+   ],
+   "you": "What's the most expensive thing you own?",
+   "emoji": "💸",
+   "art": "m3:surprised:face@l | ring@150/146*1.9 t:$900@150/80*1.8 exclaim@184/40"
+  },
+  {
+   "id": "extra",
+   "word": "extra",
+   "pos": "adjective",
+   "en": "Can I get [extra] cheese on my pizza?",
+   "def": "more than the usual amount",
+   "th": "เพิ่ม พิเศษ",
+   "col": [
+    "extra cheese",
+    "extra time",
+    "no extra charge"
+   ],
+   "you": "What do you always ask for extra of?",
+   "emoji": "🧀",
+   "art": "f2:happy:point@l | pizza@150/162*1.1 cheese@146/108*1.2 arrowup@184/104*0.6"
+  },
+  {
+   "id": "free",
+   "word": "free",
+   "pos": "adjective",
+   "en": "The museum is [free] on Sundays.",
+   "def": "costing no money",
+   "th": "ฟรี ไม่เสียเงิน",
+   "col": [
+    "for free",
+    "free entry",
+    "free of charge"
+   ],
+   "you": "What's something good you can get for free?",
+   "emoji": "🆓",
+   "art": "m4:happy:point@l | ^museum@150/110*1.1 t:$0@150/176*1.4"
+  }
+ ]
+}

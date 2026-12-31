@@ -1,0 +1,280 @@
+{
+ "id": "c1-2-care",
+ "title": "Health and care",
+ "th": "สุขภาพและการดูแล",
+ "emoji": "🩺",
+ "bg": "#e6f4f1",
+ "section": "c1",
+ "cards": [
+  {
+   "id": "diagnose",
+   "word": "diagnose",
+   "pos": "verb",
+   "en": "The doctor [diagnosed] a minor ear infection.",
+   "def": "find out what illness or problem someone has",
+   "th": "วินิจฉัย",
+   "col": [
+    "diagnose a problem",
+    "be diagnosed with"
+   ],
+   "you": "How does a mechanic find a car problem?",
+   "emoji": "🩺",
+   "art": "m4:neutral:holdR@l,f1:sorry:face@r! | stethoscope@hR/4/-6*0.7 question@side1/4/-4"
+  },
+  {
+   "id": "diagnosis",
+   "word": "diagnosis",
+   "pos": "noun",
+   "en": "It's wise to get a second opinion after a serious [diagnosis].",
+   "def": "the doctor's decision about what illness someone has",
+   "th": "การวินิจฉัยโรค",
+   "col": [
+    "make a diagnosis",
+    "early diagnosis"
+   ],
+   "you": "Have you ever asked for a second opinion?",
+   "emoji": "📋",
+   "art": "f3:neutral:hold@l,od:worried@r! | clipboard@hC/0/-6*0.7 nurse@top/0/10*0.8 think@100/40*0.7"
+  },
+  {
+   "id": "dose",
+   "word": "dose",
+   "pos": "noun",
+   "en": "Take one [dose] of this medicine every six hours.",
+   "def": "the amount of medicine you take at one time",
+   "th": "ขนาดยา (ต่อครั้ง)",
+   "col": [
+    "a daily dose",
+    "a high dose"
+   ],
+   "you": "Do you always read the instructions on medicine?",
+   "emoji": "💊",
+   "art": "m1:happy:holdR | pills@hR/4/-6*0.8 clock@164/50*0.8 glasswater@36/160*0.7"
+  },
+  {
+   "id": "deficiency",
+   "word": "deficiency",
+   "pos": "noun",
+   "en": "Feeling tired all the time can be a sign of vitamin [deficiency].",
+   "def": "a lack of something that is needed",
+   "th": "ภาวะขาด (สารอาหาร)",
+   "col": [
+    "vitamin deficiency",
+    "iron deficiency"
+   ],
+   "you": "What foods give you plenty of vitamins?",
+   "emoji": "🍊",
+   "art": "f5:sorry:down:gloom@l | orange@152/124*1 battery@152/60*0.8"
+  },
+  {
+   "id": "complication",
+   "word": "complication",
+   "pos": "noun",
+   "en": "The surgery went well, with no [complications].",
+   "def": "an extra problem that makes something harder",
+   "th": "ภาวะแทรกซ้อน ความยุ่งยาก",
+   "col": [
+    "no complications",
+    "serious complications"
+   ],
+   "you": "Have you had problems with a travel plan?",
+   "emoji": "🏥",
+   "art": "od:happy:chest@l,f4:happy:hold@r! | nurse@top1/0/10*0.8 clipboard@hC1/0/-4*0.6 check@100/36"
+  },
+  {
+   "id": "dependence",
+   "word": "dependence",
+   "pos": "noun",
+   "en": "Our [dependence] on smartphones keeps growing.",
+   "def": "needing something or someone too much",
+   "th": "การพึ่งพา",
+   "col": [
+    "dependence on",
+    "reduce dependence"
+   ],
+   "you": "How long can you go without your phone?",
+   "emoji": "📱",
+   "art": "m3:happy:holdR@l | phone@hR/0/-6*0.9 heart@side/0/-8*0.5 clock@152/60*0.8 t:10h@152/100*1"
+  },
+  {
+   "id": "deprive",
+   "word": "deprive",
+   "pos": "verb",
+   "en": "Night shifts can [deprive] you of sleep.",
+   "def": "take something important away from someone",
+   "th": "ทำให้ขาด พรากไป",
+   "col": [
+    "deprive of",
+    "sleep-deprived"
+   ],
+   "you": "What happens to you when you don't sleep enough?",
+   "emoji": "😴",
+   "art": "f2:sorry:down:sleep@l | moon@152/40*0.9 clock@152/100*0.8 zzz@side/4/-6*0.8"
+  },
+  {
+   "id": "discharge",
+   "word": "discharge",
+   "pos": "verb",
+   "en": "She was [discharged] from hospital after two days.",
+   "def": "officially allow someone to leave a hospital, job or the army",
+   "th": "ให้ออก (จากโรงพยาบาล)",
+   "col": [
+    "discharged from hospital",
+    "discharge a patient"
+   ],
+   "you": "What's the first thing you'd do after leaving hospital?",
+   "emoji": "🏥",
+   "art": "f4:happy:wave@l | ^hospital@152/100*1.2 handbag@hR/0/14*0.7"
+  },
+  {
+   "id": "ease",
+   "word": "ease",
+   "pos": "verb",
+   "en": "This cream will [ease] the pain from the sunburn.",
+   "def": "make pain, worry or a problem less",
+   "th": "บรรเทา ทุเลา",
+   "col": [
+    "ease the pain",
+    "ease the pressure"
+   ],
+   "you": "What helps ease your stress?",
+   "emoji": "😌",
+   "art": "f1:happy:hold | sunscreen@hC/0/-4*0.8 sun@164/40*0.8 sparkle@36/80"
+  },
+  {
+   "id": "delicate",
+   "word": "delicate",
+   "pos": "adjective",
+   "en": "Babies have very [delicate] skin.",
+   "def": "easily damaged; needing careful handling",
+   "th": "บอบบาง ละเอียดอ่อน",
+   "col": [
+    "delicate skin",
+    "a delicate situation"
+   ],
+   "you": "What delicate things do you carry carefully?",
+   "emoji": "🍼",
+   "art": "om:happy:hold | baby@hC/0/-8*0.9 heart@164/60*0.6"
+  },
+  {
+   "id": "elevate",
+   "word": "elevate",
+   "pos": "verb",
+   "en": "A good song can really [elevate] your mood.",
+   "def": "lift something higher, or raise it to a better level",
+   "th": "ยกระดับ ทำให้สูงขึ้น",
+   "col": [
+    "elevate your mood",
+    "elevate your leg"
+   ],
+   "you": "What music lifts your mood?",
+   "emoji": "🎵",
+   "art": "m1:excited:up | note@40/56 note@160/56 arrowup@170/120 headphones@head/0/-4*1"
+  },
+  {
+   "id": "deteriorate",
+   "word": "deteriorate",
+   "pos": "verb",
+   "en": "His eyesight [deteriorated] as he got older.",
+   "def": "become worse",
+   "th": "เสื่อมลง แย่ลง",
+   "col": [
+    "deteriorate rapidly",
+    "deteriorating health"
+   ],
+   "you": "What can you do to protect your eyes?",
+   "emoji": "👓",
+   "art": "od:curious:hold@l | newspaper@hC/0/-6*0.8 arrowdown@152/60*1 question@side/4/-4"
+  },
+  {
+   "id": "diminish",
+   "word": "diminish",
+   "pos": "verb",
+   "en": "The pain [diminished] after a few days of rest.",
+   "def": "become smaller or weaker",
+   "th": "ลดลง ทุเลาลง",
+   "col": [
+    "diminish over time",
+    "diminishing returns"
+   ],
+   "you": "What feeling gets weaker when you exercise?",
+   "emoji": "📉",
+   "art": "f3:happy:chest@l | ouch@152/50*1 arrowdown@152/110*1.2"
+  },
+  {
+   "id": "confine",
+   "word": "confine",
+   "pos": "verb",
+   "en": "The flu [confined] me to bed for a week.",
+   "def": "keep someone in a small place or within limits",
+   "th": "จำกัด กักไว้",
+   "col": [
+    "confined to bed",
+    "confine to"
+   ],
+   "you": "What would you do if you had to stay home for a week?",
+   "emoji": "🛏️",
+   "art": "m3:sorry:down:sleep@40/50/0.8~-90 | ^bed@102/148*1.25 blanket@122/124 thermo@60/76*0.6 calendar@166/40*0.7"
+  },
+  {
+   "id": "consciousness",
+   "word": "consciousness",
+   "pos": "noun",
+   "en": "He felt dizzy and nearly lost [consciousness] in the heat.",
+   "def": "the state of being awake and aware",
+   "th": "สติ การรู้สึกตัว",
+   "col": [
+    "lose consciousness",
+    "regain consciousness"
+   ],
+   "you": "What should you do if someone faints?",
+   "emoji": "😵",
+   "art": "m1:worried:face:dizzy | stars@top/0/6 sun@164/36 heat@36/60"
+  },
+  {
+   "id": "counselor",
+   "word": "counselor",
+   "pos": "noun",
+   "en": "The school [counselor] helped me choose a university.",
+   "def": "a person trained to give advice and help with problems",
+   "th": "ที่ปรึกษา ครูแนะแนว",
+   "col": [
+    "school counselor",
+    "career counselor"
+   ],
+   "you": "Did you ever talk to an adviser at school?",
+   "emoji": "🧑‍🏫",
+   "art": "om:happy:out@l,m1:thinking@r! | say@side/2/-6*0.8 school@side/2/-8*0.35"
+  },
+  {
+   "id": "counseling",
+   "word": "counseling",
+   "pos": "noun",
+   "en": "After the accident, she had [counseling] to help her cope.",
+   "def": "professional help to deal with personal problems",
+   "th": "การให้คำปรึกษา",
+   "col": [
+    "grief counseling",
+    "go to counseling"
+   ],
+   "you": "Why might someone need professional support?",
+   "emoji": "💬",
+   "art": "f4:sorry:hold@l,od:happy:out@r! | tissue@hC/0/-4*0.6 heart@100/40*0.7 bubble@170/40*0.7"
+  },
+  {
+   "id": "compassion",
+   "word": "compassion",
+   "pos": "noun",
+   "en": "She showed real [compassion] when her friend lost his job.",
+   "def": "a feeling of caring about someone's suffering and wanting to help",
+   "th": "ความเห็นอกเห็นใจ",
+   "col": [
+    "show compassion",
+    "deep compassion"
+   ],
+   "you": "Who showed you kindness when you needed it?",
+   "emoji": "💗",
+   "art": "f3:sorry:out@l,m1:sorry:down:cry@r! | heart@100/40*0.9 box@143/176*0.6"
+  }
+ ]
+}

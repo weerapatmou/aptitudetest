@@ -1,0 +1,340 @@
+{
+ "id": "b2-1-science",
+ "title": "Health and science",
+ "th": "สุขภาพและวิทยาศาสตร์",
+ "emoji": "🧪",
+ "bg": "#eaf6f1",
+ "section": "b2",
+ "cards": [
+  {
+   "id": "ambulance",
+   "word": "ambulance",
+   "pos": "noun",
+   "en": "Someone called an [ambulance] after the accident.",
+   "def": "a vehicle that takes sick or hurt people to hospital",
+   "th": "รถพยาบาล",
+   "col": [
+    "call an ambulance",
+    "ambulance driver"
+   ],
+   "you": "What number do you call in an emergency?",
+   "emoji": "🚑",
+   "art": "m1:worried:phone@l | phone@hR*0.7 ambulance@150/160*1.4 ^hospital@160/76*0.8"
+  },
+  {
+   "id": "addiction",
+   "word": "addiction",
+   "pos": "noun",
+   "en": "Phone [addiction] is a real problem for many teenagers.",
+   "def": "not being able to stop doing or using something",
+   "th": "การเสพติด",
+   "col": [
+    "phone addiction",
+    "fight an addiction"
+   ],
+   "you": "How many hours a day do you use your phone?",
+   "emoji": "📱",
+   "art": "m1:neutral:hold:dizzy | phone@hC/0/-8*0.9 moon@164/40*0.8 clock@36/50*0.7"
+  },
+  {
+   "id": "cancer",
+   "word": "cancer",
+   "pos": "noun",
+   "en": "My aunt is a doctor who treats [cancer] patients.",
+   "def": "a serious illness where cells grow in a wrong way",
+   "th": "มะเร็ง",
+   "col": [
+    "cancer patient",
+    "fight cancer"
+   ],
+   "you": "Do you get a health check every year?",
+   "emoji": "🎗️",
+   "art": "f4:neutral:hold | clipboard@hC/0/-6*0.8 stethoscope@36/150*0.8"
+  },
+  {
+   "id": "clinic",
+   "word": "clinic",
+   "pos": "noun",
+   "en": "There's a small [clinic] near my house.",
+   "def": "a place where you see a doctor",
+   "th": "คลินิก",
+   "col": [
+    "dental clinic",
+    "health clinic"
+   ],
+   "you": "When did you last see a doctor?",
+   "emoji": "🏥",
+   "art": "m2:happy:point@l | ^shopfront@150/112*1.2 nurse@150/56*0.8"
+  },
+  {
+   "id": "breath",
+   "word": "breath",
+   "pos": "noun",
+   "en": "Take a deep [breath] and try to relax.",
+   "def": "the air you take into and let out of your body",
+   "th": "ลมหายใจ",
+   "col": [
+    "take a deep breath",
+    "out of breath"
+   ],
+   "you": "When do you take a deep breath?",
+   "emoji": "😮‍💨",
+   "art": "f3:happy:chest:sleep | puff@mouth/28/0*0.6 wind@164/90*0.8"
+  },
+  {
+   "id": "breast",
+   "word": "breast",
+   "pos": "noun",
+   "en": "I'd like the grilled chicken [breast], please.",
+   "def": "the front of the upper body; also this part of a chicken as food",
+   "th": "อก (อกไก่)",
+   "col": [
+    "chicken breast",
+    "breast pocket"
+   ],
+   "you": "Do you prefer chicken breast or legs?",
+   "emoji": "🍗",
+   "art": "m3:happy:point@l,f3:happy:hold@r! | steak@hC1/0/-4*0.8 drumstick@100/40*0.6"
+  },
+  {
+   "id": "cheek",
+   "word": "cheek",
+   "pos": "noun",
+   "en": "Grandma kissed me on the [cheek].",
+   "def": "the soft part of your face below your eye",
+   "th": "แก้ม",
+   "col": [
+    "kiss on the cheek",
+    "rosy cheeks"
+   ],
+   "you": "Do people kiss on the cheek in your culture?",
+   "emoji": "😊",
+   "art": "om:happy@l,m1:happy@r! | cheeks@head1 heart@100/70*0.5"
+  },
+  {
+   "id": "bacteria",
+   "word": "bacteria",
+   "pos": "noun",
+   "en": "Wash your hands well to remove [bacteria].",
+   "def": "very small living things; some cause illness",
+   "th": "แบคทีเรีย",
+   "col": [
+    "harmful bacteria",
+    "kill bacteria"
+   ],
+   "you": "How often do you wash your hands?",
+   "emoji": "🦠",
+   "art": "f2:happy:hold | puff@hC/0/-10*0.8 drops@hC/0/-30*0.7 flask@166/160*0.7 sparkle@36/60"
+  },
+  {
+   "id": "biological",
+   "word": "biological",
+   "pos": "adjective",
+   "en": "Your [biological] clock makes you sleepy at night.",
+   "def": "about living things and their bodies",
+   "th": "ทางชีวภาพ",
+   "col": [
+    "biological clock",
+    "biological parents"
+   ],
+   "you": "What time does your body wake you up?",
+   "emoji": "🧬",
+   "art": "m2:neutral:sleep@l | clock@150/76*1.2 moon@180/30*0.7 zzz@side"
+  },
+  {
+   "id": "blind",
+   "word": "blind",
+   "pos": "adjective",
+   "en": "My neighbour is [blind] and has a guide dog.",
+   "def": "not able to see",
+   "th": "ตาบอด",
+   "col": [
+    "go blind",
+    "a blind person"
+   ],
+   "you": "How can a city help people who can't see?",
+   "emoji": "🦮",
+   "art": "od:happy:holdR@l | sunglasses@eyes*0.8 dog@140/164*1"
+  },
+  {
+   "id": "bent",
+   "word": "bent",
+   "pos": "adjective",
+   "en": "The key is [bent], so it won't open the door.",
+   "def": "not straight any more",
+   "th": "งอ โค้ง",
+   "col": [
+    "bent out of shape",
+    "bent over"
+   ],
+   "you": "Have you ever bent something important?",
+   "emoji": "🔑",
+   "art": "m3:annoyed:hold@l | key@hC/0/-6*0.9~35 ^door@150/108*2"
+  },
+  {
+   "id": "acid",
+   "word": "acid",
+   "pos": "noun",
+   "en": "Lemon juice contains a natural [acid].",
+   "def": "a sour liquid chemical; strong ones can burn things",
+   "th": "กรด",
+   "col": [
+    "citric acid",
+    "a strong acid"
+   ],
+   "you": "What sour foods do you like?",
+   "emoji": "🍋",
+   "art": "f3:sorry:hold | juice@hC/0/-6*0.8 flask@166/160*0.8 zigzag@side/4/-6*0.6"
+  },
+  {
+   "id": "carbon",
+   "word": "carbon",
+   "pos": "noun",
+   "en": "Planes produce a lot of [carbon] dioxide.",
+   "def": "a chemical element; carbon dioxide is a gas from burning fuel",
+   "th": "คาร์บอน",
+   "col": [
+    "carbon dioxide",
+    "carbon footprint"
+   ],
+   "you": "How could you reduce your carbon footprint?",
+   "emoji": "🌍",
+   "art": "m1:worried:point@sl | plane@140/60*1~-10 cloudgray@80/80*0.8 t:CO₂@150/124*1.3"
+  },
+  {
+   "id": "circuit",
+   "word": "circuit",
+   "pos": "noun",
+   "en": "The lights went off because of a problem in the [circuit].",
+   "def": "a path that electricity flows around",
+   "th": "วงจรไฟฟ้า",
+   "col": [
+    "electric circuit",
+    "short circuit"
+   ],
+   "you": "Can you fix simple electric problems?",
+   "emoji": "🔌",
+   "art": "m4:thinking:holdR | wrench@hR/4/-6*0.8 bulb@36/50 battery@164/160*0.8 cable@100/186"
+  },
+  {
+   "id": "component",
+   "word": "component",
+   "pos": "noun",
+   "en": "The factory makes [components] for aircraft engines.",
+   "def": "one of the parts of a machine",
+   "th": "ชิ้นส่วน ส่วนประกอบ",
+   "col": [
+    "key component",
+    "engine components"
+   ],
+   "you": "Which part of a plane interests you most?",
+   "emoji": "⚙️",
+   "art": "m2:thinking:hold | wrench@hC/0/-6*0.8 box@164/164*0.8 plane@36/50*0.7"
+  },
+  {
+   "id": "compound",
+   "word": "compound",
+   "pos": "noun",
+   "en": "Water is a [compound] of hydrogen and oxygen.",
+   "def": "something made of two or more parts or chemicals",
+   "th": "สารประกอบ",
+   "col": [
+    "chemical compound",
+    "a compound of"
+   ],
+   "you": "What do you remember from science class?",
+   "emoji": "⚗️",
+   "art": "f1:curious:hold | flask@hC/0/-6*0.9 drops@hC/0/-30*0.6 t:H₂O@164/50*1.2"
+  },
+  {
+   "id": "ai",
+   "word": "AI",
+   "pos": "noun",
+   "en": "We use [AI] to help plan the flight schedules.",
+   "def": "computer programs that can think and learn like people",
+   "th": "ปัญญาประดิษฐ์ เอไอ",
+   "col": [
+    "AI tools",
+    "use AI"
+   ],
+   "you": "How do you use AI in daily life?",
+   "emoji": "🤖",
+   "art": "m3:happy:point@l | ^monitor@150/116*1.4 bulb@150/108*0.6 calendar@180/36*0.5"
+  },
+  {
+   "id": "artificial",
+   "word": "artificial",
+   "pos": "adjective",
+   "en": "These flowers look real, but they're [artificial].",
+   "def": "made by people, not natural",
+   "th": "ประดิษฐ์ เทียม",
+   "col": [
+    "artificial flowers",
+    "artificial light"
+   ],
+   "you": "What artificial things do you have at home?",
+   "emoji": "🌸",
+   "art": "f4:surprised:point@l | flower@150/150*1.2 question@172/60"
+  },
+  {
+   "id": "bug",
+   "word": "bug",
+   "pos": "noun",
+   "en": "There's a [bug] in the app, so it keeps crashing.",
+   "def": "a mistake in computer software",
+   "th": "บั๊ก ข้อผิดพลาดในโปรแกรม",
+   "col": [
+    "fix a bug",
+    "software bug"
+   ],
+   "you": "Have you found a problem in an app?",
+   "emoji": "🐞",
+   "art": "m1:annoyed:hold | laptop@hC/0/-4*0.9 mosquito@164/60*0.9 exclaim@36/50"
+  },
+  {
+   "id": "alien",
+   "word": "alien",
+   "pos": "noun",
+   "en": "My son loves films about [aliens] from Mars.",
+   "def": "a creature from another planet",
+   "th": "มนุษย์ต่างดาว",
+   "col": [
+    "space alien",
+    "alien invasion"
+   ],
+   "you": "Do you believe in life on other planets?",
+   "emoji": "👽",
+   "art": "m1:excited:point@l | ^tv@150/92*1.4 stars@150/88*0.8 moon@180/30*0.6"
+  },
+  {
+   "id": "being",
+   "word": "being",
+   "pos": "noun",
+   "en": "Every human [being] needs love and respect.",
+   "def": "a living person or creature",
+   "th": "สิ่งมีชีวิต (มนุษย์)",
+   "col": [
+    "human being",
+    "living being"
+   ],
+   "you": "What does every human being need?",
+   "emoji": "🧑",
+   "art": "f3:happy@sl,m3:happy@sc,om:happy@sr | hearts@100/36"
+  },
+  {
+   "id": "brake",
+   "word": "brake",
+   "pos": "noun",
+   "en": "I hit the [brakes] when a dog ran into the road.",
+   "def": "the part that makes a car or bike stop",
+   "th": "เบรก",
+   "col": [
+    "hit the brakes",
+    "brake pedal"
+   ],
+   "you": "When did you last stop suddenly?",
+   "emoji": "🛑",
+   "art": "| car@140/160*1.3 dog@46/164*0.8 exclaim@140/90"
+  }
+ ]
+}

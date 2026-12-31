@@ -1,0 +1,310 @@
+{
+ "id": "a2-3-nature",
+ "title": "Nature, body and health",
+ "th": "ธรรมชาติ ร่างกาย สุขภาพ",
+ "emoji": "🌿",
+ "bg": "#e8f3fb",
+ "section": "a2",
+ "cards": [
+  {
+   "id": "laughter",
+   "word": "laughter",
+   "pos": "noun",
+   "en": "The room was full of [laughter].",
+   "def": "the sound of people laughing",
+   "th": "เสียงหัวเราะ",
+   "col": [
+    "burst into laughter",
+    "full of laughter"
+   ],
+   "you": "What always makes you laugh?",
+   "emoji": "😂",
+   "art": "f1:laugh@l,m2:laugh@r! | t:HA_HA@100/36*1.2 confetti@40/30*0.8"
+  },
+  {
+   "id": "lifestyle",
+   "word": "lifestyle",
+   "pos": "noun",
+   "en": "She has a very healthy [lifestyle].",
+   "def": "the way you live: your habits, food, work and free time",
+   "th": "ไลฟ์สไตล์ วิถีชีวิต",
+   "col": [
+    "a healthy lifestyle",
+    "a busy lifestyle"
+   ],
+   "you": "How would you describe your lifestyle?",
+   "emoji": "🥗",
+   "art": "f3:happy:holdR | dumbbell@hR*0.8 salad@40/150*0.9 bicycle@40/60*0.8 sparkle@166/60"
+  },
+  {
+   "id": "loud",
+   "word": "loud",
+   "pos": "adjective",
+   "en": "The music next door is too [loud]!",
+   "def": "making a lot of sound",
+   "th": "ดัง เสียงดัง",
+   "col": [
+    "loud music",
+    "a loud noise"
+   ],
+   "you": "What's the loudest place you've been?",
+   "emoji": "🔊",
+   "art": "m2:annoyed:face@l | radio@152/150*1.3 note@150/96 zigzag@180/120 bang@120/120*0.8"
+  },
+  {
+   "id": "loudly",
+   "word": "loudly",
+   "pos": "adverb",
+   "en": "Please don't talk so [loudly] on the train.",
+   "def": "in a way that makes a lot of noise",
+   "th": "เสียงดัง (อย่างดัง)",
+   "col": [
+    "talk loudly",
+    "laugh loudly"
+   ],
+   "you": "Do people talk loudly on trains in your country?",
+   "emoji": "📢",
+   "art": "f4:laugh:phone@l,m1:annoyed@r! | bang@side*0.9 zigzag@side/6/6*0.7 sweat@side1"
+  },
+  {
+   "id": "medical",
+   "word": "medical",
+   "pos": "adjective",
+   "en": "Pilots need a [medical] check-up every year.",
+   "def": "to do with medicine and treating people's health",
+   "th": "ทางการแพทย์",
+   "col": [
+    "medical check-up",
+    "medical school"
+   ],
+   "you": "When was your last medical check-up?",
+   "emoji": "🩺",
+   "art": "m1:happy@l,f2:happy:holdR@r! | ^hospital@100/40*0.75 stethoscope@hR1*1.2"
+  },
+  {
+   "id": "medicine",
+   "word": "medicine",
+   "pos": "noun",
+   "en": "Take this [medicine] twice a day after meals.",
+   "def": "something you take to get better when you are ill",
+   "th": "ยา",
+   "col": [
+    "take medicine",
+    "cold medicine"
+   ],
+   "you": "What do you do when you catch a cold?",
+   "emoji": "💊",
+   "art": "m3:sorry:holdR | pills@hR*0.9 glasswater@40/150*0.9 t:2x@160/50*1.4"
+  },
+  {
+   "id": "monkey",
+   "word": "monkey",
+   "pos": "noun",
+   "en": "A [monkey] took my banana at the temple!",
+   "def": "a clever animal with a long tail that climbs trees",
+   "th": "ลิง",
+   "col": [
+    "a cheeky monkey",
+    "monkeys in the trees"
+   ],
+   "you": "Have you ever seen monkeys in the wild?",
+   "emoji": "🐒",
+   "art": "f4:surprised:out@l | ^tree@152/104*1.7 monkey@152/100*1.1 banana@178/118*0.6 exclaim@100/40"
+  },
+  {
+   "id": "moon",
+   "word": "moon",
+   "pos": "noun",
+   "en": "The [moon] looks huge tonight.",
+   "def": "the round thing that shines in the sky at night",
+   "th": "ดวงจันทร์",
+   "col": [
+    "full moon",
+    "the moon and stars"
+   ],
+   "you": "Do you like looking at the moon?",
+   "emoji": "🌕",
+   "art": "m1:happy:point@l | #dfe6f5 moon@152/64*1.6 stars@100/30 stars@176/130*0.8"
+  },
+  {
+   "id": "nature",
+   "word": "nature",
+   "pos": "noun",
+   "en": "I love walking in [nature] on weekends.",
+   "def": "the natural world – plants, animals, hills and rivers",
+   "th": "ธรรมชาติ",
+   "col": [
+    "in nature",
+    "nature lover"
+   ],
+   "you": "Where do you go to enjoy nature?",
+   "emoji": "🏞️",
+   "art": "f1:happy@l | ^mountain@140/104*1.5 tree@176/144*0.9 bird@60/36*0.8"
+  },
+  {
+   "id": "neck",
+   "word": "neck",
+   "pos": "noun",
+   "en": "My [neck] hurts from looking at my phone all day.",
+   "def": "the part of the body between your head and shoulders",
+   "th": "คอ",
+   "col": [
+    "a stiff neck",
+    "neck pain"
+   ],
+   "you": "Does your neck hurt after a long day?",
+   "emoji": "🦒",
+   "art": "m4:sorry:holdR | phone@hR*0.7 ouch@mouth/16/12*0.9 sweat@side"
+  },
+  {
+   "id": "pain",
+   "word": "pain",
+   "pos": "noun",
+   "en": "I've got a [pain] in my knee.",
+   "def": "the feeling you have when part of your body hurts",
+   "th": "ความเจ็บปวด",
+   "col": [
+    "a sharp pain",
+    "back pain"
+   ],
+   "you": "What do you do when you have a pain somewhere?",
+   "emoji": "🤕",
+   "art": "f5:worried:out | ouch@knee*1.8 sweat@side"
+  },
+  {
+   "id": "pet",
+   "word": "pet",
+   "pos": "noun",
+   "en": "Do you have any [pets] at home?",
+   "def": "an animal you keep at home and look after",
+   "th": "สัตว์เลี้ยง",
+   "col": [
+    "have a pet",
+    "a pet dog"
+   ],
+   "you": "Do you have a pet?",
+   "emoji": "🐶",
+   "art": "f2:happy:hold@l | cat@hC*1 dog@156/160*1.1 heart@side*0.8"
+  },
+  {
+   "id": "physical",
+   "word": "physical",
+   "pos": "adjective",
+   "en": "Running is great [physical] exercise.",
+   "def": "to do with the body, not the mind",
+   "th": "ทางกาย ทางร่างกาย",
+   "col": [
+    "physical exercise",
+    "physical activity"
+   ],
+   "you": "How much physical exercise do you get?",
+   "emoji": "🏃",
+   "art": "m2:happy:out~8 | lines@30/124*1.2 sweat@side"
+  },
+  {
+   "id": "planet",
+   "word": "planet",
+   "pos": "noun",
+   "en": "Earth is the only [planet] we know with life.",
+   "def": "a very large round object in space that goes around a star",
+   "th": "ดาวเคราะห์",
+   "col": [
+    "planet Earth",
+    "save the planet"
+   ],
+   "you": "What can you do to help the planet?",
+   "emoji": "🪐",
+   "art": "m1:curious:point@l | #e3e8f6 globe@152/120*1.5 stars@160/40 star@40/40*0.6"
+  },
+  {
+   "id": "pollution",
+   "word": "pollution",
+   "pos": "noun",
+   "en": "Air [pollution] is really bad in the city today.",
+   "def": "dirty air, water or land that harms living things",
+   "th": "มลพิษ",
+   "col": [
+    "air pollution",
+    "reduce pollution"
+   ],
+   "you": "Is pollution a problem where you live?",
+   "emoji": "🏭",
+   "art": "f4:worried:chest@sl | ^city@132/100*1.5 cloudgray@120/40*1.2 fog@150/150*1.2"
+  },
+  {
+   "id": "recycle",
+   "word": "recycle",
+   "pos": "verb",
+   "en": "We [recycle] all our bottles and cans.",
+   "def": "turn old things into material that can be used again",
+   "th": "รีไซเคิล",
+   "col": [
+    "recycle bottles",
+    "recycle paper"
+   ],
+   "you": "What do you recycle at home?",
+   "emoji": "♻️",
+   "art": "m3:happy:holdR@l | bottle@hR*0.9 trash@152/150*1.3 refresh@152/90*0.8"
+  },
+  {
+   "id": "rest-relax",
+   "word": "rest",
+   "pos": "noun",
+   "en": "You've worked hard – go home and get some [rest].",
+   "def": "time spent relaxing or sleeping",
+   "th": "การพักผ่อน",
+   "col": [
+    "get some rest",
+    "take a rest"
+   ],
+   "you": "How do you rest after a busy week?",
+   "emoji": "😌",
+   "art": "m1:happy:sleep@sc | ^sofa@100/158*2.2 zzz@164/66"
+  },
+  {
+   "id": "noise",
+   "word": "noise",
+   "pos": "noun",
+   "en": "What's that strange [noise] outside?",
+   "def": "a sound, often loud or unpleasant",
+   "th": "เสียง เสียงดัง",
+   "col": [
+    "make a noise",
+    "a strange noise"
+   ],
+   "you": "What noises keep you awake at night?",
+   "emoji": "👂",
+   "art": "m5:curious@l | ^window@160/70*1.1 bang@160/66*0.9 question@40/50"
+  },
+  {
+   "id": "noisy",
+   "word": "noisy",
+   "pos": "adjective",
+   "en": "Our street is really [noisy] at night.",
+   "def": "full of loud sounds",
+   "th": "เสียงดัง หนวกหู",
+   "col": [
+    "a noisy street",
+    "noisy neighbours"
+   ],
+   "you": "Is your street noisy or quiet?",
+   "emoji": "🚧",
+   "art": "f2:annoyed:face@sl | ^windownight@150/60*1.1 truck@152/160*1.2 bang@118/118*0.8 horn@184/120*0.6"
+  },
+  {
+   "id": "quietly",
+   "word": "quietly",
+   "pos": "adverb",
+   "en": "Please talk [quietly] – the baby is sleeping.",
+   "def": "without making much noise",
+   "th": "เบา ๆ อย่างเงียบ ๆ",
+   "col": [
+    "speak quietly",
+    "close the door quietly"
+   ],
+   "you": "When do you need to speak quietly?",
+   "emoji": "🤫",
+   "art": "f3:worried:holdR@l | baby@152/146*1.7 zzz@180/92*0.9"
+  }
+ ]
+}

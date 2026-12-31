@@ -1,0 +1,311 @@
+{
+ "id": "a1-3-describe",
+ "title": "Describing things 2",
+ "th": "คำบรรยายลักษณะ 2",
+ "emoji": "✨",
+ "bg": "#f5effa",
+ "section": "a1",
+ "cards": [
+  {
+   "id": "modern",
+   "word": "modern",
+   "pos": "adjective",
+   "en": "They live in a very [modern] apartment.",
+   "def": "new and using the latest ideas",
+   "th": "ทันสมัย",
+   "col": [
+    "modern art",
+    "a modern building",
+    "modern life"
+   ],
+   "you": "Do you prefer modern or old buildings?",
+   "emoji": "🏙️",
+   "art": "f2:happy:point@sl | ^building@150/100*1.8 sparkle@182/40"
+  },
+  {
+   "id": "negative",
+   "word": "negative",
+   "pos": "adjective",
+   "en": "Try not to be so [negative] about everything.",
+   "def": "thinking about the bad side of things",
+   "th": "ด้านลบ มองแง่ร้าย",
+   "col": [
+    "negative thinking",
+    "a negative effect"
+   ],
+   "you": "How do you stop negative thoughts?",
+   "emoji": "👎",
+   "art": "m4:annoyed:gloom@l,f3:sorry:chest@r! | gloom@top*1.0"
+  },
+  {
+   "id": "new",
+   "word": "new",
+   "pos": "adjective",
+   "en": "I just bought a [new] phone.",
+   "def": "not used before; just made or bought",
+   "th": "ใหม่",
+   "col": [
+    "brand new",
+    "a new phone",
+    "something new"
+   ],
+   "you": "What's the newest thing you own?",
+   "emoji": "🆕",
+   "art": "f1:excited:holdR | phone@hR*0.9 sparkle@154/80 box@44/160*0.9"
+  },
+  {
+   "id": "nice",
+   "word": "nice",
+   "pos": "adjective",
+   "en": "It was [nice] to meet you.",
+   "def": "pleasant or kind",
+   "th": "ดี น่ารัก",
+   "col": [
+    "nice to meet you",
+    "have a nice day",
+    "nice weather"
+   ],
+   "you": "What's something nice someone did for you?",
+   "emoji": "😊",
+   "art": "m2:happy:wave@l,f5:happy:wave@r! | heart@100/60 sparkle@100/30*0.7"
+  },
+  {
+   "id": "old",
+   "word": "old",
+   "pos": "adjective",
+   "en": "This [old] car still runs well.",
+   "def": "having been around for a long time",
+   "th": "เก่า แก่",
+   "col": [
+    "an old friend",
+    "an old car",
+    "how old"
+   ],
+   "you": "What's the oldest thing in your home?",
+   "emoji": "🚗",
+   "art": "od:happy:point@sl | car@150/150*1.4 puff@106/160*0.6"
+  },
+  {
+   "id": "perfect",
+   "word": "perfect",
+   "pos": "adjective",
+   "en": "The weather is [perfect] for a picnic.",
+   "def": "so good that it couldn't be better",
+   "th": "สมบูรณ์แบบ เหมาะเจาะ",
+   "col": [
+    "a perfect day",
+    "perfect for",
+    "nobody's perfect"
+   ],
+   "you": "What would your perfect day look like?",
+   "emoji": "👌",
+   "art": "f4:happy:out@sl | sun@160/40*1.0 basket@150/160*1.0 sparkle@182/92"
+  },
+  {
+   "id": "poor",
+   "word": "poor",
+   "pos": "adjective",
+   "en": "He grew up in a [poor] village.",
+   "def": "having very little money",
+   "th": "ยากจน",
+   "col": [
+    "a poor family",
+    "a poor area"
+   ],
+   "you": "How can people help poor families?",
+   "emoji": "🏚️",
+   "art": "m3:neutral:shrug@sl | ^house@150/116*1.3 coins@150/176*0.5 cloudgray@150/40*0.8"
+  },
+  {
+   "id": "popular",
+   "word": "popular",
+   "pos": "adjective",
+   "en": "This café is very [popular] with students.",
+   "def": "liked by many people",
+   "th": "เป็นที่นิยม",
+   "col": [
+    "very popular",
+    "popular with",
+    "a popular song"
+   ],
+   "you": "What's a popular place in your city?",
+   "emoji": "⭐",
+   "art": "f1:happy@sl,m2:happy@sc,f3:happy@sr! | ^shopfront@100/72*1.4 hearts@100/22"
+  },
+  {
+   "id": "positive",
+   "word": "positive",
+   "pos": "adjective",
+   "en": "She always stays [positive], even on bad days.",
+   "def": "thinking about the good side of things",
+   "th": "คิดบวก",
+   "col": [
+    "stay positive",
+    "positive thinking",
+    "a positive attitude"
+   ],
+   "you": "What helps you stay positive?",
+   "emoji": "👍",
+   "art": "f3:happy:up | sun@156/44*0.9 cloudgray@44/44*0.8 sparkle@160/110"
+  },
+  {
+   "id": "possible",
+   "word": "possible",
+   "pos": "adjective",
+   "en": "Is it [possible] to change my seat?",
+   "def": "able to happen or be done",
+   "th": "เป็นไปได้",
+   "col": [
+    "if possible",
+    "as soon as possible",
+    "it's possible"
+   ],
+   "you": "Is it possible to learn English in a year?",
+   "emoji": "✅",
+   "art": "m1:curious:point@sl | seat@150/150*1.4 question@150/90*1.0"
+  },
+  {
+   "id": "pretty",
+   "word": "pretty",
+   "pos": "adjective",
+   "en": "What a [pretty] dress!",
+   "def": "nice to look at",
+   "th": "สวย น่ารัก",
+   "col": [
+    "a pretty dress",
+    "pretty flowers",
+    "pretty good"
+   ],
+   "you": "What's the prettiest place you've visited?",
+   "emoji": "👗",
+   "art": "f2:happy:face@l,f5:happy:holdR@r! | dress@hR1*1.1 sparkle@100/50"
+  },
+  {
+   "id": "quick",
+   "word": "quick",
+   "pos": "adjective",
+   "en": "Can I ask a [quick] question?",
+   "def": "done in a short time",
+   "th": "เร็ว สั้น ๆ",
+   "col": [
+    "a quick question",
+    "a quick lunch",
+    "a quick look"
+   ],
+   "you": "What do you eat for a quick lunch?",
+   "emoji": "⚡",
+   "art": "m4:happy:wave@l,f1:curious@r! | say@side*0.9 question@side/0/-2*0.4 bolt@100/150*0.7"
+  },
+  {
+   "id": "quickly",
+   "word": "quickly",
+   "pos": "adverb",
+   "en": "He finished his lunch very [quickly].",
+   "def": "in a fast way",
+   "th": "อย่างรวดเร็ว",
+   "col": [
+    "walk quickly",
+    "very quickly",
+    "finish quickly"
+   ],
+   "you": "What do you do quickly every morning?",
+   "emoji": "🏃",
+   "art": "m3:happy:holdR | ricebowl@hR*0.9 lines@40/110*1.2 clock@40/60*0.7"
+  },
+  {
+   "id": "quiet",
+   "word": "quiet",
+   "pos": "adjective",
+   "en": "Please be [quiet] in the library.",
+   "def": "making little or no noise",
+   "th": "เงียบ",
+   "col": [
+    "be quiet",
+    "a quiet place",
+    "quiet please"
+   ],
+   "you": "Where do you go to find a quiet place?",
+   "emoji": "🤫",
+   "art": "f4:happy:chest@sl | ^library@150/110*1.5 dots@150/48"
+  },
+  {
+   "id": "ready",
+   "word": "ready",
+   "pos": "adjective",
+   "en": "Dinner's [ready]! Come and eat.",
+   "def": "prepared and able to start",
+   "th": "พร้อม",
+   "col": [
+    "get ready",
+    "ready to go",
+    "are you ready"
+   ],
+   "you": "How long do you take to get ready in the morning?",
+   "emoji": "🍲",
+   "art": "m5:happy:hold | pot@hC*1.0 steam@hC/0/-14*0.7 chef@top*0.7"
+  },
+  {
+   "id": "real",
+   "word": "real",
+   "pos": "adjective",
+   "en": "Is that a [real] flower or a plastic one?",
+   "def": "true, not a copy",
+   "th": "จริง ของแท้",
+   "col": [
+    "real life",
+    "for real",
+    "a real friend"
+   ],
+   "you": "Have you ever been fooled by something fake?",
+   "emoji": "🌸",
+   "art": "f1:curious:holdR | flower@hR*1.0 question@154/60"
+  },
+  {
+   "id": "rich",
+   "word": "rich",
+   "pos": "adjective",
+   "en": "He became [rich] after selling his company.",
+   "def": "having a lot of money",
+   "th": "รวย",
+   "col": [
+    "get rich",
+    "rich and famous"
+   ],
+   "you": "What would you do if you were rich?",
+   "emoji": "💰",
+   "art": "m2:excited:up | money@44/60*0.9 money@160/56*0.9 coins@40/160*1.0"
+  },
+  {
+   "id": "right",
+   "word": "right",
+   "pos": "adjective",
+   "en": "That's the [right] answer!",
+   "def": "correct",
+   "th": "ถูกต้อง",
+   "col": [
+    "the right answer",
+    "right or wrong",
+    "that's right"
+   ],
+   "you": "When did you last get something right the first time?",
+   "emoji": "✔️",
+   "art": "f3:excited:up@sl | check@150/92*2.0 star@178/40*0.7"
+  },
+  {
+   "id": "sad",
+   "word": "sad",
+   "pos": "adjective",
+   "en": "She felt [sad] when her friend moved away.",
+   "def": "unhappy",
+   "th": "เศร้า",
+   "col": [
+    "feel sad",
+    "a sad story",
+    "so sad"
+   ],
+   "you": "What do you do when you feel sad?",
+   "emoji": "😢",
+   "art": "f2:sorry:cry | gloom@top*1.0 truck@162/162*0.7"
+  }
+ ]
+}

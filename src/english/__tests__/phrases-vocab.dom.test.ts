@@ -6,9 +6,10 @@ import { plain } from '../Rich';
 import { resolveEn } from '../route';
 import { itemStatus, loadBook, PHRASES_KEY, review, VOCAB_KEY } from '../store';
 import { DESIGN_IDS, MOODS, PLACES } from '../types';
-import { blanked, distractors, loadVocab, markedForm, PACK_ORDER } from '../vocab';
+import { execFileSync } from 'node:child_process';
+import { blanked, distractors, loadCatalog, loadVocab, markedForm } from '../vocab';
 import { matchWords } from '../useRecorder';
-import { ART, sceneProblems, VocabArt } from '../vocab/art';
+import { CardArt, parseScene, sceneLine, sceneProblems } from '../vocab/art';
 import { createElement } from 'react';
 import { renderToStaticMarkup } from 'react-dom/server';
 
@@ -77,10 +78,18 @@ describe('vocab content', async () => {
   const packs = await loadVocab();
   const cards = packs.flatMap((p) => p.cards);
 
-  it('has every pack file, in order', () => {
-    expect(packs.map((p) => p.id)).toEqual([...PACK_ORDER]);
-    const files = fs.readdirSync(path.join(__dirname, '..', 'vocab')).filter((f) => f.endsWith('.json'));
-    expect(files.map((f) => f.replace('.json', '')).sort()).toEqual([...PACK_ORDER].sort());
+  it('the pack files and catalog are built from the current source text', () => {
+    const out = execFileSync(process.execPath, [path.join(root, 'scripts', 'vocab-build.mjs'), '--check'], { encoding: 'utf8' });
+    expect(out).toMatch(/up to date/);
+  });
+
+  it('the catalog lists every pack once, in order, and knows where each card is', async () => {
+    const catalog = await loadCatalog();
+    const ids = catalog.sections.flatMap((s) => s.packs.map((p) => p.id));
+    expect(packs.map((p) => p.id)).toEqual(ids);
+    expect(new Set(ids).size).toBe(ids.length);
+    for (const p of packs) for (const c of p.cards) expect(catalog.where[c.id], c.id).toBe(p.id);
+    expect(Object.keys(catalog.where)).toHaveLength(cards.length);
   });
 
   it('card ids are unique and URL/file-safe', () => {
@@ -94,7 +103,7 @@ describe('vocab content', async () => {
       expect(marks(c.en), c.id).toBe(1);
       expect(blanked(c.en)).toContain('_____');
       expect(markedForm(c.en)).not.toBe('');
-      for (const k of ['word', 'pos', 'def', 'th', 'you', 'jp', 'emoji'] as const) expect(c[k], `${c.id}.${k}`).toBeTruthy();
+      for (const k of ['word', 'pos', 'def', 'th', 'you', 'emoji'] as const) expect(c[k], `${c.id}.${k}`).toBeTruthy();
       expect(c.col.length, c.id).toBeGreaterThanOrEqual(2);
     }
   });
@@ -107,18 +116,29 @@ describe('vocab content', async () => {
     }
   });
 
-  it('every card has a drawing in its own pack, and every drawing has a card', () => {
-    for (const p of packs) for (const c of p.cards) expect(ART[c.id]?.pack, c.id).toBe(p.id);
-    expect(Object.keys(ART).sort()).toEqual(cards.map((c) => c.id).sort());
+  it('every card has a drawing that uses known parts and points, and renders', () => {
+    for (const c of cards) {
+      expect(c.art, c.id).toBeTruthy();
+      const scene = parseScene(c.art!);
+      expect(sceneProblems(scene), c.id).toEqual([]);
+      expect(parseScene(sceneLine(scene)), c.id).toEqual(scene);
+      const svg = renderToStaticMarkup(createElement(CardArt, { art: c.art!, bg: c.bg }));
+      expect(svg, c.id).toMatch(/^<svg viewBox="0 0 200 200"/);
+      expect(svg, c.id).not.toContain('NaN');
+    }
   });
 
-  it('every drawing uses known parts and points, and renders', () => {
-    for (const [id, a] of Object.entries(ART)) {
-      expect(sceneProblems(a.scene), id).toEqual([]);
-      const svg = renderToStaticMarkup(createElement(VocabArt, { id }));
-      expect(svg, id).toMatch(/^<svg viewBox="0 0 200 200"/);
-      expect(svg, id).not.toContain('NaN');
-    }
+  it('a scene line reads figures, items, points, scale, turn, text and background', () => {
+    const s = parseScene('f3:happy:hold@l~6!,m1:sleep@10/20/0.5 | #ffffff ^bed@138/170*1.25 pillow@hC*0.9 cup@hR1/4/-2*-0.5~10 t:Hi_there@50/26');
+    expect(s.f).toEqual([
+      { d: 'f3', m: 'happy', a: 'hold', at: 'l', r: 6, flip: true },
+      { d: 'm1', f: 'sleep', at: [10, 20, 0.5] },
+    ]);
+    expect(s.bg).toBe('#ffffff');
+    expect(s.b).toEqual([['bed', [138, 170], 1.25]]);
+    expect(s.i).toEqual([['pillow', 'hC', 0.9], ['cup', ['hR1', 4, -2], -0.5, 10], ['t:Hi there', [50, 26]]]);
+    expect(() => parseScene('f1:flying | cup@1/2')).toThrow();
+    expect(() => parseScene('f1 | cup@')).toThrow();
   });
 
   it('distractors never repeat the answer or each other', () => {

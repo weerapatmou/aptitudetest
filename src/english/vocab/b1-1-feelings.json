@@ -1,0 +1,346 @@
+{
+ "id": "b1-1-feelings",
+ "title": "Feelings and reactions",
+ "th": "ความรู้สึกและปฏิกิริยา",
+ "emoji": "💭",
+ "bg": "#f3eefb",
+ "section": "b1",
+ "cards": [
+  {
+   "id": "admire",
+   "word": "admire",
+   "pos": "verb",
+   "en": "I really [admire] how hard my mother works.",
+   "def": "respect and like someone for what they do",
+   "th": "ชื่นชม นับถือ",
+   "col": [
+    "really admire",
+    "admire someone for",
+    "admire the view"
+   ],
+   "you": "Who do you admire most?",
+   "emoji": "🌟",
+   "art": "m2:happy:chest@l,om:happy:hold@r! | ricebowl@hC1*0.6 heart@100/30*0.8"
+  },
+  {
+   "id": "admit",
+   "word": "admit",
+   "pos": "verb",
+   "en": "I have to [admit] that I was wrong.",
+   "def": "agree that something true or bad really is true",
+   "th": "ยอมรับ (ว่าผิด/ว่าจริง)",
+   "col": [
+    "admit a mistake",
+    "I must admit",
+    "admit that"
+   ],
+   "you": "When did you last admit you were wrong?",
+   "emoji": "🙇",
+   "art": "m3:sorry:chest@l,f2:neutral@r! | say@side*0.9 cross@side/0/-2*0.4"
+  },
+  {
+   "id": "amazed",
+   "word": "amazed",
+   "pos": "adjective",
+   "en": "I was [amazed] by the view from the top.",
+   "def": "very surprised in a good way",
+   "th": "ทึ่ง ประหลาดใจมาก",
+   "col": [
+    "amazed by",
+    "amazed at",
+    "absolutely amazed"
+   ],
+   "you": "What view has amazed you?",
+   "emoji": "🤩",
+   "art": "f4:surprised:face@sl | ^mountain@150/130*1.5 sparkle@136/50 sparkle@182/80*0.7"
+  },
+  {
+   "id": "annoy",
+   "word": "annoy",
+   "pos": "verb",
+   "en": "It really [annoys] me when people talk during films.",
+   "def": "make someone a little angry",
+   "th": "ทำให้รำคาญ",
+   "col": [
+    "really annoy",
+    "annoy someone",
+    "it annoys me when"
+   ],
+   "you": "What annoys you the most?",
+   "emoji": "😤",
+   "art": "f1:annoyed@sl,m4:laugh:phone@sr! | ^tv@100/40*1 anger@side/2/-6*0.8"
+  },
+  {
+   "id": "annoying",
+   "word": "annoying",
+   "pos": "adjective",
+   "en": "That noise from next door is so [annoying].",
+   "def": "making you feel a little angry",
+   "th": "น่ารำคาญ",
+   "col": [
+    "so annoying",
+    "an annoying habit",
+    "really annoying"
+   ],
+   "you": "What sound do you find annoying?",
+   "emoji": "😒",
+   "art": "m2:annoyed:face@sl | ^door@156/110*1.8 note@150/40 note@180/62*0.8 anger@side"
+  },
+  {
+   "id": "apologize",
+   "word": "apologize",
+   "pos": "verb",
+   "en": "I [apologize] for being late this morning.",
+   "def": "say you are sorry",
+   "th": "ขอโทษ",
+   "col": [
+    "apologize for",
+    "apologize to",
+    "I apologize"
+   ],
+   "you": "When did you last apologize to someone?",
+   "emoji": "🙏",
+   "art": "m1:sorry:chest@l,f3:neutral@r! | clock@100/30*0.8 sweat@side"
+  },
+  {
+   "id": "appreciate",
+   "word": "appreciate",
+   "pos": "verb",
+   "en": "I really [appreciate] your help with the move.",
+   "def": "be thankful for something",
+   "th": "ซาบซึ้ง ขอบคุณ",
+   "col": [
+    "really appreciate",
+    "appreciate your help",
+    "much appreciated"
+   ],
+   "you": "What kind of help do you appreciate most?",
+   "emoji": "🙏",
+   "art": "f2:happy:chest@l,m3:happy:hold@r! | box@hC1*0.8 heart@100/30*0.8"
+  },
+  {
+   "id": "aware",
+   "word": "aware",
+   "pos": "adjective",
+   "en": "Are you [aware] that the meeting moved to three?",
+   "def": "knowing that something is happening or true",
+   "th": "ตระหนัก รับรู้",
+   "col": [
+    "be aware of",
+    "well aware",
+    "not aware that"
+   ],
+   "you": "What should new students be aware of?",
+   "emoji": "🧠",
+   "art": "f5:surprised@l,m4:neutral:point@r! | clock@100/32*0.8 exclaim@side"
+  },
+  {
+   "id": "belief",
+   "word": "belief",
+   "pos": "noun",
+   "en": "It's a common [belief] that carrots help you see in the dark.",
+   "def": "something you think is true",
+   "th": "ความเชื่อ",
+   "col": [
+    "common belief",
+    "strong belief",
+    "religious beliefs"
+   ],
+   "you": "What is a common belief in your country?",
+   "emoji": "🥕",
+   "art": "m2:thinking@sl | think@150/56*1.4 carrot@150/54*1 moon@182/150*0.6"
+  },
+  {
+   "id": "bother",
+   "word": "bother",
+   "pos": "verb",
+   "en": "Sorry to [bother] you, but can I ask something?",
+   "def": "interrupt or disturb someone",
+   "th": "รบกวน",
+   "col": [
+    "sorry to bother you",
+    "don't bother",
+    "bother someone"
+   ],
+   "you": "When is it okay to bother your boss?",
+   "emoji": "🙋",
+   "art": "f1:sorry:wave@l,m5:surprised@r! | desk@143/186*0.9 laptop@150/166*0.6 question@side1"
+  },
+  {
+   "id": "calm",
+   "word": "calm",
+   "pos": "adjective",
+   "en": "Stay [calm] and listen to the instructions.",
+   "def": "relaxed and not worried or excited",
+   "th": "ใจเย็น สงบ",
+   "col": [
+    "stay calm",
+    "keep calm",
+    "calm down"
+   ],
+   "you": "How do you stay calm under pressure?",
+   "emoji": "😌",
+   "art": "f3:happy:chest:sleep@c | sparkle@40/80 sparkle@164/70*0.7 puff@40/140*0.5"
+  },
+  {
+   "id": "concentrate",
+   "word": "concentrate",
+   "pos": "verb",
+   "en": "I can't [concentrate] with the TV so loud.",
+   "def": "give all your attention to one thing",
+   "th": "ตั้งสมาธิ จดจ่อ",
+   "col": [
+    "concentrate on",
+    "hard to concentrate",
+    "can't concentrate"
+   ],
+   "you": "Where do you concentrate best?",
+   "emoji": "🎯",
+   "art": "m3:worried:face@sl | desk@60/186*0.8 ^tv@152/90*1.1 note@182/50*0.8 note@128/50*0.7"
+  },
+  {
+   "id": "confuse",
+   "word": "confuse",
+   "pos": "verb",
+   "en": "These two buttons always [confuse] me.",
+   "def": "make someone unsure or mixed up",
+   "th": "ทำให้สับสน",
+   "col": [
+    "confuse someone",
+    "confuse A with B",
+    "easy to confuse"
+   ],
+   "you": "What words do you often confuse?",
+   "emoji": "😵",
+   "art": "m1:thinking:shrug@sl | panel@150/124*1.3 question@150/62 question@182/86*0.7"
+  },
+  {
+   "id": "convince",
+   "word": "convince",
+   "pos": "verb",
+   "en": "She [convinced] me to try the spicy soup.",
+   "def": "make someone believe or agree",
+   "th": "โน้มน้าว ทำให้เชื่อ",
+   "col": [
+    "convince someone to",
+    "fully convinced",
+    "hard to convince"
+   ],
+   "you": "Has anyone convinced you to try something new?",
+   "emoji": "🌶️",
+   "art": "f2:happy:point@l,m3:worried@r! | soup@100/174*0.9 chili@100/146*0.6 say@side*0.9 check@side/0/-2*0.4"
+  },
+  {
+   "id": "disappointing",
+   "word": "disappointing",
+   "pos": "adjective",
+   "en": "The ending of the movie was really [disappointing].",
+   "def": "not as good as you hoped",
+   "th": "น่าผิดหวัง",
+   "col": [
+    "really disappointing",
+    "a disappointing result",
+    "disappointing news"
+   ],
+   "you": "What was the most disappointing film you've seen?",
+   "emoji": "😞",
+   "art": "m4:sorry:down:gloom@l,f1:annoyed@r! | ^tv@100/40*1 popcorn@100/174*0.7"
+  },
+  {
+   "id": "dislike",
+   "word": "dislike",
+   "pos": "verb",
+   "en": "I [dislike] getting up early on weekends.",
+   "def": "not like something",
+   "th": "ไม่ชอบ",
+   "col": [
+    "dislike doing",
+    "strongly dislike",
+    "likes and dislikes"
+   ],
+   "you": "What do you dislike doing?",
+   "emoji": "👎",
+   "art": "f5:annoyed@sl | clock@150/70*1.2 t:SAT_6:00@150/130*1.1 gloom@side/4/-14*0.6"
+  },
+  {
+   "id": "doubt",
+   "word": "doubt",
+   "pos": "verb",
+   "en": "I [doubt] he'll come, he's always busy.",
+   "def": "think something is probably not true or won't happen",
+   "th": "คิดว่าคงไม่ ไม่ค่อยเชื่อ",
+   "col": [
+    "I doubt it",
+    "doubt that",
+    "no doubt"
+   ],
+   "you": "What do you doubt will happen this year?",
+   "emoji": "🤨",
+   "art": "m2:thinking:shrug@sl | think@150/56*1.4 phone@142/54*0.5 question@166/46*0.6"
+  },
+  {
+   "id": "embarrassing",
+   "word": "embarrassing",
+   "pos": "adjective",
+   "en": "It was so [embarrassing] when my phone rang in class.",
+   "def": "making you feel shy or silly in front of others",
+   "th": "น่าอาย",
+   "col": [
+    "so embarrassing",
+    "an embarrassing moment",
+    "how embarrassing"
+   ],
+   "you": "What is your most embarrassing moment?",
+   "emoji": "😳",
+   "art": "f1:sorry:face@sl | cheeks@head ^board@150/70*1 phone@150/156*1 bang@150/124*0.8"
+  },
+  {
+   "id": "emotion",
+   "word": "emotion",
+   "pos": "noun",
+   "en": "He finds it hard to show his [emotions].",
+   "def": "a strong feeling like love, fear or anger",
+   "th": "อารมณ์ ความรู้สึก",
+   "col": [
+    "show emotion",
+    "strong emotions",
+    "hide your emotions"
+   ],
+   "you": "Do you find it easy to show your emotions?",
+   "emoji": "🎭",
+   "art": "m3:neutral@sc | heart@40/60 anger@164/60 tear@40/140*1.2 sparkle@164/140"
+  },
+  {
+   "id": "encourage",
+   "word": "encourage",
+   "pos": "verb",
+   "en": "My teacher [encouraged] me to apply for the course.",
+   "def": "give someone support so they feel they can do something",
+   "th": "ให้กำลังใจ สนับสนุน",
+   "col": [
+    "encourage someone to",
+    "strongly encourage",
+    "encouraging words"
+   ],
+   "you": "Who encouraged you the most growing up?",
+   "emoji": "👍",
+   "art": "om:happy:wave@l,f2:worried:hold@r! | papers@hC1*0.6 say@side*0.9 check@side/0/-2*0.4"
+  },
+  {
+   "id": "excitement",
+   "word": "excitement",
+   "pos": "noun",
+   "en": "The kids couldn't sleep from [excitement] before the trip.",
+   "def": "a strong happy feeling about something good",
+   "th": "ความตื่นเต้น",
+   "col": [
+    "full of excitement",
+    "great excitement",
+    "the excitement of"
+   ],
+   "you": "What fills you with excitement?",
+   "emoji": "🎉",
+   "art": "m4:excited:up@sl | ^windownight@150/60*0.9 suitcase@150/162*1 sparkle@36/60"
+  }
+ ]
+}

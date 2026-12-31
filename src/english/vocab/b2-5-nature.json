@@ -1,0 +1,355 @@
+{
+ "id": "b2-5-nature",
+ "title": "Nature, science and things",
+ "th": "ธรรมชาติ วิทยาศาสตร์ และสิ่งของ",
+ "emoji": "🚀",
+ "bg": "#e8f3fb",
+ "section": "b2",
+ "cards": [
+  {
+   "id": "radiation",
+   "word": "radiation",
+   "pos": "noun",
+   "en": "Hospital staff wear special clothes to stay safe from [radiation].",
+   "def": "energy from things like X-rays that can be harmful",
+   "th": "รังสี",
+   "col": [
+    "radiation levels",
+    "exposure to radiation"
+   ],
+   "you": "Do you worry about radiation from phones?",
+   "emoji": "☢️",
+   "art": "f2:neutral@sl | ^hospital@150/96*1.5 roadsign@150/166*0.9"
+  },
+  {
+   "id": "rocket",
+   "word": "rocket",
+   "pos": "noun",
+   "en": "The [rocket] carried a new weather satellite into space.",
+   "def": "a vehicle that flies into space",
+   "th": "จรวด",
+   "col": [
+    "launch a rocket",
+    "rocket launch"
+   ],
+   "you": "Would you like to watch a rocket launch?",
+   "emoji": "🚀",
+   "art": "m1:excited:point@sl | rocket@150/92*1.7 flame@150/158*0.9 stars@150/26*0.8 t:3_2_1@184/150*0.8"
+  },
+  {
+   "id": "satellite",
+   "word": "satellite",
+   "pos": "noun",
+   "en": "Weather [satellites] help pilots avoid storms.",
+   "def": "a machine that circles the Earth and sends back information",
+   "th": "ดาวเทียม",
+   "col": [
+    "weather satellite",
+    "satellite TV"
+   ],
+   "you": "What do satellites help us do every day?",
+   "emoji": "🛰️",
+   "art": "m4:curious:point@sl | globe@150/146*1.2 curve@150/80*1.4 satellite@150/52*1.2"
+  },
+  {
+   "id": "sensor",
+   "word": "sensor",
+   "pos": "noun",
+   "en": "The light turns on when the [sensor] notices movement.",
+   "def": "a device that notices heat, light or movement",
+   "th": "เซ็นเซอร์ ตัวตรวจจับ",
+   "col": [
+    "motion sensor",
+    "sensor light"
+   ],
+   "you": "Where have you seen motion sensors?",
+   "emoji": "💡",
+   "art": "m2:surprised:wave@sl | ^door@150/110*2.0 bulb@150/30*0.8 shine@150/30*1.0"
+  },
+  {
+   "id": "solar",
+   "word": "solar",
+   "pos": "adjective",
+   "en": "We put [solar] panels on our roof last year.",
+   "def": "using energy from the sun",
+   "th": "พลังงานแสงอาทิตย์",
+   "col": [
+    "solar panels",
+    "solar energy"
+   ],
+   "you": "Would you put solar panels on your home?",
+   "emoji": "☀️",
+   "art": "od:happy:point@sl | ^house@150/120*1.5 solarpanel@150/62*1.0"
+  },
+  {
+   "id": "protein",
+   "word": "protein",
+   "pos": "noun",
+   "en": "Eggs and beans are a cheap source of [protein].",
+   "def": "a nutrient in food that helps build muscles",
+   "th": "โปรตีน",
+   "col": [
+    "high in protein",
+    "protein shake"
+   ],
+   "you": "What foods with protein do you eat?",
+   "emoji": "🥚",
+   "art": "m3:happy:holdR@sl | dumbbell@hR/0/-2*1.1 eggwhole@150/90*1.5 steak@150/152*1.4"
+  },
+  {
+   "id": "rat",
+   "word": "rat",
+   "pos": "noun",
+   "en": "I saw a big [rat] near the rubbish bins.",
+   "def": "an animal like a large mouse with a long tail",
+   "th": "หนู (ตัวใหญ่)",
+   "col": [
+    "a big rat",
+    "rats and mice"
+   ],
+   "you": "Have you ever seen a rat in the city?",
+   "emoji": "🐀",
+   "art": "f1:surprised:up@sl | trash@156/146*1.2 mousey@116/176*0.9 exclaim@side"
+  },
+  {
+   "id": "root",
+   "word": "root",
+   "pos": "noun",
+   "en": "The [roots] of this old tree go very deep.",
+   "def": "the part of a plant that grows under the ground",
+   "th": "ราก",
+   "col": [
+    "tree roots",
+    "the root of the problem"
+   ],
+   "you": "What's the root of most stress in your life?",
+   "emoji": "🌳",
+   "art": "om:curious:point@sl | ^tree@150/90*1.8 arrowdown@150/174*0.8"
+  },
+  {
+   "id": "rose",
+   "word": "rose",
+   "pos": "noun",
+   "en": "He gave her a red [rose] on her birthday.",
+   "def": "a sweet-smelling flower, often red, with a thorny stem",
+   "th": "ดอกกุหลาบ",
+   "col": [
+    "a red rose",
+    "a bunch of roses"
+   ],
+   "you": "What flowers do you like to give?",
+   "emoji": "🌹",
+   "art": "m4:happy:holdR@l,f3:excited:face@r! | flowerc-e05a5a@hR/2/-6*0.9 hearts@side1"
+  },
+  {
+   "id": "rubber",
+   "word": "rubber",
+   "pos": "noun",
+   "en": "These boots are made of [rubber], so my feet stay dry.",
+   "def": "a soft material that stretches and keeps water out",
+   "th": "ยาง",
+   "col": [
+    "rubber boots",
+    "made of rubber"
+   ],
+   "you": "Do you have rubber boots?",
+   "emoji": "🥾",
+   "art": "f5:happy:point@sl | puddle@156/184*1.6 boot@138/160*1.3 boot@174/160*1.3 drizzle@150/50*1.3"
+  },
+  {
+   "id": "shade",
+   "word": "shade",
+   "pos": "noun",
+   "en": "Let's sit in the [shade]. It's too hot in the sun.",
+   "def": "a cool area out of direct sunlight",
+   "th": "ที่ร่ม ร่มเงา",
+   "col": [
+    "in the shade",
+    "find some shade"
+   ],
+   "you": "Where do you find shade on a hot day?",
+   "emoji": "🌳",
+   "art": "m2:happy@sc | ^tree@80/76*2.4 sun@180/30*0.9 heat@180/70*0.8"
+  },
+  {
+   "id": "shadow",
+   "word": "shadow",
+   "pos": "noun",
+   "en": "In the evening our [shadows] get really long.",
+   "def": "a dark shape made when something blocks the light",
+   "th": "เงา",
+   "col": [
+    "long shadow",
+    "cast a shadow"
+   ],
+   "you": "When are shadows longest?",
+   "emoji": "🌇",
+   "art": "f4:happy@sc | #fbe9d4 shadow@148/182*2.4 sun@20/130*0.8"
+  },
+  {
+   "id": "shore",
+   "word": "shore",
+   "pos": "noun",
+   "en": "We walked along the [shore] collecting shells.",
+   "def": "the land at the edge of the sea or a lake",
+   "th": "ชายฝั่ง",
+   "col": [
+    "along the shore",
+    "on the shore"
+   ],
+   "you": "Do you like walking along the shore?",
+   "emoji": "🐚",
+   "art": "f1:happy@sl | ^waves@150/170*1.8 sun@170/40*0.7"
+  },
+  {
+   "id": "shallow",
+   "word": "shallow",
+   "pos": "adjective",
+   "en": "The water is [shallow] here, so kids can play safely.",
+   "def": "not deep",
+   "th": "ตื้น",
+   "col": [
+    "shallow water",
+    "the shallow end"
+   ],
+   "you": "Do you prefer shallow or deep water?",
+   "emoji": "🏊",
+   "art": "m3:happy:up@sc | pool@100/180*2.2 sparkle@40/60"
+  },
+  {
+   "id": "slope",
+   "word": "slope",
+   "pos": "noun",
+   "en": "We cycled down a long, steep [slope].",
+   "def": "ground that goes up or down at an angle",
+   "th": "ทางลาด เนินลาด",
+   "col": [
+    "steep slope",
+    "ski slope"
+   ],
+   "you": "Have you ever cycled down a steep slope?",
+   "emoji": "⛰️",
+   "art": "m1:excited:up@sc~20 | ^mountain@100/130*2.6 lines@36/80*1.0"
+  },
+  {
+   "id": "skull",
+   "word": "skull",
+   "pos": "noun",
+   "en": "The museum has a dinosaur [skull] as big as a car.",
+   "def": "the bones of the head",
+   "th": "กะโหลก",
+   "col": [
+    "human skull",
+    "dinosaur skull"
+   ],
+   "you": "What's the coolest thing you've seen in a museum?",
+   "emoji": "🦖",
+   "art": "f2:surprised:point@sl | ^museum@150/80*1.2 fossil@150/158*1.3 exclaim@186/30"
+  },
+  {
+   "id": "silk",
+   "word": "silk",
+   "pos": "noun",
+   "en": "Thai [silk] is famous for its bright colours.",
+   "def": "a soft, smooth, shiny cloth",
+   "th": "ผ้าไหม",
+   "col": [
+    "Thai silk",
+    "silk scarf"
+   ],
+   "you": "Do you own anything made of silk?",
+   "emoji": "🧣",
+   "art": "f3:happy:hold@sc | scarf@hC*1.0 sparkle@side sparkle@40/80"
+  },
+  {
+   "id": "scale",
+   "word": "scale",
+   "pos": "noun",
+   "en": "The map's [scale] is one centimetre to one kilometre.",
+   "def": "the size of something compared with the real thing",
+   "th": "มาตราส่วน ขนาด",
+   "col": [
+    "on a large scale",
+    "map scale"
+   ],
+   "you": "Have you ever used a paper map?",
+   "emoji": "🗺️",
+   "art": "m4:thinking:point@sl | ^map@150/90*1.6 ruler@150/160*1.0"
+  },
+  {
+   "id": "receiver",
+   "word": "receiver",
+   "pos": "noun",
+   "en": "She picked up the [receiver] and dialled the number.",
+   "def": "the part of a phone you hold to your ear",
+   "th": "หูโทรศัพท์ ผู้รับ",
+   "col": [
+    "pick up the receiver",
+    "put down the receiver"
+   ],
+   "you": "Do you still have a landline phone?",
+   "emoji": "☎️",
+   "art": "om:happy:phone@sl | ^table@152/182*0.9 deskphone@152/152*1.2 dots@side*0.8"
+  },
+  {
+   "id": "raw",
+   "word": "raw",
+   "pos": "adjective",
+   "en": "I never eat [raw] fish. I like it cooked.",
+   "def": "not cooked",
+   "th": "ดิบ",
+   "col": [
+    "raw fish",
+    "raw vegetables"
+   ],
+   "you": "Do you eat raw fish?",
+   "emoji": "🐟",
+   "art": "m5:sorry:shrug@sl | plate@150/162*1.1 fishy@150/156*0.8 cross@150/104*0.8"
+  },
+  {
+   "id": "pure",
+   "word": "pure",
+   "pos": "adjective",
+   "en": "This juice is [pure] orange, with no added sugar.",
+   "def": "not mixed with anything else",
+   "th": "บริสุทธิ์ ล้วน ๆ",
+   "col": [
+    "pure water",
+    "100 percent pure"
+   ],
+   "you": "What do you like to drink pure?",
+   "emoji": "🍊",
+   "art": "f4:happy:holdR@sl | juice@hR/0/-4*0.8 orange@150/90*1.2 sugar@150/156*1.1 cross@150/156*1.2"
+  },
+  {
+   "id": "pitch",
+   "word": "pitch",
+   "pos": "noun",
+   "en": "The football [pitch] was wet after the rain.",
+   "def": "a field where sports like football are played",
+   "th": "สนาม (กีฬา)",
+   "col": [
+    "football pitch",
+    "on the pitch"
+   ],
+   "you": "Is there a football pitch near your home?",
+   "emoji": "⚽",
+   "art": "m2:neutral:holdR@sl | ^pitch@140/164*2.0 puddle@164/180*0.7 ball@hR/0/-2*0.5"
+  },
+  {
+   "id": "rhythm",
+   "word": "rhythm",
+   "pos": "noun",
+   "en": "Clap your hands to the [rhythm] of the music.",
+   "def": "a regular repeated pattern of sounds",
+   "th": "จังหวะ",
+   "col": [
+    "keep the rhythm",
+    "a steady rhythm"
+   ],
+   "you": "Can you keep a rhythm when you dance?",
+   "emoji": "🥁",
+   "art": "f5:happy:hold@sc | note@40/70 note@170/60 radio@170/170*0.8 bang@hC/0/-4*0.5"
+  }
+ ]
+}

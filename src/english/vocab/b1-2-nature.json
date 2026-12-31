@@ -1,0 +1,314 @@
+{
+ "id": "b1-2-nature",
+ "title": "Nature and travel",
+ "th": "ธรรมชาติและการเดินทาง",
+ "emoji": "🧭",
+ "bg": "#eaf5ec",
+ "section": "b1",
+ "cards": [
+  {
+   "id": "flow",
+   "word": "flow",
+   "pos": "verb",
+   "en": "The river [flows] slowly down to the sea.",
+   "def": "move along smoothly, like water",
+   "th": "ไหล",
+   "col": [
+    "flow into",
+    "flow freely",
+    "go with the flow"
+   ],
+   "you": "Is there a river near your home?",
+   "emoji": "🌊",
+   "art": "f2:happy@sl | ^mountain@150/60*1 ^river@120/150*1.8 arrowright@130/120*0.8"
+  },
+  {
+   "id": "fur",
+   "word": "fur",
+   "pos": "noun",
+   "en": "My cat's [fur] is so soft.",
+   "def": "the thick soft hair on some animals",
+   "th": "ขน (สัตว์)",
+   "col": [
+    "soft fur",
+    "thick fur",
+    "a fur coat"
+   ],
+   "you": "Which animal would you like to pet?",
+   "emoji": "🐈",
+   "art": "f5:happy:hold | cat@hC/0/-4*1 sparkle@side"
+  },
+  {
+   "id": "hunt",
+   "word": "hunt",
+   "pos": "verb",
+   "en": "Cats love to [hunt] mice and birds.",
+   "def": "chase and catch animals for food or sport",
+   "th": "ล่า (สัตว์)",
+   "col": [
+    "hunt for",
+    "go hunting",
+    "hunt down"
+   ],
+   "you": "What animals do cats hunt?",
+   "emoji": "🐾",
+   "art": "| cat@60/166*1.3 mousey@158/174*0.8 lines@112/160 bird@150/50*0.6"
+  },
+  {
+   "id": "hurricane",
+   "word": "hurricane",
+   "pos": "noun",
+   "en": "All flights were cancelled because of the [hurricane].",
+   "def": "a very strong storm with violent winds, starting over the sea",
+   "th": "พายุเฮอริเคน",
+   "col": [
+    "hurricane season",
+    "a powerful hurricane",
+    "hurricane warning"
+   ],
+   "you": "What would you do if a big storm was coming?",
+   "emoji": "🌀",
+   "art": "m2:worried@l | ^tv_weather@152/80*1.3 wind@152/140*1"
+  },
+  {
+   "id": "leaf",
+   "word": "leaf",
+   "pos": "noun",
+   "en": "A yellow [leaf] fell on my head.",
+   "def": "a flat green part of a plant that grows from a branch",
+   "th": "ใบไม้",
+   "col": [
+    "autumn leaves",
+    "a green leaf",
+    "fallen leaves"
+   ],
+   "you": "What colour are the leaves in the cold season where you live?",
+   "emoji": "🍃",
+   "art": "f1:surprised@l | ^tree@156/110*1.4 leaves@top*1.3 leaves@120/40*1"
+  },
+  {
+   "id": "mud",
+   "word": "mud",
+   "pos": "noun",
+   "en": "The kids came home covered in [mud].",
+   "def": "wet, soft earth",
+   "th": "โคลน",
+   "col": [
+    "covered in mud",
+    "muddy boots",
+    "stuck in the mud"
+   ],
+   "you": "When did you last get muddy?",
+   "emoji": "🥾",
+   "art": "m1:laugh:out | puddle@100/182*1.6 swatch-8a6a4a@belly*0.5 swatch-8a6a4a@knee*0.4"
+  },
+  {
+   "id": "mine-hole",
+   "word": "mine",
+   "pos": "noun",
+   "en": "My grandfather worked in a coal [mine].",
+   "def": "a deep hole in the ground where people dig for coal, gold and so on",
+   "th": "เหมือง",
+   "col": [
+    "coal mine",
+    "gold mine",
+    "work in a mine"
+   ],
+   "you": "Would you like to visit an old mine?",
+   "emoji": "⛏️",
+   "art": "od:happy@l | ^cliff@150/150*1.5 lamp@180/176*0.5"
+  },
+  {
+   "id": "path",
+   "word": "path",
+   "pos": "noun",
+   "en": "Follow this [path] to the waterfall.",
+   "def": "a narrow way for walking",
+   "th": "ทางเดิน",
+   "col": [
+    "a narrow path",
+    "follow the path",
+    "garden path"
+   ],
+   "you": "Is there a nice walking path near you?",
+   "emoji": "🥾",
+   "art": "f3:happy:point@l | ^mountain@156/70*1 ^tree@186/120*0.7 curve@140/164*2"
+  },
+  {
+   "id": "poisonous",
+   "word": "poisonous",
+   "pos": "adjective",
+   "en": "Be careful. That snake is [poisonous].",
+   "def": "able to make you very sick or kill you with poison",
+   "th": "มีพิษ",
+   "col": [
+    "a poisonous snake",
+    "poisonous plants",
+    "highly poisonous"
+   ],
+   "you": "Have you ever seen a poisonous snake?",
+   "emoji": "🐍",
+   "art": "f2:surprised:up@l | snake@150/170*1.3 exclaim@150/120*0.9"
+  },
+  {
+   "id": "helicopter",
+   "word": "helicopter",
+   "pos": "noun",
+   "en": "A [helicopter] landed on the hospital roof.",
+   "def": "an aircraft with big turning blades on top",
+   "th": "เฮลิคอปเตอร์",
+   "col": [
+    "fly a helicopter",
+    "a helicopter ride",
+    "rescue helicopter"
+   ],
+   "you": "Would you like to fly a helicopter?",
+   "emoji": "🚁",
+   "art": "m3:excited:point@l | ^hospital@152/146*1.1 helicopter@152/58*1.3 windsock@188/104*0.6"
+  },
+  {
+   "id": "highway",
+   "word": "highway",
+   "pos": "noun",
+   "en": "We drove down the [highway] to Hua Hin.",
+   "def": "a big main road between cities",
+   "th": "ทางหลวง",
+   "col": [
+    "on the highway",
+    "a highway exit",
+    "a busy highway"
+   ],
+   "you": "How often do you drive on the highway?",
+   "emoji": "🛣️",
+   "art": "| ^runway@100/140*2 car@90/164*0.9 car@140/120*0.6"
+  },
+  {
+   "id": "journey",
+   "word": "journey",
+   "pos": "noun",
+   "en": "The train [journey] to Chiang Mai takes ten hours.",
+   "def": "a trip from one place to another, often a long one",
+   "th": "การเดินทาง",
+   "col": [
+    "a long journey",
+    "a train journey",
+    "safe journey"
+   ],
+   "you": "What's the longest journey you've taken?",
+   "emoji": "🚆",
+   "art": "f4:happy:holdR@l | ^train@152/118*1.3 t:10_h@152/50*1.1 suitcase@hR/8/14*0.7"
+  },
+  {
+   "id": "port",
+   "word": "port",
+   "pos": "noun",
+   "en": "Big ships come into the [port] every day.",
+   "def": "a town or area by the sea where ships load and unload",
+   "th": "ท่าเรือ",
+   "col": [
+    "a busy port",
+    "a port city",
+    "leave port"
+   ],
+   "you": "Have you visited a port city?",
+   "emoji": "⚓",
+   "art": "| ^waves@100/182*2 boat@64/150*1.2 box@150/150*0.7 box@176/150*0.6 building@164/96*0.8"
+  },
+  {
+   "id": "fuel",
+   "word": "fuel",
+   "pos": "noun",
+   "en": "The plane needs more [fuel] before the next flight.",
+   "def": "something burned to make heat or power, like petrol",
+   "th": "เชื้อเพลิง น้ำมัน",
+   "col": [
+    "run out of fuel",
+    "fuel tank",
+    "jet fuel"
+   ],
+   "you": "How much does fuel cost where you live?",
+   "emoji": "⛽",
+   "art": "m4:happy:point@l | plane@150/100*1.3 pump@170/158*0.8"
+  },
+  {
+   "id": "location",
+   "word": "location",
+   "pos": "noun",
+   "en": "Can you send me your [location]?",
+   "def": "the place where someone or something is",
+   "th": "ตำแหน่ง ที่ตั้ง",
+   "col": [
+    "send your location",
+    "a great location",
+    "the exact location"
+   ],
+   "you": "Do you share your location with friends?",
+   "emoji": "📍",
+   "art": "f1:happy:holdR | phone@hR/0/-6*0.8 map@40/150*0.8"
+  },
+  {
+   "id": "locate",
+   "word": "locate",
+   "pos": "verb",
+   "en": "I couldn't [locate] the hotel on the map.",
+   "def": "find the exact place of something",
+   "th": "หาตำแหน่ง ระบุที่อยู่",
+   "col": [
+    "locate the problem",
+    "hard to locate",
+    "locate on a map"
+   ],
+   "you": "How do you find a place you've never been to?",
+   "emoji": "🗺️",
+   "art": "m2:curious:hold | map@hC/0/-6*1 question@side*0.7"
+  },
+  {
+   "id": "located",
+   "word": "located",
+   "pos": "adjective",
+   "en": "Our hotel is [located] right next to the beach.",
+   "def": "in a particular place",
+   "th": "ตั้งอยู่",
+   "col": [
+    "located in",
+    "conveniently located",
+    "centrally located"
+   ],
+   "you": "Where is your home located?",
+   "emoji": "🏨",
+   "art": "| ^hotel@70/100*1.3 ^beachset@160/150*1"
+  },
+  {
+   "id": "northern",
+   "word": "northern",
+   "pos": "adjective",
+   "en": "Chiang Mai is in [northern] Thailand.",
+   "def": "in or from the north",
+   "th": "ทางเหนือ ภาคเหนือ",
+   "col": [
+    "northern Thailand",
+    "the northern part",
+    "the northern lights"
+   ],
+   "you": "Have you been to the northern part of your country?",
+   "emoji": "🧭",
+   "art": "f3:happy:point@l | compass@152/80*1.4 mountain@152/164*0.8"
+  },
+  {
+   "id": "giant",
+   "word": "giant",
+   "pos": "adjective",
+   "en": "I ordered a [giant] ice cream and couldn't finish it.",
+   "def": "extremely big",
+   "th": "ยักษ์ ใหญ่มาก",
+   "col": [
+    "a giant ice cream",
+    "a giant screen",
+    "giant panda"
+   ],
+   "you": "What's the biggest thing you've ever eaten?",
+   "emoji": "🍦",
+   "art": "f2:surprised:face@l | icecream@150/110*2.4"
+  }
+ ]
+}

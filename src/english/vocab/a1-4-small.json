@@ -1,0 +1,366 @@
+{
+ "id": "a1-4-small",
+ "title": "Little words: you, some, the",
+ "th": "คำเล็ก ๆ ที่ใช้บ่อย",
+ "emoji": "👉",
+ "bg": "#eef1f7",
+ "section": "a1",
+ "cards": [
+  {
+   "id": "she",
+   "word": "she",
+   "pos": "pronoun",
+   "en": "This is Mia. [She] is my best friend.",
+   "def": "that woman or girl",
+   "th": "เธอ (ผู้หญิง)",
+   "col": [
+    "she is",
+    "she says"
+   ],
+   "you": "Who is your best friend, and what is she like?",
+   "emoji": "👩",
+   "art": "m2:happy:point@l,f2:happy:wave@r! | heart@100/50*0.7"
+  },
+  {
+   "id": "they",
+   "word": "they",
+   "pos": "pronoun",
+   "en": "My parents live nearby, and [they] visit every week.",
+   "def": "those people",
+   "th": "พวกเขา",
+   "col": [
+    "they are",
+    "they say"
+   ],
+   "you": "Where do your parents live?",
+   "emoji": "👫",
+   "art": "od:happy:wave@l,om:happy:wave@r! | ^house@100/80*1.3"
+  },
+  {
+   "id": "them",
+   "word": "them",
+   "pos": "pronoun",
+   "en": "I bought some flowers and gave [them] to my mom.",
+   "def": "those people or things",
+   "th": "พวกเขา พวกมัน (กรรม)",
+   "col": [
+    "give them",
+    "call them",
+    "all of them"
+   ],
+   "you": "Who did you last buy a gift for?",
+   "emoji": "💐",
+   "art": "m3:happy:out@l,om:happy@r! | flowerc-f4a6c0@hR/8/-10 flower@hR/16/-12 heart@100/50*0.7"
+  },
+  {
+   "id": "we",
+   "word": "we",
+   "pos": "pronoun",
+   "en": "[We] should go out for dinner tonight.",
+   "def": "me and other people",
+   "th": "เรา พวกเรา",
+   "col": [
+    "we are",
+    "we can",
+    "shall we"
+   ],
+   "you": "What do you and your friends like to do together?",
+   "emoji": "🍽️",
+   "art": "f1:happy@l,m4:happy@r! | think@100/34*1.4 meal@100/30*0.9"
+  },
+  {
+   "id": "us",
+   "word": "us",
+   "pos": "pronoun",
+   "en": "Can you take a photo of [us]?",
+   "def": "me and other people (as the object)",
+   "th": "พวกเรา (กรรม)",
+   "col": [
+    "for us",
+    "with us",
+    "both of us"
+   ],
+   "you": "Who usually takes photos of you and your friends?",
+   "emoji": "📷",
+   "art": "f3:happy:wave@sl,m1:happy@sc | camera@172/112*1.2"
+  },
+  {
+   "id": "you",
+   "word": "you",
+   "pos": "pronoun",
+   "en": "It's really nice to meet [you]!",
+   "def": "the person I am talking to",
+   "th": "คุณ",
+   "col": [
+    "thank you",
+    "you know",
+    "are you"
+   ],
+   "you": "What do you say when you meet someone new?",
+   "emoji": "🤝",
+   "art": "f2:happy:out@l,m3:happy:out@r! | sparkle@100/40"
+  },
+  {
+   "id": "your",
+   "word": "your",
+   "pos": "determiner",
+   "en": "Excuse me, is this [your] bag?",
+   "def": "belonging to the person I am talking to",
+   "th": "ของคุณ",
+   "col": [
+    "your name",
+    "your turn"
+   ],
+   "you": "What's in your bag right now?",
+   "emoji": "👜",
+   "art": "m2:curious:holdR@l,f4:surprised:chest@r! | handbag@hR/6/4*0.8 question@side"
+  },
+  {
+   "id": "yourself",
+   "word": "yourself",
+   "pos": "pronoun",
+   "en": "Help [yourself] to some cake!",
+   "def": "you, the same person (used after a verb)",
+   "th": "ตัวคุณเอง",
+   "col": [
+    "help yourself",
+    "by yourself",
+    "look after yourself"
+   ],
+   "you": "What do you like to do by yourself?",
+   "emoji": "🍰",
+   "art": "om:happy:out@l,m1:happy@r! | table@100/180*0.9 cake@100/148*1.2"
+  },
+  {
+   "id": "their",
+   "word": "their",
+   "pos": "determiner",
+   "en": "That's [their] new house.",
+   "def": "belonging to them",
+   "th": "ของพวกเขา",
+   "col": [
+    "their house",
+    "their children"
+   ],
+   "you": "What's your neighbours' house like?",
+   "emoji": "🏡",
+   "art": "f1:happy:point@sl | ^house@150/110*1.6"
+  },
+  {
+   "id": "this",
+   "word": "this",
+   "pos": "determiner",
+   "en": "[This] coffee is really good.",
+   "def": "the one here, near me",
+   "th": "นี่ อันนี้",
+   "col": [
+    "this one",
+    "this morning",
+    "this week"
+   ],
+   "you": "What's the best thing you ate this week?",
+   "emoji": "☕",
+   "art": "m4:happy:hold@c | coffeebig@hC*1.1 sparkle@160/70 hearts@side"
+  },
+  {
+   "id": "that",
+   "word": "that",
+   "pos": "determiner",
+   "en": "Can you see [that] bird on the roof?",
+   "def": "the one there, not near me",
+   "th": "นั่น อันนั้น",
+   "col": [
+    "that one",
+    "that's right",
+    "like that"
+   ],
+   "you": "What can you see from your window?",
+   "emoji": "🐦",
+   "art": "f3:curious:point@sl | ^house@158/122*1.3 bird@158/58*0.9"
+  },
+  {
+   "id": "the",
+   "word": "the",
+   "pos": "determiner",
+   "en": "Can you pass [the] salt, please?",
+   "def": "used before a noun when we know which one",
+   "th": "(คำนำหน้าคำนามที่รู้กันแล้ว)",
+   "col": [
+    "the same",
+    "the first",
+    "the best"
+   ],
+   "you": "Who usually cooks in your home?",
+   "emoji": "🧂",
+   "art": "m2:happy:point@l,f1:curious@r! | table@100/182*1 shaker@100/154*0.7"
+  },
+  {
+   "id": "some",
+   "word": "some",
+   "pos": "determiner",
+   "en": "Would you like [some] tea?",
+   "def": "a small amount or a few",
+   "th": "บ้าง หน่อย",
+   "col": [
+    "some water",
+    "some people"
+   ],
+   "you": "What do you drink in the afternoon?",
+   "emoji": "🍵",
+   "art": "f5:happy:hold@l,m1:happy@r! | teacup@hC*1.1 steam@hC/0/-24*0.6"
+  },
+  {
+   "id": "someone",
+   "word": "someone",
+   "pos": "pronoun",
+   "en": "[Someone] is at the door.",
+   "def": "a person, but we don't know who",
+   "th": "ใครบางคน",
+   "col": [
+    "someone else",
+    "ask someone"
+   ],
+   "you": "Who would you call if you needed help?",
+   "emoji": "🚪",
+   "art": "m3:curious@sl | ^door@150/108*2.2 bang@122/100*0.8 question@side"
+  },
+  {
+   "id": "somebody",
+   "word": "somebody",
+   "pos": "pronoun",
+   "en": "[Somebody] left an umbrella on the train.",
+   "def": "a person, but we don't know who",
+   "th": "ใครสักคน",
+   "col": [
+    "somebody else",
+    "somebody told me"
+   ],
+   "you": "Have you ever found something somebody left behind?",
+   "emoji": "☂️",
+   "art": "f4:curious@sl | ^train@130/112*1.5 umbrellaclosed@150/172*0.8 question@side"
+  },
+  {
+   "id": "something",
+   "word": "something",
+   "pos": "pronoun",
+   "en": "I want to eat [something] sweet.",
+   "def": "a thing, but we don't say which",
+   "th": "บางอย่าง อะไรสักอย่าง",
+   "col": [
+    "something else",
+    "something to eat"
+   ],
+   "you": "What do you want right now?",
+   "emoji": "🍬",
+   "art": "m4:thinking@sl | think@150/60*1.4 icecream@138/56*0.8 cake@164/60*0.75"
+  },
+  {
+   "id": "than",
+   "word": "than",
+   "pos": "conjunction",
+   "en": "My coffee is much bigger [than] yours.",
+   "def": "used to compare two things",
+   "th": "กว่า",
+   "col": [
+    "bigger than",
+    "more than",
+    "better than"
+   ],
+   "you": "Is your city bigger than your home town?",
+   "emoji": "📏",
+   "art": "f1:happy:hold@l,m2:sorry:hold@r! | coffeebig@hC*1.3 cup@hC1*0.7"
+  },
+  {
+   "id": "to",
+   "word": "to",
+   "pos": "preposition",
+   "en": "I'm going [to] the bank.",
+   "def": "in the direction of a place",
+   "th": "ไป ถึง",
+   "col": [
+    "go to",
+    "from A to B",
+    "talk to"
+   ],
+   "you": "Where are you going after this?",
+   "emoji": "🏦",
+   "art": "m2:happy@sl~6 | ^bank@152/110*1.4 arrowright@100/160*0.9"
+  },
+  {
+   "id": "too",
+   "word": "too",
+   "pos": "adverb",
+   "en": "This coffee is [too] hot to drink.",
+   "def": "more than is good or needed",
+   "th": "เกินไป",
+   "col": [
+    "too hot",
+    "too much",
+    "too late"
+   ],
+   "you": "What food is too spicy for you?",
+   "emoji": "🔥",
+   "art": "m1:surprised:hold@c | coffeebig@hC*1.1 steam@hC/0/-30 exclaim@166/50"
+  },
+  {
+   "id": "very",
+   "word": "very",
+   "pos": "adverb",
+   "en": "Thank you [very] much!",
+   "def": "used to make a word stronger",
+   "th": "มาก",
+   "col": [
+    "very good",
+    "very much"
+   ],
+   "you": "What makes you very happy?",
+   "emoji": "🙏",
+   "art": "f1:happy:chest@l,m2:happy:hold@r! | gift@hC1*0.7 hearts@side"
+  },
+  {
+   "id": "so",
+   "word": "so",
+   "pos": "conjunction",
+   "en": "I was hungry, [so] I made a sandwich.",
+   "def": "for that reason",
+   "th": "ดังนั้น ก็เลย",
+   "col": [
+    "so I",
+    "and so"
+   ],
+   "you": "What do you do when you're hungry?",
+   "emoji": "🥪",
+   "art": "f2:happy:hold@c | sandwich@hC*1.4 zigzag@belly/0/14*0.8"
+  },
+  {
+   "id": "with",
+   "word": "with",
+   "pos": "preposition",
+   "en": "I usually have lunch [with] my coworkers.",
+   "def": "together; in the company of",
+   "th": "กับ ด้วยกัน",
+   "col": [
+    "with friends",
+    "with me"
+   ],
+   "you": "Who do you usually eat lunch with?",
+   "emoji": "🍱",
+   "art": "f2:happy@sl,m5:happy@sr! | table@100/182*1.1 bento@78/162*0.6 bento@122/162*0.6"
+  },
+  {
+   "id": "without",
+   "word": "without",
+   "pos": "preposition",
+   "en": "I can't start my day [without] coffee.",
+   "def": "not having or using something",
+   "th": "โดยไม่มี",
+   "col": [
+    "without you",
+    "without asking"
+   ],
+   "you": "What can't you live without?",
+   "emoji": "☕",
+   "art": "m4:sorry:down:gloom@sl | think@150/56*1.4 coffeebig@150/52*0.9 cross@150/52*1.2"
+  }
+ ]
+}

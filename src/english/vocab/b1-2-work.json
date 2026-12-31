@@ -1,0 +1,298 @@
+{
+ "id": "b1-2-work",
+ "title": "Work and study 1",
+ "th": "งานและการเรียน 1",
+ "emoji": "💼",
+ "bg": "#eef1f7",
+ "section": "b1",
+ "cards": [
+  {
+   "id": "file",
+   "word": "file",
+   "pos": "noun",
+   "en": "I saved the [file] on my desktop.",
+   "def": "a set of information stored on a computer under one name; or a folder for papers",
+   "th": "ไฟล์ แฟ้ม",
+   "col": [
+    "save a file",
+    "open a file",
+    "attach a file"
+   ],
+   "you": "Where do you save your important files?",
+   "emoji": "📁",
+   "art": "m2:happy:point@l | ^monitor@150/90*1.2 file@150/84*0.6"
+  },
+  {
+   "id": "function",
+   "word": "function",
+   "pos": "noun",
+   "en": "What's the [function] of this button?",
+   "def": "the job something is made to do",
+   "th": "หน้าที่ ฟังก์ชัน",
+   "col": [
+    "main function",
+    "a useful function",
+    "function key"
+   ],
+   "you": "What's the most useful function on your phone?",
+   "emoji": "🔘",
+   "art": "f3:curious:point@l | panel@150/110*1.1 question@150/60*0.8"
+  },
+  {
+   "id": "hire",
+   "word": "hire",
+   "pos": "verb",
+   "en": "The airline [hired] ten new pilots this year.",
+   "def": "give someone a job",
+   "th": "จ้าง รับเข้าทำงาน",
+   "col": [
+    "hire staff",
+    "hire a car",
+    "get hired"
+   ],
+   "you": "What kind of person would you hire?",
+   "emoji": "🤝",
+   "art": "m4:happy:holdR@l,f2:excited:holdR@r! | cap@top1/0/10*0.9 check@100/40*0.7"
+  },
+  {
+   "id": "it-tech",
+   "word": "IT",
+   "pos": "noun",
+   "en": "Call [IT] if your computer stops working.",
+   "def": "the people and work that look after computers and networks",
+   "th": "ไอที ฝ่ายไอที",
+   "col": [
+    "IT department",
+    "IT support",
+    "work in IT"
+   ],
+   "you": "Who helps you when your computer breaks?",
+   "emoji": "💻",
+   "art": "m1:worried:phone@l | ^monitor@152/96*1.2 cross@152/90*0.8 phone@hR*0.6"
+  },
+  {
+   "id": "keyboard",
+   "word": "keyboard",
+   "pos": "noun",
+   "en": "My laptop [keyboard] is missing a key.",
+   "def": "the set of keys you type on",
+   "th": "คีย์บอร์ด",
+   "col": [
+    "computer keyboard",
+    "type on the keyboard",
+    "keyboard shortcut"
+   ],
+   "you": "Do you type fast on a keyboard?",
+   "emoji": "⌨️",
+   "art": "f1:annoyed:hold | keyboard@hC/0/-2*1 question@side*0.7"
+  },
+  {
+   "id": "management",
+   "word": "management",
+   "pos": "noun",
+   "en": "She moved into [management] after five years.",
+   "def": "the work of running a company or team; also the people who do it",
+   "th": "การบริหาร ฝ่ายบริหาร",
+   "col": [
+    "senior management",
+    "time management",
+    "management skills"
+   ],
+   "you": "Are you good at time management?",
+   "emoji": "📈",
+   "art": "f5:happy:point@l | ^board@150/92*1.3 arrowup@184/40*0.8"
+  },
+  {
+   "id": "organized",
+   "word": "organized",
+   "pos": "adjective",
+   "en": "She's so [organized]. Her notes are always perfect.",
+   "def": "good at planning and keeping things in order",
+   "th": "เป็นระเบียบ มีระบบ",
+   "col": [
+    "well organized",
+    "get organized",
+    "highly organized"
+   ],
+   "you": "Are you an organized person?",
+   "emoji": "🗂️",
+   "art": "f2:happy:holdR | clipboard@hR/2/-6*0.8 stack@40/168*0.8 check@side*0.7"
+  },
+  {
+   "id": "planning",
+   "word": "planning",
+   "pos": "noun",
+   "en": "A good trip needs careful [planning].",
+   "def": "deciding in detail how to do something before you do it",
+   "th": "การวางแผน",
+   "col": [
+    "careful planning",
+    "forward planning",
+    "in the planning stage"
+   ],
+   "you": "How much planning do you do before a trip?",
+   "emoji": "🗓️",
+   "art": "m3:thinking:holdR@l | map@hR/4/-6*0.7 calendar@154/60*0.9 suitcase@154/162*0.8"
+  },
+  {
+   "id": "prepared",
+   "word": "prepared",
+   "pos": "adjective",
+   "en": "I feel well [prepared] for tomorrow's test.",
+   "def": "ready for something",
+   "th": "พร้อม เตรียมตัวแล้ว",
+   "col": [
+    "well prepared",
+    "be prepared for",
+    "fully prepared"
+   ],
+   "you": "How do you get prepared for an exam?",
+   "emoji": "✅",
+   "art": "f4:excited:hold | books@hC/0/-4*0.9 check@side*0.8"
+  },
+  {
+   "id": "presentation",
+   "word": "presentation",
+   "pos": "noun",
+   "en": "I have to give a [presentation] on Monday.",
+   "def": "a talk in which you show and explain something to a group",
+   "th": "การนำเสนองาน",
+   "col": [
+    "give a presentation",
+    "a short presentation",
+    "presentation slides"
+   ],
+   "you": "Do you get nervous before a presentation?",
+   "emoji": "📊",
+   "art": "m4:happy:point@r! | ^board@56/92*1.4 calendar@40/170*0.6"
+  },
+  {
+   "id": "pressure",
+   "word": "pressure",
+   "pos": "noun",
+   "en": "There's a lot of [pressure] to finish on time.",
+   "def": "a feeling that you must do something, which makes you worry",
+   "th": "ความกดดัน",
+   "col": [
+    "under pressure",
+    "a lot of pressure",
+    "peer pressure"
+   ],
+   "you": "Do you work well under pressure?",
+   "emoji": "😓",
+   "art": "m2:worried:face | stack@36/160*1.1 stack@166/150*1.3 sweat@side*0.6"
+  },
+  {
+   "id": "grade",
+   "word": "grade",
+   "pos": "noun",
+   "en": "I got a good [grade] in maths.",
+   "def": "a letter or number showing how good your work is",
+   "th": "เกรด ระดับคะแนน",
+   "col": [
+    "good grades",
+    "get a grade",
+    "grade A"
+   ],
+   "you": "What was your best subject at school?",
+   "emoji": "📝",
+   "art": "f1:excited:hold | papers@hC/0/-6*0.9 t:A@hC/2/-8*1.2 star@side"
+  },
+  {
+   "id": "graduate",
+   "word": "graduate",
+   "pos": "verb",
+   "en": "My sister [graduated] from university last year.",
+   "def": "finish your studies and get a degree",
+   "th": "เรียนจบ สำเร็จการศึกษา",
+   "col": [
+    "graduate from",
+    "a recent graduate",
+    "after graduating"
+   ],
+   "you": "When did you or will you graduate?",
+   "emoji": "🎓",
+   "art": "f2:excited:holdR@l | ^school@150/110*1.3 papers@hR/2/-4*0.6 confetti@150/40"
+  },
+  {
+   "id": "highlight",
+   "word": "highlight",
+   "pos": "verb",
+   "en": "[Highlight] the key words in yellow.",
+   "def": "mark words with a bright colour so they stand out",
+   "th": "ไฮไลต์ เน้น",
+   "col": [
+    "highlight the text",
+    "highlight a problem",
+    "highlighter pen"
+   ],
+   "you": "Do you highlight when you study?",
+   "emoji": "🖍️",
+   "art": "m1:happy:holdR | bookopen@44/168*0.9 swatch-f5d76e@44/162*0.4 pen@hR/0/-4*0.7"
+  },
+  {
+   "id": "improvement",
+   "word": "improvement",
+   "pos": "noun",
+   "en": "There's been a big [improvement] in your writing.",
+   "def": "when something becomes better",
+   "th": "การพัฒนาขึ้น ความก้าวหน้า",
+   "col": [
+    "a big improvement",
+    "room for improvement",
+    "improvement in"
+   ],
+   "you": "What do you want to see improvement in?",
+   "emoji": "📈",
+   "art": "od:happy:point@l | ^chart@152/94*1.3 arrowup@180/50*0.8"
+  },
+  {
+   "id": "laboratory",
+   "word": "laboratory",
+   "pos": "noun",
+   "en": "The students do experiments in the science [laboratory].",
+   "def": "a room where scientists do tests and experiments",
+   "th": "ห้องปฏิบัติการ ห้องแล็บ",
+   "col": [
+    "science laboratory",
+    "research laboratory",
+    "in the lab"
+   ],
+   "you": "Did you like science lessons at school?",
+   "emoji": "🔬",
+   "art": "f3:curious:holdR | flask@hR/2/-6*0.9 flask@40/166*0.7 puff@hR/2/-30*0.5"
+  },
+  {
+   "id": "intelligence",
+   "word": "intelligence",
+   "pos": "noun",
+   "en": "You need [intelligence] and good judgement to be a pilot.",
+   "def": "the ability to learn, understand and think",
+   "th": "สติปัญญา ความฉลาด",
+   "col": [
+    "high intelligence",
+    "artificial intelligence",
+    "use your intelligence"
+   ],
+   "you": "Can intelligence be improved?",
+   "emoji": "🧠",
+   "art": "m5:thinking:chest | cap@top/0/10*0.9 bulb@side*0.8"
+  },
+  {
+   "id": "previous",
+   "word": "previous",
+   "pos": "adjective",
+   "en": "In my [previous] job, I worked in a bank.",
+   "def": "happening or existing before this one",
+   "th": "ก่อนหน้านี้ ที่แล้ว",
+   "col": [
+    "previous job",
+    "the previous day",
+    "previous experience"
+   ],
+   "you": "What was your previous job or school?",
+   "emoji": "⏮️",
+   "art": "f4:thinking@l | think@152/64*1.3 bank@152/60*0.5 arrowleft@152/140*0.8"
+  }
+ ]
+}

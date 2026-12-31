@@ -1,0 +1,310 @@
+{
+ "id": "c1-4-life",
+ "title": "Body, family and nature",
+ "th": "ร่างกาย ครอบครัว และธรรมชาติ",
+ "emoji": "🌿",
+ "bg": "#eef5ea",
+ "section": "c1",
+ "cards": [
+  {
+   "id": "kidney",
+   "word": "kidney",
+   "pos": "noun",
+   "en": "Drinking enough water is good for your [kidneys].",
+   "def": "one of two organs that clean your blood",
+   "th": "ไต",
+   "col": [
+    "kidney stones",
+    "kidney disease"
+   ],
+   "you": "Do you drink enough water?",
+   "emoji": "🫘",
+   "art": "f2:happy:holdR@sc | glasswater@hR*0.8 bottle@36/150*1.0 sparkle@166/70"
+  },
+  {
+   "id": "liver",
+   "word": "liver",
+   "pos": "noun",
+   "en": "Drinking too much alcohol can damage your [liver].",
+   "def": "a large organ that cleans your blood",
+   "th": "ตับ",
+   "col": [
+    "liver damage",
+    "a healthy liver"
+   ],
+   "you": "What do you do to stay healthy?",
+   "emoji": "🍺",
+   "art": "m1:sorry:holdR@l,f3:annoyed:point@r! | beer@hR*0.7 stethoscope@belly1/0/-14*0.6 exclaim@side1"
+  },
+  {
+   "id": "limb",
+   "word": "limb",
+   "pos": "noun",
+   "en": "After the long flight, my [limbs] felt stiff.",
+   "def": "an arm or a leg",
+   "th": "แขนขา",
+   "col": [
+    "stiff limbs",
+    "lose a limb"
+   ],
+   "you": "How do you stretch after a long trip?",
+   "emoji": "🦵",
+   "art": "f4:sorry:up@sc | ^seat@100/150*1.5 planewindow@172/66*0.7"
+  },
+  {
+   "id": "lap",
+   "word": "lap",
+   "pos": "noun",
+   "en": "The cat fell asleep on my [lap].",
+   "def": "the flat area on top of your legs when you sit",
+   "th": "ตัก",
+   "col": [
+    "on your lap",
+    "sit on someone's lap"
+   ],
+   "you": "Does a pet ever sit on your lap?",
+   "emoji": "🐈",
+   "art": "om:happy:hold@sc | ^sofa@100/164*1.6 cat@hC/0/6*1.0 zzz@144/110*0.7"
+  },
+  {
+   "id": "meditation",
+   "word": "meditation",
+   "pos": "noun",
+   "en": "Ten minutes of [meditation] helps me stay calm before exams.",
+   "def": "sitting quietly and focusing your mind",
+   "th": "การทำสมาธิ",
+   "col": [
+    "practise meditation",
+    "meditation app"
+   ],
+   "you": "Have you tried meditation?",
+   "emoji": "🧘",
+   "art": "f1:happy:hold:sleep@sc | plant@34/162*0.9 sparkle@40/80 sparkle@164/90"
+  },
+  {
+   "id": "nursery",
+   "word": "nursery",
+   "pos": "noun",
+   "en": "We drop our son off at the [nursery] before work.",
+   "def": "a place where young children are looked after during the day",
+   "th": "สถานรับเลี้ยงเด็ก เนิร์สเซอรี่",
+   "col": [
+    "day nursery",
+    "nursery school"
+   ],
+   "you": "Did you go to a nursery as a child?",
+   "emoji": "🧸",
+   "art": "m4:happy:wave@sl | ^school@150/100*1.4 baby@150/162*0.8 balloons@184/60*0.7"
+  },
+  {
+   "id": "parental",
+   "word": "parental",
+   "pos": "adjective",
+   "en": "This game needs [parental] permission for players under 13.",
+   "def": "connected with parents",
+   "th": "ของผู้ปกครอง",
+   "col": [
+    "parental leave",
+    "parental controls"
+   ],
+   "you": "Should children's games need permission from parents?",
+   "emoji": "👨‍👧",
+   "art": "f2:neutral:point@sl | ^laptop@150/150*1.2 lock@150/90*0.9 t:13+@184/48*1.0"
+  },
+  {
+   "id": "mature",
+   "word": "mature",
+   "pos": "adjective",
+   "en": "She's very [mature] for a sixteen-year-old.",
+   "def": "behaving in a sensible, adult way",
+   "th": "เป็นผู้ใหญ่ มีวุฒิภาวะ",
+   "col": [
+    "emotionally mature",
+    "a mature attitude"
+   ],
+   "you": "Who is the most grown-up person you know for their age?",
+   "emoji": "🧑",
+   "art": "f3:happy:hold@l,om:happy:wave@r! | book@hC*0.6 t:16@57/34*1.3 check@side1"
+  },
+  {
+   "id": "pad",
+   "word": "pad",
+   "pos": "noun",
+   "en": "Grab a [pad] and pen and take notes.",
+   "def": "a set of sheets of paper fixed together",
+   "th": "สมุดฉีก แผ่นรอง",
+   "col": [
+    "writing pad",
+    "notepad"
+   ],
+   "you": "Do you take notes on paper or on a phone?",
+   "emoji": "🗒️",
+   "art": "m5:happy:hold@sl,f4:happy:point@sr! | notepad@hC*1.2"
+  },
+  {
+   "id": "oral",
+   "word": "oral",
+   "pos": "adjective",
+   "en": "The [oral] exam is on Monday, and the written one is on Friday.",
+   "def": "spoken, not written",
+   "th": "ทางวาจา ปากเปล่า",
+   "col": [
+    "oral exam",
+    "oral presentation"
+   ],
+   "you": "Do you prefer spoken or written exams?",
+   "emoji": "🗣️",
+   "art": "f4:worried:chest@l,od:neutral:hold@r! | clipboard@hC1*0.7 say@side*0.9 sweat@side/-30/0"
+  },
+  {
+   "id": "pharmaceutical",
+   "word": "pharmaceutical",
+   "pos": "adjective",
+   "en": "She works for a big [pharmaceutical] company that makes vaccines.",
+   "def": "connected with making medicines",
+   "th": "เกี่ยวกับยา เภสัชกรรม",
+   "col": [
+    "pharmaceutical company",
+    "pharmaceutical industry"
+   ],
+   "you": "Would you like to work in medicine?",
+   "emoji": "💊",
+   "art": "f5:happy:holdR@sl | flask@hR*0.7 pills@150/66*1.1 ^building@156/128*1.0"
+  },
+  {
+   "id": "mask",
+   "word": "mask",
+   "pos": "noun",
+   "en": "Please wear a [mask] if you have a cough.",
+   "def": "a cover for your face, or for your mouth and nose",
+   "th": "หน้ากาก หน้ากากอนามัย",
+   "col": [
+    "wear a mask",
+    "face mask"
+   ],
+   "you": "When do you wear a mask?",
+   "emoji": "😷",
+   "art": "m2:sorry:chest@sc | facemask@mouth*0.8 puff@side*0.7 hospital@170/150*0.7"
+  },
+  {
+   "id": "nest",
+   "word": "nest",
+   "pos": "noun",
+   "en": "A pair of birds built a [nest] on our balcony.",
+   "def": "a home that birds make from sticks and grass",
+   "th": "รัง",
+   "col": [
+    "bird's nest",
+    "build a nest"
+   ],
+   "you": "Have you seen a bird's nest up close?",
+   "emoji": "🪺",
+   "art": "f1:excited:point@sl | nest@150/130*1.4 bird@136/96*0.8 bird@168/90*0.8~-10 hearts@154/52*0.7"
+  },
+  {
+   "id": "lawn",
+   "word": "lawn",
+   "pos": "noun",
+   "en": "Please keep off the [lawn]; the grass is new.",
+   "def": "an area of short grass near a house or in a park",
+   "th": "สนามหญ้า",
+   "col": [
+    "mow the lawn",
+    "keep off the lawn"
+   ],
+   "you": "Do you have a lawn at home?",
+   "emoji": "🌱",
+   "art": "od:annoyed:point@sl | grass@130/182*1.4 grass@178/182*1.4 noentry@154/120*0.9 ^house@156/62*0.9"
+  },
+  {
+   "id": "marine",
+   "word": "marine",
+   "pos": "adjective",
+   "en": "She studies [marine] life at the university's research centre.",
+   "def": "connected with the sea",
+   "th": "ทางทะเล",
+   "col": [
+    "marine life",
+    "marine biologist"
+   ],
+   "you": "What sea animal would you like to see?",
+   "emoji": "🐠",
+   "art": "f4:excited:point@sl | waves@150/150*1.6 fishy@146/162*0.7 fishy@182/142*0.6 ship@160/70*0.7"
+  },
+  {
+   "id": "peak",
+   "word": "peak",
+   "pos": "noun",
+   "en": "We reached the [peak] just as the sun came up.",
+   "def": "the pointed top of a mountain",
+   "th": "ยอดเขา จุดสูงสุด",
+   "col": [
+    "reach the peak",
+    "peak hours"
+   ],
+   "you": "What's the highest place you've climbed?",
+   "emoji": "🏔️",
+   "art": "m2:excited:up@36/20/0.5 | ^mountain@100/150*2.4 ^sun@164/50*0.8 flagpole@124/56*0.5"
+  },
+  {
+   "id": "noon",
+   "word": "noon",
+   "pos": "noun",
+   "en": "Let's meet outside the office at [noon].",
+   "def": "twelve o'clock in the middle of the day",
+   "th": "เที่ยงวัน",
+   "col": [
+    "at noon",
+    "around noon"
+   ],
+   "you": "What do you usually do at midday?",
+   "emoji": "🕛",
+   "art": "f3:happy:point@sl | clock@150/84*1.4 sun@184/30*0.7 t:12:00@150/150*1.0"
+  },
+  {
+   "id": "lifelong",
+   "word": "lifelong",
+   "pos": "adjective",
+   "en": "They've been [lifelong] friends since primary school.",
+   "def": "lasting for your whole life",
+   "th": "ตลอดชีวิต",
+   "col": [
+    "lifelong friend",
+    "lifelong learning"
+   ],
+   "you": "Who is your oldest friend?",
+   "emoji": "💞",
+   "art": "om:laugh@l,od:happy@r! | hearts@100/40*0.8 frame@100/150*0.6"
+  },
+  {
+   "id": "invisible",
+   "word": "invisible",
+   "pos": "adjective",
+   "en": "Germs are [invisible] to the naked eye.",
+   "def": "impossible to see",
+   "th": "มองไม่เห็น",
+   "col": [
+    "invisible to the naked eye",
+    "almost invisible"
+   ],
+   "you": "What invisible things affect your health?",
+   "emoji": "👻",
+   "art": "f2:curious:hold@sc | soap@hC*1.0 bubbles@36/80*1.3 bubbles@166/70*1.0"
+  },
+  {
+   "id": "literacy",
+   "word": "literacy",
+   "pos": "noun",
+   "en": "The charity runs [literacy] classes for adults who never went to school.",
+   "def": "the ability to read and write",
+   "th": "การอ่านออกเขียนได้",
+   "col": [
+    "literacy rate",
+    "adult literacy"
+   ],
+   "you": "How did you learn to read?",
+   "emoji": "📖",
+   "art": "od:happy:hold@sl | bookopen@hC*0.8 t:ABC@150/70*1.6 books@150/160*1.0"
+  }
+ ]
+}

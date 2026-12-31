@@ -1,0 +1,266 @@
+{
+ "id": "b2-3-study",
+ "title": "Learning and ideas",
+ "th": "การเรียนรู้และความคิด",
+ "emoji": "🎓",
+ "bg": "#f3eefb",
+ "section": "b2",
+ "cards": [
+  {
+   "id": "exhibit",
+   "word": "exhibit",
+   "pos": "verb",
+   "en": "The museum will [exhibit] her paintings next month.",
+   "def": "show things in public, for example in a museum",
+   "th": "จัดแสดง",
+   "col": [
+    "exhibit paintings",
+    "exhibit work",
+    "on exhibit"
+   ],
+   "you": "What would you like to see exhibited in a museum?",
+   "emoji": "🖼️",
+   "art": "f2:happy:point@l | frame@140/60*0.8 frame@178/96*0.7 easel@150/150*0.9"
+  },
+  {
+   "id": "faculty",
+   "word": "faculty",
+   "pos": "noun",
+   "en": "He studies in the [faculty] of engineering.",
+   "def": "a group of university departments, or all the teachers there",
+   "th": "คณะ (ในมหาวิทยาลัย)",
+   "col": [
+    "faculty of engineering",
+    "faculty members",
+    "faculty building"
+   ],
+   "you": "Which faculty would you choose at university?",
+   "emoji": "🏛️",
+   "art": "m3:happy:holdR@l | ^school@150/112*1.4 book@hR*0.7 wrench@184/170*0.6"
+  },
+  {
+   "id": "historian",
+   "word": "historian",
+   "pos": "noun",
+   "en": "The [historian] explained how the old temple was built.",
+   "def": "a person who studies history",
+   "th": "นักประวัติศาสตร์",
+   "col": [
+    "a local historian",
+    "art historian",
+    "military historian"
+   ],
+   "you": "What period would you study as a historian?",
+   "emoji": "📜",
+   "art": "od:happy:holdR@l | bookopen@hR*0.8 ^museum@150/108*1.3"
+  },
+  {
+   "id": "illustrate",
+   "word": "illustrate",
+   "pos": "verb",
+   "en": "Let me [illustrate] my point with an example.",
+   "def": "explain something by giving an example or a picture",
+   "th": "อธิบายด้วยตัวอย่าง",
+   "col": [
+    "illustrate a point",
+    "illustrate with",
+    "clearly illustrate"
+   ],
+   "you": "How do you illustrate your ideas in meetings?",
+   "emoji": "📊",
+   "art": "m1:happy:point@l | ^board@150/96*1.3 pointer@120/100*0.8"
+  },
+  {
+   "id": "illustration",
+   "word": "illustration",
+   "pos": "noun",
+   "en": "This children's book has beautiful [illustrations].",
+   "def": "a picture in a book or magazine",
+   "th": "ภาพประกอบ",
+   "col": [
+    "book illustration",
+    "colour illustrations",
+    "an illustration of"
+   ],
+   "you": "Did you like picture books as a child?",
+   "emoji": "🎨",
+   "art": "f5:happy:hold@l | bookopen@hC*0.9 easel@150/130*1.2 brush@182/76*0.7"
+  },
+  {
+   "id": "implication",
+   "word": "implication",
+   "pos": "noun",
+   "en": "Think about the [implications] before you sign the contract.",
+   "def": "a possible result or effect of a decision",
+   "th": "ผลกระทบที่ตามมา",
+   "col": [
+    "serious implications",
+    "implications for",
+    "consider the implications"
+   ],
+   "you": "What implications does a new job have for your life?",
+   "emoji": "🤔",
+   "art": "m4:thinking@l | papers@150/150*1.0 pen@172/140*0.7 think@150/56*1.2 arrowright@150/56*0.5"
+  },
+  {
+   "id": "imply",
+   "word": "imply",
+   "pos": "verb",
+   "en": "Are you [implying] that I'm always late?",
+   "def": "suggest something without saying it directly",
+   "th": "บอกเป็นนัย",
+   "col": [
+    "imply that",
+    "strongly imply",
+    "what are you implying"
+   ],
+   "you": "Has anyone implied something you didn't like?",
+   "emoji": "🤨",
+   "art": "f3:annoyed:chest@l,m2:neutral:shrug@r! | clock@100/36*0.7 dots@side1*0.7"
+  },
+  {
+   "id": "index",
+   "word": "index",
+   "pos": "noun",
+   "en": "Look up the word in the [index] at the back of the book.",
+   "def": "an alphabetical list of topics at the end of a book",
+   "th": "ดัชนี",
+   "col": [
+    "check the index",
+    "the index at the back",
+    "price index"
+   ],
+   "you": "Do you use the index when you read textbooks?",
+   "emoji": "📚",
+   "art": "m5:curious:hold@l | bookopen@hC*1.0 t:A-Z@150/56*1.2 dictionary@150/130*1.0"
+  },
+  {
+   "id": "infer",
+   "word": "infer",
+   "pos": "verb",
+   "en": "From her smile, I [inferred] that she got the job.",
+   "def": "work out something from facts you notice",
+   "th": "อนุมาน สรุปเอาจาก",
+   "col": [
+    "infer from",
+    "infer that",
+    "we can infer"
+   ],
+   "you": "What can you infer about someone from their shoes?",
+   "emoji": "🧠",
+   "art": "m2:thinking@l,f1:laugh:holdR@r! | envelope@hR1*0.7 bulb@57/30*0.7"
+  },
+  {
+   "id": "insight",
+   "word": "insight",
+   "pos": "noun",
+   "en": "Her talk gave me real [insight] into life as a pilot.",
+   "def": "a clear, deep understanding of something",
+   "th": "ความเข้าใจลึกซึ้ง",
+   "col": [
+    "insight into",
+    "valuable insight",
+    "gain insight"
+   ],
+   "you": "Who gave you insight into your dream job?",
+   "emoji": "💡",
+   "art": "m3:excited@l,f4:happy:point@r! | bulb@57/32*0.8 plane@150/34*0.6"
+  },
+  {
+   "id": "institute",
+   "word": "institute",
+   "pos": "noun",
+   "en": "She does research at a science [institute].",
+   "def": "an organization for research or teaching",
+   "th": "สถาบัน",
+   "col": [
+    "research institute",
+    "science institute",
+    "institute of technology"
+   ],
+   "you": "Is there a famous institute in your city?",
+   "emoji": "🏫",
+   "art": "f2:happy:holdR@l | ^building@150/110*1.5 flask@hR*0.7"
+  },
+  {
+   "id": "institution",
+   "word": "institution",
+   "pos": "noun",
+   "en": "The bank is one of the oldest [institutions] in the country.",
+   "def": "a large, important organization like a bank, university or hospital",
+   "th": "สถาบัน องค์กร",
+   "col": [
+    "financial institution",
+    "public institution",
+    "an old institution"
+   ],
+   "you": "Which institution do you trust most?",
+   "emoji": "🏛️",
+   "art": "od:happy:point@l | ^bank@150/114*1.4 t:1890@150/40*1.0"
+  },
+  {
+   "id": "intellectual",
+   "word": "intellectual",
+   "pos": "adjective",
+   "en": "Card games can be a real [intellectual] challenge.",
+   "def": "connected with thinking and using your mind",
+   "th": "เกี่ยวกับสติปัญญา",
+   "col": [
+    "intellectual challenge",
+    "intellectual property",
+    "intellectual ability"
+   ],
+   "you": "What hobby gives you an intellectual challenge?",
+   "emoji": "♟️",
+   "art": "m4:thinking:hold@l,f5:curious@r! | ^table@100/178*1.1 card@100/150*0.6 think@100/40*1.0 question@100/38*0.5"
+  },
+  {
+   "id": "fantasy",
+   "word": "fantasy",
+   "pos": "noun",
+   "en": "She loves reading [fantasy] novels with dragons and magic.",
+   "def": "stories about magic and imaginary worlds",
+   "th": "แฟนตาซี จินตนาการ",
+   "col": [
+    "fantasy novel",
+    "fantasy world",
+    "live in a fantasy"
+   ],
+   "you": "Do you like fantasy films?",
+   "emoji": "🐉",
+   "art": "f1:happy:hold | bookopen@hC*0.9 stars@40/50*0.9 crown@160/50*0.8 sparkle@40/120"
+  },
+  {
+   "id": "imagination",
+   "word": "imagination",
+   "pos": "noun",
+   "en": "Kids use their [imagination] to turn a box into a castle.",
+   "def": "the ability to picture new things in your mind",
+   "th": "จินตนาการ",
+   "col": [
+    "use your imagination",
+    "a vivid imagination",
+    "lack of imagination"
+   ],
+   "you": "What did you imagine as a kid?",
+   "emoji": "🌈",
+   "art": "m1:excited:point@l | box@150/160*1.2 think@150/70*1.4 crown@150/66*0.6"
+  },
+  {
+   "id": "genius",
+   "word": "genius",
+   "pos": "noun",
+   "en": "You fixed it in one minute, you're a [genius]!",
+   "def": "a very clever or talented person",
+   "th": "อัจฉริยะ",
+   "col": [
+    "a real genius",
+    "a genius at",
+    "stroke of genius"
+   ],
+   "you": "Who is the smartest person you know?",
+   "emoji": "🧠",
+   "art": "f3:excited:point@l,m5:happy:holdR@r! | bulb@top1*0.7 wrench@hR1*0.7"
+  }
+ ]
+}

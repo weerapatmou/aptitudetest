@@ -1,0 +1,300 @@
+{
+ "id": "a1-2-out",
+ "title": "Travel, nature and clothes",
+ "th": "เที่ยว ธรรมชาติ และเสื้อผ้า",
+ "emoji": "🌿",
+ "bg": "#eef5ea",
+ "section": "a1",
+ "cards": [
+  {
+   "id": "farm",
+   "word": "farm",
+   "pos": "noun",
+   "en": "My cousin works on a [farm] in Chiang Mai.",
+   "def": "land used for growing crops or keeping animals",
+   "th": "ฟาร์ม ไร่ นา",
+   "col": [
+    "on a farm",
+    "farm animals"
+   ],
+   "you": "Have you ever visited a farm?",
+   "emoji": "🚜",
+   "art": "| ^barn@100/96*1.4 cow@54/168*1.4 pig@152/170*1.3"
+  },
+  {
+   "id": "flight",
+   "word": "flight",
+   "pos": "noun",
+   "en": "Our [flight] to Tokyo takes six hours.",
+   "def": "a trip by plane",
+   "th": "เที่ยวบิน",
+   "col": [
+    "a long flight",
+    "book a flight"
+   ],
+   "you": "Where was your last flight to?",
+   "emoji": "✈️",
+   "art": "f2:happy:holdR@l | ticket@hR/4/-6*0.7 plane@150/60*1 t:6h@150/140*1.2"
+  },
+  {
+   "id": "fly",
+   "word": "fly",
+   "pos": "verb",
+   "en": "I want to [fly] planes one day.",
+   "def": "travel through the air; control a plane",
+   "th": "บิน ขับเครื่องบิน",
+   "col": [
+    "fly a plane",
+    "fly to"
+   ],
+   "you": "Where would you like to fly to?",
+   "emoji": "🛫",
+   "art": "m3:excited:point@l | cap@top/0/10*0.95 plane@150/70*1.1~-15 cloud@160/144*0.8"
+  },
+  {
+   "id": "hotel",
+   "word": "hotel",
+   "pos": "noun",
+   "en": "We stayed at a small [hotel] near the beach.",
+   "def": "a building where you pay to stay the night",
+   "th": "โรงแรม",
+   "col": [
+    "stay at a hotel",
+    "hotel room"
+   ],
+   "you": "What's the best hotel you've stayed at?",
+   "emoji": "🏨",
+   "art": "f5:happy:holdR@l | suitcase@hR/6/10*0.8 ^hotel@150/100*1.2"
+  },
+  {
+   "id": "island",
+   "word": "island",
+   "pos": "noun",
+   "en": "Let's take a boat to the [island].",
+   "def": "land with water all around it",
+   "th": "เกาะ",
+   "col": [
+    "a small island",
+    "island trip"
+   ],
+   "you": "Which island would you like to visit?",
+   "emoji": "🏝️",
+   "art": "m1:happy:point@l | island@150/116*1.3 boat@150/170*0.7 ^sun@178/34*0.5"
+  },
+  {
+   "id": "local",
+   "word": "local",
+   "pos": "adjective",
+   "en": "Let's eat at a [local] restaurant, not a tourist one.",
+   "def": "from or in the area near you",
+   "th": "ท้องถิ่น แถวนี้",
+   "col": [
+    "local food",
+    "local people",
+    "local market"
+   ],
+   "you": "What's a good local place near your home?",
+   "emoji": "📍",
+   "art": "f3:happy:point@l | ^shopfront@150/112*1.3"
+  },
+  {
+   "id": "horse",
+   "word": "horse",
+   "pos": "noun",
+   "en": "I rode a [horse] for the first time.",
+   "def": "a large animal people can ride",
+   "th": "ม้า",
+   "col": [
+    "ride a horse",
+    "horse riding"
+   ],
+   "you": "Have you ever ridden a horse?",
+   "emoji": "🐴",
+   "art": "f1:happy:wave@l | horse@150/150*1.5"
+  },
+  {
+   "id": "elephant",
+   "word": "elephant",
+   "pos": "noun",
+   "en": "We fed an [elephant] bananas at the park.",
+   "def": "a very large gray animal with a long nose",
+   "th": "ช้าง",
+   "col": [
+    "baby elephant",
+    "feed an elephant"
+   ],
+   "you": "Have you ever seen an elephant up close?",
+   "emoji": "🐘",
+   "art": "m2:happy:holdR@l | elephant@150/150*1.6 banana@hR/4/-4*0.6"
+  },
+  {
+   "id": "lion",
+   "word": "lion",
+   "pos": "noun",
+   "en": "The [lion] was sleeping in the sun.",
+   "def": "a big wild cat",
+   "th": "สิงโต",
+   "col": [
+    "a lion roars",
+    "a male lion"
+   ],
+   "you": "What animal would you like to see at the zoo?",
+   "emoji": "🦁",
+   "art": "| lion@100/140*2 zzz@152/70 ^sun@172/34*0.6"
+  },
+  {
+   "id": "grow",
+   "word": "grow",
+   "pos": "verb",
+   "en": "We [grow] tomatoes on our balcony.",
+   "def": "make plants get bigger; get bigger",
+   "th": "ปลูก เติบโต",
+   "col": [
+    "grow vegetables",
+    "grow up"
+   ],
+   "you": "What would you like to grow at home?",
+   "emoji": "🌱",
+   "art": "f4:happy:point@l | plant@150/162*1.5 tomato@150/104*1 arrowup@186/130*0.9"
+  },
+  {
+   "id": "green",
+   "word": "green",
+   "pos": "adjective",
+   "en": "Let's paint the wall [green].",
+   "def": "the color of grass and leaves",
+   "th": "สีเขียว",
+   "col": [
+    "green tea",
+    "dark green",
+    "green light"
+   ],
+   "you": "What green things are around you?",
+   "emoji": "🟢",
+   "art": "f2:happy:holdR@l | paintcan-5aa05a@hR/4/0*1.3 swatch-5aa05a@150/80*1.6"
+  },
+  {
+   "id": "gray",
+   "word": "gray",
+   "pos": "adjective",
+   "en": "The sky is [gray]. It might rain.",
+   "def": "the color between black and white",
+   "th": "สีเทา",
+   "col": [
+    "gray sky",
+    "gray hair"
+   ],
+   "you": "What color is the sky today?",
+   "emoji": "🌫️",
+   "art": "m4:worried@l | cloudgray@150/50*1.4 cloudgray@112/86*0.9"
+  },
+  {
+   "id": "hat",
+   "word": "hat",
+   "pos": "noun",
+   "en": "Wear a [hat]. The sun is really strong.",
+   "def": "something you wear on your head",
+   "th": "หมวก",
+   "col": [
+    "wear a hat",
+    "put on a hat"
+   ],
+   "you": "Do you wear a hat in the sun?",
+   "emoji": "👒",
+   "art": "om:happy:point@l,f1:happy@r! | hat@top1/0/10*1 ^sun@100/30*0.7"
+  },
+  {
+   "id": "jacket",
+   "word": "jacket",
+   "pos": "noun",
+   "en": "Take a [jacket]. It's cold on the plane.",
+   "def": "a short coat",
+   "th": "เสื้อแจ็กเก็ต",
+   "col": [
+    "wear a jacket",
+    "leather jacket"
+   ],
+   "you": "What do you wear when it's cold?",
+   "emoji": "🧥",
+   "art": "f3:happy:hold@l,m2:happy@r! | jacket@hC/0/-4*0.9 cold@head1*0.9"
+  },
+  {
+   "id": "jeans",
+   "word": "jeans",
+   "pos": "noun",
+   "en": "I wear [jeans] almost every day.",
+   "def": "trousers made of strong blue cotton",
+   "th": "กางเกงยีนส์",
+   "col": [
+    "a pair of jeans",
+    "blue jeans"
+   ],
+   "you": "How often do you wear jeans?",
+   "emoji": "👖",
+   "art": "m5:happy:point@l | jeans@150/130*1.6"
+  },
+  {
+   "id": "large",
+   "word": "large",
+   "pos": "adjective",
+   "en": "Can I get a [large] coffee, please?",
+   "def": "big",
+   "th": "ใหญ่",
+   "col": [
+    "large size",
+    "a large coffee"
+   ],
+   "you": "Do you usually order small or large drinks?",
+   "emoji": "☕",
+   "art": "f4:happy:point@l | coffeebig@170/140*1.3 coffeebig@118/160*0.6"
+  },
+  {
+   "id": "long",
+   "word": "long",
+   "pos": "adjective",
+   "en": "Wow, this bridge is really [long].",
+   "def": "measuring a lot from one end to the other",
+   "th": "ยาว",
+   "col": [
+    "a long time",
+    "long hair",
+    "a long way"
+   ],
+   "you": "What's the longest bridge you've crossed?",
+   "emoji": "🌉",
+   "art": "m3:surprised:point@sl | ^bridge@134/140*1.6"
+  },
+  {
+   "id": "little",
+   "word": "little",
+   "pos": "adjective",
+   "en": "We have a [little] dog called Mochi.",
+   "def": "small",
+   "th": "เล็ก ตัวเล็ก",
+   "col": [
+    "a little bit",
+    "a little dog",
+    "little brother"
+   ],
+   "you": "Do you have a little pet?",
+   "emoji": "🐶",
+   "art": "f2:happy:point@l | dog@150/166*0.9 hearts@150/124*0.7"
+  },
+  {
+   "id": "fast",
+   "word": "fast",
+   "pos": "adjective",
+   "en": "This train is really [fast].",
+   "def": "moving at high speed",
+   "th": "เร็ว",
+   "col": [
+    "fast food",
+    "so fast",
+    "a fast train"
+   ],
+   "you": "What's the fastest way to get to your work?",
+   "emoji": "🚄",
+   "art": "| train@120/130*1.6 lines@30/130*1.2 lines@34/108*0.8"
+  }
+ ]
+}

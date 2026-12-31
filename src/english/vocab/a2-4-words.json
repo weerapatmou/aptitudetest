@@ -1,0 +1,356 @@
+{
+ "id": "a2-4-words",
+ "title": "Small words in conversation 2",
+ "th": "คำเล็ก ๆ ในบทสนทนา 2",
+ "emoji": "💬",
+ "bg": "#f4f1e8",
+ "section": "a2",
+ "cards": [
+  {
+   "id": "sadly",
+   "word": "sadly",
+   "pos": "adverb",
+   "en": "[Sadly], the shop was closed when we got there.",
+   "def": "a word to show something is a pity",
+   "th": "น่าเสียดาย อย่างเศร้า",
+   "col": [
+    "sadly, no",
+    "sadly for us"
+   ],
+   "you": "What sadly closed in your town?",
+   "emoji": "😔",
+   "art": "f2:sorry:down@sl | ^shopfront@145/100*1.3 t:CLOSED@145/150*0.9"
+  },
+  {
+   "id": "seem",
+   "word": "seem",
+   "pos": "verb",
+   "en": "You [seem] tired today. Are you OK?",
+   "def": "look or appear to be",
+   "th": "ดูเหมือน",
+   "col": [
+    "seem tired",
+    "seem like"
+   ],
+   "you": "Who seems happy at your work today?",
+   "emoji": "🥱",
+   "art": "f2:worried@l,m1:sorry:down:sleep@r! | zzz@side1 question@side"
+  },
+  {
+   "id": "sense",
+   "word": "sense",
+   "pos": "noun",
+   "en": "He has a great [sense] of humour.",
+   "def": "a natural ability to understand or feel something",
+   "th": "ความรู้สึก สามัญสำนึก",
+   "col": [
+    "sense of humour",
+    "make sense"
+   ],
+   "you": "Who has the best sense of humour you know?",
+   "emoji": "😂",
+   "art": "m1:laugh@l,f2:laugh@r! | say@side*0.8 sparkle@side/0/-2*0.5 note@100/30*0.6"
+  },
+  {
+   "id": "several",
+   "word": "several",
+   "pos": "determiner",
+   "en": "I have [several] books about flying.",
+   "def": "more than two but not many",
+   "th": "หลาย (บาง)",
+   "col": [
+    "several times",
+    "several people"
+   ],
+   "you": "What do you have several of?",
+   "emoji": "📚",
+   "art": "m4:happy:hold | books@hC/0/-4*0.9 plane@160/50*0.6"
+  },
+  {
+   "id": "since",
+   "word": "since",
+   "pos": "preposition",
+   "en": "I've lived in this house [since] 2015.",
+   "def": "from a time in the past until now",
+   "th": "ตั้งแต่",
+   "col": [
+    "since then",
+    "since last year"
+   ],
+   "you": "How long have you lived in your home?",
+   "emoji": "🏠",
+   "art": "om:happy:wave@sl | ^house@145/110*1.4 t:2015@145/30*1.5"
+  },
+  {
+   "id": "somewhere",
+   "word": "somewhere",
+   "pos": "adverb",
+   "en": "I left my phone [somewhere] in the house.",
+   "def": "in a place you do not know or say",
+   "th": "ที่ไหนสักแห่ง",
+   "col": [
+    "somewhere else",
+    "somewhere near"
+   ],
+   "you": "Where would you like to go somewhere new?",
+   "emoji": "📍",
+   "art": "f1:thinking:out | think@156/44 phone@156/42*0.5 question@182/20*0.8"
+  },
+  {
+   "id": "such",
+   "word": "such",
+   "pos": "determiner",
+   "en": "It was [such] a beautiful day!",
+   "def": "used to make what you say stronger",
+   "th": "...มาก ช่างเป็น...",
+   "col": [
+    "such a nice day",
+    "such a shame"
+   ],
+   "you": "What was such a good day for you?",
+   "emoji": "☀️",
+   "art": "f3:happy:up | ^sun@160/40*0.9 sparkle@40/60 sparkle@170/120*0.7"
+  },
+  {
+   "id": "suddenly",
+   "word": "suddenly",
+   "pos": "adverb",
+   "en": "[Suddenly], all the lights went out.",
+   "def": "very quickly and when you don't expect it",
+   "th": "ทันใดนั้น อย่างกะทันหัน",
+   "col": [
+    "suddenly stop",
+    "all of a sudden"
+   ],
+   "you": "What happened suddenly to you recently?",
+   "emoji": "💡",
+   "art": "f2:surprised:up | #b8bfd0 exclaim@side bulb@160/40*0.8 cross@160/40*0.8"
+  },
+  {
+   "id": "suppose",
+   "word": "suppose",
+   "pos": "verb",
+   "en": "I [suppose] we could take a taxi.",
+   "def": "think something is probably true or OK",
+   "th": "คิดว่า น่าจะ",
+   "col": [
+    "I suppose so",
+    "suppose that"
+   ],
+   "you": "How do you suppose you'll get home today?",
+   "emoji": "🚕",
+   "art": "m1:thinking:shrug | think@156/46 taxi@156/44*0.5"
+  },
+  {
+   "id": "themselves",
+   "word": "themselves",
+   "pos": "pronoun",
+   "en": "The kids made dinner by [themselves].",
+   "def": "the same people the sentence is about",
+   "th": "พวกเขาเอง ตัวพวกเขา",
+   "col": [
+    "by themselves",
+    "enjoy themselves"
+   ],
+   "you": "What could you do by yourself as a child?",
+   "emoji": "🍲",
+   "art": "m5:happy:hold@l,f5:happy:hold@r! | pot@100/180*0.9 steam@100/150*0.6"
+  },
+  {
+   "id": "unfortunately",
+   "word": "unfortunately",
+   "pos": "adverb",
+   "en": "[Unfortunately], it rained all weekend.",
+   "def": "a word to say something is bad luck",
+   "th": "โชคไม่ดีที่ น่าเสียดายที่",
+   "col": [
+    "unfortunately, no",
+    "but unfortunately"
+   ],
+   "you": "What unfortunate thing happened last week?",
+   "emoji": "🌧️",
+   "art": "m2:sorry:down | ^cloudgray@100/26*1.5 ^rain@90/52*1.4 gloom@side/4/-14*0.6"
+  },
+  {
+   "id": "used-to",
+   "word": "used to",
+   "pos": "modal verb",
+   "en": "I [used to] play the piano as a kid.",
+   "def": "did something often in the past but not now",
+   "th": "เคย (ทำเป็นประจำในอดีต)",
+   "col": [
+    "used to live",
+    "used to be"
+   ],
+   "you": "What did you use to do as a child?",
+   "emoji": "🎹",
+   "art": "od:thinking:chest | think@156/46 piano@156/44*0.5"
+  },
+  {
+   "id": "while",
+   "word": "while",
+   "pos": "conjunction",
+   "en": "I listen to music [while] I cook.",
+   "def": "during the same time as",
+   "th": "ขณะที่",
+   "col": [
+    "while I was",
+    "while you wait"
+   ],
+   "you": "What do you do while you cook?",
+   "emoji": "🎧",
+   "art": "f2:happy:down | headphones@head*1.6 pot@150/178*0.8 note@side"
+  },
+  {
+   "id": "whose",
+   "word": "whose",
+   "pos": "determiner",
+   "en": "[Whose] umbrella is this?",
+   "def": "used to ask who something belongs to",
+   "th": "ของใคร",
+   "col": [
+    "whose bag",
+    "whose turn"
+   ],
+   "you": "Whose phone rings the most in your family?",
+   "emoji": "☂️",
+   "art": "f3:curious:holdR | umbrellaclosed@hR/0/-6*1.3 question@side"
+  },
+  {
+   "id": "yet",
+   "word": "yet",
+   "pos": "adverb",
+   "en": "Have you finished your homework [yet]?",
+   "def": "until now",
+   "th": "แล้วหรือยัง ยัง",
+   "col": [
+    "not yet",
+    "have you...yet"
+   ],
+   "you": "What haven't you done yet today?",
+   "emoji": "📝",
+   "art": "f2:curious@l,m5:sorry:hold@r! | books@hC1*0.5 say@side*0.8 question@side/0/-2*0.6"
+  },
+  {
+   "id": "yours",
+   "word": "yours",
+   "pos": "pronoun",
+   "en": "Is this bag [yours]?",
+   "def": "belonging to you",
+   "th": "ของคุณ",
+   "col": [
+    "is this yours",
+    "a friend of yours"
+   ],
+   "you": "Is the phone on the table yours?",
+   "emoji": "👜",
+   "art": "f2:curious:holdR@l,m3:happy:chest@r! | handbag@hR*1.1 question@100/30"
+  },
+  {
+   "id": "zero",
+   "word": "zero",
+   "pos": "number",
+   "en": "It's [zero] degrees outside!",
+   "def": "the number 0",
+   "th": "ศูนย์",
+   "col": [
+    "zero degrees",
+    "below zero"
+   ],
+   "you": "What's the coldest place you've been?",
+   "emoji": "🥶",
+   "art": "m3:worried:chest | thermo@160/110*1.3 t:0°C@160/40*1.4 snow@40/40*0.7 cold@head*1"
+  },
+  {
+   "id": "shut",
+   "word": "shut",
+   "pos": "verb",
+   "en": "Please [shut] the door behind you.",
+   "def": "close something",
+   "th": "ปิด",
+   "col": [
+    "shut the door",
+    "shut down"
+   ],
+   "you": "Do you shut the window at night?",
+   "emoji": "🚪",
+   "art": "f1:happy:point@l | ^door@150/108*2 arrowleft@150/50*0.8"
+  },
+  {
+   "id": "steal",
+   "word": "steal",
+   "pos": "verb",
+   "en": "Someone [stole] my bike last night.",
+   "def": "take something that is not yours",
+   "th": "ขโมย",
+   "col": [
+    "steal a bike",
+    "get stolen"
+   ],
+   "you": "How do you keep your bike safe?",
+   "emoji": "🚲",
+   "art": "m2:surprised:face@sl | bicycle@145/150*1.4 cross@145/150*1.6 police@180/60*0.7"
+  },
+  {
+   "id": "trouble",
+   "word": "trouble",
+   "pos": "noun",
+   "en": "We had car [trouble] on the way home.",
+   "def": "a problem or difficulty",
+   "th": "ปัญหา ความยุ่งยาก",
+   "col": [
+    "car trouble",
+    "have trouble",
+    "in trouble"
+   ],
+   "you": "What trouble did you have last week?",
+   "emoji": "🚗",
+   "art": "m2:worried:out@sl | car@145/165*1.2 puff@150/120*1 exclaim@180/80"
+  },
+  {
+   "id": "wish",
+   "word": "wish",
+   "pos": "verb",
+   "en": "I [wish] I could fly a plane.",
+   "def": "want something that is not real now",
+   "th": "อยาก ปรารถนา",
+   "col": [
+    "I wish I could",
+    "make a wish"
+   ],
+   "you": "What do you wish you could do?",
+   "emoji": "🌠",
+   "art": "m5:thinking:chest | think@156/46 plane@156/44*0.6 star@40/40*0.6"
+  },
+  {
+   "id": "understanding",
+   "word": "understanding",
+   "pos": "noun",
+   "en": "Pilots need a good [understanding] of the weather.",
+   "def": "knowing how something works",
+   "th": "ความเข้าใจ",
+   "col": [
+    "a good understanding",
+    "understanding of"
+   ],
+   "you": "What do you have a good understanding of?",
+   "emoji": "🌦️",
+   "art": "m1:happy:point@l | ^tv_weather@150/90*1.4 check@180/40*0.8"
+  },
+  {
+   "id": "sort",
+   "word": "sort",
+   "pos": "noun",
+   "en": "What [sort] of music do you like?",
+   "def": "a type or kind",
+   "th": "ประเภท ชนิด",
+   "col": [
+    "what sort of",
+    "all sorts of"
+   ],
+   "you": "What sort of movies do you like?",
+   "emoji": "🎵",
+   "art": "f2:curious@l,m3:thinking@r! | say@side*0.9 note@side/0/-2*0.5 question@side1"
+  }
+ ]
+}

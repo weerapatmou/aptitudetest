@@ -1,0 +1,325 @@
+{
+ "id": "a2-1-ideas",
+ "title": "Ideas and choices",
+ "th": "ความคิดและการเลือก",
+ "emoji": "💭",
+ "bg": "#fdf3e7",
+ "section": "a2",
+ "cards": [
+  {
+   "id": "advantage",
+   "word": "advantage",
+   "pos": "noun",
+   "en": "Speaking English is a big [advantage] for pilots.",
+   "def": "something that helps you do better than others",
+   "th": "ข้อได้เปรียบ",
+   "col": [
+    "a big advantage",
+    "take advantage of"
+   ],
+   "you": "What advantage do you have in your job?",
+   "emoji": "➕",
+   "art": "m3:happy:chest | plane@164/50*0.8 arrowup@36/70 star@164/150*0.8"
+  },
+  {
+   "id": "adventure",
+   "word": "adventure",
+   "pos": "noun",
+   "en": "Our trip to the jungle was a real [adventure].",
+   "def": "an exciting and unusual experience",
+   "th": "การผจญภัย",
+   "col": [
+    "a big adventure",
+    "an adventure story"
+   ],
+   "you": "What's your greatest adventure?",
+   "emoji": "🧭",
+   "art": "f2:excited:holdR | ^mountain@100/70*1.6 compass@hR/4/-6*0.8 backpack@40/168*0.7"
+  },
+  {
+   "id": "alternative",
+   "word": "alternative",
+   "pos": "noun",
+   "en": "If the bus is late, the train is a good [alternative].",
+   "def": "another choice you can use instead",
+   "th": "ทางเลือกอื่น",
+   "col": [
+    "a good alternative",
+    "no alternative"
+   ],
+   "you": "What's your alternative way to work?",
+   "emoji": "🔀",
+   "art": "m4:thinking:shrug@sc | bus@40/60*0.6 train@162/60*0.6 arrowleft@64/100*0.6 arrowright@136/100*0.6"
+  },
+  {
+   "id": "amount",
+   "word": "amount",
+   "pos": "noun",
+   "en": "You only need a small [amount] of salt.",
+   "def": "how much there is of something",
+   "th": "ปริมาณ",
+   "col": [
+    "a small amount",
+    "a large amount of"
+   ],
+   "you": "How much water do you drink every day?",
+   "emoji": "⚖️",
+   "art": "f3:happy:holdR | shaker@hR/4/-10*0.8 pot@40/168*0.9"
+  },
+  {
+   "id": "appearance",
+   "word": "appearance",
+   "pos": "noun",
+   "en": "Your [appearance] matters at a job interview.",
+   "def": "the way someone looks",
+   "th": "รูปลักษณ์ การแต่งกาย",
+   "col": [
+    "neat appearance",
+    "change your appearance"
+   ],
+   "you": "How do you dress for an interview?",
+   "emoji": "👔",
+   "art": "m1:happy:chest | tie@belly/0/-24*0.8 sparkle@164/60 sparkle@36/100*0.7"
+  },
+  {
+   "id": "argument",
+   "word": "argument",
+   "pos": "noun",
+   "en": "My neighbors had a loud [argument] last night.",
+   "def": "an angry talk between people who disagree",
+   "th": "การทะเลาะ",
+   "col": [
+    "have an argument",
+    "a big argument"
+   ],
+   "you": "How do you stop an argument?",
+   "emoji": "💢",
+   "art": "f4:annoyed:point@l,m2:annoyed:out@r! | bang@100/40 anger@side*0.7"
+  },
+  {
+   "id": "arrangement",
+   "word": "arrangement",
+   "pos": "noun",
+   "en": "We made an [arrangement] to meet at six.",
+   "def": "a plan made together with someone",
+   "th": "การนัดหมาย การเตรียมการ",
+   "col": [
+    "make arrangements",
+    "travel arrangements"
+   ],
+   "you": "What arrangements do you make before a trip?",
+   "emoji": "🤝",
+   "art": "f1:happy:phone@l,m3:happy:phone@r! | clock@100/40*0.8 t:6:00@100/76*0.9"
+  },
+  {
+   "id": "attention",
+   "word": "attention",
+   "pos": "noun",
+   "en": "Please pay [attention] to the safety video.",
+   "def": "careful listening or watching",
+   "th": "ความสนใจ",
+   "col": [
+    "pay attention",
+    "get attention"
+   ],
+   "you": "When is it hard to pay attention?",
+   "emoji": "👀",
+   "art": "m2:curious@sc | ^tv@100/34*1.3 lifevest@100/30*0.7 exclaim@170/40"
+  },
+  {
+   "id": "award",
+   "word": "award",
+   "pos": "noun",
+   "en": "She won an [award] for best student.",
+   "def": "a prize for doing something well",
+   "th": "รางวัล",
+   "col": [
+    "win an award",
+    "award ceremony"
+   ],
+   "you": "Have you ever won an award?",
+   "emoji": "🏆",
+   "art": "f5:excited:hold | trophy@hC/0/-8*1 confetti@100/30"
+  },
+  {
+   "id": "behavior",
+   "word": "behavior",
+   "pos": "noun",
+   "en": "The teacher was happy with the kids' [behavior].",
+   "def": "the way someone acts",
+   "th": "พฤติกรรม",
+   "col": [
+    "good behavior",
+    "bad behavior"
+   ],
+   "you": "How would you describe your behavior as a kid?",
+   "emoji": "🙂",
+   "art": "f2:happy:point@l,m1:happy@sr | star@top1/0/-6*0.8 check@100/36"
+  },
+  {
+   "id": "benefit",
+   "word": "benefit",
+   "pos": "noun",
+   "en": "One [benefit] of this job is free flights.",
+   "def": "a good thing you get from something",
+   "th": "ประโยชน์ สวัสดิการ",
+   "col": [
+    "the benefits of",
+    "health benefits"
+   ],
+   "you": "What job benefits are important to you?",
+   "emoji": "🎁",
+   "art": "m4:happy:holdR | ticket@hR/4/-6*0.8 plane@162/50*0.8 check@36/60"
+  },
+  {
+   "id": "billion",
+   "word": "billion",
+   "pos": "number",
+   "en": "There are about eight [billion] people on Earth.",
+   "def": "a thousand million (1,000,000,000)",
+   "th": "พันล้าน",
+   "col": [
+    "eight billion",
+    "billions of"
+   ],
+   "you": "How many people live in your country?",
+   "emoji": "🌐",
+   "art": "| globe@100/90*2 t:8,000,000,000@100/178*1"
+  },
+  {
+   "id": "cartoon",
+   "word": "cartoon",
+   "pos": "noun",
+   "en": "I watched [cartoons] every Saturday morning as a kid.",
+   "def": "a funny film or TV show made of drawings",
+   "th": "การ์ตูน",
+   "col": [
+    "watch cartoons",
+    "cartoon character"
+   ],
+   "you": "What cartoon did you love as a kid?",
+   "emoji": "📺",
+   "art": "m1:laugh@sc | ^tv@100/46*1.3 cat@100/42*0.5 sparkle@170/40"
+  },
+  {
+   "id": "case",
+   "word": "case",
+   "pos": "noun",
+   "en": "Take an umbrella just in [case] it rains.",
+   "def": "a situation; in case = to be ready if something happens",
+   "th": "กรณี เผื่อ",
+   "col": [
+    "in case",
+    "in that case"
+   ],
+   "you": "What do you carry just in case?",
+   "emoji": "☂️",
+   "art": "f3:happy:holdR | umbrellaclosed@hR/4/-4*0.9 cloudgray@164/36*0.8"
+  },
+  {
+   "id": "chance",
+   "word": "chance",
+   "pos": "noun",
+   "en": "There's a good [chance] it will rain later.",
+   "def": "how likely something is to happen",
+   "th": "โอกาส ความเป็นไปได้",
+   "col": [
+    "a good chance",
+    "a 50% chance"
+   ],
+   "you": "What's the chance you'll travel this year?",
+   "emoji": "🎲",
+   "art": "m2:thinking@l | ^tv_weather@154/92*1.3 t:70%@154/150*1"
+  },
+  {
+   "id": "choice",
+   "word": "choice",
+   "pos": "noun",
+   "en": "You have a [choice] of chicken or fish.",
+   "def": "the chance to pick between things",
+   "th": "ทางเลือก",
+   "col": [
+    "make a choice",
+    "a good choice"
+   ],
+   "you": "What's a hard choice you made?",
+   "emoji": "🍽️",
+   "art": "f1:thinking@sc | drumstick@40/66*1.3 fishy@160/66*1.3 question@100/24*0.8"
+  },
+  {
+   "id": "comedy",
+   "word": "comedy",
+   "pos": "noun",
+   "en": "Let's watch a [comedy] tonight. I need a laugh.",
+   "def": "a funny film or show",
+   "th": "หนังตลก",
+   "col": [
+    "romantic comedy",
+    "a comedy show"
+   ],
+   "you": "What's your favourite comedy?",
+   "emoji": "😂",
+   "art": "f2:laugh@l,m3:laugh@r! | ^tv@100/40*0.9 popcorn@100/172*0.9"
+  },
+  {
+   "id": "comment",
+   "word": "comment",
+   "pos": "noun",
+   "en": "Thanks for your nice [comment] on my photo.",
+   "def": "something you say or write about something",
+   "th": "ความคิดเห็น คอมเมนต์",
+   "col": [
+    "leave a comment",
+    "a nice comment"
+   ],
+   "you": "Do you comment on friends' posts?",
+   "emoji": "💬",
+   "art": "f4:happy:hold | phone@hC/0/-6*0.9 bubble@164/48*1 heart@40/60*0.8"
+  },
+  {
+   "id": "competition",
+   "word": "competition",
+   "pos": "noun",
+   "en": "She won first prize in a singing [competition].",
+   "def": "an event where people try to win",
+   "th": "การแข่งขัน",
+   "col": [
+    "win a competition",
+    "enter a competition"
+   ],
+   "you": "Have you ever entered a competition?",
+   "emoji": "🥇",
+   "art": "f2:excited:holdR | mic@hR/2/-10*0.8 medal@belly/0/-14*0.9 note@164/50"
+  },
+  {
+   "id": "context",
+   "word": "context",
+   "pos": "noun",
+   "en": "You can often guess a word's meaning from the [context].",
+   "def": "the words or situation around something that help explain it",
+   "th": "บริบท",
+   "col": [
+    "in context",
+    "out of context"
+   ],
+   "you": "How do you guess new words?",
+   "emoji": "🔎",
+   "art": "m1:thinking:hold | bookopen@hC/0/-6*1 bulb@top/0/-10*0.7"
+  },
+  {
+   "id": "decision",
+   "word": "decision",
+   "pos": "noun",
+   "en": "Choosing a career is a big [decision].",
+   "def": "a choice you make after thinking",
+   "th": "การตัดสินใจ",
+   "col": [
+    "make a decision",
+    "a big decision"
+   ],
+   "you": "What's the biggest decision you've made?",
+   "emoji": "🤔",
+   "art": "f3:thinking:shrug | think@162/40 plane@150/38*0.4 question@174/36*0.5"
+  }
+ ]
+}

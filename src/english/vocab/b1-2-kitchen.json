@@ -1,0 +1,266 @@
+{
+ "id": "b1-2-kitchen",
+ "title": "In the kitchen",
+ "th": "ในครัว",
+ "emoji": "🍳",
+ "bg": "#fdf3e7",
+ "section": "b1",
+ "cards": [
+  {
+   "id": "flour",
+   "word": "flour",
+   "pos": "noun",
+   "en": "You need two cups of [flour] for this cake.",
+   "def": "a fine white powder made from crushed wheat, used for baking",
+   "th": "แป้งสาลี",
+   "col": [
+    "plain flour",
+    "a bag of flour",
+    "flour and sugar"
+   ],
+   "you": "Have you ever baked anything with flour?",
+   "emoji": "🌾",
+   "art": "f2:happy:hold | bowl@hC/0/-2*0.9 puff@hC/0/-16*0.9 cake@168/168*0.8 eggwhole@32/172*0.5"
+  },
+  {
+   "id": "frozen",
+   "word": "frozen",
+   "pos": "adjective",
+   "en": "I always keep some [frozen] vegetables in the freezer.",
+   "def": "so cold that it has turned hard like ice",
+   "th": "แช่แข็ง",
+   "col": [
+    "frozen food",
+    "frozen peas",
+    "frozen solid"
+   ],
+   "you": "What frozen food do you usually buy?",
+   "emoji": "🧊",
+   "art": "m3:curious:point@l | ^fridge@152/122*1.3 icecube@150/70*0.6 snow@178/40*0.6 cold@150/100"
+  },
+  {
+   "id": "fry",
+   "word": "fry",
+   "pos": "verb",
+   "en": "I'll [fry] a couple of eggs for breakfast.",
+   "def": "cook food in hot oil",
+   "th": "ทอด",
+   "col": [
+    "fry an egg",
+    "deep-fry",
+    "stir-fry"
+   ],
+   "you": "What's your favourite fried food?",
+   "emoji": "🍳",
+   "art": "f4:happy:holdR@l | stove@148/170*1.1 egg@148/130*0.9 steam@148/104*0.6 sparkle@184/80*0.6"
+  },
+  {
+   "id": "grain",
+   "word": "grain",
+   "pos": "noun",
+   "en": "Rice is the main [grain] people eat in Thailand.",
+   "def": "the small hard seeds of plants like rice or wheat, eaten as food",
+   "th": "ธัญพืช เมล็ดข้าว",
+   "col": [
+    "whole grain",
+    "a grain of rice",
+    "grain products"
+   ],
+   "you": "Which grains do you eat most often?",
+   "emoji": "🌾",
+   "art": "m2:happy:hold | ricebowl@hC/0/-4*1 sparkle@side*0.8 vegbasket@164/168*0.7"
+  },
+  {
+   "id": "ingredient",
+   "word": "ingredient",
+   "pos": "noun",
+   "en": "Do we have all the [ingredients] for green curry?",
+   "def": "one of the foods you put together to make a dish",
+   "th": "ส่วนผสม วัตถุดิบ",
+   "col": [
+    "main ingredient",
+    "fresh ingredients",
+    "a list of ingredients"
+   ],
+   "you": "What's the main ingredient in your favourite dish?",
+   "emoji": "🥕",
+   "art": "f1:thinking:holdR@l | notepad@hR/4/-8*0.9 carrot@124/170*1.1 onion@154/170*1 tomato@182/170*0.9 chili@154/124*1"
+  },
+  {
+   "id": "mix",
+   "word": "mix",
+   "pos": "verb",
+   "en": "[Mix] the eggs and the sugar together.",
+   "def": "stir different things so they become one",
+   "th": "ผสม คนให้เข้ากัน",
+   "col": [
+    "mix together",
+    "mix well",
+    "mix it up"
+   ],
+   "you": "What do you mix into your morning coffee?",
+   "emoji": "🥣",
+   "art": "od:happy:hold | bowl@hC/0/0*1 spoon@hC/4/-12*0.8~30 eggwhole@34/172*0.5 sugar@166/170*0.6"
+  },
+  {
+   "id": "mixture",
+   "word": "mixture",
+   "pos": "noun",
+   "en": "Pour the [mixture] into the pot and stir slowly.",
+   "def": "something made by putting different things together",
+   "th": "ส่วนผสม (ที่ผสมแล้ว)",
+   "col": [
+    "cake mixture",
+    "a mixture of",
+    "the right mixture"
+   ],
+   "you": "Are you a mixture of your mum and your dad?",
+   "emoji": "🥣",
+   "art": "f3:happy:holdR@l | pitcher@hR/10/-8*0.9~80 stream@112/140*0.8 pot@116/174*0.8"
+  },
+  {
+   "id": "pan",
+   "word": "pan",
+   "pos": "noun",
+   "en": "Heat a little oil in a [pan] first.",
+   "def": "a flat metal pot with a long handle, used for frying",
+   "th": "กระทะ",
+   "col": [
+    "frying pan",
+    "a non-stick pan",
+    "pots and pans"
+   ],
+   "you": "How many pans do you have at home?",
+   "emoji": "🍳",
+   "art": "f5:happy:holdR@l | stove@148/172*1.1 pan@148/134*1.2 drops@148/110*0.5"
+  },
+  {
+   "id": "pot",
+   "word": "pot",
+   "pos": "noun",
+   "en": "I made a big [pot] of soup for everyone.",
+   "def": "a deep round container used for cooking",
+   "th": "หม้อ",
+   "col": [
+    "a pot of soup",
+    "a cooking pot",
+    "pots and pans"
+   ],
+   "you": "What do you cook in a big pot?",
+   "emoji": "🍲",
+   "art": "om:happy:hold | pot@hC/0/-4*1.2 steam@hC/0/-28*0.7 hearts@side*0.6"
+  },
+  {
+   "id": "powder",
+   "word": "powder",
+   "pos": "noun",
+   "en": "Add a spoonful of chili [powder] to the soup.",
+   "def": "a dry substance made of very tiny bits",
+   "th": "ผง",
+   "col": [
+    "chili powder",
+    "washing powder",
+    "milk powder"
+   ],
+   "you": "What powders do you use when you cook?",
+   "emoji": "🌶️",
+   "art": "m1:happy:holdR | spoon@hR/0/-12*0.8 puff@hR/0/-30*0.5 soup@44/170*0.9 chili@166/56*0.7"
+  },
+  {
+   "id": "mild",
+   "word": "mild",
+   "pos": "adjective",
+   "en": "I'll have the [mild] curry, please. Not too spicy.",
+   "def": "not strong, not spicy, not extreme",
+   "th": "อ่อน ๆ ไม่เผ็ด",
+   "col": [
+    "a mild curry",
+    "mild weather",
+    "a mild taste"
+   ],
+   "you": "Do you prefer mild or spicy food?",
+   "emoji": "🍛",
+   "art": "f2:happy:holdR | soup@hR/4/-4*0.8 chili@164/60*0.7 cross@164/60*0.9"
+  },
+  {
+   "id": "liquid",
+   "word": "liquid",
+   "pos": "noun",
+   "en": "You can't take [liquids] over 100 ml on the plane.",
+   "def": "something wet that flows, like water or oil",
+   "th": "ของเหลว",
+   "col": [
+    "liquid soap",
+    "clear liquid",
+    "liquids and gels"
+   ],
+   "you": "What liquids do you drink every day?",
+   "emoji": "💧",
+   "art": "m5:curious:holdR@l | bottle@hR/4/-8*0.8 drops@hR/4/-30*0.6 plane@152/50*0.8 t:100_ml@152/96*1.1"
+  },
+  {
+   "id": "layer",
+   "word": "layer",
+   "pos": "noun",
+   "en": "Put a thin [layer] of cheese on top.",
+   "def": "a flat sheet of something lying on or under something else",
+   "th": "ชั้น",
+   "col": [
+    "a thin layer",
+    "a layer of dust",
+    "wear layers"
+   ],
+   "you": "Do you wear layers when it's cold?",
+   "emoji": "🧀",
+   "art": "f1:happy:point@l | sandwich@152/156*1.8 cheese@152/104*1.1 arrowdown@152/68*0.8"
+  },
+  {
+   "id": "label",
+   "word": "label",
+   "pos": "noun",
+   "en": "Always read the [label] before you buy food.",
+   "def": "a small piece of paper on a product that gives information",
+   "th": "ฉลาก ป้าย",
+   "col": [
+    "price label",
+    "food label",
+    "read the label"
+   ],
+   "you": "Do you check food labels?",
+   "emoji": "🏷️",
+   "art": "m2:thinking:holdR | bottle@hR/2/-12*1.1 ticket@166/60*0.8 question@side*0.8"
+  },
+  {
+   "id": "poison",
+   "word": "poison",
+   "pos": "noun",
+   "en": "Keep the rat [poison] away from children.",
+   "def": "a substance that can make you very sick or kill you if it gets inside your body",
+   "th": "ยาพิษ สารพิษ",
+   "col": [
+    "rat poison",
+    "full of poison",
+    "poison gas"
+   ],
+   "you": "Where do you keep dangerous things at home?",
+   "emoji": "☠️",
+   "art": "m4:worried:point@l | bottle@152/156*1.2 noentry@152/86*0.9 exclaim@182/50*0.7"
+  },
+  {
+   "id": "medium",
+   "word": "medium",
+   "pos": "adjective",
+   "en": "I'd like a [medium] coffee, please.",
+   "def": "in the middle, not big and not small",
+   "th": "ขนาดกลาง กลาง ๆ",
+   "col": [
+    "medium size",
+    "medium heat",
+    "medium-rare"
+   ],
+   "you": "Do you usually get a small, medium or large coffee?",
+   "emoji": "🥤",
+   "art": "m1:happy:point@l | coffeebig@118/172*0.6 coffeebig@148/164*0.85 coffeebig@182/154*1.1 check@148/118*0.9"
+  }
+ ]
+}

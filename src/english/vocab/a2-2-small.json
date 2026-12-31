@@ -1,0 +1,280 @@
+{
+ "id": "a2-2-small",
+ "title": "Small but useful words",
+ "th": "คำเล็กแต่ใช้บ่อย",
+ "emoji": "💬",
+ "bg": "#e9f2fc",
+ "section": "a2",
+ "cards": [
+  {
+   "id": "differently",
+   "word": "differently",
+   "pos": "adverb",
+   "en": "My brother and I see things very [differently].",
+   "def": "in a different way",
+   "th": "แตกต่างกัน ต่างกัน",
+   "col": [
+    "think differently",
+    "do things differently"
+   ],
+   "you": "What do you do differently from your parents?",
+   "emoji": "🔀",
+   "art": "m2:thinking@l,f3:thinking@r! | think@top/0/-6*0.8 sun@top/0/-8*0.4 think@top1/0/-6*0.8 moon@top1/0/-8*0.4"
+  },
+  {
+   "id": "easily",
+   "word": "easily",
+   "pos": "adverb",
+   "en": "She [easily] passed the test – she got 98%.",
+   "def": "with no difficulty",
+   "th": "อย่างง่ายดาย",
+   "col": [
+    "easily pass",
+    "could easily"
+   ],
+   "you": "What can you do easily that others find hard?",
+   "emoji": "😎",
+   "art": "f1:happy:hold | papers@hC/0/-6*0.9 t:98@164/50*1.6 check@40/60*1"
+  },
+  {
+   "id": "either",
+   "word": "either",
+   "pos": "pronoun",
+   "en": "Tea or coffee? [Either] is fine, thanks.",
+   "def": "one or the other of two",
+   "th": "อันไหนก็ได้ อย่างใดอย่างหนึ่ง",
+   "col": [
+    "either one",
+    "either side"
+   ],
+   "you": "Tea or coffee, or are you happy with either?",
+   "emoji": "🤷",
+   "art": "m3:happy:out | teacup@40/150*0.9 coffeebig@162/150*0.9"
+  },
+  {
+   "id": "especially",
+   "word": "especially",
+   "pos": "adverb",
+   "en": "I love fruit, [especially] bananas.",
+   "def": "more than others; most of all",
+   "th": "โดยเฉพาะ",
+   "col": [
+    "especially when",
+    "especially for"
+   ],
+   "you": "What food do you love, especially in summer?",
+   "emoji": "🍌",
+   "art": "f3:happy:chest | fruitbowl@44/164*0.9 banana@158/92*1.2 hearts@158/50*0.8"
+  },
+  {
+   "id": "everywhere",
+   "word": "everywhere",
+   "pos": "adverb",
+   "en": "I've looked [everywhere] for my keys!",
+   "def": "in all places",
+   "th": "ทุกที่",
+   "col": [
+    "look everywhere",
+    "everywhere you go"
+   ],
+   "you": "What do you take everywhere with you?",
+   "emoji": "🔑",
+   "art": "m1:worried:shrug | question@36/50 question@164/50 question@36/140*0.8 question@164/140*0.8"
+  },
+  {
+   "id": "exactly",
+   "word": "exactly",
+   "pos": "adverb",
+   "en": "The train left at [exactly] 9:00.",
+   "def": "with no difference at all",
+   "th": "ตรงเป๊ะ พอดี",
+   "col": [
+    "exactly right",
+    "at exactly"
+   ],
+   "you": "Do you always arrive exactly on time?",
+   "emoji": "🕘",
+   "art": "m2:surprised:out@l~4 | ^train@152/116*1.3 t:9:00@152/44*1.4"
+  },
+  {
+   "id": "except",
+   "word": "except",
+   "pos": "preposition",
+   "en": "Everyone came to the party [except] Tom.",
+   "def": "but not; leaving out",
+   "th": "ยกเว้น",
+   "col": [
+    "except for",
+    "every day except"
+   ],
+   "you": "What food do you eat, except fish?",
+   "emoji": "🙅",
+   "art": "f1:happy@sl,m2:happy@sc | partyhat@top/0/6 partyhat@top1/0/6 chair@153/162*0.9 cross@153/112*0.8"
+  },
+  {
+   "id": "extremely",
+   "word": "extremely",
+   "pos": "adverb",
+   "en": "It's [extremely] cold outside – wear a coat.",
+   "def": "very, very",
+   "th": "อย่างยิ่ง มาก ๆ",
+   "col": [
+    "extremely cold",
+    "extremely important"
+   ],
+   "you": "What's extremely difficult for you?",
+   "emoji": "🥶",
+   "art": "m3:sorry:chest | snow@36/40 snow@164/40*0.8 cold@side thermo@164/150"
+  },
+  {
+   "id": "finally",
+   "word": "finally",
+   "pos": "adverb",
+   "en": "After two hours, the bus [finally] arrived.",
+   "def": "at last, after a long time",
+   "th": "ในที่สุด",
+   "col": [
+    "finally arrived",
+    "at last"
+   ],
+   "you": "What did you finally do after a long wait?",
+   "emoji": "🚌",
+   "art": "m4:excited:up@l | ^bus@150/120*1.2 clock@36/40*0.6"
+  },
+  {
+   "id": "following",
+   "word": "following",
+   "pos": "adjective",
+   "en": "We left on Monday and came back the [following] week.",
+   "def": "next; coming after",
+   "th": "ถัดไป ต่อมา",
+   "col": [
+    "the following day",
+    "the following week"
+   ],
+   "you": "What did you do the following day after your last exam?",
+   "emoji": "➡️",
+   "art": "| calendar@52/96*1.2 arrowright@100/100 calendar@150/96*1.2 plane@100/160*0.7"
+  },
+  {
+   "id": "fortunately",
+   "word": "fortunately",
+   "pos": "adverb",
+   "en": "I lost my wallet, but [fortunately] someone found it.",
+   "def": "luckily",
+   "th": "โชคดีที่",
+   "col": [
+    "but fortunately",
+    "fortunately for me"
+   ],
+   "you": "When were you lucky recently?",
+   "emoji": "🍀",
+   "art": "f2:happy:chest@l,m1:happy:holdR@r! | wallet@hR1/4/-4*0.7 sparkle@100/50"
+  },
+  {
+   "id": "further",
+   "word": "further",
+   "pos": "adjective",
+   "en": "For [further] information, please visit our website.",
+   "def": "more; extra",
+   "th": "เพิ่มเติม",
+   "col": [
+    "further information",
+    "further details"
+   ],
+   "you": "Where do you look for more information?",
+   "emoji": "ℹ️",
+   "art": "m3:happy:point@l | ^monitor@152/96*1.3 t:+@152/90*1.5"
+  },
+  {
+   "id": "happily",
+   "word": "happily",
+   "pos": "adverb",
+   "en": "My grandparents have been [happily] married for fifty years.",
+   "def": "in a happy way",
+   "th": "อย่างมีความสุข",
+   "col": [
+    "happily married",
+    "live happily"
+   ],
+   "you": "Who do you know that is happily married?",
+   "emoji": "😊",
+   "art": "od:happy@l,om:happy@r! | hearts@100/40 t:50@100/150*1.2"
+  },
+  {
+   "id": "immediately",
+   "word": "immediately",
+   "pos": "adverb",
+   "en": "Call me [immediately] if you hear any news.",
+   "def": "now, without waiting",
+   "th": "ทันที",
+   "col": [
+    "immediately after",
+    "call immediately"
+   ],
+   "you": "What do you do immediately after waking up?",
+   "emoji": "⚡",
+   "art": "f3:worried:phone | phone@hR/0/2*0.7 exclaim@side lines@36/120"
+  },
+  {
+   "id": "including",
+   "word": "including",
+   "pos": "preposition",
+   "en": "The trip costs 5,000 baht, [including] flights and hotel.",
+   "def": "with something as part of the whole",
+   "th": "รวมถึง",
+   "col": [
+    "including tax",
+    "everyone including me"
+   ],
+   "you": "What does your rent include?",
+   "emoji": "🧾",
+   "art": "| t:5,000@100/36*1.5 plane@50/110*0.7 hotel@150/110*0.7 check@50/164*0.8 check@150/164*0.8"
+  },
+  {
+   "id": "inside",
+   "word": "inside",
+   "pos": "preposition",
+   "en": "The cat is sleeping [inside] the box.",
+   "def": "in or into something",
+   "th": "ข้างใน",
+   "col": [
+    "inside the box",
+    "go inside"
+   ],
+   "you": "What's inside your bag right now?",
+   "emoji": "📦",
+   "art": "m1:curious:point@l | ^cat@150/150*0.8 box@150/172*1.3 zzz@176/110*0.7"
+  },
+  {
+   "id": "instead",
+   "word": "instead",
+   "pos": "adverb",
+   "en": "There was no tea, so I had coffee [instead].",
+   "def": "in place of something else",
+   "th": "แทน",
+   "col": [
+    "have it instead",
+    "go instead"
+   ],
+   "you": "What do you drink instead of coffee?",
+   "emoji": "🔄",
+   "art": "m2:happy:holdR | coffeebig@hR/4/-4*0.6 teacup@40/60*0.8 cross@40/60*0.9"
+  },
+  {
+   "id": "instead-of",
+   "word": "instead of",
+   "pos": "preposition",
+   "en": "Let's walk [instead of] taking a taxi.",
+   "def": "in place of",
+   "th": "แทนที่จะ",
+   "col": [
+    "instead of driving",
+    "instead of me"
+   ],
+   "you": "Do you ever walk instead of taking a taxi?",
+   "emoji": "🚶",
+   "art": "f1:happy@l~4 | taxi@152/120*1.3 cross@152/120*1.3 lines@4/130*0.8"
+  }
+ ]
+}

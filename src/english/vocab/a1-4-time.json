@@ -1,0 +1,347 @@
+{
+ "id": "a1-4-time",
+ "title": "Time and weather",
+ "th": "เวลาและอากาศ",
+ "emoji": "⛅",
+ "bg": "#fdf3e7",
+ "section": "a1",
+ "cards": [
+  {
+   "id": "today",
+   "word": "today",
+   "pos": "adverb",
+   "en": "It's really hot [today].",
+   "def": "on this day",
+   "th": "วันนี้",
+   "col": [
+    "today's weather",
+    "see you today"
+   ],
+   "you": "What are you doing today?",
+   "emoji": "☀️",
+   "art": "f2:worried:out@sl | sun@150/46*1.3 ^calendar@150/136*1.2 sweat@side"
+  },
+  {
+   "id": "tomorrow",
+   "word": "tomorrow",
+   "pos": "adverb",
+   "en": "See you [tomorrow] at nine!",
+   "def": "on the day after today",
+   "th": "พรุ่งนี้",
+   "col": [
+    "see you tomorrow",
+    "tomorrow morning"
+   ],
+   "you": "What will you do tomorrow?",
+   "emoji": "👋",
+   "art": "f1:happy:wave@l,m3:happy:wave@r! | ^calendar@76/34*0.8 t:9:00@126/36*1.3"
+  },
+  {
+   "id": "tonight",
+   "word": "tonight",
+   "pos": "adverb",
+   "en": "Let's watch a movie [tonight].",
+   "def": "this evening or night",
+   "th": "คืนนี้",
+   "col": [
+    "tonight's dinner",
+    "see you tonight"
+   ],
+   "you": "What are you doing tonight?",
+   "emoji": "🌙",
+   "art": "m2:happy@l,f3:happy@r! | #e1e5f0 ^windownight@100/50*1.1 popcorn@100/168*0.8"
+  },
+  {
+   "id": "yesterday",
+   "word": "yesterday",
+   "pos": "adverb",
+   "en": "I saw a great movie [yesterday].",
+   "def": "on the day before today",
+   "th": "เมื่อวาน",
+   "col": [
+    "yesterday morning",
+    "the day before yesterday"
+   ],
+   "you": "What did you do yesterday?",
+   "emoji": "🎬",
+   "art": "f4:happy@sl | think@150/58*1.4 popcorn@150/54*0.9 arrowleft@150/140*1.2"
+  },
+  {
+   "id": "time",
+   "word": "time",
+   "pos": "noun",
+   "en": "What [time] is it now?",
+   "def": "the hour and minutes shown on a clock",
+   "th": "เวลา",
+   "col": [
+    "what time",
+    "on time",
+    "free time"
+   ],
+   "you": "What time do you usually go to bed?",
+   "emoji": "🕒",
+   "art": "m1:curious:point@sl | clock@150/96*1.6 question@182/40"
+  },
+  {
+   "id": "soon",
+   "word": "soon",
+   "pos": "adverb",
+   "en": "The bus will be here [soon].",
+   "def": "after a short time",
+   "th": "เร็ว ๆ นี้ อีกไม่นาน",
+   "col": [
+    "very soon",
+    "see you soon"
+   ],
+   "you": "What are you looking forward to soon?",
+   "emoji": "🚌",
+   "art": "f2:happy@sl | ^bus_stop@100/118*1.2 bus@164/156*1.0"
+  },
+  {
+   "id": "sometimes",
+   "word": "sometimes",
+   "pos": "adverb",
+   "en": "I [sometimes] cook, but usually I eat out.",
+   "def": "on some days, not always",
+   "th": "บางครั้ง",
+   "col": [
+    "sometimes I",
+    "only sometimes"
+   ],
+   "you": "What do you sometimes do on weekends?",
+   "emoji": "🍳",
+   "art": "m3:thinking@sl | pot@150/156*1.2 steam@146/118*0.7"
+  },
+  {
+   "id": "usually",
+   "word": "usually",
+   "pos": "adverb",
+   "en": "I [usually] take the train to work.",
+   "def": "most of the time",
+   "th": "ปกติ มักจะ",
+   "col": [
+    "usually take",
+    "I usually"
+   ],
+   "you": "How do you usually get to work?",
+   "emoji": "🚆",
+   "art": "f5:happy:holdR@c | ^train@100/112*1.7 phone@hR*0.7"
+  },
+  {
+   "id": "then",
+   "word": "then",
+   "pos": "adverb",
+   "en": "First I take a shower, [then] I have breakfast.",
+   "def": "after that; next",
+   "th": "แล้วก็ จากนั้น",
+   "col": [
+    "and then",
+    "since then"
+   ],
+   "you": "What do you do first in the morning, and then?",
+   "emoji": "➡️",
+   "art": "m2:happy@sc | shower@36/44*0.9 arrowright@100/40*1 toast@164/46*0.9"
+  },
+  {
+   "id": "until",
+   "word": "until",
+   "pos": "preposition",
+   "en": "The shop is open [until] ten at night.",
+   "def": "up to a certain time",
+   "th": "จนถึง",
+   "col": [
+    "until late",
+    "wait until",
+    "not until"
+   ],
+   "you": "What time do you stay up until?",
+   "emoji": "🌃",
+   "art": "f3:happy:point@sl | #e1e5f0 ^shopfront@145/122*1.5 moon@172/34*0.8 t:10_PM@128/36*1.3"
+  },
+  {
+   "id": "still",
+   "word": "still",
+   "pos": "adverb",
+   "en": "Are you [still] at the office?",
+   "def": "continuing now, not finished yet",
+   "th": "ยังคง ยัง...อยู่",
+   "col": [
+    "still working",
+    "still here"
+   ],
+   "you": "What are you still learning?",
+   "emoji": "🏢",
+   "art": "m1:worried:phone@sc | #e1e5f0 ^windownight@44/60*0.9 desk@100/182*1.2 clock@166/48*0.6"
+  },
+  {
+   "id": "stop",
+   "word": "stop",
+   "pos": "verb",
+   "en": "Please [stop] the car here.",
+   "def": "end moving or doing something",
+   "th": "หยุด",
+   "col": [
+    "stop the car",
+    "stop talking",
+    "bus stop"
+   ],
+   "you": "What would you like to stop doing?",
+   "emoji": "✋",
+   "art": "m3:neutral:wave@sl | ^traffic@172/96*1.1 car@128/168*1.1"
+  },
+  {
+   "id": "start",
+   "word": "start",
+   "pos": "verb",
+   "en": "The movie [starts] at eight.",
+   "def": "begin",
+   "th": "เริ่ม",
+   "col": [
+    "start work",
+    "start again",
+    "get started"
+   ],
+   "you": "What time does your work start?",
+   "emoji": "🎬",
+   "art": "f1:excited@sl,m4:happy@sr! | ^tv@100/50*1.4 t:8:00@100/48*0.9 popcorn@100/172*0.7"
+  },
+  {
+   "id": "wait",
+   "word": "wait",
+   "pos": "verb",
+   "en": "Can you [wait] a minute, please?",
+   "def": "stay where you are until something happens",
+   "th": "รอ",
+   "col": [
+    "wait for",
+    "wait a minute",
+    "can't wait"
+   ],
+   "you": "Who do you often wait for?",
+   "emoji": "⏳",
+   "art": "m2:sorry:wave@l,f4:neutral@r! | dots@side1 clock@100/36*0.8"
+  },
+  {
+   "id": "wake",
+   "word": "wake",
+   "pos": "verb",
+   "en": "I [woke] up at five this morning.",
+   "def": "stop sleeping",
+   "th": "ตื่น",
+   "col": [
+    "wake up",
+    "wake someone up"
+   ],
+   "you": "What time do you wake up on weekdays?",
+   "emoji": "⏰",
+   "art": "f3:happy:up@c | ^headboard@100/118*1.5 blanket@100/166*1.6 clock@166/64*0.9 t:5:00@40/40*1.3"
+  },
+  {
+   "id": "warm",
+   "word": "warm",
+   "pos": "adjective",
+   "en": "It's nice and [warm] by the fire.",
+   "def": "a little hot in a pleasant way",
+   "th": "อุ่น",
+   "col": [
+    "warm weather",
+    "keep warm",
+    "warm clothes"
+   ],
+   "you": "Where do you go to keep warm?",
+   "emoji": "🔥",
+   "art": "om:happy:out@sl | #fdeee0 flame@150/150*1.4 heat@150/96*0.9"
+  },
+  {
+   "id": "weather",
+   "word": "weather",
+   "pos": "noun",
+   "en": "The [weather] is lovely today.",
+   "def": "how hot, cold, sunny or rainy it is",
+   "th": "อากาศ สภาพอากาศ",
+   "col": [
+    "good weather",
+    "weather forecast"
+   ],
+   "you": "What's the weather like today?",
+   "emoji": "🌤️",
+   "art": "m3:happy:point@sl | ^tv_weather@150/96*1.6"
+  },
+  {
+   "id": "sun",
+   "word": "sun",
+   "pos": "noun",
+   "en": "Don't sit in the [sun] for too long.",
+   "def": "the bright star that gives us light and heat",
+   "th": "ดวงอาทิตย์ แดด",
+   "col": [
+    "in the sun",
+    "the sun rises"
+   ],
+   "you": "Do you like sitting in the sun?",
+   "emoji": "☀️",
+   "art": "f2:happy@sl | sun@150/50*1.6 sunglasses@eyes*0.9 sunscreen@150/160*0.9"
+  },
+  {
+   "id": "snow",
+   "word": "snow",
+   "pos": "noun",
+   "en": "The mountains are covered in [snow].",
+   "def": "soft white ice that falls from the sky",
+   "th": "หิมะ",
+   "col": [
+    "heavy snow",
+    "snow falls"
+   ],
+   "you": "Have you ever seen snow?",
+   "emoji": "❄️",
+   "art": "f5:excited:up@sl | #eaf1f8 ^mountain@150/122*1.6 snow@60/36 snow@160/36*0.8 snow@112/60*0.6"
+  },
+  {
+   "id": "spring",
+   "word": "spring",
+   "pos": "noun",
+   "en": "The flowers come out in [spring].",
+   "def": "the season after winter",
+   "th": "ฤดูใบไม้ผลิ",
+   "col": [
+    "in spring",
+    "spring flowers"
+   ],
+   "you": "What's spring like where you live?",
+   "emoji": "🌸",
+   "art": "f1:happy:hold@sl | flower@hC*0.8 flower@118/172 flowerc-f4a6c0@148/172 flower@178/172 sun@160/40*0.8"
+  },
+  {
+   "id": "summer",
+   "word": "summer",
+   "pos": "noun",
+   "en": "We go to the beach every [summer].",
+   "def": "the hottest season of the year",
+   "th": "ฤดูร้อน",
+   "col": [
+    "this summer",
+    "summer holiday"
+   ],
+   "you": "What do you like to do in summer?",
+   "emoji": "🏖️",
+   "art": "m2:happy:wave@sl | ^beachset@142/134*1.6 sun@172/36*0.8"
+  },
+  {
+   "id": "winter",
+   "word": "winter",
+   "pos": "noun",
+   "en": "It gets dark early in [winter].",
+   "def": "the coldest season of the year",
+   "th": "ฤดูหนาว",
+   "col": [
+    "in winter",
+    "cold winter",
+    "winter coat"
+   ],
+   "you": "What do you wear in winter?",
+   "emoji": "🧣",
+   "art": "f4:worried:chest@sl | ^windownight@150/84*1.3 snow@150/84*0.6 cold@side"
+  }
+ ]
+}

@@ -1,0 +1,340 @@
+{
+ "id": "b2-2-linking",
+ "title": "Linking and degree words",
+ "th": "คำเชื่อมและคำบอกระดับ",
+ "emoji": "🔗",
+ "bg": "#f3eefb",
+ "section": "b2",
+ "cards": [
+  {
+   "id": "consequently",
+   "word": "consequently",
+   "pos": "adverb",
+   "en": "I missed the bus and [consequently] was late for class.",
+   "def": "as a result",
+   "th": "ดังนั้น ผลก็คือ",
+   "col": [
+    "and consequently",
+    "consequently, we"
+   ],
+   "you": "What happens when you oversleep?",
+   "emoji": "➡️",
+   "art": "m3:worried:out@r~8 | bus@50/146*1 clock@50/50*0.7 lines@96/140*0.8"
+  },
+  {
+   "id": "considerable",
+   "word": "considerable",
+   "pos": "adjective",
+   "en": "The repairs cost a [considerable] amount of money.",
+   "def": "large in size or amount",
+   "th": "มากพอสมควร มาก",
+   "col": [
+    "a considerable amount",
+    "considerable time"
+   ],
+   "you": "What costs a considerable amount where you live?",
+   "emoji": "💰",
+   "art": "m4:surprised:out@l | car@150/156*1.1 wrench@150/112*0.8 money@150/56*1.2"
+  },
+  {
+   "id": "considerably",
+   "word": "considerably",
+   "pos": "adverb",
+   "en": "It's [considerably] cooler in the mountains.",
+   "def": "much; by a lot",
+   "th": "มากทีเดียว อย่างมาก",
+   "col": [
+    "considerably cheaper",
+    "considerably better"
+   ],
+   "you": "Where is it much cooler than your city?",
+   "emoji": "🏔️",
+   "art": "f3:happy:chest@l | mountain@150/130*1.4 thermo@176/52*0.8 cold@side"
+  },
+  {
+   "id": "consistent",
+   "word": "consistent",
+   "pos": "adjective",
+   "en": "Her test scores are [consistent], always around 90.",
+   "def": "staying the same over time",
+   "th": "สม่ำเสมอ คงเส้นคงวา",
+   "col": [
+    "consistent results",
+    "be consistent"
+   ],
+   "you": "What are you consistent about?",
+   "emoji": "📊",
+   "art": "f5:happy:point@l | t:90@122/50*1.1 t:91@152/50*1.1 t:89@182/50*1.1 check@152/110"
+  },
+  {
+   "id": "consistently",
+   "word": "consistently",
+   "pos": "adverb",
+   "en": "He [consistently] arrives ten minutes early.",
+   "def": "every time, in the same way",
+   "th": "อย่างสม่ำเสมอ",
+   "col": [
+    "consistently good",
+    "perform consistently"
+   ],
+   "you": "What do you consistently do well?",
+   "emoji": "⏰",
+   "art": "m2:happy:wave | clock@40/60*0.9 calendar@160/140*0.9 check@160/64"
+  },
+  {
+   "id": "constant",
+   "word": "constant",
+   "pos": "adjective",
+   "en": "The [constant] noise from the road kept me awake.",
+   "def": "happening all the time without stopping",
+   "th": "ตลอดเวลา ไม่หยุด",
+   "col": [
+    "constant noise",
+    "constant pain"
+   ],
+   "you": "What constant noise annoys you?",
+   "emoji": "🔊",
+   "art": "m1:annoyed:face@l | ^windownight@150/80*1.2 car@150/164*1 bang@150/124*0.8"
+  },
+  {
+   "id": "constantly",
+   "word": "constantly",
+   "pos": "adverb",
+   "en": "My phone is [constantly] buzzing with messages.",
+   "def": "all the time; again and again",
+   "th": "ตลอดเวลา",
+   "col": [
+    "constantly checking",
+    "constantly changing"
+   ],
+   "you": "What do you constantly check?",
+   "emoji": "📳",
+   "art": "f2:annoyed:holdR | phone@hR/4/-6*0.9 shake@hR/4/-6*1.2 bubble@40/50 bubble@166/50*0.7"
+  },
+  {
+   "id": "deeply",
+   "word": "deeply",
+   "pos": "adverb",
+   "en": "I was [deeply] moved by her speech.",
+   "def": "very much; strongly",
+   "th": "อย่างลึกซึ้ง อย่างมาก",
+   "col": [
+    "deeply moved",
+    "deeply sorry"
+   ],
+   "you": "What has deeply moved you?",
+   "emoji": "💗",
+   "art": "m5:sorry:chest:cry@r! | mic@50/112*1 hearts@100/36"
+  },
+  {
+   "id": "entire",
+   "word": "entire",
+   "pos": "adjective",
+   "en": "I spent the [entire] weekend studying.",
+   "def": "whole; all of it",
+   "th": "ทั้งหมด ทั้ง...",
+   "col": [
+    "the entire day",
+    "the entire world"
+   ],
+   "you": "What would you do with an entire free week?",
+   "emoji": "📚",
+   "art": "f1:sorry:hold@sc | book@hC/0/-6*0.8 books@36/172*1 calendar@164/46*0.8"
+  },
+  {
+   "id": "entirely",
+   "word": "entirely",
+   "pos": "adverb",
+   "en": "I [entirely] agree with you.",
+   "def": "completely",
+   "th": "โดยสิ้นเชิง ทั้งหมด",
+   "col": [
+    "entirely different",
+    "not entirely sure"
+   ],
+   "you": "What do you entirely agree with?",
+   "emoji": "💯",
+   "art": "f3:happy:chest@l,m4:laugh:point@r! | check@100/36*1.4"
+  },
+  {
+   "id": "essentially",
+   "word": "essentially",
+   "pos": "adverb",
+   "en": "[Essentially], my job is helping customers.",
+   "def": "basically; when you look at the main point",
+   "th": "โดยพื้นฐาน โดยหลักแล้ว",
+   "col": [
+    "is essentially the same",
+    "essentially, it means"
+   ],
+   "you": "What is your job, essentially?",
+   "emoji": "🎯",
+   "art": "f4:happy:point@l,m1:happy@r! | say@100/34*0.8 heart@100/32*0.4"
+  },
+  {
+   "id": "elsewhere",
+   "word": "elsewhere",
+   "pos": "adverb",
+   "en": "This café is full. Let's go [elsewhere].",
+   "def": "to or in another place",
+   "th": "ที่อื่น",
+   "col": [
+    "look elsewhere",
+    "go elsewhere"
+   ],
+   "you": "Where do you go when your favourite café is full?",
+   "emoji": "➡️",
+   "art": "f2:sorry:point@sc | ^shopfront@46/104*1.1 t:FULL@46/44*1 arrowright@168/120*1.2"
+  },
+  {
+   "id": "equivalent",
+   "word": "equivalent",
+   "pos": "noun",
+   "en": "One pound is roughly the [equivalent] of 45 baht.",
+   "def": "something equal in value or meaning",
+   "th": "ค่าเทียบเท่า",
+   "col": [
+    "the equivalent of",
+    "roughly equivalent"
+   ],
+   "you": "What's 10 dollars worth in your currency?",
+   "emoji": "💱",
+   "art": "m3:thinking@sc | t:£1@40/50*1.8 t:=@100/50*1.8 t:45_THB@162/50*1.4"
+  },
+  {
+   "id": "evident",
+   "word": "evident",
+   "pos": "adjective",
+   "en": "It was [evident] that she was nervous.",
+   "def": "easy to see or understand; clear",
+   "th": "ชัดเจน เห็นได้ชัด",
+   "col": [
+    "it is evident that",
+    "self-evident"
+   ],
+   "you": "How can you tell when someone is nervous?",
+   "emoji": "👀",
+   "art": "f1:worried:chest | sweat@side shake@head*2 sweat@side/-36/4"
+  },
+  {
+   "id": "distinct",
+   "word": "distinct",
+   "pos": "adjective",
+   "en": "Each region has its own [distinct] style of food.",
+   "def": "clearly different from others",
+   "th": "ต่างกันชัดเจน เป็นเอกลักษณ์",
+   "col": [
+    "a distinct taste",
+    "three distinct groups"
+   ],
+   "you": "What makes your region's food special?",
+   "emoji": "🍛",
+   "art": "| map@100/100*2.2 ricebowl@60/70*0.6 soup@140/80*0.6 salad@100/146*0.6"
+  },
+  {
+   "id": "detailed",
+   "word": "detailed",
+   "pos": "adjective",
+   "en": "She gave us a very [detailed] map of the trail.",
+   "def": "with lots of small facts or parts",
+   "th": "ละเอียด",
+   "col": [
+    "a detailed plan",
+    "detailed information"
+   ],
+   "you": "Do you like detailed plans or rough ones?",
+   "emoji": "🗺️",
+   "art": "f5:happy:hold | map@hC/0/-8*1.3 compass@164/50*0.8"
+  },
+  {
+   "id": "decent",
+   "word": "decent",
+   "pos": "adjective",
+   "en": "It's not fancy, but the food is [decent].",
+   "def": "good enough; acceptable",
+   "th": "ใช้ได้ พอใช้",
+   "col": [
+    "a decent meal",
+    "a decent salary"
+   ],
+   "you": "Where can you get a decent meal for cheap?",
+   "emoji": "👌",
+   "art": "m3:happy:shrug | ricebowl@40/164*0.8 check@side"
+  },
+  {
+   "id": "dull",
+   "word": "dull",
+   "pos": "adjective",
+   "en": "The lecture was so [dull] that I nearly fell asleep.",
+   "def": "boring; not interesting",
+   "th": "น่าเบื่อ จืดชืด",
+   "col": [
+    "a dull day",
+    "deadly dull"
+   ],
+   "you": "What's the dullest class you've ever taken?",
+   "emoji": "🥱",
+   "art": "f2:neutral:down:sleep@r! | ^board@56/84*1.2 zzz@side"
+  },
+  {
+   "id": "crucial",
+   "word": "crucial",
+   "pos": "adjective",
+   "en": "Getting enough sleep is [crucial] before an exam.",
+   "def": "extremely important",
+   "th": "สำคัญมาก",
+   "col": [
+    "absolutely crucial",
+    "a crucial moment"
+   ],
+   "you": "What is crucial for your health?",
+   "emoji": "⭐",
+   "art": "m1:happy:point@l | bed@150/150*1 exclaim@150/80 zzz@176/112*0.7"
+  },
+  {
+   "id": "core",
+   "word": "core",
+   "pos": "noun",
+   "en": "Trust is at the [core] of a good friendship.",
+   "def": "the most important central part",
+   "th": "แก่น หัวใจหลัก",
+   "col": [
+    "at the core",
+    "core values"
+   ],
+   "you": "What is at the core of a good friendship?",
+   "emoji": "💛",
+   "art": "f3:happy@l,f4:happy@r! | heart@100/60*1.3 sparkle@100/30*0.7"
+  },
+  {
+   "id": "downward",
+   "word": "downward",
+   "pos": "adjective",
+   "en": "House prices are on a [downward] trend.",
+   "def": "moving toward a lower level",
+   "th": "ขาลง ลดลง",
+   "col": [
+    "a downward trend",
+    "a downward spiral"
+   ],
+   "you": "What's on a downward trend in your country?",
+   "emoji": "📉",
+   "art": "m2:thinking:point@l | house@150/50*0.8 arrowdown@150/106*1.6 coins@150/164*0.8"
+  },
+  {
+   "id": "dozen",
+   "word": "dozen",
+   "pos": "noun",
+   "en": "I bought a [dozen] eggs at the market.",
+   "def": "twelve",
+   "th": "โหล (12 อัน)",
+   "col": [
+    "a dozen eggs",
+    "dozens of"
+   ],
+   "you": "What do people buy by the dozen?",
+   "emoji": "🥚",
+   "art": "f1:happy:hold | box@hC/0/-6*1 t:12@164/48*1.6 eggwhole@36/164*0.8"
+  }
+ ]
+}

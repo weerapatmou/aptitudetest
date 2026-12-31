@@ -1,0 +1,310 @@
+{
+ "id": "b1-3-home-body",
+ "title": "Home, places and the body",
+ "th": "บ้าน สถานที่ และร่างกาย",
+ "emoji": "🏠",
+ "bg": "#fdf0ec",
+ "section": "b1",
+ "cards": [
+  {
+   "id": "shelf",
+   "word": "shelf",
+   "pos": "noun",
+   "en": "Put the books back on the top [shelf].",
+   "def": "a flat board on a wall for keeping things",
+   "th": "ชั้นวาง",
+   "col": [
+    "the top shelf",
+    "a bookshelf"
+   ],
+   "you": "What's on the shelf in your room?",
+   "emoji": "📚",
+   "art": "m3:happy:point@l | books@154/56*0.9 ^counter@154/80*0.7 arrowup@154/130*0.8"
+  },
+  {
+   "id": "tent",
+   "word": "tent",
+   "pos": "noun",
+   "en": "We put up our [tent] next to the lake.",
+   "def": "a shelter of cloth you sleep in when camping",
+   "th": "เต็นท์",
+   "col": [
+    "put up a tent",
+    "sleep in a tent"
+   ],
+   "you": "Have you ever slept in a tent?",
+   "emoji": "⛺",
+   "art": "m2:happy:wave@l | ^river@150/186*1.4 tent@150/146*1.6 moon@170/36*0.7 ^tree@190/116*0.7"
+  },
+  {
+   "id": "throat",
+   "word": "throat",
+   "pos": "noun",
+   "en": "I have a sore [throat] and can't talk much.",
+   "def": "the inside of your neck, where food and air go down",
+   "th": "คอ (ลำคอ)",
+   "col": [
+    "a sore throat",
+    "clear your throat"
+   ],
+   "you": "What do you drink when you have a sore throat?",
+   "emoji": "🗣️",
+   "art": "f4:sorry:chest@l | ouch@mouth/0/16*0.8 teacup@154/150*0.8 steam@154/124*0.6"
+  },
+  {
+   "id": "toe",
+   "word": "toe",
+   "pos": "noun",
+   "en": "Ouch! I hit my [toe] on the table.",
+   "def": "one of the five small parts at the end of your foot",
+   "th": "นิ้วเท้า",
+   "col": [
+    "stub your toe",
+    "big toe"
+   ],
+   "you": "Have you ever hit your toe on furniture?",
+   "emoji": "🦶",
+   "art": "m1:cry:out@l | ouch@feet/10/-4 table@154/178*0.6"
+  },
+  {
+   "id": "tongue",
+   "word": "tongue",
+   "pos": "noun",
+   "en": "The hot soup burned my [tongue].",
+   "def": "the soft part in your mouth you taste with",
+   "th": "ลิ้น",
+   "col": [
+    "burn your tongue",
+    "stick out your tongue"
+   ],
+   "you": "What food is too hot for your tongue?",
+   "emoji": "👅",
+   "art": "m4:surprised:holdR | spoon@hR*0.7 ouch@mouth/12/0*0.6 soup@44/164*0.8 steam@44/138*0.6"
+  },
+  {
+   "id": "tire",
+   "word": "tire",
+   "pos": "noun",
+   "en": "We got a flat [tire] on the highway.",
+   "def": "the rubber ring around a car's wheel",
+   "th": "ยางรถ",
+   "col": [
+    "a flat tire",
+    "change a tire"
+   ],
+   "you": "Can you change a tire?",
+   "emoji": "🛞",
+   "art": "m3:worried:shrug@l | tireflat@152/164*1.2"
+  },
+  {
+   "id": "tube",
+   "word": "tube",
+   "pos": "noun",
+   "en": "Put a [tube] of sun cream in your bag.",
+   "def": "a long, thin container you squeeze",
+   "th": "หลอด",
+   "col": [
+    "a tube of toothpaste",
+    "a tube of cream"
+   ],
+   "you": "What do you buy in a tube?",
+   "emoji": "🧴",
+   "art": "f2:happy:holdR | sunscreen@hR*0.7 sun@160/40*0.8 handbag@44/160*0.8"
+  },
+  {
+   "id": "underwear",
+   "word": "underwear",
+   "pos": "noun",
+   "en": "Don't forget to pack enough [underwear].",
+   "def": "clothes you wear under your other clothes",
+   "th": "ชุดชั้นใน",
+   "col": [
+    "clean underwear",
+    "pack underwear"
+   ],
+   "you": "How many days of clothes do you pack for a trip?",
+   "emoji": "🩲",
+   "art": "m5:thinking:hold@l | pants@hC*0.8 suitcaseopen@152/170*0.9"
+  },
+  {
+   "id": "statue",
+   "word": "statue",
+   "pos": "noun",
+   "en": "There's a [statue] of the city's founder in the park.",
+   "def": "a figure of a person or animal made of stone or metal",
+   "th": "รูปปั้น",
+   "col": [
+    "a bronze statue",
+    "a famous statue"
+   ],
+   "you": "Is there a famous statue in your city?",
+   "emoji": "🗽",
+   "art": "f3:happy:point@l | statue@154/120*2.0"
+  },
+  {
+   "id": "stadium",
+   "word": "stadium",
+   "pos": "noun",
+   "en": "The [stadium] was full for the final.",
+   "def": "a big sports ground with seats all around",
+   "th": "สนามกีฬา",
+   "col": [
+    "a football stadium",
+    "a packed stadium"
+   ],
+   "you": "What's the biggest stadium you've been to?",
+   "emoji": "🏟️",
+   "art": "m2:excited:up@sc | ^rowseats@100/64*1.8 ball@162/178*0.6 confetti@100/30"
+  },
+  {
+   "id": "substance",
+   "word": "substance",
+   "pos": "noun",
+   "en": "There was a sticky [substance] on the floor.",
+   "def": "a kind of material, solid or liquid",
+   "th": "สาร วัตถุ",
+   "col": [
+    "a sticky substance",
+    "a harmful substance"
+   ],
+   "you": "What sticky substance is hard to clean?",
+   "emoji": "🧪",
+   "art": "f2:curious:point@l | stain@152/178*1.2 question@152/140"
+  },
+  {
+   "id": "stuff",
+   "word": "stuff",
+   "pos": "noun",
+   "en": "There's so much [stuff] in my car.",
+   "def": "things, when you don't say exactly which",
+   "th": "ของ สิ่งของ",
+   "col": [
+    "lots of stuff",
+    "my stuff"
+   ],
+   "you": "What stuff do you keep in your bag?",
+   "emoji": "🎒",
+   "art": "m4:annoyed:shrug@l | box@140/170*0.7 box@172/170*0.6 backpack@156/136*0.6 ball@182/140*0.4"
+  },
+  {
+   "id": "slice",
+   "word": "slice",
+   "pos": "noun",
+   "en": "Would you like a [slice] of pizza?",
+   "def": "a thin flat piece cut from something bigger",
+   "th": "ชิ้น (แผ่นบาง)",
+   "col": [
+    "a slice of bread",
+    "a slice of pizza"
+   ],
+   "you": "How many slices of pizza can you eat?",
+   "emoji": "🍕",
+   "art": "f3:happy:holdR@l,m2:happy@r! | pizzaslice@hR*0.8 pizza@100/186*0.6"
+  },
+  {
+   "id": "sight",
+   "word": "sight",
+   "pos": "noun",
+   "en": "The sunset over the sea was a beautiful [sight].",
+   "def": "something you see",
+   "th": "ภาพที่เห็น ทิวทัศน์",
+   "col": [
+    "a beautiful sight",
+    "out of sight"
+   ],
+   "you": "What's the most beautiful sight you've seen?",
+   "emoji": "🌅",
+   "art": "f3:happy:chest@l | sun@152/126*1.0 ^waves@100/170*2.0 sparkle@170/80"
+  },
+  {
+   "id": "spot",
+   "word": "spot",
+   "pos": "noun",
+   "en": "This is my favourite [spot] in the park.",
+   "def": "a particular place",
+   "th": "จุด สถานที่",
+   "col": [
+    "a nice spot",
+    "a parking spot"
+   ],
+   "you": "What's your favourite spot in your town?",
+   "emoji": "📍",
+   "art": "m2:happy:point@l | ^tree@160/110*1.3 bench@152/168*1.0 heart@152/40"
+  },
+  {
+   "id": "setting",
+   "word": "setting",
+   "pos": "noun",
+   "en": "Change the [settings] so your phone is quieter.",
+   "def": "a choice that controls how a machine works",
+   "th": "การตั้งค่า",
+   "col": [
+    "phone settings",
+    "change the settings"
+   ],
+   "you": "Which settings do you change on a new phone?",
+   "emoji": "⚙️",
+   "art": "f2:curious:holdR | phone@hR*0.8 progress@156/56*1.0 wrench@156/96*0.7"
+  },
+  {
+   "id": "set-group",
+   "word": "set",
+   "pos": "noun",
+   "en": "I bought a new [set] of plates.",
+   "def": "a group of things that belong together",
+   "th": "ชุด",
+   "col": [
+    "a set of plates",
+    "a chess set"
+   ],
+   "you": "What set of things do you own?",
+   "emoji": "🍽️",
+   "art": "m3:happy:hold | dishes@hC*0.8 sparkle@160/60"
+  },
+  {
+   "id": "row",
+   "word": "row",
+   "pos": "noun",
+   "en": "We sat in the front [row] at the concert.",
+   "def": "a line of people or things side by side",
+   "th": "แถว",
+   "col": [
+    "the front row",
+    "in a row"
+   ],
+   "you": "Where do you like to sit in a cinema?",
+   "emoji": "💺",
+   "art": "f2:happy:wave@l,m4:happy@r! | rowseats@100/180*1.6 note@100/40"
+  },
+  {
+   "id": "symptom",
+   "word": "symptom",
+   "pos": "noun",
+   "en": "A high temperature is a common [symptom] of flu.",
+   "def": "a sign of an illness in your body",
+   "th": "อาการ (ป่วย)",
+   "col": [
+    "flu symptoms",
+    "a common symptom"
+   ],
+   "you": "What symptoms do you get with a cold?",
+   "emoji": "🤒",
+   "art": "m1:sorry | thermo@mouth/12/2*0.6~30 sweat@side cheeks@eyes/0/8"
+  },
+  {
+   "id": "treatment",
+   "word": "treatment",
+   "pos": "noun",
+   "en": "The doctor said the [treatment] takes two weeks.",
+   "def": "medical care to make someone well",
+   "th": "การรักษา",
+   "col": [
+    "medical treatment",
+    "get treatment"
+   ],
+   "you": "What treatment do you use for a headache?",
+   "emoji": "💊",
+   "art": "f4:happy:holdR@l,m2:sorry@r! | pills@hR*0.7 doctorbag@100/176*0.7"
+  }
+ ]
+}

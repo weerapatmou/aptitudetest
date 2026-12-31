@@ -1,0 +1,356 @@
+{
+ "id": "b1-3-society",
+ "title": "News and society 2",
+ "th": "ข่าวและสังคม 2",
+ "emoji": "📰",
+ "bg": "#eef1f7",
+ "section": "b1",
+ "cards": [
+  {
+   "id": "protest",
+   "word": "protest",
+   "pos": "noun",
+   "en": "There was a peaceful [protest] outside the city hall.",
+   "def": "an event where people show they disagree with something",
+   "th": "การประท้วง",
+   "col": [
+    "a peaceful protest",
+    "protest against"
+   ],
+   "you": "What would make you join a protest?",
+   "emoji": "🪧",
+   "art": "f2:annoyed:up@sl,m3:annoyed:up@sc,f4:annoyed:up@sr | ^museum@100/56*0.9"
+  },
+  {
+   "id": "punish",
+   "word": "punish",
+   "pos": "verb",
+   "en": "My parents [punished] me for lying.",
+   "def": "make someone suffer because they did something wrong",
+   "th": "ลงโทษ",
+   "col": [
+    "punish someone for",
+    "be punished"
+   ],
+   "you": "How were you punished as a child?",
+   "emoji": "😤",
+   "art": "m1:sorry@sl,om:annoyed:point@r! | sweat@side"
+  },
+  {
+   "id": "punishment",
+   "word": "punishment",
+   "pos": "noun",
+   "en": "No phone for a week was my [punishment].",
+   "def": "what someone gets for doing wrong",
+   "th": "การลงโทษ",
+   "col": [
+    "a fair punishment",
+    "as a punishment"
+   ],
+   "you": "Do you think phone bans are a good punishment?",
+   "emoji": "📵",
+   "art": "f1:sorry:out@l | phoneoff@152/130*1.1 cross@152/90 calendar@152/40*0.6"
+  },
+  {
+   "id": "prisoner",
+   "word": "prisoner",
+   "pos": "noun",
+   "en": "The [prisoner] was set free after ten years.",
+   "def": "a person kept in prison",
+   "th": "นักโทษ",
+   "col": [
+    "set a prisoner free",
+    "a former prisoner"
+   ],
+   "you": "What do you think prisoners miss most?",
+   "emoji": "🔓",
+   "art": "m5:happy:up | key@160/60*0.9 calendar@40/50*0.7 sun@166/150*0.6"
+  },
+  {
+   "id": "race-people",
+   "word": "race",
+   "pos": "noun",
+   "en": "People of every [race] are welcome in our club.",
+   "def": "a group of people who share physical features and family history",
+   "th": "เชื้อชาติ",
+   "col": [
+    "of every race",
+    "race and religion"
+   ],
+   "you": "How mixed is your city?",
+   "emoji": "🌍",
+   "art": "f2:happy@sl,m4:happy@sc,f5:happy@sr! | globe@100/40*0.8 hearts@50/60*0.6"
+  },
+  {
+   "id": "religion",
+   "word": "religion",
+   "pos": "noun",
+   "en": "People of different [religions] live together in our town.",
+   "def": "a set of beliefs about God or gods",
+   "th": "ศาสนา",
+   "col": [
+    "world religions",
+    "freedom of religion"
+   ],
+   "you": "What religions are common in your country?",
+   "emoji": "🕊️",
+   "art": "m1:happy@l,f3:happy@r! | bird@100/50*0.9 hearts@100/150*0.7"
+  },
+  {
+   "id": "religious",
+   "word": "religious",
+   "pos": "adjective",
+   "en": "My grandmother is very [religious] and prays every morning.",
+   "def": "believing strongly in a religion",
+   "th": "เคร่งศาสนา",
+   "col": [
+    "deeply religious",
+    "a religious holiday"
+   ],
+   "you": "Are religious holidays important in your family?",
+   "emoji": "🙏",
+   "art": "om:happy:chest | candle@156/156*0.9 flower@44/164*0.8 sun@166/40*0.6"
+  },
+  {
+   "id": "represent",
+   "word": "represent",
+   "pos": "verb",
+   "en": "She will [represent] our school at the competition.",
+   "def": "speak or act for a group",
+   "th": "เป็นตัวแทน",
+   "col": [
+    "represent your country",
+    "represent the team"
+   ],
+   "you": "Have you ever represented your school or company?",
+   "emoji": "🏅",
+   "art": "f3:excited:wave | ^flagpole@170/110*1.2 medal@belly*0.7"
+  },
+  {
+   "id": "vote",
+   "word": "vote",
+   "pos": "verb",
+   "en": "Don't forget to [vote] on Sunday.",
+   "def": "choose officially, for example in an election",
+   "th": "ลงคะแนนเสียง เลือกตั้ง",
+   "col": [
+    "vote for",
+    "go and vote"
+   ],
+   "you": "At what age can people vote in your country?",
+   "emoji": "🗳️",
+   "art": "m2:happy:holdR | envelope@hR*0.6 box@156/164*1.0"
+  },
+  {
+   "id": "weapon",
+   "word": "weapon",
+   "pos": "noun",
+   "en": "[Weapons] are not allowed on the plane.",
+   "def": "something used to hurt or attack, like a gun or knife",
+   "th": "อาวุธ",
+   "col": [
+    "carry a weapon",
+    "no weapons allowed"
+   ],
+   "you": "What items can't you take on a plane?",
+   "emoji": "🚫",
+   "art": "m5:neutral:point@r! | ^scanner@60/110*1.4 knife@60/50*0.5 noentry@60/50*0.9 police@top*0.8"
+  },
+  {
+   "id": "violent",
+   "word": "violent",
+   "pos": "adjective",
+   "en": "I don't like [violent] films.",
+   "def": "full of fighting and harm",
+   "th": "รุนแรง",
+   "col": [
+    "violent films",
+    "a violent storm"
+   ],
+   "you": "Do you avoid violent films?",
+   "emoji": "🎬",
+   "art": "f4:worried:face@l | ^tv@152/96*1.2 bang@152/90*0.7 cross@152/150*0.8"
+  },
+  {
+   "id": "victim",
+   "word": "victim",
+   "pos": "noun",
+   "en": "Volunteers helped the [victims] of the flood.",
+   "def": "a person who is hurt or suffers because of something bad",
+   "th": "เหยื่อ ผู้ประสบภัย",
+   "col": [
+    "flood victims",
+    "help the victims"
+   ],
+   "you": "How can people help victims of a flood?",
+   "emoji": "🆘",
+   "art": "m5:happy:holdR@l,om:sorry@r! | bottle@hR*0.6 puddle@100/184*1.6 ^rain@100/30*1.2"
+  },
+  {
+   "id": "slave",
+   "word": "slave",
+   "pos": "noun",
+   "en": "The museum tells the story of [slaves] who worked on farms long ago.",
+   "def": "a person owned by another person and forced to work, in the past",
+   "th": "ทาส",
+   "col": [
+    "freed slaves",
+    "the history of slavery"
+   ],
+   "you": "What history do museums in your country teach?",
+   "emoji": "📜",
+   "art": "f2:curious@l | ^museum@152/116*1.3 bookopen@hR/0/0*0.6"
+  },
+  {
+   "id": "safety",
+   "word": "safety",
+   "pos": "noun",
+   "en": "For your [safety], please keep your seat belt on.",
+   "def": "being protected from danger",
+   "th": "ความปลอดภัย",
+   "col": [
+    "safety first",
+    "for your safety",
+    "safety rules"
+   ],
+   "you": "What safety rules do you always follow?",
+   "emoji": "🦺",
+   "art": "f1:happy:point | seatsign@156/48 lifevest@156/140*0.9"
+  },
+  {
+   "id": "risk",
+   "word": "risk",
+   "pos": "noun",
+   "en": "There's a [risk] of rain this afternoon, so take an umbrella.",
+   "def": "the chance that something bad may happen",
+   "th": "ความเสี่ยง",
+   "col": [
+    "take a risk",
+    "at risk"
+   ],
+   "you": "What's the biggest risk you've ever taken?",
+   "emoji": "⚠️",
+   "art": "m3:worried:holdR | umbrellaclosed@hR*0.8 cloudgray@154/40*1.1 drizzle@154/70*0.8"
+  },
+  {
+   "id": "warn",
+   "word": "warn",
+   "pos": "verb",
+   "en": "I [warned] you that the floor was wet!",
+   "def": "tell someone about a danger before it happens",
+   "th": "เตือน",
+   "col": [
+    "warn someone about",
+    "I warned you"
+   ],
+   "you": "Who warned you about something important?",
+   "emoji": "☝️",
+   "art": "m2:dizzy@l~-20,f3:annoyed:point@r! | wetsign@100/164*0.8 stars@top/0/6"
+  },
+  {
+   "id": "warning",
+   "word": "warning",
+   "pos": "noun",
+   "en": "There's a storm [warning] for tonight.",
+   "def": "a message about possible danger",
+   "th": "คำเตือน",
+   "col": [
+    "storm warning",
+    "warning sign"
+   ],
+   "you": "Do you check weather warnings before you travel?",
+   "emoji": "🌩️",
+   "art": "m1:worried@l | ^tv_weather@152/96*1.1 exclaim@152/40"
+  },
+  {
+   "id": "sex",
+   "word": "sex",
+   "pos": "noun",
+   "en": "Please write your name, age and [sex] on the form.",
+   "def": "whether someone is male or female",
+   "th": "เพศ",
+   "col": [
+    "age and sex",
+    "male or female sex"
+   ],
+   "you": "What details do forms usually ask for?",
+   "emoji": "📋",
+   "art": "f2:curious:holdR@l | clipboard@hR*0.8 t:M_/_F@152/60*1.3"
+  },
+  {
+   "id": "sexual",
+   "word": "sexual",
+   "pos": "adjective",
+   "en": "The company has strict rules against [sexual] harassment.",
+   "def": "connected with sex or the body in a private way",
+   "th": "ทางเพศ",
+   "col": [
+    "sexual harassment",
+    "sexual health"
+   ],
+   "you": "Does your workplace have clear rules about respect?",
+   "emoji": "🛡️",
+   "art": "m4:neutral:point@r! | ^board@56/96*1.3 noentry@56/88*0.7"
+  },
+  {
+   "id": "unfair",
+   "word": "unfair",
+   "pos": "adjective",
+   "en": "It's [unfair] that he gets more cake than me!",
+   "def": "not treating people in an equal way",
+   "th": "ไม่ยุติธรรม",
+   "col": [
+    "so unfair",
+    "an unfair advantage"
+   ],
+   "you": "What rule do you think is unfair?",
+   "emoji": "😠",
+   "art": "m1:annoyed:point@l,m3:happy:hold@r! | cake@hC1*0.9 plateempty@100/182*0.6"
+  },
+  {
+   "id": "southern",
+   "word": "southern",
+   "pos": "adjective",
+   "en": "The [southern] islands have beautiful beaches.",
+   "def": "in or from the south",
+   "th": "ทางใต้",
+   "col": [
+    "southern Thailand",
+    "the southern part"
+   ],
+   "you": "Have you been to the southern part of your country?",
+   "emoji": "🏝️",
+   "art": "f3:happy:point@l | compass@156/46*0.9 island@152/150*1.3"
+  },
+  {
+   "id": "western",
+   "word": "western",
+   "pos": "adjective",
+   "en": "Many young people here like [western] food like burgers.",
+   "def": "from Europe or North America, or in the west",
+   "th": "ตะวันตก",
+   "col": [
+    "western food",
+    "western Europe"
+   ],
+   "you": "What western food do you enjoy?",
+   "emoji": "🍔",
+   "art": "m2:happy:holdR | sandwich@hR*0.7 compass@160/50*0.8 pizza@42/160*0.7"
+  },
+  {
+   "id": "worldwide",
+   "word": "worldwide",
+   "pos": "adjective",
+   "en": "Her song became a [worldwide] hit.",
+   "def": "all over the world",
+   "th": "ทั่วโลก",
+   "col": [
+    "a worldwide hit",
+    "worldwide fans"
+   ],
+   "you": "What is popular worldwide right now?",
+   "emoji": "🌐",
+   "art": "f2:happy:wave@sl,m4:happy:wave@sr! | globe@100/88*1.1 note@100/40*0.8 hearts@100/140*0.6"
+  }
+ ]
+}

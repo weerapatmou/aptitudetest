@@ -1,0 +1,327 @@
+{
+ "id": "a2-4-things",
+ "title": "Things around the house",
+ "th": "ของใช้ในบ้าน",
+ "emoji": "🧼",
+ "bg": "#fdf3e7",
+ "section": "a2",
+ "cards": [
+  {
+   "id": "sauce",
+   "word": "sauce",
+   "pos": "noun",
+   "en": "Can you pass the chili [sauce], please?",
+   "def": "a thick liquid you put on food",
+   "th": "ซอส น้ำจิ้ม",
+   "col": [
+    "chili sauce",
+    "soy sauce",
+    "tomato sauce"
+   ],
+   "you": "What sauce do you like with your food?",
+   "emoji": "🌶️",
+   "art": "f2:happy:point@l | table@150/186*1 bottle@166/148*0.9 chili@134/164*0.7"
+  },
+  {
+   "id": "soap",
+   "word": "soap",
+   "pos": "noun",
+   "en": "Wash your hands with [soap] and water.",
+   "def": "something you use with water to clean your body",
+   "th": "สบู่",
+   "col": [
+    "a bar of soap",
+    "soap and water"
+   ],
+   "you": "How often do you wash your hands?",
+   "emoji": "🧼",
+   "art": "f1:happy:hold | soap@hC/0/-6*0.8 drops@side"
+  },
+  {
+   "id": "sock",
+   "word": "sock",
+   "pos": "noun",
+   "en": "I can only find one [sock].",
+   "def": "a soft cover you wear on your foot inside a shoe",
+   "th": "ถุงเท้า",
+   "col": [
+    "a pair of socks",
+    "odd socks"
+   ],
+   "you": "What colour socks are you wearing?",
+   "emoji": "🧦",
+   "art": "m2:thinking:hold | sock@hC/0/-8*0.9 think@158/44 question@158/42*0.8"
+  },
+  {
+   "id": "sneaker",
+   "word": "sneaker",
+   "pos": "noun",
+   "en": "I bought new [sneakers] for running.",
+   "def": "a soft sports shoe",
+   "th": "รองเท้าผ้าใบ",
+   "col": [
+    "a pair of sneakers",
+    "white sneakers"
+   ],
+   "you": "Do you wear sneakers every day?",
+   "emoji": "👟",
+   "art": "f3:happy:hold | shoe@hC/0/-4*0.9 sparkle@160/60"
+  },
+  {
+   "id": "spoon",
+   "word": "spoon",
+   "pos": "noun",
+   "en": "Can I have a [spoon] for my soup?",
+   "def": "a small tool for eating soup or stirring",
+   "th": "ช้อน",
+   "col": [
+    "a spoon and fork",
+    "a big spoon"
+   ],
+   "you": "Do you eat with a spoon and fork?",
+   "emoji": "🥄",
+   "art": "m1:happy:hold | soup@hC/0/-2*1 spoon@hC/18/-22*1~-20"
+  },
+  {
+   "id": "stove",
+   "word": "stove",
+   "pos": "noun",
+   "en": "Turn off the [stove] when you finish cooking.",
+   "def": "the thing in a kitchen you cook on",
+   "th": "เตา",
+   "col": [
+    "gas stove",
+    "on the stove"
+   ],
+   "you": "Do you cook on a stove at home?",
+   "emoji": "🍳",
+   "art": "f2:happy:point@l | stove@150/160*1.4 pot@150/122*0.8 steam@150/96*0.6"
+  },
+  {
+   "id": "towel",
+   "word": "towel",
+   "pos": "noun",
+   "en": "Can I borrow a [towel]? I forgot mine.",
+   "def": "a soft cloth for drying your body",
+   "th": "ผ้าเช็ดตัว",
+   "col": [
+    "a bath towel",
+    "a beach towel"
+   ],
+   "you": "Do you take a towel to the gym?",
+   "emoji": "🛁",
+   "art": "m3:happy:hold | #e6f0fb shower@164/34*1.0 towel@hC/0/-6*0.8 drops@side"
+  },
+  {
+   "id": "tool",
+   "word": "tool",
+   "pos": "noun",
+   "en": "Do you have the right [tools] to fix this?",
+   "def": "something you hold in your hand to do a job",
+   "th": "เครื่องมือ",
+   "col": [
+    "a useful tool",
+    "tool box"
+   ],
+   "you": "What tools do you have at home?",
+   "emoji": "🔧",
+   "art": "m4:happy:holdR | wrench@hR/4/-8*0.9 bicycle@44/170*0.8"
+  },
+  {
+   "id": "toy",
+   "word": "toy",
+   "pos": "noun",
+   "en": "The kids left their [toys] all over the floor.",
+   "def": "something children play with",
+   "th": "ของเล่น",
+   "col": [
+    "toy car",
+    "play with toys"
+   ],
+   "you": "What was your favourite toy as a child?",
+   "emoji": "🧸",
+   "art": "f2:annoyed:out | ball@40/172*0.9 carc-e05a5a@160/176*0.85 star@152/120*0.5"
+  },
+  {
+   "id": "trash",
+   "word": "trash",
+   "pos": "noun",
+   "en": "Please put your [trash] in the bin.",
+   "def": "things you throw away",
+   "th": "ขยะ",
+   "col": [
+    "take out the trash",
+    "trash can"
+   ],
+   "you": "How do you sort your trash?",
+   "emoji": "🗑️",
+   "art": "m1:happy:holdR | papers@hR*0.5 trash@160/160*1.1 arrowdown@160/116*0.6"
+  },
+  {
+   "id": "sheet",
+   "word": "sheet",
+   "pos": "noun",
+   "en": "Write your name on this [sheet] of paper.",
+   "def": "one thin flat piece of paper",
+   "th": "แผ่น (กระดาษ)",
+   "col": [
+    "a sheet of paper",
+    "answer sheet"
+   ],
+   "you": "What do you write on a sheet of paper every day?",
+   "emoji": "📄",
+   "art": "f3:happy:hold | file@hC/0/-6*1.0 pen@hC/16/-10*0.6"
+  },
+  {
+   "id": "silver",
+   "word": "silver",
+   "pos": "adjective",
+   "en": "He won a [silver] medal in the race.",
+   "def": "having the shiny grey colour of the metal",
+   "th": "สีเงิน (ทำด้วย) เงิน",
+   "col": [
+    "silver medal",
+    "silver ring"
+   ],
+   "you": "Do you wear anything silver?",
+   "emoji": "🥈",
+   "art": "m4:happy:wave | medal@belly/0/-8*0.7 t:2nd@160/50*1.4 shine@belly/0/-8*0.8"
+  },
+  {
+   "id": "stamp",
+   "word": "stamp",
+   "pos": "noun",
+   "en": "I need a [stamp] for this letter.",
+   "def": "a small paper you stick on a letter to send it",
+   "th": "แสตมป์",
+   "col": [
+    "buy a stamp",
+    "put a stamp on"
+   ],
+   "you": "When did you last send a letter?",
+   "emoji": "📮",
+   "art": "f1:curious:hold | envelope@hC/0/-6*1.3 swatch-e05a5a@hC/12/-14*0.25 question@side"
+  },
+  {
+   "id": "smartphone",
+   "word": "smartphone",
+   "pos": "noun",
+   "en": "Almost everyone has a [smartphone] these days.",
+   "def": "a mobile phone that works like a small computer",
+   "th": "สมาร์ทโฟน",
+   "col": [
+    "a new smartphone",
+    "smartphone app"
+   ],
+   "you": "How many hours a day do you use your smartphone?",
+   "emoji": "📱",
+   "art": "m5:happy:hold | phone@hC/0/-6*0.9 sparkle@160/60 sparkle@40/70*0.7"
+  },
+  {
+   "id": "tablet",
+   "word": "tablet",
+   "pos": "noun",
+   "en": "I watch movies on my [tablet] on long flights.",
+   "def": "a flat computer with a touch screen",
+   "th": "แท็บเล็ต",
+   "col": [
+    "on my tablet",
+    "tablet screen"
+   ],
+   "you": "What do you use a tablet for?",
+   "emoji": "📲",
+   "art": "f3:happy:hold | ^seat@100/150*1.6 videocall@hC/0/-6*0.7"
+  },
+  {
+   "id": "screen",
+   "word": "screen",
+   "pos": "noun",
+   "en": "The [screen] on my phone is cracked.",
+   "def": "the flat glass part where you see pictures",
+   "th": "หน้าจอ",
+   "col": [
+    "phone screen",
+    "big screen",
+    "touch screen"
+   ],
+   "you": "How big is your phone screen?",
+   "emoji": "🖥️",
+   "art": "m2:sorry:hold | phonecrack@hC/0/-6*1 exclaim@side"
+  },
+  {
+   "id": "washing",
+   "word": "washing",
+   "pos": "noun",
+   "en": "I do the [washing] on Sundays.",
+   "def": "cleaning clothes",
+   "th": "การซักผ้า",
+   "col": [
+    "do the washing",
+    "washing machine"
+   ],
+   "you": "When do you do your washing?",
+   "emoji": "🧺",
+   "art": "f4:happy:hold | ^washer@160/140*1.2 basket@hC/0/-2*0.8"
+  },
+  {
+   "id": "tie",
+   "word": "tie",
+   "pos": "noun",
+   "en": "He wears a [tie] to work every day.",
+   "def": "a long piece of cloth worn around the neck with a shirt",
+   "th": "เนคไท",
+   "col": [
+    "wear a tie",
+    "tie a tie"
+   ],
+   "you": "Do you wear a tie to work?",
+   "emoji": "👔",
+   "art": "m4:happy:hold | tie@hC/0/-6*1.0 sparkle@160/60"
+  },
+  {
+   "id": "web",
+   "word": "web",
+   "pos": "noun",
+   "en": "I found the recipe on the [web].",
+   "def": "the internet and its pages",
+   "th": "เว็บ อินเทอร์เน็ต",
+   "col": [
+    "on the web",
+    "web page"
+   ],
+   "you": "What do you look for on the web?",
+   "emoji": "🌐",
+   "art": "f2:happy:hold | laptop@hC/0/-4*0.8 globe@side*1"
+  },
+  {
+   "id": "suit",
+   "word": "suit",
+   "pos": "noun",
+   "en": "He bought a new [suit] for the job interview.",
+   "def": "a jacket and trousers made of the same cloth",
+   "th": "ชุดสูท",
+   "col": [
+    "wear a suit",
+    "a dark suit"
+   ],
+   "you": "When do you wear a suit?",
+   "emoji": "🤵",
+   "art": "m2:happy:hold | jacket@hC/0/-4*0.9 shopbag@164/164*0.8"
+  },
+  {
+   "id": "sweet",
+   "word": "sweet",
+   "pos": "adjective",
+   "en": "This cake is too [sweet] for me.",
+   "def": "tasting of sugar",
+   "th": "หวาน",
+   "col": [
+    "too sweet",
+    "sweet tooth"
+   ],
+   "you": "Do you like sweet food?",
+   "emoji": "🍰",
+   "art": "f3:surprised:hold | cake@hC/0/-4*0.8 sugar@160/60*0.8 sweat@side"
+  }
+ ]
+}

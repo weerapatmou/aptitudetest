@@ -1,0 +1,265 @@
+{
+ "id": "a2-2-describe",
+ "title": "Describing things 2",
+ "th": "คำบรรยายลักษณะ 2",
+ "emoji": "✨",
+ "bg": "#fdf3e7",
+ "section": "a2",
+ "cards": [
+  {
+   "id": "direct",
+   "word": "direct",
+   "pos": "adjective",
+   "en": "Is there a [direct] flight to Tokyo, or do I have to change?",
+   "def": "going straight, without stopping",
+   "th": "ตรง ไม่ต้องต่อ",
+   "col": [
+    "direct flight",
+    "direct route"
+   ],
+   "you": "Have you ever taken a direct flight abroad?",
+   "emoji": "✈️",
+   "art": "| t:BKK@36/150*1.2 t:NRT@166/150*1.2 plane@100/100*1.2 arrowright@100/150"
+  },
+  {
+   "id": "double",
+   "word": "double",
+   "pos": "adjective",
+   "en": "I'd like a [double] room for two nights, please.",
+   "def": "for two people, or two times as much",
+   "th": "คู่ สองเท่า",
+   "col": [
+    "double room",
+    "double the price"
+   ],
+   "you": "Do you prefer one big bed or two small beds?",
+   "emoji": "🛏️",
+   "art": "f2:happy@l | bed@150/170*1.2 pillow@136/146*0.6 pillow@166/146*0.6"
+  },
+  {
+   "id": "enormous",
+   "word": "enormous",
+   "pos": "adjective",
+   "en": "They had an [enormous] cake at the wedding.",
+   "def": "extremely big",
+   "th": "ใหญ่มหึมา",
+   "col": [
+    "an enormous amount",
+    "an enormous cake"
+   ],
+   "you": "What's the biggest meal you've ever eaten?",
+   "emoji": "🎂",
+   "art": "f1:surprised:face@sl | cake@142/116*2.4"
+  },
+  {
+   "id": "excellent",
+   "word": "excellent",
+   "pos": "adjective",
+   "en": "You did an [excellent] job on the presentation!",
+   "def": "very, very good",
+   "th": "ยอดเยี่ยม",
+   "col": [
+    "excellent job",
+    "excellent idea"
+   ],
+   "you": "What's an excellent restaurant near you?",
+   "emoji": "🌟",
+   "art": "m4:happy:wave@l,f2:excited:chest@r! | star@100/40*1 sparkle@70/30*0.7"
+  },
+  {
+   "id": "exact",
+   "word": "exact",
+   "pos": "adjective",
+   "en": "What's the [exact] time? My phone is dead.",
+   "def": "completely correct in every detail",
+   "th": "เป๊ะ ตรง แน่นอน",
+   "col": [
+    "the exact time",
+    "the exact amount"
+   ],
+   "you": "Do you remember the exact date you started school?",
+   "emoji": "⏱️",
+   "art": "m1:curious:holdR@l,f4:happy:point@r! | phoneoff@hR/2/-8*0.7 clock@100/40*0.9"
+  },
+  {
+   "id": "fair",
+   "word": "fair",
+   "pos": "adjective",
+   "en": "It's not [fair] – she always gets the window seat!",
+   "def": "treating people equally and in the right way",
+   "th": "ยุติธรรม",
+   "col": [
+    "that's not fair",
+    "a fair price"
+   ],
+   "you": "What do you think is not fair?",
+   "emoji": "⚖️",
+   "art": "m1:annoyed:out@l,f1:happy@r! | ^planewindow@176/70*0.9 anger@side"
+  },
+  {
+   "id": "formal",
+   "word": "formal",
+   "pos": "adjective",
+   "en": "You need to wear [formal] clothes to the dinner.",
+   "def": "serious and correct, for important events",
+   "th": "ทางการ",
+   "col": [
+    "formal dress",
+    "formal letter"
+   ],
+   "you": "When do you wear formal clothes?",
+   "emoji": "👔",
+   "art": "m4:happy:chest | tie@belly/0/-14*0.8 sparkle@164/56 sparkle@40/100*0.7"
+  },
+  {
+   "id": "informal",
+   "word": "informal",
+   "pos": "adjective",
+   "en": "The party is [informal], so jeans and a T-shirt are fine.",
+   "def": "relaxed and friendly, not official",
+   "th": "ไม่เป็นทางการ สบาย ๆ",
+   "col": [
+    "informal party",
+    "informal language"
+   ],
+   "you": "Do you prefer formal or informal parties?",
+   "emoji": "👕",
+   "art": "f3:happy:point@l | tshirt-f2a65a@152/66*1 jeans@152/140*1.1"
+  },
+  {
+   "id": "general",
+   "word": "general",
+   "pos": "adjective",
+   "en": "I have a [general] idea, but not the details.",
+   "def": "not detailed; about the main parts",
+   "th": "ทั่วไป คร่าว ๆ",
+   "col": [
+    "in general",
+    "a general idea"
+   ],
+   "you": "What's your general opinion of fast food?",
+   "emoji": "🗺️",
+   "art": "m2:thinking@l | map@152/100*1.4 question@178/40"
+  },
+  {
+   "id": "everyday",
+   "word": "everyday",
+   "pos": "adjective",
+   "en": "I use English in [everyday] life now.",
+   "def": "normal, used or happening every day",
+   "th": "ประจำวัน ทั่วไป",
+   "col": [
+    "everyday life",
+    "everyday English"
+   ],
+   "you": "What everyday things do you do in English?",
+   "emoji": "📅",
+   "art": "f5:happy:holdR@l | coffeebig@hR/4/-4*0.6 ^calendar@152/60*1 bus@152/164*0.7"
+  },
+  {
+   "id": "huge",
+   "word": "huge",
+   "pos": "adjective",
+   "en": "We saw a [huge] elephant at the zoo.",
+   "def": "very large",
+   "th": "ใหญ่มาก",
+   "col": [
+    "a huge elephant",
+    "a huge success"
+   ],
+   "you": "What's the biggest animal you've seen?",
+   "emoji": "🐘",
+   "art": "m1:surprised:face@sl | elephant@140/126*2"
+  },
+  {
+   "id": "ideal",
+   "word": "ideal",
+   "pos": "adjective",
+   "en": "This beach is [ideal] for families with kids.",
+   "def": "perfect for something",
+   "th": "เหมาะสม ในอุดมคติ",
+   "col": [
+    "ideal for",
+    "the ideal place"
+   ],
+   "you": "What is your ideal holiday?",
+   "emoji": "🏝️",
+   "art": "f2:happy:wave@sl | ^island@140/150*1.4 sun@168/40*0.8 check@178/90*0.9"
+  },
+  {
+   "id": "impossible",
+   "word": "impossible",
+   "pos": "adjective",
+   "en": "It's [impossible] to sleep with all this noise!",
+   "def": "not able to happen or be done",
+   "th": "เป็นไปไม่ได้",
+   "col": [
+    "almost impossible",
+    "impossible to"
+   ],
+   "you": "What seems impossible to you?",
+   "emoji": "🚫",
+   "art": "m3:annoyed:face | #e1e5f0 ^windownight@40/40*0.6 bang@162/50*1.1 note@166/100*0.8 note@40/110*0.6"
+  },
+  {
+   "id": "incredible",
+   "word": "incredible",
+   "pos": "adjective",
+   "en": "The view from the top was [incredible].",
+   "def": "amazing, hard to believe",
+   "th": "เหลือเชื่อ สุดยอด",
+   "col": [
+    "an incredible view",
+    "an incredible story"
+   ],
+   "you": "What's the most incredible place you've seen?",
+   "emoji": "🤩",
+   "art": "f4:excited:face@sl | ^rainbow@120/66*2 sparkle@180/120 sparkle@24/40*0.7"
+  },
+  {
+   "id": "intelligent",
+   "word": "intelligent",
+   "pos": "adjective",
+   "en": "She's an [intelligent] student who asks great questions.",
+   "def": "able to learn and understand quickly",
+   "th": "ฉลาด",
+   "col": [
+    "highly intelligent",
+    "an intelligent question"
+   ],
+   "you": "Who is the most intelligent person you know?",
+   "emoji": "🧠",
+   "art": "f2:happy:wave | bulb@top/0/-16*0.9 t:A+@162/120*1.6 books@40/172*0.8"
+  },
+  {
+   "id": "helpful",
+   "word": "helpful",
+   "pos": "adjective",
+   "en": "The staff at the hotel were very [helpful].",
+   "def": "happy to help; useful",
+   "th": "ช่วยเหลือดี มีประโยชน์",
+   "col": [
+    "very helpful",
+    "helpful advice"
+   ],
+   "you": "Who is the most helpful person at your work?",
+   "emoji": "🤗",
+   "art": "m4:happy:holdR@l,f1:happy@r! | suitcase@hR/6/10*0.8 ^hotel@100/40*0.7"
+  },
+  {
+   "id": "independent",
+   "word": "independent",
+   "pos": "adjective",
+   "en": "She moved out at 18 because she wanted to be [independent].",
+   "def": "not needing help or money from others",
+   "th": "อิสระ พึ่งพาตัวเอง",
+   "col": [
+    "financially independent",
+    "an independent life"
+   ],
+   "you": "At what age did you feel independent?",
+   "emoji": "🏡",
+   "art": "f3:happy:wave@l | key@hR/0/-10*0.8 house@152/122*1.2"
+  }
+ ]
+}

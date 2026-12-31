@@ -1,0 +1,325 @@
+{
+ "id": "a2-3-places",
+ "title": "Places and society",
+ "th": "สถานที่และสังคม",
+ "emoji": "🏛️",
+ "bg": "#fdf3e7",
+ "section": "a2",
+ "cards": [
+  {
+   "id": "law",
+   "word": "law",
+   "pos": "noun",
+   "en": "It's against the [law] to drive without a licence.",
+   "def": "the rules of a country that everyone must follow",
+   "th": "กฎหมาย",
+   "col": [
+    "against the law",
+    "break the law"
+   ],
+   "you": "What law in your country would you change?",
+   "emoji": "📜",
+   "art": "f2:worried:chest@l | noentry@152/56*1 car@152/150*1.2 police@182/100*0.7"
+  },
+  {
+   "id": "link",
+   "word": "link",
+   "pos": "noun",
+   "en": "I'll send you the [link] to the meeting.",
+   "def": "a web address you click to go to a page",
+   "th": "ลิงก์",
+   "col": [
+    "send a link",
+    "click the link"
+   ],
+   "you": "What link did you last send to a friend?",
+   "emoji": "🔗",
+   "art": "m2:happy:holdR@l | phone@hR*0.7 arrowright@116/70*0.8 laptop@160/86*1.2"
+  },
+  {
+   "id": "media",
+   "word": "media",
+   "pos": "noun",
+   "en": "The news [media] talked about the story all day.",
+   "def": "TV, radio, newspapers and websites that tell the news",
+   "th": "สื่อ สื่อมวลชน",
+   "col": [
+    "social media",
+    "the news media"
+   ],
+   "you": "How do you get your news?",
+   "emoji": "📰",
+   "art": "f1:curious@sl | ^tv@150/64*1.2 newspaper@140/150*0.9 radio@182/150*0.7"
+  },
+  {
+   "id": "musical",
+   "word": "musical",
+   "pos": "adjective",
+   "en": "Everyone in her family is very [musical].",
+   "def": "good at music or interested in it",
+   "th": "มีพรสวรรค์ทางดนตรี",
+   "col": [
+    "a musical family",
+    "musical instruments"
+   ],
+   "you": "Is anyone in your family musical?",
+   "emoji": "🎶",
+   "art": "f1:happy:hold@l,m3:happy:hold@r! | guitar@hC1*1 note@100/40 note@60/150*0.6 piano@hC*0.6"
+  },
+  {
+   "id": "national",
+   "word": "national",
+   "pos": "adjective",
+   "en": "We sang the [national] anthem before the game.",
+   "def": "belonging to a whole country",
+   "th": "แห่งชาติ ระดับชาติ",
+   "col": [
+    "national anthem",
+    "national holiday"
+   ],
+   "you": "What's your favourite national holiday?",
+   "emoji": "🇹🇭",
+   "art": "f2:happy:chest@l | flagpole@152/100*1.6 note@110/50*0.8"
+  },
+  {
+   "id": "network",
+   "word": "network",
+   "pos": "noun",
+   "en": "The train [network] in Tokyo is huge.",
+   "def": "a big system of connected lines, roads or computers",
+   "th": "เครือข่าย",
+   "col": [
+    "train network",
+    "computer network"
+   ],
+   "you": "How good is the train network in your city?",
+   "emoji": "🕸️",
+   "art": "m3:curious:point@sl | ^metro@150/80*1.6"
+  },
+  {
+   "id": "overseas",
+   "word": "overseas",
+   "pos": "adverb",
+   "en": "My brother works [overseas] in Australia.",
+   "def": "in or to another country across the sea",
+   "th": "ต่างประเทศ",
+   "col": [
+    "work overseas",
+    "travel overseas"
+   ],
+   "you": "Would you like to live overseas?",
+   "emoji": "✈️",
+   "art": "m1:happy:wave@l | plane@152/56*1.2 globe@152/146*1.2"
+  },
+  {
+   "id": "palace",
+   "word": "palace",
+   "pos": "noun",
+   "en": "We visited the old royal [palace] in the morning.",
+   "def": "a very large, grand house where a king or queen lives",
+   "th": "พระราชวัง",
+   "col": [
+    "royal palace",
+    "visit a palace"
+   ],
+   "you": "Which palace would you like to visit?",
+   "emoji": "🏰",
+   "art": "f4:happy:holdR@sl | ^castle@140/96*1.8 crown@140/26*0.8 camera@hR*0.7"
+  },
+  {
+   "id": "parking",
+   "word": "parking",
+   "pos": "noun",
+   "en": "Is there free [parking] at the hotel?",
+   "def": "places where you can leave a car",
+   "th": "ที่จอดรถ",
+   "col": [
+    "free parking",
+    "a parking space"
+   ],
+   "you": "Is parking easy where you live?",
+   "emoji": "🅿️",
+   "art": "m2:curious@l | psign@152/80*1.3 car@152/160*1.1"
+  },
+  {
+   "id": "peace",
+   "word": "peace",
+   "pos": "noun",
+   "en": "Everyone hopes for [peace] in the world.",
+   "def": "a time with no war or fighting",
+   "th": "สันติภาพ ความสงบ",
+   "col": [
+    "world peace",
+    "peace and quiet"
+   ],
+   "you": "What does peace mean to you?",
+   "emoji": "🕊️",
+   "art": "f3:happy:hold@sc | globe@hC/0/-6*1.5 bird@150/44*1 heart@50/50*0.8"
+  },
+  {
+   "id": "platform",
+   "word": "platform",
+   "pos": "noun",
+   "en": "The train to Bangkok leaves from [platform] 3.",
+   "def": "the area next to the track where you get on a train",
+   "th": "ชานชาลา",
+   "col": [
+    "platform 3",
+    "on the platform"
+   ],
+   "you": "Do you take the train often?",
+   "emoji": "🚉",
+   "art": "m1:happy:point@sl | train@150/130*1.4 t:3@156/52*2.2"
+  },
+  {
+   "id": "pop",
+   "word": "pop",
+   "pos": "noun",
+   "en": "I mostly listen to [pop] on the way to work.",
+   "def": "modern popular music that many young people like",
+   "th": "เพลงป๊อป",
+   "col": [
+    "pop music",
+    "pop star"
+   ],
+   "you": "Who's your favourite pop singer?",
+   "emoji": "🎧",
+   "art": "f2:excited:up | headphones@top/0/26*1 note@156/50 note@40/70*0.7 stars@160/120*0.6"
+  },
+  {
+   "id": "population",
+   "word": "population",
+   "pos": "noun",
+   "en": "The [population] of Bangkok is over ten million.",
+   "def": "the number of people who live in a place",
+   "th": "ประชากร",
+   "col": [
+    "large population",
+    "population growth"
+   ],
+   "you": "What's the population of your hometown?",
+   "emoji": "👥",
+   "art": "m1:happy@0/86/0.55,f2:happy@56/86/0.55,m3:happy@112/86/0.55 | ^city@100/66*1.8"
+  },
+  {
+   "id": "position",
+   "word": "position",
+   "pos": "noun",
+   "en": "She applied for a [position] as a flight attendant.",
+   "def": "a job in a company",
+   "th": "ตำแหน่ง (งาน)",
+   "col": [
+    "apply for a position",
+    "a senior position"
+   ],
+   "you": "What position would you like to have in ten years?",
+   "emoji": "💼",
+   "art": "f2:happy:hold@l | file@hC*0.9 plane@152/70*1.1 ^building@156/130*1"
+  },
+  {
+   "id": "power",
+   "word": "power",
+   "pos": "noun",
+   "en": "There was no [power] for two hours last night.",
+   "def": "electricity",
+   "th": "ไฟฟ้า",
+   "col": [
+    "power cut",
+    "turn off the power"
+   ],
+   "you": "What do you do when there's a power cut?",
+   "emoji": "🔌",
+   "art": "m2:worried:holdR | #d9deea flame@hR/0/-4*0.6 bulb@160/46*1 cross@160/46*0.8"
+  },
+  {
+   "id": "prison",
+   "word": "prison",
+   "pos": "noun",
+   "en": "The man was sent to [prison] for five years.",
+   "def": "a building where people are kept as punishment for a crime",
+   "th": "เรือนจำ คุก",
+   "col": [
+    "go to prison",
+    "in prison"
+   ],
+   "you": "What do you think prison should be like?",
+   "emoji": "🔒",
+   "art": "| ^building@100/90*1.5 fence@100/164*2.4 police@44/40*0.8 lock@160/40*0.8"
+  },
+  {
+   "id": "prize",
+   "word": "prize",
+   "pos": "noun",
+   "en": "She won first [prize] in the singing contest.",
+   "def": "something you get for winning",
+   "th": "รางวัล",
+   "col": [
+    "win a prize",
+    "first prize"
+   ],
+   "you": "Have you ever won a prize?",
+   "emoji": "🏆",
+   "art": "f4:excited:hold | trophy@hC/0/-4*1.1 confetti@100/30 mic@40/150*0.7"
+  },
+  {
+   "id": "public",
+   "word": "public",
+   "pos": "adjective",
+   "en": "I always use [public] transport in the city.",
+   "def": "for everyone to use",
+   "th": "สาธารณะ",
+   "col": [
+    "public transport",
+    "public toilet"
+   ],
+   "you": "Do you use public transport every day?",
+   "emoji": "🚌",
+   "art": "m2:happy@sl | bus@140/140*1.6 bus_stop@186/120*0.9"
+  },
+  {
+   "id": "race",
+   "word": "race",
+   "pos": "noun",
+   "en": "Who won the [race] yesterday?",
+   "def": "a competition to see who is the fastest",
+   "th": "การแข่งขัน (วิ่ง ฯลฯ)",
+   "col": [
+    "win a race",
+    "a running race"
+   ],
+   "you": "Have you ever run in a race?",
+   "emoji": "🏁",
+   "art": "m1:excited:up@r~6,f3:worried:out@l~8 | lines@16/120*1.1 flagpole@190/120*0.9"
+  },
+  {
+   "id": "railroad",
+   "word": "railroad",
+   "pos": "noun",
+   "en": "The old [railroad] runs along the river.",
+   "def": "a track for trains",
+   "th": "ทางรถไฟ",
+   "col": [
+    "railroad track",
+    "build a railroad"
+   ],
+   "you": "Have you ever taken a long train trip?",
+   "emoji": "🛤️",
+   "art": "| ^river@100/180*2 crosswalk@100/150*2 train@100/116*1.8"
+  },
+  {
+   "id": "region",
+   "word": "region",
+   "pos": "noun",
+   "en": "This [region] is famous for its coffee.",
+   "def": "a large area of a country",
+   "th": "ภูมิภาค เขต",
+   "col": [
+    "the northern region",
+    "a wine region"
+   ],
+   "you": "What is your region famous for?",
+   "emoji": "🗺️",
+   "art": "f1:happy:point@l | ^map@152/100*1.6 coffeebig@152/160*0.8"
+  }
+ ]
+}

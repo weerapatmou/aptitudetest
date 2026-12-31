@@ -1,0 +1,370 @@
+{
+ "id": "c1-4-news",
+ "title": "News and society",
+ "th": "ข่าวและสังคม",
+ "emoji": "📰",
+ "bg": "#fdeeee",
+ "section": "c1",
+ "cards": [
+  {
+   "id": "kidnap",
+   "word": "kidnap",
+   "pos": "verb",
+   "en": "The film is about a journalist who is [kidnapped] abroad.",
+   "def": "take a person away by force and keep them",
+   "th": "ลักพาตัว",
+   "col": [
+    "be kidnapped",
+    "kidnap for ransom"
+   ],
+   "you": "Do you like thriller films?",
+   "emoji": "🎬",
+   "art": "m2:worried:hold@sl | popcorn@hC*0.9 ^tv@150/96*1.5 t:NEWS@150/90*0.7 exclaim@184/40"
+  },
+  {
+   "id": "lethal",
+   "word": "lethal",
+   "pos": "adjective",
+   "en": "The bite of this snake can be [lethal] without quick treatment.",
+   "def": "able to kill",
+   "th": "ถึงตาย อันตรายถึงชีวิต",
+   "col": [
+    "a lethal dose",
+    "potentially lethal"
+   ],
+   "you": "What dangers do you watch out for when hiking?",
+   "emoji": "⚠️",
+   "art": "m3:surprised:point@sl | roadsign@158/76*1.3 snake@150/164*1.2 exclaim@side"
+  },
+  {
+   "id": "massacre",
+   "word": "massacre",
+   "pos": "noun",
+   "en": "The museum has a memorial to the victims of the [massacre].",
+   "def": "the killing of many people who can't defend themselves",
+   "th": "การสังหารหมู่",
+   "col": [
+    "a terrible massacre",
+    "survivors of the massacre"
+   ],
+   "you": "Which historical event should every student learn about?",
+   "emoji": "🕯️",
+   "art": "om:sorry:hold@sl | flower@hC*0.8 ^monument@150/100*1.5 candlelit@136/174*0.7 flower@166/176*0.7"
+  },
+  {
+   "id": "militant",
+   "word": "militant",
+   "pos": "noun",
+   "en": "The paper said armed [militants] had taken control of the border town.",
+   "def": "an active, often violent member of a political group",
+   "th": "กลุ่มติดอาวุธ นักรบหัวรุนแรง",
+   "col": [
+    "armed militants",
+    "militant group"
+   ],
+   "you": "How do you follow world news?",
+   "emoji": "📰",
+   "art": "m4:worried:hold@sc | newspaper@hC*1.1 map@40/50*0.8 exclaim@166/50"
+  },
+  {
+   "id": "militia",
+   "word": "militia",
+   "pos": "noun",
+   "en": "Long ago, the village farmers formed a [militia] to defend their land.",
+   "def": "a group of ordinary people trained as soldiers",
+   "th": "กองกำลังอาสา",
+   "col": [
+    "local militia",
+    "armed militia"
+   ],
+   "you": "What do you know about your country's history?",
+   "emoji": "🛡️",
+   "art": "od:neutral:chest@sc | ^flagpole@38/96*1.1 ^barn@162/112*1.1 bookopen@100/182*0.8"
+  },
+  {
+   "id": "missile",
+   "word": "missile",
+   "pos": "noun",
+   "en": "The military tested a new [missile] over the ocean.",
+   "def": "a weapon that flies through the air to hit a target",
+   "th": "ขีปนาวุธ",
+   "col": [
+    "launch a missile",
+    "missile test"
+   ],
+   "you": "Do you follow defence news?",
+   "emoji": "🚀",
+   "art": "m1:surprised:point@sl | ^tv@150/96*1.5 arrowup@150/90*0.8 waves@150/172*1.4"
+  },
+  {
+   "id": "mob",
+   "word": "mob",
+   "pos": "noun",
+   "en": "An angry [mob] gathered outside the stadium after the match.",
+   "def": "a large, noisy and often angry crowd",
+   "th": "ฝูงชน (ที่วุ่นวาย)",
+   "col": [
+    "an angry mob",
+    "a mob of fans"
+   ],
+   "you": "Have you ever been in a huge crowd?",
+   "emoji": "😠",
+   "art": "m2:annoyed:up@sl,m5:annoyed:up@sc,f3:annoyed:up@sr | anger@side1 anger@side2 bang@100/30*0.8"
+  },
+  {
+   "id": "outrage",
+   "word": "outrage",
+   "pos": "noun",
+   "en": "The plan to close the hospital caused [outrage] in the town.",
+   "def": "strong anger and shock",
+   "th": "ความโกรธแค้น ความเดือดดาล",
+   "col": [
+    "public outrage",
+    "express outrage"
+   ],
+   "you": "What news made you feel outrage recently?",
+   "emoji": "😡",
+   "art": "f5:annoyed:out@l,od:annoyed:up@r! | ^hospital@100/42*1.0 noentry@100/42*0.8 anger@side anger@side1"
+  },
+  {
+   "id": "outbreak",
+   "word": "outbreak",
+   "pos": "noun",
+   "en": "Health officials are watching the flu [outbreak] closely.",
+   "def": "a sudden start of a disease that spreads to many people",
+   "th": "การระบาด",
+   "col": [
+    "a flu outbreak",
+    "outbreak of war"
+   ],
+   "you": "How do you protect yourself in flu season?",
+   "emoji": "🦠",
+   "art": "f2:worried:hold@sl | clipboard@hC*0.8 ^hospital@150/100*1.5 thermohot@184/158*0.8"
+  },
+  {
+   "id": "migrant",
+   "word": "migrant",
+   "pos": "noun",
+   "en": "Many [migrants] come to the city to work on building sites.",
+   "def": "a person who moves to another place to find work",
+   "th": "แรงงานย้ายถิ่น ผู้อพยพ",
+   "col": [
+    "migrant workers",
+    "economic migrants"
+   ],
+   "you": "Have you ever moved to another city for work?",
+   "emoji": "🧳",
+   "art": "m3:neutral:holdR@sl | suitcase@hR*0.8 ^city@150/96*1.6 arrowright@112/150*0.7"
+  },
+  {
+   "id": "migration",
+   "word": "migration",
+   "pos": "noun",
+   "en": "We watched the bird [migration] from the lake.",
+   "def": "the movement of animals or people from one area to another",
+   "th": "การอพยพย้ายถิ่น",
+   "col": [
+    "bird migration",
+    "mass migration"
+   ],
+   "you": "Have you seen birds fly south?",
+   "emoji": "🦢",
+   "art": "f1:excited:point@sl | bird@128/44*0.7 bird@158/60*0.7 bird@184/36*0.7 arrowright@156/96*0.9 river@150/174*1.4"
+  },
+  {
+   "id": "march-n",
+   "word": "march",
+   "pos": "noun",
+   "en": "Thousands of people joined the peaceful [march] through the city.",
+   "def": "a big group walking together to show support or protest",
+   "th": "การเดินขบวน",
+   "col": [
+    "a peaceful march",
+    "join a march"
+   ],
+   "you": "Have you ever joined a march?",
+   "emoji": "🚶",
+   "art": "f4:happy:holdR@sl,m2:happy:up@sc,f1:happy:up@sr | flagpole@hR/0/-36*1.0 ^city@100/56*1.4"
+  },
+  {
+   "id": "lobby",
+   "word": "lobby",
+   "pos": "verb",
+   "en": "Farmers are [lobbying] the government for lower fuel prices.",
+   "def": "try to persuade politicians to change a law or decision",
+   "th": "ล็อบบี้ วิ่งเต้นกดดันรัฐบาล",
+   "col": [
+    "lobby the government",
+    "lobby for change"
+   ],
+   "you": "What would you lobby your government for?",
+   "emoji": "⛽",
+   "art": "od:annoyed:point@sl,m3:neutral:hold@sc | papers@hC1*0.7 ^museum@156/78*1.3 pump@184/164*0.7"
+  },
+  {
+   "id": "mainstream",
+   "word": "mainstream",
+   "pos": "noun",
+   "en": "Electric cars have finally entered the [mainstream].",
+   "def": "what most people accept, like or use",
+   "th": "กระแสหลัก",
+   "col": [
+    "enter the mainstream",
+    "mainstream media"
+   ],
+   "you": "What used to be strange but is now normal?",
+   "emoji": "🚗",
+   "art": "m1:happy:point@sl | carc-6fb3e0@150/150*1.2 plug@118/180*0.6 bolt@150/90*0.9"
+  },
+  {
+   "id": "nationwide",
+   "word": "nationwide",
+   "pos": "adjective",
+   "en": "The football win led to [nationwide] celebrations.",
+   "def": "across the whole country",
+   "th": "ทั่วประเทศ",
+   "col": [
+    "nationwide survey",
+    "a nationwide strike"
+   ],
+   "you": "What event caused nationwide celebrations in your country?",
+   "emoji": "🎉",
+   "art": "f3:excited:up@sl | ^map@150/100*1.8 confetti@150/56*1.2 confetti@140/130*1.0"
+  },
+  {
+   "id": "liberal",
+   "word": "liberal",
+   "pos": "adjective",
+   "en": "My parents were quite [liberal] about what time I came home.",
+   "def": "open to different ideas and not strict",
+   "th": "ใจกว้าง เสรีนิยม หัวก้าวหน้า",
+   "col": [
+    "liberal views",
+    "a liberal attitude"
+   ],
+   "you": "Were your parents strict or liberal?",
+   "emoji": "🙂",
+   "art": "om:happy:wave@l,f2:excited@r! | ^windownight@100/36*0.8 clock@100/120*0.7 sparkle@side1"
+  },
+  {
+   "id": "liberty",
+   "word": "liberty",
+   "pos": "noun",
+   "en": "Freedom of speech is a basic [liberty] in a democracy.",
+   "def": "the freedom to live, think and speak as you choose",
+   "th": "เสรีภาพ",
+   "col": [
+    "personal liberty",
+    "civil liberties"
+   ],
+   "you": "Which liberty matters most to you?",
+   "emoji": "🕊️",
+   "art": "m4:happy:wave@sl | say@150/60*1.3 dots@150/56*0.8 bird@172/140*0.9"
+  },
+  {
+   "id": "lesbian",
+   "word": "lesbian",
+   "pos": "adjective",
+   "en": "The novel follows a [lesbian] couple raising twins in Bangkok.",
+   "def": "describes a woman who loves women",
+   "th": "เลสเบี้ยน (หญิงรักหญิง)",
+   "col": [
+    "lesbian couple",
+    "lesbian and gay rights"
+   ],
+   "you": "What novel have you read recently?",
+   "emoji": "📖",
+   "art": "f2:happy@l,f4:happy:hold@r! | heart@100/48*0.9 baby@hC1*0.7"
+  },
+  {
+   "id": "isolation",
+   "word": "isolation",
+   "pos": "noun",
+   "en": "Working alone at home all week can lead to [isolation].",
+   "def": "being separated from other people and feeling alone",
+   "th": "ความโดดเดี่ยว การแยกตัว",
+   "col": [
+    "social isolation",
+    "in isolation"
+   ],
+   "you": "How do you avoid isolation when working from home?",
+   "emoji": "🏠",
+   "art": "m5:sorry:hold@sc | laptop@hC*0.8 gloom@top/0/-4 ^windownight@166/50*0.7"
+  },
+  {
+   "id": "investigator",
+   "word": "investigator",
+   "pos": "noun",
+   "en": "An [investigator] spoke to everyone who was in the office that night.",
+   "def": "a person whose job is to find out the facts",
+   "th": "ผู้สืบสวน นักสืบ",
+   "col": [
+    "private investigator",
+    "accident investigator"
+   ],
+   "you": "Would you enjoy being an investigator?",
+   "emoji": "🔍",
+   "art": "f5:curious:hold@l,m2:worried:chest@r! | clipboard@hC*0.8 ^windownight@100/34*0.8"
+  },
+  {
+   "id": "patrol",
+   "word": "patrol",
+   "pos": "noun",
+   "en": "Police [patrols] have increased near the night market.",
+   "def": "a group that moves around an area to keep it safe",
+   "th": "การลาดตระเวน หน่วยลาดตระเวน",
+   "col": [
+    "on patrol",
+    "police patrol"
+   ],
+   "you": "Do you see police patrols where you live?",
+   "emoji": "🚓",
+   "art": "m3:neutral:wave@sl | police@top/0/10*0.95 ^shopfront@150/104*1.4 moon@182/30*0.6"
+  },
+  {
+   "id": "notorious",
+   "word": "notorious",
+   "pos": "adjective",
+   "en": "This road is [notorious] for traffic jams at rush hour.",
+   "def": "famous for something bad",
+   "th": "ขึ้นชื่อ (ในทางไม่ดี) ฉาวโฉ่",
+   "col": [
+    "notorious for",
+    "a notorious area"
+   ],
+   "you": "What is your city notorious for?",
+   "emoji": "🚗",
+   "art": "m1:annoyed:shrug@sl | traffic@182/90*0.9 car@136/150*0.9 car2@170/172*0.8 anger@side"
+  },
+  {
+   "id": "kingdom",
+   "word": "kingdom",
+   "pos": "noun",
+   "en": "The ancient [kingdom] once ruled most of this region.",
+   "def": "a country ruled by a king or queen",
+   "th": "ราชอาณาจักร",
+   "col": [
+    "an ancient kingdom",
+    "the United Kingdom"
+   ],
+   "you": "Which old kingdoms do you know about?",
+   "emoji": "👑",
+   "art": "f1:happy:point@sl | ^castle@150/104*1.5 crown@150/36*0.8"
+  },
+  {
+   "id": "mainland",
+   "word": "mainland",
+   "pos": "noun",
+   "en": "The ferry takes an hour from the island to the [mainland].",
+   "def": "the main area of land, not the islands around it",
+   "th": "แผ่นดินใหญ่",
+   "col": [
+    "on the mainland",
+    "back to the mainland"
+   ],
+   "you": "Have you ever taken a ferry to an island?",
+   "emoji": "⛴️",
+   "art": "f3:happy:point@sl | waves@100/188*2.6 ^city@168/118*1.0 boat@118/168*0.8 arrowright@120/132*0.6"
+  }
+ ]
+}

@@ -1,0 +1,280 @@
+{
+ "id": "b2-2-around",
+ "title": "People, places and choices",
+ "th": "ผู้คน สถานที่ และการตัดสินใจ",
+ "emoji": "🧭",
+ "bg": "#fdeeee",
+ "section": "b2",
+ "cards": [
+  {
+   "id": "cop",
+   "word": "cop",
+   "pos": "noun",
+   "en": "A [cop] stopped me for driving too fast.",
+   "def": "a police officer (informal)",
+   "th": "ตำรวจ (ภาษาพูด)",
+   "col": [
+    "call the cops",
+    "a traffic cop"
+   ],
+   "you": "Have you ever been stopped by the police?",
+   "emoji": "👮",
+   "art": "m3:annoyed:point@r! | police@top/0/8*0.9 car@50/160*1.1 lines@20/120*0.8"
+  },
+  {
+   "id": "cowboy",
+   "word": "cowboy",
+   "pos": "noun",
+   "en": "He dressed up as a [cowboy] for the party.",
+   "def": "a man who rides horses and looks after cows in the American West",
+   "th": "คาวบอย",
+   "col": [
+    "cowboy hat",
+    "cowboy boots"
+   ],
+   "you": "What costume would you wear to a party?",
+   "emoji": "🤠",
+   "art": "m2:laugh:wave | hat@top/0/8*1 boot@40/170*0.8 confetti@100/26"
+  },
+  {
+   "id": "crew",
+   "word": "crew",
+   "pos": "noun",
+   "en": "The cabin [crew] welcomed us on board.",
+   "def": "the people who work on a plane or ship",
+   "th": "ลูกเรือ",
+   "col": [
+    "cabin crew",
+    "flight crew"
+   ],
+   "you": "Would you like to work as cabin crew?",
+   "emoji": "👩‍✈️",
+   "art": "f3:happy:wave@sl,m5:happy:wave@sr | ^overhead@100/44*1.2 cap@top1/0/8*0.7"
+  },
+  {
+   "id": "corridor",
+   "word": "corridor",
+   "pos": "noun",
+   "en": "Her office is at the end of the [corridor].",
+   "def": "a long narrow passage in a building",
+   "th": "ทางเดิน (ในอาคาร)",
+   "col": [
+    "down the corridor",
+    "a long corridor"
+   ],
+   "you": "What's at the end of your office corridor?",
+   "emoji": "🚪",
+   "art": "m4:neutral:point@l | ^door@124/110*1 ^door@176/110*1 arrowright@150/176*0.8"
+  },
+  {
+   "id": "counter",
+   "word": "counter",
+   "pos": "noun",
+   "en": "Leave the keys on the kitchen [counter].",
+   "def": "a long flat surface in a kitchen or shop",
+   "th": "เคาน์เตอร์",
+   "col": [
+    "kitchen counter",
+    "check-in counter"
+   ],
+   "you": "What's on your kitchen counter right now?",
+   "emoji": "🔑",
+   "art": "f4:happy:point@l | counter@150/164*1.3 key@150/132*0.7"
+  },
+  {
+   "id": "deck",
+   "word": "deck",
+   "pos": "noun",
+   "en": "Let's have breakfast on the [deck] of the ship.",
+   "def": "the outside floor of a ship",
+   "th": "ดาดฟ้าเรือ",
+   "col": [
+    "on deck",
+    "the top deck"
+   ],
+   "you": "Have you been on the deck of a ship?",
+   "emoji": "🚢",
+   "art": "f2:happy:holdR | #d8ecf8 ^waves@100/150*2.4 fence@100/180*2.2 teacup@hR/2/-4*0.7 ^sun@170/30*0.7"
+  },
+  {
+   "id": "cruise",
+   "word": "cruise",
+   "pos": "noun",
+   "en": "My parents went on a [cruise] around Japan.",
+   "def": "a holiday on a big ship",
+   "th": "ล่องเรือสำราญ",
+   "col": [
+    "go on a cruise",
+    "a cruise ship"
+   ],
+   "you": "Would you enjoy a cruise?",
+   "emoji": "🛳️",
+   "art": "od:happy:wave@sl,om:happy:wave@sr | ^boat@100/50*1.3 ^waves@100/84*1.6"
+  },
+  {
+   "id": "defeat",
+   "word": "defeat",
+   "pos": "noun",
+   "en": "It was the team's first [defeat] of the season.",
+   "def": "losing a game or a fight",
+   "th": "ความพ่ายแพ้",
+   "col": [
+    "a heavy defeat",
+    "admit defeat"
+   ],
+   "you": "How do you deal with losing?",
+   "emoji": "😞",
+   "art": "m1:sorry:down:cry@l | t:0-3@150/60*1.6 ball@150/160*0.9"
+  },
+  {
+   "id": "defend",
+   "word": "defend",
+   "pos": "verb",
+   "en": "She always [defends] her little brother.",
+   "def": "protect someone against attack or criticism",
+   "th": "ปกป้อง แก้ต่าง",
+   "col": [
+    "defend yourself",
+    "defend a decision"
+   ],
+   "you": "Who do you always defend?",
+   "emoji": "🛡️",
+   "art": "m1:worried:face@120/80/0.55,f3:annoyed:out@20/40/0.85 | anger@side1"
+  },
+  {
+   "id": "defender",
+   "word": "defender",
+   "pos": "noun",
+   "en": "Our team needs a stronger [defender].",
+   "def": "a player who tries to stop the other team scoring",
+   "th": "กองหลัง ผู้เล่นตำแหน่งรับ",
+   "col": [
+    "a central defender",
+    "defender of"
+   ],
+   "you": "What position do you like to play?",
+   "emoji": "⚽",
+   "art": "m5:annoyed:out@sc | ball@44/172*0.9 lines@30/140*0.8"
+  },
+  {
+   "id": "defense",
+   "word": "defense",
+   "pos": "noun",
+   "en": "Exercise is a good [defense] against stress.",
+   "def": "protection against something",
+   "th": "การป้องกัน",
+   "col": [
+    "a good defense",
+    "self-defense"
+   ],
+   "you": "What's your defense against stress?",
+   "emoji": "🛡️",
+   "art": "f4:happy:hold@sc | dumbbell@hC/0/-4*0.9 anger@160/48 cross@160/48"
+  },
+  {
+   "id": "crisis",
+   "word": "crisis",
+   "pos": "noun",
+   "en": "The country faced an economic [crisis] in 1997.",
+   "def": "a time of serious trouble",
+   "th": "วิกฤต",
+   "col": [
+    "economic crisis",
+    "in crisis"
+   ],
+   "you": "How do people save money in hard times?",
+   "emoji": "📉",
+   "art": "m4:worried:face@sl | ^bank@140/100*1.5 arrowdown@176/40*1.1"
+  },
+  {
+   "id": "deliberate",
+   "word": "deliberate",
+   "pos": "adjective",
+   "en": "It wasn't an accident; it was [deliberate].",
+   "def": "done on purpose",
+   "th": "จงใจ เจตนา",
+   "col": [
+    "a deliberate choice",
+    "a deliberate attempt"
+   ],
+   "you": "Have you ever made a mistake on purpose?",
+   "emoji": "🎯",
+   "art": "f2:annoyed:point@r! | table@56/178*1 cat@56/146*1 cup@100/164*0.7~60"
+  },
+  {
+   "id": "deliberately",
+   "word": "deliberately",
+   "pos": "adverb",
+   "en": "He [deliberately] stepped on my foot.",
+   "def": "on purpose, not by accident",
+   "th": "อย่างจงใจ",
+   "col": [
+    "deliberately ignore",
+    "deliberately late"
+   ],
+   "you": "What do people do on purpose to annoy you?",
+   "emoji": "😠",
+   "art": "f1:annoyed:face@l,m3:happy:down:wink@r! | bang@feet/10/-4*0.8 anger@side"
+  },
+  {
+   "id": "deserve",
+   "word": "deserve",
+   "pos": "verb",
+   "en": "You worked hard. You [deserve] a break.",
+   "def": "should get something because of what you did",
+   "th": "สมควรได้รับ",
+   "col": [
+    "deserve a break",
+    "well deserved"
+   ],
+   "you": "What do you deserve after this week?",
+   "emoji": "🏖️",
+   "art": "f5:happy:point@l,m2:happy:chest@r! | say@52/30*0.8 island@52/28*0.4"
+  },
+  {
+   "id": "consideration",
+   "word": "consideration",
+   "pos": "noun",
+   "en": "After careful [consideration], I took the job.",
+   "def": "careful thought before deciding",
+   "th": "การพิจารณา",
+   "col": [
+    "careful consideration",
+    "take into consideration"
+   ],
+   "you": "What needs careful thought before you take a job?",
+   "emoji": "🤔",
+   "art": "m4:thinking:hold | file@hC/0/-4*0.8 think@160/40 dots@160/38*0.6"
+  },
+  {
+   "id": "contemporary",
+   "word": "contemporary",
+   "pos": "adjective",
+   "en": "We visited a museum of [contemporary] art.",
+   "def": "belonging to the present time; modern",
+   "th": "ร่วมสมัย",
+   "col": [
+    "contemporary art",
+    "contemporary music"
+   ],
+   "you": "Do you like modern art?",
+   "emoji": "🖼️",
+   "art": "f1:curious@r! | frame@60/80*1.3 swatch-e05a5a@40/150*0.5 swatch-5a9fd0@80/160*0.5"
+  },
+  {
+   "id": "envelope",
+   "word": "envelope",
+   "pos": "noun",
+   "en": "Write the address on the front of the [envelope].",
+   "def": "a paper cover for a letter",
+   "th": "ซองจดหมาย",
+   "col": [
+    "seal an envelope",
+    "a brown envelope"
+   ],
+   "you": "When did you last send a letter?",
+   "emoji": "✉️",
+   "art": "m2:happy:holdR | mail@hR/4/-6*1 pen@40/60*0.8"
+  }
+ ]
+}

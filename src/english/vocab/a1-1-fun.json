@@ -1,0 +1,355 @@
+{
+ "id": "a1-1-fun",
+ "title": "Fun, sports and animals",
+ "th": "งานอดิเรก กีฬา และสัตว์",
+ "emoji": "⚽",
+ "bg": "#f3eefb",
+ "section": "a1",
+ "cards": [
+  {
+   "id": "action",
+   "word": "action",
+   "pos": "noun",
+   "en": "I love watching [action] movies on weekends.",
+   "def": "exciting fast scenes, like chases and big stunts",
+   "th": "แอ็คชั่น การกระทำ",
+   "col": [
+    "action movie",
+    "take action"
+   ],
+   "you": "What's your favourite action movie?",
+   "emoji": "💥",
+   "art": "m1:excited:hold@sc | ^tv@100/36*1.8 popcorn@hC*0.9 bang@30/40*1.1"
+  },
+  {
+   "id": "activity",
+   "word": "activity",
+   "pos": "noun",
+   "en": "Hiking is my favourite weekend [activity].",
+   "def": "something you do for fun or exercise",
+   "th": "กิจกรรม",
+   "col": [
+    "outdoor activities",
+    "a fun activity"
+   ],
+   "you": "What activities do you do on weekends?",
+   "emoji": "🥾",
+   "art": "f4:happy:wave | ^mountain@100/140*2.2"
+  },
+  {
+   "id": "art",
+   "word": "art",
+   "pos": "noun",
+   "en": "I love looking at [art] in museums.",
+   "def": "paintings, drawings and other creative work",
+   "th": "ศิลปะ",
+   "col": [
+    "art class",
+    "modern art"
+   ],
+   "you": "Do you like art?",
+   "emoji": "🎨",
+   "art": "f2:happy:chest@l | ^frame@150/66*1.3 ^frame@150/140*0.9 hearts@side*0.7"
+  },
+  {
+   "id": "article",
+   "word": "article",
+   "pos": "noun",
+   "en": "Did you read that [article] about electric cars?",
+   "def": "a piece of writing in a newspaper or website",
+   "th": "บทความ",
+   "col": [
+    "a newspaper article",
+    "read an article"
+   ],
+   "you": "What article did you read recently?",
+   "emoji": "📰",
+   "art": "m4:curious:hold | newspaper@hC/0/-8*1.1 car@164/50*0.6"
+  },
+  {
+   "id": "band",
+   "word": "band",
+   "pos": "noun",
+   "en": "My brother plays the guitar in a [band].",
+   "def": "a group of people who play music together",
+   "th": "วงดนตรี",
+   "col": [
+    "rock band",
+    "join a band"
+   ],
+   "you": "What's your favourite band?",
+   "emoji": "🎸",
+   "art": "m3:excited:hold@l,f1:happy:hold@r! | guitar@hC*0.9 mic@hC1*0.8 note@100/40"
+  },
+  {
+   "id": "ball",
+   "word": "ball",
+   "pos": "noun",
+   "en": "Throw me the [ball], I'm ready!",
+   "def": "a round object used in games",
+   "th": "ลูกบอล",
+   "col": [
+    "kick the ball",
+    "throw a ball"
+   ],
+   "you": "What ball games did you play as a kid?",
+   "emoji": "⚽",
+   "art": "m2:happy:up@l,f3:excited:out@r! | ball@100/60*0.9"
+  },
+  {
+   "id": "baseball",
+   "word": "baseball",
+   "pos": "noun",
+   "en": "We watched a [baseball] game in Tokyo.",
+   "def": "a sport played with a bat and ball",
+   "th": "เบสบอล",
+   "col": [
+    "baseball game",
+    "baseball cap"
+   ],
+   "you": "Have you ever watched baseball?",
+   "emoji": "⚾",
+   "art": "m1:happy:holdR | baseballset@hR/4/-10*1.2"
+  },
+  {
+   "id": "basketball",
+   "word": "basketball",
+   "pos": "noun",
+   "en": "We play [basketball] after school.",
+   "def": "a game where you throw a ball through a high ring",
+   "th": "บาสเกตบอล",
+   "col": [
+    "play basketball",
+    "basketball court"
+   ],
+   "you": "Do you play basketball?",
+   "emoji": "🏀",
+   "art": "m5:happy:up | basketball@top/0/-2*0.9 hoop@166/50"
+  },
+  {
+   "id": "birthday",
+   "word": "birthday",
+   "pos": "noun",
+   "en": "Happy [birthday]! Here's a little gift.",
+   "def": "the day each year when you were born",
+   "th": "วันเกิด",
+   "col": [
+    "happy birthday",
+    "birthday party"
+   ],
+   "you": "When is your birthday?",
+   "emoji": "🎂",
+   "art": "f3:excited:hold | cake@hC/0/-4*1 partyhat@top/0/6*0.8 balloons@166/60"
+  },
+  {
+   "id": "blog",
+   "word": "blog",
+   "pos": "noun",
+   "en": "She writes a travel [blog] about Asia.",
+   "def": "a website where someone writes regular posts",
+   "th": "บล็อก",
+   "col": [
+    "write a blog",
+    "travel blog"
+   ],
+   "you": "Do you read any blogs?",
+   "emoji": "💻",
+   "art": "f4:happy@l | table@150/182*1.2 laptop@150/158*1 plane@150/60*0.7"
+  },
+  {
+   "id": "concert",
+   "word": "concert",
+   "pos": "noun",
+   "en": "We got tickets for the [concert] on Saturday.",
+   "def": "a show where musicians play live",
+   "th": "คอนเสิร์ต",
+   "col": [
+    "go to a concert",
+    "live concert"
+   ],
+   "you": "What was the last concert you went to?",
+   "emoji": "🎤",
+   "art": "f1:excited:up@sl,m2:excited:up@sr | ^mic@100/80*1.4 note@100/30"
+  },
+  {
+   "id": "dance",
+   "word": "dance",
+   "pos": "verb",
+   "en": "Do you want to [dance]?",
+   "def": "move your body to music",
+   "th": "เต้น",
+   "col": [
+    "dance to music",
+    "dance together"
+   ],
+   "you": "Do you like to dance?",
+   "emoji": "🕺",
+   "art": "m3:happy:wave@l,f2:happy:hold@r! | note@100/40 note@70/30*0.7"
+  },
+  {
+   "id": "dancing",
+   "word": "dancing",
+   "pos": "noun",
+   "en": "I go [dancing] with friends on Friday nights.",
+   "def": "moving to music as a hobby",
+   "th": "การเต้น",
+   "col": [
+    "go dancing",
+    "salsa dancing"
+   ],
+   "you": "Do you enjoy dancing?",
+   "emoji": "💃",
+   "art": "f3:laugh:up@l~10,m4:laugh:up@r~-10! | note@100/36 note@70/24*0.7 stars@140/24*0.8"
+  },
+  {
+   "id": "draw",
+   "word": "draw",
+   "pos": "verb",
+   "en": "Can you [draw] me a map?",
+   "def": "make a picture with a pen or pencil",
+   "th": "วาด",
+   "col": [
+    "draw a picture",
+    "draw a map"
+   ],
+   "you": "Can you draw well?",
+   "emoji": "✏️",
+   "art": "f5:happy:holdR | pencil@hR/4/-4*1 map@44/150*0.9"
+  },
+  {
+   "id": "design",
+   "word": "design",
+   "pos": "verb",
+   "en": "She [designs] websites for small businesses.",
+   "def": "plan how something will look or work",
+   "th": "ออกแบบ",
+   "col": [
+    "design a website",
+    "web design"
+   ],
+   "you": "What would you like to design?",
+   "emoji": "🖌️",
+   "art": "f1:thinking@l | table@150/182*1.2 monitor@150/146*1.1 bulb@side*0.7"
+  },
+  {
+   "id": "create",
+   "word": "create",
+   "pos": "verb",
+   "en": "We [created] a new app for students.",
+   "def": "make something new",
+   "th": "สร้าง สร้างสรรค์",
+   "col": [
+    "create something new",
+    "create a plan"
+   ],
+   "you": "What would you like to create?",
+   "emoji": "✨",
+   "art": "m2:excited:up | bulb@top sparkle@40/70 sparkle@164/90*0.8"
+  },
+  {
+   "id": "culture",
+   "word": "culture",
+   "pos": "noun",
+   "en": "I love learning about Japanese [culture].",
+   "def": "the way of life, art and customs of a group of people",
+   "th": "วัฒนธรรม",
+   "col": [
+    "local culture",
+    "Thai culture"
+   ],
+   "you": "What do you like about Thai culture?",
+   "emoji": "🏮",
+   "art": "f2:curious@l | ^museum@150/110*1.4"
+  },
+  {
+   "id": "climb",
+   "word": "climb",
+   "pos": "verb",
+   "en": "We [climbed] the mountain to watch the sunrise.",
+   "def": "go up something using your feet and hands",
+   "th": "ปีน",
+   "col": [
+    "climb a mountain",
+    "climb the stairs"
+   ],
+   "you": "Have you ever climbed a mountain?",
+   "emoji": "🧗",
+   "art": "m4:excited:up@36/14/0.45 | ^mountain@100/150*2.4 ^sun@166/40*0.8"
+  },
+  {
+   "id": "animal",
+   "word": "animal",
+   "pos": "noun",
+   "en": "What's your favourite [animal] at the zoo?",
+   "def": "a living creature that is not a plant, like a dog or a lion",
+   "th": "สัตว์",
+   "col": [
+    "wild animal",
+    "farm animals"
+   ],
+   "you": "What's your favourite animal?",
+   "emoji": "🦁",
+   "art": "| lion@50/60 elephant@150/64 horse@56/150 sheep@150/150"
+  },
+  {
+   "id": "bird",
+   "word": "bird",
+   "pos": "noun",
+   "en": "A little [bird] is singing outside my window.",
+   "def": "an animal with feathers and wings that can fly",
+   "th": "นก",
+   "col": [
+    "birds sing",
+    "a flock of birds"
+   ],
+   "you": "Do you hear birds in the morning?",
+   "emoji": "🐦",
+   "art": "f1:happy@l | ^window@150/80*1 bird@150/90*0.9 note@180/50*0.8"
+  },
+  {
+   "id": "cat",
+   "word": "cat",
+   "pos": "noun",
+   "en": "My [cat] sleeps on my bed all day.",
+   "def": "a small furry pet that says meow",
+   "th": "แมว",
+   "col": [
+    "feed the cat",
+    "a black cat"
+   ],
+   "you": "Do you have a cat?",
+   "emoji": "🐈",
+   "art": "| bed@100/160*1.6 cat@100/124*1.1 zzz@140/80"
+  },
+  {
+   "id": "cow",
+   "word": "cow",
+   "pos": "noun",
+   "en": "There were [cows] in the field next to the road.",
+   "def": "a big farm animal that gives milk",
+   "th": "วัว",
+   "col": [
+    "dairy cow",
+    "cows in a field"
+   ],
+   "you": "Have you ever touched a cow?",
+   "emoji": "🐄",
+   "art": "| ^barn@150/90*1.2 fence@100/170*1.6 cow@70/140*1.5"
+  },
+  {
+   "id": "dog",
+   "word": "dog",
+   "pos": "noun",
+   "en": "I walk my [dog] every morning.",
+   "def": "a pet that barks",
+   "th": "สุนัข หมา",
+   "col": [
+    "walk the dog",
+    "dog owner"
+   ],
+   "you": "Do you prefer dogs or cats?",
+   "emoji": "🐕",
+   "art": "m3:happy:holdR@l | dog@150/164*1.2 ^sun@166/36*0.6"
+  }
+ ]
+}

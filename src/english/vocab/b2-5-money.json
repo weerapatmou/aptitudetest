@@ -1,0 +1,340 @@
+{
+ "id": "b2-5-money",
+ "title": "Money, shopping and business",
+ "th": "เงิน การช็อป และธุรกิจ",
+ "emoji": "💳",
+ "bg": "#fdf3e7",
+ "section": "b2",
+ "cards": [
+  {
+   "id": "purchase",
+   "word": "purchase",
+   "pos": "noun",
+   "en": "Keep the receipt for any large [purchase].",
+   "def": "something you buy, or the act of buying it",
+   "th": "การซื้อ สิ่งที่ซื้อ",
+   "col": [
+    "make a purchase",
+    "proof of purchase"
+   ],
+   "you": "What was your biggest purchase this year?",
+   "emoji": "🛍️",
+   "art": "f1:happy:hold@sl | shopbag@hC*0.9 ^shopfront@150/96*1.4 t:$900@150/40*1.1"
+  },
+  {
+   "id": "refund",
+   "word": "refund",
+   "pos": "noun",
+   "en": "The shoes didn't fit, so I asked for a [refund].",
+   "def": "money given back when you return something",
+   "th": "เงินคืน การคืนเงิน",
+   "col": [
+    "get a refund",
+    "full refund"
+   ],
+   "you": "Have you ever asked for a refund?",
+   "emoji": "💵",
+   "art": "m3:sorry:hold@l,f4:happy:holdR@r! | ^counter@100/180*1.4 shoe@hC*0.8 money@hR1*0.8"
+  },
+  {
+   "id": "rental",
+   "word": "rental",
+   "pos": "noun",
+   "en": "Our car [rental] was cheaper than taking taxis.",
+   "def": "paying to use something for a short time",
+   "th": "การเช่า",
+   "col": [
+    "car rental",
+    "rental fees"
+   ],
+   "you": "Have you ever rented a car on holiday?",
+   "emoji": "🚗",
+   "art": "f2:happy:holdR@sl | key@hR/2/-4*0.7 car@150/156*1.3 t:$30_A_DAY@150/62*0.9"
+  },
+  {
+   "id": "retail",
+   "word": "retail",
+   "pos": "noun",
+   "en": "My sister has worked in [retail] for ten years.",
+   "def": "the business of selling goods to the public in shops",
+   "th": "ค้าปลีก",
+   "col": [
+    "work in retail",
+    "retail store"
+   ],
+   "you": "Have you ever worked in a shop?",
+   "emoji": "🏪",
+   "art": "f5:happy:wave@sl | ^shopfront@150/96*1.5 shopbag@124/170*0.8 shopbag@178/170*0.8"
+  },
+  {
+   "id": "revenue",
+   "word": "revenue",
+   "pos": "noun",
+   "en": "The café's [revenue] doubled after it started online orders.",
+   "def": "the money a business earns",
+   "th": "รายได้",
+   "col": [
+    "annual revenue",
+    "boost revenue"
+   ],
+   "you": "How could a small café boost its revenue?",
+   "emoji": "💰",
+   "art": "m4:excited:point@sl | ^board@150/90*1.6 coins@150/160*0.9"
+  },
+  {
+   "id": "recession",
+   "word": "recession",
+   "pos": "noun",
+   "en": "Many small shops closed during the [recession].",
+   "def": "a time when a country's economy is weak",
+   "th": "ภาวะเศรษฐกิจถดถอย",
+   "col": [
+    "economic recession",
+    "go into recession"
+   ],
+   "you": "How does a recession affect ordinary people?",
+   "emoji": "📉",
+   "art": "m2:worried:shrug@sl | ^boarddown@150/90*1.6 newspaper@150/164*0.8 sweat@side"
+  },
+  {
+   "id": "saving",
+   "word": "saving",
+   "pos": "noun",
+   "en": "Buying in bulk is a real [saving] for big families.",
+   "def": "an amount of money you don't have to spend",
+   "th": "เงินที่ประหยัดได้ เงินออม",
+   "col": [
+    "make a saving",
+    "life savings"
+   ],
+   "you": "How do you make savings on food?",
+   "emoji": "🐷",
+   "art": "f3:happy:hold@sl | shopbag@hC*0.8 coins@150/100*1.3 arrowdown@150/150*0.9 sparkle@180/80"
+  },
+  {
+   "id": "reserve",
+   "word": "reserve",
+   "pos": "verb",
+   "en": "I'd like to [reserve] a table for four at eight.",
+   "def": "arrange for something to be kept for you",
+   "th": "จอง",
+   "col": [
+    "reserve a table",
+    "reserve a seat"
+   ],
+   "you": "Do you reserve a table before you go to a restaurant?",
+   "emoji": "🍽️",
+   "art": "m1:happy:phone@sl | ^table@150/170*1.3 meal@150/150*0.9 clock@150/76*0.8"
+  },
+  {
+   "id": "reduction",
+   "word": "reduction",
+   "pos": "noun",
+   "en": "There's a 30 percent [reduction] on all winter coats.",
+   "def": "making something smaller, such as a price",
+   "th": "การลดลง ส่วนลด",
+   "col": [
+    "price reduction",
+    "a big reduction"
+   ],
+   "you": "What's the biggest reduction you've seen in a sale?",
+   "emoji": "🏷️",
+   "art": "f4:excited@sl | coat@150/116*1.3 t:-30%@150/50*1.4 arrowdown@184/110*0.9"
+  },
+  {
+   "id": "portion",
+   "word": "portion",
+   "pos": "noun",
+   "en": "The [portions] at this restaurant are huge!",
+   "def": "the amount of food served to one person",
+   "th": "ส่วน ปริมาณอาหารหนึ่งที่",
+   "col": [
+    "a large portion",
+    "portion size"
+   ],
+   "you": "Do you prefer big or small portions?",
+   "emoji": "🍝",
+   "art": "m5:surprised:out@sc | ^table@100/184*1.6 steak@100/160*1.7 exclaim@side"
+  },
+  {
+   "id": "popularity",
+   "word": "popularity",
+   "pos": "noun",
+   "en": "The band's [popularity] grew after one viral video.",
+   "def": "being liked by many people",
+   "th": "ความนิยม",
+   "col": [
+    "gain popularity",
+    "growing popularity"
+   ],
+   "you": "What app has grown in popularity recently?",
+   "emoji": "📈",
+   "art": "f2:excited:holdR@sl | phone@hR/0/-6*0.8 hearts@150/56*1.4 arrowup@176/110*1.0 guitar@136/150*0.8"
+  },
+  {
+   "id": "publicity",
+   "word": "publicity",
+   "pos": "noun",
+   "en": "The new café got lots of [publicity] on social media.",
+   "def": "attention from the media or the public",
+   "th": "การประชาสัมพันธ์ การได้รับความสนใจ",
+   "col": [
+    "good publicity",
+    "get publicity"
+   ],
+   "you": "How do small businesses get publicity?",
+   "emoji": "📣",
+   "art": "m3:happy:point@sl | ^shopfront@150/96*1.3 camera@122/170*0.7 phone@178/170*0.6 flash@150/44*1.0"
+  },
+  {
+   "id": "rating",
+   "word": "rating",
+   "pos": "noun",
+   "en": "This hotel has a five-star [rating].",
+   "def": "a score that shows how good something is",
+   "th": "การให้คะแนน",
+   "col": [
+    "high rating",
+    "customer ratings"
+   ],
+   "you": "Do you check ratings before booking a hotel?",
+   "emoji": "⭐",
+   "art": "f1:happy:holdR@sl | phone@hR/0/-6*0.7 ^hotel@150/110*1.3 star@110/36*0.5 star@130/36*0.5 star@150/36*0.5 star@170/36*0.5 star@190/36*0.5"
+  },
+  {
+   "id": "rank",
+   "word": "rank",
+   "pos": "verb",
+   "en": "Our school was [ranked] third in the country.",
+   "def": "give something a position in a list",
+   "th": "จัดอันดับ",
+   "col": [
+    "ranked first",
+    "rank highly"
+   ],
+   "you": "Where would you rank your hometown?",
+   "emoji": "🏆",
+   "art": "m2:excited:up@sl | ^school@150/106*1.4 trophy@150/162*0.8 t:3RD@150/38*1.2"
+  },
+  {
+   "id": "rival",
+   "word": "rival",
+   "pos": "noun",
+   "en": "The two cafés on our street are big [rivals].",
+   "def": "a person or business competing with another",
+   "th": "คู่แข่ง",
+   "col": [
+    "business rivals",
+    "a close rival"
+   ],
+   "you": "Who was your biggest rival at school?",
+   "emoji": "🥊",
+   "art": "f4:annoyed@l,m4:annoyed@r! | ^shopfront@50/48*0.8 ^shopfront@150/48*0.8 bolt@100/96*0.9"
+  },
+  {
+   "id": "reward",
+   "word": "reward",
+   "pos": "noun",
+   "en": "As a [reward] for good grades, we went to the beach.",
+   "def": "something good you get for doing well",
+   "th": "รางวัล ผลตอบแทน",
+   "col": [
+    "a reward for",
+    "get a reward"
+   ],
+   "you": "How do you reward yourself after hard work?",
+   "emoji": "🎁",
+   "art": "m1:excited:hold@sl | gift@hC*0.8 ^beachset@150/112*1.4 t:A+@150/38*1.2"
+  },
+  {
+   "id": "slogan",
+   "word": "slogan",
+   "pos": "noun",
+   "en": "The bakery's [slogan] is Fresh Every Morning.",
+   "def": "a short phrase that is easy to remember, used in ads",
+   "th": "สโลแกน คำขวัญ",
+   "col": [
+    "advertising slogan",
+    "catchy slogan"
+   ],
+   "you": "What slogan do you remember from an ad?",
+   "emoji": "🪧",
+   "art": "f3:happy:point@sl | ^shopfront@150/110*1.4 t:FRESH!@150/50*1.3 bread@150/154*0.7"
+  },
+  {
+   "id": "shortage",
+   "word": "shortage",
+   "pos": "noun",
+   "en": "There's a [shortage] of pilots in many countries.",
+   "def": "not having enough of something",
+   "th": "การขาดแคลน",
+   "col": [
+    "a shortage of",
+    "staff shortage"
+   ],
+   "you": "What is there a shortage of where you live?",
+   "emoji": "⚠️",
+   "art": "m4:worried:shrug@sl | cap@150/60*1.0 cross@150/60*1.4 plane@150/140*1.1"
+  },
+  {
+   "id": "short-term",
+   "word": "short-term",
+   "pos": "adjective",
+   "en": "I'm looking for a [short-term] job for the summer.",
+   "def": "lasting only a short time",
+   "th": "ระยะสั้น",
+   "col": [
+    "short-term plan",
+    "short-term contract"
+   ],
+   "you": "What are your short-term goals?",
+   "emoji": "🗓️",
+   "art": "f5:happy:holdR@sl | ^calendar@150/84*1.3 sun@182/40*0.7 t:JUL-AUG@150/144*0.9"
+  },
+  {
+   "id": "register",
+   "word": "register",
+   "pos": "verb",
+   "en": "You need to [register] online before the course starts.",
+   "def": "put your name on an official list",
+   "th": "ลงทะเบียน",
+   "col": [
+    "register online",
+    "register for a course"
+   ],
+   "you": "Have you registered for any course this year?",
+   "emoji": "🖊️",
+   "art": "m3:neutral@sc | desk@100/182*1.3 laptop@100/158*0.9 check@160/56*1.0"
+  },
+  {
+   "id": "registration",
+   "word": "registration",
+   "pos": "noun",
+   "en": "[Registration] opens at eight, and the race starts at nine.",
+   "def": "the process of signing up officially",
+   "th": "การลงทะเบียน",
+   "col": [
+    "online registration",
+    "registration desk"
+   ],
+   "you": "Have you ever run in a race?",
+   "emoji": "🏃",
+   "art": "f1:happy:holdR@l,m5:neutral:hold@r! | ^counter@100/182*1.4 pen@hR/2/-4*0.7 clipboard@hC1*0.8 t:8:00@100/34*1.0"
+  },
+  {
+   "id": "precious",
+   "word": "precious",
+   "pos": "adjective",
+   "en": "These old photos are very [precious] to me.",
+   "def": "very valuable or deeply loved",
+   "th": "ล้ำค่า มีค่ามาก",
+   "col": [
+    "precious memories",
+    "precious time"
+   ],
+   "you": "What is your most precious thing?",
+   "emoji": "💎",
+   "art": "om:happy:hold@sc | frame@hC*0.9 hearts@side sparkle@40/70"
+  }
+ ]
+}

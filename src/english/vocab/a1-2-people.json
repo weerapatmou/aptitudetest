@@ -1,0 +1,315 @@
+{
+ "id": "a1-2-people",
+ "title": "People and family 2",
+ "th": "ผู้คนและครอบครัว 2",
+ "emoji": "👨‍👩‍👧",
+ "bg": "#fbeff4",
+ "section": "a1",
+ "cards": [
+  {
+   "id": "family",
+   "word": "family",
+   "pos": "noun",
+   "en": "I visit my [family] every weekend.",
+   "def": "parents, children and other relatives",
+   "th": "ครอบครัว",
+   "col": [
+    "my family",
+    "family dinner",
+    "family of four"
+   ],
+   "you": "How often do you see your family?",
+   "emoji": "👨‍👩‍👧",
+   "art": "m3:happy@sl,f2:happy:hold@sc,od:happy@sr | baby@hC1/0/-4*0.8 heart@100/40*0.8"
+  },
+  {
+   "id": "father",
+   "word": "father",
+   "pos": "noun",
+   "en": "My [father] taught me how to ride a bike.",
+   "def": "your male parent; dad",
+   "th": "พ่อ",
+   "col": [
+    "my father",
+    "father and son"
+   ],
+   "you": "What did your father teach you?",
+   "emoji": "👨",
+   "art": "od:happy:point@sl,m2:excited:out@sr! | ^bicycle@104/160*1 heart@104/60*0.6"
+  },
+  {
+   "id": "husband",
+   "word": "husband",
+   "pos": "noun",
+   "en": "Her [husband] cooks dinner every night.",
+   "def": "the man a woman is married to",
+   "th": "สามี",
+   "col": [
+    "her husband",
+    "husband and wife"
+   ],
+   "you": "Who cooks in your home?",
+   "emoji": "💍",
+   "art": "m1:happy:hold@l,f3:laugh@r! | pot@hC/0/-4*1.2 steam@hC/0/-30*0.7 ring@100/34*1"
+  },
+  {
+   "id": "girl",
+   "word": "girl",
+   "pos": "noun",
+   "en": "The little [girl] was holding a red balloon.",
+   "def": "a female child",
+   "th": "เด็กผู้หญิง",
+   "col": [
+    "a little girl",
+    "a baby girl"
+   ],
+   "you": "What did you like doing as a little kid?",
+   "emoji": "👧",
+   "art": "f1:happy:holdR@40/78/0.65,om:happy@r! | balloon-e05a5a@76/72*1.5"
+  },
+  {
+   "id": "girlfriend",
+   "word": "girlfriend",
+   "pos": "noun",
+   "en": "This is my [girlfriend], Ploy.",
+   "def": "a woman you are in a romantic relationship with",
+   "th": "แฟน (ผู้หญิง)",
+   "col": [
+    "my girlfriend",
+    "new girlfriend"
+   ],
+   "you": "How do you introduce someone to your family?",
+   "emoji": "💕",
+   "art": "m2:happy:point@l,f4:happy:wave@r! | hearts@100/40*0.9"
+  },
+  {
+   "id": "grandfather",
+   "word": "grandfather",
+   "pos": "noun",
+   "en": "My [grandfather] still walks every morning.",
+   "def": "the father of your mother or father",
+   "th": "ปู่ ตา",
+   "col": [
+    "my grandfather",
+    "grandfather clock"
+   ],
+   "you": "What do you remember about your grandfather?",
+   "emoji": "👴",
+   "art": "od:happy~6 | ^tree@164/120*1.1 ^sun@36/36*0.6 lines@26/140"
+  },
+  {
+   "id": "grandmother",
+   "word": "grandmother",
+   "pos": "noun",
+   "en": "My [grandmother] makes the best curry.",
+   "def": "the mother of your mother or father",
+   "th": "ย่า ยาย",
+   "col": [
+    "my grandmother",
+    "grandma's cooking"
+   ],
+   "you": "What dish does your grandmother make well?",
+   "emoji": "👵",
+   "art": "om:happy:hold | pot@hC/0/-4*1.2 steam@hC/0/-32*0.7 heart@162/50*0.6"
+  },
+  {
+   "id": "grandparent",
+   "word": "grandparent",
+   "pos": "noun",
+   "en": "I stayed with my [grandparents] every summer.",
+   "def": "a grandmother or grandfather",
+   "th": "ปู่ย่าตายาย",
+   "col": [
+    "my grandparents",
+    "visit your grandparents"
+   ],
+   "you": "When do you visit your grandparents?",
+   "emoji": "🏡",
+   "art": "od:happy@sl,m1:happy:wave@sc,om:happy@sr | heart@100/40*0.8 ^sun@176/30*0.5"
+  },
+  {
+   "id": "friend",
+   "word": "friend",
+   "pos": "noun",
+   "en": "I'm meeting a [friend] for coffee.",
+   "def": "someone you know well and like",
+   "th": "เพื่อน",
+   "col": [
+    "best friend",
+    "old friend",
+    "make friends"
+   ],
+   "you": "Who is your oldest friend?",
+   "emoji": "🤝",
+   "art": "f2:laugh:hold@l,f5:happy:hold@r! | coffeebig@hC*0.5 coffeebig@hC1*0.5 heart@100/40*0.6"
+  },
+  {
+   "id": "friendly",
+   "word": "friendly",
+   "pos": "adjective",
+   "en": "The people here are really [friendly].",
+   "def": "kind and nice to others",
+   "th": "เป็นมิตร ใจดี",
+   "col": [
+    "friendly people",
+    "friendly staff"
+   ],
+   "you": "Who is the friendliest person you know?",
+   "emoji": "😊",
+   "art": "m5:happy:wave@l,f1:happy:wave@r! | sparkle@100/46 heart@100/76*0.5"
+  },
+  {
+   "id": "group",
+   "word": "group",
+   "pos": "noun",
+   "en": "We studied in a [group] for the exam.",
+   "def": "a few people together",
+   "th": "กลุ่ม",
+   "col": [
+    "in a group",
+    "group work",
+    "a small group"
+   ],
+   "you": "Do you prefer studying alone or in a group?",
+   "emoji": "👥",
+   "art": "f3:happy@sl,m2:thinking@sc,f4:happy@sr | table@100/184*1.6 books@60/168*0.5 bookopen@140/170*0.6"
+  },
+  {
+   "id": "everybody",
+   "word": "everybody",
+   "pos": "pronoun",
+   "en": "Good morning, [everybody]! Let's get started.",
+   "def": "all the people in a place",
+   "th": "ทุกคน",
+   "col": [
+    "hi everybody",
+    "everybody knows"
+   ],
+   "you": "How do you greet a room full of people?",
+   "emoji": "👋",
+   "art": "m4:happy:wave@sl,f2:happy@sc!,f5:happy@sr! | ^sun@176/30*0.5"
+  },
+  {
+   "id": "everyone",
+   "word": "everyone",
+   "pos": "pronoun",
+   "en": "[Everyone] in my class passed the test.",
+   "def": "every person",
+   "th": "ทุกคน",
+   "col": [
+    "thanks, everyone",
+    "everyone knows"
+   ],
+   "you": "What does everyone in your family like?",
+   "emoji": "🎉",
+   "art": "f1:excited:up@sl,m3:excited:up@sc,f4:excited:up@sr | check@100/30*1.2 confetti@40/40 confetti@160/40"
+  },
+  {
+   "id": "farmer",
+   "word": "farmer",
+   "pos": "noun",
+   "en": "My uncle is a rice [farmer] in Isan.",
+   "def": "a person who grows food or keeps animals",
+   "th": "ชาวนา เกษตรกร",
+   "col": [
+    "rice farmer",
+    "local farmer"
+   ],
+   "you": "What do farmers grow near your home?",
+   "emoji": "👨‍🌾",
+   "art": "m5:happy:holdR@l | hat@top/0/10*1 ^barn@156/118*0.9 vegbasket@hR/4/0*0.7"
+  },
+  {
+   "id": "famous",
+   "word": "famous",
+   "pos": "adjective",
+   "en": "She's a [famous] singer in Korea.",
+   "def": "known by many people",
+   "th": "มีชื่อเสียง",
+   "col": [
+    "famous for",
+    "world famous"
+   ],
+   "you": "Who is the most famous person from your hometown?",
+   "emoji": "🌟",
+   "art": "f5:happy:hold | mic@hC/0/-6*0.7 star@30/40 star@170/40 flash@40/124*0.8"
+  },
+  {
+   "id": "he",
+   "word": "he",
+   "pos": "pronoun",
+   "en": "This is Tom. [He]'s my new teammate.",
+   "def": "a word for a man or boy you already talked about",
+   "th": "เขา (ผู้ชาย)",
+   "col": [
+    "he is",
+    "he said"
+   ],
+   "you": "Who is your best friend, and what is he or she like?",
+   "emoji": "👨",
+   "art": "f2:happy:point@l,m3:happy:wave@r! |"
+  },
+  {
+   "id": "her",
+   "word": "her",
+   "pos": "pronoun",
+   "en": "I gave [her] my phone number.",
+   "def": "a word for a woman or girl, used after a verb",
+   "th": "เธอ เขา (ผู้หญิง)",
+   "col": [
+    "give her",
+    "tell her",
+    "with her"
+   ],
+   "you": "Who did you last give your number to?",
+   "emoji": "📱",
+   "art": "m1:happy:holdR@l,f4:happy@r! | phone@hR/0/-6*0.6 heart@100/40*0.5"
+  },
+  {
+   "id": "him",
+   "word": "him",
+   "pos": "pronoun",
+   "en": "Can you call [him] back later?",
+   "def": "a word for a man or boy, used after a verb",
+   "th": "เขา (ผู้ชาย)",
+   "col": [
+    "call him",
+    "tell him",
+    "with him"
+   ],
+   "you": "Who do you call most often?",
+   "emoji": "📞",
+   "art": "f3:happy:point@l,m2:happy:phone@r! |"
+  },
+  {
+   "id": "his",
+   "word": "his",
+   "pos": "determiner",
+   "en": "Excuse me, is this [his] bag?",
+   "def": "belonging to a man or boy",
+   "th": "ของเขา (ผู้ชาย)",
+   "col": [
+    "his bag",
+    "his name"
+   ],
+   "you": "What does your father always carry with him?",
+   "emoji": "🎒",
+   "art": "f1:curious:holdR@l,m4:surprised@r! | backpack@hR*0.8 question@100/40"
+  },
+  {
+   "id": "i",
+   "word": "I",
+   "pos": "pronoun",
+   "en": "[I]'m from Bangkok, but I live in Phuket now.",
+   "def": "the word you use for yourself",
+   "th": "ฉัน ผม",
+   "col": [
+    "I am",
+    "I think"
+   ],
+   "you": "Where are you from?",
+   "emoji": "🙋",
+   "art": "m3:happy:chest@l | ^city@150/120*1.1"
+  }
+ ]
+}

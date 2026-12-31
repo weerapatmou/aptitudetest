@@ -1,20 +1,38 @@
 /// <reference types="vite/client" />
-import type { VocabCard, VocabPack } from '../types';
+import type { Catalog, VocabCard, VocabPack } from '../types';
 
 /**
- * Picture Vocab packs, written fresh for this site, one JSON file per pack.
- * Pictures live in public/vocab/<id>.png once chosen (scripts/vocab-images.mjs);
- * until then a card shows its emoji.
+ * Picture Vocab, written fresh for this site. Source text lives in vocab/src/;
+ * `node scripts/vocab-build.mjs` turns it into one JSON file per pack plus
+ * catalog.json (sections, packs, and which pack each card is in). Packs load
+ * one at a time, when opened.
  */
-export const PACK_ORDER = ['home', 'accidents', 'food', 'airport', 'around', 'office', 'tech', 'feelings', 'health', 'social', 'weather', 'aviation'] as const;
+const files = import.meta.glob<{ default: VocabPack }>(['./*.json', '!./catalog.json']);
+let catalog: Promise<Catalog> | null = null;
+const packs = new Map<string, Promise<VocabPack | null>>();
 
-const files = import.meta.glob<{ default: VocabPack }>('./*.json');
-let cache: Promise<VocabPack[]> | null = null;
+export const loadCatalog = (): Promise<Catalog> => (catalog ??= import('./catalog.json').then((m) => m.default as Catalog));
 
-export function loadVocab(): Promise<VocabPack[]> {
-  cache ??= Promise.all(PACK_ORDER.map((p) => files[`./${p}.json`]().then((m) => m.default)));
-  return cache;
+/** One pack, with its background copied onto each card; null if there is no such pack. */
+export function loadPack(id: string): Promise<VocabPack | null> {
+  if (!packs.has(id)) {
+    const file = files[`./${id}.json`];
+    packs.set(id, file ? file().then((m) => ({ ...m.default, cards: m.default.cards.map((c) => ({ ...c, bg: m.default.bg })) })) : Promise.resolve(null));
+  }
+  return packs.get(id)!;
 }
+
+export async function loadPacks(ids: string[]): Promise<VocabPack[]> {
+  return (await Promise.all(ids.map(loadPack))).filter((p): p is VocabPack => !!p);
+}
+
+/** Every pack, in catalog order (for tests and tools; the app loads packs as needed). */
+export async function loadVocab(): Promise<VocabPack[]> {
+  const c = await loadCatalog();
+  return loadPacks(c.sections.flatMap((s) => s.packs.map((p) => p.id)));
+}
+
+export type { Catalog };
 
 /** The picture's URL (served from public/, so it follows the site's base path). */
 export const imgUrl = (c: VocabCard) => (c.img ? `${import.meta.env.BASE_URL}${c.img.replace(/^\//, '')}` : null);

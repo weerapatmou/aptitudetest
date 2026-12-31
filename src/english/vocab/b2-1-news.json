@@ -1,0 +1,265 @@
+{
+ "id": "b2-1-news",
+ "title": "News and society",
+ "th": "ข่าวและสังคม",
+ "emoji": "📰",
+ "bg": "#fdeeee",
+ "section": "b2",
+ "cards": [
+  {
+   "id": "affair",
+   "word": "affair",
+   "pos": "noun",
+   "en": "The wedding was a small family [affair].",
+   "def": "an event or a situation of a certain kind",
+   "th": "เรื่อง งาน กิจการ",
+   "col": [
+    "a family affair",
+    "current affairs"
+   ],
+   "you": "What kind of family events do you like?",
+   "emoji": "💒",
+   "art": "f3:happy@l,m3:happy@r! | cake@100/172*0.9 hearts@100/40"
+  },
+  {
+   "id": "armed",
+   "word": "armed",
+   "pos": "adjective",
+   "en": "[Armed] guards stand outside the bank.",
+   "def": "carrying weapons",
+   "th": "ติดอาวุธ",
+   "col": [
+    "armed guard",
+    "armed forces"
+   ],
+   "you": "Where have you seen security guards?",
+   "emoji": "🛡️",
+   "art": "m4:neutral@l | police@top/0/10*0.9 ^bank@150/100*1.2"
+  },
+  {
+   "id": "arms",
+   "word": "arms",
+   "pos": "noun",
+   "en": "Some countries spend a lot of money on [arms].",
+   "def": "weapons used by an army",
+   "th": "อาวุธ",
+   "col": [
+    "arms race",
+    "arms trade"
+   ],
+   "you": "What should countries spend more money on?",
+   "emoji": "🗞️",
+   "art": "m1:thinking:hold | newspaper@hC/0/-6*1 ^flagpole@170/100*0.9"
+  },
+  {
+   "id": "bombing",
+   "word": "bombing",
+   "pos": "noun",
+   "en": "The evening news reported a [bombing] in another country.",
+   "def": "an attack with a bomb (news word)",
+   "th": "การวางระเบิด",
+   "col": [
+    "a bombing attack",
+    "bombing raid"
+   ],
+   "you": "Do you follow world news?",
+   "emoji": "📺",
+   "art": "f5:worried:face@l | ^tv@150/80*1.4 exclaim@150/76*0.8 newspaper@150/162*0.8"
+  },
+  {
+   "id": "bullet",
+   "word": "bullet",
+   "pos": "noun",
+   "en": "We took the [bullet] train from Tokyo to Osaka.",
+   "def": "a small metal piece fired from a gun; a \"bullet train\" is very fast",
+   "th": "กระสุน (รถไฟหัวกระสุน)",
+   "col": [
+    "bullet train",
+    "bullet points"
+   ],
+   "you": "Have you ever ridden a very fast train?",
+   "emoji": "🚄",
+   "art": "m3:excited:point@l | ^train@150/120*1.3 lines@194/118*0.7"
+  },
+  {
+   "id": "aid",
+   "word": "aid",
+   "pos": "noun",
+   "en": "The village received food [aid] after the flood.",
+   "def": "help, such as food or money, given to people in need",
+   "th": "ความช่วยเหลือ",
+   "col": [
+    "food aid",
+    "first aid"
+   ],
+   "you": "Have you ever done a first aid course?",
+   "emoji": "🆘",
+   "art": "m2:happy:hold@l | box@hC/0/-4*0.9 truck@150/162*1 heart@150/60*0.6"
+  },
+  {
+   "id": "citizen",
+   "word": "citizen",
+   "pos": "noun",
+   "en": "Every [citizen] over eighteen can vote.",
+   "def": "a person who legally belongs to a country",
+   "th": "พลเมือง",
+   "col": [
+    "Thai citizen",
+    "senior citizen"
+   ],
+   "you": "What should every good citizen do?",
+   "emoji": "🪪",
+   "art": "f2:happy:holdR@l | envelope@hR/4/-6*0.7 box@150/164*1 flagpole@176/90*0.9"
+  },
+  {
+   "id": "civil",
+   "word": "civil",
+   "pos": "adjective",
+   "en": "She works as a [civil] engineer, building roads and bridges.",
+   "def": "about ordinary people and public life, not the army",
+   "th": "พลเรือน (วิศวกรรมโยธา)",
+   "col": [
+    "civil engineer",
+    "civil rights"
+   ],
+   "you": "What does an engineer in your town build?",
+   "emoji": "🏗️",
+   "art": "f4:happy:point@l | bridge@150/150*1.2 cone@184/176*0.6"
+  },
+  {
+   "id": "civilization",
+   "word": "civilization",
+   "pos": "noun",
+   "en": "The museum shows tools from ancient [civilizations].",
+   "def": "a society with its own culture and way of life",
+   "th": "อารยธรรม",
+   "col": [
+    "ancient civilization",
+    "human civilization"
+   ],
+   "you": "Which ancient culture interests you?",
+   "emoji": "🏛️",
+   "art": "m1:curious:point@l | ^museum@150/104*1.3 globe@150/30*0.5"
+  },
+  {
+   "id": "command",
+   "word": "command",
+   "pos": "noun",
+   "en": "The captain gave the [command] to prepare for landing.",
+   "def": "an order from someone in charge",
+   "th": "คำสั่ง",
+   "col": [
+    "give a command",
+    "on command"
+   ],
+   "you": "Who gives commands in your workplace?",
+   "emoji": "📢",
+   "art": "m5:neutral:point@l | cap@top/0/10*0.95 say@side/0/-6*0.9 arrowdown@side/0/-8*0.4 plane@150/150*0.8~10"
+  },
+  {
+   "id": "commander",
+   "word": "commander",
+   "pos": "noun",
+   "en": "The flight [commander] checked every pilot's plan.",
+   "def": "a person who leads a group, especially in the army or air force",
+   "th": "ผู้บัญชาการ หัวหน้า",
+   "col": [
+    "flight commander",
+    "base commander"
+   ],
+   "you": "Would you like to lead a team?",
+   "emoji": "🎖️",
+   "art": "od:neutral:hold@l,m2:neutral@r! | cap@top/0/10*0.95 cap@top1/0/10*0.95 clipboard@hC/0/-6*0.7 medal@hC/16/-30*0.4"
+  },
+  {
+   "id": "conflict",
+   "word": "conflict",
+   "pos": "noun",
+   "en": "There's a [conflict] between my work and family time.",
+   "def": "a disagreement, or a clash between two things",
+   "th": "ความขัดแย้ง",
+   "col": [
+    "in conflict",
+    "conflict between"
+   ],
+   "you": "How do you solve a conflict with a friend?",
+   "emoji": "⚔️",
+   "art": "m2:worried:out@sc | file@36/80*0.8 house@164/80*0.8 bolt@100/50*0.7"
+  },
+  {
+   "id": "championship",
+   "word": "championship",
+   "pos": "noun",
+   "en": "Our school won the national football [championship].",
+   "def": "a competition to find the best player or team",
+   "th": "การแข่งขันชิงแชมป์",
+   "col": [
+    "win the championship",
+    "world championship"
+   ],
+   "you": "Have you ever won a competition?",
+   "emoji": "🏆",
+   "art": "m1:excited:hold | trophy@hC/0/-10*1 confetti@36/40 confetti@164/40 ball@30/172*0.8"
+  },
+  {
+   "id": "badge",
+   "word": "badge",
+   "pos": "noun",
+   "en": "All visitors must wear a [badge].",
+   "def": "a small piece of plastic or metal with your name, worn on clothes",
+   "th": "ป้ายชื่อ ตรา",
+   "col": [
+    "name badge",
+    "wear a badge"
+   ],
+   "you": "Do you wear one at work?",
+   "emoji": "📛",
+   "art": "m2:happy:point | card@84/130*0.45 ^building@30/110*0.8"
+  },
+  {
+   "id": "association",
+   "word": "association",
+   "pos": "noun",
+   "en": "She joined the local teachers' [association].",
+   "def": "a group of people with the same job or interest",
+   "th": "สมาคม",
+   "col": [
+    "join an association",
+    "football association"
+   ],
+   "you": "Which association would you join?",
+   "emoji": "🤝",
+   "art": "f5:happy@sl,m4:happy:wave@sc,f3:happy@sr | ^flagpole@100/56*1 hearts@164/40*0.6"
+  },
+  {
+   "id": "appeal",
+   "word": "appeal",
+   "pos": "noun",
+   "en": "The charity made an [appeal] for warm clothes.",
+   "def": "a serious public request for help or money",
+   "th": "การร้องขอ การขอรับบริจาค",
+   "col": [
+    "make an appeal",
+    "appeal for help"
+   ],
+   "you": "Have you ever given to a charity?",
+   "emoji": "🙏",
+   "art": "f3:happy:out@l | say@side/0/-6*0.9 sweater@side/0/-8*0.4 box@150/166*0.9"
+  },
+  {
+   "id": "capacity",
+   "word": "capacity",
+   "pos": "noun",
+   "en": "The stadium was filled to [capacity] for the final.",
+   "def": "the largest number or amount something can hold",
+   "th": "ความจุ",
+   "col": [
+    "full capacity",
+    "seating capacity"
+   ],
+   "you": "How many people can your school hall hold?",
+   "emoji": "🏟️",
+   "art": "m1:happy:up@sl,f2:happy:up@sc,m3:happy:up@sr | ^t:FULL@100/30*1.4 rowseats@100/192*2"
+  }
+ ]
+}

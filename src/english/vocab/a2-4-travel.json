@@ -1,0 +1,361 @@
+{
+ "id": "a2-4-travel",
+ "title": "Getting around",
+ "th": "การเดินทาง",
+ "emoji": "🧭",
+ "bg": "#e8f3fb",
+ "section": "a2",
+ "cards": [
+  {
+   "id": "route",
+   "word": "route",
+   "pos": "noun",
+   "en": "Which [route] is the fastest to the airport?",
+   "def": "the way you go from one place to another",
+   "th": "เส้นทาง",
+   "col": [
+    "the fastest route",
+    "bus route"
+   ],
+   "you": "What route do you take to work?",
+   "emoji": "🗺️",
+   "art": "m2:thinking:point@l | map@150/120*1.8 curve@150/80*0.9"
+  },
+  {
+   "id": "sail",
+   "word": "sail",
+   "pos": "verb",
+   "en": "We [sailed] around the islands for a week.",
+   "def": "travel on water in a boat",
+   "th": "แล่นเรือ",
+   "col": [
+    "sail around",
+    "sail across"
+   ],
+   "you": "Would you like to sail around islands?",
+   "emoji": "⛵",
+   "art": "| ^island@156/116*1.2 boat@70/150*1.6 waves@100/186*2.6"
+  },
+  {
+   "id": "sailing",
+   "word": "sailing",
+   "pos": "noun",
+   "en": "[Sailing] is my favourite summer sport.",
+   "def": "the sport of moving a boat with sails",
+   "th": "การแล่นเรือใบ",
+   "col": [
+    "go sailing",
+    "sailing boat"
+   ],
+   "you": "Have you ever tried sailing?",
+   "emoji": "⛵",
+   "art": "f2:happy:wave@sl | boat@140/150*1.6 waves@100/186*2.6 ^sun@174/36*0.6"
+  },
+  {
+   "id": "ship",
+   "word": "ship",
+   "pos": "noun",
+   "en": "We watched the big [ship] leave the port.",
+   "def": "a large boat that carries people or goods",
+   "th": "เรือ (ลำใหญ่)",
+   "col": [
+    "a cargo ship",
+    "on the ship"
+   ],
+   "you": "Have you ever travelled by ship?",
+   "emoji": "🚢",
+   "art": "m3:happy:wave@sl | ship@138/150*1.4"
+  },
+  {
+   "id": "subway",
+   "word": "subway",
+   "pos": "noun",
+   "en": "I take the [subway] to work every day.",
+   "def": "an underground train in a city",
+   "th": "รถไฟใต้ดิน",
+   "col": [
+    "take the subway",
+    "subway station"
+   ],
+   "you": "Do you take the subway?",
+   "emoji": "🚇",
+   "art": "m3:happy:holdR@sl | ^metro@150/50*1 ^train@150/140*1.4 card@hR*0.6"
+  },
+  {
+   "id": "transportation",
+   "word": "transportation",
+   "pos": "noun",
+   "en": "Public [transportation] in Bangkok is cheap.",
+   "def": "ways of moving people and things, like buses and trains",
+   "th": "การขนส่ง การคมนาคม",
+   "col": [
+    "public transportation",
+    "transportation costs"
+   ],
+   "you": "How do you usually get around?",
+   "emoji": "🚌",
+   "art": "| bus@54/80*1 train@150/80*1 taxi@60/160*0.9 bicycle@150/160*0.9"
+  },
+  {
+   "id": "vehicle",
+   "word": "vehicle",
+   "pos": "noun",
+   "en": "This road is closed to all [vehicles].",
+   "def": "a car, bus, truck or other machine that carries people",
+   "th": "ยานพาหนะ",
+   "col": [
+    "motor vehicle",
+    "a large vehicle"
+   ],
+   "you": "What vehicle do you use most?",
+   "emoji": "🚗",
+   "art": "| noentry@100/60*1.2 car@60/160*0.9 truck@150/160*0.9"
+  },
+  {
+   "id": "wheel",
+   "word": "wheel",
+   "pos": "noun",
+   "en": "The front [wheel] of my bike is broken.",
+   "def": "the round part that turns under a bike or car",
+   "th": "ล้อ",
+   "col": [
+    "front wheel",
+    "steering wheel"
+   ],
+   "you": "Can you change a wheel on a car?",
+   "emoji": "🛞",
+   "art": "m2:sorry:point@sl | bicycle@140/150*1.6 exclaim@170/90"
+  },
+  {
+   "id": "tour",
+   "word": "tour",
+   "pos": "noun",
+   "en": "We took a [tour] of the old city.",
+   "def": "a trip to see different places",
+   "th": "ทัวร์ การเที่ยวชม",
+   "col": [
+    "a guided tour",
+    "city tour",
+    "tour guide"
+   ],
+   "you": "What tour would you like to take?",
+   "emoji": "🏛️",
+   "art": "f2:happy:wave@l,m1:curious:hold@r! | ^museum@100/40*0.8 flagpole@hR/0/-10*0.6 camera@hC1*0.5"
+  },
+  {
+   "id": "tourism",
+   "word": "tourism",
+   "pos": "noun",
+   "en": "[Tourism] is very important for Thailand.",
+   "def": "the business of looking after visitors on holiday",
+   "th": "การท่องเที่ยว",
+   "col": [
+    "tourism industry",
+    "local tourism"
+   ],
+   "you": "Are there many tourists in your town?",
+   "emoji": "🏝️",
+   "art": "| ^beachset@100/120*2 plane@60/40*0.8 suitcase@150/170*0.8"
+  },
+  {
+   "id": "seat",
+   "word": "seat",
+   "pos": "noun",
+   "en": "Excuse me, is this [seat] taken?",
+   "def": "something you sit on",
+   "th": "ที่นั่ง",
+   "col": [
+    "window seat",
+    "take a seat",
+    "front seat"
+   ],
+   "you": "Do you prefer a window or aisle seat?",
+   "emoji": "💺",
+   "art": "f3:curious:point@l | ^seat@150/150*1.4 question@150/80"
+  },
+  {
+   "id": "speed",
+   "word": "speed",
+   "pos": "noun",
+   "en": "Slow down! You're driving at a dangerous [speed].",
+   "def": "how fast something moves",
+   "th": "ความเร็ว",
+   "col": [
+    "at high speed",
+    "speed limit"
+   ],
+   "you": "What's the speed limit near your home?",
+   "emoji": "🏎️",
+   "art": "| car@120/160*1.3 lines@36/156*1.1 t:120_km/h@110/70*1.4 exclaim@180/110"
+  },
+  {
+   "id": "track",
+   "word": "track",
+   "pos": "noun",
+   "en": "The train runs along the [track] by the river.",
+   "def": "metal lines that a train runs on",
+   "th": "รางรถไฟ ลู่",
+   "col": [
+    "railway track",
+    "running track"
+   ],
+   "you": "Do you live near a train track?",
+   "emoji": "🛤️",
+   "art": "| ^river@100/80*2 train@100/140*1.5 crosswalk@100/178*1.8"
+  },
+  {
+   "id": "toward",
+   "word": "toward",
+   "pos": "preposition",
+   "en": "The dog ran [toward] me.",
+   "def": "in the direction of",
+   "th": "ไปทาง เข้าหา",
+   "col": [
+    "walk toward",
+    "run toward",
+    "toward the door"
+   ],
+   "you": "Which way do you face when you work?",
+   "emoji": "🐕",
+   "art": "f1:happy:out@l | dog@150/160*1.2 arrowleft@150/116*0.8 lines@186/160*0.6"
+  },
+  {
+   "id": "straight",
+   "word": "straight",
+   "pos": "adverb",
+   "en": "Go [straight] on, then turn left.",
+   "def": "in a line, without turning",
+   "th": "ตรงไป",
+   "col": [
+    "go straight",
+    "straight ahead"
+   ],
+   "you": "How do you give directions to your home?",
+   "emoji": "⬆️",
+   "art": "m3:happy:point@l | arrowup@150/110*2 ^roadsign@178/40*0.6"
+  },
+  {
+   "id": "round",
+   "word": "round",
+   "pos": "adjective",
+   "en": "The Earth is [round], not flat.",
+   "def": "shaped like a circle or a ball",
+   "th": "กลม",
+   "col": [
+    "a round table",
+    "a round face"
+   ],
+   "you": "What round things are in your room?",
+   "emoji": "🌍",
+   "art": "f3:curious:point@sl | globe@140/130*1.8"
+  },
+  {
+   "id": "side",
+   "word": "side",
+   "pos": "noun",
+   "en": "In Thailand, we drive on the left [side] of the road.",
+   "def": "the left or right part of something",
+   "th": "ด้าน ข้าง ฝั่ง",
+   "col": [
+    "left side",
+    "on the other side",
+    "side by side"
+   ],
+   "you": "Which side of the road do people drive on in your country?",
+   "emoji": "🚗",
+   "art": "| ^runway@100/150*2 car@54/176*0.7 arrowleft@54/110"
+  },
+  {
+   "id": "sign",
+   "word": "sign",
+   "pos": "noun",
+   "en": "Look at that [sign], we can't park here.",
+   "def": "a board with words or pictures that tells you something",
+   "th": "ป้าย",
+   "col": [
+    "road sign",
+    "a no parking sign"
+   ],
+   "you": "What signs do you see on your way to work?",
+   "emoji": "🪧",
+   "art": "f2:curious:point@l | ^psign@150/110*1.5 cross@150/80*1.0"
+  },
+  {
+   "id": "step",
+   "word": "step",
+   "pos": "noun",
+   "en": "Just follow these three simple [steps].",
+   "def": "one stage in a process",
+   "th": "ขั้นตอน",
+   "col": [
+    "step by step",
+    "the first step",
+    "next step"
+   ],
+   "you": "What's the first step when you learn something new?",
+   "emoji": "👣",
+   "art": "m1:happy:point@l | clipboard@150/110*1.8"
+  },
+  {
+   "id": "stair",
+   "word": "stair",
+   "pos": "noun",
+   "en": "I walked up the [stairs] to the third floor.",
+   "def": "one of a set of steps inside a building",
+   "th": "บันได",
+   "col": [
+    "go up the stairs",
+    "down the stairs"
+   ],
+   "you": "Do you take the stairs or the lift?",
+   "emoji": "🪜",
+   "art": "f3:happy:out@sl | stairs@145/150*1.9 arrowup@150/60"
+  },
+  {
+   "id": "slowly",
+   "word": "slowly",
+   "pos": "adverb",
+   "en": "The old man walked [slowly] across the road.",
+   "def": "not fast",
+   "th": "ช้า ๆ",
+   "col": [
+    "walk slowly",
+    "speak slowly"
+   ],
+   "you": "What do you do slowly?",
+   "emoji": "🐢",
+   "art": "od:happy@sc | ^crosswalk@100/182*1.4 ^traffic@172/106*0.9 arrowright@100/52*0.8"
+  },
+  {
+   "id": "site",
+   "word": "site",
+   "pos": "noun",
+   "en": "Our hotel is close to a famous historic [site].",
+   "def": "a place where something is or happened",
+   "th": "สถานที่ แหล่ง",
+   "col": [
+    "historic site",
+    "building site",
+    "camp site"
+   ],
+   "you": "What historic site have you visited?",
+   "emoji": "🏛️",
+   "art": "f2:happy:point@sl | ^museum@145/110*1.5 sparkle@180/50"
+  },
+  {
+   "id": "square",
+   "word": "square",
+   "pos": "adjective",
+   "en": "I need a small [square] box for this gift.",
+   "def": "having four straight sides of the same length",
+   "th": "สี่เหลี่ยมจัตุรัส",
+   "col": [
+    "a square box",
+    "square metre"
+   ],
+   "you": "What square things can you see?",
+   "emoji": "🟥",
+   "art": "f4:happy:hold | box@hC/0/-4*1.2 gift@164/160*0.7"
+  }
+ ]
+}

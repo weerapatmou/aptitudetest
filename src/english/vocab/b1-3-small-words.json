@@ -1,0 +1,385 @@
+{
+ "id": "b1-3-small-words",
+ "title": "Small words in conversation",
+ "th": "คำเล็ก ๆ ในบทสนทนา",
+ "emoji": "💬",
+ "bg": "#eef5ea",
+ "section": "b1",
+ "cards": [
+  {
+   "id": "previously",
+   "word": "previously",
+   "pos": "adverb",
+   "en": "[Previously], I worked as a flight attendant.",
+   "def": "before now; at an earlier time",
+   "th": "ก่อนหน้านี้",
+   "col": [
+    "previously worked",
+    "as previously mentioned"
+   ],
+   "you": "What did you previously do for work or study?",
+   "emoji": "⏪",
+   "art": "f3:happy@l | think@152/50*1.0 plane@152/48*0.4 arrowleft@152/120*0.8"
+  },
+  {
+   "id": "properly",
+   "word": "properly",
+   "pos": "adverb",
+   "en": "Make sure the door is closed [properly].",
+   "def": "in the right or correct way",
+   "th": "อย่างถูกต้อง เรียบร้อย",
+   "col": [
+    "properly closed",
+    "work properly"
+   ],
+   "you": "What do you always check is done properly?",
+   "emoji": "✔️",
+   "art": "m3:happy:point@l | ^door@154/112*1.8 check@154/36*0.9"
+  },
+  {
+   "id": "rarely",
+   "word": "rarely",
+   "pos": "adverb",
+   "en": "I [rarely] eat fast food these days.",
+   "def": "not often",
+   "th": "แทบจะไม่ นาน ๆ ที",
+   "col": [
+    "rarely see",
+    "very rarely"
+   ],
+   "you": "What do you rarely do?",
+   "emoji": "🍟",
+   "art": "f2:happy:shrug@l | takeout@152/150*0.9 calendar@152/60*0.8"
+  },
+  {
+   "id": "regularly",
+   "word": "regularly",
+   "pos": "adverb",
+   "en": "I go to the gym [regularly], three times a week.",
+   "def": "often and at the same times",
+   "th": "เป็นประจำ สม่ำเสมอ",
+   "col": [
+    "exercise regularly",
+    "regularly check"
+   ],
+   "you": "What do you do regularly to stay healthy?",
+   "emoji": "📅",
+   "art": "m4:happy:holdR | dumbbell@hR*0.8 calendar@156/56*0.9 check@44/56*0.8"
+  },
+  {
+   "id": "seriously",
+   "word": "seriously",
+   "pos": "adverb",
+   "en": "Are you [seriously] going to eat all that?",
+   "def": "used to show real surprise; also: not joking",
+   "th": "จริงจัง จริงเหรอ",
+   "col": [
+    "seriously?",
+    "take it seriously"
+   ],
+   "you": "What do you take seriously?",
+   "emoji": "😮",
+   "art": "f2:surprised:face@l,m3:happy:hold@r! | pizza@hC1*0.9 exclaim@side"
+  },
+  {
+   "id": "similarly",
+   "word": "similarly",
+   "pos": "adverb",
+   "en": "My sister and I dress [similarly].",
+   "def": "in almost the same way",
+   "th": "ในทำนองเดียวกัน คล้ายกัน",
+   "col": [
+    "dress similarly",
+    "similarly priced"
+   ],
+   "you": "Who do you think and act similarly to?",
+   "emoji": "👭",
+   "art": "f1:happy@l,f3:happy@r! | hat@top/0/8*0.7 hat@top1/0/8*0.7"
+  },
+  {
+   "id": "simply",
+   "word": "simply",
+   "pos": "adverb",
+   "en": "The answer is [simply] no.",
+   "def": "just, only; nothing more",
+   "th": "เพียงแค่ อย่างง่าย ๆ",
+   "col": [
+    "simply put",
+    "I simply can't"
+   ],
+   "you": "What do you simply not like?",
+   "emoji": "🙅",
+   "art": "m4:annoyed:shrug | cross@156/56*1.1"
+  },
+  {
+   "id": "slightly",
+   "word": "slightly",
+   "pos": "adverb",
+   "en": "The coffee is [slightly] too hot.",
+   "def": "a little",
+   "th": "เล็กน้อย",
+   "col": [
+    "slightly bigger",
+    "slightly different"
+   ],
+   "you": "What's slightly different about you today?",
+   "emoji": "🌡️",
+   "art": "f4:sorry:holdR | coffeebig@hR*0.6 steam@hR/0/-14*0.5 sweat@side"
+  },
+  {
+   "id": "specifically",
+   "word": "specifically",
+   "pos": "adverb",
+   "en": "I [specifically] asked for no ice!",
+   "def": "clearly, for one exact thing",
+   "th": "โดยเฉพาะ อย่างเจาะจง",
+   "col": [
+    "specifically asked",
+    "more specifically"
+   ],
+   "you": "What do you specifically ask for when you order a drink?",
+   "emoji": "🧊",
+   "art": "m2:annoyed:holdR | glass@hR*0.7 icecube@hR/0/-10*0.4 cross@156/50"
+  },
+  {
+   "id": "strongly",
+   "word": "strongly",
+   "pos": "adverb",
+   "en": "I [strongly] recommend this restaurant.",
+   "def": "very much; with strong feeling",
+   "th": "อย่างยิ่ง อย่างหนักแน่น",
+   "col": [
+    "strongly recommend",
+    "strongly agree"
+   ],
+   "you": "What do you strongly believe in?",
+   "emoji": "👍",
+   "art": "f3:excited:point@l | ^shopfront@154/124*1.2 hearts@154/50"
+  },
+  {
+   "id": "surely",
+   "word": "surely",
+   "pos": "adverb",
+   "en": "[Surely] you're not leaving already?",
+   "def": "used to show you think something must be true",
+   "th": "แน่นอนว่า... คงไม่ใช่ใช่ไหม",
+   "col": [
+    "surely not",
+    "surely you know"
+   ],
+   "you": "What would make you say \"surely not\"?",
+   "emoji": "🥺",
+   "art": "f2:surprised:out@l,m4:happy:wave@r! | backpack@hL1*0.6 clock@100/40*0.6"
+  },
+  {
+   "id": "totally",
+   "word": "totally",
+   "pos": "adverb",
+   "en": "I [totally] forgot about the meeting!",
+   "def": "completely",
+   "th": "โดยสิ้นเชิง สนิท",
+   "col": [
+    "totally forgot",
+    "totally agree"
+   ],
+   "you": "What did you totally forget recently?",
+   "emoji": "🤦",
+   "art": "m1:surprised:face | calendar@156/60*0.9 exclaim@side"
+  },
+  {
+   "id": "typically",
+   "word": "typically",
+   "pos": "adverb",
+   "en": "I [typically] wake up at six.",
+   "def": "usually; in the normal way",
+   "th": "โดยปกติ ตามปกติ",
+   "col": [
+    "typically takes",
+    "typically Thai"
+   ],
+   "you": "What time do you typically wake up?",
+   "emoji": "⏰",
+   "art": "f3:happy:up | clock@156/50*0.9 sun@40/50*0.7"
+  },
+  {
+   "id": "therefore",
+   "word": "therefore",
+   "pos": "adverb",
+   "en": "It's raining; [therefore], the game is cancelled.",
+   "def": "for that reason; so",
+   "th": "ดังนั้น",
+   "col": [
+    "and therefore",
+    "therefore we"
+   ],
+   "you": "What did you cancel because of the weather?",
+   "emoji": "➡️",
+   "art": "m2:sorry:shrug@sc | rain@40/50*0.8 arrowright@100/40*0.8 ball@160/150*0.7 cross@160/120*0.7"
+  },
+  {
+   "id": "though",
+   "word": "though",
+   "pos": "adverb",
+   "en": "It's expensive. It tastes amazing, [though].",
+   "def": "however; used to add an opposite point",
+   "th": "แต่... (ท้ายประโยค)",
+   "col": [
+    "even though",
+    "it's good, though"
+   ],
+   "you": "What's expensive but worth it, though?",
+   "emoji": "⚖️",
+   "art": "f2:happy:holdR | cake@hR*0.7 t:$9@156/56*1.3 hearts@44/60*0.7"
+  },
+  {
+   "id": "throughout",
+   "word": "throughout",
+   "pos": "preposition",
+   "en": "It rained [throughout] the whole trip.",
+   "def": "during all of a time, or in every part of a place",
+   "th": "ตลอด ทั่ว",
+   "col": [
+    "throughout the day",
+    "throughout the country"
+   ],
+   "you": "What did you do throughout your last holiday?",
+   "emoji": "☔",
+   "art": "m3:annoyed@sc | ^rain@40/60 ^rain@160/60 suitcase@40/164*0.7 calendar@160/160*0.7"
+  },
+  {
+   "id": "till",
+   "word": "till",
+   "pos": "preposition",
+   "en": "The shop is open [till] ten tonight.",
+   "def": "until",
+   "th": "จนถึง",
+   "col": [
+    "till late",
+    "wait till tomorrow"
+   ],
+   "you": "What time do shops stay open till where you live?",
+   "emoji": "🕙",
+   "art": "f3:happy:point@l | ^shopfront@154/124*1.2 clock@154/48*0.8"
+  },
+  {
+   "id": "unless",
+   "word": "unless",
+   "pos": "conjunction",
+   "en": "We'll walk to the park [unless] it rains.",
+   "def": "except if",
+   "th": "เว้นแต่ ถ้าไม่",
+   "col": [
+    "unless it rains",
+    "not unless"
+   ],
+   "you": "What would stop you going out tonight?",
+   "emoji": "🌧️",
+   "art": "m1:thinking@l | think@152/50*1.0 cloudgray@152/48*0.4 ^park@152/150*1.0"
+  },
+  {
+   "id": "unlike",
+   "word": "unlike",
+   "pos": "preposition",
+   "en": "[Unlike] my brother, I love vegetables.",
+   "def": "different from",
+   "th": "ไม่เหมือน ต่างจาก",
+   "col": [
+    "unlike me",
+    "unlike most people"
+   ],
+   "you": "How are you unlike your family?",
+   "emoji": "🥦",
+   "art": "f3:happy:holdR@l,m1:annoyed@r! | carrot@hR*0.7 cross@side1*0.6"
+  },
+  {
+   "id": "whatever",
+   "word": "whatever",
+   "pos": "pronoun",
+   "en": "Order [whatever] you like. It's my treat.",
+   "def": "anything at all",
+   "th": "อะไรก็ได้",
+   "col": [
+    "whatever you want",
+    "or whatever"
+   ],
+   "you": "When do you tell someone to have whatever they like?",
+   "emoji": "🍽️",
+   "art": "m4:happy:out@l,f2:excited:hold@r! | bookopen@hC1*0.7 table@100/186*1.6"
+  },
+  {
+   "id": "whenever",
+   "word": "whenever",
+   "pos": "conjunction",
+   "en": "Call me [whenever] you need help.",
+   "def": "at any time",
+   "th": "เมื่อไรก็ได้ ทุกครั้งที่",
+   "col": [
+    "whenever you like",
+    "whenever I can"
+   ],
+   "you": "Who can you call whenever you need help?",
+   "emoji": "📞",
+   "art": "f3:happy:phone | heart@156/50 clock@44/60*0.7"
+  },
+  {
+   "id": "whether",
+   "word": "whether",
+   "pos": "conjunction",
+   "en": "I can't decide [whether] to stay or go.",
+   "def": "used when there are two choices",
+   "th": "ว่า...หรือไม่",
+   "col": [
+    "whether or not",
+    "decide whether"
+   ],
+   "you": "What have you been deciding whether to do?",
+   "emoji": "🤷",
+   "art": "m2:thinking:shrug@sc | arrowleft@36/110 arrowright@164/110 question@100/40"
+  },
+  {
+   "id": "within",
+   "word": "within",
+   "pos": "preposition",
+   "en": "Your order will arrive [within] two days.",
+   "def": "before the end of a period of time",
+   "th": "ภายใน",
+   "col": [
+    "within an hour",
+    "within walking distance"
+   ],
+   "you": "What can arrive at your house within an hour?",
+   "emoji": "📦",
+   "art": "m5:happy:hold | box@hC*0.8 calendar@156/56*0.8 t:2_days@156/96*0.9"
+  },
+  {
+   "id": "theirs",
+   "word": "theirs",
+   "pos": "pronoun",
+   "en": "That car isn't ours. It's [theirs].",
+   "def": "belonging to them",
+   "th": "ของพวกเขา",
+   "col": [
+    "a friend of theirs",
+    "theirs is bigger"
+   ],
+   "you": "Whose car is parked near your home?",
+   "emoji": "🚗",
+   "art": "m1:neutral:point@l,f2:happy:wave@116/62/0.5!,m4:happy@150/62/0.5! | car@146/170*1.1"
+  },
+  {
+   "id": "used-to-adj",
+   "word": "used to",
+   "pos": "adjective",
+   "en": "I'm finally [used to] the cold weather here.",
+   "def": "familiar with something so it no longer feels strange",
+   "th": "ชินกับ",
+   "col": [
+    "get used to",
+    "be used to"
+   ],
+   "you": "What took you a long time to get used to?",
+   "emoji": "🧣",
+   "art": "f4:happy:chest | snow@40/50*0.8 snow@160/60*0.8 scarf@mouth/0/14*0.8"
+  }
+ ]
+}

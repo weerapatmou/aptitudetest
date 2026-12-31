@@ -1,0 +1,370 @@
+{
+ "id": "b2-4-money",
+ "title": "Money and business 2",
+ "th": "เงินและธุรกิจ 2",
+ "emoji": "💼",
+ "bg": "#fdf3e7",
+ "section": "b2",
+ "cards": [
+  {
+   "id": "investment",
+   "word": "investment",
+   "pos": "noun",
+   "en": "Buying this flat was the best [investment] I ever made.",
+   "def": "money you put into something to get more back later",
+   "th": "การลงทุน",
+   "col": [
+    "a good investment",
+    "long-term investment"
+   ],
+   "you": "What's the best investment you've made?",
+   "emoji": "🏠",
+   "art": "m3:happy:chest@sl | ^house@150/112*1.5 arrowup@182/50*1.0 coins@118/172*0.9"
+  },
+  {
+   "id": "investor",
+   "word": "investor",
+   "pos": "noun",
+   "en": "The [investors] loved our idea for a new app.",
+   "def": "a person who puts money into a business",
+   "th": "นักลงทุน",
+   "col": [
+    "attract investors",
+    "a big investor"
+   ],
+   "you": "What app would you pitch to investors?",
+   "emoji": "📱",
+   "art": "f2:excited:point@l,m4:happy:hold@r! | ^board@100/38*1.0 money@hC1*0.8"
+  },
+  {
+   "id": "loan",
+   "word": "loan",
+   "pos": "noun",
+   "en": "We took out a [loan] to pay for the car.",
+   "def": "money you borrow and pay back later",
+   "th": "เงินกู้",
+   "col": [
+    "take out a loan",
+    "pay back a loan"
+   ],
+   "you": "Have you ever taken out a loan?",
+   "emoji": "🏦",
+   "art": "m1:happy:holdR@sl | money@hR*0.7 ^bank@150/94*1.5 car@150/166*0.9"
+  },
+  {
+   "id": "lottery",
+   "word": "lottery",
+   "pos": "noun",
+   "en": "If I won the [lottery], I'd buy a farm.",
+   "def": "a game where you buy a ticket and may win a lot of money",
+   "th": "ลอตเตอรี่ หวย",
+   "col": [
+    "win the lottery",
+    "a lottery ticket"
+   ],
+   "you": "What would you do if you won the lottery?",
+   "emoji": "🎟️",
+   "art": "f4:excited:up@sl | ticket@hR*0.7 think@150/60*1.4 barn@150/58*0.6"
+  },
+  {
+   "id": "mortgage",
+   "word": "mortgage",
+   "pos": "noun",
+   "en": "We'll finish paying our [mortgage] in ten years.",
+   "def": "a long loan from a bank to buy a home",
+   "th": "เงินกู้ซื้อบ้าน สินเชื่อบ้าน",
+   "col": [
+    "pay the mortgage",
+    "get a mortgage"
+   ],
+   "you": "Do people in your country usually get a mortgage?",
+   "emoji": "🏡",
+   "art": "f1:happy@l,m2:happy@r! | ^house@100/44*0.9 t:10_YEARS@100/14*0.8 coins@100/172*0.8"
+  },
+  {
+   "id": "owe",
+   "word": "owe",
+   "pos": "verb",
+   "en": "I [owe] you ten dollars for lunch.",
+   "def": "need to pay back money someone gave you",
+   "th": "ติดเงิน เป็นหนี้",
+   "col": [
+    "owe someone money",
+    "I owe you one"
+   ],
+   "you": "Do you owe anyone a favour?",
+   "emoji": "💵",
+   "art": "m3:sorry:hold@l,f3:happy:out@r! | money@hC*0.8 t:$10@100/34*1.4"
+  },
+  {
+   "id": "ownership",
+   "word": "ownership",
+   "pos": "noun",
+   "en": "The café is under new [ownership] since last month.",
+   "def": "the fact of owning something",
+   "th": "ความเป็นเจ้าของ",
+   "col": [
+    "under new ownership",
+    "home ownership"
+   ],
+   "you": "Would you like to own a business?",
+   "emoji": "☕",
+   "art": "f5:happy:wave@sl | key@hR*0.6 ^shopfront@150/108*1.6 t:NEW_OWNER@150/42*0.8"
+  },
+  {
+   "id": "partnership",
+   "word": "partnership",
+   "pos": "noun",
+   "en": "Our two companies formed a [partnership] last year.",
+   "def": "working together as partners",
+   "th": "ความร่วมมือ หุ้นส่วน",
+   "col": [
+    "form a partnership",
+    "in partnership with"
+   ],
+   "you": "Which two companies would make a good partnership?",
+   "emoji": "🤝",
+   "art": "m4:happy:out@l,f2:happy:out@r! | ^building@22/70*0.9 ^building@178/70*0.9 sparkle@100/60*1.0"
+  },
+  {
+   "id": "margin",
+   "word": "margin",
+   "pos": "noun",
+   "en": "Write your notes in the [margin] of the page.",
+   "def": "the empty space at the edge of a page",
+   "th": "ขอบกระดาษ",
+   "col": [
+    "in the margin",
+    "a narrow margin"
+   ],
+   "you": "Do you write notes in the margins of books?",
+   "emoji": "📝",
+   "art": "f3:happy:point@sl | ^file@150/104*2.4 pencil@178/104*0.8 arrowleft@140/40*0.8"
+  },
+  {
+   "id": "membership",
+   "word": "membership",
+   "pos": "noun",
+   "en": "My gym [membership] costs thirty dollars a month.",
+   "def": "being a member of a club or group",
+   "th": "การเป็นสมาชิก",
+   "col": [
+    "gym membership",
+    "membership card"
+   ],
+   "you": "What memberships do you have?",
+   "emoji": "💳",
+   "art": "m5:happy:holdR@sl | card@hR*0.8 dumbbell@150/150*1.4 t:$30@150/70*1.4"
+  },
+  {
+   "id": "monthly",
+   "word": "monthly",
+   "pos": "adjective",
+   "en": "My [monthly] phone bill is about twenty dollars.",
+   "def": "happening once every month",
+   "th": "รายเดือน",
+   "col": [
+    "monthly bill",
+    "monthly payment"
+   ],
+   "you": "What are your monthly bills?",
+   "emoji": "📅",
+   "art": "f2:neutral:holdR@sl | phone@hR*0.7 ^calendar@150/94*1.5 t:$20@150/162*1.2"
+  },
+  {
+   "id": "manufacture",
+   "word": "manufacture",
+   "pos": "verb",
+   "en": "This factory [manufactures] parts for cars.",
+   "def": "make things in large numbers with machines",
+   "th": "ผลิต",
+   "col": [
+    "manufacture cars",
+    "manufactured in"
+   ],
+   "you": "What is manufactured in your city?",
+   "emoji": "🏭",
+   "art": "m2:neutral:holdR@sl | wrench@hR*0.8 ^building@150/90*1.4 car2@150/164*1.1"
+  },
+  {
+   "id": "manufacturing",
+   "word": "manufacturing",
+   "pos": "noun",
+   "en": "Many jobs in [manufacturing] are now done by machines.",
+   "def": "the business of making goods in factories",
+   "th": "อุตสาหกรรมการผลิต",
+   "col": [
+    "the manufacturing industry",
+    "manufacturing jobs"
+   ],
+   "you": "Do you know anyone who works in manufacturing?",
+   "emoji": "⚙️",
+   "art": "f4:worried:hold@sl | box@hC*0.7 ^carousel@146/152*2.0 box@124/134*0.6 box@164/134*0.6 wrench@150/60*1.0"
+  },
+  {
+   "id": "output",
+   "word": "output",
+   "pos": "noun",
+   "en": "Our team's [output] doubled after the new software.",
+   "def": "the amount a person or machine produces",
+   "th": "ผลผลิต ปริมาณงานที่ทำได้",
+   "col": [
+    "increase output",
+    "daily output"
+   ],
+   "you": "When is your output highest during the day?",
+   "emoji": "📈",
+   "art": "m1:excited:point@sl | ^board@150/98*1.7 t:x2@176/40*1.4"
+  },
+  {
+   "id": "logo",
+   "word": "logo",
+   "pos": "noun",
+   "en": "I love the new [logo] on our uniform.",
+   "def": "a small picture that shows a company's name",
+   "th": "โลโก้",
+   "col": [
+    "company logo",
+    "design a logo"
+   ],
+   "you": "Which company logo do you like?",
+   "emoji": "🎨",
+   "art": "f1:happy:point@sl | tshirt-5aa0e0@150/114*2.0 star@150/112*0.6"
+  },
+  {
+   "id": "labor",
+   "word": "labor",
+   "pos": "noun",
+   "en": "The price includes parts and [labor].",
+   "def": "work, especially hard physical work",
+   "th": "ค่าแรง แรงงาน",
+   "col": [
+    "cheap labor",
+    "labor costs"
+   ],
+   "you": "Do you think labor is expensive where you live?",
+   "emoji": "🔧",
+   "art": "m2:neutral:holdR@sl | wrench@hR*0.8 car@150/162*1.2 t:$80@150/66*1.4"
+  },
+  {
+   "id": "negotiate",
+   "word": "negotiate",
+   "pos": "verb",
+   "en": "I [negotiated] a better price for the car.",
+   "def": "talk with someone to reach an agreement",
+   "th": "ต่อรอง เจรจา",
+   "col": [
+    "negotiate a deal",
+    "negotiate a price"
+   ],
+   "you": "Are you good at negotiating prices?",
+   "emoji": "🤝",
+   "art": "f3:thinking:point@l,m4:thinking:shrug@r! | car@100/180*0.8 say@50/34*1.1 t:$8k@50/32*0.9 say@150/34*1.1 t:$9k@150/32*0.9"
+  },
+  {
+   "id": "negotiation",
+   "word": "negotiation",
+   "pos": "noun",
+   "en": "After hours of [negotiation], both sides signed the deal.",
+   "def": "long talks to reach an agreement",
+   "th": "การเจรจา",
+   "col": [
+    "peace negotiations",
+    "salary negotiation"
+   ],
+   "you": "Have you ever had a salary negotiation?",
+   "emoji": "📝",
+   "art": "m1:happy:holdR@l,f4:happy:holdR@r! | ^table@100/170*1.6 papers@100/150*0.7 clock@100/34*0.8"
+  },
+  {
+   "id": "nickel",
+   "word": "nickel",
+   "pos": "noun",
+   "en": "The gum machine only takes [nickels] and dimes.",
+   "def": "a US coin worth five cents",
+   "th": "เหรียญห้าเซนต์",
+   "col": [
+    "a nickel and a dime",
+    "five nickels"
+   ],
+   "you": "What coins do you keep in your wallet?",
+   "emoji": "🪙",
+   "art": "m3:curious:holdR@sl | coins@hR*0.7 t:5¢@150/66*2.2 coins@150/150*1.5"
+  },
+  {
+   "id": "part-time",
+   "word": "part-time",
+   "pos": "adjective",
+   "en": "She has a [part-time] job at a café.",
+   "def": "working only some hours of the week",
+   "th": "พาร์ตไทม์ ทำงานไม่เต็มเวลา",
+   "col": [
+    "part-time job",
+    "work part-time"
+   ],
+   "you": "Have you ever had a part-time job?",
+   "emoji": "☕",
+   "art": "f2:happy:hold@sl | coffeebig@hC*0.7 ^counter@150/176*1.3 clock@150/66*0.9 t:4_h@150/112*1.1"
+  },
+  {
+   "id": "occupation",
+   "word": "occupation",
+   "pos": "noun",
+   "en": "Please write your name and [occupation] on the form.",
+   "def": "your job",
+   "th": "อาชีพ",
+   "col": [
+    "state your occupation",
+    "main occupation"
+   ],
+   "you": "What's your occupation, or the one you want?",
+   "emoji": "📄",
+   "art": "m4:neutral:hold@sl | clipboard@hC*0.9 think@150/56*1.4 cap@150/56*0.7"
+  },
+  {
+   "id": "operator",
+   "word": "operator",
+   "pos": "noun",
+   "en": "The phone [operator] put me through to the manager.",
+   "def": "a person who works a phone system or machine",
+   "th": "พนักงานรับสาย ผู้ควบคุมเครื่อง",
+   "col": [
+    "phone operator",
+    "machine operator"
+   ],
+   "you": "Would you like to work as an operator?",
+   "emoji": "🎧",
+   "art": "f5:happy:point@sl | headset@head*1.1 ^desk@150/176*1.1 monitor@150/138*0.9"
+  },
+  {
+   "id": "internal",
+   "word": "internal",
+   "pos": "adjective",
+   "en": "This document is for [internal] use only.",
+   "def": "inside an organization, not for outsiders",
+   "th": "ภายใน",
+   "col": [
+    "internal use",
+    "internal email"
+   ],
+   "you": "What information at work is internal?",
+   "emoji": "🔒",
+   "art": "m1:neutral:point@sl | ^file@150/96*2.2 lock@150/104*0.9 t:STAFF_ONLY@150/172*0.8"
+  },
+  {
+   "id": "leadership",
+   "word": "leadership",
+   "pos": "noun",
+   "en": "Her [leadership] helped the team win the project.",
+   "def": "the skill of guiding a group",
+   "th": "ภาวะผู้นำ",
+   "col": [
+    "strong leadership",
+    "leadership skills"
+   ],
+   "you": "Who has the best leadership skills you know?",
+   "emoji": "🌟",
+   "art": "f1:excited:wave@sl,m2:happy@sc,f4:happy@sr | flagpole@hR*0.8 trophy@100/40*0.9"
+  }
+ ]
+}

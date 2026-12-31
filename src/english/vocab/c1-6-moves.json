@@ -1,0 +1,265 @@
+{
+ "id": "c1-6-moves",
+ "title": "Movement and hands-on verbs",
+ "th": "กริยาการเคลื่อนไหวและการใช้มือ",
+ "emoji": "🌀",
+ "bg": "#fef3e2",
+ "section": "c1",
+ "cards": [
+  {
+   "id": "spin",
+   "word": "spin",
+   "pos": "verb",
+   "en": "The kids [spun] around until they felt dizzy.",
+   "def": "turn round and round very fast",
+   "th": "หมุน ปั่น",
+   "col": [
+    "spin around",
+    "a spin cycle"
+   ],
+   "you": "What makes you dizzy?",
+   "emoji": "🌀",
+   "art": "f2:laugh:out:dizzy~12 | curve@100/30*1.4 stars@side"
+  },
+  {
+   "id": "spray",
+   "word": "spray",
+   "pos": "verb",
+   "en": "[Spray] the plants with water every morning.",
+   "def": "send liquid out in tiny drops",
+   "th": "ฉีด พ่น",
+   "col": [
+    "spray water",
+    "spray paint"
+   ],
+   "you": "What do you spray at home?",
+   "emoji": "💦",
+   "art": "f3:happy:holdR@sl | bottle@hR*0.6 drops@124/122*1.0 plant@162/160*1.2"
+  },
+  {
+   "id": "squeeze",
+   "word": "squeeze",
+   "pos": "verb",
+   "en": "[Squeeze] half a lemon over the fish.",
+   "def": "press something hard with your hands",
+   "th": "บีบ คั้น",
+   "col": [
+    "squeeze a lemon",
+    "squeeze in"
+   ],
+   "you": "Do you put lemon on your food?",
+   "emoji": "🍋",
+   "art": "m5:happy:hold | lemon@hC/0/-6*0.9 drops@hC/0/10*0.7 fishy@40/172*0.8"
+  },
+  {
+   "id": "steer",
+   "word": "steer",
+   "pos": "verb",
+   "en": "She [steered] the boat carefully into the harbour.",
+   "def": "control the direction of a vehicle",
+   "th": "บังคับทิศทาง",
+   "col": [
+    "steer the car",
+    "steer clear of"
+   ],
+   "you": "Have you ever steered a boat?",
+   "emoji": "⛵",
+   "art": "f4:happy:hold@sl | steeringwheel@hC/0/-4*0.8 boat@150/140*1.4 waves@150/176*1.8"
+  },
+  {
+   "id": "strip-v",
+   "word": "strip",
+   "pos": "verb",
+   "en": "Can you [strip] the bed so I can wash the sheets?",
+   "def": "remove a covering or layer from something",
+   "th": "ถอด ลอก",
+   "col": [
+    "strip the bed",
+    "strip off paint"
+   ],
+   "you": "How often do you change your sheets?",
+   "emoji": "🛏️",
+   "art": "f1:happy:hold@sl | blanket@hC/0/-4*0.6 bed@152/168*1.1 washer@178/90*0.6"
+  },
+  {
+   "id": "stumble",
+   "word": "stumble",
+   "pos": "verb",
+   "en": "I [stumbled] on the stairs in the dark.",
+   "def": "nearly fall when your foot hits something",
+   "th": "สะดุด เซ",
+   "col": [
+    "stumble on the stairs",
+    "stumble upon"
+   ],
+   "you": "When did you last nearly fall?",
+   "emoji": "🫨",
+   "art": "m1:surprised:up@sc~25 | #d9dceb ^stairs@150/150*1.6 exclaim@40/50"
+  },
+  {
+   "id": "suck",
+   "word": "suck",
+   "pos": "verb",
+   "en": "She [sucked] her milkshake through a straw.",
+   "def": "pull air or liquid into your mouth",
+   "th": "ดูด",
+   "col": [
+    "suck through a straw",
+    "suck in your stomach"
+   ],
+   "you": "What drink do you have with a straw?",
+   "emoji": "🥤",
+   "art": "f2:happy:phone | juice@114/104*0.9 cheeks@head"
+  },
+  {
+   "id": "swing",
+   "word": "swing",
+   "pos": "verb",
+   "en": "He [swung] the golf club and hit the ball perfectly.",
+   "def": "move backwards and forwards or in a curve",
+   "th": "เหวี่ยง แกว่ง",
+   "col": [
+    "swing a bat",
+    "swing back and forth"
+   ],
+   "you": "What sport needs you to swing something?",
+   "emoji": "🏌️",
+   "art": "m4:happy:holdR | golfclub@hR/4/-10*1.2 curve@50/60*1.0"
+  },
+  {
+   "id": "tighten",
+   "word": "tighten",
+   "pos": "verb",
+   "en": "Remember to [tighten] your seatbelt before take-off.",
+   "def": "make something more firm or tight",
+   "th": "ขันให้แน่น รัดให้แน่น",
+   "col": [
+    "tighten a screw",
+    "tighten security"
+   ],
+   "you": "What do you check before a trip?",
+   "emoji": "🔧",
+   "art": "f3:happy@sc | ^seat@100/150*1.6 seatbelt@belly/0/4*1.4"
+  },
+  {
+   "id": "toss",
+   "word": "toss",
+   "pos": "verb",
+   "en": "Let's [toss] a coin to decide who goes first.",
+   "def": "throw something lightly",
+   "th": "โยน (เบา ๆ)",
+   "col": [
+    "toss a coin",
+    "toss a salad"
+   ],
+   "you": "Do you ever flip a coin to decide?",
+   "emoji": "🪙",
+   "art": "m2:excited:wave@sl,f4:curious@sr! | coins@100/46*0.6 curve@100/70*0.8"
+  },
+  {
+   "id": "trail",
+   "word": "trail",
+   "pos": "noun",
+   "en": "We followed a forest [trail] to the waterfall.",
+   "def": "a path through the countryside",
+   "th": "เส้นทางเดินป่า",
+   "col": [
+    "a hiking trail",
+    "follow a trail"
+   ],
+   "you": "Do you like hiking?",
+   "emoji": "🥾",
+   "art": "f1:happy:point@sl | ^mountain@150/96*1.5 cable@150/176*1.2 tree@188/150*0.7"
+  },
+  {
+   "id": "twist",
+   "word": "twist",
+   "pos": "verb",
+   "en": "I [twisted] my ankle playing basketball.",
+   "def": "turn something round; hurt a joint by turning it",
+   "th": "บิด ทำข้อเท้าพลิก",
+   "col": [
+    "twist your ankle",
+    "twist the lid"
+   ],
+   "you": "Have you ever hurt your ankle?",
+   "emoji": "🦶",
+   "art": "m3:sorry:down:cry@sl | ouch@feet/18/-6*1.5 basketball@160/166*0.8 ^hoop@170/66*0.9"
+  },
+  {
+   "id": "vanish",
+   "word": "vanish",
+   "pos": "verb",
+   "en": "My sunglasses just [vanished]; I can't find them anywhere.",
+   "def": "disappear suddenly",
+   "th": "หายไป หายวับ",
+   "col": [
+    "vanish into thin air",
+    "vanish without a trace"
+   ],
+   "you": "What has disappeared from your desk?",
+   "emoji": "🫥",
+   "art": "f5:surprised:shrug | puff@156/76*1.2 sunglasses@156/74*0.6 question@side"
+  },
+  {
+   "id": "weave",
+   "word": "weave",
+   "pos": "verb",
+   "en": "She [weaves] silk scarves by hand.",
+   "def": "make cloth by crossing threads over and under",
+   "th": "ทอ",
+   "col": [
+    "weave cloth",
+    "weave through traffic"
+   ],
+   "you": "Have you seen anyone make cloth by hand?",
+   "emoji": "🧶",
+   "art": "om:happy:hold | scarf@hC/0/-4*1.0 cable@160/56*0.8"
+  },
+  {
+   "id": "whip",
+   "word": "whip",
+   "pos": "verb",
+   "en": "[Whip] the cream until it's thick.",
+   "def": "beat food fast to make it light",
+   "th": "ตี (ครีม/ไข่)",
+   "col": [
+    "whip cream",
+    "whipped cream"
+   ],
+   "you": "Do you like whipped cream?",
+   "emoji": "🍰",
+   "art": "f1:happy:hold | bowl@hC/0/-4*1.0 lines@hC/16/-18*0.6 cake@164/56*0.7"
+  },
+  {
+   "id": "wipe",
+   "word": "wipe",
+   "pos": "verb",
+   "en": "Please [wipe] the table after you eat.",
+   "def": "clean a surface by rubbing with a cloth",
+   "th": "เช็ด",
+   "col": [
+    "wipe the table",
+    "wipe your hands"
+   ],
+   "you": "What do you clean every day?",
+   "emoji": "🧽",
+   "art": "m2:happy:holdR@sl | towel@hR*0.6 table@150/172*1.0 sparkle@150/140"
+  },
+  {
+   "id": "yell",
+   "word": "yell",
+   "pos": "verb",
+   "en": "Stop [yelling]; I can hear you!",
+   "def": "shout loudly",
+   "th": "ตะโกน",
+   "col": [
+    "yell at someone",
+    "yell for help"
+   ],
+   "you": "When did you last shout?",
+   "emoji": "📣",
+   "art": "m4:annoyed:out@l,f2:sorry:face@r! | lines@mouth/22/0*0.7 anger@side"
+  }
+ ]
+}

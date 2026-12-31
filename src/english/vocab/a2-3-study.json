@@ -1,0 +1,295 @@
+{
+ "id": "a2-3-study",
+ "title": "Study and work",
+ "th": "การเรียนและการทำงาน",
+ "emoji": "📚",
+ "bg": "#f3eefb",
+ "section": "a2",
+ "cards": [
+  {
+   "id": "learning",
+   "word": "learning",
+   "pos": "noun",
+   "en": "[Learning] a new language takes time and practice.",
+   "def": "getting new knowledge or skills",
+   "th": "การเรียนรู้",
+   "col": [
+    "language learning",
+    "online learning"
+   ],
+   "you": "What are you learning at the moment?",
+   "emoji": "🧠",
+   "art": "f2:thinking:hold | bookopen@hC*1 dictionary@160/56*0.8 bulb@40/56*0.8"
+  },
+  {
+   "id": "lecture",
+   "word": "lecture",
+   "pos": "noun",
+   "en": "The [lecture] starts at nine in the main hall.",
+   "def": "a talk to teach a group of students",
+   "th": "การบรรยาย",
+   "col": [
+    "give a lecture",
+    "attend a lecture"
+   ],
+   "you": "Do you prefer lectures or small classes?",
+   "emoji": "🧑‍🏫",
+   "art": "od:happy:point@r! | ^board@48/96*1.4 t:9:00@164/40*1.1"
+  },
+  {
+   "id": "level",
+   "word": "level",
+   "pos": "noun",
+   "en": "What [level] is your English now?",
+   "def": "how high or how good something is",
+   "th": "ระดับ",
+   "col": [
+    "beginner level",
+    "a high level"
+   ],
+   "you": "What level is your English?",
+   "emoji": "📶",
+   "art": "f3:happy:point@l | stairs@152/150*1.4 star@168/96*0.8"
+  },
+  {
+   "id": "mark",
+   "word": "mark",
+   "pos": "noun",
+   "en": "She got top [marks] in the maths test.",
+   "def": "a number or letter a teacher gives to show how good your work is",
+   "th": "คะแนน",
+   "col": [
+    "full marks",
+    "good marks"
+   ],
+   "you": "What subject did you get your best marks in?",
+   "emoji": "💯",
+   "art": "f1:excited:hold | papers@hC*1 check@hC/2/-6*0.7 t:A+@162/50*1.6"
+  },
+  {
+   "id": "math",
+   "word": "math",
+   "pos": "noun",
+   "en": "[Math] was my favourite subject at school.",
+   "def": "the study of numbers and shapes",
+   "th": "เลข คณิต",
+   "col": [
+    "math class",
+    "a math test"
+   ],
+   "you": "Were you good at math at school?",
+   "emoji": "➗",
+   "art": "m1:thinking@l | think@150/60*1.5 t:2+3=?@150/56*1.1"
+  },
+  {
+   "id": "mathematics",
+   "word": "mathematics",
+   "pos": "noun",
+   "en": "She studied [mathematics] at university.",
+   "def": "the full name of the school subject about numbers and shapes",
+   "th": "คณิตศาสตร์",
+   "col": [
+    "applied mathematics",
+    "study mathematics"
+   ],
+   "you": "Why do pilots need mathematics?",
+   "emoji": "📐",
+   "art": "f4:happy:hold@l | book@hC*0.9 say@150/60*1.6 t:a²+b²=c²@150/54*0.9"
+  },
+  {
+   "id": "method",
+   "word": "method",
+   "pos": "noun",
+   "en": "What's the best [method] for learning new words?",
+   "def": "a way of doing something",
+   "th": "วิธีการ",
+   "col": [
+    "a teaching method",
+    "a simple method"
+   ],
+   "you": "What method do you use to remember words?",
+   "emoji": "🗂️",
+   "art": "m2:thinking@l | card@140/100*1 card@166/120*1 card@150/150*1 question@160/50"
+  },
+  {
+   "id": "organization",
+   "word": "organization",
+   "pos": "noun",
+   "en": "She works for an [organization] that helps children.",
+   "def": "a group of people who work together for a purpose, like a company or charity",
+   "th": "องค์กร",
+   "col": [
+    "a charity organization",
+    "a large organization"
+   ],
+   "you": "Would you like to work for an international organization?",
+   "emoji": "🏢",
+   "art": "f3:happy:wave@l | ^building@152/100*1.4 heart@152/38*0.8"
+  },
+  {
+   "id": "organize",
+   "word": "organize",
+   "pos": "verb",
+   "en": "Who's going to [organize] the office party?",
+   "def": "plan and arrange something",
+   "th": "จัดการ เตรียมงาน",
+   "col": [
+    "organize a party",
+    "well organized"
+   ],
+   "you": "Are you good at organizing events?",
+   "emoji": "🗓️",
+   "art": "m1:happy:holdR@l | clipboard@hR*0.9 balloons@152/80*1.2 partyhat@176/150*0.8"
+  },
+  {
+   "id": "permission",
+   "word": "permission",
+   "pos": "noun",
+   "en": "You need your parents' [permission] to join the trip.",
+   "def": "when someone says you are allowed to do something",
+   "th": "การอนุญาต",
+   "col": [
+    "ask for permission",
+    "without permission"
+   ],
+   "you": "What did you need permission for as a child?",
+   "emoji": "✅",
+   "art": "m1:curious:chest@sl,od:happy@r! | question@side*0.9 check@side1*1"
+  },
+  {
+   "id": "physics",
+   "word": "physics",
+   "pos": "noun",
+   "en": "[Physics] explains how planes can fly.",
+   "def": "the science of energy, force, light and movement",
+   "th": "ฟิสิกส์",
+   "col": [
+    "study physics",
+    "a physics teacher"
+   ],
+   "you": "Did you enjoy physics at school?",
+   "emoji": "🧲",
+   "art": "m3:thinking:point@l | ^board@152/96*1.4 plane@152/96*0.6 arrowup@152/68*0.6"
+  },
+  {
+   "id": "process",
+   "word": "process",
+   "pos": "noun",
+   "en": "Getting a passport is a slow [process].",
+   "def": "a series of steps to get something done",
+   "th": "ขั้นตอน กระบวนการ",
+   "col": [
+    "a slow process",
+    "the application process"
+   ],
+   "you": "What's a slow process you've been through?",
+   "emoji": "🔄",
+   "art": "f5:annoyed@sl | papers@106/48*0.9 arrowright@140/48*0.8 passport@176/48*0.9 clock@152/128*1.1"
+  },
+  {
+   "id": "professional",
+   "word": "professional",
+   "pos": "adjective",
+   "en": "We hired a [professional] photographer for the wedding.",
+   "def": "doing a job that needs special training and skill",
+   "th": "มืออาชีพ",
+   "col": [
+    "a professional photographer",
+    "professional advice"
+   ],
+   "you": "What job would you like to do professionally?",
+   "emoji": "📸",
+   "art": "m2:happy:holdR | camera@hR*0.9 star@160/50*0.8 sparkle@40/60"
+  },
+  {
+   "id": "profile",
+   "word": "profile",
+   "pos": "noun",
+   "en": "I need to update my [profile] picture.",
+   "def": "a short description and photo of you on a website or app",
+   "th": "โปรไฟล์",
+   "col": [
+    "profile picture",
+    "update your profile"
+   ],
+   "you": "When did you last change your profile picture?",
+   "emoji": "👤",
+   "art": "f1:happy:holdR@l | phone@hR*0.7 videocall@152/110*1.4"
+  },
+  {
+   "id": "progress",
+   "word": "progress",
+   "pos": "noun",
+   "en": "You've made great [progress] with your English!",
+   "def": "getting better or moving forward",
+   "th": "ความก้าวหน้า",
+   "col": [
+    "make progress",
+    "great progress"
+   ],
+   "you": "What progress have you made this month?",
+   "emoji": "📈",
+   "art": "f4:excited:up@l | progress@152/80*1.6 arrowup@152/130*1"
+  },
+  {
+   "id": "publish",
+   "word": "publish",
+   "pos": "verb",
+   "en": "Her first book was [published] last year.",
+   "def": "print a book or article, or put it online, for the public",
+   "th": "ตีพิมพ์ เผยแพร่",
+   "col": [
+    "publish a book",
+    "published online"
+   ],
+   "you": "Would you like to publish a book one day?",
+   "emoji": "📚",
+   "art": "f2:excited:hold | book@hC*1 books@160/160*0.9 confetti@100/32"
+  },
+  {
+   "id": "reception",
+   "word": "reception",
+   "pos": "noun",
+   "en": "Please leave your key at [reception] when you check out.",
+   "def": "the front desk of a hotel or office",
+   "th": "แผนกต้อนรับ",
+   "col": [
+    "at reception",
+    "the reception desk"
+   ],
+   "you": "Have you ever worked at a reception desk?",
+   "emoji": "🛎️",
+   "art": "m3:happy:holdR@l,f1:happy@r! | key@hR*0.8 ^counter@150/178*1.3"
+  },
+  {
+   "id": "research",
+   "word": "research",
+   "pos": "noun",
+   "en": "We did some [research] before buying the car.",
+   "def": "careful study to find out facts",
+   "th": "การค้นคว้า การวิจัย",
+   "col": [
+    "do research",
+    "market research"
+   ],
+   "you": "What do you research before buying something big?",
+   "emoji": "🔎",
+   "art": "f3:thinking:hold | laptop@hC*1 car@160/50*0.7 question@40/50*0.8"
+  },
+  {
+   "id": "review",
+   "word": "review",
+   "pos": "noun",
+   "en": "I read a few [reviews] before booking the hotel.",
+   "def": "a short report on how good something is",
+   "th": "รีวิว บทวิจารณ์",
+   "col": [
+    "read reviews",
+    "a good review"
+   ],
+   "you": "Do you read reviews before you buy things?",
+   "emoji": "⭐",
+   "art": "f5:happy:holdR | phone@hR*0.7 star@130/44*0.6 star@155/44*0.6 star@180/44*0.6"
+  }
+ ]
+}

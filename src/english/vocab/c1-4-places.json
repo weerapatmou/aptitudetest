@@ -1,0 +1,385 @@
+{
+ "id": "c1-4-places",
+ "title": "Places, culture and people",
+ "th": "สถานที่ วัฒนธรรม และผู้คน",
+ "emoji": "🏛️",
+ "bg": "#e9f2fc",
+ "section": "c1",
+ "cards": [
+  {
+   "id": "intersection",
+   "word": "intersection",
+   "pos": "noun",
+   "en": "Turn left at the next [intersection].",
+   "def": "a place where two or more roads cross",
+   "th": "สี่แยก ทางแยก",
+   "col": [
+    "a busy intersection",
+    "at the intersection"
+   ],
+   "you": "Which crossing near you is the busiest?",
+   "emoji": "🚦",
+   "art": "m1:neutral:point@sl | crosswalk@150/172*1.4 traffic@164/92*1.1 arrowleft@132/120*0.7"
+  },
+  {
+   "id": "interior",
+   "word": "interior",
+   "pos": "noun",
+   "en": "The [interior] of the old house is modern and bright.",
+   "def": "the inside of something",
+   "th": "ภายใน การตกแต่งภายใน",
+   "col": [
+    "interior design",
+    "the car's interior"
+   ],
+   "you": "What decoration style do you like at home?",
+   "emoji": "🛋️",
+   "art": "f2:happy:out@sl | ^sofa@150/162*1.2 lamp@184/130*0.7 ^frame@150/80*0.8"
+  },
+  {
+   "id": "landmark",
+   "word": "landmark",
+   "pos": "noun",
+   "en": "The old bridge is the city's best-known [landmark].",
+   "def": "a famous building or place that's easy to recognize",
+   "th": "สถานที่สำคัญ จุดสังเกต",
+   "col": [
+    "a famous landmark",
+    "a local landmark"
+   ],
+   "you": "What's the most famous place in your city?",
+   "emoji": "🗼",
+   "art": "f4:excited:holdR@sl | camera@hR*0.7 ^bridge@150/104*1.6 sparkle@184/40*0.7"
+  },
+  {
+   "id": "layout",
+   "word": "layout",
+   "pos": "noun",
+   "en": "I like the [layout] of this office: open and bright.",
+   "def": "how things are arranged in a space or on a page",
+   "th": "ผัง การจัดวาง",
+   "col": [
+    "office layout",
+    "page layout"
+   ],
+   "you": "How would you rearrange your room?",
+   "emoji": "📐",
+   "art": "m4:thinking:hold@sl | papers@hC*0.6 map@150/90*1.4 desk@150/170*0.8"
+  },
+  {
+   "id": "legacy",
+   "word": "legacy",
+   "pos": "noun",
+   "en": "The teacher's greatest [legacy] is the students she inspired.",
+   "def": "something someone leaves behind for the future",
+   "th": "มรดก สิ่งที่ทิ้งไว้ให้คนรุ่นหลัง",
+   "col": [
+    "leave a legacy",
+    "a lasting legacy"
+   ],
+   "you": "What would you like to be remembered for?",
+   "emoji": "🌱",
+   "art": "om:happy:hold@sl | book@hC*0.6 ^school@150/104*1.3 hearts@150/40*0.7"
+  },
+  {
+   "id": "legendary",
+   "word": "legendary",
+   "pos": "adjective",
+   "en": "My grandma's mango sticky rice is [legendary] in our family.",
+   "def": "very famous and admired",
+   "th": "เป็นตำนาน เลื่องลือ",
+   "col": [
+    "a legendary performance",
+    "legendary status"
+   ],
+   "you": "What dish is famous in your family?",
+   "emoji": "🥭",
+   "art": "om:excited:hold@l,m2:excited@r! | ricebowl@hC*0.7 star@side1 sparkle@100/40"
+  },
+  {
+   "id": "medieval",
+   "word": "medieval",
+   "pos": "adjective",
+   "en": "We stayed in a [medieval] castle in the south of France.",
+   "def": "from the Middle Ages, roughly 500 to 1500 AD",
+   "th": "ยุคกลาง",
+   "col": [
+    "a medieval castle",
+    "medieval history"
+   ],
+   "you": "Have you visited a very old building?",
+   "emoji": "🏰",
+   "art": "m3:excited:point@sl | ^castle@150/104*1.6"
+  },
+  {
+   "id": "melody",
+   "word": "melody",
+   "pos": "noun",
+   "en": "I can't get that [melody] out of my head.",
+   "def": "a series of musical notes that makes a tune",
+   "th": "ทำนอง",
+   "col": [
+    "a catchy melody",
+    "hum a melody"
+   ],
+   "you": "What tune is stuck in your head?",
+   "emoji": "🎵",
+   "art": "f1:happy:chest@sc | note@36/60*0.9 note@164/50*1.0 note@172/100*0.7"
+  },
+  {
+   "id": "memoir",
+   "word": "memoir",
+   "pos": "noun",
+   "en": "The retired pilot wrote a [memoir] about his forty years of flying.",
+   "def": "a book someone writes about their own life",
+   "th": "บันทึกความทรงจำ อัตชีวประวัติ",
+   "col": [
+    "write a memoir",
+    "publish a memoir"
+   ],
+   "you": "Whose life story would you like to read?",
+   "emoji": "📕",
+   "art": "od:happy:hold@sl | book@hC*0.7 think@150/56*1.3 plane@150/54*0.6"
+  },
+  {
+   "id": "memorial",
+   "word": "memorial",
+   "pos": "noun",
+   "en": "A [memorial] was built in the park to remember the soldiers.",
+   "def": "a statue or building that helps people remember someone",
+   "th": "อนุสรณ์สถาน",
+   "col": [
+    "a war memorial",
+    "a memorial service"
+   ],
+   "you": "Is there a monument in your town?",
+   "emoji": "🕊️",
+   "art": "f3:neutral:hold@sl | flower@hC*0.7 ^monument@150/100*1.5 candlelit@150/176*0.7 bird@184/40*0.6"
+  },
+  {
+   "id": "mentor",
+   "word": "mentor",
+   "pos": "noun",
+   "en": "My first captain was a great [mentor] to me.",
+   "def": "an experienced person who guides someone newer",
+   "th": "พี่เลี้ยง ที่ปรึกษา",
+   "col": [
+    "a good mentor",
+    "act as a mentor"
+   ],
+   "you": "Who has guided you in your career?",
+   "emoji": "🧑‍🏫",
+   "art": "od:happy:point@l,m3:curious:hold@r! | notepad@hC1*0.6 plane@100/30*0.6"
+  },
+  {
+   "id": "outing",
+   "word": "outing",
+   "pos": "noun",
+   "en": "The office went on a team [outing] to the beach.",
+   "def": "a short trip for fun with a group",
+   "th": "การออกไปเที่ยว ทริปสั้นๆ",
+   "col": [
+    "a team outing",
+    "a family outing"
+   ],
+   "you": "Where did your last group trip go?",
+   "emoji": "🏖️",
+   "art": "f2:happy:wave@sl,m4:happy:wave@sc,f5:happy@sr | ^beachset@100/52*1.6"
+  },
+  {
+   "id": "outsider",
+   "word": "outsider",
+   "pos": "noun",
+   "en": "At my new school, I felt like an [outsider] for months.",
+   "def": "someone who doesn't belong to a group",
+   "th": "คนนอก",
+   "col": [
+    "feel like an outsider",
+    "an outsider's view"
+   ],
+   "you": "Have you ever felt you didn't belong?",
+   "emoji": "🚶",
+   "art": "f1:sorry@2/74/0.66,m2:laugh@84/62/0.72,f4:laugh@126/62/0.72! | gloom@top/0/-4"
+  },
+  {
+   "id": "pastor",
+   "word": "pastor",
+   "pos": "noun",
+   "en": "The [pastor] gave a short talk at the start of the wedding.",
+   "def": "a Christian priest who leads a church",
+   "th": "บาทหลวง ศิษยาภิบาล",
+   "col": [
+    "a church pastor",
+    "the local pastor"
+   ],
+   "you": "Have you been to a wedding in a church?",
+   "emoji": "⛪",
+   "art": "m4:happy:hold@sc | book@hC*0.6 ^church@100/56*1.4 heart@164/120*0.6"
+  },
+  {
+   "id": "philosopher",
+   "word": "philosopher",
+   "pos": "noun",
+   "en": "Ancient Greek [philosophers] asked big questions about how to live.",
+   "def": "a person who thinks deeply about life and ideas",
+   "th": "นักปรัชญา",
+   "col": [
+    "a famous philosopher",
+    "an ancient philosopher"
+   ],
+   "you": "What big question do you think about?",
+   "emoji": "🤔",
+   "art": "od:thinking:chest@sl | think@150/56*1.4 question@150/52*0.8 ^museum@150/150*0.9"
+  },
+  {
+   "id": "passing",
+   "word": "passing",
+   "pos": "noun",
+   "en": "The whole town was sad at the [passing] of the old doctor.",
+   "def": "a polite word for someone's death",
+   "th": "การจากไป (เสียชีวิต)",
+   "col": [
+    "the passing of",
+    "a sad passing"
+   ],
+   "you": "How do people show respect when someone dies?",
+   "emoji": "🕯️",
+   "art": "om:sorry:hold@sl | flower@hC*0.7 frame@150/76*1.1 candlelit@136/150*0.8 flower@166/152*0.8"
+  },
+  {
+   "id": "pickup",
+   "word": "pickup",
+   "pos": "noun",
+   "en": "What time is the airport [pickup] tomorrow?",
+   "def": "when someone comes to collect you or something",
+   "th": "การรับ (ไปส่ง)",
+   "col": [
+    "airport pickup",
+    "pickup time"
+   ],
+   "you": "Who usually collects you from the airport?",
+   "emoji": "🚕",
+   "art": "m1:happy:holdR@sl | suitcase@hR*0.7 taxi@150/152*1.2 plane@160/50*0.8"
+  },
+  {
+   "id": "novel-adj",
+   "word": "novel",
+   "pos": "adjective",
+   "en": "They came up with a [novel] way to recycle plastic bottles.",
+   "def": "new and original",
+   "th": "ใหม่ แปลกใหม่",
+   "col": [
+    "a novel idea",
+    "a novel approach"
+   ],
+   "you": "What new idea have you heard about recently?",
+   "emoji": "💡",
+   "art": "f5:excited:point@sl | refresh@150/150*1.6 bottle@150/150*0.7 bulb@150/56*1.0"
+  },
+  {
+   "id": "orientation",
+   "word": "orientation",
+   "pos": "noun",
+   "en": "New staff have a two-day [orientation] before they start work.",
+   "def": "an introduction to a new job, school or place",
+   "th": "การปฐมนิเทศ",
+   "col": [
+    "staff orientation",
+    "orientation week"
+   ],
+   "you": "What do you remember from your first day at work?",
+   "emoji": "🪪",
+   "art": "f2:happy:point@sl,m3:curious@sc,f4:curious@sr | ^board@100/40*1.0"
+  },
+  {
+   "id": "neighboring",
+   "word": "neighboring",
+   "pos": "adjective",
+   "en": "Many tourists visit [neighboring] countries on the same trip.",
+   "def": "next to or near another place",
+   "th": "ใกล้เคียง ข้างเคียง",
+   "col": [
+    "neighboring countries",
+    "a neighboring village"
+   ],
+   "you": "Which nearby country would you like to visit?",
+   "emoji": "🗺️",
+   "art": "f1:happy:holdR@sl | suitcase@hR*0.7 ^map@150/100*1.8 arrowright@150/100*0.6"
+  },
+  {
+   "id": "offering",
+   "word": "offering",
+   "pos": "noun",
+   "en": "People leave flowers and fruit as [offerings] at the temple.",
+   "def": "something you give, especially to a god or spirit",
+   "th": "ของถวาย เครื่องเซ่นไหว้",
+   "col": [
+    "leave an offering",
+    "temple offerings"
+   ],
+   "you": "What gifts do people give at temples in your culture?",
+   "emoji": "🌸",
+   "art": "om:happy:hold@sl | fruitbowl@hC*0.7 ^temple@150/104*1.5 flower@184/172*0.6"
+  },
+  {
+   "id": "passive",
+   "word": "passive",
+   "pos": "adjective",
+   "en": "Don't just be [passive] in meetings; share your ideas.",
+   "def": "accepting what happens without acting",
+   "th": "เฉื่อยชา ไม่กระตือรือร้น",
+   "col": [
+    "a passive role",
+    "a passive listener"
+   ],
+   "you": "Are you active or quiet in meetings?",
+   "emoji": "😶",
+   "art": "m2:neutral@sl,f4:excited:point@sc,f1:happy:up@sr | dots@side bulb@side1*0.6"
+  },
+  {
+   "id": "pathway",
+   "word": "pathway",
+   "pos": "noun",
+   "en": "The program offers a clear [pathway] to becoming a pilot.",
+   "def": "a path or route, also towards a goal",
+   "th": "ทางเดิน เส้นทาง",
+   "col": [
+    "career pathway",
+    "a garden pathway"
+   ],
+   "you": "What is your path to your dream job?",
+   "emoji": "🪜",
+   "art": "f3:happy:point@sl | stairs@150/136*1.3 plane@170/48*0.7"
+  },
+  {
+   "id": "lineup",
+   "word": "lineup",
+   "pos": "noun",
+   "en": "The festival has an amazing [lineup] of bands this year.",
+   "def": "the people performing at an event, in order",
+   "th": "รายชื่อนักแสดง ไลน์อัพ",
+   "col": [
+    "festival lineup",
+    "the starting lineup"
+   ],
+   "you": "Which band would you want at a festival?",
+   "emoji": "🎤",
+   "art": "m4:excited:up@sl | t:BAND_A@150/36*0.9 t:BAND_B@150/60*0.9 t:BAND_C@150/84*0.9 guitar@140/152*1.0 mic@182/134*0.8"
+  },
+  {
+   "id": "merit",
+   "word": "merit",
+   "pos": "noun",
+   "en": "Jobs should be given on [merit], not on who you know.",
+   "def": "good quality that deserves praise or reward",
+   "th": "ความดีความชอบ คุณงามความดี",
+   "col": [
+    "on merit",
+    "judge on merit"
+   ],
+   "you": "Should promotions be based only on ability?",
+   "emoji": "🏅",
+   "art": "f4:happy:chest@sl | medal@belly*0.6 trophy@150/80*1.0 check@184/40*0.7"
+  }
+ ]
+}

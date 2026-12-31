@@ -1,0 +1,266 @@
+{
+ "id": "b1-2-society",
+ "title": "Society and politics",
+ "th": "สังคมและการเมือง",
+ "emoji": "🌍",
+ "bg": "#e9f2fc",
+ "section": "b1",
+ "cards": [
+  {
+   "id": "federal",
+   "word": "federal",
+   "pos": "adjective",
+   "en": "In the US, the [federal] government makes laws for every state.",
+   "def": "connected with the central government of a country made of several states",
+   "th": "(รัฐบาล) กลาง ระดับสหพันธรัฐ",
+   "col": [
+    "federal government",
+    "federal law",
+    "federal agency"
+   ],
+   "you": "Which countries have federal governments?",
+   "emoji": "🏛️",
+   "art": "| ^museum@100/110*1.6 flagpole@170/80*0.9"
+  },
+  {
+   "id": "flag",
+   "word": "flag",
+   "pos": "noun",
+   "en": "The Thai [flag] has five stripes.",
+   "def": "a piece of cloth with colours or a design that stands for a country",
+   "th": "ธง",
+   "col": [
+    "national flag",
+    "wave a flag",
+    "raise the flag"
+   ],
+   "you": "What colours are on your country's flag?",
+   "emoji": "🏳️",
+   "art": "f3:happy:point@l | flagpole@150/120*1.4"
+  },
+  {
+   "id": "global",
+   "word": "global",
+   "pos": "adjective",
+   "en": "Climate change is a [global] problem.",
+   "def": "affecting the whole world",
+   "th": "ระดับโลก",
+   "col": [
+    "global warming",
+    "a global problem",
+    "global economy"
+   ],
+   "you": "What global problem worries you most?",
+   "emoji": "🌍",
+   "art": "m2:worried:point@l | globe@150/110*1.4 thermohot@180/50*0.6"
+  },
+  {
+   "id": "immigrant",
+   "word": "immigrant",
+   "pos": "noun",
+   "en": "My grandfather came to Thailand as an [immigrant].",
+   "def": "a person who moves to live in another country",
+   "th": "ผู้อพยพ ผู้ย้ายถิ่น",
+   "col": [
+    "an immigrant from",
+    "new immigrants",
+    "immigrant family"
+   ],
+   "you": "Do you know anyone who moved to another country?",
+   "emoji": "🧳",
+   "art": "od:happy:holdR@l | suitcase@hR/8/14*0.8 boat@152/150*1.1 arrowright@152/100*0.7"
+  },
+  {
+   "id": "impact",
+   "word": "impact",
+   "pos": "noun",
+   "en": "Social media has a big [impact] on young people.",
+   "def": "a strong effect",
+   "th": "ผลกระทบ",
+   "col": [
+    "a big impact",
+    "have an impact on",
+    "environmental impact"
+   ],
+   "you": "What has a big impact on your mood?",
+   "emoji": "💥",
+   "art": "f2:surprised:holdR | phone@hR/0/-6*0.7 bang@side*0.8 hearts@166/50*0.6"
+  },
+  {
+   "id": "issue",
+   "word": "issue",
+   "pos": "noun",
+   "en": "Traffic is a big [issue] in Bangkok.",
+   "def": "a problem or important topic people discuss",
+   "th": "ปัญหา ประเด็น",
+   "col": [
+    "a big issue",
+    "deal with an issue",
+    "the main issue"
+   ],
+   "you": "What's a big issue in your city?",
+   "emoji": "🚗",
+   "art": "m3:annoyed@l | ^city@150/96*1.2 car@122/170*0.6 car@172/170*0.6"
+  },
+  {
+   "id": "nation",
+   "word": "nation",
+   "pos": "noun",
+   "en": "The whole [nation] watched the final on TV.",
+   "def": "a country and all its people",
+   "th": "ประเทศ ชาติ",
+   "col": [
+    "the whole nation",
+    "a nation of",
+    "the United Nations"
+   ],
+   "you": "What makes your nation proud?",
+   "emoji": "🏳️",
+   "art": "m1:excited:up@sl,f2:excited:up@sc,od:happy:up@sr | ^tv@100/46*0.9"
+  },
+  {
+   "id": "native",
+   "word": "native",
+   "pos": "adjective",
+   "en": "Her [native] language is Thai, but her English is perfect.",
+   "def": "connected with the place where you were born",
+   "th": "โดยกำเนิด ภาษาแม่",
+   "col": [
+    "native language",
+    "native speaker",
+    "a native of"
+   ],
+   "you": "What's your native language?",
+   "emoji": "🗣️",
+   "art": "f4:happy:wave@l | say@154/66*1.2 t:Hi!@154/62*0.9 flagpole@164/160*0.6"
+  },
+  {
+   "id": "official",
+   "word": "official",
+   "pos": "adjective",
+   "en": "English is the [official] language of air traffic control.",
+   "def": "approved by the government or the people in charge",
+   "th": "อย่างเป็นทางการ",
+   "col": [
+    "official language",
+    "official website",
+    "an official document"
+   ],
+   "you": "Do you know any official languages of other countries?",
+   "emoji": "📜",
+   "art": "m5:happy:point@l | ^tower@156/112*1.2"
+  },
+  {
+   "id": "policy",
+   "word": "policy",
+   "pos": "noun",
+   "en": "The company has a no-smoking [policy].",
+   "def": "an official plan or rule about what to do",
+   "th": "นโยบาย",
+   "col": [
+    "company policy",
+    "a new policy",
+    "policy on"
+   ],
+   "you": "What's one policy at your school or work you like?",
+   "emoji": "📋",
+   "art": "f1:happy:point@l | noentry@152/76*1 clipboard@152/150*0.8"
+  },
+  {
+   "id": "political",
+   "word": "political",
+   "pos": "adjective",
+   "en": "We never talk about [political] topics at family dinners.",
+   "def": "connected with government and politics",
+   "th": "ทางการเมือง",
+   "col": [
+    "political party",
+    "political views",
+    "a political issue"
+   ],
+   "you": "Do you discuss politics with friends?",
+   "emoji": "🗳️",
+   "art": "m2:sorry:shrug@l,f3:annoyed:point@r! | say@100/40*1 museum@100/36*0.45"
+  },
+  {
+   "id": "politician",
+   "word": "politician",
+   "pos": "noun",
+   "en": "The [politician] gave a long speech in the square.",
+   "def": "a person whose job is in government, often elected",
+   "th": "นักการเมือง",
+   "col": [
+    "a local politician",
+    "a famous politician",
+    "politicians promise"
+   ],
+   "you": "What would you change if you were a politician?",
+   "emoji": "🎤",
+   "art": "m4:happy:holdR@l | mic@hR/2/-12*0.9 ^museum@150/100*1.3"
+  },
+  {
+   "id": "politics",
+   "word": "politics",
+   "pos": "noun",
+   "en": "My dad loves watching [politics] on TV.",
+   "def": "the activities of government and political parties",
+   "th": "การเมือง",
+   "col": [
+    "talk about politics",
+    "local politics",
+    "interested in politics"
+   ],
+   "you": "Are you interested in politics?",
+   "emoji": "📺",
+   "art": "od:curious@l | ^tv@154/100*1.3 museum@154/96*0.5"
+  },
+  {
+   "id": "poverty",
+   "word": "poverty",
+   "pos": "noun",
+   "en": "Education helps people escape [poverty].",
+   "def": "being very poor",
+   "th": "ความยากจน",
+   "col": [
+    "live in poverty",
+    "escape poverty",
+    "the poverty line"
+   ],
+   "you": "What do you think helps reduce poverty?",
+   "emoji": "📚",
+   "art": "m1:happy:holdR@l | books@hR/2/-4*0.7 arrowup@152/120*0.8 school@154/66*0.9"
+  },
+  {
+   "id": "nuclear",
+   "word": "nuclear",
+   "pos": "adjective",
+   "en": "France gets a lot of its electricity from [nuclear] power.",
+   "def": "using the energy made by splitting atoms",
+   "th": "นิวเคลียร์",
+   "col": [
+    "nuclear power",
+    "nuclear energy",
+    "a nuclear plant"
+   ],
+   "you": "Should countries use nuclear power?",
+   "emoji": "⚛️",
+   "art": "m2:curious:point@l | ^building@152/100*1.1 bolt@152/40*0.8 plug@152/170*0.7"
+  },
+  {
+   "id": "identity",
+   "word": "identity",
+   "pos": "noun",
+   "en": "Please show your [identity] card at the gate.",
+   "def": "who someone is; the facts that prove who you are",
+   "th": "ตัวตน อัตลักษณ์",
+   "col": [
+    "identity card",
+    "proof of identity",
+    "sense of identity"
+   ],
+   "you": "What makes up your identity?",
+   "emoji": "🪪",
+   "art": "f2:happy:holdR | card@hR/2/-8*0.9 check@side*0.7"
+  }
+ ]
+}

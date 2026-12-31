@@ -1,0 +1,310 @@
+{
+ "id": "a2-1-places",
+ "title": "Places, nature and time",
+ "th": "สถานที่ ธรรมชาติ และเวลา",
+ "emoji": "🗺️",
+ "bg": "#eef5ea",
+ "section": "a2",
+ "cards": [
+  {
+   "id": "ancient",
+   "word": "ancient",
+   "pos": "adjective",
+   "en": "We visited an [ancient] temple in Ayutthaya.",
+   "def": "very, very old, from long ago",
+   "th": "โบราณ",
+   "col": [
+    "ancient history",
+    "ancient city"
+   ],
+   "you": "What ancient places have you visited?",
+   "emoji": "🏛️",
+   "art": "m4:happy:point@l | ^museum@154/122*1.4"
+  },
+  {
+   "id": "architecture",
+   "word": "architecture",
+   "pos": "noun",
+   "en": "I love the old [architecture] in this city.",
+   "def": "the style and design of buildings",
+   "th": "สถาปัตยกรรม",
+   "col": [
+    "modern architecture",
+    "study architecture"
+   ],
+   "you": "What building in your city do you like most?",
+   "emoji": "🏛️",
+   "art": "f2:curious:holdR@l | ^city@154/110*1.4 camera@hR/4/-6*0.6"
+  },
+  {
+   "id": "background",
+   "word": "background",
+   "pos": "noun",
+   "en": "Take my photo with the mountains in the [background].",
+   "def": "the part of a picture behind the main thing",
+   "th": "ฉากหลัง พื้นหลัง",
+   "col": [
+    "in the background",
+    "background music"
+   ],
+   "you": "What's the background on your phone?",
+   "emoji": "🏔️",
+   "art": "m3:happy:wave@sc | ^mountain@100/84*1.9 camera@170/170*0.6"
+  },
+  {
+   "id": "bear",
+   "word": "bear",
+   "pos": "noun",
+   "en": "We saw a big brown [bear] at the zoo.",
+   "def": "a large, strong animal with thick fur",
+   "th": "หมี",
+   "col": [
+    "polar bear",
+    "brown bear"
+   ],
+   "you": "Have you ever seen a bear?",
+   "emoji": "🐻",
+   "art": "f1:surprised:point@l | bear@152/128*1.9 fence@152/178*1"
+  },
+  {
+   "id": "block",
+   "word": "block",
+   "pos": "noun",
+   "en": "The bank is two [blocks] from here.",
+   "def": "the part of a street between two corners",
+   "th": "ช่วงตึก บล็อก",
+   "col": [
+    "around the block",
+    "two blocks away"
+   ],
+   "you": "How many blocks is it to the nearest shop?",
+   "emoji": "🏙️",
+   "art": "m1:happy:point@l | ^city@152/116*1.3 bank@176/162*0.6 arrowright@120/170*0.8"
+  },
+  {
+   "id": "bridge",
+   "word": "bridge",
+   "pos": "noun",
+   "en": "We walked across the old [bridge] at night.",
+   "def": "a structure that goes over a river or road",
+   "th": "สะพาน",
+   "col": [
+    "cross a bridge",
+    "the bridge over the river"
+   ],
+   "you": "What's a famous bridge in your country?",
+   "emoji": "🌉",
+   "art": "f3:happy@sc | ^bridge@100/144*2 ^moon@170/30*0.6"
+  },
+  {
+   "id": "camp",
+   "word": "camp",
+   "pos": "verb",
+   "en": "We [camped] by the lake for two nights.",
+   "def": "sleep outside in a tent",
+   "th": "ตั้งแคมป์",
+   "col": [
+    "camp by the lake",
+    "summer camp"
+   ],
+   "you": "Where would you like to camp?",
+   "emoji": "⛺",
+   "art": "m2:happy@l | #e1e5f0 flame@146/174*0.9 tree@180/124*1.1 moon@150/36*0.7 stars@60/30*0.6"
+  },
+  {
+   "id": "camping",
+   "word": "camping",
+   "pos": "noun",
+   "en": "We go [camping] in the mountains every winter.",
+   "def": "staying outdoors in a tent for fun",
+   "th": "การตั้งแคมป์",
+   "col": [
+    "go camping",
+    "a camping trip"
+   ],
+   "you": "Have you ever gone camping?",
+   "emoji": "🏕️",
+   "art": "f4:happy:holdR@l | ^mountain@150/90*1.4 backpack@hR/4/4*0.8 flame@160/176*0.7"
+  },
+  {
+   "id": "century",
+   "word": "century",
+   "pos": "noun",
+   "en": "This house is more than a [century] old.",
+   "def": "a hundred years",
+   "th": "ศตวรรษ (100 ปี)",
+   "col": [
+    "the 21st century",
+    "for centuries"
+   ],
+   "you": "What will life be like next century?",
+   "emoji": "💯",
+   "art": "od:happy:point@l | ^house@154/124*1.3 t:100_years@154/50*1.1"
+  },
+  {
+   "id": "church",
+   "word": "church",
+   "pos": "noun",
+   "en": "There's an old [church] in the middle of the village.",
+   "def": "a building where Christians go to pray",
+   "th": "โบสถ์ (คริสต์)",
+   "col": [
+    "go to church",
+    "church bells"
+   ],
+   "you": "Are there any churches in your town?",
+   "emoji": "⛪",
+   "art": "f2:happy:point@l | ^church@150/112*1.7 tree@190/156*0.6"
+  },
+  {
+   "id": "circle",
+   "word": "circle",
+   "pos": "noun",
+   "en": "Please sit in a [circle] on the floor.",
+   "def": "a round shape",
+   "th": "วงกลม",
+   "col": [
+    "in a circle",
+    "draw a circle"
+   ],
+   "you": "What things are shaped like a circle?",
+   "emoji": "⭕",
+   "art": "m1:happy:point@l | ring@154/110*2.4"
+  },
+  {
+   "id": "climate",
+   "word": "climate",
+   "pos": "noun",
+   "en": "Thailand has a hot and wet [climate].",
+   "def": "the usual weather in a place over many years",
+   "th": "ภูมิอากาศ",
+   "col": [
+    "hot climate",
+    "climate change"
+   ],
+   "you": "What climate do you like best?",
+   "emoji": "🌏",
+   "art": "f2:happy@l | globe@154/132*1.3 sun@134/50*0.7 drizzle@178/56*0.8"
+  },
+  {
+   "id": "cloud",
+   "word": "cloud",
+   "pos": "noun",
+   "en": "Look at that [cloud]! It looks like a rabbit.",
+   "def": "a white or grey shape floating in the sky",
+   "th": "เมฆ",
+   "col": [
+    "dark clouds",
+    "a cloudy day"
+   ],
+   "you": "What shapes do you see in clouds?",
+   "emoji": "☁️",
+   "art": "m3:curious:point@l | cloud@154/64*1.6 sun@186/28*0.5"
+  },
+  {
+   "id": "coast",
+   "word": "coast",
+   "pos": "noun",
+   "en": "We drove along the [coast] to Hua Hin.",
+   "def": "the land next to the sea",
+   "th": "ชายฝั่ง",
+   "col": [
+    "along the coast",
+    "the east coast"
+   ],
+   "you": "Do you live near the coast?",
+   "emoji": "🏖️",
+   "art": "| ^beachset@100/136*2 car@64/172*0.8 sun@170/34*0.7"
+  },
+  {
+   "id": "continent",
+   "word": "continent",
+   "pos": "noun",
+   "en": "Asia is the biggest [continent].",
+   "def": "one of the very large areas of land on Earth",
+   "th": "ทวีป",
+   "col": [
+    "the Asian continent",
+    "seven continents"
+   ],
+   "you": "How many continents have you visited?",
+   "emoji": "🌍",
+   "art": "m4:happy:point@l | globe@154/122*1.6"
+  },
+  {
+   "id": "corner",
+   "word": "corner",
+   "pos": "noun",
+   "en": "The café is on the [corner] of the street.",
+   "def": "the place where two streets or sides meet",
+   "th": "มุม หัวมุม",
+   "col": [
+    "on the corner",
+    "around the corner"
+   ],
+   "you": "What's on the corner near your home?",
+   "emoji": "📍",
+   "art": "f1:happy:point@l | ^shopfront@154/110*1.4 roadsign@190/150*0.6 coffeebig@154/64*0.5"
+  },
+  {
+   "id": "cross",
+   "word": "cross",
+   "pos": "verb",
+   "en": "We [crossed] the river by boat.",
+   "def": "go from one side to the other",
+   "th": "ข้าม",
+   "col": [
+    "cross the road",
+    "cross the river"
+   ],
+   "you": "What's the busiest road you cross?",
+   "emoji": "⛵",
+   "art": "m2:happy:point@l | ^river@100/184*2 boat@156/158*1.5"
+  },
+  {
+   "id": "cycle",
+   "word": "cycle",
+   "pos": "verb",
+   "en": "I [cycle] to work when the weather is nice.",
+   "def": "ride a bike",
+   "th": "ปั่นจักรยาน",
+   "col": [
+    "cycle to work",
+    "go cycling"
+   ],
+   "you": "Do you cycle?",
+   "emoji": "🚲",
+   "art": "f2:happy:out@sc | bicycle@100/164*2 ^sun@170/36*0.6 lines@20/140"
+  },
+  {
+   "id": "deep",
+   "word": "deep",
+   "pos": "adjective",
+   "en": "Be careful, the water is very [deep] here.",
+   "def": "going a long way down from the top",
+   "th": "ลึก",
+   "col": [
+    "deep water",
+    "take a deep breath"
+   ],
+   "you": "Can you swim in deep water?",
+   "emoji": "🌊",
+   "art": "m1:worried:point@l | waves@154/170*1.6 arrowdown@154/118*1.4"
+  },
+  {
+   "id": "desert",
+   "word": "desert",
+   "pos": "noun",
+   "en": "It almost never rains in the [desert].",
+   "def": "a large dry area with lots of sand",
+   "th": "ทะเลทราย",
+   "col": [
+    "the Sahara desert",
+    "desert island"
+   ],
+   "you": "Would you like to visit a desert?",
+   "emoji": "🏜️",
+   "art": "m5:sorry:chest@sc | #fbecc8 ^sun@164/40*1.3 heat@40/50 sweat@side*0.8"
+  }
+ ]
+}

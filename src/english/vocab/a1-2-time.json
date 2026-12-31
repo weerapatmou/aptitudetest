@@ -1,0 +1,319 @@
+{
+ "id": "a1-2-time",
+ "title": "Time and dates",
+ "th": "เวลาและวันที่",
+ "emoji": "📅",
+ "bg": "#fdf3e7",
+ "section": "a1",
+ "cards": [
+  {
+   "id": "during",
+   "word": "during",
+   "pos": "preposition",
+   "en": "Please turn off your phone [during] the movie.",
+   "def": "at some time while something is happening",
+   "th": "ระหว่าง",
+   "col": [
+    "during the day",
+    "during the meeting"
+   ],
+   "you": "What do you do during your lunch break?",
+   "emoji": "🎬",
+   "art": "f2:happy:hold@sl | ^tv@140/80*1.4 popcorn@hC/0/-6*1 phoneoff@172/160*1.1"
+  },
+  {
+   "id": "early",
+   "word": "early",
+   "pos": "adverb",
+   "en": "I get up [early] on weekdays.",
+   "def": "before the usual time",
+   "th": "แต่เช้า เช้า",
+   "col": [
+    "get up early",
+    "early morning",
+    "too early"
+   ],
+   "you": "What time do you get up on weekdays?",
+   "emoji": "🌅",
+   "art": "m3:happy:up | ^window@40/62*0.7 ^sun@40/70*0.4 clock@164/58*0.8 t:5:30@164/98*0.9"
+  },
+  {
+   "id": "evening",
+   "word": "evening",
+   "pos": "noun",
+   "en": "What are you doing this [evening]?",
+   "def": "the time between the end of the afternoon and night",
+   "th": "ตอนเย็น",
+   "col": [
+    "this evening",
+    "in the evening",
+    "good evening"
+   ],
+   "you": "What do you like to do in the evening?",
+   "emoji": "🌆",
+   "art": "f4:curious@l,m2:happy@r! | #f6dcc8 ^city@100/86*1.4 ^moon@176/26*0.5"
+  },
+  {
+   "id": "february",
+   "word": "February",
+   "pos": "noun",
+   "en": "My birthday is in [February].",
+   "def": "the second month of the year",
+   "th": "เดือนกุมภาพันธ์",
+   "col": [
+    "in February",
+    "February 14th"
+   ],
+   "you": "What's the weather like in February where you live?",
+   "emoji": "📅",
+   "art": "f1:happy:point@l | ^calendar@150/80*1.4 t:02@150/150*1.4"
+  },
+  {
+   "id": "friday",
+   "word": "Friday",
+   "pos": "noun",
+   "en": "Thank goodness it's [Friday]! Let's go out.",
+   "def": "the day after Thursday",
+   "th": "วันศุกร์",
+   "col": [
+    "on Friday",
+    "Friday night"
+   ],
+   "you": "What do you usually do on Friday night?",
+   "emoji": "🎉",
+   "art": "m5:excited:up | confetti@40/50 calendar@162/60*0.9 t:FRI@162/104*1.2"
+  },
+  {
+   "id": "january",
+   "word": "January",
+   "pos": "noun",
+   "en": "It's very cold here in [January].",
+   "def": "the first month of the year",
+   "th": "เดือนมกราคม",
+   "col": [
+    "in January",
+    "early January"
+   ],
+   "you": "What do you usually do in January?",
+   "emoji": "❄️",
+   "art": "f3:worried:hold@l | ^calendar@150/74*1.2 t:01@150/136*1.3 snow@36/30 snow@180/170*0.8 cold@head"
+  },
+  {
+   "id": "july",
+   "word": "July",
+   "pos": "noun",
+   "en": "We usually go to the beach in [July].",
+   "def": "the seventh month of the year",
+   "th": "เดือนกรกฎาคม",
+   "col": [
+    "in July",
+    "early July"
+   ],
+   "you": "Where would you like to go in July?",
+   "emoji": "🏖️",
+   "art": "m1:happy:wave@l | ^beachset@150/134*1 ^sun@176/34*0.6 t:07@150/60*1.3"
+  },
+  {
+   "id": "june",
+   "word": "June",
+   "pos": "noun",
+   "en": "The rainy season starts in [June].",
+   "def": "the sixth month of the year",
+   "th": "เดือนมิถุนายน",
+   "col": [
+    "in June",
+    "late June"
+   ],
+   "you": "What's the weather like in June where you live?",
+   "emoji": "🌧️",
+   "art": "f5:worried@l | ^cloudgray@150/36*1.2 rain@150/70*1.1 t:06@150/140*1.4"
+  },
+  {
+   "id": "hour",
+   "word": "hour",
+   "pos": "noun",
+   "en": "The meeting lasted almost an [hour].",
+   "def": "sixty minutes",
+   "th": "ชั่วโมง",
+   "col": [
+    "an hour",
+    "half an hour",
+    "for hours"
+   ],
+   "you": "What do you spend an hour on every day?",
+   "emoji": "⏰",
+   "art": "m2:annoyed@l | clock@150/80*1.3 t:60_min@150/142*1.2 zzz@side"
+  },
+  {
+   "id": "late",
+   "word": "late",
+   "pos": "adjective",
+   "en": "Sorry I'm [late]! The traffic was terrible.",
+   "def": "arriving after the expected time",
+   "th": "สาย มาช้า",
+   "col": [
+    "be late",
+    "late for work",
+    "too late"
+   ],
+   "you": "When were you last late for something?",
+   "emoji": "🏃",
+   "art": "f4:sorry:chest@l,m3:annoyed@r! | clock@100/34*0.8 sweat@side"
+  },
+  {
+   "id": "later",
+   "word": "later",
+   "pos": "adverb",
+   "en": "I'm busy now. Can I call you [later]?",
+   "def": "at a time after now",
+   "th": "ทีหลัง ภายหลัง",
+   "col": [
+    "see you later",
+    "call you later",
+    "later today"
+   ],
+   "you": "What will you do later today?",
+   "emoji": "📞",
+   "art": "m4:sorry:phone | clock@164/60*0.8 arrowright@164/100*0.8"
+  },
+  {
+   "id": "future",
+   "word": "future",
+   "pos": "noun",
+   "en": "In the [future], I want to fly for an airline.",
+   "def": "the time that will come after now",
+   "th": "อนาคต",
+   "col": [
+    "in the future",
+    "the near future"
+   ],
+   "you": "What do you want to do in the future?",
+   "emoji": "🔮",
+   "art": "m1:thinking@l | think@150/56*1.3 plane@150/52*0.7"
+  },
+  {
+   "id": "end",
+   "word": "end",
+   "pos": "noun",
+   "en": "Our house is at the [end] of this street.",
+   "def": "the last part of something",
+   "th": "ปลาย ท้าย สุดทาง",
+   "col": [
+    "at the end of",
+    "the end of the month"
+   ],
+   "you": "What's at the end of your street?",
+   "emoji": "🔚",
+   "art": "m3:happy:point@l | ^house@164/122*1.3 arrowright@120/150*0.9"
+  },
+  {
+   "id": "finish",
+   "word": "finish",
+   "pos": "verb",
+   "en": "I have to [finish] this report by five.",
+   "def": "complete something; get to the end of it",
+   "th": "ทำให้เสร็จ",
+   "col": [
+    "finish work",
+    "finish your homework"
+   ],
+   "you": "What time do you usually finish work?",
+   "emoji": "✅",
+   "art": "f5:happy:up@l | desk@150/180*1.3 laptop@150/144*1.1 check@150/80*1.3"
+  },
+  {
+   "id": "final",
+   "word": "final",
+   "pos": "adjective",
+   "en": "This is the [final] call for flight 207.",
+   "def": "last; coming at the end",
+   "th": "สุดท้าย",
+   "col": [
+    "final call",
+    "final answer",
+    "final exam"
+   ],
+   "you": "What's the final thing you do before bed?",
+   "emoji": "📢",
+   "art": "f3:happy:hold@l | mic@hC/0/-6*0.7 ^gate@150/60*1 plane@150/150*0.7"
+  },
+  {
+   "id": "last",
+   "word": "last",
+   "pos": "determiner",
+   "en": "I missed the [last] train home.",
+   "def": "coming after all the others",
+   "th": "สุดท้าย",
+   "col": [
+    "the last train",
+    "last chance"
+   ],
+   "you": "What time is the last train or bus where you live?",
+   "emoji": "🚆",
+   "art": "m2:worried:out@l | #e1e5f0 ^moon@178/28*0.5 ^train@150/132*1.1"
+  },
+  {
+   "id": "event",
+   "word": "event",
+   "pos": "noun",
+   "en": "The company is planning a big [event] for New Year.",
+   "def": "something planned that many people go to",
+   "th": "งาน กิจกรรม",
+   "col": [
+    "a big event",
+    "sports event",
+    "plan an event"
+   ],
+   "you": "What's the best event you've been to?",
+   "emoji": "🎪",
+   "art": "f2:happy:point@l,m4:excited@r! | balloons@100/40*0.9 confetti@56/30 confetti@144/30"
+  },
+  {
+   "id": "festival",
+   "word": "festival",
+   "pos": "noun",
+   "en": "Songkran is my favorite [festival].",
+   "def": "a special time of celebration with music, food or traditions",
+   "th": "เทศกาล",
+   "col": [
+    "music festival",
+    "food festival"
+   ],
+   "you": "What's your favorite festival?",
+   "emoji": "🏮",
+   "art": "f1:laugh:up@l,m3:laugh@r! | drops@100/80*2.6 drops@50/50*1.6 drops@150/46*1.6"
+  },
+  {
+   "id": "history",
+   "word": "history",
+   "pos": "noun",
+   "en": "I love learning about Thai [history].",
+   "def": "what happened in the past",
+   "th": "ประวัติศาสตร์",
+   "col": [
+    "world history",
+    "history class",
+    "make history"
+   ],
+   "you": "What period of history do you find interesting?",
+   "emoji": "🏛️",
+   "art": "od:happy:point@l | ^museum@150/110*1.1"
+  },
+  {
+   "id": "life",
+   "word": "life",
+   "pos": "noun",
+   "en": "I want a simple [life] by the sea.",
+   "def": "the way someone lives; the time from birth to death",
+   "th": "ชีวิต",
+   "col": [
+    "my whole life",
+    "daily life",
+    "city life"
+   ],
+   "you": "Where would you like to live your life?",
+   "emoji": "🌱",
+   "art": "m5:happy:out@l | ^beachset@150/134*1.1 ^sun@176/30*0.5 heart@60/34*0.6"
+  }
+ ]
+}

@@ -1,0 +1,295 @@
+{
+ "id": "a1-3-shop",
+ "title": "Shopping and money",
+ "th": "ช้อปปิ้งและเงิน",
+ "emoji": "🛍️",
+ "bg": "#eef5ea",
+ "section": "a1",
+ "cards": [
+  {
+   "id": "mall",
+   "word": "mall",
+   "pos": "noun",
+   "en": "Let's meet at the [mall] at two.",
+   "def": "a big building with lots of shops inside",
+   "th": "ห้างสรรพสินค้า",
+   "col": [
+    "shopping mall",
+    "at the mall"
+   ],
+   "you": "How often do you go to the mall?",
+   "emoji": "🛍️",
+   "art": "f1:happy:holdR@sl | ^building@124/90*1.4 ^shopfront@164/140*1.2 shopbag@hR*0.8"
+  },
+  {
+   "id": "market",
+   "word": "market",
+   "pos": "noun",
+   "en": "I buy fresh fruit at the [market] on Sundays.",
+   "def": "a place, often outdoors, where people sell food and goods",
+   "th": "ตลาด",
+   "col": [
+    "night market",
+    "fruit market",
+    "go to the market"
+   ],
+   "you": "Do you like going to the market?",
+   "emoji": "🧺",
+   "art": "om:happy:holdR@sl,m3:happy@sr! | counter@152/172*1.3 fruitbowl@152/142*0.9 vegbasket@hR*0.7"
+  },
+  {
+   "id": "money",
+   "word": "money",
+   "pos": "noun",
+   "en": "I'm trying to save [money] for a trip.",
+   "def": "coins and paper notes you use to buy things",
+   "th": "เงิน",
+   "col": [
+    "save money",
+    "spend money",
+    "make money"
+   ],
+   "you": "What are you saving money for?",
+   "emoji": "💰",
+   "art": "m1:happy:holdR | money@hR*0.9 coins@46/160*0.9 think@side*1 plane@side/0/-2*0.5"
+  },
+  {
+   "id": "pay",
+   "word": "pay",
+   "pos": "verb",
+   "en": "Can I [pay] by card?",
+   "def": "give money for something you buy",
+   "th": "จ่าย ชำระเงิน",
+   "col": [
+    "pay by card",
+    "pay cash",
+    "pay the bill"
+   ],
+   "you": "Do you usually pay by card or cash?",
+   "emoji": "💳",
+   "art": "f3:happy:holdR@l,m4:happy@r! | card@hR*0.8 counter@150/180*1.3 check@150/40*0.8"
+  },
+  {
+   "id": "price",
+   "word": "price",
+   "pos": "noun",
+   "en": "The [price] of coffee went up again.",
+   "def": "how much money something costs",
+   "th": "ราคา",
+   "col": [
+    "high price",
+    "half price",
+    "price tag"
+   ],
+   "you": "What's something whose price went up recently?",
+   "emoji": "🏷️",
+   "art": "m2:surprised:face | coffeebig@44/150*1.0 t:$6@44/108*1.4 arrowup@158/120*1.2"
+  },
+  {
+   "id": "pound",
+   "word": "pound",
+   "pos": "noun",
+   "en": "The ticket costs ten [pounds].",
+   "def": "the money used in the UK; also a unit of weight",
+   "th": "ปอนด์ (เงินอังกฤษ)",
+   "col": [
+    "ten pounds",
+    "a pound of",
+    "pounds and pence"
+   ],
+   "you": "Have you ever paid in pounds?",
+   "emoji": "💷",
+   "art": "f5:happy:holdR | ticket@hR*0.8 t:£10@156/60*1.6 coins@44/160*0.8"
+  },
+  {
+   "id": "product",
+   "word": "product",
+   "pos": "noun",
+   "en": "Our new [product] goes on sale next month.",
+   "def": "something that is made to be sold",
+   "th": "ผลิตภัณฑ์ สินค้า",
+   "col": [
+    "new product",
+    "product launch"
+   ],
+   "you": "What product do you use every day?",
+   "emoji": "📦",
+   "art": "m3:happy:point@sl | box@146/150*1.3 t:NEW@146/104*1.2 sparkle@176/80"
+  },
+  {
+   "id": "sell",
+   "word": "sell",
+   "pos": "verb",
+   "en": "They [sell] fresh bread every morning.",
+   "def": "give something to someone for money",
+   "th": "ขาย",
+   "col": [
+    "sell online",
+    "sell out",
+    "sell something for"
+   ],
+   "you": "Have you ever sold something online?",
+   "emoji": "🥖",
+   "art": "m5:happy:holdR@l,f2:happy:holdR@r! | bread@hR*1.3 money@hR1*1.2"
+  },
+  {
+   "id": "million",
+   "word": "million",
+   "pos": "number",
+   "en": "Over a [million] people live in this city.",
+   "def": "the number 1,000,000",
+   "th": "ล้าน",
+   "col": [
+    "a million",
+    "millions of",
+    "one million dollars"
+   ],
+   "you": "How many million people live in your country?",
+   "emoji": "🔢",
+   "art": "m2:surprised:point@sl | ^city@142/122*1.6 t:1,000,000@142/48*1.0"
+  },
+  {
+   "id": "pair",
+   "word": "pair",
+   "pos": "noun",
+   "en": "I need a new [pair] of shoes.",
+   "def": "two things of the same kind used together",
+   "th": "คู่",
+   "col": [
+    "a pair of shoes",
+    "a pair of jeans",
+    "in pairs"
+   ],
+   "you": "How many pairs of shoes do you own?",
+   "emoji": "👟",
+   "art": "f4:happy:point@sl | shoe@140/150*1.1 shoe@166/164*1.1 sparkle@172/114*0.7"
+  },
+  {
+   "id": "pants",
+   "word": "pants",
+   "pos": "noun",
+   "en": "These [pants] are too long for me.",
+   "def": "clothes that cover each leg separately",
+   "th": "กางเกง",
+   "col": [
+    "a pair of pants",
+    "long pants",
+    "put on your pants"
+   ],
+   "you": "Do you like wearing long pants?",
+   "emoji": "👖",
+   "art": "m1:sorry:point@sl | pants@148/128*2.0 sweat@side*0.8"
+  },
+  {
+   "id": "pink",
+   "word": "pink",
+   "pos": "adjective",
+   "en": "She painted her bedroom [pink].",
+   "def": "a pale red colour",
+   "th": "สีชมพู",
+   "col": [
+    "pale pink",
+    "hot pink",
+    "pink flowers"
+   ],
+   "you": "Do you like the colour pink?",
+   "emoji": "🩷",
+   "art": "f2:happy:holdR | paintcan-f4a6c0@hR*1.3 swatch-f4a6c0@154/60*1.2 brush@46/100*0.9"
+  },
+  {
+   "id": "purple",
+   "word": "purple",
+   "pos": "adjective",
+   "en": "I love those [purple] flowers in the park.",
+   "def": "a colour made by mixing red and blue",
+   "th": "สีม่วง",
+   "col": [
+    "light purple",
+    "dark purple"
+   ],
+   "you": "Do you own anything purple?",
+   "emoji": "💜",
+   "art": "m4:happy:point@sl | flowerc-9b59b6@146/150*1.1 flowerc-9b59b6@174/162*0.9 flowerc-9b59b6@122/166*0.9"
+  },
+  {
+   "id": "red",
+   "word": "red",
+   "pos": "adjective",
+   "en": "The traffic light just turned [red].",
+   "def": "the colour of a ripe tomato or a strawberry",
+   "th": "สีแดง",
+   "col": [
+    "bright red",
+    "red light",
+    "turn red"
+   ],
+   "you": "What's your favourite red food?",
+   "emoji": "🔴",
+   "art": "m2:surprised:out@sl | ^traffic@150/110*1.6 exclaim@178/48"
+  },
+  {
+   "id": "more",
+   "word": "more",
+   "pos": "determiner",
+   "en": "Can I have some [more] rice, please?",
+   "def": "a bigger amount than before",
+   "th": "เพิ่ม อีก",
+   "col": [
+    "some more",
+    "one more",
+    "more and more"
+   ],
+   "you": "What do you always want more time for?",
+   "emoji": "➕",
+   "art": "m3:happy:holdR | ricebowl@hR*0.9 arrowup@56/110*1.1 sparkle@152/60"
+  },
+  {
+   "id": "much",
+   "word": "much",
+   "pos": "determiner",
+   "en": "How [much] is this jacket?",
+   "def": "a large amount (often in questions and with not)",
+   "th": "เท่าไร มาก",
+   "col": [
+    "how much",
+    "too much",
+    "not much"
+   ],
+   "you": "How much do you spend on lunch?",
+   "emoji": "❓",
+   "art": "f1:curious:point@sl | jacket@148/124*1.8 question@172/48*1.1 coins@120/176*0.8"
+  },
+  {
+   "id": "many",
+   "word": "many",
+   "pos": "determiner",
+   "en": "How [many] people are coming to dinner?",
+   "def": "a large number of",
+   "th": "หลาย จำนวนมาก",
+   "col": [
+    "how many",
+    "too many",
+    "so many"
+   ],
+   "you": "How many friends do you see every week?",
+   "emoji": "👥",
+   "art": "m5:thinking:chest | think@side*1 question@side/0/-2*0.5 plate@44/170*0.7 plate@160/176*0.7"
+  },
+  {
+   "id": "most",
+   "word": "most",
+   "pos": "determiner",
+   "en": "[Most] of my friends live in Bangkok.",
+   "def": "almost all, or the biggest part",
+   "th": "ส่วนใหญ่",
+   "col": [
+    "most people",
+    "most of",
+    "the most"
+   ],
+   "you": "What do most people in your town do on Sundays?",
+   "emoji": "📊",
+   "art": "f3:happy:point@sl | chart@146/110*1.6"
+  }
+ ]
+}

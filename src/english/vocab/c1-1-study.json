@@ -1,0 +1,341 @@
+{
+ "id": "c1-1-study",
+ "title": "Study and achievement",
+ "th": "การเรียนและความสำเร็จ",
+ "emoji": "🎓",
+ "bg": "#f3eefb",
+ "section": "c1",
+ "cards": [
+  {
+   "id": "academy",
+   "word": "academy",
+   "pos": "noun",
+   "en": "He trained for two years at a flight [academy].",
+   "def": "a school for special training",
+   "th": "สถาบัน วิทยาลัย",
+   "col": [
+    "flight academy",
+    "police academy"
+   ],
+   "you": "Which school would you like to train at?",
+   "emoji": "🎓",
+   "art": "m1:excited:point@l | ^school@154/104*1.2 plane@154/36*0.6"
+  },
+  {
+   "id": "accomplishment",
+   "word": "accomplishment",
+   "pos": "noun",
+   "en": "Finishing a marathon was her biggest [accomplishment].",
+   "def": "something good you achieved through effort",
+   "th": "ความสำเร็จ ผลงาน",
+   "col": [
+    "a great accomplishment",
+    "sense of accomplishment"
+   ],
+   "you": "What's your proudest achievement?",
+   "emoji": "🏅",
+   "art": "f3:excited:hold | medal@hC/0/-6*1 confetti@36/40 confetti@164/40"
+  },
+  {
+   "id": "accordingly",
+   "word": "accordingly",
+   "pos": "adverb",
+   "en": "The weather changed, so we changed our plans [accordingly].",
+   "def": "in a way that fits the situation",
+   "th": "ตามนั้น ตามความเหมาะสม",
+   "col": [
+    "act accordingly",
+    "plan accordingly"
+   ],
+   "you": "When did you last change your plans because of the weather?",
+   "emoji": "🔀",
+   "art": "m3:thinking:hold@l | map@hC/0/-4*0.7 ^cloudgray@152/40*1 rain@152/66*0.8 umbrella@160/146*0.9"
+  },
+  {
+   "id": "admission",
+   "word": "admission",
+   "pos": "noun",
+   "en": "[Admission] to the museum is free on Sundays.",
+   "def": "the right to enter a place, or the price you pay",
+   "th": "การเข้าชม ค่าเข้าชม การรับเข้า",
+   "col": [
+    "free admission",
+    "admission fee"
+   ],
+   "you": "Which museum would you visit for free?",
+   "emoji": "🎟️",
+   "art": "f2:happy:point@l | ^museum@154/100*1.2 ticket@154/162*0.9 t:FREE@154/36*1"
+  },
+  {
+   "id": "aspiration",
+   "word": "aspiration",
+   "pos": "noun",
+   "en": "Her [aspiration] is to become an airline captain.",
+   "def": "a strong hope to achieve something",
+   "th": "ความใฝ่ฝัน",
+   "col": [
+    "career aspirations",
+    "high aspirations"
+   ],
+   "you": "What is your biggest dream for your career?",
+   "emoji": "🌟",
+   "art": "f1:excited:chest@l | think@152/56*1.1 plane@152/54*0.5 star@172/26*0.5"
+  },
+  {
+   "id": "aspire",
+   "word": "aspire",
+   "pos": "verb",
+   "en": "Many young people [aspire] to work abroad.",
+   "def": "strongly want to achieve something",
+   "th": "ใฝ่ฝัน มุ่งหวัง",
+   "col": [
+    "aspire to",
+    "aspiring artist"
+   ],
+   "you": "What do you aspire to do in five years?",
+   "emoji": "🚀",
+   "art": "m2:excited:up@l | globe@152/90*1.2 passport@152/160*0.7 stars@152/36*0.8"
+  },
+  {
+   "id": "attain",
+   "word": "attain",
+   "pos": "verb",
+   "en": "It took him years to [attain] his pilot's licence.",
+   "def": "reach or get something after a lot of effort",
+   "th": "บรรลุ ได้รับ",
+   "col": [
+    "attain a goal",
+    "attain a level"
+   ],
+   "you": "What goal have you reached recently?",
+   "emoji": "🏁",
+   "art": "m4:excited:hold@l | card@hC/0/-4*0.8 stairs@152/160*1 star@170/50*0.8"
+  },
+  {
+   "id": "attendance",
+   "word": "attendance",
+   "pos": "noun",
+   "en": "[Attendance] at the meeting is required for all staff.",
+   "def": "being present, or the number of people who come",
+   "th": "การเข้าร่วม การมาเรียน",
+   "col": [
+    "attendance is required",
+    "high attendance",
+    "take attendance"
+   ],
+   "you": "Is attendance checked at your workplace?",
+   "emoji": "✅",
+   "art": "f4:neutral:hold@sl,m1:happy:wave@sc,f2:happy:wave@sr | clipboard@hC/0/-4*0.6"
+  },
+  {
+   "id": "attribute",
+   "word": "attribute",
+   "pos": "verb",
+   "en": "She [attributes] her success to hard work.",
+   "def": "say that something is caused by something",
+   "th": "ให้เหตุผลว่ามาจาก",
+   "col": [
+    "attribute to",
+    "be attributed to"
+   ],
+   "you": "What do you think explains your success?",
+   "emoji": "🔗",
+   "art": "f3:happy:point@l | trophy@152/64*0.9 arrowup@152/104*0.7 book@152/150*0.9"
+  },
+  {
+   "id": "articulate",
+   "word": "articulate",
+   "pos": "verb",
+   "en": "It's hard to [articulate] how I feel about leaving home.",
+   "def": "express ideas or feelings clearly in words",
+   "th": "อธิบายเป็นคำพูดได้ชัด",
+   "col": [
+    "articulate ideas",
+    "articulate your thoughts"
+   ],
+   "you": "What feeling is hard for you to put into words?",
+   "emoji": "💬",
+   "art": "m1:thinking:chest@l | say@side/0/-4*0.9 dots@side/0/-6*0.4 house@156/156*0.9"
+  },
+  {
+   "id": "assemble",
+   "word": "assemble",
+   "pos": "verb",
+   "en": "It took us two hours to [assemble] the new bookshelf.",
+   "def": "put the parts of something together; also gather in one place",
+   "th": "ประกอบ รวมตัว",
+   "col": [
+    "assemble furniture",
+    "assemble a team"
+   ],
+   "you": "Have you ever put furniture together yourself?",
+   "emoji": "🔩",
+   "art": "m3:annoyed:holdR@l | wrench@hR*0.8 box@156/160*1 papers@156/104*0.8"
+  },
+  {
+   "id": "assembly",
+   "word": "assembly",
+   "pos": "noun",
+   "en": "The whole school meets for [assembly] every Monday morning.",
+   "def": "a meeting of many people, often at school",
+   "th": "การเข้าแถว การประชุม การชุมนุม",
+   "col": [
+    "school assembly",
+    "assembly line"
+   ],
+   "you": "What did you do at school every morning?",
+   "emoji": "🏫",
+   "art": "f2:happy:up@sl,m1:happy@sc,f4:happy@sr | ^school@100/38*0.8"
+  },
+  {
+   "id": "assurance",
+   "word": "assurance",
+   "pos": "noun",
+   "en": "The manager gave us his [assurance] that the problem would be fixed.",
+   "def": "a promise that something will happen",
+   "th": "การรับรอง คำยืนยัน",
+   "col": [
+    "give an assurance",
+    "quality assurance"
+   ],
+   "you": "What promise do you need before buying online?",
+   "emoji": "🤞",
+   "art": "m4:happy:chest@l,f1:worried@r! | say@side/0/-4*0.9 check@side/0/-6*0.4"
+  },
+  {
+   "id": "await",
+   "word": "await",
+   "pos": "verb",
+   "en": "Students nervously [awaited] their exam results.",
+   "def": "wait for something, used formally",
+   "th": "รอคอย",
+   "col": [
+    "eagerly await",
+    "await results"
+   ],
+   "you": "What results are you waiting for now?",
+   "emoji": "⏳",
+   "art": "f1:worried:hold@l | envelope@hC/0/-4*0.7 clock@152/60*1 dots@152/120*1"
+  },
+  {
+   "id": "collaborate",
+   "word": "collaborate",
+   "pos": "verb",
+   "en": "Two universities [collaborated] on the new satellite.",
+   "def": "work together on a project",
+   "th": "ร่วมมือ ทำงานร่วมกัน",
+   "col": [
+    "collaborate with",
+    "collaborate on"
+   ],
+   "you": "Who would you like to work with on a project?",
+   "emoji": "🤝",
+   "art": "f3:happy:point@l,m2:happy:point@r! | laptop@100/164*0.9 bulb@100/40*0.8"
+  },
+  {
+   "id": "collaboration",
+   "word": "collaboration",
+   "pos": "noun",
+   "en": "The festival is a [collaboration] between three cities.",
+   "def": "working together, or something made together",
+   "th": "การร่วมมือ ผลงานร่วมกัน",
+   "col": [
+    "in collaboration with",
+    "close collaboration"
+   ],
+   "you": "What's a great team project you've seen?",
+   "emoji": "🎪",
+   "art": "m1:happy:up@sl,f2:happy:up@sc,m3:happy:up@sr | ^city@100/44*1 confetti@30/30 confetti@170/30"
+  },
+  {
+   "id": "autonomy",
+   "word": "autonomy",
+   "pos": "noun",
+   "en": "Our manager gives us a lot of [autonomy] in how we work.",
+   "def": "the freedom to decide and act for yourself",
+   "th": "ความเป็นอิสระ การปกครองตนเอง",
+   "col": [
+    "a high degree of autonomy",
+    "personal autonomy"
+   ],
+   "you": "How much freedom do you have at work?",
+   "emoji": "🗝️",
+   "art": "f1:happy:point@l | key@152/64*1.1 laptop@152/156*1 bird@182/30*0.6"
+  },
+  {
+   "id": "commence",
+   "word": "commence",
+   "pos": "verb",
+   "en": "The ceremony will [commence] at ten o'clock.",
+   "def": "begin, used formally",
+   "th": "เริ่มต้น",
+   "col": [
+    "commence work",
+    "commence at"
+   ],
+   "you": "What time does your workday begin?",
+   "emoji": "🎬",
+   "art": "od:neutral:holdR@l | mic@hR*0.7 clock@152/60*1 t:10:00@152/132*1.2"
+  },
+  {
+   "id": "biography",
+   "word": "biography",
+   "pos": "noun",
+   "en": "I'm reading a [biography] of a famous pilot.",
+   "def": "a book about someone's life written by another person",
+   "th": "ชีวประวัติ",
+   "col": [
+    "write a biography",
+    "a biography of"
+   ],
+   "you": "Whose life story would you like to read?",
+   "emoji": "📘",
+   "art": "f4:happy:hold@l | book@hC/0/-4*0.8 frame@152/64*1 plane@152/150*0.8"
+  },
+  {
+   "id": "archive",
+   "word": "archive",
+   "pos": "noun",
+   "en": "The library keeps an [archive] of old newspapers.",
+   "def": "a collection of old records or documents",
+   "th": "คลังเอกสาร หอจดหมายเหตุ",
+   "col": [
+    "digital archive",
+    "news archive"
+   ],
+   "you": "What old records would you love to look at?",
+   "emoji": "🗄️",
+   "art": "m4:curious:hold@l | newspaper@hC/0/-4*0.6 stack@156/150*1.1 papers@156/84*0.8"
+  },
+  {
+   "id": "amateur",
+   "word": "amateur",
+   "pos": "adjective",
+   "en": "He's an [amateur] photographer, but his photos are amazing.",
+   "def": "doing something for fun, not as a job",
+   "th": "มือสมัครเล่น",
+   "col": [
+    "amateur photographer",
+    "amateur football"
+   ],
+   "you": "What do you do just for fun?",
+   "emoji": "📷",
+   "art": "m3:happy:hold@l | camera@hC/0/-4*0.8 frame@156/80*1 sparkle@182/40"
+  },
+  {
+   "id": "appreciation",
+   "word": "appreciation",
+   "pos": "noun",
+   "en": "We gave our teacher flowers to show our [appreciation].",
+   "def": "thanks and recognition of someone's value",
+   "th": "ความซาบซึ้ง ความชื่นชม",
+   "col": [
+    "show appreciation",
+    "in appreciation of"
+   ],
+   "you": "How do you thank your teachers?",
+   "emoji": "💐",
+   "art": "f1:happy:hold@l,om:excited:chest@r! | flower@hC/0/-4*0.6 hearts@side1/0/-4*0.8"
+  }
+ ]
+}

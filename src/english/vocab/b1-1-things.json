@@ -1,0 +1,362 @@
+{
+ "id": "b1-1-things",
+ "title": "Things around us",
+ "th": "ข้าวของรอบตัว",
+ "emoji": "🔔",
+ "bg": "#fdf3e7",
+ "section": "b1",
+ "cards": [
+  {
+   "id": "alarm",
+   "word": "alarm",
+   "pos": "noun",
+   "en": "I set my [alarm] for six o'clock tomorrow.",
+   "def": "a clock or device that makes a loud sound to wake or warn you",
+   "th": "นาฬิกาปลุก สัญญาณเตือน",
+   "col": [
+    "set the alarm",
+    "fire alarm",
+    "the alarm went off"
+   ],
+   "you": "What time is your alarm set for?",
+   "emoji": "⏰",
+   "art": "f2:neutral:holdR@sl | clock@hR/4/-8*0.8 t:6:00@150/60*1.6 ^windownight@150/130*0.8"
+  },
+  {
+   "id": "album",
+   "word": "album",
+   "pos": "noun",
+   "en": "We looked through my grandma's old photo [album].",
+   "def": "a book for photos, or a set of songs released together",
+   "th": "อัลบั้ม",
+   "col": [
+    "photo album",
+    "new album",
+    "release an album"
+   ],
+   "you": "Do you keep printed photo albums?",
+   "emoji": "📷",
+   "art": "om:happy:hold@l,f2:happy@r! | bookopen@hC*0.9 hearts@100/30"
+  },
+  {
+   "id": "automatic",
+   "word": "automatic",
+   "pos": "adjective",
+   "en": "The doors are [automatic], they open when you walk up.",
+   "def": "working by itself without a person controlling it",
+   "th": "อัตโนมัติ",
+   "col": [
+    "automatic door",
+    "automatic car",
+    "fully automatic"
+   ],
+   "you": "What automatic machines do you use every day?",
+   "emoji": "🤖",
+   "art": "f3:happy@sl | ^elevator@150/104*1.6 arrowleft@130/30 arrowright@170/30"
+  },
+  {
+   "id": "automatically",
+   "word": "automatically",
+   "pos": "adverb",
+   "en": "The lights turn on [automatically] when it gets dark.",
+   "def": "by itself, without anyone doing it",
+   "th": "โดยอัตโนมัติ",
+   "col": [
+    "turn on automatically",
+    "update automatically",
+    "happen automatically"
+   ],
+   "you": "What turns on automatically in your home?",
+   "emoji": "💡",
+   "art": "| #e1e5f0 ^windownight@50/60*1 lamp@140/140*1.8 shine@140/90*1.2"
+  },
+  {
+   "id": "bake",
+   "word": "bake",
+   "pos": "verb",
+   "en": "My grandma [bakes] bread every Saturday.",
+   "def": "cook food in an oven",
+   "th": "อบ",
+   "col": [
+    "bake a cake",
+    "bake bread",
+    "freshly baked"
+   ],
+   "you": "What would you like to learn to bake?",
+   "emoji": "🍞",
+   "art": "om:happy:hold@sl | bread@hC*0.9 stove@150/162*1.2 steam@150/116"
+  },
+  {
+   "id": "battery",
+   "word": "battery",
+   "pos": "noun",
+   "en": "My phone [battery] is almost dead.",
+   "def": "the thing that stores power in a phone or device",
+   "th": "แบตเตอรี่",
+   "col": [
+    "battery is low",
+    "charge the battery",
+    "battery life"
+   ],
+   "you": "How long does your phone battery last?",
+   "emoji": "🔋",
+   "art": "m2:worried:hold@sl | phone@hC*0.7 battery@150/80*1.4 plug@150/150*1"
+  },
+  {
+   "id": "bell",
+   "word": "bell",
+   "pos": "noun",
+   "en": "The school [bell] rings at eight.",
+   "def": "a metal object that rings",
+   "th": "กระดิ่ง ระฆัง",
+   "col": [
+    "ring a bell",
+    "school bell",
+    "doorbell"
+   ],
+   "you": "What sound wakes you up?",
+   "emoji": "🔔",
+   "art": "f1:worried:out@sl~8 | ^school@150/122*1.1 bell@150/40*1.1 t:8:00@150/178*1.0"
+  },
+  {
+   "id": "bubble",
+   "word": "bubble",
+   "pos": "noun",
+   "en": "The kids are blowing [bubbles] in the garden.",
+   "def": "a small ball of air inside liquid or soap",
+   "th": "ฟองสบู่ ฟองอากาศ",
+   "col": [
+    "blow bubbles",
+    "soap bubbles",
+    "bubble tea"
+   ],
+   "you": "Did you blow bubbles as a child?",
+   "emoji": "🫧",
+   "art": "f2:laugh:holdR@sl | ^tree@176/134*0.9 bubbles@118/80*1.3 bubbles@156/46*1.1 bubbles@160/110*0.9"
+  },
+  {
+   "id": "cable",
+   "word": "cable",
+   "pos": "noun",
+   "en": "I forgot my charging [cable] at home.",
+   "def": "a long wire that carries power or data",
+   "th": "สายเคเบิล สายชาร์จ",
+   "col": [
+    "charging cable",
+    "USB cable",
+    "cable car"
+   ],
+   "you": "How many cables do you carry every day?",
+   "emoji": "🔌",
+   "art": "m3:sorry:out@sl | think@150/56*1.4 plug@150/54*0.6 battery@150/146*1"
+  },
+  {
+   "id": "cap",
+   "word": "cap",
+   "pos": "noun",
+   "en": "The captain put on his [cap] and walked to the plane.",
+   "def": "a hat with a hard part at the front",
+   "th": "หมวกแก๊ป",
+   "col": [
+    "baseball cap",
+    "wear a cap",
+    "put on a cap"
+   ],
+   "you": "Do you often wear a cap?",
+   "emoji": "🧢",
+   "art": "m2:happy:wave@sl | cap@top/0/10*0.95 plane@150/132*1.3"
+  },
+  {
+   "id": "ceiling",
+   "word": "ceiling",
+   "pos": "noun",
+   "en": "I need a ladder to change the light on the [ceiling].",
+   "def": "the top surface inside a room",
+   "th": "เพดาน",
+   "col": [
+    "on the ceiling",
+    "high ceiling",
+    "ceiling fan"
+   ],
+   "you": "How high are the ceilings in your home?",
+   "emoji": "🪜",
+   "art": "m3:thinking@sl | bulb@120/22*0.9 ladder@156/140*1.4 question@side"
+  },
+  {
+   "id": "chain",
+   "word": "chain",
+   "pos": "noun",
+   "en": "Lock your bike with a strong [chain].",
+   "def": "metal rings joined together in a line",
+   "th": "โซ่",
+   "col": [
+    "bike chain",
+    "gold chain",
+    "chain store"
+   ],
+   "you": "Do you lock your bike when you park it?",
+   "emoji": "⛓️",
+   "art": "m4:neutral:point@sl | bicycle@150/150*1.3 lock@150/154*0.7"
+  },
+  {
+   "id": "cloth",
+   "word": "cloth",
+   "pos": "noun",
+   "en": "Clean the screen with a soft [cloth].",
+   "def": "material made from cotton, wool and so on",
+   "th": "ผ้า",
+   "col": [
+    "soft cloth",
+    "piece of cloth",
+    "wet cloth"
+   ],
+   "you": "What do you clean your glasses with?",
+   "emoji": "🧽",
+   "art": "f5:happy:holdR@sl | swatch-8fb3e0@hR/4/-4*0.6 monitor@150/124*1.3 sparkle@150/80"
+  },
+  {
+   "id": "collection",
+   "word": "collection",
+   "pos": "noun",
+   "en": "My grandpa has a huge [collection] of old coins.",
+   "def": "a group of similar things someone keeps",
+   "th": "ของสะสม คอลเลกชัน",
+   "col": [
+    "stamp collection",
+    "large collection",
+    "add to a collection"
+   ],
+   "you": "Do you collect anything?",
+   "emoji": "🗂️",
+   "art": "od:happy:point@sl | coins@136/100*0.9 coins@168/100*0.9 coins@136/150*0.9 coins@168/150*0.9 sparkle@182/56"
+  },
+  {
+   "id": "colored",
+   "word": "colored",
+   "pos": "adjective",
+   "en": "The room was full of [colored] balloons.",
+   "def": "having a color, not black or white",
+   "th": "มีสี",
+   "col": [
+    "colored pencils",
+    "brightly colored",
+    "colored paper"
+   ],
+   "you": "What colored clothes do you wear most?",
+   "emoji": "🎈",
+   "art": "f2:excited:up@sl | balloon-e05a5a@130/80 balloon-5a9ee0@160/60 balloon-f2c14e@182/96"
+  },
+  {
+   "id": "container",
+   "word": "container",
+   "pos": "noun",
+   "en": "Keep the leftovers in a plastic [container].",
+   "def": "a box or jar for keeping things",
+   "th": "ภาชนะ กล่อง",
+   "col": [
+    "plastic container",
+    "food container",
+    "shipping container"
+   ],
+   "you": "What do you keep in containers in your kitchen?",
+   "emoji": "🥡",
+   "art": "f3:happy:hold@sl | leftovers@hC*0.9 fridge@156/120*1.4"
+  },
+  {
+   "id": "costume",
+   "word": "costume",
+   "pos": "noun",
+   "en": "She wore a princess [costume] to the party.",
+   "def": "special clothes to look like someone or something else",
+   "th": "ชุดแฟนซี เครื่องแต่งกาย",
+   "col": [
+    "Halloween costume",
+    "party costume",
+    "wear a costume"
+   ],
+   "you": "What costume would you wear to a party?",
+   "emoji": "🎭",
+   "art": "f4:laugh:out@c | crown@top/0/6*0.9 confetti@40/60 sparkle@164/120"
+  },
+  {
+   "id": "cotton",
+   "word": "cotton",
+   "pos": "noun",
+   "en": "This shirt is made of soft [cotton].",
+   "def": "a soft natural material from a plant",
+   "th": "ผ้าฝ้าย",
+   "col": [
+    "100% cotton",
+    "cotton shirt",
+    "cotton candy"
+   ],
+   "you": "Do you prefer cotton or other fabrics?",
+   "emoji": "👕",
+   "art": "m2:happy:point@sl | tshirt-f2f2f2@150/104*1.6 puff@176/52*0.9 t:100%@150/164*1.2"
+  },
+  {
+   "id": "cupboard",
+   "word": "cupboard",
+   "pos": "noun",
+   "en": "The cups are in the [cupboard] above the sink.",
+   "def": "a piece of furniture with a door for storing things",
+   "th": "ตู้ (เก็บของ)",
+   "col": [
+    "kitchen cupboard",
+    "in the cupboard",
+    "cupboard door"
+   ],
+   "you": "What is in your kitchen cupboard?",
+   "emoji": "🗄️",
+   "art": "f1:curious:point@sl | ^cupboard@150/80*1.4 counter@150/180*1 cup@150/160*0.5"
+  },
+  {
+   "id": "curtain",
+   "word": "curtain",
+   "pos": "noun",
+   "en": "Please close the [curtains], the sun is too bright.",
+   "def": "cloth that hangs over a window",
+   "th": "ผ้าม่าน",
+   "col": [
+    "close the curtains",
+    "open the curtains",
+    "shower curtain"
+   ],
+   "you": "Do you sleep with the curtains open or closed?",
+   "emoji": "🪟",
+   "art": "f2:annoyed:up@sl | ^curtain@150/92*1.8 ^sun@150/84*0.4 flash@150/84*0.7"
+  },
+  {
+   "id": "diamond",
+   "word": "diamond",
+   "pos": "noun",
+   "en": "Her ring has a small [diamond] in the middle.",
+   "def": "a very hard, clear, shining stone",
+   "th": "เพชร",
+   "col": [
+    "diamond ring",
+    "real diamond",
+    "as hard as diamond"
+   ],
+   "you": "Do you think diamonds are worth the money?",
+   "emoji": "💎",
+   "art": "f1:surprised:face@sl | gift@150/154*1 sparkle@150/96*1.8 shine@150/96*1.2"
+  },
+  {
+   "id": "drum",
+   "word": "drum",
+   "pos": "noun",
+   "en": "My brother plays the [drums] in a band.",
+   "def": "a round instrument you hit with sticks",
+   "th": "กลอง",
+   "col": [
+    "play the drums",
+    "drum kit",
+    "beat a drum"
+   ],
+   "you": "Can you play the drums?",
+   "emoji": "🥁",
+   "art": "m3:excited:up@sl | drum@150/150*1.6 note@150/80 note@182/100*0.8"
+  }
+ ]
+}

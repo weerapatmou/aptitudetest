@@ -1,0 +1,341 @@
+{
+ "id": "b2-4-places",
+ "title": "Travel, places and nature",
+ "th": "การเดินทาง สถานที่ และธรรมชาติ",
+ "emoji": "🧭",
+ "bg": "#e8f3fb",
+ "section": "b2",
+ "cards": [
+  {
+   "id": "jet",
+   "word": "jet",
+   "pos": "noun",
+   "en": "I'd love to fly a fighter [jet] one day.",
+   "def": "a fast plane with jet engines",
+   "th": "เครื่องบินเจ็ต",
+   "col": [
+    "private jet",
+    "jet engine"
+   ],
+   "you": "Would you like to fly a jet?",
+   "emoji": "✈️",
+   "art": "m2:excited:point@sl | plane@150/70*1.6 lines@100/70*0.9 ^cloud@160/140*1.0"
+  },
+  {
+   "id": "landing",
+   "word": "landing",
+   "pos": "noun",
+   "en": "The pilot made a smooth [landing] in strong wind.",
+   "def": "when a plane comes down onto the ground",
+   "th": "การลงจอด",
+   "col": [
+    "a smooth landing",
+    "emergency landing"
+   ],
+   "you": "Have you ever had a bumpy landing?",
+   "emoji": "🛬",
+   "art": "f3:happy:wave@sl | ^runway@150/166*1.3 plane@146/96*1.2~10 windsock@184/120*0.8"
+  },
+  {
+   "id": "landscape",
+   "word": "landscape",
+   "pos": "noun",
+   "en": "The [landscape] in the north is green and hilly.",
+   "def": "how an area of land looks",
+   "th": "ทิวทัศน์ ภูมิประเทศ",
+   "col": [
+    "beautiful landscape",
+    "rural landscape"
+   ],
+   "you": "Describe the landscape where you grew up.",
+   "emoji": "🏞️",
+   "art": "m1:happy:point@sl | ^mountain@150/122*1.9 tree@118/160*0.8 river@160/176*1.0"
+  },
+  {
+   "id": "lane",
+   "word": "lane",
+   "pos": "noun",
+   "en": "Stay in the left [lane] on the highway.",
+   "def": "one part of a road, for one line of cars",
+   "th": "เลน ช่องทางเดินรถ",
+   "col": [
+    "left lane",
+    "bike lane",
+    "change lanes"
+   ],
+   "you": "Which lane do you prefer on the highway?",
+   "emoji": "🛣️",
+   "art": "m4:neutral:point@sl | ^runway@150/134*1.7 car@138/160*0.8 arrowleft@150/76*1.0"
+  },
+  {
+   "id": "navigate",
+   "word": "navigate",
+   "pos": "verb",
+   "en": "I [navigated] the old town using the map on my phone.",
+   "def": "find your way",
+   "th": "นำทาง หาทาง",
+   "col": [
+    "navigate a city",
+    "navigate by the stars"
+   ],
+   "you": "How do you find your way in a new city?",
+   "emoji": "🗺️",
+   "art": "f2:curious:holdR@sl | phone@hR*0.8 ^map@150/92*1.7"
+  },
+  {
+   "id": "navigation",
+   "word": "navigation",
+   "pos": "noun",
+   "en": "Pilots learn [navigation] with charts and a compass.",
+   "def": "the skill of planning and following a route",
+   "th": "การนำทาง",
+   "col": [
+    "navigation system",
+    "sea navigation"
+   ],
+   "you": "Can you use a compass?",
+   "emoji": "🧭",
+   "art": "m3:thinking:hold@sl | compass@hC*1.0 ^panel@150/90*1.5"
+  },
+  {
+   "id": "nearby",
+   "word": "nearby",
+   "pos": "adverb",
+   "en": "Excuse me, is there a bank [nearby]?",
+   "def": "close to here",
+   "th": "ใกล้ ๆ แถวนี้",
+   "col": [
+    "a nearby shop",
+    "live nearby"
+   ],
+   "you": "What's nearby your home?",
+   "emoji": "📍",
+   "art": "m5:curious:shrug@l,om:happy:point@r! | think@side*0.8 bank@side/0/-2*0.4"
+  },
+  {
+   "id": "mosque",
+   "word": "mosque",
+   "pos": "noun",
+   "en": "There's a beautiful old [mosque] near the market.",
+   "def": "a building where Muslims pray",
+   "th": "มัสยิด",
+   "col": [
+    "visit a mosque",
+    "the old mosque"
+   ],
+   "you": "Have you visited a mosque?",
+   "emoji": "🕌",
+   "art": "f4:happy:point@sl | ^mosque@138/108*1.6"
+  },
+  {
+   "id": "monument",
+   "word": "monument",
+   "pos": "noun",
+   "en": "We took photos in front of the old [monument].",
+   "def": "a statue or building that helps people remember a person or event",
+   "th": "อนุสาวรีย์",
+   "col": [
+    "historic monument",
+    "national monument"
+   ],
+   "you": "What famous monument would you like to visit?",
+   "emoji": "🗿",
+   "art": "m2:happy:hold@sl | camera@hC*0.8 ^monument@150/100*1.8 flower@120/176*0.6 flower@180/176*0.6"
+  },
+  {
+   "id": "mineral",
+   "word": "mineral",
+   "pos": "noun",
+   "en": "This water is full of natural [minerals].",
+   "def": "natural substances like iron or calcium found in rocks and water",
+   "th": "แร่ธาตุ",
+   "col": [
+    "mineral water",
+    "rich in minerals"
+   ],
+   "you": "Do you drink mineral water?",
+   "emoji": "💧",
+   "art": "f1:happy:hold@sl | bottle@hC*1.0 ^mountain@150/112*1.7 sparkle@184/150*0.8"
+  },
+  {
+   "id": "oxygen",
+   "word": "oxygen",
+   "pos": "noun",
+   "en": "Plants give off [oxygen] during the day.",
+   "def": "the gas in the air that we need to breathe",
+   "th": "ออกซิเจน",
+   "col": [
+    "oxygen mask",
+    "oxygen level"
+   ],
+   "you": "Do you have plants at home?",
+   "emoji": "🌱",
+   "art": "m4:happy:out@sl | plant@150/152*1.4 puff@150/94*1.0 t:O2@150/60*1.6"
+  },
+  {
+   "id": "palm",
+   "word": "palm",
+   "pos": "noun",
+   "en": "We relaxed under a [palm] tree on the beach.",
+   "def": "a tall tropical tree with big leaves at the top",
+   "th": "ต้นปาล์ม",
+   "col": [
+    "palm tree",
+    "coconut palm"
+   ],
+   "you": "Where have you seen palm trees?",
+   "emoji": "🌴",
+   "art": "f5:happy@sl | island@150/150*1.7 sun@180/36*0.8"
+  },
+  {
+   "id": "mosquito",
+   "word": "mosquito",
+   "pos": "noun",
+   "en": "A [mosquito] bit me ten times last night.",
+   "def": "a small flying insect that bites",
+   "th": "ยุง",
+   "col": [
+    "mosquito bite",
+    "mosquito net"
+   ],
+   "you": "How do you keep mosquitoes away?",
+   "emoji": "🦟",
+   "art": "m1:annoyed:face@sc | mosquito@166/70*1.3 anger@side zigzag@140/76*0.5"
+  },
+  {
+   "id": "melt",
+   "word": "melt",
+   "pos": "verb",
+   "en": "My ice cream [melted] before I could eat it.",
+   "def": "turn from solid to liquid because of heat",
+   "th": "ละลาย",
+   "col": [
+    "melt in the sun",
+    "ice melts"
+   ],
+   "you": "What melts quickly in hot weather?",
+   "emoji": "🍦",
+   "art": "f2:sorry:holdR@sl | icecream@hR*0.9 drops@hR/0/8*0.6 sun@150/50*1.4 heat@150/100*0.8"
+  },
+  {
+   "id": "isolate",
+   "word": "isolate",
+   "pos": "verb",
+   "en": "Working from home can [isolate] you from your team.",
+   "def": "keep someone or something apart from others",
+   "th": "แยกตัว ทำให้โดดเดี่ยว",
+   "col": [
+    "feel isolated",
+    "isolate yourself"
+   ],
+   "you": "Do you feel isolated when you work alone?",
+   "emoji": "🏠",
+   "art": "m3:sorry:hold@sl,f2:happy:wave@110/76/0.5,m4:happy@146/76/0.5 | laptop@hC*0.7 ^window@150/96*1.6"
+  },
+  {
+   "id": "isolated",
+   "word": "isolated",
+   "pos": "adjective",
+   "en": "They live in an [isolated] farmhouse in the hills.",
+   "def": "far away from other places",
+   "th": "ห่างไกล โดดเดี่ยว",
+   "col": [
+    "an isolated village",
+    "feel isolated"
+   ],
+   "you": "Would you like to live somewhere isolated?",
+   "emoji": "🏚️",
+   "art": "od:neutral:wave@sr | ^mountain@76/112*2.0 barn@70/160*0.7 tree@20/170*0.5"
+  },
+  {
+   "id": "kindergarten",
+   "word": "kindergarten",
+   "pos": "noun",
+   "en": "My daughter starts [kindergarten] next month.",
+   "def": "a school for children aged about 4 to 6",
+   "th": "โรงเรียนอนุบาล",
+   "col": [
+    "start kindergarten",
+    "kindergarten teacher"
+   ],
+   "you": "Do you remember your kindergarten?",
+   "emoji": "🎒",
+   "art": "f3:happy:wave@sl | ^school@150/108*1.4 backpack@128/170*0.7 balloons@186/140*0.8"
+  },
+  {
+   "id": "pharmacy",
+   "word": "pharmacy",
+   "pos": "noun",
+   "en": "I picked up my medicine at the [pharmacy].",
+   "def": "a shop that sells medicine",
+   "th": "ร้านขายยา",
+   "col": [
+    "local pharmacy",
+    "go to the pharmacy"
+   ],
+   "you": "Where's the nearest pharmacy to you?",
+   "emoji": "💊",
+   "art": "m2:happy:holdR@sl | shopbag@hR*0.7 ^shopfront@150/110*1.5 pills@150/54*0.9"
+  },
+  {
+   "id": "parade",
+   "word": "parade",
+   "pos": "noun",
+   "en": "Thousands watched the New Year [parade] in the city.",
+   "def": "a line of people or vehicles moving through streets to celebrate",
+   "th": "ขบวนพาเหรด",
+   "col": [
+    "watch a parade",
+    "street parade"
+   ],
+   "you": "Have you been to a parade?",
+   "emoji": "🎉",
+   "art": "f1:excited:wave@sl,m2:happy:up@sc,f4:happy:wave@sr | confetti@100/36*1.4 balloons@180/50*0.8 horn@hR*0.6"
+  },
+  {
+   "id": "passage",
+   "word": "passage",
+   "pos": "noun",
+   "en": "A narrow [passage] leads to the garden.",
+   "def": "a narrow way between walls or buildings",
+   "th": "ทางเดินแคบ ทางผ่าน",
+   "col": [
+    "a narrow passage",
+    "a secret passage"
+   ],
+   "you": "Is there a secret passage you'd like to explore?",
+   "emoji": "🚪",
+   "art": "m4:curious@sl | ^building@118/96*1.4 ^building@182/96*1.4 tree@150/150*0.7 arrowup@150/100*0.8"
+  },
+  {
+   "id": "mount",
+   "word": "mount",
+   "pos": "verb",
+   "en": "We [mounted] the TV on the wall.",
+   "def": "fix something firmly onto a wall or stand",
+   "th": "ติดตั้ง ยึดติด",
+   "col": [
+    "mount a TV",
+    "wall-mounted"
+   ],
+   "you": "What have you mounted on your wall?",
+   "emoji": "📺",
+   "art": "m5:happy:up@sl | tv@140/56*1.3 wrench@hR*0.6 ^plant@180/160*0.9"
+  },
+  {
+   "id": "naked",
+   "word": "naked",
+   "pos": "adjective",
+   "en": "You can see this planet with the [naked] eye tonight.",
+   "def": "without any glasses or tools",
+   "th": "เปล่า (ตาเปล่า)",
+   "col": [
+    "the naked eye",
+    "naked flame"
+   ],
+   "you": "What can you see in the night sky with the naked eye?",
+   "emoji": "🌙",
+   "art": "f1:curious:point@sl | #dde4f2 stars@150/60*1.4 moon@174/36*0.8 ^windownight@150/120*0.9"
+  }
+ ]
+}

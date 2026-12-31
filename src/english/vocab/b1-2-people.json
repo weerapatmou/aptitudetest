@@ -1,0 +1,298 @@
+{
+ "id": "b1-2-people",
+ "title": "People and relationships",
+ "th": "ผู้คนและความสัมพันธ์",
+ "emoji": "🤝",
+ "bg": "#fbeff4",
+ "section": "b1",
+ "cards": [
+  {
+   "id": "friendship",
+   "word": "friendship",
+   "pos": "noun",
+   "en": "Our [friendship] started in primary school.",
+   "def": "the relationship between friends",
+   "th": "มิตรภาพ",
+   "col": [
+    "a close friendship",
+    "a long friendship",
+    "build a friendship"
+   ],
+   "you": "Who is your oldest friend?",
+   "emoji": "🤝",
+   "art": "f2:laugh@l,f4:happy@r! | hearts@100/44*1 school@100/170*0.6"
+  },
+  {
+   "id": "generation",
+   "word": "generation",
+   "pos": "noun",
+   "en": "Three [generations] of my family live in one house.",
+   "def": "all the people born around the same time; one step in a family line",
+   "th": "รุ่น (คน) เจเนอเรชัน",
+   "col": [
+    "the next generation",
+    "three generations",
+    "the younger generation"
+   ],
+   "you": "What's different between your generation and your parents'?",
+   "emoji": "👨‍👩‍👧",
+   "art": "om:happy@sl,m3:happy@sc,f1:happy@134/96/0.5 | ^house@100/56*0.9"
+  },
+  {
+   "id": "generous",
+   "word": "generous",
+   "pos": "adjective",
+   "en": "It was very [generous] of you to pay for dinner.",
+   "def": "happy to give money, time or help to others",
+   "th": "ใจกว้าง มีน้ำใจ",
+   "col": [
+    "a generous gift",
+    "very generous of you",
+    "generous with money"
+   ],
+   "you": "Who is the most generous person you know?",
+   "emoji": "🎁",
+   "art": "m4:happy:holdR@l,f3:surprised:face@r! | money@hR/6/-4*0.7 sparkle@100/40*0.7"
+  },
+  {
+   "id": "gentle",
+   "word": "gentle",
+   "pos": "adjective",
+   "en": "Be [gentle] with the cat. She's very old.",
+   "def": "kind, soft and careful, not rough",
+   "th": "อ่อนโยน เบามือ",
+   "col": [
+    "be gentle",
+    "a gentle voice",
+    "a gentle touch"
+   ],
+   "you": "Who is the gentlest person in your family?",
+   "emoji": "🐱",
+   "art": "f1:happy:hold | cat@hC/0/-4*0.9 hearts@side*0.6"
+  },
+  {
+   "id": "honest",
+   "word": "honest",
+   "pos": "adjective",
+   "en": "To be [honest], I didn't like the film.",
+   "def": "telling the truth and not hiding things",
+   "th": "ซื่อสัตย์ พูดตรง ๆ",
+   "col": [
+    "to be honest",
+    "an honest answer",
+    "be honest with me"
+   ],
+   "you": "Are you always honest with your friends?",
+   "emoji": "🙂",
+   "art": "m2:sorry:chest@l,f3:curious@r! | say@100/36*0.9 tv@100/32*0.35 cross@100/32*0.45"
+  },
+  {
+   "id": "kind-caring",
+   "word": "kind",
+   "pos": "adjective",
+   "en": "It's really [kind] of you to help me.",
+   "def": "caring, friendly and helpful to others",
+   "th": "ใจดี",
+   "col": [
+    "kind of you",
+    "a kind heart",
+    "be kind to"
+   ],
+   "you": "Who was kind to you this week?",
+   "emoji": "💗",
+   "art": "f5:happy:hold@l,om:happy@r! | shopbag@hC/0/-2*0.8 heart@100/40*0.6"
+  },
+  {
+   "id": "kiss",
+   "word": "kiss",
+   "pos": "verb",
+   "en": "She [kissed] her grandma goodbye on the cheek.",
+   "def": "touch someone with your lips to show love",
+   "th": "จูบ หอมแก้ม",
+   "col": [
+    "kiss goodbye",
+    "a kiss on the cheek",
+    "a quick kiss"
+   ],
+   "you": "How do people in your family say goodbye?",
+   "emoji": "😘",
+   "art": "f2:happy@l~8,om:happy@r! | heart@100/56*0.7"
+  },
+  {
+   "id": "marriage",
+   "word": "marriage",
+   "pos": "noun",
+   "en": "My parents have had a happy [marriage] for thirty years.",
+   "def": "being husband and wife; the relationship between them",
+   "th": "การแต่งงาน ชีวิตคู่",
+   "col": [
+    "a happy marriage",
+    "marriage certificate",
+    "after marriage"
+   ],
+   "you": "What makes a good marriage?",
+   "emoji": "💍",
+   "art": "m3:happy@l,f2:happy@r! | ring@100/56*0.8 hearts@100/32*0.7"
+  },
+  {
+   "id": "favor",
+   "word": "favor",
+   "pos": "noun",
+   "en": "Can you do me a [favor] and close the window?",
+   "def": "something kind you do to help someone",
+   "th": "ความช่วยเหลือ (ขอให้ช่วย)",
+   "col": [
+    "do me a favor",
+    "ask a favor",
+    "return the favor"
+   ],
+   "you": "What favor did you ask someone recently?",
+   "emoji": "🙏",
+   "art": "m1:sorry:chest@l,f4:happy@r! | ^window@100/36*0.6 question@side*0.7"
+  },
+  {
+   "id": "lie-tell",
+   "word": "lie",
+   "pos": "verb",
+   "en": "Don't [lie] to me. I know you ate the cake.",
+   "def": "say something you know is not true",
+   "th": "โกหก",
+   "col": [
+    "tell a lie",
+    "lie to someone",
+    "a white lie"
+   ],
+   "you": "Have you ever told a white lie?",
+   "emoji": "🤥",
+   "art": "m2:annoyed:point@l,f1:sorry:shrug@r! | plateempty@100/178*0.7 sweat@side1*0.6"
+  },
+  {
+   "id": "persuade",
+   "word": "persuade",
+   "pos": "verb",
+   "en": "I finally [persuaded] my dad to try sushi.",
+   "def": "get someone to agree or do something by giving reasons",
+   "th": "โน้มน้าว ชักจูง",
+   "col": [
+    "persuade someone to",
+    "try to persuade",
+    "hard to persuade"
+   ],
+   "you": "Who is good at persuading you?",
+   "emoji": "🗣️",
+   "art": "f3:excited:holdR@l,od:thinking@r! | bento@hR/6/-4*0.6 question@side1*0.6"
+  },
+  {
+   "id": "ours",
+   "word": "ours",
+   "pos": "pronoun",
+   "en": "That red car isn't [ours]. Ours is the blue one.",
+   "def": "belonging to us",
+   "th": "ของพวกเรา",
+   "col": [
+    "a friend of ours",
+    "ours is",
+    "not ours"
+   ],
+   "you": "What's something that is \"ours\" in your family?",
+   "emoji": "🏠",
+   "art": "f2:happy:point@l | carc-e05a5a@156/130*0.6 cross@156/110*0.6 carc-6aa0e0@156/178*0.7 check@186/156*0.6"
+  },
+  {
+   "id": "ignore",
+   "word": "ignore",
+   "pos": "verb",
+   "en": "He [ignored] my message all day.",
+   "def": "pay no attention to someone or something",
+   "th": "เมิน ไม่สนใจ",
+   "col": [
+    "ignore a message",
+    "just ignore it",
+    "completely ignore"
+   ],
+   "you": "Do you ever ignore messages?",
+   "emoji": "📵",
+   "art": "f4:annoyed:wave@l,m1:happy:phone@r | phone@hR1*0.5 dots@side*0.6"
+  },
+  {
+   "id": "gather",
+   "word": "gather",
+   "pos": "verb",
+   "en": "The whole family [gathered] for dinner at New Year.",
+   "def": "come together in one place",
+   "th": "รวมตัว มาชุมนุม",
+   "col": [
+    "gather together",
+    "gather around",
+    "gather information"
+   ],
+   "you": "When does your family gather together?",
+   "emoji": "🎉",
+   "art": "od:happy@sl,f2:happy@sc,m3:happy@sr! | table@100/184*1.3 meal@100/172*0.7 confetti@100/30"
+  },
+  {
+   "id": "involved",
+   "word": "involved",
+   "pos": "adjective",
+   "en": "I don't want to get [involved] in their argument.",
+   "def": "taking part in something",
+   "th": "เข้าไปเกี่ยวข้อง",
+   "col": [
+    "get involved",
+    "involved in",
+    "deeply involved"
+   ],
+   "you": "What clubs or groups are you involved in?",
+   "emoji": "🙅",
+   "art": "m2:annoyed:point@sl,f3:annoyed:point@sc!,m4:worried:out@sr~-8 | anger@64/50*0.6 anger@120/54*0.6 sweat@side2*0.6"
+  },
+  {
+   "id": "influence",
+   "word": "influence",
+   "pos": "noun",
+   "en": "My teacher had a big [influence] on my life.",
+   "def": "the power to change how someone thinks or acts",
+   "th": "อิทธิพล",
+   "col": [
+    "a big influence",
+    "a bad influence",
+    "influence on"
+   ],
+   "you": "Who has been a big influence on you?",
+   "emoji": "🌟",
+   "art": "od:happy:point@l,m1:excited@r! | star@top1*0.7 arrowright@100/120*0.7 bookopen@100/176*0.6"
+  },
+  {
+   "id": "organizer",
+   "word": "organizer",
+   "pos": "noun",
+   "en": "The [organizer] thanked everyone for coming.",
+   "def": "the person who plans and arranges an event",
+   "th": "ผู้จัดงาน",
+   "col": [
+    "event organizer",
+    "party organizer",
+    "the main organizer"
+   ],
+   "you": "Have you ever been the organizer of an event?",
+   "emoji": "📋",
+   "art": "f5:happy:hold@l | clipboard@hC/0/-6*0.8 balloons@156/90*1.1 confetti@150/36"
+  },
+  {
+   "id": "participate",
+   "word": "participate",
+   "pos": "verb",
+   "en": "Everyone in the class [participated] in the quiz.",
+   "def": "take part in an activity",
+   "th": "เข้าร่วม มีส่วนร่วม",
+   "col": [
+    "participate in",
+    "actively participate",
+    "participate fully"
+   ],
+   "you": "What activities do you participate in?",
+   "emoji": "🙋",
+   "art": "m3:happy:up@sl,f1:excited:up@sc,m5:happy:wave@sr | question@100/30*0.8"
+  }
+ ]
+}

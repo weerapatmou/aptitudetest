@@ -1,0 +1,310 @@
+{
+ "id": "c1-2-mind",
+ "title": "Mind and feelings",
+ "th": "จิตใจและความรู้สึก",
+ "emoji": "💭",
+ "bg": "#fbeff4",
+ "section": "c1",
+ "cards": [
+  {
+   "id": "conscience",
+   "word": "conscience",
+   "pos": "noun",
+   "en": "He returned the extra change because his [conscience] told him to.",
+   "def": "the inner sense that tells you what is right and wrong",
+   "th": "มโนธรรม จิตสำนึก",
+   "col": [
+    "a guilty conscience",
+    "a clear conscience"
+   ],
+   "you": "When has your inner voice stopped you doing something?",
+   "emoji": "😇",
+   "art": "m2:thinking:holdR@l | coins@hR/4/-4*0.6 think@152/50*1.1 heart@152/48*0.5"
+  },
+  {
+   "id": "contemplate",
+   "word": "contemplate",
+   "pos": "verb",
+   "en": "I'm [contemplating] a career change.",
+   "def": "think carefully about something for a long time",
+   "th": "ไตร่ตรอง พิจารณา",
+   "col": [
+    "contemplate a move",
+    "contemplate the future"
+   ],
+   "you": "What change are you thinking about?",
+   "emoji": "🤔",
+   "art": "f2:thinking@l | think@152/52*1.1 plane@140/50*0.4 laptop@166/50*0.4"
+  },
+  {
+   "id": "contempt",
+   "word": "contempt",
+   "pos": "noun",
+   "en": "She looked at the cheating player with [contempt].",
+   "def": "a strong feeling that someone deserves no respect",
+   "th": "ความดูถูก เหยียดหยาม",
+   "col": [
+    "with contempt",
+    "hold in contempt"
+   ],
+   "you": "How do you react to people who cheat?",
+   "emoji": "😒",
+   "art": "f5:annoyed:shrug@l,m4:sorry:holdR@r! | card@hR1/4/-4*0.6 anger@side/4/-4"
+  },
+  {
+   "id": "content-adj",
+   "word": "content",
+   "pos": "adjective",
+   "en": "She's perfectly [content] with a quiet life in the countryside.",
+   "def": "happy and satisfied with what you have",
+   "th": "พอใจ อิ่มเอมใจ",
+   "col": [
+    "perfectly content",
+    "content with"
+   ],
+   "you": "What makes you feel satisfied?",
+   "emoji": "😌",
+   "art": "om:happy:hold@l | teacup@hC/0/-4*0.6 ^tree@152/120*1 ^sun@170/36*0.7"
+  },
+  {
+   "id": "curiosity",
+   "word": "curiosity",
+   "pos": "noun",
+   "en": "Out of [curiosity], how much did you pay for that?",
+   "def": "a strong wish to know or learn something",
+   "th": "ความอยากรู้อยากเห็น",
+   "col": [
+    "out of curiosity",
+    "satisfy your curiosity"
+   ],
+   "you": "What makes you curious?",
+   "emoji": "🧐",
+   "art": "m3:curious@l,f1:happy:holdR@r! | question@side/4/-4 shopbag@hR1/4/6*0.7"
+  },
+  {
+   "id": "delighted",
+   "word": "delighted",
+   "pos": "adjective",
+   "en": "We're [delighted] to welcome you on board.",
+   "def": "very pleased and happy",
+   "th": "ยินดีมาก",
+   "col": [
+    "delighted to",
+    "absolutely delighted"
+   ],
+   "you": "What news would make you really happy?",
+   "emoji": "😄",
+   "art": "f4:laugh:wave@l | ^planewindow@152/80*1 sparkle@152/150 hearts@side/0/-6*0.6"
+  },
+  {
+   "id": "denial",
+   "word": "denial",
+   "pos": "noun",
+   "en": "He's in [denial] about how serious the problem is.",
+   "def": "refusing to accept that something bad is true",
+   "th": "การไม่ยอมรับความจริง",
+   "col": [
+    "in denial",
+    "official denial"
+   ],
+   "you": "Why do people sometimes refuse to face the truth?",
+   "emoji": "🙈",
+   "art": "m5:happy:shrug@l | ^cloudgray@152/40*1.1 rain@152/72*1.1 puddle@120/186 sweat@side/0/0"
+  },
+  {
+   "id": "distress",
+   "word": "distress",
+   "pos": "noun",
+   "en": "The pilot sent a [distress] signal over the radio.",
+   "def": "serious worry or pain; also danger that needs urgent help",
+   "th": "ความทุกข์ ภาวะฉุกเฉิน",
+   "col": [
+    "in distress",
+    "distress signal"
+   ],
+   "you": "What would you do if you saw someone in trouble?",
+   "emoji": "🆘",
+   "art": "m2:worried:phone@l | ^panel@152/164*1 exclaim@180/80*1.1 t:SOS@152/50*1.4"
+  },
+  {
+   "id": "disturbing",
+   "word": "disturbing",
+   "pos": "adjective",
+   "en": "The news report contained some [disturbing] images.",
+   "def": "making you feel worried or upset",
+   "th": "น่าวิตก น่าตกใจ",
+   "col": [
+    "deeply disturbing",
+    "disturbing news"
+   ],
+   "you": "How do you cope with upsetting news?",
+   "emoji": "😟",
+   "art": "f1:worried:face@l | ^tv@152/104*1.3 exclaim@152/98*0.7"
+  },
+  {
+   "id": "ego",
+   "word": "ego",
+   "pos": "noun",
+   "en": "He has a huge [ego] and never admits he's wrong.",
+   "def": "your opinion of your own importance",
+   "th": "อัตตา ความถือตัว",
+   "col": [
+    "a big ego",
+    "bruise someone's ego"
+   ],
+   "you": "How do you deal with people who think they're the best?",
+   "emoji": "😎",
+   "art": "m4:happy:chest | sunglasses@eyes*1 sparkle@36/50 star@164/50"
+  },
+  {
+   "id": "embarrassment",
+   "word": "embarrassment",
+   "pos": "noun",
+   "en": "His face went red with [embarrassment] when he forgot her name.",
+   "def": "the shy, uncomfortable feeling when you look silly in front of others",
+   "th": "ความอับอาย ความเขิน",
+   "col": [
+    "red with embarrassment",
+    "cause embarrassment"
+   ],
+   "you": "What's your most awkward moment?",
+   "emoji": "😳",
+   "art": "m3:sorry:face@l,f2:curious@r! | cheeks@head sweat@side/0/0 question@side1/4/-4"
+  },
+  {
+   "id": "dilemma",
+   "word": "dilemma",
+   "pos": "noun",
+   "en": "I'm in a [dilemma]: take the job in Dubai or stay home.",
+   "def": "a situation where you must choose between two difficult options",
+   "th": "ภาวะกลืนไม่เข้าคายไม่ออก",
+   "col": [
+    "face a dilemma",
+    "moral dilemma"
+   ],
+   "you": "What's the hardest choice you've had to make?",
+   "emoji": "⚖️",
+   "art": "f3:thinking:shrug@sc | plane@36/60*0.9 house@164/60*0.9 question@100/24"
+  },
+  {
+   "id": "courtesy",
+   "word": "courtesy",
+   "pos": "noun",
+   "en": "Holding the door for the person behind you is simple [courtesy].",
+   "def": "polite and respectful behaviour",
+   "th": "มารยาท ความสุภาพ",
+   "col": [
+    "common courtesy",
+    "out of courtesy"
+   ],
+   "you": "What is polite behaviour in your culture?",
+   "emoji": "🙇",
+   "art": "m1:happy:out@l,f5:happy:chest@r! | ^door@100/104*2 hearts@100/30*0.8"
+  },
+  {
+   "id": "companion",
+   "word": "companion",
+   "pos": "noun",
+   "en": "My dog has been my loyal [companion] for twelve years.",
+   "def": "a person or animal you spend a lot of time with",
+   "th": "เพื่อนคู่ใจ",
+   "col": [
+    "loyal companion",
+    "travel companion"
+   ],
+   "you": "Who is your best travel partner?",
+   "emoji": "🐕",
+   "art": "od:happy:holdR@l | dog@152/168*1.2 heart@152/110*0.7"
+  },
+  {
+   "id": "congratulate",
+   "word": "congratulate",
+   "pos": "verb",
+   "en": "Everyone [congratulated] her on passing the flight test.",
+   "def": "tell someone you are happy about their success",
+   "th": "แสดงความยินดี",
+   "col": [
+    "congratulate on",
+    "warmly congratulate"
+   ],
+   "you": "Who did you last say well done to?",
+   "emoji": "🎉",
+   "art": "f2:excited:up@l,m3:happy:wave@r! | confetti@100/40 cap@top/0/10*0.95"
+  },
+  {
+   "id": "compel",
+   "word": "compel",
+   "pos": "verb",
+   "en": "The bad weather [compelled] us to land at another airport.",
+   "def": "force someone to do something",
+   "th": "บังคับ ทำให้จำต้อง",
+   "col": [
+    "feel compelled to",
+    "be compelled to"
+   ],
+   "you": "What would force you to change your plans?",
+   "emoji": "🌩️",
+   "art": "m2:worried:point@l | plane@152/110*0.9~20 cloudgray@152/40*1.1 bolt@152/64*0.8"
+  },
+  {
+   "id": "compelling",
+   "word": "compelling",
+   "pos": "adjective",
+   "en": "She made a [compelling] argument for a four-day week.",
+   "def": "so interesting or convincing that you pay attention",
+   "th": "น่าเชื่อ น่าสนใจมาก",
+   "col": [
+    "compelling evidence",
+    "a compelling story"
+   ],
+   "you": "What's the most gripping book you've read?",
+   "emoji": "🔥",
+   "art": "f4:excited:point@l,m1:surprised:face@r! | say@side/0/-6*0.9 calendar@side/0/-8*0.4 exclaim@side1/4/-4"
+  },
+  {
+   "id": "cultivate",
+   "word": "cultivate",
+   "pos": "verb",
+   "en": "She's [cultivating] herbs and vegetables on her balcony.",
+   "def": "grow plants, or develop a skill or relationship through effort",
+   "th": "เพาะปลูก บ่มเพาะ",
+   "col": [
+    "cultivate a habit",
+    "cultivate relationships"
+   ],
+   "you": "What habit would you like to develop?",
+   "emoji": "🌱",
+   "art": "f1:happy:holdR@l | wateringcan@hR/8/-4*0.9 plant@152/164*1 vegbasket@184/176*0.5"
+  },
+  {
+   "id": "confront",
+   "word": "confront",
+   "pos": "verb",
+   "en": "I finally [confronted] my roommate about the dirty dishes.",
+   "def": "face a person or problem directly, often angrily",
+   "th": "เผชิญหน้า",
+   "col": [
+    "confront a problem",
+    "confront someone about"
+   ],
+   "you": "Is it better to face problems or avoid them?",
+   "emoji": "😠",
+   "art": "f2:annoyed:point@l,m4:sorry:shrug@r! | dishes@100/172*0.7 anger@side/4/-4"
+  },
+  {
+   "id": "confrontation",
+   "word": "confrontation",
+   "pos": "noun",
+   "en": "The meeting turned into an angry [confrontation].",
+   "def": "an angry argument or fight between people",
+   "th": "การปะทะ การเผชิญหน้า",
+   "col": [
+    "avoid confrontation",
+    "a heated confrontation"
+   ],
+   "you": "How do you avoid angry arguments at work?",
+   "emoji": "⚡",
+   "art": "m1:annoyed:out@l,m3:annoyed:out@r! | anger@side/4/-4 anger@side1/4/-4 bolt@100/50 table@100/188*1.2"
+  }
+ ]
+}

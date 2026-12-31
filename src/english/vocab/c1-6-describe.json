@@ -1,0 +1,370 @@
+{
+ "id": "c1-6-describe",
+ "title": "Describing ideas and situations",
+ "th": "คำบรรยายความคิดและสถานการณ์",
+ "emoji": "🔎",
+ "bg": "#e8f3fb",
+ "section": "c1",
+ "cards": [
+  {
+   "id": "sound-adj",
+   "word": "sound",
+   "pos": "adjective",
+   "en": "My dad gave me some [sound] financial advice.",
+   "def": "sensible and reliable",
+   "th": "สมเหตุสมผล เชื่อถือได้",
+   "col": [
+    "sound advice",
+    "a sound decision"
+   ],
+   "you": "Who gives you the best advice?",
+   "emoji": "👍",
+   "art": "od:happy:point@l,m1:thinking@r! | bulb@100/40*0.8 coins@100/72*0.6"
+  },
+  {
+   "id": "stark",
+   "word": "stark",
+   "pos": "adjective",
+   "en": "There's a [stark] difference between the two neighbourhoods.",
+   "def": "very clear and obvious, often in an unpleasant way",
+   "th": "ชัดเจนมาก (ตัดกันชัด)",
+   "col": [
+    "a stark contrast",
+    "stark reality"
+   ],
+   "you": "Where have you seen a stark contrast?",
+   "emoji": "⚫",
+   "art": "| city@52/112*1.3 sun@40/30*0.7 house@152/136*1.1 cloudgray@152/52*1.0 rain@152/80*0.8"
+  },
+  {
+   "id": "straightforward",
+   "word": "straightforward",
+   "pos": "adjective",
+   "en": "The instructions are [straightforward]; just follow the steps.",
+   "def": "easy to understand or do",
+   "th": "ตรงไปตรงมา เข้าใจง่าย",
+   "col": [
+    "fairly straightforward",
+    "a straightforward answer"
+   ],
+   "you": "What task at work is easy for you?",
+   "emoji": "✅",
+   "art": "f3:happy:point@sl | arrowright@150/90*1.6 check@150/150*1.0"
+  },
+  {
+   "id": "substantial",
+   "word": "substantial",
+   "pos": "adjective",
+   "en": "She got a [substantial] pay rise after her promotion.",
+   "def": "large in amount or importance",
+   "th": "มากพอสมควร จำนวนมาก",
+   "col": [
+    "a substantial amount",
+    "substantial changes"
+   ],
+   "you": "What would a big pay rise let you do?",
+   "emoji": "💵",
+   "art": "f5:excited:hold@sl | money@hC*0.8 coins@150/170*1.2 arrowup@150/80*1.4"
+  },
+  {
+   "id": "subtle",
+   "word": "subtle",
+   "pos": "adjective",
+   "en": "There's a [subtle] taste of lemon in this cake.",
+   "def": "small and not obvious, but noticeable",
+   "th": "ละเอียดอ่อน แนบเนียน",
+   "col": [
+    "a subtle difference",
+    "a subtle hint"
+   ],
+   "you": "Can you taste small differences in food?",
+   "emoji": "🍋",
+   "art": "f2:curious:holdR@sl | fork@hR*0.6 cake@150/152*1.1 think@150/64*1.0 lemon@150/62*0.5"
+  },
+  {
+   "id": "suburban",
+   "word": "suburban",
+   "pos": "adjective",
+   "en": "They moved to a quiet [suburban] area with big gardens.",
+   "def": "in an area of houses outside a city centre",
+   "th": "ชานเมือง",
+   "col": [
+    "suburban life",
+    "a suburban street"
+   ],
+   "you": "Would you rather live in the city or outside it?",
+   "emoji": "🏡",
+   "art": "m2:happy@sl | ^house@140/112*1.2 tree@184/134*0.8 ^city@172/46*0.5"
+  },
+  {
+   "id": "successive",
+   "word": "successive",
+   "pos": "adjective",
+   "en": "It rained for five [successive] days.",
+   "def": "happening one after another without a break",
+   "th": "ติดต่อกัน",
+   "col": [
+    "three successive years",
+    "successive governments"
+   ],
+   "you": "Have you had several bad days in a row?",
+   "emoji": "📆",
+   "art": "f1:sorry@sl | ^calendar@150/110*1.4 cloudgray@150/36*0.9 rain@150/60*0.7"
+  },
+  {
+   "id": "superior",
+   "word": "superior",
+   "pos": "adjective",
+   "en": "This new model is far [superior] to the old one.",
+   "def": "better in quality",
+   "th": "เหนือกว่า ดีกว่า",
+   "col": [
+    "superior to",
+    "superior quality"
+   ],
+   "you": "Which phone do you think is the best?",
+   "emoji": "🥇",
+   "art": "m5:happy:point@sl | phonecrack@124/160*0.8 phone@170/140*1.2 star@170/90*0.8"
+  },
+  {
+   "id": "supportive",
+   "word": "supportive",
+   "pos": "adjective",
+   "en": "My parents were very [supportive] when I changed careers.",
+   "def": "helping and encouraging someone",
+   "th": "คอยสนับสนุน ให้กำลังใจ",
+   "col": [
+    "very supportive",
+    "a supportive family"
+   ],
+   "you": "Who encourages you the most?",
+   "emoji": "🤗",
+   "art": "om:happy:chest@sl,m1:happy@sc,od:happy:up@sr | hearts@100/40*0.8"
+  },
+  {
+   "id": "thoughtful",
+   "word": "thoughtful",
+   "pos": "adjective",
+   "en": "It was very [thoughtful] of you to bring flowers.",
+   "def": "kind and thinking about other people's feelings",
+   "th": "ใส่ใจ มีน้ำใจ",
+   "col": [
+    "how thoughtful",
+    "a thoughtful gift"
+   ],
+   "you": "What's the kindest gift you've received?",
+   "emoji": "💐",
+   "art": "m3:happy:holdR@l,f4:happy:chest@r! | flower@hR*0.8 hearts@side1"
+  },
+  {
+   "id": "timely",
+   "word": "timely",
+   "pos": "adjective",
+   "en": "Thanks for the [timely] reminder about the meeting.",
+   "def": "happening at exactly the right time",
+   "th": "ทันเวลา ถูกจังหวะ",
+   "col": [
+    "a timely reminder",
+    "in a timely manner"
+   ],
+   "you": "When did help arrive at just the right moment?",
+   "emoji": "⏱️",
+   "art": "f2:happy:holdR@sl | phone@hR*0.6 clock@150/90*1.2 check@182/56*0.8"
+  },
+  {
+   "id": "transparent",
+   "word": "transparent",
+   "pos": "adjective",
+   "en": "The jar is [transparent], so you can see what's inside.",
+   "def": "clear enough to see through",
+   "th": "โปร่งใส ใส",
+   "col": [
+    "transparent plastic",
+    "a transparent process"
+   ],
+   "you": "Do you prefer clear storage boxes?",
+   "emoji": "🫙",
+   "art": "m4:curious:point@sl | glassempty@150/120*1.8 ball@150/132*0.6"
+  },
+  {
+   "id": "tremendous",
+   "word": "tremendous",
+   "pos": "adjective",
+   "en": "She's made [tremendous] progress in English this year.",
+   "def": "very great in amount or level",
+   "th": "มหาศาล อย่างมาก",
+   "col": [
+    "a tremendous amount",
+    "tremendous support"
+   ],
+   "you": "In what area have you improved a lot?",
+   "emoji": "💥",
+   "art": "f3:excited:up@sl | progress@150/100*1.8 arrowup@176/50*0.9 stars@130/50"
+  },
+  {
+   "id": "troubled",
+   "word": "troubled",
+   "pos": "adjective",
+   "en": "He looked [troubled] after the phone call.",
+   "def": "worried and anxious",
+   "th": "กังวล วิตก",
+   "col": [
+    "a troubled look",
+    "troubled times"
+   ],
+   "you": "What do you do when you feel worried?",
+   "emoji": "😟",
+   "art": "m2:worried:hold | phone@hC/0/-6*0.6 gloom@top sweat@side"
+  },
+  {
+   "id": "underlying",
+   "word": "underlying",
+   "pos": "adjective",
+   "en": "Stress is often the [underlying] cause of headaches.",
+   "def": "real but hidden beneath the surface",
+   "th": "ที่เป็นสาเหตุแท้จริง ที่แฝงอยู่",
+   "col": [
+    "the underlying cause",
+    "an underlying problem"
+   ],
+   "you": "What is the real cause of your stress?",
+   "emoji": "🧩",
+   "art": "f5:sorry:face@sl | stars@top/0/6 think@150/60*1.3 papers@150/58*0.6"
+  },
+  {
+   "id": "unprecedented",
+   "word": "unprecedented",
+   "pos": "adjective",
+   "en": "The city saw an [unprecedented] number of tourists this summer.",
+   "def": "never happened before",
+   "th": "ไม่เคยมีมาก่อน",
+   "col": [
+    "unprecedented levels",
+    "on an unprecedented scale"
+   ],
+   "you": "What never-seen-before event have you lived through?",
+   "emoji": "📈",
+   "art": "m1:surprised:face@sl | suitcase@128/170*0.6 suitcase@156/170*0.6 suitcase@184/170*0.6 arrowup@156/96*1.2 exclaim@186/50"
+  },
+  {
+   "id": "urgent",
+   "word": "urgent",
+   "pos": "adjective",
+   "en": "Sorry, I have to take this; it's [urgent].",
+   "def": "needing attention immediately",
+   "th": "ด่วน",
+   "col": [
+    "an urgent message",
+    "urgent care"
+   ],
+   "you": "What makes a message urgent for you?",
+   "emoji": "🚨",
+   "art": "m3:worried:phone | phone@hR/0/2*0.7 exclaim@side exclaim@36/60"
+  },
+  {
+   "id": "vague",
+   "word": "vague",
+   "pos": "adjective",
+   "en": "His answer was so [vague] that nobody understood the plan.",
+   "def": "not clear or detailed",
+   "th": "คลุมเครือ",
+   "col": [
+    "a vague answer",
+    "a vague idea"
+   ],
+   "you": "When have you given an unclear answer?",
+   "emoji": "🌫️",
+   "art": "m4:neutral:shrug@l,f1:thinking@r! | fog@100/26*1.1 question@side1"
+  },
+  {
+   "id": "varied",
+   "word": "varied",
+   "pos": "adjective",
+   "en": "My job is very [varied]; every day is different.",
+   "def": "including many different types",
+   "th": "หลากหลาย",
+   "col": [
+    "a varied diet",
+    "varied experience"
+   ],
+   "you": "Is your job varied or routine?",
+   "emoji": "🎨",
+   "art": "f4:happy:out@sl | plane@140/50*0.7 laptop@182/80*0.6 clipboard@140/140*0.6 headset@182/150*0.6"
+  },
+  {
+   "id": "verbal",
+   "word": "verbal",
+   "pos": "adjective",
+   "en": "We made a [verbal] agreement, but nothing in writing.",
+   "def": "spoken, not written",
+   "th": "ด้วยวาจา",
+   "col": [
+    "a verbal agreement",
+    "a verbal warning"
+   ],
+   "you": "Do you trust spoken agreements?",
+   "emoji": "🗣️",
+   "art": "m2:happy:out@l,m5:happy:out@r! | handshake@100/30*1.3 papers@100/168*0.6 cross@100/168*0.7"
+  },
+  {
+   "id": "viable",
+   "word": "viable",
+   "pos": "adjective",
+   "en": "Is solar power a [viable] option for our building?",
+   "def": "able to work successfully",
+   "th": "เป็นไปได้ ทำได้จริง",
+   "col": [
+    "a viable option",
+    "commercially viable"
+   ],
+   "you": "What plan of yours is realistic for next year?",
+   "emoji": "☀️",
+   "art": "m3:thinking:point@sl | ^building@150/106*1.5 sun@150/34*0.8 question@184/70*0.8"
+  },
+  {
+   "id": "vicious",
+   "word": "vicious",
+   "pos": "adjective",
+   "en": "The dog looked [vicious], but it was actually friendly.",
+   "def": "violent and dangerous, or very cruel",
+   "th": "ดุร้าย โหดร้าย",
+   "col": [
+    "a vicious dog",
+    "a vicious circle"
+   ],
+   "you": "Are you afraid of big dogs?",
+   "emoji": "🐕",
+   "art": "f1:worried@sl | dog@150/152*1.4 anger@168/108*0.8"
+  },
+  {
+   "id": "worthwhile",
+   "word": "worthwhile",
+   "pos": "adjective",
+   "en": "The long training was hard but totally [worthwhile].",
+   "def": "worth the time, money or effort",
+   "th": "คุ้มค่า",
+   "col": [
+    "a worthwhile cause",
+    "well worthwhile"
+   ],
+   "you": "What was hard but worth it for you?",
+   "emoji": "💪",
+   "art": "f5:excited:up@sl | cap@top/0/10*0.9 plane@150/70*1.0 medal@150/154*0.8"
+  },
+  {
+   "id": "worthy",
+   "word": "worthy",
+   "pos": "adjective",
+   "en": "She's a [worthy] winner of this year's award.",
+   "def": "deserving respect or a prize",
+   "th": "สมควร คู่ควร",
+   "col": [
+    "a worthy winner",
+    "worthy of"
+   ],
+   "you": "Who is a good role model for you?",
+   "emoji": "🎖️",
+   "art": "f2:happy:chest@sl | medal@belly/0/-14*0.7 trophy@150/116*1.2 stars@150/60*0.9"
+  }
+ ]
+}

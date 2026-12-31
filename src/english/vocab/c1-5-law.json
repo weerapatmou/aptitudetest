@@ -1,0 +1,386 @@
+{
+ "id": "c1-5-law",
+ "title": "Law and justice 2",
+ "th": "กฎหมายและความยุติธรรม 2",
+ "emoji": "⚖️",
+ "bg": "#eef1f7",
+ "section": "c1",
+ "cards": [
+  {
+   "id": "plea",
+   "word": "plea",
+   "pos": "noun",
+   "en": "The defendant entered a [plea] of not guilty.",
+   "def": "a formal answer in court saying whether you did the crime; also an urgent request",
+   "th": "คำให้การ (ในศาล) คำวิงวอน",
+   "col": [
+    "enter a plea",
+    "a guilty plea",
+    "a plea for help"
+   ],
+   "you": "Have you ever made a plea for help online?",
+   "emoji": "⚖️",
+   "art": "m2:worried:chest@l,od:neutral:point@r! | ^courthouse@100/44*0.7 gavel@hR1/2/-6*0.7 say@side/0/-6*0.9 cross@side/0/-8*0.5"
+  },
+  {
+   "id": "plead",
+   "word": "plead",
+   "pos": "verb",
+   "en": "She [pleaded] with the gate agent to let her board.",
+   "def": "ask for something in an emotional, urgent way",
+   "th": "อ้อนวอน ขอร้อง",
+   "col": [
+    "plead with someone",
+    "plead for mercy",
+    "plead guilty"
+   ],
+   "you": "When did you last plead with someone?",
+   "emoji": "🙏",
+   "art": "f3:sorry:chest@l,m4:annoyed@r! | ^gate@100/60*1 ticket@100/150*0.7 tear@eyes/-12/4 sweat@side"
+  },
+  {
+   "id": "precedent",
+   "word": "precedent",
+   "pos": "noun",
+   "en": "This ruling could set a [precedent] for similar cases.",
+   "def": "an earlier decision that later decisions follow as an example",
+   "th": "บรรทัดฐาน แบบอย่างที่เคยมีมา",
+   "col": [
+    "set a precedent",
+    "without precedent",
+    "legal precedent"
+   ],
+   "you": "Can you think of a decision that set a precedent at your workplace?",
+   "emoji": "📚",
+   "art": "f5:thinking:point@l | gavel@150/50*0.8 books@128/168*1 arrowright@152/120*0.7 file@180/120*0.7"
+  },
+  {
+   "id": "preside",
+   "word": "preside",
+   "pos": "verb",
+   "en": "An experienced judge [presided] over the trial.",
+   "def": "be the person in charge of a formal meeting or court",
+   "th": "เป็นประธาน (การประชุม/ศาล)",
+   "col": [
+    "preside over a meeting",
+    "preside over a case"
+   ],
+   "you": "Have you ever presided over a meeting?",
+   "emoji": "🧑‍⚖️",
+   "art": "od:neutral:point@sc | ^courthouse@100/40*0.7 table@100/178*1.7 gavel@hR/2/-6*0.9"
+  },
+  {
+   "id": "proceeding",
+   "word": "proceeding",
+   "pos": "noun",
+   "en": "The company started legal [proceedings] against its former partner.",
+   "def": "the official steps of a case in court",
+   "th": "การดำเนินคดี กระบวนการทางกฎหมาย",
+   "col": [
+    "legal proceedings",
+    "court proceedings",
+    "start proceedings"
+   ],
+   "you": "Why do companies start legal proceedings?",
+   "emoji": "📑",
+   "art": "m4:annoyed:hold@l | papers@hC/0/-4*0.8 ^courthouse@150/100*1.2 file@172/172*0.7"
+  },
+  {
+   "id": "prosecute",
+   "word": "prosecute",
+   "pos": "verb",
+   "en": "Shoplifters will be [prosecuted].",
+   "def": "officially accuse someone of a crime in a court",
+   "th": "ดำเนินคดี ฟ้องร้อง",
+   "col": [
+    "prosecute someone for fraud",
+    "be prosecuted"
+   ],
+   "you": "Do you think shoplifters should always be prosecuted?",
+   "emoji": "🚨",
+   "art": "m3:worried:point@l | ^shopfront@150/112*1.2 police@170/46*0.8 gavel@124/46*0.8"
+  },
+  {
+   "id": "prosecution",
+   "word": "prosecution",
+   "pos": "noun",
+   "en": "The [prosecution] called its first witness this morning.",
+   "def": "the lawyers who try to prove in court that someone is guilty",
+   "th": "ฝ่ายโจทก์ ฝ่ายอัยการ",
+   "col": [
+    "the prosecution case",
+    "face prosecution"
+   ],
+   "you": "Would you rather work for the prosecution or the defence?",
+   "emoji": "⚖️",
+   "art": "f2:neutral:point@l,m5:worried@r! | ^courthouse@100/40*0.7 scales@100/150*0.8 sweat@side1"
+  },
+  {
+   "id": "prosecutor",
+   "word": "prosecutor",
+   "pos": "noun",
+   "en": "The [prosecutor] showed the jury a photo from the security camera.",
+   "def": "the lawyer whose job is to prove someone is guilty",
+   "th": "อัยการ",
+   "col": [
+    "public prosecutor",
+    "state prosecutor"
+   ],
+   "you": "What skills does a good prosecutor need?",
+   "emoji": "👩‍⚖️",
+   "art": "f4:neutral:point@l | ^board@150/96*1.3 camera@150/88*0.6 scales@150/168*0.7"
+  },
+  {
+   "id": "ruling",
+   "word": "ruling",
+   "pos": "noun",
+   "en": "The court's [ruling] will be announced on Friday.",
+   "def": "an official decision made by a judge or court",
+   "th": "คำวินิจฉัย คำตัดสิน",
+   "col": [
+    "a court ruling",
+    "make a ruling",
+    "overturn a ruling"
+   ],
+   "you": "Which court ruling have you heard about recently?",
+   "emoji": "🔨",
+   "art": "od:neutral:holdR@l | ^courthouse@150/96*1.2 gavel@hR/2/-6*0.9 calendar@150/172*0.6"
+  },
+  {
+   "id": "regulator",
+   "word": "regulator",
+   "pos": "noun",
+   "en": "The aviation [regulator] grounded the aircraft after the incident.",
+   "def": "an official body that makes sure a business follows the rules",
+   "th": "หน่วยงานกำกับดูแล",
+   "col": [
+    "aviation regulator",
+    "financial regulator",
+    "energy regulator"
+   ],
+   "you": "Which regulator controls airlines in your country?",
+   "emoji": "🛂",
+   "art": "f1:neutral:hold@l | clipboard@hC/0/-6*0.8 ^hangar@150/120*1.1 plane@150/150*0.6 noentry@170/46*0.8"
+  },
+  {
+   "id": "regulatory",
+   "word": "regulatory",
+   "pos": "adjective",
+   "en": "The new aircraft needs [regulatory] approval before it can fly.",
+   "def": "connected with official rules and the bodies that enforce them",
+   "th": "ด้านกฎระเบียบ การกำกับดูแล",
+   "col": [
+    "regulatory approval",
+    "regulatory body",
+    "regulatory changes"
+   ],
+   "you": "What regulatory rules affect your job?",
+   "emoji": "📋",
+   "art": "m5:thinking:hold@l | file@hC/0/-4*0.8 plane@150/60*0.9 check@180/40*0.6 clipboard@150/150*0.9"
+  },
+  {
+   "id": "sanction",
+   "word": "sanction",
+   "pos": "noun",
+   "en": "Several countries imposed trade [sanctions] on the regime.",
+   "def": "an official punishment against a country, often blocking trade",
+   "th": "มาตรการคว่ำบาตร",
+   "col": [
+    "impose sanctions",
+    "economic sanctions",
+    "lift sanctions"
+   ],
+   "you": "Do you think sanctions really work?",
+   "emoji": "🚫",
+   "art": "f3:neutral:point@l | ship@150/130*1.2 waves@150/176*1.2 noentry@150/56*1"
+  },
+  {
+   "id": "scrutiny",
+   "word": "scrutiny",
+   "pos": "noun",
+   "en": "The minister's spending is under close [scrutiny].",
+   "def": "careful, detailed checking, often by the public or the media",
+   "th": "การตรวจสอบอย่างละเอียด",
+   "col": [
+    "under scrutiny",
+    "public scrutiny",
+    "close scrutiny"
+   ],
+   "you": "Which public figures face the most scrutiny?",
+   "emoji": "🔍",
+   "art": "m1:worried:shrug@sc | magnifier@44/74*1.3 camera@166/70*0.8 newspaper@34/156*0.7 sweat@side"
+  },
+  {
+   "id": "safeguard",
+   "word": "safeguard",
+   "pos": "noun",
+   "en": "Strong passwords are a basic [safeguard] against hackers.",
+   "def": "something that protects against harm or loss",
+   "th": "มาตรการป้องกัน สิ่งคุ้มกัน",
+   "col": [
+    "a safeguard against",
+    "put safeguards in place"
+   ],
+   "you": "What safeguards do you use online?",
+   "emoji": "🛡️",
+   "art": "f2:happy:point@l | laptop@150/150*1.2 lock@150/80*1 check@178/56*0.6"
+  },
+  {
+   "id": "protocol",
+   "word": "protocol",
+   "pos": "noun",
+   "en": "Pilots follow a strict [protocol] when an engine fails.",
+   "def": "a set of official steps for dealing with a situation",
+   "th": "ระเบียบปฏิบัติ ขั้นตอนมาตรฐาน",
+   "col": [
+    "safety protocol",
+    "follow protocol",
+    "break protocol"
+   ],
+   "you": "What protocol do you follow in an emergency?",
+   "emoji": "📋",
+   "art": "m2:neutral:hold@l | clipboard@hC/0/-6*0.9 ^panel@150/90*1.1 exclaim@170/40"
+  },
+  {
+   "id": "provision",
+   "word": "provision",
+   "pos": "noun",
+   "en": "The contract includes a [provision] for paid sick leave.",
+   "def": "a part of a law or contract that deals with one point",
+   "th": "ข้อกำหนด บทบัญญัติ",
+   "col": [
+    "a provision for",
+    "make provision for",
+    "legal provision"
+   ],
+   "you": "Does your contract have a provision for working from home?",
+   "emoji": "📄",
+   "art": "f5:curious:point@l | papers@146/104*1.4 pointer@180/104*1 pills@150/166*0.9"
+  },
+  {
+   "id": "scam",
+   "word": "scam",
+   "pos": "noun",
+   "en": "That email promising free money is obviously a [scam].",
+   "def": "a dishonest plan to trick people out of their money",
+   "th": "การหลอกลวง กลโกง",
+   "col": [
+    "an online scam",
+    "fall for a scam",
+    "scam artist"
+   ],
+   "you": "Have you ever received a scam message?",
+   "emoji": "🎣",
+   "art": "m3:annoyed:point@l | ^monitor@150/120*1.3 envelope@150/106*0.6 money@150/48*0.9 cross@150/106*1.1"
+  },
+  {
+   "id": "seize",
+   "word": "seize",
+   "pos": "verb",
+   "en": "Customs officers [seized] two tonnes of fake goods.",
+   "def": "take something by force or by law",
+   "th": "ยึด",
+   "col": [
+    "seize goods",
+    "seize power",
+    "seize the opportunity"
+   ],
+   "you": "When did you last seize an opportunity?",
+   "emoji": "📦",
+   "art": "m4:neutral:hold@l | police@top/0/10*0.95 box@hC/0/-2*0.8 box@150/168*1 box@168/132*0.8"
+  },
+  {
+   "id": "raid",
+   "word": "raid",
+   "pos": "noun",
+   "en": "Police found stolen goods during a [raid] on the warehouse.",
+   "def": "a sudden visit by police to search a place",
+   "th": "การบุกตรวจค้น",
+   "col": [
+    "a police raid",
+    "dawn raid",
+    "raid a building"
+   ],
+   "you": "Have you seen a police raid in a film?",
+   "emoji": "🚔",
+   "art": "m5:neutral:point@l | police@top/0/10*0.95 ^barn@150/110*1.1 exclaim@182/46"
+  },
+  {
+   "id": "rape",
+   "word": "rape",
+   "pos": "noun",
+   "en": "The newspaper reported a fall in [rape] cases this year.",
+   "def": "a serious crime of forcing someone to have sex",
+   "th": "การข่มขืน (อาชญากรรม)",
+   "col": [
+    "rape case",
+    "report a rape"
+   ],
+   "you": "Where can victims of crime get support in your city?",
+   "emoji": "📰",
+   "art": "f1:neutral:hold@sc | newspaper@hC/0/-4*1 arrowdown@168/60*0.9 ^courthouse@40/50*0.6"
+  },
+  {
+   "id": "restraint",
+   "word": "restraint",
+   "pos": "noun",
+   "en": "Both sides were asked to show [restraint] after the argument.",
+   "def": "calm control over your actions and feelings",
+   "th": "ความอดกลั้น การยับยั้งชั่งใจ",
+   "col": [
+    "show restraint",
+    "exercise restraint",
+    "self-restraint"
+   ],
+   "you": "When do you need to show restraint?",
+   "emoji": "🤐",
+   "art": "m1:annoyed@sl,f4:neutral:out@sc,m3:annoyed@sr! | anger@side*0.8 anger@side2*0.8"
+  },
+  {
+   "id": "revenge",
+   "word": "revenge",
+   "pos": "noun",
+   "en": "The movie is about a man seeking [revenge] on his old boss.",
+   "def": "hurting someone because they hurt you first",
+   "th": "การแก้แค้น",
+   "col": [
+    "take revenge",
+    "seek revenge",
+    "get revenge"
+   ],
+   "you": "Do you think revenge ever makes people feel better?",
+   "emoji": "😤",
+   "art": "m2:curious:hold@l | popcorn@hC/0/-4*0.7 ^tv@150/104*1.4 anger@150/96*0.8"
+  },
+  {
+   "id": "sin",
+   "word": "sin",
+   "pos": "noun",
+   "en": "Wasting good food feels like a [sin] to my grandmother.",
+   "def": "an act that breaks religious or moral rules; also anything very wrong",
+   "th": "บาป",
+   "col": [
+    "commit a sin",
+    "a deadly sin"
+   ],
+   "you": "What feels like a sin to you?",
+   "emoji": "😇",
+   "art": "om:annoyed:point@l | trash@150/170*1.1 ricebowl@150/124*0.9 anger@side"
+  },
+  {
+   "id": "slavery",
+   "word": "slavery",
+   "pos": "noun",
+   "en": "The museum tells the history of [slavery] in the region.",
+   "def": "a system where people are owned by others and forced to work",
+   "th": "ระบบทาส",
+   "col": [
+    "abolish slavery",
+    "the history of slavery"
+   ],
+   "you": "What historical museum would you like to visit?",
+   "emoji": "🏛️",
+   "art": "f2:thinking:point@l | ^museum@150/110*1.2 bookopen@150/172*0.7"
+  }
+ ]
+}

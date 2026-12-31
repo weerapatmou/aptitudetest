@@ -3,6 +3,8 @@
  "title": "Flying and the cockpit",
  "th": "การบินและห้องนักบิน",
  "emoji": "🛫",
+ "bg": "#e6eef9",
+ "section": "everyday",
  "cards": [
   {
    "id": "runway",
@@ -16,8 +18,9 @@
     "runway lights"
    ],
    "you": "Have you ever watched planes on the runway?",
-   "jp": "滑走路",
-   "emoji": "🛬"
+   "emoji": "🛬",
+   "art": "| ^runway@100/150*1.7 ^tower@178/100*0.9 plane@100/110*0.5",
+   "jp": "滑走路"
   },
   {
    "id": "take-off",
@@ -31,8 +34,9 @@
     "takeoff"
    ],
    "you": "Do you like the moment of take-off?",
-   "jp": "離陸",
-   "emoji": "🛫"
+   "emoji": "🛫",
+   "art": "| ^runway@100/178*1.7 ^cloud@160/40*0.7 lines@40/134*1~-20 plane@104/100*1.3~-20",
+   "jp": "離陸"
   },
   {
    "id": "land",
@@ -46,8 +50,9 @@
     "a smooth landing"
    ],
    "you": "What's the best landing you've felt?",
-   "jp": "着陸",
-   "emoji": "🛬"
+   "emoji": "🛬",
+   "art": "| #d6dbe6 ^cloudgray@50/30*1.1 ^rain@50/56 ^rain@150/60 ^runway@100/180*1.7 plane@110/110*1.2~12",
+   "jp": "着陸"
   },
   {
    "id": "cockpit",
@@ -61,8 +66,9 @@
     "flight deck"
    ],
    "you": "What do you imagine in a cockpit?",
-   "jp": "コックピット",
-   "emoji": "🎛️"
+   "emoji": "🎛️",
+   "art": "m4:happy@4/40/0.8,m1@100/40/0.8! | cap@top/0/10*0.85 cap@top1/0/10*0.85 panel@100/172*2.4",
+   "jp": "コックピット"
   },
   {
    "id": "cabin-crew",
@@ -76,8 +82,9 @@
     "flight attendant"
    ],
    "you": "What do cabin crew do in an emergency?",
-   "jp": "客室乗務員",
-   "emoji": "💁"
+   "emoji": "💁",
+   "art": "f2:happy:hold@l | ^seat@154/150*1.2 tray@hC/0/-4",
+   "jp": "客室乗務員"
   },
   {
    "id": "captain",
@@ -91,8 +98,9 @@
     "captain's announcement"
    ],
    "you": "What makes a good captain?",
-   "jp": "パイロット 機長",
-   "emoji": "👨‍✈️"
+   "emoji": "👨‍✈️",
+   "art": "m4:happy:phone | cap@top/0/10 mic@hR/-2/2*0.5 say@166/40*0.7",
+   "jp": "パイロット 機長"
   },
   {
    "id": "first-officer",
@@ -106,8 +114,9 @@
     "co-pilot"
    ],
    "you": "What does a first officer do?",
-   "jp": "副操縦士",
-   "emoji": "🧑‍✈️"
+   "emoji": "🧑‍✈️",
+   "art": "m1:hold | cap@top/0/10 panel@100/186*2",
+   "jp": "副操縦士"
   },
   {
    "id": "uniform",
@@ -121,8 +130,9 @@
     "wear a uniform"
    ],
    "you": "Do you like wearing a uniform?",
-   "jp": "制服 パイロット",
-   "emoji": "🎖️"
+   "emoji": "🎖️",
+   "art": "m4:happy | cap@top/0/10 sparkle@40/80 sparkle@162/70*0.8",
+   "jp": "制服 パイロット"
   },
   {
    "id": "air-traffic-control",
@@ -136,8 +146,9 @@
     "the tower"
    ],
    "you": "Would you like to work in air traffic control?",
-   "jp": "管制塔",
-   "emoji": "🗼"
+   "emoji": "🗼",
+   "art": "f3@r! | ^tower@44/110*1.6 ^plane@150/46*0.7~-10 headset@eyes/0/-6*1.4",
+   "jp": "管制塔"
   },
   {
    "id": "seat-belt-sign",
@@ -151,8 +162,9 @@
     "turn off the sign"
    ],
    "you": "Do you keep your seat belt on all flight?",
-   "jp": "シートベルト サイン",
-   "emoji": "💺"
+   "emoji": "💺",
+   "art": "f1:hold@55/92/0.62 | ^seatsign@100/66*2.2 seatbelt@hC*0.6 note@164/36*1.2",
+   "jp": "シートベルト サイン"
   },
   {
    "id": "altitude",
@@ -166,8 +178,9 @@
     "gain altitude"
    ],
    "you": "What altitude do planes usually fly at?",
-   "jp": "高度 飛行機",
-   "emoji": "📈"
+   "emoji": "📈",
+   "art": "| ^cloud@50/152 ^cloud@150/172*1.2 plane@110/86*1.2 altimeter@40/40*0.9",
+   "jp": "高度 飛行機"
   },
   {
    "id": "taxi",
@@ -181,8 +194,9 @@
     "taxiway"
    ],
    "you": "How long do planes taxi at big airports?",
-   "jp": "飛行機 地上走行",
-   "emoji": "🛞"
+   "emoji": "🛞",
+   "art": "| ^runway@100/180*1.7 ^tower@172/100*0.9 plane@90/132 arrowright@140/160*0.9",
+   "jp": "飛行機 地上走行"
   },
   {
    "id": "emergency-exit",
@@ -196,8 +210,9 @@
     "nearest exit"
    ],
    "you": "Do you check where the exits are?",
-   "jp": "非常口",
-   "emoji": "🚨"
+   "emoji": "🚨",
+   "art": "f2:point@l | ^exit@100/36*1.6 planewindow@160/124*0.9",
+   "jp": "非常口"
   },
   {
    "id": "life-jacket",
@@ -211,8 +226,9 @@
     "inflate"
    ],
    "you": "Have you ever worn a life jacket?",
-   "jp": "救命胴衣",
-   "emoji": "🦺"
+   "emoji": "🦺",
+   "art": "m2 | lifevest@belly/0/-6*1.4",
+   "jp": "救命胴衣"
   },
   {
    "id": "simulator",
@@ -226,8 +242,9 @@
     "sim session"
    ],
    "you": "What would you practise in a simulator?",
-   "jp": "フライトシミュレーター",
-   "emoji": "🕹️"
+   "emoji": "🕹️",
+   "art": "f4:excited@l | ^simulator@138/122*1.6",
+   "jp": "フライトシミュレーター"
   },
   {
    "id": "checklist",
@@ -241,8 +258,9 @@
     "pre-flight check"
    ],
    "you": "What checklist do you use in daily life?",
-   "jp": "チェックリスト",
-   "emoji": "✅"
+   "emoji": "✅",
+   "art": "m4:hold | cap@top/0/10 clipboard@hC/0/-10",
+   "jp": "チェックリスト"
   },
   {
    "id": "crosswind",
@@ -256,8 +274,9 @@
     "crosswind landing"
    ],
    "you": "Why is a crosswind landing difficult?",
-   "jp": "横風 着陸",
-   "emoji": "🌬️"
+   "emoji": "🌬️",
+   "art": "| ^windsock@40/120*1.3 ^runway@100/186*1.7 wind@62/50 plane@124/92*1.1~-8",
+   "jp": "横風 着陸"
   },
   {
    "id": "headset",
@@ -271,8 +290,9 @@
     "pilot headset"
    ],
    "you": "When do you use a headset?",
-   "jp": "ヘッドセット",
-   "emoji": "🎧"
+   "emoji": "🎧",
+   "art": "f3:happy:face | headset@eyes/0/-6*1.4",
+   "jp": "ヘッドセット"
   },
   {
    "id": "briefing",
@@ -286,8 +306,9 @@
     "safety briefing"
    ],
    "you": "What would you say in a briefing?",
-   "jp": "打ち合わせ 乗務員",
-   "emoji": "🗒️"
+   "emoji": "🗒️",
+   "art": "m4:point@60/52/0.75!,f2@124/60/0.7! | ^board@40/90 cap@top/0/10*0.95",
+   "jp": "打ち合わせ 乗務員"
   },
   {
    "id": "hangar",
@@ -301,8 +322,9 @@
     "maintenance"
    ],
    "you": "What would you like to see inside a hangar?",
-   "jp": "格納庫",
-   "emoji": "🏗️"
+   "emoji": "🏗️",
+   "art": "m3:happy:holdR@146/100/0.55 | ^hangar@100/120*1.9 wrench@hR/4/-4*0.8",
+   "jp": "格納庫"
   }
  ]
 }

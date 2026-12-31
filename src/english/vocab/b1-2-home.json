@@ -1,0 +1,346 @@
+{
+ "id": "b1-2-home",
+ "title": "Home and things",
+ "th": "บ้านและข้าวของ",
+ "emoji": "🏠",
+ "bg": "#eef5ea",
+ "section": "b1",
+ "cards": [
+  {
+   "id": "fence",
+   "word": "fence",
+   "pos": "noun",
+   "en": "Our dog jumped over the [fence] again.",
+   "def": "a wall made of wood or wire around a garden or field",
+   "th": "รั้ว",
+   "col": [
+    "garden fence",
+    "a wooden fence",
+    "climb over the fence"
+   ],
+   "you": "Is there a fence around your home?",
+   "emoji": "🚧",
+   "art": "m1:surprised:out@l | ^fence@146/168*1.1 dog@146/104*1.3~-20 lines@108/116*0.8"
+  },
+  {
+   "id": "garage",
+   "word": "garage",
+   "pos": "noun",
+   "en": "I always park the car in the [garage].",
+   "def": "a building or room at a house for keeping a car",
+   "th": "โรงรถ",
+   "col": [
+    "park in the garage",
+    "a double garage",
+    "garage door"
+   ],
+   "you": "Does your home have a garage?",
+   "emoji": "🚗",
+   "art": "f4:happy:wave@l | ^house@150/124*1.5 car@152/166*0.8"
+  },
+  {
+   "id": "heating",
+   "word": "heating",
+   "pos": "noun",
+   "en": "The [heating] is broken, so the room is freezing.",
+   "def": "a system that keeps a building warm",
+   "th": "ระบบทำความร้อน ฮีตเตอร์",
+   "col": [
+    "turn on the heating",
+    "central heating",
+    "the heating is off"
+   ],
+   "you": "Do homes where you live need heating?",
+   "emoji": "🔥",
+   "art": "m3:worried:hold | thermo@166/70*1.1 heat@166/130*0.8 cross@166/130*0.8 cold@hC/0/-8 snow@36/44*0.7"
+  },
+  {
+   "id": "frame",
+   "word": "frame",
+   "pos": "noun",
+   "en": "I put our wedding photo in a silver [frame].",
+   "def": "a border that goes around a picture or window",
+   "th": "กรอบ กรอบรูป",
+   "col": [
+    "photo frame",
+    "picture frame",
+    "window frame"
+   ],
+   "you": "Do you keep photos in frames at home?",
+   "emoji": "🖼️",
+   "art": "f2:happy:hold | frame@hC/0/-8*1.1 hearts@side*0.6"
+  },
+  {
+   "id": "glove",
+   "word": "glove",
+   "pos": "noun",
+   "en": "It's freezing. I wish I'd brought my [gloves].",
+   "def": "a piece of clothing you wear on your hand",
+   "th": "ถุงมือ",
+   "col": [
+    "a pair of gloves",
+    "rubber gloves",
+    "wear gloves"
+   ],
+   "you": "When do you wear gloves?",
+   "emoji": "🧤",
+   "art": "f1:worried:hold@l | cold@side think@154/54*1.1 glove@154/52*0.7 snow@182/140*0.7 snow@140/150*0.6"
+  },
+  {
+   "id": "hang",
+   "word": "hang",
+   "pos": "verb",
+   "en": "You can [hang] your coat behind the door.",
+   "def": "put something up so it is held from the top",
+   "th": "แขวน",
+   "col": [
+    "hang up your coat",
+    "hang a picture",
+    "hang the washing"
+   ],
+   "you": "Where do you hang your clothes?",
+   "emoji": "🧥",
+   "art": "m2:happy:point@l | ^door@150/118*1.3 coat@130/96*0.9"
+  },
+  {
+   "id": "mess",
+   "word": "mess",
+   "pos": "noun",
+   "en": "Sorry about the [mess]. I haven't cleaned up yet.",
+   "def": "an untidy or dirty state",
+   "th": "ความรก ความเลอะเทอะ",
+   "col": [
+    "make a mess",
+    "what a mess",
+    "clean up the mess"
+   ],
+   "you": "Is your room a mess right now?",
+   "emoji": "🧦",
+   "art": "f4:sorry:face | shirt@36/172*0.7~30 papers@164/176*0.7~-20 shoe@176/140*0.6~40 books@36/130*0.6~-15"
+  },
+  {
+   "id": "neat",
+   "word": "neat",
+   "pos": "adjective",
+   "en": "Your desk is always so [neat] and tidy.",
+   "def": "tidy, with everything in its place",
+   "th": "เรียบร้อย เป็นระเบียบ",
+   "col": [
+    "neat and tidy",
+    "neat handwriting",
+    "keep it neat"
+   ],
+   "you": "Are you a neat person?",
+   "emoji": "✨",
+   "art": "m5:happy:point@l | desk@148/176*1.1 sparkle@180/110 sparkle@120/110*0.6"
+  },
+  {
+   "id": "nail",
+   "word": "nail",
+   "pos": "noun",
+   "en": "Can you put a [nail] in the wall for this picture?",
+   "def": "a thin pointed piece of metal you hit into wood or a wall",
+   "th": "ตะปู",
+   "col": [
+    "hammer a nail",
+    "a rusty nail",
+    "nail it to the wall"
+   ],
+   "you": "Have you ever put a nail in a wall?",
+   "emoji": "🔨",
+   "art": "m1:happy:holdR@l | frame@hR/4/-10*0.7 hammernail@156/90*1.3"
+  },
+  {
+   "id": "needle",
+   "word": "needle",
+   "pos": "noun",
+   "en": "Have you got a [needle] and thread? My button came off.",
+   "def": "a very thin pointed piece of metal used for sewing",
+   "th": "เข็ม",
+   "col": [
+    "needle and thread",
+    "thread a needle",
+    "sewing needle"
+   ],
+   "you": "Can you sew a button?",
+   "emoji": "🪡",
+   "art": "f5:thinking:hold | shirt@hC/0/0*0.8 needle@150/104*1.5"
+  },
+  {
+   "id": "pin",
+   "word": "pin",
+   "pos": "verb",
+   "en": "Can you [pin] this notice to the board?",
+   "def": "fix something in place with a small sharp pin",
+   "th": "ปักหมุด ติดด้วยเข็มหมุด",
+   "col": [
+    "pin it up",
+    "pin a note",
+    "drawing pin"
+   ],
+   "you": "What do you pin on your wall or board?",
+   "emoji": "📌",
+   "art": "f3:happy:holdR@l | ^board@152/92*1.3 papers@hR/4/-10*0.6"
+  },
+  {
+   "id": "pipe",
+   "word": "pipe",
+   "pos": "noun",
+   "en": "Water is leaking from a [pipe] under the sink.",
+   "def": "a tube that carries water or gas",
+   "th": "ท่อ",
+   "col": [
+    "a water pipe",
+    "a burst pipe",
+    "fix a pipe"
+   ],
+   "you": "Who fixes things in your home?",
+   "emoji": "🔧",
+   "art": "m4:worried:holdR@l | wrench@hR/2/-6*0.8 pipe@152/96*1.5 drops@156/136*0.7 puddle@152/178*1.2"
+  },
+  {
+   "id": "leather",
+   "word": "leather",
+   "pos": "noun",
+   "en": "This bag is made of real [leather].",
+   "def": "material made from animal skin, used for bags and shoes",
+   "th": "หนัง (หนังสัตว์)",
+   "col": [
+    "leather bag",
+    "leather jacket",
+    "real leather"
+   ],
+   "you": "Do you own anything made of leather?",
+   "emoji": "👜",
+   "art": "f2:happy:holdR | handbag@hR/4/2*1 sparkle@side*0.8 boot@40/168*0.7"
+  },
+  {
+   "id": "lay",
+   "word": "lay",
+   "pos": "verb",
+   "en": "She [laid] the sleeping baby gently on the bed.",
+   "def": "put something or someone down flat",
+   "th": "วาง (ให้นอนราบ)",
+   "col": [
+    "lay something down",
+    "lay the table",
+    "lay eggs"
+   ],
+   "you": "Who lays the table in your home?",
+   "emoji": "🛏️",
+   "art": "f3:happy:out@l | bed@146/172*1 baby@140/146*0.7~-90 zzz@172/110*0.6"
+  },
+  {
+   "id": "fold",
+   "word": "fold",
+   "pos": "verb",
+   "en": "Can you help me [fold] the laundry?",
+   "def": "bend cloth or paper so one part lies on top of another",
+   "th": "พับ",
+   "col": [
+    "fold clothes",
+    "fold a letter",
+    "fold in half"
+   ],
+   "you": "Do you fold your clothes or just throw them in?",
+   "emoji": "👕",
+   "art": "m2:happy:hold | shirt@hC/0/-4*0.8 shirt@162/178*0.6 shirt@162/166*0.6 basket@40/170*0.7"
+  },
+  {
+   "id": "package",
+   "word": "package",
+   "pos": "noun",
+   "en": "A [package] came for you this morning.",
+   "def": "a box or parcel sent by post",
+   "th": "พัสดุ",
+   "col": [
+    "send a package",
+    "a small package",
+    "deliver a package"
+   ],
+   "you": "When did you last get a package?",
+   "emoji": "📦",
+   "art": "f3:excited:hold | box@hC/0/-4*1.1 sparkle@side*0.8"
+  },
+  {
+   "id": "indoor",
+   "word": "indoor",
+   "pos": "adjective",
+   "en": "The hotel has an [indoor] pool, so we can swim when it rains.",
+   "def": "happening or used inside a building",
+   "th": "ในร่ม ภายในอาคาร",
+   "col": [
+    "indoor pool",
+    "indoor sports",
+    "indoor plants"
+   ],
+   "you": "Do you prefer indoor or outdoor sports?",
+   "emoji": "🏊",
+   "art": "m3:happy@l | ^window@156/54*0.9 rain@156/52*0.6 pool@150/160*1.1"
+  },
+  {
+   "id": "indoors",
+   "word": "indoors",
+   "pos": "adverb",
+   "en": "It's raining, so let's stay [indoors] today.",
+   "def": "inside a building",
+   "th": "ในบ้าน ข้างใน",
+   "col": [
+    "stay indoors",
+    "go indoors",
+    "keep indoors"
+   ],
+   "you": "What do you do indoors on a rainy day?",
+   "emoji": "🏠",
+   "art": "f1:happy:holdR@l | ^window@152/70*1.1 rain@152/66*0.7 cup@hR/4/-6*0.6"
+  },
+  {
+   "id": "outdoor",
+   "word": "outdoor",
+   "pos": "adjective",
+   "en": "We're having an [outdoor] party in the garden.",
+   "def": "happening outside, not in a building",
+   "th": "กลางแจ้ง",
+   "col": [
+    "outdoor party",
+    "outdoor activities",
+    "outdoor seating"
+   ],
+   "you": "What outdoor activities do you enjoy?",
+   "emoji": "🌳",
+   "art": "f2:happy@l,m4:laugh@r! | ^tree@100/100*1.3 ^sun@170/30*0.6 balloons@100/40*0.6"
+  },
+  {
+   "id": "outdoors",
+   "word": "outdoors",
+   "pos": "adverb",
+   "en": "The kids play [outdoors] every afternoon.",
+   "def": "outside, in the open air",
+   "th": "กลางแจ้ง นอกบ้าน",
+   "col": [
+    "play outdoors",
+    "the great outdoors",
+    "spend time outdoors"
+   ],
+   "you": "How much time do you spend outdoors?",
+   "emoji": "☀️",
+   "art": "m5:happy:wave@l~4 | ^tree@160/118*1.2 ^sun@170/32*0.6 ball@124/168*1"
+  },
+  {
+   "id": "measure",
+   "word": "measure",
+   "pos": "verb",
+   "en": "Let me [measure] the table before we buy it.",
+   "def": "find the exact size or amount of something",
+   "th": "วัด ตวง",
+   "col": [
+    "measure the size",
+    "measure carefully",
+    "tape measure"
+   ],
+   "you": "Have you measured your room?",
+   "emoji": "📏",
+   "art": "m3:thinking:holdR@l | table@146/178*0.9 ruler@146/140*1.1 t:120_cm@146/108*0.9"
+  }
+ ]
+}

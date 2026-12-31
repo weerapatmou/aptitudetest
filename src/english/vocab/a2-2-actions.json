@@ -1,0 +1,250 @@
+{
+ "id": "a2-2-actions",
+ "title": "Doing things",
+ "th": "การกระทำ",
+ "emoji": "🏃",
+ "bg": "#eef5ea",
+ "section": "a2",
+ "cards": [
+  {
+   "id": "disagree",
+   "word": "disagree",
+   "pos": "verb",
+   "en": "I [disagree] with you – I think the blue one is better.",
+   "def": "have a different opinion",
+   "th": "ไม่เห็นด้วย",
+   "col": [
+    "disagree with",
+    "strongly disagree"
+   ],
+   "you": "When did you last disagree with a friend?",
+   "emoji": "🙅",
+   "art": "f2:annoyed@l,m3:annoyed@r! | say@34/30*1 swatch-e05a5a@34/28*0.5 say@166/30*1 swatch-5a8ae0@166/28*0.5"
+  },
+  {
+   "id": "disappear",
+   "word": "disappear",
+   "pos": "verb",
+   "en": "The sun [disappeared] behind the clouds.",
+   "def": "go where it can't be seen any more",
+   "th": "หายไป",
+   "col": [
+    "disappear behind",
+    "suddenly disappear"
+   ],
+   "you": "Have you ever had something disappear from your desk?",
+   "emoji": "🌥️",
+   "art": "m1:curious@l | ^sun@156/50*0.9 cloudgray@156/66*1.4"
+  },
+  {
+   "id": "dream",
+   "word": "dream",
+   "pos": "noun",
+   "en": "I had a strange [dream] last night.",
+   "def": "pictures and stories in your mind while you sleep",
+   "th": "ฝัน ความฝัน",
+   "col": [
+    "have a dream",
+    "a bad dream"
+   ],
+   "you": "Do you remember your dreams?",
+   "emoji": "💭",
+   "art": "f1:happy:sleep@40/50/0.8~-90 | ^bed@102/148*1.25 blanket@122/124 think@150/50 plane@150/48*0.6"
+  },
+  {
+   "id": "enter",
+   "word": "enter",
+   "pos": "verb",
+   "en": "Please take off your shoes before you [enter] the house.",
+   "def": "go or come into a place",
+   "th": "เข้า",
+   "col": [
+    "enter the room",
+    "enter a password"
+   ],
+   "you": "What do you have to show to enter your workplace?",
+   "emoji": "🚪",
+   "art": "f3:happy@l~4 | ^door@150/108*2.2 arrowright@112/150 shoe@70/182*0.5"
+  },
+  {
+   "id": "expect",
+   "word": "expect",
+   "pos": "verb",
+   "en": "We're [expecting] rain this afternoon.",
+   "def": "think something will probably happen",
+   "th": "คาดว่า",
+   "col": [
+    "expect rain",
+    "as expected"
+   ],
+   "you": "What do you expect to happen this weekend?",
+   "emoji": "🌧️",
+   "art": "f2:thinking:holdR@l | umbrellaclosed@hR/4/-4*0.8 think@150/44 cloudgray@150/40*0.5"
+  },
+  {
+   "id": "feed",
+   "word": "feed",
+   "pos": "verb",
+   "en": "Can you [feed] the cat while I'm away?",
+   "def": "give food to a person or animal",
+   "th": "ให้อาหาร",
+   "col": [
+    "feed the cat",
+    "feed the baby"
+   ],
+   "you": "Do you have a pet to feed?",
+   "emoji": "🐱",
+   "art": "m1:happy:point@l | cat@160/170*1 bowl@122/182*0.6"
+  },
+  {
+   "id": "greet",
+   "word": "greet",
+   "pos": "verb",
+   "en": "In Thailand we [greet] people with a wai.",
+   "def": "say hello to someone when you meet",
+   "th": "ทักทาย",
+   "col": [
+    "greet guests",
+    "greet each other"
+   ],
+   "you": "How do people greet each other in your country?",
+   "emoji": "🙏",
+   "art": "f2:happy:hold@l,m4:happy:hold@r! | sparkle@100/50"
+  },
+  {
+   "id": "hide",
+   "word": "hide",
+   "pos": "verb",
+   "en": "My son likes to [hide] behind the big tree.",
+   "def": "go or put something where no one can see",
+   "th": "ซ่อน",
+   "col": [
+    "hide behind",
+    "hide something"
+   ],
+   "you": "Where did you hide things as a child?",
+   "emoji": "🙈",
+   "art": "m1:laugh@30/40/0.8 | tree@100/116*1.9 question@170/50"
+  },
+  {
+   "id": "hold",
+   "word": "hold",
+   "pos": "verb",
+   "en": "Can you [hold] my coffee for a second?",
+   "def": "have something in your hand",
+   "th": "ถือ จับ",
+   "col": [
+    "hold hands",
+    "hold on"
+   ],
+   "you": "What are you holding right now?",
+   "emoji": "☕",
+   "art": "f1:happy:holdR@l,m2:happy:shrug@r! | coffeebig@hR/4/-4*0.6"
+  },
+  {
+   "id": "joke",
+   "word": "joke",
+   "pos": "noun",
+   "en": "He told a [joke] and everyone laughed.",
+   "def": "something funny someone says to make people laugh",
+   "th": "มุกตลก เรื่องตลก",
+   "col": [
+    "tell a joke",
+    "a funny joke"
+   ],
+   "you": "Do you know a good joke in English?",
+   "emoji": "😂",
+   "art": "m3:happy:wave@l,f2:laugh@r! | say@side*0.9 dots@side/0/-2*0.5 tear@eyes1/-18/4"
+  },
+  {
+   "id": "jump",
+   "word": "jump",
+   "pos": "verb",
+   "en": "The kids [jumped] into the pool.",
+   "def": "push yourself up off the ground with your legs",
+   "th": "กระโดด",
+   "col": [
+    "jump into",
+    "jump up and down"
+   ],
+   "you": "Can you jump into cold water?",
+   "emoji": "🏊",
+   "art": "m1:excited:up@40/6/0.85 | pool@100/188*1.6 drops@150/170*1.2"
+  },
+  {
+   "id": "knock",
+   "word": "knock",
+   "pos": "verb",
+   "en": "Someone is [knocking] at the door.",
+   "def": "hit a door with your hand to ask to come in",
+   "th": "เคาะ",
+   "col": [
+    "knock on the door",
+    "knock twice"
+   ],
+   "you": "Do you always knock before you go in?",
+   "emoji": "🚪",
+   "art": "f4:curious:wave@l | ^door@150/108*2.2 bang@128/96*0.8"
+  },
+  {
+   "id": "fail",
+   "word": "fail",
+   "pos": "verb",
+   "en": "I [failed] my driving test the first time.",
+   "def": "not pass a test or not succeed",
+   "th": "สอบตก ล้มเหลว",
+   "col": [
+    "fail a test",
+    "fail to"
+   ],
+   "you": "What did you learn from failing something?",
+   "emoji": "❌",
+   "art": "m1:sorry:hold:gloom | papers@hC/0/-6*0.8 cross@hC/0/-6*0.8"
+  },
+  {
+   "id": "focus",
+   "word": "focus",
+   "pos": "verb",
+   "en": "I can't [focus] when the TV is on.",
+   "def": "give all your attention to one thing",
+   "th": "ตั้งใจ จดจ่อ",
+   "col": [
+    "focus on",
+    "lose focus"
+   ],
+   "you": "Where can you focus best?",
+   "emoji": "🎯",
+   "art": "f3:annoyed:face@l | tv@156/110*1.1 note@156/60*0.7 bookopen@60/180*0.7"
+  },
+  {
+   "id": "fight",
+   "word": "fight",
+   "pos": "verb",
+   "en": "My little brothers always [fight] over the TV remote.",
+   "def": "argue or try to hurt each other",
+   "th": "ทะเลาะ ต่อสู้",
+   "col": [
+    "fight over",
+    "have a fight"
+   ],
+   "you": "What did you fight about with your brothers or sisters?",
+   "emoji": "😤",
+   "art": "m1:annoyed:point@l,m3:annoyed:point@r! | anger@side anger@side1 tv@100/176*0.7"
+  },
+  {
+   "id": "hit",
+   "word": "hit",
+   "pos": "verb",
+   "en": "He [hit] the ball over the fence.",
+   "def": "touch something hard and fast",
+   "th": "ตี ชน",
+   "col": [
+    "hit the ball",
+    "hit your head"
+   ],
+   "you": "Have you ever hit your head on something?",
+   "emoji": "⚾",
+   "art": "m2:excited:holdR~-8 | baseballset@hR/0/-10*1.4 ball@172/40*0.8 lines@150/62*0.8~-30"
+  }
+ ]
+}

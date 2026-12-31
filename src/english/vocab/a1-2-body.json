@@ -1,0 +1,315 @@
+{
+ "id": "a1-2-body",
+ "title": "Body and health",
+ "th": "ร่างกายและสุขภาพ",
+ "emoji": "💪",
+ "bg": "#e8f3fb",
+ "section": "a1",
+ "cards": [
+  {
+   "id": "ear",
+   "word": "ear",
+   "pos": "noun",
+   "en": "My [ears] hurt on the plane when we landed.",
+   "def": "the part of your head you hear with",
+   "th": "หู",
+   "col": [
+    "ear pain",
+    "pop your ears"
+   ],
+   "you": "Do your ears hurt when you fly?",
+   "emoji": "👂",
+   "art": "m2:worried:face | ^planewindow@166/80*0.8 ouch@side"
+  },
+  {
+   "id": "eye",
+   "word": "eye",
+   "pos": "noun",
+   "en": "I got something in my [eye].",
+   "def": "the part of your face you see with",
+   "th": "ตา",
+   "col": [
+    "close your eyes",
+    "blue eyes"
+   ],
+   "you": "What color are your eyes?",
+   "emoji": "👁️",
+   "art": "f4:worried:face:wink | tear@eyes/10/6*1.6"
+  },
+  {
+   "id": "face",
+   "word": "face",
+   "pos": "noun",
+   "en": "Wash your [face] with cold water to wake up.",
+   "def": "the front of your head",
+   "th": "หน้า ใบหน้า",
+   "col": [
+    "wash your face",
+    "a happy face"
+   ],
+   "you": "What do you do first after you wake up?",
+   "emoji": "🧼",
+   "art": "m1:happy:face | drops@100/44*1.6"
+  },
+  {
+   "id": "foot",
+   "word": "foot",
+   "pos": "noun",
+   "en": "My left [foot] hurts after the run.",
+   "def": "the part of your body at the end of your leg",
+   "th": "เท้า",
+   "col": [
+    "on foot",
+    "my foot hurts"
+   ],
+   "you": "Do you usually go to work on foot?",
+   "emoji": "🦶",
+   "art": "m4:sorry | ouch@feet/12/-2*1.6"
+  },
+  {
+   "id": "hair",
+   "word": "hair",
+   "pos": "noun",
+   "en": "I need to get my [hair] cut.",
+   "def": "what grows on your head",
+   "th": "ผม เส้นผม",
+   "col": [
+    "cut your hair",
+    "long hair",
+    "short hair"
+   ],
+   "you": "How often do you get your hair cut?",
+   "emoji": "💇",
+   "art": "f1:thinking:face | arrowleft@top/40/14*0.8"
+  },
+  {
+   "id": "hand",
+   "word": "hand",
+   "pos": "noun",
+   "en": "Raise your [hand] if you have a question.",
+   "def": "the part at the end of your arm, with fingers",
+   "th": "มือ",
+   "col": [
+    "raise your hand",
+    "wash your hands",
+    "hold hands"
+   ],
+   "you": "When do you raise your hand at work or school?",
+   "emoji": "✋",
+   "art": "m3:happy:wave | question@hR/0/-20*0.8"
+  },
+  {
+   "id": "head",
+   "word": "head",
+   "pos": "noun",
+   "en": "I hit my [head] on the cupboard.",
+   "def": "the top part of your body, above the neck",
+   "th": "หัว ศีรษะ",
+   "col": [
+    "my head hurts",
+    "nod your head"
+   ],
+   "you": "Have you ever hit your head on something?",
+   "emoji": "🤕",
+   "art": "m2:dizzy | stars@top/0/6 bang@top/22/-4*0.9"
+  },
+  {
+   "id": "leg",
+   "word": "leg",
+   "pos": "noun",
+   "en": "My [legs] are tired after climbing all those stairs.",
+   "def": "the long part of your body you walk on",
+   "th": "ขา",
+   "col": [
+    "my legs hurt",
+    "long legs"
+   ],
+   "you": "How many stairs do you climb every day?",
+   "emoji": "🦵",
+   "art": "f5:worried:out@l | ^stairs@156/130*1.1 sweat@side zigzag@knee*0.6"
+  },
+  {
+   "id": "health",
+   "word": "health",
+   "pos": "noun",
+   "en": "Sleep is very important for your [health].",
+   "def": "how well your body and mind are",
+   "th": "สุขภาพ",
+   "col": [
+    "good health",
+    "health check",
+    "mental health"
+   ],
+   "you": "What do you do for your health?",
+   "emoji": "❤️",
+   "art": "f2:happy:chest | ^moon@40/40*0.6 heart@162/62 sparkle@40/130*0.7"
+  },
+  {
+   "id": "healthy",
+   "word": "healthy",
+   "pos": "adjective",
+   "en": "I try to eat [healthy] food.",
+   "def": "good for your body; not sick",
+   "th": "ดีต่อสุขภาพ แข็งแรง",
+   "col": [
+    "healthy food",
+    "stay healthy"
+   ],
+   "you": "What healthy food do you like?",
+   "emoji": "🥗",
+   "art": "m5:happy:hold | salad@hC/0/-4*0.9 sparkle@160/60 heart@40/60*0.6"
+  },
+  {
+   "id": "hospital",
+   "word": "hospital",
+   "pos": "noun",
+   "en": "My grandpa is in the [hospital] for a few days.",
+   "def": "a place where sick or hurt people are looked after",
+   "th": "โรงพยาบาล",
+   "col": [
+    "in the hospital",
+    "go to the hospital"
+   ],
+   "you": "Where is the nearest hospital to your home?",
+   "emoji": "🏥",
+   "art": "f4:worried:hold@l | ^hospital@150/110*1.2 flowerc-e05a5a@hC*0.7"
+  },
+  {
+   "id": "exercise",
+   "word": "exercise",
+   "pos": "noun",
+   "en": "I do some [exercise] every morning.",
+   "def": "movement to make your body strong and healthy",
+   "th": "ออกกำลังกาย",
+   "col": [
+    "do exercise",
+    "get some exercise"
+   ],
+   "you": "How much exercise do you get each week?",
+   "emoji": "🏋️",
+   "art": "m3:happy:hold | dumbbell@hC/0/-4*0.9 sweat@side sparkle@40/80"
+  },
+  {
+   "id": "gym",
+   "word": "gym",
+   "pos": "noun",
+   "en": "I go to the [gym] after work.",
+   "def": "a place with machines for exercise",
+   "th": "ยิม ฟิตเนส",
+   "col": [
+    "go to the gym",
+    "gym bag"
+   ],
+   "you": "Do you go to a gym? How often?",
+   "emoji": "💪",
+   "art": "f1:happy:holdR@l | backpack@hR*0.7 ^building@156/96*1.1 dumbbell@156/166*1"
+  },
+  {
+   "id": "fat",
+   "word": "fat",
+   "pos": "adjective",
+   "en": "Our cat is getting a bit [fat].",
+   "def": "having too much weight on the body",
+   "th": "อ้วน",
+   "col": [
+    "get fat",
+    "too fat"
+   ],
+   "you": "Do you have a pet? Is it fat or thin?",
+   "emoji": "🐈",
+   "art": "f2:laugh:point@l | cat@148/156*1.8 bowl@184/180*0.6"
+  },
+  {
+   "id": "hungry",
+   "word": "hungry",
+   "pos": "adjective",
+   "en": "I'm so [hungry]. Let's get some food.",
+   "def": "wanting to eat",
+   "th": "หิว",
+   "col": [
+    "feel hungry",
+    "really hungry"
+   ],
+   "you": "What do you eat when you're hungry at night?",
+   "emoji": "🍜",
+   "art": "m1:worried:chest | zigzag@belly/0/14*0.7 think@162/44 drumstick@162/42*0.6"
+  },
+  {
+   "id": "fine",
+   "word": "fine",
+   "pos": "adjective",
+   "en": "\"How are you?\" \"I'm [fine], thanks.\"",
+   "def": "well; OK",
+   "th": "สบายดี",
+   "col": [
+    "I'm fine",
+    "that's fine"
+   ],
+   "you": "How do you answer when someone asks how you are?",
+   "emoji": "👍",
+   "art": "f4:curious@l,m2:happy:wave@r! | check@140/36*0.9"
+  },
+  {
+   "id": "hot",
+   "word": "hot",
+   "pos": "adjective",
+   "en": "Be careful, the soup is very [hot].",
+   "def": "having a high temperature",
+   "th": "ร้อน",
+   "col": [
+    "very hot",
+    "hot weather",
+    "hot coffee"
+   ],
+   "you": "Do you like hot or cold drinks?",
+   "emoji": "🔥",
+   "art": "f3:surprised:out | table@100/186*0.8 soup@100/168*0.9 steam@100/138*0.9 exclaim@162/50"
+  },
+  {
+   "id": "hear",
+   "word": "hear",
+   "pos": "verb",
+   "en": "Can you [hear] me? The line is bad.",
+   "def": "notice a sound with your ears",
+   "th": "ได้ยิน",
+   "col": [
+    "hear a noise",
+    "can you hear me"
+   ],
+   "you": "What sound do you hear right now?",
+   "emoji": "👂",
+   "art": "m4:worried:phone | signal@164/56*0.8 question@40/60"
+  },
+  {
+   "id": "listen",
+   "word": "listen",
+   "pos": "verb",
+   "en": "I [listen] to music on the train.",
+   "def": "pay attention to a sound",
+   "th": "ฟัง",
+   "col": [
+    "listen to music",
+    "listen carefully"
+   ],
+   "you": "What do you listen to on your way to work?",
+   "emoji": "🎧",
+   "art": "f5:happy:holdR | headphones@top/0/26*1 note@156/50 note@176/80*0.7 phone@hR*0.6"
+  },
+  {
+   "id": "look",
+   "word": "look",
+   "pos": "verb",
+   "en": "[Look]! There's a rainbow over the river.",
+   "def": "turn your eyes to see something",
+   "th": "ดู มอง",
+   "col": [
+    "look at",
+    "take a look",
+    "look out"
+   ],
+   "you": "What's the most beautiful thing you saw recently?",
+   "emoji": "👀",
+   "art": "m2:excited:point@l | rainbow@150/80*1.4 river@150/160*1"
+  }
+ ]
+}

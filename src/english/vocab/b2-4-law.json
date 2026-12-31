@@ -1,0 +1,355 @@
+{
+ "id": "b2-4-law",
+ "title": "Law, news and politics",
+ "th": "กฎหมาย ข่าว และการเมือง",
+ "emoji": "⚖️",
+ "bg": "#eef1f7",
+ "section": "b2",
+ "cards": [
+  {
+   "id": "invade",
+   "word": "invade",
+   "pos": "verb",
+   "en": "Our history teacher explained why the army [invaded] the island.",
+   "def": "send soldiers into another country to take control",
+   "th": "บุกรุก ยกทัพเข้าไป",
+   "col": [
+    "invade a country",
+    "invade someone's privacy"
+   ],
+   "you": "Which history lesson do you still remember?",
+   "emoji": "🗺️",
+   "art": "m3:neutral:point@sl | ^map@150/96*1.8 arrowright@138/96*1.0 flagpole@178/76*0.7"
+  },
+  {
+   "id": "invasion",
+   "word": "invasion",
+   "pos": "noun",
+   "en": "Reading my messages is an [invasion] of my privacy!",
+   "def": "entering a place or someone's private life without being welcome",
+   "th": "การรุกราน การล่วงล้ำ",
+   "col": [
+    "an invasion of privacy",
+    "a military invasion"
+   ],
+   "you": "What feels like an invasion of your privacy?",
+   "emoji": "📱",
+   "art": "f2:annoyed:out@l,m3:sorry:holdR@r! | phone@hR1*0.8 anger@side exclaim@side1"
+  },
+  {
+   "id": "investigation",
+   "word": "investigation",
+   "pos": "noun",
+   "en": "The police have started an [investigation] into the fire.",
+   "def": "a careful search for the facts about something",
+   "th": "การสืบสวน การสอบสวน",
+   "col": [
+    "start an investigation",
+    "under investigation"
+   ],
+   "you": "Have you ever followed a police investigation in the news?",
+   "emoji": "🔍",
+   "art": "m4:thinking:hold@sl | police@top/0/10*0.95 file@hC*0.8 ^board@150/92*1.6 question@150/40*1.0"
+  },
+  {
+   "id": "jail",
+   "word": "jail",
+   "pos": "noun",
+   "en": "The thief was sent to [jail] for two years.",
+   "def": "a building where people who break the law are locked up",
+   "th": "คุก เรือนจำ",
+   "col": [
+    "go to jail",
+    "spend time in jail"
+   ],
+   "you": "Have you seen a film set in a jail?",
+   "emoji": "🔒",
+   "art": "m5:neutral:chest@sl | police@top/0/10*0.95 ^jail@150/116*2.0"
+  },
+  {
+   "id": "jury",
+   "word": "jury",
+   "pos": "noun",
+   "en": "The [jury] listened carefully to both sides.",
+   "def": "ordinary people who decide in court if someone is guilty",
+   "th": "คณะลูกขุน",
+   "col": [
+    "the jury decided",
+    "serve on a jury"
+   ],
+   "you": "Would you like to serve on a jury?",
+   "emoji": "🧑‍⚖️",
+   "art": "f1:thinking@sl,m2:thinking@sc,om:thinking@sr | ^rowseats@100/156*2.4 dots@100/40*1.2"
+  },
+  {
+   "id": "justice",
+   "word": "justice",
+   "pos": "noun",
+   "en": "Everyone deserves [justice], rich or poor.",
+   "def": "fair treatment by the law",
+   "th": "ความยุติธรรม",
+   "col": [
+    "fight for justice",
+    "bring to justice"
+   ],
+   "you": "What does justice mean to you?",
+   "emoji": "⚖️",
+   "art": "f4:neutral:chest@sl | ^courthouse@150/104*1.6 scales@150/30*0.9"
+  },
+  {
+   "id": "justify",
+   "word": "justify",
+   "pos": "verb",
+   "en": "How can you [justify] spending so much on shoes?",
+   "def": "give a good reason for something",
+   "th": "ให้เหตุผลสนับสนุน",
+   "col": [
+    "justify the cost",
+    "hard to justify"
+   ],
+   "you": "What purchase is hard to justify?",
+   "emoji": "👠",
+   "art": "f2:annoyed:out@l,f5:sorry:shrug@r! | shopbag@166/158*0.9 shoe@120/176*0.7 t:$500@100/34*1.4"
+  },
+  {
+   "id": "judgment",
+   "word": "judgment",
+   "pos": "noun",
+   "en": "Trust your own [judgment] when you choose a job.",
+   "def": "your ability to decide what is sensible",
+   "th": "วิจารณญาณ การตัดสินใจ",
+   "col": [
+    "good judgment",
+    "use your judgment"
+   ],
+   "you": "When did you trust your own judgment?",
+   "emoji": "🤔",
+   "art": "m1:thinking:chest@sl | think@150/56*1.4 building@134/52*0.45 shopfront@166/56*0.45"
+  },
+  {
+   "id": "military",
+   "word": "military",
+   "pos": "adjective",
+   "en": "My uncle had a long [military] career in the air force.",
+   "def": "connected with soldiers and the armed forces",
+   "th": "ทางทหาร",
+   "col": [
+    "military service",
+    "military base"
+   ],
+   "you": "Does your country have military service?",
+   "emoji": "🎖️",
+   "art": "od:happy:chest@sl | medal@belly/0/-14*0.7 ^flagpole@170/110*1.4 plane@140/46*1.0"
+  },
+  {
+   "id": "minister",
+   "word": "minister",
+   "pos": "noun",
+   "en": "The health [minister] spoke to reporters this morning.",
+   "def": "a senior person in the government",
+   "th": "รัฐมนตรี",
+   "col": [
+    "prime minister",
+    "the minister of education"
+   ],
+   "you": "Who is the education minister in your country?",
+   "emoji": "🎤",
+   "art": "m4:neutral:wave@sc | mic@100/150*1.2 ^flagpole@36/104*1.3 ^flagpole@164/104*1.3 camera@170/170*0.8"
+  },
+  {
+   "id": "majority",
+   "word": "majority",
+   "pos": "noun",
+   "en": "The [majority] of the team voted for Friday.",
+   "def": "more than half of a group",
+   "th": "ส่วนใหญ่",
+   "col": [
+    "the vast majority",
+    "a majority vote"
+   ],
+   "you": "What does the majority of your friends do at weekends?",
+   "emoji": "🙋",
+   "art": "f1:happy:up@sl,m2:happy:up@sc,f3:neutral@sr | t:FRI@100/30*1.4"
+  },
+  {
+   "id": "minority",
+   "word": "minority",
+   "pos": "noun",
+   "en": "Only a small [minority] of students voted no.",
+   "def": "less than half of a group",
+   "th": "ส่วนน้อย",
+   "col": [
+    "a small minority",
+    "in the minority"
+   ],
+   "you": "Are you ever in the minority in your opinion?",
+   "emoji": "☝️",
+   "art": "f4:curious:point@sl | ^chart@150/104*1.8 t:NO_8%@150/40*1.3"
+  },
+  {
+   "id": "offender",
+   "word": "offender",
+   "pos": "noun",
+   "en": "Young [offenders] sometimes clean parks instead of going to prison.",
+   "def": "someone who has broken the law",
+   "th": "ผู้กระทำผิด",
+   "col": [
+    "a first-time offender",
+    "young offenders"
+   ],
+   "you": "Should young offenders get a second chance?",
+   "emoji": "🧹",
+   "art": "m3:sorry:hold@sl | broom@hC*1.1 trashbag@118/168*0.8 ^park@154/120*1.4"
+  },
+  {
+   "id": "offense",
+   "word": "offense",
+   "pos": "noun",
+   "en": "Driving without a license is a serious [offense].",
+   "def": "an act that breaks the law",
+   "th": "ความผิด การกระทำผิดกฎหมาย",
+   "col": [
+    "a serious offense",
+    "commit an offense"
+   ],
+   "you": "What driving offenses are common where you live?",
+   "emoji": "🚓",
+   "art": "m2:sorry:shrug@sl,m5:annoyed:point@sr! | police@top1/0/10*0.95 carc-e05a5a@100/176*0.8 exclaim@side"
+  },
+  {
+   "id": "oppose",
+   "word": "oppose",
+   "pos": "verb",
+   "en": "Many neighbours [oppose] the plan for a new airport.",
+   "def": "be against an idea or plan",
+   "th": "คัดค้าน",
+   "col": [
+    "strongly oppose",
+    "oppose a plan"
+   ],
+   "you": "What local plan would you oppose?",
+   "emoji": "🙅",
+   "art": "f3:annoyed:up@l,od:annoyed:up@r! | plane@100/36*1.1 cross@100/36*1.3"
+  },
+  {
+   "id": "opposed",
+   "word": "opposed",
+   "pos": "adjective",
+   "en": "I'm totally [opposed] to working on Sundays.",
+   "def": "against something",
+   "th": "ไม่เห็นด้วย ต่อต้าน",
+   "col": [
+    "be opposed to",
+    "strongly opposed"
+   ],
+   "you": "What are you opposed to?",
+   "emoji": "🙅",
+   "art": "m1:annoyed:out@sl | ^calendar@150/96*1.6 t:SUN@150/40*1.3 noentry@150/158*1.0"
+  },
+  {
+   "id": "opposition",
+   "word": "opposition",
+   "pos": "noun",
+   "en": "There was strong [opposition] to the new parking fees.",
+   "def": "disagreement with a plan or idea",
+   "th": "การคัดค้าน ฝ่ายค้าน",
+   "col": [
+    "strong opposition",
+    "face opposition"
+   ],
+   "you": "Have you ever faced opposition to an idea?",
+   "emoji": "🅿️",
+   "art": "f1:annoyed:out@sl,m4:annoyed:out@sc,f5:annoyed:out@sr | psign@100/34*1.0 anger@side2"
+  },
+  {
+   "id": "penalty",
+   "word": "penalty",
+   "pos": "noun",
+   "en": "The [penalty] for parking here is a big fine.",
+   "def": "a punishment for breaking a rule",
+   "th": "บทลงโทษ ค่าปรับ",
+   "col": [
+    "pay a penalty",
+    "a heavy penalty"
+   ],
+   "you": "Have you ever paid a penalty?",
+   "emoji": "💸",
+   "art": "m3:sorry:hold@sl | papers@hC*0.7 ^psign@150/104*1.3 cross@174/60*0.8 t:$100@150/166*1.2"
+  },
+  {
+   "id": "permit",
+   "word": "permit",
+   "pos": "noun",
+   "en": "You need a [permit] to fish in this lake.",
+   "def": "an official paper that allows you to do something",
+   "th": "ใบอนุญาต",
+   "col": [
+    "a work permit",
+    "a parking permit"
+   ],
+   "you": "What kind of permit have you needed?",
+   "emoji": "🎣",
+   "art": "m2:happy:hold@sl | card@hC*0.9 river@150/164*1.6 fishy@150/160*0.6 check@150/76*1.0"
+  },
+  {
+   "id": "obey",
+   "word": "obey",
+   "pos": "verb",
+   "en": "Drivers must [obey] the speed limit near schools.",
+   "def": "do what a rule or person says",
+   "th": "เชื่อฟัง ปฏิบัติตาม",
+   "col": [
+    "obey the rules",
+    "obey the law"
+   ],
+   "you": "Which rule do you always obey?",
+   "emoji": "🚸",
+   "art": "f4:happy:point@sl | ^school@150/98*1.5 crosswalk@150/178*1.2 ring@116/146*0.9 t:30@116/146*0.8"
+  },
+  {
+   "id": "obligation",
+   "word": "obligation",
+   "pos": "noun",
+   "en": "I feel an [obligation] to visit my grandma every week.",
+   "def": "something you must do because it is your duty",
+   "th": "ข้อผูกมัด หน้าที่",
+   "col": [
+    "a legal obligation",
+    "feel an obligation"
+   ],
+   "you": "What obligations do you have every week?",
+   "emoji": "📋",
+   "art": "f3:neutral:hold@l,om:happy:wave@r! | fruitbowl@hC*0.8 ^calendar@100/34*0.8"
+  },
+  {
+   "id": "moral",
+   "word": "moral",
+   "pos": "adjective",
+   "en": "Returning the lost wallet was the [moral] choice.",
+   "def": "connected with right and wrong",
+   "th": "เกี่ยวกับศีลธรรม ถูกต้องตามจริยธรรม",
+   "col": [
+    "moral duty",
+    "moral values"
+   ],
+   "you": "Have you ever returned something you found?",
+   "emoji": "💛",
+   "art": "m4:thinking:holdR@sl | wallet@hR*0.7 think@150/56*1.4 check@138/54*0.6 cross@164/54*0.6"
+  },
+  {
+   "id": "norm",
+   "word": "norm",
+   "pos": "noun",
+   "en": "Working from home is now the [norm] for many people.",
+   "def": "what is usual or expected",
+   "th": "บรรทัดฐาน เรื่องปกติ",
+   "col": [
+    "the norm",
+    "social norms"
+   ],
+   "you": "What is the norm for lunch breaks in your office?",
+   "emoji": "🏠",
+   "art": "f5:happy@sc | ^sofa@100/162*1.8 laptop@100/150*0.8 ^window@166/56*0.8"
+  }
+ ]
+}

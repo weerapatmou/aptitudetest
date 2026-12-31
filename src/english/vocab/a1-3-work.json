@@ -1,0 +1,280 @@
+{
+ "id": "a1-3-work",
+ "title": "Work, news and ideas",
+ "th": "งาน ข่าว และความคิด",
+ "emoji": "💼",
+ "bg": "#eaf4f4",
+ "section": "a1",
+ "cards": [
+  {
+   "id": "message",
+   "word": "message",
+   "pos": "noun",
+   "en": "I'll send you a [message] when I land.",
+   "def": "a short piece of writing you send to someone",
+   "th": "ข้อความ",
+   "col": [
+    "send a message",
+    "text message",
+    "leave a message"
+   ],
+   "you": "Who do you send messages to every day?",
+   "emoji": "💬",
+   "art": "f2:happy:holdR | phone@hR*0.9 bubble@154/60*1.1 plane@46/50*0.7"
+  },
+  {
+   "id": "meeting",
+   "word": "meeting",
+   "pos": "noun",
+   "en": "Sorry, I'm in a [meeting] until three.",
+   "def": "a time when people come together to talk",
+   "th": "การประชุม",
+   "col": [
+    "have a meeting",
+    "team meeting",
+    "in a meeting"
+   ],
+   "you": "How many meetings do you have each week?",
+   "emoji": "👥",
+   "art": "m4:happy@sl,f2:happy:point@sc,m1:curious@sr! | table@100/190*2.6 papers@60/168*0.6 cup@140/168*0.6"
+  },
+  {
+   "id": "news",
+   "word": "news",
+   "pos": "noun",
+   "en": "Did you hear the [news]? Anna got the job!",
+   "def": "new information about something that just happened",
+   "th": "ข่าว",
+   "col": [
+    "good news",
+    "the news",
+    "big news"
+   ],
+   "you": "What's the best news you heard this year?",
+   "emoji": "📢",
+   "art": "f3:excited:wave@l,m2:surprised:face@r! | confetti@100/40*1.3 exclaim@100/70"
+  },
+  {
+   "id": "newspaper",
+   "word": "newspaper",
+   "pos": "noun",
+   "en": "My dad reads the [newspaper] every morning.",
+   "def": "printed pages of news that come out every day",
+   "th": "หนังสือพิมพ์",
+   "col": [
+    "read the newspaper",
+    "daily newspaper"
+   ],
+   "you": "Do you read the news on paper or online?",
+   "emoji": "🗞️",
+   "art": "od:happy:hold | newspaper@hC*1.2 coffeebig@166/160*0.7"
+  },
+  {
+   "id": "opinion",
+   "word": "opinion",
+   "pos": "noun",
+   "en": "In my [opinion], the first movie was better.",
+   "def": "what you think about something",
+   "th": "ความคิดเห็น",
+   "col": [
+    "in my opinion",
+    "your opinion",
+    "change your opinion"
+   ],
+   "you": "What's your opinion on pineapple pizza?",
+   "emoji": "🗨️",
+   "art": "f4:thinking:chest@l,m5:curious@r! | think@side*1 tv@side/0/-2*0.4"
+  },
+  {
+   "id": "problem",
+   "word": "problem",
+   "pos": "noun",
+   "en": "We have a [problem] with the printer.",
+   "def": "something that is wrong and needs fixing",
+   "th": "ปัญหา",
+   "col": [
+    "no problem",
+    "a big problem",
+    "solve a problem"
+   ],
+   "you": "What problem did you fix this week?",
+   "emoji": "⚠️",
+   "art": "m1:worried:out@sl | printer@150/132*1.5 steam@150/92 exclaim@180/60"
+  },
+  {
+   "id": "reason",
+   "word": "reason",
+   "pos": "noun",
+   "en": "What's the [reason] for the delay?",
+   "def": "why something happens",
+   "th": "เหตุผล สาเหตุ",
+   "col": [
+    "the reason for",
+    "for some reason",
+    "a good reason"
+   ],
+   "you": "What's your reason for learning English?",
+   "emoji": "🤔",
+   "art": "f2:curious:point@sl | fids@150/96*1.4 question@172/40"
+  },
+  {
+   "id": "rule",
+   "word": "rule",
+   "pos": "noun",
+   "en": "The [rule] is no phones in class.",
+   "def": "something that tells you what you can or can't do",
+   "th": "กฎ",
+   "col": [
+    "follow the rules",
+    "break a rule",
+    "school rules"
+   ],
+   "you": "What rule did you hate as a child?",
+   "emoji": "📏",
+   "art": "m3:happy:point@sl | phone@150/96*1.2 noentry@150/96*1.6"
+  },
+  {
+   "id": "project",
+   "word": "project",
+   "pos": "noun",
+   "en": "We're working on a new [project] at work.",
+   "def": "a planned piece of work that takes some time",
+   "th": "โครงการ โปรเจกต์",
+   "col": [
+    "work on a project",
+    "school project",
+    "a big project"
+   ],
+   "you": "What project are you working on?",
+   "emoji": "📊",
+   "art": "f1:happy:point@l,m4:happy@r! | ^board@100/96*1.1"
+  },
+  {
+   "id": "program",
+   "word": "program",
+   "pos": "noun",
+   "en": "What's your favourite TV [program]?",
+   "def": "a show on TV or radio",
+   "th": "รายการ (ทีวี/วิทยุ)",
+   "col": [
+    "TV program",
+    "radio program",
+    "cooking program"
+   ],
+   "you": "What TV program do you watch most?",
+   "emoji": "📺",
+   "art": "m2:happy:holdR@sl | tv@150/100*1.6 popcorn@hR*0.7"
+  },
+  {
+   "id": "result",
+   "word": "result",
+   "pos": "noun",
+   "en": "I got my test [results] today.",
+   "def": "what you get at the end; the score",
+   "th": "ผล ผลลัพธ์",
+   "col": [
+    "test results",
+    "the result",
+    "a good result"
+   ],
+   "you": "How do you feel when you wait for results?",
+   "emoji": "📈",
+   "art": "f3:excited:holdR | papers@hR*0.9 check@154/60*1.2 star@48/50*0.8"
+  },
+  {
+   "id": "point",
+   "word": "point",
+   "pos": "noun",
+   "en": "That's a really good [point].",
+   "def": "an idea or opinion in a discussion",
+   "th": "ประเด็น",
+   "col": [
+    "good point",
+    "make a point",
+    "the point is"
+   ],
+   "you": "Who in your team makes good points?",
+   "emoji": "👉",
+   "art": "m5:thinking:chest@l,f4:happy:point@r! | bulb@100/40*1"
+  },
+  {
+   "id": "object",
+   "word": "object",
+   "pos": "noun",
+   "en": "What's that strange [object] on the table?",
+   "def": "a thing you can see or touch",
+   "th": "วัตถุ สิ่งของ",
+   "col": [
+    "a strange object",
+    "small objects"
+   ],
+   "you": "What object do you always carry?",
+   "emoji": "🔮",
+   "art": "f2:curious@sl | table@150/178*1.4 box@150/150*0.9 question@150/100*1.0"
+  },
+  {
+   "id": "match",
+   "word": "match",
+   "pos": "noun",
+   "en": "Did you watch the football [match] last night?",
+   "def": "a game between two players or teams",
+   "th": "การแข่งขัน แมตช์",
+   "col": [
+    "football match",
+    "tennis match",
+    "win a match"
+   ],
+   "you": "What sports match do you like to watch?",
+   "emoji": "⚽",
+   "art": "m1:excited:up@sl | tv@150/100*1.6 ball@150/98*0.9 trophy@178/164*0.6"
+  },
+  {
+   "id": "post",
+   "word": "post",
+   "pos": "verb",
+   "en": "I [posted] a photo of my lunch.",
+   "def": "put a message or picture online for others to see",
+   "th": "โพสต์",
+   "col": [
+    "post a photo",
+    "post online",
+    "post a comment"
+   ],
+   "you": "What was the last thing you posted?",
+   "emoji": "📲",
+   "art": "f1:happy:holdR | phone@hR*0.9 heart@152/60 heart@172/84*0.7 meal@46/150*0.8"
+  },
+  {
+   "id": "online",
+   "word": "online",
+   "pos": "adverb",
+   "en": "I buy most of my clothes [online].",
+   "def": "on the internet",
+   "th": "ออนไลน์",
+   "col": [
+    "shop online",
+    "online class",
+    "go online"
+   ],
+   "you": "What do you buy online?",
+   "emoji": "🛒",
+   "art": "m4:happy:point@sl | laptop@150/150*1.4 shirt@150/92*0.8"
+  },
+  {
+   "id": "phone",
+   "word": "phone",
+   "pos": "noun",
+   "en": "My [phone] battery is almost empty.",
+   "def": "a small device you use to call and send messages",
+   "th": "โทรศัพท์",
+   "col": [
+    "mobile phone",
+    "phone call",
+    "on the phone"
+   ],
+   "you": "How many hours a day do you use your phone?",
+   "emoji": "📱",
+   "art": "f5:worried:holdR | phone@hR*0.9 battery@154/60*1.1"
+  }
+ ]
+}

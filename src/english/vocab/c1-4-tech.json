@@ -1,0 +1,385 @@
+{
+ "id": "c1-4-tech",
+ "title": "Science and technology 2",
+ "th": "วิทยาศาสตร์และเทคโนโลยี 2",
+ "emoji": "🔬",
+ "bg": "#e8f3fb",
+ "section": "c1",
+ "cards": [
+  {
+   "id": "interactive",
+   "word": "interactive",
+   "pos": "adjective",
+   "en": "The science museum has lots of [interactive] games for kids.",
+   "def": "lets you take part and get a response, not just watch",
+   "th": "ที่โต้ตอบได้",
+   "col": [
+    "interactive map",
+    "interactive lesson"
+   ],
+   "you": "Do you prefer interactive or traditional lessons?",
+   "emoji": "🖐️",
+   "art": "f3:excited:point@sl | ^monitor@150/96*1.4 star@150/88*0.6 sparkle@184/40*0.7"
+  },
+  {
+   "id": "interface",
+   "word": "interface",
+   "pos": "noun",
+   "en": "The new app has a much cleaner [interface].",
+   "def": "the screens and buttons you use to control a program",
+   "th": "หน้าจอการใช้งาน ส่วนติดต่อผู้ใช้",
+   "col": [
+    "user interface",
+    "a simple interface"
+   ],
+   "you": "Which app has the best design?",
+   "emoji": "📱",
+   "art": "m1:happy:point@sl | phone@150/104*2.4 sparkle@184/40*0.8"
+  },
+  {
+   "id": "interference",
+   "word": "interference",
+   "pos": "noun",
+   "en": "There's some [interference] on the radio near the airport.",
+   "def": "unwanted noise or signals that spoil a sound or picture",
+   "th": "สัญญาณรบกวน",
+   "col": [
+    "radio interference",
+    "signal interference"
+   ],
+   "you": "What causes bad phone signal where you live?",
+   "emoji": "📻",
+   "art": "m4:annoyed:face@sl | radio@150/124*1.3 zigzag@150/82*1.0 tower@184/70*0.6"
+  },
+  {
+   "id": "laser",
+   "word": "laser",
+   "pos": "noun",
+   "en": "The teacher used a [laser] pointer to show the chart.",
+   "def": "a strong, narrow beam of light",
+   "th": "เลเซอร์",
+   "col": [
+    "laser pointer",
+    "laser surgery"
+   ],
+   "you": "Have you ever used a laser pointer?",
+   "emoji": "🔴",
+   "art": "f5:happy:point@sl | ^board@150/96*1.5 pointer@112/116*0.8 flash@150/90*0.5"
+  },
+  {
+   "id": "linear",
+   "word": "linear",
+   "pos": "adjective",
+   "en": "Sales grew in a [linear] way, about ten percent each year.",
+   "def": "in a straight line or at a steady rate",
+   "th": "เป็นเส้นตรง",
+   "col": [
+    "linear growth",
+    "a linear process"
+   ],
+   "you": "Is your progress in English steady or up and down?",
+   "emoji": "📏",
+   "art": "m2:thinking:point@sl | ruler@146/112*1.6~-35 arrowright@180/76*1.0~-35"
+  },
+  {
+   "id": "magnetic",
+   "word": "magnetic",
+   "pos": "adjective",
+   "en": "The notes stay on the fridge with [magnetic] clips.",
+   "def": "able to pull metal towards it",
+   "th": "ที่เป็นแม่เหล็ก",
+   "col": [
+    "magnetic field",
+    "magnetic strip"
+   ],
+   "you": "What do you keep on your fridge?",
+   "emoji": "🧲",
+   "art": "f1:happy:point@sl | ^fridge@150/110*1.6 notepad@150/78*0.5 notepad@164/118*0.4"
+  },
+  {
+   "id": "magnitude",
+   "word": "magnitude",
+   "pos": "noun",
+   "en": "The earthquake had a [magnitude] of 6.2.",
+   "def": "how big or strong something is",
+   "th": "ขนาด ความรุนแรง",
+   "col": [
+    "the magnitude of",
+    "an earthquake of magnitude six"
+   ],
+   "you": "Have you ever felt an earthquake?",
+   "emoji": "📊",
+   "art": "m3:surprised:face@sl | ^tv@150/96*1.5 t:6.2@150/90*1.1 zigzag@150/160*1.0"
+  },
+  {
+   "id": "mathematical",
+   "word": "mathematical",
+   "pos": "adjective",
+   "en": "Pilots need good [mathematical] skills for quick calculations.",
+   "def": "connected with numbers and maths",
+   "th": "ทางคณิตศาสตร์",
+   "col": [
+    "mathematical skills",
+    "mathematical model"
+   ],
+   "you": "How good are your mental maths skills?",
+   "emoji": "➗",
+   "art": "m5:thinking@sl | think@150/60*1.5 t:12x8@150/56*1.1 plane@150/152*0.9"
+  },
+  {
+   "id": "methodology",
+   "word": "methodology",
+   "pos": "noun",
+   "en": "The report explains its research [methodology] in chapter two.",
+   "def": "the set of methods used to do research",
+   "th": "ระเบียบวิธีวิจัย วิธีการ",
+   "col": [
+    "research methodology",
+    "a clear methodology"
+   ],
+   "you": "How do you plan a big project?",
+   "emoji": "🔬",
+   "art": "f2:thinking:hold@sl | book@hC*0.7 ^board@150/92*1.4 flask@150/160*0.8"
+  },
+  {
+   "id": "optical",
+   "word": "optical",
+   "pos": "adjective",
+   "en": "Is that an [optical] illusion, or are the lines really bent?",
+   "def": "connected with seeing or with light",
+   "th": "ทางสายตา เกี่ยวกับแสง",
+   "col": [
+    "optical illusion",
+    "optical fibre"
+   ],
+   "you": "Have you seen a good optical illusion?",
+   "emoji": "👁️",
+   "art": "f4:curious:point@sl | curve@150/80*1.3 curve@150/112*1.3 question@182/40"
+  },
+  {
+   "id": "parameter",
+   "word": "parameter",
+   "pos": "noun",
+   "en": "We have to work within the [parameters] of the budget.",
+   "def": "a limit that controls how something can be done",
+   "th": "ขอบเขต ตัวแปรกำหนด",
+   "col": [
+    "set parameters",
+    "within the parameters"
+   ],
+   "you": "What limits do you work within?",
+   "emoji": "📐",
+   "art": "m4:neutral:point@sl | ring@150/116*1.7 coins@150/116*1.0 ruler@150/56*1.2"
+  },
+  {
+   "id": "mining",
+   "word": "mining",
+   "pos": "noun",
+   "en": "The town grew rich from coal [mining].",
+   "def": "digging coal, gold or other things out of the ground",
+   "th": "การทำเหมือง",
+   "col": [
+    "coal mining",
+    "gold mining"
+   ],
+   "you": "Are there mines in your country?",
+   "emoji": "⛏️",
+   "art": "od:neutral:holdR@sl | wrench@hR*0.7 ^mountain@150/110*1.6 truck@150/168*0.9"
+  },
+  {
+   "id": "machinery",
+   "word": "machinery",
+   "pos": "noun",
+   "en": "The factory bought new [machinery] to speed up production.",
+   "def": "machines, especially large ones",
+   "th": "เครื่องจักร",
+   "col": [
+    "heavy machinery",
+    "farm machinery"
+   ],
+   "you": "Have you ever used heavy machinery?",
+   "emoji": "⚙️",
+   "art": "m2:happy:point@sl | ^printer@150/120*2.0 wrench@150/52*0.8 box@182/170*0.7"
+  },
+  {
+   "id": "maintenance",
+   "word": "maintenance",
+   "pos": "noun",
+   "en": "The plane is in the hangar for routine [maintenance].",
+   "def": "regular work to keep something working well",
+   "th": "การซ่อมบำรุง",
+   "col": [
+    "routine maintenance",
+    "a maintenance check"
+   ],
+   "you": "How do you look after your car or bike?",
+   "emoji": "🔧",
+   "art": "m3:happy:holdR@sl | wrench@hR*0.8 ^hangar@150/110*1.6 plane@150/122*0.7"
+  },
+  {
+   "id": "mill",
+   "word": "mill",
+   "pos": "noun",
+   "en": "The old flour [mill] by the river is now a café.",
+   "def": "a building where grain is crushed into flour",
+   "th": "โรงสี",
+   "col": [
+    "flour mill",
+    "paper mill"
+   ],
+   "you": "Is there an old building in your town that's used for something new?",
+   "emoji": "🌾",
+   "art": "f1:happy:point@sl | ^windmill@150/96*1.4 river@150/176*1.5 bread@186/150*0.6"
+  },
+  {
+   "id": "liter",
+   "word": "liter",
+   "pos": "noun",
+   "en": "Try to drink at least two [liters] of water a day.",
+   "def": "a unit for measuring liquid, 1,000 millilitres",
+   "th": "ลิตร",
+   "col": [
+    "a liter of milk",
+    "two liters"
+   ],
+   "you": "How much water do you drink a day?",
+   "emoji": "💧",
+   "art": "m5:happy:holdR@sl | bottle@hR*0.8 bottle@140/150*1.2 bottle@176/150*1.2 t:x2@158/84*1.4"
+  },
+  {
+   "id": "module",
+   "word": "module",
+   "pos": "noun",
+   "en": "The online course has six [modules], one for each week.",
+   "def": "one separate part of a course or system",
+   "th": "หน่วยการเรียน โมดูล",
+   "col": [
+    "course module",
+    "complete a module"
+   ],
+   "you": "Which part of a course did you enjoy most?",
+   "emoji": "📚",
+   "art": "f3:happy:point@sl | ^laptop@150/150*1.2 progress@150/90*1.2 check@184/50*0.7"
+  },
+  {
+   "id": "mobile",
+   "word": "mobile",
+   "pos": "adjective",
+   "en": "A [mobile] clinic visits the village every month.",
+   "def": "able to move or be moved easily",
+   "th": "เคลื่อนที่ได้",
+   "col": [
+    "mobile clinic",
+    "mobile library"
+   ],
+   "you": "What mobile services come to your area?",
+   "emoji": "🚐",
+   "art": "f4:happy:wave@sl | bus@150/136*1.3 nurse@150/90*1.3"
+  },
+  {
+   "id": "mobility",
+   "word": "mobility",
+   "pos": "noun",
+   "en": "Regular stretching helps you keep your [mobility] as you get older.",
+   "def": "the ability to move easily",
+   "th": "ความคล่องตัวในการเคลื่อนไหว",
+   "col": [
+    "improve mobility",
+    "limited mobility"
+   ],
+   "you": "What keeps your body flexible?",
+   "emoji": "🤸",
+   "art": "om:happy:up@sc | sparkle@40/80 sparkle@164/84 arrowup@36/140*0.8 arrowup@164/140*0.8"
+  },
+  {
+   "id": "minute-adj",
+   "word": "minute",
+   "pos": "adjective",
+   "en": "The two photos look the same except for a few [minute] differences.",
+   "def": "extremely small",
+   "th": "เล็กมาก เล็กน้อยนิด",
+   "col": [
+    "minute details",
+    "in minute detail"
+   ],
+   "you": "Are you good at noticing tiny details?",
+   "emoji": "🔎",
+   "art": "m1:curious:point@sl | frame@122/92*1.1 frame@176/92*1.1 ring@176/98*0.5"
+  },
+  {
+   "id": "logic",
+   "word": "logic",
+   "pos": "noun",
+   "en": "I don't follow your [logic] here. Can you explain again?",
+   "def": "a sensible way of reasoning",
+   "th": "ตรรกะ เหตุผล",
+   "col": [
+    "the logic behind",
+    "follow someone's logic"
+   ],
+   "you": "When did someone's reasoning not make sense to you?",
+   "emoji": "🧩",
+   "art": "f2:thinking:shrug@l,m4:happy:point@r! | ^board@100/30*0.8 dots@side"
+  },
+  {
+   "id": "loop",
+   "word": "loop",
+   "pos": "noun",
+   "en": "I've had this song on a [loop] all day.",
+   "def": "a path that goes round and back to the start",
+   "th": "วงวน ห่วง",
+   "col": [
+    "on a loop",
+    "feedback loop"
+   ],
+   "you": "What song do you play over and over?",
+   "emoji": "🔁",
+   "art": "f1:happy:holdR@sl | phone@hR*0.6 note@150/58*1.0 refresh@150/112*1.3 note@182/88*0.7"
+  },
+  {
+   "id": "modification",
+   "word": "modification",
+   "pos": "noun",
+   "en": "We made a few small [modifications] to the design.",
+   "def": "a small change to improve something",
+   "th": "การปรับเปลี่ยน การดัดแปลง",
+   "col": [
+    "minor modifications",
+    "make modifications"
+   ],
+   "you": "What change would improve your phone?",
+   "emoji": "✏️",
+   "art": "f5:thinking:holdR@sl | pencil@hR*0.7 ^easel@150/100*1.4"
+  },
+  {
+   "id": "notification",
+   "word": "notification",
+   "pos": "noun",
+   "en": "Turn off [notifications] when you need to focus.",
+   "def": "a message or alert that pops up on a device",
+   "th": "การแจ้งเตือน",
+   "col": [
+    "push notifications",
+    "turn off notifications"
+   ],
+   "you": "How many alerts do you get a day?",
+   "emoji": "🔔",
+   "art": "m2:annoyed:holdR@sl | phone@hR*0.7 bell@150/60*1.0 exclaim@182/40 bubble@150/120*0.8"
+  },
+  {
+   "id": "notify",
+   "word": "notify",
+   "pos": "verb",
+   "en": "Please [notify] the front desk if you plan to check out late.",
+   "def": "officially tell someone about something",
+   "th": "แจ้ง แจ้งให้ทราบ",
+   "col": [
+    "notify the police",
+    "be notified"
+   ],
+   "you": "Who do you tell when you're sick?",
+   "emoji": "📞",
+   "art": "f4:happy:phone@sl | ^counter@150/170*1.2 bell@150/140*0.7 clock@172/60*0.7"
+  }
+ ]
+}

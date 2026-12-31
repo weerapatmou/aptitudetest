@@ -1,0 +1,394 @@
+{
+ "id": "b2-3-describe",
+ "title": "Describing things 1",
+ "th": "คำบรรยายลักษณะ 1",
+ "emoji": "🎨",
+ "bg": "#fdf3e7",
+ "section": "b2",
+ "cards": [
+  {
+   "id": "excessive",
+   "word": "excessive",
+   "pos": "adjective",
+   "en": "[Excessive] screen time is bad for your eyes.",
+   "def": "more than is good or needed",
+   "th": "มากเกินไป",
+   "col": [
+    "excessive use",
+    "excessive force",
+    "excessive amounts"
+   ],
+   "you": "Is your screen time excessive?",
+   "emoji": "📱",
+   "art": "f3:neutral:holdR:dizzy | phone@hR*0.8 clock@40/50*0.8 t:9_h@162/50*1.0"
+  },
+  {
+   "id": "exotic",
+   "word": "exotic",
+   "pos": "adjective",
+   "en": "We tried some [exotic] fruit at the night market.",
+   "def": "unusual and from a faraway place",
+   "th": "แปลกใหม่ (จากต่างแดน)",
+   "col": [
+    "exotic fruit",
+    "exotic places",
+    "exotic animals"
+   ],
+   "you": "What's the most exotic food you've tried?",
+   "emoji": "🥭",
+   "art": "m2:curious:holdR@l | fruitbowl@150/156*1.2 orange@hR*0.7 ^island@150/72*0.9"
+  },
+  {
+   "id": "extensive",
+   "word": "extensive",
+   "pos": "adjective",
+   "en": "The library has an [extensive] collection of old maps.",
+   "def": "large in size or amount, covering a lot",
+   "th": "กว้างขวาง ครอบคลุม",
+   "col": [
+    "extensive collection",
+    "extensive research",
+    "extensive knowledge"
+   ],
+   "you": "What topic do you have extensive knowledge of?",
+   "emoji": "🗺️",
+   "art": "f1:surprised:point@l | ^library@150/110*1.4 map@150/168*0.8 books@186/150*0.6"
+  },
+  {
+   "id": "external",
+   "word": "external",
+   "pos": "adjective",
+   "en": "Plug in an [external] hard drive to back up your files.",
+   "def": "on the outside, or coming from outside",
+   "th": "ภายนอก",
+   "col": [
+    "external hard drive",
+    "external examiner",
+    "for external use only"
+   ],
+   "you": "Do you back up your files on an external drive?",
+   "emoji": "💾",
+   "art": "m4:happy:point@l | laptop@138/146*1.1 plug@182/150*0.7"
+  },
+  {
+   "id": "extraordinary",
+   "word": "extraordinary",
+   "pos": "adjective",
+   "en": "She has an [extraordinary] talent for music.",
+   "def": "very unusual and amazing",
+   "th": "พิเศษ ไม่ธรรมดา",
+   "col": [
+    "extraordinary talent",
+    "an extraordinary view",
+    "quite extraordinary"
+   ],
+   "you": "Who do you know with an extraordinary talent?",
+   "emoji": "🌟",
+   "art": "f4:excited:out@l | piano@150/140*1.3 note@140/70*0.8 stars@174/60*0.8"
+  },
+  {
+   "id": "fabulous",
+   "word": "fabulous",
+   "pos": "adjective",
+   "en": "You look [fabulous] in that dress!",
+   "def": "extremely good",
+   "th": "เลิศ ยอดเยี่ยม",
+   "col": [
+    "look fabulous",
+    "a fabulous time",
+    "fabulous food"
+   ],
+   "you": "What's a fabulous meal you've had?",
+   "emoji": "💃",
+   "art": "f5:happy:out@l,m3:excited:point@r! | sparkle@57/40 stars@100/30*0.7 hearts@side1*0.6"
+  },
+  {
+   "id": "fake",
+   "word": "fake",
+   "pos": "adjective",
+   "en": "That banknote looks [fake] to me.",
+   "def": "not real, made to look real",
+   "th": "ปลอม",
+   "col": [
+    "fake news",
+    "fake money",
+    "a fake smile"
+   ],
+   "you": "Have you ever bought something fake by mistake?",
+   "emoji": "🚫",
+   "art": "m1:curious:holdR@l | money@hR*0.9 cross@150/60*1.1 question@150/120*0.8"
+  },
+  {
+   "id": "fellow",
+   "word": "fellow",
+   "pos": "adjective",
+   "en": "I chatted with a [fellow] passenger on the flight.",
+   "def": "in the same situation or group as you",
+   "th": "เพื่อนร่วม (ทาง/งาน)",
+   "col": [
+    "fellow passenger",
+    "fellow students",
+    "fellow citizens"
+   ],
+   "you": "Do you talk to fellow passengers when you travel?",
+   "emoji": "🙂",
+   "art": "f2:happy@sl,m4:happy@sr! | ^rowseats@100/150*1.6 planewindow@100/56*0.8"
+  },
+  {
+   "id": "firm-solid",
+   "word": "firm",
+   "pos": "adjective",
+   "en": "I like a [firm] mattress, not a soft one.",
+   "def": "hard and not easily pressed or moved",
+   "th": "แน่น แข็ง",
+   "col": [
+    "a firm mattress",
+    "firm ground",
+    "a firm handshake"
+   ],
+   "you": "Do you like a firm or a soft bed?",
+   "emoji": "🛏️",
+   "art": "f1:happy:point@l | bed@150/160*1.3 check@150/86*0.9"
+  },
+  {
+   "id": "flexible",
+   "word": "flexible",
+   "pos": "adjective",
+   "en": "My job has [flexible] hours, so I can start late.",
+   "def": "able to change easily",
+   "th": "ยืดหยุ่น",
+   "col": [
+    "flexible hours",
+    "flexible plan",
+    "be flexible"
+   ],
+   "you": "Do you prefer flexible or fixed working hours?",
+   "emoji": "🕒",
+   "art": "m3:happy:holdR@l | coffeebig@hR*0.7 clock@150/60*1.0 curve@150/112*0.9"
+  },
+  {
+   "id": "folding",
+   "word": "folding",
+   "pos": "adjective",
+   "en": "We took two [folding] chairs to the beach.",
+   "def": "able to fold so it becomes smaller",
+   "th": "แบบพับได้",
+   "col": [
+    "folding chair",
+    "folding table",
+    "folding bike"
+   ],
+   "you": "Do you own any folding furniture?",
+   "emoji": "🪑",
+   "art": "f3:happy:holdR@l | ^beachset@146/150*1.6 chair@hR*0.8~20"
+  },
+  {
+   "id": "golden",
+   "word": "golden",
+   "pos": "adjective",
+   "en": "The winner gets a [golden] trophy.",
+   "def": "having the colour of gold",
+   "th": "สีทอง",
+   "col": [
+    "golden light",
+    "golden hair",
+    "a golden opportunity"
+   ],
+   "you": "Have you ever won a golden trophy or medal?",
+   "emoji": "🏆",
+   "art": "m3:excited:point@l | trophy@150/124*1.7 shine@150/96*1.6"
+  },
+  {
+   "id": "gorgeous",
+   "word": "gorgeous",
+   "pos": "adjective",
+   "en": "The sunset over the sea was [gorgeous].",
+   "def": "very beautiful",
+   "th": "สวยงามมาก",
+   "col": [
+    "absolutely gorgeous",
+    "a gorgeous view",
+    "gorgeous weather"
+   ],
+   "you": "What's the most gorgeous place you've been to?",
+   "emoji": "🌅",
+   "art": "m5:happy:chest@l | ^waves@150/164*1.4 ^sun@150/116*1.0 hearts@150/50*0.8"
+  },
+  {
+   "id": "grand",
+   "word": "grand",
+   "pos": "adjective",
+   "en": "The hotel has a [grand] entrance with huge columns.",
+   "def": "large, impressive and beautiful",
+   "th": "ยิ่งใหญ่ โอ่อ่า",
+   "col": [
+    "grand entrance",
+    "a grand opening",
+    "grand piano"
+   ],
+   "you": "What's the grandest building you've seen?",
+   "emoji": "🏛️",
+   "art": "f4:surprised:face@sl | ^museum@124/110*1.8 sparkle@182/40"
+  },
+  {
+   "id": "graphic",
+   "word": "graphic",
+   "pos": "adjective",
+   "en": "She works as a [graphic] designer for an ad agency.",
+   "def": "connected with drawing, images and design",
+   "th": "เกี่ยวกับกราฟิก",
+   "col": [
+    "graphic designer",
+    "graphic design",
+    "graphic novel"
+   ],
+   "you": "Would you like to be a graphic designer?",
+   "emoji": "🖌️",
+   "art": "f2:happy:holdR@l | laptop@150/150*1.2 brush@hR*1.2 paintcan-e05a5a@132/84*0.8 paintcan-5a9ae0@170/84*0.8"
+  },
+  {
+   "id": "hidden",
+   "word": "hidden",
+   "pos": "adjective",
+   "en": "There's a [hidden] beach behind those rocks.",
+   "def": "kept out of sight, hard to find",
+   "th": "ซ่อนอยู่",
+   "col": [
+    "hidden beach",
+    "hidden camera",
+    "hidden cost"
+   ],
+   "you": "Do you know any hidden places in your city?",
+   "emoji": "🏝️",
+   "art": "m2:curious:point@l | ^cliff@150/150*1.4 waves@150/178*1.0 question@150/56*0.8"
+  },
+  {
+   "id": "hollow",
+   "word": "hollow",
+   "pos": "adjective",
+   "en": "The old tree is [hollow], and birds live inside it.",
+   "def": "empty inside",
+   "th": "กลวง",
+   "col": [
+    "hollow inside",
+    "a hollow tree",
+    "sound hollow"
+   ],
+   "you": "Have you ever seen a hollow tree?",
+   "emoji": "🌳",
+   "art": "f5:curious:point@l | ^tree@150/100*1.8 swatch-4a3f36@150/96*0.7 bird@150/92*0.6 nest@176/60*0.6"
+  },
+  {
+   "id": "identical",
+   "word": "identical",
+   "pos": "adjective",
+   "en": "The twins wear [identical] clothes to confuse people.",
+   "def": "exactly the same",
+   "th": "เหมือนกันทุกอย่าง",
+   "col": [
+    "identical twins",
+    "almost identical",
+    "identical to"
+   ],
+   "you": "Do you know any identical twins?",
+   "emoji": "👯",
+   "art": "m1:happy@l,m1:laugh@r! | t:=@100/104*1.6 sparkle@100/40"
+  },
+  {
+   "id": "incorrect",
+   "word": "incorrect",
+   "pos": "adjective",
+   "en": "Sorry, that answer is [incorrect]. Try again.",
+   "def": "not right, wrong",
+   "th": "ไม่ถูกต้อง",
+   "col": [
+    "incorrect answer",
+    "incorrect information",
+    "incorrect spelling"
+   ],
+   "you": "What do you do when your answer is incorrect?",
+   "emoji": "❌",
+   "art": "m3:sorry:shrug@l | t:2+2=5@150/80*1.0 cross@150/130*1.2"
+  },
+  {
+   "id": "industrial",
+   "word": "industrial",
+   "pos": "adjective",
+   "en": "The factory is in an [industrial] area outside the city.",
+   "def": "connected with factories and making goods",
+   "th": "เกี่ยวกับอุตสาหกรรม",
+   "col": [
+    "industrial area",
+    "industrial waste",
+    "industrial revolution"
+   ],
+   "you": "Is there an industrial area near your home?",
+   "emoji": "🏭",
+   "art": "m4:happy:point@l | ^city@150/122*1.3 puff@130/40*1.0 puff@170/30*0.8 truck@150/172*0.7"
+  },
+  {
+   "id": "initial",
+   "word": "initial",
+   "pos": "adjective",
+   "en": "The [initial] cost is high, but it saves money later.",
+   "def": "happening at the beginning",
+   "th": "แรกเริ่ม",
+   "col": [
+    "initial cost",
+    "initial reaction",
+    "initial stage"
+   ],
+   "you": "What was your initial impression of your school?",
+   "emoji": "1️⃣",
+   "art": "m4:worried:holdR@l | money@hR*0.8 t:$500@150/56*1.2 arrowdown@150/104*0.7 coins@150/150*0.8"
+  },
+  {
+   "id": "inner",
+   "word": "inner",
+   "pos": "adjective",
+   "en": "Write your name on the [inner] cover of the book.",
+   "def": "inside, near the centre",
+   "th": "ภายใน ด้านใน",
+   "col": [
+    "inner city",
+    "inner peace",
+    "inner cover"
+   ],
+   "you": "Where do you find inner peace?",
+   "emoji": "📖",
+   "art": "m5:happy:hold | bookopen@hC*1.1 pen@hC/14/-8*0.6"
+  },
+  {
+   "id": "instant",
+   "word": "instant",
+   "pos": "adjective",
+   "en": "I'll just make some [instant] noodles for lunch.",
+   "def": "ready very quickly; or happening immediately",
+   "th": "สำเร็จรูป ทันที",
+   "col": [
+    "instant noodles",
+    "instant coffee",
+    "an instant success"
+   ],
+   "you": "What instant food do you eat?",
+   "emoji": "🍜",
+   "art": "f2:happy:holdR@l | ricebowl@hR*0.9 steam@hR/0/-10*0.8 clock@150/60*0.8 t:3_min@150/104*0.8"
+  },
+  {
+   "id": "intended",
+   "word": "intended",
+   "pos": "adjective",
+   "en": "The film is [intended] for adults, not children.",
+   "def": "planned for a particular person or purpose",
+   "th": "ตั้งใจไว้สำหรับ",
+   "col": [
+    "intended for",
+    "the intended result",
+    "intended use"
+   ],
+   "you": "Have you seen a film intended for adults?",
+   "emoji": "🎬",
+   "art": "m2:happy:point@l | ^tv@150/80*1.3 t:18+@150/78*1.0"
+  }
+ ]
+}

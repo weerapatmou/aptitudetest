@@ -1,0 +1,340 @@
+{
+ "id": "c1-2-data",
+ "title": "Science, data and tech",
+ "th": "วิทยาศาสตร์ ข้อมูลและเทคโนโลยี",
+ "emoji": "🔬",
+ "bg": "#e8f3fb",
+ "section": "c1",
+ "cards": [
+  {
+   "id": "complexity",
+   "word": "complexity",
+   "pos": "noun",
+   "en": "The [complexity] of the new system confused everyone.",
+   "def": "being made of many parts that are hard to understand",
+   "th": "ความซับซ้อน",
+   "col": [
+    "the complexity of",
+    "increasing complexity"
+   ],
+   "you": "What subject seems most complicated to you?",
+   "emoji": "🧩",
+   "art": "m2:worried:face:dizzy@l | ^monitor@152/110*1.2 cable@152/172*1 question@152/50"
+  },
+  {
+   "id": "configuration",
+   "word": "configuration",
+   "pos": "noun",
+   "en": "The plane has a three-three seat [configuration].",
+   "def": "the way the parts of something are arranged or set up",
+   "th": "การจัดวาง การตั้งค่า",
+   "col": [
+    "seat configuration",
+    "network configuration"
+   ],
+   "you": "Do you prefer a window or an aisle seat?",
+   "emoji": "⚙️",
+   "art": "f5:curious:point@l | ^rowseats@152/150*1.2 planewindow@152/70*0.7"
+  },
+  {
+   "id": "connectivity",
+   "word": "connectivity",
+   "pos": "noun",
+   "en": "Internet [connectivity] in rural areas is still poor.",
+   "def": "the ability to connect to the internet or other systems",
+   "th": "การเชื่อมต่อ",
+   "col": [
+    "internet connectivity",
+    "poor connectivity"
+   ],
+   "you": "How good is the internet where you live?",
+   "emoji": "📶",
+   "art": "m3:annoyed:holdR@l | phone@hR/0/-6*0.8 signal@152/60*1 ^barn@152/150*0.8"
+  },
+  {
+   "id": "correlate",
+   "word": "correlate",
+   "pos": "verb",
+   "en": "Hours of sleep [correlate] closely with test scores.",
+   "def": "be closely connected, so one changes when the other does",
+   "th": "สัมพันธ์กัน",
+   "col": [
+    "correlate with",
+    "closely correlate"
+   ],
+   "you": "What do you think is linked to happiness?",
+   "emoji": "📊",
+   "art": "f2:thinking:point@l | ^board@152/96*1.2 zzz@120/160 t:A+@176/164*1"
+  },
+  {
+   "id": "correlation",
+   "word": "correlation",
+   "pos": "noun",
+   "en": "There's a strong [correlation] between exercise and good mood.",
+   "def": "a connection between two things where one changes with the other",
+   "th": "ความสัมพันธ์ (ทางสถิติ)",
+   "col": [
+    "strong correlation",
+    "correlation between"
+   ],
+   "you": "Have you noticed a link between sleep and mood?",
+   "emoji": "📈",
+   "art": "m1:happy:point@l | chart@152/60*1 dumbbell@136/160*0.7 heart@176/160*0.6"
+  },
+  {
+   "id": "correspond",
+   "word": "correspond",
+   "pos": "verb",
+   "en": "The numbers on your ticket [correspond] to your seat.",
+   "def": "match or be connected with something",
+   "th": "สอดคล้อง ตรงกัน",
+   "col": [
+    "correspond to",
+    "correspond with"
+   ],
+   "you": "Does your name have a special meaning?",
+   "emoji": "🎫",
+   "art": "f3:curious:holdR@l | ticket@hR/4/-6*0.7 seat@152/150*1 t:12A@152/80*1"
+  },
+  {
+   "id": "corresponding",
+   "word": "corresponding",
+   "pos": "adjective",
+   "en": "Sales rose by 10% compared with the [corresponding] period last year.",
+   "def": "matching or connected with something mentioned",
+   "th": "ที่สอดคล้องกัน ช่วงเดียวกัน",
+   "col": [
+    "the corresponding period",
+    "corresponding figures"
+   ],
+   "you": "How is your English now compared with this time last year?",
+   "emoji": "📅",
+   "art": "m4:thinking:point@l | calendar@130/60*0.7 calendar@176/60*0.7 chart@152/150*0.8"
+  },
+  {
+   "id": "comparable",
+   "word": "comparable",
+   "pos": "adjective",
+   "en": "The two phones are [comparable] in price and quality.",
+   "def": "similar enough to be compared",
+   "th": "เทียบเคียงได้",
+   "col": [
+    "comparable to",
+    "broadly comparable"
+   ],
+   "you": "Which two cities in your country are similar?",
+   "emoji": "⚖️",
+   "art": "f1:thinking:shrug@sc | phone@36/120*0.8 phone@164/120*0.8 t:=@100/36*1.6"
+  },
+  {
+   "id": "consistency",
+   "word": "consistency",
+   "pos": "noun",
+   "en": "[Consistency] matters more than talent in sport.",
+   "def": "always behaving or performing in the same good way",
+   "th": "ความสม่ำเสมอ",
+   "col": [
+    "show consistency",
+    "lack of consistency"
+   ],
+   "you": "What habit do you keep up every day?",
+   "emoji": "📆",
+   "art": "m2:happy:point@l | calendar@152/70*1.2 check@140/124*0.6 check@164/124*0.6 dumbbell@152/170*0.6"
+  },
+  {
+   "id": "constitute",
+   "word": "constitute",
+   "pos": "verb",
+   "en": "Women [constitute] about half of the new pilot cadets.",
+   "def": "be or form something; make up",
+   "th": "ประกอบเป็น คิดเป็น",
+   "col": [
+    "constitute a majority",
+    "constitute a risk"
+   ],
+   "you": "What makes a good teacher, in your opinion?",
+   "emoji": "👩‍✈️",
+   "art": "f2:happy:chest@l,m3:happy:chest@r! | cap@top/0/10*0.95 cap@top1/0/10*0.95 t:50%@100/30*1.3"
+  },
+  {
+   "id": "density",
+   "word": "density",
+   "pos": "noun",
+   "en": "Bangkok has a very high population [density].",
+   "def": "how many people or things are in an area",
+   "th": "ความหนาแน่น",
+   "col": [
+    "population density",
+    "high density"
+   ],
+   "you": "Would you rather live in a busy area or a quiet one?",
+   "emoji": "🏙️",
+   "art": "f2:neutral@sl,m1:neutral@sc,f4:neutral@sr | ^city@100/96*1.6"
+  },
+  {
+   "id": "dense",
+   "word": "dense",
+   "pos": "adjective",
+   "en": "We drove slowly through [dense] fog.",
+   "def": "thick, or with things very close together",
+   "th": "หนาทึบ หนาแน่น",
+   "col": [
+    "dense fog",
+    "dense forest"
+   ],
+   "you": "Have you ever driven in thick fog?",
+   "emoji": "🌫️",
+   "art": "| car@100/150*1.6 fog@100/90*2.4 fog@100/124*2.4 fog@100/186*2.4"
+  },
+  {
+   "id": "dimension",
+   "word": "dimension",
+   "pos": "noun",
+   "en": "Please measure all three [dimensions] of the box.",
+   "def": "a measurement such as length, width or height; also one part of a situation",
+   "th": "มิติ ขนาด",
+   "col": [
+    "three dimensions",
+    "a new dimension"
+   ],
+   "you": "What size is your carry-on bag?",
+   "emoji": "📏",
+   "art": "m1:thinking:holdR@l | box@152/150*1.3 ruler@152/104*0.9"
+  },
+  {
+   "id": "detection",
+   "word": "detection",
+   "pos": "noun",
+   "en": "Metal [detection] gates are used at every airport.",
+   "def": "finding or noticing something, often something hidden",
+   "th": "การตรวจจับ การตรวจพบ",
+   "col": [
+    "metal detection",
+    "early detection"
+   ],
+   "you": "What do you take out of your pockets at security?",
+   "emoji": "🔍",
+   "art": "m3:neutral:up@sc | ^scanner@100/104*1.6 exclaim@170/40"
+  },
+  {
+   "id": "desktop",
+   "word": "desktop",
+   "pos": "noun",
+   "en": "I save all my files on the [desktop].",
+   "def": "the main screen of a computer; or a computer that stays on a desk",
+   "th": "เดสก์ท็อป หน้าจอหลัก",
+   "col": [
+    "desktop computer",
+    "on the desktop"
+   ],
+   "you": "Do you use a laptop or a desk computer?",
+   "emoji": "🖥️",
+   "art": "f4:happy:point@l | ^desk@152/182*1 monitor@152/134*1 file@152/128*0.4"
+  },
+  {
+   "id": "drone",
+   "word": "drone",
+   "pos": "noun",
+   "en": "They used a [drone] to film the wedding from above.",
+   "def": "a small aircraft with no pilot, controlled from the ground",
+   "th": "โดรน",
+   "col": [
+    "fly a drone",
+    "drone footage"
+   ],
+   "you": "Would you like to fly one of these?",
+   "emoji": "🛸",
+   "art": "m2:happy:up@l | drone@152/56*1.4 hearts@152/160*0.7"
+  },
+  {
+   "id": "dual",
+   "word": "dual",
+   "pos": "adjective",
+   "en": "She has [dual] citizenship, Thai and British.",
+   "def": "having two parts or two of something",
+   "th": "สอง คู่",
+   "col": [
+    "dual citizenship",
+    "dual role"
+   ],
+   "you": "What are the benefits of having two passports?",
+   "emoji": "🛂",
+   "art": "f3:happy:point@l | passport@140/110*1 passport@178/110*1 t:TH@140/66*0.9 t:UK@178/66*0.9"
+  },
+  {
+   "id": "domain",
+   "word": "domain",
+   "pos": "noun",
+   "en": "Data security isn't my [domain]; ask the IT team.",
+   "def": "an area of knowledge or responsibility; also a website name",
+   "th": "ขอบเขตงาน โดเมน",
+   "col": [
+    "public domain",
+    "domain name"
+   ],
+   "you": "What area are you responsible for at work?",
+   "emoji": "🌐",
+   "art": "m4:sorry:shrug@l,f2:happy:point@r! | lock@100/40*0.8 laptop@143/174*0.6"
+  },
+  {
+   "id": "crystal",
+   "word": "crystal",
+   "pos": "noun",
+   "en": "Each snowflake is a tiny ice [crystal].",
+   "def": "a small hard piece with flat sides and a regular shape",
+   "th": "ผลึก คริสตัล",
+   "col": [
+    "ice crystal",
+    "crystal clear"
+   ],
+   "you": "Have you ever seen snow fall?",
+   "emoji": "💎",
+   "art": "f1:curious:holdR@l | snow@hR/4/-10*0.9 snow@150/56*1.5 snow@180/110*0.9"
+  },
+  {
+   "id": "conversion",
+   "word": "conversion",
+   "pos": "noun",
+   "en": "The app does currency [conversion] instantly.",
+   "def": "changing something from one form or system to another",
+   "th": "การแปลง",
+   "col": [
+    "currency conversion",
+    "conversion rate"
+   ],
+   "you": "Which exchange rate do you know by heart?",
+   "emoji": "💱",
+   "art": "m5:happy:holdR@l | phone@hR/0/-6*0.7 coins@124/60*0.8 arrowright@152/60*0.7 money@182/60*0.7"
+  },
+  {
+   "id": "complement",
+   "word": "complement",
+   "pos": "verb",
+   "en": "The red wine [complements] the steak perfectly.",
+   "def": "go well with something and make it better",
+   "th": "เข้ากัน เติมเต็ม",
+   "col": [
+    "complement each other",
+    "complement perfectly"
+   ],
+   "you": "What food goes best with rice?",
+   "emoji": "🍷",
+   "art": "f4:happy:holdR@l | wine@hR/4/-6*0.7 steak@152/164*1"
+  },
+  {
+   "id": "composition",
+   "word": "composition",
+   "pos": "noun",
+   "en": "She wrote a piano [composition] for the school concert.",
+   "def": "a piece of music or art; also what something is made of",
+   "th": "บทประพันธ์ องค์ประกอบ",
+   "col": [
+    "musical composition",
+    "chemical composition"
+   ],
+   "you": "What kind of music would you like to write?",
+   "emoji": "🎼",
+   "art": "f2:happy:hold@l | piano@152/150*1.1 note@152/80 note@176/60"
+  }
+ ]
+}

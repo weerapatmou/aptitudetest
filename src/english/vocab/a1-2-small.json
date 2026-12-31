@@ -1,0 +1,277 @@
+{
+ "id": "a1-2-small",
+ "title": "Small words 2",
+ "th": "คำเล็ก ๆ ในบทสนทนา 2",
+ "emoji": "💬",
+ "bg": "#eef5f3",
+ "section": "a1",
+ "cards": [
+  {
+   "id": "each",
+   "word": "each",
+   "pos": "determiner",
+   "en": "[Each] student gets a book.",
+   "def": "every one, thought of separately",
+   "th": "แต่ละ",
+   "col": [
+    "each day",
+    "each other",
+    "each of"
+   ],
+   "you": "What do you do each morning?",
+   "emoji": "📘",
+   "art": "f1:happy:hold@sl,m2:happy:hold@sc,f3:happy:hold@sr | book@hC/0/-6*1.5 book@hC1/0/-6*1.5 book@hC2/0/-6*1.5"
+  },
+  {
+   "id": "else",
+   "word": "else",
+   "pos": "adverb",
+   "en": "Do you want anything [else]?",
+   "def": "more; other",
+   "th": "อื่น อีก",
+   "col": [
+    "anything else",
+    "someone else",
+    "what else"
+   ],
+   "you": "What else do you need for your trip?",
+   "emoji": "🛒",
+   "art": "m2:happy@l,f4:curious:holdR@r! | coffeebig@100/176*0.6 notepad@hR1*0.5 question@side1"
+  },
+  {
+   "id": "enough",
+   "word": "enough",
+   "pos": "determiner",
+   "en": "I don't get [enough] sleep.",
+   "def": "as much as you need",
+   "th": "พอ เพียงพอ",
+   "col": [
+    "enough time",
+    "enough money",
+    "big enough"
+   ],
+   "you": "Do you get enough sleep?",
+   "emoji": "😴",
+   "art": "m3:sleep | zzz@side clock@164/56*0.7 t:4h@164/96"
+  },
+  {
+   "id": "even",
+   "word": "even",
+   "pos": "adverb",
+   "en": "He works [even] on Sundays.",
+   "def": "used to show something is surprising",
+   "th": "แม้แต่",
+   "col": [
+    "even on",
+    "even if",
+    "not even"
+   ],
+   "you": "Do you ever work even on weekends?",
+   "emoji": "😮",
+   "art": "m1:sorry:holdR@l | papers@hR*0.6 ^calendar@150/80*1.2 t:SUN@150/146*1.2"
+  },
+  {
+   "id": "ever",
+   "word": "ever",
+   "pos": "adverb",
+   "en": "Have you [ever] been to Japan?",
+   "def": "at any time",
+   "th": "เคย",
+   "col": [
+    "have you ever",
+    "best ever"
+   ],
+   "you": "Have you ever tried something really scary?",
+   "emoji": "🗾",
+   "art": "f2:curious@l,m4:thinking@r! | think@100/34*1 mountain@100/32*0.45"
+  },
+  {
+   "id": "every",
+   "word": "every",
+   "pos": "determiner",
+   "en": "I run [every] morning before work.",
+   "def": "each one, with none missed",
+   "th": "ทุก ๆ",
+   "col": [
+    "every day",
+    "every time",
+    "every morning"
+   ],
+   "you": "What do you do every morning?",
+   "emoji": "🏃",
+   "art": "m2:happy~8 | lines@30/130 ^sun@170/34*0.6"
+  },
+  {
+   "id": "everything",
+   "word": "everything",
+   "pos": "pronoun",
+   "en": "[Everything] in this shop is half price.",
+   "def": "all things",
+   "th": "ทุกอย่าง",
+   "col": [
+    "everything is fine",
+    "everything else"
+   ],
+   "you": "What would you buy if everything was free?",
+   "emoji": "🏷️",
+   "art": "f1:excited:up@l | ^shopfront@150/100*1.2 t:SALE@150/40*1.3"
+  },
+  {
+   "id": "few",
+   "word": "few",
+   "pos": "determiner",
+   "en": "I'll be back in a [few] minutes.",
+   "def": "a small number of",
+   "th": "ไม่กี่ น้อย",
+   "col": [
+    "a few",
+    "a few minutes",
+    "very few"
+   ],
+   "you": "What do you do in a few free minutes?",
+   "emoji": "⏳",
+   "art": "m5:happy:wave@l | clock@150/80*1 t:3_min@150/130*1.2"
+  },
+  {
+   "id": "how",
+   "word": "how",
+   "pos": "adverb",
+   "en": "[How] do you get to work?",
+   "def": "in what way",
+   "th": "อย่างไร ยังไง",
+   "col": [
+    "how much",
+    "how are you",
+    "how long"
+   ],
+   "you": "How do you get to work?",
+   "emoji": "❓",
+   "art": "f3:curious@l,m1:thinking@r! | question@100/36*1 think@166/38*0.8 bus@166/36*0.35"
+  },
+  {
+   "id": "however",
+   "word": "however",
+   "pos": "adverb",
+   "en": "The hotel was nice. [However], it was very expensive.",
+   "def": "but; despite this",
+   "th": "อย่างไรก็ตาม",
+   "col": [
+    "however, ...",
+    "however much"
+   ],
+   "you": "What's good about your city? However, what's bad?",
+   "emoji": "⚖️",
+   "art": "m4:thinking:shrug | ^hotel@40/100*0.9 check@40/40*0.7 coins@164/140*0.8 t:$$$@164/80*1"
+  },
+  {
+   "id": "if",
+   "word": "if",
+   "pos": "conjunction",
+   "en": "[If] it rains, we'll stay at home.",
+   "def": "used to talk about something that might happen",
+   "th": "ถ้า",
+   "col": [
+    "if possible",
+    "what if",
+    "even if"
+   ],
+   "you": "What do you do if it rains on the weekend?",
+   "emoji": "🌧️",
+   "art": "f2:thinking@l | think@150/56*1.3 cloudgray@136/50*0.5 house@164/58*0.4"
+  },
+  {
+   "id": "just",
+   "word": "just",
+   "pos": "adverb",
+   "en": "I've [just] arrived at the airport.",
+   "def": "a very short time ago",
+   "th": "เพิ่ง",
+   "col": [
+    "just now",
+    "just arrived",
+    "just a minute"
+   ],
+   "you": "What have you just finished doing?",
+   "emoji": "🛬",
+   "art": "m3:happy:phone@l | plane@150/90*1.2 suitcase@130/170*0.7"
+  },
+  {
+   "id": "kind",
+   "word": "kind",
+   "pos": "noun",
+   "en": "What [kind] of music do you like?",
+   "def": "a type or sort",
+   "th": "ประเภท ชนิด แบบ",
+   "col": [
+    "what kind of",
+    "all kinds of"
+   ],
+   "you": "What kind of food do you like?",
+   "emoji": "🎵",
+   "art": "f4:curious@l | think@150/56*1.3 note@134/50*0.6 guitar@166/56*0.5"
+  },
+  {
+   "id": "like-similar",
+   "word": "like",
+   "pos": "preposition",
+   "en": "Hmm, this tastes just [like] chicken.",
+   "def": "similar to",
+   "th": "เหมือน คล้าย",
+   "col": [
+    "look like",
+    "sound like",
+    "just like"
+   ],
+   "you": "What does durian taste like to you?",
+   "emoji": "🍗",
+   "art": "m1:thinking:holdR@l | spoon@hR*0.6 think@150/50 drumstick@150/48*0.6"
+  },
+  {
+   "id": "lot",
+   "word": "lot",
+   "pos": "pronoun",
+   "en": "Thanks a [lot] for your help!",
+   "def": "a large amount",
+   "th": "มาก เยอะ",
+   "col": [
+    "a lot of",
+    "thanks a lot",
+    "quite a lot"
+   ],
+   "you": "What do you spend a lot of time on?",
+   "emoji": "🙏",
+   "art": "f5:happy:chest@l,m2:happy@r! | heart@100/40*0.7"
+  },
+  {
+   "id": "it",
+   "word": "it",
+   "pos": "pronoun",
+   "en": "I lost my umbrella. Have you seen [it]?",
+   "def": "a word for a thing you already talked about",
+   "th": "มัน (สิ่งของ)",
+   "col": [
+    "see it",
+    "like it",
+    "it is"
+   ],
+   "you": "What did you lose last, and did you find it?",
+   "emoji": "☂️",
+   "art": "f2:worried:shrug@l,m1:curious@r! | think@100/40*0.9 umbrella@100/38*0.4"
+  },
+  {
+   "id": "its",
+   "word": "its",
+   "pos": "determiner",
+   "en": "The dog is eating [its] dinner.",
+   "def": "belonging to a thing or animal",
+   "th": "ของมัน",
+   "col": [
+    "its name",
+    "its own"
+   ],
+   "you": "What does your pet eat for its dinner?",
+   "emoji": "🐕",
+   "art": "| dog@96/150*1.6 bowl@156/176*0.8 hearts@156/100*0.6"
+  }
+ ]
+}

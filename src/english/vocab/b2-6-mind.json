@@ -1,0 +1,325 @@
+{
+ "id": "b2-6-mind",
+ "title": "Mind, beliefs and character",
+ "th": "ความคิด ความเชื่อ และนิสัย",
+ "emoji": "🧠",
+ "bg": "#f3eefb",
+ "section": "b2",
+ "cards": [
+  {
+   "id": "sophisticated",
+   "word": "sophisticated",
+   "pos": "adjective",
+   "en": "The new cockpit has a very [sophisticated] computer system.",
+   "def": "advanced and complex, or stylish and elegant",
+   "th": "ล้ำสมัย ซับซ้อน มีระดับ",
+   "col": [
+    "a sophisticated system",
+    "sophisticated taste"
+   ],
+   "you": "What is the most sophisticated gadget you own?",
+   "emoji": "🛩️",
+   "art": "m2:surprised@sl | ^panel@140/110*1.3 sparkle@176/62 sparkle@116/70*0.7"
+  },
+  {
+   "id": "soul",
+   "word": "soul",
+   "pos": "noun",
+   "en": "Music is food for the [soul].",
+   "def": "the deep inner part of a person",
+   "th": "จิตวิญญาณ",
+   "col": [
+    "body and soul",
+    "put your soul into it"
+   ],
+   "you": "What feeds your soul?",
+   "emoji": "🎵",
+   "art": "f4:happy:chest:sleep@c | note@40/60 note@160/48*0.9 note@170/120*0.7 heart@36/120*0.7"
+  },
+  {
+   "id": "spiritual",
+   "word": "spiritual",
+   "pos": "adjective",
+   "en": "For my grandma, the morning prayer is a [spiritual] moment.",
+   "def": "connected with deep feelings and religion, not physical things",
+   "th": "ทางจิตใจ ทางจิตวิญญาณ",
+   "col": [
+    "spiritual life",
+    "a spiritual leader"
+   ],
+   "you": "Where do you feel peaceful and spiritual?",
+   "emoji": "🙏",
+   "art": "om:happy:hold:sleep@c | candle@hC/0/-4*0.8 flower@36/172 flower@164/172 shine@top/0/-4"
+  },
+  {
+   "id": "spite",
+   "word": "spite",
+   "pos": "noun",
+   "en": "In [spite] of the traffic, we arrived on time.",
+   "def": "used in \"in spite of\": even though something was a problem",
+   "th": "ทั้ง ๆ ที่ (in spite of)",
+   "col": [
+    "in spite of",
+    "in spite of the fact that"
+   ],
+   "you": "What did you do in spite of bad weather?",
+   "emoji": "🚦",
+   "art": "m1:happy:wave@sl | ^traffic@120/96*1.1 car@160/170*1.0 clock@168/44*0.8 check@186/72*0.6"
+  },
+  {
+   "id": "speculate",
+   "word": "speculate",
+   "pos": "verb",
+   "en": "Everyone is [speculating] about who will be the new boss.",
+   "def": "guess without having all the facts",
+   "th": "คาดเดา",
+   "col": [
+    "speculate about",
+    "wildly speculate"
+   ],
+   "you": "What do people at your work speculate about?",
+   "emoji": "🤔",
+   "art": "f1:curious@l,m3:thinking@r! | say@side*0.8 question@side/0/-2*0.45 think@side1*0.8 question@side1/0/-2*0.45"
+  },
+  {
+   "id": "speculation",
+   "word": "speculation",
+   "pos": "noun",
+   "en": "There's a lot of [speculation] online about the new phone.",
+   "def": "guesses about something without real facts",
+   "th": "การคาดเดา",
+   "col": [
+    "media speculation",
+    "pure speculation"
+   ],
+   "you": "What new product caused a lot of speculation?",
+   "emoji": "📰",
+   "art": "m4:curious:hold@sl | newspaper@hC*0.9 think@150/56*1.3 phone@150/54*0.5 question@178/28*0.8"
+  },
+  {
+   "id": "stance",
+   "word": "stance",
+   "pos": "noun",
+   "en": "What's your [stance] on working from home?",
+   "def": "your opinion or attitude about an issue",
+   "th": "จุดยืน ท่าที",
+   "col": [
+    "take a stance",
+    "a firm stance"
+   ],
+   "you": "What's your stance on working from home?",
+   "emoji": "🏠",
+   "art": "f2:curious:point@l,m5:thinking:chest@r! | think@150/34*1.0 house@150/32*0.45"
+  },
+  {
+   "id": "sympathetic",
+   "word": "sympathetic",
+   "pos": "adjective",
+   "en": "My boss was very [sympathetic] when my dad was ill.",
+   "def": "kind and showing that you understand someone's problem",
+   "th": "เห็นใจ เข้าอกเข้าใจ",
+   "col": [
+    "be sympathetic",
+    "a sympathetic ear"
+   ],
+   "you": "Who is the most sympathetic person you know?",
+   "emoji": "🤗",
+   "art": "m3:sorry:out@l,f4:sorry:chest@r! | heart@100/48*0.8 ^desk@100/182*1.6"
+  },
+  {
+   "id": "sympathy",
+   "word": "sympathy",
+   "pos": "noun",
+   "en": "We sent flowers to show our [sympathy].",
+   "def": "feeling sorry for someone's sadness",
+   "th": "ความเห็นใจ การแสดงความเสียใจ",
+   "col": [
+    "express sympathy",
+    "feel sympathy for"
+   ],
+   "you": "How do people show sympathy in your culture?",
+   "emoji": "💐",
+   "art": "f5:sorry:hold@l,om:sorry:chest@r! | flower@hC/0/-4*1.0 heart@100/40*0.7"
+  },
+  {
+   "id": "tendency",
+   "word": "tendency",
+   "pos": "noun",
+   "en": "I have a [tendency] to eat too much when I'm stressed.",
+   "def": "something you often do or that usually happens",
+   "th": "แนวโน้ม นิสัยที่มักเป็น",
+   "col": [
+    "have a tendency to",
+    "a growing tendency"
+   ],
+   "you": "What bad tendency do you have?",
+   "emoji": "🍪",
+   "art": "m1:worried:holdR@c | cookie@hR/0/-6*0.8 cookie@36/172*0.9 cookie@44/158*0.8 sweat@side"
+  },
+  {
+   "id": "trait",
+   "word": "trait",
+   "pos": "noun",
+   "en": "Patience is a useful [trait] for a pilot.",
+   "def": "a typical quality in someone's character",
+   "th": "ลักษณะนิสัย",
+   "col": [
+    "a personality trait",
+    "a family trait"
+   ],
+   "you": "What is your best personality trait?",
+   "emoji": "⭐",
+   "art": "m2:happy:chest@sl | cap@top/0/10*0.9 star@150/60*1.2 clock@150/134*0.8 check@178/108*0.8"
+  },
+  {
+   "id": "viewpoint",
+   "word": "viewpoint",
+   "pos": "noun",
+   "en": "From an engineer's [viewpoint], the bridge is too old.",
+   "def": "a way of thinking about something",
+   "th": "มุมมอง ทัศนะ",
+   "col": [
+    "from my viewpoint",
+    "a different viewpoint"
+   ],
+   "you": "Whose viewpoint do you trust about money?",
+   "emoji": "👓",
+   "art": "f3:thinking:point@sl | ^bridge@150/124*1.4 wrench@120/60*0.8 exclaim@164/52"
+  },
+  {
+   "id": "vision",
+   "word": "vision",
+   "pos": "noun",
+   "en": "Our boss has a clear [vision] for the next five years.",
+   "def": "a picture in your mind of the future you want",
+   "th": "วิสัยทัศน์",
+   "col": [
+    "a clear vision",
+    "share a vision"
+   ],
+   "you": "What is your vision for your life in five years?",
+   "emoji": "🔭",
+   "art": "m4:happy:point@sl | think@150/56*1.5 plane@150/54*0.6 star@180/28*0.6"
+  },
+  {
+   "id": "wisdom",
+   "word": "wisdom",
+   "pos": "noun",
+   "en": "My grandpa's [wisdom] helped me make the right choice.",
+   "def": "good judgement that comes from experience",
+   "th": "ปัญญา ความรู้จากประสบการณ์",
+   "col": [
+    "words of wisdom",
+    "share your wisdom"
+   ],
+   "you": "What wise words from your family do you remember?",
+   "emoji": "🦉",
+   "art": "od:happy:point@l,m1:curious@r! | bulb@side*0.9 books@100/176*0.8"
+  },
+  {
+   "id": "wise",
+   "word": "wise",
+   "pos": "adjective",
+   "en": "It was [wise] to bring an umbrella today.",
+   "def": "showing good sense",
+   "th": "ฉลาด รอบคอบ",
+   "col": [
+    "a wise decision",
+    "wise words"
+   ],
+   "you": "What wise choice did you make recently?",
+   "emoji": "☂️",
+   "art": "f1:happy:holdR@sl | umbrella@hR/0/-16*1.0 cloudgray@150/36*1.4 rain@150/72*1.3"
+  },
+  {
+   "id": "weird",
+   "word": "weird",
+   "pos": "adjective",
+   "en": "There's a [weird] noise coming from the car engine.",
+   "def": "strange in a surprising way",
+   "th": "แปลก ประหลาด",
+   "col": [
+    "a weird noise",
+    "that's weird"
+   ],
+   "you": "What weird thing happened to you recently?",
+   "emoji": "🤨",
+   "art": "m3:curious@sl | car@150/164*1.2 zigzag@150/122*0.9 question@172/50"
+  },
+  {
+   "id": "willing",
+   "word": "willing",
+   "pos": "adjective",
+   "en": "Are you [willing] to work on weekends?",
+   "def": "happy and ready to do something",
+   "th": "เต็มใจ ยินดี",
+   "col": [
+    "willing to help",
+    "more than willing"
+   ],
+   "you": "What are you willing to do to pass the test?",
+   "emoji": "🙋",
+   "art": "f2:happy:wave@c | calendar@38/56*0.8 check@166/50"
+  },
+  {
+   "id": "truly",
+   "word": "truly",
+   "pos": "adverb",
+   "en": "I'm [truly] sorry for forgetting your birthday.",
+   "def": "really, sincerely",
+   "th": "อย่างแท้จริง",
+   "col": [
+    "truly sorry",
+    "truly grateful"
+   ],
+   "you": "When were you truly surprised?",
+   "emoji": "🙇",
+   "art": "m5:sorry:chest@l,f3:annoyed@r! | cake@100/172*0.8 anger@side1"
+  },
+  {
+   "id": "trust",
+   "word": "trust",
+   "pos": "verb",
+   "en": "I [trust] my best friend with all my secrets.",
+   "def": "believe someone is honest and reliable",
+   "th": "ไว้ใจ เชื่อใจ",
+   "col": [
+    "trust me",
+    "build trust"
+   ],
+   "you": "Who do you trust most?",
+   "emoji": "🤝",
+   "art": "f1:happy:phone@l,f4:happy:chest@r! | say@side*0.8 dots@side/0/-2*0.5 heart@100/48*0.7"
+  },
+  {
+   "id": "temple",
+   "word": "temple",
+   "pos": "noun",
+   "en": "We visited an old [temple] on the hill.",
+   "def": "a building where people go to pray",
+   "th": "วัด",
+   "col": [
+    "visit a temple",
+    "a temple fair"
+   ],
+   "you": "Which temple near you is the most beautiful?",
+   "emoji": "🛕",
+   "art": "f5:happy:point@sl | ^mountain@150/164*1.3 ^museum@150/100*1.1"
+  },
+  {
+   "id": "unique",
+   "word": "unique",
+   "pos": "adjective",
+   "en": "Every snowflake has a [unique] shape.",
+   "def": "the only one of its kind",
+   "th": "เป็นหนึ่งเดียว ไม่เหมือนใคร",
+   "col": [
+    "totally unique",
+    "a unique chance"
+   ],
+   "you": "What makes you unique?",
+   "emoji": "❄️",
+   "art": "f3:surprised@sl | snow@150/70*1.6 snow@128/140*0.6 snow@178/150*0.8 sparkle@178/36"
+  }
+ ]
+}

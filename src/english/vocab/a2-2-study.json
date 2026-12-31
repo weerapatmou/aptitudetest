@@ -1,0 +1,340 @@
+{
+ "id": "a2-2-study",
+ "title": "Study and ideas",
+ "th": "การเรียนและความคิด",
+ "emoji": "📚",
+ "bg": "#e9f2fc",
+ "section": "a2",
+ "cards": [
+  {
+   "id": "diary",
+   "word": "diary",
+   "pos": "noun",
+   "en": "I write in my [diary] every night before bed.",
+   "def": "a book where you write about your day",
+   "th": "ไดอารี่ บันทึกประจำวัน",
+   "col": [
+    "keep a diary",
+    "write in a diary"
+   ],
+   "you": "Have you ever kept a diary?",
+   "emoji": "📔",
+   "art": "f1:happy:hold | notepad@hC/0/-6*0.9 ^windownight@160/56*0.7"
+  },
+  {
+   "id": "discover",
+   "word": "discover",
+   "pos": "verb",
+   "en": "We [discovered] a lovely café near the hotel.",
+   "def": "find something for the first time",
+   "th": "ค้นพบ เจอ",
+   "col": [
+    "discover a place",
+    "discover that"
+   ],
+   "you": "What's a great place you discovered recently?",
+   "emoji": "🔎",
+   "art": "f3:excited:point@l | ^shopfront@150/110*1.3 coffeebig@150/46*0.9 sparkle@180/30"
+  },
+  {
+   "id": "discovery",
+   "word": "discovery",
+   "pos": "noun",
+   "en": "The [discovery] of penicillin changed medicine forever.",
+   "def": "something found or learned for the first time",
+   "th": "การค้นพบ",
+   "col": [
+    "make a discovery",
+    "a new discovery"
+   ],
+   "you": "What discovery changed the world the most?",
+   "emoji": "💡",
+   "art": "m4:excited:hold | flask@hC/0/-6*1 bulb@top/0/-16*0.8 sparkle@164/120"
+  },
+  {
+   "id": "discussion",
+   "word": "discussion",
+   "pos": "noun",
+   "en": "We had a long [discussion] about the trip.",
+   "def": "a talk where people share their ideas",
+   "th": "การพูดคุย การอภิปราย",
+   "col": [
+    "have a discussion",
+    "group discussion"
+   ],
+   "you": "What did you discuss with friends this week?",
+   "emoji": "💬",
+   "art": "f2:happy:point@l,m3:thinking@r! | bubble@64/30*0.8 bubble@136/26*0.8 map@100/178*0.8"
+  },
+  {
+   "id": "drawing",
+   "word": "drawing",
+   "pos": "noun",
+   "en": "My little sister gave me a [drawing] of our cat.",
+   "def": "a picture made with a pencil or pen",
+   "th": "ภาพวาด",
+   "col": [
+    "a pencil drawing",
+    "make a drawing"
+   ],
+   "you": "Are you good at drawing?",
+   "emoji": "✏️",
+   "art": "f4:happy:hold | papers@hC/0/-8*1.2 cat@hC/0/-8*0.5 pencil@164/56*0.8"
+  },
+  {
+   "id": "education",
+   "word": "education",
+   "pos": "noun",
+   "en": "A good [education] opens many doors.",
+   "def": "learning at school, college or university",
+   "th": "การศึกษา",
+   "col": [
+    "higher education",
+    "a good education"
+   ],
+   "you": "What did you enjoy most about school?",
+   "emoji": "🎓",
+   "art": "m1:happy:hold@l | book@hC/0/-4*0.8 ^school@150/100*1.2"
+  },
+  {
+   "id": "essay",
+   "word": "essay",
+   "pos": "noun",
+   "en": "I have to write a 1,000-word [essay] by Friday.",
+   "def": "a short piece of writing on one subject",
+   "th": "เรียงความ",
+   "col": [
+    "write an essay",
+    "essay question"
+   ],
+   "you": "What was the last essay you wrote about?",
+   "emoji": "📝",
+   "art": "m2:worried@sc | desk@100/182*1.2 papers@78/166*0.7 pen@122/162*0.6 clock@166/50*0.7"
+  },
+  {
+   "id": "experiment",
+   "word": "experiment",
+   "pos": "noun",
+   "en": "In class we did an [experiment] with ice and salt.",
+   "def": "a test done to learn or prove something",
+   "th": "การทดลอง",
+   "col": [
+    "do an experiment",
+    "science experiment"
+   ],
+   "you": "What experiment do you remember from school?",
+   "emoji": "🧪",
+   "art": "f5:curious:hold | flask@hC/0/-6*1 icecube@162/160*1 sparkle@160/96"
+  },
+  {
+   "id": "explanation",
+   "word": "explanation",
+   "pos": "noun",
+   "en": "Thanks for the clear [explanation] – now I understand.",
+   "def": "words that make something easy to understand",
+   "th": "คำอธิบาย",
+   "col": [
+    "a clear explanation",
+    "give an explanation"
+   ],
+   "you": "Who gives the best explanations you know?",
+   "emoji": "🗣️",
+   "art": "m4:happy:point@l,f1:happy@r! | ^board@100/46*0.9 bulb@top1/0/-16*0.7"
+  },
+  {
+   "id": "express",
+   "word": "express",
+   "pos": "verb",
+   "en": "It's hard to [express] my feelings in English.",
+   "def": "show or say what you think or feel",
+   "th": "แสดงออก บอก",
+   "col": [
+    "express yourself",
+    "express feelings"
+   ],
+   "you": "How do you express thanks in your language?",
+   "emoji": "💭",
+   "art": "f3:thinking:chest | say@side*0.9 heart@side/0/-2*0.4"
+  },
+  {
+   "id": "expression",
+   "word": "expression",
+   "pos": "noun",
+   "en": "\"Piece of cake\" is an [expression] that means \"very easy\".",
+   "def": "a group of words with a special meaning",
+   "th": "สำนวน",
+   "col": [
+    "a common expression",
+    "facial expression"
+   ],
+   "you": "What's your favourite English expression?",
+   "emoji": "🗨️",
+   "art": "m2:happy:wave@l,f4:curious@r! | say@side/2/-6*1.3 cake@side/2/-8*0.6"
+  },
+  {
+   "id": "fiction",
+   "word": "fiction",
+   "pos": "noun",
+   "en": "I prefer [fiction] to true stories.",
+   "def": "stories that are made up, not real",
+   "th": "นิยาย เรื่องแต่ง",
+   "col": [
+    "science fiction",
+    "read fiction"
+   ],
+   "you": "Do you like reading fiction?",
+   "emoji": "📖",
+   "art": "f2:happy:hold | bookopen@hC/0/-6*1 think@162/42 moon@156/40*0.4 star@172/36*0.35"
+  },
+  {
+   "id": "instruction",
+   "word": "instruction",
+   "pos": "noun",
+   "en": "Read the [instructions] before you use the machine.",
+   "def": "information that tells you how to do something",
+   "th": "คำแนะนำ วิธีใช้",
+   "col": [
+    "follow the instructions",
+    "read the instructions"
+   ],
+   "you": "Do you read instructions or just try?",
+   "emoji": "📋",
+   "art": "m3:curious:hold@l | papers@hC/0/-6*0.9 washer@152/150*1.1"
+  },
+  {
+   "id": "introduction",
+   "word": "introduction",
+   "pos": "noun",
+   "en": "Our teacher made the [introductions] on the first day.",
+   "def": "telling people each other's names when they first meet",
+   "th": "การแนะนำตัว",
+   "col": [
+    "make the introductions",
+    "a short introduction"
+   ],
+   "you": "How do you introduce yourself to new people?",
+   "emoji": "🤝",
+   "art": "f2:happy:point@sc,m1:happy:wave@sl,f4:happy:wave@sr!"
+  },
+  {
+   "id": "invent",
+   "word": "invent",
+   "pos": "verb",
+   "en": "Who [invented] the telephone?",
+   "def": "make or design something that did not exist before",
+   "th": "ประดิษฐ์ คิดค้น",
+   "col": [
+    "invent a machine",
+    "invented by"
+   ],
+   "you": "What would you like to invent?",
+   "emoji": "💡",
+   "art": "od:excited:hold | phone@hC/0/-6*0.9 bulb@top/0/-16*0.8"
+  },
+  {
+   "id": "invention",
+   "word": "invention",
+   "pos": "noun",
+   "en": "The plane is one of the greatest [inventions] ever.",
+   "def": "something new that someone has made",
+   "th": "สิ่งประดิษฐ์",
+   "col": [
+    "a great invention",
+    "a new invention"
+   ],
+   "you": "What is the most useful invention in your home?",
+   "emoji": "✈️",
+   "art": "m2:excited:point@l | plane@150/92*1.3 sparkle@178/50 sparkle@128/140*0.7"
+  },
+  {
+   "id": "knowledge",
+   "word": "knowledge",
+   "pos": "noun",
+   "en": "She has a lot of [knowledge] about planes.",
+   "def": "what you know and understand",
+   "th": "ความรู้",
+   "col": [
+    "general knowledge",
+    "knowledge of"
+   ],
+   "you": "What subject do you know a lot about?",
+   "emoji": "🧠",
+   "art": "f5:happy:chest | books@40/174*1 books@40/154*1 bulb@top/0/-16*0.8 plane@162/50*0.6"
+  },
+  {
+   "id": "lab",
+   "word": "lab",
+   "pos": "noun",
+   "en": "We do science experiments in the school [lab].",
+   "def": "a room for science work and tests",
+   "th": "ห้องแล็บ ห้องปฏิบัติการ",
+   "col": [
+    "science lab",
+    "language lab"
+   ],
+   "you": "Did your school have a good lab?",
+   "emoji": "🔬",
+   "art": "m1:curious@l | table@150/180*1 flask@138/158*0.8 flask@166/154*0.6 ^window@150/60*0.7"
+  },
+  {
+   "id": "exist",
+   "word": "exist",
+   "pos": "verb",
+   "en": "Do you think aliens really [exist]?",
+   "def": "be real; be there",
+   "th": "มีอยู่ ดำรงอยู่",
+   "col": [
+    "still exist",
+    "really exist"
+   ],
+   "you": "Do you believe ghosts exist?",
+   "emoji": "👽",
+   "art": "m3:curious:point@l | ^windownight@150/80*1.3 question@side"
+  },
+  {
+   "id": "image",
+   "word": "image",
+   "pos": "noun",
+   "en": "The [image] on the new TV is very clear.",
+   "def": "a picture, photo or picture on a screen",
+   "th": "ภาพ",
+   "col": [
+    "a clear image",
+    "the image on screen"
+   ],
+   "you": "What image is on your phone's home screen?",
+   "emoji": "🖼️",
+   "art": "f1:happy:point@l | ^tv@150/96*1.4 mountain@150/90*0.5 sparkle@178/40"
+  },
+  {
+   "id": "factor",
+   "word": "factor",
+   "pos": "noun",
+   "en": "Price is the main [factor] when I choose a hotel.",
+   "def": "one of the things that affects a result",
+   "th": "ปัจจัย",
+   "col": [
+    "a key factor",
+    "the main factor"
+   ],
+   "you": "What factors matter when you choose a job?",
+   "emoji": "⚖️",
+   "art": "m2:thinking@l | think@156/42*1.1 coins@156/40*0.7 ^hotel@156/134*0.9"
+  },
+  {
+   "id": "evidence",
+   "word": "evidence",
+   "pos": "noun",
+   "en": "The police are looking for [evidence] to solve the case.",
+   "def": "facts or things that show something is true",
+   "th": "หลักฐาน",
+   "col": [
+    "find evidence",
+    "no evidence"
+   ],
+   "you": "What evidence do you need before you believe a story?",
+   "emoji": "🔍",
+   "art": "m4:thinking:hold | police@top/0/10*0.95 clipboard@hC/0/-6*0.9 question@side"
+  }
+ ]
+}

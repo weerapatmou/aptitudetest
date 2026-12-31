@@ -1,0 +1,340 @@
+{
+ "id": "b2-5-work",
+ "title": "Work and careers",
+ "th": "งานและเส้นทางอาชีพ",
+ "emoji": "💼",
+ "bg": "#e9f2fc",
+ "section": "b2",
+ "cards": [
+  {
+   "id": "placement",
+   "word": "placement",
+   "pos": "noun",
+   "en": "She got a six-month [placement] at an airline.",
+   "def": "a period of working somewhere to gain experience, often while studying",
+   "th": "การฝึกงาน",
+   "col": [
+    "work placement",
+    "a job placement"
+   ],
+   "you": "Would you like a placement abroad?",
+   "emoji": "🧑‍💼",
+   "art": "f2:excited:hold@sl | card@hC*0.8 ^plane@150/64*1.3 t:6_MONTHS@150/140*0.9"
+  },
+  {
+   "id": "preparation",
+   "word": "preparation",
+   "pos": "noun",
+   "en": "Good [preparation] is the key to a calm interview.",
+   "def": "the work of getting ready for something",
+   "th": "การเตรียมตัว",
+   "col": [
+    "in preparation for",
+    "careful preparation"
+   ],
+   "you": "How do you prepare for an interview?",
+   "emoji": "📝",
+   "art": "m3:thinking:hold@sl | notepad@hC*0.8 ^calendar@150/84*1.3 check@178/140*0.9"
+  },
+  {
+   "id": "procedure",
+   "word": "procedure",
+   "pos": "noun",
+   "en": "Pilots follow a strict [procedure] before every take-off.",
+   "def": "the correct set of steps for doing something",
+   "th": "ขั้นตอนการปฏิบัติ",
+   "col": [
+    "follow the procedure",
+    "safety procedure"
+   ],
+   "you": "What procedure do you follow every morning?",
+   "emoji": "📋",
+   "art": "m4:neutral:hold@sl | clipboard@hC*0.9 ^plane@150/70*1.3 check@176/134*0.8"
+  },
+  {
+   "id": "proceed",
+   "word": "proceed",
+   "pos": "verb",
+   "en": "Passengers for flight 12 should [proceed] to the gate.",
+   "def": "go on to the next place or step",
+   "th": "ดำเนินต่อ ไปยัง",
+   "col": [
+    "proceed to the gate",
+    "proceed with caution"
+   ],
+   "you": "What do you do while you wait at the gate?",
+   "emoji": "🚶",
+   "art": "f3:neutral:point@sl | ^gate@156/92*1.4 arrowright@120/150*0.9 suitcase@18/168*0.7"
+  },
+  {
+   "id": "programming",
+   "word": "programming",
+   "pos": "noun",
+   "en": "I'm learning [programming] so I can build my own app.",
+   "def": "writing instructions that tell computers what to do",
+   "th": "การเขียนโปรแกรม",
+   "col": [
+    "computer programming",
+    "programming language"
+   ],
+   "you": "Have you ever tried programming?",
+   "emoji": "💻",
+   "art": "m1:thinking@sc | desk@100/180*1.3 laptop@100/156*0.9 think@164/40*1.1 t:01@164/38*0.9"
+  },
+  {
+   "id": "proposal",
+   "word": "proposal",
+   "pos": "noun",
+   "en": "The team liked my [proposal] for a four-day week.",
+   "def": "a plan or idea you offer for others to consider",
+   "th": "ข้อเสนอ",
+   "col": [
+    "make a proposal",
+    "accept a proposal"
+   ],
+   "you": "What proposal would you make at work?",
+   "emoji": "📄",
+   "art": "f4:happy:hold@l,m2:curious@r! | papers@hC*0.7 ^calendar@100/36*0.9 check@side1*0.7"
+  },
+  {
+   "id": "propose",
+   "word": "propose",
+   "pos": "verb",
+   "en": "I [propose] that we meet again on Monday.",
+   "def": "suggest a plan for others to think about",
+   "th": "เสนอ",
+   "col": [
+    "propose a plan",
+    "propose an idea"
+   ],
+   "you": "What would you propose for the next team trip?",
+   "emoji": "🙋",
+   "art": "m3:happy:wave@sl,f1:thinking@sc,m5:curious@sr! | say@46/40*1.0 calendar@46/38*0.45"
+  },
+  {
+   "id": "prospect",
+   "word": "prospect",
+   "pos": "noun",
+   "en": "The [prospect] of a pay rise kept her motivated.",
+   "def": "the chance that something good will happen in the future",
+   "th": "โอกาส ความหวังในอนาคต",
+   "col": [
+    "job prospects",
+    "an exciting prospect"
+   ],
+   "you": "What are the job prospects in your field?",
+   "emoji": "📈",
+   "art": "f5:excited@sl | think@150/56*1.5 coins@150/54*0.6 arrowup@170/38*0.5 sparkle@170/130"
+  },
+  {
+   "id": "promising",
+   "word": "promising",
+   "pos": "adjective",
+   "en": "She's a [promising] young pilot with a bright future.",
+   "def": "likely to be successful later",
+   "th": "มีอนาคต มีแวว",
+   "col": [
+    "a promising start",
+    "a promising student"
+   ],
+   "you": "Who is the most promising person on your team?",
+   "emoji": "🌟",
+   "art": "f1:happy:chest@sl | cap@top/0/10*0.9 ^plane@150/76*1.3 star@170/140*0.9 sparkle@120/40"
+  },
+  {
+   "id": "recruit",
+   "word": "recruit",
+   "pos": "verb",
+   "en": "The airline plans to [recruit] two hundred new pilots.",
+   "def": "find and hire new people",
+   "th": "รับสมัคร คัดเลือกคนเข้าทำงาน",
+   "col": [
+    "recruit staff",
+    "recruit new members"
+   ],
+   "you": "How does your company recruit people?",
+   "emoji": "📢",
+   "art": "m4:happy:wave@sl | horn@hR/4/-4*1.2 t:200@150/56*1.6 ^plane@150/130*1.1"
+  },
+  {
+   "id": "requirement",
+   "word": "requirement",
+   "pos": "noun",
+   "en": "Good English is a [requirement] for this job.",
+   "def": "something you must have or do",
+   "th": "ข้อกำหนด คุณสมบัติที่ต้องมี",
+   "col": [
+    "meet the requirements",
+    "a basic requirement"
+   ],
+   "you": "What are the requirements for your dream job?",
+   "emoji": "✅",
+   "art": "f3:thinking:hold@sl | clipboard@hC*0.9 dictionary@150/84*1.3 check@178/126*1.0"
+  },
+  {
+   "id": "resign",
+   "word": "resign",
+   "pos": "verb",
+   "en": "He [resigned] from his job to open his own café.",
+   "def": "officially leave your job by choice",
+   "th": "ลาออก",
+   "col": [
+    "resign from a job",
+    "resign as manager"
+   ],
+   "you": "Have you ever thought about resigning?",
+   "emoji": "📦",
+   "art": "m2:happy:hold@sc | box@hC/0/-2*0.9 plant@hC/0/-30*0.5 ^exit@160/40*0.9"
+  },
+  {
+   "id": "resume",
+   "word": "résumé",
+   "pos": "noun",
+   "en": "Keep your [résumé] short, clear and up to date.",
+   "def": "a short document about your education and work experience",
+   "th": "ประวัติย่อ เรซูเม่",
+   "col": [
+    "update your résumé",
+    "send your résumé"
+   ],
+   "you": "What's the first thing on your résumé?",
+   "emoji": "📄",
+   "art": "f4:happy:hold@sl | file@hC*0.9 arrowright@124/120*0.7 envelope@164/120*1.1"
+  },
+  {
+   "id": "retirement",
+   "word": "retirement",
+   "pos": "noun",
+   "en": "My grandpa enjoys his [retirement] by fishing every day.",
+   "def": "the time of life after you stop working for good",
+   "th": "การเกษียณ",
+   "col": [
+    "early retirement",
+    "retirement plan"
+   ],
+   "you": "What would you do in your retirement?",
+   "emoji": "🎣",
+   "art": "od:happy:holdR@sl | ^sun@164/40*0.8 river@146/172*1.7 fishy@150/170*0.6"
+  },
+  {
+   "id": "seminar",
+   "word": "seminar",
+   "pos": "noun",
+   "en": "I went to a [seminar] on flight safety last week.",
+   "def": "a meeting where a small group learns about a topic",
+   "th": "การสัมมนา",
+   "col": [
+    "attend a seminar",
+    "a training seminar"
+   ],
+   "you": "What seminar would you like to attend?",
+   "emoji": "🎓",
+   "art": "f2:happy:point@sl,m4:curious@sr | ^screenshare@116/52*1.3"
+  },
+  {
+   "id": "session",
+   "word": "session",
+   "pos": "noun",
+   "en": "Our training [session] starts at nine sharp.",
+   "def": "a period of time used for one activity",
+   "th": "ช่วง คาบ (การฝึก)",
+   "col": [
+    "training session",
+    "a long session"
+   ],
+   "you": "How long is your usual study session?",
+   "emoji": "⏰",
+   "art": "m1:neutral@sc | ^simulator@100/84*1.6 t:9:00@166/34*1.1"
+  },
+  {
+   "id": "senior",
+   "word": "senior",
+   "pos": "adjective",
+   "en": "Ask a [senior] colleague if you're not sure.",
+   "def": "higher in rank, older or more experienced",
+   "th": "อาวุโส",
+   "col": [
+    "senior manager",
+    "senior staff"
+   ],
+   "you": "Who is the most senior person in your team?",
+   "emoji": "👔",
+   "art": "m5:curious@l,od:happy:point@r! | question@side*0.8 star@top1/0/-4*0.7"
+  },
+  {
+   "id": "skilled",
+   "word": "skilled",
+   "pos": "adjective",
+   "en": "He's a highly [skilled] mechanic.",
+   "def": "having the training to do something well",
+   "th": "มีทักษะ ชำนาญ",
+   "col": [
+    "highly skilled",
+    "skilled workers"
+   ],
+   "you": "What are you skilled at?",
+   "emoji": "🔧",
+   "art": "m4:happy:holdR@sl | wrench@hR/2/-4*0.9 ^car@150/150*1.3 sparkle@178/110"
+  },
+  {
+   "id": "signature",
+   "word": "signature",
+   "pos": "noun",
+   "en": "Please put your [signature] at the bottom of the form.",
+   "def": "your name written by hand in your own way",
+   "th": "ลายเซ็น",
+   "col": [
+    "sign your signature",
+    "a digital signature"
+   ],
+   "you": "Do you have a simple or fancy signature?",
+   "emoji": "✍️",
+   "art": "f1:neutral:holdR@sl | pen@hR/2/-6*1.1 papers@150/140*1.4 curve@150/150*0.6"
+  },
+  {
+   "id": "sector",
+   "word": "sector",
+   "pos": "noun",
+   "en": "She moved from banking to the tech [sector].",
+   "def": "one area of a country's business",
+   "th": "ภาคธุรกิจ ภาคส่วน",
+   "col": [
+    "the public sector",
+    "the private sector"
+   ],
+   "you": "Which sector do you work in?",
+   "emoji": "🏢",
+   "art": "f5:happy:point@sl | ^bank@104/52*0.7 arrowright@138/56*0.7 laptop@172/56*0.8 sparkle@172/110"
+  },
+  {
+   "id": "priority",
+   "word": "priority",
+   "pos": "noun",
+   "en": "Safety is always our top [priority].",
+   "def": "the most important thing to deal with first",
+   "th": "สิ่งสำคัญอันดับแรก",
+   "col": [
+    "top priority",
+    "set priorities"
+   ],
+   "you": "What is your top priority this year?",
+   "emoji": "🥇",
+   "art": "m2:neutral:point@sl | t:1@150/56*2.4 lifevest@150/140*1.1"
+  },
+  {
+   "id": "prompt",
+   "word": "prompt",
+   "pos": "verb",
+   "en": "The storm warning [prompted] us to cancel the trip.",
+   "def": "cause someone to decide to do something",
+   "th": "กระตุ้น ทำให้ตัดสินใจ",
+   "col": [
+    "prompt a decision",
+    "prompt a change"
+   ],
+   "you": "What prompted you to learn English?",
+   "emoji": "☔",
+   "art": "f3:sorry:holdR@sl | suitcase@hR/2/6*0.8 ^tv_weather@150/92*1.5 cross@182/136*0.8"
+  }
+ ]
+}

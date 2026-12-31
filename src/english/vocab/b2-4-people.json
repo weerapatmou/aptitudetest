@@ -1,0 +1,295 @@
+{
+ "id": "b2-4-people",
+ "title": "People and personality",
+ "th": "ผู้คนและนิสัย",
+ "emoji": "🧑‍🤝‍🧑",
+ "bg": "#fbeff4",
+ "section": "b2",
+ "cards": [
+  {
+   "id": "interaction",
+   "word": "interaction",
+   "pos": "noun",
+   "en": "Small [interactions] with neighbours make a place feel friendly.",
+   "def": "talking or doing things with other people",
+   "th": "การปฏิสัมพันธ์",
+   "col": [
+    "social interaction",
+    "daily interaction"
+   ],
+   "you": "How much interaction do you have with your neighbours?",
+   "emoji": "👋",
+   "art": "f3:happy:wave@l,od:happy:wave@r! | ^fence@100/150*2.6 hearts@100/56*0.8"
+  },
+  {
+   "id": "interrupt",
+   "word": "interrupt",
+   "pos": "verb",
+   "en": "Sorry to [interrupt], but your taxi is here.",
+   "def": "stop someone while they are speaking or working",
+   "th": "ขัดจังหวะ",
+   "col": [
+    "sorry to interrupt",
+    "interrupt a meeting"
+   ],
+   "you": "What do you say when you interrupt a meeting?",
+   "emoji": "✋",
+   "art": "m2:sorry:wave@l,f1:surprised:hold@r! | papers@hC1*0.6 taxi@100/36*0.8 exclaim@side1"
+  },
+  {
+   "id": "peer",
+   "word": "peer",
+   "pos": "noun",
+   "en": "Teenagers often care a lot about what their [peers] think.",
+   "def": "people of the same age or level as you",
+   "th": "เพื่อนรุ่นเดียวกัน",
+   "col": [
+    "peer pressure",
+    "your peers"
+   ],
+   "you": "Did you feel peer pressure as a teenager?",
+   "emoji": "👥",
+   "art": "f4:worried:chest@sc,m3:laugh@sl,f2:laugh@sr! | sweat@side backpack@100/176*0.6"
+  },
+  {
+   "id": "mate",
+   "word": "mate",
+   "pos": "noun",
+   "en": "I play football with my [mates] every Sunday.",
+   "def": "a friend (informal)",
+   "th": "เพื่อน (ภาษาพูด)",
+   "col": [
+    "my mates",
+    "best mate"
+   ],
+   "you": "What do you do with your mates?",
+   "emoji": "⚽",
+   "art": "m1:laugh:wave@l,m4:happy:wave@r! | ball@100/172*0.8 ^park@100/110*1.0"
+  },
+  {
+   "id": "participant",
+   "word": "participant",
+   "pos": "noun",
+   "en": "Each [participant] gets a free T-shirt and a medal.",
+   "def": "a person who takes part in something",
+   "th": "ผู้เข้าร่วม",
+   "col": [
+    "participants in the study",
+    "each participant"
+   ],
+   "you": "Have you been a participant in a race or study?",
+   "emoji": "🏅",
+   "art": "f5:happy:hold@sl | tshirt-5aa0e0@hC*0.8 medal@150/70*1.4 t:No._27@150/150*1.0"
+  },
+  {
+   "id": "participation",
+   "word": "participation",
+   "pos": "noun",
+   "en": "Thanks to everyone for your [participation] today.",
+   "def": "taking part in an activity",
+   "th": "การมีส่วนร่วม",
+   "col": [
+    "active participation",
+    "thanks for your participation"
+   ],
+   "you": "What activities do you take part in at work?",
+   "emoji": "🙌",
+   "art": "m3:happy:wave@sl,f1:happy:up@sc,m5:happy:up@sr | confetti@100/40*1.3"
+  },
+  {
+   "id": "opponent",
+   "word": "opponent",
+   "pos": "noun",
+   "en": "My [opponent] in the final was much stronger than me.",
+   "def": "the person you play or compete against",
+   "th": "คู่ต่อสู้ คู่แข่ง",
+   "col": [
+    "face an opponent",
+    "a tough opponent"
+   ],
+   "you": "Who is your toughest opponent in games?",
+   "emoji": "🎾",
+   "art": "m2:worried:holdR@l,m4:annoyed:holdR@88/30/0.95! | racket@hR*0.8 racket@hR1*0.8 sweat@side"
+  },
+  {
+   "id": "observer",
+   "word": "observer",
+   "pos": "noun",
+   "en": "An [observer] watched the exam to make sure it was fair.",
+   "def": "someone who watches but doesn't take part",
+   "th": "ผู้สังเกตการณ์",
+   "col": [
+    "an independent observer",
+    "a keen observer"
+   ],
+   "you": "Have you ever been an observer at an event?",
+   "emoji": "👀",
+   "art": "m1:thinking:hold@sl,f4:curious:hold@r! | papers@hC*0.6 clipboard@hC1*0.8 ^desk@47/176*0.9"
+  },
+  {
+   "id": "novelist",
+   "word": "novelist",
+   "pos": "noun",
+   "en": "The [novelist] signed copies of her new book.",
+   "def": "a person who writes long stories",
+   "th": "นักเขียนนวนิยาย",
+   "col": [
+    "a famous novelist",
+    "crime novelist"
+   ],
+   "you": "Who is your favourite novelist?",
+   "emoji": "✍️",
+   "art": "f3:happy:holdR@sl | pen@hR*0.8 ^table@150/176*1.2 book@136/150*0.8 book@166/150*0.8 hearts@150/70*0.8"
+  },
+  {
+   "id": "mechanic",
+   "word": "mechanic",
+   "pos": "noun",
+   "en": "The [mechanic] fixed my car in an hour.",
+   "def": "a person who repairs engines and cars",
+   "th": "ช่างซ่อมรถ",
+   "col": [
+    "car mechanic",
+    "take it to a mechanic"
+   ],
+   "you": "Can you fix anything in a car yourself?",
+   "emoji": "🔧",
+   "art": "m5:happy:holdR@sl | wrench@hR*0.9 car@150/160*1.3 sparkle@176/116*0.9"
+  },
+  {
+   "id": "miner",
+   "word": "miner",
+   "pos": "noun",
+   "en": "My grandfather worked as a coal [miner] for thirty years.",
+   "def": "a person who digs for coal or metal under the ground",
+   "th": "คนงานเหมือง",
+   "col": [
+    "coal miner",
+    "gold miner"
+   ],
+   "you": "Would you work under the ground?",
+   "emoji": "⛏️",
+   "art": "od:neutral:chest@sl | ^mountain@150/114*1.9 bulb@top/0/4*0.6 stack@150/170*0.8"
+  },
+  {
+   "id": "junior",
+   "word": "junior",
+   "pos": "adjective",
+   "en": "She started as a [junior] designer and is now a manager.",
+   "def": "lower in rank or younger",
+   "th": "ระดับต้น ผู้น้อย",
+   "col": [
+    "junior staff",
+    "junior designer"
+   ],
+   "you": "What was your first job like?",
+   "emoji": "🧑‍💼",
+   "art": "f2:happy:point@sl | ^stairs@150/130*1.8 arrowup@176/46*1.0 star@182/24*0.6"
+  },
+  {
+   "id": "loyal",
+   "word": "loyal",
+   "pos": "adjective",
+   "en": "Our dog is very [loyal] and follows me everywhere.",
+   "def": "always supporting a person and not leaving",
+   "th": "ซื่อสัตย์ จงรักภักดี",
+   "col": [
+    "a loyal friend",
+    "loyal customers"
+   ],
+   "you": "Who is your most loyal friend?",
+   "emoji": "🐕",
+   "art": "m3:happy:wave@sl | dog@132/168*1.2 heart@132/130*0.6"
+  },
+  {
+   "id": "modest",
+   "word": "modest",
+   "pos": "adjective",
+   "en": "He's very [modest] about his success.",
+   "def": "not talking much about your own achievements",
+   "th": "ถ่อมตัว",
+   "col": [
+    "modest about",
+    "a modest person"
+   ],
+   "you": "Do you know someone who is very modest?",
+   "emoji": "🙂",
+   "art": "m1:happy:shrug@sl | trophy@152/150*1.4 say@side*0.8 dots@side/0/-2*0.5 sparkle@176/112"
+  },
+  {
+   "id": "passionate",
+   "word": "passionate",
+   "pos": "adjective",
+   "en": "My sister is [passionate] about cooking Thai food.",
+   "def": "having very strong feelings for something",
+   "th": "หลงใหล มีใจรัก",
+   "col": [
+    "passionate about",
+    "a passionate fan"
+   ],
+   "you": "What are you passionate about?",
+   "emoji": "🔥",
+   "art": "f4:excited:point@sl | pot@150/138*1.6 steam@150/96*0.9 hearts@side*0.8 chili@186/172*0.8"
+  },
+  {
+   "id": "lively",
+   "word": "lively",
+   "pos": "adjective",
+   "en": "The market is really [lively] on Saturday mornings.",
+   "def": "full of energy and activity",
+   "th": "คึกคัก มีชีวิตชีวา",
+   "col": [
+    "a lively market",
+    "lively music"
+   ],
+   "you": "Where is the liveliest place in your town?",
+   "emoji": "🎶",
+   "art": "f1:happy:wave@sl,m2:laugh:hold@sc,f5:excited:up@sr | ^shopfront@100/58*1.2 note@24/40*0.9 note@180/30*0.9"
+  },
+  {
+   "id": "nasty",
+   "word": "nasty",
+   "pos": "adjective",
+   "en": "I've got a [nasty] cold and can't stop sneezing.",
+   "def": "very unpleasant",
+   "th": "แย่มาก น่ารังเกียจ",
+   "col": [
+    "a nasty cold",
+    "a nasty surprise"
+   ],
+   "you": "When did you last have a nasty cold?",
+   "emoji": "🤧",
+   "art": "m4:sorry:face@sl | tissue@150/162*1.1 thermo@150/96*1.3 drops@side"
+  },
+  {
+   "id": "offend",
+   "word": "offend",
+   "pos": "verb",
+   "en": "I hope my joke didn't [offend] you.",
+   "def": "make someone upset or hurt their feelings",
+   "th": "ทำให้ขุ่นเคือง",
+   "col": [
+    "offend someone",
+    "be offended"
+   ],
+   "you": "What kind of jokes might offend people?",
+   "emoji": "😟",
+   "art": "m2:sorry:shrug@l,f3:annoyed:chest@r! | anger@side1 sweat@side"
+  },
+  {
+   "id": "offensive",
+   "word": "offensive",
+   "pos": "adjective",
+   "en": "Please delete that [offensive] comment from the group chat.",
+   "def": "rude in a way that upsets people",
+   "th": "หยาบคาย ทำให้ขุ่นเคือง",
+   "col": [
+    "offensive language",
+    "deeply offensive"
+   ],
+   "you": "What would you do about an offensive comment?",
+   "emoji": "🚫",
+   "art": "f5:annoyed:holdR@sl | phone@hR*0.8 ^bubble@150/76*1.6 cross@176/50*0.9 trash@150/160*0.9"
+  }
+ ]
+}

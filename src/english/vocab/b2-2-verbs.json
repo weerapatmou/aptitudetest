@@ -1,0 +1,370 @@
+{
+ "id": "b2-2-verbs",
+ "title": "More useful verbs",
+ "th": "คำกริยาที่ใช้บ่อย",
+ "emoji": "⚙️",
+ "bg": "#e8f3fb",
+ "section": "b2",
+ "cards": [
+  {
+   "id": "devote",
+   "word": "devote",
+   "pos": "verb",
+   "en": "She [devotes] her weekends to volunteering.",
+   "def": "give your time or energy to something",
+   "th": "อุทิศ ทุ่มเท",
+   "col": [
+    "devote time to",
+    "devote yourself"
+   ],
+   "you": "What do you devote your free time to?",
+   "emoji": "🕰️",
+   "art": "f1:happy:hold | box@hC/0/-4*0.9 calendar@162/50*0.8 heart@38/60"
+  },
+  {
+   "id": "differ",
+   "word": "differ",
+   "pos": "verb",
+   "en": "Prices [differ] a lot from shop to shop.",
+   "def": "be not the same",
+   "th": "แตกต่าง",
+   "col": [
+    "differ from",
+    "opinions differ"
+   ],
+   "you": "How do you differ from your siblings?",
+   "emoji": "↔️",
+   "art": "| shopfront@50/116*1 shopfront@150/116*1 t:$5@50/44*1.4 t:$8@150/44*1.4"
+  },
+  {
+   "id": "dig",
+   "word": "dig",
+   "pos": "verb",
+   "en": "The kids [dug] a big hole in the sand.",
+   "def": "make a hole in the ground",
+   "th": "ขุด",
+   "col": [
+    "dig a hole",
+    "dig up"
+   ],
+   "you": "Did you dig holes as a child?",
+   "emoji": "⛏️",
+   "art": "m1:happy:hold@sl | ^beachset@100/140*2 pit@140/176*1.1 puff@108/170*0.5"
+  },
+  {
+   "id": "dismiss",
+   "word": "dismiss",
+   "pos": "verb",
+   "en": "He [dismissed] my idea without even listening.",
+   "def": "refuse to think seriously about something",
+   "th": "ปัดตก ไม่สนใจ",
+   "col": [
+    "dismiss an idea",
+    "dismiss a worker"
+   ],
+   "you": "Has anyone ever dismissed your idea?",
+   "emoji": "🙄",
+   "art": "f3:excited:point@l,m5:annoyed:shrug@r! | bulb@side cross@side1"
+  },
+  {
+   "id": "distinguish",
+   "word": "distinguish",
+   "pos": "verb",
+   "en": "I can't [distinguish] between the twins.",
+   "def": "see the difference between things",
+   "th": "แยกแยะ",
+   "col": [
+    "distinguish between",
+    "hard to distinguish"
+   ],
+   "you": "Can you hear the difference between British and American accents?",
+   "emoji": "👯",
+   "art": "f2:happy@sl,f2:happy@sc,m3:curious:shrug@sr | question@top2"
+  },
+  {
+   "id": "distract",
+   "word": "distract",
+   "pos": "verb",
+   "en": "Please don't [distract] me while I'm studying.",
+   "def": "take someone's attention away",
+   "th": "ทำให้เสียสมาธิ",
+   "col": [
+    "distract from",
+    "easily distracted"
+   ],
+   "you": "What distracts you when you study?",
+   "emoji": "📵",
+   "art": "m2:annoyed:hold@l,f4:excited:holdR@r! | book@hC/0/-6*0.7 phone@hR1/6/-6*0.7 note@100/40"
+  },
+  {
+   "id": "disturb",
+   "word": "disturb",
+   "pos": "verb",
+   "en": "Sorry to [disturb] you, but can I ask a question?",
+   "def": "interrupt someone who is busy",
+   "th": "รบกวน",
+   "col": [
+    "do not disturb",
+    "sorry to disturb you"
+   ],
+   "you": "What do you do when someone disturbs you?",
+   "emoji": "🚫",
+   "art": "f5:annoyed:hold@l,m4:sorry:wave@r! | laptop@hC/0/-4*0.8 noentry@100/36*0.8"
+  },
+  {
+   "id": "drag",
+   "word": "drag",
+   "pos": "verb",
+   "en": "She [dragged] her heavy suitcase up the hill.",
+   "def": "pull something heavy along the ground",
+   "th": "ลาก",
+   "col": [
+    "drag a suitcase",
+    "drag your feet"
+   ],
+   "you": "What's the heaviest thing you've dragged?",
+   "emoji": "🧳",
+   "art": "f3:worried:holdR~-6 | suitcase@hR/10/2*1.2~15 sweat@side lines@36/150"
+  },
+  {
+   "id": "dump",
+   "word": "dump",
+   "pos": "verb",
+   "en": "Someone [dumped] an old sofa next to the road.",
+   "def": "leave something you don't want in the wrong place",
+   "th": "ทิ้ง (อย่างไม่เหมาะสม)",
+   "col": [
+    "dump rubbish",
+    "dump on someone"
+   ],
+   "you": "What do people dump in your area?",
+   "emoji": "🗑️",
+   "art": "od:annoyed:point@r! | sofa@60/160*1.3 trashbag@28/120*0.8"
+  },
+  {
+   "id": "dive",
+   "word": "dive",
+   "pos": "verb",
+   "en": "He [dived] into the pool from the high board.",
+   "def": "jump into water head first",
+   "th": "กระโดดน้ำ ดำน้ำ",
+   "col": [
+    "dive into",
+    "scuba dive"
+   ],
+   "you": "Can you dive?",
+   "emoji": "🤿",
+   "art": "m1:happy:up@46/0/0.75~180 | ^pool@100/176*1.6 drops@100/150*1.2"
+  },
+  {
+   "id": "embrace",
+   "word": "embrace",
+   "pos": "verb",
+   "en": "She [embraced] her son at the airport.",
+   "def": "hold someone close in your arms",
+   "th": "กอด โอบกอด",
+   "col": [
+    "embrace a change",
+    "a warm embrace"
+   ],
+   "you": "Who do you embrace when you meet?",
+   "emoji": "🤗",
+   "art": "om:happy:hold@l,m3:happy:hold@r! | hearts@100/40 suitcase@182/172*0.6"
+  },
+  {
+   "id": "emerge",
+   "word": "emerge",
+   "pos": "verb",
+   "en": "The sun [emerged] from behind the clouds.",
+   "def": "come out and become easy to see",
+   "th": "โผล่ออกมา ปรากฏ",
+   "col": [
+    "emerge from",
+    "emerge as"
+   ],
+   "you": "What new trend has emerged recently?",
+   "emoji": "🌤️",
+   "art": "f1:happy:point@sl | ^sun@146/60*1.4 cloud@124/84*1.4 shine@170/40"
+  },
+  {
+   "id": "enable",
+   "word": "enable",
+   "pos": "verb",
+   "en": "This app [enables] you to pay with your phone.",
+   "def": "make it possible for someone to do something",
+   "th": "ทำให้สามารถ",
+   "col": [
+    "enable you to",
+    "enable notifications"
+   ],
+   "you": "What does your phone enable you to do?",
+   "emoji": "📲",
+   "art": "f2:happy:holdR@l | phone@hR/4/-6*0.8 coins@150/150*0.9 check@150/80"
+  },
+  {
+   "id": "encounter",
+   "word": "encounter",
+   "pos": "verb",
+   "en": "We [encountered] a few problems on the trip.",
+   "def": "meet or face something, often unexpected",
+   "th": "เผชิญ พบ",
+   "col": [
+    "encounter problems",
+    "a close encounter"
+   ],
+   "you": "What problems have you encountered while travelling?",
+   "emoji": "🚧",
+   "art": "m2:surprised:out | tireflat@156/164*1.1 map@40/70*0.8 exclaim@166/50"
+  },
+  {
+   "id": "engage",
+   "word": "engage",
+   "pos": "verb",
+   "en": "Good teachers [engage] every student in the lesson.",
+   "def": "get someone interested and involved",
+   "th": "ดึงให้มีส่วนร่วม",
+   "col": [
+    "engage with",
+    "engage students"
+   ],
+   "you": "How do you get people interested when you speak?",
+   "emoji": "🙋",
+   "art": "f5:happy:point@sl,m1:excited:wave@sc,f3:excited:wave@sr | bulb@100/30*0.8"
+  },
+  {
+   "id": "enhance",
+   "word": "enhance",
+   "pos": "verb",
+   "en": "Good lighting can [enhance] your photos.",
+   "def": "make something better",
+   "th": "ปรับปรุงให้ดีขึ้น",
+   "col": [
+    "enhance quality",
+    "enhance your skills"
+   ],
+   "you": "What enhances your study time?",
+   "emoji": "✨",
+   "art": "m4:happy:holdR | camera@hR/4/-6*0.9 lamp@40/120*1 sparkle@160/50"
+  },
+  {
+   "id": "ensure",
+   "word": "ensure",
+   "pos": "verb",
+   "en": "Please [ensure] your seatbelt is fastened.",
+   "def": "make certain that something happens",
+   "th": "ทำให้แน่ใจ",
+   "col": [
+    "ensure that",
+    "ensure safety"
+   ],
+   "you": "How do you make sure you don't forget things?",
+   "emoji": "✅",
+   "art": "f1:happy:point@l | seatsign@150/56*1.2 seatbelt@150/130*1 check@182/96"
+  },
+  {
+   "id": "equip",
+   "word": "equip",
+   "pos": "verb",
+   "en": "The gym is [equipped] with modern machines.",
+   "def": "provide the tools or things needed",
+   "th": "ติดตั้ง จัดหาอุปกรณ์",
+   "col": [
+    "well equipped",
+    "equip with"
+   ],
+   "you": "What would you equip a perfect kitchen with?",
+   "emoji": "🏋️",
+   "art": "m3:happy:point@l | dumbbell@150/156*1.2 bicycle@150/86*1.1"
+  },
+  {
+   "id": "establish",
+   "word": "establish",
+   "pos": "verb",
+   "en": "The company was [established] in 1990.",
+   "def": "start an organization or system",
+   "th": "ก่อตั้ง",
+   "col": [
+    "establish a company",
+    "well established"
+   ],
+   "you": "When was your school established?",
+   "emoji": "🏢",
+   "art": "od:happy:point@l | building@150/110*1.5 t:1990@150/30*1.3"
+  },
+  {
+   "id": "evaluate",
+   "word": "evaluate",
+   "pos": "verb",
+   "en": "The instructor will [evaluate] your landing.",
+   "def": "judge how good something is",
+   "th": "ประเมิน",
+   "col": [
+    "evaluate performance",
+    "carefully evaluate"
+   ],
+   "you": "How do you judge a good teacher?",
+   "emoji": "📋",
+   "art": "m5:thinking:hold@r! | clipboard@hC/0/-4*0.8 plane@50/100*1 runway@50/170*0.8"
+  },
+  {
+   "id": "evaluation",
+   "word": "evaluation",
+   "pos": "noun",
+   "en": "We get a performance [evaluation] every six months.",
+   "def": "a judgement of how good something or someone is",
+   "th": "การประเมินผล",
+   "col": [
+    "performance evaluation",
+    "self-evaluation"
+   ],
+   "you": "How often are you evaluated at work?",
+   "emoji": "📝",
+   "art": "f4:neutral:hold@l,m4:neutral@r! | clipboard@hC/0/-4*0.7 chart@100/38*0.9"
+  },
+  {
+   "id": "evolve",
+   "word": "evolve",
+   "pos": "verb",
+   "en": "Phones have [evolved] a lot in twenty years.",
+   "def": "change slowly into something better or different",
+   "th": "พัฒนา วิวัฒนาการ",
+   "col": [
+    "evolve into",
+    "constantly evolving"
+   ],
+   "you": "How has your hobby changed over the years?",
+   "emoji": "📱",
+   "art": "| radio@40/110*0.9 arrowright@100/110 phone@160/110*1.1 t:20_years@100/170*1"
+  },
+  {
+   "id": "evolution",
+   "word": "evolution",
+   "pos": "noun",
+   "en": "We learned about the [evolution] of birds in biology class.",
+   "def": "slow change of living things over a very long time",
+   "th": "วิวัฒนาการ",
+   "col": [
+    "theory of evolution",
+    "the evolution of"
+   ],
+   "you": "What interests you about evolution?",
+   "emoji": "🦖",
+   "art": "f2:curious:point@l | snake@150/56*0.7 arrowdown@150/96*0.6 bird@150/146*1"
+  },
+  {
+   "id": "eliminate",
+   "word": "eliminate",
+   "pos": "verb",
+   "en": "Our team was [eliminated] in the first round.",
+   "def": "remove from a competition; get rid of",
+   "th": "ตกรอบ กำจัด",
+   "col": [
+    "be eliminated",
+    "eliminate waste"
+   ],
+   "you": "Has your team ever been knocked out early?",
+   "emoji": "❌",
+   "art": "m1:sorry:out:cry | trophy@162/60*0.9 cross@162/60*1"
+  }
+ ]
+}

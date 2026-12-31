@@ -3,6 +3,8 @@
  "title": "Body and health",
  "th": "ร่างกายและสุขภาพ",
  "emoji": "🩺",
+ "bg": "#eaf6f1",
+ "section": "everyday",
  "cards": [
   {
    "id": "sore",
@@ -16,8 +18,9 @@
     "sore throat"
    ],
    "you": "When are you sore?",
-   "jp": "筋肉痛",
-   "emoji": "🦵"
+   "emoji": "🦵",
+   "art": "m4:sorry:hold | zigzag@knee/0/0*0.6 zigzag@knee/16/0*0.6 dumbbell@166/172*0.8",
+   "jp": "筋肉痛"
   },
   {
    "id": "sneeze",
@@ -31,8 +34,9 @@
     "bless you"
    ],
    "you": "What makes you sneeze?",
-   "jp": "くしゃみ",
-   "emoji": "🤧"
+   "emoji": "🤧",
+   "art": "f3:surprised:sleep | puff@mouth/24/6*1.1 drops@mouth/42/0*0.8 tissue@42/166*0.9",
+   "jp": "くしゃみ"
   },
   {
    "id": "cough",
@@ -46,8 +50,9 @@
     "cough medicine"
    ],
    "you": "What do you take for a cough?",
-   "jp": "咳",
-   "emoji": "😷"
+   "emoji": "😷",
+   "art": "m1:sorry:phone:sleep | puff@mouth/-26/6*0.7 puff@mouth/-38/-2*0.4",
+   "jp": "咳"
   },
   {
    "id": "runny-nose",
@@ -61,8 +66,9 @@
     "blocked nose"
    ],
    "you": "What do you do for a runny nose?",
-   "jp": "鼻水",
-   "emoji": "👃"
+   "emoji": "👃",
+   "art": "f2:sorry:phone | puff@hR/-2/0*0.5 tissue@162/166*0.8",
+   "jp": "鼻水"
   },
   {
    "id": "sprain",
@@ -76,8 +82,9 @@
     "a bad sprain"
    ],
    "you": "Have you ever sprained something?",
-   "jp": "捻挫",
-   "emoji": "🦶"
+   "emoji": "🦶",
+   "art": "m3:worried:cry@l | bandage@feet/10/-4*0.6~30 zigzag@feet/10/-16*0.6 ball@150/170",
+   "jp": "捻挫"
   },
   {
    "id": "dizzy",
@@ -91,8 +98,9 @@
     "dizzy spell"
    ],
    "you": "When do you feel dizzy?",
-   "jp": "めまい",
-   "emoji": "😵‍💫"
+   "emoji": "😵‍💫",
+   "art": "f1:worried:dizzy~8 | stars@top/0/0*1.2",
+   "jp": "めまい"
   },
   {
    "id": "take-a-nap",
@@ -106,8 +114,9 @@
     "power nap"
    ],
    "you": "Do you take naps?",
-   "jp": "昼寝",
-   "emoji": "😪"
+   "emoji": "😪",
+   "art": "m2:happy:sleep@38/67/0.8~-90 | ^sofa@100/150*1.3 zzz@60/98",
+   "jp": "昼寝"
   },
   {
    "id": "work-out",
@@ -121,8 +130,9 @@
     "a workout"
    ],
    "you": "How often do you work out?",
-   "jp": "筋トレ",
-   "emoji": "🏋️"
+   "emoji": "🏋️",
+   "art": "m1:excited:up | dumbbell@hL*0.6~90 dumbbell@hR*0.6~90 sweat@side/-2/6",
+   "jp": "筋トレ"
   },
   {
    "id": "headache",
@@ -136,8 +146,9 @@
     "give me a headache"
    ],
    "you": "What gives you a headache?",
-   "jp": "頭痛",
-   "emoji": "🤕"
+   "emoji": "🤕",
+   "art": "f5:sorry:face | zigzag@top/-26/8*0.7~-30 zigzag@top/26/8*0.7~30 bolt@top/34/-8*0.5",
+   "jp": "頭痛"
   },
   {
    "id": "fever",
@@ -151,8 +162,9 @@
     "run a fever"
    ],
    "you": "What do you do when you have a fever?",
-   "jp": "熱 体温計",
-   "emoji": "🤒"
+   "emoji": "🤒",
+   "art": "m3:sorry:sleep | thermo@mouth/14/2*0.6~60 cheeks@head heat@top/0/-6",
+   "jp": "熱 体温計"
   },
   {
    "id": "stomachache",
@@ -166,8 +178,9 @@
     "upset stomach"
    ],
    "you": "What gives you a stomachache?",
-   "jp": "腹痛",
-   "emoji": "🫃"
+   "emoji": "🫃",
+   "art": "f4:sorry:chest:cry | zigzag@belly/0/8*0.8",
+   "jp": "腹痛"
   },
   {
    "id": "recover",
@@ -181,8 +194,9 @@
     "make a full recovery"
    ],
    "you": "How long do you take to recover from a cold?",
-   "jp": "回復",
-   "emoji": "🌱"
+   "emoji": "🌱",
+   "art": "m5 | ^headboard@100/118*1.5 blanket@100/166*1.6 scarfon@mouth/0/14*0.9 teacup@166/150*0.6 tissue@34/150*0.6",
+   "jp": "回復"
   },
   {
    "id": "pill",
@@ -196,8 +210,9 @@
     "painkiller"
    ],
    "you": "Is it easy for you to swallow pills?",
-   "jp": "薬 錠剤",
-   "emoji": "💊"
+   "emoji": "💊",
+   "art": "f1:holdR | pills@hR/6/-4*0.6 glasswater@44/164*0.8",
+   "jp": "薬 錠剤"
   },
   {
    "id": "bandage",
@@ -211,8 +226,9 @@
     "Band-Aid"
    ],
    "you": "Do you keep bandages at home?",
-   "jp": "絆創膏",
-   "emoji": "🩹"
+   "emoji": "🩹",
+   "art": "m2:wave | bandage@hR/0/-6*0.5",
+   "jp": "絆創膏"
   },
   {
    "id": "itchy",
@@ -226,8 +242,9 @@
     "scratch an itch"
    ],
    "you": "What makes your skin itchy?",
-   "jp": "かゆい 蚊",
-   "emoji": "🦟"
+   "emoji": "🦟",
+   "art": "f3:annoyed:chest | mosquito@156/52*1.2 zigzag@hR/6/4*0.5",
+   "jp": "かゆい 蚊"
   },
   {
    "id": "throw-up",
@@ -241,8 +258,9 @@
     "feel sick"
    ],
    "you": "Do you get motion sick?",
-   "jp": "吐き気",
-   "emoji": "🤢"
+   "emoji": "🤢",
+   "art": "m4:sorry:phone:dizzy | gloom@top/0/-14*0.8 zigzag@belly/0/0*0.7",
+   "jp": "吐き気"
   },
   {
    "id": "check-up",
@@ -256,8 +274,9 @@
     "medical check"
    ],
    "you": "When was your last check-up?",
-   "jp": "健康診断",
-   "emoji": "🩺"
+   "emoji": "🩺",
+   "art": "od:happy:holdR@r!,f2@l | stethoscope@mouth/0/26*0.8 clipboard@hR/-4/-6*0.6",
+   "jp": "健康診断"
   },
   {
    "id": "sunburn",
@@ -271,8 +290,9 @@
     "sunscreen"
    ],
    "you": "How do you avoid sunburn?",
-   "jp": "日焼け",
-   "emoji": "🧴"
+   "emoji": "🧴",
+   "art": "m1:sorry | ^sun@164/36 ^waves@100/186*2 redface@head heat@side/6/10*0.8",
+   "jp": "日焼け"
   },
   {
    "id": "stay-up-late",
@@ -286,8 +306,9 @@
     "night owl"
    ],
    "you": "Why did you last stay up late?",
-   "jp": "夜更かし",
-   "emoji": "🦉"
+   "emoji": "🦉",
+   "art": "f4:hold@sc | #dfe3f0 ^windownight@44/64*0.8 ^tv@162/152*1.1 popcorn@hC/0/-4*0.7 clock@164/40*0.6",
+   "jp": "夜更かし"
   },
   {
    "id": "get-some-rest",
@@ -301,8 +322,9 @@
     "rest up"
    ],
    "you": "How do you rest after a hard week?",
-   "jp": "休む ベッド",
-   "emoji": "🛏️"
+   "emoji": "🛏️",
+   "art": "m2:sorry:sleep@l,om:worried:out@r! | think@60/30 bed@60/28*0.4",
+   "jp": "休む ベッド"
   }
  ]
 }

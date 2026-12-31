@@ -1,0 +1,378 @@
+{
+ "id": "b1-1-places",
+ "title": "Places and directions",
+ "th": "สถานที่และทิศทาง",
+ "emoji": "🧭",
+ "bg": "#eef5ea",
+ "section": "b1",
+ "cards": [
+  {
+   "id": "access",
+   "word": "access",
+   "pos": "noun",
+   "en": "Guests have free [access] to the pool.",
+   "def": "the right or way to enter or use something",
+   "th": "สิทธิ์เข้าใช้ การเข้าถึง",
+   "col": [
+    "free access",
+    "internet access",
+    "have access to"
+   ],
+   "you": "What do you have free access to?",
+   "emoji": "🏊",
+   "art": "f2:happy:point@sl | ^pool@150/156*1.2 card@150/84*0.8 check@178/60"
+  },
+  {
+   "id": "ahead",
+   "word": "ahead",
+   "pos": "adverb",
+   "en": "Go straight [ahead] and turn left at the bank.",
+   "def": "forward, in front of you",
+   "th": "ข้างหน้า ตรงไป",
+   "col": [
+    "straight ahead",
+    "go ahead",
+    "plan ahead"
+   ],
+   "you": "What do you plan ahead for?",
+   "emoji": "⬆️",
+   "art": "m3:happy:point@l,f1:curious@r! | arrowup@100/40*1.3"
+  },
+  {
+   "id": "apart",
+   "word": "apart",
+   "pos": "adverb",
+   "en": "Our houses are only two kilometers [apart].",
+   "def": "with a distance between them",
+   "th": "ห่างกัน",
+   "col": [
+    "far apart",
+    "two days apart",
+    "live apart"
+   ],
+   "you": "How far apart do you and your best friend live?",
+   "emoji": "↔️",
+   "art": "| house@40/130*1.1 house@160/130*1.1 arrowleft@82/172 arrowright@118/172 t:2_km@100/80*1.2"
+  },
+  {
+   "id": "approximately",
+   "word": "approximately",
+   "pos": "adverb",
+   "en": "The flight takes [approximately] three hours.",
+   "def": "about, not exactly",
+   "th": "ประมาณ",
+   "col": [
+    "approximately three hours",
+    "approximately 100",
+    "approximately half"
+   ],
+   "you": "How long does your trip to work take, approximately?",
+   "emoji": "⏳",
+   "art": "f3:neutral@sl | plane@150/60*1 clock@150/130*1 t:~3h@150/176*1.2"
+  },
+  {
+   "id": "arrival",
+   "word": "arrival",
+   "pos": "noun",
+   "en": "The [arrival] time is shown on the screen.",
+   "def": "the act of coming to a place",
+   "th": "การมาถึง ขาเข้า",
+   "col": [
+    "arrival time",
+    "on arrival",
+    "arrivals hall"
+   ],
+   "you": "What do you do first when you arrive at a hotel?",
+   "emoji": "🛬",
+   "art": "m2:curious:point@sl | ^monitor@150/80*1.4 plane@150/80*0.5~15 t:10:45@150/124*1 suitcase@150/166*0.8"
+  },
+  {
+   "id": "aside",
+   "word": "aside",
+   "pos": "adverb",
+   "en": "I put some money [aside] every month for travel.",
+   "def": "to one side, kept for later",
+   "th": "เก็บไว้ กันไว้",
+   "col": [
+    "put aside",
+    "set aside",
+    "step aside"
+   ],
+   "you": "How much do you put aside each month?",
+   "emoji": "🐷",
+   "art": "f4:happy:holdR@sl | coins@hR/4/-2*0.7 box@150/164*1 think@150/56*1.2 plane@150/54*0.5"
+  },
+  {
+   "id": "atmosphere",
+   "word": "atmosphere",
+   "pos": "noun",
+   "en": "The café has a warm and relaxing [atmosphere].",
+   "def": "the feeling a place gives you",
+   "th": "บรรยากาศ",
+   "col": [
+    "relaxing atmosphere",
+    "friendly atmosphere",
+    "great atmosphere"
+   ],
+   "you": "What kind of atmosphere do you like in a café?",
+   "emoji": "☕",
+   "art": "f1:happy:hold:sleep@sl | cup@hC*0.6 ^lamp@150/120*1.3 plant@182/164*0.9 note@150/44*0.8"
+  },
+  {
+   "id": "attract",
+   "word": "attract",
+   "pos": "verb",
+   "en": "Bright lights [attract] insects on summer nights.",
+   "def": "make something come toward it",
+   "th": "ดึงดูด",
+   "col": [
+    "attract attention",
+    "attract tourists",
+    "attract visitors"
+   ],
+   "you": "What attracts tourists to your town?",
+   "emoji": "🦟",
+   "art": "| #e1e5f0 ^lamp@100/124*2.2 mosquito@64/50*0.8 mosquito@140/40*0.8 mosquito@156/84*0.7"
+  },
+  {
+   "id": "attraction",
+   "word": "attraction",
+   "pos": "noun",
+   "en": "The old temple is the city's main tourist [attraction].",
+   "def": "a place people visit because it is interesting",
+   "th": "สถานที่ท่องเที่ยว จุดดึงดูด",
+   "col": [
+    "tourist attraction",
+    "main attraction",
+    "local attraction"
+   ],
+   "you": "What is the main attraction in your city?",
+   "emoji": "📸",
+   "art": "f2:excited:holdR@sl | camera@hR/0/-6*0.7 ^museum@150/104*1.4 sparkle@182/40"
+  },
+  {
+   "id": "backward",
+   "word": "backward",
+   "pos": "adverb",
+   "en": "He took a step [backward] to see the whole picture.",
+   "def": "toward the back",
+   "th": "ถอยหลัง ไปข้างหลัง",
+   "col": [
+    "step backward",
+    "backward and forward",
+    "lean backward"
+   ],
+   "you": "Can you walk backward without falling?",
+   "emoji": "⬅️",
+   "art": "m4:curious@sl | ^frame@150/90*1.4 arrowleft@50/40*1"
+  },
+  {
+   "id": "border",
+   "word": "border",
+   "pos": "noun",
+   "en": "We crossed the [border] into Laos by bus.",
+   "def": "the line between two countries",
+   "th": "ชายแดน พรมแดน",
+   "col": [
+    "cross the border",
+    "border control",
+    "near the border"
+   ],
+   "you": "Have you ever crossed a border by land?",
+   "emoji": "🛂",
+   "art": "m2:happy:holdR@sl | passport@hR/4/-4*0.6 ^flagpole@178/90*1.3 bus@132/168*1"
+  },
+  {
+   "id": "central",
+   "word": "central",
+   "pos": "adjective",
+   "en": "Our hotel is in a very [central] location.",
+   "def": "in the middle of a city or area",
+   "th": "ใจกลาง ส่วนกลาง",
+   "col": [
+    "central location",
+    "central station",
+    "central heating"
+   ],
+   "you": "Do you prefer to stay somewhere central?",
+   "emoji": "📍",
+   "art": "f5:happy:point@sl | ^city@152/112*1.3 hotel@152/150*0.8"
+  },
+  {
+   "id": "countryside",
+   "word": "countryside",
+   "pos": "noun",
+   "en": "We spent the weekend in the quiet [countryside].",
+   "def": "land with farms and fields, away from cities",
+   "th": "ชนบท",
+   "col": [
+    "in the countryside",
+    "beautiful countryside",
+    "open countryside"
+   ],
+   "you": "Do you prefer the city or the countryside?",
+   "emoji": "🌾",
+   "art": "f1:happy:wave@sl | ^barn@150/112*1.2 cow@168/172*0.8 sun@36/36*0.7"
+  },
+  {
+   "id": "covered",
+   "word": "covered",
+   "pos": "adjective",
+   "en": "The car was [covered] in snow this morning.",
+   "def": "having something all over it",
+   "th": "ปกคลุมไปด้วย",
+   "col": [
+    "covered in",
+    "covered with",
+    "snow-covered"
+   ],
+   "you": "When were you last covered in mud?",
+   "emoji": "❄️",
+   "art": "m3:surprised:face@sl | car@150/162*1.4 snow@140/112 snow@172/128 snow@122/140*0.8"
+  },
+  {
+   "id": "departure",
+   "word": "departure",
+   "pos": "noun",
+   "en": "Please arrive two hours before [departure].",
+   "def": "the act of leaving, especially on a trip",
+   "th": "การออกเดินทาง ขาออก",
+   "col": [
+    "departure time",
+    "departure gate",
+    "before departure"
+   ],
+   "you": "How early do you get to the airport before a flight?",
+   "emoji": "🛫",
+   "art": "f2:worried:holdR@sl | suitcase@hR/10/14*0.8 plane@150/60*1~-15 clock@150/140*0.9"
+  },
+  {
+   "id": "destination",
+   "word": "destination",
+   "pos": "noun",
+   "en": "Bali is a popular holiday [destination].",
+   "def": "the place you are traveling to",
+   "th": "จุดหมายปลายทาง",
+   "col": [
+    "holiday destination",
+    "final destination",
+    "popular destination"
+   ],
+   "you": "What is your dream destination?",
+   "emoji": "🏝️",
+   "art": "m4:excited:point@sl | island@150/134*1.4 plane@150/50*0.8"
+  },
+  {
+   "id": "directly",
+   "word": "directly",
+   "pos": "adverb",
+   "en": "This train goes [directly] to the airport.",
+   "def": "without stopping or changing",
+   "th": "โดยตรง",
+   "col": [
+    "directly to",
+    "go directly",
+    "speak directly"
+   ],
+   "you": "Can you get directly to the airport from your home?",
+   "emoji": "🚆",
+   "art": "| train@56/120*1.2 arrowright@108/120 plane@160/120*1"
+  },
+  {
+   "id": "district",
+   "word": "district",
+   "pos": "noun",
+   "en": "We live in a quiet [district] north of the city.",
+   "def": "an area of a town or country",
+   "th": "เขต ย่าน",
+   "col": [
+    "business district",
+    "quiet district",
+    "shopping district"
+   ],
+   "you": "What district do you live in?",
+   "emoji": "🏘️",
+   "art": "f3:happy:point@sl | map@150/114*1.6 compass@180/50*0.7"
+  },
+  {
+   "id": "eastern",
+   "word": "eastern",
+   "pos": "adjective",
+   "en": "The sun rises over the [eastern] mountains.",
+   "def": "in or from the east",
+   "th": "ทางตะวันออก",
+   "col": [
+    "eastern side",
+    "eastern part",
+    "Eastern Europe"
+   ],
+   "you": "What is in the eastern part of your country?",
+   "emoji": "🌅",
+   "art": "| #fde8d7 ^sun@120/80*1 ^mountain@100/140*2 compass@36/36*0.8 t:E@160/36*1.4"
+  },
+  {
+   "id": "entrance",
+   "word": "entrance",
+   "pos": "noun",
+   "en": "Let's meet at the main [entrance] of the mall.",
+   "def": "the door or gate where you go in",
+   "th": "ทางเข้า",
+   "col": [
+    "main entrance",
+    "front entrance",
+    "at the entrance"
+   ],
+   "you": "Where do you usually meet friends?",
+   "emoji": "🚪",
+   "art": "f2:happy:wave@l,m3:happy:wave@r! | ^shopfront@100/88*1.6"
+  },
+  {
+   "id": "entry",
+   "word": "entry",
+   "pos": "noun",
+   "en": "[Entry] to the museum is free on Sundays.",
+   "def": "the right to go into a place",
+   "th": "การเข้า (สถานที่)",
+   "col": [
+    "free entry",
+    "no entry",
+    "entry fee"
+   ],
+   "you": "Which places in your city have free entry?",
+   "emoji": "🎟️",
+   "art": "m2:happy:holdR@sl | ticket@hR/4/-4*0.7 ^museum@150/104*1.4 t:FREE@150/40*1.2"
+  },
+  {
+   "id": "exit",
+   "word": "exit",
+   "pos": "noun",
+   "en": "The nearest [exit] is behind you.",
+   "def": "a door or way out",
+   "th": "ทางออก",
+   "col": [
+    "emergency exit",
+    "take the exit",
+    "nearest exit"
+   ],
+   "you": "Do you look for the exit when you enter a building?",
+   "emoji": "🚪",
+   "art": "f4:neutral:point@sl | ^exitdoor@150/112*1.9"
+  },
+  {
+   "id": "explore",
+   "word": "explore",
+   "pos": "verb",
+   "en": "We spent the day [exploring] the old town.",
+   "def": "travel around a place to learn about it",
+   "th": "สำรวจ เที่ยวชม",
+   "col": [
+    "explore the city",
+    "explore options",
+    "go exploring"
+   ],
+   "you": "What place would you love to explore?",
+   "emoji": "🗺️",
+   "art": "m1:curious:hold@sl | map@hC*0.9 ^tower@150/104*1.2 compass@178/172*0.6"
+  }
+ ]
+}

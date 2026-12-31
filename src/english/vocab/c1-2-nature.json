@@ -1,0 +1,340 @@
+{
+ "id": "c1-2-nature",
+ "title": "Nature and the world around us",
+ "th": "ธรรมชาติและโลกรอบตัว",
+ "emoji": "🌊",
+ "bg": "#eef5ea",
+ "section": "c1",
+ "cards": [
+  {
+   "id": "dam",
+   "word": "dam",
+   "pos": "noun",
+   "en": "The new [dam] provides electricity for the whole region.",
+   "def": "a wall built across a river to hold back water",
+   "th": "เขื่อน",
+   "col": [
+    "build a dam",
+    "hydroelectric dam"
+   ],
+   "you": "Is there a big dam near where you live?",
+   "emoji": "🏞️",
+   "art": "m4:happy:point@l | ^mountain@152/96*1.2 ^dam@152/142*1.5 bolt@152/50*0.8"
+  },
+  {
+   "id": "damaging",
+   "word": "damaging",
+   "pos": "adjective",
+   "en": "Plastic waste is extremely [damaging] to sea life.",
+   "def": "causing harm",
+   "th": "ก่อความเสียหาย เป็นอันตราย",
+   "col": [
+    "damaging effects",
+    "deeply damaging"
+   ],
+   "you": "What habits harm the environment most?",
+   "emoji": "🐟",
+   "art": "f2:worried:point@l | waves@152/178*1.4 fishy@140/150*0.9 bottle@176/146*0.6 cross@152/80*0.8"
+  },
+  {
+   "id": "dawn",
+   "word": "dawn",
+   "pos": "noun",
+   "en": "We left at [dawn] to avoid the traffic.",
+   "def": "the time when the sun first appears in the morning",
+   "th": "รุ่งอรุณ",
+   "col": [
+    "at dawn",
+    "from dawn till dusk"
+   ],
+   "you": "Have you ever watched the sun come up?",
+   "emoji": "🌅",
+   "art": "m2:happy:holdR@l | ^sun@152/124*1.1 ^mountain@152/140*1.3 suitcase@hR/6/10*0.7 t:5:00@152/40*1"
+  },
+  {
+   "id": "debris",
+   "word": "debris",
+   "pos": "noun",
+   "en": "Workers cleared [debris] from the runway after the storm.",
+   "def": "broken pieces left after something is damaged",
+   "th": "เศษซาก",
+   "col": [
+    "clear debris",
+    "flying debris"
+   ],
+   "you": "Who cleans up after a storm in your city?",
+   "emoji": "🧹",
+   "art": "m3:neutral:holdR@l | broom@hR/2/-4 runway@152/178*1.2 leaves@140/160 puff@170/150*0.6"
+  },
+  {
+   "id": "destructive",
+   "word": "destructive",
+   "pos": "adjective",
+   "en": "Typhoons can be extremely [destructive] in this region.",
+   "def": "causing a lot of damage",
+   "th": "ทำลายล้าง",
+   "col": [
+    "destructive force",
+    "destructive behaviour"
+   ],
+   "you": "What's the worst weather where you live?",
+   "emoji": "🌀",
+   "art": "f1:worried:point@l | ^tv_weather@152/100*1.3 wind@152/170*0.9"
+  },
+  {
+   "id": "devastate",
+   "word": "devastate",
+   "pos": "verb",
+   "en": "The fire [devastated] large parts of the forest.",
+   "def": "damage something very badly or completely",
+   "th": "ทำลายล้าง ทำให้ย่อยยับ",
+   "col": [
+    "devastated by",
+    "devastate an area"
+   ],
+   "you": "How can people help after a big forest fire?",
+   "emoji": "🌲",
+   "art": "od:sorry:chest@l | tree@140/140*1 flame@172/150*0.8 puff@152/60"
+  },
+  {
+   "id": "devastating",
+   "word": "devastating",
+   "pos": "adjective",
+   "en": "Losing the final was [devastating] for the whole team.",
+   "def": "very shocking and upsetting",
+   "th": "เลวร้ายมาก น่าเสียใจอย่างยิ่ง",
+   "col": [
+    "devastating news",
+    "a devastating loss"
+   ],
+   "you": "What news has really shocked you?",
+   "emoji": "💔",
+   "art": "m5:sorry:face:cry@l,m1:sorry:down:gloom@r! | ball@100/172*0.7 t:0-3@100/40*1.3"
+  },
+  {
+   "id": "disastrous",
+   "word": "disastrous",
+   "pos": "adjective",
+   "en": "My first attempt at baking bread was [disastrous].",
+   "def": "very bad, causing great trouble",
+   "th": "หายนะ ย่ำแย่มาก",
+   "col": [
+    "disastrous results",
+    "a disastrous mistake"
+   ],
+   "you": "What was your worst cooking attempt?",
+   "emoji": "🍞",
+   "art": "f4:surprised:face@l | bread@150/160*1.4 puff@150/118*1.1 puff@174/92*0.8 exclaim@186/40"
+  },
+  {
+   "id": "displace",
+   "word": "displace",
+   "pos": "verb",
+   "en": "The new dam [displaced] thousands of villagers.",
+   "def": "force people to leave their home, or move something from its place",
+   "th": "ทำให้ต้องย้ายถิ่น",
+   "col": [
+    "displaced people",
+    "be displaced"
+   ],
+   "you": "How would you feel if you had to leave your hometown?",
+   "emoji": "🏚️",
+   "art": "od:sorry:holdR@l,om:sorry:hold@r! | suitcase@hR/6/10*0.7 house@100/44*0.6 arrowright@100/80*0.6"
+  },
+  {
+   "id": "drown",
+   "word": "drown",
+   "pos": "verb",
+   "en": "Lifeguards make sure nobody [drowns] at the beach.",
+   "def": "die under water because you can't breathe",
+   "th": "จมน้ำ",
+   "col": [
+    "drown in",
+    "nearly drown"
+   ],
+   "you": "Can you swim well?",
+   "emoji": "🛟",
+   "art": "m2:neutral:point@l | waves@152/178*1.4 lifevest@152/130*0.8 exclaim@176/60"
+  },
+  {
+   "id": "drift",
+   "word": "drift",
+   "pos": "verb",
+   "en": "The boat slowly [drifted] away from the shore.",
+   "def": "move slowly, carried by water or air",
+   "th": "ลอย (ตามน้ำ ตามลม)",
+   "col": [
+    "drift away",
+    "drift off to sleep"
+   ],
+   "you": "Do you ever drift off in long meetings?",
+   "emoji": "⛵",
+   "art": "m3:worried:point@sl | boat@150/150*1 waves@150/182*1.6 wind@100/60"
+  },
+  {
+   "id": "dissolve",
+   "word": "dissolve",
+   "pos": "verb",
+   "en": "Stir until the sugar completely [dissolves].",
+   "def": "mix into a liquid and disappear",
+   "th": "ละลาย",
+   "col": [
+    "dissolve in water",
+    "dissolve completely"
+   ],
+   "you": "What dissolves quickly in hot water?",
+   "emoji": "🧊",
+   "art": "f1:happy:holdR@l | spoon@hR/2/-6*0.8 glasswater@152/150*1.5 sugar@152/92*1"
+  },
+  {
+   "id": "ecological",
+   "word": "ecological",
+   "pos": "adjective",
+   "en": "Cutting down the forest would be an [ecological] disaster.",
+   "def": "connected with plants, animals and their environment",
+   "th": "ทางนิเวศวิทยา",
+   "col": [
+    "ecological balance",
+    "ecological damage"
+   ],
+   "you": "Which environmental problems worry you most?",
+   "emoji": "🌍",
+   "art": "f3:worried:hold | globe@hC/0/-8*0.9 tree@164/120*0.8 leaves@36/80"
+  },
+  {
+   "id": "conserve",
+   "word": "conserve",
+   "pos": "verb",
+   "en": "Turn off the lights to [conserve] energy.",
+   "def": "use carefully so that it doesn't run out",
+   "th": "อนุรักษ์ ประหยัด",
+   "col": [
+    "conserve energy",
+    "conserve water"
+   ],
+   "you": "How do you save energy at home?",
+   "emoji": "💡",
+   "art": "m1:happy:point@l | bulb@152/60*1 plug@152/150*0.9 check@180/100*0.7"
+  },
+  {
+   "id": "crawl",
+   "word": "crawl",
+   "pos": "verb",
+   "en": "The baby is just starting to [crawl].",
+   "def": "move on your hands and knees",
+   "th": "คลาน",
+   "col": [
+    "crawl on all fours",
+    "traffic crawls"
+   ],
+   "you": "When did you learn to crawl?",
+   "emoji": "👶",
+   "art": "f2:happy:out@l | baby@152/164*1.2 arrowright@152/120*0.6 hearts@side/0/-6*0.6"
+  },
+  {
+   "id": "creep",
+   "word": "creep",
+   "pos": "verb",
+   "en": "I [crept] downstairs so I wouldn't wake anyone.",
+   "def": "move slowly and quietly to avoid being noticed",
+   "th": "ย่อง",
+   "col": [
+    "creep in",
+    "creep up on"
+   ],
+   "you": "Have you ever crept in late at night?",
+   "emoji": "🤫",
+   "art": "m3:worried:out@sc~8 | ^stairs@40/150*1.2 ^windownight@166/60*0.7 zzz@170/120*0.7"
+  },
+  {
+   "id": "echo",
+   "word": "echo",
+   "pos": "verb",
+   "en": "Our shouts [echoed] off the mountains.",
+   "def": "come back as a sound after hitting a surface",
+   "th": "ก้อง สะท้อน",
+   "col": [
+    "echo around",
+    "echo through"
+   ],
+   "you": "Where have you heard a strong echo?",
+   "emoji": "🔊",
+   "art": "f5:excited:up@l | ^mountain@152/110*1.3 t:HEY!@140/50*0.8 t:hey@178/72*0.6"
+  },
+  {
+   "id": "drain",
+   "word": "drain",
+   "pos": "verb",
+   "en": "[Drain] the pasta and add the sauce.",
+   "def": "let liquid flow away from something",
+   "th": "เทน้ำออก ระบาย",
+   "col": [
+    "drain the pasta",
+    "drain away"
+   ],
+   "you": "What food do you drain before eating?",
+   "emoji": "🍝",
+   "art": "m5:happy:hold | pot@hC/0/-4*0.9 drops@hC/0/16*1 steam@hC/0/-24*0.6"
+  },
+  {
+   "id": "discard",
+   "word": "discard",
+   "pos": "verb",
+   "en": "Please [discard] used gloves in the yellow bin.",
+   "def": "throw something away",
+   "th": "ทิ้ง",
+   "col": [
+    "discard rubbish",
+    "safely discard"
+   ],
+   "you": "What do you throw away too quickly?",
+   "emoji": "🗑️",
+   "art": "f2:neutral:holdR@l | tissue@hR/4/-6*0.6 trash@152/164*1.1 arrowdown@152/110*0.7"
+  },
+  {
+   "id": "disposal",
+   "word": "disposal",
+   "pos": "noun",
+   "en": "The city has strict rules on the [disposal] of batteries.",
+   "def": "the act of getting rid of something",
+   "th": "การกำจัด (ขยะ)",
+   "col": [
+    "waste disposal",
+    "at your disposal"
+   ],
+   "you": "Where do you take old batteries?",
+   "emoji": "🔋",
+   "art": "m4:neutral:point@l | battery@152/100*1 trash@152/164*1 noentry@180/60*0.6"
+  },
+  {
+   "id": "dispose",
+   "word": "dispose",
+   "pos": "verb",
+   "en": "How should we [dispose] of these old paint cans?",
+   "def": "get rid of something (dispose of)",
+   "th": "ทิ้ง กำจัด",
+   "col": [
+    "dispose of waste",
+    "dispose of safely"
+   ],
+   "you": "How do you get rid of old electronics?",
+   "emoji": "🎨",
+   "art": "f3:thinking:shrug@l | paintcan-5a8de0@136/160*1.3 paintcan-e05a5a@176/160*1.3 question@156/96"
+  },
+  {
+   "id": "crush",
+   "word": "crush",
+   "pos": "verb",
+   "en": "[Crush] the cans flat before you recycle them.",
+   "def": "press something hard so that it breaks or goes flat",
+   "th": "บีบ บด ขยี้",
+   "col": [
+    "crush cans",
+    "crushed ice"
+   ],
+   "you": "What do you crush when you cook?",
+   "emoji": "🥫",
+   "art": "m2:happy:holdR@l | paintcan-c0c0c0@hR/4/-6*0.9 paintcan-c0c0c0@150/180*1~90 bang@150/150*1.2 trash@186/160*0.8"
+  }
+ ]
+}

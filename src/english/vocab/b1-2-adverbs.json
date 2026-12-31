@@ -1,0 +1,297 @@
+{
+ "id": "b1-2-adverbs",
+ "title": "Useful adverbs",
+ "th": "คำวิเศษณ์ที่ใช้บ่อย",
+ "emoji": "🔤",
+ "bg": "#fdf3e7",
+ "section": "b1",
+ "cards": [
+  {
+   "id": "forever",
+   "word": "forever",
+   "pos": "adverb",
+   "en": "This traffic jam is going to last [forever].",
+   "def": "for all time; or, casually, for a very long time",
+   "th": "ตลอดไป นานแสนนาน",
+   "col": [
+    "last forever",
+    "take forever",
+    "wait forever"
+   ],
+   "you": "What feels like it takes forever?",
+   "emoji": "♾️",
+   "art": "m1:annoyed@sc | car@40/170*0.8 car@160/170*0.8 clock@100/30*0.7"
+  },
+  {
+   "id": "frequently",
+   "word": "frequently",
+   "pos": "adverb",
+   "en": "I [frequently] fly between Bangkok and Phuket for work.",
+   "def": "often",
+   "th": "บ่อย ๆ",
+   "col": [
+    "frequently asked",
+    "visit frequently",
+    "frequently used"
+   ],
+   "you": "What do you do frequently?",
+   "emoji": "🔁",
+   "art": "m4:happy:holdR@l | suitcase@hR/8/14*0.8 plane@152/60*0.8 refresh@152/130*0.9"
+  },
+  {
+   "id": "generally",
+   "word": "generally",
+   "pos": "adverb",
+   "en": "I [generally] get up at six.",
+   "def": "usually; in most cases",
+   "th": "โดยทั่วไป ปกติ",
+   "col": [
+    "generally speaking",
+    "generally agree",
+    "generally accepted"
+   ],
+   "you": "What time do you generally go to bed?",
+   "emoji": "⏰",
+   "art": "f1:happy:up | clock@166/50*0.8 t:6:00@166/92*0.9 sun@36/40*0.6"
+  },
+  {
+   "id": "hardly",
+   "word": "hardly",
+   "pos": "adverb",
+   "en": "I [hardly] slept last night. I'm exhausted.",
+   "def": "almost not at all",
+   "th": "แทบจะไม่",
+   "col": [
+    "hardly ever",
+    "hardly any",
+    "can hardly wait"
+   ],
+   "you": "What do you hardly ever do?",
+   "emoji": "😩",
+   "art": "m3:sorry:gloom | moon@40/40*0.6 zzz@side*0.5 cross@side*0.6"
+  },
+  {
+   "id": "heavily",
+   "word": "heavily",
+   "pos": "adverb",
+   "en": "It rained [heavily] all afternoon.",
+   "def": "a lot, with great strength",
+   "th": "อย่างหนัก",
+   "col": [
+    "rain heavily",
+    "breathe heavily",
+    "rely heavily on"
+   ],
+   "you": "When does it rain heavily where you live?",
+   "emoji": "🌧️",
+   "art": "f4:worried:hold | umbrella@top/0/-10*1.4 rain@36/40 rain@164/40 puddle@100/184*1.4"
+  },
+  {
+   "id": "highly",
+   "word": "highly",
+   "pos": "adverb",
+   "en": "I [highly] recommend this restaurant.",
+   "def": "very, very much",
+   "th": "อย่างยิ่ง สูงมาก",
+   "col": [
+    "highly recommend",
+    "highly skilled",
+    "highly likely"
+   ],
+   "you": "What restaurant would you highly recommend?",
+   "emoji": "👍",
+   "art": "m5:excited:point@l | meal@152/150*0.9 star@130/80*0.5 star@152/72*0.5 star@174/80*0.5"
+  },
+  {
+   "id": "incredibly",
+   "word": "incredibly",
+   "pos": "adverb",
+   "en": "The view from the top was [incredibly] beautiful.",
+   "def": "extremely, to an amazing degree",
+   "th": "อย่างไม่น่าเชื่อ สุด ๆ",
+   "col": [
+    "incredibly fast",
+    "incredibly lucky",
+    "incredibly hard"
+   ],
+   "you": "What's something incredibly beautiful you've seen?",
+   "emoji": "🤩",
+   "art": "f2:surprised:face@l | ^mountain@152/120*1.4 ^sun@160/40*0.6 sparkle@120/50"
+  },
+  {
+   "id": "indeed",
+   "word": "indeed",
+   "pos": "adverb",
+   "en": "\"Is it really that hot today?\" \"It is [indeed].\"",
+   "def": "really, certainly (used to agree or to make something stronger)",
+   "th": "จริง ๆ แท้จริง",
+   "col": [
+    "very ... indeed",
+    "yes, indeed",
+    "indeed it is"
+   ],
+   "you": "Is it hot where you are today?",
+   "emoji": "☝️",
+   "art": "m2:curious@l,od:happy:point@r! | thermohot@100/52*0.8 sweat@side*0.6"
+  },
+  {
+   "id": "mainly",
+   "word": "mainly",
+   "pos": "adverb",
+   "en": "I [mainly] use my phone for messages.",
+   "def": "mostly, more than anything else",
+   "th": "ส่วนใหญ่ เป็นหลัก",
+   "col": [
+    "mainly because",
+    "mainly used for",
+    "mainly in"
+   ],
+   "you": "What do you mainly use your phone for?",
+   "emoji": "📱",
+   "art": "f3:happy:holdR | phone@hR/0/-6*0.8 bubble@side*0.8"
+  },
+  {
+   "id": "meanwhile",
+   "word": "meanwhile",
+   "pos": "adverb",
+   "en": "I'll cook dinner. [Meanwhile], you can set the table.",
+   "def": "at the same time, while something else happens",
+   "th": "ในระหว่างนั้น",
+   "col": [
+    "meanwhile, back at",
+    "in the meanwhile"
+   ],
+   "you": "What do you do while dinner is cooking?",
+   "emoji": "⏳",
+   "art": "f2:happy:holdR@l,m3:happy:hold@r! | pot@hR/6/-4*0.6 plate@hC1/0/-4*0.8"
+  },
+  {
+   "id": "naturally",
+   "word": "naturally",
+   "pos": "adverb",
+   "en": "Some people are [naturally] good at languages.",
+   "def": "without having to learn or try; or of course",
+   "th": "โดยธรรมชาติ แน่นอน",
+   "col": [
+    "naturally good at",
+    "come naturally",
+    "naturally, I said yes"
+   ],
+   "you": "What comes naturally to you?",
+   "emoji": "🌿",
+   "art": "f5:happy:wave@l | say@152/62*1.2 t:ABC@152/58*0.8 sparkle@184/110"
+  },
+  {
+   "id": "necessarily",
+   "word": "necessarily",
+   "pos": "adverb",
+   "en": "Expensive things aren't [necessarily] better.",
+   "def": "in every case (used with \"not\" to say something isn't always true)",
+   "th": "เสมอไป จำเป็นต้อง",
+   "col": [
+    "not necessarily",
+    "doesn't necessarily mean",
+    "necessarily true"
+   ],
+   "you": "Are expensive things always better?",
+   "emoji": "🤔",
+   "art": "m1:thinking:shrug | t:$$$@40/56*1 handbag@40/150*0.9 question@166/60*0.9"
+  },
+  {
+   "id": "obviously",
+   "word": "obviously",
+   "pos": "adverb",
+   "en": "[Obviously], you need a passport to fly abroad.",
+   "def": "clearly; as everyone knows",
+   "th": "แน่นอนว่า เห็นได้ชัด",
+   "col": [
+    "obviously not",
+    "quite obviously",
+    "obviously true"
+   ],
+   "you": "What's obviously important when you travel?",
+   "emoji": "✈️",
+   "art": "m4:happy:holdR@l | passport@hR/4/-6*0.7 plane@152/66*0.9 check@180/120*0.7"
+  },
+  {
+   "id": "originally",
+   "word": "originally",
+   "pos": "adverb",
+   "en": "I'm [originally] from Khon Kaen, but I live in Bangkok now.",
+   "def": "at first, at the beginning",
+   "th": "เดิมที แต่แรก",
+   "col": [
+    "originally from",
+    "originally planned",
+    "originally built"
+   ],
+   "you": "Where are you originally from?",
+   "emoji": "🏡",
+   "art": "f3:happy:point@sl | house@116/160*0.6 arrowright@146/160*0.6 city@180/150*0.6"
+  },
+  {
+   "id": "particularly",
+   "word": "particularly",
+   "pos": "adverb",
+   "en": "I love Thai food, [particularly] green curry.",
+   "def": "especially; more than usual",
+   "th": "โดยเฉพาะ",
+   "col": [
+    "particularly good",
+    "not particularly",
+    "particularly important"
+   ],
+   "you": "What food do you particularly like?",
+   "emoji": "🍛",
+   "art": "m2:excited:point@l | soup@152/150*1 hearts@152/108*0.8"
+  },
+  {
+   "id": "perfectly",
+   "word": "perfectly",
+   "pos": "adverb",
+   "en": "The new shoes fit [perfectly].",
+   "def": "completely; in a way that couldn't be better",
+   "th": "อย่างสมบูรณ์แบบ พอดีเป๊ะ",
+   "col": [
+    "perfectly fine",
+    "fit perfectly",
+    "perfectly clear"
+   ],
+   "you": "What fits you perfectly?",
+   "emoji": "👟",
+   "art": "f1:excited:up | shoe@40/176*0.7 sparkle@side check@166/150*0.8"
+  },
+  {
+   "id": "personally",
+   "word": "personally",
+   "pos": "adverb",
+   "en": "[Personally], I prefer tea to coffee.",
+   "def": "speaking for myself",
+   "th": "โดยส่วนตัว",
+   "col": [
+    "personally, I think",
+    "take it personally",
+    "know someone personally"
+   ],
+   "you": "Do you prefer tea or coffee?",
+   "emoji": "☕",
+   "art": "m3:happy:chest@l | teacup@152/96*1 check@180/70*0.6 coffeebig@152/166*0.6 cross@152/166*0.7"
+  },
+  {
+   "id": "possibly",
+   "word": "possibly",
+   "pos": "adverb",
+   "en": "I'll [possibly] come, but I'm not sure yet.",
+   "def": "perhaps, maybe",
+   "th": "อาจจะ",
+   "col": [
+    "could possibly",
+    "possibly not",
+    "quite possibly"
+   ],
+   "you": "What will you possibly do this weekend?",
+   "emoji": "🤷",
+   "art": "f4:thinking:shrug | calendar@166/60*0.8 question@40/50*0.8"
+  }
+ ]
+}

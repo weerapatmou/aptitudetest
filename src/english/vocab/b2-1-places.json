@@ -1,0 +1,340 @@
+{
+ "id": "b2-1-places",
+ "title": "Places and land",
+ "th": "สถานที่และผืนดิน",
+ "emoji": "🗺️",
+ "bg": "#e9f2fc",
+ "section": "b2",
+ "cards": [
+  {
+   "id": "abroad",
+   "word": "abroad",
+   "pos": "adverb",
+   "en": "I'd love to study [abroad] next year.",
+   "def": "in or to another country",
+   "th": "ต่างประเทศ",
+   "col": [
+    "study abroad",
+    "travel abroad"
+   ],
+   "you": "Which country would you like to live in?",
+   "emoji": "✈️",
+   "art": "f1:excited:holdR@l | suitcase@hR/6/10*0.8 globe@150/84*1 plane@150/150*0.7"
+  },
+  {
+   "id": "accommodation",
+   "word": "accommodation",
+   "pos": "noun",
+   "en": "The price includes flights and [accommodation].",
+   "def": "a place to stay or live",
+   "th": "ที่พัก",
+   "col": [
+    "find accommodation",
+    "cheap accommodation"
+   ],
+   "you": "What kind of place do you like to stay on holiday?",
+   "emoji": "🏨",
+   "art": "m2:happy:holdR@l | ^hotel@150/100*1.3 suitcase@hR/6/10*0.8"
+  },
+  {
+   "id": "aircraft",
+   "word": "aircraft",
+   "pos": "noun",
+   "en": "The airline is buying twenty new [aircraft].",
+   "def": "planes and helicopters",
+   "th": "อากาศยาน เครื่องบิน",
+   "col": [
+    "commercial aircraft",
+    "military aircraft"
+   ],
+   "you": "What kind of plane would you like to fly?",
+   "emoji": "🛩️",
+   "art": "m4:excited:point@l | ^hangar@150/120*1.3 plane@150/130*0.8"
+  },
+  {
+   "id": "accent",
+   "word": "accent",
+   "pos": "noun",
+   "en": "She speaks English with a lovely Scottish [accent].",
+   "def": "the way people from one place say words",
+   "th": "สำเนียง",
+   "col": [
+    "a strong accent",
+    "a British accent"
+   ],
+   "you": "Which English accent do you find easiest?",
+   "emoji": "🗣️",
+   "art": "f2:happy:out@l,m1:curious@r! | say@side/0/-6*0.9 note@side/0/-8*0.4 globe@100/170*0.6"
+  },
+  {
+   "id": "acre",
+   "word": "acre",
+   "pos": "noun",
+   "en": "The farm covers fifty [acres] of land.",
+   "def": "a unit for measuring land, about 4,000 square metres",
+   "th": "เอเคอร์ (หน่วยวัดพื้นที่)",
+   "col": [
+    "ten acres",
+    "acres of land"
+   ],
+   "you": "How big is your family's land?",
+   "emoji": "🌾",
+   "art": "od:happy:point@l | ^barn@150/110*1.1 fence@150/172*1.4 t:50@150/40*1.4"
+  },
+  {
+   "id": "agriculture",
+   "word": "agriculture",
+   "pos": "noun",
+   "en": "Most people in this area work in [agriculture].",
+   "def": "farming",
+   "th": "การเกษตร",
+   "col": [
+    "modern agriculture",
+    "work in agriculture"
+   ],
+   "you": "Does anyone in your family farm?",
+   "emoji": "🚜",
+   "art": "m3:happy:hold@l | vegbasket@hC/0/-4*0.8 cow@150/160*1 hat@top/0/8*0.8"
+  },
+  {
+   "id": "bay",
+   "word": "bay",
+   "pos": "noun",
+   "en": "We had lunch at a café overlooking the [bay].",
+   "def": "a part of the sea where the land curves round",
+   "th": "อ่าว",
+   "col": [
+    "a beautiful bay",
+    "across the bay"
+   ],
+   "you": "Is there a famous bay near you?",
+   "emoji": "🏝️",
+   "art": "f4:happy:point@l | ^island@150/124*1.4 boat@170/150*0.6"
+  },
+  {
+   "id": "bush",
+   "word": "bush",
+   "pos": "noun",
+   "en": "The cat is hiding behind that [bush].",
+   "def": "a small plant with lots of branches, like a short tree",
+   "th": "พุ่มไม้",
+   "col": [
+    "behind a bush",
+    "rose bush"
+   ],
+   "you": "Do you have bushes in your garden?",
+   "emoji": "🌳",
+   "art": "m1:curious:point@l | ^cat@178/170*0.7 plant@146/164*1.6"
+  },
+  {
+   "id": "cabin",
+   "word": "cabin",
+   "pos": "noun",
+   "en": "We stayed in a wooden [cabin] in the mountains.",
+   "def": "a small, simple wooden house",
+   "th": "กระท่อม",
+   "col": [
+    "log cabin",
+    "a cabin in the woods"
+   ],
+   "you": "Would you like a holiday in the mountains?",
+   "emoji": "🛖",
+   "art": "f3:happy:wave@l | ^mountain@150/90*1.3 house@150/144*1 tree@184/150*0.7"
+  },
+  {
+   "id": "canal",
+   "word": "canal",
+   "pos": "noun",
+   "en": "We took a boat trip along the [canal].",
+   "def": "a man-made river for boats",
+   "th": "คลอง",
+   "col": [
+    "along the canal",
+    "canal boat"
+   ],
+   "you": "Have you ridden a boat on a canal?",
+   "emoji": "🛶",
+   "art": "f2:happy:wave@sc | ^building@30/110*0.9 ^building@170/110*0.9 ^river@100/170*2.4 boat@100/172*1.5"
+  },
+  {
+   "id": "castle",
+   "word": "castle",
+   "pos": "noun",
+   "en": "The old [castle] sits on a hill above the town.",
+   "def": "a large, strong building made long ago to protect people",
+   "th": "ปราสาท",
+   "col": [
+    "an old castle",
+    "sand castle"
+   ],
+   "you": "Have you visited a castle?",
+   "emoji": "🏰",
+   "art": "f1:surprised:point@sl | ^mountain@130/150*1.8 ^castle@130/78*1.2"
+  },
+  {
+   "id": "cave",
+   "word": "cave",
+   "pos": "noun",
+   "en": "We explored a dark [cave] by the sea.",
+   "def": "a big hole in the side of a hill or under the ground",
+   "th": "ถ้ำ",
+   "col": [
+    "explore a cave",
+    "cave entrance"
+   ],
+   "you": "Have you ever been inside a cave?",
+   "emoji": "🕳️",
+   "art": "m1:surprised:holdR@sl | ^cave@138/116*2.2 flash@hR/6/-8*0.8 drops@180/60*0.7"
+  },
+  {
+   "id": "cliff",
+   "word": "cliff",
+   "pos": "noun",
+   "en": "Don't stand too close to the edge of the [cliff].",
+   "def": "a high, steep rock face, often by the sea",
+   "th": "หน้าผา",
+   "col": [
+    "edge of the cliff",
+    "cliff top"
+   ],
+   "you": "Are you afraid of heights?",
+   "emoji": "🏔️",
+   "art": "m3:worried:out@sl | ^cliff@64/150*1.4 waves@150/188*1.4 exclaim@170/60"
+  },
+  {
+   "id": "colony",
+   "word": "colony",
+   "pos": "noun",
+   "en": "Thailand was never a [colony] of another country.",
+   "def": "a country or area ruled by another country",
+   "th": "อาณานิคม",
+   "col": [
+    "a former colony",
+    "colony of"
+   ],
+   "you": "Which countries were colonies in the past?",
+   "emoji": "🗺️",
+   "art": "f5:neutral:point@l | ^map@150/104*1.4 flagpole@150/70*0.6"
+  },
+  {
+   "id": "barrier",
+   "word": "barrier",
+   "pos": "noun",
+   "en": "The police put up a [barrier] to stop the traffic.",
+   "def": "a fence or wall that stops people going somewhere",
+   "th": "แผงกั้น สิ่งกีดขวาง",
+   "col": [
+    "language barrier",
+    "put up a barrier"
+   ],
+   "you": "What's the biggest barrier to learning English?",
+   "emoji": "🚧",
+   "art": "m4:neutral:point@r! | police@top/0/10*0.9 fence@56/170*1.4 noentry@56/120*0.9"
+  },
+  {
+   "id": "basement",
+   "word": "basement",
+   "pos": "noun",
+   "en": "We keep our old bikes in the [basement].",
+   "def": "a room under the ground floor of a building",
+   "th": "ห้องใต้ดิน",
+   "col": [
+    "in the basement",
+    "basement flat"
+   ],
+   "you": "What is in your storage room?",
+   "emoji": "🏚️",
+   "art": "m1:neutral:point@sl | #d9dceb ^stairs@46/110*1.4 bicycle@150/160*1.1 box@164/110*0.7"
+  },
+  {
+   "id": "brick",
+   "word": "brick",
+   "pos": "noun",
+   "en": "The old house is built of red [bricks].",
+   "def": "a block of baked clay used for building walls",
+   "th": "อิฐ",
+   "col": [
+    "brick wall",
+    "red brick"
+   ],
+   "you": "Is your house made of brick?",
+   "emoji": "🧱",
+   "art": "m4:happy:hold@l | ^bricks@150/130*1.9 bricks@hC/0/-4*0.4"
+  },
+  {
+   "id": "concrete",
+   "word": "concrete",
+   "pos": "noun",
+   "en": "The bridge is made of [concrete] and steel.",
+   "def": "a hard grey building material made from cement, sand and water",
+   "th": "คอนกรีต",
+   "col": [
+    "concrete wall",
+    "reinforced concrete"
+   ],
+   "you": "What buildings near you are made of concrete?",
+   "emoji": "🏗️",
+   "art": "m2:neutral:point@l | ^bridge@150/140*1.3 paintcan-9a9a9a@150/176*0.7 cone@184/176*0.6"
+  },
+  {
+   "id": "arrow",
+   "word": "arrow",
+   "pos": "noun",
+   "en": "Follow the [arrows] to find the exit.",
+   "def": "a sign shaped like a line with a point, showing direction",
+   "th": "ลูกศร",
+   "col": [
+    "follow the arrows",
+    "bow and arrow"
+   ],
+   "you": "Where do you see arrows in daily life?",
+   "emoji": "➡️",
+   "art": "f1:curious:point@l | arrowright@120/124*1 arrowright@170/124*1 exit@170/60*1"
+  },
+  {
+   "id": "bat",
+   "word": "bat",
+   "pos": "noun",
+   "en": "He hit the ball hard with the [bat].",
+   "def": "a stick used to hit the ball in some sports",
+   "th": "ไม้ตี",
+   "col": [
+    "baseball bat",
+    "cricket bat"
+   ],
+   "you": "Have you ever played a game with a bat?",
+   "emoji": "🏏",
+   "art": "m1:excited:holdR | baseballset@hR/4/-10*1.2 ball@172/50*0.6 lines@150/60*0.6"
+  },
+  {
+   "id": "ancestor",
+   "word": "ancestor",
+   "pos": "noun",
+   "en": "My [ancestors] came from southern China.",
+   "def": "a family member who lived long before you",
+   "th": "บรรพบุรุษ",
+   "col": [
+    "our ancestors",
+    "distant ancestors"
+   ],
+   "you": "Where did your family come from?",
+   "emoji": "👴",
+   "art": "m2:curious:point@l | ^frame@150/80*1.4 map@150/162*0.8"
+  },
+  {
+   "id": "aged",
+   "word": "aged",
+   "pos": "adjective",
+   "en": "The class is for children [aged] six to ten.",
+   "def": "having a certain age",
+   "th": "อายุ...",
+   "col": [
+    "aged between",
+    "middle-aged"
+   ],
+   "you": "What age group are you in?",
+   "emoji": "🎂",
+   "art": "f5:happy:point@l,m1:happy@sr | t:6-10@150/50*1.6"
+  }
+ ]
+}

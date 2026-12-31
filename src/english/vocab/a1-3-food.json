@@ -1,0 +1,276 @@
+{
+ "id": "a1-3-food",
+ "title": "Food and eating out",
+ "th": "อาหารและการกินข้าวนอกบ้าน",
+ "emoji": "🍽️",
+ "bg": "#fff4e0",
+ "section": "a1",
+ "cards": [
+  {
+   "id": "meal",
+   "word": "meal",
+   "pos": "noun",
+   "en": "We usually have our main [meal] in the evening.",
+   "def": "the food you eat at one time, like lunch or dinner",
+   "th": "มื้ออาหาร",
+   "col": [
+    "a big meal",
+    "have a meal",
+    "a home-cooked meal"
+   ],
+   "you": "What is your favourite meal of the day?",
+   "emoji": "🍽️",
+   "art": "m2:happy@sc | table@100/180*1.6 meal@100/154*1.3 steam@100/130"
+  },
+  {
+   "id": "meat",
+   "word": "meat",
+   "pos": "noun",
+   "en": "I don't eat [meat], but I love fish.",
+   "def": "food that comes from animals like cows, pigs or chickens",
+   "th": "เนื้อสัตว์",
+   "col": [
+    "red meat",
+    "cook meat",
+    "meat and vegetables"
+   ],
+   "you": "Do you eat more meat or vegetables?",
+   "emoji": "🥩",
+   "art": "f3:sorry:out@sc | steak@40/150*1.0 cross@40/112*0.9 fishy@160/150*1.0 check@160/112*0.9"
+  },
+  {
+   "id": "menu",
+   "word": "menu",
+   "pos": "noun",
+   "en": "Could we see the [menu], please?",
+   "def": "a list of the food you can order",
+   "th": "เมนู รายการอาหาร",
+   "col": [
+    "look at the menu",
+    "on the menu",
+    "the menu please"
+   ],
+   "you": "What do you look for first on a menu?",
+   "emoji": "📋",
+   "art": "m1:curious:hold | bookopen@hC*0.9 pizzaslice@160/58*0.7 soup@42/58*0.7"
+  },
+  {
+   "id": "milk",
+   "word": "milk",
+   "pos": "noun",
+   "en": "Do you take [milk] in your coffee?",
+   "def": "the white drink that comes from cows",
+   "th": "นม",
+   "col": [
+    "a glass of milk",
+    "milk and sugar",
+    "fresh milk"
+   ],
+   "you": "Do you drink milk every day?",
+   "emoji": "🥛",
+   "art": "f2:curious:holdR@l,m3:happy:holdR@r! | milk@hR*1.4 cup@hR1*1.3"
+  },
+  {
+   "id": "onion",
+   "word": "onion",
+   "pos": "noun",
+   "en": "Cutting [onions] always makes me cry.",
+   "def": "a round vegetable with layers and a strong smell",
+   "th": "หัวหอม",
+   "col": [
+    "chop an onion",
+    "fried onions"
+   ],
+   "you": "Do onions make you cry?",
+   "emoji": "🧅",
+   "art": "f4:cry:holdR | knife@hR*0.8 onion@118/150*1.0"
+  },
+  {
+   "id": "pepper",
+   "word": "pepper",
+   "pos": "noun",
+   "en": "Could you pass the salt and [pepper]?",
+   "def": "a hot-tasting powder you add to food",
+   "th": "พริกไทย",
+   "col": [
+    "salt and pepper",
+    "black pepper"
+   ],
+   "you": "Do you put pepper on your eggs?",
+   "emoji": "🧂",
+   "art": "m4:happy:point@l,f1:happy:holdR@r! | peppershaker@hR1*1.5 shaker@100/168*0.9"
+  },
+  {
+   "id": "pizza",
+   "word": "pizza",
+   "pos": "noun",
+   "en": "Let's order a [pizza] tonight.",
+   "def": "flat round bread baked with cheese and tomato on top",
+   "th": "พิซซ่า",
+   "col": [
+    "order a pizza",
+    "a slice of pizza",
+    "pizza night"
+   ],
+   "you": "What's your favourite pizza topping?",
+   "emoji": "🍕",
+   "art": "m3:excited:hold | pizza@hC*1.0 steam@hC/0/-14*0.6"
+  },
+  {
+   "id": "potato",
+   "word": "potato",
+   "pos": "noun",
+   "en": "I'll have chicken with baked [potatoes].",
+   "def": "a vegetable that grows under the ground, often fried or boiled",
+   "th": "มันฝรั่ง",
+   "col": [
+    "baked potato",
+    "mashed potatoes"
+   ],
+   "you": "How do you like your potatoes?",
+   "emoji": "🥔",
+   "art": "od:happy:holdR | potato@hR*0.9 plate@46/170*1.0 steam@46/142*0.6"
+  },
+  {
+   "id": "rice",
+   "word": "rice",
+   "pos": "noun",
+   "en": "We eat [rice] with almost every meal.",
+   "def": "small white grains that you cook and eat",
+   "th": "ข้าว",
+   "col": [
+    "fried rice",
+    "a bowl of rice",
+    "steamed rice"
+   ],
+   "you": "How many times a day do you eat rice?",
+   "emoji": "🍚",
+   "art": "f5:happy:hold | ricebowl@hC*1.0 steam@hC/0/-14*0.6"
+  },
+  {
+   "id": "salad",
+   "word": "salad",
+   "pos": "noun",
+   "en": "I'll just have a [salad] for lunch.",
+   "def": "a cold mix of raw vegetables",
+   "th": "สลัด",
+   "col": [
+    "green salad",
+    "fruit salad",
+    "a side salad"
+   ],
+   "you": "What do you put in a salad?",
+   "emoji": "🥗",
+   "art": "f2:happy:holdR | salad@hR*0.9 tomato@40/150*0.6 carrot@62/162*0.6"
+  },
+  {
+   "id": "salt",
+   "word": "salt",
+   "pos": "noun",
+   "en": "This soup needs a little more [salt].",
+   "def": "white grains that make food taste salty",
+   "th": "เกลือ",
+   "col": [
+    "a pinch of salt",
+    "add salt",
+    "too much salt"
+   ],
+   "you": "Do you add salt to your food?",
+   "emoji": "🧂",
+   "art": "m5:thinking:holdR | shaker@hR*1.3 soup@44/160*1.0 think@side*0.8 shaker@side/0/-2*0.4"
+  },
+  {
+   "id": "sandwich",
+   "word": "sandwich",
+   "pos": "noun",
+   "en": "I made a cheese [sandwich] for the trip.",
+   "def": "two pieces of bread with food between them",
+   "th": "แซนด์วิช",
+   "col": [
+    "cheese sandwich",
+    "make a sandwich"
+   ],
+   "you": "What's in your perfect sandwich?",
+   "emoji": "🥪",
+   "art": "f1:happy:holdR | sandwich@hR*1.4 cheese@44/164*1.0 backpack@44/118*1.0"
+  },
+  {
+   "id": "restaurant",
+   "word": "restaurant",
+   "pos": "noun",
+   "en": "There's a new Thai [restaurant] near my office.",
+   "def": "a place where you pay to sit and eat a meal",
+   "th": "ร้านอาหาร",
+   "col": [
+    "go to a restaurant",
+    "a nice restaurant",
+    "book a restaurant"
+   ],
+   "you": "What's your favourite restaurant?",
+   "emoji": "🍴",
+   "art": "m2:happy:point@sl | ^shopfront@138/115*1.7 chef@138/62*0.7"
+  },
+  {
+   "id": "orange",
+   "word": "orange",
+   "pos": "noun",
+   "en": "I have an [orange] with my breakfast.",
+   "def": "a round sweet fruit with a thick skin",
+   "th": "ส้ม",
+   "col": [
+    "orange juice",
+    "peel an orange"
+   ],
+   "you": "Do you prefer oranges or apples?",
+   "emoji": "🍊",
+   "art": "f3:happy:holdR | orange@hR*0.9 juice@46/150*0.8"
+  },
+  {
+   "id": "pig",
+   "word": "pig",
+   "pos": "noun",
+   "en": "There are three [pigs] on my uncle's farm.",
+   "def": "a pink farm animal with a flat nose",
+   "th": "หมู",
+   "col": [
+    "a farm pig",
+    "a baby pig"
+   ],
+   "you": "Have you ever touched a pig?",
+   "emoji": "🐖",
+   "art": "m4:happy:point@sl | ^barn@150/100*1.2 pig@138/160*1.1 pig@178/170*0.8"
+  },
+  {
+   "id": "order",
+   "word": "order",
+   "pos": "verb",
+   "en": "Are you ready to [order]?",
+   "def": "ask for food or goods that you want to buy",
+   "th": "สั่ง (อาหาร/สินค้า)",
+   "col": [
+    "order food",
+    "order online",
+    "place an order"
+   ],
+   "you": "What do you usually order at a café?",
+   "emoji": "📝",
+   "art": "f2:happy:holdR@l,m3:curious@r! | notepad@hR*1.3 say@side1*0.9 soup@side1/0/-2*0.4"
+  },
+  {
+   "id": "piece",
+   "word": "piece",
+   "pos": "noun",
+   "en": "Can I have another [piece] of cake?",
+   "def": "one part of something bigger",
+   "th": "ชิ้น",
+   "col": [
+    "a piece of cake",
+    "a piece of paper",
+    "in one piece"
+   ],
+   "you": "Can you eat two pieces of cake?",
+   "emoji": "🍰",
+   "art": "f4:happy:holdR | plateempty@hR*0.8 cake@46/150*1.1 heart@160/60*0.7"
+  }
+ ]
+}

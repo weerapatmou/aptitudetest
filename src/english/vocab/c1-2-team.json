@@ -1,0 +1,325 @@
+{
+ "id": "c1-2-team",
+ "title": "Teamwork and roles",
+ "th": "ทีมงานและบทบาท",
+ "emoji": "🤝",
+ "bg": "#e9f2fc",
+ "section": "c1",
+ "cards": [
+  {
+   "id": "cooperate",
+   "word": "cooperate",
+   "pos": "verb",
+   "en": "If we [cooperate], we'll finish much faster.",
+   "def": "work together with others for a shared goal",
+   "th": "ร่วมมือ",
+   "col": [
+    "cooperate with",
+    "cooperate fully"
+   ],
+   "you": "When did you last work together with a stranger?",
+   "emoji": "🤝",
+   "art": "m1:happy:hold@l,f3:happy:hold@r! | box@100/146*1.2 sparkle@100/40"
+  },
+  {
+   "id": "cooperation",
+   "word": "cooperation",
+   "pos": "noun",
+   "en": "Thank you for your [cooperation] during the security check.",
+   "def": "working together or helping when asked",
+   "th": "ความร่วมมือ",
+   "col": [
+    "thank you for your cooperation",
+    "international cooperation"
+   ],
+   "you": "When do staff thank you for your help?",
+   "emoji": "🙏",
+   "art": "f4:happy:chest@l,m2:happy:holdR@r! | cap@top/0/10*0.95 suitcase@hR1/6/10*0.7 ^scanner@100/100*0.9"
+  },
+  {
+   "id": "cooperative",
+   "word": "cooperative",
+   "pos": "adjective",
+   "en": "The children were very [cooperative] during the photo shoot.",
+   "def": "willing to help and do what is asked",
+   "th": "ให้ความร่วมมือดี",
+   "col": [
+    "very cooperative",
+    "cooperative attitude"
+   ],
+   "you": "Are you cooperative when you're tired?",
+   "emoji": "📸",
+   "art": "m4:happy:hold@l,f5:happy:wave@r! | camera@hC/0/-6*0.7 sparkle@100/40"
+  },
+  {
+   "id": "coordinate",
+   "word": "coordinate",
+   "pos": "verb",
+   "en": "She [coordinates] all the flights for the team's tours.",
+   "def": "organize people or things so they work well together",
+   "th": "ประสานงาน",
+   "col": [
+    "coordinate efforts",
+    "coordinate with"
+   ],
+   "you": "What events have you helped to organize?",
+   "emoji": "📋",
+   "art": "f2:happy:phone@l | ^calendar@152/60*1.2 plane@152/150*0.7"
+  },
+  {
+   "id": "coordination",
+   "word": "coordination",
+   "pos": "noun",
+   "en": "Juggling needs good hand-eye [coordination].",
+   "def": "the ability to make body parts work well together; also teamwork between groups",
+   "th": "การประสานงาน ความสัมพันธ์ของกล้ามเนื้อ",
+   "col": [
+    "hand-eye coordination",
+    "lack of coordination"
+   ],
+   "you": "Which sport needs the best coordination?",
+   "emoji": "🤹",
+   "art": "m3:happy:up | ball@56/30*0.6 ball@100/14*0.6 ball@144/30*0.6"
+  },
+  {
+   "id": "coordinator",
+   "word": "coordinator",
+   "pos": "noun",
+   "en": "Please contact the event [coordinator] if you have questions.",
+   "def": "a person whose job is to organize an activity and the people in it",
+   "th": "ผู้ประสานงาน",
+   "col": [
+    "event coordinator",
+    "project coordinator"
+   ],
+   "you": "Would you be a good event organizer?",
+   "emoji": "🎤",
+   "art": "f5:happy:holdR@l | headset@head/0/-4*1 clipboard@hR/4/-8*0.7 balloons@164/80*0.8"
+  },
+  {
+   "id": "consultation",
+   "word": "consultation",
+   "pos": "noun",
+   "en": "Book a free [consultation] with one of our advisers.",
+   "def": "a meeting to get expert advice",
+   "th": "การปรึกษา",
+   "col": [
+    "free consultation",
+    "in consultation with"
+   ],
+   "you": "When did you last pay for expert advice?",
+   "emoji": "🗓️",
+   "art": "f1:curious@l,m4:happy:out@r! | table@100/186*1.5 papers@100/170*0.6 t:FREE@100/40*1"
+  },
+  {
+   "id": "competence",
+   "word": "competence",
+   "pos": "noun",
+   "en": "Pilots must show [competence] in emergency procedures.",
+   "def": "the ability to do something well",
+   "th": "ความสามารถ สมรรถนะ",
+   "col": [
+    "show competence",
+    "level of competence"
+   ],
+   "you": "How do you prove your ability at work?",
+   "emoji": "🎯",
+   "art": "m2:neutral:hold@l | cap@top/0/10*0.95 clipboard@hC/0/-6*0.8 check@152/50*1 plane@152/140*0.8"
+  },
+  {
+   "id": "competent",
+   "word": "competent",
+   "pos": "adjective",
+   "en": "She's a very [competent] manager, calm and organized.",
+   "def": "able to do something well enough",
+   "th": "มีความสามารถ",
+   "col": [
+    "highly competent",
+    "competent at"
+   ],
+   "you": "What are you most competent at?",
+   "emoji": "👍",
+   "art": "f3:happy:hold@sc | file@hC/0/-6*0.7 check@40/40 check@160/40"
+  },
+  {
+   "id": "compile",
+   "word": "compile",
+   "pos": "verb",
+   "en": "We [compiled] a list of the best cafés in the city.",
+   "def": "collect information from many places into one list or book",
+   "th": "รวบรวม (ข้อมูล)",
+   "col": [
+    "compile a list",
+    "compile data"
+   ],
+   "you": "What list would you make for a visitor to your city?",
+   "emoji": "🗂️",
+   "art": "m5:thinking:holdR@l | notepad@hR/4/-6*0.8 map@152/60*0.8 coffeebig@152/160*0.6"
+  },
+  {
+   "id": "documentation",
+   "word": "documentation",
+   "pos": "noun",
+   "en": "Please bring all the required [documentation] to your interview.",
+   "def": "official papers that prove or explain something",
+   "th": "เอกสารประกอบ",
+   "col": [
+    "required documentation",
+    "technical documentation"
+   ],
+   "you": "What papers do you need for a passport?",
+   "emoji": "🗃️",
+   "art": "f4:worried:hold | stack@hC/0/-8*0.9 passport@164/60*0.7"
+  },
+  {
+   "id": "dedicated",
+   "word": "dedicated",
+   "pos": "adjective",
+   "en": "Our teachers are very [dedicated] to their students.",
+   "def": "working hard because you care a lot",
+   "th": "ทุ่มเท",
+   "col": [
+    "a dedicated teacher",
+    "dedicated to"
+   ],
+   "you": "Who is the most hard-working person you know?",
+   "emoji": "❤️",
+   "art": "f2:happy:point@l | ^board@152/96*1.2 heart@side/0/-8*0.5 books@152/172*0.8"
+  },
+  {
+   "id": "dedication",
+   "word": "dedication",
+   "pos": "noun",
+   "en": "Her [dedication] to training won her a gold medal.",
+   "def": "a lot of time and hard work given to something",
+   "th": "ความทุ่มเท",
+   "col": [
+    "hard work and dedication",
+    "total dedication"
+   ],
+   "you": "What shows real dedication in sport?",
+   "emoji": "🥇",
+   "art": "f1:excited:up | medal@belly/0/-24*0.8 sweat@side/0/0 dumbbell@36/170*0.8"
+  },
+  {
+   "id": "decision-making",
+   "word": "decision-making",
+   "pos": "noun",
+   "en": "Good [decision-making] is vital in the cockpit.",
+   "def": "the process of choosing what to do",
+   "th": "การตัดสินใจ",
+   "col": [
+    "decision-making process",
+    "quick decision-making"
+   ],
+   "you": "How do you make big decisions?",
+   "emoji": "🧭",
+   "art": "m4:thinking@l | cap@top/0/10*0.95 arrowleft@124/70 arrowright@180/70 question@152/36"
+  },
+  {
+   "id": "decisive",
+   "word": "decisive",
+   "pos": "adjective",
+   "en": "A good captain is calm and [decisive] in an emergency.",
+   "def": "able to make decisions quickly and firmly",
+   "th": "เด็ดขาด ตัดสินใจเร็ว",
+   "col": [
+    "a decisive leader",
+    "decisive action"
+   ],
+   "you": "Are you quick to decide, or do you take your time?",
+   "emoji": "⚡",
+   "art": "m1:neutral:point@l | cap@top/0/10*0.95 ^panel@152/150*1 check@152/60*1.3"
+  },
+  {
+   "id": "correction",
+   "word": "correction",
+   "pos": "noun",
+   "en": "The teacher made a few [corrections] in red pen.",
+   "def": "a change that fixes a mistake",
+   "th": "การแก้ไข",
+   "col": [
+    "make a correction",
+    "minor corrections"
+   ],
+   "you": "Do you like it when people correct your English?",
+   "emoji": "✏️",
+   "art": "f5:neutral:holdR@l | pen@hR/2/-6*0.7 papers@152/164*0.9 cross@140/130*0.6 check@170/130*0.6"
+  },
+  {
+   "id": "contributor",
+   "word": "contributor",
+   "pos": "noun",
+   "en": "She's a regular [contributor] to a travel magazine.",
+   "def": "someone who gives money, work or ideas to something",
+   "th": "ผู้มีส่วนร่วม ผู้เขียนประจำ",
+   "col": [
+    "a regular contributor",
+    "major contributor"
+   ],
+   "you": "What magazine would you like to write for?",
+   "emoji": "✍️",
+   "art": "f3:happy:hold@l | magazine@hC/0/-6*0.8 laptop@152/164*0.9 plane@152/60*0.6"
+  },
+  {
+   "id": "creator",
+   "word": "creator",
+   "pos": "noun",
+   "en": "The [creator] of the game is only nineteen.",
+   "def": "the person who makes something new",
+   "th": "ผู้สร้าง",
+   "col": [
+    "content creator",
+    "creator of"
+   ],
+   "you": "What would you create if you had time?",
+   "emoji": "🎮",
+   "art": "m1:excited:hold@l | laptop@hC/0/-4*0.8 bulb@side/0/-8*0.6 t:19@152/60*1.6"
+  },
+  {
+   "id": "educator",
+   "word": "educator",
+   "pos": "noun",
+   "en": "My grandmother was an [educator] for over forty years.",
+   "def": "a teacher or someone who works in education",
+   "th": "นักการศึกษา",
+   "col": [
+    "experienced educator",
+    "early-childhood educator"
+   ],
+   "you": "Who was the best teacher in your life?",
+   "emoji": "🍎",
+   "art": "om:happy:point@l | ^school@152/104*1.1 apple@152/172*0.7"
+  },
+  {
+   "id": "commentator",
+   "word": "commentator",
+   "pos": "noun",
+   "en": "The football [commentator] got very excited when the goal went in.",
+   "def": "a person who describes or discusses an event on TV or radio",
+   "th": "ผู้บรรยาย ผู้วิจารณ์",
+   "col": [
+    "sports commentator",
+    "political commentator"
+   ],
+   "you": "Who is your favourite sports commentator?",
+   "emoji": "🎙️",
+   "art": "m3:excited:up | headset@head/0/-4*1 ball@36/50 exclaim@164/40"
+  },
+  {
+   "id": "correspondent",
+   "word": "correspondent",
+   "pos": "noun",
+   "en": "Our Asia [correspondent] reports from Bangkok.",
+   "def": "a journalist who reports news from a particular place or on a subject",
+   "th": "ผู้สื่อข่าว",
+   "col": [
+    "foreign correspondent",
+    "war correspondent"
+   ],
+   "you": "Which country would you like to report from?",
+   "emoji": "📡",
+   "art": "f2:neutral:holdR@l | mic@hR/4/-6*0.8 ^city@152/110*1.1"
+  }
+ ]
+}

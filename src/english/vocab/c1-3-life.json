@@ -1,0 +1,355 @@
+{
+ "id": "c1-3-life",
+ "title": "Life, events and media",
+ "th": "ชีวิต งานกิจกรรม และสื่อ",
+ "emoji": "🎬",
+ "bg": "#eaf6f3",
+ "section": "c1",
+ "cards": [
+  {
+   "id": "fit-n",
+   "word": "fit",
+   "pos": "noun",
+   "en": "She had a [fit] of laughter in the middle of the speech.",
+   "def": "a sudden short burst of a feeling or action, like laughing or coughing",
+   "th": "อาการ (หัวเราะ ไอ) ที่ระเบิดออกมา",
+   "col": [
+    "a fit of laughter",
+    "a coughing fit"
+   ],
+   "you": "What makes you burst out laughing?",
+   "emoji": "🤣",
+   "art": "f2:laugh:face | tear@eyes/-18/4 tear@eyes/18/4 mic@166/150*0.7"
+  },
+  {
+   "id": "fleet",
+   "word": "fleet",
+   "pos": "noun",
+   "en": "The airline is adding twenty new planes to its [fleet].",
+   "def": "a group of ships, planes or vehicles owned by one company",
+   "th": "ฝูงบิน กองยานพาหนะ",
+   "col": [
+    "a fleet of planes",
+    "fleet size"
+   ],
+   "you": "How big is your favourite airline's fleet?",
+   "emoji": "🛫",
+   "art": "od:happy:point@sl | plane@120/40*0.7 plane@170/70*0.7 plane@120/100*0.7 plane@170/130*0.7"
+  },
+  {
+   "id": "footage",
+   "word": "footage",
+   "pos": "noun",
+   "en": "The news showed [footage] of the rescue.",
+   "def": "film recorded of an event",
+   "th": "ภาพวิดีโอ ฟุตเทจ",
+   "col": [
+    "video footage",
+    "security footage"
+   ],
+   "you": "What have you filmed recently?",
+   "emoji": "📹",
+   "art": "m1:curious@l | ^tv@150/110*1.4 camera@150/104*0.5"
+  },
+  {
+   "id": "filmmaker",
+   "word": "filmmaker",
+   "pos": "noun",
+   "en": "The young [filmmaker] shot her first movie on a phone.",
+   "def": "a person who makes films",
+   "th": "ผู้สร้างภาพยนตร์",
+   "col": [
+    "a young filmmaker",
+    "independent filmmaker"
+   ],
+   "you": "Would you like to make a film?",
+   "emoji": "🎬",
+   "art": "f4:excited:holdR | phone@hR/4/-8*0.7 star@166/50 chair@36/160*0.8"
+  },
+  {
+   "id": "follow-up-n",
+   "word": "follow-up",
+   "pos": "noun",
+   "en": "I'll send a quick [follow-up] after the meeting.",
+   "def": "something done later to continue or check on something earlier",
+   "th": "การติดตามผล",
+   "col": [
+    "a follow-up email",
+    "follow-up meeting"
+   ],
+   "you": "Do you send emails after meetings?",
+   "emoji": "📧",
+   "art": "m4:happy:hold | laptop@hC/0/-4*0.6 mail@166/50*0.9 arrowright@166/90*0.6"
+  },
+  {
+   "id": "forth",
+   "word": "forth",
+   "pos": "adverb",
+   "en": "He walked back and [forth] while he waited for the call.",
+   "def": "forward or away from a place",
+   "th": "ไปข้างหน้า (ไป ๆ มา ๆ)",
+   "col": [
+    "back and forth",
+    "and so forth"
+   ],
+   "you": "What do you do while you wait nervously?",
+   "emoji": "↔️",
+   "art": "m2:worried@sc | arrowleft@36/160 arrowright@164/160 phone@166/60*0.6"
+  },
+  {
+   "id": "forthcoming",
+   "word": "forthcoming",
+   "pos": "adjective",
+   "en": "Details of the [forthcoming] election will be announced soon.",
+   "def": "going to happen soon",
+   "th": "ที่กำลังจะมาถึง",
+   "col": [
+    "forthcoming event",
+    "forthcoming book"
+   ],
+   "you": "What upcoming event are you excited about?",
+   "emoji": "🗳️",
+   "art": "f1:excited:point@l | calendar@150/56*1.1 star@178/28*0.6 ballotbox@150/150*1.1"
+  },
+  {
+   "id": "freshman",
+   "word": "freshman",
+   "pos": "noun",
+   "en": "As a [freshman], I got lost on campus every day.",
+   "def": "a student in the first year of high school or university",
+   "th": "นักศึกษาปีหนึ่ง",
+   "col": [
+    "freshman year",
+    "college freshman"
+   ],
+   "you": "What was your first year at school or university like?",
+   "emoji": "🎓",
+   "art": "m1:worried:holdR@l | map@hR/4/-6*0.8 ^school@150/110*1 question@150/36"
+  },
+  {
+   "id": "gathering",
+   "word": "gathering",
+   "pos": "noun",
+   "en": "We have a big family [gathering] every New Year.",
+   "def": "a meeting of people, often for a celebration",
+   "th": "การชุมนุม งานรวมญาติ",
+   "col": [
+    "family gathering",
+    "social gathering"
+   ],
+   "you": "When does your whole family get together?",
+   "emoji": "👨‍👩‍👧",
+   "art": "om:happy@sl,m3:happy:wave@sc,f2:laugh@sr! | table@100/190*1.7 cake@100/172*0.5 confetti@100/30"
+  },
+  {
+   "id": "halfway",
+   "word": "halfway",
+   "pos": "adverb",
+   "en": "We stopped for lunch [halfway] to the coast.",
+   "def": "in the middle between two places or points",
+   "th": "ครึ่งทาง",
+   "col": [
+    "halfway there",
+    "meet halfway"
+   ],
+   "you": "Where do you stop on long drives?",
+   "emoji": "🛣️",
+   "art": "m4:happy:point@sl | progress@120/40*1.4 car@140/150*1 waves@186/180*0.5"
+  },
+  {
+   "id": "handful",
+   "word": "handful",
+   "pos": "noun",
+   "en": "Only a [handful] of people came to the meeting.",
+   "def": "a small number",
+   "th": "จำนวนเล็กน้อย หยิบมือเดียว",
+   "col": [
+    "a handful of",
+    "just a handful"
+   ],
+   "you": "What do only a few people know about you?",
+   "emoji": "🖐️",
+   "art": "od:sorry:shrug@sl | rowseats@140/170*1.2 rowseats@140/130*1.2"
+  },
+  {
+   "id": "handling",
+   "word": "handling",
+   "pos": "noun",
+   "en": "The airline was criticised for its [handling] of the delays.",
+   "def": "the way a situation or thing is dealt with",
+   "th": "การจัดการ การรับมือ",
+   "col": [
+    "baggage handling",
+    "handling of the crisis"
+   ],
+   "you": "How should a company deal with complaints?",
+   "emoji": "🧳",
+   "art": "f4:annoyed:point@l | fids@150/56*1.1 suitcase@150/150*0.9 anger@side"
+  },
+  {
+   "id": "harmony",
+   "word": "harmony",
+   "pos": "noun",
+   "en": "The neighbours live together in perfect [harmony].",
+   "def": "a peaceful situation where people get on well",
+   "th": "ความสามัคคี ความกลมกลืน",
+   "col": [
+    "in harmony",
+    "live in harmony"
+   ],
+   "you": "Do you get on well with your neighbours?",
+   "emoji": "🕊️",
+   "art": "m3:happy:wave@l,om:happy:wave@r! | fence@100/178*1.4 heart@100/46"
+  },
+  {
+   "id": "harvest",
+   "word": "harvest",
+   "pos": "noun",
+   "en": "Farmers are hoping for a good rice [harvest] this year.",
+   "def": "the time of gathering crops, or the crops gathered",
+   "th": "การเก็บเกี่ยว ผลผลิต",
+   "col": [
+    "a good harvest",
+    "harvest time"
+   ],
+   "you": "Have you ever helped on a farm?",
+   "emoji": "🌾",
+   "art": "od:happy:hold | vegbasket@hC/0/-4*0.9 sun@166/40*0.8 leaves@36/80"
+  },
+  {
+   "id": "horizon",
+   "word": "horizon",
+   "pos": "noun",
+   "en": "The sun slowly disappeared below the [horizon].",
+   "def": "the line where the sky seems to meet the land or sea",
+   "th": "เส้นขอบฟ้า",
+   "col": [
+    "on the horizon",
+    "below the horizon"
+   ],
+   "you": "Where is the best place to watch a sunset?",
+   "emoji": "🌅",
+   "art": "f2:happy@sl | #ffe8d6 ^sun@140/160*1.1 ^waves@110/176*2.2"
+  },
+  {
+   "id": "horn",
+   "word": "horn",
+   "pos": "noun",
+   "en": "The driver behind us kept sounding his [horn].",
+   "def": "the part of a car that makes a loud warning sound",
+   "th": "แตร",
+   "col": [
+    "honk the horn",
+    "sound the horn"
+   ],
+   "you": "When is it OK to use the horn?",
+   "emoji": "📯",
+   "art": "m3:annoyed:face@l | car@150/160*1.2 horn@170/100*0.8 bang@140/100*0.7"
+  },
+  {
+   "id": "hospitality",
+   "word": "hospitality",
+   "pos": "noun",
+   "en": "Thank you for your warm [hospitality] during our stay.",
+   "def": "being friendly and generous to guests",
+   "th": "การต้อนรับขับสู้",
+   "col": [
+    "warm hospitality",
+    "the hospitality industry"
+   ],
+   "you": "What does good hospitality look like in your culture?",
+   "emoji": "🍵",
+   "art": "om:happy:hold@l,m1:happy@r! | teacup@hC/0/-4*0.6 sparkle@100/40"
+  },
+  {
+   "id": "imagery",
+   "word": "imagery",
+   "pos": "noun",
+   "en": "The poem is full of beautiful [imagery] of the sea.",
+   "def": "words or pictures that create images in your mind",
+   "th": "ภาพพจน์ จินตภาพ",
+   "col": [
+    "vivid imagery",
+    "satellite imagery"
+   ],
+   "you": "Which song or poem paints a picture in your mind?",
+   "emoji": "🖼️",
+   "art": "f3:happy:hold | bookopen@hC/0/-4*0.8 think@164/40 boat@164/38*0.5"
+  },
+  {
+   "id": "guidance",
+   "word": "guidance",
+   "pos": "noun",
+   "en": "My instructor gave me excellent [guidance] on my first solo flight.",
+   "def": "help and advice from someone with experience",
+   "th": "คำแนะนำ การชี้แนะ",
+   "col": [
+    "careful guidance",
+    "guidance on"
+   ],
+   "you": "Who has given you good guidance?",
+   "emoji": "🧭",
+   "art": "od:happy:point@l,m2:curious@r! | cap@top/0/10*0.95 plane@100/36*0.6"
+  },
+  {
+   "id": "enthusiast",
+   "word": "enthusiast",
+   "pos": "noun",
+   "en": "My uncle is a real aviation [enthusiast]; he knows every plane.",
+   "def": "a person who is very interested in an activity or subject",
+   "th": "ผู้หลงใหล ผู้คลั่งไคล้",
+   "col": [
+    "a car enthusiast",
+    "aviation enthusiast"
+   ],
+   "you": "What are you an enthusiast about?",
+   "emoji": "✈️",
+   "art": "m4:excited:point@l | plane@150/60*1.1 camera@hR/4/-8*0.7 hearts@150/120*0.7 book@160/170*0.6"
+  },
+  {
+   "id": "gig",
+   "word": "gig",
+   "pos": "noun",
+   "en": "The band has a [gig] at a small bar on Friday night.",
+   "def": "a live music performance; also a short job",
+   "th": "การแสดงดนตรีสด งานชั่วคราว",
+   "col": [
+    "play a gig",
+    "gig work"
+   ],
+   "you": "Have you been to a good live show recently?",
+   "emoji": "🎸",
+   "art": "m5:excited:hold | guitar@hC/0/0*1 note@36/50 note@164/40"
+  },
+  {
+   "id": "hub",
+   "word": "hub",
+   "pos": "noun",
+   "en": "Bangkok is a major [hub] for flights across Asia.",
+   "def": "a central place where many routes or activities meet",
+   "th": "ศูนย์กลาง",
+   "col": [
+    "a transport hub",
+    "a hub airport"
+   ],
+   "you": "Which city near you is a travel hub?",
+   "emoji": "🛫",
+   "art": "| ^tower@100/120*1.3 plane@40/50*0.6 plane@160/50*0.6 plane@40/160*0.6 plane@160/160*0.6"
+  },
+  {
+   "id": "gear",
+   "word": "gear",
+   "pos": "noun",
+   "en": "Don't forget to bring your camping [gear].",
+   "def": "the equipment you need for an activity",
+   "th": "อุปกรณ์",
+   "col": [
+    "camping gear",
+    "sports gear"
+   ],
+   "you": "What equipment do you need for your hobby?",
+   "emoji": "🎒",
+   "art": "m5:happy:holdR | backpack@hR/6/0*1 lamp@166/60*0.6 boot@36/170*0.7"
+  }
+ ]
+}

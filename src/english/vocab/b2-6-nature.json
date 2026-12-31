@@ -1,0 +1,325 @@
+{
+ "id": "b2-6-nature",
+ "title": "Nature and places",
+ "th": "ธรรมชาติและสถานที่",
+ "emoji": "🌳",
+ "bg": "#eef5ea",
+ "section": "b2",
+ "cards": [
+  {
+   "id": "species",
+   "word": "species",
+   "pos": "noun",
+   "en": "Many bird [species] visit this lake in winter.",
+   "def": "a group of animals or plants of the same kind",
+   "th": "สายพันธุ์",
+   "col": [
+    "an endangered species",
+    "a rare species"
+   ],
+   "you": "What animal species do you love?",
+   "emoji": "🐦",
+   "art": "m2:curious:point@sl | bird@130/70 bird@172/50*0.8 bird@152/110*1.1 river@150/172*1.5"
+  },
+  {
+   "id": "wildlife",
+   "word": "wildlife",
+   "pos": "noun",
+   "en": "We saw amazing [wildlife] in the national park.",
+   "def": "wild animals and plants in nature",
+   "th": "สัตว์ป่า ธรรมชาติ",
+   "col": [
+    "protect wildlife",
+    "a wildlife park"
+   ],
+   "you": "What wildlife have you seen in the wild?",
+   "emoji": "🦁",
+   "art": "f4:excited@sl | ^tree@180/100*1.3 elephant@138/150*1.1 bird@122/50"
+  },
+  {
+   "id": "wolf",
+   "word": "wolf",
+   "pos": "noun",
+   "en": "At night we heard a [wolf] howling in the hills.",
+   "def": "a wild animal like a large grey dog",
+   "th": "หมาป่า",
+   "col": [
+    "a pack of wolves",
+    "a wolf howls"
+   ],
+   "you": "Are there wolves in your country?",
+   "emoji": "🐺",
+   "art": "m1:worried:chest@sl | #d9dceb ^mountain@150/140*1.4 moon@174/36 wolf@150/158*1.2 note@182/116*0.7"
+  },
+  {
+   "id": "worm",
+   "word": "worm",
+   "pos": "noun",
+   "en": "The early bird catches the [worm].",
+   "def": "a small long soft animal that lives in soil",
+   "th": "หนอน ไส้เดือน",
+   "col": [
+    "an earthworm",
+    "the early bird catches the worm"
+   ],
+   "you": "Are you an early bird?",
+   "emoji": "🪱",
+   "art": "f1:happy:point@sl | sun@150/40 bird@150/150*1.2 snake@116/180*0.4"
+  },
+  {
+   "id": "wheat",
+   "word": "wheat",
+   "pos": "noun",
+   "en": "This bread is made from whole [wheat].",
+   "def": "a plant whose grains are used to make flour",
+   "th": "ข้าวสาลี",
+   "col": [
+    "wheat flour",
+    "a wheat field"
+   ],
+   "you": "Do you eat bread made from whole wheat?",
+   "emoji": "🌾",
+   "art": "od:happy:holdR@sl | bread@hR/0/-6*0.8 wheat@140/124*1.4 wheat@176/134*1.2 sun@182/34*0.7"
+  },
+  {
+   "id": "stream",
+   "word": "stream",
+   "pos": "noun",
+   "en": "We drank cold water from a mountain [stream].",
+   "def": "a small narrow river",
+   "th": "ลำธาร",
+   "col": [
+    "a mountain stream",
+    "cross a stream"
+   ],
+   "you": "Have you walked by a mountain stream?",
+   "emoji": "🏞️",
+   "art": "m3:happy@sl | ^mountain@150/90*1.4 river@150/170*1.2"
+  },
+  {
+   "id": "steep",
+   "word": "steep",
+   "pos": "adjective",
+   "en": "The path up the hill is really [steep].",
+   "def": "rising sharply",
+   "th": "ชัน",
+   "col": [
+    "a steep hill",
+    "steep stairs"
+   ],
+   "you": "What's the steepest hill you've climbed?",
+   "emoji": "⛰️",
+   "art": "f2:worried:out@sl~12 | ^mountain@150/120*1.8 sweat@side"
+  },
+  {
+   "id": "tropical",
+   "word": "tropical",
+   "pos": "adjective",
+   "en": "I'd love a holiday on a [tropical] island.",
+   "def": "from the hot, wet parts of the world",
+   "th": "เขตร้อน",
+   "col": [
+    "a tropical island",
+    "tropical fruit"
+   ],
+   "you": "Which tropical place would you love to visit?",
+   "emoji": "🏝️",
+   "art": "f5:happy:face@sl | think@150/56*1.5 island@150/58*0.6 sun@182/24*0.5"
+  },
+  {
+   "id": "tunnel",
+   "word": "tunnel",
+   "pos": "noun",
+   "en": "The train goes through a long [tunnel] under the mountain.",
+   "def": "a passage under the ground or through a hill",
+   "th": "อุโมงค์",
+   "col": [
+    "go through a tunnel",
+    "a road tunnel"
+   ],
+   "you": "What's the longest tunnel you've been through?",
+   "emoji": "🚇",
+   "art": "m4:happy:point@sl | ^tunnel@150/130*1.9 train@150/170*0.9"
+  },
+  {
+   "id": "suburb",
+   "word": "suburb",
+   "pos": "noun",
+   "en": "We moved from the city centre to a quiet [suburb].",
+   "def": "a living area at the edge of a city",
+   "th": "ชานเมือง",
+   "col": [
+    "live in the suburbs",
+    "a quiet suburb"
+   ],
+   "you": "Do you prefer the city or the suburbs?",
+   "emoji": "🏡",
+   "art": "f3:happy:point@sl | ^city@170/50*0.6 ^house@146/124*1.2 tree@188/150*0.8"
+  },
+  {
+   "id": "urban",
+   "word": "urban",
+   "pos": "adjective",
+   "en": "More than half the world lives in [urban] areas.",
+   "def": "connected with towns and cities",
+   "th": "ในเมือง",
+   "col": [
+    "urban areas",
+    "urban life"
+   ],
+   "you": "Do you like urban life?",
+   "emoji": "🏙️",
+   "art": "m5:happy@sc | ^city@100/100*2.0 bus@36/176*0.6"
+  },
+  {
+   "id": "surround",
+   "word": "surround",
+   "pos": "verb",
+   "en": "The house is [surrounded] by tall trees.",
+   "def": "be all around something",
+   "th": "ล้อมรอบ",
+   "col": [
+    "surrounded by",
+    "surround yourself with"
+   ],
+   "you": "What surrounds your home?",
+   "emoji": "🌲",
+   "art": "| ^house@100/118*1.3 tree@36/130*1.2 tree@164/130*1.2 tree@66/172 tree@134/172"
+  },
+  {
+   "id": "surrounding",
+   "word": "surrounding",
+   "pos": "adjective",
+   "en": "The hotel has great views of the [surrounding] hills.",
+   "def": "all around a place",
+   "th": "โดยรอบ",
+   "col": [
+    "the surrounding area",
+    "surrounding hills"
+   ],
+   "you": "What are the surrounding areas of your town like?",
+   "emoji": "🏨",
+   "art": "f1:happy:point@sl | ^mountain@150/124*1.7 ^hotel@150/130*0.8"
+  },
+  {
+   "id": "vast",
+   "word": "vast",
+   "pos": "adjective",
+   "en": "The desert is so [vast] you can drive all day.",
+   "def": "extremely large",
+   "th": "กว้างใหญ่ไพศาล",
+   "col": [
+    "a vast area",
+    "the vast majority"
+   ],
+   "you": "What's the biggest open place you've seen?",
+   "emoji": "🏜️",
+   "art": "m1:surprised@sl | #fbecd2 sun@164/40 car@150/172*0.6 lines@118/172*0.6"
+  },
+  {
+   "id": "universe",
+   "word": "universe",
+   "pos": "noun",
+   "en": "Our sun is just one star in the [universe].",
+   "def": "everything that exists in space",
+   "th": "จักรวาล",
+   "col": [
+    "the universe",
+    "the whole universe"
+   ],
+   "you": "Do you think there's life elsewhere in the universe?",
+   "emoji": "🌌",
+   "art": "f4:curious:point@sl | #d9dceb stars@150/50 moon@176/92 star@128/120 globe@150/160*0.8"
+  },
+  {
+   "id": "universal",
+   "word": "universal",
+   "pos": "adjective",
+   "en": "A smile is a [universal] sign of friendship.",
+   "def": "true or understood everywhere",
+   "th": "เป็นสากล",
+   "col": [
+    "a universal language",
+    "a universal truth"
+   ],
+   "you": "What's a sign everyone in the world understands?",
+   "emoji": "😊",
+   "art": "m3:happy@l,f2:happy@r! | globe@100/50*0.9 heart@100/170*0.7"
+  },
+  {
+   "id": "zone",
+   "word": "zone",
+   "pos": "noun",
+   "en": "You can't park here. It's a no-parking [zone].",
+   "def": "an area with a special purpose or rule",
+   "th": "เขต พื้นที่",
+   "col": [
+    "a no-parking zone",
+    "a time zone"
+   ],
+   "you": "What time zone do you live in?",
+   "emoji": "🅿️",
+   "art": "f5:annoyed:point@sl | psign@150/96*1.3 cross@150/96*1.4 car@150/172*0.9"
+  },
+  {
+   "id": "venue",
+   "word": "venue",
+   "pos": "noun",
+   "en": "The wedding [venue] is a hotel by the river.",
+   "def": "the place where an event happens",
+   "th": "สถานที่จัดงาน",
+   "col": [
+    "a wedding venue",
+    "a concert venue"
+   ],
+   "you": "What's the best venue you've been to?",
+   "emoji": "🎉",
+   "art": "f1:happy:point@sl | ^hotel@150/100*1.2 river@150/178*1.4 balloons@184/50*0.8"
+  },
+  {
+   "id": "warming",
+   "word": "warming",
+   "pos": "noun",
+   "en": "Global [warming] is melting the ice at the poles.",
+   "def": "the slow rise in the earth's temperature",
+   "th": "ภาวะโลกร้อน การเพิ่มขึ้นของอุณหภูมิ",
+   "col": [
+    "global warming",
+    "a warming climate"
+   ],
+   "you": "What can we do about global warming?",
+   "emoji": "🌡️",
+   "art": "m2:worried@sl | globe@150/100*1.2 thermohot@182/60 icecube@128/170*1.1 drops@128/150*0.6"
+  },
+  {
+   "id": "sustainable",
+   "word": "sustainable",
+   "pos": "adjective",
+   "en": "We should use more [sustainable] energy like wind and sun.",
+   "def": "able to continue without harming the environment",
+   "th": "ยั่งยืน",
+   "col": [
+    "sustainable energy",
+    "sustainable living"
+   ],
+   "you": "What sustainable habit do you have?",
+   "emoji": "♻️",
+   "art": "f3:happy:point@sl | windturbine@140/104*1.6 solarpanel@178/160*0.8 plant@110/176*0.6"
+  },
+  {
+   "id": "wander",
+   "word": "wander",
+   "pos": "verb",
+   "en": "I love to [wander] around old streets with no plan.",
+   "def": "walk slowly without a clear direction",
+   "th": "เดินเตร็ดเตร่",
+   "col": [
+    "wander around",
+    "wander off"
+   ],
+   "you": "Where do you like to wander?",
+   "emoji": "🚶",
+   "art": "m4:happy:out@sc | ^shopfront@36/92*0.9 ^shopfront@164/92*0.9"
+  }
+ ]
+}

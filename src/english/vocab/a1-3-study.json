@@ -1,0 +1,297 @@
+{
+ "id": "a1-3-study",
+ "title": "Words and study",
+ "th": "คำศัพท์และการเรียน",
+ "emoji": "📖",
+ "bg": "#eef1f7",
+ "section": "a1",
+ "cards": [
+  {
+   "id": "mean",
+   "word": "mean",
+   "pos": "verb",
+   "en": "What does this word [mean]?",
+   "def": "have a certain meaning; or want to say something",
+   "th": "หมายความว่า",
+   "col": [
+    "what does it mean",
+    "I mean",
+    "mean a lot"
+   ],
+   "you": "What does your name mean?",
+   "emoji": "❔",
+   "art": "f2:curious:hold | bookopen@hC*0.9 question@156/50*1.1"
+  },
+  {
+   "id": "meaning",
+   "word": "meaning",
+   "pos": "noun",
+   "en": "I checked the [meaning] in a dictionary.",
+   "def": "what a word or sign tells you",
+   "th": "ความหมาย",
+   "col": [
+    "the meaning of",
+    "real meaning",
+    "the same meaning"
+   ],
+   "you": "What English word has a funny meaning?",
+   "emoji": "💡",
+   "art": "m4:thinking:hold | dictionary@hC*1.0 bulb@156/50*1"
+  },
+  {
+   "id": "note",
+   "word": "note",
+   "pos": "noun",
+   "en": "I left a [note] on the fridge.",
+   "def": "a short piece of writing to tell or remind someone",
+   "th": "โน้ต ข้อความสั้น ๆ",
+   "col": [
+    "leave a note",
+    "take notes",
+    "sticky note"
+   ],
+   "you": "Do you leave notes for your family?",
+   "emoji": "🗒️",
+   "art": "f3:happy:point@sl | fridge@150/120*1.6 notepad@150/78*0.8"
+  },
+  {
+   "id": "page",
+   "word": "page",
+   "pos": "noun",
+   "en": "Open your books to [page] twelve.",
+   "def": "one side of a sheet of paper in a book",
+   "th": "หน้า (หนังสือ)",
+   "col": [
+    "page twelve",
+    "front page",
+    "turn the page"
+   ],
+   "you": "What's on the first page of your favourite book?",
+   "emoji": "📖",
+   "art": "m2:happy:point@sl | bookopen@150/112*1.6 t:12@150/60*1.4"
+  },
+  {
+   "id": "paper",
+   "word": "paper",
+   "pos": "noun",
+   "en": "Can I have a piece of [paper]?",
+   "def": "thin flat material for writing or printing on",
+   "th": "กระดาษ",
+   "col": [
+    "a piece of paper",
+    "paper bag",
+    "recycled paper"
+   ],
+   "you": "Do you still write on paper?",
+   "emoji": "📄",
+   "art": "f4:curious@l,m3:happy:holdR@r! | papers@hR1*1.4"
+  },
+  {
+   "id": "paragraph",
+   "word": "paragraph",
+   "pos": "noun",
+   "en": "Please read the first [paragraph] aloud.",
+   "def": "a group of sentences about one idea that starts on a new line",
+   "th": "ย่อหน้า",
+   "col": [
+    "first paragraph",
+    "short paragraph",
+    "new paragraph"
+   ],
+   "you": "How long is a good paragraph?",
+   "emoji": "📝",
+   "art": "f1:happy:hold | papers@hC*0.9 say@side*0.8 lines@side/0/-2*0.4"
+  },
+  {
+   "id": "pen",
+   "word": "pen",
+   "pos": "noun",
+   "en": "Can I borrow your [pen] for a second?",
+   "def": "a thing you write with using ink",
+   "th": "ปากกา",
+   "col": [
+    "borrow a pen",
+    "black pen",
+    "pen and paper"
+   ],
+   "you": "What colour pen do you write with?",
+   "emoji": "🖊️",
+   "art": "m1:curious@l,f2:happy:holdR@r! | pen@hR1*1.5"
+  },
+  {
+   "id": "pencil",
+   "word": "pencil",
+   "pos": "noun",
+   "en": "Write your name in [pencil], not pen.",
+   "def": "a wooden stick with grey inside, for writing or drawing",
+   "th": "ดินสอ",
+   "col": [
+    "a sharp pencil",
+    "pencil case",
+    "in pencil"
+   ],
+   "you": "Do you prefer pencils or pens?",
+   "emoji": "✏️",
+   "art": "f5:happy:holdR | pencil@hR*1.0 papers@44/160*1.0"
+  },
+  {
+   "id": "phrase",
+   "word": "phrase",
+   "pos": "noun",
+   "en": "I try to learn one new [phrase] every day.",
+   "def": "a small group of words used together",
+   "th": "วลี",
+   "col": [
+    "useful phrase",
+    "a common phrase",
+    "phrase book"
+   ],
+   "you": "What English phrase do you use most?",
+   "emoji": "💬",
+   "art": "m3:happy:point@sl | say@150/80*1.6 dots@150/76*0.9"
+  },
+  {
+   "id": "question",
+   "word": "question",
+   "pos": "noun",
+   "en": "Can I ask you a [question]?",
+   "def": "something you ask to get an answer",
+   "th": "คำถาม",
+   "col": [
+    "ask a question",
+    "answer a question",
+    "good question"
+   ],
+   "you": "What question do people ask you most?",
+   "emoji": "❓",
+   "art": "f2:curious:wave@l,m4:happy@r! | question@side*1.2"
+  },
+  {
+   "id": "read",
+   "word": "read",
+   "pos": "verb",
+   "en": "I [read] a few pages before bed.",
+   "def": "look at words and understand them",
+   "th": "อ่าน",
+   "col": [
+    "read a book",
+    "read the news",
+    "read aloud"
+   ],
+   "you": "What do you read before bed?",
+   "emoji": "📖",
+   "art": "m5:happy:hold | ^headboard@100/118*1.5 bookopen@hC*0.9 lamp@172/120*0.9"
+  },
+  {
+   "id": "reading",
+   "word": "reading",
+   "pos": "noun",
+   "en": "[Reading] is my favourite way to spend Sunday.",
+   "def": "the activity of looking at and understanding written words",
+   "th": "การอ่าน",
+   "col": [
+    "reading list",
+    "reading glasses",
+    "enjoy reading"
+   ],
+   "you": "How much time do you spend reading?",
+   "emoji": "📚",
+   "art": "f3:happy:hold@sc | ^sofa@100/150*2.2 bookopen@hC*0.8 hearts@162/50"
+  },
+  {
+   "id": "repeat",
+   "word": "repeat",
+   "pos": "verb",
+   "en": "Could you [repeat] that, please?",
+   "def": "say or do something again",
+   "th": "พูดซ้ำ ทำซ้ำ",
+   "col": [
+    "repeat after me",
+    "repeat that",
+    "repeat the question"
+   ],
+   "you": "What do you do when you can't hear someone?",
+   "emoji": "🔁",
+   "art": "f1:curious:chest@l,m2:happy@r! | question@side*0.9 say@side1*0.9 dots@side1/0/-2*0.5"
+  },
+  {
+   "id": "say",
+   "word": "say",
+   "pos": "verb",
+   "en": "What did she [say] to you?",
+   "def": "speak words",
+   "th": "พูด บอก",
+   "col": [
+    "say hello",
+    "say sorry",
+    "say yes"
+   ],
+   "you": "What do you say when you meet someone new?",
+   "emoji": "🗣️",
+   "art": "f4:happy@l,m1:curious@r! | say@side*0.9 heart@side/0/-2*0.4"
+  },
+  {
+   "id": "sentence",
+   "word": "sentence",
+   "pos": "noun",
+   "en": "Write one [sentence] about your weekend.",
+   "def": "a group of words that makes a full statement",
+   "th": "ประโยค",
+   "col": [
+    "a short sentence",
+    "a full sentence",
+    "first sentence"
+   ],
+   "you": "Can you say one sentence about today?",
+   "emoji": "✍️",
+   "art": "m4:happy:holdR | pencil@hR*0.9 t:I_went_to_the_beach.@100/28*0.8 papers@44/160*0.9"
+  },
+  {
+   "id": "section",
+   "word": "section",
+   "pos": "noun",
+   "en": "I always read the sports [section] first.",
+   "def": "one part of something like a newspaper, book or shop",
+   "th": "ส่วน หมวด",
+   "col": [
+    "sports section",
+    "in this section"
+   ],
+   "you": "Which section of the news do you read first?",
+   "emoji": "🗂️",
+   "art": "f5:curious:hold | newspaper@hC*1.1 basketball@156/50*0.7"
+  },
+  {
+   "id": "science",
+   "word": "science",
+   "pos": "noun",
+   "en": "[Science] was my favourite subject at school.",
+   "def": "the study of nature and how the world works",
+   "th": "วิทยาศาสตร์",
+   "col": [
+    "science class",
+    "science fiction",
+    "computer science"
+   ],
+   "you": "Did you like science at school?",
+   "emoji": "🧪",
+   "art": "f1:happy:point@sl | ^school@150/104*1.3 flask@150/166*1.0 star@182/60*0.6"
+  },
+  {
+   "id": "mistake",
+   "word": "mistake",
+   "pos": "noun",
+   "en": "Sorry, I made a [mistake] on the form.",
+   "def": "something that is wrong",
+   "th": "ข้อผิดพลาด",
+   "col": [
+    "make a mistake",
+    "by mistake",
+    "big mistake"
+   ],
+   "you": "What's a mistake you learned from?",
+   "emoji": "❌",
+   "art": "m2:sorry:face | papers@156/150*1.0 cross@156/110*1.0 sweat@side*0.7"
+  }
+ ]
+}

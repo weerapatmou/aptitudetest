@@ -1,0 +1,362 @@
+{
+ "id": "b2-3-science",
+ "title": "Science, body and health",
+ "th": "วิทยาศาสตร์ ร่างกายและสุขภาพ",
+ "emoji": "🔬",
+ "bg": "#eef5ea",
+ "section": "b2",
+ "cards": [
+  {
+   "id": "examination",
+   "word": "examination",
+   "pos": "noun",
+   "en": "The doctor did a full [examination] before my flight medical.",
+   "def": "a careful check, often of your body by a doctor",
+   "th": "การตรวจ",
+   "col": [
+    "medical examination",
+    "eye examination",
+    "a full examination"
+   ],
+   "you": "When was your last medical examination?",
+   "emoji": "🩺",
+   "art": "m2:happy@l,f3:happy:holdR@r! | stethoscope@hR1*1.3 clipboard@100/40*0.9"
+  },
+  {
+   "id": "existence",
+   "word": "existence",
+   "pos": "noun",
+   "en": "Scientists still argue about the [existence] of life on other planets.",
+   "def": "the state of being real or alive",
+   "th": "การมีอยู่",
+   "col": [
+    "the existence of",
+    "come into existence",
+    "daily existence"
+   ],
+   "you": "Do you believe in the existence of aliens?",
+   "emoji": "🪐",
+   "art": "f4:thinking@l | think@150/56*1.3 moon@150/52*0.6 stars@150/150*1.0"
+  },
+  {
+   "id": "exploration",
+   "word": "exploration",
+   "pos": "noun",
+   "en": "Space [exploration] costs a lot of money.",
+   "def": "travelling to new places to learn about them",
+   "th": "การสำรวจ",
+   "col": [
+    "space exploration",
+    "ocean exploration",
+    "exploration of"
+   ],
+   "you": "Would you join a space exploration trip?",
+   "emoji": "🚀",
+   "art": "m5:excited:point@l | #dde6f5 moon@160/50*1.2 stars@150/120*1.0 plane@124/84*0.7~-30"
+  },
+  {
+   "id": "expedition",
+   "word": "expedition",
+   "pos": "noun",
+   "en": "They went on an [expedition] to the North Pole.",
+   "def": "a long organized trip to explore a place",
+   "th": "การเดินทางสำรวจ",
+   "col": [
+    "go on an expedition",
+    "a mountain expedition",
+    "expedition team"
+   ],
+   "you": "Where would you go on an expedition?",
+   "emoji": "🧭",
+   "art": "m1:happy:holdR@l | ^mountain@150/124*1.5 compass@hR*0.8 snow@170/40*0.8 flagpole@150/78*0.7"
+  },
+  {
+   "id": "finding",
+   "word": "finding",
+   "pos": "noun",
+   "en": "The study's main [finding] surprised everyone.",
+   "def": "something you discover from research",
+   "th": "ผลการศึกษา ข้อค้นพบ",
+   "col": [
+    "research findings",
+    "key finding",
+    "report the findings"
+   ],
+   "you": "What interesting finding have you read about?",
+   "emoji": "🔎",
+   "art": "f2:surprised:face@l | ^board@150/96*1.2 exclaim@150/36*1.0 flask@150/162*0.8"
+  },
+  {
+   "id": "formation",
+   "word": "formation",
+   "pos": "noun",
+   "en": "The planes flew over the city in [formation].",
+   "def": "a particular shape or pattern things are arranged in",
+   "th": "รูปขบวน การก่อตัว",
+   "col": [
+    "fly in formation",
+    "rock formation",
+    "cloud formation"
+   ],
+   "you": "Have you ever seen an air show?",
+   "emoji": "✈️",
+   "art": "m3:excited:point@sl | plane@150/36*0.6 plane@122/66*0.6 plane@178/66*0.6 ^city@150/168*1.0"
+  },
+  {
+   "id": "fossil",
+   "word": "fossil",
+   "pos": "noun",
+   "en": "We found a [fossil] of a small fish on the beach.",
+   "def": "the shape of an ancient animal or plant kept in rock",
+   "th": "ซากดึกดำบรรพ์",
+   "col": [
+    "dinosaur fossil",
+    "fossil fuels",
+    "find a fossil"
+   ],
+   "you": "Have you ever seen a fossil in a museum?",
+   "emoji": "🦴",
+   "art": "f1:surprised:point@l | swatch-b9b2a6@150/136*1.8 fishy@150/136*0.9 sparkle@180/90"
+  },
+  {
+   "id": "fraction",
+   "word": "fraction",
+   "pos": "noun",
+   "en": "I bought it online for a [fraction] of the price.",
+   "def": "a small part of a whole",
+   "th": "ส่วนเล็ก ๆ เศษส่วน",
+   "col": [
+    "a fraction of",
+    "a small fraction",
+    "a tiny fraction"
+   ],
+   "you": "What did you buy for a fraction of the normal price?",
+   "emoji": "➗",
+   "art": "m4:happy:holdR@l | phone@hR*0.7 t:$100@150/50*1.1 arrowdown@150/86*0.8 t:$20@150/126*1.6"
+  },
+  {
+   "id": "fragment",
+   "word": "fragment",
+   "pos": "noun",
+   "en": "She found a [fragment] of an old plate in the garden.",
+   "def": "a small broken piece",
+   "th": "เศษ ชิ้นส่วน",
+   "col": [
+    "a fragment of",
+    "small fragments",
+    "glass fragments"
+   ],
+   "you": "Have you ever found something old in the ground?",
+   "emoji": "🧩",
+   "art": "f5:curious:holdR@l | plate@146/168*0.9~30 zigzag@146/168*0.5 plant@186/146*0.9 sparkle@146/130"
+  },
+  {
+   "id": "frequency",
+   "word": "frequency",
+   "pos": "noun",
+   "en": "Tune the radio to the right [frequency].",
+   "def": "the number on the radio for a station, or how often something happens",
+   "th": "ความถี่",
+   "col": [
+    "radio frequency",
+    "high frequency",
+    "the frequency of"
+   ],
+   "you": "Do you know the emergency frequency pilots use?",
+   "emoji": "📻",
+   "art": "m1:happy:holdR@l | radio@hR*0.9 zigzag@150/80*1.2 t:121.5@150/130*1.0"
+  },
+  {
+   "id": "gene",
+   "word": "gene",
+   "pos": "noun",
+   "en": "My dad and I look alike; it's in the [genes].",
+   "def": "a tiny part of a cell that passes features from parents to children",
+   "th": "ยีน",
+   "col": [
+    "in your genes",
+    "a gene for",
+    "gene therapy"
+   ],
+   "you": "What features did you get from your parents?",
+   "emoji": "🧬",
+   "art": "od:happy:point@l,m2:happy:chest@r! | sparkle@100/40 hearts@100/120*0.6"
+  },
+  {
+   "id": "genetic",
+   "word": "genetic",
+   "pos": "adjective",
+   "en": "Some illnesses have a [genetic] cause.",
+   "def": "connected with genes passed from parents",
+   "th": "ทางพันธุกรรม",
+   "col": [
+    "genetic disease",
+    "genetic test",
+    "genetic information"
+   ],
+   "you": "Would you take a genetic test?",
+   "emoji": "🧬",
+   "art": "f4:thinking@l | flask@150/150*1.1 clipboard@150/80*1.1"
+  },
+  {
+   "id": "hypothesis",
+   "word": "hypothesis",
+   "pos": "noun",
+   "en": "Our [hypothesis] was that plants grow faster with music.",
+   "def": "an idea that you test with experiments",
+   "th": "สมมติฐาน",
+   "col": [
+    "test a hypothesis",
+    "support a hypothesis",
+    "form a hypothesis"
+   ],
+   "you": "What hypothesis would you like to test?",
+   "emoji": "🧪",
+   "art": "m5:thinking@l | plant@150/150*1.2 note@140/80*0.8 note@172/70*0.6"
+  },
+  {
+   "id": "illusion",
+   "word": "illusion",
+   "pos": "noun",
+   "en": "The water on the road is just an [illusion] in the heat.",
+   "def": "something that seems real but isn't",
+   "th": "ภาพลวงตา",
+   "col": [
+    "optical illusion",
+    "an illusion of",
+    "create an illusion"
+   ],
+   "you": "Have you ever seen an optical illusion?",
+   "emoji": "👀",
+   "art": "m2:surprised:point@l | ^runway@150/170*1.2 puddle@150/150*1.0 thermohot@172/50*0.8 heat@150/118*0.8"
+  },
+  {
+   "id": "immune",
+   "word": "immune",
+   "pos": "adjective",
+   "en": "Once you've had it, you're [immune] to the disease.",
+   "def": "protected so a disease can't affect you",
+   "th": "มีภูมิคุ้มกัน",
+   "col": [
+    "immune to",
+    "immune system",
+    "become immune"
+   ],
+   "you": "What do you do to keep your immune system strong?",
+   "emoji": "🛡️",
+   "art": "f2:happy:chest@l | umbrella@57/42*1.3 rain@57/12*0.8 mosquito@150/120*0.9 noentry@150/120*1.2"
+  },
+  {
+   "id": "infection",
+   "word": "infection",
+   "pos": "noun",
+   "en": "Clean the cut so it doesn't get an [infection].",
+   "def": "an illness caused by germs getting into the body",
+   "th": "การติดเชื้อ",
+   "col": [
+    "ear infection",
+    "risk of infection",
+    "a bad infection"
+   ],
+   "you": "What do you do to avoid infections?",
+   "emoji": "🩹",
+   "art": "m4:worried:holdR@l | bandage@hR*0.9 ^hospital@150/112*1.2 pills@150/176*0.6"
+  },
+  {
+   "id": "heal",
+   "word": "heal",
+   "pos": "verb",
+   "en": "It took six weeks for my broken arm to [heal].",
+   "def": "become healthy again after an injury",
+   "th": "หาย (แผล) สมาน",
+   "col": [
+    "heal quickly",
+    "heal a wound",
+    "time heals"
+   ],
+   "you": "How long did your last injury take to heal?",
+   "emoji": "🩹",
+   "art": "f3:happy:chest | bandage@hL*0.7 calendar@162/56*0.7 sparkle@40/60"
+  },
+  {
+   "id": "hearing",
+   "word": "hearing",
+   "pos": "noun",
+   "en": "Loud music can damage your [hearing].",
+   "def": "the ability to hear sounds",
+   "th": "การได้ยิน",
+   "col": [
+    "hearing test",
+    "lose your hearing",
+    "hearing aid"
+   ],
+   "you": "Do you protect your hearing at concerts?",
+   "emoji": "👂",
+   "art": "m3:annoyed:face | note@40/50*0.8 note@160/40*0.7 bang@164/96*0.8"
+  },
+  {
+   "id": "heel",
+   "word": "heel",
+   "pos": "noun",
+   "en": "I've got a blister on my [heel] from these new shoes.",
+   "def": "the back part of your foot",
+   "th": "ส้นเท้า",
+   "col": [
+    "high heels",
+    "heel pain",
+    "on your heel"
+   ],
+   "you": "Do new shoes hurt your heels?",
+   "emoji": "👠",
+   "art": "f4:sorry:point@l | shoe@150/160*1.4 ouch@170/130*0.9 bandage@128/132*0.6"
+  },
+  {
+   "id": "hip",
+   "word": "hip",
+   "pos": "noun",
+   "en": "Grandma needs an operation on her [hip].",
+   "def": "the part of the body where the leg joins the side",
+   "th": "สะโพก",
+   "col": [
+    "hip pain",
+    "hip operation",
+    "hands on hips"
+   ],
+   "you": "Do you ever have back or hip pain?",
+   "emoji": "🦴",
+   "art": "om:sorry:out@l | ouch@84/134*0.8 ^hospital@154/104*1.1"
+  },
+  {
+   "id": "hunger",
+   "word": "hunger",
+   "pos": "noun",
+   "en": "Food banks help fight [hunger] in our city.",
+   "def": "the state of not having enough food",
+   "th": "ความหิวโหย",
+   "col": [
+    "world hunger",
+    "fight hunger",
+    "hunger pains"
+   ],
+   "you": "What can we do to fight hunger?",
+   "emoji": "🍚",
+   "art": "f5:happy:hold@l | ricebowl@hC*0.8 ^city@150/124*1.2 heart@150/40*0.8"
+  },
+  {
+   "id": "exposure",
+   "word": "exposure",
+   "pos": "noun",
+   "en": "Too much [exposure] to the sun can damage your skin.",
+   "def": "being in contact with something like sun, cold or danger",
+   "th": "การสัมผัส การรับ (แดด)",
+   "col": [
+    "sun exposure",
+    "exposure to",
+    "long exposure"
+   ],
+   "you": "How do you limit your sun exposure?",
+   "emoji": "☀️",
+   "art": "f1:worried@sc | sun@160/40*1.2 shine@160/40*1.6 sunscreen@36/158*1.3"
+  }
+ ]
+}

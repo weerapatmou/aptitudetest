@@ -1,0 +1,280 @@
+{
+ "id": "b1-3-describe",
+ "title": "Describing situations",
+ "th": "บรรยายสถานการณ์",
+ "emoji": "✨",
+ "bg": "#fdf3e7",
+ "section": "b1",
+ "cards": [
+  {
+   "id": "relaxed",
+   "word": "relaxed",
+   "pos": "adjective",
+   "en": "You look so [relaxed] after your holiday!",
+   "def": "calm and not worried",
+   "th": "ผ่อนคลาย สบายใจ",
+   "col": [
+    "feel relaxed",
+    "relaxed and happy"
+   ],
+   "you": "When do you feel most relaxed?",
+   "emoji": "😌",
+   "art": "f3:happy:chest | sunglasses@eyes*0.7 island@160/164*0.8 sparkle@40/60"
+  },
+  {
+   "id": "relaxing",
+   "word": "relaxing",
+   "pos": "adjective",
+   "en": "A hot bath is so [relaxing] after work.",
+   "def": "making you feel calm",
+   "th": "ที่ทำให้ผ่อนคลาย",
+   "col": [
+    "a relaxing holiday",
+    "really relaxing"
+   ],
+   "you": "What is the most relaxing thing you do?",
+   "emoji": "🛁",
+   "art": "m2:happy:sleep@sc | bathtub@100/168*1.6 steam@56/80 steam@150/80"
+  },
+  {
+   "id": "romantic",
+   "word": "romantic",
+   "pos": "adjective",
+   "en": "We had a [romantic] dinner by the river.",
+   "def": "about love, in a sweet way",
+   "th": "โรแมนติก",
+   "col": [
+    "a romantic dinner",
+    "a romantic film"
+   ],
+   "you": "What's the most romantic place you know?",
+   "emoji": "🌹",
+   "art": "f2:happy@l,m3:happy@r! | table@100/182*1.4 candle@100/150*0.8 hearts@100/50"
+  },
+  {
+   "id": "silent",
+   "word": "silent",
+   "pos": "adjective",
+   "en": "The library was completely [silent].",
+   "def": "with no sound at all",
+   "th": "เงียบ",
+   "col": [
+    "silent room",
+    "keep silent"
+   ],
+   "you": "Where do you go when you need silence?",
+   "emoji": "🤫",
+   "art": "f1:neutral:hold | bookopen@hC*0.8 note@156/56*0.6 noentry@156/56*1.0 ^books@44/160*1.0"
+  },
+  {
+   "id": "sudden",
+   "word": "sudden",
+   "pos": "adjective",
+   "en": "There was a [sudden] noise outside.",
+   "def": "happening quickly and without warning",
+   "th": "ฉับพลัน กะทันหัน",
+   "col": [
+    "a sudden noise",
+    "all of a sudden"
+   ],
+   "you": "What sudden noise scared you recently?",
+   "emoji": "💥",
+   "art": "m1:surprised:up | bang@162/60*1.1 exclaim@side"
+  },
+  {
+   "id": "suitable",
+   "word": "suitable",
+   "pos": "adjective",
+   "en": "Is this film [suitable] for children?",
+   "def": "right for a person or situation",
+   "th": "เหมาะสม",
+   "col": [
+    "suitable for",
+    "a suitable time"
+   ],
+   "you": "What films are suitable for young kids?",
+   "emoji": "👨‍👧",
+   "art": "f4:curious@l,m1:happy@116/100/0.5! | ^tv@156/72*0.9 question@side"
+  },
+  {
+   "id": "unable",
+   "word": "unable",
+   "pos": "adjective",
+   "en": "I'm [unable] to come to the meeting tomorrow.",
+   "def": "not able to do something",
+   "th": "ไม่สามารถ",
+   "col": [
+    "unable to come",
+    "unable to sleep"
+   ],
+   "you": "When were you unable to go somewhere you wanted?",
+   "emoji": "🙅",
+   "art": "m3:sorry:phone | calendar@156/56*0.8 cross@156/56*0.6"
+  },
+  {
+   "id": "uncomfortable",
+   "word": "uncomfortable",
+   "pos": "adjective",
+   "en": "These new shoes are really [uncomfortable].",
+   "def": "not pleasant to wear or be in; giving a bad feeling",
+   "th": "ไม่สบาย อึดอัด",
+   "col": [
+    "uncomfortable shoes",
+    "feel uncomfortable"
+   ],
+   "you": "What clothes are uncomfortable for you?",
+   "emoji": "👠",
+   "art": "f2:sorry:out | ouch@feet/12/-4*0.8 sweat@side shoe@156/174*0.9"
+  },
+  {
+   "id": "unlikely",
+   "word": "unlikely",
+   "pos": "adjective",
+   "en": "It's [unlikely] to rain today. Look at that sky!",
+   "def": "probably not going to happen",
+   "th": "ไม่น่าจะเกิดขึ้น",
+   "col": [
+    "highly unlikely",
+    "unlikely to"
+   ],
+   "you": "What is unlikely to happen this week?",
+   "emoji": "🌤️",
+   "art": "m4:happy:point | sun@160/40*1.0 umbrellaclosed@40/156*0.8 cross@40/156*0.8"
+  },
+  {
+   "id": "unnecessary",
+   "word": "unnecessary",
+   "pos": "adjective",
+   "en": "Don't bring a coat. It's [unnecessary] in this heat.",
+   "def": "not needed",
+   "th": "ไม่จำเป็น",
+   "col": [
+    "completely unnecessary",
+    "unnecessary stress"
+   ],
+   "you": "What do you pack that is unnecessary?",
+   "emoji": "🧥",
+   "art": "f3:happy:shrug@l | coat@152/130*1.0 cross@152/100*0.9 sun@170/36*0.7"
+  },
+  {
+   "id": "unpleasant",
+   "word": "unpleasant",
+   "pos": "adjective",
+   "en": "There's an [unpleasant] smell coming from the fridge.",
+   "def": "not nice; bad",
+   "th": "ไม่น่าพึงพอใจ ไม่ดี",
+   "col": [
+    "an unpleasant smell",
+    "unpleasant weather"
+   ],
+   "you": "What smell do you find unpleasant?",
+   "emoji": "🤢",
+   "art": "m2:annoyed:face@l | fridge@152/132*1.1 steam@152/66*0.9"
+  },
+  {
+   "id": "private",
+   "word": "private",
+   "pos": "adjective",
+   "en": "This beach is [private]. Only hotel guests can use it.",
+   "def": "for one person or group only, not everyone",
+   "th": "ส่วนตัว เป็นของเอกชน",
+   "col": [
+    "a private beach",
+    "private life"
+   ],
+   "you": "What do you keep private?",
+   "emoji": "🔒",
+   "art": "m5:neutral:point@r! | ^beachset@56/150*1.0 noentry@56/76*0.9"
+  },
+  {
+   "id": "proper",
+   "word": "proper",
+   "pos": "adjective",
+   "en": "You need [proper] boots for hiking.",
+   "def": "correct or right for the purpose",
+   "th": "ที่ถูกต้อง เหมาะสม",
+   "col": [
+    "a proper meal",
+    "proper boots"
+   ],
+   "you": "When did you last eat a proper meal?",
+   "emoji": "🥾",
+   "art": "m3:happy:point@l | ^mountain@152/90*1.0 boot@152/160*1.1"
+  },
+  {
+   "id": "repeated",
+   "word": "repeated",
+   "pos": "adjective",
+   "en": "After [repeated] calls, he finally answered.",
+   "def": "happening again and again",
+   "th": "ซ้ำ ๆ",
+   "col": [
+    "repeated calls",
+    "repeated mistakes"
+   ],
+   "you": "What do you get repeated reminders about?",
+   "emoji": "🔁",
+   "art": "f2:annoyed:phone | refresh@156/56*1.0 t:x5@156/96*1.2"
+  },
+  {
+   "id": "reliable",
+   "word": "reliable",
+   "pos": "adjective",
+   "en": "My old car is slow but [reliable].",
+   "def": "you can trust it to work well",
+   "th": "เชื่อถือได้",
+   "col": [
+    "a reliable car",
+    "a reliable friend"
+   ],
+   "you": "Who is the most reliable person you know?",
+   "emoji": "🚙",
+   "art": "od:happy:point@l | car2@152/160*1.0 check@152/100"
+  },
+  {
+   "id": "remote",
+   "word": "remote",
+   "pos": "adjective",
+   "en": "They live in a [remote] village in the mountains.",
+   "def": "far away from towns and people",
+   "th": "ห่างไกล",
+   "col": [
+    "a remote village",
+    "a remote area"
+   ],
+   "you": "Have you visited a remote place?",
+   "emoji": "🏔️",
+   "art": "| ^mountain@100/110*1.8 house@150/168*0.5 tree@60/170*0.6 bird@40/40*0.5"
+  },
+  {
+   "id": "various",
+   "word": "various",
+   "pos": "adjective",
+   "en": "The café has [various] kinds of tea.",
+   "def": "several different",
+   "th": "หลากหลาย ต่าง ๆ",
+   "col": [
+    "various kinds",
+    "for various reasons"
+   ],
+   "you": "What hobbies do you have?",
+   "emoji": "🍵",
+   "art": "f3:happy:point@l | teacup@128/150*0.7 cup@156/150*0.6 glass@180/150*0.6 teacup@152/118*0.6"
+  },
+  {
+   "id": "standard",
+   "word": "standard",
+   "pos": "noun",
+   "en": "The food here is of a very high [standard].",
+   "def": "a level of quality",
+   "th": "มาตรฐาน",
+   "col": [
+    "a high standard",
+    "standard price"
+   ],
+   "you": "What standard of hotel do you usually choose?",
+   "emoji": "⭐",
+   "art": "m4:happy:point@l | meal@152/160*1.0 star@124/50*0.6 star@152/50*0.6 star@180/50*0.6"
+  }
+ ]
+}

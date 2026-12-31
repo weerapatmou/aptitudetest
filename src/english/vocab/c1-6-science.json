@@ -1,0 +1,385 @@
+{
+ "id": "c1-6-science",
+ "title": "Science and the natural world",
+ "th": "วิทยาศาสตร์และธรรมชาติ",
+ "emoji": "🔬",
+ "bg": "#eef5ea",
+ "section": "c1",
+ "cards": [
+  {
+   "id": "specimen",
+   "word": "specimen",
+   "pos": "noun",
+   "en": "The museum keeps thousands of insect [specimens].",
+   "def": "a sample of something kept or taken to be studied",
+   "th": "ตัวอย่าง (สำหรับศึกษา/ตรวจ)",
+   "col": [
+    "a blood specimen",
+    "collect specimens"
+   ],
+   "you": "Have you ever collected leaves or insects?",
+   "emoji": "🧪",
+   "art": "f4:curious:point@sl | ^frame@150/96*1.5 bee@150/96*0.8"
+  },
+  {
+   "id": "spectrum",
+   "word": "spectrum",
+   "pos": "noun",
+   "en": "A prism splits white light into a [spectrum] of colours.",
+   "def": "a full range of colours, types or ideas",
+   "th": "สเปกตรัม ขอบเขต ช่วง",
+   "col": [
+    "the political spectrum",
+    "a wide spectrum"
+   ],
+   "you": "Where are you on the spectrum from early bird to night owl?",
+   "emoji": "🌈",
+   "art": "m3:curious:point@sl | rainbow@150/100*1.6 sun@170/40*0.6"
+  },
+  {
+   "id": "sphere",
+   "word": "sphere",
+   "pos": "noun",
+   "en": "The Earth isn't a perfect [sphere].",
+   "def": "a round solid shape like a ball",
+   "th": "ทรงกลม",
+   "col": [
+    "a perfect sphere",
+    "sphere of influence"
+   ],
+   "you": "What objects around you are ball-shaped?",
+   "emoji": "🌐",
+   "art": "f1:thinking:point@sl | globe@150/100*1.6 ball@150/170*0.6"
+  },
+  {
+   "id": "statistical",
+   "word": "statistical",
+   "pos": "adjective",
+   "en": "Our [statistical] analysis shows a clear rise in sales.",
+   "def": "using numbers and data to study things",
+   "th": "ทางสถิติ",
+   "col": [
+    "statistical analysis",
+    "statistical data"
+   ],
+   "you": "Do you enjoy working with numbers?",
+   "emoji": "📊",
+   "art": "m5:neutral:point@sl | ^chart@150/96*1.6 notepad@150/164*0.7"
+  },
+  {
+   "id": "stem",
+   "word": "stem",
+   "pos": "noun",
+   "en": "Cut the [stems] before you put the flowers in water.",
+   "def": "the long thin part of a plant that holds leaves or flowers",
+   "th": "ก้าน ลำต้น",
+   "col": [
+    "flower stems",
+    "a long stem"
+   ],
+   "you": "Do you like fresh flowers at home?",
+   "emoji": "🌷",
+   "art": "f2:happy:holdR | flower@hR*1.2 glasswater@40/160*0.9 knife@166/76*0.6~30"
+  },
+  {
+   "id": "stimulus",
+   "word": "stimulus",
+   "pos": "noun",
+   "en": "The government announced a [stimulus] package to help businesses.",
+   "def": "something that causes activity or growth",
+   "th": "สิ่งกระตุ้น",
+   "col": [
+    "economic stimulus",
+    "a stimulus package"
+   ],
+   "you": "What is a good stimulus for your creativity?",
+   "emoji": "💡",
+   "art": "m2:happy:hold@sl | money@hC*0.8 ^shopfront@150/106*1.4 arrowup@184/48*0.9"
+  },
+  {
+   "id": "structural",
+   "word": "structural",
+   "pos": "adjective",
+   "en": "Engineers found [structural] damage after the earthquake.",
+   "def": "connected with the way a building is built",
+   "th": "ทางโครงสร้าง",
+   "col": [
+    "structural damage",
+    "a structural engineer"
+   ],
+   "you": "Would you live in a very old building?",
+   "emoji": "🏗️",
+   "art": "m4:worried:point@sl | ^building@150/100*1.5 zigzag@150/100*1.0~70 exclaim@184/40"
+  },
+  {
+   "id": "sustainability",
+   "word": "sustainability",
+   "pos": "noun",
+   "en": "Our company focuses on [sustainability] and recycling.",
+   "def": "using resources in a way that doesn't harm the future",
+   "th": "ความยั่งยืน",
+   "col": [
+    "environmental sustainability",
+    "long-term sustainability"
+   ],
+   "you": "What do you do to protect the environment?",
+   "emoji": "♻️",
+   "art": "f3:happy:hold@sl | plant@hC*0.8 refresh@150/70*1.1 tree@170/150*1.0"
+  },
+  {
+   "id": "systematic",
+   "word": "systematic",
+   "pos": "adjective",
+   "en": "We need a [systematic] approach to checking every bag.",
+   "def": "done in a careful, step-by-step order",
+   "th": "เป็นระบบ",
+   "col": [
+    "a systematic approach",
+    "a systematic review"
+   ],
+   "you": "Are you a step-by-step person?",
+   "emoji": "📋",
+   "art": "f5:neutral:hold@sl | clipboard@hC*0.8 check@150/56*0.7 check@150/96*0.7 check@150/136*0.7 suitcase@180/166*0.6"
+  },
+  {
+   "id": "terrain",
+   "word": "terrain",
+   "pos": "noun",
+   "en": "The plane flew low over rough mountain [terrain].",
+   "def": "land of a particular type, seen from its shape",
+   "th": "ภูมิประเทศ",
+   "col": [
+    "rough terrain",
+    "mountain terrain"
+   ],
+   "you": "What kind of land do you like hiking on?",
+   "emoji": "⛰️",
+   "art": "| mountain@100/150*2.2 plane@56/40*0.9"
+  },
+  {
+   "id": "texture",
+   "word": "texture",
+   "pos": "noun",
+   "en": "I love the soft [texture] of this sweater.",
+   "def": "how a surface feels when you touch it",
+   "th": "เนื้อสัมผัส",
+   "col": [
+    "a smooth texture",
+    "a rough texture"
+   ],
+   "you": "What texture do you hate touching?",
+   "emoji": "🧶",
+   "art": "f1:happy:hold | sweater@hC/0/-4*1.1 hearts@side"
+  },
+  {
+   "id": "theoretical",
+   "word": "theoretical",
+   "pos": "adjective",
+   "en": "The course is too [theoretical]; we need more practice.",
+   "def": "based on ideas rather than real experience",
+   "th": "ทางทฤษฎี",
+   "col": [
+    "theoretical knowledge",
+    "purely theoretical"
+   ],
+   "you": "Do you prefer theory or practice?",
+   "emoji": "📚",
+   "art": "m1:annoyed:hold@sl | bookopen@hC*0.8 books@150/172*1.0 think@150/60*1.3 simulator@150/58*0.5"
+  },
+  {
+   "id": "threshold",
+   "word": "threshold",
+   "pos": "noun",
+   "en": "Any expense above this [threshold] needs a manager's approval.",
+   "def": "the level at which something starts to happen or apply",
+   "th": "เกณฑ์ ระดับขั้นต่ำ",
+   "col": [
+    "above the threshold",
+    "pain threshold"
+   ],
+   "you": "What price is too much for you to pay without thinking?",
+   "emoji": "🚧",
+   "art": "m3:neutral:point@sl | ^linechart@150/106*1.6 t:$1000@150/44*1.0 exclaim@184/56"
+  },
+  {
+   "id": "tide",
+   "word": "tide",
+   "pos": "noun",
+   "en": "At high [tide], the beach almost disappears.",
+   "def": "the regular rise and fall of the sea",
+   "th": "น้ำขึ้นน้ำลง",
+   "col": [
+    "high tide",
+    "low tide"
+   ],
+   "you": "Have you seen the sea come in very high?",
+   "emoji": "🌊",
+   "art": "m2:surprised@sl | beachset@158/150*1.2 waves@164/172*1.0 moon@172/36*0.8"
+  },
+  {
+   "id": "timber",
+   "word": "timber",
+   "pos": "noun",
+   "en": "The old barn was built entirely of [timber].",
+   "def": "wood used for building",
+   "th": "ไม้ซุง ไม้แปรรูป",
+   "col": [
+    "timber frame",
+    "a timber house"
+   ],
+   "you": "Would you live in a wooden house?",
+   "emoji": "🪵",
+   "art": "od:happy:point@sl | ^barn@152/104*1.5 tree@188/154*0.7"
+  },
+  {
+   "id": "toxic",
+   "word": "toxic",
+   "pos": "adjective",
+   "en": "Keep [toxic] cleaning products away from children.",
+   "def": "poisonous or harmful",
+   "th": "เป็นพิษ",
+   "col": [
+    "toxic chemicals",
+    "toxic waste"
+   ],
+   "you": "Where do you keep cleaning products?",
+   "emoji": "☠️",
+   "art": "f5:worried:point@sl | bottle@150/150*1.2 exclaim@150/96*1.2 cross@182/60*0.7"
+  },
+  {
+   "id": "transformation",
+   "word": "transformation",
+   "pos": "noun",
+   "en": "The old factory went through a complete [transformation] into flats.",
+   "def": "a complete change in form or character",
+   "th": "การเปลี่ยนแปลงครั้งใหญ่",
+   "col": [
+    "a complete transformation",
+    "digital transformation"
+   ],
+   "you": "What big change have you seen in your town?",
+   "emoji": "🦋",
+   "art": "| barn@46/110*1.2 arrowright@100/110*1.0 building@156/104*1.2 sparkle@184/46"
+  },
+  {
+   "id": "transmission",
+   "word": "transmission",
+   "pos": "noun",
+   "en": "The tower handles radio [transmission] for the whole airport.",
+   "def": "sending out signals or passing something on",
+   "th": "การส่งสัญญาณ การแพร่",
+   "col": [
+    "radio transmission",
+    "disease transmission"
+   ],
+   "you": "Have you ever used a two-way radio?",
+   "emoji": "📡",
+   "art": "m1:neutral@sl | headset@head ^tower@150/104*1.6 curve@150/34*1.0"
+  },
+  {
+   "id": "vacuum",
+   "word": "vacuum",
+   "pos": "noun",
+   "en": "Sound cannot travel through a [vacuum].",
+   "def": "a space with no air in it",
+   "th": "สุญญากาศ",
+   "col": [
+    "in a vacuum",
+    "vacuum-packed"
+   ],
+   "you": "What science experiment do you remember from school?",
+   "emoji": "🫙",
+   "art": "m3:curious:point@sl | glassempty@150/106*2.2 bell@150/116*0.8 cross@182/52*0.7"
+  },
+  {
+   "id": "variable",
+   "word": "variable",
+   "pos": "noun",
+   "en": "Weather is the biggest [variable] when planning a flight.",
+   "def": "a factor that can change and affect a result",
+   "th": "ตัวแปร",
+   "col": [
+    "a key variable",
+    "many variables"
+   ],
+   "you": "What things affect your mood?",
+   "emoji": "🌦️",
+   "art": "f2:thinking@sl | think@150/56*1.4 cloudgray@138/54*0.5 sun@164/56*0.5 plane@150/154*0.9"
+  },
+  {
+   "id": "vessel",
+   "word": "vessel",
+   "pos": "noun",
+   "en": "The fishing [vessel] returned to port before the storm.",
+   "def": "a ship or large boat (formal)",
+   "th": "เรือ (ขนาดใหญ่)",
+   "col": [
+    "a fishing vessel",
+    "a cargo vessel"
+   ],
+   "you": "Have you ever been on a big ship?",
+   "emoji": "🚢",
+   "art": "| ship@100/120*2.2 waves@100/166*2.6 cloudgray@160/36*1.0"
+  },
+  {
+   "id": "weed",
+   "word": "weed",
+   "pos": "noun",
+   "en": "On Saturday I pulled all the [weeds] out of the garden.",
+   "def": "a wild plant growing where you don't want it",
+   "th": "วัชพืช",
+   "col": [
+    "pull weeds",
+    "weed killer"
+   ],
+   "you": "Do you have a garden to look after?",
+   "emoji": "🌿",
+   "art": "od:annoyed:holdR@sl | grass@hR*0.7 grass@150/178*1.2 flower@172/160*0.8"
+  },
+  {
+   "id": "well-n",
+   "word": "well",
+   "pos": "noun",
+   "en": "The village gets its water from an old [well].",
+   "def": "a deep hole in the ground to get water",
+   "th": "บ่อน้ำ",
+   "col": [
+    "dig a well",
+    "an old well"
+   ],
+   "you": "Have you ever seen a water well?",
+   "emoji": "🪣",
+   "art": "om:happy:holdR@sl | pot@hR/0/-2*1.0 ^waterwell@150/122*1.5"
+  },
+  {
+   "id": "wildfire",
+   "word": "wildfire",
+   "pos": "noun",
+   "en": "A [wildfire] forced hundreds of people to leave their homes.",
+   "def": "a large fire that spreads quickly in nature",
+   "th": "ไฟป่า",
+   "col": [
+    "a wildfire spreads",
+    "wildfire season"
+   ],
+   "you": "Are wildfires common where you live?",
+   "emoji": "🔥",
+   "art": "m4:worried:hold@sl | newspaper@hC*0.8 tree@146/110*1.2 flame@176/146*1.0"
+  },
+  {
+   "id": "width",
+   "word": "width",
+   "pos": "noun",
+   "en": "Measure the [width] of the window before you buy curtains.",
+   "def": "how wide something is from side to side",
+   "th": "ความกว้าง",
+   "col": [
+    "the width of",
+    "full width"
+   ],
+   "you": "What's the width of your desk?",
+   "emoji": "📏",
+   "art": "f3:neutral:point@sl | ^window@150/86*1.3 ruler@150/142*1.2"
+  }
+ ]
+}

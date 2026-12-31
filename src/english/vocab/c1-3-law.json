@@ -1,0 +1,310 @@
+{
+ "id": "c1-3-law",
+ "title": "Law and order",
+ "th": "กฎหมายและความยุติธรรม",
+ "emoji": "⚖️",
+ "bg": "#eef1f7",
+ "section": "c1",
+ "cards": [
+  {
+   "id": "enact",
+   "word": "enact",
+   "pos": "verb",
+   "en": "Parliament [enacted] a new law on plastic waste last year.",
+   "def": "officially turn a plan into a law",
+   "th": "ออกกฎหมาย ตราเป็นกฎหมาย",
+   "col": [
+    "enact a law",
+    "enact legislation"
+   ],
+   "you": "What new law would you like to see enacted?",
+   "emoji": "📜",
+   "art": "od:neutral:hold@l | ^courthouse@150/100*1.2 papers@hC/0/-4*0.7 check@150/34*1.1"
+  },
+  {
+   "id": "enforce",
+   "word": "enforce",
+   "pos": "verb",
+   "en": "The police have started to [enforce] the speed limit strictly.",
+   "def": "make sure people obey a rule or law",
+   "th": "บังคับใช้ (กฎ)",
+   "col": [
+    "enforce the law",
+    "strictly enforce"
+   ],
+   "you": "Which rule should be enforced more strictly?",
+   "emoji": "🚓",
+   "art": "m3:annoyed:wave@l | police@top/0/10*0.95 car@150/166*1.1 t:60@150/64*2 lines@186/166*0.7"
+  },
+  {
+   "id": "fine-n",
+   "word": "fine",
+   "pos": "noun",
+   "en": "I got a parking [fine] for leaving my car outside the shop.",
+   "def": "money you have to pay as a punishment",
+   "th": "ค่าปรับ",
+   "col": [
+    "pay a fine",
+    "a parking fine"
+   ],
+   "you": "Have you ever had to pay a fine?",
+   "emoji": "🎫",
+   "art": "m2:annoyed:holdR@l | ticket@hR/4/-6*0.8 car@150/166*1.1 psign@180/90*0.8 t:$50@150/36*1.3"
+  },
+  {
+   "id": "identification",
+   "word": "identification",
+   "pos": "noun",
+   "en": "You'll need some form of [identification] to open an account.",
+   "def": "a document that shows who you are",
+   "th": "เอกสารยืนยันตัวตน บัตรประจำตัว",
+   "col": [
+    "photo identification",
+    "proof of identification"
+   ],
+   "you": "What ID do you carry every day?",
+   "emoji": "🪪",
+   "art": "f3:happy:holdR@l,m4:neutral@r! | passport@hR/4/-8*0.8 counter@143/186*0.9"
+  },
+  {
+   "id": "enforcement",
+   "word": "enforcement",
+   "pos": "noun",
+   "en": "Better [enforcement] of the rules would make our roads safer.",
+   "def": "the work of making people obey rules",
+   "th": "การบังคับใช้ (กฎหมาย)",
+   "col": [
+    "law enforcement",
+    "strict enforcement"
+   ],
+   "you": "Who works in law enforcement in your country?",
+   "emoji": "👮",
+   "art": "f3:neutral:point@l | police@top/0/10*0.95 traffic@150/110*1.2 crosswalk@150/182*1.2"
+  },
+  {
+   "id": "entitle",
+   "word": "entitle",
+   "pos": "verb",
+   "en": "Full-time staff are [entitled] to twenty days of paid leave.",
+   "def": "give someone the right to have or do something",
+   "th": "มีสิทธิ์ (ได้รับ)",
+   "col": [
+    "be entitled to",
+    "entitle you to a refund"
+   ],
+   "you": "What are you entitled to at work?",
+   "emoji": "🏖️",
+   "art": "f2:happy:hold@l | file@hC/0/-4*0.8 calendar@150/50*0.9 t:20_days@150/100*1 suitcase@156/160*0.8"
+  },
+  {
+   "id": "felony",
+   "word": "felony",
+   "pos": "noun",
+   "en": "Stealing a car is a [felony] in most states.",
+   "def": "a very serious crime",
+   "th": "อาชญากรรมร้ายแรง",
+   "col": [
+    "commit a felony",
+    "felony charges"
+   ],
+   "you": "Why are some crimes punished more than others?",
+   "emoji": "⚖️",
+   "art": "m4:neutral:point@l | ^courthouse@150/100*1.2 gavel@150/170*0.9 exclaim@186/36"
+  },
+  {
+   "id": "gambling",
+   "word": "gambling",
+   "pos": "noun",
+   "en": "[Gambling] is illegal in many parts of the country.",
+   "def": "risking money on games or bets to try to win more",
+   "th": "การพนัน",
+   "col": [
+    "illegal gambling",
+    "gambling addiction"
+   ],
+   "you": "What are the risks of gambling?",
+   "emoji": "🎲",
+   "art": "m5:worried:holdR@l | money@hR/4/-4*0.8 card@150/150*0.8~20 coins@170/176*0.8 noentry@150/60*1.3"
+  },
+  {
+   "id": "firearm",
+   "word": "firearm",
+   "pos": "noun",
+   "en": "Officers must keep their [firearms] locked away when off duty.",
+   "def": "a gun (formal)",
+   "th": "อาวุธปืน",
+   "col": [
+    "carry a firearm",
+    "firearm licence"
+   ],
+   "you": "Should ordinary people be allowed to own firearms?",
+   "emoji": "🔒",
+   "art": "m3:neutral:point@l | police@top/0/10*0.95 ^cupboard@150/120*1.2 lock@150/116*1"
+  },
+  {
+   "id": "homicide",
+   "word": "homicide",
+   "pos": "noun",
+   "en": "Detectives are treating the case as a possible [homicide].",
+   "def": "the crime of killing a person (formal)",
+   "th": "คดีฆาตกรรม",
+   "col": [
+    "homicide detective",
+    "homicide rate"
+   ],
+   "you": "Do you enjoy crime novels or detective shows?",
+   "emoji": "🕵️",
+   "art": "f4:thinking:hold@l | police@top/0/10*0.95 notepad@hC/0/-4*0.7 newspaper@150/80*1.1 question@180/36*0.8"
+  },
+  {
+   "id": "hostage",
+   "word": "hostage",
+   "pos": "noun",
+   "en": "All the [hostages] were released safely after six hours.",
+   "def": "a person held by force until someone's demands are met",
+   "th": "ตัวประกัน",
+   "col": [
+    "take hostages",
+    "release a hostage"
+   ],
+   "you": "What news story with a happy ending do you remember?",
+   "emoji": "📰",
+   "art": "f1:happy:hold | newspaper@hC/0/-6*1.1 check@166/48*1.1 t:6h@36/40*1.3"
+  },
+  {
+   "id": "indictment",
+   "word": "indictment",
+   "pos": "noun",
+   "en": "The [indictment] lists ten charges against the former director.",
+   "def": "an official paper accusing someone of a serious crime",
+   "th": "คำฟ้อง (คดีอาญา)",
+   "col": [
+    "issue an indictment",
+    "face an indictment"
+   ],
+   "you": "Why are legal papers written in such formal language?",
+   "emoji": "📄",
+   "art": "m4:neutral:hold@l | papers@hC/0/-4*0.9 ^courthouse@150/100*1.1 t:10_charges@150/30*0.8"
+  },
+  {
+   "id": "incarcerate",
+   "word": "incarcerate",
+   "pos": "verb",
+   "en": "He was [incarcerated] for three years for fraud.",
+   "def": "put someone in prison (formal)",
+   "th": "จำคุก คุมขัง",
+   "col": [
+    "be incarcerated",
+    "incarcerate offenders"
+   ],
+   "you": "Do you think prison changes people?",
+   "emoji": "🏛️",
+   "art": "f3:neutral:point@l,m4:sorry@r! | police@top/0/10*0.95 ^jail@143/104*1.5 t:3_years@100/26*1"
+  },
+  {
+   "id": "inmate",
+   "word": "inmate",
+   "pos": "noun",
+   "en": "The [inmates] can study for a degree while they are in prison.",
+   "def": "a person who is kept in a prison",
+   "th": "นักโทษ ผู้ต้องขัง",
+   "col": [
+    "prison inmates",
+    "fellow inmate"
+   ],
+   "you": "Should prisoners be able to study?",
+   "emoji": "📚",
+   "art": "m2:happy:hold@sc | ^jail@100/100*1.8 book@hC/0/-4*0.8 sparkle@170/50"
+  },
+  {
+   "id": "incarceration",
+   "word": "incarceration",
+   "pos": "noun",
+   "en": "Some experts say [incarceration] does little to reduce crime.",
+   "def": "the state of being kept in prison",
+   "th": "การจำคุก",
+   "col": [
+    "rates of incarceration",
+    "mass incarceration"
+   ],
+   "you": "What alternatives to prison do you know?",
+   "emoji": "📊",
+   "art": "f5:thinking:point@l | ^boarddown@150/96*1.3 jail@150/160*0.6 question@184/36*0.8"
+  },
+  {
+   "id": "harassment",
+   "word": "harassment",
+   "pos": "noun",
+   "en": "The company has a clear policy against [harassment] at work.",
+   "def": "repeated behaviour that upsets, scares or threatens someone",
+   "th": "การคุกคาม การกลั่นแกล้ง",
+   "col": [
+    "workplace harassment",
+    "report harassment"
+   ],
+   "you": "Who can you talk to if something is wrong at work?",
+   "emoji": "🛑",
+   "art": "f2:neutral:point@l | clipboard@150/110*1.3 noentry@150/50*1"
+  },
+  {
+   "id": "exile",
+   "word": "exile",
+   "pos": "noun",
+   "en": "The writer spent twenty years in [exile] abroad.",
+   "def": "living away from your own country because you are forced to",
+   "th": "การลี้ภัย การถูกเนรเทศ",
+   "col": [
+    "live in exile",
+    "go into exile"
+   ],
+   "you": "What would you miss most if you lived abroad?",
+   "emoji": "🧳",
+   "art": "od:sorry:holdR@sc | suitcase@hR/6/8*1.1 ^flagpole@176/96*1.1 think@36/40 house@36/38*0.5"
+  },
+  {
+   "id": "injustice",
+   "word": "injustice",
+   "pos": "noun",
+   "en": "She has spent her whole career fighting [injustice].",
+   "def": "unfair treatment of people",
+   "th": "ความไม่ยุติธรรม",
+   "col": [
+    "fight injustice",
+    "a sense of injustice"
+   ],
+   "you": "What injustice makes you angry?",
+   "emoji": "✊",
+   "art": "f5:annoyed:up@l | scales@150/110*1.4~15 anger@side/2/-6*0.9"
+  },
+  {
+   "id": "fairness",
+   "word": "fairness",
+   "pos": "noun",
+   "en": "Players expect [fairness] from the referee.",
+   "def": "treating everyone equally and honestly",
+   "th": "ความยุติธรรม ความเป็นธรรม",
+   "col": [
+    "a sense of fairness",
+    "in fairness"
+   ],
+   "you": "Is your teacher or boss known for fairness?",
+   "emoji": "🤝",
+   "art": "m1:happy@sl,od:neutral:out@sc,f4:happy@sr! | ball@100/182*0.6 scales@100/36*0.9"
+  },
+  {
+   "id": "integrity",
+   "word": "integrity",
+   "pos": "noun",
+   "en": "We need a leader with real [integrity].",
+   "def": "being honest and keeping strong moral principles",
+   "th": "ความซื่อสัตย์ ความมีหลักการ",
+   "col": [
+    "personal integrity",
+    "a person of integrity"
+   ],
+   "you": "Who do you know with real integrity?",
+   "emoji": "🧭",
+   "art": "f2:happy:chest@l | compass@150/96*1.3 check@150/40*1 sparkle@184/150"
+  }
+ ]
+}

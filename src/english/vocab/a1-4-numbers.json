@@ -1,0 +1,327 @@
+{
+ "id": "a1-4-numbers",
+ "title": "Numbers and days",
+ "th": "ตัวเลขและวัน",
+ "emoji": "🔢",
+ "bg": "#e9f2fc",
+ "section": "a1",
+ "cards": [
+  {
+   "id": "seventy",
+   "word": "seventy",
+   "pos": "number",
+   "en": "My grandfather turned [seventy] last month.",
+   "def": "the number 70",
+   "th": "เจ็ดสิบ",
+   "col": [
+    "seventy years old",
+    "seventy percent"
+   ],
+   "you": "Do you know anyone who is seventy?",
+   "emoji": "🎂",
+   "art": "od:happy@sl | cake@148/156*1.8 t:70@148/56*2.4 confetti@150/110"
+  },
+  {
+   "id": "six",
+   "word": "six",
+   "pos": "number",
+   "en": "I get up at [six] every morning.",
+   "def": "the number 6",
+   "th": "หก",
+   "col": [
+    "six o'clock",
+    "six months"
+   ],
+   "you": "What time do you get up?",
+   "emoji": "⏰",
+   "art": "f2:happy:up@sl | clock@150/88*1.3 t:6:00@150/150*1.6"
+  },
+  {
+   "id": "sixteen",
+   "word": "sixteen",
+   "pos": "number",
+   "en": "My little brother is [sixteen] and very tall.",
+   "def": "the number 16",
+   "th": "สิบหก",
+   "col": [
+    "sixteen years old",
+    "at sixteen"
+   ],
+   "you": "What did you like doing at sixteen?",
+   "emoji": "🧑",
+   "art": "m4:happy:wave@sl | candle@150/150*1.9 t:16@150/68*2.4"
+  },
+  {
+   "id": "sixty",
+   "word": "sixty",
+   "pos": "number",
+   "en": "The speed limit on this road is [sixty].",
+   "def": "the number 60",
+   "th": "หกสิบ",
+   "col": [
+    "sixty kilometres an hour",
+    "sixty minutes"
+   ],
+   "you": "What is the speed limit near your home?",
+   "emoji": "🚗",
+   "art": "m2:neutral@sl | car@145/165*1.3 t:60_km/h@145/60*1.6"
+  },
+  {
+   "id": "ten",
+   "word": "ten",
+   "pos": "number",
+   "en": "The shop opens at [ten] o'clock.",
+   "def": "the number 10",
+   "th": "สิบ",
+   "col": [
+    "ten o'clock",
+    "ten minutes"
+   ],
+   "you": "What do you usually do at ten in the morning?",
+   "emoji": "🔟",
+   "art": "f3:happy:point@sl | ^shopfront@145/122*1.5 t:10:00@145/40*1.6"
+  },
+  {
+   "id": "thirteen",
+   "word": "thirteen",
+   "pos": "number",
+   "en": "Please turn to page [thirteen] in your book.",
+   "def": "the number 13",
+   "th": "สิบสาม",
+   "col": [
+    "page thirteen",
+    "thirteen years old"
+   ],
+   "you": "What page are you on in your book?",
+   "emoji": "📖",
+   "art": "f1:happy:hold@c | bookopen@hC/0/-6*1.1 t:p._13@160/40*1.6"
+  },
+  {
+   "id": "thirty",
+   "word": "thirty",
+   "pos": "number",
+   "en": "It's [thirty] degrees today, so drink lots of water.",
+   "def": "the number 30",
+   "th": "สามสิบ",
+   "col": [
+    "thirty degrees",
+    "thirty minutes"
+   ],
+   "you": "How hot does it get where you live?",
+   "emoji": "🌡️",
+   "art": "m1:worried:out@sl | sun@40/36*0.9 thermohot@155/120*1.2 t:30°C@150/44*1.6 sweat@side"
+  },
+  {
+   "id": "thousand",
+   "word": "thousand",
+   "pos": "number",
+   "en": "This laptop costs about a [thousand] dollars.",
+   "def": "the number 1,000",
+   "th": "พัน",
+   "col": [
+    "a thousand",
+    "thousands of people"
+   ],
+   "you": "What would you buy with a thousand dollars?",
+   "emoji": "💵",
+   "art": "f4:surprised:face@sl | laptop@148/148*1.9 t:$1,000@148/60*1.6"
+  },
+  {
+   "id": "three",
+   "word": "three",
+   "pos": "number",
+   "en": "I have [three] cats at home.",
+   "def": "the number 3",
+   "th": "สาม",
+   "col": [
+    "three times",
+    "three of us"
+   ],
+   "you": "How many pets do you have?",
+   "emoji": "🐱",
+   "art": "f5:happy@sl | cat@104/174*0.95 cat@142/174*0.95 cat@180/174*0.95"
+  },
+  {
+   "id": "third",
+   "word": "third",
+   "pos": "number",
+   "en": "I finished [third] in the school race.",
+   "def": "number 3 in order",
+   "th": "ที่สาม",
+   "col": [
+    "third place",
+    "the third time"
+   ],
+   "you": "Have you ever won a race?",
+   "emoji": "🥉",
+   "art": "f1:happy:hold@c | medal@hC/0/-4*1.1 t:3rd@162/40*1.8"
+  },
+  {
+   "id": "twelve",
+   "word": "twelve",
+   "pos": "number",
+   "en": "We have lunch at [twelve] o'clock.",
+   "def": "the number 12",
+   "th": "สิบสอง",
+   "col": [
+    "twelve o'clock",
+    "twelve months"
+   ],
+   "you": "What time do you have lunch?",
+   "emoji": "🕛",
+   "art": "m3:happy:hold@sl | bento@hC/0/-4*0.8 clock@150/70*1.3 t:12:00@150/128*1.4"
+  },
+  {
+   "id": "twenty",
+   "word": "twenty",
+   "pos": "number",
+   "en": "It takes [twenty] minutes to walk to work.",
+   "def": "the number 20",
+   "th": "ยี่สิบ",
+   "col": [
+    "twenty minutes",
+    "in her twenties"
+   ],
+   "you": "How long does it take you to get to work?",
+   "emoji": "🚶",
+   "art": "m2:happy@sl~6 | ^lines@4/130*0.9 ^building@165/112*1.2 t:20_min@140/40*1.4"
+  },
+  {
+   "id": "twice",
+   "word": "twice",
+   "pos": "adverb",
+   "en": "I go to the gym [twice] a week.",
+   "def": "two times",
+   "th": "สองครั้ง",
+   "col": [
+    "twice a week",
+    "twice a day"
+   ],
+   "you": "What do you do twice a week?",
+   "emoji": "💪",
+   "art": "m5:happy:hold@sl | dumbbell@hC*1.6 ^calendar@150/110*1.3 t:x2@150/44*1.6"
+  },
+  {
+   "id": "two",
+   "word": "two",
+   "pos": "number",
+   "en": "Can I have [two] coffees, please?",
+   "def": "the number 2",
+   "th": "สอง",
+   "col": [
+    "two of them",
+    "two people"
+   ],
+   "you": "What do you usually order at a café?",
+   "emoji": "☕",
+   "art": "f2:happy:wave@sl | counter@145/178*1.1 cup@126/146*1.05 cup@162/146*1.05"
+  },
+  {
+   "id": "sunday",
+   "word": "Sunday",
+   "pos": "noun",
+   "en": "We visit my parents every [Sunday].",
+   "def": "the day after Saturday",
+   "th": "วันอาทิตย์",
+   "col": [
+    "on Sunday",
+    "Sunday morning"
+   ],
+   "you": "What do you usually do on Sunday?",
+   "emoji": "📅",
+   "art": "f3:happy:wave@l,om:happy:wave@r! | ^house@100/90*1.5 t:SUN@100/26*1.3"
+  },
+  {
+   "id": "thursday",
+   "word": "Thursday",
+   "pos": "noun",
+   "en": "The meeting has moved to [Thursday].",
+   "def": "the day after Wednesday",
+   "th": "วันพฤหัสบดี",
+   "col": [
+    "on Thursday",
+    "next Thursday"
+   ],
+   "you": "What do you have on Thursday?",
+   "emoji": "📅",
+   "art": "m1:neutral:point@sl | ^calendar@148/104*1.8 t:THU@148/40*1.4"
+  },
+  {
+   "id": "tuesday",
+   "word": "Tuesday",
+   "pos": "noun",
+   "en": "I have English class every [Tuesday] evening.",
+   "def": "the day after Monday",
+   "th": "วันอังคาร",
+   "col": [
+    "on Tuesday",
+    "Tuesday evening"
+   ],
+   "you": "What do you do on Tuesday evenings?",
+   "emoji": "📚",
+   "art": "f4:happy:hold@sl | book@hC*0.8 ^windownight@150/84*1.2 t:TUE@150/150*1.4"
+  },
+  {
+   "id": "wednesday",
+   "word": "Wednesday",
+   "pos": "noun",
+   "en": "[Wednesday] is right in the middle of the week.",
+   "def": "the day after Tuesday",
+   "th": "วันพุธ",
+   "col": [
+    "on Wednesday",
+    "Wednesday afternoon"
+   ],
+   "you": "How do you feel on Wednesdays?",
+   "emoji": "📅",
+   "art": "m4:thinking@sl | ^calendar@148/104*1.8 t:WED@148/40*1.4"
+  },
+  {
+   "id": "week",
+   "word": "week",
+   "pos": "noun",
+   "en": "I'm going on holiday next [week].",
+   "def": "seven days",
+   "th": "สัปดาห์",
+   "col": [
+    "next week",
+    "once a week",
+    "this week"
+   ],
+   "you": "What are your plans for next week?",
+   "emoji": "🗓️",
+   "art": "f5:excited:up@sl | ^calendar@150/80*1.5 suitcase@150/160*0.9 t:7_days@150/26*1.2"
+  },
+  {
+   "id": "weekend",
+   "word": "weekend",
+   "pos": "noun",
+   "en": "What are you doing this [weekend]?",
+   "def": "Saturday and Sunday",
+   "th": "สุดสัปดาห์",
+   "col": [
+    "this weekend",
+    "a long weekend"
+   ],
+   "you": "What did you do last weekend?",
+   "emoji": "🎉",
+   "art": "f1:curious@l,m2:happy@r! | think@100/32*1.2 t:SAT_SUN@100/30*0.8"
+  },
+  {
+   "id": "year",
+   "word": "year",
+   "pos": "noun",
+   "en": "I started this job a [year] ago.",
+   "def": "twelve months",
+   "th": "ปี",
+   "col": [
+    "last year",
+    "a year ago",
+    "every year"
+   ],
+   "you": "What were you doing a year ago?",
+   "emoji": "📆",
+   "art": "m3:happy@sl | ^calendar@148/82*1.4 desk@145/182*0.9 t:365_days@148/26*1.1"
+  }
+ ]
+}

@@ -1,0 +1,370 @@
+{
+ "id": "c1-2-life",
+ "title": "Travel, culture and media",
+ "th": "การเดินทาง วัฒนธรรมและสื่อ",
+ "emoji": "🎬",
+ "bg": "#fbf0e6",
+ "section": "c1",
+ "cards": [
+  {
+   "id": "confirmation",
+   "word": "confirmation",
+   "pos": "noun",
+   "en": "You'll receive a [confirmation] email once your booking is complete.",
+   "def": "a message or proof that something is definite",
+   "th": "การยืนยัน",
+   "col": [
+    "booking confirmation",
+    "confirmation email"
+   ],
+   "you": "Do you print your booking emails?",
+   "emoji": "📧",
+   "art": "f1:happy:holdR@l | phone@hR/0/-6*0.8 envelope@152/60*1 check@176/40*0.8"
+  },
+  {
+   "id": "descend",
+   "word": "descend",
+   "pos": "verb",
+   "en": "The plane began to [descend] towards Bangkok.",
+   "def": "move down to a lower position",
+   "th": "ลดระดับ ลงมา",
+   "col": [
+    "begin to descend",
+    "descend the stairs"
+   ],
+   "you": "What do you feel in your ears when a plane goes down?",
+   "emoji": "🛬",
+   "art": "m1:happy:point@sl | plane@130/60*1.2~15 arrowdown@176/90*0.8 runway@130/180*1.3"
+  },
+  {
+   "id": "descent",
+   "word": "descent",
+   "pos": "noun",
+   "en": "Please fasten your seatbelts; we're starting our [descent].",
+   "def": "a movement downwards, especially of a plane",
+   "th": "การลดระดับ",
+   "col": [
+    "begin our descent",
+    "steep descent"
+   ],
+   "you": "Do you like the moment a plane starts going down?",
+   "emoji": "💺",
+   "art": "m1:neutral:hold@sc | ^seat@100/150*1.6 seatbelt@hC/0/0*0.8 seatsign@164/40*0.8 planewindow@34/80*0.6"
+  },
+  {
+   "id": "designate",
+   "word": "designate",
+   "pos": "verb",
+   "en": "This area has been [designated] as a quiet zone.",
+   "def": "officially choose someone or something for a purpose",
+   "th": "กำหนด แต่งตั้ง",
+   "col": [
+    "designated area",
+    "designate as"
+   ],
+   "you": "Is there a quiet place at your work or school?",
+   "emoji": "🤫",
+   "art": "f3:happy:point@l | t:QUIET_ZONE@152/44*0.8 ^rowseats@152/150*1 books@152/124*0.5"
+  },
+  {
+   "id": "disrupt",
+   "word": "disrupt",
+   "pos": "verb",
+   "en": "The storm [disrupted] flights across the region.",
+   "def": "stop something from continuing normally",
+   "th": "ทำให้หยุดชะงัก",
+   "col": [
+    "disrupt flights",
+    "disrupt a meeting"
+   ],
+   "you": "What stops you from sleeping well?",
+   "emoji": "⛈️",
+   "art": "m2:annoyed:holdR@l | suitcase@hR/6/10*0.7 ^fids@152/60*1 bolt@152/124*0.8"
+  },
+  {
+   "id": "disruption",
+   "word": "disruption",
+   "pos": "noun",
+   "en": "Roadworks will cause some [disruption] to traffic this week.",
+   "def": "a problem that stops something going on normally",
+   "th": "การหยุดชะงัก",
+   "col": [
+    "cause disruption",
+    "minimal disruption"
+   ],
+   "you": "How do roadworks affect you?",
+   "emoji": "🚧",
+   "art": "f5:annoyed@l | cone@130/176*0.8 cone@174/176*0.8 traffic@152/90*0.8"
+  },
+  {
+   "id": "divert",
+   "word": "divert",
+   "pos": "verb",
+   "en": "Our flight was [diverted] to Phuket because of fog.",
+   "def": "change the direction or route of something",
+   "th": "เปลี่ยนเส้นทาง",
+   "col": [
+    "divert a flight",
+    "divert attention"
+   ],
+   "you": "Has one of your flights ever landed somewhere else?",
+   "emoji": "↪️",
+   "art": "| plane@70/60*1 curve@140/60*1.1 fog@100/150*2 fog@100/176*2"
+  },
+  {
+   "id": "embark",
+   "word": "embark",
+   "pos": "verb",
+   "en": "She [embarked] on a new career as a pilot at thirty.",
+   "def": "start something new and important; also get on a ship or plane",
+   "th": "เริ่มต้น (สิ่งใหม่)",
+   "col": [
+    "embark on a journey",
+    "embark on a career"
+   ],
+   "you": "What new journey would you like to begin?",
+   "emoji": "🚀",
+   "art": "f2:excited:wave@l | cap@top/0/10*0.95 plane@152/60*1 suitcase@152/164*0.8"
+  },
+  {
+   "id": "constraint",
+   "word": "constraint",
+   "pos": "noun",
+   "en": "Because of time [constraints], we'll skip the questions.",
+   "def": "something that limits what you can do",
+   "th": "ข้อจำกัด",
+   "col": [
+    "time constraints",
+    "budget constraints"
+   ],
+   "you": "What limits do you face when studying?",
+   "emoji": "⏳",
+   "art": "m4:sorry:shrug@l | clock@152/60*1.1 exclaim@180/30 mic@152/150*0.7"
+  },
+  {
+   "id": "countless",
+   "word": "countless",
+   "pos": "adjective",
+   "en": "I've watched this movie [countless] times.",
+   "def": "too many to count",
+   "th": "นับไม่ถ้วน",
+   "col": [
+    "countless times",
+    "countless hours"
+   ],
+   "you": "What have you done more times than you can count?",
+   "emoji": "🎞️",
+   "art": "f1:happy:hold@l | popcorn@hC/0/-4*0.8 ^tv@152/104*1.2 t:x100@152/40*1.1"
+  },
+  {
+   "id": "congregation",
+   "word": "congregation",
+   "pos": "noun",
+   "en": "The whole [congregation] sang together at the service.",
+   "def": "a group of people gathered for worship",
+   "th": "ผู้มาร่วมพิธีทางศาสนา",
+   "col": [
+    "the congregation",
+    "local congregation"
+   ],
+   "you": "Have you ever sung in a big group?",
+   "emoji": "⛪",
+   "art": "f2:happy@sl,od:happy@sc,f4:happy@sr | note@40/40 note@100/28 note@160/40"
+  },
+  {
+   "id": "crude",
+   "word": "crude",
+   "pos": "adjective",
+   "en": "The price of [crude] oil rose again today.",
+   "def": "in a natural state and not yet processed; also simple and rough",
+   "th": "ดิบ หยาบ",
+   "col": [
+    "crude oil",
+    "a crude drawing"
+   ],
+   "you": "How do oil prices affect you?",
+   "emoji": "🛢️",
+   "art": "m3:worried:point@l | pump@152/150*1 chart@152/50*0.8"
+  },
+  {
+   "id": "cult",
+   "word": "cult",
+   "pos": "noun",
+   "en": "The old sci-fi film has a [cult] following.",
+   "def": "a small, very devoted group of fans; also an unusual religious group",
+   "th": "ลัทธิ กลุ่มแฟนพันธุ์แท้",
+   "col": [
+    "cult following",
+    "cult film"
+   ],
+   "you": "Do you know a film with very devoted fans?",
+   "emoji": "🎬",
+   "art": "m1:excited:up@sl,f3:excited:up@sc,m5:excited:up@sr | star@100/26*0.8 hearts@40/40*0.7"
+  },
+  {
+   "id": "debut",
+   "word": "debut",
+   "pos": "noun",
+   "en": "The singer made her [debut] at the age of sixteen.",
+   "def": "the first public performance or appearance",
+   "th": "การเปิดตัวครั้งแรก",
+   "col": [
+    "make your debut",
+    "debut album"
+   ],
+   "you": "What was your first public performance?",
+   "emoji": "🎤",
+   "art": "f5:excited:holdR | mic@hR/4/-6*0.9 star@40/40 sparkle@160/50"
+  },
+  {
+   "id": "demon",
+   "word": "demon",
+   "pos": "noun",
+   "en": "In the story, a [demon] lives at the bottom of the lake.",
+   "def": "an evil spirit in stories and religion",
+   "th": "ปีศาจ",
+   "col": [
+    "fight your demons",
+    "inner demons"
+   ],
+   "you": "What scary stories did you hear as a child?",
+   "emoji": "👹",
+   "art": "om:excited:hold@l,m1:worried:face@r! | bookopen@hC/0/-4*0.6 gloom@100/40 waves@100/176*1"
+  },
+  {
+   "id": "depict",
+   "word": "depict",
+   "pos": "verb",
+   "en": "The painting [depicts] a busy market in old Bangkok.",
+   "def": "show or describe something in a picture or words",
+   "th": "แสดงภาพ พรรณนา",
+   "col": [
+    "depict a scene",
+    "depicted as"
+   ],
+   "you": "What scene would you like a painting to show?",
+   "emoji": "🖼️",
+   "art": "f3:curious:point@l | ^frame@152/80*1.2 easel@152/164*0.6"
+  },
+  {
+   "id": "devil",
+   "word": "devil",
+   "pos": "noun",
+   "en": "Speak of the [devil]! Here he is now.",
+   "def": "an evil spirit; used in idioms like speak of the devil",
+   "th": "ปีศาจ ซาตาน (ใช้ในสำนวน)",
+   "col": [
+    "speak of the devil",
+    "the devil is in the detail"
+   ],
+   "you": "Has someone ever appeared just as you were talking about them?",
+   "emoji": "😈",
+   "art": "f2:surprised:point@sl,f4:surprised@sc,m4:happy:wave@sr | exclaim@top/0/-4 ^door@170/100*1.6"
+  },
+  {
+   "id": "distinctive",
+   "word": "distinctive",
+   "pos": "adjective",
+   "en": "She has a very [distinctive] laugh; you can hear it across the room.",
+   "def": "easy to recognize because it's special",
+   "th": "โดดเด่น มีเอกลักษณ์",
+   "col": [
+    "a distinctive voice",
+    "distinctive style"
+   ],
+   "you": "Do you have a habit people recognize you by?",
+   "emoji": "🎶",
+   "art": "f3:laugh@l,m2:curious@r! | note@side/4/-4 note@side/14/-14*0.7"
+  },
+  {
+   "id": "dub",
+   "word": "dub",
+   "pos": "verb",
+   "en": "The film was [dubbed] into Thai.",
+   "def": "replace the voices in a film with another language",
+   "th": "พากย์",
+   "col": [
+    "dubbed into",
+    "dubbed version"
+   ],
+   "you": "Do you prefer films with new voices or subtitles?",
+   "emoji": "🎧",
+   "art": "m5:happy:holdR@l | headphones@head/0/-4*1 mic@hR/4/-6*0.8 ^tv@152/90*1"
+  },
+  {
+   "id": "duo",
+   "word": "duo",
+   "pos": "noun",
+   "en": "The comedy [duo] has performed together for twenty years.",
+   "def": "two people who perform or work together",
+   "th": "คู่หู (นักแสดง)",
+   "col": [
+    "comedy duo",
+    "dynamic duo"
+   ],
+   "you": "Who is your favourite famous pair?",
+   "emoji": "👯",
+   "art": "f1:laugh:wave@l,m3:laugh:wave@r! | mic@100/150*0.7 star@100/36"
+  },
+  {
+   "id": "driving-adj",
+   "word": "driving",
+   "pos": "adjective",
+   "en": "She was the [driving] force behind the new project.",
+   "def": "giving the power or energy that makes something happen",
+   "th": "ที่เป็นแรงผลักดัน",
+   "col": [
+    "driving force",
+    "driving rain"
+   ],
+   "you": "Who pushes your team forward?",
+   "emoji": "🚂",
+   "art": "f4:excited:point@l | ^board@152/96*1.2 bolt@side/0/-8*0.6"
+  },
+  {
+   "id": "consecutive",
+   "word": "consecutive",
+   "pos": "adjective",
+   "en": "It has rained for five [consecutive] days.",
+   "def": "following one after another without a break",
+   "th": "ติดต่อกัน",
+   "col": [
+    "three consecutive days",
+    "consecutive wins"
+   ],
+   "you": "What have you done every day for a long time?",
+   "emoji": "🌧️",
+   "art": "f2:annoyed@l | ^cloudgray@152/36*1 ^rain@152/66*1 calendar@152/150*1 t:5_DAYS@152/108*0.9"
+  },
+  {
+   "id": "continually",
+   "word": "continually",
+   "pos": "adverb",
+   "en": "My phone [continually] buzzes with work messages.",
+   "def": "again and again, often in an annoying way",
+   "th": "อยู่ตลอด ซ้ำแล้วซ้ำเล่า",
+   "col": [
+    "continually interrupted",
+    "continually improving"
+   ],
+   "you": "What keeps interrupting your study?",
+   "emoji": "🔁",
+   "art": "m4:annoyed:holdR@l | phone@hR/0/-6*0.8 bubble@152/50 bubble@176/90*0.8 exclaim@130/90*0.8"
+  },
+  {
+   "id": "dip",
+   "word": "dip",
+   "pos": "verb",
+   "en": "She [dipped] the bread into the soup.",
+   "def": "put something into a liquid quickly and take it out",
+   "th": "จุ่ม",
+   "col": [
+    "dip into",
+    "dip your toe in"
+   ],
+   "you": "What do you like to dip in sauce?",
+   "emoji": "🥖",
+   "art": "f5:happy:hold@l | soup@140/172*1.3 bread@128/142*0.9~40 sparkle@176/80"
+  }
+ ]
+}

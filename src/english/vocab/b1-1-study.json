@@ -1,0 +1,410 @@
+{
+ "id": "b1-1-study",
+ "title": "Study and work",
+ "th": "เรียนและทำงาน",
+ "emoji": "📚",
+ "bg": "#e9f2fc",
+ "section": "b1",
+ "cards": [
+  {
+   "id": "academic",
+   "word": "academic",
+   "pos": "adjective",
+   "en": "Her [academic] results were the best in her class.",
+   "def": "connected with school, university and studying",
+   "th": "ทางวิชาการ ด้านการเรียน",
+   "col": [
+    "academic year",
+    "academic results",
+    "academic writing"
+   ],
+   "you": "How were your academic results at school?",
+   "emoji": "🎓",
+   "art": "f2:excited:hold@sl | papers@hC*0.7 ^school@152/110*1.3 t:A+@180/36*1.3"
+  },
+  {
+   "id": "achievement",
+   "word": "achievement",
+   "pos": "noun",
+   "en": "Finishing the marathon was a real [achievement] for me.",
+   "def": "something good you did with effort",
+   "th": "ความสำเร็จ ผลงาน",
+   "col": [
+    "a great achievement",
+    "sense of achievement",
+    "personal achievement"
+   ],
+   "you": "What is your biggest achievement so far?",
+   "emoji": "🏅",
+   "art": "m5:excited:up@sl | medal@150/124*1.5 t:42_km@150/50*1.2 confetti@150/80"
+  },
+  {
+   "id": "administration",
+   "word": "administration",
+   "pos": "noun",
+   "en": "She works in [administration] at the local hospital.",
+   "def": "the work of organizing and managing an office or system",
+   "th": "งานธุรการ การบริหาร",
+   "col": [
+    "in administration",
+    "hospital administration",
+    "administration costs"
+   ],
+   "you": "Would you enjoy working in administration?",
+   "emoji": "🗂️",
+   "art": "f3:happy:hold@sl | file@hC*0.8 ^hospital@152/108*1.3"
+  },
+  {
+   "id": "analysis",
+   "word": "analysis",
+   "pos": "noun",
+   "en": "The [analysis] shows sales went up in March.",
+   "def": "a careful study of something to understand it",
+   "th": "การวิเคราะห์",
+   "col": [
+    "data analysis",
+    "careful analysis",
+    "do an analysis"
+   ],
+   "you": "What kind of analysis do you do at work?",
+   "emoji": "📊",
+   "art": "m2:neutral:point@sl | ^chart@150/100*1.6"
+  },
+  {
+   "id": "application",
+   "word": "application",
+   "pos": "noun",
+   "en": "I sent my [application] for the cadet program yesterday.",
+   "def": "a form or letter asking for a job or place",
+   "th": "ใบสมัคร การสมัคร",
+   "col": [
+    "job application",
+    "send an application",
+    "application form"
+   ],
+   "you": "Have you ever filled in a long application?",
+   "emoji": "📨",
+   "art": "f4:happy:hold@sl | envelope@hC*0.8 clipboard@150/120*1.4 check@180/70"
+  },
+  {
+   "id": "appointment",
+   "word": "appointment",
+   "pos": "noun",
+   "en": "I have a dentist [appointment] at two thirty.",
+   "def": "a fixed time to meet someone like a doctor",
+   "th": "การนัดหมาย",
+   "col": [
+    "make an appointment",
+    "doctor's appointment",
+    "cancel an appointment"
+   ],
+   "you": "When is your next appointment?",
+   "emoji": "📅",
+   "art": "m3:neutral:phone@sl | ^calendar@150/104*1.4 t:2:30@150/40*1.3"
+  },
+  {
+   "id": "assignment",
+   "word": "assignment",
+   "pos": "noun",
+   "en": "I have to finish my history [assignment] tonight.",
+   "def": "a piece of work a teacher gives you",
+   "th": "งานที่ได้รับมอบหมาย การบ้าน",
+   "col": [
+    "finish an assignment",
+    "hand in an assignment",
+    "writing assignment"
+   ],
+   "you": "What was your hardest assignment?",
+   "emoji": "📝",
+   "art": "f1:worried@sl | #e1e5f0 ^windownight@150/56*0.9 desk@150/184*1 laptop@150/162*0.7"
+  },
+  {
+   "id": "assist",
+   "word": "assist",
+   "pos": "verb",
+   "en": "The crew will [assist] you with your bags.",
+   "def": "help someone",
+   "th": "ช่วยเหลือ",
+   "col": [
+    "assist with",
+    "assist someone in",
+    "happy to assist"
+   ],
+   "you": "How do you assist people at work?",
+   "emoji": "🧑‍✈️",
+   "art": "f2:happy:hold@l,om:happy@r! | suitcase@hC*1.1 overhead@100/34*1"
+  },
+  {
+   "id": "category",
+   "word": "category",
+   "pos": "noun",
+   "en": "Which [category] is this film in, comedy or drama?",
+   "def": "a group of things of the same type",
+   "th": "ประเภท หมวดหมู่",
+   "col": [
+    "fall into a category",
+    "age category",
+    "a different category"
+   ],
+   "you": "What category of films do you like best?",
+   "emoji": "🗃️",
+   "art": "m4:thinking@sl | box@150/80*1.1 t:COMEDY@150/40*0.8 box@150/160*1.1 t:DRAMA@150/120*0.8 question@36/50"
+  },
+  {
+   "id": "chapter",
+   "word": "chapter",
+   "pos": "noun",
+   "en": "I only read one [chapter] before I fell asleep.",
+   "def": "one of the parts a book is divided into",
+   "th": "บท (ในหนังสือ)",
+   "col": [
+    "first chapter",
+    "next chapter",
+    "read a chapter"
+   ],
+   "you": "What chapter of your life are you in now?",
+   "emoji": "📖",
+   "art": "f5:neutral:hold:sleep@c | bookopen@hC/0/-4*0.9 zzz@side/4/-4 t:1@170/150*1.6"
+  },
+  {
+   "id": "clause",
+   "word": "clause",
+   "pos": "noun",
+   "en": "Please read the last [clause] of the contract carefully.",
+   "def": "one part of a legal document or a sentence",
+   "th": "ข้อ (ในสัญญา) อนุประโยค",
+   "col": [
+    "a clause in the contract",
+    "main clause",
+    "add a clause"
+   ],
+   "you": "Do you read every clause before you sign something?",
+   "emoji": "📃",
+   "art": "m1:thinking@sl | file@150/120*1.6 pointer@174/150*0.8"
+  },
+  {
+   "id": "conclude",
+   "word": "conclude",
+   "pos": "verb",
+   "en": "The doctor [concluded] that he needed more rest.",
+   "def": "decide something after thinking about the facts",
+   "th": "สรุป ลงความเห็น",
+   "col": [
+    "conclude that",
+    "we can conclude",
+    "conclude a meeting"
+   ],
+   "you": "What did you conclude from your last test result?",
+   "emoji": "🩺",
+   "art": "f3:neutral:hold@sl | clipboard@hC*0.7 bed@150/172*0.9 zzz@156/128"
+  },
+  {
+   "id": "conclusion",
+   "word": "conclusion",
+   "pos": "noun",
+   "en": "In [conclusion], we need to cut costs this year.",
+   "def": "the final part or result of something",
+   "th": "บทสรุป ข้อสรุป",
+   "col": [
+    "in conclusion",
+    "come to a conclusion",
+    "draw a conclusion"
+   ],
+   "you": "How do you usually end a presentation?",
+   "emoji": "🏁",
+   "art": "m4:neutral:point@sl | ^boarddown@150/96*1.5"
+  },
+  {
+   "id": "define",
+   "word": "define",
+   "pos": "verb",
+   "en": "Can you [define] this word in simple English?",
+   "def": "explain exactly what a word means",
+   "th": "นิยาม ให้ความหมาย",
+   "col": [
+    "define a word",
+    "clearly define",
+    "hard to define"
+   ],
+   "you": "How would you define success?",
+   "emoji": "📘",
+   "art": "f1:curious:point@l,m3:thinking@r! | dictionary@100/36*0.9"
+  },
+  {
+   "id": "definition",
+   "word": "definition",
+   "pos": "noun",
+   "en": "Look up the [definition] in a dictionary.",
+   "def": "words that explain what a word means",
+   "th": "คำจำกัดความ ความหมาย",
+   "col": [
+    "dictionary definition",
+    "clear definition",
+    "by definition"
+   ],
+   "you": "What is your definition of a good friend?",
+   "emoji": "📖",
+   "art": "m2:neutral:hold@sl | dictionary@hC/0/-4*0.8 bookopen@150/110*1.5"
+  },
+  {
+   "id": "development",
+   "word": "development",
+   "pos": "noun",
+   "en": "The [development] of the new app took two years.",
+   "def": "the process of growing or creating something new",
+   "th": "การพัฒนา",
+   "col": [
+    "product development",
+    "new development",
+    "personal development"
+   ],
+   "you": "What skill are you developing now?",
+   "emoji": "📈",
+   "art": "f4:happy:point@sl | ^progress@150/80*1.4 laptop@150/150*1.1 t:2_years@150/40*1"
+  },
+  {
+   "id": "diagram",
+   "word": "diagram",
+   "pos": "noun",
+   "en": "This [diagram] shows how the engine works.",
+   "def": "a simple drawing that explains how something works",
+   "th": "แผนภาพ",
+   "col": [
+    "draw a diagram",
+    "look at the diagram",
+    "simple diagram"
+   ],
+   "you": "Do you learn better from diagrams or text?",
+   "emoji": "📐",
+   "art": "m3:neutral:point@sl | ^easel@150/120*1.6 wrench@150/96*0.5"
+  },
+  {
+   "id": "difficulty",
+   "word": "difficulty",
+   "pos": "noun",
+   "en": "I had [difficulty] finding the hotel in the dark.",
+   "def": "a problem that makes something hard",
+   "th": "ความยากลำบาก",
+   "col": [
+    "have difficulty",
+    "without difficulty",
+    "financial difficulties"
+   ],
+   "you": "What do you have difficulty with?",
+   "emoji": "🧭",
+   "art": "f2:worried:hold@sl | #e1e5f0 map@hC*0.9 ^hotel@152/104*1.2 moon@182/30*0.7 question@side"
+  },
+  {
+   "id": "duty",
+   "word": "duty",
+   "pos": "noun",
+   "en": "It's my [duty] to check the plane before every flight.",
+   "def": "something you must do because of your job or role",
+   "th": "หน้าที่",
+   "col": [
+    "on duty",
+    "off duty",
+    "a sense of duty"
+   ],
+   "you": "What duties do you have at home?",
+   "emoji": "✔️",
+   "art": "m1:neutral:holdR@sl | clipboard@hR/4/-6*0.8 cap@top/0/10*0.95 plane@152/132*1.2"
+  },
+  {
+   "id": "educate",
+   "word": "educate",
+   "pos": "verb",
+   "en": "We need to [educate] children about road safety.",
+   "def": "teach someone, especially at school",
+   "th": "ให้การศึกษา สอน",
+   "col": [
+    "educate children",
+    "educate people about",
+    "educate yourself"
+   ],
+   "you": "What should schools educate children about?",
+   "emoji": "🚸",
+   "art": "f3:happy:point@sl | crosswalk@150/182*1.2 ^traffic@172/110*0.9"
+  },
+  {
+   "id": "educational",
+   "word": "educational",
+   "pos": "adjective",
+   "en": "This museum trip is fun and very [educational].",
+   "def": "helping you learn something",
+   "th": "ให้ความรู้ เชิงการศึกษา",
+   "col": [
+    "educational toys",
+    "educational value",
+    "highly educational"
+   ],
+   "you": "What educational app do you use?",
+   "emoji": "🏛️",
+   "art": "m4:excited:point@sl | ^museum@150/104*1.4 bulb@side/0/-6*0.7"
+  },
+  {
+   "id": "effort",
+   "word": "effort",
+   "pos": "noun",
+   "en": "Learning a language takes time and [effort].",
+   "def": "hard work you put into something",
+   "th": "ความพยายาม",
+   "col": [
+    "make an effort",
+    "a lot of effort",
+    "worth the effort"
+   ],
+   "you": "What takes the most effort in your day?",
+   "emoji": "💦",
+   "art": "m2:neutral:hold@c | books@hC/0/-4*0.9 sweat@side heat@top/0/-6"
+  },
+  {
+   "id": "employment",
+   "word": "employment",
+   "pos": "noun",
+   "en": "[Employment] in the city has grown this year.",
+   "def": "having a paid job; how many people have jobs",
+   "th": "การจ้างงาน",
+   "col": [
+    "full-time employment",
+    "employment rate",
+    "find employment"
+   ],
+   "you": "What kinds of jobs are common where you live?",
+   "emoji": "💼",
+   "art": "f1:happy:holdR@sl | handbag@hR/4/6*0.7 ^city@152/112*1.3 arrowup@180/36*1"
+  },
+  {
+   "id": "engineering",
+   "word": "engineering",
+   "pos": "noun",
+   "en": "He studied [engineering] and now designs bridges.",
+   "def": "the work of designing and building machines or structures",
+   "th": "วิศวกรรม",
+   "col": [
+    "study engineering",
+    "civil engineering",
+    "engineering degree"
+   ],
+   "you": "Would you like to study engineering?",
+   "emoji": "🌉",
+   "art": "m3:happy:hold@sl | wrench@hC*0.8 ^bridge@146/116*1.2"
+  },
+  {
+   "id": "essential",
+   "word": "essential",
+   "pos": "adjective",
+   "en": "Water is [essential] on a long hike.",
+   "def": "completely necessary",
+   "th": "จำเป็นมาก ขาดไม่ได้",
+   "col": [
+    "absolutely essential",
+    "essential for",
+    "an essential part"
+   ],
+   "you": "What is essential in your bag every day?",
+   "emoji": "💧",
+   "art": "f5:happy:holdR@sl | bottle@hR/2/-8*1.4 ^mountain@150/126*1.4 check@176/50"
+  }
+ ]
+}

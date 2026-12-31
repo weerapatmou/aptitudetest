@@ -1,0 +1,250 @@
+{
+ "id": "b1-2-money",
+ "title": "Money and business 2",
+ "th": "เงินและธุรกิจ 2",
+ "emoji": "💰",
+ "bg": "#fff4e0",
+ "section": "b1",
+ "cards": [
+  {
+   "id": "financial",
+   "word": "financial",
+   "pos": "adjective",
+   "en": "They're having some [financial] problems this year.",
+   "def": "connected with money",
+   "th": "ทางการเงิน",
+   "col": [
+    "financial problems",
+    "financial advice",
+    "financial year"
+   ],
+   "you": "Who gives you financial advice?",
+   "emoji": "💸",
+   "art": "m3:worried:shrug | wallet@40/170*0.7 arrowdown@166/60*0.9 coins@166/168*0.6"
+  },
+  {
+   "id": "marketing",
+   "word": "marketing",
+   "pos": "noun",
+   "en": "She works in [marketing] for a phone company.",
+   "def": "the work of advertising and selling products",
+   "th": "การตลาด",
+   "col": [
+    "work in marketing",
+    "marketing team",
+    "digital marketing"
+   ],
+   "you": "Would you like to work in marketing?",
+   "emoji": "📣",
+   "art": "f5:happy:point@l | ^chart@150/80*1.1 horn@150/150*1.4~180"
+  },
+  {
+   "id": "invest",
+   "word": "invest",
+   "pos": "verb",
+   "en": "I want to [invest] some of my savings.",
+   "def": "put money into something to make more money later",
+   "th": "ลงทุน",
+   "col": [
+    "invest money",
+    "invest in",
+    "invest time"
+   ],
+   "you": "What would you invest in?",
+   "emoji": "📈",
+   "art": "m4:thinking:holdR@l | coins@hR/2/-4*0.7 chart@152/88*1.1 arrowup@182/40*0.7"
+  },
+  {
+   "id": "payment",
+   "word": "payment",
+   "pos": "noun",
+   "en": "You can make the [payment] by card or cash.",
+   "def": "money that you pay for something",
+   "th": "การชำระเงิน",
+   "col": [
+    "make a payment",
+    "monthly payment",
+    "card payment"
+   ],
+   "you": "How do you usually make payments?",
+   "emoji": "💳",
+   "art": "f1:happy:holdR | card@hR/4/-4*0.7 money@40/170*0.7"
+  },
+  {
+   "id": "percentage",
+   "word": "percentage",
+   "pos": "noun",
+   "en": "What [percentage] of your salary do you save?",
+   "def": "an amount shown as a part of 100",
+   "th": "เปอร์เซ็นต์ ร้อยละ",
+   "col": [
+    "a high percentage",
+    "a small percentage",
+    "percentage of"
+   ],
+   "you": "What percentage of your day do you spend on your phone?",
+   "emoji": "📊",
+   "art": "m2:curious:point@l | ^chart@150/96*1.2 t:20%@150/40*1.6"
+  },
+  {
+   "id": "luxury",
+   "word": "luxury",
+   "pos": "noun",
+   "en": "Staying in a five-star hotel is a real [luxury].",
+   "def": "something expensive and nice that you don't really need",
+   "th": "ความหรูหรา ของฟุ่มเฟือย",
+   "col": [
+    "a luxury hotel",
+    "a real luxury",
+    "live in luxury"
+   ],
+   "you": "What small luxury do you enjoy?",
+   "emoji": "💎",
+   "art": "f3:happy:wave@l | ^hotel@150/100*1.2 stars@150/36*0.8 sparkle@184/90"
+  },
+  {
+   "id": "growth",
+   "word": "growth",
+   "pos": "noun",
+   "en": "The company has seen fast [growth] this year.",
+   "def": "an increase in size or amount",
+   "th": "การเติบโต",
+   "col": [
+    "fast growth",
+    "economic growth",
+    "growth rate"
+   ],
+   "you": "What's growing fast in your town?",
+   "emoji": "🌱",
+   "art": "m5:happy:point@l | ^chart@150/92*1.2 plant@120/166*0.6 arrowup@182/44*0.8"
+  },
+  {
+   "id": "import",
+   "word": "import",
+   "pos": "verb",
+   "en": "Thailand [imports] a lot of oil from other countries.",
+   "def": "buy things from another country and bring them in",
+   "th": "นำเข้า",
+   "col": [
+    "import goods",
+    "imported food",
+    "import from"
+   ],
+   "you": "What imported food do you buy?",
+   "emoji": "🚢",
+   "art": "m1:happy:point@l | boat@150/150*1.3 box@150/118*0.6 arrowleft@150/76*0.8"
+  },
+  {
+   "id": "leading",
+   "word": "leading",
+   "pos": "adjective",
+   "en": "She's one of the [leading] experts on climate.",
+   "def": "most important or most successful",
+   "th": "ชั้นนำ อันดับต้น ๆ",
+   "col": [
+    "a leading company",
+    "a leading role",
+    "leading expert"
+   ],
+   "you": "What's a leading company in your country?",
+   "emoji": "🏆",
+   "art": "f2:happy:holdR | trophy@hR/2/-6*0.8 t:No.1@166/50*1.1"
+  },
+  {
+   "id": "loss",
+   "word": "loss",
+   "pos": "noun",
+   "en": "The shop made a big [loss] last year.",
+   "def": "losing money, or losing something",
+   "th": "การขาดทุน ความสูญเสีย",
+   "col": [
+    "make a loss",
+    "weight loss",
+    "a big loss"
+   ],
+   "you": "What would you do if your business made a loss?",
+   "emoji": "📉",
+   "art": "od:sorry:shrug@l | ^boarddown@150/90*1.2 coins@150/168*0.9"
+  },
+  {
+   "id": "living",
+   "word": "living",
+   "pos": "noun",
+   "en": "What do you do for a [living]?",
+   "def": "the work you do to earn money",
+   "th": "การเลี้ยงชีพ อาชีพ",
+   "col": [
+    "make a living",
+    "earn a living",
+    "for a living"
+   ],
+   "you": "What would you like to do for a living?",
+   "emoji": "💼",
+   "art": "m3:curious@l,f4:happy:point@r! | question@side*0.7 cap@top1/0/10*0.9"
+  },
+  {
+   "id": "lack",
+   "word": "lack",
+   "pos": "noun",
+   "en": "I'm tired because of a [lack] of sleep.",
+   "def": "not having enough of something",
+   "th": "การขาด ความขาดแคลน",
+   "col": [
+    "a lack of",
+    "lack of sleep",
+    "lack of money"
+   ],
+   "you": "What do you lack most: time, sleep or money?",
+   "emoji": "😴",
+   "art": "m2:sorry:down:sleep | zzz@side*0.7 battery@166/60*0.7"
+  },
+  {
+   "id": "limit",
+   "word": "limit",
+   "pos": "noun",
+   "en": "The speed [limit] on this road is 90.",
+   "def": "the largest amount allowed",
+   "th": "ขีดจำกัด ลิมิต",
+   "col": [
+    "speed limit",
+    "time limit",
+    "know your limits"
+   ],
+   "you": "Do you always stay under the speed limit?",
+   "emoji": "🚦",
+   "art": "m4:happy:wave@l | car@150/170*0.8 ring@150/72*1.2 t:90@150/72*1.4"
+  },
+  {
+   "id": "fixed",
+   "word": "fixed",
+   "pos": "adjective",
+   "en": "The taxi to the airport has a [fixed] price.",
+   "def": "set and not changing",
+   "th": "คงที่ ตายตัว",
+   "col": [
+    "fixed price",
+    "fixed time",
+    "fixed rate"
+   ],
+   "you": "Do you prefer a fixed price or bargaining?",
+   "emoji": "🚕",
+   "art": "f1:happy:holdR@l | taxi@152/164*1.1 t:500_B@152/96*1.2 lock@182/60*0.5"
+  },
+  {
+   "id": "plus",
+   "word": "plus",
+   "pos": "preposition",
+   "en": "It's 300 baht [plus] tax.",
+   "def": "and also; added to",
+   "th": "บวก รวมกับ",
+   "col": [
+    "plus tax",
+    "plus one",
+    "two plus two"
+   ],
+   "you": "What's 25 plus 17?",
+   "emoji": "➕",
+   "art": "m5:curious:point@l | t:300@150/70*1.5 t:+_tax@150/112*1.1"
+  }
+ ]
+}

@@ -1,0 +1,389 @@
+{
+ "id": "a2-4-work",
+ "title": "Work and ideas",
+ "th": "งานและความคิด",
+ "emoji": "💼",
+ "bg": "#eef1f7",
+ "section": "a2",
+ "cards": [
+  {
+   "id": "salary",
+   "word": "salary",
+   "pos": "noun",
+   "en": "She got a higher [salary] at her new job.",
+   "def": "the money you get each month for your job",
+   "th": "เงินเดือน",
+   "col": [
+    "a good salary",
+    "salary increase"
+   ],
+   "you": "What job do you think has a good salary?",
+   "emoji": "💰",
+   "art": "f2:happy:hold | money@hC/0/-4*0.9 arrowup@160/60 coins@40/170*0.7"
+  },
+  {
+   "id": "sale",
+   "word": "sale",
+   "pos": "noun",
+   "en": "These shoes were on [sale] for half price.",
+   "def": "a time when a shop sells things cheaper",
+   "th": "ลดราคา การขาย",
+   "col": [
+    "on sale",
+    "a big sale",
+    "for sale"
+   ],
+   "you": "What did you buy on sale recently?",
+   "emoji": "🏷️",
+   "art": "f4:excited:point@sl | ^shopfront@140/90*1.3 t:50%_OFF@140/160*1.1"
+  },
+  {
+   "id": "save",
+   "word": "save",
+   "pos": "verb",
+   "en": "I'm [saving] money for a new car.",
+   "def": "keep money so you can use it later",
+   "th": "เก็บ (เงิน) ประหยัด",
+   "col": [
+    "save money",
+    "save up for",
+    "save time"
+   ],
+   "you": "What are you saving money for?",
+   "emoji": "🐷",
+   "art": "m3:happy:holdR | coins@hR/2/-4*0.6 pig@156/162*1 think@158/42 car@158/40*0.5"
+  },
+  {
+   "id": "search",
+   "word": "search",
+   "pos": "verb",
+   "en": "I [searched] everywhere for my keys.",
+   "def": "look carefully to find something",
+   "th": "ค้นหา",
+   "col": [
+    "search for",
+    "search online"
+   ],
+   "you": "What do you often search for?",
+   "emoji": "🔍",
+   "art": "m2:worried:out | ^sofa@100/170*1.4 think@158/44 key@158/42*0.6 question@182/20*0.8"
+  },
+  {
+   "id": "service",
+   "word": "service",
+   "pos": "noun",
+   "en": "The [service] at this restaurant is excellent.",
+   "def": "the way staff help customers",
+   "th": "บริการ",
+   "col": [
+    "good service",
+    "customer service"
+   ],
+   "you": "Where have you had great service?",
+   "emoji": "🛎️",
+   "art": "m1:happy:hold@l,f2:happy@r! | tray@hC/0/-4*0.8 star@130/30*0.6 star@150/30*0.6 star@170/30*0.6"
+  },
+  {
+   "id": "serve",
+   "word": "serve",
+   "pos": "verb",
+   "en": "Breakfast is [served] from six to ten.",
+   "def": "give food or drink to people",
+   "th": "เสิร์ฟ บริการ",
+   "col": [
+    "serve food",
+    "serve breakfast"
+   ],
+   "you": "What time is breakfast served at your favourite hotel?",
+   "emoji": "🍽️",
+   "art": "f4:happy:hold | tray@hC/0/-4*1.1 teacup@hC/0/-14*0.7 clock@160/50*0.7"
+  },
+  {
+   "id": "task",
+   "word": "task",
+   "pos": "noun",
+   "en": "My first [task] today is to answer emails.",
+   "def": "a piece of work you have to do",
+   "th": "งาน ภารกิจ",
+   "col": [
+    "a simple task",
+    "daily tasks",
+    "finish a task"
+   ],
+   "you": "What is your first task each morning?",
+   "emoji": "✅",
+   "art": "m4:thinking:hold | clipboard@hC/0/-4*0.8 mail@160/50*0.7"
+  },
+  {
+   "id": "teaching",
+   "word": "teaching",
+   "pos": "noun",
+   "en": "She loves [teaching] young children.",
+   "def": "the job of helping people learn",
+   "th": "การสอน",
+   "col": [
+    "teaching job",
+    "teaching English"
+   ],
+   "you": "Would you enjoy teaching?",
+   "emoji": "👩‍🏫",
+   "art": "f3:happy:point@l | ^board@150/90*1.3"
+  },
+  {
+   "id": "technology",
+   "word": "technology",
+   "pos": "noun",
+   "en": "New [technology] changes how we work.",
+   "def": "machines and computers made with science",
+   "th": "เทคโนโลยี",
+   "col": [
+    "new technology",
+    "modern technology"
+   ],
+   "you": "What technology do you use every day?",
+   "emoji": "💻",
+   "art": "m2:excited:hold | laptop@hC/0/-4*0.8 phone@40/60*0.6 download@160/50*0.7"
+  },
+  {
+   "id": "system",
+   "word": "system",
+   "pos": "noun",
+   "en": "The booking [system] is down right now.",
+   "def": "a set of parts or steps that work together",
+   "th": "ระบบ",
+   "col": [
+    "computer system",
+    "booking system"
+   ],
+   "you": "What system do you use at work?",
+   "emoji": "🖥️",
+   "art": "f1:annoyed:out@sl | monitor@145/140*1.2 cross@145/130*0.8"
+  },
+  {
+   "id": "support",
+   "word": "support",
+   "pos": "verb",
+   "en": "My family always [supports] my dream to fly.",
+   "def": "help and encourage someone",
+   "th": "สนับสนุน",
+   "col": [
+    "support my dream",
+    "support each other"
+   ],
+   "you": "Who supports you the most?",
+   "emoji": "🤝",
+   "art": "od:happy:up@sl,m1:excited:up@sc,om:happy:wave@sr | plane@100/36*0.9 heart@40/50*0.5"
+  },
+  {
+   "id": "succeed",
+   "word": "succeed",
+   "pos": "verb",
+   "en": "If you work hard, you will [succeed].",
+   "def": "do what you tried to do",
+   "th": "ประสบความสำเร็จ",
+   "col": [
+    "succeed in",
+    "try to succeed"
+   ],
+   "you": "What do you want to succeed in?",
+   "emoji": "🏅",
+   "art": "f5:happy:up@sl | stairs@140/150*1.8 trophy@156/90*0.7"
+  },
+  {
+   "id": "successful",
+   "word": "successful",
+   "pos": "adjective",
+   "en": "Her new business is very [successful].",
+   "def": "getting good results",
+   "th": "ประสบความสำเร็จ",
+   "col": [
+    "a successful business",
+    "very successful"
+   ],
+   "you": "Who do you know who is successful?",
+   "emoji": "📈",
+   "art": "f4:happy:point@l | ^board@150/96*1.3 coins@150/160*0.8"
+  },
+  {
+   "id": "survey",
+   "word": "survey",
+   "pos": "noun",
+   "en": "Please fill out this short [survey] after your flight.",
+   "def": "a set of questions to learn what people think",
+   "th": "แบบสำรวจ",
+   "col": [
+    "fill out a survey",
+    "online survey"
+   ],
+   "you": "Do you answer surveys?",
+   "emoji": "📋",
+   "art": "f3:happy:hold | clipboard@hC/0/-4*0.9 pen@hC/14/-8*0.6 plane@160/50*0.6"
+  },
+  {
+   "id": "strategy",
+   "word": "strategy",
+   "pos": "noun",
+   "en": "We need a better [strategy] to win the game.",
+   "def": "a plan to reach a goal",
+   "th": "กลยุทธ์ แผน",
+   "col": [
+    "a good strategy",
+    "business strategy"
+   ],
+   "you": "What's your strategy for learning English?",
+   "emoji": "♟️",
+   "art": "m3:thinking:point@l | ^board@150/90*1.4 bulb@top/0/-12*0.6"
+  },
+  {
+   "id": "structure",
+   "word": "structure",
+   "pos": "noun",
+   "en": "The [structure] of the bridge is very strong.",
+   "def": "the way the parts of something are put together",
+   "th": "โครงสร้าง",
+   "col": [
+    "the structure of",
+    "sentence structure"
+   ],
+   "you": "What strong structure have you seen?",
+   "emoji": "🌉",
+   "art": "| bridge@100/130*2.2 check@170/50"
+  },
+  {
+   "id": "source",
+   "word": "source",
+   "pos": "noun",
+   "en": "The sun is a natural [source] of energy.",
+   "def": "where something comes from",
+   "th": "แหล่ง ที่มา",
+   "col": [
+    "a source of",
+    "energy source"
+   ],
+   "you": "What is your main source of news?",
+   "emoji": "☀️",
+   "art": "| sun@50/60 arrowright@100/100 bulb@150/140"
+  },
+  {
+   "id": "unit",
+   "word": "unit",
+   "pos": "noun",
+   "en": "A metre is a [unit] of length.",
+   "def": "a fixed amount used for measuring",
+   "th": "หน่วย",
+   "col": [
+    "unit of length",
+    "unit of money"
+   ],
+   "you": "What units do you use for distance?",
+   "emoji": "📏",
+   "art": "| ruler@100/120*2 t:1_m@100/80*1.4"
+  },
+  {
+   "id": "solution",
+   "word": "solution",
+   "pos": "noun",
+   "en": "We need to find a [solution] to this problem.",
+   "def": "a way to fix a problem",
+   "th": "วิธีแก้ปัญหา ทางออก",
+   "col": [
+    "find a solution",
+    "a simple solution"
+   ],
+   "you": "How do you find solutions to problems?",
+   "emoji": "💡",
+   "art": "m1:happy:up | bulb@top/0/-14*0.9 check@160/60*0.8"
+  },
+  {
+   "id": "solve",
+   "word": "solve",
+   "pos": "verb",
+   "en": "I [solved] the math problem in two minutes.",
+   "def": "find the answer to a problem",
+   "th": "แก้ (ปัญหา โจทย์)",
+   "col": [
+    "solve a problem",
+    "solve a puzzle"
+   ],
+   "you": "What problem did you solve this week?",
+   "emoji": "🧮",
+   "art": "f2:happy:point@l | t:5×4=20@150/60*1.3 check@150/110*0.9"
+  },
+  {
+   "id": "suggest",
+   "word": "suggest",
+   "pos": "verb",
+   "en": "Can you [suggest] a good restaurant near here?",
+   "def": "give an idea for someone to think about",
+   "th": "แนะนำ เสนอแนะ",
+   "col": [
+    "suggest a place",
+    "I suggest that"
+   ],
+   "you": "What restaurant would you suggest to a visitor?",
+   "emoji": "🍜",
+   "art": "m1:thinking@l,f2:happy:point@r! | say@side1*0.9 meal@side1/0/-2*0.4"
+  },
+  {
+   "id": "suggestion",
+   "word": "suggestion",
+   "pos": "noun",
+   "en": "Do you have any [suggestions] for my trip?",
+   "def": "an idea you give someone",
+   "th": "คำแนะนำ ข้อเสนอแนะ",
+   "col": [
+    "make a suggestion",
+    "any suggestions"
+   ],
+   "you": "What suggestion would you give a new student?",
+   "emoji": "🗺️",
+   "art": "f3:curious:hold@l,m2:happy:point@r! | map@hC*0.6 say@side1*0.9 bulb@side1/0/-2*0.4"
+  },
+  {
+   "id": "thinking",
+   "word": "thinking",
+   "pos": "noun",
+   "en": "Good [thinking]! That's a great idea.",
+   "def": "using your mind to have ideas",
+   "th": "การคิด ความคิด",
+   "col": [
+    "good thinking",
+    "positive thinking"
+   ],
+   "you": "When do you do your best thinking?",
+   "emoji": "🧠",
+   "art": "f2:happy:wave@l,m3:happy:chest@r! | bulb@top1/0/-12*0.6 check@100/30*0.7"
+  },
+  {
+   "id": "thought",
+   "word": "thought",
+   "pos": "noun",
+   "en": "I had a [thought] about our holiday.",
+   "def": "an idea in your mind",
+   "th": "ความคิด",
+   "col": [
+    "a happy thought",
+    "have a thought"
+   ],
+   "you": "What thought makes you happy?",
+   "emoji": "💭",
+   "art": "f4:thinking | think@156/46 island@156/44*0.35"
+  },
+  {
+   "id": "term",
+   "word": "term",
+   "pos": "noun",
+   "en": "The new school [term] starts in May.",
+   "def": "one part of the school year",
+   "th": "ภาคเรียน เทอม",
+   "col": [
+    "school term",
+    "next term",
+    "end of term"
+   ],
+   "you": "When does the school term start in your country?",
+   "emoji": "🏫",
+   "art": "m5:happy:holdR@sl | ^school@150/96*1.4 backpack@hR*0.6 calendar@40/40*0.6"
+  }
+ ]
+}

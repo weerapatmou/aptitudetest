@@ -1,0 +1,378 @@
+{
+ "id": "a1-2-study",
+ "title": "Study and work",
+ "th": "การเรียนและการทำงาน",
+ "emoji": "📚",
+ "bg": "#eef1f7",
+ "section": "a1",
+ "cards": [
+  {
+   "id": "exam",
+   "word": "exam",
+   "pos": "noun",
+   "en": "I have a big [exam] next Monday.",
+   "def": "a test of what you know",
+   "th": "การสอบ",
+   "col": [
+    "pass an exam",
+    "fail an exam",
+    "final exam"
+   ],
+   "you": "When was your last exam?",
+   "emoji": "📝",
+   "art": "f1:worried:hold | papers@hC/0/-4*0.8 calendar@164/56*0.7 sweat@side"
+  },
+  {
+   "id": "example",
+   "word": "example",
+   "pos": "noun",
+   "en": "Can you give me an [example]?",
+   "def": "one thing that shows what others are like",
+   "th": "ตัวอย่าง",
+   "col": [
+    "for example",
+    "give an example"
+   ],
+   "you": "Can you give an example of a healthy breakfast?",
+   "emoji": "💡",
+   "art": "m2:curious:wave@l,f4:happy:point@r! | ^board@100/46*0.8"
+  },
+  {
+   "id": "explain",
+   "word": "explain",
+   "pos": "verb",
+   "en": "Could you [explain] that again, please?",
+   "def": "make something clear and easy to understand",
+   "th": "อธิบาย",
+   "col": [
+    "explain why",
+    "explain the rules"
+   ],
+   "you": "What's hard for you to explain in English?",
+   "emoji": "🧑‍🏫",
+   "art": "f2:happy:point@r! | ^board@56/96*1.4"
+  },
+  {
+   "id": "fact",
+   "word": "fact",
+   "pos": "noun",
+   "en": "Is that a [fact] or just your opinion?",
+   "def": "something that is true",
+   "th": "ข้อเท็จจริง",
+   "col": [
+    "in fact",
+    "a fun fact",
+    "the fact that"
+   ],
+   "you": "What's a fun fact you know?",
+   "emoji": "✅",
+   "art": "m4:thinking@l,f5:curious@r! | check@76/30*0.9 question@124/30*0.9"
+  },
+  {
+   "id": "false",
+   "word": "false",
+   "pos": "adjective",
+   "en": "Read each sentence and write true or [false].",
+   "def": "not true",
+   "th": "ผิด ไม่จริง",
+   "col": [
+    "true or false",
+    "false information"
+   ],
+   "you": "Can you tell false news from real news?",
+   "emoji": "❌",
+   "art": "f3:thinking@l | clipboard@150/136*1.4 cross@150/52*1.3"
+  },
+  {
+   "id": "geography",
+   "word": "geography",
+   "pos": "noun",
+   "en": "[Geography] was my favorite subject at school.",
+   "def": "the study of countries, maps, mountains and rivers",
+   "th": "ภูมิศาสตร์",
+   "col": [
+    "geography class",
+    "world geography"
+   ],
+   "you": "What did you like about geography at school?",
+   "emoji": "🌍",
+   "art": "m3:happy:point@l | globe@150/130*1.3 map@150/56*0.8"
+  },
+  {
+   "id": "homework",
+   "word": "homework",
+   "pos": "noun",
+   "en": "Have you finished your [homework]?",
+   "def": "school work you do at home",
+   "th": "การบ้าน",
+   "col": [
+    "do homework",
+    "finish homework"
+   ],
+   "you": "Did you do your homework on time as a kid?",
+   "emoji": "📚",
+   "art": "om:annoyed:point@l,f1:sorry:chest@r! | books@100/174*0.8"
+  },
+  {
+   "id": "information",
+   "word": "information",
+   "pos": "noun",
+   "en": "You can find more [information] on our website.",
+   "def": "facts about something",
+   "th": "ข้อมูล",
+   "col": [
+    "more information",
+    "information desk"
+   ],
+   "you": "Where do you get travel information?",
+   "emoji": "ℹ️",
+   "art": "m2:happy@l | laptop@150/156*1.5 file@150/86*1.1"
+  },
+  {
+   "id": "language",
+   "word": "language",
+   "pos": "noun",
+   "en": "How many [languages] can you speak?",
+   "def": "a system of words people use to talk",
+   "th": "ภาษา",
+   "col": [
+    "learn a language",
+    "foreign language",
+    "body language"
+   ],
+   "you": "What languages do you speak?",
+   "emoji": "🗣️",
+   "art": "f4:happy@l,m1:happy@r! | say@56/34*0.9 t:Hola@56/32*0.7 say@146/34*0.9 t:Ciao@146/32*0.7"
+  },
+  {
+   "id": "learn",
+   "word": "learn",
+   "pos": "verb",
+   "en": "I'm trying to [learn] English with pictures.",
+   "def": "get new knowledge or a skill",
+   "th": "เรียนรู้",
+   "col": [
+    "learn English",
+    "learn how to",
+    "learn from"
+   ],
+   "you": "What are you learning right now?",
+   "emoji": "📖",
+   "art": "m5:happy:hold | bookopen@hC/0/-6*0.9 bulb@top/0/-16*0.7"
+  },
+  {
+   "id": "lesson",
+   "word": "lesson",
+   "pos": "noun",
+   "en": "I have a piano [lesson] every Saturday.",
+   "def": "a time when someone teaches you something",
+   "th": "บทเรียน คาบเรียน",
+   "col": [
+    "piano lesson",
+    "take lessons"
+   ],
+   "you": "What lessons did you take as a kid?",
+   "emoji": "🎹",
+   "art": "f1:happy@sl | ^piano@140/140*1.4 note@172/50"
+  },
+  {
+   "id": "letter",
+   "word": "letter",
+   "pos": "noun",
+   "en": "I wrote a [letter] to my grandma.",
+   "def": "a written message you send by post",
+   "th": "จดหมาย",
+   "col": [
+    "write a letter",
+    "send a letter"
+   ],
+   "you": "When did you last write a letter?",
+   "emoji": "✉️",
+   "art": "m3:happy:holdR | envelope@hR/0/-10*0.9 heart@162/60*0.6"
+  },
+  {
+   "id": "library",
+   "word": "library",
+   "pos": "noun",
+   "en": "I study at the [library] after class.",
+   "def": "a place where you can read and borrow books",
+   "th": "ห้องสมุด",
+   "col": [
+    "public library",
+    "library card"
+   ],
+   "you": "Do you study better at home or in a library?",
+   "emoji": "📚",
+   "art": "f2:happy:hold@l | book@hC*0.6 ^library@150/110*1.2"
+  },
+  {
+   "id": "list",
+   "word": "list",
+   "pos": "noun",
+   "en": "I always make a shopping [list].",
+   "def": "things written one under another",
+   "th": "รายการ",
+   "col": [
+    "shopping list",
+    "to-do list",
+    "make a list"
+   ],
+   "you": "What's on your to-do list today?",
+   "emoji": "📋",
+   "art": "m4:thinking:hold | notepad@hC/0/-6*0.9 shopbag@164/170*0.6"
+  },
+  {
+   "id": "magazine",
+   "word": "magazine",
+   "pos": "noun",
+   "en": "I read a [magazine] on the flight.",
+   "def": "a thin book with pictures and stories that comes out often",
+   "th": "นิตยสาร",
+   "col": [
+    "read a magazine",
+    "fashion magazine"
+   ],
+   "you": "What magazine or website do you read?",
+   "emoji": "📰",
+   "art": "f5:happy:hold | magazine@hC/0/-6*0.9 ^planewindow@166/70*0.7"
+  },
+  {
+   "id": "job",
+   "word": "job",
+   "pos": "noun",
+   "en": "My sister got a new [job] at the airport.",
+   "def": "work you do for money",
+   "th": "งาน อาชีพ",
+   "col": [
+    "get a job",
+    "part-time job",
+    "dream job"
+   ],
+   "you": "What's your dream job?",
+   "emoji": "💼",
+   "art": "f3:excited:up@l | ^tower@156/96*1.1 plane@150/172*0.6 confetti@60/30"
+  },
+  {
+   "id": "interview",
+   "word": "interview",
+   "pos": "noun",
+   "en": "I have a job [interview] tomorrow morning.",
+   "def": "a meeting where someone asks you questions, for example for a job",
+   "th": "การสัมภาษณ์",
+   "col": [
+    "job interview",
+    "interview for"
+   ],
+   "you": "How do you prepare for an interview?",
+   "emoji": "🤝",
+   "art": "m2:neutral@l,f4:happy:holdR@r! | table@100/184*1.6 papers@hR1*0.6"
+  },
+  {
+   "id": "email",
+   "word": "email",
+   "pos": "noun",
+   "en": "I'll send you an [email] with the details.",
+   "def": "a message you send over the internet",
+   "th": "อีเมล",
+   "col": [
+    "send an email",
+    "check your email"
+   ],
+   "you": "How many emails do you get a day?",
+   "emoji": "📧",
+   "art": "f1:happy@l | laptop@150/158*1.4 mail@150/76*1.2"
+  },
+  {
+   "id": "form",
+   "word": "form",
+   "pos": "noun",
+   "en": "Please fill in this [form] and sign at the bottom.",
+   "def": "a paper or page with spaces to write answers",
+   "th": "แบบฟอร์ม",
+   "col": [
+    "fill in a form",
+    "application form"
+   ],
+   "you": "What form did you last fill in?",
+   "emoji": "📄",
+   "art": "m5:neutral:holdR | clipboard@hR/0/-12*0.9 pen@162/120*0.7"
+  },
+  {
+   "id": "internet",
+   "word": "internet",
+   "pos": "noun",
+   "en": "The [internet] is really slow today.",
+   "def": "the worldwide network that connects computers",
+   "th": "อินเทอร์เน็ต",
+   "col": [
+    "on the internet",
+    "internet connection"
+   ],
+   "you": "How many hours a day are you on the internet?",
+   "emoji": "🌐",
+   "art": "m1:annoyed@l | laptop@150/158*1.4 signal@150/80*1.2"
+  },
+  {
+   "id": "idea",
+   "word": "idea",
+   "pos": "noun",
+   "en": "I have an [idea]! Let's go camping.",
+   "def": "a thought or plan in your mind",
+   "th": "ความคิด ไอเดีย",
+   "col": [
+    "good idea",
+    "no idea",
+    "great idea"
+   ],
+   "you": "What's your best idea for this weekend?",
+   "emoji": "💡",
+   "art": "f2:excited:up | bulb@top/0/-16*0.9 sparkle@40/60"
+  },
+  {
+   "id": "improve",
+   "word": "improve",
+   "pos": "verb",
+   "en": "I want to [improve] my English this year.",
+   "def": "make something better",
+   "th": "พัฒนา ปรับปรุงให้ดีขึ้น",
+   "col": [
+    "improve your English",
+    "improve skills"
+   ],
+   "you": "What skill do you want to improve?",
+   "emoji": "📈",
+   "art": "m3:happy:point@l | chart@150/120*1.3 arrowup@182/60*0.9"
+  },
+  {
+   "id": "include",
+   "word": "include",
+   "pos": "verb",
+   "en": "Does the price [include] breakfast?",
+   "def": "have something as a part",
+   "th": "รวม",
+   "col": [
+    "include breakfast",
+    "tax included"
+   ],
+   "you": "What does your phone plan include?",
+   "emoji": "🍳",
+   "art": "f4:curious@l | ^hotel@156/100*1 toast@122/168*0.9 egg@178/170*0.9 question@side"
+  },
+  {
+   "id": "main",
+   "word": "main",
+   "pos": "adjective",
+   "en": "The [main] entrance is over there.",
+   "def": "most important; biggest",
+   "th": "หลัก",
+   "col": [
+    "main entrance",
+    "main reason",
+    "main road"
+   ],
+   "you": "What's the main reason you want to learn English?",
+   "emoji": "🚪",
+   "art": "m4:happy:point@l | ^door@150/112*2 star@150/34*0.7"
+  }
+ ]
+}

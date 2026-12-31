@@ -1,0 +1,234 @@
+{
+ "id": "b1-2-health",
+ "title": "Body, health and sport",
+ "th": "ร่างกาย สุขภาพ และกีฬา",
+ "emoji": "💪",
+ "bg": "#e8f3fb",
+ "section": "b1",
+ "cards": [
+  {
+   "id": "fitness",
+   "word": "fitness",
+   "pos": "noun",
+   "en": "I go to the gym to improve my [fitness].",
+   "def": "how strong and healthy your body is",
+   "th": "ความฟิต สมรรถภาพร่างกาย",
+   "col": [
+    "fitness centre",
+    "physical fitness",
+    "fitness test"
+   ],
+   "you": "What do you do to keep fit?",
+   "emoji": "🏋️",
+   "art": "m3:happy:up | dumbbell@hR*0.6 dumbbell@hL*0.6 sweat@side*0.6"
+  },
+  {
+   "id": "muscle",
+   "word": "muscle",
+   "pos": "noun",
+   "en": "My leg [muscles] hurt after the run yesterday.",
+   "def": "the parts inside your body that help you move",
+   "th": "กล้ามเนื้อ",
+   "col": [
+    "leg muscles",
+    "build muscle",
+    "pull a muscle"
+   ],
+   "you": "Which muscles hurt after exercise?",
+   "emoji": "💪",
+   "art": "m5:sorry:down | ouch@knee*0.8 sweat@side*0.6 shoe@164/176*0.6"
+  },
+  {
+   "id": "lip",
+   "word": "lip",
+   "pos": "noun",
+   "en": "My [lips] get dry in cold weather.",
+   "def": "the two soft edges of your mouth",
+   "th": "ริมฝีปาก",
+   "col": [
+    "dry lips",
+    "bite your lip",
+    "upper lip"
+   ],
+   "you": "What do you use for dry lips?",
+   "emoji": "👄",
+   "art": "f2:sorry:face | pointer@mouth/22/0*0.5 cold@side"
+  },
+  {
+   "id": "injure",
+   "word": "injure",
+   "pos": "verb",
+   "en": "He [injured] his knee playing football.",
+   "def": "hurt part of your body",
+   "th": "ทำให้บาดเจ็บ",
+   "col": [
+    "injure your back",
+    "injure yourself",
+    "badly injured"
+   ],
+   "you": "Have you ever injured yourself doing sport?",
+   "emoji": "🤕",
+   "art": "m1:sorry:down | bandage@knee*0.8 ouch@knee/10/-6*0.6 ball@164/172*0.7"
+  },
+  {
+   "id": "injured",
+   "word": "injured",
+   "pos": "adjective",
+   "en": "The [injured] player was helped off the field.",
+   "def": "hurt in an accident or attack",
+   "th": "ที่ได้รับบาดเจ็บ",
+   "col": [
+    "an injured player",
+    "seriously injured",
+    "get injured"
+   ],
+   "you": "Have you ever been injured?",
+   "emoji": "🩹",
+   "art": "m4:sorry@l,f3:worried:chest@r! | bandage@head*0.6 bandage@knee*0.6 ball@100/178*0.5"
+  },
+  {
+   "id": "mental",
+   "word": "mental",
+   "pos": "adjective",
+   "en": "Taking breaks is good for your [mental] health.",
+   "def": "connected with the mind",
+   "th": "ทางจิตใจ",
+   "col": [
+    "mental health",
+    "mental strength",
+    "mental effort"
+   ],
+   "you": "What do you do for your mental health?",
+   "emoji": "🧠",
+   "art": "f4:happy:sleep@sc | heart@top*0.6 teacup@156/170*0.7 plant@40/160*0.8"
+  },
+  {
+   "id": "operation",
+   "word": "operation",
+   "pos": "noun",
+   "en": "My grandpa had an [operation] on his heart last year.",
+   "def": "when a doctor cuts open the body to repair something",
+   "th": "การผ่าตัด",
+   "col": [
+    "have an operation",
+    "a heart operation",
+    "after the operation"
+   ],
+   "you": "Have you ever had an operation?",
+   "emoji": "🏥",
+   "art": "od:happy@l | ^hospital@150/110*1.4 heart@150/40*0.6"
+  },
+  {
+   "id": "painful",
+   "word": "painful",
+   "pos": "adjective",
+   "en": "My tooth is really [painful]. I need a dentist.",
+   "def": "hurting a lot",
+   "th": "เจ็บปวด",
+   "col": [
+    "a painful tooth",
+    "very painful",
+    "a painful experience"
+   ],
+   "you": "When did you last go to the dentist?",
+   "emoji": "🦷",
+   "art": "m2:sorry:face | ouch@side*0.8 tear@side/-6/14*0.6"
+  },
+  {
+   "id": "pale",
+   "word": "pale",
+   "pos": "adjective",
+   "en": "You look [pale]. Are you feeling OK?",
+   "def": "having less colour in your face than usual",
+   "th": "หน้าซีด",
+   "col": [
+    "look pale",
+    "go pale",
+    "pale skin"
+   ],
+   "you": "What do you do when you feel sick?",
+   "emoji": "😶",
+   "art": "f1:curious@l,m3:sorry:gloom@r! | sweat@side1*0.6 question@side*0.6"
+  },
+  {
+   "id": "kick",
+   "word": "kick",
+   "pos": "verb",
+   "en": "He [kicked] the ball into the goal.",
+   "def": "hit something with your foot",
+   "th": "เตะ",
+   "col": [
+    "kick the ball",
+    "kick off",
+    "a free kick"
+   ],
+   "you": "Did you play football at school?",
+   "emoji": "⚽",
+   "art": "m5:excited:out~-10 | ball@164/150*0.8 lines@130/150*0.7"
+  },
+  {
+   "id": "net",
+   "word": "net",
+   "pos": "noun",
+   "en": "The ball went straight into the [net].",
+   "def": "a piece of material with holes, used in sports or for catching fish",
+   "th": "ตาข่าย",
+   "col": [
+    "tennis net",
+    "fishing net",
+    "into the net"
+   ],
+   "you": "Which sport with a net do you like?",
+   "emoji": "🏀",
+   "art": "m3:happy:up@l | ^hoop@150/60*1.2 basketball@150/90*0.6"
+  },
+  {
+   "id": "leisure",
+   "word": "leisure",
+   "pos": "noun",
+   "en": "What do you do in your [leisure] time?",
+   "def": "time when you are not working and can relax",
+   "th": "ยามว่าง เวลาพักผ่อน",
+   "col": [
+    "leisure time",
+    "leisure activities",
+    "at your leisure"
+   ],
+   "you": "What's your favourite leisure activity?",
+   "emoji": "🏖️",
+   "art": "m4:happy:sleep@sc | ^beachset@100/140*1.6 sunglasses@eyes*0.6"
+  },
+  {
+   "id": "force",
+   "word": "force",
+   "pos": "verb",
+   "en": "Don't [force] yourself to run if your leg hurts.",
+   "def": "make yourself or someone do something they don't want to",
+   "th": "ฝืน บังคับ",
+   "col": [
+    "force yourself",
+    "force someone to",
+    "force open"
+   ],
+   "you": "Do you ever force yourself to exercise?",
+   "emoji": "😣",
+   "art": "m1:worried:out~8 | ouch@knee*0.7 sweat@side*0.7 lines@30/130*0.8"
+  },
+  {
+   "id": "length",
+   "word": "length",
+   "pos": "noun",
+   "en": "The pool is twenty-five metres in [length].",
+   "def": "how long something is from one end to the other",
+   "th": "ความยาว",
+   "col": [
+    "full length",
+    "in length",
+    "the length of"
+   ],
+   "you": "How long is the pool you swim in?",
+   "emoji": "📏",
+   "art": "f5:happy:point@sl | pool@130/168*1.3 t:25_m@130/120*1.1"
+  }
+ ]
+}

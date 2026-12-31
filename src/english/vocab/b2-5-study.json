@@ -1,0 +1,340 @@
+{
+ "id": "b2-5-study",
+ "title": "Study, ideas and research",
+ "th": "การเรียน ความคิด และงานวิจัย",
+ "emoji": "📚",
+ "bg": "#f3eefb",
+ "section": "b2",
+ "cards": [
+  {
+   "id": "scholar",
+   "word": "scholar",
+   "pos": "noun",
+   "en": "She's a respected [scholar] of Thai history.",
+   "def": "a person who studies a subject very deeply",
+   "th": "นักวิชาการ ผู้รู้",
+   "col": [
+    "a respected scholar",
+    "a young scholar"
+   ],
+   "you": "Which subject would you like to study deeply?",
+   "emoji": "📜",
+   "art": "om:thinking:hold@sl | bookopen@hC*0.9 ^library@150/96*1.5"
+  },
+  {
+   "id": "scholarship",
+   "word": "scholarship",
+   "pos": "noun",
+   "en": "He won a [scholarship] to study in Japan.",
+   "def": "money given to a student to pay for their studies",
+   "th": "ทุนการศึกษา",
+   "col": [
+    "win a scholarship",
+    "full scholarship"
+   ],
+   "you": "Would you apply for a scholarship abroad?",
+   "emoji": "🎓",
+   "art": "m1:excited:up@sl | ^school@150/96*1.4 coins@150/162*0.9 confetti@100/36"
+  },
+  {
+   "id": "questionnaire",
+   "word": "questionnaire",
+   "pos": "noun",
+   "en": "Please fill in this short [questionnaire] after the course.",
+   "def": "a list of questions people answer to give information",
+   "th": "แบบสอบถาม",
+   "col": [
+    "fill in a questionnaire",
+    "a short questionnaire"
+   ],
+   "you": "Do you ever fill in questionnaires?",
+   "emoji": "📋",
+   "art": "f4:thinking:holdR@sc | clipboard@hR/0/-6*1.0 question@side*0.9"
+  },
+  {
+   "id": "revision",
+   "word": "revision",
+   "pos": "noun",
+   "en": "I need two more weeks of [revision] before the exam.",
+   "def": "studying again what you learned, to prepare for a test",
+   "th": "การทบทวนบทเรียน",
+   "col": [
+    "do revision",
+    "last-minute revision"
+   ],
+   "you": "How do you do revision for a test?",
+   "emoji": "📚",
+   "art": "m3:worried@sc | desk@100/182*1.3 books@60/160*0.9 notepad@140/162*0.7 calendar@164/50*0.8"
+  },
+  {
+   "id": "psychology",
+   "word": "psychology",
+   "pos": "noun",
+   "en": "She's studying [psychology] because she's curious about people.",
+   "def": "the study of the mind and how people behave",
+   "th": "จิตวิทยา",
+   "col": [
+    "study psychology",
+    "child psychology"
+   ],
+   "you": "What do you find interesting about how people think?",
+   "emoji": "🧠",
+   "art": "f2:curious:hold@sl | book@hC*0.9 think@150/56*1.5 question@150/52*0.8"
+  },
+  {
+   "id": "psychologist",
+   "word": "psychologist",
+   "pos": "noun",
+   "en": "Talking to a [psychologist] helped him handle stress.",
+   "def": "an expert who helps people with their thoughts and feelings",
+   "th": "นักจิตวิทยา",
+   "col": [
+    "see a psychologist",
+    "school psychologist"
+   ],
+   "you": "Who do you talk to when you're stressed?",
+   "emoji": "🛋️",
+   "art": "m4:worried@l,f5:happy:hold@r! | ^sofa@57/166*1.1 notepad@hC1*0.7 sweat@side"
+  },
+  {
+   "id": "psychological",
+   "word": "psychological",
+   "pos": "adjective",
+   "en": "Flying in bad weather is a big [psychological] test.",
+   "def": "connected with the mind and feelings",
+   "th": "ทางจิตใจ ทางจิตวิทยา",
+   "col": [
+    "psychological pressure",
+    "psychological effect"
+   ],
+   "you": "What gives you the most psychological pressure?",
+   "emoji": "🌩️",
+   "art": "m2:worried:hold@sc | ^cloudgray@100/30*1.6 bolt@136/50*0.9 sweat@side zigzag@top/0/-4*0.7"
+  },
+  {
+   "id": "publication",
+   "word": "publication",
+   "pos": "noun",
+   "en": "The [publication] of her first book made her parents proud.",
+   "def": "making a book or article available to the public",
+   "th": "การตีพิมพ์",
+   "col": [
+    "date of publication",
+    "a new publication"
+   ],
+   "you": "Would you like to publish a book one day?",
+   "emoji": "📖",
+   "art": "f1:excited:hold@l,om:happy:face@r! | book@hC*0.9 sparkle@top hearts@top1*0.8"
+  },
+  {
+   "id": "publishing",
+   "word": "publishing",
+   "pos": "noun",
+   "en": "He works in [publishing], editing travel books.",
+   "def": "the business of making and selling books and magazines",
+   "th": "ธุรกิจสิ่งพิมพ์",
+   "col": [
+    "book publishing",
+    "publishing house"
+   ],
+   "you": "Would you enjoy working in publishing?",
+   "emoji": "📚",
+   "art": "m5:happy:holdR@sl | magazine@hR/2/-4*0.8 ^printer@150/100*1.1 stack@150/156*1.3"
+  },
+  {
+   "id": "principle",
+   "word": "principle",
+   "pos": "noun",
+   "en": "I never lie to friends, on [principle].",
+   "def": "a basic belief about what is right that guides you",
+   "th": "หลักการ",
+   "col": [
+    "on principle",
+    "a basic principle"
+   ],
+   "you": "What principle do you always follow?",
+   "emoji": "☝️",
+   "art": "f3:neutral:chest@sl | say@150/56*1.5 noentry@150/52*0.6"
+  },
+  {
+   "id": "proof",
+   "word": "proof",
+   "pos": "noun",
+   "en": "You need [proof] of address to open a bank account.",
+   "def": "something that shows a fact is true",
+   "th": "หลักฐาน",
+   "col": [
+    "proof of address",
+    "proof of identity"
+   ],
+   "you": "What do you use as proof of identity?",
+   "emoji": "🧾",
+   "art": "m3:neutral:hold@l,f2:happy:point@r! | papers@hC*0.7 ^bank@100/38*0.8 check@side1*0.8"
+  },
+  {
+   "id": "probability",
+   "word": "probability",
+   "pos": "noun",
+   "en": "The [probability] of rain tomorrow is about 70 percent.",
+   "def": "how likely it is that something will happen",
+   "th": "ความน่าจะเป็น",
+   "col": [
+    "high probability",
+    "in all probability"
+   ],
+   "you": "What's the probability you'll travel next year?",
+   "emoji": "🌦️",
+   "art": "f4:curious@sl | ^tv_weather@150/90*1.6 t:70%@150/154*1.4"
+  },
+  {
+   "id": "probable",
+   "word": "probable",
+   "pos": "adjective",
+   "en": "The most [probable] cause of the delay is fog.",
+   "def": "likely to be true or to happen",
+   "th": "น่าจะเป็นไปได้",
+   "col": [
+    "highly probable",
+    "the probable cause"
+   ],
+   "you": "What's a probable reason someone is late?",
+   "emoji": "🌫️",
+   "art": "m1:thinking:point@sl | ^plane@150/120*1.0 fog@150/96*1.7 clock@176/40*0.7"
+  },
+  {
+   "id": "proportion",
+   "word": "proportion",
+   "pos": "noun",
+   "en": "A large [proportion] of our students come from abroad.",
+   "def": "a part of a whole, compared with the total",
+   "th": "สัดส่วน",
+   "col": [
+    "a large proportion",
+    "in proportion to"
+   ],
+   "you": "What proportion of your friends speak English?",
+   "emoji": "🥧",
+   "art": "f5:neutral:point@sl | ^chart@150/90*1.6 globe@150/156*0.8"
+  },
+  {
+   "id": "scenario",
+   "word": "scenario",
+   "pos": "noun",
+   "en": "In the worst-case [scenario], we'll take a later flight.",
+   "def": "a possible situation that might happen",
+   "th": "สถานการณ์สมมติ",
+   "col": [
+    "worst-case scenario",
+    "best-case scenario"
+   ],
+   "you": "What's your plan for the worst-case scenario?",
+   "emoji": "🤔",
+   "art": "m4:thinking@sl | think@150/52*1.5 plane@150/50*0.6 ^fids@150/150*1.2"
+  },
+  {
+   "id": "sequence",
+   "word": "sequence",
+   "pos": "noun",
+   "en": "Put the pictures in the right [sequence].",
+   "def": "the order in which things happen or are arranged",
+   "th": "ลำดับ",
+   "col": [
+    "in sequence",
+    "the correct sequence"
+   ],
+   "you": "Can you describe the sequence of your morning?",
+   "emoji": "🔢",
+   "art": "f1:thinking:point@sl | t:1@96/46*1.6 arrowright@118/46*0.5 t:2@140/46*1.6 arrowright@162/46*0.5 t:3@184/46*1.6"
+  },
+  {
+   "id": "screening",
+   "word": "screening",
+   "pos": "noun",
+   "en": "There's a free [screening] of the new film tonight.",
+   "def": "a public showing of a film",
+   "th": "การฉายภาพยนตร์ การตรวจคัดกรอง",
+   "col": [
+    "film screening",
+    "health screening"
+   ],
+   "you": "What's the last film screening you went to?",
+   "emoji": "🎬",
+   "art": "f2:excited:hold@l,m3:happy@r! | ^tv@100/34*1.1 popcorn@hC*0.8"
+  },
+  {
+   "id": "select",
+   "word": "select",
+   "pos": "verb",
+   "en": "You can [select] your seat when you check in online.",
+   "def": "choose carefully from a group",
+   "th": "เลือก",
+   "col": [
+    "select a seat",
+    "carefully selected"
+   ],
+   "you": "Do you prefer a window or aisle seat?",
+   "emoji": "💺",
+   "art": "m2:curious:holdR@sl | phone@hR/0/-6*0.8 ^rowseats@150/104*1.4 pointer@150/66*0.8~-90"
+  },
+  {
+   "id": "selection",
+   "word": "selection",
+   "pos": "noun",
+   "en": "This shop has a great [selection] of teas.",
+   "def": "a range of things to choose from",
+   "th": "ตัวเลือกที่หลากหลาย",
+   "col": [
+    "a wide selection",
+    "a selection of"
+   ],
+   "you": "Where can you find a good selection of books?",
+   "emoji": "🍵",
+   "art": "f4:happy:point@sl | ^shopfront@150/92*1.5 teacup@122/166*0.8 cup@150/166*0.8 coffeebig@178/166*0.8"
+  },
+  {
+   "id": "puzzle",
+   "word": "puzzle",
+   "pos": "noun",
+   "en": "I love doing a crossword [puzzle] on the train.",
+   "def": "a game or problem you solve by thinking",
+   "th": "ปริศนา เกมไขปริศนา",
+   "col": [
+    "solve a puzzle",
+    "crossword puzzle"
+   ],
+   "you": "What kind of puzzles do you enjoy?",
+   "emoji": "🧩",
+   "art": "m5:thinking:hold@sc | ^window@160/56*0.7 ^seat@100/150*1.6 newspaper@hC*0.9 question@side"
+  },
+  {
+   "id": "relevant",
+   "word": "relevant",
+   "pos": "adjective",
+   "en": "Only include [relevant] experience in your cover letter.",
+   "def": "connected to the topic and useful",
+   "th": "เกี่ยวข้อง ตรงประเด็น",
+   "col": [
+    "relevant information",
+    "highly relevant"
+   ],
+   "you": "What experience is relevant to your dream job?",
+   "emoji": "📌",
+   "art": "f3:thinking:holdR@sl | file@hR/2/-4*0.8 plane@126/60*0.6 check@170/60*1.0 pizza@126/124*0.6 cross@170/124*1.0"
+  },
+  {
+   "id": "preview",
+   "word": "preview",
+   "pos": "noun",
+   "en": "We watched a short [preview] of the new series.",
+   "def": "a short look at something before it comes out",
+   "th": "ตัวอย่าง ภาพตัวอย่าง",
+   "col": [
+    "a sneak preview",
+    "preview the film"
+   ],
+   "you": "What new show would you like to see a preview of?",
+   "emoji": "🎞️",
+   "art": "m1:curious:holdR@sc | phone@hR/0/-6*0.8 t:COMING_SOON@100/30*0.9 sparkle@164/70"
+  }
+ ]
+}

@@ -1,0 +1,388 @@
+{
+ "id": "c1-5-science",
+ "title": "Health, science and tech",
+ "th": "สุขภาพ วิทยาศาสตร์ และเทคโนโลยี",
+ "emoji": "🔬",
+ "bg": "#eef5ea",
+ "section": "c1",
+ "cards": [
+  {
+   "id": "practitioner",
+   "word": "practitioner",
+   "pos": "noun",
+   "en": "You should see a medical [practitioner] about that cough.",
+   "def": "a person who works in a profession, especially medicine or law",
+   "th": "ผู้ประกอบวิชาชีพ (เช่น แพทย์)",
+   "col": [
+    "medical practitioner",
+    "general practitioner",
+    "legal practitioner"
+   ],
+   "you": "How often do you see a doctor?",
+   "emoji": "🩺",
+   "art": "f4:happy:point@l,m1:sorry:chest@r! | stethoscope@belly/0/-8*0.8 cold@side1 doctorbag@100/176*0.6"
+  },
+  {
+   "id": "pregnancy",
+   "word": "pregnancy",
+   "pos": "noun",
+   "en": "She kept working as a teacher throughout her [pregnancy].",
+   "def": "the time when a woman is carrying a baby before it is born",
+   "th": "การตั้งครรภ์",
+   "col": [
+    "during pregnancy",
+    "a healthy pregnancy"
+   ],
+   "you": "What advice do people give during pregnancy?",
+   "emoji": "🤰",
+   "art": "f2:happy:chest@l | think@150/50*1.1 baby@150/48*0.6 calendar@150/152*0.7"
+  },
+  {
+   "id": "prescribe",
+   "word": "prescribe",
+   "pos": "verb",
+   "en": "The doctor [prescribed] antibiotics for my ear infection.",
+   "def": "officially tell a patient which medicine to take",
+   "th": "สั่งจ่ายยา",
+   "col": [
+    "prescribe medicine",
+    "prescribe painkillers"
+   ],
+   "you": "What was the last medicine a doctor prescribed for you?",
+   "emoji": "💊",
+   "art": "f3:neutral:point@l,m4:sorry@r! | stethoscope@belly/0/-8*0.8 notepad@100/150*0.6 pills@100/56*0.8"
+  },
+  {
+   "id": "prescription",
+   "word": "prescription",
+   "pos": "noun",
+   "en": "You can't buy this medicine without a [prescription].",
+   "def": "a doctor's note that lets you get certain medicine",
+   "th": "ใบสั่งยา",
+   "col": [
+    "a prescription for",
+    "fill a prescription",
+    "prescription drugs"
+   ],
+   "you": "Do you keep your prescriptions?",
+   "emoji": "📄",
+   "art": "m2:curious:hold@l | notepad@hC/0/-6*0.8 ^counter@156/184*0.9 pills@156/150*1.1 nurse@156/60*0.8"
+  },
+  {
+   "id": "prevalence",
+   "word": "prevalence",
+   "pos": "noun",
+   "en": "The [prevalence] of diabetes has doubled in twenty years.",
+   "def": "how common something is in a group or place",
+   "th": "ความชุก อัตราการเกิด",
+   "col": [
+    "high prevalence",
+    "the prevalence of"
+   ],
+   "you": "Which health problems are common in your country?",
+   "emoji": "📈",
+   "art": "f1:thinking:point@l | ^board@150/92*1.3 sugar@140/168*1.1 t:x2@182/160*1.2"
+  },
+  {
+   "id": "prevention",
+   "word": "prevention",
+   "pos": "noun",
+   "en": "[Prevention] is better than cure, as my mother always says.",
+   "def": "stopping something bad before it happens",
+   "th": "การป้องกัน",
+   "col": [
+    "disease prevention",
+    "crime prevention",
+    "fire prevention"
+   ],
+   "you": "What do you do for illness prevention?",
+   "emoji": "🧼",
+   "art": "om:happy:point@l | soap@150/150*1 bubbles@150/104*0.9 check@182/56*0.7"
+  },
+  {
+   "id": "pulse",
+   "word": "pulse",
+   "pos": "noun",
+   "en": "The nurse checked my [pulse] and blood pressure.",
+   "def": "the regular beat of your heart that you can feel at your wrist",
+   "th": "ชีพจร",
+   "col": [
+    "take your pulse",
+    "a strong pulse",
+    "pulse rate"
+   ],
+   "you": "What is your resting pulse?",
+   "emoji": "💓",
+   "art": "f5:neutral:hold@l,m3:neutral@r! | nurse@top/0/10*0.7 heart@100/46*0.6 zigzag@100/70*0.8"
+  },
+  {
+   "id": "rehabilitation",
+   "word": "rehabilitation",
+   "pos": "noun",
+   "en": "After the knee operation, he needed months of [rehabilitation].",
+   "def": "treatment that helps someone become healthy again after illness or injury",
+   "th": "การฟื้นฟูสมรรถภาพ",
+   "col": [
+    "physical rehabilitation",
+    "rehabilitation centre"
+   ],
+   "you": "Have you ever needed physiotherapy?",
+   "emoji": "🦵",
+   "art": "m4:happy:holdR@l | bandage@knee*1 dumbbell@hR/4/-4*1 ^hospital@158/90*1"
+  },
+  {
+   "id": "remedy",
+   "word": "remedy",
+   "pos": "noun",
+   "en": "Ginger tea is my grandmother's [remedy] for a sore throat.",
+   "def": "something that cures or helps a problem",
+   "th": "วิธีรักษา ยาแก้",
+   "col": [
+    "home remedy",
+    "a remedy for",
+    "herbal remedy"
+   ],
+   "you": "What home remedy do you use for a cold?",
+   "emoji": "🫚",
+   "art": "om:happy:hold@l,f3:sorry@r! | teacup@hC/0/-6*1 steam@hC/0/-24*0.7 tissue@100/178*0.7 cold@side1"
+  },
+  {
+   "id": "processing",
+   "word": "processing",
+   "pos": "noun",
+   "en": "Visa [processing] usually takes about three weeks.",
+   "def": "dealing with documents or data in a fixed order",
+   "th": "การดำเนินการ การประมวลผล",
+   "col": [
+    "data processing",
+    "visa processing",
+    "processing time"
+   ],
+   "you": "How long did your last application take?",
+   "emoji": "⏳",
+   "art": "m1:annoyed:hold@l | passport@hC/0/-6*1 progress@150/70*1.1 calendar@150/150*0.7"
+  },
+  {
+   "id": "processor",
+   "word": "processor",
+   "pos": "noun",
+   "en": "This laptop has a faster [processor] and more memory.",
+   "def": "the main chip that does the work inside a computer",
+   "th": "หน่วยประมวลผล โปรเซสเซอร์",
+   "col": [
+    "fast processor",
+    "food processor"
+   ],
+   "you": "What do you check when you buy a laptop?",
+   "emoji": "💻",
+   "art": "f2:curious:point@l | laptop@150/150*1.2 bolt@150/80*0.9 sparkle@182/50"
+  },
+  {
+   "id": "precision",
+   "word": "precision",
+   "pos": "noun",
+   "en": "Landing on a short runway requires great [precision].",
+   "def": "being very exact and accurate",
+   "th": "ความแม่นยำ ความเที่ยงตรง",
+   "col": [
+    "with precision",
+    "precision engineering",
+    "great precision"
+   ],
+   "you": "What part of your job needs precision?",
+   "emoji": "🎯",
+   "art": "m3:thinking:hold@l | ^runway@150/160*1 plane@150/112*0.7 ruler@150/56*0.9"
+  },
+  {
+   "id": "probe",
+   "word": "probe",
+   "pos": "noun",
+   "en": "The [probe] into the accident took nearly two years.",
+   "def": "an official investigation; also a tool or spacecraft sent to explore",
+   "th": "การสอบสวน การสำรวจ",
+   "col": [
+    "launch a probe",
+    "a probe into",
+    "space probe"
+   ],
+   "you": "What kind of investigation would you find interesting?",
+   "emoji": "🔎",
+   "art": "m5:thinking:hold@l | clipboard@hC/0/-6*0.8 ^hangar@150/124*1.1 magnifier@172/46*1"
+  },
+  {
+   "id": "radar",
+   "word": "radar",
+   "pos": "noun",
+   "en": "The small plane suddenly disappeared from the [radar].",
+   "def": "a system that uses radio waves to find planes or ships",
+   "th": "เรดาร์",
+   "col": [
+    "on the radar",
+    "radar screen",
+    "under the radar"
+   ],
+   "you": "What does \"under the radar\" mean to you?",
+   "emoji": "📡",
+   "art": "m2:worried:point@l | ^monitor@150/110*1.4 ring@150/100*0.8 plane@150/100*0.3 exclaim@182/40"
+  },
+  {
+   "id": "ray",
+   "word": "ray",
+   "pos": "noun",
+   "en": "A [ray] of sunlight came through the window.",
+   "def": "a narrow line of light or energy",
+   "th": "ลำแสง รังสี",
+   "col": [
+    "ray of light",
+    "ray of sunshine",
+    "X-ray"
+   ],
+   "you": "What gives you a ray of hope on a bad day?",
+   "emoji": "☀️",
+   "art": "f3:happy:face@l | ^window@150/66*0.9 shine@118/128*1.1 sparkle@166/150*0.7"
+  },
+  {
+   "id": "simulation",
+   "word": "simulation",
+   "pos": "noun",
+   "en": "Cadets practise engine failures in a flight [simulation] first.",
+   "def": "a copy of a real situation used for training or testing",
+   "th": "การจำลอง",
+   "col": [
+    "computer simulation",
+    "flight simulation",
+    "run a simulation"
+   ],
+   "you": "Have you ever tried a flight simulator?",
+   "emoji": "🕹️",
+   "art": "m1:excited:hold@sc | ^simulator@100/90*1.8"
+  },
+  {
+   "id": "reproduce",
+   "word": "reproduce",
+   "pos": "verb",
+   "en": "Other scientists could not [reproduce] the results of the study.",
+   "def": "make a copy of something or repeat it; also produce young",
+   "th": "ทำซ้ำ สืบพันธุ์",
+   "col": [
+    "reproduce results",
+    "reproduce a painting"
+   ],
+   "you": "Why do scientists need to repeat experiments?",
+   "emoji": "🔬",
+   "art": "f4:worried:shrug@l | flask@128/160*0.9 flask@176/160*0.9 question@150/70*1 cross@176/122*0.6"
+  },
+  {
+   "id": "query",
+   "word": "query",
+   "pos": "noun",
+   "en": "If you have any [queries], please contact our help desk.",
+   "def": "a question, especially one asked to an official or company",
+   "th": "ข้อสงสัย คำถาม",
+   "col": [
+    "a quick query",
+    "customer queries",
+    "deal with queries"
+   ],
+   "you": "Who do you contact with questions at work?",
+   "emoji": "❓",
+   "art": "m3:curious:phone@l | question_mark@150/76*1.2 headset@150/150*0.9"
+  },
+  {
+   "id": "protective",
+   "word": "protective",
+   "pos": "adjective",
+   "en": "Workers must wear [protective] glasses in the lab.",
+   "def": "meant to keep someone safe from harm",
+   "th": "ที่ป้องกัน",
+   "col": [
+    "protective gear",
+    "protective clothing",
+    "overly protective"
+   ],
+   "you": "What protective gear have you worn?",
+   "emoji": "🥽",
+   "art": "m4:neutral:hold@l | sunglasses@eyes*0.9 flask@hC/0/-4*0.8 exclaim@150/50"
+  },
+  {
+   "id": "sensitivity",
+   "word": "sensitivity",
+   "pos": "noun",
+   "en": "This new camera has much better [sensitivity] in low light.",
+   "def": "how strongly something reacts to small changes",
+   "th": "ความไว ความอ่อนไหว",
+   "col": [
+    "light sensitivity",
+    "sensitivity to",
+    "cultural sensitivity"
+   ],
+   "you": "Are you sensitive to cold?",
+   "emoji": "📷",
+   "art": "f1:happy:hold@l | camera@hC/0/-6*0.8 ^windownight@150/80*1.1 sparkle@182/150*0.7"
+  },
+  {
+   "id": "robust",
+   "word": "robust",
+   "pos": "adjective",
+   "en": "We need a more [robust] system that won't crash under pressure.",
+   "def": "strong and unlikely to fail or break",
+   "th": "แข็งแรง ทนทาน มั่นคง",
+   "col": [
+    "robust system",
+    "robust economy",
+    "robust evidence"
+   ],
+   "you": "What makes a phone robust?",
+   "emoji": "💪",
+   "art": "m5:happy:point@l | ^monitor@150/106*1.3 check@150/98*0.8 dumbbell@150/172*0.8"
+  },
+  {
+   "id": "reliability",
+   "word": "reliability",
+   "pos": "noun",
+   "en": "For airlines, [reliability] matters even more than speed.",
+   "def": "the quality of working well every time",
+   "th": "ความน่าเชื่อถือ ความเสถียร",
+   "col": [
+    "high reliability",
+    "improve reliability",
+    "reliability of data"
+   ],
+   "you": "What is the most reliable thing you own?",
+   "emoji": "⏱️",
+   "art": "f2:happy:point@l | plane@150/60*0.9 clock@150/150*0.8 check@182/110*0.7"
+  },
+  {
+   "id": "rotation",
+   "word": "rotation",
+   "pos": "noun",
+   "en": "The [rotation] of the Earth gives us day and night.",
+   "def": "turning around a centre point; also taking turns",
+   "th": "การหมุน การหมุนเวียน",
+   "col": [
+    "the Earth's rotation",
+    "in rotation",
+    "job rotation"
+   ],
+   "you": "Do you work in a rotation?",
+   "emoji": "🌍",
+   "art": "f3:curious:point@l | globe@150/124*1.3 curve@150/60*1 moon@184/172*0.5"
+  },
+  {
+   "id": "rotate",
+   "word": "rotate",
+   "pos": "verb",
+   "en": "We [rotate] the night shifts so nobody does too many.",
+   "def": "take turns doing a job; also turn around a centre",
+   "th": "หมุน สลับกัน",
+   "col": [
+    "rotate shifts",
+    "rotate the tyres",
+    "rotate an image"
+   ],
+   "you": "Do you take turns with your colleagues?",
+   "emoji": "🔄",
+   "art": "m1:neutral@sl,f4:happy@sc,m3:neutral@sr | refresh@100/36*1 moon@170/34*0.6"
+  }
+ ]
+}

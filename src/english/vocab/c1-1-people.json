@@ -1,0 +1,300 @@
+{
+ "id": "c1-1-people",
+ "title": "People and relationships",
+ "th": "ผู้คนและความสัมพันธ์",
+ "emoji": "🤝",
+ "bg": "#fbeff4",
+ "section": "c1",
+ "cards": [
+  {
+   "id": "affection",
+   "word": "affection",
+   "pos": "noun",
+   "en": "She looked at her old dog with great [affection].",
+   "def": "a gentle feeling of love",
+   "th": "ความรักใคร่ เอ็นดู",
+   "col": [
+    "show affection",
+    "great affection"
+   ],
+   "you": "How do you show affection to your family?",
+   "emoji": "🥰",
+   "art": "f2:happy:out@l | dog@152/164*1.2 hearts@152/108*1"
+  },
+  {
+   "id": "alike",
+   "word": "alike",
+   "pos": "adjective",
+   "en": "The twins look so [alike] that I can't tell them apart.",
+   "def": "very similar",
+   "th": "เหมือนกัน คล้ายกัน",
+   "col": [
+    "look alike",
+    "think alike"
+   ],
+   "you": "Who in your family looks alike?",
+   "emoji": "👯",
+   "art": "m1:happy:wave@l,m1:happy:wave@r! | question@100/40*1"
+  },
+  {
+   "id": "angel",
+   "word": "angel",
+   "pos": "noun",
+   "en": "Thank you for helping me – you're an [angel]!",
+   "def": "a very kind person; also a spirit with wings from heaven",
+   "th": "นางฟ้า คนใจดีมาก",
+   "col": [
+    "you're an angel",
+    "guardian angel"
+   ],
+   "you": "Who has been an angel to you?",
+   "emoji": "😇",
+   "art": "f3:happy:hold@l,m2:excited:chest@r! | box@hC/0/-4*0.7 halo@top/0/6*0.9 heart@side1/0/-4*0.6"
+  },
+  {
+   "id": "beloved",
+   "word": "beloved",
+   "pos": "adjective",
+   "en": "The old teacher was [beloved] by all her students.",
+   "def": "loved very much",
+   "th": "เป็นที่รัก",
+   "col": [
+    "beloved by",
+    "a beloved friend"
+   ],
+   "you": "Who is a beloved person in your community?",
+   "emoji": "💖",
+   "art": "f4:happy@sl,om:happy:hold@sc,m1:happy@sr! | flower@hC1/0/-4*0.6 hearts@100/34"
+  },
+  {
+   "id": "bishop",
+   "word": "bishop",
+   "pos": "noun",
+   "en": "The [bishop] spoke at the opening of the new hospital.",
+   "def": "a senior Christian priest who leads the churches in an area",
+   "th": "บิชอป (นักบวชชั้นสูงในศาสนาคริสต์)",
+   "col": [
+    "the local bishop",
+    "the bishop of"
+   ],
+   "you": "What religious leaders visit your town?",
+   "emoji": "⛪",
+   "art": "od:happy:wave@l | ^hospital@154/96*1.1 confetti@154/160"
+  },
+  {
+   "id": "bless",
+   "word": "bless",
+   "pos": "verb",
+   "en": "\"[Bless] you,\" she said when I sneezed.",
+   "def": "say a kind wish, for example when someone sneezes",
+   "th": "อวยพร",
+   "col": [
+    "bless you",
+    "be blessed with"
+   ],
+   "you": "What do Thai people say when someone sneezes?",
+   "emoji": "🤧",
+   "art": "m3:surprised:face@l,f1:happy:wave@r! | puff@mouth/12/0*0.8 heart@side1/0/-4*0.5"
+  },
+  {
+   "id": "blessing",
+   "word": "blessing",
+   "pos": "noun",
+   "en": "Rain after a long dry season is a real [blessing].",
+   "def": "something good you are thankful for",
+   "th": "พร สิ่งดี ๆ ที่ได้รับ",
+   "col": [
+    "a real blessing",
+    "a blessing in disguise",
+    "count your blessings"
+   ],
+   "you": "What's a blessing in your life?",
+   "emoji": "🙏",
+   "art": "od:happy:up@l | ^cloud@152/40*1 rain@152/66*0.9 plant@152/162*1.1"
+  },
+  {
+   "id": "boast",
+   "word": "boast",
+   "pos": "verb",
+   "en": "He's always [boasting] about his expensive car.",
+   "def": "talk too proudly about yourself or what you have",
+   "th": "คุยโว อวด",
+   "col": [
+    "boast about",
+    "boast of"
+   ],
+   "you": "Do you know someone who boasts a lot?",
+   "emoji": "😤",
+   "art": "m5:laugh:chest@l,f3:annoyed@r! | car2@100/172*0.8 sparkle@100/140*0.7 dots@side1/0/-4*0.7"
+  },
+  {
+   "id": "cling",
+   "word": "cling",
+   "pos": "verb",
+   "en": "She [clung] to her bag on the crowded train.",
+   "def": "hold on to something very tightly",
+   "th": "เกาะแน่น ยึดติด",
+   "col": [
+    "cling to",
+    "cling on"
+   ],
+   "you": "What do you hold on to tightly when you travel?",
+   "emoji": "🫂",
+   "art": "f2:worried:hold@sl,m3:neutral@sc,m1:neutral@sr | handbag@hC/0/-4*0.7 sweat@side/2/-2"
+  },
+  {
+   "id": "bow",
+   "word": "bow",
+   "pos": "verb",
+   "en": "The actors [bowed] as the audience clapped.",
+   "def": "bend your head or body forward to show respect or thanks",
+   "th": "โค้ง คำนับ",
+   "col": [
+    "take a bow",
+    "bow your head"
+   ],
+   "you": "When do people bow in Thailand?",
+   "emoji": "🙇",
+   "art": "m2:happy:down@l~22,f4:happy:down@r~22 | confetti@100/36 confetti@40/30"
+  },
+  {
+   "id": "buddy",
+   "word": "buddy",
+   "pos": "noun",
+   "en": "My old school [buddy] is visiting this weekend.",
+   "def": "a close friend, used informally",
+   "th": "เพื่อนสนิท",
+   "col": [
+    "old buddy",
+    "study buddy",
+    "workout buddy"
+   ],
+   "you": "Who is your best buddy?",
+   "emoji": "👬",
+   "art": "m1:laugh:wave@l,m3:laugh:wave@r! | hearts@100/40"
+  },
+  {
+   "id": "applaud",
+   "word": "applaud",
+   "pos": "verb",
+   "en": "Everyone stood up and [applauded] her speech.",
+   "def": "clap your hands to show you liked something",
+   "th": "ปรบมือ ชื่นชม",
+   "col": [
+    "applaud loudly",
+    "applaud the decision"
+   ],
+   "you": "What performance made you clap loudly?",
+   "emoji": "👏",
+   "art": "f1:excited:up@sl,m4:excited:up@sc,f3:excited:up@sr | note@100/34*0.8 hearts@40/40 hearts@160/40"
+  },
+  {
+   "id": "awkward",
+   "word": "awkward",
+   "pos": "adjective",
+   "en": "There was an [awkward] silence after his joke.",
+   "def": "uncomfortable or embarrassing",
+   "th": "อึดอัด กระอักกระอ่วน",
+   "col": [
+    "awkward silence",
+    "an awkward moment",
+    "feel awkward"
+   ],
+   "you": "What was your most awkward moment?",
+   "emoji": "😬",
+   "art": "m2:sorry:shrug@l,f4:annoyed:down@r! | dots@100/50*1.1 sweat@side/2/-2"
+  },
+  {
+   "id": "boundary",
+   "word": "boundary",
+   "pos": "noun",
+   "en": "It's important to set clear [boundaries] at work.",
+   "def": "a limit on what is acceptable; also a line dividing two areas",
+   "th": "ขอบเขต",
+   "col": [
+    "set boundaries",
+    "cross the boundary"
+   ],
+   "you": "What boundaries do you set at work?",
+   "emoji": "🚧",
+   "art": "f3:neutral:out@l | fence@152/164*1.1 phoneoff@152/80*1 t:8PM@152/36*1"
+  },
+  {
+   "id": "blow-n",
+   "word": "blow",
+   "pos": "noun",
+   "en": "Losing the contract was a big [blow] to the company.",
+   "def": "a sudden event that hurts or disappoints",
+   "th": "ความผิดหวังครั้งใหญ่ การกระทบกระเทือน",
+   "col": [
+    "a big blow",
+    "a blow to",
+    "soften the blow"
+   ],
+   "you": "What disappointment did you recover from?",
+   "emoji": "😞",
+   "art": "m5:sorry:out:gloom@l | file@152/150*1 cross@152/70*1.1 gloom@top/0/-4"
+  },
+  {
+   "id": "absence",
+   "word": "absence",
+   "pos": "noun",
+   "en": "Who will lead the team during your [absence]?",
+   "def": "time when someone is away",
+   "th": "การไม่อยู่ การขาด",
+   "col": [
+    "in my absence",
+    "leave of absence"
+   ],
+   "you": "Who covers your work when you're away?",
+   "emoji": "🗓️",
+   "art": "f2:happy:holdR@l,m4:thinking@r! | suitcase@hR/6/10*0.8 calendar@100/40*0.7"
+  },
+  {
+   "id": "absent",
+   "word": "absent",
+   "pos": "adjective",
+   "en": "Three students were [absent] from class today.",
+   "def": "not present",
+   "th": "ขาด ไม่มา",
+   "col": [
+    "absent from school",
+    "absent from work"
+   ],
+   "you": "When were you last absent from class?",
+   "emoji": "🪑",
+   "art": "f4:thinking:hold@l | clipboard@hC/0/-6*0.8 chair@128/160*0.8 chair@172/160*0.8 t:3@152/66*2"
+  },
+  {
+   "id": "acceptance",
+   "word": "acceptance",
+   "pos": "noun",
+   "en": "I got my letter of [acceptance] from the flight school!",
+   "def": "being accepted; a yes to an offer or request",
+   "th": "การตอบรับ การยอมรับ",
+   "col": [
+    "letter of acceptance",
+    "acceptance speech"
+   ],
+   "you": "What acceptance letter would make you happiest?",
+   "emoji": "📩",
+   "art": "f5:excited:hold | envelope@hC/0/-6*0.9 confetti@36/40 plane@168/50*0.6"
+  },
+  {
+   "id": "adoption",
+   "word": "adoption",
+   "pos": "noun",
+   "en": "They're thinking about [adoption] because they'd love to have a child.",
+   "def": "legally taking someone else's child into your family; also starting to use something new",
+   "th": "การรับเลี้ยงบุตรบุญธรรม การนำมาใช้",
+   "col": [
+    "child adoption",
+    "pet adoption",
+    "the adoption of new technology"
+   ],
+   "you": "Would you ever adopt a pet?",
+   "emoji": "👪",
+   "art": "f3:happy:hold@l,m4:happy:chest@r! | baby@hC/0/-4*0.7 hearts@100/40"
+  }
+ ]
+}

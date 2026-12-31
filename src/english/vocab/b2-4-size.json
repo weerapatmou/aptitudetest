@@ -1,0 +1,325 @@
+{
+ "id": "b2-4-size",
+ "title": "Size, limits and quality",
+ "th": "ขนาด ขีดจำกัด และคุณภาพ",
+ "emoji": "📏",
+ "bg": "#eef5ea",
+ "section": "b2",
+ "cards": [
+  {
+   "id": "maximum",
+   "word": "maximum",
+   "pos": "adjective",
+   "en": "The [maximum] speed on this road is 90.",
+   "def": "the largest amount allowed or possible",
+   "th": "สูงสุด",
+   "col": [
+    "maximum speed",
+    "a maximum of"
+   ],
+   "you": "What's the most you'd pay for a phone?",
+   "emoji": "🔝",
+   "art": "m4:neutral:point@sl | ring@150/84*1.8 t:90@150/84*1.4 car@150/164*1.0"
+  },
+  {
+   "id": "minimum",
+   "word": "minimum",
+   "pos": "adjective",
+   "en": "You need a [minimum] score of 70 to pass.",
+   "def": "the smallest amount allowed or possible",
+   "th": "ขั้นต่ำ",
+   "col": [
+    "minimum score",
+    "at a minimum"
+   ],
+   "you": "What's the minimum sleep you need?",
+   "emoji": "📉",
+   "art": "f1:worried:hold@sl | clipboard@hC*0.9 t:70%@150/70*1.8 arrowdown@150/130*1.0"
+  },
+  {
+   "id": "minor",
+   "word": "minor",
+   "pos": "adjective",
+   "en": "It's just a [minor] scratch; don't worry.",
+   "def": "small and not important",
+   "th": "เล็กน้อย",
+   "col": [
+    "a minor problem",
+    "minor injury"
+   ],
+   "you": "What minor problem did you have this week?",
+   "emoji": "🩹",
+   "art": "m2:happy:point@sl | car@150/154*1.4 bandage@150/150*0.5 sparkle@180/100*0.8"
+  },
+  {
+   "id": "massive",
+   "word": "massive",
+   "pos": "adjective",
+   "en": "They built a [massive] new shopping mall in the city.",
+   "def": "extremely big",
+   "th": "ใหญ่โตมาก",
+   "col": [
+    "a massive building",
+    "a massive amount"
+   ],
+   "you": "What's the most massive building you've seen?",
+   "emoji": "🏬",
+   "art": "f3:surprised:face@sl | ^building@150/86*2.3 exclaim@186/28*1.0"
+  },
+  {
+   "id": "mass",
+   "word": "mass",
+   "pos": "adjective",
+   "en": "[Mass] tourism is changing the old town.",
+   "def": "affecting or involving a very large number of people",
+   "th": "จำนวนมาก แบบมวลชน",
+   "col": [
+    "mass tourism",
+    "mass production"
+   ],
+   "you": "Is mass tourism a problem where you live?",
+   "emoji": "🧳",
+   "art": "f1:worried:out@sl | ^city@150/104*1.5 suitcase@118/170*0.7 suitcase@150/170*0.7 suitcase@182/170*0.7"
+  },
+  {
+   "id": "magnificent",
+   "word": "magnificent",
+   "pos": "adjective",
+   "en": "The view from the top was [magnificent].",
+   "def": "very beautiful and impressive",
+   "th": "งดงามตระการตา",
+   "col": [
+    "a magnificent view",
+    "magnificent building"
+   ],
+   "you": "What's the most magnificent view you've seen?",
+   "emoji": "🏔️",
+   "art": "m3:excited:up@sl | ^mountain@150/124*1.9 sun@176/36*0.9 sparkle@118/40*1.0"
+  },
+  {
+   "id": "memorable",
+   "word": "memorable",
+   "pos": "adjective",
+   "en": "Our wedding day was the most [memorable] day of my life.",
+   "def": "easy to remember because it was special",
+   "th": "น่าจดจำ",
+   "col": [
+    "a memorable day",
+    "memorable moment"
+   ],
+   "you": "What's the most memorable day of your life?",
+   "emoji": "💍",
+   "art": "f2:happy:hold@l,m1:happy:chest@r! | flower@hC*0.8 hearts@100/40*1.1 ring@100/80*0.6"
+  },
+  {
+   "id": "limited",
+   "word": "limited",
+   "pos": "adjective",
+   "en": "Seats are [limited], so book early.",
+   "def": "only a small number or amount",
+   "th": "มีจำกัด",
+   "col": [
+    "limited time",
+    "limited space"
+   ],
+   "you": "What's limited in your city?",
+   "emoji": "🎟️",
+   "art": "m5:worried:point@sl | ^rowseats@150/150*1.4 t:3_LEFT@150/80*1.3"
+  },
+  {
+   "id": "limitation",
+   "word": "limitation",
+   "pos": "noun",
+   "en": "Every plan has its [limitations].",
+   "def": "a weak point or something that limits what you can do",
+   "th": "ข้อจำกัด",
+   "col": [
+    "know your limitations",
+    "limitations of"
+   ],
+   "you": "What are your limitations at work?",
+   "emoji": "🚧",
+   "art": "m4:thinking:shrug@sl | fence@150/162*1.8 noentry@150/90*1.1"
+  },
+  {
+   "id": "interval",
+   "word": "interval",
+   "pos": "noun",
+   "en": "The bus comes at ten-minute [intervals].",
+   "def": "the time between two events",
+   "th": "ช่วงเวลา ระยะห่าง",
+   "col": [
+    "at regular intervals",
+    "ten-minute intervals"
+   ],
+   "you": "How often does the bus come near you?",
+   "emoji": "🚌",
+   "art": "f4:neutral@sl | bus_stop@106/124*1.2 bus@160/160*1.0 clock@164/56*0.8 t:10_min@164/96*0.9"
+  },
+  {
+   "id": "matching",
+   "word": "matching",
+   "pos": "adjective",
+   "en": "I bought [matching] T-shirts for the whole family.",
+   "def": "the same colour or style",
+   "th": "เข้าชุดกัน",
+   "col": [
+    "matching shirts",
+    "matching outfits"
+   ],
+   "you": "Have you ever worn matching clothes with someone?",
+   "emoji": "👕",
+   "art": "f2:happy:point@sl | tshirt-e05a5a@118/116*0.8 tshirt-e05a5a@150/116*0.8 tshirt-e05a5a@182/116*0.8"
+  },
+  {
+   "id": "loose",
+   "word": "loose",
+   "pos": "adjective",
+   "en": "These jeans are too [loose]; I need a belt.",
+   "def": "not tight",
+   "th": "หลวม",
+   "col": [
+    "loose clothes",
+    "come loose"
+   ],
+   "you": "Do you prefer loose or tight clothes?",
+   "emoji": "👖",
+   "art": "m2:worried:point@sl | jeans@150/118*2.0 arrowleft@112/118*0.6 arrowright@188/118*0.6"
+  },
+  {
+   "id": "outstanding",
+   "word": "outstanding",
+   "pos": "adjective",
+   "en": "She did an [outstanding] job on the presentation.",
+   "def": "extremely good",
+   "th": "ยอดเยี่ยม โดดเด่น",
+   "col": [
+    "outstanding work",
+    "an outstanding student"
+   ],
+   "you": "What outstanding work have you seen recently?",
+   "emoji": "🌟",
+   "art": "f5:happy:point@sl | ^board@150/98*1.6 star@150/38*1.2 sparkle@184/60*0.9"
+  },
+  {
+   "id": "outer",
+   "word": "outer",
+   "pos": "adjective",
+   "en": "Take off your [outer] layer before you go inside.",
+   "def": "on the outside",
+   "th": "ชั้นนอก ด้านนอก",
+   "col": [
+    "outer layer",
+    "outer space"
+   ],
+   "you": "What outer layer do you wear in winter?",
+   "emoji": "🧥",
+   "art": "m3:neutral:hold@sl | coat@hC*1.1 snow@150/40*1.0 ^door@160/110*1.6"
+  },
+  {
+   "id": "parallel",
+   "word": "parallel",
+   "pos": "adjective",
+   "en": "The two roads run [parallel] to each other.",
+   "def": "side by side and never meeting",
+   "th": "ขนานกัน",
+   "col": [
+    "parallel to",
+    "parallel lines"
+   ],
+   "you": "Which streets near you run parallel?",
+   "emoji": "🛣️",
+   "art": "m1:thinking:point@sl | ruler@150/84*1.6 ruler@150/128*1.6"
+  },
+  {
+   "id": "moving",
+   "word": "moving",
+   "pos": "adjective",
+   "en": "The film's ending was so [moving] that I cried.",
+   "def": "making you feel strong emotions, often sadness",
+   "th": "ซึ้ง กินใจ",
+   "col": [
+    "a moving story",
+    "deeply moving"
+   ],
+   "you": "What film did you find moving?",
+   "emoji": "🎬",
+   "art": "f1:sorry:hold:cry@sl | popcorn@hC*0.7 ^tv@150/92*1.5 heart@150/88*0.6"
+  },
+  {
+   "id": "mode",
+   "word": "mode",
+   "pos": "noun",
+   "en": "Put your phone on flight [mode] before take-off.",
+   "def": "a way a machine is set to work",
+   "th": "โหมด",
+   "col": [
+    "flight mode",
+    "silent mode"
+   ],
+   "you": "When do you put your phone on silent mode?",
+   "emoji": "📵",
+   "art": "m4:neutral:holdR@sl | phone@hR*0.8 ^planewindow@150/92*1.5 plane@150/150*0.7"
+  },
+  {
+   "id": "lifetime",
+   "word": "lifetime",
+   "pos": "noun",
+   "en": "A trip like this happens once in a [lifetime].",
+   "def": "the whole time someone is alive",
+   "th": "ชั่วชีวิต",
+   "col": [
+    "once in a lifetime",
+    "in my lifetime"
+   ],
+   "you": "What once-in-a-lifetime trip would you take?",
+   "emoji": "🌅",
+   "art": "om:happy:chest@sl | island@150/150*1.7 sun@164/56*1.0 sparkle@116/80*0.9"
+  },
+  {
+   "id": "phase",
+   "word": "phase",
+   "pos": "noun",
+   "en": "The project is now in its final [phase].",
+   "def": "one stage in a process",
+   "th": "ช่วง ระยะ",
+   "col": [
+    "final phase",
+    "the first phase"
+   ],
+   "you": "What phase is your current project in?",
+   "emoji": "📊",
+   "art": "m2:happy:point@sl | progress@150/104*2.0 t:STEP_3_OF_3@150/66*0.9"
+  },
+  {
+   "id": "means",
+   "word": "means",
+   "pos": "noun",
+   "en": "The bicycle is my main [means] of transport.",
+   "def": "a way of doing something",
+   "th": "วิธี วิธีการ",
+   "col": [
+    "means of transport",
+    "by means of"
+   ],
+   "you": "What is your main means of transport?",
+   "emoji": "🚲",
+   "art": "f4:happy@sl | bicycle@150/162*1.4 ^city@150/80*1.3"
+  },
+  {
+   "id": "measurement",
+   "word": "measurement",
+   "pos": "noun",
+   "en": "The tailor took my [measurements] for a new suit.",
+   "def": "the size of something found by measuring",
+   "th": "การวัด ขนาด",
+   "col": [
+    "take measurements",
+    "exact measurement"
+   ],
+   "you": "Have you ever had clothes made to your measurements?",
+   "emoji": "📏",
+   "art": "m1:neutral:out@l,f3:happy:holdR@r! | ruler@hR1*0.9 notepad@100/40*0.7"
+  }
+ ]
+}

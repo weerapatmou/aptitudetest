@@ -1,0 +1,385 @@
+{
+ "id": "c1-4-business",
+ "title": "Business and the workplace",
+ "th": "ธุรกิจและที่ทำงาน",
+ "emoji": "💼",
+ "bg": "#fdf3e7",
+ "section": "c1",
+ "cards": [
+  {
+   "id": "inventory",
+   "word": "inventory",
+   "pos": "noun",
+   "en": "We check the [inventory] every Friday afternoon.",
+   "def": "a full list of the goods a business has in stock",
+   "th": "รายการสินค้าคงคลัง สต็อก",
+   "col": [
+    "take inventory",
+    "inventory check"
+   ],
+   "you": "How do you keep track of things you own?",
+   "emoji": "📦",
+   "art": "f4:neutral:hold@sl | clipboard@hC*0.8 box@138/170*0.9 box@178/170*0.9 box@158/134*0.9"
+  },
+  {
+   "id": "interim",
+   "word": "interim",
+   "pos": "adjective",
+   "en": "Ken will be the [interim] manager until we hire someone.",
+   "def": "for a short time until something permanent is ready",
+   "th": "ชั่วคราว รักษาการ",
+   "col": [
+    "interim manager",
+    "interim report"
+   ],
+   "you": "Have you ever filled in for a boss?",
+   "emoji": "⏳",
+   "art": "m3:happy:chest@sl | ^desk@150/156*1.2 t:BOSS@150/72*0.9 clock@180/36*0.7"
+  },
+  {
+   "id": "merger",
+   "word": "merger",
+   "pos": "noun",
+   "en": "After the [merger], the two banks closed half their branches.",
+   "def": "when two companies join to become one",
+   "th": "การควบรวมกิจการ",
+   "col": [
+    "a merger between",
+    "merger talks"
+   ],
+   "you": "Have you seen two companies join together?",
+   "emoji": "🤝",
+   "art": "m2:happy:out@l,f5:happy:out@r! | bank@100/36*1.3 sparkle@50/26*0.7 sparkle@150/26*0.7"
+  },
+  {
+   "id": "merge",
+   "word": "merge",
+   "pos": "verb",
+   "en": "The two lanes [merge] just after the bridge.",
+   "def": "join together to become one",
+   "th": "รวมกัน ผสาน",
+   "col": [
+    "merge into one",
+    "merge lanes"
+   ],
+   "you": "Where do roads merge near your home?",
+   "emoji": "🛣️",
+   "art": "m1:neutral:point@sl | ^bridge@150/72*1.2 arrowright@118/126*0.8~30 arrowright@118/170*0.8~-30 arrowright@170/148*1.0"
+  },
+  {
+   "id": "merchant",
+   "word": "merchant",
+   "pos": "noun",
+   "en": "Silk [merchants] once travelled this road to sell their goods.",
+   "def": "a person who buys and sells goods, especially in the past",
+   "th": "พ่อค้า",
+   "col": [
+    "wine merchant",
+    "a rich merchant"
+   ],
+   "you": "What would you sell if you were a merchant?",
+   "emoji": "🐪",
+   "art": "od:happy:holdR@sl | basket@hR*0.9 horse@150/142*1.3 map@170/46*1.0"
+  },
+  {
+   "id": "marketplace",
+   "word": "marketplace",
+   "pos": "noun",
+   "en": "The online [marketplace] makes it easy to sell old clothes.",
+   "def": "a place, real or online, where people buy and sell",
+   "th": "ตลาด แหล่งซื้อขาย",
+   "col": [
+    "online marketplace",
+    "a busy marketplace"
+   ],
+   "you": "Have you ever sold something online?",
+   "emoji": "🛒",
+   "art": "f2:happy:holdR@sl | phone@hR*0.8 ^laptop@150/150*1.6 shopbag@136/64*1.1 tshirt-e9a0c0@178/76*0.9"
+  },
+  {
+   "id": "monopoly",
+   "word": "monopoly",
+   "pos": "noun",
+   "en": "One company has a [monopoly] on the city's buses.",
+   "def": "complete control of a market by one company",
+   "th": "การผูกขาด",
+   "col": [
+    "have a monopoly on",
+    "break up a monopoly"
+   ],
+   "you": "Is there a monopoly you'd like to see broken?",
+   "emoji": "🚌",
+   "art": "m4:annoyed:shrug@sl | crown@150/60*0.9 bus@150/132*1.2"
+  },
+  {
+   "id": "niche",
+   "word": "niche",
+   "pos": "noun",
+   "en": "She found a [niche] selling vegan cakes to office workers.",
+   "def": "a small, special part of a market",
+   "th": "ตลาดเฉพาะกลุ่ม ช่องว่างทางการตลาด",
+   "col": [
+    "find a niche",
+    "niche market"
+   ],
+   "you": "What niche market could you serve?",
+   "emoji": "🎂",
+   "art": "f1:happy:hold@sl | cake@hC*0.7 ^shopfront@150/104*1.4 sparkle@182/40*0.7"
+  },
+  {
+   "id": "net-adj",
+   "word": "net",
+   "pos": "adjective",
+   "en": "My [net] salary is much lower than I expected after tax.",
+   "def": "left after taxes or costs are taken away",
+   "th": "สุทธิ (หลังหักภาษี)",
+   "col": [
+    "net income",
+    "net profit"
+   ],
+   "you": "Do you know your net salary?",
+   "emoji": "💵",
+   "art": "m5:sorry:hold@sl | money@hC*0.8 money@150/112*1.3 arrowdown@150/64*1.0 t:-TAX@150/156*1.1"
+  },
+  {
+   "id": "offset",
+   "word": "offset",
+   "pos": "verb",
+   "en": "The higher rent was [offset] by lower travel costs.",
+   "def": "balance one thing against another so it cancels out",
+   "th": "ชดเชย หักล้าง",
+   "col": [
+    "offset the cost",
+    "offset carbon emissions"
+   ],
+   "you": "How do you offset a big expense?",
+   "emoji": "⚖️",
+   "art": "f3:thinking@sc | scales@100/36*1.1 house@36/96*0.9 bus@164/96*0.9"
+  },
+  {
+   "id": "offshore",
+   "word": "offshore",
+   "pos": "adjective",
+   "en": "My cousin works on an [offshore] oil rig for a month at a time.",
+   "def": "in the sea, away from the coast",
+   "th": "นอกชายฝั่ง",
+   "col": [
+    "offshore wind farm",
+    "offshore account"
+   ],
+   "you": "Would you like to work offshore?",
+   "emoji": "🌊",
+   "art": "m2:happy:wave@sl | ^oilrig@150/116*1.6"
+  },
+  {
+   "id": "operational",
+   "word": "operational",
+   "pos": "adjective",
+   "en": "The new runway will be fully [operational] by March.",
+   "def": "working and ready to be used",
+   "th": "พร้อมใช้งาน เกี่ยวกับการดำเนินงาน",
+   "col": [
+    "fully operational",
+    "operational costs"
+   ],
+   "you": "When will your next project be up and running?",
+   "emoji": "🛬",
+   "art": "m3:happy:point@sl | ^runway@150/160*1.4 plane@150/80*1.0 check@182/40*0.8"
+  },
+  {
+   "id": "organizational",
+   "word": "organizational",
+   "pos": "adjective",
+   "en": "Good [organizational] skills are key in this job.",
+   "def": "connected with planning and arranging things well",
+   "th": "ด้านการจัดการ ด้านองค์กร",
+   "col": [
+    "organizational skills",
+    "organizational structure"
+   ],
+   "you": "Are your organizational skills good?",
+   "emoji": "🗂️",
+   "art": "f5:happy:point@sl | calendar@150/62*1.3 clipboard@150/146*1.4"
+  },
+  {
+   "id": "personnel",
+   "word": "personnel",
+   "pos": "noun",
+   "en": "Only authorized [personnel] may enter this area.",
+   "def": "the people who work for an organization",
+   "th": "บุคลากร เจ้าหน้าที่",
+   "col": [
+    "airport personnel",
+    "military personnel"
+   ],
+   "you": "Which areas at an airport are staff only?",
+   "emoji": "🪪",
+   "art": "m4:neutral:chest@sl | ^door@150/108*2.0 noentry@150/48*0.8 card@belly/0/-8*0.8"
+  },
+  {
+   "id": "pension",
+   "word": "pension",
+   "pos": "noun",
+   "en": "My grandpa lives on his [pension] and grows vegetables.",
+   "def": "money you get regularly after you stop working",
+   "th": "เงินบำนาญ",
+   "col": [
+    "state pension",
+    "live on a pension"
+   ],
+   "you": "How will you save for your pension?",
+   "emoji": "👴",
+   "art": "od:happy:holdR@sl | wateringcan@hR*0.9 vegbasket@150/164*1.3 coins@160/76*1.1"
+  },
+  {
+   "id": "patron",
+   "word": "patron",
+   "pos": "noun",
+   "en": "The café gives free cookies to its regular [patrons].",
+   "def": "a customer of a shop, restaurant or café",
+   "th": "ลูกค้าประจำ ผู้อุปถัมภ์",
+   "col": [
+    "regular patrons",
+    "patron of the arts"
+   ],
+   "you": "Which café are you a regular at?",
+   "emoji": "☕",
+   "art": "f2:happy:hold@l,m1:happy:holdR@r! | cup@hC*0.6 cookie@hR1*0.6 hearts@100/40*0.6"
+  },
+  {
+   "id": "memo",
+   "word": "memo",
+   "pos": "noun",
+   "en": "Did you read the [memo] about the new dress code?",
+   "def": "a short written note sent inside a company",
+   "th": "บันทึกข้อความภายใน",
+   "col": [
+    "send a memo",
+    "internal memo"
+   ],
+   "you": "What was the last memo you got at work?",
+   "emoji": "📝",
+   "art": "m2:curious:hold@l,f4:happy:point@r! | papers@hC*0.9 t:DRESS_CODE@100/28*0.8"
+  },
+  {
+   "id": "newsletter",
+   "word": "newsletter",
+   "pos": "noun",
+   "en": "I subscribed to the museum's monthly [newsletter].",
+   "def": "a short regular report sent to members or customers",
+   "th": "จดหมายข่าว",
+   "col": [
+    "monthly newsletter",
+    "subscribe to a newsletter"
+   ],
+   "you": "Which newsletters do you actually read?",
+   "emoji": "📧",
+   "art": "f1:happy:holdR@sl | phone@hR*0.6 ^laptop@150/150*1.2 mail@150/72*1.0"
+  },
+  {
+   "id": "listing",
+   "word": "listing",
+   "pos": "noun",
+   "en": "I saw a [listing] for a flat near the river.",
+   "def": "an item on a list, such as a home or job advertised",
+   "th": "รายการประกาศ (ขาย/ให้เช่า)",
+   "col": [
+    "property listing",
+    "job listings"
+   ],
+   "you": "What do you look for in an apartment listing?",
+   "emoji": "🏠",
+   "art": "m3:curious:holdR@sl | phone@hR*0.6 think@150/60*1.3 house@150/58*0.5 river@150/170*1.2"
+  },
+  {
+   "id": "landlord",
+   "word": "landlord",
+   "pos": "noun",
+   "en": "Our [landlord] finally fixed the leaking tap.",
+   "def": "the owner of a house or flat that people rent",
+   "th": "เจ้าของบ้านเช่า",
+   "col": [
+    "call the landlord",
+    "a strict landlord"
+   ],
+   "you": "Do you get on well with your landlord?",
+   "emoji": "🔑",
+   "art": "od:happy:holdR@l,f3:happy:chest@r! | wrench@hR*0.7 ^house@100/38*0.7 drops@100/120*0.6"
+  },
+  {
+   "id": "maximize",
+   "word": "maximize",
+   "pos": "verb",
+   "en": "The new menu is designed to [maximize] profits.",
+   "def": "make something as big or as effective as possible",
+   "th": "ทำให้มากที่สุด ใช้ให้คุ้มที่สุด",
+   "col": [
+    "maximize profits",
+    "maximize space"
+   ],
+   "you": "How do you make the most of your space at home?",
+   "emoji": "📈",
+   "art": "m1:excited:point@sl | ^chart@150/100*1.6 arrowup@184/50*1.1 coins@118/176*0.8"
+  },
+  {
+   "id": "outlet",
+   "word": "outlet",
+   "pos": "noun",
+   "en": "Is there a power [outlet] near the table?",
+   "def": "a place in a wall where you plug in a device",
+   "th": "ปลั๊กไฟ เต้ารับ",
+   "col": [
+    "power outlet",
+    "outlet store"
+   ],
+   "you": "Where do you charge your phone at a café?",
+   "emoji": "🔌",
+   "art": "f2:curious:holdR@sl | phone@hR*0.7 plug@150/150*1.4 battery@150/80*1.1 question@182/40*0.8"
+  },
+  {
+   "id": "oversee",
+   "word": "oversee",
+   "pos": "verb",
+   "en": "She [oversees] a team of twenty engineers.",
+   "def": "watch and manage work to make sure it's done right",
+   "th": "ดูแล ควบคุมงาน",
+   "col": [
+    "oversee a project",
+    "oversee the team"
+   ],
+   "you": "What would you like to oversee one day?",
+   "emoji": "👷",
+   "art": "f5:neutral:hold@l,m2:happy:holdR@sr! | clipboard@hC*0.9 wrench@hR1*0.8 check@side*0.8"
+  },
+  {
+   "id": "joint",
+   "word": "joint",
+   "pos": "adjective",
+   "en": "We opened a [joint] bank account after we got married.",
+   "def": "shared by two or more people",
+   "th": "ร่วมกัน",
+   "col": [
+    "joint account",
+    "joint decision"
+   ],
+   "you": "What do you share with someone else?",
+   "emoji": "💳",
+   "art": "m3:happy:hold@l,f1:happy:hold@r! | card@100/122*1.2 hearts@100/40*0.8"
+  },
+  {
+   "id": "nonprofit",
+   "word": "nonprofit",
+   "pos": "adjective",
+   "en": "She left banking to run a [nonprofit] animal shelter.",
+   "def": "set up to help people or animals, not to make money",
+   "th": "ไม่แสวงผลกำไร",
+   "col": [
+    "nonprofit organization",
+    "nonprofit group"
+   ],
+   "you": "Which nonprofit would you volunteer for?",
+   "emoji": "🐾",
+   "art": "f4:happy:hold@sl | cat@hC*0.8 ^house@150/96*1.3 dog@150/166*1.3 heart@182/40*0.8"
+  }
+ ]
+}

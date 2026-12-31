@@ -1,0 +1,325 @@
+{
+ "id": "b2-1-feel",
+ "title": "Feelings and character 1",
+ "th": "ความรู้สึกและนิสัย 1",
+ "emoji": "😊",
+ "bg": "#fbeff4",
+ "section": "b2",
+ "cards": [
+  {
+   "id": "anger",
+   "word": "anger",
+   "pos": "noun",
+   "en": "He couldn't hide his [anger] when the flight was delayed again.",
+   "def": "the strong feeling you get when something is unfair or bad",
+   "th": "ความโกรธ",
+   "col": [
+    "show anger",
+    "full of anger"
+   ],
+   "you": "What do you do to control your anger?",
+   "emoji": "😠",
+   "art": "m3:annoyed:out@l | ^fids@150/60*1.1 anger@side/4/-4*1.2 heat@top/0/-6"
+  },
+  {
+   "id": "anxiety",
+   "word": "anxiety",
+   "pos": "noun",
+   "en": "Breathing slowly helps me with exam [anxiety].",
+   "def": "a worried, nervous feeling about what might happen",
+   "th": "ความวิตกกังวล",
+   "col": [
+    "exam anxiety",
+    "suffer from anxiety"
+   ],
+   "you": "What helps you when you feel anxiety?",
+   "emoji": "😰",
+   "art": "f2:worried:chest | papers@34/166*0.9 sweat@side/-10/16 zigzag@166/60*0.8"
+  },
+  {
+   "id": "anxious",
+   "word": "anxious",
+   "pos": "adjective",
+   "en": "I always feel [anxious] before a job interview.",
+   "def": "worried and nervous",
+   "th": "กังวล กระวนกระวาย",
+   "col": [
+    "feel anxious",
+    "anxious about"
+   ],
+   "you": "What makes you feel anxious?",
+   "emoji": "😟",
+   "art": "m1:worried:hold@l | ^door@150/108*2 sweat@side/-10/16 file@hC/0/-4*0.6"
+  },
+  {
+   "id": "ashamed",
+   "word": "ashamed",
+   "pos": "adjective",
+   "en": "I felt [ashamed] after shouting at my little brother.",
+   "def": "feeling bad and guilty about something you did",
+   "th": "ละอายใจ",
+   "col": [
+    "feel ashamed",
+    "ashamed of yourself"
+   ],
+   "you": "Have you ever felt ashamed of something small?",
+   "emoji": "😳",
+   "art": "m2:sorry:down:gloom@l,m1:sorry:cry@sr! | cheeks@head gloom@top/0/-14*0.7"
+  },
+  {
+   "id": "ambitious",
+   "word": "ambitious",
+   "pos": "adjective",
+   "en": "She's [ambitious] and wants to be a captain by thirty.",
+   "def": "wanting very much to succeed",
+   "th": "ทะเยอทะยาน มีเป้าหมายสูง",
+   "col": [
+    "an ambitious plan",
+    "highly ambitious"
+   ],
+   "you": "What is your most ambitious goal?",
+   "emoji": "🚀",
+   "art": "f1:excited:point@l | ^stairs@150/150*1.5 star@170/50*1 cap@top/0/10*0.95"
+  },
+  {
+   "id": "aggressive",
+   "word": "aggressive",
+   "pos": "adjective",
+   "en": "That driver was really [aggressive] and kept honking.",
+   "def": "angry and ready to fight or attack",
+   "th": "ก้าวร้าว",
+   "col": [
+    "aggressive driving",
+    "aggressive behaviour"
+   ],
+   "you": "How do you react to aggressive drivers?",
+   "emoji": "😤",
+   "art": "m3:annoyed:point@l | car@150/160*1.2 bang@170/110*0.9 horn@170/110*0.6~180 anger@side/4/-4"
+  },
+  {
+   "id": "amusing",
+   "word": "amusing",
+   "pos": "adjective",
+   "en": "She told an [amusing] story about her first flight.",
+   "def": "funny and enjoyable",
+   "th": "ตลก ขำขัน",
+   "col": [
+    "an amusing story",
+    "find it amusing"
+   ],
+   "you": "Tell me an amusing story from your school days.",
+   "emoji": "😄",
+   "art": "f3:happy:out@l,m2:laugh@r! | say@side/0/-6*0.9 plane@side/0/-8*0.4 note@143/40*0.7"
+  },
+  {
+   "id": "astonishing",
+   "word": "astonishing",
+   "pos": "adjective",
+   "en": "The view from the mountain top was [astonishing].",
+   "def": "very surprising and amazing",
+   "th": "น่าทึ่ง น่าอัศจรรย์",
+   "col": [
+    "an astonishing view",
+    "astonishing speed"
+   ],
+   "you": "What is the most astonishing place you've seen?",
+   "emoji": "🤩",
+   "art": "m1:surprised:face@sc | ^mountain@100/110*2.2 sparkle@30/50 sparkle@172/40"
+  },
+  {
+   "id": "bold",
+   "word": "bold",
+   "pos": "adjective",
+   "en": "It was a [bold] decision to quit her job and travel.",
+   "def": "brave and willing to take risks",
+   "th": "กล้าหาญ กล้าได้กล้าเสีย",
+   "col": [
+    "a bold decision",
+    "a bold move"
+   ],
+   "you": "What's the boldest thing you've ever done?",
+   "emoji": "🦁",
+   "art": "f5:excited:point@l | ^island@150/124*1.3 plane@150/50*0.8 suitcase@hL/-4/8*0.6"
+  },
+  {
+   "id": "confidence",
+   "word": "confidence",
+   "pos": "noun",
+   "en": "Practice gave him the [confidence] to speak in public.",
+   "def": "belief that you can do something well",
+   "th": "ความมั่นใจ",
+   "col": [
+    "gain confidence",
+    "self-confidence"
+   ],
+   "you": "What gives you confidence?",
+   "emoji": "💪",
+   "art": "m2:happy:chest@l | mic@140/124*1.2 sparkle@176/60 sparkle@30/40*0.8"
+  },
+  {
+   "id": "concerned",
+   "word": "concerned",
+   "pos": "adjective",
+   "en": "My mum gets [concerned] when I don't call her.",
+   "def": "worried about someone or something",
+   "th": "เป็นห่วง",
+   "col": [
+    "concerned about",
+    "deeply concerned"
+   ],
+   "you": "Who gets concerned about you?",
+   "emoji": "😟",
+   "art": "f5:worried:phone | phone@hR*0.7 sweat@side/-10/16 clock@164/48*0.6"
+  },
+  {
+   "id": "concern",
+   "word": "concern",
+   "pos": "noun",
+   "en": "Safety is our main [concern] on every flight.",
+   "def": "something that worries you or matters to you",
+   "th": "ความกังวล ข้อห่วงใย",
+   "col": [
+    "a main concern",
+    "raise a concern"
+   ],
+   "you": "What's your main concern about the future?",
+   "emoji": "⚠️",
+   "art": "m4:thinking:point@l | cap@top/0/10*0.95 lifevest@150/150*1 seatsign@150/60*0.9"
+  },
+  {
+   "id": "comfort",
+   "word": "comfort",
+   "pos": "noun",
+   "en": "Nothing beats the [comfort] of your own sofa after a trip.",
+   "def": "a nice relaxed feeling with no pain or worry",
+   "th": "ความสบาย",
+   "col": [
+    "in comfort",
+    "home comforts"
+   ],
+   "you": "Where do you feel most comfortable?",
+   "emoji": "🛋️",
+   "art": "f4:happy:chest:sleep@sc | ^sofa@100/160*1.6 pillow@36/150*0.7 hearts@160/50"
+  },
+  {
+   "id": "apology",
+   "word": "apology",
+   "pos": "noun",
+   "en": "He sent me a long [apology] for missing my birthday.",
+   "def": "words that say you are sorry",
+   "th": "คำขอโทษ",
+   "col": [
+    "make an apology",
+    "accept an apology"
+   ],
+   "you": "When did you last make an apology?",
+   "emoji": "🙏",
+   "art": "m2:sorry:hold@l,f2:neutral@r! | envelope@hC/0/-6*0.7 cake@143/36*0.6 sweat@side/-10/16"
+  },
+  {
+   "id": "blame",
+   "word": "blame",
+   "pos": "verb",
+   "en": "Don't [blame] me, I wasn't even there!",
+   "def": "say that someone is responsible for something bad",
+   "th": "โทษ กล่าวโทษ",
+   "col": [
+    "blame someone for",
+    "take the blame"
+   ],
+   "you": "Who do you blame when things go wrong?",
+   "emoji": "👉",
+   "art": "f3:annoyed:point@l,m1:surprised:shrug@r! | glassesbroken@100/176*0.9 exclaim@143/40"
+  },
+  {
+   "id": "beg",
+   "word": "beg",
+   "pos": "verb",
+   "en": "My little sister [begged] me to take her to the zoo.",
+   "def": "ask for something in a strong, emotional way",
+   "th": "อ้อนวอน ขอร้อง",
+   "col": [
+    "beg for",
+    "beg someone to"
+   ],
+   "you": "What did you beg your parents for as a child?",
+   "emoji": "🥺",
+   "art": "m3:thinking@l,f1:sorry:hold@sr! | think@160/46 elephant@160/44*0.5 heart@hC1/0/-4*0.5"
+  },
+  {
+   "id": "cheer",
+   "word": "cheer",
+   "pos": "verb",
+   "en": "The crowd [cheered] when our team scored.",
+   "def": "shout loudly to show you're happy or to support someone",
+   "th": "โห่ร้องเชียร์",
+   "col": [
+    "cheer for",
+    "cheer loudly"
+   ],
+   "you": "Which team do you cheer for?",
+   "emoji": "📣",
+   "art": "m1:excited:up@sl,f2:laugh:up@sc,m4:excited:up@sr | confetti@36/40 confetti@164/40 ball@100/40*0.6"
+  },
+  {
+   "id": "casual",
+   "word": "casual",
+   "pos": "adjective",
+   "en": "It's a [casual] party, so just wear jeans and a T-shirt.",
+   "def": "relaxed and not formal",
+   "th": "สบาย ๆ ไม่เป็นทางการ",
+   "col": [
+    "casual clothes",
+    "a casual chat"
+   ],
+   "you": "What do you wear on casual days?",
+   "emoji": "👕",
+   "art": "f4:happy:wave@l | tshirt-6fa8dc@150/80*1 jeans@150/144*0.9 balloons@184/60*0.6"
+  },
+  {
+   "id": "capable",
+   "word": "capable",
+   "pos": "adjective",
+   "en": "She's perfectly [capable] of fixing the bike herself.",
+   "def": "able to do something well",
+   "th": "สามารถ มีความสามารถ",
+   "col": [
+    "capable of",
+    "highly capable"
+   ],
+   "you": "What are you capable of fixing?",
+   "emoji": "🔧",
+   "art": "f2:happy:holdR@r | bicycle@56/160*1.2 wrench@hR/4/-6*0.9 sparkle@36/80"
+  },
+  {
+   "id": "athletic",
+   "word": "athletic",
+   "pos": "adjective",
+   "en": "He's very [athletic] and plays three sports.",
+   "def": "strong, fit and good at sports",
+   "th": "นักกีฬา แข็งแรง ร่างกายดี",
+   "col": [
+    "athletic build",
+    "athletic ability"
+   ],
+   "you": "Are you athletic?",
+   "emoji": "🏃",
+   "art": "m1:happy:up | basketball@28/160*0.9 racket@172/160*0.9 sparkle@100/26"
+  },
+  {
+   "id": "bond",
+   "word": "bond",
+   "pos": "noun",
+   "en": "The two sisters have a very strong [bond].",
+   "def": "a close connection between people",
+   "th": "ความผูกพัน",
+   "col": [
+    "a strong bond",
+    "build a bond"
+   ],
+   "you": "Who do you have a strong bond with?",
+   "emoji": "💞",
+   "art": "f1:happy@l,f4:happy@r! | hearts@100/40 heart@100/90*0.6"
+  }
+ ]
+}

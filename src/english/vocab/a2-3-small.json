@@ -1,0 +1,280 @@
+{
+ "id": "a2-3-small",
+ "title": "Small useful words",
+ "th": "คำเล็ก ๆ ที่ใช้บ่อย",
+ "emoji": "🧩",
+ "bg": "#f4f0e6",
+ "section": "a2",
+ "cards": [
+  {
+   "id": "manner",
+   "word": "manner",
+   "pos": "noun",
+   "en": "He answered in a calm, friendly [manner].",
+   "def": "the way someone does something or behaves",
+   "th": "ท่าที ลักษณะท่าทาง",
+   "col": [
+    "a friendly manner",
+    "in a calm manner"
+   ],
+   "you": "How would you describe your manner at work?",
+   "emoji": "🙂",
+   "art": "m4:happy:out@l,f1:curious@r! | say@side*0.8 heart@side/0/-2*0.4"
+  },
+  {
+   "id": "may-v",
+   "word": "may",
+   "pos": "modal verb",
+   "en": "[May] I come in?",
+   "def": "used to ask for or give permission politely",
+   "th": "ขออนุญาต… ได้ไหม",
+   "col": [
+    "may I",
+    "you may"
+   ],
+   "you": "How do you ask politely to come into a room?",
+   "emoji": "🚪",
+   "art": "f1:curious:holdR@l | ^door@152/110*1.6 question@110/50*0.9 dots@side*0.6"
+  },
+  {
+   "id": "middle",
+   "word": "middle",
+   "pos": "noun",
+   "en": "Put the flowers in the [middle] of the table.",
+   "def": "the centre point",
+   "th": "ตรงกลาง",
+   "col": [
+    "in the middle of",
+    "the middle seat"
+   ],
+   "you": "Do you like sitting in the middle?",
+   "emoji": "🎯",
+   "art": "| ^table@100/170*1.9 flowerc-e07a7a@100/138*1.3 arrowdown@100/80*1"
+  },
+  {
+   "id": "might",
+   "word": "might",
+   "pos": "modal verb",
+   "en": "Take an umbrella – it [might] rain later.",
+   "def": "used to say something is possible",
+   "th": "อาจจะ",
+   "col": [
+    "might be",
+    "might rain"
+   ],
+   "you": "What might you do this weekend?",
+   "emoji": "🌦️",
+   "art": "f2:thinking:holdR | umbrellaclosed@hR*0.9 cloud@156/44*1 question@40/50*0.8"
+  },
+  {
+   "id": "mine",
+   "word": "mine",
+   "pos": "pronoun",
+   "en": "That bag isn't [mine] – mine is the blue one.",
+   "def": "the one that belongs to me",
+   "th": "ของฉัน",
+   "col": [
+    "that's mine",
+    "a friend of mine"
+   ],
+   "you": "What do you own that you really love?",
+   "emoji": "👜",
+   "art": "f3:happy:chest@l | handbag@138/150*1.2 suitcase@178/140*1.2"
+  },
+  {
+   "id": "myself",
+   "word": "myself",
+   "pos": "pronoun",
+   "en": "I made this cake [myself].",
+   "def": "me, without help from anyone",
+   "th": "ด้วยตัวเอง ตัวฉันเอง",
+   "col": [
+    "by myself",
+    "I did it myself"
+   ],
+   "you": "What have you made yourself?",
+   "emoji": "🎂",
+   "art": "f1:excited:chest@l | cake@152/150*1.3 sparkle@152/100*0.8"
+  },
+  {
+   "id": "mostly",
+   "word": "mostly",
+   "pos": "adverb",
+   "en": "I [mostly] work from home these days.",
+   "def": "in most cases or most of the time",
+   "th": "ส่วนใหญ่",
+   "col": [
+    "mostly at home",
+    "mostly fine"
+   ],
+   "you": "Where do you mostly study?",
+   "emoji": "🏠",
+   "art": "m2:happy:hold@l | laptop@hC*0.9 ^house@152/100*1.4"
+  },
+  {
+   "id": "nearly",
+   "word": "nearly",
+   "pos": "adverb",
+   "en": "We're [nearly] there – just five more minutes.",
+   "def": "almost",
+   "th": "เกือบ",
+   "col": [
+    "nearly there",
+    "nearly finished"
+   ],
+   "you": "What are you nearly finished with?",
+   "emoji": "⏱️",
+   "art": "f2:happy:point@l | progress@152/70*1.5 car@152/140*1"
+  },
+  {
+   "id": "neither",
+   "word": "neither",
+   "pos": "determiner",
+   "en": "[Neither] of these shirts fits me.",
+   "def": "not one and not the other of two",
+   "th": "ไม่ทั้งสอง",
+   "col": [
+    "neither of",
+    "neither one"
+   ],
+   "you": "Have you ever liked neither of two choices?",
+   "emoji": "🙅",
+   "art": "f4:sorry:shrug@sc | shirt@36/120*1 shirt@164/120*1 cross@36/120*0.7 cross@164/120*0.7"
+  },
+  {
+   "id": "none",
+   "word": "none",
+   "pos": "pronoun",
+   "en": "I wanted some cake, but there was [none] left.",
+   "def": "not any",
+   "th": "ไม่มีเลย",
+   "col": [
+    "none left",
+    "none of them"
+   ],
+   "you": "What do you have none of at home right now?",
+   "emoji": "🍽️",
+   "art": "m1:sorry:out@l | plateempty@152/150*1.3 dots@152/110*0.8"
+  },
+  {
+   "id": "normally",
+   "word": "normally",
+   "pos": "adverb",
+   "en": "I [normally] get up at six.",
+   "def": "usually",
+   "th": "ปกติ โดยปกติ",
+   "col": [
+    "normally I",
+    "normally open"
+   ],
+   "you": "What time do you normally get up?",
+   "emoji": "⏰",
+   "art": "f3:happy:up | clock@156/56*0.9 t:6:00@156/96*1.1"
+  },
+  {
+   "id": "nowhere",
+   "word": "nowhere",
+   "pos": "adverb",
+   "en": "There's [nowhere] to sit on this train.",
+   "def": "not in or to any place",
+   "th": "ไม่มีที่ไหน",
+   "col": [
+    "nowhere to sit",
+    "nowhere near"
+   ],
+   "you": "Where do you go when there's nowhere to sit?",
+   "emoji": "🚫",
+   "art": "m2:annoyed:shrug@l | ^rowseats@152/140*1.4 cross@152/96*0.9"
+  },
+  {
+   "id": "onto",
+   "word": "onto",
+   "pos": "preposition",
+   "en": "The cat jumped [onto] the table.",
+   "def": "to a position on top of something",
+   "th": "ขึ้นไปบน",
+   "col": [
+    "jump onto",
+    "get onto"
+   ],
+   "you": "What does your pet like to jump onto?",
+   "emoji": "🐈",
+   "art": "| ^table@140/178*1.5 cat@140/136*1.4 curve@76/110*1.5"
+  },
+  {
+   "id": "ourselves",
+   "word": "ourselves",
+   "pos": "pronoun",
+   "en": "We painted the whole room [ourselves].",
+   "def": "us, without help from anyone else",
+   "th": "พวกเราเอง",
+   "col": [
+    "by ourselves",
+    "enjoy ourselves"
+   ],
+   "you": "What have you and your friends done yourselves?",
+   "emoji": "🖌️",
+   "art": "f2:happy:holdR@l,m3:happy:hold@r! | brush@hR*0.8 paintcan-9ec3ea@hC1*0.8"
+  },
+  {
+   "id": "perhaps",
+   "word": "perhaps",
+   "pos": "adverb",
+   "en": "[Perhaps] we should take a taxi.",
+   "def": "maybe",
+   "th": "บางที อาจจะ",
+   "col": [
+    "perhaps not",
+    "perhaps we could"
+   ],
+   "you": "What should you perhaps do more often?",
+   "emoji": "🚕",
+   "art": "f1:thinking@l,m2:curious@r! | say@side*0.9 taxi@side/0/-2*0.4"
+  },
+  {
+   "id": "rather",
+   "word": "rather",
+   "pos": "adverb",
+   "en": "It's [rather] cold today, isn't it?",
+   "def": "fairly or quite",
+   "th": "ค่อนข้าง",
+   "col": [
+    "rather cold",
+    "rather good"
+   ],
+   "you": "What's the weather rather like today?",
+   "emoji": "🧣",
+   "art": "f2:worried:chest | scarfon@mouth/0/14*0.9 cold@head snow@164/50*0.7"
+  },
+  {
+   "id": "recently",
+   "word": "recently",
+   "pos": "adverb",
+   "en": "I've [recently] started learning to swim.",
+   "def": "not long ago",
+   "th": "เมื่อเร็ว ๆ นี้",
+   "col": [
+    "until recently",
+    "only recently"
+   ],
+   "you": "What have you started doing recently?",
+   "emoji": "🏊",
+   "art": "f3:happy:wave@sl | pool@140/160*1.3 calendar@160/56*0.8"
+  },
+  {
+   "id": "rest-remaining",
+   "word": "rest",
+   "pos": "noun",
+   "en": "I'll eat half now and save the [rest] for later.",
+   "def": "the part that is left",
+   "th": "ส่วนที่เหลือ",
+   "col": [
+    "the rest of",
+    "keep the rest"
+   ],
+   "you": "What do you do with the rest of your food?",
+   "emoji": "🍕",
+   "art": "m1:happy:holdR@l | pizzaslice@hR*1.3 leftovers@152/150*1.3"
+  }
+ ]
+}

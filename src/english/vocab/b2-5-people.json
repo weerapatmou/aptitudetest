@@ -1,0 +1,355 @@
+{
+ "id": "b2-5-people",
+ "title": "People, places and sport",
+ "th": "ผู้คน สถานที่ และกีฬา",
+ "emoji": "🏘️",
+ "bg": "#eef5ea",
+ "section": "b2",
+ "cards": [
+  {
+   "id": "regional",
+   "word": "regional",
+   "pos": "adjective",
+   "en": "Northern Thailand has its own [regional] dishes.",
+   "def": "belonging to one area of a country",
+   "th": "ประจำภูมิภาค ท้องถิ่น",
+   "col": [
+    "regional food",
+    "regional airport"
+   ],
+   "you": "What regional food do you love?",
+   "emoji": "🍜",
+   "art": "m1:happy:hold@sl | ricebowl@hC*1.1 ^map@150/96*1.6 ring@150/70*0.6"
+  },
+  {
+   "id": "resident",
+   "word": "resident",
+   "pos": "noun",
+   "en": "Only [residents] can park on this street.",
+   "def": "a person who lives in a place",
+   "th": "ผู้อยู่อาศัย",
+   "col": [
+    "local residents",
+    "resident parking"
+   ],
+   "you": "How long have you lived in your area?",
+   "emoji": "🏠",
+   "art": "f4:happy:holdR@sl | key@hR/2/-4*0.6 ^house@150/90*1.4 psign@176/150*0.8"
+  },
+  {
+   "id": "settler",
+   "word": "settler",
+   "pos": "noun",
+   "en": "The first [settlers] built their houses near the river.",
+   "def": "someone who moves to a new place to live there",
+   "th": "ผู้ตั้งถิ่นฐาน ผู้บุกเบิก",
+   "col": [
+    "early settlers",
+    "the first settlers"
+   ],
+   "you": "Who were the first people in your town?",
+   "emoji": "🛖",
+   "art": "m2:happy:hold@sl,f3:happy@sr | ^house@150/66*0.9 ^river@100/172*2.4 box@hC*0.6"
+  },
+  {
+   "id": "settle",
+   "word": "settle",
+   "pos": "verb",
+   "en": "After years abroad, they [settled] in a small town by the sea.",
+   "def": "start living in a place where you plan to stay",
+   "th": "ตั้งรกราก",
+   "col": [
+    "settle down",
+    "settle in"
+   ],
+   "you": "Where would you like to settle?",
+   "emoji": "🌊",
+   "art": "f2:happy@l,m4:happy@r! | ^house@100/44*0.9 ^waves@100/184*2.5 heart@100/90*0.6"
+  },
+  {
+   "id": "rural",
+   "word": "rural",
+   "pos": "adjective",
+   "en": "I grew up in a [rural] area with rice fields everywhere.",
+   "def": "connected with the countryside",
+   "th": "ชนบท",
+   "col": [
+    "rural area",
+    "rural life"
+   ],
+   "you": "Did you grow up in a city or a rural area?",
+   "emoji": "🌾",
+   "art": "od:happy@sl | ^barn@150/100*1.4 cow@150/166*0.8 ^sun@180/32*0.6"
+  },
+  {
+   "id": "sibling",
+   "word": "sibling",
+   "pos": "noun",
+   "en": "I have three [siblings], two brothers and a sister.",
+   "def": "a brother or sister",
+   "th": "พี่น้อง",
+   "col": [
+    "older sibling",
+    "sibling rivalry"
+   ],
+   "you": "How many siblings do you have?",
+   "emoji": "👨‍👩‍👧",
+   "art": "m2:happy@sl,f1:laugh@sc,m4:happy@sr | hearts@100/40*1.0"
+  },
+  {
+   "id": "self",
+   "word": "self",
+   "pos": "noun",
+   "en": "After the holiday he felt like his old [self] again.",
+   "def": "who you really are as a person",
+   "th": "ตัวตน",
+   "col": [
+    "your old self",
+    "sense of self"
+   ],
+   "you": "When do you feel most like yourself?",
+   "emoji": "🙂",
+   "art": "m3:laugh:up@sc | ^sun@164/40*0.8 sparkle@40/60 sparkle@170/120*0.7"
+  },
+  {
+   "id": "presence",
+   "word": "presence",
+   "pos": "noun",
+   "en": "Your [presence] at the meeting really helped.",
+   "def": "being in a place",
+   "th": "การมีอยู่ การปรากฏตัว",
+   "col": [
+    "presence of mind",
+    "your presence"
+   ],
+   "you": "Whose presence makes you feel calm?",
+   "emoji": "🤝",
+   "art": "f5:happy:chest@l,m1:happy@r! | ^board@100/36*0.9 check@side1*0.7"
+  },
+  {
+   "id": "reputation",
+   "word": "reputation",
+   "pos": "noun",
+   "en": "This airline has a great [reputation] for safety.",
+   "def": "what people generally think about someone or something",
+   "th": "ชื่อเสียง",
+   "col": [
+    "good reputation",
+    "build a reputation"
+   ],
+   "you": "What is your hometown's reputation?",
+   "emoji": "🏅",
+   "art": "m5:happy:point@sl | ^plane@150/80*1.4 medal@150/150*1.0"
+  },
+  {
+   "id": "recognition",
+   "word": "recognition",
+   "pos": "noun",
+   "en": "She got [recognition] for ten years of hard work.",
+   "def": "praise and respect for what someone has done",
+   "th": "การยอมรับ การยกย่อง",
+   "col": [
+    "in recognition of",
+    "public recognition"
+   ],
+   "you": "What work deserves more recognition?",
+   "emoji": "🏆",
+   "art": "f3:excited:hold@sc | trophy@hC*0.9 confetti@100/30"
+  },
+  {
+   "id": "pregnant",
+   "word": "pregnant",
+   "pos": "adjective",
+   "en": "My sister is [pregnant] with her first baby.",
+   "def": "having a baby growing inside the body",
+   "th": "ตั้งครรภ์",
+   "col": [
+    "six months pregnant",
+    "pregnant woman"
+   ],
+   "you": "How do people celebrate a new baby in your country?",
+   "emoji": "🤰",
+   "art": "f4:happy:chest@l,f2:excited:face@r! | think@100/40*1.2 baby@100/38*0.6"
+  },
+  {
+   "id": "punk",
+   "word": "punk",
+   "pos": "noun",
+   "en": "My dad was a [punk] in the 1980s, with bright pink hair.",
+   "def": "loud, fast rock music, or a fan of its wild style",
+   "th": "พังก์ (ดนตรีร็อกแรง ๆ)",
+   "col": [
+    "punk rock",
+    "punk band"
+   ],
+   "you": "What music did your parents like?",
+   "emoji": "🎸",
+   "art": "od:laugh:holdR@sl | guitar@hR/0/-8*1.0 note@150/50 note@176/80*0.8"
+  },
+  {
+   "id": "romance",
+   "word": "romance",
+   "pos": "noun",
+   "en": "Their holiday [romance] turned into a marriage.",
+   "def": "a loving relationship between two people",
+   "th": "ความรัก ความโรแมนติก",
+   "col": [
+    "holiday romance",
+    "a romance novel"
+   ],
+   "you": "Do you like romance films?",
+   "emoji": "💕",
+   "art": "f1:happy@l,m3:happy@r! | ^beachset@100/120*1.8 hearts@100/50*1.2"
+  },
+  {
+   "id": "rescue",
+   "word": "rescue",
+   "pos": "verb",
+   "en": "The coast guard [rescued] three people from a small boat.",
+   "def": "save someone from danger",
+   "th": "ช่วยชีวิต กู้ภัย",
+   "col": [
+    "rescue team",
+    "come to the rescue"
+   ],
+   "you": "Have you ever helped someone in trouble?",
+   "emoji": "🛟",
+   "art": "m4:neutral:hold@sl | lifevest@hC*0.9 ^boat@150/130*1.3 waves@150/178*1.4"
+  },
+  {
+   "id": "shelter",
+   "word": "shelter",
+   "pos": "noun",
+   "en": "We took [shelter] under a bridge when the storm hit.",
+   "def": "a place that protects you from weather or danger",
+   "th": "ที่หลบภัย ที่พักพิง",
+   "col": [
+    "take shelter",
+    "animal shelter"
+   ],
+   "you": "Where do you take shelter from heavy rain?",
+   "emoji": "⛈️",
+   "art": "f2:worried:hold@sc | ^bridge@100/64*2.4 rain@36/150*1.0 rain@170/150*1.0"
+  },
+  {
+   "id": "protection",
+   "word": "protection",
+   "pos": "noun",
+   "en": "Wear sunglasses for [protection] from the strong sun.",
+   "def": "keeping someone or something safe",
+   "th": "การปกป้อง",
+   "col": [
+    "sun protection",
+    "protection from"
+   ],
+   "you": "How do you protect your skin from the sun?",
+   "emoji": "🕶️",
+   "art": "m1:happy:holdR@sc | sunglasses@eyes*0.9 sun@170/40*1.0 sunscreen@hR/0/-4*0.7"
+  },
+  {
+   "id": "resort",
+   "word": "resort",
+   "pos": "noun",
+   "en": "We stayed at a beach [resort] for our honeymoon.",
+   "def": "a place where people go on holiday",
+   "th": "รีสอร์ท",
+   "col": [
+    "beach resort",
+    "ski resort"
+   ],
+   "you": "What's your dream holiday resort?",
+   "emoji": "🏝️",
+   "art": "f5:happy:wave@sl | ^island@150/120*1.6 ^hotel@180/80*0.6 sun@164/32*0.7"
+  },
+  {
+   "id": "sidewalk",
+   "word": "sidewalk",
+   "pos": "noun",
+   "en": "Please ride your bike on the road, not on the [sidewalk].",
+   "def": "the path for walking beside a street",
+   "th": "ทางเท้า",
+   "col": [
+    "walk on the sidewalk",
+    "a narrow sidewalk"
+   ],
+   "you": "Are the sidewalks in your city wide?",
+   "emoji": "🚲",
+   "art": "m2:annoyed:point@sl | bicycle@150/160*1.2 noentry@150/90*1.0"
+  },
+  {
+   "id": "rail",
+   "word": "rail",
+   "pos": "noun",
+   "en": "Travelling by [rail] is relaxing and green.",
+   "def": "the system of trains and tracks",
+   "th": "ทางรถไฟ ระบบราง",
+   "col": [
+    "by rail",
+    "rail network"
+   ],
+   "you": "Do you prefer travelling by rail or by road?",
+   "emoji": "🚆",
+   "art": "f3:happy:holdR@sl | ticket@hR/2/-4*0.6 ^train@150/120*1.4 leaves@150/60"
+  },
+  {
+   "id": "prime",
+   "word": "prime",
+   "pos": "adjective",
+   "en": "The hotel is in a [prime] spot right by the beach.",
+   "def": "best or most important",
+   "th": "ชั้นเยี่ยม สำคัญที่สุด",
+   "col": [
+    "prime location",
+    "prime example"
+   ],
+   "you": "What's the prime spot in your city?",
+   "emoji": "📍",
+   "art": "m3:happy:point@sl | ^hotel@140/84*0.9 ^beachset@150/150*1.4 star@182/46*0.8"
+  },
+  {
+   "id": "principal-adj",
+   "word": "principal",
+   "pos": "adjective",
+   "en": "Tourism is the [principal] source of income on the island.",
+   "def": "main or most important",
+   "th": "หลัก สำคัญที่สุด",
+   "col": [
+    "principal reason",
+    "principal aim"
+   ],
+   "you": "What is the principal industry in your hometown?",
+   "emoji": "📊",
+   "art": "f4:neutral:point@sl | ^chart@150/96*1.5 suitcase@150/160*0.8"
+  },
+  {
+   "id": "referee",
+   "word": "referee",
+   "pos": "noun",
+   "en": "The [referee] blew the whistle and the game stopped.",
+   "def": "the person who controls a sports match",
+   "th": "ผู้ตัดสิน กรรมการ",
+   "col": [
+    "football referee",
+    "the referee's decision"
+   ],
+   "you": "Would you like to be a referee?",
+   "emoji": "⚽",
+   "art": "m5:annoyed:wave@sc | whistle@hR/2/-10*1.5 ball@164/176*1.0"
+  },
+  {
+   "id": "shot",
+   "word": "shot",
+   "pos": "noun",
+   "en": "What a great [shot]! It went straight in.",
+   "def": "kicking, throwing or hitting a ball at a goal",
+   "th": "การยิง การชู้ต",
+   "col": [
+    "a great shot",
+    "take a shot"
+   ],
+   "you": "What sport are you best at?",
+   "emoji": "🏀",
+   "art": "m1:excited:up@sl | hoop@150/70*1.3 basketball@150/96*0.6 lines@120/120*0.8~-40"
+  }
+ ]
+}

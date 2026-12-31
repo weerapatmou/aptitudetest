@@ -1,0 +1,297 @@
+{
+ "id": "a2-2-people",
+ "title": "People around us",
+ "th": "คนรอบตัวเรา",
+ "emoji": "🧑",
+ "bg": "#fbeff4",
+ "section": "a2",
+ "cards": [
+  {
+   "id": "director",
+   "word": "director",
+   "pos": "noun",
+   "en": "The [director] shouted \"Action!\" and the cameras started rolling.",
+   "def": "the person in charge of making a film or play",
+   "th": "ผู้กำกับ",
+   "col": [
+    "film director",
+    "the director's chair"
+   ],
+   "you": "Which film director do you like?",
+   "emoji": "🎬",
+   "art": "m3:excited:point@l | camera@156/112*1.3 chair@162/170*0.8 star@176/40*0.8"
+  },
+  {
+   "id": "divorced",
+   "word": "divorced",
+   "pos": "adjective",
+   "en": "My parents got [divorced] when I was ten.",
+   "def": "no longer married, by law",
+   "th": "หย่าร้าง",
+   "col": [
+    "get divorced",
+    "divorced parents"
+   ],
+   "you": "Is divorce common in your country?",
+   "emoji": "💔",
+   "art": "f2:sorry@l!,m4:sorry@r | heart@100/42*1.1 zigzag@100/42*0.8 papers@100/176*0.7"
+  },
+  {
+   "id": "female",
+   "word": "female",
+   "pos": "adjective",
+   "en": "The airline wants to hire more [female] pilots.",
+   "def": "being a woman or girl",
+   "th": "เพศหญิง",
+   "col": [
+    "female pilot",
+    "female staff"
+   ],
+   "you": "Are there many female pilots in your country?",
+   "emoji": "👩‍✈️",
+   "art": "f3:happy:chest@l | cap@top/0/10*0.95 plane@152/62*1.1 sparkle@176/120"
+  },
+  {
+   "id": "guest",
+   "word": "guest",
+   "pos": "noun",
+   "en": "We have [guests] coming for dinner tonight.",
+   "def": "someone you invite to your home or an event",
+   "th": "แขก",
+   "col": [
+    "dinner guest",
+    "a special guest"
+   ],
+   "you": "When did you last have guests at home?",
+   "emoji": "🍽️",
+   "art": "f1:happy:wave@l,m2:happy:holdR@r! | ^door@150/108*2.2 gift@hR1/6/-6*0.7"
+  },
+  {
+   "id": "guide",
+   "word": "guide",
+   "pos": "noun",
+   "en": "Our tour [guide] told us the history of the temple.",
+   "def": "someone who shows visitors around a place",
+   "th": "ไกด์ มัคคุเทศก์",
+   "col": [
+    "tour guide",
+    "a local guide"
+   ],
+   "you": "Have you ever shown a foreign friend around?",
+   "emoji": "🚩",
+   "art": "f4:happy:wave@l,m1:curious@sr! | ^museum@150/72*1 flagpole@hR/0/-14*0.8"
+  },
+  {
+   "id": "guy",
+   "word": "guy",
+   "pos": "noun",
+   "en": "He's a really nice [guy] – everyone likes him.",
+   "def": "an informal word for a man",
+   "th": "ผู้ชาย หนุ่ม (ภาษาพูด)",
+   "col": [
+    "a nice guy",
+    "you guys"
+   ],
+   "you": "Who's the funniest guy you know?",
+   "emoji": "🙂",
+   "art": "m2:laugh:wave@sc,f3:happy@sl,f5:happy@sr! | hearts@100/40*0.9"
+  },
+  {
+   "id": "hero",
+   "word": "hero",
+   "pos": "noun",
+   "en": "The firefighter who saved the cat is a local [hero].",
+   "def": "a person people admire for being brave",
+   "th": "ฮีโร่ วีรบุรุษ",
+   "col": [
+    "a real hero",
+    "my hero"
+   ],
+   "you": "Who is your hero?",
+   "emoji": "🦸",
+   "art": "m4:excited:hold | cat@hC/0/-4*0.9 medal@160/50*0.9 shine@top/0/4"
+  },
+  {
+   "id": "human",
+   "word": "human",
+   "pos": "noun",
+   "en": "Dogs can hear sounds that [humans] can't hear.",
+   "def": "a person, not an animal or machine",
+   "th": "มนุษย์",
+   "col": [
+    "human being",
+    "human nature"
+   ],
+   "you": "What can animals do better than humans?",
+   "emoji": "🧍",
+   "art": "m1:curious:shrug@l | dog@150/166*1.1 note@150/110*0.8 note@172/90*0.6"
+  },
+  {
+   "id": "individual",
+   "word": "individual",
+   "pos": "noun",
+   "en": "Every [individual] learns in a different way.",
+   "def": "one single person, not a group",
+   "th": "ปัจเจกบุคคล แต่ละคน",
+   "col": [
+    "each individual",
+    "as an individual"
+   ],
+   "you": "How do you learn best as an individual?",
+   "emoji": "👤",
+   "art": "f2@sl,m3:happy@sc,f5@sr! | arrowdown@100/36*1.1"
+  },
+  {
+   "id": "instructor",
+   "word": "instructor",
+   "pos": "noun",
+   "en": "My flight [instructor] sat next to me on my first lesson.",
+   "def": "a person who teaches a practical skill",
+   "th": "ครูฝึก ผู้สอน",
+   "col": [
+    "flight instructor",
+    "driving instructor"
+   ],
+   "you": "What would you like an instructor to teach you?",
+   "emoji": "👨‍✈️",
+   "art": "m4:happy:point@l,f1:curious@r! | cap@top/0/10*0.95 plane@100/36*0.8"
+  },
+  {
+   "id": "journalist",
+   "word": "journalist",
+   "pos": "noun",
+   "en": "A [journalist] asked the mayor a difficult question.",
+   "def": "someone who writes or reports the news",
+   "th": "นักข่าว",
+   "col": [
+    "a TV journalist",
+    "a young journalist"
+   ],
+   "you": "Would you like to be a journalist?",
+   "emoji": "📰",
+   "art": "f3:curious:point@l,m5:thinking@r! | mic@hR/2/-6*0.7 question@side1"
+  },
+  {
+   "id": "kid",
+   "word": "kid",
+   "pos": "noun",
+   "en": "The [kids] are playing football in the garden.",
+   "def": "a child (informal)",
+   "th": "เด็ก ๆ",
+   "col": [
+    "the kids",
+    "have kids"
+   ],
+   "you": "Do you want to have kids one day?",
+   "emoji": "🧒",
+   "art": "m1:laugh:up@sl,f1:happy:wave@sr! | ^tree@100/110*1.2 ball@100/172*1.4"
+  },
+  {
+   "id": "king",
+   "word": "king",
+   "pos": "noun",
+   "en": "The [king] wore a gold crown at the ceremony.",
+   "def": "a man who rules a country",
+   "th": "กษัตริย์ พระราชา",
+   "col": [
+    "the king and queen",
+    "king of"
+   ],
+   "you": "Have you ever watched a royal ceremony?",
+   "emoji": "👑",
+   "art": "od:happy:chest | crown@top/0/12*1 ^flagpole@170/110*1.2 sparkle@36/60"
+  },
+  {
+   "id": "lady",
+   "word": "lady",
+   "pos": "noun",
+   "en": "An old [lady] was feeding the birds in the park.",
+   "def": "a polite word for a woman",
+   "th": "สุภาพสตรี คุณผู้หญิง",
+   "col": [
+    "an old lady",
+    "ladies and gentlemen"
+   ],
+   "you": "Who is the kindest lady you know?",
+   "emoji": "👵",
+   "art": "om:happy:holdR | bird@156/178*0.8 bird@184/170*0.6 ^tree@36/110*1"
+  },
+  {
+   "id": "god",
+   "word": "god",
+   "pos": "noun",
+   "en": "The ancient Greeks believed in many [gods].",
+   "def": "a spirit people believe made or controls the world",
+   "th": "พระเจ้า เทพเจ้า",
+   "col": [
+    "believe in God",
+    "thank God",
+    "Greek gods"
+   ],
+   "you": "Do you know any stories about ancient gods?",
+   "emoji": "⛩️",
+   "art": "m2:thinking@l | ^museum@150/104*1.2 sun@156/36*0.8 shine@156/36*1.2"
+  },
+  {
+   "id": "hers",
+   "word": "hers",
+   "pos": "pronoun",
+   "en": "That umbrella isn't mine – it's [hers].",
+   "def": "the one belonging to her",
+   "th": "ของเธอ",
+   "col": [
+    "it's hers",
+    "a friend of hers"
+   ],
+   "you": "What have you borrowed from a friend lately?",
+   "emoji": "☂️",
+   "art": "m3:happy:point@l,f2:happy:holdR@r! | umbrellaclosed@hR1/4/-8*0.9"
+  },
+  {
+   "id": "herself",
+   "word": "herself",
+   "pos": "pronoun",
+   "en": "She taught [herself] to play the guitar.",
+   "def": "her own self (the same woman)",
+   "th": "ตัวเธอเอง",
+   "col": [
+    "by herself",
+    "taught herself",
+    "enjoy herself"
+   ],
+   "you": "What have you taught yourself?",
+   "emoji": "🎸",
+   "art": "f4:happy:hold | guitar@hC/0/-4*1 note@162/50*0.8"
+  },
+  {
+   "id": "himself",
+   "word": "himself",
+   "pos": "pronoun",
+   "en": "He cooked dinner all by [himself].",
+   "def": "his own self (the same man)",
+   "th": "ตัวเขาเอง",
+   "col": [
+    "by himself",
+    "hurt himself"
+   ],
+   "you": "Can you cook a full meal by yourself?",
+   "emoji": "🍲",
+   "art": "m5:happy:hold | pot@hC/0/0*0.9 steam@hC/0/-24*0.7 sparkle@166/56"
+  },
+  {
+   "id": "itself",
+   "word": "itself",
+   "pos": "pronoun",
+   "en": "The door closed by [itself] – it was a bit scary!",
+   "def": "its own self (the same thing)",
+   "th": "ตัวมันเอง",
+   "col": [
+    "by itself",
+    "in itself"
+   ],
+   "you": "Has anything ever moved by itself in your house?",
+   "emoji": "🚪",
+   "art": "m1:surprised:face@l | ^door@150/108*2.2 wind@120/150*0.8 exclaim@180/36"
+  }
+ ]
+}

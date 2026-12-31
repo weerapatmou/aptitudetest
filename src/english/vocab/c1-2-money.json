@@ -1,0 +1,340 @@
+{
+ "id": "c1-2-money",
+ "title": "Business and money 2",
+ "th": "ธุรกิจและการเงิน 2",
+ "emoji": "💰",
+ "bg": "#fdf3e7",
+ "section": "c1",
+ "cards": [
+  {
+   "id": "commerce",
+   "word": "commerce",
+   "pos": "noun",
+   "en": "The port is a major centre of trade and [commerce].",
+   "def": "buying and selling goods, especially on a large scale",
+   "th": "การค้า พาณิชย์",
+   "col": [
+    "international commerce",
+    "chamber of commerce"
+   ],
+   "you": "What is the main business in your hometown?",
+   "emoji": "🚢",
+   "art": "m4:happy:point@l | ship@152/140*1.2 coins@184/56*0.8"
+  },
+  {
+   "id": "commodity",
+   "word": "commodity",
+   "pos": "noun",
+   "en": "Rice is one of the country's most important [commodities].",
+   "def": "a product that is bought and sold, especially a raw material",
+   "th": "สินค้าโภคภัณฑ์",
+   "col": [
+    "commodity prices",
+    "a valuable commodity"
+   ],
+   "you": "What does your country export most?",
+   "emoji": "🌾",
+   "art": "f2:thinking:point@l | ^board@152/96*1.2 ricebowl@152/166*0.8"
+  },
+  {
+   "id": "compensate",
+   "word": "compensate",
+   "pos": "verb",
+   "en": "The airline [compensated] us for the delayed flight.",
+   "def": "give someone money or something good because of a loss or problem",
+   "th": "ชดเชย",
+   "col": [
+    "compensate for",
+    "be compensated"
+   ],
+   "you": "How should airlines make up for long delays?",
+   "emoji": "💸",
+   "art": "m1:happy:holdR@l | ^fids@152/60*1 money@hR/6/-6*0.8"
+  },
+  {
+   "id": "compensation",
+   "word": "compensation",
+   "pos": "noun",
+   "en": "Workers who are injured on the job receive [compensation].",
+   "def": "money paid to someone for a loss, injury or damage",
+   "th": "ค่าชดเชย",
+   "col": [
+    "pay compensation",
+    "claim compensation"
+   ],
+   "you": "Have you ever claimed money for a loss?",
+   "emoji": "🩹",
+   "art": "m3:sorry:holdR@l | bandage@head/14/-14*0.6 envelope@hR/4/-6*0.7 coins@152/170*0.8"
+  },
+  {
+   "id": "contractor",
+   "word": "contractor",
+   "pos": "noun",
+   "en": "We hired a [contractor] to rebuild the kitchen.",
+   "def": "a person or company paid to do a specific job, often building work",
+   "th": "ผู้รับเหมา",
+   "col": [
+    "building contractor",
+    "hire a contractor"
+   ],
+   "you": "What would you rebuild in your home?",
+   "emoji": "👷",
+   "art": "m5:happy:holdR | wrench@hR/2/-6*0.9 ladder@40/150*0.9 stove@164/80*0.6"
+  },
+  {
+   "id": "costly",
+   "word": "costly",
+   "pos": "adjective",
+   "en": "That mistake turned out to be very [costly].",
+   "def": "costing a lot of money, or causing big problems",
+   "th": "แพง เสียหายมาก",
+   "col": [
+    "a costly mistake",
+    "costly repairs"
+   ],
+   "you": "What costly mistake did you learn from?",
+   "emoji": "💸",
+   "art": "m2:worried:face@l | car@152/164*1 wrench@152/124*0.6 t:$2000@152/50*1.2"
+  },
+  {
+   "id": "cryptocurrency",
+   "word": "cryptocurrency",
+   "pos": "noun",
+   "en": "He lost half his savings when a [cryptocurrency] crashed.",
+   "def": "digital money that no bank or government controls",
+   "th": "สกุลเงินดิจิทัล คริปโต",
+   "col": [
+    "invest in cryptocurrency",
+    "cryptocurrency wallet"
+   ],
+   "you": "Would you ever invest in digital money?",
+   "emoji": "🪙",
+   "art": "m4:worried:holdR@l | phone@hR/0/-4*0.8 ^boarddown@152/96*1.2 coins@152/168*0.8"
+  },
+  {
+   "id": "deficit",
+   "word": "deficit",
+   "pos": "noun",
+   "en": "The government is trying to reduce the budget [deficit].",
+   "def": "the amount by which spending is more than income",
+   "th": "การขาดดุล",
+   "col": [
+    "budget deficit",
+    "trade deficit"
+   ],
+   "you": "How can a family avoid spending more than it earns?",
+   "emoji": "📉",
+   "art": "od:worried:point@l | coins@152/170*0.8 arrowdown@152/110*1.2 t:-20%@152/50*1.3"
+  },
+  {
+   "id": "dividend",
+   "word": "dividend",
+   "pos": "noun",
+   "en": "Shareholders will receive a [dividend] of five baht per share.",
+   "def": "part of a company's profit paid to the people who own its shares",
+   "th": "เงินปันผล",
+   "col": [
+    "pay a dividend",
+    "dividend income"
+   ],
+   "you": "Would you rather save money or buy shares?",
+   "emoji": "💹",
+   "art": "f3:happy:hold | coins@hC/0/-4*0.8 chart@164/44*0.8 sparkle@36/60"
+  },
+  {
+   "id": "earnings",
+   "word": "earnings",
+   "pos": "noun",
+   "en": "The company's [earnings] rose by ten percent this year.",
+   "def": "money that a person or company earns",
+   "th": "รายได้ ผลกำไร",
+   "col": [
+    "annual earnings",
+    "earnings report"
+   ],
+   "you": "Which job do you think pays best?",
+   "emoji": "📈",
+   "art": "m5:excited:point@l | ^board@152/96*1.2 t:+10%@152/36*1.2 money@152/170*0.8"
+  },
+  {
+   "id": "e-commerce",
+   "word": "e-commerce",
+   "pos": "noun",
+   "en": "[E-commerce] has changed the way we shop.",
+   "def": "buying and selling things on the internet",
+   "th": "การค้าออนไลน์ อีคอมเมิร์ซ",
+   "col": [
+    "e-commerce site",
+    "e-commerce boom"
+   ],
+   "you": "What do you usually buy online?",
+   "emoji": "🛒",
+   "art": "f1:happy:holdR@l | phone@hR/0/-4*0.7 cart@152/160*1 box@152/112*0.6"
+  },
+  {
+   "id": "donor",
+   "word": "donor",
+   "pos": "noun",
+   "en": "An anonymous [donor] gave money for a new library.",
+   "def": "a person who gives money, blood or something else to help others",
+   "th": "ผู้บริจาค",
+   "col": [
+    "blood donor",
+    "generous donor"
+   ],
+   "you": "Have you ever given blood?",
+   "emoji": "🎁",
+   "art": "m2:happy:holdR@l | money@hR/6/-6*0.7 ^library@152/104*1.1 heart@152/36*0.7"
+  },
+  {
+   "id": "concession",
+   "word": "concession",
+   "pos": "noun",
+   "en": "The union won several [concessions] from management.",
+   "def": "something you give up or agree to in order to reach a deal",
+   "th": "การยอมอ่อนข้อ ข้อเสนอที่ยอมให้",
+   "col": [
+    "make a concession",
+    "win concessions"
+   ],
+   "you": "What would you give up to reach a deal?",
+   "emoji": "🤝",
+   "art": "f2:excited:up@l,m4:sorry:shrug@r! | papers@100/170*0.7 check@100/40*1"
+  },
+  {
+   "id": "counterpart",
+   "word": "counterpart",
+   "pos": "noun",
+   "en": "The Thai minister met his Japanese [counterpart] in Tokyo.",
+   "def": "a person with the same job or role somewhere else",
+   "th": "ผู้ที่อยู่ในตำแหน่งเดียวกัน (อีกฝ่าย)",
+   "col": [
+    "his counterpart",
+    "foreign counterpart"
+   ],
+   "you": "Who does your job in another company?",
+   "emoji": "🤝",
+   "art": "m4:happy:out@l,m1:happy:out@r! | ^flagpole@100/120*0.6 handshake@100/30*1.3"
+  },
+  {
+   "id": "consolidate",
+   "word": "consolidate",
+   "pos": "verb",
+   "en": "The bank will [consolidate] its three offices into one.",
+   "def": "combine several things into one, or make a position stronger",
+   "th": "รวมเข้าด้วยกัน ทำให้มั่นคง",
+   "col": [
+    "consolidate debts",
+    "consolidate your position"
+   ],
+   "you": "What would you like to combine to make life simpler?",
+   "emoji": "🏢",
+   "art": "m3:neutral:point@l | house@124/50*0.5 house@152/50*0.5 house@180/50*0.5 arrowdown@152/96*0.8 bank@152/158*0.9"
+  },
+  {
+   "id": "default",
+   "word": "default",
+   "pos": "noun",
+   "en": "The [default] language on this phone is English.",
+   "def": "the setting a computer uses unless you change it",
+   "th": "ค่าเริ่มต้น",
+   "col": [
+    "by default",
+    "default setting"
+   ],
+   "you": "Do you change the settings on a new phone?",
+   "emoji": "⚙️",
+   "art": "f4:curious:holdR@l | phone@hR/0/-6*0.8 ^monitor@152/104*1.2 t:EN@152/98*1"
+  },
+  {
+   "id": "copper",
+   "word": "copper",
+   "pos": "noun",
+   "en": "The price of [copper] has doubled in two years.",
+   "def": "a soft reddish-brown metal used in wires and pipes",
+   "th": "ทองแดง",
+   "col": [
+    "copper wire",
+    "copper price"
+   ],
+   "you": "What things at home contain metal wire?",
+   "emoji": "🟤",
+   "art": "m5:surprised:point@l | swatch-b87333@152/150*1.2 cable@152/180*0.9 chart@152/50*0.8"
+  },
+  {
+   "id": "efficiency",
+   "word": "efficiency",
+   "pos": "noun",
+   "en": "The new engines improve fuel [efficiency] by 15 percent.",
+   "def": "doing a job well without wasting time, money or energy",
+   "th": "ประสิทธิภาพ",
+   "col": [
+    "fuel efficiency",
+    "improve efficiency"
+   ],
+   "you": "How could you study more efficiently?",
+   "emoji": "⚡",
+   "art": "m1:happy:point@l | plane@152/70*1 pump@152/160*0.8 t:+15%@152/30*1"
+  },
+  {
+   "id": "effectiveness",
+   "word": "effectiveness",
+   "pos": "noun",
+   "en": "Scientists are testing the [effectiveness] of the new vaccine.",
+   "def": "how well something works and gives the result you want",
+   "th": "ประสิทธิผล",
+   "col": [
+    "test the effectiveness",
+    "cost-effectiveness"
+   ],
+   "you": "How do you check if your study method works?",
+   "emoji": "🧪",
+   "art": "f2:thinking:hold | flask@hC/0/-6*0.8 chart@164/50*0.8 check@36/60"
+  },
+  {
+   "id": "desirable",
+   "word": "desirable",
+   "pos": "adjective",
+   "en": "Experience with flight simulators is [desirable] but not essential.",
+   "def": "worth having; wanted by many people",
+   "th": "เป็นที่ต้องการ น่าปรารถนา",
+   "col": [
+    "highly desirable",
+    "a desirable area"
+   ],
+   "you": "What skills are wanted in your dream job?",
+   "emoji": "⭐",
+   "art": "m2:thinking:hold@l | clipboard@hC/0/-4*0.7 ^simulator@152/110*1.1 star@152/40*0.7"
+  },
+  {
+   "id": "eligible",
+   "word": "eligible",
+   "pos": "adjective",
+   "en": "You're [eligible] for the scholarship if your grades are high enough.",
+   "def": "allowed by the rules to do or get something",
+   "th": "มีสิทธิ์ มีคุณสมบัติ",
+   "col": [
+    "eligible for",
+    "eligible to vote"
+   ],
+   "you": "What are you allowed to apply for right now?",
+   "emoji": "🎓",
+   "art": "f5:excited:hold | file@hC/0/-6*0.8 check@164/50*1.1 star@36/56*0.7"
+  },
+  {
+   "id": "defect",
+   "word": "defect",
+   "pos": "noun",
+   "en": "The cars were recalled because of a brake [defect].",
+   "def": "a fault that stops something working properly",
+   "th": "ข้อบกพร่อง ตำหนิ",
+   "col": [
+    "a safety defect",
+    "minor defect"
+   ],
+   "you": "Have you ever returned something because it was faulty?",
+   "emoji": "🔧",
+   "art": "m4:annoyed:point@l | car@152/160*1.1 exclaim@152/100*1 wrench@180/120*0.6"
+  }
+ ]
+}

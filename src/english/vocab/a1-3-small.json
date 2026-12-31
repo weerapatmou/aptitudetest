@@ -1,0 +1,361 @@
+{
+ "id": "a1-3-small",
+ "title": "Small everyday words",
+ "th": "คำเล็ก ๆ ที่ใช้บ่อย",
+ "emoji": "💬",
+ "bg": "#fdf3e7",
+ "section": "a1",
+ "cards": [
+  {
+   "id": "near",
+   "word": "near",
+   "pos": "preposition",
+   "en": "Is there a bank [near] here?",
+   "def": "not far from",
+   "th": "ใกล้",
+   "col": [
+    "near here",
+    "near the station",
+    "very near"
+   ],
+   "you": "What shop is near your home?",
+   "emoji": "📍",
+   "art": "f2:curious@sl | ^bank@148/112*1.4 question@60/40"
+  },
+  {
+   "id": "next-to",
+   "word": "next to",
+   "pos": "preposition",
+   "en": "Can I sit [next to] you?",
+   "def": "right at the side of",
+   "th": "ข้าง ๆ ติดกับ",
+   "col": [
+    "sit next to",
+    "right next to"
+   ],
+   "you": "Who sits next to you at work?",
+   "emoji": "🪑",
+   "art": "m1:happy:point@l,f3:happy@r! | ^bench@100/162*2.4"
+  },
+  {
+   "id": "opposite",
+   "word": "opposite",
+   "pos": "preposition",
+   "en": "The bank is [opposite] the post office.",
+   "def": "on the other side, facing something",
+   "th": "ตรงข้าม",
+   "col": [
+    "opposite the",
+    "right opposite",
+    "the opposite side"
+   ],
+   "you": "What's opposite your home?",
+   "emoji": "↔️",
+   "art": "m3:happy:point@sc | ^bank@34/110*1.1 ^shopfront@166/110*1.1 mail@166/68*0.6 crosswalk@100/184*1.6"
+  },
+  {
+   "id": "on",
+   "word": "on",
+   "pos": "preposition",
+   "en": "Your keys are [on] the table.",
+   "def": "touching the top of something",
+   "th": "บน",
+   "col": [
+    "on the table",
+    "on the wall",
+    "on time"
+   ],
+   "you": "What's on your desk right now?",
+   "emoji": "🔑",
+   "art": "f4:happy:point@sl | table@146/172*1.6 key@146/142*1.0 arrowdown@146/100*0.8"
+  },
+  {
+   "id": "off",
+   "word": "off",
+   "pos": "adverb",
+   "en": "Please turn [off] your phone during the movie.",
+   "def": "not working, not switched on",
+   "th": "ปิด",
+   "col": [
+    "turn off",
+    "switch off",
+    "off and on"
+   ],
+   "you": "Do you turn off your phone at night?",
+   "emoji": "📴",
+   "art": "f1:happy:holdR | phoneoff@hR*0.9 tv@46/80*1.1 popcorn@40/150*0.8"
+  },
+  {
+   "id": "out",
+   "word": "out",
+   "pos": "adverb",
+   "en": "Sorry, she's [out] right now. Can I take a message?",
+   "def": "not at home or not in the office",
+   "th": "ไม่อยู่ ออกไปข้างนอก",
+   "col": [
+    "go out",
+    "eat out",
+    "out of the office"
+   ],
+   "you": "How often do you eat out?",
+   "emoji": "🚪",
+   "art": "m1:sorry:phone@sl | ^door@150/110*1.6 chair@150/162*1.1 dots@60/50"
+  },
+  {
+   "id": "over",
+   "word": "over",
+   "pos": "preposition",
+   "en": "A plane flew right [over] our house.",
+   "def": "above something, higher than it",
+   "th": "เหนือ ข้ามผ่าน",
+   "col": [
+    "over the house",
+    "over there",
+    "all over"
+   ],
+   "you": "What flies over your home?",
+   "emoji": "🏠",
+   "art": "m4:surprised:point@sl | ^house@150/140*1.3 plane@150/50*1.1 arrowright@150/82*0.7"
+  },
+  {
+   "id": "of",
+   "word": "of",
+   "pos": "preposition",
+   "en": "Could I have a cup [of] tea, please?",
+   "def": "used to show what something is made of, part of, or how much",
+   "th": "ของ (บอกส่วน/ปริมาณ)",
+   "col": [
+    "a cup of",
+    "a lot of",
+    "one of"
+   ],
+   "you": "What do you drink a cup of every morning?",
+   "emoji": "☕",
+   "art": "f3:happy:holdR | teacup@hR*0.9 steam@hR/0/-12*0.6 say@side*0.8 teacup@side/0/-2*0.4"
+  },
+  {
+   "id": "outside",
+   "word": "outside",
+   "pos": "adverb",
+   "en": "Let's eat [outside] today, it's sunny.",
+   "def": "not in a building; in the open air",
+   "th": "ข้างนอก",
+   "col": [
+    "go outside",
+    "wait outside",
+    "outside the house"
+   ],
+   "you": "Do you like eating outside?",
+   "emoji": "🌳",
+   "art": "f2:happy@l,m5:happy@r! | ^tree@100/100*1.1 sun@100/30*1 table@100/182*1.4"
+  },
+  {
+   "id": "maybe",
+   "word": "maybe",
+   "pos": "adverb",
+   "en": "[Maybe] we can meet next week.",
+   "def": "perhaps; it could happen",
+   "th": "อาจจะ บางที",
+   "col": [
+    "maybe later",
+    "maybe not",
+    "maybe tomorrow"
+   ],
+   "you": "What will you maybe do this weekend?",
+   "emoji": "🤷",
+   "art": "m3:thinking:shrug | think@side*1 calendar@side/0/-2*0.5 question@46/50"
+  },
+  {
+   "id": "must",
+   "word": "must",
+   "pos": "modal verb",
+   "en": "You [must] wear a seatbelt.",
+   "def": "have to; it is necessary",
+   "th": "ต้อง",
+   "col": [
+    "you must",
+    "must not",
+    "I must go"
+   ],
+   "you": "What must you always do before a flight?",
+   "emoji": "⚠️",
+   "art": "f4:happy:point@sl | seatsign@150/80*1.4 seatbelt@150/150*1.2 exclaim@180/40"
+  },
+  {
+   "id": "no",
+   "word": "no",
+   "pos": "exclamation",
+   "en": "[No], thanks. I'm full.",
+   "def": "a word you say when you don't agree or don't want something",
+   "th": "ไม่ (ปฏิเสธ)",
+   "col": [
+    "no thanks",
+    "oh no",
+    "no way"
+   ],
+   "you": "What do you find hard to say no to?",
+   "emoji": "🙅",
+   "art": "f1:happy:chest@l,m2:happy:holdR@r! | cookie@hR1*0.8 say@side*0.9 cross@side/0/-2*0.5"
+  },
+  {
+   "id": "not",
+   "word": "not",
+   "pos": "adverb",
+   "en": "I'm [not] hungry right now.",
+   "def": "used to make a sentence mean the opposite",
+   "th": "ไม่",
+   "col": [
+    "not yet",
+    "not really",
+    "not at all"
+   ],
+   "you": "What are you not good at?",
+   "emoji": "❌",
+   "art": "m4:neutral:shrug | sandwich@160/60*1.1 cross@160/60*1.4"
+  },
+  {
+   "id": "nothing",
+   "word": "nothing",
+   "pos": "pronoun",
+   "en": "There's [nothing] in the fridge!",
+   "def": "not anything",
+   "th": "ไม่มีอะไร",
+   "col": [
+    "nothing to do",
+    "nothing else",
+    "nothing much"
+   ],
+   "you": "What do you do when there's nothing to do?",
+   "emoji": "🫙",
+   "art": "f3:surprised:face@sl | fridge@154/116*1.6 dots@154/40*1.0"
+  },
+  {
+   "id": "oh",
+   "word": "oh",
+   "pos": "exclamation",
+   "en": "[Oh], I forgot my umbrella!",
+   "def": "a sound you make when you are surprised or suddenly remember something",
+   "th": "โอ๊ะ อ้อ",
+   "col": [
+    "oh no",
+    "oh well",
+    "oh really"
+   ],
+   "you": "What do you often forget at home?",
+   "emoji": "😮",
+   "art": "m5:surprised:face | exclaim@156/44 umbrellaclosed@44/150*1.1 drizzle@152/110"
+  },
+  {
+   "id": "ok",
+   "word": "OK",
+   "pos": "exclamation",
+   "en": "[OK], see you at six!",
+   "def": "a word that means yes or all right",
+   "th": "โอเค ตกลง",
+   "col": [
+    "OK then",
+    "is that OK",
+    "it's OK"
+   ],
+   "you": "What do you say when a friend invites you out?",
+   "emoji": "👌",
+   "art": "f2:happy:phone | check@156/60*1.2 t:6:00@156/104*0.9"
+  },
+  {
+   "id": "or",
+   "word": "or",
+   "pos": "conjunction",
+   "en": "Would you like tea [or] coffee?",
+   "def": "used to show a choice",
+   "th": "หรือ",
+   "col": [
+    "tea or coffee",
+    "or not",
+    "either or"
+   ],
+   "you": "Tea or coffee in the morning?",
+   "emoji": "☕",
+   "art": "m3:curious@sc | teacup@36/100*1.1 coffeebig@164/100*1.1 question@100/40"
+  },
+  {
+   "id": "please",
+   "word": "please",
+   "pos": "exclamation",
+   "en": "Two coffees, [please].",
+   "def": "a polite word you add when you ask for something",
+   "th": "ขอ...หน่อย กรุณา",
+   "col": [
+    "please and thank you",
+    "yes please",
+    "please wait"
+   ],
+   "you": "What polite words do you use most?",
+   "emoji": "🙏",
+   "art": "f4:happy:chest@l,m1:happy@r! | say@side*0.9 coffeebig@side/0/-2*0.4 coffeebig@94/160*0.7 coffeebig@110/164*0.7"
+  },
+  {
+   "id": "probably",
+   "word": "probably",
+   "pos": "adverb",
+   "en": "It'll [probably] rain this afternoon.",
+   "def": "very likely to happen",
+   "th": "น่าจะ คงจะ",
+   "col": [
+    "probably not",
+    "most probably",
+    "will probably"
+   ],
+   "you": "What will you probably do tonight?",
+   "emoji": "🌦️",
+   "art": "m2:thinking@sl | tv_weather@150/100*1.6"
+  },
+  {
+   "id": "really",
+   "word": "really",
+   "pos": "adverb",
+   "en": "This cake is [really] good!",
+   "def": "very, or truly",
+   "th": "จริง ๆ มาก ๆ",
+   "col": [
+    "really good",
+    "really?",
+    "not really"
+   ],
+   "you": "What food do you really love?",
+   "emoji": "🍰",
+   "art": "f1:laugh:holdR | cake@hR*0.8 hearts@152/50 sparkle@48/60"
+  },
+  {
+   "id": "no-one",
+   "word": "no one",
+   "pos": "pronoun",
+   "en": "[No one] was in the office this morning.",
+   "def": "not any person",
+   "th": "ไม่มีใคร",
+   "col": [
+    "no one else",
+    "no one knows",
+    "there's no one"
+   ],
+   "you": "When do you like having no one around?",
+   "emoji": "🪑",
+   "art": "| ^desk@56/150*1.2 ^desk@148/150*1.2 chair@56/172*0.8 chair@148/172*0.8 clock@100/40*0.8"
+  },
+  {
+   "id": "nobody",
+   "word": "nobody",
+   "pos": "pronoun",
+   "en": "[Nobody] answered the phone.",
+   "def": "no person at all",
+   "th": "ไม่มีใครเลย",
+   "col": [
+    "nobody knows",
+    "nobody's perfect",
+    "nobody else"
+   ],
+   "you": "Is there something nobody knows about you?",
+   "emoji": "📞",
+   "art": "m4:annoyed:phone | dots@156/60*1.2 question@44/60"
+  }
+ ]
+}

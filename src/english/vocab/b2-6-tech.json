@@ -1,0 +1,325 @@
+{
+ "id": "b2-6-tech",
+ "title": "Tech and everyday things",
+ "th": "เทคโนโลยีและของรอบตัว",
+ "emoji": "💻",
+ "bg": "#fff4e0",
+ "section": "b2",
+ "cards": [
+  {
+   "id": "technological",
+   "word": "technological",
+   "pos": "adjective",
+   "en": "Smartphones brought a huge [technological] change.",
+   "def": "connected with technology",
+   "th": "ทางเทคโนโลยี",
+   "col": [
+    "technological progress",
+    "technological change"
+   ],
+   "you": "What technological change do you remember most?",
+   "emoji": "📱",
+   "art": "m3:surprised:holdR@sl | phone@hR/0/-6*0.8 radio@124/70*0.8 arrowright@154/70*0.6 phone@182/70*0.7"
+  },
+  {
+   "id": "testing",
+   "word": "testing",
+   "pos": "noun",
+   "en": "The new app is still in [testing].",
+   "def": "checking if something works properly",
+   "th": "การทดสอบ",
+   "col": [
+    "in testing",
+    "the testing phase"
+   ],
+   "you": "Have you ever tested a new app?",
+   "emoji": "🧪",
+   "art": "f4:thinking:hold@sl | clipboard@hC*0.7 ^monitor@150/100*1.2 check@136/90*0.6 cross@166/90*0.6"
+  },
+  {
+   "id": "transmit",
+   "word": "transmit",
+   "pos": "verb",
+   "en": "The pilot [transmitted] a message to the control tower.",
+   "def": "send a signal by radio or electronically",
+   "th": "ส่ง (สัญญาณ)",
+   "col": [
+    "transmit a signal",
+    "transmit data"
+   ],
+   "you": "What device do you use to send messages?",
+   "emoji": "📡",
+   "art": "m2:neutral:phone@sl | headset@head*0.9 ^tower@164/110*1.3 curve@118/60*0.8 curve@132/48*0.9"
+  },
+  {
+   "id": "virtual",
+   "word": "virtual",
+   "pos": "adjective",
+   "en": "We had a [virtual] meeting with the team in Japan.",
+   "def": "happening online, not in person",
+   "th": "เสมือน ออนไลน์",
+   "col": [
+    "a virtual meeting",
+    "virtual reality"
+   ],
+   "you": "Do you prefer virtual or face-to-face meetings?",
+   "emoji": "💻",
+   "art": "f1:happy:wave@sl | ^videocall@150/100*1.4"
+  },
+  {
+   "id": "visual",
+   "word": "visual",
+   "pos": "adjective",
+   "en": "I'm a [visual] learner, so pictures help me a lot.",
+   "def": "connected with seeing",
+   "th": "ทางสายตา ทางภาพ",
+   "col": [
+    "a visual learner",
+    "visual aids"
+   ],
+   "you": "Are you a visual learner?",
+   "emoji": "🖼️",
+   "art": "m4:happy:point@sl | ^frame@150/90*1.4 bulb@side"
+  },
+  {
+   "id": "wire",
+   "word": "wire",
+   "pos": "noun",
+   "en": "Don't touch that [wire]. It's dangerous.",
+   "def": "a thin metal thread that carries electricity",
+   "th": "สายไฟ",
+   "col": [
+    "an electric wire",
+    "a wire fence"
+   ],
+   "you": "Is there a dangerous wire near your home?",
+   "emoji": "⚡",
+   "art": "f3:worried:out@sl | cable@150/178*1.4 bolt@150/140 exclaim@side"
+  },
+  {
+   "id": "terminal",
+   "word": "terminal",
+   "pos": "noun",
+   "en": "Our flight leaves from [Terminal] 2.",
+   "def": "a building at an airport where passengers arrive and leave",
+   "th": "อาคารผู้โดยสาร",
+   "col": [
+    "Terminal 2",
+    "a bus terminal"
+   ],
+   "you": "Which airport terminal do you know best?",
+   "emoji": "🛫",
+   "art": "m1:happy:holdR@sl | suitcase@hR*0.9 ^station@150/104*1.4 t:2@150/40*2 plane@176/30*0.5"
+  },
+  {
+   "id": "tag",
+   "word": "tag",
+   "pos": "noun",
+   "en": "Cut the price [tag] off before you give the gift.",
+   "def": "a small label attached to something",
+   "th": "ป้าย (ราคา)",
+   "col": [
+    "a price tag",
+    "a name tag"
+   ],
+   "you": "Do you remove price tags from gifts?",
+   "emoji": "🏷️",
+   "art": "f2:happy:hold@sl | gift@hC*0.9 card@150/90*1.4 t:$20@150/90*1.0 knife@150/150*0.8"
+  },
+  {
+   "id": "tap",
+   "word": "tap",
+   "pos": "verb",
+   "en": "Just [tap] the screen to start.",
+   "def": "touch something lightly",
+   "th": "แตะ",
+   "col": [
+    "tap the screen",
+    "tap twice"
+   ],
+   "you": "What app do you tap first each morning?",
+   "emoji": "📲",
+   "art": "m5:happy:holdR@c | phone@hR/0/-6*0.9 shine@hR/0/-14*0.6"
+  },
+  {
+   "id": "volume",
+   "word": "volume",
+   "pos": "noun",
+   "en": "Can you turn down the [volume]? I'm on the phone.",
+   "def": "how loud a sound is",
+   "th": "ระดับเสียง",
+   "col": [
+    "turn up the volume",
+    "at full volume"
+   ],
+   "you": "At what volume do you listen to music?",
+   "emoji": "🔊",
+   "art": "f4:annoyed:phone@l,m3:happy@r! | radio@100/172*0.9 note@96/130*0.8 note@116/116*0.7 arrowdown@100/60*0.8"
+  },
+  {
+   "id": "usage",
+   "word": "usage",
+   "pos": "noun",
+   "en": "My phone's data [usage] is too high this month.",
+   "def": "how much of something is used",
+   "th": "การใช้งาน ปริมาณการใช้",
+   "col": [
+    "data usage",
+    "water usage"
+   ],
+   "you": "How much data do you use a month?",
+   "emoji": "📶",
+   "art": "m2:worried:holdR@sl | phone@hR*0.8 ^chart@150/100*1.4 exclaim@180/40"
+  },
+  {
+   "id": "useless",
+   "word": "useless",
+   "pos": "adjective",
+   "en": "This umbrella is [useless] in strong wind.",
+   "def": "not helpful at all",
+   "th": "ไร้ประโยชน์",
+   "col": [
+    "totally useless",
+    "feel useless"
+   ],
+   "you": "What useless thing do you still keep?",
+   "emoji": "🌬️",
+   "art": "f5:annoyed:holdR@sl | umbrella@hR/0/-16*1.0~40 wind@150/90*1.3 rain@170/50*0.8"
+  },
+  {
+   "id": "valid",
+   "word": "valid",
+   "pos": "adjective",
+   "en": "Is your passport still [valid]?",
+   "def": "legally accepted, not expired",
+   "th": "ใช้ได้ ยังไม่หมดอายุ",
+   "col": [
+    "a valid passport",
+    "valid until"
+   ],
+   "you": "When does your passport expire?",
+   "emoji": "🛂",
+   "art": "m4:curious:holdR@sl | passport@hR*0.9 calendar@150/120*1.1 check@176/70"
+  },
+  {
+   "id": "visa",
+   "word": "visa",
+   "pos": "noun",
+   "en": "I need a [visa] to study in Australia.",
+   "def": "official permission to enter a country",
+   "th": "วีซ่า",
+   "col": [
+    "apply for a visa",
+    "a student visa"
+   ],
+   "you": "Which country's visa have you got?",
+   "emoji": "📄",
+   "art": "f1:happy:hold@sl | passport@hC*0.9 globe@150/120*1.2 plane@150/46*0.8"
+  },
+  {
+   "id": "via",
+   "word": "via",
+   "pos": "preposition",
+   "en": "We flew to London [via] Dubai.",
+   "def": "going through a place on the way",
+   "th": "ผ่าน โดยทาง",
+   "col": [
+    "fly via",
+    "send via email"
+   ],
+   "you": "Have you ever flown via another city?",
+   "emoji": "🛫",
+   "art": "m3:happy:point@sl | ^map@150/100*1.6 curve@150/90*1.0 plane@182/70*0.5"
+  },
+  {
+   "id": "steel",
+   "word": "steel",
+   "pos": "noun",
+   "en": "The bridge is made of [steel].",
+   "def": "a very strong metal",
+   "th": "เหล็กกล้า",
+   "col": [
+    "stainless steel",
+    "a steel bridge"
+   ],
+   "you": "What steel things do you use every day?",
+   "emoji": "🌉",
+   "art": "m1:happy:point@sl | ^bridge@150/124*1.6 sparkle@174/80"
+  },
+  {
+   "id": "stall",
+   "word": "stall",
+   "pos": "noun",
+   "en": "I bought noodles from a street [stall].",
+   "def": "a small shop or table in the street or a market",
+   "th": "แผงลอย ร้านแผง",
+   "col": [
+    "a street stall",
+    "a food stall"
+   ],
+   "you": "What do you buy from street stalls?",
+   "emoji": "🍜",
+   "art": "f3:happy@l,m5:happy@r! | counter@143/178*1.1 bowl@143/146*0.7 steam@143/124*0.6"
+  },
+  {
+   "id": "tattoo",
+   "word": "tattoo",
+   "pos": "noun",
+   "en": "He has a small [tattoo] of a bird on his arm.",
+   "def": "a picture drawn permanently on the skin",
+   "th": "รอยสัก",
+   "col": [
+    "get a tattoo",
+    "a small tattoo"
+   ],
+   "you": "Would you ever get a tattoo?",
+   "emoji": "🐦",
+   "art": "m2:happy:wave@c | bird@hR/0/14*0.4"
+  },
+  {
+   "id": "tank",
+   "word": "tank",
+   "pos": "noun",
+   "en": "Fill up the [tank] before the long drive.",
+   "def": "a container for liquid or gas, like fuel in a car",
+   "th": "ถัง (น้ำมัน)",
+   "col": [
+    "fill up the tank",
+    "a fuel tank"
+   ],
+   "you": "How often do you fill up your tank?",
+   "emoji": "⛽",
+   "art": "f4:happy:holdR@sl | pump@172/118*1.3 car@124/172*0.8"
+  },
+  {
+   "id": "van",
+   "word": "van",
+   "pos": "noun",
+   "en": "We rented a [van] to move our furniture.",
+   "def": "a vehicle for carrying goods, smaller than a truck",
+   "th": "รถตู้",
+   "col": [
+    "a delivery van",
+    "rent a van"
+   ],
+   "you": "Have you ever helped someone move house?",
+   "emoji": "🚐",
+   "art": "m3:happy:hold@sl | box@hC*0.8 truck@150/160*1.2"
+  },
+  {
+   "id": "textbook",
+   "word": "textbook",
+   "pos": "noun",
+   "en": "Open your [textbook] to page 52.",
+   "def": "a book used for studying a subject",
+   "th": "ตำราเรียน หนังสือเรียน",
+   "col": [
+    "a science textbook",
+    "a textbook example"
+   ],
+   "you": "Which textbook do you still remember?",
+   "emoji": "📘",
+   "art": "f5:happy:hold@sl | bookopen@hC*0.9 t:52@150/54*2 books@160/170*0.9"
+  }
+ ]
+}

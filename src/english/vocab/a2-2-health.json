@@ -1,0 +1,235 @@
+{
+ "id": "a2-2-health",
+ "title": "Body, health and safety",
+ "th": "ร่างกาย สุขภาพ และความปลอดภัย",
+ "emoji": "🩺",
+ "bg": "#e8f3fb",
+ "section": "a2",
+ "cards": [
+  {
+   "id": "disease",
+   "word": "disease",
+   "pos": "noun",
+   "en": "Mosquitoes can spread [disease].",
+   "def": "an illness, especially one that spreads",
+   "th": "โรค",
+   "col": [
+    "heart disease",
+    "spread disease"
+   ],
+   "you": "How can we stop mosquitoes spreading disease?",
+   "emoji": "🦟",
+   "art": "f4:worried:face@l | mosquito@150/60*1.2 ^hospital@150/140*0.9"
+  },
+  {
+   "id": "drug",
+   "word": "drug",
+   "pos": "noun",
+   "en": "Scientists are testing a new [drug] for headaches.",
+   "def": "a medicine (or an illegal substance)",
+   "th": "ยา",
+   "col": [
+    "a new drug",
+    "drug company"
+   ],
+   "you": "What do you take for a headache?",
+   "emoji": "💊",
+   "art": "m4:happy:hold | pills@hC/0/-6*1 flask@162/56*0.8"
+  },
+  {
+   "id": "finger",
+   "word": "finger",
+   "pos": "noun",
+   "en": "I cut my [finger] while I was cooking.",
+   "def": "one of the five long parts at the end of your hand",
+   "th": "นิ้ว",
+   "col": [
+    "little finger",
+    "point your finger"
+   ],
+   "you": "Can you count to ten on your fingers?",
+   "emoji": "☝️",
+   "art": "f3:sorry:wave | bandage@hR/0/-6*0.7 ouch@hR/0/-22*0.8"
+  },
+  {
+   "id": "fit",
+   "word": "fit",
+   "pos": "adjective",
+   "en": "He runs every morning to stay [fit].",
+   "def": "healthy and strong",
+   "th": "ฟิต แข็งแรง",
+   "col": [
+    "stay fit",
+    "keep fit"
+   ],
+   "you": "What do you do to keep fit?",
+   "emoji": "💪",
+   "art": "m2:excited:out~8 | ^lines@28/130*1.2 sun@166/36*0.7 sparkle@166/100"
+  },
+  {
+   "id": "flu",
+   "word": "flu",
+   "pos": "noun",
+   "en": "I've had the [flu] all week.",
+   "def": "a common illness with fever, cough and aches",
+   "th": "ไข้หวัดใหญ่",
+   "col": [
+    "have the flu",
+    "flu shot"
+   ],
+   "you": "How often do you get the flu?",
+   "emoji": "🤒",
+   "art": "m3:sorry@sc | thermo@mouth/12/0*0.7~60 tissue@160/170*1.1 cheeks@head"
+  },
+  {
+   "id": "heart",
+   "word": "heart",
+   "pos": "noun",
+   "en": "Exercise is good for your [heart].",
+   "def": "the organ that pumps blood around your body",
+   "th": "หัวใจ",
+   "col": [
+    "heart rate",
+    "heart disease"
+   ],
+   "you": "What do you do to keep your heart healthy?",
+   "emoji": "❤️",
+   "art": "f1:happy:chest | heart@162/60*1 stethoscope@162/150*0.9"
+  },
+  {
+   "id": "height",
+   "word": "height",
+   "pos": "noun",
+   "en": "What's your [height]? I'm 175 centimetres.",
+   "def": "how tall someone or something is",
+   "th": "ความสูง",
+   "col": [
+    "height and weight",
+    "the same height"
+   ],
+   "you": "Do you know your height in feet?",
+   "emoji": "📏",
+   "art": "m1:happy@l | ruler@146/112*1.8~90 t:175@172/40*1.2"
+  },
+  {
+   "id": "hurt",
+   "word": "hurt",
+   "pos": "verb",
+   "en": "My back [hurts] after a long flight.",
+   "def": "feel pain",
+   "th": "เจ็บ ปวด",
+   "col": [
+    "my back hurts",
+    "hurt yourself"
+   ],
+   "you": "What part of your body hurts after sitting all day?",
+   "emoji": "🤕",
+   "art": "m5:sorry:down~10 | ouch@belly/-30/-6*1 ^seat@150/150*1.2"
+  },
+  {
+   "id": "ill",
+   "word": "ill",
+   "pos": "adjective",
+   "en": "She stayed home because she felt [ill].",
+   "def": "sick, not well",
+   "th": "ป่วย ไม่สบาย",
+   "col": [
+    "feel ill",
+    "fall ill"
+   ],
+   "you": "What do you do when you feel ill?",
+   "emoji": "🤢",
+   "art": "f2:sorry:chest:dizzy | gloom@side/4/-14*0.6 sweat@side/-4/8"
+  },
+  {
+   "id": "illness",
+   "word": "illness",
+   "pos": "noun",
+   "en": "He missed two weeks of school because of an [illness].",
+   "def": "being sick, or a kind of sickness",
+   "th": "ความเจ็บป่วย",
+   "col": [
+    "serious illness",
+    "a long illness"
+   ],
+   "you": "How long was your longest illness?",
+   "emoji": "🏥",
+   "art": "m1:sorry:sleep@40/50/0.8~-90 | ^bed@102/148*1.25 blanket@122/124 calendar@166/40*0.8 pills@176/90*0.6"
+  },
+  {
+   "id": "injury",
+   "word": "injury",
+   "pos": "noun",
+   "en": "The football player had a knee [injury].",
+   "def": "damage to the body from an accident",
+   "th": "การบาดเจ็บ",
+   "col": [
+    "knee injury",
+    "sports injury"
+   ],
+   "you": "Have you ever had a sports injury?",
+   "emoji": "🩹",
+   "art": "m4:sorry:hold | bandage@knee*0.8 ball@164/172*0.9"
+  },
+  {
+   "id": "knee",
+   "word": "knee",
+   "pos": "noun",
+   "en": "Bend your [knees] when you lift something heavy.",
+   "def": "the joint in the middle of your leg",
+   "th": "เข่า",
+   "col": [
+    "bend your knees",
+    "knee pain"
+   ],
+   "you": "Do your knees hurt when you climb stairs?",
+   "emoji": "🦵",
+   "art": "m2:hold~4 | box@hC/0/0*0.9 pointer@knee/26/0*0.7"
+  },
+  {
+   "id": "fear",
+   "word": "fear",
+   "pos": "noun",
+   "en": "She has a [fear] of heights.",
+   "def": "a feeling of being afraid",
+   "th": "ความกลัว",
+   "col": [
+    "fear of heights",
+    "fear of flying"
+   ],
+   "you": "What is your biggest fear?",
+   "emoji": "😨",
+   "art": "f4:worried:face@sl | ^cliff@158/150*1.6 sweat@side shake@head"
+  },
+  {
+   "id": "gun",
+   "word": "gun",
+   "pos": "noun",
+   "en": "Police officers in some countries don't carry [guns].",
+   "def": "a weapon that fires bullets",
+   "th": "ปืน",
+   "col": [
+    "carry a gun",
+    "gun laws"
+   ],
+   "you": "Should police carry guns?",
+   "emoji": "🚓",
+   "art": "m3:neutral:chest | police@top/0/10*0.95 noentry@162/140*0.9"
+  },
+  {
+   "id": "kill",
+   "word": "kill",
+   "pos": "verb",
+   "en": "We played cards to [kill] time at the airport.",
+   "def": "cause death; in \"kill time\", make waiting pass",
+   "th": "ฆ่า (kill time = ฆ่าเวลา)",
+   "col": [
+    "kill time",
+    "be killed in an accident"
+   ],
+   "you": "What's a good way to kill time at the airport?",
+   "emoji": "🃏",
+   "art": "m1:happy:hold | card@hC/0/-6*0.8 clock@162/50*0.8 suitcase@36/170*0.7"
+  }
+ ]
+}

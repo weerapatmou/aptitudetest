@@ -1,0 +1,325 @@
+{
+ "id": "a2-1-people",
+ "title": "People and jobs",
+ "th": "ผู้คนและอาชีพ",
+ "emoji": "👥",
+ "bg": "#fbeff4",
+ "section": "a2",
+ "cards": [
+  {
+   "id": "anybody",
+   "word": "anybody",
+   "pos": "pronoun",
+   "en": "Hello? Is [anybody] home?",
+   "def": "any person at all",
+   "th": "ใครสักคน มีใครไหม",
+   "col": [
+    "anybody else",
+    "is anybody there"
+   ],
+   "you": "Is there anybody you text every day?",
+   "emoji": "🙋",
+   "art": "f3:curious:wave@l | ^door@156/108*2.2 question@150/30*1.1"
+  },
+  {
+   "id": "architect",
+   "word": "architect",
+   "pos": "noun",
+   "en": "The [architect] showed us a model of the new house.",
+   "def": "a person whose job is to design buildings",
+   "th": "สถาปนิก",
+   "col": [
+    "a famous architect",
+    "hire an architect"
+   ],
+   "you": "Would you like to design your own home?",
+   "emoji": "📐",
+   "art": "m4:happy:point@l | house@152/150*1.2 ruler@150/76*1 pencil@178/104*0.8"
+  },
+  {
+   "id": "assistant",
+   "word": "assistant",
+   "pos": "noun",
+   "en": "My [assistant] will send you the details.",
+   "def": "a person whose job is to help someone at work",
+   "th": "ผู้ช่วย",
+   "col": [
+    "personal assistant",
+    "shop assistant"
+   ],
+   "you": "Do you have an assistant at work?",
+   "emoji": "🗂️",
+   "art": "m2:happy:point@l,f1:happy:hold@r! | clipboard@hC1/0/-6*0.8"
+  },
+  {
+   "id": "athlete",
+   "word": "athlete",
+   "pos": "noun",
+   "en": "She trains every day to become a top [athlete].",
+   "def": "a person who is very good at sport and competes",
+   "th": "นักกีฬา",
+   "col": [
+    "professional athlete",
+    "Olympic athlete"
+   ],
+   "you": "Which athlete do you admire?",
+   "emoji": "🏅",
+   "art": "f2:excited:up | medal@belly/0/-14*1 lines@28/130 trophy@166/160*0.8"
+  },
+  {
+   "id": "audience",
+   "word": "audience",
+   "pos": "noun",
+   "en": "The [audience] clapped for five minutes.",
+   "def": "the people watching a show or listening to a talk",
+   "th": "ผู้ชม ผู้ฟัง",
+   "col": [
+    "a big audience",
+    "in front of an audience"
+   ],
+   "you": "Have you ever spoken in front of an audience?",
+   "emoji": "👏",
+   "art": "m1:laugh:up@sl,f2:happy:up@sc,m3:happy:up@sr | ^mic@100/34*0.9 note@40/40*0.8 sparkle@164/40"
+  },
+  {
+   "id": "author",
+   "word": "author",
+   "pos": "noun",
+   "en": "The [author] signed my copy of her new book.",
+   "def": "a person who writes books",
+   "th": "ผู้เขียน นักเขียน",
+   "col": [
+    "a famous author",
+    "the author of"
+   ],
+   "you": "Who is your favourite author?",
+   "emoji": "✍️",
+   "art": "f5:happy:holdR@l,m2:happy:hold@r! | pen@hR/4/-6*0.7 book@hC1/0/-6*0.9"
+  },
+  {
+   "id": "businessman",
+   "word": "businessman",
+   "pos": "noun",
+   "en": "He's a [businessman] who flies to Singapore every week.",
+   "def": "a man who works in business, often running a company",
+   "th": "นักธุรกิจ",
+   "col": [
+    "a successful businessman",
+    "businesspeople"
+   ],
+   "you": "What kind of business would you start?",
+   "emoji": "💼",
+   "art": "m4:happy:holdR | tie@belly/0/-24*0.7 suitcase@hR/4/8*0.7 plane@162/44*0.8"
+  },
+  {
+   "id": "celebrity",
+   "word": "celebrity",
+   "pos": "noun",
+   "en": "A [celebrity] was eating at the next table!",
+   "def": "a famous person, often from TV or films",
+   "th": "คนดัง ดารา",
+   "col": [
+    "a TV celebrity",
+    "celebrity news"
+   ],
+   "you": "Have you ever met a celebrity?",
+   "emoji": "🌟",
+   "art": "f4:happy:wave@l,m3:surprised:phone@r! | sunglasses@eyes*0.9 star@top/0/-6*0.9 camera@hR1/0/-2*0.6"
+  },
+  {
+   "id": "character",
+   "word": "character",
+   "pos": "noun",
+   "en": "The main [character] in the film is a young pilot.",
+   "def": "a person in a story, film or game",
+   "th": "ตัวละคร",
+   "col": [
+    "main character",
+    "cartoon character"
+   ],
+   "you": "Who's your favourite character in a film?",
+   "emoji": "🎬",
+   "art": "m1:happy:point@r! | ^tv@60/90*1.6 plane@60/84*0.6"
+  },
+  {
+   "id": "charity",
+   "word": "charity",
+   "pos": "noun",
+   "en": "We raised money for a children's [charity].",
+   "def": "a group that helps people in need with money others give",
+   "th": "องค์กรการกุศล",
+   "col": [
+    "give to charity",
+    "charity event"
+   ],
+   "you": "Do you give to any charity?",
+   "emoji": "💝",
+   "art": "f3:happy:hold@l | box@hC/0/-4*0.8 coins@hC/0/-22*0.6 heart@150/60*1.3 hearts@172/124*0.8"
+  },
+  {
+   "id": "chef",
+   "word": "chef",
+   "pos": "noun",
+   "en": "The [chef] made us a special dessert.",
+   "def": "the main cook in a restaurant",
+   "th": "เชฟ พ่อครัว",
+   "col": [
+    "head chef",
+    "a famous chef"
+   ],
+   "you": "What would you cook if you were a chef?",
+   "emoji": "👨‍🍳",
+   "art": "m5:happy:hold | chef@top/0/12*1.1 cake@hC/0/-6*0.8 sparkle@164/66"
+  },
+  {
+   "id": "clerk",
+   "word": "clerk",
+   "pos": "noun",
+   "en": "The [clerk] at the hotel gave us our keys.",
+   "def": "a person who serves customers at a desk or counter",
+   "th": "พนักงาน (เคาน์เตอร์)",
+   "col": [
+    "hotel clerk",
+    "bank clerk"
+   ],
+   "you": "Have you ever worked at a counter?",
+   "emoji": "🛎️",
+   "art": "f2:happy:holdR@l,m1:happy@r! | counter@57/184*1.1 key@100/140*1.1"
+  },
+  {
+   "id": "coach",
+   "word": "coach",
+   "pos": "noun",
+   "en": "Our [coach] makes us run ten laps every day.",
+   "def": "a person who trains a sports team or player",
+   "th": "โค้ช ผู้ฝึกสอน",
+   "col": [
+    "football coach",
+    "head coach"
+   ],
+   "you": "Have you ever had a good coach?",
+   "emoji": "📣",
+   "art": "m3:annoyed:point@l,f1:worried:out@sr~8 | ball@40/176*0.8 lines@120/130*0.7 t:10@172/40*1.4"
+  },
+  {
+   "id": "couple",
+   "word": "couple",
+   "pos": "noun",
+   "en": "A young [couple] moved in next door.",
+   "def": "two people in a romantic relationship",
+   "th": "คู่รัก คู่สามีภรรยา",
+   "col": [
+    "a married couple",
+    "a young couple"
+   ],
+   "you": "How did your parents meet?",
+   "emoji": "💑",
+   "art": "f2:happy:wave@l,m4:happy:holdR@r! | box@hR1/0/-4*0.8 hearts@100/44"
+  },
+  {
+   "id": "criminal",
+   "word": "criminal",
+   "pos": "noun",
+   "en": "The police finally caught the [criminal].",
+   "def": "a person who breaks the law",
+   "th": "อาชญากร ผู้กระทำผิด",
+   "col": [
+    "a dangerous criminal",
+    "catch a criminal"
+   ],
+   "you": "Do you like crime shows?",
+   "emoji": "🚓",
+   "art": "m2:neutral:point@l | police@top/0/12*1 newspaper@152/120*1.6"
+  },
+  {
+   "id": "crowd",
+   "word": "crowd",
+   "pos": "noun",
+   "en": "A big [crowd] waited outside the stadium.",
+   "def": "a large group of people in one place",
+   "th": "ฝูงชน",
+   "col": [
+    "a huge crowd",
+    "in the crowd"
+   ],
+   "you": "Do you like being in a crowd?",
+   "emoji": "👥",
+   "art": "m1:excited:up@sl,f2:excited:up@sc,m3:excited:wave@sr | flagpole@30/50*0.8 confetti@100/30"
+  },
+  {
+   "id": "dentist",
+   "word": "dentist",
+   "pos": "noun",
+   "en": "I go to the [dentist] twice a year.",
+   "def": "a doctor who looks after your teeth",
+   "th": "ทันตแพทย์ หมอฟัน",
+   "col": [
+    "see the dentist",
+    "dentist appointment"
+   ],
+   "you": "When did you last see a dentist?",
+   "emoji": "🦷",
+   "art": "f3:worried@l,m5:happy:holdR@r! | toothbrush@hR1/4/-8*0.8 sparkle@57/56*0.8"
+  },
+  {
+   "id": "designer",
+   "word": "designer",
+   "pos": "noun",
+   "en": "She works as a fashion [designer] in Bangkok.",
+   "def": "a person who plans how something will look",
+   "th": "นักออกแบบ ดีไซเนอร์",
+   "col": [
+    "fashion designer",
+    "graphic designer"
+   ],
+   "you": "What would you like to design?",
+   "emoji": "✏️",
+   "art": "f1:happy:holdR@l | dress@152/140*1.6 pencil@hR/4/-6*0.8 sparkle@178/80"
+  },
+  {
+   "id": "detective",
+   "word": "detective",
+   "pos": "noun",
+   "en": "The [detective] found the missing key under the sofa.",
+   "def": "a person whose job is to find out who did a crime",
+   "th": "นักสืบ",
+   "col": [
+    "private detective",
+    "detective story"
+   ],
+   "you": "Do you like detective stories?",
+   "emoji": "🔍",
+   "art": "m4:curious:point@l | hat@top/0/10*1 sofa@152/172*0.9 key@152/146*1 exclaim@152/108"
+  },
+  {
+   "id": "community",
+   "word": "community",
+   "pos": "noun",
+   "en": "Our [community] cleans the park every Sunday.",
+   "def": "the people who live in one area",
+   "th": "ชุมชน",
+   "col": [
+    "local community",
+    "community center"
+   ],
+   "you": "What does your community do together?",
+   "emoji": "🏘️",
+   "art": "f2:happy:holdR@sl,m1:happy:holdR@sc,om:happy@sr | ^park@100/60*1.1 broom@hR/2/-4*0.8 trashbag@hR1/4/8*0.6"
+  },
+  {
+   "id": "army",
+   "word": "army",
+   "pos": "noun",
+   "en": "My brother joined the [army] after school.",
+   "def": "a country's soldiers who fight on land",
+   "th": "กองทัพบก",
+   "col": [
+    "join the army",
+    "in the army"
+   ],
+   "you": "Is military service required in your country?",
+   "emoji": "🎖️",
+   "art": "m3:happy:chest | flagpole@162/90*1.5 medal@belly/0/-14*0.9"
+  }
+ ]
+}

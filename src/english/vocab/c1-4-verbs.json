@@ -1,0 +1,340 @@
+{
+ "id": "c1-4-verbs",
+ "title": "Verbs for action and change",
+ "th": "คำกริยาเกี่ยวกับการกระทำและการเปลี่ยนแปลง",
+ "emoji": "⚙️",
+ "bg": "#fff4e0",
+ "section": "c1",
+ "cards": [
+  {
+   "id": "interfere",
+   "word": "interfere",
+   "pos": "verb",
+   "en": "Noise from the road [interferes] with my sleep.",
+   "def": "get in the way of something or disturb it",
+   "th": "รบกวน ก้าวก่าย แทรกแซง",
+   "col": [
+    "interfere with",
+    "interfere in"
+   ],
+   "you": "What interferes with your sleep?",
+   "emoji": "😫",
+   "art": "m1:annoyed:face@sc | #e4e6ec ^windownight@40/50*0.8 car@164/170*0.8 bang@164/130*0.8"
+  },
+  {
+   "id": "intervene",
+   "word": "intervene",
+   "pos": "verb",
+   "en": "The teacher [intervened] before the argument got worse.",
+   "def": "step in to stop or change a situation",
+   "th": "เข้าแทรกแซง เข้าไปห้าม",
+   "col": [
+    "intervene in",
+    "quickly intervene"
+   ],
+   "you": "Have you ever stepped into an argument?",
+   "emoji": "✋",
+   "art": "m2:annoyed:point@sl,f4:neutral:up@sc,m5:annoyed:point@sr! | anger@side anger@side2"
+  },
+  {
+   "id": "intervention",
+   "word": "intervention",
+   "pos": "noun",
+   "en": "Government [intervention] kept rice prices low this year.",
+   "def": "action taken to improve or change a situation",
+   "th": "การแทรกแซง การเข้าช่วยเหลือ",
+   "col": [
+    "government intervention",
+    "early intervention"
+   ],
+   "you": "Should governments control food prices?",
+   "emoji": "🍚",
+   "art": "m4:neutral:wave@sl | ^museum@150/52*0.8 arrowdown@150/98*0.9 ricebowl@150/154*1.0"
+  },
+  {
+   "id": "invoke",
+   "word": "invoke",
+   "pos": "verb",
+   "en": "The company [invoked] a clause in the contract to cancel the deal.",
+   "def": "use a law or rule to support what you do",
+   "th": "อ้าง (กฎหรือข้อตกลง) ใช้สิทธิ์",
+   "col": [
+    "invoke a law",
+    "invoke a clause"
+   ],
+   "you": "Have you ever pointed to a rule to get your way?",
+   "emoji": "📜",
+   "art": "m3:neutral:point@sl | papers@150/104*1.4 ring@150/110*0.6 cross@182/40*0.8"
+  },
+  {
+   "id": "involvement",
+   "word": "involvement",
+   "pos": "noun",
+   "en": "Thanks for your [involvement] in the charity run.",
+   "def": "taking part in something",
+   "th": "การมีส่วนร่วม",
+   "col": [
+    "active involvement",
+    "involvement in"
+   ],
+   "you": "What groups do you take part in?",
+   "emoji": "🏅",
+   "art": "m2:happy:up@l,f4:happy:up@r! | medal@belly*0.6 medal@belly1*0.6 heart@100/40*0.7"
+  },
+  {
+   "id": "leak",
+   "word": "leak",
+   "pos": "verb",
+   "en": "Water is [leaking] from the ceiling again.",
+   "def": "let liquid or gas escape through a hole",
+   "th": "รั่ว",
+   "col": [
+    "leak water",
+    "a gas leak"
+   ],
+   "you": "Has your roof ever leaked?",
+   "emoji": "💧",
+   "art": "f5:worried:up@sl | drops@150/60*1.6 pot@150/160*1.1 puddle@150/182*1.1"
+  },
+  {
+   "id": "leap",
+   "word": "leap",
+   "pos": "verb",
+   "en": "The cat [leapt] onto the kitchen counter.",
+   "def": "jump high or far",
+   "th": "กระโดด",
+   "col": [
+    "leap up",
+    "a leap of faith"
+   ],
+   "you": "When did you leap at a chance?",
+   "emoji": "🐈",
+   "art": "f1:surprised:face@sl | counter@150/172*1.1 cat@142/120*0.8~-30 lines@110/150*0.6~45"
+  },
+  {
+   "id": "manifest",
+   "word": "manifest",
+   "pos": "verb",
+   "en": "Stress often [manifests] itself as headaches.",
+   "def": "show itself or become clear",
+   "th": "แสดงออก ปรากฏออกมา",
+   "col": [
+    "manifest itself",
+    "manifest in"
+   ],
+   "you": "How does stress show up in your body?",
+   "emoji": "🤕",
+   "art": "m4:sorry:face@sc | zigzag@top/0/-10*0.8 papers@36/160*0.8 sweat@side"
+  },
+  {
+   "id": "manipulate",
+   "word": "manipulate",
+   "pos": "verb",
+   "en": "Some ads try to [manipulate] people into buying things they don't need.",
+   "def": "cleverly control or influence someone unfairly",
+   "th": "ชักจูง บงการ",
+   "col": [
+    "manipulate people",
+    "easily manipulated"
+   ],
+   "you": "How can you tell when an ad is playing with your feelings?",
+   "emoji": "🧲",
+   "art": "m2:sorry:hold:dizzy@sl | shopbag@hC*0.6 ^tv@150/96*1.4 t:BUY!@150/90*0.8"
+  },
+  {
+   "id": "manipulation",
+   "word": "manipulation",
+   "pos": "noun",
+   "en": "The scientists checked the photo for signs of digital [manipulation].",
+   "def": "changing something in a clever or dishonest way",
+   "th": "การดัดแปลง การบิดเบือน",
+   "col": [
+    "data manipulation",
+    "photo manipulation"
+   ],
+   "you": "Can you spot an edited photo?",
+   "emoji": "🖼️",
+   "art": "f4:curious:point@sl | ^monitor@150/96*1.4 frame@150/90*0.6 question@182/40"
+  },
+  {
+   "id": "mobilize",
+   "word": "mobilize",
+   "pos": "verb",
+   "en": "Volunteers [mobilized] quickly to help after the flood.",
+   "def": "organize people to act together for a goal",
+   "th": "ระดมกำลัง",
+   "col": [
+    "mobilize volunteers",
+    "mobilize support"
+   ],
+   "you": "Have you ever volunteered to help after a disaster?",
+   "emoji": "🙌",
+   "art": "m3:happy:holdR@sl,f5:happy:holdR@sc,m1:happy:holdR@sr | box@hR*0.5 box@hR1*0.5 box@hR2*0.5 rain@100/40*0.8"
+  },
+  {
+   "id": "neglect",
+   "word": "neglect",
+   "pos": "verb",
+   "en": "I [neglected] the garden while I was working long hours.",
+   "def": "not give enough care or attention",
+   "th": "ละเลย ทอดทิ้ง",
+   "col": [
+    "neglect your health",
+    "a neglected garden"
+   ],
+   "you": "What do you forget to look after when you're busy?",
+   "emoji": "🥀",
+   "art": "m5:neutral:hold@sl | laptop@hC*0.8 plant@150/160*1.5~30 gloom@156/104*1.1"
+  },
+  {
+   "id": "nod",
+   "word": "nod",
+   "pos": "verb",
+   "en": "He [nodded] to show he agreed.",
+   "def": "move your head down and up to say yes",
+   "th": "พยักหน้า",
+   "col": [
+    "nod your head",
+    "nod in agreement"
+   ],
+   "you": "When do you nod in a meeting?",
+   "emoji": "🙂",
+   "art": "f4:happy:point@l,m2:happy@r! | check@side1*0.7 dots@side*0.6"
+  },
+  {
+   "id": "oblige",
+   "word": "oblige",
+   "pos": "verb",
+   "en": "The law [obliges] companies to protect customer data.",
+   "def": "force someone to do something by law or duty",
+   "th": "บังคับ ผูกมัด",
+   "col": [
+    "be obliged to",
+    "feel obliged"
+   ],
+   "you": "What do you feel you must do every week?",
+   "emoji": "🔒",
+   "art": "m4:neutral:point@sl | laptop@150/152*1.1 lock@150/84*1.0 gavel@184/172*0.6"
+  },
+  {
+   "id": "opt",
+   "word": "opt",
+   "pos": "verb",
+   "en": "Most passengers [opted] for the vegetarian meal.",
+   "def": "choose one thing instead of another",
+   "th": "เลือก",
+   "col": [
+    "opt for",
+    "opt out"
+   ],
+   "you": "What do you usually choose on a plane?",
+   "emoji": "🥗",
+   "art": "f3:happy:point@sl | salad@150/90*1.0 steak@150/150*0.9 check@184/90*0.6"
+  },
+  {
+   "id": "originate",
+   "word": "originate",
+   "pos": "verb",
+   "en": "This dish [originated] in the north of Thailand.",
+   "def": "start or come from a place",
+   "th": "มีต้นกำเนิด",
+   "col": [
+    "originate in",
+    "originate from"
+   ],
+   "you": "Where did your favourite dish come from?",
+   "emoji": "🍜",
+   "art": "f2:happy:point@sl | ^map@150/100*1.8 soup@150/64*0.7 ring@150/64*1.1"
+  },
+  {
+   "id": "overlook",
+   "word": "overlook",
+   "pos": "verb",
+   "en": "It's easy to [overlook] small errors when you're tired.",
+   "def": "fail to notice something",
+   "th": "มองข้าม",
+   "col": [
+    "overlook a detail",
+    "easy to overlook"
+   ],
+   "you": "What small things do you often miss?",
+   "emoji": "👀",
+   "art": "m1:neutral:hold:sleep@sl | papers@hC*0.8 papers@150/120*1.4 cross@162/104*0.7 question@172/60*0.8"
+  },
+  {
+   "id": "persist",
+   "word": "persist",
+   "pos": "verb",
+   "en": "If the pain [persists], see a doctor.",
+   "def": "continue for longer than expected",
+   "th": "ยังคงอยู่ ยืดเยื้อ",
+   "col": [
+    "symptoms persist",
+    "persist with"
+   ],
+   "you": "What would make you see a doctor?",
+   "emoji": "🩺",
+   "art": "f4:sorry:chest@sl | calendar@150/70*1.0 hospital@150/150*0.8 zigzag@side"
+  },
+  {
+   "id": "persistent",
+   "word": "persistent",
+   "pos": "adjective",
+   "en": "She's [persistent]; she applied five times before she got the job.",
+   "def": "not giving up even when it's difficult",
+   "th": "มุ่งมั่น ไม่ย่อท้อ",
+   "col": [
+    "persistent effort",
+    "a persistent cough"
+   ],
+   "you": "What have you tried many times to get?",
+   "emoji": "💪",
+   "art": "f5:excited:up@sc | envelope@30/80*0.6 envelope@40/130*0.6 envelope@170/80*0.6 check@170/130*0.8"
+  },
+  {
+   "id": "pioneer",
+   "word": "pioneer",
+   "pos": "noun",
+   "en": "She was a [pioneer] for women in aviation in her country.",
+   "def": "one of the first people to do something new",
+   "th": "ผู้บุกเบิก",
+   "col": [
+    "a pioneer in",
+    "an early pioneer"
+   ],
+   "you": "Who is a pioneer you admire?",
+   "emoji": "🛩️",
+   "art": "f1:happy:chest@sl | plane@150/60*1.1 medal@belly*0.6 star@182/124*0.7"
+  },
+  {
+   "id": "minimize",
+   "word": "minimize",
+   "pos": "verb",
+   "en": "Back up your files to [minimize] the risk of losing work.",
+   "def": "make something as small as possible",
+   "th": "ลดให้น้อยที่สุด",
+   "col": [
+    "minimize the risk",
+    "minimize costs"
+   ],
+   "you": "How do you reduce risks when you travel?",
+   "emoji": "💾",
+   "art": "m3:happy:point@sl | ^laptop@150/152*1.2 download@150/90*0.9 arrowdown@184/60*0.7"
+  },
+  {
+   "id": "mitigate",
+   "word": "mitigate",
+   "pos": "verb",
+   "en": "Trees help [mitigate] the heat in big cities.",
+   "def": "make something bad less serious",
+   "th": "บรรเทา ลดความรุนแรง",
+   "col": [
+    "mitigate the risk",
+    "mitigate the effects"
+   ],
+   "you": "What helps reduce the heat in your city?",
+   "emoji": "🌳",
+   "art": "f3:happy:point@sl | tree@142/120*1.5 sun@176/36*0.8 heat@180/82*0.7"
+  }
+ ]
+}

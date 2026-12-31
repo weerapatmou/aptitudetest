@@ -1,0 +1,376 @@
+{
+ "id": "a2-4-people",
+ "title": "People and society",
+ "th": "ผู้คนและสังคม",
+ "emoji": "👥",
+ "bg": "#e9f2fc",
+ "section": "a2",
+ "cards": [
+  {
+   "id": "role",
+   "word": "role",
+   "pos": "noun",
+   "en": "She plays the [role] of a pilot in the school play.",
+   "def": "the part a person plays in a story or a group",
+   "th": "บทบาท",
+   "col": [
+    "play a role",
+    "a key role",
+    "the main role"
+   ],
+   "you": "What role do you usually take in a team?",
+   "emoji": "🎭",
+   "art": "f2:happy:wave | cap@top/0/10*0.95 sparkle@40/60 sparkle@164/130*0.7"
+  },
+  {
+   "id": "runner",
+   "word": "runner",
+   "pos": "noun",
+   "en": "My sister is a really fast [runner].",
+   "def": "a person who runs, often in races",
+   "th": "นักวิ่ง",
+   "col": [
+    "a fast runner",
+    "a marathon runner"
+   ],
+   "you": "Are you a good runner?",
+   "emoji": "🏃",
+   "art": "f3:happy:out~8 | ^lines@26/132*1.3 t:27@belly/0/-6*0.9"
+  },
+  {
+   "id": "secretary",
+   "word": "secretary",
+   "pos": "noun",
+   "en": "Please leave a message with my [secretary].",
+   "def": "a person who answers calls and keeps records in an office",
+   "th": "เลขานุการ",
+   "col": [
+    "a school secretary",
+    "ask my secretary"
+   ],
+   "you": "Does your office have a secretary?",
+   "emoji": "📞",
+   "art": "f4:happy:phone | desk@100/184*1.2 notepad@146/160*0.6"
+  },
+  {
+   "id": "sir",
+   "word": "sir",
+   "pos": "noun",
+   "en": "Good morning, [sir]. How can I help you?",
+   "def": "a polite word for talking to a man",
+   "th": "คุณ ท่าน (ใช้กับผู้ชาย)",
+   "col": [
+    "yes, sir",
+    "excuse me, sir"
+   ],
+   "you": "When do people call you sir or madam?",
+   "emoji": "🎩",
+   "art": "f4:happy:wave@l,m1:happy@r! | counter@57/186*1.0 say@side*0.8 heart@side/0/-2*0.4"
+  },
+  {
+   "id": "soldier",
+   "word": "soldier",
+   "pos": "noun",
+   "en": "Her brother is a [soldier] in the army.",
+   "def": "a person who serves in an army",
+   "th": "ทหาร",
+   "col": [
+    "a young soldier",
+    "become a soldier"
+   ],
+   "you": "Have you ever met a soldier?",
+   "emoji": "🎖️",
+   "art": "m3:neutral:wave | cap@top/0/10*0.95 ^flagpole@36/110*1.6 medal@belly/-10/-14*0.5"
+  },
+  {
+   "id": "speaker",
+   "word": "speaker",
+   "pos": "noun",
+   "en": "The [speaker] talked about safety for an hour.",
+   "def": "a person who gives a talk to a group",
+   "th": "ผู้บรรยาย ผู้พูด",
+   "col": [
+    "guest speaker",
+    "the main speaker"
+   ],
+   "you": "Have you ever been a speaker at an event?",
+   "emoji": "🎤",
+   "art": "m1:happy:point | ^board@44/92*1.2 mic@mouth/-16/10*0.9"
+  },
+  {
+   "id": "thief",
+   "word": "thief",
+   "pos": "noun",
+   "en": "A [thief] took my wallet on the train.",
+   "def": "a person who takes things that are not theirs",
+   "th": "ขโมย หัวขโมย",
+   "col": [
+    "catch a thief",
+    "car thief"
+   ],
+   "you": "How do you keep your wallet safe?",
+   "emoji": "👮",
+   "art": "f1:surprised:face | think@158/44 wallet@158/42*0.6 question@182/20*0.8 police@40/176*0.8"
+  },
+  {
+   "id": "traveler",
+   "word": "traveler",
+   "pos": "noun",
+   "en": "As a [traveler], I always pack light.",
+   "def": "a person who goes on trips",
+   "th": "นักเดินทาง",
+   "col": [
+    "business traveler",
+    "a frequent traveler"
+   ],
+   "you": "What kind of traveler are you?",
+   "emoji": "🧳",
+   "art": "m4:happy:holdR | suitcase@hR/10/14*0.8 plane@156/44*0.7 map@40/60*0.7"
+  },
+  {
+   "id": "twin",
+   "word": "twin",
+   "pos": "noun",
+   "en": "My [twin] brother and I look exactly the same.",
+   "def": "one of two children born at the same time",
+   "th": "ฝาแฝด",
+   "col": [
+    "twin brother",
+    "twin sister",
+    "identical twins"
+   ],
+   "you": "Do you know any twins?",
+   "emoji": "👯",
+   "art": "m2:happy@l,m2:happy@r! | t:=@100/56*2.2"
+  },
+  {
+   "id": "user",
+   "word": "user",
+   "pos": "noun",
+   "en": "The app now has a million [users].",
+   "def": "a person who uses a product or service",
+   "th": "ผู้ใช้",
+   "col": [
+    "app users",
+    "new users",
+    "user name"
+   ],
+   "you": "Which app do you use the most?",
+   "emoji": "📱",
+   "art": "f1:happy:hold | phone@hC/0/-6*0.8 t:1M@160/40*1.8"
+  },
+  {
+   "id": "winner",
+   "word": "winner",
+   "pos": "noun",
+   "en": "The [winner] gets a gold medal.",
+   "def": "the person who comes first",
+   "th": "ผู้ชนะ",
+   "col": [
+    "the lucky winner",
+    "announce the winner"
+   ],
+   "you": "Have you ever been the winner of a game?",
+   "emoji": "🏆",
+   "art": "f5:excited:up | medal@belly/0/-8*0.7 confetti@100/36*1.3 trophy@164/164*0.9"
+  },
+  {
+   "id": "teenage",
+   "word": "teenage",
+   "pos": "adjective",
+   "en": "My [teenage] son plays video games all night.",
+   "def": "aged between thirteen and nineteen",
+   "th": "วัยรุ่น",
+   "col": [
+    "teenage years",
+    "teenage children"
+   ],
+   "you": "What did you like doing in your teenage years?",
+   "emoji": "🎮",
+   "art": "f2:annoyed:shrug@l,m5:happy:hold@sr! | phone@hC1*0.5 t:age_15@150/44*1.0"
+  },
+  {
+   "id": "society",
+   "word": "society",
+   "pos": "noun",
+   "en": "We live in a busy modern [society].",
+   "def": "all the people living together in a country",
+   "th": "สังคม",
+   "col": [
+    "modern society",
+    "in our society"
+   ],
+   "you": "What is one problem in our society?",
+   "emoji": "🏙️",
+   "art": "f1:happy@sl,m3:happy@sc,om:happy@sr | ^city@100/92*1.6"
+  },
+  {
+   "id": "social",
+   "word": "social",
+   "pos": "adjective",
+   "en": "She is very [social] and loves meeting new people.",
+   "def": "enjoying being with other people",
+   "th": "ชอบเข้าสังคม",
+   "col": [
+    "social media",
+    "social life",
+    "a social person"
+   ],
+   "you": "Are you a social person?",
+   "emoji": "🥳",
+   "art": "f3:laugh:wave@l,m1:happy@r! | hearts@100/36*0.8 say@side*0.8 dots@side/0/-2*0.6"
+  },
+  {
+   "id": "wedding",
+   "word": "wedding",
+   "pos": "noun",
+   "en": "We're going to my cousin's [wedding] in June.",
+   "def": "a ceremony when two people get married",
+   "th": "งานแต่งงาน",
+   "col": [
+    "wedding party",
+    "wedding dress",
+    "go to a wedding"
+   ],
+   "you": "Have you been to a wedding this year?",
+   "emoji": "💍",
+   "art": "f1:happy:hold@l,m1:happy@r! | flower@hC/0/-4*0.7 ring@100/48*0.9 hearts@100/22*0.7"
+  },
+  {
+   "id": "tradition",
+   "word": "tradition",
+   "pos": "noun",
+   "en": "Giving gifts at New Year is a family [tradition].",
+   "def": "something people have done the same way for a long time",
+   "th": "ประเพณี ธรรมเนียม",
+   "col": [
+    "family tradition",
+    "a long tradition"
+   ],
+   "you": "What is a tradition in your family?",
+   "emoji": "🎁",
+   "art": "om:happy:holdR@l,f2:happy@r! | gift@hR/4/0*0.8 confetti@100/30"
+  },
+  {
+   "id": "traditional",
+   "word": "traditional",
+   "pos": "adjective",
+   "en": "This is a [traditional] dress from the north of Thailand.",
+   "def": "done or made in the old way of a place",
+   "th": "แบบดั้งเดิม แบบพื้นเมือง",
+   "col": [
+    "traditional food",
+    "traditional dress"
+   ],
+   "you": "What traditional food do you like?",
+   "emoji": "👘",
+   "art": "f4:happy:point@l | dress@152/124*1.9 flower@152/76*0.6 sparkle@184/56"
+  },
+  {
+   "id": "voice",
+   "word": "voice",
+   "pos": "noun",
+   "en": "I lost my [voice] after the concert.",
+   "def": "the sound you make when you speak or sing",
+   "th": "เสียง (พูด/ร้อง)",
+   "col": [
+    "lose your voice",
+    "a deep voice",
+    "in a loud voice"
+   ],
+   "you": "Do you have a loud voice?",
+   "emoji": "🗣️",
+   "art": "f2:sorry:chest | say@side*0.9 cross@side/0/-2*0.6 sweat@50/70"
+  },
+  {
+   "id": "speech",
+   "word": "speech",
+   "pos": "noun",
+   "en": "He gave a short [speech] at the wedding.",
+   "def": "a talk you give to an audience",
+   "th": "สุนทรพจน์ การกล่าว",
+   "col": [
+    "give a speech",
+    "make a speech"
+   ],
+   "you": "Have you ever given a speech?",
+   "emoji": "📜",
+   "art": "m1:happy:hold | papers@hC/0/-4*0.6 say@side*0.9 dots@side/0/-2*0.7 hearts@36/40*0.6"
+  },
+  {
+   "id": "shout",
+   "word": "shout",
+   "pos": "verb",
+   "en": "Don't [shout], I can hear you!",
+   "def": "speak very loudly",
+   "th": "ตะโกน",
+   "col": [
+    "shout at",
+    "shout for help"
+   ],
+   "you": "When do you shout?",
+   "emoji": "📢",
+   "art": "m3:annoyed:out@l,f2:annoyed:face@r! | say@side*0.9 exclaim@side/0/-2*0.6 bang@100/40*0.8"
+  },
+  {
+   "id": "smile",
+   "word": "smile",
+   "pos": "noun",
+   "en": "Her [smile] makes everyone feel happy.",
+   "def": "the happy shape your mouth makes",
+   "th": "รอยยิ้ม",
+   "col": [
+    "a big smile",
+    "a warm smile"
+   ],
+   "you": "What makes you smile?",
+   "emoji": "😊",
+   "art": "f5:laugh | sparkle@46/60 hearts@160/50*0.8"
+  },
+  {
+   "id": "state",
+   "word": "state",
+   "pos": "noun",
+   "en": "Which [state] in Australia do you live in?",
+   "def": "one part of a country that has its own local government",
+   "th": "รัฐ",
+   "col": [
+    "a US state",
+    "state capital"
+   ],
+   "you": "Which state or province would you like to visit?",
+   "emoji": "🗺️",
+   "art": "f3:curious:point@l | map@150/116*1.7 star@150/104*0.5"
+  },
+  {
+   "id": "united",
+   "word": "united",
+   "pos": "adjective",
+   "en": "The whole team stayed [united] after the loss.",
+   "def": "joined together and agreeing",
+   "th": "เป็นหนึ่งเดียว สามัคคี",
+   "col": [
+    "stay united",
+    "a united team"
+   ],
+   "you": "When does your team feel united?",
+   "emoji": "🤝",
+   "art": "m1:happy:up@sl,f2:happy:up@sc,m3:happy:up@sr | heart@100/30*0.8"
+  },
+  {
+   "id": "war",
+   "word": "war",
+   "pos": "noun",
+   "en": "My grandfather often talks about the [war].",
+   "def": "a long fight between countries or groups",
+   "th": "สงคราม",
+   "col": [
+    "world war",
+    "after the war"
+   ],
+   "you": "What do you know about your country's history?",
+   "emoji": "🕊️",
+   "art": "od:sorry:hold | newspaper@hC/0/-4*0.8 ^flagpole@40/100*1.4 gloom@side/4/-14*0.6"
+  }
+ ]
+}

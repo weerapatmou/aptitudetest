@@ -1,0 +1,295 @@
+{
+ "id": "c1-3-mind",
+ "title": "Looking, thinking and asking",
+ "th": "มอง คิด และถาม",
+ "emoji": "👀",
+ "bg": "#f6f1e8",
+ "section": "c1",
+ "cards": [
+  {
+   "id": "hint",
+   "word": "hint",
+   "pos": "noun",
+   "en": "Can you give me a [hint]? I can't guess the answer.",
+   "def": "a small clue that helps you",
+   "th": "คำใบ้",
+   "col": [
+    "give a hint",
+    "drop a hint"
+   ],
+   "you": "Do you like guessing games?",
+   "emoji": "💡",
+   "art": "m2:thinking@l,f1:wink:point@r! | question@36/36 bulb@100/40*0.7"
+  },
+  {
+   "id": "inflict",
+   "word": "inflict",
+   "pos": "verb",
+   "en": "The storm [inflicted] serious damage on the farms.",
+   "def": "cause something bad or painful to happen",
+   "th": "ก่อ (ความเสียหาย) ทำให้ได้รับ",
+   "col": [
+    "inflict damage",
+    "inflict pain"
+   ],
+   "you": "What does a big storm do to your area?",
+   "emoji": "🌪️",
+   "art": "od:worried@l | ^barn@150/116*1.1 ^cloudgray@150/30*1.2 wind@150/76 leaves@186/150"
+  },
+  {
+   "id": "inhibit",
+   "word": "inhibit",
+   "pos": "verb",
+   "en": "Noise in the office can [inhibit] concentration.",
+   "def": "slow something down or prevent it",
+   "th": "ยับยั้ง ขัดขวาง",
+   "col": [
+    "inhibit growth",
+    "inhibit learning"
+   ],
+   "you": "What stops you from concentrating?",
+   "emoji": "🔇",
+   "art": "f5:annoyed:face | note@36/60 note@164/50 bang@166/100*0.6 desk@100/190*1"
+  },
+  {
+   "id": "inquire",
+   "word": "inquire",
+   "pos": "verb",
+   "en": "I called the hotel to [inquire] about room prices.",
+   "def": "ask for information",
+   "th": "สอบถาม",
+   "col": [
+    "inquire about",
+    "inquire into"
+   ],
+   "you": "What did you last call to ask about?",
+   "emoji": "📞",
+   "art": "m4:curious:phone@l | ^hotel@150/100*1.1 question@186/36"
+  },
+  {
+   "id": "inspect",
+   "word": "inspect",
+   "pos": "verb",
+   "en": "The engineer [inspected] the engine before the flight.",
+   "def": "look at something closely to check it",
+   "th": "ตรวจสอบ",
+   "col": [
+    "inspect carefully",
+    "inspect the damage"
+   ],
+   "you": "What do you check before a long trip?",
+   "emoji": "🔍",
+   "art": "m3:thinking:holdR@l | wrench@hR/4/-6*0.8 plane@150/150*1.1"
+  },
+  {
+   "id": "glance",
+   "word": "glance",
+   "pos": "verb",
+   "en": "He [glanced] at the clock and hurried out.",
+   "def": "look quickly",
+   "th": "เหลือบมอง",
+   "col": [
+    "glance at",
+    "at a glance"
+   ],
+   "you": "What do you look at quickly many times a day?",
+   "emoji": "⏰",
+   "art": "m2:curious@l | clock@150/56*1 exitdoor@160/150*0.8 lines@96/170*0.6"
+  },
+  {
+   "id": "inspection",
+   "word": "inspection",
+   "pos": "noun",
+   "en": "The restaurant passed its safety [inspection] with no problems.",
+   "def": "an official check",
+   "th": "การตรวจสอบ",
+   "col": [
+    "safety inspection",
+    "pass an inspection"
+   ],
+   "you": "Have you ever had your work officially checked?",
+   "emoji": "📋",
+   "art": "f2:neutral:hold@l | clipboard@hC/0/-4*0.8 stove@150/156*1 check@150/96"
+  },
+  {
+   "id": "instruct",
+   "word": "instruct",
+   "pos": "verb",
+   "en": "The crew [instructed] passengers to fasten their seatbelts.",
+   "def": "tell someone officially what to do",
+   "th": "สั่ง แนะนำ",
+   "col": [
+    "instruct someone to",
+    "as instructed"
+   ],
+   "you": "What were you last told to do at work?",
+   "emoji": "🛫",
+   "art": "f3:neutral:point@l | seatbelt@150/150*1.2 seatsign@150/60*1"
+  },
+  {
+   "id": "intensify",
+   "word": "intensify",
+   "pos": "verb",
+   "en": "The rain [intensified] as the afternoon went on.",
+   "def": "become stronger or more extreme",
+   "th": "รุนแรงขึ้น เข้มข้นขึ้น",
+   "col": [
+    "intensify efforts",
+    "the storm intensified"
+   ],
+   "you": "What do you do when the rain gets heavier?",
+   "emoji": "🌧️",
+   "art": "m1:worried:holdR | umbrella@top/0/0*1.2 rain@30/80 rain@170/80 arrowup@170/150*0.6"
+  },
+  {
+   "id": "intensity",
+   "word": "intensity",
+   "pos": "noun",
+   "en": "The [intensity] of the training surprised all the new cadets.",
+   "def": "how strong or extreme something is",
+   "th": "ความเข้มข้น ความหนัก",
+   "col": [
+    "high intensity",
+    "the intensity of"
+   ],
+   "you": "What's the hardest workout you've done?",
+   "emoji": "💪",
+   "art": "m2:dizzy:holdR | dumbbell@hR/4/-4*0.8 sweat@side heat@top/0/-6"
+  },
+  {
+   "id": "intent",
+   "word": "intent",
+   "pos": "noun",
+   "en": "Her letter made her [intent] clear: she wanted to resign.",
+   "def": "what you plan to do; your purpose",
+   "th": "เจตนา ความตั้งใจ",
+   "col": [
+    "declare your intent",
+    "with intent to"
+   ],
+   "you": "What do you intend to do next year?",
+   "emoji": "✉️",
+   "art": "f4:neutral:holdR@l,od:surprised@r! | envelope@hR/4/-6*0.8 exclaim@side1"
+  },
+  {
+   "id": "essence",
+   "word": "essence",
+   "pos": "noun",
+   "en": "The [essence] of good teaching is patience.",
+   "def": "the most basic and important quality of something",
+   "th": "แก่นแท้ หัวใจสำคัญ",
+   "col": [
+    "in essence",
+    "the essence of"
+   ],
+   "you": "What's the heart of a good friendship?",
+   "emoji": "🌟",
+   "art": "od:happy:point@l,m1:happy:hold@r! | bookopen@hC1/0/-4*0.7 heart@100/46*0.7"
+  },
+  {
+   "id": "endeavor",
+   "word": "endeavor",
+   "pos": "noun",
+   "en": "Climbing this mountain was our biggest [endeavor] yet.",
+   "def": "a serious attempt to do something difficult",
+   "th": "ความพยายาม ภารกิจที่ท้าทาย",
+   "col": [
+    "a risky endeavor",
+    "human endeavor"
+   ],
+   "you": "What is your biggest challenge right now?",
+   "emoji": "🧗",
+   "art": "m5:excited:point@sl | ^mountain@130/110*1.6 flagpole@140/44*0.6"
+  },
+  {
+   "id": "fate",
+   "word": "fate",
+   "pos": "noun",
+   "en": "They met by chance at the airport. Maybe it was [fate].",
+   "def": "a power some people believe controls what happens",
+   "th": "โชคชะตา พรหมลิขิต",
+   "col": [
+    "by fate",
+    "a twist of fate"
+   ],
+   "you": "Do you believe in fate?",
+   "emoji": "✨",
+   "art": "f1:happy@l,m4:surprised@r! | heart@100/50 stars@100/82 suitcase@100/180*0.6"
+  },
+  {
+   "id": "gaze",
+   "word": "gaze",
+   "pos": "verb",
+   "en": "She [gazed] out of the window at the clouds.",
+   "def": "look at something for a long time",
+   "th": "จ้องมอง มองนิ่ง",
+   "col": [
+    "gaze at",
+    "gaze into the distance"
+   ],
+   "you": "What do you like looking at for a long time?",
+   "emoji": "👀",
+   "art": "f3:thinking:face@l | ^planewindow@150/90*1.4 cloud@150/90*0.4"
+  },
+  {
+   "id": "exploitation",
+   "word": "exploitation",
+   "pos": "noun",
+   "en": "The report exposed the [exploitation] of factory workers.",
+   "def": "treating people unfairly to profit from their work",
+   "th": "การเอารัดเอาเปรียบ",
+   "col": [
+    "exploitation of workers",
+    "labour exploitation"
+   ],
+   "you": "How can shoppers avoid supporting unfair work?",
+   "emoji": "🏭",
+   "art": "m4:sorry:hold@l,od:happy:holdR@r! | box@hC/0/-4*0.9 sweat@side money@hR1/4/-4*0.8"
+  },
+  {
+   "id": "inherent",
+   "word": "inherent",
+   "pos": "adjective",
+   "en": "Flying has some [inherent] risks, like any form of travel.",
+   "def": "being a natural, basic part of something",
+   "th": "มีอยู่ในตัว โดยธรรมชาติ",
+   "col": [
+    "inherent risk",
+    "inherent in"
+   ],
+   "you": "What risks are part of your job?",
+   "emoji": "✈️",
+   "art": "m3:neutral:point@l | plane@150/80*1.1 roadsign@150/150*0.8"
+  },
+  {
+   "id": "glimpse",
+   "word": "glimpse",
+   "pos": "noun",
+   "en": "We caught a [glimpse] of a famous actor at the airport.",
+   "def": "a very quick look at something",
+   "th": "การมองเห็นแวบหนึ่ง",
+   "col": [
+    "catch a glimpse of",
+    "a brief glimpse"
+   ],
+   "you": "Have you ever seen someone famous?",
+   "emoji": "🕶️",
+   "art": "m1:surprised:point@l,f5:happy:wave@130/96/0.45 | sunglasses@eyes1*0.8 sparkle@186/60"
+  },
+  {
+   "id": "freely",
+   "word": "freely",
+   "pos": "adverb",
+   "en": "In this class, you can speak [freely] and ask anything.",
+   "def": "without limits or fear",
+   "th": "อย่างอิสระ อย่างเสรี",
+   "col": [
+    "speak freely",
+    "move freely"
+   ],
+   "you": "Where do you feel you can speak freely?",
+   "emoji": "🕊️",
+   "art": "f2:happy:out@l,m3:happy@r! | say@46/30 bird@143/34"
+  }
+ ]
+}

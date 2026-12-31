@@ -1,0 +1,340 @@
+{
+ "id": "b1-3-things",
+ "title": "Look, touch and nature",
+ "th": "รูปลักษณ์ สัมผัส และธรรมชาติ",
+ "emoji": "🌿",
+ "bg": "#e8f3fb",
+ "section": "b1",
+ "cards": [
+  {
+   "id": "sharp",
+   "word": "sharp",
+   "pos": "adjective",
+   "en": "Be careful. That knife is really [sharp].",
+   "def": "with a thin edge that cuts easily",
+   "th": "คม",
+   "col": [
+    "a sharp knife",
+    "a sharp edge"
+   ],
+   "you": "What sharp things are in your kitchen?",
+   "emoji": "🔪",
+   "art": "f2:worried:point@l | knife@152/120*1.4 shine@152/96*0.8"
+  },
+  {
+   "id": "shiny",
+   "word": "shiny",
+   "pos": "adjective",
+   "en": "He washed his car until it was [shiny].",
+   "def": "bright and reflecting light",
+   "th": "เป็นเงา แวววาว",
+   "col": [
+    "a shiny new car",
+    "shiny hair"
+   ],
+   "you": "What's the shiniest thing you own?",
+   "emoji": "✨",
+   "art": "m3:happy@l | car@152/160*1.1 sparkle@132/124 sparkle@176/132*0.7"
+  },
+  {
+   "id": "smooth",
+   "word": "smooth",
+   "pos": "adjective",
+   "en": "The baby's skin is so [smooth].",
+   "def": "flat and even, with no rough parts",
+   "th": "เรียบ ลื่น นุ่ม",
+   "col": [
+    "smooth skin",
+    "a smooth flight"
+   ],
+   "you": "What feels smooth to touch?",
+   "emoji": "🍼",
+   "art": "om:happy:hold | baby@hC*0.9 sparkle@side heart@40/60*0.7"
+  },
+  {
+   "id": "rough",
+   "word": "rough",
+   "pos": "adjective",
+   "en": "The sea was [rough], so the boat moved a lot.",
+   "def": "not calm or even",
+   "th": "ขรุขระ ปั่นป่วน (ทะเล)",
+   "col": [
+    "a rough sea",
+    "rough skin"
+   ],
+   "you": "Have you ever been on a rough sea?",
+   "emoji": "🌊",
+   "art": "m2:dizzy@l | boat@150/140*1.2~-20 waves@100/180*2.0 zigzag@150/60"
+  },
+  {
+   "id": "solid",
+   "word": "solid",
+   "pos": "adjective",
+   "en": "The lake is frozen [solid], so we can walk on it.",
+   "def": "hard and firm, not liquid",
+   "th": "แข็ง (ของแข็ง)",
+   "col": [
+    "frozen solid",
+    "solid ground"
+   ],
+   "you": "Have you ever seen a frozen lake?",
+   "emoji": "🧊",
+   "art": "f3:happy:out@sc | ^puddle@100/178*2.2 icecube@40/150*0.9 snow@40/50 snow@160/60"
+  },
+  {
+   "id": "tight",
+   "word": "tight",
+   "pos": "adjective",
+   "en": "These jeans are too [tight] since the holidays!",
+   "def": "fitting your body too closely",
+   "th": "คับ แน่น",
+   "col": [
+    "too tight",
+    "tight jeans"
+   ],
+   "you": "What clothes feel too tight on you?",
+   "emoji": "👖",
+   "art": "m4:worried:chest@l | jeans@152/124*1.0 sweat@side"
+  },
+  {
+   "id": "tiny",
+   "word": "tiny",
+   "pos": "adjective",
+   "en": "Look at that [tiny] kitten!",
+   "def": "very, very small",
+   "th": "เล็กมาก จิ๋ว",
+   "col": [
+    "a tiny kitten",
+    "a tiny room"
+   ],
+   "you": "What's the tiniest thing you own?",
+   "emoji": "🐱",
+   "art": "f2:excited:face@l | cat@144/176*0.45 hearts@144/150*0.6"
+  },
+  {
+   "id": "ugly",
+   "word": "ugly",
+   "pos": "adjective",
+   "en": "I think this sweater is [ugly], but Grandma loves it.",
+   "def": "not nice to look at",
+   "th": "น่าเกลียด ไม่สวย",
+   "col": [
+    "an ugly sweater",
+    "an ugly building"
+   ],
+   "you": "What's the ugliest gift you've received?",
+   "emoji": "🧶",
+   "art": "m1:sorry:hold@l,om:happy@r! | sweater@hC*0.8 hearts@side1*0.6"
+  },
+  {
+   "id": "used",
+   "word": "used",
+   "pos": "adjective",
+   "en": "I bought a [used] car to save money.",
+   "def": "owned by someone else before; not new",
+   "th": "มือสอง",
+   "col": [
+    "a used car",
+    "used books"
+   ],
+   "you": "Have you ever bought something used?",
+   "emoji": "🚗",
+   "art": "m5:happy:point@l | car@152/160*1.0 t:$2000@152/100*1.1"
+  },
+  {
+   "id": "rare",
+   "word": "rare",
+   "pos": "adjective",
+   "en": "This bird is very [rare]. You hardly ever see one.",
+   "def": "not seen or found very often",
+   "th": "หายาก",
+   "col": [
+    "very rare",
+    "a rare chance"
+   ],
+   "you": "What rare animal have you seen?",
+   "emoji": "🐦",
+   "art": "f3:surprised:point@l | ^tree@156/120*1.3 bird@156/76*0.8 sparkle@180/56"
+  },
+  {
+   "id": "renewable",
+   "word": "renewable",
+   "pos": "adjective",
+   "en": "More homes now use [renewable] energy from the sun.",
+   "def": "that never runs out, like sun or wind power",
+   "th": "หมุนเวียน (พลังงาน)",
+   "col": [
+    "renewable energy",
+    "renewable sources"
+   ],
+   "you": "Does your home use any renewable energy?",
+   "emoji": "☀️",
+   "art": "m3:happy:point@l | ^house@152/146*1.1 sun@160/40*0.9 arrowdown@152/90*0.8"
+  },
+  {
+   "id": "rope",
+   "word": "rope",
+   "pos": "noun",
+   "en": "Hold the [rope] tightly and pull!",
+   "def": "a thick, strong line made of twisted threads",
+   "th": "เชือก",
+   "col": [
+    "pull the rope",
+    "tie a rope"
+   ],
+   "you": "When have you used a rope?",
+   "emoji": "🪢",
+   "art": "m2:annoyed:hold@l~-10 | cable@130/140*1.6 sweat@side"
+  },
+  {
+   "id": "sand",
+   "word": "sand",
+   "pos": "noun",
+   "en": "The kids built a castle in the [sand].",
+   "def": "tiny grains on a beach",
+   "th": "ทราย",
+   "col": [
+    "a sand castle",
+    "white sand"
+   ],
+   "you": "Do you like walking on sand?",
+   "emoji": "🏖️",
+   "art": "f1:happy:out@sc | ^beachset@100/140*1.8"
+  },
+  {
+   "id": "seed",
+   "word": "seed",
+   "pos": "noun",
+   "en": "We planted some tomato [seeds] in the garden.",
+   "def": "the small part a new plant grows from",
+   "th": "เมล็ด",
+   "col": [
+    "plant seeds",
+    "sunflower seeds"
+   ],
+   "you": "What would you grow from seeds?",
+   "emoji": "🌱",
+   "art": "om:happy:holdR@l | wateringcan@hR*0.8 plant@152/170*0.7 tomato@152/120*0.6"
+  },
+  {
+   "id": "shell",
+   "word": "shell",
+   "pos": "noun",
+   "en": "Don't get any egg [shell] in the cake mix!",
+   "def": "the hard outer cover of an egg, nut or sea animal",
+   "th": "เปลือก",
+   "col": [
+    "egg shell",
+    "sea shell"
+   ],
+   "you": "Can you crack an egg with one hand?",
+   "emoji": "🥚",
+   "art": "f2:happy:holdR@l | eggwhole@hR*1.1 bowl@152/164*1.0"
+  },
+  {
+   "id": "soil",
+   "word": "soil",
+   "pos": "noun",
+   "en": "This plant needs rich, wet [soil].",
+   "def": "the earth that plants grow in",
+   "th": "ดิน",
+   "col": [
+    "rich soil",
+    "dry soil"
+   ],
+   "you": "What grows well in the soil where you live?",
+   "emoji": "🪴",
+   "art": "f4:happy:hold | plant@hC*0.9 wateringcan@156/150*0.7"
+  },
+  {
+   "id": "string",
+   "word": "string",
+   "pos": "noun",
+   "en": "Tie the box with a piece of [string].",
+   "def": "thin rope or thread",
+   "th": "เชือกเส้นเล็ก ด้าย",
+   "col": [
+    "a piece of string",
+    "tie with string"
+   ],
+   "you": "What do you use string for?",
+   "emoji": "🧵",
+   "art": "m4:happy:hold | gift@hC*0.9 cable@156/170*0.6"
+  },
+  {
+   "id": "stick-wood",
+   "word": "stick",
+   "pos": "noun",
+   "en": "The dog brought back the [stick].",
+   "def": "a thin piece of wood from a tree",
+   "th": "ไม้ กิ่งไม้",
+   "col": [
+    "a long stick",
+    "throw a stick"
+   ],
+   "you": "Did your dog ever fetch sticks?",
+   "emoji": "🐕",
+   "art": "m3:happy:point@l | dog@152/166*0.9 ruler@134/150*0.5~20 ^tree@170/96*1.0"
+  },
+  {
+   "id": "tail",
+   "word": "tail",
+   "pos": "noun",
+   "en": "The dog wags its [tail] when I come home.",
+   "def": "the part at the back of an animal's body",
+   "th": "หาง",
+   "col": [
+    "wag its tail",
+    "a long tail"
+   ],
+   "you": "What animal has the most beautiful tail?",
+   "emoji": "🐶",
+   "art": "f3:happy:wave@l | dog@152/160*1.2 lines@180/146*0.6 hearts@152/110*0.6"
+  },
+  {
+   "id": "wing",
+   "word": "wing",
+   "pos": "noun",
+   "en": "I got a window seat right over the [wing].",
+   "def": "the flat part on the side of a plane or bird that helps it fly",
+   "th": "ปีก",
+   "col": [
+    "over the wing",
+    "the bird's wings"
+   ],
+   "you": "Do you like sitting over the wing?",
+   "emoji": "✈️",
+   "art": "| plane@100/130*2.4 arrowdown@64/74*0.9"
+  },
+  {
+   "id": "wool",
+   "word": "wool",
+   "pos": "noun",
+   "en": "My grandma knitted me a [wool] sweater.",
+   "def": "soft thread made from a sheep's hair",
+   "th": "ขนแกะ ไหมพรม",
+   "col": [
+    "a wool sweater",
+    "made of wool"
+   ],
+   "you": "Do you own anything made of wool?",
+   "emoji": "🐑",
+   "art": "om:happy:hold@l | sweater@hC*0.8 sheep@156/160*0.8"
+  },
+  {
+   "id": "surface",
+   "word": "surface",
+   "pos": "noun",
+   "en": "Wipe the kitchen [surface] with a damp cloth.",
+   "def": "the top or outside part of something",
+   "th": "พื้นผิว",
+   "col": [
+    "a smooth surface",
+    "on the surface"
+   ],
+   "you": "What surfaces do you clean every day?",
+   "emoji": "🧽",
+   "art": "f2:happy:holdR | counter@100/176*1.3 sparkle@150/150 sparkle@60/156*0.7"
+  }
+ ]
+}

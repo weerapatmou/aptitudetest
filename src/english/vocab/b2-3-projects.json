@@ -1,0 +1,394 @@
+{
+ "id": "b2-3-projects",
+ "title": "Projects and teamwork",
+ "th": "โปรเจกต์และงานทีม",
+ "emoji": "🧩",
+ "bg": "#e9f2fc",
+ "section": "b2",
+ "cards": [
+  {
+   "id": "extend",
+   "word": "extend",
+   "pos": "verb",
+   "en": "Can we [extend] the deadline by two days?",
+   "def": "make something last longer or reach further",
+   "th": "ขยาย ยืดเวลา",
+   "col": [
+    "extend a deadline",
+    "extend your stay",
+    "extend a visa"
+   ],
+   "you": "Have you ever extended a trip?",
+   "emoji": "📅",
+   "art": "f2:sorry:hold@l,m4:thinking@r! | calendar@100/42*1.3 arrowright@100/86*0.8"
+  },
+  {
+   "id": "extension",
+   "word": "extension",
+   "pos": "noun",
+   "en": "What's your phone [extension] at the office?",
+   "def": "an extra phone number inside a company, or an extra part added to something",
+   "th": "เบอร์ต่อภายใน ส่วนต่อเติม",
+   "col": [
+    "phone extension",
+    "deadline extension",
+    "a house extension"
+   ],
+   "you": "What extension would you add to your home?",
+   "emoji": "☎️",
+   "art": "m2:happy:phone@l | t:204@150/50*1.6 ^desk@150/160*1.2"
+  },
+  {
+   "id": "facility",
+   "word": "facility",
+   "pos": "noun",
+   "en": "The hotel has great sports [facilities].",
+   "def": "a building, room or equipment made for a special activity",
+   "th": "สิ่งอำนวยความสะดวก",
+   "col": [
+    "sports facilities",
+    "training facility",
+    "medical facility"
+   ],
+   "you": "What facilities does your gym have?",
+   "emoji": "🏊",
+   "art": "f3:happy:point@l | ^pool@150/178*0.9 dumbbell@150/122*0.9 racket@150/66*0.8"
+  },
+  {
+   "id": "feedback",
+   "word": "feedback",
+   "pos": "noun",
+   "en": "Thanks for the [feedback] on my presentation.",
+   "def": "comments that tell you how well you did",
+   "th": "ความคิดเห็น คำติชม",
+   "col": [
+    "give feedback",
+    "positive feedback",
+    "get feedback"
+   ],
+   "you": "Who gives you the most honest feedback?",
+   "emoji": "💬",
+   "art": "m1:happy:chest@l,f4:happy:point@r! | ^board@100/40*0.8 say@side1*0.9 check@side1/0/-2*0.5"
+  },
+  {
+   "id": "format",
+   "word": "format",
+   "pos": "noun",
+   "en": "Please send the report in PDF [format].",
+   "def": "the way something is arranged, or the type of a file",
+   "th": "รูปแบบ",
+   "col": [
+    "file format",
+    "change the format",
+    "the same format"
+   ],
+   "you": "What format do you save your photos in?",
+   "emoji": "📄",
+   "art": "f1:happy:point@l | laptop@150/156*1.1 file@150/76*1.2 t:PDF@150/84*0.7"
+  },
+  {
+   "id": "forum",
+   "word": "forum",
+   "pos": "noun",
+   "en": "I asked my question on an online [forum].",
+   "def": "a place, often online, where people discuss a subject",
+   "th": "กระดานสนทนา เวทีแลกเปลี่ยน",
+   "col": [
+    "online forum",
+    "discussion forum",
+    "a public forum"
+   ],
+   "you": "Do you read any online forums?",
+   "emoji": "🗨️",
+   "art": "m5:curious:holdR | laptop@hR/0/-4*0.9 bubble@44/56*0.8 bubble@158/44*0.7"
+  },
+  {
+   "id": "foundation",
+   "word": "foundation",
+   "pos": "noun",
+   "en": "Good grammar is the [foundation] of clear writing.",
+   "def": "the base that something is built on",
+   "th": "รากฐาน พื้นฐาน",
+   "col": [
+    "a solid foundation",
+    "the foundation of",
+    "lay the foundation"
+   ],
+   "you": "What is the foundation of a good friendship?",
+   "emoji": "🧱",
+   "art": "f5:happy:point@l | stack@150/158*1.3 house@150/88*1.4"
+  },
+  {
+   "id": "framework",
+   "word": "framework",
+   "pos": "noun",
+   "en": "We need a clear [framework] before we start the project.",
+   "def": "a basic structure or plan that guides your work",
+   "th": "กรอบการทำงาน โครงสร้าง",
+   "col": [
+    "a clear framework",
+    "legal framework",
+    "within a framework"
+   ],
+   "you": "Do you plan your study with a framework?",
+   "emoji": "🧩",
+   "art": "m3:thinking:point@l | ^board@150/92*1.3 clipboard@150/162*0.8"
+  },
+  {
+   "id": "generate",
+   "word": "generate",
+   "pos": "verb",
+   "en": "Solar panels [generate] electricity for the whole house.",
+   "def": "produce or create something, like power or ideas",
+   "th": "ผลิต สร้าง",
+   "col": [
+    "generate electricity",
+    "generate ideas",
+    "generate income"
+   ],
+   "you": "How could your home generate its own power?",
+   "emoji": "⚡",
+   "art": "od:happy:point@l | ^house@150/130*1.5 sun@168/36*0.9 bolt@124/64*0.8"
+  },
+  {
+   "id": "guideline",
+   "word": "guideline",
+   "pos": "noun",
+   "en": "Please follow the safety [guidelines] in the lab.",
+   "def": "advice or rules about how to do something",
+   "th": "แนวปฏิบัติ ข้อแนะนำ",
+   "col": [
+    "follow guidelines",
+    "safety guidelines",
+    "clear guidelines"
+   ],
+   "you": "What guidelines does your workplace have?",
+   "emoji": "📋",
+   "art": "f2:happy:holdR@l | clipboard@hR*0.9 flask@150/152*1.1 roadsign@150/76*0.8"
+  },
+  {
+   "id": "implement",
+   "word": "implement",
+   "pos": "verb",
+   "en": "The school will [implement] the new rules next month.",
+   "def": "start using a plan or system",
+   "th": "นำไปใช้ ดำเนินการ",
+   "col": [
+    "implement a plan",
+    "implement changes",
+    "fully implement"
+   ],
+   "you": "What new rule would you implement at work?",
+   "emoji": "🛠️",
+   "art": "m4:happy:point@l | ^school@150/116*1.3 notepad@150/170*0.7 check@100/36*0.7"
+  },
+  {
+   "id": "incorporate",
+   "word": "incorporate",
+   "pos": "verb",
+   "en": "We [incorporated] your ideas into the final design.",
+   "def": "include something as part of a bigger thing",
+   "th": "รวมเข้าไว้ ผนวก",
+   "col": [
+    "incorporate ideas",
+    "incorporate feedback",
+    "incorporate into"
+   ],
+   "you": "How do you incorporate exercise into your day?",
+   "emoji": "🧩",
+   "art": "f4:happy:hold@l,m1:happy:point@r! | bulb@100/36*0.8 arrowdown@100/72*0.6 papers@100/146*0.8"
+  },
+  {
+   "id": "info",
+   "word": "info",
+   "pos": "noun",
+   "en": "Check the website for more [info] about the course.",
+   "def": "an informal short word for information",
+   "th": "ข้อมูล",
+   "col": [
+    "more info",
+    "contact info",
+    "info desk"
+   ],
+   "you": "Where do you get info about new courses?",
+   "emoji": "ℹ️",
+   "art": "m2:curious:point@l | monitor@150/120*1.3 t:i@150/108*1.6"
+  },
+  {
+   "id": "inform",
+   "word": "inform",
+   "pos": "verb",
+   "en": "Please [inform] us if your flight is delayed.",
+   "def": "tell someone officially about something",
+   "th": "แจ้ง แจ้งให้ทราบ",
+   "col": [
+    "inform someone",
+    "keep me informed",
+    "inform the police"
+   ],
+   "you": "How do you inform your boss when you're sick?",
+   "emoji": "📢",
+   "art": "f5:happy:phone@l | fids@150/70*1.0 mail@150/146*0.9"
+  },
+  {
+   "id": "initiative",
+   "word": "initiative",
+   "pos": "noun",
+   "en": "She took the [initiative] and fixed the problem herself.",
+   "def": "doing something useful without being told",
+   "th": "ความคิดริเริ่ม",
+   "col": [
+    "take the initiative",
+    "show initiative",
+    "a new initiative"
+   ],
+   "you": "When did you last take the initiative?",
+   "emoji": "🚀",
+   "art": "f3:excited:up | bulb@100/28*0.8 wrench@hR*0.8 sparkle@40/60"
+  },
+  {
+   "id": "innovation",
+   "word": "innovation",
+   "pos": "noun",
+   "en": "Phones are a great example of modern [innovation].",
+   "def": "a new idea, method or invention",
+   "th": "นวัตกรรม",
+   "col": [
+    "technological innovation",
+    "encourage innovation",
+    "a major innovation"
+   ],
+   "you": "What innovation changed your life the most?",
+   "emoji": "💡",
+   "art": "m5:excited:holdR@l | phone@hR*0.8 bulb@150/72*1.3 sparkle@182/40"
+  },
+  {
+   "id": "innovative",
+   "word": "innovative",
+   "pos": "adjective",
+   "en": "The team came up with an [innovative] way to save water.",
+   "def": "new and creative",
+   "th": "สร้างสรรค์ แปลกใหม่",
+   "col": [
+    "innovative idea",
+    "innovative design",
+    "highly innovative"
+   ],
+   "you": "What's the most innovative product you own?",
+   "emoji": "✨",
+   "art": "f1:happy:point@l | bulb@150/50*0.9 drops@150/104*1.0 wateringcan@150/158*0.9"
+  },
+  {
+   "id": "input",
+   "word": "input",
+   "pos": "noun",
+   "en": "We'd love your [input] on the new menu.",
+   "def": "ideas or advice that you add to a discussion",
+   "th": "ความคิดเห็น ข้อมูลป้อนเข้า",
+   "col": [
+    "your input",
+    "valuable input",
+    "input from"
+   ],
+   "you": "Whose input do you ask for before big decisions?",
+   "emoji": "📝",
+   "art": "m3:curious:holdR@l,f2:happy:point@r! | notepad@hR*0.7 say@side1*0.9 pizzaslice@side1/0/-2*0.4"
+  },
+  {
+   "id": "inquiry",
+   "word": "inquiry",
+   "pos": "noun",
+   "en": "I sent an [inquiry] about the apartment for rent.",
+   "def": "a question asking for information",
+   "th": "การสอบถาม",
+   "col": [
+    "make an inquiry",
+    "an inquiry about",
+    "customer inquiries"
+   ],
+   "you": "What inquiry did you make recently?",
+   "emoji": "❓",
+   "art": "f4:curious:holdR@l | mail@hR*0.7 ^building@150/120*1.2 question@150/40*1.0"
+  },
+  {
+   "id": "insert",
+   "word": "insert",
+   "pos": "verb",
+   "en": "[Insert] your card and enter your PIN.",
+   "def": "put something into something else",
+   "th": "ใส่ สอด",
+   "col": [
+    "insert a card",
+    "insert a coin",
+    "insert a USB"
+   ],
+   "you": "What do you insert into machines every day?",
+   "emoji": "💳",
+   "art": "m1:happy:holdR@l | ^bank@150/112*1.3 card@hR*0.8 arrowright@118/96*0.6"
+  },
+  {
+   "id": "install",
+   "word": "install",
+   "pos": "verb",
+   "en": "It only takes a minute to [install] the app.",
+   "def": "put a program or machine in place so it works",
+   "th": "ติดตั้ง",
+   "col": [
+    "install an app",
+    "install software",
+    "install a new kitchen"
+   ],
+   "you": "What was the last app you installed?",
+   "emoji": "📲",
+   "art": "f1:happy:holdR@l | phone@hR*0.9 download@150/60*1.1 progress@150/120*1.2"
+  },
+  {
+   "id": "installation",
+   "word": "installation",
+   "pos": "noun",
+   "en": "The [installation] of the new kitchen took three days.",
+   "def": "putting equipment in place so it is ready",
+   "th": "การติดตั้ง",
+   "col": [
+    "installation fee",
+    "easy installation",
+    "solar panel installation"
+   ],
+   "you": "Have you ever watched an installation at home?",
+   "emoji": "🛠️",
+   "art": "m2:happy:holdR@l | wrench@hR*0.8 stove@150/144*1.2 calendar@150/56*0.7"
+  },
+  {
+   "id": "integrate",
+   "word": "integrate",
+   "pos": "verb",
+   "en": "The app [integrates] with your calendar and email.",
+   "def": "join things so they work together",
+   "th": "รวมเข้าด้วยกัน",
+   "col": [
+    "integrate with",
+    "fully integrated",
+    "integrate into"
+   ],
+   "you": "Which apps do you connect together?",
+   "emoji": "🔗",
+   "art": "f5:happy:holdR | phone@hR/0/-2*0.9 calendar@36/60*1.0 mail@164/60*1.0"
+  },
+  {
+   "id": "interact",
+   "word": "interact",
+   "pos": "verb",
+   "en": "Our teacher wants us to [interact] more in class.",
+   "def": "talk or do things together with others",
+   "th": "ปฏิสัมพันธ์",
+   "col": [
+    "interact with",
+    "interact socially",
+    "interact online"
+   ],
+   "you": "How do you interact with your neighbours?",
+   "emoji": "🤝",
+   "art": "f1:happy:wave@l,m3:laugh:wave@r! | bubble@100/36*0.8 sparkle@100/150"
+  }
+ ]
+}

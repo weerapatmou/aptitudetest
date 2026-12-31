@@ -1,0 +1,385 @@
+{
+ "id": "a2-1-study",
+ "title": "Study, tech and work",
+ "th": "การเรียน เทคโนโลยี และงาน",
+ "emoji": "💻",
+ "bg": "#eef1f7",
+ "section": "a2",
+ "cards": [
+  {
+   "id": "ability",
+   "word": "ability",
+   "pos": "noun",
+   "en": "Pilots need the [ability] to stay calm.",
+   "def": "the power or skill to do something",
+   "th": "ความสามารถ",
+   "col": [
+    "natural ability",
+    "the ability to"
+   ],
+   "you": "What special ability would you like?",
+   "emoji": "💪",
+   "art": "m2:happy:chest@l | cap@top/0/10*0.95 ^panel@152/150*1.3 sparkle@40/50"
+  },
+  {
+   "id": "achieve",
+   "word": "achieve",
+   "pos": "verb",
+   "en": "She worked hard and [achieved] her goal.",
+   "def": "succeed in doing something after a lot of effort",
+   "th": "บรรลุ ทำสำเร็จ",
+   "col": [
+    "achieve a goal",
+    "achieve success"
+   ],
+   "you": "What do you want to achieve this year?",
+   "emoji": "🏆",
+   "art": "f2:excited:up | trophy@top/0/-8*1 confetti@100/30"
+  },
+  {
+   "id": "advertise",
+   "word": "advertise",
+   "pos": "verb",
+   "en": "They [advertise] the new phone on TV every night.",
+   "def": "tell people about a product so they buy it",
+   "th": "โฆษณา",
+   "col": [
+    "advertise on TV",
+    "advertise a job"
+   ],
+   "you": "Where do companies advertise most?",
+   "emoji": "📺",
+   "art": "m3:curious@l | ^tv@152/96*1.5 phone@152/92*0.6 sparkle@180/56"
+  },
+  {
+   "id": "advertisement",
+   "word": "advertisement",
+   "pos": "noun",
+   "en": "I saw an [advertisement] for cheap flights.",
+   "def": "a picture, video or notice that tries to sell something",
+   "th": "โฆษณา (ชิ้นงาน)",
+   "col": [
+    "an advertisement for",
+    "a newspaper advertisement"
+   ],
+   "you": "What's the last advertisement you remember?",
+   "emoji": "🪧",
+   "art": "f1:surprised:point@l | ^frame@152/96*1.6 plane@152/88*0.6 t:$99@152/170*1.2"
+  },
+  {
+   "id": "advertising",
+   "word": "advertising",
+   "pos": "noun",
+   "en": "My cousin works in [advertising].",
+   "def": "the business of making ads",
+   "th": "การโฆษณา (ธุรกิจ)",
+   "col": [
+    "advertising agency",
+    "online advertising"
+   ],
+   "you": "Would you like to work in advertising?",
+   "emoji": "📣",
+   "art": "m4:happy:point@r! | ^easel@60/112*1.4 horn@60/94*0.7 star@32/40*0.6"
+  },
+  {
+   "id": "airline",
+   "word": "airline",
+   "pos": "noun",
+   "en": "Which [airline] are you flying with?",
+   "def": "a company that flies planes for passengers",
+   "th": "สายการบิน",
+   "col": [
+    "budget airline",
+    "airline ticket"
+   ],
+   "you": "Which airline do you like best?",
+   "emoji": "✈️",
+   "art": "f2:curious@l,m1:happy:holdR@r! | ticket@hR1/4/-6*0.7 plane@100/40*0.9"
+  },
+  {
+   "id": "analyze",
+   "word": "analyze",
+   "pos": "verb",
+   "en": "We need to [analyze] the test results.",
+   "def": "look at something closely to understand it",
+   "th": "วิเคราะห์",
+   "col": [
+    "analyze data",
+    "analyze the results"
+   ],
+   "you": "What would you like to analyze?",
+   "emoji": "📊",
+   "art": "m5:thinking@l | ^chart@152/104*1.5 think@170/30*0.6"
+  },
+  {
+   "id": "app",
+   "word": "app",
+   "pos": "noun",
+   "en": "I use an [app] to learn English words.",
+   "def": "a program on your phone",
+   "th": "แอป",
+   "col": [
+    "download an app",
+    "a free app"
+   ],
+   "you": "What app do you use the most?",
+   "emoji": "📱",
+   "art": "f4:happy:hold | phone@hC/0/-8*1 download@side*0.8 sparkle@40/60"
+  },
+  {
+   "id": "apply",
+   "word": "apply",
+   "pos": "verb",
+   "en": "I'm going to [apply] for a job with an airline.",
+   "def": "ask formally for something, often in writing",
+   "th": "สมัคร",
+   "col": [
+    "apply for a job",
+    "apply online"
+   ],
+   "you": "What would you love to apply for?",
+   "emoji": "📝",
+   "art": "m3:happy:holdR@l | papers@hR/4/-6*0.8 mail@152/70 plane@156/150*0.6"
+  },
+  {
+   "id": "attend",
+   "word": "attend",
+   "pos": "verb",
+   "en": "Over 200 people [attended] the meeting.",
+   "def": "go to an event",
+   "th": "เข้าร่วม",
+   "col": [
+    "attend a meeting",
+    "attend school"
+   ],
+   "you": "What events do you attend every year?",
+   "emoji": "🗓️",
+   "art": "m1:happy@sl,f2:happy@sc,m3:happy@sr | ^board@100/36*1 t:200@178/30*0.9"
+  },
+  {
+   "id": "audio",
+   "word": "audio",
+   "pos": "noun",
+   "en": "The [audio] on this video is too quiet.",
+   "def": "the sound part of a recording",
+   "th": "เสียง (ในไฟล์)",
+   "col": [
+    "audio file",
+    "audio guide"
+   ],
+   "you": "Do you listen to audio books?",
+   "emoji": "🔊",
+   "art": "f1:annoyed:point@l | laptop@152/162*1.1 headphones@152/96*0.9 question@178/40"
+  },
+  {
+   "id": "biology",
+   "word": "biology",
+   "pos": "noun",
+   "en": "In [biology] class we looked at leaves and insects.",
+   "def": "the study of living things",
+   "th": "ชีววิทยา",
+   "col": [
+    "biology class",
+    "marine biology"
+   ],
+   "you": "Did you like biology at school?",
+   "emoji": "🌿",
+   "art": "f3:curious:holdR@l | leaves@hR/4/-6*1 flask@156/156*1 plant@172/110*0.8"
+  },
+  {
+   "id": "campus",
+   "word": "campus",
+   "pos": "noun",
+   "en": "The university [campus] has a big library.",
+   "def": "the land and buildings of a university",
+   "th": "วิทยาเขต บริเวณมหาวิทยาลัย",
+   "col": [
+    "on campus",
+    "campus life"
+   ],
+   "you": "Do you live on campus?",
+   "emoji": "🏫",
+   "art": "m1:happy:holdR@l | ^school@152/104*1.4 ^tree@186/130*0.8 backpack@hR/4/4*0.7"
+  },
+  {
+   "id": "cash",
+   "word": "cash",
+   "pos": "noun",
+   "en": "Do you want to pay by card or [cash]?",
+   "def": "money in coins and notes",
+   "th": "เงินสด",
+   "col": [
+    "pay in cash",
+    "cash only"
+   ],
+   "you": "Do you still carry cash?",
+   "emoji": "💵",
+   "art": "m2:curious:holdR@l,f2:happy@r! | money@hR/4/-4*0.9 card@hR1/4/-4*0.6"
+  },
+  {
+   "id": "cell",
+   "word": "cell",
+   "pos": "noun",
+   "en": "Your body is made of millions of [cells].",
+   "def": "the smallest living part of a plant or animal",
+   "th": "เซลล์",
+   "col": [
+    "blood cells",
+    "brain cells"
+   ],
+   "you": "What do you know about cells?",
+   "emoji": "🔬",
+   "art": "f5:curious:point@l | swatch-b6e0a8@152/96*1.4 dots@152/96*0.7 flask@156/162*0.9"
+  },
+  {
+   "id": "chemistry",
+   "word": "chemistry",
+   "pos": "noun",
+   "en": "We mixed two liquids in [chemistry] class.",
+   "def": "the science of what things are made of",
+   "th": "เคมี",
+   "col": [
+    "chemistry lab",
+    "chemistry teacher"
+   ],
+   "you": "Was chemistry hard for you?",
+   "emoji": "⚗️",
+   "art": "m3:excited:holdR | flask@hR/4/-8*1 puff@hR/4/-40*0.6 sparkle@40/60"
+  },
+  {
+   "id": "code",
+   "word": "code",
+   "pos": "noun",
+   "en": "Enter the [code] to open the door.",
+   "def": "a set of numbers or letters for a lock or system",
+   "th": "รหัส",
+   "col": [
+    "security code",
+    "enter the code"
+   ],
+   "you": "How many codes do you remember?",
+   "emoji": "🔢",
+   "art": "f1:curious:point@l | ^door@156/108*2.2 lock@140/112*0.6 t:4721@156/36*1.1"
+  },
+  {
+   "id": "column",
+   "word": "column",
+   "pos": "noun",
+   "en": "Write your answers in the left [column].",
+   "def": "a line of words or numbers going down a page",
+   "th": "คอลัมน์ แถวแนวตั้ง",
+   "col": [
+    "the left column",
+    "a newspaper column"
+   ],
+   "you": "Do you use tables with many columns?",
+   "emoji": "📋",
+   "art": "m4:happy:point@r! | ^clipboard@60/112*2 arrowdown@34/60*0.8"
+  },
+  {
+   "id": "conference",
+   "word": "conference",
+   "pos": "noun",
+   "en": "She's speaking at a big [conference] in Tokyo.",
+   "def": "a large formal meeting where people talk about one subject",
+   "th": "การประชุมใหญ่ สัมมนา",
+   "col": [
+    "attend a conference",
+    "press conference"
+   ],
+   "you": "Have you been to a conference?",
+   "emoji": "🎤",
+   "art": "f2:happy:point@l | ^board@152/80*1.2 mic@hR/0/-10*0.7 t:2027@152/150*0.9"
+  },
+  {
+   "id": "copy",
+   "word": "copy",
+   "pos": "noun",
+   "en": "Can you make a [copy] of this page for me?",
+   "def": "something made to look the same as another thing",
+   "th": "สำเนา",
+   "col": [
+    "make a copy",
+    "a copy of"
+   ],
+   "you": "What documents do you keep copies of?",
+   "emoji": "📄",
+   "art": "m1:happy:holdR@l | printer@154/150*1.7 papers@hR/4/-6*0.7"
+  },
+  {
+   "id": "credit",
+   "word": "credit",
+   "pos": "noun",
+   "en": "Can I pay by [credit] card?",
+   "def": "a way to buy now and pay later",
+   "th": "เครดิต",
+   "col": [
+    "credit card",
+    "on credit"
+   ],
+   "you": "Do you use a credit card?",
+   "emoji": "💳",
+   "art": "f4:happy:holdR | card@hR/4/-6*0.9 ticket@162/60*0.8"
+  },
+  {
+   "id": "data",
+   "word": "data",
+   "pos": "noun",
+   "en": "We collect [data] from every flight.",
+   "def": "facts and numbers collected to study",
+   "th": "ข้อมูล",
+   "col": [
+    "collect data",
+    "data analysis"
+   ],
+   "you": "What data does your phone collect?",
+   "emoji": "📊",
+   "art": "m5:happy:point@r! | ^monitor@60/92*1.4 plane@60/86*0.5 chart@24/160*0.7"
+  },
+  {
+   "id": "degree",
+   "word": "degree",
+   "pos": "noun",
+   "en": "She has a [degree] in engineering.",
+   "def": "what you get when you finish a university course",
+   "th": "ปริญญา",
+   "col": [
+    "a degree in",
+    "bachelor's degree"
+   ],
+   "you": "What degree would you like?",
+   "emoji": "🎓",
+   "art": "f3:happy:holdR | papers@hR/4/-8*0.8 star@164/56 confetti@100/30"
+  },
+  {
+   "id": "department",
+   "word": "department",
+   "pos": "noun",
+   "en": "She works in the sales [department].",
+   "def": "one part of a big company, school or shop",
+   "th": "แผนก ฝ่าย",
+   "col": [
+    "sales department",
+    "HR department"
+   ],
+   "you": "Which department would you like to work in?",
+   "emoji": "🏢",
+   "art": "m2:happy:point@l | ^building@156/104*1.2"
+  },
+  {
+   "id": "device",
+   "word": "device",
+   "pos": "noun",
+   "en": "Please turn off all electronic [devices].",
+   "def": "a small machine made for a special job",
+   "th": "อุปกรณ์",
+   "col": [
+    "mobile device",
+    "electronic device"
+   ],
+   "you": "How many devices do you use every day?",
+   "emoji": "📲",
+   "art": "f5:happy:holdR@l | phoneoff@hR/4/-6*1.2 laptop@158/164*1.3 seatsign@158/60*1.4"
+  }
+ ]
+}

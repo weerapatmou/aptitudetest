@@ -1,0 +1,266 @@
+{
+ "id": "b1-2-feelings",
+ "title": "Feelings",
+ "th": "ความรู้สึก",
+ "emoji": "😊",
+ "bg": "#f3eefb",
+ "section": "b1",
+ "cards": [
+  {
+   "id": "frighten",
+   "word": "frighten",
+   "pos": "verb",
+   "en": "Sorry, I didn't mean to [frighten] you!",
+   "def": "make someone feel afraid",
+   "th": "ทำให้ตกใจ ทำให้กลัว",
+   "col": [
+    "frighten someone",
+    "frighten away",
+    "easily frightened"
+   ],
+   "you": "What frightened you as a child?",
+   "emoji": "😱",
+   "art": "m2:laugh:up@l,f3:surprised:face@r! | exclaim@top1*0.8 bang@100/60*0.6"
+  },
+  {
+   "id": "frightened",
+   "word": "frightened",
+   "pos": "adjective",
+   "en": "My little sister is [frightened] of the dark.",
+   "def": "afraid, scared",
+   "th": "กลัว",
+   "col": [
+    "frightened of",
+    "feel frightened",
+    "a frightened child"
+   ],
+   "you": "What were you frightened of as a kid?",
+   "emoji": "😨",
+   "art": "f1:worried:chest@sc | #d9dcec ^windownight@160/58*0.9 sweat@side*0.6"
+  },
+  {
+   "id": "frightening",
+   "word": "frightening",
+   "pos": "adjective",
+   "en": "The storm last night was really [frightening].",
+   "def": "making you feel afraid",
+   "th": "น่ากลัว",
+   "col": [
+    "a frightening experience",
+    "really frightening",
+    "frightening news"
+   ],
+   "you": "What's the most frightening thing you've seen?",
+   "emoji": "⛈️",
+   "art": "m4:worried:face | cloudgray@44/40*1 bolt@50/76*0.8 rain@160/44*0.8"
+  },
+  {
+   "id": "glad",
+   "word": "glad",
+   "pos": "adjective",
+   "en": "I'm so [glad] you could come!",
+   "def": "pleased and happy about something",
+   "th": "ดีใจ ยินดี",
+   "col": [
+    "glad to hear",
+    "so glad",
+    "glad you came"
+   ],
+   "you": "What are you glad about today?",
+   "emoji": "😊",
+   "art": "f4:happy:wave@l,m3:happy@r! | sparkle@100/40 hearts@100/70*0.6"
+  },
+  {
+   "id": "happiness",
+   "word": "happiness",
+   "pos": "noun",
+   "en": "Money can't buy [happiness].",
+   "def": "the feeling of being happy",
+   "th": "ความสุข",
+   "col": [
+    "true happiness",
+    "bring happiness",
+    "find happiness"
+   ],
+   "you": "What brings you happiness?",
+   "emoji": "😄",
+   "art": "f2:laugh:up | money@40/170*0.7 cross@40/170*0.8 hearts@side sparkle@166/40"
+  },
+  {
+   "id": "horrible",
+   "word": "horrible",
+   "pos": "adjective",
+   "en": "This medicine tastes [horrible]!",
+   "def": "very bad or unpleasant",
+   "th": "แย่มาก น่ารังเกียจ",
+   "col": [
+    "a horrible taste",
+    "horrible weather",
+    "feel horrible"
+   ],
+   "you": "What's the most horrible food you've tried?",
+   "emoji": "🤢",
+   "art": "m1:annoyed:holdR | spoon@hR/0/-10*0.8 pills@162/60*1 zigzag@side*0.6"
+  },
+  {
+   "id": "mad",
+   "word": "mad",
+   "pos": "adjective",
+   "en": "My mum got [mad] at me for coming home late.",
+   "def": "angry",
+   "th": "โมโห โกรธ",
+   "col": [
+    "get mad",
+    "mad at",
+    "drive someone mad"
+   ],
+   "you": "What makes you mad?",
+   "emoji": "😠",
+   "art": "f5:annoyed:point@l,m1:sorry@r! | anger@top*0.8 clock@100/30*0.6"
+  },
+  {
+   "id": "mood",
+   "word": "mood",
+   "pos": "noun",
+   "en": "You're in a good [mood] today!",
+   "def": "how you feel at a particular time",
+   "th": "อารมณ์",
+   "col": [
+    "in a good mood",
+    "in a bad mood",
+    "not in the mood"
+   ],
+   "you": "What puts you in a good mood?",
+   "emoji": "🌤️",
+   "art": "m3:happy:wave@l,f2:laugh:up@r! | note@top1*0.6 sparkle@100/50*0.7"
+  },
+  {
+   "id": "passion",
+   "word": "passion",
+   "pos": "noun",
+   "en": "Flying has always been my [passion].",
+   "def": "a very strong love for something",
+   "th": "ความหลงใหล สิ่งที่รักมาก",
+   "col": [
+    "a passion for",
+    "follow your passion",
+    "real passion"
+   ],
+   "you": "What's your passion?",
+   "emoji": "✈️",
+   "art": "m2:excited:point@l | #e8f3fb plane@152/60*1.1~-15 hearts@150/112*0.8"
+  },
+  {
+   "id": "pleasant",
+   "word": "pleasant",
+   "pos": "adjective",
+   "en": "We had a [pleasant] walk by the river.",
+   "def": "nice and enjoyable",
+   "th": "น่ารื่นรมย์ สบาย ๆ",
+   "col": [
+    "a pleasant day",
+    "pleasant weather",
+    "a pleasant surprise"
+   ],
+   "you": "What's a pleasant place near your home?",
+   "emoji": "🌸",
+   "art": "f3:happy@l,od:happy@r! | ^river@100/176*1.4 ^sun@170/30*0.5"
+  },
+  {
+   "id": "pleasure",
+   "word": "pleasure",
+   "pos": "noun",
+   "en": "\"Thanks for your help.\" \"It's my [pleasure].\"",
+   "def": "a feeling of happiness from doing something; also a polite reply to thanks",
+   "th": "ด้วยความยินดี ความเพลิดเพลิน",
+   "col": [
+    "my pleasure",
+    "a great pleasure",
+    "for pleasure"
+   ],
+   "you": "What do you do just for pleasure?",
+   "emoji": "🙂",
+   "art": "m4:happy:chest@l,f1:happy:wave@r! | sparkle@100/44*0.8"
+  },
+  {
+   "id": "peaceful",
+   "word": "peaceful",
+   "pos": "adjective",
+   "en": "It's so [peaceful] here in the mountains.",
+   "def": "quiet and calm",
+   "th": "สงบ เงียบสงบ",
+   "col": [
+    "a peaceful place",
+    "a peaceful life",
+    "quiet and peaceful"
+   ],
+   "you": "Where do you go when you need somewhere peaceful?",
+   "emoji": "🏞️",
+   "art": "f2:happy:sleep@sc | ^mountain@100/90*1.6 ^sun@170/30*0.5 bird@40/40*0.5"
+  },
+  {
+   "id": "impression",
+   "word": "impression",
+   "pos": "noun",
+   "en": "She made a great first [impression] at the interview.",
+   "def": "the feeling or opinion you get about someone",
+   "th": "ความประทับใจ",
+   "col": [
+    "first impression",
+    "make a good impression",
+    "give the impression"
+   ],
+   "you": "How do you make a good first impression?",
+   "emoji": "🤝",
+   "art": "f4:happy:wave@l,m5:surprised@r! | sparkle@100/40*0.7 desk@100/186*0.8"
+  },
+  {
+   "id": "fascinating",
+   "word": "fascinating",
+   "pos": "adjective",
+   "en": "This documentary about space is [fascinating].",
+   "def": "extremely interesting",
+   "th": "น่าทึ่ง น่าสนใจมาก",
+   "col": [
+    "a fascinating story",
+    "absolutely fascinating",
+    "find it fascinating"
+   ],
+   "you": "What topic do you find fascinating?",
+   "emoji": "🔭",
+   "art": "m1:surprised:face@l | ^tv@152/96*1.2 stars@152/92*0.6 sparkle@184/50*0.6"
+  },
+  {
+   "id": "impressive",
+   "word": "impressive",
+   "pos": "adjective",
+   "en": "You won first prize? That's really [impressive]!",
+   "def": "so good that people admire it",
+   "th": "น่าประทับใจ",
+   "col": [
+    "very impressive",
+    "an impressive result",
+    "look impressive"
+   ],
+   "you": "What's the most impressive thing you've done?",
+   "emoji": "👏",
+   "art": "m3:surprised:face@l,f5:happy:holdR@r! | trophy@hR1/4/-4*0.7 sparkle@100/40*0.8"
+  },
+  {
+   "id": "guilty",
+   "word": "guilty",
+   "pos": "adjective",
+   "en": "I feel [guilty] about eating the last piece of cake.",
+   "def": "bad because you did something wrong",
+   "th": "รู้สึกผิด",
+   "col": [
+    "feel guilty",
+    "a guilty conscience",
+    "guilty about"
+   ],
+   "you": "What do you feel guilty about?",
+   "emoji": "😬",
+   "art": "m2:sorry:chest | plateempty@44/168*1.2 sweat@side*0.7"
+  }
+ ]
+}

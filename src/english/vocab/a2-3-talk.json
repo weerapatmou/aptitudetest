@@ -1,0 +1,340 @@
+{
+ "id": "a2-3-talk",
+ "title": "Thinking and talking",
+ "th": "คิดและพูดคุย",
+ "emoji": "💬",
+ "bg": "#e9f2fc",
+ "section": "a2",
+ "cards": [
+  {
+   "id": "manage",
+   "word": "manage",
+   "pos": "verb",
+   "en": "How do you [manage] to work and study at the same time?",
+   "def": "succeed in doing something difficult",
+   "th": "จัดการได้ ทำได้สำเร็จ",
+   "col": [
+    "manage to do",
+    "manage on your own"
+   ],
+   "you": "What do you manage to do every day, even when you're busy?",
+   "emoji": "🤹",
+   "art": "f2:happy:hold | laptop@hC*0.9 books@38/60*0.7 clock@164/56*0.7 sparkle@168/140*0.6"
+  },
+  {
+   "id": "matter",
+   "word": "matter",
+   "pos": "verb",
+   "en": "It doesn't [matter] if you're a little late.",
+   "def": "be important",
+   "th": "สำคัญ มีความหมาย",
+   "col": [
+    "it doesn't matter",
+    "what matters most"
+   ],
+   "you": "What really matters to you?",
+   "emoji": "🤷",
+   "art": "m1:sorry:chest@l,f3:happy:wave@r! | clock@100/40*0.8"
+  },
+  {
+   "id": "mention",
+   "word": "mention",
+   "pos": "verb",
+   "en": "Did she [mention] where she was going?",
+   "def": "say something briefly",
+   "th": "พูดถึง เอ่ยถึง",
+   "col": [
+    "mention it",
+    "as I mentioned"
+   ],
+   "you": "Did anyone mention anything interesting today?",
+   "emoji": "🗨️",
+   "art": "m2:curious@l,f1:thinking@r! | say@side*0.8 question@side/0/-2*0.5"
+  },
+  {
+   "id": "mind",
+   "word": "mind",
+   "pos": "noun",
+   "en": "I've changed my [mind] – I'll have tea instead.",
+   "def": "the part of you that thinks and decides",
+   "th": "ใจ ความคิด",
+   "col": [
+    "change your mind",
+    "make up your mind"
+   ],
+   "you": "When did you last change your mind about something?",
+   "emoji": "🧠",
+   "art": "f4:thinking:chest | think@156/46*1.3 teacup@156/42*0.5 refresh@40/56*0.7"
+  },
+  {
+   "id": "notice",
+   "word": "notice",
+   "pos": "verb",
+   "en": "Did you [notice] her new haircut?",
+   "def": "see something and pay attention to it",
+   "th": "สังเกต สังเกตเห็น",
+   "col": [
+    "notice a change",
+    "didn't notice"
+   ],
+   "you": "What do people notice first about you?",
+   "emoji": "👀",
+   "art": "m1:curious@l,f2:happy@r! | sparkle@top1/0/2*0.9 question@side*0.6"
+  },
+  {
+   "id": "offer",
+   "word": "offer",
+   "pos": "verb",
+   "en": "He [offered] me a cup of coffee.",
+   "def": "ask if someone would like something",
+   "th": "เสนอ ยื่นให้",
+   "col": [
+    "offer a drink",
+    "offer help"
+   ],
+   "you": "What do you offer guests at home?",
+   "emoji": "☕",
+   "art": "m3:happy:holdR@l,f1:happy@r! | cup@hR*1.3 steam@hR/0/-12*0.7"
+  },
+  {
+   "id": "predict",
+   "word": "predict",
+   "pos": "verb",
+   "en": "Nobody can [predict] the weather perfectly.",
+   "def": "say what you think will happen in the future",
+   "th": "ทำนาย คาดการณ์",
+   "col": [
+    "predict the weather",
+    "hard to predict"
+   ],
+   "you": "What do you predict for next year?",
+   "emoji": "🔮",
+   "art": "m2:thinking@l | tv_weather@152/96*1.4 question@170/40*0.8"
+  },
+  {
+   "id": "promise",
+   "word": "promise",
+   "pos": "verb",
+   "en": "I [promise] I'll call you tonight.",
+   "def": "say you will certainly do something",
+   "th": "สัญญา",
+   "col": [
+    "I promise",
+    "keep a promise"
+   ],
+   "you": "Have you ever broken a promise?",
+   "emoji": "🤞",
+   "art": "f1:happy:wave@l,m2:happy@r! | phone@side*0.6 heart@100/40*0.8"
+  },
+  {
+   "id": "pronounce",
+   "word": "pronounce",
+   "pos": "verb",
+   "en": "How do you [pronounce] this word?",
+   "def": "say the sounds of a word",
+   "th": "ออกเสียง",
+   "col": [
+    "pronounce a word",
+    "hard to pronounce"
+   ],
+   "you": "Which English words are hard for you to pronounce?",
+   "emoji": "🗣️",
+   "art": "f3:curious:hold | bookopen@hC*0.9 say@side*0.9 question@side/0/-2*0.5"
+  },
+  {
+   "id": "provide",
+   "word": "provide",
+   "pos": "verb",
+   "en": "The hotel [provides] free breakfast.",
+   "def": "give people something they need",
+   "th": "ให้ จัดหาให้",
+   "col": [
+    "provide information",
+    "provide food"
+   ],
+   "you": "What does your workplace provide?",
+   "emoji": "🍳",
+   "art": "m4:happy:hold | tray@hC*1 toast@hC/-4/-8*0.5 cup@hC/5/-8*0.4 t:FREE@160/46*1.2"
+  },
+  {
+   "id": "react",
+   "word": "react",
+   "pos": "verb",
+   "en": "How did he [react] when you told him?",
+   "def": "do or feel something because of what happened",
+   "th": "มีปฏิกิริยา ตอบสนอง",
+   "col": [
+    "react quickly",
+    "react to the news"
+   ],
+   "you": "How do you react to bad news?",
+   "emoji": "😮",
+   "art": "f2:happy@l,m1:surprised:up@r! | say@side*0.8 exclaim@side1*1"
+  },
+  {
+   "id": "realize",
+   "word": "realize",
+   "pos": "verb",
+   "en": "I suddenly [realized] I'd left my phone at home.",
+   "def": "suddenly understand or know something",
+   "th": "ตระหนัก นึกขึ้นได้",
+   "col": [
+    "suddenly realize",
+    "I didn't realize"
+   ],
+   "you": "What did you realize too late recently?",
+   "emoji": "💡",
+   "art": "m2:surprised:face | think@156/46*1.3 phone@156/42*0.5 exclaim@40/40"
+  },
+  {
+   "id": "receive",
+   "word": "receive",
+   "pos": "verb",
+   "en": "I [received] a package this morning.",
+   "def": "get something that someone sends or gives you",
+   "th": "ได้รับ",
+   "col": [
+    "receive a letter",
+    "receive a gift"
+   ],
+   "you": "What's the best thing you've ever received?",
+   "emoji": "📦",
+   "art": "f4:happy:hold | box@hC/0/-4*1.1 sparkle@160/60"
+  },
+  {
+   "id": "recognize",
+   "word": "recognize",
+   "pos": "verb",
+   "en": "I didn't [recognize] you with short hair!",
+   "def": "know who someone is because you have seen them before",
+   "th": "จำได้",
+   "col": [
+    "recognize someone",
+    "hard to recognize"
+   ],
+   "you": "Have you ever not recognized an old friend?",
+   "emoji": "🧐",
+   "art": "m3:surprised:point@l,f1:happy:wave@r! | question@side*0.8 sparkle@top1*0.7"
+  },
+  {
+   "id": "recommend",
+   "word": "recommend",
+   "pos": "verb",
+   "en": "Can you [recommend] a good restaurant near here?",
+   "def": "tell someone that something is good and worth trying",
+   "th": "แนะนำ",
+   "col": [
+    "highly recommend",
+    "recommend a place"
+   ],
+   "you": "What restaurant would you recommend?",
+   "emoji": "👍",
+   "art": "f2:curious@l,m4:happy:point@r! | say@side1*0.9 pizzaslice@side1/0/-2*0.4"
+  },
+  {
+   "id": "reduce",
+   "word": "reduce",
+   "pos": "verb",
+   "en": "I'm trying to [reduce] the sugar in my coffee.",
+   "def": "make something smaller or less",
+   "th": "ลด",
+   "col": [
+    "reduce costs",
+    "reduce stress"
+   ],
+   "you": "What would you like to reduce in your life?",
+   "emoji": "📉",
+   "art": "f3:thinking:holdR | sugar@hR*0.8 arrowdown@160/70*1 coffeebig@160/140*0.8"
+  },
+  {
+   "id": "refer",
+   "word": "refer",
+   "pos": "verb",
+   "en": "Please [refer] to the map on page five.",
+   "def": "look at something for information",
+   "th": "อ้างอิง ดู",
+   "col": [
+    "refer to",
+    "refer to the notes"
+   ],
+   "you": "What do you refer to when you don't know a word?",
+   "emoji": "📄",
+   "art": "od:happy:point@l | ^map@152/96*1.4 t:p.5@152/40*1.2"
+  },
+  {
+   "id": "refuse",
+   "word": "refuse",
+   "pos": "verb",
+   "en": "My little sister [refused] to eat her vegetables.",
+   "def": "say no to doing something",
+   "th": "ปฏิเสธ ไม่ยอม",
+   "col": [
+    "refuse to",
+    "refuse an offer"
+   ],
+   "you": "What food did you refuse to eat as a child?",
+   "emoji": "🙅",
+   "art": "f1:annoyed:out | carrot@156/140*1.5 cross@156/140*1"
+  },
+  {
+   "id": "reply",
+   "word": "reply",
+   "pos": "verb",
+   "en": "Sorry, I forgot to [reply] to your message.",
+   "def": "answer a message, letter or question",
+   "th": "ตอบ ตอบกลับ",
+   "col": [
+    "reply to a message",
+    "reply quickly"
+   ],
+   "you": "How fast do you reply to messages?",
+   "emoji": "↩️",
+   "art": "m2:sorry:holdR | phone@hR*0.7 bubble@side*0.9"
+  },
+  {
+   "id": "request",
+   "word": "request",
+   "pos": "noun",
+   "en": "We sent a [request] for an extra bed.",
+   "def": "asking politely for something",
+   "th": "คำขอ คำร้อง",
+   "col": [
+    "make a request",
+    "a special request"
+   ],
+   "you": "What special request have you made at a hotel?",
+   "emoji": "📨",
+   "art": "f2:happy:holdR@l | envelope@hR*0.8 arrowright@116/90*0.8 bed@156/150*0.9"
+  },
+  {
+   "id": "respond",
+   "word": "respond",
+   "pos": "verb",
+   "en": "She still hasn't [responded] to my question.",
+   "def": "answer or reply",
+   "th": "ตอบ ตอบสนอง",
+   "col": [
+    "respond to",
+    "respond quickly"
+   ],
+   "you": "How do you respond when you get bad news?",
+   "emoji": "⏳",
+   "art": "m3:annoyed@l,f2:thinking@r! | question@side*0.8 dots@side1*0.9"
+  },
+  {
+   "id": "response",
+   "word": "response",
+   "pos": "noun",
+   "en": "Thanks for your quick [response]!",
+   "def": "an answer or a reaction",
+   "th": "การตอบกลับ คำตอบ",
+   "col": [
+    "a quick response",
+    "in response to"
+   ],
+   "you": "Who gives you the quickest response to messages?",
+   "emoji": "📩",
+   "art": "f4:happy:holdR | laptop@hR/0/-2*0.8 envelope@160/56*0.8 check@182/40*0.8"
+  }
+ ]
+}

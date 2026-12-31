@@ -1,0 +1,374 @@
+{
+ "id": "b2-3-society",
+ "title": "Society and the news",
+ "th": "สังคมและข่าว",
+ "emoji": "📰",
+ "bg": "#f1efe8",
+ "section": "b2",
+ "cards": [
+  {
+   "id": "exclude",
+   "word": "exclude",
+   "pos": "verb",
+   "en": "Nobody should feel [excluded] at work.",
+   "def": "leave someone or something out",
+   "th": "ไม่รวม กีดกัน",
+   "col": [
+    "feel excluded",
+    "exclude from",
+    "excluding tax"
+   ],
+   "you": "Have you ever felt excluded from a group?",
+   "emoji": "🚪",
+   "art": "f2:happy@0/66/0.72,m4:happy@48/66/0.72!,om:sorry:down:gloom@132/66/0.72! | gloom@top2*0.7"
+  },
+  {
+   "id": "exploit",
+   "word": "exploit",
+   "pos": "verb",
+   "en": "Some companies [exploit] workers by paying them too little.",
+   "def": "treat someone unfairly to get something from them",
+   "th": "เอารัดเอาเปรียบ",
+   "col": [
+    "exploit workers",
+    "exploit a weakness",
+    "exploit resources"
+   ],
+   "you": "How can we stop companies exploiting workers?",
+   "emoji": "⚖️",
+   "art": "m3:sorry:hold@l | coins@hC*0.9 ^building@150/110*1.4 gloom@57/32*0.7"
+  },
+  {
+   "id": "expose",
+   "word": "expose",
+   "pos": "verb",
+   "en": "The newspaper [exposed] the scandal in a front-page story.",
+   "def": "show the truth about something hidden",
+   "th": "เปิดโปง",
+   "col": [
+    "expose the truth",
+    "expose a scandal",
+    "be exposed"
+   ],
+   "you": "Do you trust newspapers to expose the truth?",
+   "emoji": "🗞️",
+   "art": "f4:surprised:hold | newspaper@hC*1.1 exclaim@162/40 camera@40/60*0.7"
+  },
+  {
+   "id": "forbid",
+   "word": "forbid",
+   "pos": "verb",
+   "en": "My parents [forbid] phones at the dinner table.",
+   "def": "say that someone must not do something",
+   "th": "ห้าม",
+   "col": [
+    "forbid someone to",
+    "strictly forbidden"
+   ],
+   "you": "What did your parents forbid when you were young?",
+   "emoji": "🚫",
+   "art": "om:annoyed:point@l | ^table@150/176*0.9 phone@150/120*0.9 noentry@150/120*1.6"
+  },
+  {
+   "id": "freedom",
+   "word": "freedom",
+   "pos": "noun",
+   "en": "Living alone gives you more [freedom].",
+   "def": "being able to do what you want",
+   "th": "อิสรภาพ เสรีภาพ",
+   "col": [
+    "freedom of speech",
+    "more freedom",
+    "a sense of freedom"
+   ],
+   "you": "What freedom do you enjoy most as an adult?",
+   "emoji": "🕊️",
+   "art": "m5:excited:up | bird@40/50*0.8 bird@162/40*0.7 sparkle@170/130"
+  },
+  {
+   "id": "gang",
+   "word": "gang",
+   "pos": "noun",
+   "en": "The whole [gang] is coming to my birthday party.",
+   "def": "an informal word for a group of friends; also a group of criminals",
+   "th": "แก๊ง กลุ่มเพื่อน",
+   "col": [
+    "the whole gang",
+    "the old gang",
+    "gang member"
+   ],
+   "you": "Who is in your gang of friends?",
+   "emoji": "🥳",
+   "art": "f1:happy:wave@sl,m3:laugh@sc,f4:happy:wave@sr! | partyhat@top1*0.6 balloons@100/40*0.8"
+  },
+  {
+   "id": "gay",
+   "word": "gay",
+   "pos": "adjective",
+   "en": "Her brother is [gay] and lives with his partner.",
+   "def": "attracted to people of the same sex",
+   "th": "เกย์ รักเพศเดียวกัน",
+   "col": [
+    "gay couple",
+    "gay rights",
+    "openly gay"
+   ],
+   "you": "How has your country changed in its view of gay couples?",
+   "emoji": "🏳️‍🌈",
+   "art": "m2:happy@l,m4:happy@r! | heart@100/50*0.8 rainbow@100/26*0.8"
+  },
+  {
+   "id": "gender",
+   "word": "gender",
+   "pos": "noun",
+   "en": "The form asks for your name, age and [gender].",
+   "def": "being male or female, or how people identify themselves",
+   "th": "เพศ",
+   "col": [
+    "gender equality",
+    "gender gap",
+    "regardless of gender"
+   ],
+   "you": "Is there a gender gap in your job?",
+   "emoji": "⚧️",
+   "art": "f3:happy:holdR@l | clipboard@150/110*1.6 pen@hR*0.7"
+  },
+  {
+   "id": "govern",
+   "word": "govern",
+   "pos": "verb",
+   "en": "Who will [govern] the country after the election?",
+   "def": "officially control a country or area",
+   "th": "ปกครอง",
+   "col": [
+    "govern a country",
+    "governed by"
+   ],
+   "you": "What makes a good leader of a country?",
+   "emoji": "🏛️",
+   "art": "m4:thinking@l | ^museum@150/112*1.3 flagpole@150/40*0.8 question@57/32*0.6"
+  },
+  {
+   "id": "governor",
+   "word": "governor",
+   "pos": "noun",
+   "en": "The [governor] opened the new hospital in our province.",
+   "def": "the person who leads a state or province",
+   "th": "ผู้ว่าราชการ",
+   "col": [
+    "state governor",
+    "provincial governor"
+   ],
+   "you": "Have you ever met a governor?",
+   "emoji": "🎗️",
+   "art": "od:happy:wave@l | ^hospital@150/112*1.3 confetti@150/36*1.0"
+  },
+  {
+   "id": "harm",
+   "word": "harm",
+   "pos": "noun",
+   "en": "A little coffee won't do you any [harm].",
+   "def": "damage or injury",
+   "th": "อันตราย ความเสียหาย",
+   "col": [
+    "do harm",
+    "no harm",
+    "cause harm"
+   ],
+   "you": "What habit do you think does you harm?",
+   "emoji": "☕",
+   "art": "m2:happy:holdR | cup@hR*0.8 check@40/60*0.8"
+  },
+  {
+   "id": "harmful",
+   "word": "harmful",
+   "pos": "adjective",
+   "en": "Plastic is [harmful] to sea animals.",
+   "def": "causing damage or injury",
+   "th": "เป็นอันตราย",
+   "col": [
+    "harmful to",
+    "harmful effects",
+    "harmful chemicals"
+   ],
+   "you": "What is harmful to the environment where you live?",
+   "emoji": "🐟",
+   "art": "f5:sorry:point@l | ^waves@150/164*1.4 fishy@140/154*1.0 trashbag@178/126*0.9"
+  },
+  {
+   "id": "healthcare",
+   "word": "healthcare",
+   "pos": "noun",
+   "en": "Everyone should have access to good [healthcare].",
+   "def": "medical services for keeping people healthy",
+   "th": "การดูแลสุขภาพ บริการสาธารณสุข",
+   "col": [
+    "access to healthcare",
+    "healthcare system",
+    "healthcare workers"
+   ],
+   "you": "How good is healthcare in your country?",
+   "emoji": "🏥",
+   "art": "f2:happy:wave@l | ^hospital@150/112*1.4 stethoscope@150/176*0.6 heart@150/36*0.7"
+  },
+  {
+   "id": "homeless",
+   "word": "homeless",
+   "pos": "adjective",
+   "en": "The charity gives hot meals to [homeless] people.",
+   "def": "having no home to live in",
+   "th": "ไร้บ้าน",
+   "col": [
+    "homeless people",
+    "become homeless",
+    "homeless shelter"
+   ],
+   "you": "How can a city help homeless people?",
+   "emoji": "🍲",
+   "art": "f1:happy:hold@l | soup@hC*0.7 ^bench@150/162*1.2 heart@150/80*0.7"
+  },
+  {
+   "id": "household",
+   "word": "household",
+   "pos": "noun",
+   "en": "Most [households] here have two cars.",
+   "def": "all the people living together in one home",
+   "th": "ครัวเรือน",
+   "col": [
+    "household chores",
+    "household items",
+    "the whole household"
+   ],
+   "you": "How many people are in your household?",
+   "emoji": "🏠",
+   "art": "m3:happy@sl,f4:happy@sr! | ^house@100/96*1.6 car@100/174*0.7"
+  },
+  {
+   "id": "housing",
+   "word": "housing",
+   "pos": "noun",
+   "en": "[Housing] in big cities is getting very expensive.",
+   "def": "houses and flats for people to live in",
+   "th": "ที่อยู่อาศัย",
+   "col": [
+    "housing costs",
+    "affordable housing",
+    "student housing"
+   ],
+   "you": "Is housing expensive where you live?",
+   "emoji": "🏘️",
+   "art": "m5:worried@l | ^building@138/104*1.2 ^building@178/116*0.9 t:$$$@150/36*1.0"
+  },
+  {
+   "id": "immigration",
+   "word": "immigration",
+   "pos": "noun",
+   "en": "We waited an hour at [immigration] at the airport.",
+   "def": "passport control at a border, or people moving to live in another country",
+   "th": "ตรวจคนเข้าเมือง การอพยพ",
+   "col": [
+    "immigration control",
+    "immigration officer",
+    "immigration policy"
+   ],
+   "you": "How long did you wait at immigration last time?",
+   "emoji": "🛂",
+   "art": "f3:happy:holdR@l,m1:happy@r! | passport@hR*0.7 ^booth@143/112*1.4 police@top1*0.6"
+  },
+  {
+   "id": "impose",
+   "word": "impose",
+   "pos": "verb",
+   "en": "The city [imposed] a new fee on cars in the centre.",
+   "def": "officially force a rule, tax or punishment on people",
+   "th": "กำหนด บังคับใช้",
+   "col": [
+    "impose a tax",
+    "impose rules",
+    "impose on someone"
+   ],
+   "you": "What rule would you impose in your city?",
+   "emoji": "🚗",
+   "art": "m4:annoyed@l | car@150/160*1.0 roadsign@150/90*0.9 t:$5@150/36*1.2"
+  },
+  {
+   "id": "incident",
+   "word": "incident",
+   "pos": "noun",
+   "en": "Police are looking into an [incident] at the station.",
+   "def": "something that happens, often bad or unusual",
+   "th": "เหตุการณ์",
+   "col": [
+    "a minor incident",
+    "report an incident",
+    "without incident"
+   ],
+   "you": "What incident have you seen in the news recently?",
+   "emoji": "🚓",
+   "art": "m1:worried:phone@l | ^station@150/116*1.3 police@150/36*0.8"
+  },
+  {
+   "id": "independence",
+   "word": "independence",
+   "pos": "noun",
+   "en": "Moving out gave me a real sense of [independence].",
+   "def": "being free and not needing help from others",
+   "th": "ความเป็นอิสระ",
+   "col": [
+    "a sense of independence",
+    "financial independence",
+    "independence day"
+   ],
+   "you": "When did you first feel independent?",
+   "emoji": "🗝️",
+   "art": "m4:excited:holdR@l | suitcase@hR*0.9 ^building@150/110*1.4 sparkle@186/40"
+  },
+  {
+   "id": "infrastructure",
+   "word": "infrastructure",
+   "pos": "noun",
+   "en": "The country is building better roads and other [infrastructure].",
+   "def": "basic systems a country needs, like roads, bridges and power",
+   "th": "โครงสร้างพื้นฐาน",
+   "col": [
+    "transport infrastructure",
+    "improve infrastructure"
+   ],
+   "you": "What infrastructure does your city need?",
+   "emoji": "🌉",
+   "art": "m3:happy:point@sl | ^bridge@140/150*1.5 traffic@184/80*0.6"
+  },
+  {
+   "id": "inhabitant",
+   "word": "inhabitant",
+   "pos": "noun",
+   "en": "The island has only about two hundred [inhabitants].",
+   "def": "a person or animal that lives in a place",
+   "th": "ผู้อาศัย",
+   "col": [
+    "local inhabitants",
+    "the inhabitants of",
+    "original inhabitants"
+   ],
+   "you": "How many inhabitants does your town have?",
+   "emoji": "🏝️",
+   "art": "f1:happy:wave@sl,od:happy:wave@sr! | ^island@100/150*2.0 t:200@100/36*1.2"
+  },
+  {
+   "id": "inspector",
+   "word": "inspector",
+   "pos": "noun",
+   "en": "A safety [inspector] checks the plane before every flight.",
+   "def": "a person whose job is to check that rules are followed",
+   "th": "ผู้ตรวจสอบ",
+   "col": [
+    "safety inspector",
+    "ticket inspector",
+    "health inspector"
+   ],
+   "you": "Would you like to work as an inspector?",
+   "emoji": "🔍",
+   "art": "m5:curious:holdR@l | clipboard@hR*0.8 plane@150/130*1.2 check@150/60*0.8"
+  }
+ ]
+}

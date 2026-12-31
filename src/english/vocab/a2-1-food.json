@@ -1,0 +1,325 @@
+{
+ "id": "a2-1-food",
+ "title": "Food and things at home",
+ "th": "อาหารและของในบ้าน",
+ "emoji": "🍲",
+ "bg": "#fff4e0",
+ "section": "a2",
+ "cards": [
+  {
+   "id": "bean",
+   "word": "bean",
+   "pos": "noun",
+   "en": "I love rice with black [beans].",
+   "def": "a small seed that you cook and eat",
+   "th": "ถั่ว (เมล็ด)",
+   "col": [
+    "green beans",
+    "coffee beans"
+   ],
+   "you": "What dishes with beans do you like?",
+   "emoji": "🫘",
+   "art": "f4:happy:hold | bowl@hC/0/-6*1 dots@hC/0/-16*0.9 hearts@side*0.6"
+  },
+  {
+   "id": "beef",
+   "word": "beef",
+   "pos": "noun",
+   "en": "Would you like chicken or [beef]?",
+   "def": "meat from a cow",
+   "th": "เนื้อวัว",
+   "col": [
+    "beef noodles",
+    "roast beef"
+   ],
+   "you": "Do you eat beef?",
+   "emoji": "🥩",
+   "art": "m1:curious:point@l | steak@150/156*1.3 think@150/62 cow@150/58*0.6"
+  },
+  {
+   "id": "belt",
+   "word": "belt",
+   "pos": "noun",
+   "en": "These pants are too big. I need a [belt].",
+   "def": "a strip of leather you wear around your waist",
+   "th": "เข็มขัด",
+   "col": [
+    "wear a belt",
+    "tighten your belt"
+   ],
+   "you": "What color is your belt today?",
+   "emoji": "👖",
+   "art": "m2:sorry:out | seatbelt@belly/0/-2*1.2 sweat@side*0.8"
+  },
+  {
+   "id": "blow",
+   "word": "blow",
+   "pos": "verb",
+   "en": "[Blow] out the candles and make a wish!",
+   "def": "push air out of your mouth",
+   "th": "เป่า",
+   "col": [
+    "blow out the candles",
+    "blow your nose"
+   ],
+   "you": "What do you wish for on your birthday?",
+   "emoji": "🎂",
+   "art": "f1:happy:hold@l | candle@152/156*1.5 wind@118/108*0.7 confetti@160/40"
+  },
+  {
+   "id": "boil",
+   "word": "boil",
+   "pos": "verb",
+   "en": "[Boil] the water before you add the noodles.",
+   "def": "heat a liquid until it bubbles",
+   "th": "ต้ม",
+   "col": [
+    "boil water",
+    "boiled eggs"
+   ],
+   "you": "How long do you boil an egg?",
+   "emoji": "♨️",
+   "art": "od:point@l | pot@150/164*1.2 steam@150/126*1 heat@150/190*0.7"
+  },
+  {
+   "id": "bottom",
+   "word": "bottom",
+   "pos": "noun",
+   "en": "My keys were at the [bottom] of my bag.",
+   "def": "the lowest part of something",
+   "th": "ก้น ด้านล่างสุด",
+   "col": [
+    "at the bottom of",
+    "bottom drawer"
+   ],
+   "you": "What's at the bottom of your bag?",
+   "emoji": "👜",
+   "art": "f3:surprised:point@l | handbag@152/150*1.8 key@152/172*0.6 arrowdown@152/90*0.9"
+  },
+  {
+   "id": "bowl",
+   "word": "bowl",
+   "pos": "noun",
+   "en": "I had a big [bowl] of noodles for lunch.",
+   "def": "a deep round dish for food",
+   "th": "ชาม",
+   "col": [
+    "a bowl of rice",
+    "soup bowl"
+   ],
+   "you": "What do you eat from a bowl?",
+   "emoji": "🍜",
+   "art": "m4:happy:hold | bowl@hC/0/-6*1.2 steam@hC/0/-32*0.6"
+  },
+  {
+   "id": "broken",
+   "word": "broken",
+   "pos": "adjective",
+   "en": "My phone screen is [broken] again.",
+   "def": "damaged and not working",
+   "th": "แตก เสีย",
+   "col": [
+    "broken screen",
+    "broken leg"
+   ],
+   "you": "What's broken in your home right now?",
+   "emoji": "📱",
+   "art": "f2:sorry:hold | phonecrack@hC/0/-8*1.1 gloom@side*0.7"
+  },
+  {
+   "id": "brush",
+   "word": "brush",
+   "pos": "verb",
+   "en": "I [brush] my teeth after every meal.",
+   "def": "clean something with a brush",
+   "th": "แปรง",
+   "col": [
+    "brush your teeth",
+    "brush your hair"
+   ],
+   "you": "How often do you brush your teeth?",
+   "emoji": "🪥",
+   "art": "m3:happy:phone | #e6f0fb toothbrush@110/103*1.1~-60 sparkle@160/60*0.8 sparkle@44/80*0.6"
+  },
+  {
+   "id": "button",
+   "word": "button",
+   "pos": "noun",
+   "en": "Press the red [button] to start the machine.",
+   "def": "a small part you press to make a machine work",
+   "th": "ปุ่ม",
+   "col": [
+    "press the button",
+    "push a button"
+   ],
+   "you": "Which button do you press most often?",
+   "emoji": "🔴",
+   "art": "m1:curious:point@l | swatch-e05a5a@156/112*1 t:START@156/154*0.9"
+  },
+  {
+   "id": "can-n",
+   "word": "can",
+   "pos": "noun",
+   "en": "I opened a [can] of tomatoes for the sauce.",
+   "def": "a closed metal container for food or drink",
+   "th": "กระป๋อง",
+   "col": [
+    "a can of soda",
+    "tin can"
+   ],
+   "you": "What do you buy in cans?",
+   "emoji": "🥫",
+   "art": "f4:happy:holdR | paintcan-e05a5a@hR/4/-10*1.1 tomato@164/60*0.8"
+  },
+  {
+   "id": "candy",
+   "word": "candy",
+   "pos": "noun",
+   "en": "Kids love [candy] after school.",
+   "def": "sweet food made mostly of sugar",
+   "th": "ลูกอม ขนมหวาน",
+   "col": [
+    "a piece of candy",
+    "candy shop"
+   ],
+   "you": "What candy did you like as a kid?",
+   "emoji": "🍬",
+   "art": "m1:laugh:holdR@sc | chocolate@hR/2/-6*0.8 sugar@40/168*0.8 sparkle@160/60"
+  },
+  {
+   "id": "carpet",
+   "word": "carpet",
+   "pos": "noun",
+   "en": "Please take off your shoes. It's a new [carpet].",
+   "def": "a thick soft cloth that covers a floor",
+   "th": "พรม",
+   "col": [
+    "a soft carpet",
+    "on the carpet"
+   ],
+   "you": "Do you have carpet at home?",
+   "emoji": "🟫",
+   "art": "f2:annoyed:point@l | blanket@142/184*1.4 shoe@150/158*0.8 cross@150/134*0.7"
+  },
+  {
+   "id": "chip",
+   "word": "chip",
+   "pos": "noun",
+   "en": "Do you want some [chips] with your sandwich?",
+   "def": "a thin fried slice of potato",
+   "th": "มันฝรั่งทอด",
+   "col": [
+    "potato chips",
+    "a bag of chips"
+   ],
+   "you": "What flavor of chips do you like?",
+   "emoji": "🥔",
+   "art": "m3:happy:holdR | potato@hR/2/-6*0.8 plate@160/170*0.8 sandwich@160/160*0.6"
+  },
+  {
+   "id": "closet",
+   "word": "closet",
+   "pos": "noun",
+   "en": "Hang your coat in the [closet].",
+   "def": "a small room or cupboard for clothes",
+   "th": "ตู้เสื้อผ้า",
+   "col": [
+    "walk-in closet",
+    "in the closet"
+   ],
+   "you": "Is your closet tidy?",
+   "emoji": "🚪",
+   "art": "f1:happy:holdR@l | ^door@156/108*2.2 coat@hR/6/-10*0.9"
+  },
+  {
+   "id": "clothing",
+   "word": "clothing",
+   "pos": "noun",
+   "en": "This shop sells sports [clothing].",
+   "def": "clothes in general",
+   "th": "เสื้อผ้า เครื่องแต่งกาย",
+   "col": [
+    "sports clothing",
+    "warm clothing"
+   ],
+   "you": "Where do you buy your clothes?",
+   "emoji": "👕",
+   "art": "f3:happy:holdR@l | ^shopfront@152/96*1.3 shopbag@hR/4/10*0.8 tshirt-5a8ee0@146/158*0.7 pants@172/160*0.6"
+  },
+  {
+   "id": "cookie",
+   "word": "cookie",
+   "pos": "noun",
+   "en": "My grandma bakes the best [cookies].",
+   "def": "a small flat sweet cake",
+   "th": "คุกกี้",
+   "col": [
+    "chocolate chip cookies",
+    "bake cookies"
+   ],
+   "you": "What cookies do you like best?",
+   "emoji": "🍪",
+   "art": "om:happy:hold | plate@hC/0/-4*0.9 cookie@hC/-8/-10*0.5 cookie@hC/8/-10*0.5 hearts@side*0.7"
+  },
+  {
+   "id": "corn",
+   "word": "corn",
+   "pos": "noun",
+   "en": "Popcorn is made from a special kind of [corn].",
+   "def": "a tall plant with yellow seeds you can eat",
+   "th": "ข้าวโพด",
+   "col": [
+    "corn on the cob",
+    "sweet corn"
+   ],
+   "you": "Do you like sweet corn?",
+   "emoji": "🌽",
+   "art": "m5:happy:holdR | popcorn@hR/2/-8*0.9 vegbasket@44/168*0.8"
+  },
+  {
+   "id": "cover",
+   "word": "cover",
+   "pos": "verb",
+   "en": "[Cover] your head, it's starting to rain!",
+   "def": "put something over something else",
+   "th": "ปิด คลุม",
+   "col": [
+    "cover your head",
+    "cover with a lid"
+   ],
+   "you": "What do you use to cover your head in the rain?",
+   "emoji": "🌧️",
+   "art": "f1:worried:up | newspaper@top/0/0*1 ^rain@50/40*1 ^rain@156/40*1"
+  },
+  {
+   "id": "curly",
+   "word": "curly",
+   "pos": "adjective",
+   "en": "My sister has long [curly] hair.",
+   "def": "with lots of curls or rings",
+   "th": "หยิก (ผม)",
+   "col": [
+    "curly hair",
+    "short and curly"
+   ],
+   "you": "Do you have straight or curly hair?",
+   "emoji": "👩‍🦱",
+   "art": "f2:happy:point@l,f4:happy@r! | curve@top1/-16/14*0.8~70 curve@top1/16/14*0.8~110 sparkle@100/40"
+  },
+  {
+   "id": "dessert",
+   "word": "dessert",
+   "pos": "noun",
+   "en": "Let's share a [dessert] after dinner.",
+   "def": "something sweet you eat at the end of a meal",
+   "th": "ของหวาน",
+   "col": [
+    "have dessert",
+    "dessert menu"
+   ],
+   "you": "What's your favourite dessert?",
+   "emoji": "🍰",
+   "art": "f1:happy@l,m4:happy@r! | table@100/184*1.2 cake@100/150*1.4 hearts@100/50"
+  }
+ ]
+}

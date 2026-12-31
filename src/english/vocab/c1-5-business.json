@@ -1,0 +1,404 @@
+{
+ "id": "c1-5-business",
+ "title": "Business and work",
+ "th": "ธุรกิจและการทำงาน",
+ "emoji": "💼",
+ "bg": "#fdf3e7",
+ "section": "c1",
+ "cards": [
+  {
+   "id": "pipeline",
+   "word": "pipeline",
+   "pos": "noun",
+   "en": "We have three new products in the [pipeline] for next year.",
+   "def": "being planned or developed; also a long pipe for oil or gas",
+   "th": "กำลังพัฒนา อยู่ระหว่างดำเนินการ ท่อส่ง",
+   "col": [
+    "in the pipeline",
+    "oil pipeline",
+    "sales pipeline"
+   ],
+   "you": "What plans do you have in the pipeline?",
+   "emoji": "🛢️",
+   "art": "f4:happy:point@l | ^board@150/76*1.1 table@150/186*1 box@128/162*0.5 box@152/162*0.5 box@176/162*0.5"
+  },
+  {
+   "id": "portfolio",
+   "word": "portfolio",
+   "pos": "noun",
+   "en": "She has a balanced [portfolio] of shares and property.",
+   "def": "a set of investments someone owns; also a collection of work samples",
+   "th": "พอร์ตการลงทุน แฟ้มผลงาน",
+   "col": [
+    "investment portfolio",
+    "build a portfolio",
+    "design portfolio"
+   ],
+   "you": "What would you put in your portfolio?",
+   "emoji": "📁",
+   "art": "f2:thinking:point@l | ^monitor@150/100*1.3 chart@150/92*0.6 house@124/172*0.8 coins@178/172*0.8"
+  },
+  {
+   "id": "premium",
+   "word": "premium",
+   "pos": "noun",
+   "en": "My car insurance [premium] went up again this year.",
+   "def": "the amount you pay regularly for insurance; also an extra charge",
+   "th": "เบี้ยประกัน ราคาพิเศษ",
+   "col": [
+    "insurance premium",
+    "pay a premium",
+    "premium price"
+   ],
+   "you": "How much is your insurance premium?",
+   "emoji": "💳",
+   "art": "m3:annoyed:hold@l | papers@hC/0/-4*0.7 car@150/160*1 arrowup@150/80*1 sweat@side"
+  },
+  {
+   "id": "proceeds",
+   "word": "proceeds",
+   "pos": "noun",
+   "en": "All [proceeds] from the concert will go to the children's hospital.",
+   "def": "the money you get from selling something or from an event",
+   "th": "รายได้ (จากการขาย/งาน)",
+   "col": [
+    "the proceeds from",
+    "all proceeds go to",
+    "sale proceeds"
+   ],
+   "you": "Have you ever given money to a charity event?",
+   "emoji": "🎟️",
+   "art": "f5:happy:hold@l | coins@hC/0/-4*0.8 arrowright@118/110*0.8 ^hospital@162/110*1 note@30/40*0.8"
+  },
+  {
+   "id": "productive",
+   "word": "productive",
+   "pos": "adjective",
+   "en": "I'm most [productive] in the early morning.",
+   "def": "getting a lot of useful work done",
+   "th": "มีประสิทธิผล ทำงานได้มาก",
+   "col": [
+    "a productive day",
+    "productive meeting"
+   ],
+   "you": "When are you most productive?",
+   "emoji": "✅",
+   "art": "m1:happy:hold@sc | laptop@hC/0/-4*0.6 ^sun@36/40*0.7 check@170/60*0.6 check@170/90*0.6 check@170/120*0.6"
+  },
+  {
+   "id": "productivity",
+   "word": "productivity",
+   "pos": "noun",
+   "en": "Short breaks can actually improve [productivity].",
+   "def": "how much work someone gets done in a certain time",
+   "th": "ผลิตภาพ ประสิทธิภาพการทำงาน",
+   "col": [
+    "improve productivity",
+    "boost productivity",
+    "productivity tools"
+   ],
+   "you": "What helps your productivity?",
+   "emoji": "📈",
+   "art": "f3:excited:point@l | ^board@150/96*1.3 coffeebig@150/166*0.6 clock@184/40*0.5"
+  },
+  {
+   "id": "profitable",
+   "word": "profitable",
+   "pos": "adjective",
+   "en": "The airline finally became [profitable] after five difficult years.",
+   "def": "making money",
+   "th": "มีกำไร ทำกำไร",
+   "col": [
+    "highly profitable",
+    "a profitable business"
+   ],
+   "you": "What kind of business is profitable in your town?",
+   "emoji": "💰",
+   "art": "m4:excited:up@l | plane@150/56*0.9 coins@150/160*1 arrowup@180/110*0.9"
+  },
+  {
+   "id": "projection",
+   "word": "projection",
+   "pos": "noun",
+   "en": "Sales [projections] for next quarter look very positive.",
+   "def": "an estimate of a future amount based on what you know now",
+   "th": "การคาดการณ์ ประมาณการ",
+   "col": [
+    "sales projections",
+    "growth projections"
+   ],
+   "you": "What is your projection for your savings this year?",
+   "emoji": "📊",
+   "art": "f1:happy:point@l | ^screenshare@150/100*1.4 arrowup@184/46*0.7"
+  },
+  {
+   "id": "prospective",
+   "word": "prospective",
+   "pos": "adjective",
+   "en": "We're showing the office to two [prospective] tenants today.",
+   "def": "likely to become something soon, such as a future buyer or student",
+   "th": "ที่คาดว่าจะเป็น ผู้ที่อาจจะ",
+   "col": [
+    "prospective buyer",
+    "prospective student",
+    "prospective employer"
+   ],
+   "you": "What questions would you ask a prospective employer?",
+   "emoji": "🔑",
+   "art": "m2:happy:point@l,f4:curious@r! | key@hR/4/-4*0.8 think@side1*0.9 house@side1/0/-2*0.4"
+  },
+  {
+   "id": "prosperity",
+   "word": "prosperity",
+   "pos": "noun",
+   "en": "The new port brought [prosperity] to the whole region.",
+   "def": "being rich and successful",
+   "th": "ความเจริญรุ่งเรือง",
+   "col": [
+    "economic prosperity",
+    "peace and prosperity"
+   ],
+   "you": "What brings prosperity to a region?",
+   "emoji": "🌅",
+   "art": "f2:happy:wave@l | ship@150/130*1.2 waves@150/176*1.2 coins@172/56*0.6 sun@130/40*0.6"
+  },
+  {
+   "id": "quota",
+   "word": "quota",
+   "pos": "noun",
+   "en": "Each salesperson has a monthly [quota] of twenty cars.",
+   "def": "a fixed amount you must reach or must not go over",
+   "th": "โควตา ยอดที่กำหนด",
+   "col": [
+    "meet a quota",
+    "sales quota",
+    "import quota"
+   ],
+   "you": "Do you have a quota at work?",
+   "emoji": "🎯",
+   "art": "m3:worried:hold@l | clipboard@hC/0/-6*0.8 car@150/160*1 t:18_of_20@150/60*1.2"
+  },
+  {
+   "id": "ranking",
+   "word": "ranking",
+   "pos": "noun",
+   "en": "Our university rose ten places in the world [rankings].",
+   "def": "a list showing positions from best to worst",
+   "th": "การจัดอันดับ",
+   "col": [
+    "world rankings",
+    "top of the rankings",
+    "league ranking"
+   ],
+   "you": "How do you feel about school rankings?",
+   "emoji": "🏅",
+   "art": "f3:excited:point@l | ^school@150/90*1 arrowup@182/46*0.8 trophy@150/170*0.7"
+  },
+  {
+   "id": "ratio",
+   "word": "ratio",
+   "pos": "noun",
+   "en": "The school has a student-teacher [ratio] of ten to one.",
+   "def": "the relationship between two amounts, such as 10:1",
+   "th": "อัตราส่วน",
+   "col": [
+    "student-teacher ratio",
+    "in a ratio of",
+    "ratio of 3 to 1"
+   ],
+   "you": "What's a good student-teacher ratio?",
+   "emoji": "➗",
+   "art": "m1:neutral:point@l | t:10:1@150/52*1.7 piechart@150/140*1.1"
+  },
+  {
+   "id": "recruitment",
+   "word": "recruitment",
+   "pos": "noun",
+   "en": "The airline has started a big [recruitment] drive for cadet pilots.",
+   "def": "finding and hiring new people",
+   "th": "การรับสมัคร การสรรหาบุคลากร",
+   "col": [
+    "recruitment drive",
+    "graduate recruitment",
+    "recruitment agency"
+   ],
+   "you": "What would attract you to a recruitment event?",
+   "emoji": "📢",
+   "art": "f4:happy:point@l,m2:excited:hold@r! | file@hC1/0/-4*0.7 plane@100/36*0.7 cap@top1/0/10*0.85"
+  },
+  {
+   "id": "recipient",
+   "word": "recipient",
+   "pos": "noun",
+   "en": "This year's award [recipient] is a nurse from Chiang Rai.",
+   "def": "a person who receives something",
+   "th": "ผู้รับ",
+   "col": [
+    "award recipient",
+    "the recipient of",
+    "email recipient"
+   ],
+   "you": "Have you ever been the recipient of an award?",
+   "emoji": "🎁",
+   "art": "f5:excited:hold@sc | nurse@top/0/10*0.7 trophy@hC/0/-4*0.6 confetti@40/40 confetti@160/40"
+  },
+  {
+   "id": "renew",
+   "word": "renew",
+   "pos": "verb",
+   "en": "I need to [renew] my passport before the trip.",
+   "def": "make an official document or contract valid for longer",
+   "th": "ต่ออายุ",
+   "col": [
+    "renew a passport",
+    "renew a contract",
+    "renew a licence"
+   ],
+   "you": "When does your passport expire?",
+   "emoji": "🔁",
+   "art": "m5:worried:hold@l | passport@hC/0/-6*0.8 refresh@150/80*1 calendar@150/150*0.7"
+  },
+  {
+   "id": "replacement",
+   "word": "replacement",
+   "pos": "noun",
+   "en": "We need a [replacement] for Tom while he's on leave.",
+   "def": "a person or thing that takes the place of another",
+   "th": "ผู้มาแทน สิ่งทดแทน",
+   "col": [
+    "find a replacement",
+    "replacement part",
+    "hip replacement"
+   ],
+   "you": "Who does your work when you're away?",
+   "emoji": "🔄",
+   "art": "m1:happy:wave@l,f2:happy:hold@r! | suitcase@57/164*0.6 file@hC1/0/-4*0.7 arrowright@100/46*0.7 arrowleft@100/66*0.7"
+  },
+  {
+   "id": "resignation",
+   "word": "resignation",
+   "pos": "noun",
+   "en": "He handed in his [resignation] after twelve years at the bank.",
+   "def": "a formal statement that you are leaving your job",
+   "th": "การลาออก ใบลาออก",
+   "col": [
+    "hand in your resignation",
+    "letter of resignation"
+   ],
+   "you": "Have you ever written a resignation letter?",
+   "emoji": "📩",
+   "art": "m4:neutral:point@l,od:surprised:out@r! | envelope@hR/4/-4*0.7 exclaim@side1/0/-4*0.8"
+  },
+  {
+   "id": "roster",
+   "word": "roster",
+   "pos": "noun",
+   "en": "Check the [roster] to see who's working this weekend.",
+   "def": "a list showing who works at which times",
+   "th": "ตารางเวร",
+   "col": [
+    "duty roster",
+    "on the roster",
+    "crew roster"
+   ],
+   "you": "Do you work on a roster?",
+   "emoji": "🗓️",
+   "art": "f1:curious:point@l | calendar@150/96*1.6 clock@180/164*0.5"
+  },
+  {
+   "id": "setup",
+   "word": "setup",
+   "pos": "noun",
+   "en": "My home office [setup] includes two monitors and a standing desk.",
+   "def": "the way things are arranged for a purpose",
+   "th": "การจัดวาง การติดตั้ง ระบบ",
+   "col": [
+    "home office setup",
+    "camera setup",
+    "the setup"
+   ],
+   "you": "Describe your desk setup.",
+   "emoji": "🖥️",
+   "art": "m3:happy:point@sl | ^monitor@122/116*0.9 ^monitor@172/116*0.9 ^table@148/186*1.5 keyboard@148/160*0.7"
+  },
+  {
+   "id": "shareholder",
+   "word": "shareholder",
+   "pos": "noun",
+   "en": "The [shareholders] voted to approve the merger.",
+   "def": "someone who owns part of a company through shares",
+   "th": "ผู้ถือหุ้น",
+   "col": [
+    "major shareholder",
+    "shareholders' meeting"
+   ],
+   "you": "Would you like to be a shareholder in an airline?",
+   "emoji": "📈",
+   "art": "od:neutral:wave@sl,f4:happy:wave@sc,m2:neutral:wave@sr | chart@100/36*0.9"
+  },
+  {
+   "id": "shipping",
+   "word": "shipping",
+   "pos": "noun",
+   "en": "[Shipping] is free on orders over 500 baht.",
+   "def": "sending goods to customers, or the cost of it",
+   "th": "การจัดส่ง ค่าส่ง",
+   "col": [
+    "free shipping",
+    "shipping costs",
+    "shipping company"
+   ],
+   "you": "Do you usually pay for shipping?",
+   "emoji": "📦",
+   "art": "m4:happy:hold@l | box@hC/0/-4*0.9 truck@150/150*1.1 t:FREE@150/70*1.2"
+  },
+  {
+   "id": "segment",
+   "word": "segment",
+   "pos": "noun",
+   "en": "Young travellers are the fastest-growing [segment] of the market.",
+   "def": "one part of something bigger",
+   "th": "ส่วน กลุ่ม (ตลาด)",
+   "col": [
+    "market segment",
+    "a segment of the population",
+    "news segment"
+   ],
+   "you": "Which market segment are you part of?",
+   "emoji": "🍕",
+   "art": "f2:thinking:point@l | piechart@150/94*1.6 backpack@178/164*0.7 sparkle@184/36"
+  },
+  {
+   "id": "slot",
+   "word": "slot",
+   "pos": "noun",
+   "en": "The airport gave us a landing [slot] at 6:15.",
+   "def": "a time or place given for something; also a narrow opening",
+   "th": "ช่วงเวลา ช่อง",
+   "col": [
+    "time slot",
+    "landing slot",
+    "coin slot"
+   ],
+   "you": "Which time slot do you prefer for meetings?",
+   "emoji": "🕕",
+   "art": "m2:neutral:point@l | ^runway@150/164*1 plane@150/120*0.7 t:6:15@150/50*1.5"
+  },
+  {
+   "id": "scope",
+   "word": "scope",
+   "pos": "noun",
+   "en": "That question is outside the [scope] of this project.",
+   "def": "the range of things that something deals with",
+   "th": "ขอบเขต",
+   "col": [
+    "beyond the scope of",
+    "scope of work",
+    "limited scope"
+   ],
+   "you": "What is the scope of your job?",
+   "emoji": "🎯",
+   "art": "f3:neutral:shrug@l | ring@146/116*2 check@146/116*0.7 question@184/46*0.9"
+  }
+ ]
+}

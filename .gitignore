@@ -21,3 +21,7 @@ dist-ssr
 
 # Picture Vocab picker output (candidate pages, picks, AI to-do list); chosen pictures live in public/vocab.
 /scripts/out/
+
+# Word list Picture Vocab is checked against (a publisher's list): never committed.
+# Cards are written fresh; scripts/vocab-coverage.mjs reports what is missing.
+/vocab-source/

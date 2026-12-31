@@ -1,0 +1,340 @@
+{
+ "id": "c1-6-world",
+ "title": "Politics and conflict",
+ "th": "การเมืองและความขัดแย้ง",
+ "emoji": "🌐",
+ "bg": "#e9f2fc",
+ "section": "c1",
+ "cards": [
+  {
+   "id": "sovereignty",
+   "word": "sovereignty",
+   "pos": "noun",
+   "en": "Both countries claim [sovereignty] over the small island.",
+   "def": "the right of a country to rule itself",
+   "th": "อำนาจอธิปไตย",
+   "col": [
+    "national sovereignty",
+    "claim sovereignty"
+   ],
+   "you": "Why do countries care about small islands?",
+   "emoji": "🏝️",
+   "art": "m4:thinking@sl | island@150/150*1.6 flagpole@134/84*0.6 flagpole@166/84*0.6 question@150/36*0.9"
+  },
+  {
+   "id": "squad",
+   "word": "squad",
+   "pos": "noun",
+   "en": "She was picked for the national football [squad].",
+   "def": "a small team chosen and trained for a task",
+   "th": "ทีม หน่วย",
+   "col": [
+    "the national squad",
+    "a rescue squad"
+   ],
+   "you": "Which national team do you support?",
+   "emoji": "⚽",
+   "art": "f1:excited:up@sl,f3:happy@sc,f5:happy@sr | ball@100/40*1.4"
+  },
+  {
+   "id": "stability",
+   "word": "stability",
+   "pos": "noun",
+   "en": "Investors want political [stability] before they build factories.",
+   "def": "a steady state with no sudden changes",
+   "th": "ความมั่นคง เสถียรภาพ",
+   "col": [
+    "political stability",
+    "financial stability"
+   ],
+   "you": "What gives you a sense of stability?",
+   "emoji": "🏛️",
+   "art": "m2:happy:chest@sl | scales@150/104*1.6 check@184/50*0.7"
+  },
+  {
+   "id": "stabilize",
+   "word": "stabilize",
+   "pos": "verb",
+   "en": "Prices finally [stabilized] after months of change.",
+   "def": "become steady and stop changing a lot",
+   "th": "ทำให้มั่นคง คงที่",
+   "col": [
+    "prices stabilize",
+    "stabilize the economy"
+   ],
+   "you": "What helps you calm down after a busy week?",
+   "emoji": "📉",
+   "art": "f4:happy:point@sl | linechart@150/92*1.5 coins@150/164*0.9"
+  },
+  {
+   "id": "succession",
+   "word": "succession",
+   "pos": "noun",
+   "en": "The team won three titles in quick [succession].",
+   "def": "one after another; also, passing a role to the next person",
+   "th": "ความต่อเนื่อง การสืบทอด",
+   "col": [
+    "in quick succession",
+    "the succession plan"
+   ],
+   "you": "What have you done three times in a row?",
+   "emoji": "🏆",
+   "art": "m5:excited:up@sl | trophy@122/160*1.0 trophy@152/160*1.0 trophy@182/160*1.0"
+  },
+  {
+   "id": "successor",
+   "word": "successor",
+   "pos": "noun",
+   "en": "The retiring CEO introduced her [successor] at the meeting.",
+   "def": "the person who takes over a job after someone else",
+   "th": "ผู้สืบทอดตำแหน่ง",
+   "col": [
+    "her successor",
+    "name a successor"
+   ],
+   "you": "Who could take over your job one day?",
+   "emoji": "🤝",
+   "art": "om:happy:point@l,m1:happy:chest@r! | arrowright@100/56*0.8 tie@belly1/0/-14*0.5"
+  },
+  {
+   "id": "summit",
+   "word": "summit",
+   "pos": "noun",
+   "en": "World leaders met at a climate [summit] in Geneva.",
+   "def": "an important meeting between top leaders",
+   "th": "การประชุมสุดยอด",
+   "col": [
+    "a climate summit",
+    "hold a summit"
+   ],
+   "you": "Which world summit have you seen in the news?",
+   "emoji": "🌍",
+   "art": "m4:neutral:wave@sl,f2:neutral@sc,m2:neutral@sr! | ^flagpole@50/46*0.8 ^flagpole@100/40*0.8 ^flagpole@150/46*0.8"
+  },
+  {
+   "id": "suppress",
+   "word": "suppress",
+   "pos": "verb",
+   "en": "I had to [suppress] a laugh during the serious meeting.",
+   "def": "stop yourself from showing a feeling",
+   "th": "ระงับ กลั้น",
+   "col": [
+    "suppress a laugh",
+    "suppress anger"
+   ],
+   "you": "When did you last hold back a laugh?",
+   "emoji": "🤭",
+   "art": "m4:annoyed@l,f3:laugh:face@r! | sweat@side1 ^board@57/34*0.7"
+  },
+  {
+   "id": "surrender",
+   "word": "surrender",
+   "pos": "verb",
+   "en": "The suspect [surrendered] to police after a long chase.",
+   "def": "stop fighting or running and give yourself up",
+   "th": "ยอมจำนน มอบตัว",
+   "col": [
+    "surrender to the police",
+    "refuse to surrender"
+   ],
+   "you": "When have you given up in a game?",
+   "emoji": "🏳️",
+   "art": "m3:sorry:up@sl,m5:neutral:point@sr! | police@top1/0/10*0.95"
+  },
+  {
+   "id": "sword",
+   "word": "sword",
+   "pos": "noun",
+   "en": "The museum displays a samurai [sword] from the 1600s.",
+   "def": "a weapon with a long metal blade",
+   "th": "ดาบ",
+   "col": [
+    "a samurai sword",
+    "a sword fight"
+   ],
+   "you": "Have you seen old swords in a museum?",
+   "emoji": "⚔️",
+   "art": "f2:curious:point@sl | ^frame@150/96*1.6 sword@150/96*1.2"
+  },
+  {
+   "id": "tactic",
+   "word": "tactic",
+   "pos": "noun",
+   "en": "Our coach changed [tactics] at half-time and we won.",
+   "def": "a planned way of doing something to win",
+   "th": "กลยุทธ์ ยุทธวิธี",
+   "col": [
+    "change tactics",
+    "a clever tactic"
+   ],
+   "you": "What tactic do you use to stay focused?",
+   "emoji": "📋",
+   "art": "m2:thinking:point@sl | clipboard@150/100*1.6 ball@182/166*0.6"
+  },
+  {
+   "id": "tactical",
+   "word": "tactical",
+   "pos": "adjective",
+   "en": "Resting the star player was a [tactical] decision.",
+   "def": "planned to gain an advantage in a particular situation",
+   "th": "ทางยุทธวิธี",
+   "col": [
+    "a tactical move",
+    "tactical voting"
+   ],
+   "you": "What clever move have you made in a game?",
+   "emoji": "♟️",
+   "art": "m4:thinking:chest@l,m1:annoyed:shrug@r! | think@side*0.9 bench@side/0/-2*0.4 ball@100/178*0.6"
+  },
+  {
+   "id": "taxpayer",
+   "word": "taxpayer",
+   "pos": "noun",
+   "en": "The new bridge cost [taxpayers] millions of dollars.",
+   "def": "a person who pays tax to the government",
+   "th": "ผู้เสียภาษี",
+   "col": [
+    "taxpayers' money",
+    "cost the taxpayer"
+   ],
+   "you": "What would you like your taxes spent on?",
+   "emoji": "💸",
+   "art": "m3:annoyed:hold@sl | money@hC*0.8 ^bridge@150/126*1.4 t:$$$@150/50*1.3"
+  },
+  {
+   "id": "transparency",
+   "word": "transparency",
+   "pos": "noun",
+   "en": "Voters want more [transparency] about how money is spent.",
+   "def": "being open so people can see what is happening",
+   "th": "ความโปร่งใส",
+   "col": [
+    "transparency and accountability",
+    "lack of transparency"
+   ],
+   "you": "Where would you like more openness?",
+   "emoji": "🔍",
+   "art": "f5:curious:point@sl | ^window@150/96*1.4 coins@150/100*0.8"
+  },
+  {
+   "id": "treaty",
+   "word": "treaty",
+   "pos": "noun",
+   "en": "The two countries signed a peace [treaty] in 1953.",
+   "def": "a formal written agreement between countries",
+   "th": "สนธิสัญญา",
+   "col": [
+    "sign a treaty",
+    "a peace treaty"
+   ],
+   "you": "Which famous treaty did you learn about at school?",
+   "emoji": "📜",
+   "art": "m2:happy@l,m4:happy@r! | table@100/176*1.2 papers@100/156*0.6 pen@116/152*0.6 ^flagpole@100/40*0.8"
+  },
+  {
+   "id": "tribal",
+   "word": "tribal",
+   "pos": "adjective",
+   "en": "The museum has a collection of [tribal] masks and drums.",
+   "def": "connected with a tribe, a traditional community",
+   "th": "เกี่ยวกับชนเผ่า",
+   "col": [
+    "tribal art",
+    "tribal leaders"
+   ],
+   "you": "Have you seen tribal art in a museum?",
+   "emoji": "🪘",
+   "art": "f1:curious:point@sl | ^museum@150/100*1.5 drum@150/168*0.8"
+  },
+  {
+   "id": "turnout",
+   "word": "turnout",
+   "pos": "noun",
+   "en": "[Turnout] at the election was the highest in twenty years.",
+   "def": "the number of people who come to vote or attend",
+   "th": "จำนวนผู้มาใช้สิทธิ์/มาร่วมงาน",
+   "col": [
+    "voter turnout",
+    "a high turnout"
+   ],
+   "you": "Do you always vote?",
+   "emoji": "🗳️",
+   "art": "f3:happy@sl,m2:happy@sc,om:happy@sr | ballotbox@100/34*1.0 arrowup@170/40*0.9"
+  },
+  {
+   "id": "unify",
+   "word": "unify",
+   "pos": "verb",
+   "en": "The new leader promised to [unify] the divided country.",
+   "def": "bring parts or people together as one",
+   "th": "รวมเป็นหนึ่ง",
+   "col": [
+    "unify the country",
+    "a unifying figure"
+   ],
+   "you": "What can bring people in your country together?",
+   "emoji": "🤝",
+   "art": "f1:happy@sl,m3:happy:out@sc,m5:happy@sr | heart@100/46*1.0"
+  },
+  {
+   "id": "veteran",
+   "word": "veteran",
+   "pos": "noun",
+   "en": "She's a [veteran] pilot with thirty years of flying.",
+   "def": "someone with long experience; also, a former soldier",
+   "th": "ผู้มากประสบการณ์ ทหารผ่านศึก",
+   "col": [
+    "a veteran pilot",
+    "a war veteran"
+   ],
+   "you": "Who is the most experienced person at your work?",
+   "emoji": "🎖️",
+   "art": "f5:happy:chest@sl | cap@top/0/10*0.9 plane@150/66*1.0 t:30_yrs@150/150*1.0"
+  },
+  {
+   "id": "vow",
+   "word": "vow",
+   "pos": "verb",
+   "en": "The couple [vowed] to love each other forever.",
+   "def": "promise very seriously",
+   "th": "สาบาน ปฏิญาณ",
+   "col": [
+    "vow to change",
+    "make a vow"
+   ],
+   "you": "What have you promised yourself this year?",
+   "emoji": "🤞",
+   "art": "f2:happy:chest@l,m3:happy:chest@r! | jewelring@100/60*0.8 hearts@100/30*0.8"
+  },
+  {
+   "id": "warfare",
+   "word": "warfare",
+   "pos": "noun",
+   "en": "The documentary explains how drones changed modern [warfare].",
+   "def": "fighting in a war, or the methods used",
+   "th": "การทำสงคราม",
+   "col": [
+    "modern warfare",
+    "chemical warfare"
+   ],
+   "you": "What history documentary have you enjoyed?",
+   "emoji": "📺",
+   "art": "m4:curious@sl | ^tv@150/100*1.4 drone@150/96*0.7"
+  },
+  {
+   "id": "warrior",
+   "word": "warrior",
+   "pos": "noun",
+   "en": "Ancient [warriors] once guarded these castle walls.",
+   "def": "a brave fighter, especially in the past",
+   "th": "นักรบ",
+   "col": [
+    "a brave warrior",
+    "an ancient warrior"
+   ],
+   "you": "Which castle would you love to visit?",
+   "emoji": "🛡️",
+   "art": "m2:excited:point@sl | ^castle@150/100*1.5 flagpole@186/50*0.5"
+  }
+ ]
+}

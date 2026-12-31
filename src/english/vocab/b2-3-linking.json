@@ -1,0 +1,357 @@
+{
+ "id": "b2-3-linking",
+ "title": "Linking words and big ideas",
+ "th": "คำเชื่อมและความคิดนามธรรม",
+ "emoji": "🔗",
+ "bg": "#e8f3fb",
+ "section": "b2",
+ "cards": [
+  {
+   "id": "exceed",
+   "word": "exceed",
+   "pos": "verb",
+   "en": "Your bag must not [exceed] 20 kilos.",
+   "def": "be more than a limit",
+   "th": "เกิน",
+   "col": [
+    "exceed the limit",
+    "exceed expectations",
+    "exceed the speed limit"
+   ],
+   "you": "Have you ever exceeded the baggage limit?",
+   "emoji": "🧳",
+   "art": "f3:worried:point@l | suitcase@150/152*1.2 t:23_kg@150/90*1.0 exclaim@182/60"
+  },
+  {
+   "id": "exception",
+   "word": "exception",
+   "pos": "noun",
+   "en": "Everyone passed the test, with one [exception].",
+   "def": "someone or something not included in a rule",
+   "th": "ข้อยกเว้น",
+   "col": [
+    "with one exception",
+    "no exception",
+    "make an exception"
+   ],
+   "you": "Is there an exception to your daily routine?",
+   "emoji": "☝️",
+   "art": "f1:happy@sl,m2:happy@sc,f4:sorry@sr! | check@top*0.5 check@top1*0.5 cross@top2*0.5"
+  },
+  {
+   "id": "extent",
+   "word": "extent",
+   "pos": "noun",
+   "en": "To some [extent], I agree with you.",
+   "def": "how much or how far something is true",
+   "th": "ระดับ ขอบเขต",
+   "col": [
+    "to some extent",
+    "to what extent",
+    "the full extent"
+   ],
+   "you": "To what extent do you agree that money brings happiness?",
+   "emoji": "📏",
+   "art": "m3:thinking:shrug@l,f2:happy@r! | progress@100/40*1.7"
+  },
+  {
+   "id": "firmly",
+   "word": "firmly",
+   "pos": "adverb",
+   "en": "He shook my hand [firmly] and smiled.",
+   "def": "strongly and in a fixed way",
+   "th": "อย่างหนักแน่น",
+   "col": [
+    "shake hands firmly",
+    "firmly believe",
+    "hold firmly"
+   ],
+   "you": "Do you shake hands firmly?",
+   "emoji": "🤝",
+   "art": "m4:happy:holdR@l,m1:happy:holdR@r! | shake@100/140*1.0 sparkle@100/40"
+  },
+  {
+   "id": "former",
+   "word": "former",
+   "pos": "adjective",
+   "en": "My [former] boss still sends me birthday messages.",
+   "def": "from an earlier time, not now",
+   "th": "อดีต (คน/สิ่งที่เคยเป็น)",
+   "col": [
+    "former boss",
+    "former president",
+    "my former school"
+   ],
+   "you": "Do you keep in touch with a former teacher?",
+   "emoji": "📩",
+   "art": "f2:happy:holdR@l | phone@hR*0.7 say@150/60*1.0 cake@150/56*0.5"
+  },
+  {
+   "id": "formerly",
+   "word": "formerly",
+   "pos": "adverb",
+   "en": "This café was [formerly] a bookshop.",
+   "def": "in the past, before now",
+   "th": "เดิมที แต่ก่อน",
+   "col": [
+    "formerly known as",
+    "formerly a",
+    "formerly called"
+   ],
+   "you": "What was your street like in the past?",
+   "emoji": "☕",
+   "art": "m5:happy:point@l | ^shopfront@150/124*1.2 think@150/40*1.0 books@150/38*0.5"
+  },
+  {
+   "id": "fortunate",
+   "word": "fortunate",
+   "pos": "adjective",
+   "en": "We were [fortunate] to get the last two seats.",
+   "def": "lucky",
+   "th": "โชคดี",
+   "col": [
+    "very fortunate",
+    "fortunate enough",
+    "less fortunate"
+   ],
+   "you": "When were you fortunate recently?",
+   "emoji": "🍀",
+   "art": "f4:excited:up@sl,m3:happy:wave@sr! | ticket@92/40*1.1 ticket@126/52*1.1 sparkle@60/40"
+  },
+  {
+   "id": "frequent",
+   "word": "frequent",
+   "pos": "adjective",
+   "en": "She's a [frequent] flyer, so she knows every airport.",
+   "def": "happening often",
+   "th": "บ่อย",
+   "col": [
+    "frequent flyer",
+    "frequent visits",
+    "frequent breaks"
+   ],
+   "you": "What place do you visit frequently?",
+   "emoji": "✈️",
+   "art": "f5:happy:holdR@l | suitcase@hR/0/4*0.9 plane@150/50*0.8 calendar@150/120*0.8"
+  },
+  {
+   "id": "fully",
+   "word": "fully",
+   "pos": "adverb",
+   "en": "My phone is [fully] charged now.",
+   "def": "completely",
+   "th": "เต็มที่ ทั้งหมด",
+   "col": [
+    "fully charged",
+    "fully booked",
+    "fully understand"
+   ],
+   "you": "Is your phone fully charged now?",
+   "emoji": "🔋",
+   "art": "f3:happy:holdR@l | phone@hR*0.8 plug@150/150*1.0 t:100%@150/70*1.8"
+  },
+  {
+   "id": "fundamental",
+   "word": "fundamental",
+   "pos": "adjective",
+   "en": "Trust is [fundamental] to any relationship.",
+   "def": "very basic and important",
+   "th": "พื้นฐาน สำคัญที่สุด",
+   "col": [
+    "fundamental right",
+    "fundamental change",
+    "fundamental to"
+   ],
+   "you": "What is fundamental to a happy life?",
+   "emoji": "🧱",
+   "art": "f1:happy@l,m4:happy@r! | stack@100/164*0.9 heart@100/124*0.8"
+  },
+  {
+   "id": "furthermore",
+   "word": "furthermore",
+   "pos": "adverb",
+   "en": "The flat is cheap; [furthermore], it's close to work.",
+   "def": "in addition, also",
+   "th": "นอกจากนี้",
+   "col": [
+    "and furthermore",
+    "furthermore it is"
+   ],
+   "you": "Give two reasons why you like your home.",
+   "emoji": "➕",
+   "art": "m1:happy:point@l | ^house@140/116*1.5 coins@140/176*1.0 t:+@178/50*2.0"
+  },
+  {
+   "id": "gradually",
+   "word": "gradually",
+   "pos": "adverb",
+   "en": "My English is [gradually] getting better.",
+   "def": "slowly, step by step",
+   "th": "ค่อย ๆ ทีละน้อย",
+   "col": [
+    "gradually improve",
+    "gradually increase",
+    "change gradually"
+   ],
+   "you": "What has gradually changed in your life?",
+   "emoji": "📶",
+   "art": "f2:happy:point@l | ^stairs@150/140*1.4 star@170/76*0.6"
+  },
+  {
+   "id": "greatly",
+   "word": "greatly",
+   "pos": "adverb",
+   "en": "Your help is [greatly] appreciated.",
+   "def": "very much",
+   "th": "อย่างมาก",
+   "col": [
+    "greatly appreciated",
+    "greatly improve",
+    "differ greatly"
+   ],
+   "you": "Whose help do you greatly appreciate?",
+   "emoji": "🙏",
+   "art": "f5:happy:chest@l,m2:happy:hold@r! | box@hC1*0.8 hearts@100/40"
+  },
+  {
+   "id": "hence",
+   "word": "hence",
+   "pos": "adverb",
+   "en": "The road was closed, [hence] the delay.",
+   "def": "for this reason",
+   "th": "ดังนั้น ด้วยเหตุนี้",
+   "col": [
+    "and hence",
+    "hence the name",
+    "hence the delay"
+   ],
+   "you": "Why were you late last time?",
+   "emoji": "➡️",
+   "art": "m3:sorry:shrug@l | cone@150/162*1.0 roadsign@150/90*0.9 clock@57/30*0.6"
+  },
+  {
+   "id": "hopefully",
+   "word": "hopefully",
+   "pos": "adverb",
+   "en": "[Hopefully] the weather will be nice tomorrow.",
+   "def": "I hope that",
+   "th": "หวังว่า",
+   "col": [
+    "hopefully soon",
+    "hopefully not"
+   ],
+   "you": "What are you hopefully going to do this weekend?",
+   "emoji": "🤞",
+   "art": "f3:happy:hold@l | think@150/56*1.3 sun@150/52*0.6 cloudgray@170/146*0.7"
+  },
+  {
+   "id": "increasingly",
+   "word": "increasingly",
+   "pos": "adverb",
+   "en": "Online shopping is becoming [increasingly] popular.",
+   "def": "more and more",
+   "th": "มากขึ้นเรื่อย ๆ",
+   "col": [
+    "increasingly popular",
+    "increasingly difficult",
+    "increasingly common"
+   ],
+   "you": "What is becoming increasingly popular in your country?",
+   "emoji": "📈",
+   "art": "m4:happy:point@l | ^board@150/90*1.3 shopbag@150/162*0.8"
+  },
+  {
+   "id": "inevitable",
+   "word": "inevitable",
+   "pos": "adjective",
+   "en": "Some mistakes are [inevitable] when you learn something new.",
+   "def": "certain to happen, impossible to avoid",
+   "th": "หลีกเลี่ยงไม่ได้",
+   "col": [
+    "inevitable result",
+    "almost inevitable",
+    "it's inevitable"
+   ],
+   "you": "What's inevitable when you move to a new city?",
+   "emoji": "♾️",
+   "art": "f4:sorry:shrug@l | notepad@150/132*1.2 cross@150/80*0.7 cross@172/96*0.5"
+  },
+  {
+   "id": "inevitably",
+   "word": "inevitably",
+   "pos": "adverb",
+   "en": "Rush hour traffic [inevitably] makes me late.",
+   "def": "as was certain to happen",
+   "th": "อย่างหลีกเลี่ยงไม่ได้",
+   "col": [
+    "inevitably lead to",
+    "will inevitably"
+   ],
+   "you": "What inevitably happens on Monday mornings?",
+   "emoji": "🚗",
+   "art": "m1:annoyed:shrug@l | traffic@178/90*0.9 car@140/162*1.0 clock@57/30*0.6"
+  },
+  {
+   "id": "initially",
+   "word": "initially",
+   "pos": "adverb",
+   "en": "[Initially] I hated coffee, but now I drink three cups a day.",
+   "def": "at the beginning",
+   "th": "ในตอนแรก",
+   "col": [
+    "initially planned",
+    "initially thought"
+   ],
+   "you": "What did you initially dislike but now enjoy?",
+   "emoji": "☕",
+   "art": "f5:sorry:holdR@l,f5:happy:holdR@r! | cup@hR*0.6 cup@hR1*0.6 arrowright@100/100*0.6"
+  },
+  {
+   "id": "instance",
+   "word": "instance",
+   "pos": "noun",
+   "en": "For [instance], you could take the train instead.",
+   "def": "an example",
+   "th": "ตัวอย่าง กรณี",
+   "col": [
+    "for instance",
+    "in this instance",
+    "an instance of"
+   ],
+   "you": "Can you give an instance of good service?",
+   "emoji": "🚆",
+   "art": "f2:happy:point@l,m5:curious@r! | train@100/36*1.1"
+  },
+  {
+   "id": "instantly",
+   "word": "instantly",
+   "pos": "adverb",
+   "en": "The baby [instantly] stopped crying when she saw her mum.",
+   "def": "immediately",
+   "th": "ทันที",
+   "col": [
+    "instantly recognize",
+    "instantly fell asleep"
+   ],
+   "you": "What makes you instantly happy?",
+   "emoji": "⚡",
+   "art": "f1:happy:hold | baby@hC*0.8 hearts@160/50*0.8 flash@40/50*0.8"
+  },
+  {
+   "id": "indication",
+   "word": "indication",
+   "pos": "noun",
+   "en": "Dark clouds are an [indication] that rain is coming.",
+   "def": "a sign that shows something",
+   "th": "สัญญาณ ข้อบ่งชี้",
+   "col": [
+    "a clear indication",
+    "an indication of",
+    "give an indication"
+   ],
+   "you": "What's an indication that someone is tired?",
+   "emoji": "🌧️",
+   "art": "m2:curious:point@l | cloudgray@150/56*1.4 arrowdown@150/100*0.6 umbrellaclosed@150/150*1.0"
+  }
+ ]
+}

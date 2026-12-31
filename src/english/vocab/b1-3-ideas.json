@@ -1,0 +1,385 @@
+{
+ "id": "b1-3-ideas",
+ "title": "Ideas and talk",
+ "th": "ความคิดและการพูดคุย",
+ "emoji": "💡",
+ "bg": "#f3eefb",
+ "section": "b1",
+ "cards": [
+  {
+   "id": "prove",
+   "word": "prove",
+   "pos": "verb",
+   "en": "Can you [prove] that you were at home?",
+   "def": "show that something is true",
+   "th": "พิสูจน์",
+   "col": [
+    "prove it",
+    "prove someone wrong"
+   ],
+   "you": "How can you prove where you were?",
+   "emoji": "🔍",
+   "art": "f2:happy:holdR@l,m4:curious:point@r! | phone@hR*0.7 house@side*0.4 check@100/40*0.7"
+  },
+  {
+   "id": "quotation",
+   "word": "quotation",
+   "pos": "noun",
+   "en": "There's a famous [quotation] on the wall of my classroom.",
+   "def": "words someone said or wrote, repeated by others",
+   "th": "คำพูดยกมา คำคม",
+   "col": [
+    "a famous quotation",
+    "quotation marks"
+   ],
+   "you": "Do you have a favourite saying?",
+   "emoji": "💬",
+   "art": "f3:happy:point@r! | ^board@56/96*1.3 bubble@56/88*0.7"
+  },
+  {
+   "id": "quote",
+   "word": "quote",
+   "pos": "verb",
+   "en": "My grandpa likes to [quote] lines from old books.",
+   "def": "repeat the exact words someone said or wrote",
+   "th": "อ้างคำพูด ยกคำพูด",
+   "col": [
+    "quote someone",
+    "quote from a book"
+   ],
+   "you": "Who do you like to quote?",
+   "emoji": "🗨️",
+   "art": "od:happy:hold | bookopen@hC*0.8 say@side*0.9 note@side/0/-2*0.4"
+  },
+  {
+   "id": "reaction",
+   "word": "reaction",
+   "pos": "noun",
+   "en": "Her [reaction] to the surprise party was so funny.",
+   "def": "what you feel or do because of something",
+   "th": "ปฏิกิริยา การตอบสนอง",
+   "col": [
+    "first reaction",
+    "a funny reaction"
+   ],
+   "you": "What was your reaction to your last surprise?",
+   "emoji": "😲",
+   "art": "f4:surprised:face | confetti@100/36*1.3 balloons@162/110*1.0 exclaim@side"
+  },
+  {
+   "id": "reality",
+   "word": "reality",
+   "pos": "noun",
+   "en": "In [reality], the hotel looked nothing like the photos.",
+   "def": "what is really true, not what you imagine",
+   "th": "ความเป็นจริง",
+   "col": [
+    "in reality",
+    "face reality"
+   ],
+   "you": "When did reality not match what you expected?",
+   "emoji": "🏨",
+   "art": "m3:annoyed:shrug@l | think@152/44*1.0 hotel@152/42*0.35 building@152/150*0.7 gloom@152/112*0.6"
+  },
+  {
+   "id": "recommendation",
+   "word": "recommendation",
+   "pos": "noun",
+   "en": "Thanks for the [recommendation]. The book was great!",
+   "def": "advice about what is good to try",
+   "th": "คำแนะนำ",
+   "col": [
+    "on your recommendation",
+    "a good recommendation"
+   ],
+   "you": "What's your best book recommendation?",
+   "emoji": "👍",
+   "art": "f2:happy:holdR@l,m4:happy@r! | book@hR*0.7 hearts@100/40"
+  },
+  {
+   "id": "reference",
+   "word": "reference",
+   "pos": "noun",
+   "en": "My old boss wrote me a great [reference].",
+   "def": "a letter about you from someone who knows your work",
+   "th": "จดหมายรับรอง",
+   "col": [
+    "a job reference",
+    "write a reference"
+   ],
+   "you": "Who could write a reference for you?",
+   "emoji": "✉️",
+   "art": "m4:happy:holdR@l | envelope@hR*0.8 file@152/120*0.9 star@170/60*0.7"
+  },
+  {
+   "id": "reflect",
+   "word": "reflect",
+   "pos": "verb",
+   "en": "The mountains are [reflected] in the lake.",
+   "def": "show an image like a mirror",
+   "th": "สะท้อน",
+   "col": [
+    "reflect light",
+    "reflected in the water"
+   ],
+   "you": "Where have you seen a beautiful reflection?",
+   "emoji": "🏞️",
+   "art": "| ^waves@100/150*1.8 mountain@100/74*1.1 mountain@100/136*1.1~180 sparkle@166/30"
+  },
+  {
+   "id": "reject",
+   "word": "reject",
+   "pos": "verb",
+   "en": "The bank [rejected] my loan application.",
+   "def": "say no to something offered or asked for",
+   "th": "ปฏิเสธ ไม่อนุมัติ",
+   "col": [
+    "reject an offer",
+    "get rejected"
+   ],
+   "you": "How do you feel when an idea is rejected?",
+   "emoji": "❌",
+   "art": "m2:sorry:hold@l | file@hC*0.8 ^bank@156/112*1.1 cross@156/40*0.8"
+  },
+  {
+   "id": "relate",
+   "word": "relate",
+   "pos": "verb",
+   "en": "I can really [relate] to the main character.",
+   "def": "understand someone's feelings because you've felt the same",
+   "th": "เข้าใจความรู้สึก อินด้วย",
+   "col": [
+    "relate to someone",
+    "I can relate"
+   ],
+   "you": "Which film character can you relate to?",
+   "emoji": "🫂",
+   "art": "f3:happy:hold | bookopen@hC*0.8 heart@side*0.8"
+  },
+  {
+   "id": "related",
+   "word": "related",
+   "pos": "adjective",
+   "en": "Are you two [related]? You look so alike!",
+   "def": "in the same family; connected",
+   "th": "เป็นญาติกัน เกี่ยวข้อง",
+   "col": [
+    "closely related",
+    "related to"
+   ],
+   "you": "Who do you look like in your family?",
+   "emoji": "👯",
+   "art": "m3:happy@l,m3:happy@r! | question@100/40"
+  },
+  {
+   "id": "relation",
+   "word": "relation",
+   "pos": "noun",
+   "en": "[Relations] between the two neighbors are friendly now.",
+   "def": "the way people or groups behave toward each other",
+   "th": "ความสัมพันธ์",
+   "col": [
+    "good relations",
+    "in relation to"
+   ],
+   "you": "How are relations with your neighbors?",
+   "emoji": "🤝",
+   "art": "m4:happy@l,od:happy@r! | ^fence@100/160*2.2 heart@100/56"
+  },
+  {
+   "id": "remind",
+   "word": "remind",
+   "pos": "verb",
+   "en": "Please [remind] me to call my mum tonight.",
+   "def": "help someone remember",
+   "th": "เตือนให้จำ",
+   "col": [
+    "remind me to",
+    "remind someone of"
+   ],
+   "you": "Who reminds you about important things?",
+   "emoji": "🔔",
+   "art": "f2:happy:point@l,m1:curious@r! | think@side1*0.8 phone@side1/0/-2*0.4 clock@100/40*0.6"
+  },
+  {
+   "id": "require",
+   "word": "require",
+   "pos": "verb",
+   "en": "This job [requires] good English.",
+   "def": "need something; make it necessary",
+   "th": "ต้องการ จำเป็นต้องมี",
+   "col": [
+    "be required",
+    "require experience"
+   ],
+   "you": "What does your dream job require?",
+   "emoji": "📌",
+   "art": "m5:thinking:hold@l | file@hC*0.8 t:ENGLISH@152/56*1.0 check@152/90"
+  },
+  {
+   "id": "theory",
+   "word": "theory",
+   "pos": "noun",
+   "en": "My [theory] is that the cat ate the cake.",
+   "def": "an idea that tries to explain something",
+   "th": "ทฤษฎี ข้อสันนิษฐาน",
+   "col": [
+    "a theory about",
+    "in theory"
+   ],
+   "you": "What's your theory about a mystery in your life?",
+   "emoji": "🧐",
+   "art": "f3:thinking@l | cat@152/164*1.0 think@side*0.9 cake@side/0/-2*0.4"
+  },
+  {
+   "id": "truth",
+   "word": "truth",
+   "pos": "noun",
+   "en": "Just tell me the [truth]. Did you break them?",
+   "def": "what really happened; facts that are true",
+   "th": "ความจริง",
+   "col": [
+    "tell the truth",
+    "the truth is"
+   ],
+   "you": "When is it hard to tell the truth?",
+   "emoji": "🫢",
+   "art": "m1:sorry:holdR@l,f4:annoyed:point@r! | glassesbroken@hR*0.8 sweat@side"
+  },
+  {
+   "id": "theme",
+   "word": "theme",
+   "pos": "noun",
+   "en": "The [theme] of the party is the 1980s.",
+   "def": "the main idea or style of an event or story",
+   "th": "ธีม แนวคิดหลัก",
+   "col": [
+    "party theme",
+    "theme park"
+   ],
+   "you": "What theme would you choose for your birthday party?",
+   "emoji": "🎉",
+   "art": "m2:excited:wave | partyhat@top*0.7 t:1980s@156/60*1.2 balloons@40/110*1.0"
+  },
+  {
+   "id": "version",
+   "word": "version",
+   "pos": "noun",
+   "en": "Have you downloaded the new [version] of the app?",
+   "def": "one form of something that is a little different from others",
+   "th": "เวอร์ชัน",
+   "col": [
+    "the latest version",
+    "an older version"
+   ],
+   "you": "Do you update your apps quickly?",
+   "emoji": "🔄",
+   "art": "m1:curious:holdR | phone@hR*0.7 download@156/56*1.0 t:2.0@156/96*1.2"
+  },
+  {
+   "id": "trend",
+   "word": "trend",
+   "pos": "noun",
+   "en": "Short videos are a big [trend] right now.",
+   "def": "a general change in what people do or like",
+   "th": "เทรนด์ กระแส",
+   "col": [
+    "the latest trend",
+    "follow trends"
+   ],
+   "you": "What trend do you follow?",
+   "emoji": "📈",
+   "art": "f3:happy:holdR | phone@hR*0.7 chart@156/56*1.0 hearts@42/60*0.7"
+  },
+  {
+   "id": "scientific",
+   "word": "scientific",
+   "pos": "adjective",
+   "en": "There's no [scientific] proof that this tea helps.",
+   "def": "connected with science and careful testing",
+   "th": "ทางวิทยาศาสตร์",
+   "col": [
+    "scientific research",
+    "scientific proof"
+   ],
+   "you": "Do you trust advice without scientific proof?",
+   "emoji": "🔬",
+   "art": "f5:thinking:holdR | flask@hR*0.8 teacup@44/156*0.8 question@44/116*0.8"
+  },
+  {
+   "id": "similarity",
+   "word": "similarity",
+   "pos": "noun",
+   "en": "I can see a [similarity] between these two designs.",
+   "def": "a way two things are alike",
+   "th": "ความคล้ายคลึง",
+   "col": [
+    "a strong similarity",
+    "similarities and differences"
+   ],
+   "you": "What similarities do you see between you and your best friend?",
+   "emoji": "🟰",
+   "art": "m4:curious@sc | tshirt-e05a5a@40/120*1.0 tshirt-e05a5a@160/120*1.0"
+  },
+  {
+   "id": "wonder",
+   "word": "wonder",
+   "pos": "verb",
+   "en": "I [wonder] what time the shop closes.",
+   "def": "think about something and want to know",
+   "th": "สงสัย อยากรู้",
+   "col": [
+    "I wonder if",
+    "I was wondering"
+   ],
+   "you": "What do you often wonder about?",
+   "emoji": "🤔",
+   "art": "f3:thinking@l | ^shopfront@154/124*1.2 question@side clock@154/48*0.6"
+  },
+  {
+   "id": "spirit",
+   "word": "spirit",
+   "pos": "noun",
+   "en": "The team played with great [spirit].",
+   "def": "energy and a strong positive feeling",
+   "th": "จิตวิญญาณ กำลังใจ",
+   "col": [
+    "team spirit",
+    "in good spirits"
+   ],
+   "you": "How do you keep your spirits up?",
+   "emoji": "💪",
+   "art": "m1:excited:up@sl,f2:excited:up@sc,m4:excited:up@sr | ball@100/184*0.6 sparkle@100/40"
+  },
+  {
+   "id": "spoken",
+   "word": "spoken",
+   "pos": "adjective",
+   "en": "My [spoken] English is better than my writing.",
+   "def": "using speech, not writing",
+   "th": "ภาษาพูด",
+   "col": [
+    "spoken English",
+    "spoken language"
+   ],
+   "you": "Is your spoken English better than your written English?",
+   "emoji": "🗣️",
+   "art": "f4:happy:chest@l | say@152/66*1.1 t:Hello!@152/62*0.8 check@152/130"
+  },
+  {
+   "id": "written",
+   "word": "written",
+   "pos": "adjective",
+   "en": "We have a [written] test on Monday.",
+   "def": "on paper, not spoken",
+   "th": "เป็นลายลักษณ์อักษร (เขียน)",
+   "col": [
+    "a written test",
+    "written English"
+   ],
+   "you": "Do you prefer written or spoken tests?",
+   "emoji": "✍️",
+   "art": "m2:thinking:holdR | pencil@hR*0.8 papers@44/164*0.8 t:MON@156/56*1.1"
+  }
+ ]
+}

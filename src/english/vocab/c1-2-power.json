@@ -1,0 +1,355 @@
+{
+ "id": "c1-2-power",
+ "title": "Politics and power",
+ "th": "การเมืองและอำนาจ",
+ "emoji": "🏛️",
+ "bg": "#eef1f7",
+ "section": "c1",
+ "cards": [
+  {
+   "id": "commissioner",
+   "word": "commissioner",
+   "pos": "noun",
+   "en": "The police [commissioner] gave a short statement to reporters.",
+   "def": "a senior official in charge of a public service or government department",
+   "th": "ผู้บัญชาการ กรรมาธิการ",
+   "col": [
+    "police commissioner",
+    "EU commissioner"
+   ],
+   "you": "Which public service would you like to run?",
+   "emoji": "🎖️",
+   "art": "m4:neutral:out@l,f2:curious:holdR@r! | police@top/0/10*0.9 mic@hR1/4/-8*0.8 camera@100/36*0.6"
+  },
+  {
+   "id": "communist",
+   "word": "communist",
+   "pos": "adjective",
+   "en": "The country was ruled by a [communist] party for forty years.",
+   "def": "following the idea that the state should own land and businesses and share wealth equally",
+   "th": "คอมมิวนิสต์",
+   "col": [
+    "communist party",
+    "communist country"
+   ],
+   "you": "What do you know about your country's modern history?",
+   "emoji": "🚩",
+   "art": "od:thinking:hold@l | book@hC/0/-4*0.8 ^flagpole@152/104*1.4 t:40_YEARS@152/178*0.9"
+  },
+  {
+   "id": "congressional",
+   "word": "congressional",
+   "pos": "adjective",
+   "en": "She spoke at a [congressional] hearing on air safety.",
+   "def": "connected with a national law-making body called a congress",
+   "th": "เกี่ยวกับรัฐสภา (คองเกรส)",
+   "col": [
+    "congressional hearing",
+    "congressional election"
+   ],
+   "you": "Would you feel nervous speaking at a public hearing?",
+   "emoji": "🏛️",
+   "art": "f3:worried:hold@sc | ^museum@100/40*1 podium@100/168*1.1 plane@36/150*0.5"
+  },
+  {
+   "id": "constitution",
+   "word": "constitution",
+   "pos": "noun",
+   "en": "The [constitution] protects freedom of speech.",
+   "def": "the basic written laws and principles of a country",
+   "th": "รัฐธรรมนูญ",
+   "col": [
+    "the national constitution",
+    "amend the constitution"
+   ],
+   "you": "Which right should every country protect?",
+   "emoji": "📜",
+   "art": "m2:happy:hold@l | bookopen@hC/0/-6*0.9 ^courthouse@152/96*1.2 sparkle@180/150"
+  },
+  {
+   "id": "constitutional",
+   "word": "constitutional",
+   "pos": "adjective",
+   "en": "The court decided the new law was not [constitutional].",
+   "def": "allowed by or connected with a country's constitution",
+   "th": "ตามรัฐธรรมนูญ",
+   "col": [
+    "constitutional right",
+    "constitutional court"
+   ],
+   "you": "Should voting be a duty for every adult?",
+   "emoji": "⚖️",
+   "art": "od:annoyed:point@l | ^courthouse@152/100*1.2 gavel@152/172*0.8 cross@152/34*1"
+  },
+  {
+   "id": "coup",
+   "word": "coup",
+   "pos": "noun",
+   "en": "The newspapers reported a military [coup] overnight.",
+   "def": "a sudden, illegal takeover of a government, often by the army",
+   "th": "รัฐประหาร",
+   "col": [
+    "military coup",
+    "attempted coup"
+   ],
+   "you": "Why does news spread so fast these days?",
+   "emoji": "📰",
+   "art": "f1:surprised:hold@l | newspaper@hC/0/-6*1 ^flagpole@156/104*1.3 exclaim@184/40"
+  },
+  {
+   "id": "councilor",
+   "word": "councilor",
+   "pos": "noun",
+   "en": "Our local [councilor] promised to fix the broken streetlights.",
+   "def": "an elected member of a town or city council",
+   "th": "สมาชิกสภาท้องถิ่น",
+   "col": [
+    "local councilor",
+    "city councilor"
+   ],
+   "you": "What would you fix in your area if you were a councilor?",
+   "emoji": "🏘️",
+   "art": "m3:happy:point@l,om:curious@r! | bulb@100/40*0.9 wrench@100/150*0.7 ^house@100/86*0.6"
+  },
+  {
+   "id": "deputy",
+   "word": "deputy",
+   "pos": "noun",
+   "en": "The [deputy] manager runs the office when the boss is away.",
+   "def": "the person second in rank who acts for the leader when needed",
+   "th": "รอง (ผู้จัดการ หัวหน้า)",
+   "col": [
+    "deputy manager",
+    "deputy head"
+   ],
+   "you": "Have you ever been in charge while your boss was away?",
+   "emoji": "🥈",
+   "art": "f4:happy:holdR@l | file@hR/4/-6*0.7 ^desk@152/182*1 t:No.2@152/50*1.4 plane@170/100*0.5"
+  },
+  {
+   "id": "diplomat",
+   "word": "diplomat",
+   "pos": "noun",
+   "en": "The [diplomat] spoke four languages fluently.",
+   "def": "a person who represents their country in another country",
+   "th": "นักการทูต",
+   "col": [
+    "senior diplomat",
+    "career diplomat"
+   ],
+   "you": "Which languages would you need as a diplomat?",
+   "emoji": "🌐",
+   "art": "m5:happy:wave@l,f2:happy:wave@r! | ^flagpole@100/86*1.1 globe@100/160*0.6"
+  },
+  {
+   "id": "diplomatic",
+   "word": "diplomatic",
+   "pos": "adjective",
+   "en": "Both countries want to find a [diplomatic] solution.",
+   "def": "dealing with other countries calmly and politely, without fighting",
+   "th": "ทางการทูต",
+   "col": [
+    "diplomatic relations",
+    "a diplomatic solution"
+   ],
+   "you": "How do you solve an argument diplomatically?",
+   "emoji": "🕊️",
+   "art": "m1:neutral:hold@l,od:neutral:hold@r! | table@100/182*1.6 papers@100/166*0.6 handshake@100/30*1.3"
+  },
+  {
+   "id": "delegate",
+   "word": "delegate",
+   "pos": "noun",
+   "en": "Over 300 [delegates] attended the climate conference.",
+   "def": "a person chosen to represent a group at a meeting",
+   "th": "ผู้แทน ผู้เข้าร่วมประชุม",
+   "col": [
+    "conference delegate",
+    "send delegates"
+   ],
+   "you": "Have you ever represented your class or team?",
+   "emoji": "🪪",
+   "art": "f5:happy:hold@l,m2:neutral:hold@r! | card@hC/0/-4*0.6 card@hC1/0/-4*0.6 globe@100/36*0.7 ^rowseats@100/176*1.6"
+  },
+  {
+   "id": "delegation",
+   "word": "delegation",
+   "pos": "noun",
+   "en": "A trade [delegation] from Japan visited the factory.",
+   "def": "a group of people sent to represent a country or organization",
+   "th": "คณะผู้แทน",
+   "col": [
+    "trade delegation",
+    "lead a delegation"
+   ],
+   "you": "Which country would you like to visit with a delegation?",
+   "emoji": "👔",
+   "art": "m3:happy:wave@sl,f2:happy:hold@sc,m1:neutral:hold@sr | ^building@100/56*1.1 file@hC1/0/-4*0.6 plane@34/30*0.5"
+  },
+  {
+   "id": "electoral",
+   "word": "electoral",
+   "pos": "adjective",
+   "en": "The [electoral] system gives every adult one vote.",
+   "def": "connected with elections and voting",
+   "th": "เกี่ยวกับการเลือกตั้ง",
+   "col": [
+    "electoral system",
+    "electoral reform"
+   ],
+   "you": "At what age can people vote in your country?",
+   "emoji": "🗳️",
+   "art": "f3:happy:holdR@l | envelope@hR/6/-10*0.6 ballotbox@152/146*1.4"
+  },
+  {
+   "id": "elite",
+   "word": "elite",
+   "pos": "noun",
+   "en": "Fighter pilots are often seen as a military [elite].",
+   "def": "a small group with the most power, money or skill",
+   "th": "ชนชั้นนำ กลุ่มหัวกะทิ",
+   "col": [
+    "the political elite",
+    "a sporting elite"
+   ],
+   "you": "Which jobs are seen as elite in your country?",
+   "emoji": "💎",
+   "art": "m2:excited:chest | cap@top/0/10*0.95 medal@belly/-12/-22*0.6 star@40/40 plane@164/48*0.7"
+  },
+  {
+   "id": "declaration",
+   "word": "declaration",
+   "pos": "noun",
+   "en": "Every passenger must fill in a customs [declaration] form.",
+   "def": "an official statement, often written on a form",
+   "th": "คำประกาศ ใบแจ้ง (เช่น ศุลกากร)",
+   "col": [
+    "customs declaration",
+    "declaration of independence"
+   ],
+   "you": "What do you write on a customs form?",
+   "emoji": "📝",
+   "art": "f2:thinking:hold | clipboard@hC/0/-6*0.8 passport@34/164*0.7 suitcase@166/160*0.9"
+  },
+  {
+   "id": "doctrine",
+   "word": "doctrine",
+   "pos": "noun",
+   "en": "The new military [doctrine] focuses on defence, not attack.",
+   "def": "a set of official beliefs or rules taught by a group",
+   "th": "หลักนิยม หลักการ ลัทธิ",
+   "col": [
+    "military doctrine",
+    "religious doctrine"
+   ],
+   "you": "What principle guides your own decisions?",
+   "emoji": "📘",
+   "art": "od:neutral:point@l | ^board@152/96*1.2 book@152/172*0.7 police@top/0/10*0.9"
+  },
+  {
+   "id": "dominance",
+   "word": "dominance",
+   "pos": "noun",
+   "en": "The team's [dominance] in the league lasted ten years.",
+   "def": "being the strongest or most powerful",
+   "th": "การครองความเหนือกว่า",
+   "col": [
+    "market dominance",
+    "total dominance"
+   ],
+   "you": "Which company dominates its market in your country?",
+   "emoji": "🏆",
+   "art": "m1:excited:up | crown@top/0/2*0.8 trophy@36/168*0.8 trophy@164/168*0.8 sparkle@40/60"
+  },
+  {
+   "id": "conquer",
+   "word": "conquer",
+   "pos": "verb",
+   "en": "They [conquered] the mountain after six days of climbing.",
+   "def": "defeat or take control of something difficult",
+   "th": "พิชิต เอาชนะ",
+   "col": [
+    "conquer a mountain",
+    "conquer your fear"
+   ],
+   "you": "What fear would you like to conquer?",
+   "emoji": "🏔️",
+   "art": "f3:excited:up@l | ^mountain@152/120*1.3 flagpole@152/62*0.6 sparkle@184/40"
+  },
+  {
+   "id": "crown",
+   "word": "crown",
+   "pos": "noun",
+   "en": "The queen wore a gold [crown] at the ceremony.",
+   "def": "a ring of gold and jewels worn on a king's or queen's head",
+   "th": "มงกุฎ",
+   "col": [
+    "wear a crown",
+    "the crown jewels"
+   ],
+   "you": "Have you ever seen a real crown in a museum?",
+   "emoji": "👑",
+   "art": "om:happy:chest | crown@top/0/4*1 sparkle@40/50 sparkle@160/60"
+  },
+  {
+   "id": "denounce",
+   "word": "denounce",
+   "pos": "verb",
+   "en": "Doctors [denounced] the plan to close the local hospital.",
+   "def": "say publicly and strongly that something is wrong",
+   "th": "ประณาม",
+   "col": [
+    "strongly denounce",
+    "publicly denounce"
+   ],
+   "you": "What would make you speak out in public?",
+   "emoji": "📢",
+   "art": "m4:annoyed:point@l | podium@57/166*0.9 ^hospital@152/104*1.1 cross@152/40*1 anger@side/4/-4"
+  },
+  {
+   "id": "condemn",
+   "word": "condemn",
+   "pos": "verb",
+   "en": "The government [condemned] the violence in the strongest terms.",
+   "def": "say officially that something is very wrong",
+   "th": "ประณาม ตำหนิอย่างรุนแรง",
+   "col": [
+    "strongly condemn",
+    "condemn the violence"
+   ],
+   "you": "What behaviour do you strongly condemn?",
+   "emoji": "🚫",
+   "art": "f5:annoyed:out@l | podium@57/166*0.9 ^flagpole@156/104*1.3 noentry@156/44*0.9"
+  },
+  {
+   "id": "deploy",
+   "word": "deploy",
+   "pos": "verb",
+   "en": "The army [deployed] rescue teams to the flooded villages.",
+   "def": "send people or equipment somewhere to do a job",
+   "th": "ส่ง (กำลัง อุปกรณ์) ไปปฏิบัติงาน",
+   "col": [
+    "deploy troops",
+    "deploy software"
+   ],
+   "you": "Who helps first after a flood in your country?",
+   "emoji": "🚒",
+   "art": "m2:neutral:point@l | truck@152/150*1.1 waves@152/184*1.4 cloudgray@152/40*0.9"
+  },
+  {
+   "id": "deployment",
+   "word": "deployment",
+   "pos": "noun",
+   "en": "The [deployment] of the new software is planned for Sunday night.",
+   "def": "putting something into use, or sending people somewhere to work",
+   "th": "การนำไปใช้งาน การส่งไปประจำการ",
+   "col": [
+    "software deployment",
+    "rapid deployment"
+   ],
+   "you": "Have you ever had to update software overnight?",
+   "emoji": "🚀",
+   "art": "f1:thinking:hold@l | laptop@152/164*1 download@152/114*0.9 progress@152/74*0.8 moon@176/30*0.7"
+  }
+ ]
+}

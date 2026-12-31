@@ -1,0 +1,359 @@
+{
+ "id": "a1-4-study",
+ "title": "School and work",
+ "th": "การเรียนและการทำงาน",
+ "emoji": "📚",
+ "bg": "#f3eefb",
+ "section": "a1",
+ "cards": [
+  {
+   "id": "study",
+   "word": "study",
+   "pos": "verb",
+   "en": "I [study] English every evening after work.",
+   "def": "spend time learning about a subject",
+   "th": "เรียน ศึกษา",
+   "col": [
+    "study for a test",
+    "study hard"
+   ],
+   "you": "When do you usually study?",
+   "emoji": "📖",
+   "art": "f2:thinking:hold@c | bookopen@hC*1 ^windownight@40/50*0.6"
+  },
+  {
+   "id": "teach",
+   "word": "teach",
+   "pos": "verb",
+   "en": "My grandmother [taught] me how to cook.",
+   "def": "help someone learn something",
+   "th": "สอน",
+   "col": [
+    "teach English",
+    "teach someone to"
+   ],
+   "you": "What could you teach a friend?",
+   "emoji": "🧑‍🏫",
+   "art": "om:happy:hold@l,f1:curious@r! | pot@hC*1.2 steam@hC/0/-30*0.7"
+  },
+  {
+   "id": "test",
+   "word": "test",
+   "pos": "noun",
+   "en": "I have a math [test] on Friday.",
+   "def": "a set of questions to check what you know",
+   "th": "การสอบ แบบทดสอบ",
+   "col": [
+    "take a test",
+    "pass a test",
+    "driving test"
+   ],
+   "you": "How do you prepare for a test?",
+   "emoji": "📝",
+   "art": "m1:worried:hold@c | clipboard@hC*1 sweat@side"
+  },
+  {
+   "id": "spell",
+   "word": "spell",
+   "pos": "verb",
+   "en": "How do you [spell] your name?",
+   "def": "say or write the letters of a word in order",
+   "th": "สะกด",
+   "col": [
+    "spell a word",
+    "spell your name"
+   ],
+   "you": "Is your name easy to spell?",
+   "emoji": "🔤",
+   "art": "f3:curious@l,m2:happy@r! | say@side1*0.9 t:B-E-N@side1/0/-2*0.7"
+  },
+  {
+   "id": "spelling",
+   "word": "spelling",
+   "pos": "noun",
+   "en": "Please check the [spelling] before you send it.",
+   "def": "the right way of writing a word with letters",
+   "th": "การสะกดคำ",
+   "col": [
+    "check the spelling",
+    "spelling mistake"
+   ],
+   "you": "Which English words are hard for you to spell?",
+   "emoji": "✏️",
+   "art": "m4:thinking:hold@sl | notepad@hC*1.1 t:recieve@148/80*1.4 cross@148/118*1.3"
+  },
+  {
+   "id": "word",
+   "word": "word",
+   "pos": "noun",
+   "en": "What does this [word] mean?",
+   "def": "a unit of language that has a meaning",
+   "th": "คำ",
+   "col": [
+    "a new word",
+    "in other words"
+   ],
+   "you": "What's a new word you learned this week?",
+   "emoji": "💬",
+   "art": "f2:curious:hold@c | dictionary@hC*0.9 question@side"
+  },
+  {
+   "id": "write",
+   "word": "write",
+   "pos": "verb",
+   "en": "Please [write] your name here.",
+   "def": "put letters or words on paper or a screen",
+   "th": "เขียน",
+   "col": [
+    "write down",
+    "write an email"
+   ],
+   "you": "What did you last write by hand?",
+   "emoji": "✍️",
+   "art": "m3:happy@sl | clipboard@150/140*1.3 pen@166/150*0.9~-30"
+  },
+  {
+   "id": "writing",
+   "word": "writing",
+   "pos": "noun",
+   "en": "Her [writing] is very neat and easy to read.",
+   "def": "words that are written; the way someone writes",
+   "th": "ลายมือ งานเขียน",
+   "col": [
+    "neat writing",
+    "writing skills"
+   ],
+   "you": "Is your writing neat or messy?",
+   "emoji": "📃",
+   "art": "f1:happy:hold@c | papers@hC*0.9 sparkle@160/60"
+  },
+  {
+   "id": "story",
+   "word": "story",
+   "pos": "noun",
+   "en": "Grandpa read us a [story] before bed.",
+   "def": "words that tell about events, real or made up",
+   "th": "เรื่องเล่า นิทาน",
+   "col": [
+    "tell a story",
+    "true story",
+    "bedtime story"
+   ],
+   "you": "What's a story you loved as a child?",
+   "emoji": "📖",
+   "art": "od:happy:hold@l,m4:laugh@r! | bookopen@hC*1.1 ^windownight@100/40*0.6"
+  },
+  {
+   "id": "title",
+   "word": "title",
+   "pos": "noun",
+   "en": "What's the [title] of the book you're reading?",
+   "def": "the name of a book, film or song",
+   "th": "ชื่อเรื่อง",
+   "col": [
+    "book title",
+    "the title of"
+   ],
+   "you": "What's the title of your favourite movie?",
+   "emoji": "📕",
+   "art": "f4:curious:hold@c | book@hC*1 question@side"
+  },
+  {
+   "id": "topic",
+   "word": "topic",
+   "pos": "noun",
+   "en": "The [topic] of today's class is the weather.",
+   "def": "the subject that people talk or write about",
+   "th": "หัวข้อ",
+   "col": [
+    "a topic for",
+    "change the topic"
+   ],
+   "you": "What topic do you like talking about?",
+   "emoji": "🗒️",
+   "art": "m1:happy:point@sl | ^board@150/96*1.5 cloud@150/40*0.7"
+  },
+  {
+   "id": "subject",
+   "word": "subject",
+   "pos": "noun",
+   "en": "Math was my favourite [subject] at school.",
+   "def": "something you study at school, like history",
+   "th": "วิชา",
+   "col": [
+    "school subject",
+    "favourite subject"
+   ],
+   "you": "What was your favourite subject at school?",
+   "emoji": "📐",
+   "art": "f3:happy:hold@sl | book@hC*0.6 t:2+2=4@150/80*1.4 ruler@150/130*1"
+  },
+  {
+   "id": "skill",
+   "word": "skill",
+   "pos": "noun",
+   "en": "Cooking is a really useful [skill].",
+   "def": "the ability to do something well",
+   "th": "ทักษะ",
+   "col": [
+    "language skills",
+    "learn a new skill"
+   ],
+   "you": "What skill do you want to learn this year?",
+   "emoji": "🛠️",
+   "art": "m5:happy:hold@c | pot@hC*1.1 chef@top/0/6*0.9 star@162/60"
+  },
+  {
+   "id": "success",
+   "word": "success",
+   "pos": "noun",
+   "en": "The party was a big [success].",
+   "def": "a good result; when something works well",
+   "th": "ความสำเร็จ",
+   "col": [
+    "a big success",
+    "the key to success"
+   ],
+   "you": "What does success mean to you?",
+   "emoji": "🏆",
+   "art": "f1:excited:up@sl,m3:laugh:up@sr! | balloons@100/62*1 confetti@100/30"
+  },
+  {
+   "id": "situation",
+   "word": "situation",
+   "pos": "noun",
+   "en": "It's a difficult [situation], but we'll fix it.",
+   "def": "what is happening at a certain time",
+   "th": "สถานการณ์",
+   "col": [
+    "a difficult situation",
+    "in this situation"
+   ],
+   "you": "How do you stay calm in a hard situation?",
+   "emoji": "🧩",
+   "art": "m2:worried:chest@l,f2:thinking@r! | ^boarddown@100/40*0.8 sweat@side"
+  },
+  {
+   "id": "statement",
+   "word": "statement",
+   "pos": "noun",
+   "en": "The company made a short [statement] to the press.",
+   "def": "something said or written officially",
+   "th": "คำแถลง แถลงการณ์",
+   "col": [
+    "make a statement",
+    "a short statement"
+   ],
+   "you": "Where do you read official statements?",
+   "emoji": "📄",
+   "art": "m3:neutral:hold@c | papers@hC*0.8 mic@162/140*1.1"
+  },
+  {
+   "id": "work",
+   "word": "work",
+   "pos": "verb",
+   "en": "I [work] at a bank in the city.",
+   "def": "do a job for money",
+   "th": "ทำงาน",
+   "col": [
+    "work hard",
+    "work from home",
+    "go to work"
+   ],
+   "you": "Where do you work?",
+   "emoji": "💼",
+   "art": "f4:happy@sl | ^bank@150/110*1.5"
+  },
+  {
+   "id": "try",
+   "word": "try",
+   "pos": "verb",
+   "en": "Can I [try] this jacket on?",
+   "def": "test something to see if you like it",
+   "th": "ลอง",
+   "col": [
+    "try on",
+    "try again",
+    "give it a try"
+   ],
+   "you": "What new food do you want to try?",
+   "emoji": "🧥",
+   "art": "m1:curious:hold@c | jacket@hC*1 question@side"
+  },
+  {
+   "id": "show",
+   "word": "show",
+   "pos": "verb",
+   "en": "Can you [show] me how this works?",
+   "def": "let someone see something",
+   "th": "แสดง ให้ดู",
+   "col": [
+    "show me",
+    "show someone around"
+   ],
+   "you": "What can you show a visitor in your town?",
+   "emoji": "👀",
+   "art": "f2:happy:hold@l,m4:curious@r! | phone@hC*0.8 question@side1"
+  },
+  {
+   "id": "share",
+   "word": "share",
+   "pos": "verb",
+   "en": "Let's [share] a big pizza for dinner.",
+   "def": "have or use something together with others",
+   "th": "แบ่ง แชร์",
+   "col": [
+    "share a room",
+    "share an idea"
+   ],
+   "you": "What do you like to share with friends?",
+   "emoji": "🍕",
+   "art": "f1:happy@sl,m2:happy@sr! | table@100/178*1.1 pizza@100/154*0.9"
+  },
+  {
+   "id": "special",
+   "word": "special",
+   "pos": "adjective",
+   "en": "Today is a [special] day. It's my birthday!",
+   "def": "not ordinary; important",
+   "th": "พิเศษ",
+   "col": [
+    "something special",
+    "a special day"
+   ],
+   "you": "What's a special day for you?",
+   "emoji": "🎂",
+   "art": "f5:excited:up@sl | candle@150/150*1.3 partyhat@top*0.8 confetti@150/60"
+  },
+  {
+   "id": "similar",
+   "word": "similar",
+   "pos": "adjective",
+   "en": "My sister and I look very [similar].",
+   "def": "almost the same",
+   "th": "คล้ายกัน",
+   "col": [
+    "similar to",
+    "very similar"
+   ],
+   "you": "Who in your family are you similar to?",
+   "emoji": "👯",
+   "art": "f1:happy@l,f1:happy@r! | t:=@100/110*2"
+  },
+  {
+   "id": "terrible",
+   "word": "terrible",
+   "pos": "adjective",
+   "en": "The food was [terrible], so we left.",
+   "def": "very bad",
+   "th": "แย่มาก",
+   "col": [
+    "terrible food",
+    "feel terrible"
+   ],
+   "you": "What's the most terrible food you've ever had?",
+   "emoji": "🤢",
+   "art": "m4:sorry:down:gloom@sl | plate@150/172*1.5 fishy@150/164*1.0 gloom@side cross@170/110"
+  }
+ ]
+}

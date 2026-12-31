@@ -3,6 +3,8 @@
  "title": "At the airport",
  "th": "สนามบิน",
  "emoji": "🧳",
+ "bg": "#e9f2fc",
+ "section": "everyday",
  "cards": [
   {
    "id": "check-in",
@@ -16,8 +18,9 @@
     "check-in counter"
    ],
    "you": "Do you check in online or at the counter?",
-   "jp": "空港 チェックイン",
-   "emoji": "🛄"
+   "emoji": "🛄",
+   "art": "f2:happy@r!,m1:point@l | counter@148/178 passport@hR1/6/0*0.6 suitcase@22/166*0.8",
+   "jp": "空港 チェックイン"
   },
   {
    "id": "board",
@@ -31,8 +34,9 @@
     "board the plane"
    ],
    "you": "Do you like to board early or late?",
-   "jp": "搭乗",
-   "emoji": "🛫"
+   "emoji": "🛫",
+   "art": "f1:happy:holdR@l | ^gate@156/52*0.9 ticket@hR/6/-4*0.7 arrowright@140/150",
+   "jp": "搭乗"
   },
   {
    "id": "carry-on",
@@ -46,8 +50,9 @@
     "hand luggage (UK)"
    ],
    "you": "What's always in your carry-on?",
-   "jp": "機内持ち込み 荷物",
-   "emoji": "🧳"
+   "emoji": "🧳",
+   "art": "m2:happy:holdR@l | suitcase@hR/10/14*0.8 overhead@148/46*0.9 check@176/18",
+   "jp": "機内持ち込み 荷物"
   },
   {
    "id": "layover",
@@ -61,8 +66,9 @@
     "stopover"
    ],
    "you": "What do you do on a long layover?",
-   "jp": "乗り継ぎ 空港",
-   "emoji": "⏳"
+   "emoji": "⏳",
+   "art": "m5@l | suitcase@104/162*0.8 clock@160/60*0.9 t:3h@160/100*1.2 plane@156/150*0.6",
+   "jp": "乗り継ぎ 空港"
   },
   {
    "id": "jet-lag",
@@ -76,8 +82,9 @@
     "jet-lagged"
    ],
    "you": "How do you beat jet lag?",
-   "jp": "時差ボケ",
-   "emoji": "🥴"
+   "emoji": "🥴",
+   "art": "f4:sorry:dizzy | sun@34/40*0.6 moon@166/40*0.8 zzz@side/0/10*0.8",
+   "jp": "時差ボケ"
   },
   {
    "id": "turbulence",
@@ -91,8 +98,9 @@
     "hit turbulence"
    ],
    "you": "Does turbulence scare you?",
-   "jp": "飛行機 揺れ",
-   "emoji": "🌀"
+   "emoji": "🌀",
+   "art": "m3:worried:chest | ^seat@100/150*1.6 ^planewindow@170/72*0.7 seatsign@38/36*0.8 shake@head",
+   "jp": "飛行機 揺れ"
   },
   {
    "id": "delayed",
@@ -106,8 +114,9 @@
     "delayed by an hour"
    ],
    "you": "What's the longest delay you've had?",
-   "jp": "遅延 飛行機",
-   "emoji": "🕐"
+   "emoji": "🕐",
+   "art": "f5:annoyed@sc | ^fids@100/48*1.3 suitcase@40/166*0.8",
+   "jp": "遅延 飛行機"
   },
   {
    "id": "baggage-claim",
@@ -121,8 +130,9 @@
     "carousel"
    ],
    "you": "What do you do while you wait at baggage claim?",
-   "jp": "荷物受取 空港",
-   "emoji": "🛅"
+   "emoji": "🛅",
+   "art": "m4:happy:hold@55/40/0.75 | carousel@100/170*1.3",
+   "jp": "荷物受取 空港"
   },
   {
    "id": "passport-control",
@@ -136,8 +146,9 @@
     "immigration"
    ],
    "you": "How long did passport control take last time?",
-   "jp": "出入国審査",
-   "emoji": "🛂"
+   "emoji": "🛂",
+   "art": "od@100/40/0.8!,f3:point@l | booth@146/150 passport@hR1/6/0*0.6",
+   "jp": "出入国審査"
   },
   {
    "id": "boarding-pass",
@@ -151,8 +162,9 @@
     "print your boarding pass"
    ],
    "you": "Do you use a paper or phone boarding pass?",
-   "jp": "搭乗券",
-   "emoji": "🎫"
+   "emoji": "🎫",
+   "art": "f1:happy:wave | ticket@hR/4/-12*1~-10",
+   "jp": "搭乗券"
   },
   {
    "id": "window-seat",
@@ -166,8 +178,9 @@
     "middle seat"
    ],
    "you": "Window or aisle?",
-   "jp": "窓側 座席",
-   "emoji": "🪟"
+   "emoji": "🪟",
+   "art": "m1:happy@l | ^planewindow@156/92*1.4 sparkle@176/40*0.7",
+   "jp": "窓側 座席"
   },
   {
    "id": "aisle",
@@ -181,8 +194,9 @@
     "block the aisle"
    ],
    "you": "Why do some people prefer the aisle?",
-   "jp": "通路 機内",
-   "emoji": "🚶"
+   "emoji": "🚶",
+   "art": "f5:happy:point@sc | rowseats@100/172*1.6",
+   "jp": "通路 機内"
   },
   {
    "id": "overhead-bin",
@@ -196,8 +210,9 @@
     "the bin is full"
    ],
    "you": "Do you put your bag overhead or under the seat?",
-   "jp": "荷物棚 機内",
-   "emoji": "📦"
+   "emoji": "📦",
+   "art": "m4:happy:up@40/50/0.9 | ^overhead@104/40*1.5 suitcase@104/34*0.6~90",
+   "jp": "荷物棚 機内"
   },
   {
    "id": "fasten",
@@ -211,8 +226,9 @@
     "keep it fastened"
    ],
    "you": "When do you fasten your seat belt?",
-   "jp": "シートベルト",
-   "emoji": "🔒"
+   "emoji": "🔒",
+   "art": "f2:hold | ^seat@100/150*1.6 seatbelt@hC/0/4*0.9 seatsign@40/36*0.7",
+   "jp": "シートベルト"
   },
   {
    "id": "duty-free",
@@ -226,8 +242,9 @@
     "tax-free"
    ],
    "you": "What do you buy at duty-free?",
-   "jp": "免税店",
-   "emoji": "🛍️"
+   "emoji": "🛍️",
+   "art": "f4:happy:holdR | shopbag@hR/4/12*0.9 duty@46/162*0.9 sparkle@160/70",
+   "jp": "免税店"
   },
   {
    "id": "gate",
@@ -241,8 +258,9 @@
     "go to the gate"
    ],
    "you": "Do you go to the gate early?",
-   "jp": "搭乗口",
-   "emoji": "🚪"
+   "emoji": "🚪",
+   "art": "m3:happy:wave@l | ^gate@152/54*1.1 suitcase@112/166*0.7",
+   "jp": "搭乗口"
   },
   {
    "id": "security",
@@ -256,8 +274,9 @@
     "security check"
    ],
    "you": "What do you hate most about security?",
-   "jp": "保安検査",
-   "emoji": "🔍"
+   "emoji": "🔍",
+   "art": "m2:up | ^scanner@100/112*1.9",
+   "jp": "保安検査"
   },
   {
    "id": "pack",
@@ -271,8 +290,9 @@
     "pack light"
    ],
    "you": "Do you pack early or the night before?",
-   "jp": "荷造り スーツケース",
-   "emoji": "🎒"
+   "emoji": "🎒",
+   "art": "f3:worried:hold@l | suitcaseopen@140/168 shirt@hC*0.6 exclaim@150/70",
+   "jp": "荷造り スーツケース"
   },
   {
    "id": "unpack",
@@ -286,8 +306,9 @@
     "unpack right away"
    ],
    "you": "Do you unpack as soon as you get home?",
-   "jp": "荷ほどき",
-   "emoji": "📤"
+   "emoji": "📤",
+   "art": "m1:sorry:sleep@40/70/0.8~-90 | suitcase@164/148*0.9 zzz@60/100",
+   "jp": "荷ほどき"
   },
   {
    "id": "miss-a-flight",
@@ -301,8 +322,9 @@
     "nearly missed it"
    ],
    "you": "Have you ever missed a flight?",
-   "jp": "飛行機 乗り遅れ",
-   "emoji": "😱"
+   "emoji": "😱",
+   "art": "f2:worried:out@l~10 | plane@156/46*0.9~-15 lines@10/140 suitcase@hL/-4/8*0.6",
+   "jp": "飛行機 乗り遅れ"
   }
  ]
 }

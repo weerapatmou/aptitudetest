@@ -3,6 +3,8 @@
  "title": "At the office",
  "th": "ที่ทำงาน",
  "emoji": "💼",
+ "bg": "#eef1f7",
+ "section": "everyday",
  "cards": [
   {
    "id": "deadline",
@@ -16,8 +18,9 @@
     "miss the deadline"
    ],
    "you": "Do you work better close to a deadline?",
-   "jp": "締め切り",
-   "emoji": "📆"
+   "emoji": "📆",
+   "art": "m2:worried@r! | ^calendar@52/74*1.4 ^clock@50/150*0.8",
+   "jp": "締め切り"
   },
   {
    "id": "catch-up",
@@ -31,8 +34,9 @@
     "a quick catch-up"
    ],
    "you": "Who do you need to catch up with?",
-   "jp": "雑談 同僚",
-   "emoji": "☕"
+   "emoji": "☕",
+   "art": "f2:happy:holdR@l,m4:laugh:holdR@r! | coffeebig@hR/4/-2*0.5 coffeebig@hR1/4/-2*-0.5 bubble@100/40*0.9",
+   "jp": "雑談 同僚"
   },
   {
    "id": "follow-up",
@@ -46,8 +50,9 @@
     "a follow-up email"
    ],
    "you": "What do you need to follow up on this week?",
-   "jp": "メール 送る 会社員",
-   "emoji": "📧"
+   "emoji": "📧",
+   "art": "f1:holdR@l | desk@112/178*1.1 mail@150/60 arrowright@116/62*0.9",
+   "jp": "メール 送る 会社員"
   },
   {
    "id": "wrap-up",
@@ -61,8 +66,9 @@
     "wrap up a project"
    ],
    "you": "How do you wrap up a meeting?",
-   "jp": "会議 終了",
-   "emoji": "🎁"
+   "emoji": "🎁",
+   "art": "m4:happy@0/50/0.75,f2:happy@56/46/0.75,m1:happy@112/50/0.75! | table@100/178*1.2 papers@70/166*0.5 check@170/38*1.2",
+   "jp": "会議 終了"
   },
   {
    "id": "run-behind",
@@ -76,8 +82,9 @@
     "fall behind"
    ],
    "you": "What are you running behind on?",
-   "jp": "仕事 遅れ 焦る",
-   "emoji": "🐢"
+   "emoji": "🐢",
+   "art": "m3:worried:out@l~8 | ^progress@150/58*1.2 ^calendar@164/124",
+   "jp": "仕事 遅れ 焦る"
   },
   {
    "id": "brainstorm",
@@ -91,8 +98,9 @@
     "a brainstorming session"
    ],
    "you": "Where do you get your best ideas?",
-   "jp": "ブレインストーミング 会議",
-   "emoji": "💡"
+   "emoji": "💡",
+   "art": "f3:excited@l,m5:happy@r! | bulb@top/0/-16*0.8 bulb@top1/0/-16*0.6",
+   "jp": "ブレインストーミング 会議"
   },
   {
    "id": "take-notes",
@@ -106,8 +114,9 @@
     "make a note"
    ],
    "you": "Do you take notes on paper or a laptop?",
-   "jp": "メモ 取る",
-   "emoji": "📝"
+   "emoji": "📝",
+   "art": "f5:hold | notepad@hC/0/-6*0.9",
+   "jp": "メモ 取る"
   },
   {
    "id": "present",
@@ -121,8 +130,9 @@
     "give a presentation"
    ],
    "you": "Do you like presenting?",
-   "jp": "プレゼンテーション",
-   "emoji": "🎤"
+   "emoji": "🎤",
+   "art": "m4:happy:point@r! | ^board@56/92*1.4",
+   "jp": "プレゼンテーション"
   },
   {
    "id": "overtime",
@@ -136,8 +146,9 @@
     "overtime pay"
    ],
    "you": "Do you often work overtime?",
-   "jp": "残業",
-   "emoji": "🌃"
+   "emoji": "🌃",
+   "art": "m2:sorry:sleep@sc | #e1e5f0 ^windownight@44/70*0.9 desk@100/182*1.2 clock@166/48*0.6",
+   "jp": "残業"
   },
   {
    "id": "day-off",
@@ -151,8 +162,9 @@
     "my day off"
    ],
    "you": "What do you do on your day off?",
-   "jp": "休暇",
-   "emoji": "🏖️"
+   "emoji": "🏖️",
+   "art": "f4:happy:up@r | ^calendar@50/78*1.3 ^sun@172/34*0.6 heart@58/86*0.4",
+   "jp": "休暇"
   },
   {
    "id": "colleague",
@@ -166,8 +178,9 @@
     "coworker"
    ],
    "you": "Which colleague helps you the most?",
-   "jp": "同僚",
-   "emoji": "🤝"
+   "emoji": "🤝",
+   "art": "m1:happy:holdR@l,f2:happy:point@r! | papers@hR/10/-2*0.6",
+   "jp": "同僚"
   },
   {
    "id": "boss",
@@ -181,8 +194,9 @@
     "the big boss"
    ],
    "you": "What makes a good boss?",
-   "jp": "上司",
-   "emoji": "🧑‍💼"
+   "emoji": "🧑‍💼",
+   "art": "m4:annoyed:chest@70/26/0.95!,m1:worried@sl |",
+   "jp": "上司"
   },
   {
    "id": "print",
@@ -196,8 +210,9 @@
     "the printer's jammed"
    ],
    "you": "What do you still print?",
-   "jp": "印刷 プリンター",
-   "emoji": "🖨️"
+   "emoji": "🖨️",
+   "art": "f1@l | ^printer@146/150*1.2 table@146/186*0.6",
+   "jp": "印刷 プリンター"
   },
   {
    "id": "schedule",
@@ -211,8 +226,9 @@
     "on schedule"
    ],
    "you": "How busy is your schedule this week?",
-   "jp": "スケジュール 手帳",
-   "emoji": "📅"
+   "emoji": "📅",
+   "art": "m5:thinking:holdR@l | ^calendar@150/74*1.4 phone@hR/4/-4*0.6",
+   "jp": "スケジュール 手帳"
   },
   {
    "id": "postpone",
@@ -226,8 +242,9 @@
     "put off"
    ],
    "you": "When did you last postpone something?",
-   "jp": "延期",
-   "emoji": "⏭️"
+   "emoji": "⏭️",
+   "art": "f2:sorry@58/82/0.7 | ^calendar@56/74 ^calendar@150/74 curve@104/40*1.6 cross@56/80*0.8",
+   "jp": "延期"
   },
   {
    "id": "multitask",
@@ -241,8 +258,9 @@
     "juggle tasks"
    ],
    "you": "Are you good at multitasking?",
-   "jp": "マルチタスク",
-   "emoji": "🤹"
+   "emoji": "🤹",
+   "art": "f3:worried:phone | phone@hR/2/0*0.6 laptop@42/164*0.8 coffeebig@166/164*0.6 mail@162/54*0.6",
+   "jp": "マルチタスク"
   },
   {
    "id": "on-a-break",
@@ -256,8 +274,9 @@
     "coffee break"
    ],
    "you": "What do you do on your break?",
-   "jp": "休憩 コーヒー",
-   "emoji": "☕"
+   "emoji": "☕",
+   "art": "f5:happy:holdR | coffeebig@hR/4/-4*0.6 steam@hR/4/-24*0.6 note@160/60",
+   "jp": "休憩 コーヒー"
   },
   {
    "id": "burned-out",
@@ -271,8 +290,9 @@
     "burnout"
    ],
    "you": "What helps you when you feel burned out?",
-   "jp": "燃え尽き",
-   "emoji": "🔥"
+   "emoji": "🔥",
+   "art": "m2:sorry:gloom@sc | stack@36/168 stack@164/162*1.2 puff@top/0/-8*0.9",
+   "jp": "燃え尽き"
   },
   {
    "id": "promotion",
@@ -286,8 +306,9 @@
     "promoted to manager"
    ],
    "you": "What job would you like to be promoted to?",
-   "jp": "昇進",
-   "emoji": "🎉"
+   "emoji": "🎉",
+   "art": "f2:excited:up | arrowup@168/70*1.2 confetti@60/40*1.2 confetti@150/36",
+   "jp": "昇進"
   },
   {
    "id": "report",
@@ -301,8 +322,9 @@
     "monthly report"
    ],
    "you": "What reports do you write?",
-   "jp": "報告書",
-   "emoji": "📊"
+   "emoji": "📊",
+   "art": "m1:thinking:hold | chart@hC/0/-8*0.9",
+   "jp": "報告書"
   }
  ]
 }

@@ -1,0 +1,347 @@
+{
+ "id": "c1-5-stories",
+ "title": "Stories, media and life",
+ "th": "เรื่องราว สื่อ และชีวิต",
+ "emoji": "🎬",
+ "bg": "#fff4e0",
+ "section": "c1",
+ "cards": [
+  {
+   "id": "portray",
+   "word": "portray",
+   "pos": "verb",
+   "en": "The novel [portrays] village life in the 1950s.",
+   "def": "show someone or something in a particular way in art, books or film",
+   "th": "พรรณนา แสดงภาพ",
+   "col": [
+    "portray as",
+    "portray a character"
+   ],
+   "you": "How is your hometown portrayed in films?",
+   "emoji": "📖",
+   "art": "f2:thinking:hold@l | bookopen@hC/0/-6*0.8 think@150/56*1.1 house@150/54*0.5 barn@150/160*0.6"
+  },
+  {
+   "id": "profound",
+   "word": "profound",
+   "pos": "adjective",
+   "en": "Travelling alone had a [profound] effect on me.",
+   "def": "very great or deep",
+   "th": "ลึกซึ้ง อย่างมาก",
+   "col": [
+    "profound effect",
+    "profound impact"
+   ],
+   "you": "What had a profound effect on your life?",
+   "emoji": "🌊",
+   "art": "f2:happy:chest@l | ^mountain@150/110*1.2 backpack@150/172*0.7 sparkle@182/40"
+  },
+  {
+   "id": "pronounced",
+   "word": "pronounced",
+   "pos": "adjective",
+   "en": "He speaks English with a [pronounced] French accent.",
+   "def": "very noticeable",
+   "th": "เด่นชัด",
+   "col": [
+    "pronounced accent",
+    "pronounced effect"
+   ],
+   "you": "Is your accent noticeable when you speak English?",
+   "emoji": "🗣️",
+   "art": "m4:happy:wave@l | say@side/0/-6*1 bread@side/0/-8*0.4"
+  },
+  {
+   "id": "quest",
+   "word": "quest",
+   "pos": "noun",
+   "en": "His [quest] for the perfect noodle shop took him all over Asia.",
+   "def": "a long search for something",
+   "th": "การค้นหา การแสวงหา",
+   "col": [
+    "quest for",
+    "on a quest"
+   ],
+   "you": "What are you on a quest for?",
+   "emoji": "🧭",
+   "art": "m2:excited:point@l | map@150/116*1.2 compass@150/172*0.6 ricebowl@150/50*0.7"
+  },
+  {
+   "id": "recount",
+   "word": "recount",
+   "pos": "verb",
+   "en": "Grandpa loves to [recount] stories from his flying days.",
+   "def": "tell someone about past events in detail",
+   "th": "เล่า",
+   "col": [
+    "recount events",
+    "recount a story"
+   ],
+   "you": "What story do you love to tell?",
+   "emoji": "👴",
+   "art": "od:happy:out@l,m1:curious@r! | think@side/0/-4*0.9 plane@side/0/-6*0.5"
+  },
+  {
+   "id": "reign",
+   "word": "reign",
+   "pos": "noun",
+   "en": "The castle was built during the queen's long [reign].",
+   "def": "the time when a king or queen rules",
+   "th": "รัชสมัย ช่วงครองราชย์",
+   "col": [
+    "during the reign of",
+    "a long reign"
+   ],
+   "you": "Which historical period interests you most?",
+   "emoji": "👑",
+   "art": "om:happy:wave@l | crown@top/0/8*0.7 ^castle@150/100*1.1"
+  },
+  {
+   "id": "remainder",
+   "word": "remainder",
+   "pos": "noun",
+   "en": "I'll pay half now and the [remainder] next month.",
+   "def": "the part that is left",
+   "th": "ส่วนที่เหลือ",
+   "col": [
+    "the remainder of",
+    "for the remainder of"
+   ],
+   "you": "How do you spend the rest of your evening?",
+   "emoji": "💵",
+   "art": "m3:neutral:point@l,f4:happy@r! | money@hR/4/-4*0.6 t:50%@100/40*1.3 calendar@100/164*0.5"
+  },
+  {
+   "id": "reminder",
+   "word": "reminder",
+   "pos": "noun",
+   "en": "My phone sent me a [reminder] about the dentist.",
+   "def": "a message that helps you remember something",
+   "th": "การแจ้งเตือน",
+   "col": [
+    "send a reminder",
+    "a gentle reminder"
+   ],
+   "you": "What reminders do you set on your phone?",
+   "emoji": "⏰",
+   "art": "f1:surprised:holdR@l | phone@hR/0/-4*0.6 bell@150/60*0.9 toothbrush@150/150*0.8"
+  },
+  {
+   "id": "removal",
+   "word": "removal",
+   "pos": "noun",
+   "en": "Rubbish [removal] is free every Monday.",
+   "def": "taking something away",
+   "th": "การเคลื่อนย้าย การกำจัดออก",
+   "col": [
+    "removal of",
+    "rubbish removal",
+    "hair removal"
+   ],
+   "you": "What needs to be taken away from your home?",
+   "emoji": "🚚",
+   "art": "m5:neutral:point@l | truck@150/150*1.1 trashbag@112/176*0.6 calendar@150/56*0.6"
+  },
+  {
+   "id": "reportedly",
+   "word": "reportedly",
+   "pos": "adverb",
+   "en": "The airline is [reportedly] planning to open a route to Japan.",
+   "def": "according to what people say, though it is not confirmed",
+   "th": "มีรายงานว่า ว่ากันว่า",
+   "col": [
+    "reportedly planning",
+    "reportedly worth"
+   ],
+   "you": "What news have you heard that wasn't confirmed?",
+   "emoji": "📰",
+   "art": "f1:curious:hold@l | newspaper@hC/0/-4*0.9 plane@150/56*0.8 question@182/40*0.7 globe@150/150*0.7"
+  },
+  {
+   "id": "representation",
+   "word": "representation",
+   "pos": "noun",
+   "en": "Women still have little [representation] on the company board.",
+   "def": "having people who speak or act for a group",
+   "th": "การเป็นตัวแทน",
+   "col": [
+    "representation of",
+    "fair representation",
+    "political representation"
+   ],
+   "you": "Is your group fairly represented at work?",
+   "emoji": "🗳️",
+   "art": "m1:neutral@sl,m3:neutral@sc,f2:sorry@sr | table@100/190*1.8 question@side2"
+  },
+  {
+   "id": "resume-v",
+   "word": "resume",
+   "pos": "verb",
+   "en": "The meeting will [resume] after a short coffee break.",
+   "def": "start again after a pause",
+   "th": "ดำเนินต่อ เริ่มใหม่",
+   "col": [
+    "resume work",
+    "resume talks"
+   ],
+   "you": "What do you start again after a holiday?",
+   "emoji": "▶️",
+   "art": "f3:neutral:point@l | coffeebig@150/170*0.6 clock@150/60*0.8 arrowright@150/116*0.8"
+  },
+  {
+   "id": "retreat",
+   "word": "retreat",
+   "pos": "noun",
+   "en": "The team went on a weekend [retreat] in the mountains.",
+   "def": "a quiet trip or place away from normal life, for rest or planning; also moving back",
+   "th": "การไปพักผ่อน/สัมมนานอกสถานที่ การถอย",
+   "col": [
+    "company retreat",
+    "weekend retreat",
+    "yoga retreat"
+   ],
+   "you": "Where would you go on a retreat?",
+   "emoji": "🏕️",
+   "art": "f4:happy:up@l | ^mountain@150/110*1.3 ^house@150/164*0.6 sun@182/36*0.6"
+  },
+  {
+   "id": "selective",
+   "word": "selective",
+   "pos": "adjective",
+   "en": "The flying school is very [selective] about who it accepts.",
+   "def": "careful about choosing only the best",
+   "th": "คัดเลือกอย่างเข้มงวด",
+   "col": [
+    "highly selective",
+    "selective about"
+   ],
+   "you": "Are you selective about your friends?",
+   "emoji": "✅",
+   "art": "m2:neutral:hold@l | clipboard@hC/0/-6*0.8 ^school@150/96*1 check@130/160*0.6 cross@170/160*0.6"
+  },
+  {
+   "id": "sensation",
+   "word": "sensation",
+   "pos": "noun",
+   "en": "I felt a strange [sensation] in my ears as the plane came down.",
+   "def": "a physical feeling",
+   "th": "ความรู้สึก (ทางกาย)",
+   "col": [
+    "burning sensation",
+    "a strange sensation",
+    "cause a sensation"
+   ],
+   "you": "What sensations do you feel on take-off?",
+   "emoji": "👂",
+   "art": "f5:surprised:face@l | ^planewindow@150/90*1.1 zigzag@side/0/0*0.6"
+  },
+  {
+   "id": "sequel",
+   "word": "sequel",
+   "pos": "noun",
+   "en": "The [sequel] was even better than the first film.",
+   "def": "a book or film that continues an earlier story",
+   "th": "ภาคต่อ",
+   "col": [
+    "the sequel to",
+    "a long-awaited sequel"
+   ],
+   "you": "What sequel are you waiting for?",
+   "emoji": "🎞️",
+   "art": "m4:excited:hold@sl | popcorn@hC*0.6 ^tv@140/96*1.3 t:2@140/90*1.6"
+  },
+  {
+   "id": "serial",
+   "word": "serial",
+   "pos": "adjective",
+   "en": "Each laptop has a unique [serial] number on the back.",
+   "def": "in a series, one after another; used for ID numbers",
+   "th": "ตามลำดับ (เลขเครื่อง)",
+   "col": [
+    "serial number",
+    "serial killer",
+    "TV serial"
+   ],
+   "you": "Where can you find your phone's serial number?",
+   "emoji": "🔢",
+   "art": "m1:curious:hold@l | laptop@hC/0/-6*0.8 t:SN_4471@150/60*1"
+  },
+  {
+   "id": "sheer",
+   "word": "sheer",
+   "pos": "adjective",
+   "en": "We were amazed by the [sheer] size of the new airport.",
+   "def": "used to emphasize how great something is",
+   "th": "ขนาดมหาศาล อย่างแท้จริง",
+   "col": [
+    "sheer size",
+    "sheer luck",
+    "sheer volume"
+   ],
+   "you": "What amazed you by its sheer size?",
+   "emoji": "😲",
+   "art": "f2:surprised:face@sc | ^hangar@100/70*2"
+  },
+  {
+   "id": "shoot-n",
+   "word": "shoot",
+   "pos": "noun",
+   "en": "The photo [shoot] took all day at the beach.",
+   "def": "a session of taking photos or filming",
+   "th": "การถ่ายภาพ การถ่ายทำ",
+   "col": [
+    "photo shoot",
+    "film shoot"
+   ],
+   "you": "Have you ever been part of a photo shoot?",
+   "emoji": "📸",
+   "art": "m3:happy:hold@l,f1:happy:wave@r! | ^beachset@100/150*1.4 camera@hC/0/-6*0.7"
+  },
+  {
+   "id": "sketch",
+   "word": "sketch",
+   "pos": "noun",
+   "en": "She drew a quick [sketch] of the cockpit layout.",
+   "def": "a quick, simple drawing",
+   "th": "ภาพร่าง",
+   "col": [
+    "rough sketch",
+    "make a sketch"
+   ],
+   "you": "Can you sketch your dream house?",
+   "emoji": "✏️",
+   "art": "f4:happy:holdR@l | pencil@hR*0.7 easel@150/130*1.2"
+  },
+  {
+   "id": "solo",
+   "word": "solo",
+   "pos": "adjective",
+   "en": "Next week I'll make my first [solo] flight.",
+   "def": "done alone, without anyone else",
+   "th": "เดี่ยว คนเดียว",
+   "col": [
+    "solo flight",
+    "go solo",
+    "solo trip"
+   ],
+   "you": "Have you ever travelled solo?",
+   "emoji": "🛩️",
+   "art": "m2:excited:wave@l | plane@150/70*1.1 sparkle@182/30"
+  },
+  {
+   "id": "settlement",
+   "word": "settlement",
+   "pos": "noun",
+   "en": "The two companies reached a [settlement] out of court.",
+   "def": "an official agreement that ends an argument",
+   "th": "ข้อตกลงยุติข้อพิพาท การตั้งถิ่นฐาน",
+   "col": [
+    "reach a settlement",
+    "out-of-court settlement"
+   ],
+   "you": "How do you settle arguments with friends?",
+   "emoji": "🤝",
+   "art": "m4:happy:out@l,f3:happy:out@r! | handshake@100/30*1.3 papers@100/166*1"
+  }
+ ]
+}

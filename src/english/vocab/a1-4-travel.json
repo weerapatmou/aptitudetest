@@ -1,0 +1,399 @@
+{
+ "id": "a1-4-travel",
+ "title": "Travel and places",
+ "th": "การเดินทางและสถานที่",
+ "emoji": "🚆",
+ "bg": "#e8f3fb",
+ "section": "a1",
+ "cards": [
+  {
+   "id": "station",
+   "word": "station",
+   "pos": "noun",
+   "en": "Meet me at the train [station] at six.",
+   "def": "a place where trains or buses stop",
+   "th": "สถานี",
+   "col": [
+    "train station",
+    "bus station"
+   ],
+   "you": "How far is the station from your home?",
+   "emoji": "🚉",
+   "art": "f1:happy:wave@sl | ^station@150/112*1.6"
+  },
+  {
+   "id": "street",
+   "word": "street",
+   "pos": "noun",
+   "en": "I live on a quiet [street].",
+   "def": "a road in a town with houses or shops",
+   "th": "ถนน",
+   "col": [
+    "on the street",
+    "main street",
+    "cross the street"
+   ],
+   "you": "What's your street like?",
+   "emoji": "🛣️",
+   "art": "m4:happy@sl | ^house@118/102*0.9 ^house@170/102*0.9 ^crosswalk@140/180*1.3"
+  },
+  {
+   "id": "town",
+   "word": "town",
+   "pos": "noun",
+   "en": "I grew up in a small [town].",
+   "def": "a place with houses and shops, smaller than a city",
+   "th": "เมือง เมืองเล็ก",
+   "col": [
+    "small town",
+    "home town",
+    "in town"
+   ],
+   "you": "What's your home town like?",
+   "emoji": "🏘️",
+   "art": "om:happy@sl | ^house@108/116*1.1 ^school@150/100*1.3 ^house@190/116*1.1"
+  },
+  {
+   "id": "traffic",
+   "word": "traffic",
+   "pos": "noun",
+   "en": "The [traffic] was terrible this morning.",
+   "def": "cars and buses moving on the road",
+   "th": "การจราจร รถติด",
+   "col": [
+    "heavy traffic",
+    "traffic light",
+    "stuck in traffic"
+   ],
+   "you": "How's the traffic where you live?",
+   "emoji": "🚗",
+   "art": "m2:annoyed:out@sc | ^car@36/112*0.8 ^car@164/112*0.8 car@100/172*1.5 anger@side"
+  },
+  {
+   "id": "train",
+   "word": "train",
+   "pos": "noun",
+   "en": "The [train] leaves in five minutes.",
+   "def": "a line of carriages that runs on a railway",
+   "th": "รถไฟ",
+   "col": [
+    "take the train",
+    "miss the train"
+   ],
+   "you": "Do you ever take the train?",
+   "emoji": "🚆",
+   "art": "m3:happy:holdR@sl | train@145/152*1.4 clock@150/52*0.8"
+  },
+  {
+   "id": "travel",
+   "word": "travel",
+   "pos": "verb",
+   "en": "I love to [travel] to new countries.",
+   "def": "go from one place to another, often far",
+   "th": "เดินทาง ท่องเที่ยว",
+   "col": [
+    "travel abroad",
+    "travel by train"
+   ],
+   "you": "Where do you want to travel next?",
+   "emoji": "✈️",
+   "art": "f2:excited:holdR@sl | suitcase@hR/4/10*0.8 globe@150/122*1.5 plane@150/50*0.8"
+  },
+  {
+   "id": "trip",
+   "word": "trip",
+   "pos": "noun",
+   "en": "We're planning a [trip] to the beach.",
+   "def": "a journey to a place and back",
+   "th": "การเดินทาง ทริป",
+   "col": [
+    "a trip to",
+    "business trip",
+    "day trip"
+   ],
+   "you": "What was your best trip?",
+   "emoji": "🧳",
+   "art": "m1:happy@l,f3:happy@r! | think@100/32*1.2 beachset@100/30*0.4"
+  },
+  {
+   "id": "truck",
+   "word": "truck",
+   "pos": "noun",
+   "en": "A big [truck] is blocking the road.",
+   "def": "a large vehicle for carrying goods",
+   "th": "รถบรรทุก",
+   "col": [
+    "truck driver",
+    "delivery truck"
+   ],
+   "you": "Have you ever driven a truck?",
+   "emoji": "🚚",
+   "art": "m2:annoyed:shrug@sl | truck@142/160*1.6"
+  },
+  {
+   "id": "vacation",
+   "word": "vacation",
+   "pos": "noun",
+   "en": "We're going on [vacation] next month.",
+   "def": "time off work or school to rest or travel",
+   "th": "วันหยุดพักร้อน",
+   "col": [
+    "on vacation",
+    "summer vacation"
+   ],
+   "you": "Where did you go on your last vacation?",
+   "emoji": "🏝️",
+   "art": "f4:excited:up@sl | ^island@150/124*1.6 sun@172/36*0.7"
+  },
+  {
+   "id": "visit",
+   "word": "visit",
+   "pos": "verb",
+   "en": "I'm going to [visit] my grandma this weekend.",
+   "def": "go to see a person or place",
+   "th": "ไปเยี่ยม ไปเที่ยว",
+   "col": [
+    "visit friends",
+    "visit a museum"
+   ],
+   "you": "Who did you last visit?",
+   "emoji": "👵",
+   "art": "m3:happy:holdR@l,om:happy:out@r! | gift@hR/4/6*0.7 hearts@100/44*0.7"
+  },
+  {
+   "id": "south",
+   "word": "south",
+   "pos": "noun",
+   "en": "Phuket is in the [south] of Thailand.",
+   "def": "the direction opposite north",
+   "th": "ทิศใต้",
+   "col": [
+    "in the south",
+    "south of",
+    "go south"
+   ],
+   "you": "What's in the south of your country?",
+   "emoji": "🧭",
+   "art": "m4:happy:point@sl | compass@150/96*1.4 arrowdown@150/166*0.9"
+  },
+  {
+   "id": "west",
+   "word": "west",
+   "pos": "noun",
+   "en": "The sun goes down in the [west].",
+   "def": "the direction where the sun goes down",
+   "th": "ทิศตะวันตก",
+   "col": [
+    "in the west",
+    "west coast"
+   ],
+   "you": "Which way does your window face?",
+   "emoji": "🌇",
+   "art": "f1:happy:point@sl | #fde9d6 sun@160/124*1.2 ^waves@140/170*2 arrowdown@160/60*0.8"
+  },
+  {
+   "id": "space",
+   "word": "space",
+   "pos": "noun",
+   "en": "There isn't enough [space] in my car for the bags.",
+   "def": "an empty area you can use",
+   "th": "ที่ว่าง พื้นที่",
+   "col": [
+    "no space",
+    "parking space",
+    "take up space"
+   ],
+   "you": "Is there enough space in your room?",
+   "emoji": "📦",
+   "art": "m2:worried:out@sl | car@150/162*1.3 box@138/120*0.8 suitcase@166/118*0.7 sweat@side"
+  },
+  {
+   "id": "way",
+   "word": "way",
+   "pos": "noun",
+   "en": "Is this the right [way] to the airport?",
+   "def": "the road or direction to a place",
+   "th": "ทาง",
+   "col": [
+    "the way to",
+    "on the way",
+    "lose your way"
+   ],
+   "you": "What do you see on your way to work?",
+   "emoji": "🗺️",
+   "art": "f3:curious:hold@sl | map@hC*0.8 arrowright@140/84 arrowup@172/124*0.9 question@side"
+  },
+  {
+   "id": "world",
+   "word": "world",
+   "pos": "noun",
+   "en": "I want to travel around the [world].",
+   "def": "the earth and all the countries on it",
+   "th": "โลก",
+   "col": [
+    "around the world",
+    "in the world"
+   ],
+   "you": "Which country in the world do you want to visit most?",
+   "emoji": "🌍",
+   "art": "m5:excited:hold@c | globe@hC*1.1 plane@160/50*0.7"
+  },
+  {
+   "id": "theater",
+   "word": "theater",
+   "pos": "noun",
+   "en": "We saw a play at the [theater] last night.",
+   "def": "a building where people watch plays or shows",
+   "th": "โรงละคร",
+   "col": [
+    "go to the theater",
+    "movie theater"
+   ],
+   "you": "When did you last go to the theater?",
+   "emoji": "🎭",
+   "art": "f2:happy@l,m4:happy@r! | #e1e5f0 ^museum@100/46*1 t:7_PM@100/18*1 ticket@100/120*0.6"
+  },
+  {
+   "id": "university",
+   "word": "university",
+   "pos": "noun",
+   "en": "My brother studies law at [university].",
+   "def": "a place to study after high school",
+   "th": "มหาวิทยาลัย",
+   "col": [
+    "go to university",
+    "university student"
+   ],
+   "you": "What did you or will you study at university?",
+   "emoji": "🎓",
+   "art": "m4:happy:hold@sl | book@hC*0.6 ^museum@150/104*1.6"
+  },
+  {
+   "id": "stay",
+   "word": "stay",
+   "pos": "verb",
+   "en": "We [stayed] at a small hotel near the beach.",
+   "def": "live somewhere for a short time",
+   "th": "พัก อยู่",
+   "col": [
+    "stay at",
+    "stay home",
+    "stay up late"
+   ],
+   "you": "Where did you stay on your last trip?",
+   "emoji": "🏨",
+   "art": "f1:happy:holdR@sl | ^hotel@150/100*1.6 suitcase@hR/4/10*0.7"
+  },
+  {
+   "id": "take",
+   "word": "take",
+   "pos": "verb",
+   "en": "Let's [take] a taxi. It's raining.",
+   "def": "use a bus, taxi or train to travel",
+   "th": "ขึ้น (รถ) นั่ง",
+   "col": [
+    "take a taxi",
+    "take a bus",
+    "take a photo"
+   ],
+   "you": "How do you usually get home?",
+   "emoji": "🚕",
+   "art": "m3:happy:wave@sl | cloudgray@110/26*0.8 rain@110/50 taxi@150/162*1.4"
+  },
+  {
+   "id": "turn",
+   "word": "turn",
+   "pos": "verb",
+   "en": "[Turn] left at the traffic lights.",
+   "def": "change direction",
+   "th": "เลี้ยว",
+   "col": [
+    "turn left",
+    "turn right",
+    "turn around"
+   ],
+   "you": "Which way do you turn when you leave your home?",
+   "emoji": "↩️",
+   "art": "f2:happy:point@sr! | ^traffic@56/100*1.1 arrowleft@52/164*1.0"
+  },
+  {
+   "id": "through",
+   "word": "through",
+   "pos": "preposition",
+   "en": "The cat jumped [through] the open window.",
+   "def": "in one side and out the other",
+   "th": "ผ่าน ทะลุ",
+   "col": [
+    "go through",
+    "walk through",
+    "through the window"
+   ],
+   "you": "What do you see through your window?",
+   "emoji": "🪟",
+   "art": "f3:surprised:face@sr! | ^window@70/90*1.5 cat@74/96*1.0 lines@24/96*0.8"
+  },
+  {
+   "id": "under",
+   "word": "under",
+   "pos": "preposition",
+   "en": "The cat is sleeping [under] the table.",
+   "def": "below something",
+   "th": "ใต้",
+   "col": [
+    "under the table",
+    "under the bed"
+   ],
+   "you": "What's under your bed?",
+   "emoji": "🐈",
+   "art": "f2:curious:point@sl | table@142/162*1.3 cat@142/178*0.95 zzz@172/150*0.6"
+  },
+  {
+   "id": "up",
+   "word": "up",
+   "pos": "adverb",
+   "en": "Let's walk [up] the hill to see the view.",
+   "def": "toward a higher place",
+   "th": "ขึ้น",
+   "col": [
+    "go up",
+    "look up",
+    "stand up"
+   ],
+   "you": "What do you look up at in your city?",
+   "emoji": "⛰️",
+   "art": "m4:happy@sl | ^mountain@142/122*1.8 arrowup@100/50"
+  },
+  {
+   "id": "there",
+   "word": "there",
+   "pos": "adverb",
+   "en": "Your keys are over [there], on the table.",
+   "def": "in that place, not here",
+   "th": "ที่นั่น ตรงนั้น",
+   "col": [
+    "over there",
+    "there is",
+    "go there"
+   ],
+   "you": "What's over there, outside your window?",
+   "emoji": "👉",
+   "art": "f1:happy:point@sl | table@150/176*0.9 key@150/156*1.3"
+  },
+  {
+   "id": "ticket",
+   "word": "ticket",
+   "pos": "noun",
+   "en": "I bought two [tickets] for the concert.",
+   "def": "a paper that shows you paid to travel or go in",
+   "th": "ตั๋ว",
+   "col": [
+    "buy a ticket",
+    "train ticket",
+    "ticket office"
+   ],
+   "you": "What was the last ticket you bought?",
+   "emoji": "🎫",
+   "art": "f4:excited:hold@c | ticket@hC/0/-6*1 ticket@hC/10/-14*0.9~10 note@160/60"
+  }
+ ]
+}
