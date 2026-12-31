@@ -9,9 +9,11 @@ import { useT } from './i18n';
 import { LessonPage } from './LessonPage';
 import { MapPage } from './MapPage';
 import { enPath, resolveEn, type EnView } from './route';
+import { PhrasesPage } from './PhrasesPage';
 import { ShadowPage } from './ShadowPage';
 import { setLang, useProgress } from './store';
 import type { Lang } from './types';
+import { VocabPage } from './VocabPage';
 import { WatchPage } from './WatchPage';
 import './english.css';
 
@@ -22,7 +24,7 @@ export type EnNav = {
   site: (m: Mode) => void;
 };
 
-type Tab = 'map' | 'daily' | 'watch' | 'shadow';
+type Tab = 'map' | 'daily' | 'watch' | 'shadow' | 'phrases' | 'vocab';
 const tabOf = (v: EnView): Tab => (v.view === 'lesson' ? 'map' : v.view);
 
 /** Lessons of the current language (each language is its own chunk). */
@@ -52,9 +54,23 @@ export function English({ sub, onSub, onNav }: { sub: string; onSub: (s: string)
     { id: 'daily', label: t.tabDaily },
     { id: 'watch', label: t.tabWatch },
     { id: 'shadow', label: t.tabShadow },
+    { id: 'phrases', label: t.tabPhrases },
+    { id: 'vocab', label: t.tabVocab },
   ];
   const goTab = (id: Tab) =>
-    nav.go(id === 'map' ? enPath.map() : id === 'daily' ? enPath.daily() : id === 'watch' ? enPath.watch(lastStage) : enPath.shadow(lastStage));
+    nav.go(
+      id === 'map'
+        ? enPath.map()
+        : id === 'daily'
+          ? enPath.daily()
+          : id === 'watch'
+            ? enPath.watch(lastStage)
+            : id === 'shadow'
+              ? enPath.shadow(lastStage)
+              : id === 'phrases'
+                ? enPath.phrases()
+                : enPath.vocab(),
+    );
 
   return (
     <div className="gg min-h-full bg-bg text-text">
@@ -64,7 +80,11 @@ export function English({ sub, onSub, onNav }: { sub: string; onSub: (s: string)
         </div>
       </AppHeader>
       <main className="max-w-6xl mx-auto px-4 md:px-8 pt-6 md:pt-10 pb-20">
-        {!lessons ? (
+        {v.view === 'phrases' ? (
+          <PhrasesPage id={v.id} nav={nav} />
+        ) : v.view === 'vocab' ? (
+          <VocabPage pack={v.pack} nav={nav} />
+        ) : !lessons ? (
           <p className="py-20 text-center text-text-dim">{t.loading}</p>
         ) : v.view === 'lesson' ? (
           <LessonPage key={v.id} id={v.id} lessons={lessons} nav={nav} />

@@ -1,0 +1,308 @@
+{
+ "id": "aviation",
+ "title": "Flying and the cockpit",
+ "th": "การบินและห้องนักบิน",
+ "emoji": "🛫",
+ "cards": [
+  {
+   "id": "runway",
+   "word": "runway",
+   "pos": "noun",
+   "en": "The plane is lining up on the [runway].",
+   "def": "the long road where planes take off and land",
+   "th": "ทางวิ่งเครื่องบิน",
+   "col": [
+    "line up on the runway",
+    "runway lights"
+   ],
+   "you": "Have you ever watched planes on the runway?",
+   "jp": "滑走路",
+   "emoji": "🛬"
+  },
+  {
+   "id": "take-off",
+   "word": "take off",
+   "pos": "phrasal verb",
+   "en": "We'll [take off] in five minutes.",
+   "def": "leave the ground and start flying",
+   "th": "เครื่องขึ้น ขึ้นบิน",
+   "col": [
+    "take off on time",
+    "takeoff"
+   ],
+   "you": "Do you like the moment of take-off?",
+   "jp": "離陸",
+   "emoji": "🛫"
+  },
+  {
+   "id": "land",
+   "word": "land",
+   "pos": "verb",
+   "en": "We [landed] safely in heavy rain.",
+   "def": "come down to the ground",
+   "th": "ลงจอด",
+   "col": [
+    "land safely",
+    "a smooth landing"
+   ],
+   "you": "What's the best landing you've felt?",
+   "jp": "着陸",
+   "emoji": "🛬"
+  },
+  {
+   "id": "cockpit",
+   "word": "cockpit",
+   "pos": "noun",
+   "en": "The pilots sit in the [cockpit].",
+   "def": "the front part of the plane where pilots work",
+   "th": "ห้องนักบิน",
+   "col": [
+    "in the cockpit",
+    "flight deck"
+   ],
+   "you": "What do you imagine in a cockpit?",
+   "jp": "コックピット",
+   "emoji": "🎛️"
+  },
+  {
+   "id": "cabin-crew",
+   "word": "cabin crew",
+   "pos": "noun",
+   "en": "The [cabin crew] served dinner.",
+   "def": "the people who look after passengers",
+   "th": "ลูกเรือ พนักงานต้อนรับบนเครื่องบิน",
+   "col": [
+    "cabin crew",
+    "flight attendant"
+   ],
+   "you": "What do cabin crew do in an emergency?",
+   "jp": "客室乗務員",
+   "emoji": "💁"
+  },
+  {
+   "id": "captain",
+   "word": "captain",
+   "pos": "noun",
+   "en": "This is your [captain] speaking.",
+   "def": "the pilot in charge of the plane",
+   "th": "กัปตัน",
+   "col": [
+    "the captain",
+    "captain's announcement"
+   ],
+   "you": "What makes a good captain?",
+   "jp": "パイロット 機長",
+   "emoji": "👨‍✈️"
+  },
+  {
+   "id": "first-officer",
+   "word": "first officer",
+   "pos": "noun",
+   "en": "The [first officer] flew the plane today.",
+   "def": "the second pilot, who helps the captain",
+   "th": "นักบินผู้ช่วย",
+   "col": [
+    "first officer",
+    "co-pilot"
+   ],
+   "you": "What does a first officer do?",
+   "jp": "副操縦士",
+   "emoji": "🧑‍✈️"
+  },
+  {
+   "id": "uniform",
+   "word": "uniform",
+   "pos": "noun",
+   "en": "Pilots wear a dark blue [uniform].",
+   "def": "special clothes for a job",
+   "th": "เครื่องแบบ",
+   "col": [
+    "in uniform",
+    "wear a uniform"
+   ],
+   "you": "Do you like wearing a uniform?",
+   "jp": "制服 パイロット",
+   "emoji": "🎖️"
+  },
+  {
+   "id": "air-traffic-control",
+   "word": "air traffic control",
+   "pos": "noun",
+   "en": "[Air traffic control] cleared us to land.",
+   "def": "people who guide planes from the ground",
+   "th": "หอบังคับการบิน",
+   "col": [
+    "contact air traffic control",
+    "the tower"
+   ],
+   "you": "Would you like to work in air traffic control?",
+   "jp": "管制塔",
+   "emoji": "🗼"
+  },
+  {
+   "id": "seat-belt-sign",
+   "word": "seat belt sign",
+   "pos": "noun",
+   "en": "The [seat belt sign] is on.",
+   "def": "the light that tells you to wear your seat belt",
+   "th": "สัญญาณคาดเข็มขัดนิรภัย",
+   "col": [
+    "the sign is on",
+    "turn off the sign"
+   ],
+   "you": "Do you keep your seat belt on all flight?",
+   "jp": "シートベルト サイン",
+   "emoji": "💺"
+  },
+  {
+   "id": "altitude",
+   "word": "altitude",
+   "pos": "noun",
+   "en": "We're flying at an [altitude] of 35,000 feet.",
+   "def": "how high something is above the sea",
+   "th": "ระดับความสูง",
+   "col": [
+    "cruising altitude",
+    "gain altitude"
+   ],
+   "you": "What altitude do planes usually fly at?",
+   "jp": "高度 飛行機",
+   "emoji": "📈"
+  },
+  {
+   "id": "taxi",
+   "word": "taxi",
+   "pos": "verb",
+   "en": "The plane is [taxiing] to the gate.",
+   "def": "move slowly on the ground",
+   "th": "เครื่องบินเคลื่อนที่บนพื้น",
+   "col": [
+    "taxi to the runway",
+    "taxiway"
+   ],
+   "you": "How long do planes taxi at big airports?",
+   "jp": "飛行機 地上走行",
+   "emoji": "🛞"
+  },
+  {
+   "id": "emergency-exit",
+   "word": "emergency exit",
+   "pos": "noun",
+   "en": "The [emergency exits] are over the wings.",
+   "def": "the door you use if there's danger",
+   "th": "ทางออกฉุกเฉิน",
+   "col": [
+    "emergency exit row",
+    "nearest exit"
+   ],
+   "you": "Do you check where the exits are?",
+   "jp": "非常口",
+   "emoji": "🚨"
+  },
+  {
+   "id": "life-jacket",
+   "word": "life jacket",
+   "pos": "noun",
+   "en": "Your [life jacket] is under your seat.",
+   "def": "a vest that keeps you floating in water",
+   "th": "เสื้อชูชีพ",
+   "col": [
+    "put on your life jacket",
+    "inflate"
+   ],
+   "you": "Have you ever worn a life jacket?",
+   "jp": "救命胴衣",
+   "emoji": "🦺"
+  },
+  {
+   "id": "simulator",
+   "word": "simulator",
+   "pos": "noun",
+   "en": "Cadets train in a flight [simulator].",
+   "def": "a machine that copies real flying",
+   "th": "เครื่องฝึกบินจำลอง",
+   "col": [
+    "flight simulator",
+    "sim session"
+   ],
+   "you": "What would you practise in a simulator?",
+   "jp": "フライトシミュレーター",
+   "emoji": "🕹️"
+  },
+  {
+   "id": "checklist",
+   "word": "checklist",
+   "pos": "noun",
+   "en": "Pilots go through a [checklist] before every flight.",
+   "def": "a list of things to check",
+   "th": "รายการตรวจสอบ",
+   "col": [
+    "go through the checklist",
+    "pre-flight check"
+   ],
+   "you": "What checklist do you use in daily life?",
+   "jp": "チェックリスト",
+   "emoji": "✅"
+  },
+  {
+   "id": "crosswind",
+   "word": "crosswind",
+   "pos": "noun",
+   "en": "Landing in a strong [crosswind] is hard.",
+   "def": "wind blowing from the side",
+   "th": "ลมขวาง ลมพัดด้านข้าง",
+   "col": [
+    "strong crosswind",
+    "crosswind landing"
+   ],
+   "you": "Why is a crosswind landing difficult?",
+   "jp": "横風 着陸",
+   "emoji": "🌬️"
+  },
+  {
+   "id": "headset",
+   "word": "headset",
+   "pos": "noun",
+   "en": "Put on your [headset] before we start.",
+   "def": "headphones with a microphone",
+   "th": "หูฟังพร้อมไมค์",
+   "col": [
+    "wear a headset",
+    "pilot headset"
+   ],
+   "you": "When do you use a headset?",
+   "jp": "ヘッドセット",
+   "emoji": "🎧"
+  },
+  {
+   "id": "briefing",
+   "word": "briefing",
+   "pos": "noun",
+   "en": "The crew has a [briefing] before every flight.",
+   "def": "a short meeting to give information",
+   "th": "การประชุมชี้แจง บรีฟ",
+   "col": [
+    "pre-flight briefing",
+    "safety briefing"
+   ],
+   "you": "What would you say in a briefing?",
+   "jp": "打ち合わせ 乗務員",
+   "emoji": "🗒️"
+  },
+  {
+   "id": "hangar",
+   "word": "hangar",
+   "pos": "noun",
+   "en": "The plane is in the [hangar] for maintenance.",
+   "def": "a big building where planes are kept",
+   "th": "โรงเก็บเครื่องบิน",
+   "col": [
+    "in the hangar",
+    "maintenance"
+   ],
+   "you": "What would you like to see inside a hangar?",
+   "jp": "格納庫",
+   "emoji": "🏗️"
+  }
+ ]
+}

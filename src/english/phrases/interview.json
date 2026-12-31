@@ -1,0 +1,104 @@
+{
+  "id": "interview",
+  "title": "Interview",
+  "th": "สัมภาษณ์งาน และคุยกับกรรมการ",
+  "situations": [
+    {
+      "id": "arrival",
+      "title": "Arriving and small talk",
+      "th": "ไปถึงที่สัมภาษณ์ ทักทายกรรมการ คุยเล่นก่อนเริ่ม",
+      "place": "office",
+      "cast": { "You": "m2", "Panel": "f2" },
+      "moods": ["neutral", "happy", "happy", "curious", "happy", "happy"],
+      "scene": [
+        { "who": "You", "en": "Good morning. I have an interview at ten with Captain Lee.", "th": "สวัสดีครับ ผมมีนัดสัมภาษณ์สิบโมงกับกัปตันลี" },
+        { "who": "Panel", "en": "Welcome! Please, have a seat.", "th": "ยินดีต้อนรับ เชิญนั่งค่ะ" },
+        { "who": "You", "en": "Thank you for having me.", "th": "ขอบคุณที่ให้โอกาสครับ" },
+        { "who": "Panel", "en": "Did you find us okay?", "th": "หาที่นี่เจอง่ายไหม" },
+        { "who": "You", "en": "Yes, no problem at all. The directions were really clear.", "th": "เจอง่ายครับ เส้นทางที่ให้มาชัดมาก" },
+        { "who": "Panel", "en": "Great. Shall we get started?", "th": "ดีเลย เริ่มกันเลยไหม" }
+      ],
+      "chunks": [
+        { "en": "I have an interview [at ten with] Captain Lee.", "th": "มีนัดสัมภาษณ์สิบโมงกับกัปตันลี", "use": "บอกพนักงานต้อนรับเมื่อไปถึง", "useEn": "Tell reception when you arrive.", "avoid": "I come for interview." },
+        { "en": "[Thank you for having me].", "th": "ขอบคุณที่ให้โอกาส/เชิญมา", "use": "ประโยคเปิดที่เป็นธรรมชาติที่สุดตอนเริ่มสัมภาษณ์", "useEn": "The most natural opener.", "alt": ["Thank you for the opportunity."] },
+        { "en": "Did you [find us okay]?", "th": "หาที่นี่เจอง่ายไหม", "use": "คำถามอุ่นเครื่อง ตอบสั้น ๆ เชิงบวก", "useEn": "A warm-up question. Answer briefly and positively.", "hear": true, "back": "Yes, no problem at all." },
+        { "en": "[Please, have a seat].", "th": "เชิญนั่ง", "use": "ได้ยินตอนเข้าห้อง ตอบ Thank you แล้วค่อยนั่ง", "useEn": "Say thank you, then sit.", "hear": true, "back": "Thank you." },
+        { "en": "[It's a pleasure] to meet you.", "th": "ยินดีที่ได้พบ", "use": "ทางการกว่า Nice to meet you", "useEn": "More formal than \"Nice to meet you\"." },
+        { "en": "Shall we [get started]?", "th": "เริ่มกันเลยไหม", "use": "สัญญาณว่าเข้าเรื่องจริงแล้ว", "useEn": "The signal that the real interview starts.", "hear": true, "back": "Yes, of course." }
+      ]
+    },
+    {
+      "id": "clarify",
+      "title": "Buying time and clarifying",
+      "th": "ขอเวลาคิด ขอให้ถามซ้ำ ทวนคำถาม: ไม่ต้องตอบทันทีก็ได้",
+      "place": "meeting",
+      "cast": { "Panel": "m4", "You": "f3" },
+      "moods": ["neutral", "thinking", "neutral", "thinking", "neutral", "happy"],
+      "scene": [
+        { "who": "Panel", "en": "How would you handle a disagreement with a senior colleague?", "th": "ถ้าไม่เห็นด้วยกับรุ่นพี่ จะจัดการยังไง" },
+        { "who": "You", "en": "That's a good question. Let me think for a moment.", "th": "เป็นคำถามที่ดีค่ะ ขอคิดสักครู่" },
+        { "who": "You", "en": "Just to make sure I understand, do you mean in the cockpit or in general?", "th": "ขอทวนให้แน่ใจ หมายถึงในห้องนักบินหรือทั่วไปคะ" },
+        { "who": "Panel", "en": "In the cockpit.", "th": "ในห้องนักบิน" },
+        { "who": "You", "en": "I see. So you're asking how I'd speak up safely.", "th": "เข้าใจค่ะ คือถามว่าจะพูดขึ้นอย่างปลอดภัยยังไง" },
+        { "who": "Panel", "en": "Exactly.", "th": "ใช่เลย" }
+      ],
+      "chunks": [
+        { "en": "That's a good question. [Let me think for a moment].", "th": "คำถามดีครับ/ค่ะ ขอคิดสักครู่", "use": "ซื้อเวลา 3-5 วินาทีอย่างมั่นใจ ดีกว่าเงียบหรือ ehh", "useEn": "Buys a few seconds with confidence.", "alt": ["Let me gather my thoughts."] },
+        { "en": "Could you [rephrase the question]?", "th": "ช่วยถามด้วยคำอื่นได้ไหม", "use": "ฟังไม่เข้าใจคำถาม ขอให้พูดใหม่", "useEn": "When you didn't understand the question.", "alt": ["Sorry, could you repeat the question?"], "avoid": "I don't understand your question." },
+        { "en": "[Just to make sure I understand], do you mean...?", "th": "ขอทวนให้แน่ใจ หมายถึง...ใช่ไหม", "use": "ทวนก่อนตอบ แสดงว่าตั้งใจฟัง", "useEn": "Check before answering. Shows you listen." },
+        { "en": "Do you mean [in the cockpit or in general]?", "th": "หมายถึงในห้องนักบินหรือทั่วไป", "use": "ถามแบบให้เลือก A หรือ B ตอบง่าย", "useEn": "Offer A or B. Easy to answer." },
+        { "en": "[So you're asking] how I'd handle it.", "th": "คือถามว่าจะจัดการยังไง", "use": "สรุปคำถามด้วยคำของตัวเอง", "useEn": "Restate the question in your words.", "alt": ["If I understand correctly, you're asking..."] },
+        { "en": "[To be honest], I haven't had that experience, but...", "th": "พูดตามตรง ยังไม่เคยเจอ แต่...", "use": "ไม่เคยเจอสถานการณ์นั้น ยอมรับแล้วบอกว่าจะทำยังไง", "useEn": "Admit it, then say what you would do.", "avoid": "I never do that before." }
+      ]
+    },
+    {
+      "id": "structure",
+      "title": "Structuring your answer",
+      "th": "คำเชื่อมจัดคำตอบให้เป็นระบบ (กรอบ ไม่ใช่คำตอบสำเร็จรูป)",
+      "place": "meeting",
+      "cast": { "Panel": "od", "You": "m1" },
+      "moods": ["curious", "neutral", "neutral", "neutral", "happy", "happy"],
+      "scene": [
+        { "who": "Panel", "en": "Why do you want to become a pilot?", "th": "ทำไมอยากเป็นนักบิน" },
+        { "who": "You", "en": "There are two main reasons.", "th": "มีเหตุผลหลักสองข้อครับ" },
+        { "who": "You", "en": "First of all, I enjoy working under pressure as part of a team.", "th": "ข้อแรก ผมชอบทำงานภายใต้ความกดดันเป็นทีม" },
+        { "who": "You", "en": "For example, I led my team in a university competition.", "th": "ยกตัวอย่าง ผมเคยนำทีมแข่งขันในมหาวิทยาลัย" },
+        { "who": "You", "en": "Secondly, I want a career where I keep learning. So, in short, it fits who I am.", "th": "ข้อสอง อยากได้อาชีพที่ได้เรียนรู้ตลอด สรุปคือมันเข้ากับตัวผม" },
+        { "who": "Panel", "en": "Thank you. That's very clear.", "th": "ขอบคุณ ชัดเจนมาก" }
+      ],
+      "chunks": [
+        { "en": "[There are two main reasons].", "th": "มีเหตุผลหลักสองข้อ", "use": "บอกโครงก่อน กรรมการตามง่าย", "useEn": "Give the outline first. Easy to follow." },
+        { "en": "[First of all], ...", "th": "ข้อแรก...", "use": "เปิดข้อแรก", "useEn": "Open the first point.", "alt": ["The main reason is..."] },
+        { "en": "[For example], ...", "th": "ยกตัวอย่าง...", "use": "ตามด้วยเรื่องจริงสั้น ๆ ที่ตัวเองเคยทำ", "useEn": "Follow with a short real story of your own.", "alt": ["For instance, ..."] },
+        { "en": "[Secondly], ...", "th": "ข้อสอง...", "use": "ข้อถัดไป", "useEn": "The next point.", "alt": ["On top of that, ..."] },
+        { "en": "[In short], ...", "th": "สรุปสั้น ๆ คือ...", "use": "ปิดคำตอบให้กลับมาที่คำถาม", "useEn": "Close by coming back to the question.", "alt": ["So, overall, ..."] },
+        { "en": "[What I learned from that was]...", "th": "สิ่งที่ได้เรียนรู้จากเรื่องนั้นคือ...", "use": "จบเรื่องเล่าด้วยบทเรียน กรรมการชอบ", "useEn": "End a story with the lesson." },
+        { "en": "[Looking back], I would...", "th": "มองย้อนกลับไป ถ้าทำใหม่จะ...", "use": "ตอบคำถามเรื่องความผิดพลาด", "useEn": "For questions about mistakes." }
+      ]
+    },
+    {
+      "id": "wrap-up",
+      "title": "Wrapping up",
+      "th": "ถามกรรมการกลับ ขอบคุณ ลา",
+      "place": "office",
+      "cast": { "Panel": "f2", "You": "m2" },
+      "moods": ["happy", "curious", "happy", "happy", "happy", "happy"],
+      "scene": [
+        { "who": "Panel", "en": "Do you have any questions for us?", "th": "มีคำถามอะไรถามเราไหม" },
+        { "who": "You", "en": "Yes. What does a typical day look like for a cadet?", "th": "มีครับ นักเรียนการบินวันหนึ่งทำอะไรบ้าง" },
+        { "who": "Panel", "en": "Lots of ground school at first, then simulator sessions.", "th": "ช่วงแรกเรียนภาคพื้นเยอะ แล้วค่อยเข้าซิมูเลเตอร์" },
+        { "who": "You", "en": "That sounds great. What are the next steps in the process?", "th": "ฟังดูดีมาก ขั้นตอนต่อไปคืออะไรครับ" },
+        { "who": "Panel", "en": "We'll be in touch within two weeks.", "th": "จะติดต่อกลับภายในสองสัปดาห์" },
+        { "who": "You", "en": "Thank you for your time. I look forward to hearing from you.", "th": "ขอบคุณที่สละเวลาครับ รอฟังข่าวนะครับ" }
+      ],
+      "chunks": [
+        { "en": "Do you have [any questions for us]?", "th": "มีคำถามถามเราไหม", "use": "เตรียมคำถามไว้ 1-2 ข้อเสมอ อย่าตอบว่า No", "useEn": "Always have one or two ready.", "hear": true, "back": "Yes. What does a typical day look like for a cadet?" },
+        { "en": "What does [a typical day] look like?", "th": "วันหนึ่งทำอะไรบ้าง", "use": "คำถามกลับที่ปลอดภัยและแสดงความสนใจ", "useEn": "A safe question that shows interest." },
+        { "en": "What are [the next steps] in the process?", "th": "ขั้นตอนต่อไปคืออะไร", "use": "ถามตอนท้ายเสมอ", "useEn": "Ask at the end." },
+        { "en": "We'll [be in touch].", "th": "เราจะติดต่อกลับ", "use": "ได้ยินตอนจบ", "useEn": "What you'll hear at the end.", "hear": true, "back": "Great, thank you." },
+        { "en": "[Thank you for your time].", "th": "ขอบคุณที่สละเวลา", "use": "ขอบคุณตอนลา", "useEn": "Thank them as you leave." },
+        { "en": "I [look forward to hearing from you].", "th": "รอฟังข่าวนะครับ/คะ", "use": "ปิดท้ายแบบมืออาชีพ (look forward to + -ing)", "useEn": "A professional close (look forward to + -ing).", "avoid": "I look forward to hear from you." }
+      ]
+    }
+  ]
+}

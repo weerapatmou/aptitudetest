@@ -1,0 +1,308 @@
+{
+ "id": "home",
+ "title": "Home and daily routine",
+ "th": "บ้านและกิจวัตรประจำวัน",
+ "emoji": "⏰",
+ "cards": [
+  {
+   "id": "oversleep",
+   "word": "oversleep",
+   "pos": "verb",
+   "en": "I [overslept] and missed my bus.",
+   "def": "sleep longer than you planned",
+   "th": "ตื่นสาย นอนเพลิน",
+   "col": [
+    "oversleep by an hour",
+    "overslept again"
+   ],
+   "you": "When did you last oversleep?",
+   "jp": "寝坊",
+   "emoji": "😴"
+  },
+  {
+   "id": "hit-snooze",
+   "word": "hit snooze",
+   "pos": "phrase",
+   "en": "I [hit snooze] three times this morning.",
+   "def": "press the alarm button to sleep a few more minutes",
+   "th": "กดเลื่อนนาฬิกาปลุก",
+   "col": [
+    "hit the snooze button",
+    "snooze the alarm"
+   ],
+   "you": "How many times do you hit snooze?",
+   "jp": "目覚まし時計 止める",
+   "emoji": "⏰"
+  },
+  {
+   "id": "make-the-bed",
+   "word": "make the bed",
+   "pos": "phrase",
+   "en": "I always [make my bed] before breakfast.",
+   "def": "tidy the sheets and blankets after sleeping",
+   "th": "เก็บที่นอน",
+   "col": [
+    "make your bed",
+    "unmade bed"
+   ],
+   "you": "Do you make your bed every day?",
+   "jp": "ベッドメイキング",
+   "emoji": "🛏️"
+  },
+  {
+   "id": "brush-teeth",
+   "word": "brush your teeth",
+   "pos": "phrase",
+   "en": "Don't forget to [brush your teeth].",
+   "def": "clean your teeth with a toothbrush",
+   "th": "แปรงฟัน",
+   "col": [
+    "brush your teeth twice a day",
+    "electric toothbrush"
+   ],
+   "you": "When do you brush your teeth?",
+   "jp": "歯磨き",
+   "emoji": "🪥"
+  },
+  {
+   "id": "grab",
+   "word": "grab",
+   "pos": "verb",
+   "en": "I'll just [grab] a sandwich on the way.",
+   "def": "get something quickly",
+   "th": "คว้า ซื้อหรือหยิบแบบรีบ ๆ",
+   "col": [
+    "grab a coffee",
+    "grab a bite"
+   ],
+   "you": "What do you grab on your way to work?",
+   "jp": "朝ごはん 急ぐ",
+   "emoji": "🥪"
+  },
+  {
+   "id": "running-late",
+   "word": "be running late",
+   "pos": "phrase",
+   "en": "Sorry, I'm [running late]!",
+   "def": "going to arrive after the planned time",
+   "th": "กำลังจะไปสาย",
+   "col": [
+    "running a bit late",
+    "running ten minutes late"
+   ],
+   "you": "What do you say when you're running late?",
+   "jp": "遅刻 走る",
+   "emoji": "🏃"
+  },
+  {
+   "id": "rush",
+   "word": "rush",
+   "pos": "verb",
+   "en": "I had to [rush] to catch the train.",
+   "def": "move or do something very fast",
+   "th": "รีบ",
+   "col": [
+    "rush to work",
+    "in a rush"
+   ],
+   "you": "When did you last have to rush?",
+   "jp": "急ぐ 人",
+   "emoji": "💨"
+  },
+  {
+   "id": "get-dressed",
+   "word": "get dressed",
+   "pos": "phrase",
+   "en": "I [got dressed] in five minutes.",
+   "def": "put your clothes on",
+   "th": "แต่งตัว",
+   "col": [
+    "get dressed quickly",
+    "get dressed up"
+   ],
+   "you": "How long do you take to get dressed?",
+   "jp": "着替え",
+   "emoji": "👕"
+  },
+  {
+   "id": "iron",
+   "word": "iron",
+   "pos": "verb",
+   "en": "I need to [iron] my shirt for the interview.",
+   "def": "make clothes smooth with a hot iron",
+   "th": "รีดผ้า",
+   "col": [
+    "iron a shirt",
+    "ironing board"
+   ],
+   "you": "Do you iron your clothes?",
+   "jp": "アイロン",
+   "emoji": "👔"
+  },
+  {
+   "id": "pack-a-lunch",
+   "word": "pack a lunch",
+   "pos": "phrase",
+   "en": "I [packed a lunch] to save money.",
+   "def": "prepare food to take with you",
+   "th": "เตรียมข้าวกล่องไปกิน",
+   "col": [
+    "pack a lunch box",
+    "bring a packed lunch"
+   ],
+   "you": "Do you ever pack a lunch?",
+   "jp": "お弁当 作る",
+   "emoji": "🍱"
+  },
+  {
+   "id": "yawn",
+   "word": "yawn",
+   "pos": "verb",
+   "en": "He couldn't stop [yawning] in the meeting.",
+   "def": "open your mouth wide because you're tired",
+   "th": "หาว",
+   "col": [
+    "yawn loudly",
+    "try not to yawn"
+   ],
+   "you": "What makes you yawn?",
+   "jp": "あくび",
+   "emoji": "🥱"
+  },
+  {
+   "id": "stretch",
+   "word": "stretch",
+   "pos": "verb",
+   "en": "I [stretch] for five minutes after I wake up.",
+   "def": "make your body long to loosen your muscles",
+   "th": "ยืดเส้นยืดสาย",
+   "col": [
+    "stretch your legs",
+    "a good stretch"
+   ],
+   "you": "Do you stretch in the morning?",
+   "jp": "ストレッチ 朝",
+   "emoji": "🙆"
+  },
+  {
+   "id": "take-a-shower",
+   "word": "take a shower",
+   "pos": "phrase",
+   "en": "I [take a quick shower] every morning.",
+   "def": "wash your body under running water",
+   "th": "อาบน้ำฝักบัว",
+   "col": [
+    "take a quick shower",
+    "hot shower"
+   ],
+   "you": "Do you shower in the morning or at night?",
+   "jp": "シャワー",
+   "emoji": "🚿"
+  },
+  {
+   "id": "lock-the-door",
+   "word": "lock the door",
+   "pos": "phrase",
+   "en": "Did you [lock the door]?",
+   "def": "close the door with a key",
+   "th": "ล็อกประตู",
+   "col": [
+    "lock up",
+    "double-check the lock"
+   ],
+   "you": "Do you ever worry you didn't lock the door?",
+   "jp": "鍵 閉める",
+   "emoji": "🔑"
+  },
+  {
+   "id": "water-the-plants",
+   "word": "water the plants",
+   "pos": "phrase",
+   "en": "Can you [water the plants] while I'm away?",
+   "def": "give plants water",
+   "th": "รดน้ำต้นไม้",
+   "col": [
+    "water the garden",
+    "house plants"
+   ],
+   "you": "Do you have plants at home?",
+   "jp": "水やり",
+   "emoji": "🪴"
+  },
+  {
+   "id": "do-the-dishes",
+   "word": "do the dishes",
+   "pos": "phrase",
+   "en": "I'll [do the dishes] after dinner.",
+   "def": "wash the plates, cups and pans",
+   "th": "ล้างจาน",
+   "col": [
+    "do the washing-up",
+    "dirty dishes"
+   ],
+   "you": "Who does the dishes at your home?",
+   "jp": "皿洗い",
+   "emoji": "🍽️"
+  },
+  {
+   "id": "take-out-the-trash",
+   "word": "take out the trash",
+   "pos": "phrase",
+   "en": "It's your turn to [take out the trash].",
+   "def": "carry the rubbish outside",
+   "th": "เอาขยะไปทิ้ง",
+   "col": [
+    "take out the rubbish",
+    "trash day"
+   ],
+   "you": "Which day is trash day where you live?",
+   "jp": "ゴミ出し",
+   "emoji": "🗑️"
+  },
+  {
+   "id": "do-the-laundry",
+   "word": "do the laundry",
+   "pos": "phrase",
+   "en": "I [do the laundry] on Sundays.",
+   "def": "wash your clothes",
+   "th": "ซักผ้า",
+   "col": [
+    "do a load of laundry",
+    "laundry basket"
+   ],
+   "you": "When do you do your laundry?",
+   "jp": "洗濯",
+   "emoji": "🧺"
+  },
+  {
+   "id": "tidy-up",
+   "word": "tidy up",
+   "pos": "phrasal verb",
+   "en": "Let's [tidy up] before the guests arrive.",
+   "def": "put things back in their places",
+   "th": "เก็บของให้เรียบร้อย",
+   "col": [
+    "tidy up your room",
+    "neat and tidy"
+   ],
+   "you": "Is your room tidy right now?",
+   "jp": "片付け",
+   "emoji": "🧹"
+  },
+  {
+   "id": "sleep-in",
+   "word": "sleep in",
+   "pos": "phrasal verb",
+   "en": "It's Saturday, so I'm going to [sleep in].",
+   "def": "stay in bed late on purpose",
+   "th": "นอนตื่นสาย (ตั้งใจ)",
+   "col": [
+    "sleep in on weekends",
+    "have a lie-in"
+   ],
+   "you": "What time do you wake up when you sleep in?",
+   "jp": "休日 朝寝坊",
+   "emoji": "🛌"
+  }
+ ]
+}

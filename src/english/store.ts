@@ -155,3 +155,91 @@ export function logDaily(score: number, now = new Date()): DailyLog {
   writeJson(DAILY_KEY, log);
   return log;
 }
+
+// Accent for speech: American, British, Australian, or a mix of whichever are installed.
+const ACCENT_KEY = 'gg.accent';
+export type Accent = 'us' | 'gb' | 'au' | 'mix';
+const ACCENT_VALUES: Accent[] = ['us', 'gb', 'au', 'mix'];
+export function readAccent(): Accent {
+  try {
+    const v = window.localStorage.getItem(ACCENT_KEY) as Accent | null;
+    return v && ACCENT_VALUES.includes(v) ? v : 'us';
+  } catch {
+    return 'us';
+  }
+}
+export function setAccent(a: Accent) {
+  try {
+    window.localStorage.setItem(ACCENT_KEY, a);
+  } catch {
+    /* ignore */
+  }
+  emit();
+}
+export const useAccent = () => useSyncExternalStore(subscribe, readAccent, readAccent);
+
+/**
+ * Spaced review for Phrases (one record per situation) and Vocab (one per
+ * card), on the same 1/3/7/16/35-day boxes as the lessons, each in its own key.
+ */
+export const PHRASES_KEY = 'gg.phrases.v1';
+export const VOCAB_KEY = 'gg.vocab.v1';
+export type SrsKey = typeof PHRASES_KEY | typeof VOCAB_KEY;
+export type SrsBook = { items: Record<string, LessonRecord>; lastId?: string };
+
+export function loadBook(key: SrsKey): SrsBook {
+  const b = readJson<SrsBook>(key, { items: {} });
+  return b && typeof b === 'object' && b.items && typeof b.items === 'object' ? b : { items: {} };
+}
+
+/** How a review went: a score (80%+ moves up), or a flash-card grade. */
+export type Grade = number | 'good' | 'almost' | 'again';
+
+export function review(key: SrsKey, id: string, grade: Grade, now = new Date()): LessonRecord {
+  const b = loadBook(key);
+  const r: LessonRecord = { ...(b.items[id] ?? { box: 0, runs: 0 }) };
+  const pct = typeof grade === 'number' ? grade : grade === 'good' ? 100 : grade === 'almost' ? 60 : 0;
+  r.runs++;
+  r.best = Math.max(r.best ?? 0, pct);
+  r.last = pct;
+  // "almost" keeps the box (at least 1) and comes back tomorrow; below 80% otherwise restarts at box 1
+  r.box = pct >= 80 ? Math.min((r.box || 0) + 1, INTERVALS.length) : grade === 'almost' ? Math.max(1, r.box || 0) : 1;
+  const due = startOfDay(now);
+  due.setDate(due.getDate() + (grade === 'almost' ? 1 : INTERVALS[r.box - 1]));
+  r.due = ymd(due);
+  r.done = r.done ?? ymd(now);
+  b.items[id] = r;
+  b.lastId = id;
+  writeJson(key, b);
+  emit();
+  return r;
+}
+
+export function itemStatus(b: SrsBook, id: string, now = new Date()): Status {
+  const r = b.items[id];
+  if (!r) return 'new';
+  return r.due && r.due <= ymd(startOfDay(now)) ? 'due' : 'done';
+}
+
+const bookRaw: Partial<Record<SrsKey, string | null>> = {};
+const bookSnap: Partial<Record<SrsKey, SrsBook>> = {};
+function bookSnapshot(key: SrsKey): SrsBook {
+  let raw: string | null = null;
+  try {
+    raw = window.localStorage.getItem(key);
+  } catch {
+    /* ignore */
+  }
+  if (!(key in bookSnap) || raw !== bookRaw[key]) {
+    bookRaw[key] = raw;
+    bookSnap[key] = loadBook(key);
+  }
+  return bookSnap[key]!;
+}
+export function useBook(key: SrsKey): SrsBook {
+  return useSyncExternalStore(
+    subscribe,
+    () => bookSnapshot(key),
+    () => bookSnapshot(key),
+  );
+}

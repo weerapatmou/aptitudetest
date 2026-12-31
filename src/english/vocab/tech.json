@@ -1,0 +1,308 @@
+{
+ "id": "tech",
+ "title": "Phones and tech",
+ "th": "มือถือและเทคโนโลยี",
+ "emoji": "📱",
+ "cards": [
+  {
+   "id": "charge",
+   "word": "charge",
+   "pos": "verb",
+   "en": "I need to [charge] my phone.",
+   "def": "put power into a battery",
+   "th": "ชาร์จ",
+   "col": [
+    "charge your phone",
+    "charger"
+   ],
+   "you": "How often do you charge your phone?",
+   "jp": "充電",
+   "emoji": "🔌"
+  },
+  {
+   "id": "die",
+   "word": "die",
+   "pos": "verb",
+   "en": "My phone [died] in the middle of the call.",
+   "def": "stop working because the battery is empty",
+   "th": "แบตหมด ดับ",
+   "col": [
+    "my phone died",
+    "dead battery"
+   ],
+   "you": "When did your phone last die?",
+   "jp": "電池切れ スマホ",
+   "emoji": "🪫"
+  },
+  {
+   "id": "scroll",
+   "word": "scroll",
+   "pos": "verb",
+   "en": "I spent an hour [scrolling] on my phone.",
+   "def": "move through content on a screen",
+   "th": "ไถหน้าจอ",
+   "col": [
+    "scroll through",
+    "doomscrolling"
+   ],
+   "you": "What app do you scroll the most?",
+   "jp": "スマホ いじる",
+   "emoji": "📲"
+  },
+  {
+   "id": "mute",
+   "word": "mute",
+   "pos": "verb",
+   "en": "Can you [mute] yourself?",
+   "def": "turn the sound off",
+   "th": "ปิดเสียง",
+   "col": [
+    "mute the mic",
+    "you're on mute"
+   ],
+   "you": "Do you forget to unmute in calls?",
+   "jp": "ミュート",
+   "emoji": "🔇"
+  },
+  {
+   "id": "freeze",
+   "word": "freeze",
+   "pos": "verb",
+   "en": "My laptop [froze] again.",
+   "def": "stop moving or responding",
+   "th": "ค้าง",
+   "col": [
+    "the screen froze",
+    "frozen app"
+   ],
+   "you": "What do you do when your computer freezes?",
+   "jp": "パソコン フリーズ",
+   "emoji": "🧊"
+  },
+  {
+   "id": "back-up",
+   "word": "back up",
+   "pos": "phrasal verb",
+   "en": "Always [back up] your files.",
+   "def": "save an extra copy",
+   "th": "สำรองข้อมูล",
+   "col": [
+    "back up your photos",
+    "a backup"
+   ],
+   "you": "Do you back up your phone?",
+   "jp": "バックアップ",
+   "emoji": "💾"
+  },
+  {
+   "id": "log-in",
+   "word": "log in",
+   "pos": "phrasal verb",
+   "en": "I can't [log in] to my account.",
+   "def": "enter your name and password to start",
+   "th": "เข้าสู่ระบบ",
+   "col": [
+    "log in to",
+    "log out"
+   ],
+   "you": "How many accounts do you log in to every day?",
+   "jp": "ログイン",
+   "emoji": "🔐"
+  },
+  {
+   "id": "password",
+   "word": "password",
+   "pos": "noun",
+   "en": "I forgot my [password] again.",
+   "def": "a secret word to open an account",
+   "th": "รหัสผ่าน",
+   "col": [
+    "reset your password",
+    "strong password"
+   ],
+   "you": "How do you remember your passwords?",
+   "jp": "パスワード 忘れ",
+   "emoji": "🔑"
+  },
+  {
+   "id": "text",
+   "word": "text",
+   "pos": "verb",
+   "en": "I'll [text] you when I get there.",
+   "def": "send a message by phone",
+   "th": "ส่งข้อความ",
+   "col": [
+    "text someone",
+    "text back"
+   ],
+   "you": "Who do you text the most?",
+   "jp": "メッセージ 送る スマホ",
+   "emoji": "💬"
+  },
+  {
+   "id": "download",
+   "word": "download",
+   "pos": "verb",
+   "en": "It took ages to [download] the update.",
+   "def": "copy from the internet to your device",
+   "th": "ดาวน์โหลด",
+   "col": [
+    "download an app",
+    "slow download"
+   ],
+   "you": "What app did you download last?",
+   "jp": "ダウンロード",
+   "emoji": "⬇️"
+  },
+  {
+   "id": "update",
+   "word": "update",
+   "pos": "verb",
+   "en": "My phone is [updating], so I can't use it.",
+   "def": "install a newer version",
+   "th": "อัปเดต",
+   "col": [
+    "update the app",
+    "software update"
+   ],
+   "you": "Do you update your apps right away?",
+   "jp": "アップデート",
+   "emoji": "🔄"
+  },
+  {
+   "id": "restart",
+   "word": "restart",
+   "pos": "verb",
+   "en": "Have you tried [restarting] it?",
+   "def": "turn off and on again",
+   "th": "รีสตาร์ท เปิดใหม่",
+   "col": [
+    "restart your computer",
+    "turn it off and on"
+   ],
+   "you": "Does restarting usually fix your problems?",
+   "jp": "再起動",
+   "emoji": "🔁"
+  },
+  {
+   "id": "screenshot",
+   "word": "take a screenshot",
+   "pos": "phrase",
+   "en": "[Take a screenshot] and send it to me.",
+   "def": "save a picture of your screen",
+   "th": "แคปหน้าจอ",
+   "col": [
+    "take a screenshot",
+    "screen grab"
+   ],
+   "you": "What do you usually screenshot?",
+   "jp": "スクリーンショット",
+   "emoji": "📸"
+  },
+  {
+   "id": "plug-in",
+   "word": "plug in",
+   "pos": "phrasal verb",
+   "en": "Is the cable [plugged in]?",
+   "def": "connect to power or a device",
+   "th": "เสียบปลั๊ก",
+   "col": [
+    "plug in the charger",
+    "unplug"
+   ],
+   "you": "What's plugged in next to your bed?",
+   "jp": "コンセント 差し込む",
+   "emoji": "🔌"
+  },
+  {
+   "id": "signal",
+   "word": "signal",
+   "pos": "noun",
+   "en": "I have no [signal] here.",
+   "def": "the connection your phone gets",
+   "th": "สัญญาณ",
+   "col": [
+    "no signal",
+    "weak signal"
+   ],
+   "you": "Where is your signal bad?",
+   "jp": "電波 圏外",
+   "emoji": "📶"
+  },
+  {
+   "id": "share-screen",
+   "word": "share your screen",
+   "pos": "phrase",
+   "en": "Let me [share my screen].",
+   "def": "show your screen to others in a call",
+   "th": "แชร์หน้าจอ",
+   "col": [
+    "share your screen",
+    "stop sharing"
+   ],
+   "you": "What do you share in online meetings?",
+   "jp": "画面共有 オンライン会議",
+   "emoji": "🖥️"
+  },
+  {
+   "id": "type",
+   "word": "type",
+   "pos": "verb",
+   "en": "She [types] really fast.",
+   "def": "write with a keyboard",
+   "th": "พิมพ์ (คีย์บอร์ด)",
+   "col": [
+    "type fast",
+    "typo"
+   ],
+   "you": "How fast do you type?",
+   "jp": "タイピング",
+   "emoji": "⌨️"
+  },
+  {
+   "id": "selfie",
+   "word": "selfie",
+   "pos": "noun",
+   "en": "Let's take a [selfie]!",
+   "def": "a photo you take of yourself",
+   "th": "เซลฟี่",
+   "col": [
+    "take a selfie",
+    "selfie stick"
+   ],
+   "you": "Where did you take your last selfie?",
+   "jp": "自撮り",
+   "emoji": "🤳"
+  },
+  {
+   "id": "video-call",
+   "word": "video call",
+   "pos": "noun",
+   "en": "Let's do a [video call] tonight.",
+   "def": "a call where you see each other",
+   "th": "วิดีโอคอล",
+   "col": [
+    "make a video call",
+    "turn your camera on"
+   ],
+   "you": "Who do you video call most?",
+   "jp": "ビデオ通話",
+   "emoji": "📹"
+  },
+  {
+   "id": "delete",
+   "word": "delete",
+   "pos": "verb",
+   "en": "Oops, I [deleted] the file by mistake.",
+   "def": "remove something from a device",
+   "th": "ลบ",
+   "col": [
+    "delete a file",
+    "delete by mistake"
+   ],
+   "you": "What did you delete and regret?",
+   "jp": "削除 パソコン",
+   "emoji": "🗑️"
+  }
+ ]
+}

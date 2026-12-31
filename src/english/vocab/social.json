@@ -1,0 +1,308 @@
+{
+ "id": "social",
+ "title": "Friends and social life",
+ "th": "เพื่อนและสังคม",
+ "emoji": "🎉",
+ "cards": [
+  {
+   "id": "hang-out",
+   "word": "hang out",
+   "pos": "phrasal verb",
+   "en": "Do you want to [hang out] this weekend?",
+   "def": "spend time with friends, relaxing",
+   "th": "ไปเที่ยวเล่น ใช้เวลาด้วยกัน",
+   "col": [
+    "hang out with friends",
+    "a place to hang out"
+   ],
+   "you": "Where do you hang out with friends?",
+   "jp": "友達 遊ぶ",
+   "emoji": "🛋️"
+  },
+  {
+   "id": "show-up",
+   "word": "show up",
+   "pos": "phrasal verb",
+   "en": "He didn't [show up] to the party.",
+   "def": "arrive where you are expected",
+   "th": "มาปรากฏตัว มาตามนัด",
+   "col": [
+    "show up late",
+    "didn't show up"
+   ],
+   "you": "What do you do when friends don't show up?",
+   "jp": "来ない 待つ",
+   "emoji": "⌛"
+  },
+  {
+   "id": "bail",
+   "word": "bail",
+   "pos": "verb",
+   "en": "Sorry, I have to [bail] tonight.",
+   "def": "cancel plans at the last minute (casual)",
+   "th": "เบี้ยวนัด ยกเลิกกะทันหัน",
+   "col": [
+    "bail on someone",
+    "last-minute cancel"
+   ],
+   "you": "Have you ever bailed on a plan?",
+   "jp": "ドタキャン",
+   "emoji": "🙅"
+  },
+  {
+   "id": "rain-check",
+   "word": "rain check",
+   "pos": "noun",
+   "en": "I'm busy tonight. Can I take a [rain check]?",
+   "def": "say no now but suggest another time",
+   "th": "ขอเลื่อนไปคราวหน้า",
+   "col": [
+    "take a rain check",
+    "maybe next time"
+   ],
+   "you": "How do you say no politely?",
+   "jp": "断る 謝る",
+   "emoji": "🌧️"
+  },
+  {
+   "id": "invite",
+   "word": "invite",
+   "pos": "verb",
+   "en": "Thanks for [inviting] me!",
+   "def": "ask someone to come",
+   "th": "ชวน เชิญ",
+   "col": [
+    "invite someone over",
+    "an invitation"
+   ],
+   "you": "Who did you last invite to your home?",
+   "jp": "招待",
+   "emoji": "💌"
+  },
+  {
+   "id": "host",
+   "word": "host",
+   "pos": "verb",
+   "en": "Who's [hosting] the party this year?",
+   "def": "have guests at your place",
+   "th": "เป็นเจ้าภาพ",
+   "col": [
+    "host a party",
+    "the host"
+   ],
+   "you": "Do you like hosting?",
+   "jp": "ホームパーティー",
+   "emoji": "🏡"
+  },
+  {
+   "id": "toast",
+   "word": "toast",
+   "pos": "noun",
+   "en": "Let's make a [toast]!",
+   "def": "lift glasses and drink to celebrate someone",
+   "th": "การชนแก้ว ดื่มอวยพร",
+   "col": [
+    "make a toast",
+    "cheers"
+   ],
+   "you": "Who would you make a toast to?",
+   "jp": "乾杯",
+   "emoji": "🥂"
+  },
+  {
+   "id": "cheer-up",
+   "word": "cheer up",
+   "pos": "phrasal verb",
+   "en": "This will [cheer you up].",
+   "def": "make someone feel happier",
+   "th": "ทำให้อารมณ์ดีขึ้น",
+   "col": [
+    "cheer someone up",
+    "cheer up!"
+   ],
+   "you": "What cheers you up?",
+   "jp": "励ます",
+   "emoji": "🌻"
+  },
+  {
+   "id": "get-along",
+   "word": "get along",
+   "pos": "phrasal verb",
+   "en": "We [get along] really well.",
+   "def": "have a friendly relationship",
+   "th": "เข้ากันได้ดี",
+   "col": [
+    "get along with",
+    "get on well (UK)"
+   ],
+   "you": "Who do you get along with best?",
+   "jp": "仲良し",
+   "emoji": "🤜"
+  },
+  {
+   "id": "make-friends",
+   "word": "make friends",
+   "pos": "phrase",
+   "en": "It's hard to [make friends] in a new city.",
+   "def": "start new friendships",
+   "th": "หาเพื่อนใหม่ ผูกมิตร",
+   "col": [
+    "make new friends",
+    "make friends with"
+   ],
+   "you": "How do adults make friends?",
+   "jp": "友達 作る",
+   "emoji": "🫶"
+  },
+  {
+   "id": "introduce",
+   "word": "introduce",
+   "pos": "verb",
+   "en": "Let me [introduce] you to my friend.",
+   "def": "help two people meet",
+   "th": "แนะนำให้รู้จัก",
+   "col": [
+    "introduce yourself",
+    "introduce someone to"
+   ],
+   "you": "How do you introduce yourself?",
+   "jp": "紹介",
+   "emoji": "🙋"
+  },
+  {
+   "id": "celebrate",
+   "word": "celebrate",
+   "pos": "verb",
+   "en": "Let's [celebrate] your birthday!",
+   "def": "do something fun for a special day",
+   "th": "ฉลอง",
+   "col": [
+    "celebrate a birthday",
+    "celebration"
+   ],
+   "you": "How do you celebrate your birthday?",
+   "jp": "お祝い",
+   "emoji": "🎂"
+  },
+  {
+   "id": "gossip",
+   "word": "gossip",
+   "pos": "verb",
+   "en": "Stop [gossiping] about her.",
+   "def": "talk about other people's private lives",
+   "th": "นินทา",
+   "col": [
+    "gossip about",
+    "office gossip"
+   ],
+   "you": "Is there a lot of gossip where you work?",
+   "jp": "噂話",
+   "emoji": "🗣️"
+  },
+  {
+   "id": "small-talk",
+   "word": "small talk",
+   "pos": "noun",
+   "en": "I'm not good at [small talk].",
+   "def": "light, polite chat about easy topics",
+   "th": "คุยเล่นทั่วไป",
+   "col": [
+    "make small talk",
+    "chit-chat"
+   ],
+   "you": "What's your go-to small talk topic?",
+   "jp": "世間話",
+   "emoji": "💬"
+  },
+  {
+   "id": "keep-in-touch",
+   "word": "keep in touch",
+   "pos": "phrase",
+   "en": "Let's [keep in touch]!",
+   "def": "keep contacting each other",
+   "th": "ติดต่อกันไว้",
+   "col": [
+    "stay in touch",
+    "lose touch"
+   ],
+   "you": "Who do you keep in touch with from school?",
+   "jp": "連絡 取り合う",
+   "emoji": "📞"
+  },
+  {
+   "id": "run-into",
+   "word": "run into",
+   "pos": "phrasal verb",
+   "en": "I [ran into] my old teacher at the mall.",
+   "def": "meet someone by chance",
+   "th": "บังเอิญเจอ",
+   "col": [
+    "run into someone",
+    "bump into"
+   ],
+   "you": "Who did you last run into?",
+   "jp": "偶然 会う",
+   "emoji": "😮"
+  },
+  {
+   "id": "treat",
+   "word": "treat",
+   "pos": "noun",
+   "en": "Dinner's on me. My [treat].",
+   "def": "you pay for someone else",
+   "th": "เลี้ยง (ฉันจ่ายเอง)",
+   "col": [
+    "my treat",
+    "treat someone to"
+   ],
+   "you": "Who did you last treat to dinner?",
+   "jp": "おごる",
+   "emoji": "💸"
+  },
+  {
+   "id": "dress-up",
+   "word": "dress up",
+   "pos": "phrasal verb",
+   "en": "We have to [dress up] for the wedding.",
+   "def": "wear smart or special clothes",
+   "th": "แต่งตัวเต็มยศ แต่งหล่อแต่งสวย",
+   "col": [
+    "dress up for",
+    "dress code"
+   ],
+   "you": "When do you dress up?",
+   "jp": "正装 おしゃれ",
+   "emoji": "👗"
+  },
+  {
+   "id": "wave",
+   "word": "wave",
+   "pos": "verb",
+   "en": "She [waved] at me from across the street.",
+   "def": "move your hand to say hello or goodbye",
+   "th": "โบกมือ",
+   "col": [
+    "wave hello",
+    "wave goodbye"
+   ],
+   "you": "Who waves at you every day?",
+   "jp": "手を振る",
+   "emoji": "👋"
+  },
+  {
+   "id": "hug",
+   "word": "hug",
+   "pos": "verb",
+   "en": "They [hugged] at the airport.",
+   "def": "hold someone in your arms",
+   "th": "กอด",
+   "col": [
+    "give someone a hug",
+    "a big hug"
+   ],
+   "you": "Who do you hug when you say goodbye?",
+   "jp": "ハグ",
+   "emoji": "🤗"
+  }
+ ]
+}

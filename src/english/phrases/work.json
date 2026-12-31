@@ -1,0 +1,110 @@
+{
+  "id": "work",
+  "title": "Work",
+  "th": "ที่ทำงาน ประชุม โทร",
+  "situations": [
+    {
+      "id": "meetings",
+      "title": "In a meeting",
+      "th": "เข้าประชุมสาย ขอให้อธิบาย แย้งอย่างสุภาพ ขอกลับไปตอบทีหลัง",
+      "place": "meeting",
+      "cast": { "You": "m2", "Lead": "f2", "Dan": "m4" },
+      "moods": ["sorry", "happy", "thinking", "neutral", "thinking", "neutral", "happy"],
+      "scene": [
+        { "who": "You", "en": "Sorry I'm late. Did I miss anything?", "th": "ขอโทษที่มาสาย พลาดอะไรไปไหม" },
+        { "who": "Lead", "en": "No worries, we just started. We're moving the launch to May.", "th": "ไม่เป็นไร เพิ่งเริ่ม เรากำลังเลื่อนเปิดตัวไปพฤษภาคม" },
+        { "who": "You", "en": "Just to clarify, is that the whole project or just phase one?", "th": "ขอถามให้ชัด ทั้งโปรเจกต์หรือแค่เฟสแรก" },
+        { "who": "Lead", "en": "Just phase one.", "th": "แค่เฟสแรก" },
+        { "who": "Dan", "en": "I think we should cut the testing time.", "th": "ผมว่าเราควรตัดเวลาทดสอบลง" },
+        { "who": "You", "en": "I see your point, but I'm worried about quality.", "th": "เข้าใจประเด็น แต่ห่วงเรื่องคุณภาพ" },
+        { "who": "Lead", "en": "Good point. Can you get back to me on the numbers?", "th": "ดีเลย ช่วยกลับมาบอกตัวเลขทีหลังได้ไหม" }
+      ],
+      "chunks": [
+        { "en": "Sorry I'm late. [Did I miss anything]?", "th": "ขอโทษที่มาสาย พลาดอะไรไปไหม", "use": "เข้าห้องประชุมสาย", "useEn": "Joining a meeting late.", "avoid": "Sorry for late." },
+        { "en": "[Just to clarify], is that phase one?", "th": "ขอถามให้ชัด หมายถึงเฟสแรกใช่ไหม", "use": "ถามให้ชัดโดยไม่ดูเหมือนไม่เข้าใจ", "useEn": "Check details without sounding lost.", "alt": ["Just to make sure I understand..."] },
+        { "en": "Could you [walk me through] that again?", "th": "ช่วยอธิบายทีละขั้นอีกรอบได้ไหม", "use": "walk through = อธิบายทีละขั้น", "useEn": "Walk through = explain step by step.", "alt": ["Could you go over that again?"] },
+        { "en": "I [see your point], but...", "th": "เข้าใจประเด็นนะ แต่...", "use": "แย้งอย่างสุภาพ รับก่อนแล้วค่อยแย้ง", "useEn": "Disagree politely: acknowledge first.", "alt": ["That's a fair point, but...", "I'm not sure I agree."], "avoid": "No, you are wrong." },
+        { "en": "Can we [circle back to] that later?", "th": "ไว้ค่อยกลับมาคุยเรื่องนี้ทีหลังได้ไหม", "use": "เลื่อนหัวข้อไว้ก่อน", "useEn": "Park a topic for later." },
+        { "en": "Let me [get back to you] on that.", "th": "ขอไปเช็คแล้วจะกลับมาบอก", "use": "ไม่รู้คำตอบตอนนั้น ไม่ต้องเดา", "useEn": "When you don't know yet. Don't guess.", "alt": ["I'll check and let you know."] },
+        { "en": "[Good point].", "th": "ประเด็นดี", "use": "ชมความเห็นคนอื่นสั้น ๆ", "useEn": "Short praise for someone's idea." },
+        { "en": "So, [to sum up]...", "th": "สรุปคือ...", "use": "สรุปตอนท้ายประชุม", "useEn": "Wrap up at the end.", "alt": ["So, the next steps are..."] }
+      ]
+    },
+    {
+      "id": "calls",
+      "title": "Calls and video calls",
+      "th": "โทรศัพท์ วิดีโอคอล สัญญาณไม่ดี ปิดไมค์ลืมเปิด",
+      "place": "phone",
+      "cast": { "You": "f1", "Alex": "m1" },
+      "moods": ["curious", "neutral", "laugh", "neutral", "sorry", "happy"],
+      "scene": [
+        { "who": "You", "en": "Hi Alex, can you hear me okay?", "th": "สวัสดีอเล็กซ์ ได้ยินชัดไหม" },
+        { "who": "Alex", "en": "Hello? Hello?", "th": "(อเล็กซ์พูดอยู่ แต่ฝั่งนี้ไม่ได้ยิน)" },
+        { "who": "You", "en": "I think you're on mute.", "th": "คิดว่าคุณปิดไมค์อยู่" },
+        { "who": "Alex", "en": "Oops! How about now? You're breaking up a bit.", "th": "อุ๊ย ตอนนี้ล่ะ เสียงคุณขาด ๆ หาย ๆ" },
+        { "who": "You", "en": "Sorry, my connection's bad. Can I call you back in five?", "th": "ขอโทษ สัญญาณไม่ดี เดี๋ยวโทรกลับในห้านาทีได้ไหม" },
+        { "who": "Alex", "en": "Sure, talk soon.", "th": "ได้ เดี๋ยวคุยกัน" }
+      ],
+      "chunks": [
+        { "en": "Can you [hear me okay]?", "th": "ได้ยินชัดไหม", "use": "เริ่มคอล เช็คเสียง", "useEn": "Check audio at the start." },
+        { "en": "I think [you're on mute].", "th": "คิดว่าคุณปิดไมค์อยู่", "use": "ประโยคที่ได้ใช้ทุกสัปดาห์", "useEn": "You'll use it every week." },
+        { "en": "You're [breaking up] a bit.", "th": "เสียงขาด ๆ หาย ๆ", "use": "สัญญาณไม่ดี", "useEn": "Bad connection.", "alt": ["You froze for a second."] },
+        { "en": "Can I [call you back] in five?", "th": "ขอโทรกลับในห้านาทีได้ไหม", "use": "in five = ในห้านาที", "useEn": "\"In five\" = in five minutes." },
+        { "en": "Sorry, [go ahead].", "th": "ขอโทษ เชิญพูดก่อนเลย", "use": "พูดชนกันในคอล ให้อีกฝ่ายพูดก่อน", "useEn": "When you both talk at once.", "alt": ["Sorry, you first."] },
+        { "en": "Can you [see my screen]?", "th": "เห็นหน้าจอฉันไหม", "use": "แชร์จอ", "useEn": "When screen sharing." },
+        { "en": "Hi, this is Mia [calling from] ABC.", "th": "สวัสดีค่ะ มีอาจากบริษัท ABC โทรมาค่ะ", "use": "แนะนำตัวตอนโทร", "useEn": "Introduce yourself on the phone.", "avoid": "I am Mia speaking." },
+        { "en": "Could you [hold on] a moment?", "th": "รอสักครู่ได้ไหม", "use": "ให้ปลายสายรอ", "useEn": "Ask someone to wait.", "alt": ["Bear with me a second."] }
+      ]
+    },
+    {
+      "id": "help",
+      "title": "Asking for help and deadlines",
+      "th": "ขอความช่วยเหลือ บอกว่างานช้า ถามกำหนดส่ง",
+      "place": "office",
+      "cast": { "You": "m3", "Jen": "f3" },
+      "moods": ["curious", "happy", "sorry", "thinking", "neutral", "happy"],
+      "scene": [
+        { "who": "You", "en": "Hey Jen, do you have a minute?", "th": "เจน ว่างสักนาทีไหม" },
+        { "who": "Jen", "en": "Sure, what's up?", "th": "ได้สิ มีอะไร" },
+        { "who": "You", "en": "I'm running a bit behind on the report. Could you give me a hand with the charts?", "th": "รายงานผมช้านิดหน่อย ช่วยทำกราฟหน่อยได้ไหม" },
+        { "who": "Jen", "en": "I can, but not until this afternoon. When do you need it by?", "th": "ได้ แต่ต้องบ่ายนะ ต้องใช้ภายในเมื่อไร" },
+        { "who": "You", "en": "Friday at the latest.", "th": "อย่างช้าวันศุกร์" },
+        { "who": "Jen", "en": "No problem. I'll keep you posted.", "th": "ไม่มีปัญหา จะอัปเดตเรื่อย ๆ" }
+      ],
+      "chunks": [
+        { "en": "Do you [have a minute]?", "th": "ว่างสักนาทีไหม", "use": "ก่อนขอคุยกับคนที่ทำงานอยู่", "useEn": "Before interrupting someone.", "alt": ["Got a sec?"] },
+        { "en": "Could you [give me a hand] with this?", "th": "ช่วยหน่อยได้ไหม", "use": "give a hand = ช่วย (เป็นกันเอง)", "useEn": "Give a hand = help (casual).", "avoid": "Can you help me this?" },
+        { "en": "I'm [running a bit behind] on the report.", "th": "รายงานช้ากว่ากำหนดนิดหน่อย", "use": "บอกว่างานช้าแบบไม่ดราม่า", "useEn": "Say you're late without drama.", "alt": ["I'm behind schedule on the report."] },
+        { "en": "When do you [need it by]?", "th": "ต้องใช้ภายในเมื่อไร", "use": "by = ภายใน (deadline)", "useEn": "\"By\" = no later than.", "alt": ["What's the deadline?"] },
+        { "en": "Friday [at the latest].", "th": "อย่างช้าวันศุกร์", "use": "กำหนดเวลาสุดท้าย", "useEn": "The final limit." },
+        { "en": "I'll [keep you posted].", "th": "จะอัปเดตให้รู้เรื่อย ๆ", "use": "สัญญาว่าจะแจ้งความคืบหน้า", "useEn": "Promise updates.", "alt": ["I'll let you know how it goes."] },
+        { "en": "[I'm on it].", "th": "กำลังจัดการอยู่", "use": "รับงานทันที ฟังมืออาชีพ", "useEn": "You're handling it now." }
+      ]
+    },
+    {
+      "id": "first-day",
+      "title": "Meeting new colleagues",
+      "th": "แนะนำตัววันแรก จำชื่อไม่ได้ ถามเรื่องงาน",
+      "place": "office",
+      "cast": { "You": "f4", "Ben": "m2" },
+      "moods": ["happy", "happy", "sorry", "laugh", "curious", "happy"],
+      "scene": [
+        { "who": "You", "en": "Hi, I'm Ploy. I just joined the team.", "th": "สวัสดีค่ะ พลอยค่ะ เพิ่งเข้าทีม" },
+        { "who": "Ben", "en": "Welcome aboard! I'm Ben. Nice to meet you.", "th": "ยินดีต้อนรับ ผมเบน ยินดีที่ได้รู้จัก" },
+        { "who": "You", "en": "Nice to meet you too. Sorry, what was your name again?", "th": "ยินดีที่ได้รู้จักเช่นกัน ขอโทษนะ ชื่ออะไรนะคะ" },
+        { "who": "Ben", "en": "Ben! Don't worry, it happens.", "th": "เบน ไม่ต้องห่วง เป็นเรื่องปกติ" },
+        { "who": "You", "en": "So, what do you do here?", "th": "แล้วทำตำแหน่งอะไรคะ" },
+        { "who": "Ben", "en": "I'm in charge of scheduling. Let me know if you need anything.", "th": "ดูแลเรื่องตารางงาน มีอะไรบอกได้นะ" }
+      ],
+      "chunks": [
+        { "en": "Hi, I'm Ploy. I [just joined] the team.", "th": "สวัสดี พลอย เพิ่งเข้าทีม", "use": "แนะนำตัวสั้น ๆ วันแรก", "useEn": "A short intro on day one.", "avoid": "My name is Ploy. I am new staff." },
+        { "en": "[Nice to meet you].", "th": "ยินดีที่ได้รู้จัก", "use": "เจอครั้งแรก ครั้งต่อไปใช้ Nice to see you", "useEn": "First time only. After that: \"Nice to see you.\"" },
+        { "en": "Sorry, what was your [name again]?", "th": "ขอโทษ ชื่ออะไรนะ", "use": "ลืมชื่อ ถามได้ ไม่เสียมารยาท", "useEn": "Forgot their name? It's fine to ask." },
+        { "en": "So, [what do you do] here?", "th": "ทำตำแหน่งอะไร", "use": "ถามงานของเขา", "useEn": "Ask about their role.", "avoid": "What is your position?" },
+        { "en": "I'm [in charge of] scheduling.", "th": "ดูแลเรื่องตารางงาน", "use": "บอกหน้าที่ตัวเอง", "useEn": "Say what you're responsible for.", "alt": ["I look after scheduling."] },
+        { "en": "[Let me know if] you need anything.", "th": "ถ้าต้องการอะไรบอกได้นะ", "use": "เสนอความช่วยเหลือ", "useEn": "Offer help.", "hear": true, "back": "Thanks, I appreciate it." },
+        { "en": "[Welcome aboard]!", "th": "ยินดีต้อนรับเข้าทีม", "use": "ต้อนรับคนใหม่ (aboard = บนเรือ/เครื่องบิน)", "useEn": "Welcome a new member.", "hear": true, "back": "Thanks! Happy to be here." }
+      ]
+    }
+  ]
+}

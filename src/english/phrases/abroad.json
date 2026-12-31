@@ -1,0 +1,108 @@
+{
+  "id": "abroad",
+  "title": "Life abroad",
+  "th": "ชีวิตต่างประเทศ เพื่อนฝรั่ง",
+  "situations": [
+    {
+      "id": "plans",
+      "title": "Making and changing plans",
+      "th": "ชวนเพื่อน นัดเวลา บอกว่าจะสาย ขอเลื่อนนัด",
+      "place": "phone",
+      "cast": { "Jake": "m3", "You": "f1" },
+      "moods": ["excited", "happy", "happy", "sorry", "sorry", "happy"],
+      "scene": [
+        { "who": "Jake", "en": "Hey, are you free this weekend? Want to grab a bite?", "th": "สุดสัปดาห์นี้ว่างไหม ไปหาอะไรกินกัน" },
+        { "who": "You", "en": "Sure! How about Saturday around seven?", "th": "ได้สิ วันเสาร์ราวทุ่มนึงดีไหม" },
+        { "who": "Jake", "en": "Works for me. See you then!", "th": "ได้เลย เจอกัน" },
+        { "who": "You", "en": "Hey, I'm so sorry. I'm running ten minutes late.", "th": "ขอโทษมาก จะไปสายสิบนาที" },
+        { "who": "You", "en": "Actually, something came up. Can I take a rain check? Maybe Sunday?", "th": "ที่จริงมีธุระด่วน ขอเลื่อนได้ไหม วันอาทิตย์ดีไหม" },
+        { "who": "Jake", "en": "No worries. Sunday works.", "th": "ไม่เป็นไร วันอาทิตย์ได้" }
+      ],
+      "chunks": [
+        { "en": "Are you [free this weekend]?", "th": "สุดสัปดาห์นี้ว่างไหม", "use": "ชวนก่อน ยังไม่บอกว่าไปไหน", "useEn": "Ask before saying the plan.", "avoid": "You are free or not this weekend?" },
+        { "en": "Want to [grab a bite]?", "th": "ไปหาอะไรกินกันไหม", "use": "grab a bite / grab a coffee = ไปกินอะไรเล็ก ๆ แบบชิล", "useEn": "A casual invite to eat.", "alt": ["Want to grab a coffee?"] },
+        { "en": "[How about] Saturday around seven?", "th": "วันเสาร์ราวทุ่มนึงดีไหม", "use": "เสนอวันเวลา", "useEn": "Suggest a time." },
+        { "en": "[Works for me].", "th": "ได้เลย / สะดวก", "use": "ตอบรับเวลานัด", "useEn": "Accept a time.", "alt": ["Sounds good."] },
+        { "en": "I'm [running ten minutes late].", "th": "จะไปสายสิบนาที", "use": "แจ้งล่วงหน้าว่าจะสาย มารยาทสำคัญมาก", "useEn": "Warn them early.", "avoid": "I will late 10 minutes." },
+        { "en": "Something [came up].", "th": "มีธุระด่วน", "use": "ยกเลิกโดยไม่ต้องอธิบายละเอียด", "useEn": "Cancel without details." },
+        { "en": "Can I [take a rain check]?", "th": "ขอเลื่อนไปก่อนได้ไหม", "use": "ปฏิเสธตอนนี้แต่ยังอยากไปครั้งหน้า", "useEn": "Say no for now, but you still want to go another time." }
+      ]
+    },
+    {
+      "id": "shopping",
+      "title": "Shopping",
+      "th": "ดูของ ลองเสื้อ ถามไซซ์ เปลี่ยน/คืนของ",
+      "place": "shop",
+      "cast": { "Staff": "f5", "You": "m1" },
+      "moods": ["happy", "neutral", "happy", "curious", "happy", "curious", "happy"],
+      "scene": [
+        { "who": "Staff", "en": "Hi, can I help you find anything?", "th": "สวัสดีค่ะ ให้ช่วยหาอะไรไหมคะ" },
+        { "who": "You", "en": "I'm just looking, thanks.", "th": "ดูเฉย ๆ ครับ ขอบคุณ" },
+        { "who": "Staff", "en": "No problem. Let me know if you need anything.", "th": "ได้ค่ะ ต้องการอะไรบอกได้นะคะ" },
+        { "who": "You", "en": "Actually, do you have this in a medium?", "th": "จริง ๆ แล้ว ตัวนี้มีไซซ์ M ไหม" },
+        { "who": "Staff", "en": "Yes, here you go. The fitting rooms are over there.", "th": "มีค่ะ นี่ค่ะ ห้องลองอยู่ทางนั้น" },
+        { "who": "You", "en": "Thanks. Can I return it if it doesn't fit?", "th": "ขอบคุณ ถ้าใส่ไม่ได้คืนได้ไหม" },
+        { "who": "Staff", "en": "Sure, within thirty days with the receipt.", "th": "ได้ค่ะ ภายในสามสิบวันพร้อมใบเสร็จ" }
+      ],
+      "chunks": [
+        { "en": "Can I [help you find] anything?", "th": "ให้ช่วยหาอะไรไหม", "use": "พนักงานทักแทบทุกร้าน", "useEn": "What staff say in almost every shop.", "hear": true, "back": "I'm just looking, thanks." },
+        { "en": "I'm [just looking], thanks.", "th": "ดูเฉย ๆ ขอบคุณ", "use": "ปฏิเสธอย่างสุภาพ", "useEn": "A polite no thanks.", "alt": ["Just browsing, thanks."] },
+        { "en": "Do you have this [in a medium]?", "th": "ตัวนี้มีไซซ์ M ไหม", "use": "in + ไซซ์/สี: in black, in a size 9", "useEn": "In + size/colour: in black, in a size 9.", "avoid": "Have size M?" },
+        { "en": "Can I [try this on]?", "th": "ขอลองได้ไหม", "use": "try on = ลองสวม", "useEn": "Try on = put on to test." },
+        { "en": "It's [a bit too tight].", "th": "คับไปหน่อย", "use": "too tight / too loose / too long", "useEn": "Too tight, too loose, too long." },
+        { "en": "Can I [return it] if it doesn't fit?", "th": "ถ้าใส่ไม่ได้คืนได้ไหม", "use": "return = คืน / exchange = เปลี่ยน", "useEn": "Return vs exchange." },
+        { "en": "[I'll take it].", "th": "เอาอันนี้", "use": "ตัดสินใจซื้อ", "useEn": "You decide to buy." }
+      ]
+    },
+    {
+      "id": "health",
+      "title": "Pharmacy and doctor",
+      "th": "บอกอาการ ซื้อยา ถามวิธีกินยา",
+      "place": "shop",
+      "cast": { "You": "f3", "Pharmacist": "od" },
+      "moods": ["worried", "curious", "sorry", "neutral", "curious", "happy"],
+      "scene": [
+        { "who": "You", "en": "Hi, I think I'm coming down with something.", "th": "สวัสดีค่ะ คิดว่ากำลังจะป่วย" },
+        { "who": "Pharmacist", "en": "What are your symptoms?", "th": "มีอาการอะไรบ้าง" },
+        { "who": "You", "en": "I've got a sore throat, and I've had a fever since last night.", "th": "เจ็บคอ แล้วก็มีไข้ตั้งแต่เมื่อคืน" },
+        { "who": "Pharmacist", "en": "Try these. Take two tablets every six hours.", "th": "ลองนี่ กินสองเม็ดทุกหกชั่วโมง" },
+        { "who": "You", "en": "Should I take them with food?", "th": "ต้องกินพร้อมอาหารไหม" },
+        { "who": "Pharmacist", "en": "Yes, after meals. And get plenty of rest.", "th": "ใช่ หลังอาหาร แล้วพักผ่อนเยอะ ๆ" }
+      ],
+      "chunks": [
+        { "en": "I think I'm [coming down with] something.", "th": "คิดว่ากำลังจะป่วย", "use": "รู้สึกไม่ค่อยดี เหมือนจะไม่สบาย", "useEn": "You feel a cold starting." },
+        { "en": "I've got a [sore throat].", "th": "เจ็บคอ", "use": "I've got a headache / a runny nose / a cough", "useEn": "Also: a headache, a runny nose, a cough." },
+        { "en": "I've had a fever [since last night].", "th": "มีไข้ตั้งแต่เมื่อคืน", "use": "I've had + since/for บอกว่าเป็นมานานแค่ไหน", "useEn": "I've had + since/for = how long.", "avoid": "I have fever from last night." },
+        { "en": "What are your [symptoms]?", "th": "มีอาการอะไรบ้าง", "use": "ได้ยินที่ร้านยา/หมอ", "useEn": "What a pharmacist or doctor asks.", "hear": true, "back": "I've got a sore throat and a fever." },
+        { "en": "Should I take them [with food]?", "th": "ต้องกินพร้อมอาหารไหม", "use": "ถามวิธีกินยา", "useEn": "Ask how to take it." },
+        { "en": "Do I need [a prescription] for this?", "th": "ต้องมีใบสั่งยาไหม", "use": "บางประเทศยาบางตัวต้องมีใบสั่ง", "useEn": "Some medicine needs one." },
+        { "en": "I'm [allergic to] penicillin.", "th": "แพ้เพนิซิลลิน", "use": "บอกเสมอถ้าแพ้ยา", "useEn": "Always say this if it's true." }
+      ]
+    },
+    {
+      "id": "party",
+      "title": "At a party",
+      "th": "เจอคนใหม่ในปาร์ตี้ ชวนคุย ขอตัวกลับ",
+      "place": "party",
+      "cast": { "Emma": "f5", "You": "m2", "Liam": "m3" },
+      "moods": ["happy", "happy", "curious", "laugh", "happy", "sorry"],
+      "scene": [
+        { "who": "Emma", "en": "Hi, I don't think we've met. I'm Emma.", "th": "สวัสดี คิดว่าเรายังไม่เคยเจอกัน ฉันเอ็มม่า" },
+        { "who": "You", "en": "Hi Emma, I'm Ton. How do you know Liam?", "th": "สวัสดีเอ็มม่า ผมต้น รู้จักลีอามยังไง" },
+        { "who": "Emma", "en": "We used to work together. What about you?", "th": "เคยทำงานด้วยกัน แล้วคุณล่ะ" },
+        { "who": "Liam", "en": "He's my flatmate! Help yourself to drinks, by the way.", "th": "เขาเป็นรูมเมทผมเอง อ้อ เครื่องดื่มหยิบเองได้เลยนะ" },
+        { "who": "You", "en": "Thanks! This is great.", "th": "ขอบคุณ สนุกมาก" },
+        { "who": "You", "en": "Well, I'd better head off. Thanks for having me!", "th": "ขอตัวกลับก่อนนะ ขอบคุณที่ชวน" }
+      ],
+      "chunks": [
+        { "en": "Hi, I don't think [we've met].", "th": "สวัสดี คิดว่ายังไม่เคยเจอกัน", "use": "เปิดคุยกับคนแปลกหน้าในงาน", "useEn": "Start talking to someone new." },
+        { "en": "How do you [know] Liam?", "th": "รู้จักลีอามยังไง", "use": "คำถามเปิดคุยที่ดีที่สุดในปาร์ตี้", "useEn": "The best opener at a party." },
+        { "en": "We [used to] work together.", "th": "เคยทำงานด้วยกัน", "use": "used to = เคย (ตอนนี้ไม่แล้ว)", "useEn": "Used to = in the past, not now." },
+        { "en": "So, [what do you do]?", "th": "ทำงานอะไร", "use": "ถามอาชีพ ฟังเป็นธรรมชาติกว่า What is your job?", "useEn": "Ask about work.", "avoid": "What is your job?" },
+        { "en": "[Help yourself]!", "th": "หยิบเองได้เลย", "use": "เจ้าภาพบอกให้หยิบของกินเอง", "useEn": "The host says take what you like.", "hear": true, "back": "Thanks! This looks great." },
+        { "en": "I'd [better head off].", "th": "ขอตัวกลับก่อน", "use": "ขอตัวกลับอย่างสุภาพ", "useEn": "Politely leave.", "alt": ["I should get going."], "avoid": "I go home now." },
+        { "en": "Thanks [for having me]!", "th": "ขอบคุณที่ชวนมา", "use": "ขอบคุณเจ้าภาพตอนลา", "useEn": "Thank the host when leaving." }
+      ]
+    }
+  ]
+}

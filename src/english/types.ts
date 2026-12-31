@@ -73,3 +73,46 @@ export const DESIGN_IDS = ['f1', 'f2', 'f3', 'f4', 'f5', 'm1', 'm2', 'm3', 'm4',
 export type DesignId = (typeof DESIGN_IDS)[number];
 
 export type Staging = { place: Place; cast: Record<string, DesignId>; moods: Mood[] };
+
+/**
+ * Real-life Phrases. In `en`, `[x]` marks the chunk to learn. `th` is the
+ * natural Thai meaning; `use`/`useEn` say when to use it. `avoid` is the
+ * Thai-literal version a native speaker wouldn't say. `hear` marks a line you
+ * mostly hear (then `back` is your answer); otherwise `back` is a typical reply.
+ */
+export type Chunk = { en: string; th: string; use?: string; useEn?: string; alt?: string[]; avoid?: string; hear?: boolean; back?: string };
+export type Situation = {
+  id: string;
+  title: string;
+  th: string;
+  place: Place;
+  cast: Record<string, DesignId>;
+  moods?: Mood[];
+  scene: SceneLine[];
+  chunks: Chunk[];
+};
+export type PhraseGroup = { id: string; title: string; th: string; situations: Situation[] };
+
+/**
+ * Picture Vocab card. `en` is the example sentence with the word marked `[x]`;
+ * `def` a plain-English meaning, `th` the Thai hint (hidden until asked),
+ * `col` common word partners, `you` a "your turn" prompt. `jp` are the search
+ * words for いらすとや; `img` is set once a picture is chosen (`by` says where it came
+ * from), `emoji` stands in until then.
+ */
+export type VocabCard = {
+  id: string;
+  word: string;
+  pos: string;
+  en: string;
+  def: string;
+  th: string;
+  col: string[];
+  you: string;
+  jp: string;
+  emoji: string;
+  img?: string;
+  by?: 'irasutoya' | 'ai';
+  src?: string;
+};
+export type VocabPack = { id: string; title: string; th: string; emoji: string; cards: VocabCard[] };

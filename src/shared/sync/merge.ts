@@ -71,6 +71,9 @@ function combine(key: string, a: unknown, b: unknown, localNewer: boolean): unkn
       return isObj(a) && isObj(b) ? englishProgress(newer as Obj, older as Obj) : undefined;
     case 'gg.daily.v1':
       return isObj(a) && isObj(b) ? englishDaily(a, b) : undefined;
+    case 'gg.phrases.v1':
+    case 'gg.vocab.v1':
+      return isObj(a) && isObj(b) ? srsBook(newer as Obj, older as Obj) : undefined;
     case 'gg.shadow.v1':
       return isObj(a) && isObj(b) ? { ...(older as Obj), ...(newer as Obj) } : undefined;
     case 'bk:progress':
@@ -110,6 +113,13 @@ function englishProgress(newer: Obj, older: Obj) {
   }
   const lastId = typeof newer.lastId === 'string' ? newer.lastId : older.lastId;
   return lastId === undefined ? { ...older, ...newer, lessons } : { ...older, ...newer, lessons, lastId };
+}
+
+/** English Phrases / Vocab review books: every item either side has; for one both have, the copy reviewed more. */
+function srsBook(newer: Obj, older: Obj) {
+  const merged = englishProgress({ ...newer, lessons: newer.items }, { ...older, lessons: older.items });
+  const { lessons, ...rest } = merged;
+  return { ...rest, items: lessons };
 }
 
 /** English Daily Mix: every day's scores from both sides, the streak of the side that played last. */

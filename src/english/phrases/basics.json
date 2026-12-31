@@ -1,0 +1,164 @@
+{
+  "id": "basics",
+  "title": "Basics",
+  "th": "พื้นฐานที่ใช้ทุกวัน",
+  "situations": [
+    {
+      "id": "survival",
+      "title": "When you don't catch it",
+      "th": "ฟังไม่ทัน ไม่เข้าใจ ต้องถามซ้ำ: ชุดเอาตัวรอดที่ช่วยลดความเกร็ง",
+      "place": "street",
+      "cast": { "You": "m1", "Local": "f3" },
+      "moods": ["curious", "neutral", "sorry", "happy", "thinking", "happy"],
+      "scene": [
+        { "who": "You", "en": "Excuse me, is the station near here?", "th": "ขอโทษครับ สถานีอยู่แถวนี้ไหม" },
+        { "who": "Local", "en": "Yeah, just go down to the lights and hang a left.", "th": "ใช่ ตรงไปถึงไฟแดงแล้วเลี้ยวซ้าย" },
+        { "who": "You", "en": "Sorry, I didn't catch that. Could you say it a bit slower?", "th": "ขอโทษ ฟังไม่ทัน พูดช้าลงหน่อยได้ไหม" },
+        { "who": "Local", "en": "Sure! Go straight to the traffic lights, then turn left.", "th": "ได้สิ ตรงไปถึงไฟจราจร แล้วเลี้ยวซ้าย" },
+        { "who": "You", "en": "So, straight to the lights, then left. Got it, thanks!", "th": "ตรงไปถึงไฟแดง แล้วซ้าย เข้าใจแล้ว ขอบคุณ" },
+        { "who": "Local", "en": "You got it. Have a good one!", "th": "ถูกต้อง ขอให้เป็นวันที่ดีนะ" }
+      ],
+      "chunks": [
+        { "en": "Sorry, I [didn't catch that].", "th": "ขอโทษ ฟังไม่ทัน", "use": "ใช้บ่อยที่สุดเวลาฟังไม่ทัน สุภาพแต่ไม่แข็ง", "useEn": "The most common way to say you missed what someone said.", "alt": ["Sorry, I missed that.", "Sorry, what was that?"], "avoid": "Can you speak again?" },
+        { "en": "Could you say that [a bit slower]?", "th": "พูดช้าลงหน่อยได้ไหม", "use": "a bit ทำให้คำขอนุ่มลง ไม่ฟังเหมือนสั่ง", "useEn": "\"A bit\" makes the request softer.", "alt": ["Could you slow down a little?"], "avoid": "Please speak slowly." },
+        { "en": "How do you [spell] that?", "th": "สะกดยังไง", "use": "ถามชื่อ อีเมล ชื่อถนน ที่ฟังแล้วไม่แน่ใจ", "useEn": "For names, emails and street names.", "avoid": "How to spell?" },
+        { "en": "What do you [mean by] \"hang a left\"?", "th": "คำว่า \"hang a left\" หมายถึงอะไร", "use": "ยกคำที่ไม่เข้าใจมาถามตรง ๆ เจ้าของภาษาชอบเพราะตอบง่าย", "useEn": "Quote the word you didn't get. Easy for them to answer.", "avoid": "What is the meaning of hang a left?" },
+        { "en": "So, [you mean] straight, then left?", "th": "หมายถึงตรงไปแล้วเลี้ยวซ้ายใช่ไหม", "use": "ทวนสิ่งที่เข้าใจ ให้เขายืนยัน ช่วยกันพลาด", "useEn": "Repeat back what you understood so they can confirm it.", "alt": ["Just to check, straight and then left?"] },
+        { "en": "[Give me a second], let me think.", "th": "ขอเวลาแป๊บ ขอคิดก่อน", "use": "ซื้อเวลาโดยไม่เงียบ ไม่ต้องรีบตอบ", "useEn": "Buys time without going silent.", "alt": ["Hang on a sec.", "Let me see..."] },
+        { "en": "How do you say \"กุญแจ\" [in English]?", "th": "คำว่า กุญแจ ภาษาอังกฤษพูดว่าอะไร", "use": "นึกคำไม่ออก ถามได้เลย หรือใช้ What's the word for...?", "useEn": "When a word won't come. Or: \"What's the word for...?\"", "alt": ["What's the word for the thing you open doors with?"] },
+        { "en": "[Got it], thanks!", "th": "เข้าใจแล้ว ขอบคุณ", "use": "บอกว่าเข้าใจแล้ว ใช้ได้ทุกที่ เป็นกันเอง", "useEn": "Says you understand. Works almost anywhere.", "alt": ["That makes sense.", "Okay, I see."], "avoid": "I understand already." }
+      ]
+    },
+    {
+      "id": "small-talk",
+      "title": "Greetings and small talk",
+      "th": "ทักทาย คุยเล่น และจบบทสนทนาอย่างเป็นธรรมชาติ",
+      "place": "office",
+      "cast": { "Mia": "f1", "Ken": "m3" },
+      "moods": ["happy", "happy", "curious", "laugh", "happy", "neutral", "happy"],
+      "scene": [
+        { "who": "Mia", "en": "Hey Ken! Long time no see. How's it going?", "th": "อ้าว เคน ไม่เจอกันนานเลย เป็นไงบ้าง" },
+        { "who": "Ken", "en": "Not bad, thanks. You?", "th": "ก็ดีนะ ขอบคุณ แล้วเธอล่ะ" },
+        { "who": "Mia", "en": "Pretty good. How was your weekend?", "th": "ดีเลย วันหยุดเป็นไงบ้าง" },
+        { "who": "Ken", "en": "Quiet, to be honest. I mostly caught up on sleep.", "th": "เงียบ ๆ นะ ส่วนใหญ่นอนชดเชย" },
+        { "who": "Mia", "en": "Sounds nice. Anyway, I should get going. I've got a meeting.", "th": "ดีจัง ยังไงก็ขอตัวก่อนนะ มีประชุม" },
+        { "who": "Ken", "en": "No worries. Catch you later!", "th": "ไม่เป็นไร ไว้เจอกัน" }
+      ],
+      "chunks": [
+        { "en": "Hey! [How's it going]?", "th": "เป็นไงบ้าง", "use": "ทักแบบเป็นกันเอง ไม่ได้อยากรู้ละเอียด ตอบสั้น ๆ พอ", "useEn": "A casual hello, not a real question. Answer briefly.", "alt": ["How are you doing?", "How's your day going?"], "back": "Not bad, thanks. You?" },
+        { "en": "[Not bad], thanks. You?", "th": "ก็ดีนะ แล้วคุณล่ะ", "use": "ตอบแบบที่เจ้าของภาษาตอบจริง แล้วถามกลับเสมอ", "useEn": "How people really answer. Always ask back.", "alt": ["Pretty good. And you?", "Can't complain."], "avoid": "I'm fine, thank you. And you?" },
+        { "en": "[Long time no see]!", "th": "ไม่เจอกันนานเลย", "use": "เจอคนที่ไม่ได้เจอนาน ใช้กับคนสนิท", "useEn": "For someone you haven't seen in a while.", "alt": ["It's been ages!"] },
+        { "en": "How was your [weekend]?", "th": "วันหยุดเป็นไงบ้าง", "use": "คำถามเปิดยอดนิยมวันจันทร์ ตอบสั้น ๆ แล้วถามกลับ", "useEn": "The classic Monday opener.", "alt": ["Did you get up to anything fun?"], "back": "Pretty quiet. I just relaxed at home." },
+        { "en": "[To be honest], it was pretty quiet.", "th": "พูดตรง ๆ ก็เงียบ ๆ นะ", "use": "ขึ้นต้นก่อนตอบตรง ๆ ฟังเป็นธรรมชาติ", "useEn": "A natural way to lead into a plain answer.", "alt": ["Honestly, nothing special."] },
+        { "en": "[Anyway], I should get going.", "th": "ยังไงก็ ขอตัวก่อนนะ", "use": "Anyway คือสัญญาณว่ากำลังจะจบบทสนทนา สุภาพมาก", "useEn": "\"Anyway\" signals you're wrapping up. Polite.", "alt": ["Well, I'd better let you go.", "I should head off."], "avoid": "I go now." },
+        { "en": "It was [nice talking to you].", "th": "ดีใจที่ได้คุยด้วย", "use": "ปิดท้ายบทสนทนาอย่างสุภาพ", "useEn": "A polite way to end a chat.", "alt": ["Good to see you!"] },
+        { "en": "[Catch you later]!", "th": "ไว้เจอกัน", "use": "ลาแบบเป็นกันเอง เพื่อนหรือเพื่อนร่วมงาน", "useEn": "A casual goodbye.", "alt": ["See you around!", "Take care!"] }
+      ]
+    },
+    {
+      "id": "reactions",
+      "title": "Reactions that sound native",
+      "th": "คำตอบรับสั้น ๆ ที่ทำให้ฟังเหมือนเจ้าของภาษา แทนการพูดแค่ Yes / OK",
+      "place": "cafe",
+      "cast": { "Ploy": "f4", "Sam": "m2" },
+      "moods": ["annoyed", "sorry", "thinking", "happy", "excited", "laugh"],
+      "scene": [
+        { "who": "Ploy", "en": "My train was late again. Third time this week.", "th": "รถไฟมาสายอีกแล้ว ครั้งที่สามของสัปดาห์" },
+        { "who": "Sam", "en": "Ugh, tell me about it. Mine was packed too.", "th": "เหมือนกันเลย ของฉันก็คนแน่น" },
+        { "who": "Ploy", "en": "I think I'll start leaving earlier.", "th": "คิดว่าจะออกจากบ้านเร็วขึ้น" },
+        { "who": "Sam", "en": "That makes sense. Better safe than sorry.", "th": "ก็สมเหตุสมผล กันไว้ดีกว่าแก้" },
+        { "who": "Ploy", "en": "Oh, and I passed my driving test!", "th": "อ้อ แล้วก็สอบใบขับขี่ผ่านแล้วนะ" },
+        { "who": "Sam", "en": "No way! Good for you!", "th": "จริงดิ ดีใจด้วย" }
+      ],
+      "chunks": [
+        { "en": "[That makes sense].", "th": "ก็สมเหตุสมผล / เข้าใจแล้ว", "use": "บอกว่าเข้าใจเหตุผลของเขา ใช้ได้ทั้งงานและเพื่อน", "useEn": "You understand and accept their reasoning.", "alt": ["Makes sense."], "avoid": "It is make sense." },
+        { "en": "I [see what you mean].", "th": "เข้าใจที่คุณหมายถึง", "use": "แสดงว่าเข้าใจมุมมองเขา แม้ไม่เห็นด้วยทั้งหมด", "useEn": "You get their point, even if you don't fully agree.", "alt": ["I get what you're saying."] },
+        { "en": "[Fair enough].", "th": "ก็จริง / โอเค มีเหตุผล", "use": "ยอมรับเหตุผลของอีกฝ่าย ฟังเป็นผู้ใหญ่", "useEn": "You accept their point. Sounds reasonable.", "alt": ["That's fair."] },
+        { "en": "[Tell me about it].", "th": "นั่นสิ / เหมือนกันเลย", "use": "เห็นด้วยกับเรื่องน่าเบื่อที่เจอเหมือนกัน ไม่ได้ให้เล่าต่อ!", "useEn": "\"I know exactly, same here\" about something annoying. Not a request to tell more.", "alt": ["I know, right?"] },
+        { "en": "[Sounds good].", "th": "ดีเลย / ตามนั้น", "use": "ตอบรับแผนหรือข้อเสนอ ใช้บ่อยมาก", "useEn": "Agree to a plan or offer.", "alt": ["Sounds like a plan.", "Works for me."], "avoid": "OK, no problem, I agree with you." },
+        { "en": "Oh no, [that's a shame].", "th": "แย่จัง น่าเสียดาย", "use": "เห็นใจเรื่องไม่ดีเล็ก ๆ น้อย ๆ", "useEn": "Sympathy for small bad news.", "alt": ["That's too bad.", "Oh, that sucks. (casual)"] },
+        { "en": "No way! [Good for you]!", "th": "จริงดิ ดีใจด้วย", "use": "ยินดีกับข่าวดีของเขา No way = ไม่อยากเชื่อ (แบบดีใจ)", "useEn": "Celebrate their good news. \"No way\" = I can't believe it (happily).", "alt": ["That's awesome!", "Congrats!"] },
+        { "en": "[I know, right]?", "th": "ใช่ไหมล่ะ", "use": "เห็นด้วยแบบตื่นเต้น เป็นกันเอง", "useEn": "Agree with energy. Casual.", "alt": ["Totally."] }
+      ]
+    },
+    {
+      "id": "polite",
+      "title": "Asking, thanking, apologising",
+      "th": "ขอร้อง ขอบคุณ ขอโทษ แบบสุภาพแต่ไม่แข็ง",
+      "place": "office",
+      "cast": { "Nat": "f2", "Tom": "m4" },
+      "moods": ["sorry", "happy", "happy", "happy", "sorry", "laugh"],
+      "scene": [
+        { "who": "Nat", "en": "Sorry to bother you, but could you do me a favor?", "th": "ขอโทษที่รบกวน ช่วยอะไรหน่อยได้ไหม" },
+        { "who": "Tom", "en": "Sure, what's up?", "th": "ได้สิ มีอะไร" },
+        { "who": "Nat", "en": "Would you mind printing this for me? My laptop just died.", "th": "รบกวนช่วยปริ้นต์ให้หน่อยได้ไหม โน้ตบุ๊กดับ" },
+        { "who": "Tom", "en": "Not at all. Here you go.", "th": "ไม่เป็นไรเลย นี่จ้ะ" },
+        { "who": "Nat", "en": "Thanks so much. I really appreciate it. Oh, sorry, that's your coffee! My bad.", "th": "ขอบคุณมาก ซึ้งใจจริง ๆ อุ๊ย ขอโทษ นั่นกาแฟเธอ ฉันผิดเอง" },
+        { "who": "Tom", "en": "Don't worry about it!", "th": "ไม่ต้องห่วง" }
+      ],
+      "chunks": [
+        { "en": "[Sorry to bother you], but...", "th": "ขอโทษที่รบกวนนะ แต่...", "use": "เปิดก่อนขอร้องคนที่กำลังยุ่ง", "useEn": "Open a request to someone who's busy.", "alt": ["Sorry to interrupt, but..."] },
+        { "en": "Could you [do me a favor]?", "th": "ช่วยอะไรหน่อยได้ไหม", "use": "ถามก่อนบอกว่าจะขออะไร ให้เขาเตรียมตัว", "useEn": "Ask first, then say what you need.", "back": "Sure, what's up?" },
+        { "en": "[Would you mind] printing this?", "th": "รบกวนช่วยปริ้นต์หน่อยได้ไหม", "use": "สุภาพมาก ระวัง! ตอบ \"ได้\" คือ No / Not at all (= ไม่รังเกียจ)", "useEn": "Very polite. Careful: to say yes, answer \"Not at all\".", "back": "Not at all.", "avoid": "Would you mind to print this?" },
+        { "en": "I [really appreciate it].", "th": "ซึ้งใจมาก ขอบคุณจริง ๆ", "use": "ขอบคุณที่หนักกว่า thank you ใช้เมื่อเขาช่วยจริง ๆ", "useEn": "Stronger than thank you, for real help.", "alt": ["Thanks a lot, that really helps."] },
+        { "en": "[My bad]!", "th": "ฉันผิดเอง", "use": "ขอโทษเรื่องเล็ก ๆ แบบเป็นกันเอง", "useEn": "A casual sorry for a small mistake.", "alt": ["Oops, sorry about that!"] },
+        { "en": "Sorry, [that was my fault].", "th": "ขอโทษ เป็นความผิดฉันเอง", "use": "ขอโทษแบบจริงจังขึ้น ยอมรับว่าเราผิด", "useEn": "A more serious apology, taking the blame." },
+        { "en": "[Don't worry about it].", "th": "ไม่ต้องห่วง ไม่เป็นไร", "use": "ตอบเมื่อคนขอโทษหรือขอบคุณ", "useEn": "Reply to sorry or thanks.", "hear": true, "alt": ["No worries.", "No problem at all."], "avoid": "Never mind." },
+        { "en": "[Here you go].", "th": "นี่ครับ/ค่ะ (ยื่นของให้)", "use": "พูดตอนยื่นของให้ ไม่ใช่ Here you are แข็ง ๆ", "useEn": "Say it as you hand something over.", "alt": ["There you go."] }
+      ]
+    },
+    {
+      "id": "cafe",
+      "title": "Ordering coffee",
+      "th": "สั่งกาแฟ ปรับเมนู จ่ายเงิน",
+      "place": "cafe",
+      "cast": { "Barista": "f5", "You": "m1" },
+      "moods": ["happy", "neutral", "curious", "thinking", "neutral", "happy", "happy"],
+      "scene": [
+        { "who": "Barista", "en": "Hi there! What can I get for you?", "th": "สวัสดีค่ะ รับอะไรดีคะ" },
+        { "who": "You", "en": "Can I get a medium iced latte, please?", "th": "ขอลาเต้เย็นแก้วกลางครับ" },
+        { "who": "Barista", "en": "Sure. Any milk preference?", "th": "ได้ค่ะ นมแบบไหนดีคะ" },
+        { "who": "You", "en": "Oat milk, please. And could I have it with less ice?", "th": "นมโอ๊ตครับ แล้วขอน้ำแข็งน้อยได้ไหม" },
+        { "who": "Barista", "en": "No problem. For here or to go?", "th": "ได้ค่ะ ทานที่นี่หรือกลับบ้านคะ" },
+        { "who": "You", "en": "To go, please. Can I pay by card?", "th": "กลับบ้านครับ จ่ายบัตรได้ไหม" },
+        { "who": "Barista", "en": "Of course. Just tap here.", "th": "ได้ค่ะ แตะตรงนี้เลย" }
+      ],
+      "chunks": [
+        { "en": "What can I [get for you]?", "th": "รับอะไรดีคะ", "use": "พนักงานถามแบบนี้แทบทุกร้าน", "useEn": "What staff almost always ask.", "hear": true, "back": "Can I get a latte, please?", "alt": ["What would you like?"] },
+        { "en": "[Can I get] a medium latte, please?", "th": "ขอลาเต้แก้วกลางหน่อย", "use": "วิธีสั่งที่เป็นธรรมชาติที่สุด สุภาพพอดี", "useEn": "The most natural way to order.", "alt": ["Could I have a medium latte?", "I'll have a medium latte."], "avoid": "I want one latte." },
+        { "en": "Could I have it [with less ice]?", "th": "ขอน้ำแข็งน้อยได้ไหม", "use": "ปรับเมนู: with less... / without... / extra...", "useEn": "Customise: with less..., without..., extra...", "alt": ["No ice, please.", "Could I get an extra shot?"], "avoid": "Little ice please." },
+        { "en": "[For here or to go]?", "th": "ทานที่นี่หรือกลับบ้าน", "use": "อังกฤษ/ออสใช้ Eat in or take away?", "useEn": "In the UK/Australia: \"Eat in or take away?\"", "hear": true, "back": "To go, please.", "alt": ["Eat in or take away?"] },
+        { "en": "[To go], please.", "th": "กลับบ้านค่ะ/ครับ", "use": "อังกฤษ/ออส: Take away, please.", "useEn": "UK/Australia: \"Take away, please.\"", "alt": ["Take away, please.", "For here, please."], "avoid": "Take home." },
+        { "en": "Can I [pay by card]?", "th": "จ่ายบัตรได้ไหม", "use": "pay by card / pay in cash", "useEn": "Pay by card / pay in cash.", "alt": ["Do you take cards?"] },
+        { "en": "[What do you recommend]?", "th": "แนะนำอะไรดี", "use": "ถามเมนูเด็ด เปิดให้พนักงานช่วยเลือก", "useEn": "Let them help you choose.", "alt": ["What's popular here?"] }
+      ]
+    },
+    {
+      "id": "restaurant",
+      "title": "At a restaurant",
+      "th": "จองโต๊ะ สั่งอาหาร มีปัญหากับอาหาร ขอบิล",
+      "place": "restaurant",
+      "cast": { "Server": "m4", "You": "f1" },
+      "moods": ["happy", "neutral", "happy", "thinking", "sorry", "neutral", "happy"],
+      "scene": [
+        { "who": "Server", "en": "Hi, do you have a reservation?", "th": "สวัสดีครับ จองไว้ไหมครับ" },
+        { "who": "You", "en": "No, we don't. Do you have a table for two?", "th": "ไม่ได้จองค่ะ มีโต๊ะสำหรับสองคนไหม" },
+        { "who": "Server", "en": "Sure, right this way. Are you ready to order?", "th": "มีครับ เชิญทางนี้ พร้อมสั่งหรือยังครับ" },
+        { "who": "You", "en": "Could we have a few more minutes?", "th": "ขอเวลาอีกสักครู่ได้ไหมคะ" },
+        { "who": "You", "en": "Excuse me, I think there's a mistake on the bill.", "th": "ขอโทษค่ะ คิดว่าบิลผิด" },
+        { "who": "Server", "en": "Oh, I'm so sorry. Let me fix that for you.", "th": "ขอโทษครับ เดี๋ยวแก้ให้ครับ" },
+        { "who": "You", "en": "Thanks. Could we get the check, please?", "th": "ขอบคุณค่ะ ขอเช็คบิลด้วยค่ะ" }
+      ],
+      "chunks": [
+        { "en": "Do you have a [table for two]?", "th": "มีโต๊ะสำหรับสองคนไหม", "use": "เดินเข้าร้านแบบไม่ได้จอง", "useEn": "Walking in without a booking.", "alt": ["Can we get a table for two?"] },
+        { "en": "I have a [reservation under] Mia.", "th": "จองไว้ในชื่อ Mia", "use": "under + ชื่อ = จองในชื่อ", "useEn": "\"Under\" + name.", "avoid": "I booked by name Mia." },
+        { "en": "Could we have [a few more minutes]?", "th": "ขอเวลาอีกสักครู่", "use": "ยังเลือกเมนูไม่เสร็จ", "useEn": "When you're not ready to order.", "alt": ["We need a minute, thanks."] },
+        { "en": "[I'll have] the green curry, please.", "th": "ขอแกงเขียวหวานค่ะ", "use": "สั่งอาหารที่โต๊ะ I'll have... เป็นธรรมชาติที่สุด", "useEn": "The natural way to order at the table.", "alt": ["Can I get the green curry?"] },
+        { "en": "Is this [spicy]?", "th": "อันนี้เผ็ดไหม", "use": "ถามรสชาติหรือส่วนผสม: Does this have nuts in it?", "useEn": "Ask about taste or ingredients: \"Does this have nuts in it?\"" },
+        { "en": "I think there's [a mistake on the bill].", "th": "คิดว่าบิลผิดนะ", "use": "I think ทำให้นุ่ม ไม่กล่าวหา", "useEn": "\"I think\" keeps it soft, not accusing.", "avoid": "The bill is wrong." },
+        { "en": "Could we [get the check], please?", "th": "ขอเช็คบิลด้วย", "use": "อเมริกัน: check / อังกฤษ-ออส: the bill", "useEn": "US: check. UK/Australia: bill.", "alt": ["Could we get the bill, please?"], "avoid": "Check bill please." },
+        { "en": "Can we [split the bill]?", "th": "หารกันได้ไหม / แยกจ่ายได้ไหม", "use": "จ่ายแยกคนละส่วน", "useEn": "Pay separately.", "alt": ["Could we pay separately?"] }
+      ]
+    }
+  ]
+}

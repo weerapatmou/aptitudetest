@@ -1,0 +1,308 @@
+{
+ "id": "office",
+ "title": "At the office",
+ "th": "ที่ทำงาน",
+ "emoji": "💼",
+ "cards": [
+  {
+   "id": "deadline",
+   "word": "deadline",
+   "pos": "noun",
+   "en": "The [deadline] is Friday.",
+   "def": "the time something must be finished",
+   "th": "กำหนดส่ง",
+   "col": [
+    "meet a deadline",
+    "miss the deadline"
+   ],
+   "you": "Do you work better close to a deadline?",
+   "jp": "締め切り",
+   "emoji": "📆"
+  },
+  {
+   "id": "catch-up",
+   "word": "catch up",
+   "pos": "phrasal verb",
+   "en": "Let's [catch up] after the meeting.",
+   "def": "talk to share news",
+   "th": "คุยอัปเดตกัน",
+   "col": [
+    "catch up over coffee",
+    "a quick catch-up"
+   ],
+   "you": "Who do you need to catch up with?",
+   "jp": "雑談 同僚",
+   "emoji": "☕"
+  },
+  {
+   "id": "follow-up",
+   "word": "follow up",
+   "pos": "phrasal verb",
+   "en": "I'll [follow up] with an email.",
+   "def": "contact someone again about something",
+   "th": "ติดตามเรื่อง ส่งต่อ",
+   "col": [
+    "follow up on a request",
+    "a follow-up email"
+   ],
+   "you": "What do you need to follow up on this week?",
+   "jp": "メール 送る 会社員",
+   "emoji": "📧"
+  },
+  {
+   "id": "wrap-up",
+   "word": "wrap up",
+   "pos": "phrasal verb",
+   "en": "Let's [wrap up] the meeting.",
+   "def": "finish something",
+   "th": "ปิดท้าย สรุปจบ",
+   "col": [
+    "wrap things up",
+    "wrap up a project"
+   ],
+   "you": "How do you wrap up a meeting?",
+   "jp": "会議 終了",
+   "emoji": "🎁"
+  },
+  {
+   "id": "run-behind",
+   "word": "run behind",
+   "pos": "phrase",
+   "en": "I'm [running behind] on this project.",
+   "def": "be later than planned",
+   "th": "ช้ากว่ากำหนด",
+   "col": [
+    "run behind schedule",
+    "fall behind"
+   ],
+   "you": "What are you running behind on?",
+   "jp": "仕事 遅れ 焦る",
+   "emoji": "🐢"
+  },
+  {
+   "id": "brainstorm",
+   "word": "brainstorm",
+   "pos": "verb",
+   "en": "Let's [brainstorm] some ideas.",
+   "def": "think of many ideas together",
+   "th": "ระดมความคิด",
+   "col": [
+    "brainstorm ideas",
+    "a brainstorming session"
+   ],
+   "you": "Where do you get your best ideas?",
+   "jp": "ブレインストーミング 会議",
+   "emoji": "💡"
+  },
+  {
+   "id": "take-notes",
+   "word": "take notes",
+   "pos": "phrase",
+   "en": "Can you [take notes] today?",
+   "def": "write down what is said",
+   "th": "จดโน้ต",
+   "col": [
+    "take notes in a meeting",
+    "make a note"
+   ],
+   "you": "Do you take notes on paper or a laptop?",
+   "jp": "メモ 取る",
+   "emoji": "📝"
+  },
+  {
+   "id": "present",
+   "word": "present",
+   "pos": "verb",
+   "en": "I have to [present] our results tomorrow.",
+   "def": "show and explain to a group",
+   "th": "นำเสนอ",
+   "col": [
+    "present an idea",
+    "give a presentation"
+   ],
+   "you": "Do you like presenting?",
+   "jp": "プレゼンテーション",
+   "emoji": "🎤"
+  },
+  {
+   "id": "overtime",
+   "word": "overtime",
+   "pos": "noun",
+   "en": "I worked [overtime] all week.",
+   "def": "extra hours after normal work time",
+   "th": "ทำงานล่วงเวลา",
+   "col": [
+    "work overtime",
+    "overtime pay"
+   ],
+   "you": "Do you often work overtime?",
+   "jp": "残業",
+   "emoji": "🌃"
+  },
+  {
+   "id": "day-off",
+   "word": "day off",
+   "pos": "noun",
+   "en": "I'm taking a [day off] on Monday.",
+   "def": "a day you don't work",
+   "th": "วันหยุด วันลา",
+   "col": [
+    "take a day off",
+    "my day off"
+   ],
+   "you": "What do you do on your day off?",
+   "jp": "休暇",
+   "emoji": "🏖️"
+  },
+  {
+   "id": "colleague",
+   "word": "colleague",
+   "pos": "noun",
+   "en": "My [colleague] helped me finish the report.",
+   "def": "a person you work with",
+   "th": "เพื่อนร่วมงาน",
+   "col": [
+    "close colleague",
+    "coworker"
+   ],
+   "you": "Which colleague helps you the most?",
+   "jp": "同僚",
+   "emoji": "🤝"
+  },
+  {
+   "id": "boss",
+   "word": "boss",
+   "pos": "noun",
+   "en": "My [boss] wants to see me.",
+   "def": "the person in charge of you at work",
+   "th": "หัวหน้า",
+   "col": [
+    "my boss",
+    "the big boss"
+   ],
+   "you": "What makes a good boss?",
+   "jp": "上司",
+   "emoji": "🧑‍💼"
+  },
+  {
+   "id": "print",
+   "word": "print",
+   "pos": "verb",
+   "en": "Could you [print] this for me?",
+   "def": "make a paper copy with a printer",
+   "th": "พิมพ์ ปริ้นต์",
+   "col": [
+    "print out",
+    "the printer's jammed"
+   ],
+   "you": "What do you still print?",
+   "jp": "印刷 プリンター",
+   "emoji": "🖨️"
+  },
+  {
+   "id": "schedule",
+   "word": "schedule",
+   "pos": "noun",
+   "en": "Let me check my [schedule].",
+   "def": "your plan of when things happen",
+   "th": "ตารางเวลา",
+   "col": [
+    "busy schedule",
+    "on schedule"
+   ],
+   "you": "How busy is your schedule this week?",
+   "jp": "スケジュール 手帳",
+   "emoji": "📅"
+  },
+  {
+   "id": "postpone",
+   "word": "postpone",
+   "pos": "verb",
+   "en": "We had to [postpone] the meeting.",
+   "def": "move to a later time",
+   "th": "เลื่อนออกไป",
+   "col": [
+    "postpone a meeting",
+    "put off"
+   ],
+   "you": "When did you last postpone something?",
+   "jp": "延期",
+   "emoji": "⏭️"
+  },
+  {
+   "id": "multitask",
+   "word": "multitask",
+   "pos": "verb",
+   "en": "I'm bad at [multitasking].",
+   "def": "do several things at the same time",
+   "th": "ทำหลายอย่างพร้อมกัน",
+   "col": [
+    "good at multitasking",
+    "juggle tasks"
+   ],
+   "you": "Are you good at multitasking?",
+   "jp": "マルチタスク",
+   "emoji": "🤹"
+  },
+  {
+   "id": "on-a-break",
+   "word": "on a break",
+   "pos": "phrase",
+   "en": "She's [on a break] right now.",
+   "def": "resting from work for a short time",
+   "th": "พักอยู่",
+   "col": [
+    "take a break",
+    "coffee break"
+   ],
+   "you": "What do you do on your break?",
+   "jp": "休憩 コーヒー",
+   "emoji": "☕"
+  },
+  {
+   "id": "burned-out",
+   "word": "burned out",
+   "pos": "adjective",
+   "en": "I'm totally [burned out].",
+   "def": "so tired from work that you have no energy",
+   "th": "หมดไฟ",
+   "col": [
+    "feel burned out",
+    "burnout"
+   ],
+   "you": "What helps you when you feel burned out?",
+   "jp": "燃え尽き",
+   "emoji": "🔥"
+  },
+  {
+   "id": "promotion",
+   "word": "promotion",
+   "pos": "noun",
+   "en": "Congrats on your [promotion]!",
+   "def": "moving to a higher job",
+   "th": "การเลื่อนตำแหน่ง",
+   "col": [
+    "get a promotion",
+    "promoted to manager"
+   ],
+   "you": "What job would you like to be promoted to?",
+   "jp": "昇進",
+   "emoji": "🎉"
+  },
+  {
+   "id": "report",
+   "word": "report",
+   "pos": "noun",
+   "en": "I'm still working on the [report].",
+   "def": "a written document about a subject",
+   "th": "รายงาน",
+   "col": [
+    "write a report",
+    "monthly report"
+   ],
+   "you": "What reports do you write?",
+   "jp": "報告書",
+   "emoji": "📊"
+  }
+ ]
+}

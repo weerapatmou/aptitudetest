@@ -1,0 +1,308 @@
+{
+ "id": "airport",
+ "title": "At the airport",
+ "th": "สนามบิน",
+ "emoji": "🧳",
+ "cards": [
+  {
+   "id": "check-in",
+   "word": "check in",
+   "pos": "phrasal verb",
+   "en": "We need to [check in] two hours before the flight.",
+   "def": "show your ticket and drop your bags at the airport",
+   "th": "เช็คอิน",
+   "col": [
+    "check in online",
+    "check-in counter"
+   ],
+   "you": "Do you check in online or at the counter?",
+   "jp": "空港 チェックイン",
+   "emoji": "🛄"
+  },
+  {
+   "id": "board",
+   "word": "board",
+   "pos": "verb",
+   "en": "We'll start [boarding] in ten minutes.",
+   "def": "get on a plane",
+   "th": "ขึ้นเครื่อง",
+   "col": [
+    "now boarding",
+    "board the plane"
+   ],
+   "you": "Do you like to board early or late?",
+   "jp": "搭乗",
+   "emoji": "🛫"
+  },
+  {
+   "id": "carry-on",
+   "word": "carry-on",
+   "pos": "noun",
+   "en": "My [carry-on] fits in the overhead bin.",
+   "def": "a small bag you take onto the plane",
+   "th": "กระเป๋าถือขึ้นเครื่อง",
+   "col": [
+    "carry-on bag",
+    "hand luggage (UK)"
+   ],
+   "you": "What's always in your carry-on?",
+   "jp": "機内持ち込み 荷物",
+   "emoji": "🧳"
+  },
+  {
+   "id": "layover",
+   "word": "layover",
+   "pos": "noun",
+   "en": "I have a three-hour [layover] in Dubai.",
+   "def": "a stop between two flights",
+   "th": "การแวะพักต่อเครื่อง",
+   "col": [
+    "a long layover",
+    "stopover"
+   ],
+   "you": "What do you do on a long layover?",
+   "jp": "乗り継ぎ 空港",
+   "emoji": "⏳"
+  },
+  {
+   "id": "jet-lag",
+   "word": "jet lag",
+   "pos": "noun",
+   "en": "I still have [jet lag] from my trip.",
+   "def": "tiredness after flying across time zones",
+   "th": "อาการเจ็ตแล็ก ร่างกายปรับเวลาไม่ทัน",
+   "col": [
+    "get over jet lag",
+    "jet-lagged"
+   ],
+   "you": "How do you beat jet lag?",
+   "jp": "時差ボケ",
+   "emoji": "🥴"
+  },
+  {
+   "id": "turbulence",
+   "word": "turbulence",
+   "pos": "noun",
+   "en": "Please fasten your seat belt. We're expecting some [turbulence].",
+   "def": "sudden shaking of a plane in the air",
+   "th": "อากาศแปรปรวน เครื่องสั่น",
+   "col": [
+    "light turbulence",
+    "hit turbulence"
+   ],
+   "you": "Does turbulence scare you?",
+   "jp": "飛行機 揺れ",
+   "emoji": "🌀"
+  },
+  {
+   "id": "delayed",
+   "word": "delayed",
+   "pos": "adjective",
+   "en": "Our flight was [delayed] by two hours.",
+   "def": "later than planned",
+   "th": "ล่าช้า",
+   "col": [
+    "delayed flight",
+    "delayed by an hour"
+   ],
+   "you": "What's the longest delay you've had?",
+   "jp": "遅延 飛行機",
+   "emoji": "🕐"
+  },
+  {
+   "id": "baggage-claim",
+   "word": "baggage claim",
+   "pos": "noun",
+   "en": "Let's meet at [baggage claim].",
+   "def": "where you collect your bags after a flight",
+   "th": "จุดรับกระเป๋า",
+   "col": [
+    "baggage claim area",
+    "carousel"
+   ],
+   "you": "What do you do while you wait at baggage claim?",
+   "jp": "荷物受取 空港",
+   "emoji": "🛅"
+  },
+  {
+   "id": "passport-control",
+   "word": "passport control",
+   "pos": "noun",
+   "en": "The line at [passport control] was really long.",
+   "def": "where officers check your passport",
+   "th": "ด่านตรวจหนังสือเดินทาง",
+   "col": [
+    "go through passport control",
+    "immigration"
+   ],
+   "you": "How long did passport control take last time?",
+   "jp": "出入国審査",
+   "emoji": "🛂"
+  },
+  {
+   "id": "boarding-pass",
+   "word": "boarding pass",
+   "pos": "noun",
+   "en": "Please have your [boarding pass] ready.",
+   "def": "the card that lets you get on the plane",
+   "th": "บัตรขึ้นเครื่อง",
+   "col": [
+    "mobile boarding pass",
+    "print your boarding pass"
+   ],
+   "you": "Do you use a paper or phone boarding pass?",
+   "jp": "搭乗券",
+   "emoji": "🎫"
+  },
+  {
+   "id": "window-seat",
+   "word": "window seat",
+   "pos": "noun",
+   "en": "I always ask for a [window seat].",
+   "def": "the seat next to the plane's window",
+   "th": "ที่นั่งริมหน้าต่าง",
+   "col": [
+    "window or aisle",
+    "middle seat"
+   ],
+   "you": "Window or aisle?",
+   "jp": "窓側 座席",
+   "emoji": "🪟"
+  },
+  {
+   "id": "aisle",
+   "word": "aisle",
+   "pos": "noun",
+   "en": "Could I get an [aisle] seat?",
+   "def": "the path between rows of seats",
+   "th": "ทางเดินระหว่างที่นั่ง",
+   "col": [
+    "aisle seat",
+    "block the aisle"
+   ],
+   "you": "Why do some people prefer the aisle?",
+   "jp": "通路 機内",
+   "emoji": "🚶"
+  },
+  {
+   "id": "overhead-bin",
+   "word": "overhead bin",
+   "pos": "noun",
+   "en": "Put your bag in the [overhead bin].",
+   "def": "the box above the seats for bags",
+   "th": "ช่องเก็บสัมภาระเหนือที่นั่ง",
+   "col": [
+    "overhead locker (UK)",
+    "the bin is full"
+   ],
+   "you": "Do you put your bag overhead or under the seat?",
+   "jp": "荷物棚 機内",
+   "emoji": "📦"
+  },
+  {
+   "id": "fasten",
+   "word": "fasten",
+   "pos": "verb",
+   "en": "Please [fasten] your seat belt.",
+   "def": "close or tie something firmly",
+   "th": "รัด คาด (เข็มขัด)",
+   "col": [
+    "fasten your seat belt",
+    "keep it fastened"
+   ],
+   "you": "When do you fasten your seat belt?",
+   "jp": "シートベルト",
+   "emoji": "🔒"
+  },
+  {
+   "id": "duty-free",
+   "word": "duty-free",
+   "pos": "noun",
+   "en": "I bought chocolate at [duty-free].",
+   "def": "airport shops with no tax",
+   "th": "ร้านค้าปลอดภาษี",
+   "col": [
+    "duty-free shop",
+    "tax-free"
+   ],
+   "you": "What do you buy at duty-free?",
+   "jp": "免税店",
+   "emoji": "🛍️"
+  },
+  {
+   "id": "gate",
+   "word": "gate",
+   "pos": "noun",
+   "en": "Our flight leaves from [gate] 12.",
+   "def": "where you wait to get on the plane",
+   "th": "ประตูขึ้นเครื่อง",
+   "col": [
+    "gate change",
+    "go to the gate"
+   ],
+   "you": "Do you go to the gate early?",
+   "jp": "搭乗口",
+   "emoji": "🚪"
+  },
+  {
+   "id": "security",
+   "word": "security",
+   "pos": "noun",
+   "en": "You have to take off your belt at [security].",
+   "def": "where they check you and your bags",
+   "th": "จุดตรวจความปลอดภัย",
+   "col": [
+    "go through security",
+    "security check"
+   ],
+   "you": "What do you hate most about security?",
+   "jp": "保安検査",
+   "emoji": "🔍"
+  },
+  {
+   "id": "pack",
+   "word": "pack",
+   "pos": "verb",
+   "en": "I haven't [packed] yet!",
+   "def": "put things in a bag for a trip",
+   "th": "จัดกระเป๋า",
+   "col": [
+    "pack your suitcase",
+    "pack light"
+   ],
+   "you": "Do you pack early or the night before?",
+   "jp": "荷造り スーツケース",
+   "emoji": "🎒"
+  },
+  {
+   "id": "unpack",
+   "word": "unpack",
+   "pos": "verb",
+   "en": "I was too tired to [unpack].",
+   "def": "take things out of your bag after a trip",
+   "th": "เอาของออกจากกระเป๋า",
+   "col": [
+    "unpack your suitcase",
+    "unpack right away"
+   ],
+   "you": "Do you unpack as soon as you get home?",
+   "jp": "荷ほどき",
+   "emoji": "📤"
+  },
+  {
+   "id": "miss-a-flight",
+   "word": "miss a flight",
+   "pos": "phrase",
+   "en": "Hurry, or we'll [miss our flight]!",
+   "def": "arrive too late to get on the plane",
+   "th": "ตกเครื่อง",
+   "col": [
+    "miss your flight",
+    "nearly missed it"
+   ],
+   "you": "Have you ever missed a flight?",
+   "jp": "飛行機 乗り遅れ",
+   "emoji": "😱"
+  }
+ ]
+}

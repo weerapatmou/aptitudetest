@@ -1,0 +1,293 @@
+{
+ "id": "accidents",
+ "title": "Little accidents",
+ "th": "อุบัติเหตุเล็ก ๆ ในชีวิตประจำวัน",
+ "emoji": "💥",
+ "cards": [
+  {
+   "id": "spill",
+   "word": "spill",
+   "pos": "verb",
+   "en": "Oops, I [spilled] coffee on my laptop.",
+   "def": "let liquid fall out by accident",
+   "th": "ทำหก",
+   "col": [
+    "spill coffee",
+    "spill the beans (tell a secret)"
+   ],
+   "you": "What did you last spill?",
+   "jp": "コーヒー こぼす",
+   "emoji": "☕"
+  },
+  {
+   "id": "drop",
+   "word": "drop",
+   "pos": "verb",
+   "en": "I [dropped] my phone and the screen cracked.",
+   "def": "let something fall by accident",
+   "th": "ทำตก",
+   "col": [
+    "drop your phone",
+    "drop something on the floor"
+   ],
+   "you": "Have you ever dropped your phone?",
+   "jp": "スマホ 落とす",
+   "emoji": "📱"
+  },
+  {
+   "id": "trip-over",
+   "word": "trip over",
+   "pos": "phrasal verb",
+   "en": "I [tripped over] a cable.",
+   "def": "hit your foot on something and almost fall",
+   "th": "สะดุด",
+   "col": [
+    "trip over a step",
+    "trip and fall"
+   ],
+   "you": "What did you last trip over?",
+   "jp": "つまずく",
+   "emoji": "🦶"
+  },
+  {
+   "id": "bump-into",
+   "word": "bump into",
+   "pos": "phrasal verb",
+   "en": "I [bumped into] the door in the dark.",
+   "def": "hit something by accident; also: meet someone by chance",
+   "th": "ชน, บังเอิญเจอ",
+   "col": [
+    "bump into a wall",
+    "bump into an old friend"
+   ],
+   "you": "Who did you last bump into by chance?",
+   "jp": "ぶつかる",
+   "emoji": "💫"
+  },
+  {
+   "id": "slip",
+   "word": "slip",
+   "pos": "verb",
+   "en": "Careful, don't [slip] on the wet floor.",
+   "def": "slide by accident and lose your balance",
+   "th": "ลื่น",
+   "col": [
+    "slip on ice",
+    "slip and fall"
+   ],
+   "you": "Where is it easy to slip?",
+   "jp": "滑る 転ぶ",
+   "emoji": "⚠️"
+  },
+  {
+   "id": "break",
+   "word": "break",
+   "pos": "verb",
+   "en": "I [broke] my glasses.",
+   "def": "damage something so it is in pieces or stops working",
+   "th": "ทำแตก ทำพัง",
+   "col": [
+    "break a glass",
+    "broken screen"
+   ],
+   "you": "What was the last thing you broke?",
+   "jp": "メガネ 壊れる",
+   "emoji": "👓"
+  },
+  {
+   "id": "lock-yourself-out",
+   "word": "lock yourself out",
+   "pos": "phrase",
+   "en": "I [locked myself out] of my apartment.",
+   "def": "close a door and leave the key inside",
+   "th": "ลืมกุญแจ เข้าห้องไม่ได้",
+   "col": [
+    "lock yourself out of the car",
+    "call a locksmith"
+   ],
+   "you": "Have you ever locked yourself out?",
+   "jp": "締め出し 鍵",
+   "emoji": "🚪"
+  },
+  {
+   "id": "run-out-of",
+   "word": "run out of",
+   "pos": "phrasal verb",
+   "en": "We've [run out of] milk.",
+   "def": "have none left",
+   "th": "หมด (ของใช้)",
+   "col": [
+    "run out of time",
+    "run out of battery"
+   ],
+   "you": "What do you often run out of?",
+   "jp": "牛乳 空っぽ",
+   "emoji": "🥛"
+  },
+  {
+   "id": "lose",
+   "word": "lose",
+   "pos": "verb",
+   "en": "I [lost] my wallet on the train.",
+   "def": "not be able to find something",
+   "th": "ทำหาย",
+   "col": [
+    "lose your keys",
+    "lost and found"
+   ],
+   "you": "What did you last lose?",
+   "jp": "財布 なくす",
+   "emoji": "👛"
+  },
+  {
+   "id": "forget",
+   "word": "forget",
+   "pos": "verb",
+   "en": "I [forgot] my umbrella at the office.",
+   "def": "not remember something",
+   "th": "ลืม",
+   "col": [
+    "forget your umbrella",
+    "I totally forgot"
+   ],
+   "you": "What do you often forget?",
+   "jp": "忘れ物 傘",
+   "emoji": "🌂"
+  },
+  {
+   "id": "burn",
+   "word": "burn",
+   "pos": "verb",
+   "en": "I [burned] the toast again.",
+   "def": "cook something too long so it goes black",
+   "th": "ทำไหม้",
+   "col": [
+    "burn the toast",
+    "burnt food"
+   ],
+   "you": "What have you burned while cooking?",
+   "jp": "焦げる パン",
+   "emoji": "🍞"
+  },
+  {
+   "id": "cut-yourself",
+   "word": "cut yourself",
+   "pos": "phrase",
+   "en": "I [cut myself] while I was cooking.",
+   "def": "hurt your skin with something sharp",
+   "th": "โดนมีดบาด",
+   "col": [
+    "cut your finger",
+    "a small cut"
+   ],
+   "you": "Have you ever cut yourself cooking?",
+   "jp": "指 切る 料理",
+   "emoji": "🔪"
+  },
+  {
+   "id": "stain",
+   "word": "stain",
+   "pos": "noun",
+   "en": "There's a coffee [stain] on my shirt.",
+   "def": "a dirty mark that's hard to remove",
+   "th": "คราบ รอยเปื้อน",
+   "col": [
+    "coffee stain",
+    "get a stain out"
+   ],
+   "you": "How do you remove a stain?",
+   "jp": "シミ 服",
+   "emoji": "👕"
+  },
+  {
+   "id": "rip",
+   "word": "rip",
+   "pos": "verb",
+   "en": "I [ripped] my jeans on a nail.",
+   "def": "tear cloth or paper",
+   "th": "ขาด ทำขาด",
+   "col": [
+    "rip your jeans",
+    "ripped paper"
+   ],
+   "you": "Have you ever ripped your clothes?",
+   "jp": "ズボン 破れる",
+   "emoji": "👖"
+  },
+  {
+   "id": "get-stuck",
+   "word": "get stuck",
+   "pos": "phrase",
+   "en": "I [got stuck] in the elevator for an hour.",
+   "def": "be unable to move or get out",
+   "th": "ติด (ออกไม่ได้)",
+   "col": [
+    "get stuck in traffic",
+    "stuck in the lift"
+   ],
+   "you": "Have you ever got stuck somewhere?",
+   "jp": "エレベーター 閉じ込め",
+   "emoji": "🛗"
+  },
+  {
+   "id": "mess-up",
+   "word": "mess up",
+   "pos": "phrasal verb",
+   "en": "I totally [messed up] the presentation.",
+   "def": "do something badly",
+   "th": "ทำพัง ทำพลาด",
+   "col": [
+    "mess up an exam",
+    "messed up"
+   ],
+   "you": "When did you last mess something up?",
+   "jp": "失敗 プレゼン",
+   "emoji": "😖"
+  },
+  {
+   "id": "bang",
+   "word": "bang",
+   "pos": "verb",
+   "en": "I [banged] my knee on the table.",
+   "def": "hit a part of your body hard",
+   "th": "กระแทก",
+   "col": [
+    "bang your head",
+    "bang your knee"
+   ],
+   "you": "What did you last bang your head on?",
+   "jp": "膝 ぶつける",
+   "emoji": "🤕"
+  },
+  {
+   "id": "fall-asleep",
+   "word": "fall asleep",
+   "pos": "phrase",
+   "en": "I [fell asleep] on the train and missed my stop.",
+   "def": "start sleeping, often without meaning to",
+   "th": "เผลอหลับ",
+   "col": [
+    "fall asleep on the sofa",
+    "doze off"
+   ],
+   "you": "Where do you fall asleep easily?",
+   "jp": "電車 居眠り",
+   "emoji": "💤"
+  },
+  {
+   "id": "splash",
+   "word": "splash",
+   "pos": "verb",
+   "en": "A car [splashed] me with water.",
+   "def": "make water fly onto someone",
+   "th": "สาดน้ำ น้ำกระเด็นใส่",
+   "col": [
+    "splash water",
+    "splash through puddles"
+   ],
+   "you": "Has a car ever splashed you?",
+   "jp": "水たまり 車 はねる",
+   "emoji": "💦"
+  }
+ ]
+}

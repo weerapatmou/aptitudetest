@@ -1,0 +1,308 @@
+{
+ "id": "feelings",
+ "title": "Feelings",
+ "th": "ความรู้สึก",
+ "emoji": "😊",
+ "cards": [
+  {
+   "id": "relieved",
+   "word": "relieved",
+   "pos": "adjective",
+   "en": "I was so [relieved] when I passed.",
+   "def": "happy because a worry is gone",
+   "th": "โล่งใจ",
+   "col": [
+    "feel relieved",
+    "what a relief"
+   ],
+   "you": "When did you last feel relieved?",
+   "jp": "安心 ほっとする",
+   "emoji": "😌"
+  },
+  {
+   "id": "exhausted",
+   "word": "exhausted",
+   "pos": "adjective",
+   "en": "I'm [exhausted] after the long flight.",
+   "def": "extremely tired",
+   "th": "เหนื่อยมาก หมดแรง",
+   "col": [
+    "completely exhausted",
+    "worn out"
+   ],
+   "you": "What makes you exhausted?",
+   "jp": "疲れた",
+   "emoji": "😩"
+  },
+  {
+   "id": "overwhelmed",
+   "word": "overwhelmed",
+   "pos": "adjective",
+   "en": "I feel [overwhelmed] with all this work.",
+   "def": "it feels like too much to handle",
+   "th": "รับมือไม่ไหว ท่วมท้น",
+   "col": [
+    "feel overwhelmed",
+    "a lot on my plate"
+   ],
+   "you": "What do you do when you feel overwhelmed?",
+   "jp": "仕事 多すぎる 困る",
+   "emoji": "🌊"
+  },
+  {
+   "id": "embarrassed",
+   "word": "embarrassed",
+   "pos": "adjective",
+   "en": "I was so [embarrassed] when I fell over.",
+   "def": "feeling silly in front of others",
+   "th": "อาย",
+   "col": [
+    "so embarrassed",
+    "embarrassing moment"
+   ],
+   "you": "What's an embarrassing moment you remember?",
+   "jp": "恥ずかしい",
+   "emoji": "😳"
+  },
+  {
+   "id": "homesick",
+   "word": "homesick",
+   "pos": "adjective",
+   "en": "I get [homesick] when I'm abroad.",
+   "def": "missing your home and family",
+   "th": "คิดถึงบ้าน",
+   "col": [
+    "feel homesick",
+    "miss home"
+   ],
+   "you": "What do you miss most when you're away?",
+   "jp": "ホームシック",
+   "emoji": "🏠"
+  },
+  {
+   "id": "nervous",
+   "word": "nervous",
+   "pos": "adjective",
+   "en": "I'm really [nervous] about the interview.",
+   "def": "worried before something important",
+   "th": "ประหม่า ตื่นเต้น (กังวล)",
+   "col": [
+    "feel nervous",
+    "butterflies in my stomach"
+   ],
+   "you": "What makes you nervous?",
+   "jp": "緊張",
+   "emoji": "😬"
+  },
+  {
+   "id": "thrilled",
+   "word": "thrilled",
+   "pos": "adjective",
+   "en": "She was [thrilled] with the news.",
+   "def": "very happy and excited",
+   "th": "ดีใจมาก",
+   "col": [
+    "absolutely thrilled",
+    "thrilled to bits"
+   ],
+   "you": "What news would make you thrilled?",
+   "jp": "大喜び",
+   "emoji": "🤩"
+  },
+  {
+   "id": "annoyed",
+   "word": "annoyed",
+   "pos": "adjective",
+   "en": "I'm a bit [annoyed] with him.",
+   "def": "a little angry",
+   "th": "รำคาญ หงุดหงิด",
+   "col": [
+    "get annoyed",
+    "annoying"
+   ],
+   "you": "What annoys you on the road?",
+   "jp": "イライラ",
+   "emoji": "😤"
+  },
+  {
+   "id": "confused",
+   "word": "confused",
+   "pos": "adjective",
+   "en": "I'm [confused]. Can you explain again?",
+   "def": "not able to understand",
+   "th": "งง สับสน",
+   "col": [
+    "a bit confused",
+    "confusing"
+   ],
+   "you": "What English rule confuses you?",
+   "jp": "混乱 はてな",
+   "emoji": "😕"
+  },
+  {
+   "id": "proud",
+   "word": "proud",
+   "pos": "adjective",
+   "en": "I'm so [proud] of you.",
+   "def": "happy about what you or someone did",
+   "th": "ภูมิใจ",
+   "col": [
+    "proud of",
+    "a proud moment"
+   ],
+   "you": "What are you proud of?",
+   "jp": "誇らしい",
+   "emoji": "🏅"
+  },
+  {
+   "id": "jealous",
+   "word": "jealous",
+   "pos": "adjective",
+   "en": "He's [jealous] of his brother's new car.",
+   "def": "wanting what someone else has",
+   "th": "อิจฉา",
+   "col": [
+    "jealous of",
+    "a bit jealous"
+   ],
+   "you": "What makes people jealous?",
+   "jp": "嫉妬",
+   "emoji": "😒"
+  },
+  {
+   "id": "scared",
+   "word": "scared",
+   "pos": "adjective",
+   "en": "I'm [scared] of heights.",
+   "def": "afraid",
+   "th": "กลัว",
+   "col": [
+    "scared of",
+    "scared to death"
+   ],
+   "you": "What are you scared of?",
+   "jp": "怖い 高所",
+   "emoji": "😨"
+  },
+  {
+   "id": "bored",
+   "word": "bored",
+   "pos": "adjective",
+   "en": "I'm so [bored]. Let's go out.",
+   "def": "not interested, nothing to do",
+   "th": "เบื่อ",
+   "col": [
+    "bored stiff",
+    "boring"
+   ],
+   "you": "What do you do when you're bored?",
+   "jp": "退屈",
+   "emoji": "😑"
+  },
+  {
+   "id": "excited",
+   "word": "excited",
+   "pos": "adjective",
+   "en": "I'm [excited] about the trip!",
+   "def": "happy about something coming",
+   "th": "ตื่นเต้น (ดีใจ)",
+   "col": [
+    "excited about",
+    "can't wait"
+   ],
+   "you": "What are you excited about?",
+   "jp": "わくわく",
+   "emoji": "🥳"
+  },
+  {
+   "id": "disappointed",
+   "word": "disappointed",
+   "pos": "adjective",
+   "en": "I was [disappointed] with the result.",
+   "def": "sad because something wasn't as good as hoped",
+   "th": "ผิดหวัง",
+   "col": [
+    "disappointed with",
+    "a bit of a letdown"
+   ],
+   "you": "When were you last disappointed?",
+   "jp": "がっかり",
+   "emoji": "😞"
+  },
+  {
+   "id": "grateful",
+   "word": "grateful",
+   "pos": "adjective",
+   "en": "I'm really [grateful] for your help.",
+   "def": "thankful",
+   "th": "ซาบซึ้งใจ สำนึกบุญคุณ",
+   "col": [
+    "grateful for",
+    "really appreciate"
+   ],
+   "you": "What are you grateful for today?",
+   "jp": "感謝",
+   "emoji": "🙏"
+  },
+  {
+   "id": "stressed-out",
+   "word": "stressed out",
+   "pos": "adjective",
+   "en": "I'm [stressed out] about my exams.",
+   "def": "very worried and tense",
+   "th": "เครียด",
+   "col": [
+    "stressed out about",
+    "under pressure"
+   ],
+   "you": "What stresses you out?",
+   "jp": "ストレス",
+   "emoji": "😫"
+  },
+  {
+   "id": "upset",
+   "word": "upset",
+   "pos": "adjective",
+   "en": "She got [upset] when I forgot her birthday.",
+   "def": "unhappy or hurt",
+   "th": "เสียใจ ไม่พอใจ",
+   "col": [
+    "get upset",
+    "don't be upset"
+   ],
+   "you": "What makes you upset?",
+   "jp": "落ち込む 怒る",
+   "emoji": "😢"
+  },
+  {
+   "id": "calm-down",
+   "word": "calm down",
+   "pos": "phrasal verb",
+   "en": "Take a deep breath and [calm down].",
+   "def": "become relaxed after being upset",
+   "th": "ใจเย็นลง",
+   "col": [
+    "calm down",
+    "stay calm"
+   ],
+   "you": "How do you calm down before a test?",
+   "jp": "深呼吸",
+   "emoji": "🧘"
+  },
+  {
+   "id": "lonely",
+   "word": "lonely",
+   "pos": "adjective",
+   "en": "I felt [lonely] when I moved to a new city.",
+   "def": "sad because you are alone",
+   "th": "เหงา",
+   "col": [
+    "feel lonely",
+    "lonely at night"
+   ],
+   "you": "When do you feel lonely?",
+   "jp": "孤独",
+   "emoji": "🌙"
+  }
+ ]
+}

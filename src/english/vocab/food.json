@@ -1,0 +1,293 @@
+{
+ "id": "food",
+ "title": "Cafés and food",
+ "th": "คาเฟ่และอาหาร",
+ "emoji": "🍜",
+ "cards": [
+  {
+   "id": "sip",
+   "word": "sip",
+   "pos": "verb",
+   "en": "She [sipped] her tea slowly.",
+   "def": "drink in very small amounts",
+   "th": "จิบ",
+   "col": [
+    "sip your coffee",
+    "take a sip"
+   ],
+   "you": "What do you like to sip on a cold day?",
+   "jp": "お茶 飲む",
+   "emoji": "🍵"
+  },
+  {
+   "id": "gulp",
+   "word": "gulp down",
+   "pos": "phrasal verb",
+   "en": "He [gulped down] a whole bottle of water.",
+   "def": "drink something fast in big mouthfuls",
+   "th": "ดื่มอึก ๆ รวดเดียว",
+   "col": [
+    "gulp down water",
+    "in one gulp"
+   ],
+   "you": "When do you gulp down a drink?",
+   "jp": "一気飲み",
+   "emoji": "🥤"
+  },
+  {
+   "id": "crave",
+   "word": "crave",
+   "pos": "verb",
+   "en": "I'm [craving] something sweet.",
+   "def": "want a food very strongly",
+   "th": "อยากกินมาก",
+   "col": [
+    "crave chocolate",
+    "late-night cravings"
+   ],
+   "you": "What are you craving right now?",
+   "jp": "甘いもの 食べたい",
+   "emoji": "🍰"
+  },
+  {
+   "id": "starving",
+   "word": "starving",
+   "pos": "adjective",
+   "en": "I'm [starving]. Let's eat.",
+   "def": "very hungry (casual)",
+   "th": "หิวมาก",
+   "col": [
+    "absolutely starving",
+    "I'm starving"
+   ],
+   "you": "When are you usually starving?",
+   "jp": "お腹すいた",
+   "emoji": "🍽️"
+  },
+  {
+   "id": "full",
+   "word": "full",
+   "pos": "adjective",
+   "en": "No more for me, thanks. I'm [full].",
+   "def": "you've eaten enough",
+   "th": "อิ่ม",
+   "col": [
+    "completely full",
+    "too full to move"
+   ],
+   "you": "What makes you full quickly?",
+   "jp": "満腹",
+   "emoji": "😮‍💨"
+  },
+  {
+   "id": "leftovers",
+   "word": "leftovers",
+   "pos": "noun",
+   "en": "We had [leftovers] for lunch.",
+   "def": "food left after a meal, eaten later",
+   "th": "อาหารที่เหลือ",
+   "col": [
+    "eat the leftovers",
+    "leftover pizza"
+   ],
+   "you": "What leftovers are the best the next day?",
+   "jp": "残り物",
+   "emoji": "🥡"
+  },
+  {
+   "id": "refill",
+   "word": "refill",
+   "pos": "noun",
+   "en": "Can I get a [refill]?",
+   "def": "another cup of the same drink",
+   "th": "การเติม (เครื่องดื่ม)",
+   "col": [
+    "free refills",
+    "refill your glass"
+   ],
+   "you": "Do cafés near you give free refills?",
+   "jp": "おかわり",
+   "emoji": "🔁"
+  },
+  {
+   "id": "takeout",
+   "word": "takeout",
+   "pos": "noun",
+   "en": "Let's just get [takeout] tonight.",
+   "def": "food you buy and eat somewhere else",
+   "th": "อาหารซื้อกลับบ้าน",
+   "col": [
+    "get takeout",
+    "takeaway (UK)"
+   ],
+   "you": "What's your favourite takeout?",
+   "jp": "テイクアウト",
+   "emoji": "🥡"
+  },
+  {
+   "id": "order-in",
+   "word": "order in",
+   "pos": "phrasal verb",
+   "en": "I'm too tired to cook. Let's [order in].",
+   "def": "have food delivered to your home",
+   "th": "สั่งอาหารมาส่ง",
+   "col": [
+    "order in pizza",
+    "food delivery"
+   ],
+   "you": "What do you order in most often?",
+   "jp": "出前 デリバリー",
+   "emoji": "🍕"
+  },
+  {
+   "id": "spicy",
+   "word": "spicy",
+   "pos": "adjective",
+   "en": "Is this dish [spicy]?",
+   "def": "hot because of chilli",
+   "th": "เผ็ด",
+   "col": [
+    "too spicy",
+    "mild, medium or hot"
+   ],
+   "you": "How spicy can you eat?",
+   "jp": "辛い 食べ物",
+   "emoji": "🌶️"
+  },
+  {
+   "id": "chew",
+   "word": "chew",
+   "pos": "verb",
+   "en": "[Chew] your food properly.",
+   "def": "break food with your teeth",
+   "th": "เคี้ยว",
+   "col": [
+    "chew gum",
+    "chew slowly"
+   ],
+   "you": "Do you chew gum?",
+   "jp": "噛む",
+   "emoji": "😬"
+  },
+  {
+   "id": "heat-up",
+   "word": "heat up",
+   "pos": "phrasal verb",
+   "en": "I'll [heat up] the soup in the microwave.",
+   "def": "make food warm again",
+   "th": "อุ่นอาหาร",
+   "col": [
+    "heat up leftovers",
+    "warm up"
+   ],
+   "you": "What do you heat up for lunch?",
+   "jp": "電子レンジ 温める",
+   "emoji": "♨️"
+  },
+  {
+   "id": "taste",
+   "word": "taste",
+   "pos": "verb",
+   "en": "This [tastes] amazing!",
+   "def": "have a certain flavour",
+   "th": "มีรสชาติ",
+   "col": [
+    "taste good",
+    "taste like chicken"
+   ],
+   "you": "What does your favourite dish taste like?",
+   "jp": "おいしい 表情",
+   "emoji": "😋"
+  },
+  {
+   "id": "snack",
+   "word": "snack",
+   "pos": "verb",
+   "en": "I always [snack] while I'm working.",
+   "def": "eat small amounts between meals",
+   "th": "กินของว่าง",
+   "col": [
+    "snack on nuts",
+    "healthy snacks"
+   ],
+   "you": "What do you snack on?",
+   "jp": "おやつ 仕事",
+   "emoji": "🍪"
+  },
+  {
+   "id": "skip-a-meal",
+   "word": "skip a meal",
+   "pos": "phrase",
+   "en": "I [skipped breakfast] today.",
+   "def": "not eat a meal",
+   "th": "ข้ามมื้อ ไม่กินมื้อนั้น",
+   "col": [
+    "skip breakfast",
+    "skip lunch"
+   ],
+   "you": "Do you ever skip breakfast?",
+   "jp": "朝ごはん 抜く",
+   "emoji": "⏭️"
+  },
+  {
+   "id": "stir",
+   "word": "stir",
+   "pos": "verb",
+   "en": "[Stir] the sauce so it doesn't burn.",
+   "def": "move food round with a spoon",
+   "th": "คน (อาหาร)",
+   "col": [
+    "stir slowly",
+    "stir-fry"
+   ],
+   "you": "What do you stir while cooking?",
+   "jp": "かき混ぜる",
+   "emoji": "🥄"
+  },
+  {
+   "id": "peel",
+   "word": "peel",
+   "pos": "verb",
+   "en": "Can you [peel] the potatoes?",
+   "def": "take the skin off fruit or vegetables",
+   "th": "ปอกเปลือก",
+   "col": [
+    "peel a banana",
+    "potato peeler"
+   ],
+   "you": "What fruit do you hate peeling?",
+   "jp": "皮むき",
+   "emoji": "🥔"
+  },
+  {
+   "id": "pour",
+   "word": "pour",
+   "pos": "verb",
+   "en": "Could you [pour] me some water?",
+   "def": "make liquid flow into a cup",
+   "th": "เท ริน",
+   "col": [
+    "pour a drink",
+    "pour the milk"
+   ],
+   "you": "Who pours drinks at your dinner table?",
+   "jp": "注ぐ 水",
+   "emoji": "🫗"
+  },
+  {
+   "id": "bitter",
+   "word": "bitter",
+   "pos": "adjective",
+   "en": "This coffee is really [bitter].",
+   "def": "a strong, sharp taste, like dark coffee",
+   "th": "ขม",
+   "col": [
+    "bitter coffee",
+    "bitter taste"
+   ],
+   "you": "What bitter food do you like?",
+   "jp": "苦い",
+   "emoji": "☕"
+  }
+ ]
+}

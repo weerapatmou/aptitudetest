@@ -244,6 +244,17 @@ Every finished round goes into a per-round log (`progress:sessions`, synced with
 - **Scoring** (`analytics.ts`, pure): a timed round scores `(right − wrong/(k−1)) / items`, so items not reached count 0; practice scores accuracy only. Level = EWMA (α 0.4) of timed rounds (practice when there are none); trend = last 3 vs previous 3 (±5 points); status = focus / improving / maintain / refresh (at target but >7 days idle). Speed vs accuracy is diagnosed from accuracy and completion of the last 3 timed rounds.
 - **Target** defaults to 75 and is adjustable. It is a practice goal: SIAP reports standardised scores and publishes no pass mark, and the UI says so.
 
+## English: Phrases and Picture Vocab
+
+Two sub-tabs of the English section, with content written fresh for this site:
+
+- `#/english/phrases`: 23 real-life situations (`src/english/phrases/*.json`). Each one has a scene, chunks with loop/record, and a "what would you say?" drill.
+- `#/english/vocab`: 12 picture packs, 238 cards (`src/english/vocab/*.json`). Modes are Learn, See → Say, Hear → Pick and Fill the gap.
+- Both use spaced review in `gg.phrases.v1` / `gg.vocab.v1`, and the accent setting (US / UK / AU / Mix) in `gg.accent`.
+
+**Vocab pictures and their licence.** Pictures come from いらすとや (irasutoya.com), downloaded once into `public/vocab/` with `scripts/vocab-images.mjs`. Usage: `search`, then pick in `scripts/out/vocab-candidates.html`, then `apply vocab-picks.json`. Gaps are AI-generated, then `mark-ai`.
+いらすとや can be used without a count limit **only while this site has no ads and no payments**. Commercial use is capped at 20 pictures per work. Before adding ads, payments or a paid tier, replace these pictures or get permission. Check https://www.irasutoya.com/p/faq.html for the current terms. Until a card has a picture it shows its emoji. The vocab content test fails if a card names a picture that isn't on disk, or doesn't say where the picture came from (`by`).
+
 ## Out of scope (v1)
 
 No server code of our own (Firebase only), no leaderboards, no timer-pressure mode, no multi-figure odd-one-out variant. 

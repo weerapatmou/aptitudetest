@@ -1,0 +1,308 @@
+{
+ "id": "weather",
+ "title": "Weather",
+ "th": "อากาศ",
+ "emoji": "🌦️",
+ "cards": [
+  {
+   "id": "pouring",
+   "word": "pouring",
+   "pos": "adjective",
+   "en": "It's [pouring] outside.",
+   "def": "raining very hard",
+   "th": "ฝนตกหนัก",
+   "col": [
+    "pouring rain",
+    "it's pouring"
+   ],
+   "you": "What do you do when it's pouring?",
+   "jp": "大雨",
+   "emoji": "🌧️"
+  },
+  {
+   "id": "drizzle",
+   "word": "drizzle",
+   "pos": "verb",
+   "en": "It's only [drizzling]. We'll be fine.",
+   "def": "raining lightly",
+   "th": "ฝนตกปรอย ๆ",
+   "col": [
+    "light drizzle",
+    "just drizzling"
+   ],
+   "you": "Do you use an umbrella in a drizzle?",
+   "jp": "小雨",
+   "emoji": "🌦️"
+  },
+  {
+   "id": "chilly",
+   "word": "chilly",
+   "pos": "adjective",
+   "en": "It's a bit [chilly] this morning.",
+   "def": "slightly cold",
+   "th": "หนาวนิด ๆ เย็นนิด ๆ",
+   "col": [
+    "a chilly morning",
+    "feel chilly"
+   ],
+   "you": "When does it get chilly where you live?",
+   "jp": "肌寒い",
+   "emoji": "🧥"
+  },
+  {
+   "id": "humid",
+   "word": "humid",
+   "pos": "adjective",
+   "en": "Bangkok is so [humid] in April.",
+   "def": "the air feels wet and hot",
+   "th": "อากาศชื้น อบอ้าว",
+   "col": [
+    "hot and humid",
+    "humidity"
+   ],
+   "you": "How do you deal with humid weather?",
+   "jp": "蒸し暑い",
+   "emoji": "💧"
+  },
+  {
+   "id": "freezing",
+   "word": "freezing",
+   "pos": "adjective",
+   "en": "It's [freezing]! Close the window.",
+   "def": "very cold",
+   "th": "หนาวจัด",
+   "col": [
+    "freezing cold",
+    "below freezing"
+   ],
+   "you": "Where have you felt freezing cold?",
+   "jp": "寒い 震える",
+   "emoji": "🥶"
+  },
+  {
+   "id": "boiling",
+   "word": "boiling",
+   "pos": "adjective",
+   "en": "It's [boiling] today.",
+   "def": "very hot (casual)",
+   "th": "ร้อนมาก ร้อนตับแตก",
+   "col": [
+    "boiling hot",
+    "scorching"
+   ],
+   "you": "What do you do when it's boiling?",
+   "jp": "暑い 汗",
+   "emoji": "🥵"
+  },
+  {
+   "id": "breeze",
+   "word": "breeze",
+   "pos": "noun",
+   "en": "There's a nice [breeze] by the sea.",
+   "def": "a light, gentle wind",
+   "th": "ลมเย็น ๆ ลมโชย",
+   "col": [
+    "cool breeze",
+    "sea breeze"
+   ],
+   "you": "Where do you go for a nice breeze?",
+   "jp": "そよ風",
+   "emoji": "🍃"
+  },
+  {
+   "id": "storm",
+   "word": "storm",
+   "pos": "noun",
+   "en": "A big [storm] is coming tonight.",
+   "def": "very bad weather with strong wind and rain",
+   "th": "พายุ",
+   "col": [
+    "a big storm",
+    "stormy"
+   ],
+   "you": "Are you scared of storms?",
+   "jp": "嵐",
+   "emoji": "⛈️"
+  },
+  {
+   "id": "thunder",
+   "word": "thunder",
+   "pos": "noun",
+   "en": "Did you hear the [thunder]?",
+   "def": "the loud noise in a storm",
+   "th": "ฟ้าร้อง",
+   "col": [
+    "thunder and lightning",
+    "a clap of thunder"
+   ],
+   "you": "Do you like the sound of thunder?",
+   "jp": "雷",
+   "emoji": "🌩️"
+  },
+  {
+   "id": "lightning",
+   "word": "lightning",
+   "pos": "noun",
+   "en": "The tree was hit by [lightning].",
+   "def": "the bright flash in a storm",
+   "th": "ฟ้าแลบ ฟ้าผ่า",
+   "col": [
+    "a flash of lightning",
+    "struck by lightning"
+   ],
+   "you": "Have you seen lightning up close?",
+   "jp": "落雷",
+   "emoji": "⚡"
+  },
+  {
+   "id": "foggy",
+   "word": "foggy",
+   "pos": "adjective",
+   "en": "It's too [foggy] to see the road.",
+   "def": "full of thick cloud near the ground",
+   "th": "หมอกลง",
+   "col": [
+    "thick fog",
+    "foggy morning"
+   ],
+   "you": "When is it foggy where you live?",
+   "jp": "霧",
+   "emoji": "🌫️"
+  },
+  {
+   "id": "sunny",
+   "word": "sunny",
+   "pos": "adjective",
+   "en": "It's [sunny] and warm today.",
+   "def": "full of sunshine",
+   "th": "แดดดี มีแดด",
+   "col": [
+    "sunny day",
+    "bright and sunny"
+   ],
+   "you": "What do you do on a sunny day?",
+   "jp": "晴れ",
+   "emoji": "☀️"
+  },
+  {
+   "id": "cloudy",
+   "word": "cloudy",
+   "pos": "adjective",
+   "en": "It's [cloudy], but it's not raining.",
+   "def": "the sky is covered with clouds",
+   "th": "มีเมฆมาก ครึ้ม",
+   "col": [
+    "cloudy sky",
+    "overcast"
+   ],
+   "you": "Do you like cloudy days?",
+   "jp": "曇り",
+   "emoji": "☁️"
+  },
+  {
+   "id": "soaked",
+   "word": "soaked",
+   "pos": "adjective",
+   "en": "I got [soaked] on the way home.",
+   "def": "completely wet",
+   "th": "เปียกโชก",
+   "col": [
+    "soaked to the skin",
+    "get soaked"
+   ],
+   "you": "When did you last get soaked?",
+   "jp": "びしょ濡れ",
+   "emoji": "💦"
+  },
+  {
+   "id": "umbrella",
+   "word": "umbrella",
+   "pos": "noun",
+   "en": "Bring an [umbrella], just in case.",
+   "def": "a thing you hold over your head in the rain",
+   "th": "ร่ม",
+   "col": [
+    "open an umbrella",
+    "folding umbrella"
+   ],
+   "you": "Do you always carry an umbrella?",
+   "jp": "傘 さす",
+   "emoji": "☂️"
+  },
+  {
+   "id": "forecast",
+   "word": "forecast",
+   "pos": "noun",
+   "en": "The [forecast] says rain tomorrow.",
+   "def": "what the weather is going to be",
+   "th": "พยากรณ์อากาศ",
+   "col": [
+    "weather forecast",
+    "check the forecast"
+   ],
+   "you": "Do you check the forecast every day?",
+   "jp": "天気予報",
+   "emoji": "📺"
+  },
+  {
+   "id": "heat-wave",
+   "word": "heat wave",
+   "pos": "noun",
+   "en": "We're having a [heat wave] this week.",
+   "def": "a period of very hot weather",
+   "th": "คลื่นความร้อน",
+   "col": [
+    "a heat wave",
+    "record heat"
+   ],
+   "you": "How do you stay cool in a heat wave?",
+   "jp": "猛暑",
+   "emoji": "🌡️"
+  },
+  {
+   "id": "rainbow",
+   "word": "rainbow",
+   "pos": "noun",
+   "en": "Look, a [rainbow]!",
+   "def": "colours in the sky after rain",
+   "th": "รุ้งกินน้ำ",
+   "col": [
+    "a double rainbow",
+    "after the rain"
+   ],
+   "you": "When did you last see a rainbow?",
+   "jp": "虹",
+   "emoji": "🌈"
+  },
+  {
+   "id": "windy",
+   "word": "windy",
+   "pos": "adjective",
+   "en": "It's really [windy] today.",
+   "def": "with a lot of wind",
+   "th": "ลมแรง",
+   "col": [
+    "a windy day",
+    "strong wind"
+   ],
+   "you": "What happens to your hair on a windy day?",
+   "jp": "強風",
+   "emoji": "💨"
+  },
+  {
+   "id": "flood",
+   "word": "flood",
+   "pos": "verb",
+   "en": "The street [flooded] after the rain.",
+   "def": "become covered in water",
+   "th": "น้ำท่วม",
+   "col": [
+    "the street flooded",
+    "flash flood"
+   ],
+   "you": "Does your area flood in the rainy season?",
+   "jp": "洪水 道路",
+   "emoji": "🌊"
+  }
+ ]
+}

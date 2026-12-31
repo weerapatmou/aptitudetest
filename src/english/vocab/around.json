@@ -1,0 +1,308 @@
+{
+ "id": "around",
+ "title": "Getting around",
+ "th": "การเดินทางในเมือง",
+ "emoji": "🚇",
+ "cards": [
+  {
+   "id": "commute",
+   "word": "commute",
+   "pos": "noun",
+   "en": "My [commute] takes about an hour.",
+   "def": "the trip to work and back",
+   "th": "การเดินทางไปทำงาน",
+   "col": [
+    "daily commute",
+    "long commute"
+   ],
+   "you": "How long is your commute?",
+   "jp": "通勤 電車",
+   "emoji": "🚆"
+  },
+  {
+   "id": "traffic-jam",
+   "word": "traffic jam",
+   "pos": "noun",
+   "en": "Sorry, I'm stuck in a [traffic jam].",
+   "def": "a long line of cars that can't move",
+   "th": "รถติด",
+   "col": [
+    "stuck in traffic",
+    "heavy traffic"
+   ],
+   "you": "What's the worst traffic jam you've been in?",
+   "jp": "渋滞",
+   "emoji": "🚗"
+  },
+  {
+   "id": "miss-the-bus",
+   "word": "miss the bus",
+   "pos": "phrase",
+   "en": "I [missed the bus] by one minute.",
+   "def": "arrive too late to get on the bus",
+   "th": "ตกรถเมล์",
+   "col": [
+    "miss the train",
+    "catch the bus"
+   ],
+   "you": "What do you do when you miss the bus?",
+   "jp": "バス 乗り遅れ",
+   "emoji": "🚌"
+  },
+  {
+   "id": "give-a-ride",
+   "word": "give someone a ride",
+   "pos": "phrase",
+   "en": "Can you [give me a ride] to the station?",
+   "def": "take someone somewhere in your car",
+   "th": "ขับรถไปส่ง",
+   "col": [
+    "give someone a lift (UK)",
+    "need a ride"
+   ],
+   "you": "Who gives you a ride when you need one?",
+   "jp": "車 送る 友達",
+   "emoji": "🚙"
+  },
+  {
+   "id": "pick-up",
+   "word": "pick up",
+   "pos": "phrasal verb",
+   "en": "I'll [pick you up] at seven.",
+   "def": "go and get someone in a car",
+   "th": "ไปรับ",
+   "col": [
+    "pick someone up from the airport",
+    "pick-up time"
+   ],
+   "you": "Who picks you up from the airport?",
+   "jp": "車 迎え",
+   "emoji": "👋"
+  },
+  {
+   "id": "drop-off",
+   "word": "drop off",
+   "pos": "phrasal verb",
+   "en": "Can you [drop me off] at the corner?",
+   "def": "take someone somewhere and leave them there",
+   "th": "ไปส่ง ส่งลง",
+   "col": [
+    "drop the kids off",
+    "drop-off point"
+   ],
+   "you": "Where do you want to be dropped off?",
+   "jp": "車 降りる",
+   "emoji": "📍"
+  },
+  {
+   "id": "get-off",
+   "word": "get off",
+   "pos": "phrasal verb",
+   "en": "[Get off] at the next stop.",
+   "def": "leave a bus or train",
+   "th": "ลง (รถ)",
+   "col": [
+    "get off the train",
+    "get on the bus"
+   ],
+   "you": "Where do you get off on your way home?",
+   "jp": "電車 降りる",
+   "emoji": "🚉"
+  },
+  {
+   "id": "crowded",
+   "word": "crowded",
+   "pos": "adjective",
+   "en": "The train was so [crowded] this morning.",
+   "def": "full of people",
+   "th": "แออัด คนแน่น",
+   "col": [
+    "packed train",
+    "crowded place"
+   ],
+   "you": "What's the most crowded place you've been?",
+   "jp": "満員電車",
+   "emoji": "👥"
+  },
+  {
+   "id": "transfer",
+   "word": "transfer",
+   "pos": "verb",
+   "en": "You need to [transfer] at Siam.",
+   "def": "change from one train or bus to another",
+   "th": "เปลี่ยนสาย ต่อรถ",
+   "col": [
+    "transfer lines",
+    "change trains"
+   ],
+   "you": "Where do you usually transfer?",
+   "jp": "乗り換え",
+   "emoji": "🔀"
+  },
+  {
+   "id": "pull-over",
+   "word": "pull over",
+   "pos": "phrasal verb",
+   "en": "The police told me to [pull over].",
+   "def": "stop your car at the side of the road",
+   "th": "จอดข้างทาง",
+   "col": [
+    "pull over here",
+    "get pulled over"
+   ],
+   "you": "When would you pull over?",
+   "jp": "パトカー 停止",
+   "emoji": "🚓"
+  },
+  {
+   "id": "park",
+   "word": "park",
+   "pos": "verb",
+   "en": "I couldn't find anywhere to [park].",
+   "def": "leave your car somewhere",
+   "th": "จอดรถ",
+   "col": [
+    "park the car",
+    "parking lot"
+   ],
+   "you": "Is it easy to park near your home?",
+   "jp": "駐車",
+   "emoji": "🅿️"
+  },
+  {
+   "id": "fill-up",
+   "word": "fill up",
+   "pos": "phrasal verb",
+   "en": "I need to [fill up] the tank.",
+   "def": "put fuel in until it's full",
+   "th": "เติมน้ำมันให้เต็มถัง",
+   "col": [
+    "fill up the car",
+    "gas station"
+   ],
+   "you": "How often do you fill up?",
+   "jp": "ガソリンスタンド 給油",
+   "emoji": "⛽"
+  },
+  {
+   "id": "honk",
+   "word": "honk",
+   "pos": "verb",
+   "en": "The driver behind me started [honking].",
+   "def": "make the car horn sound",
+   "th": "บีบแตร",
+   "col": [
+    "honk the horn",
+    "stop honking"
+   ],
+   "you": "Do drivers honk a lot in your city?",
+   "jp": "クラクション",
+   "emoji": "📯"
+  },
+  {
+   "id": "cross-the-street",
+   "word": "cross the street",
+   "pos": "phrase",
+   "en": "Look both ways before you [cross the street].",
+   "def": "walk from one side of the road to the other",
+   "th": "ข้ามถนน",
+   "col": [
+    "crosswalk",
+    "zebra crossing"
+   ],
+   "you": "Do people wait for the green light where you live?",
+   "jp": "横断歩道 渡る",
+   "emoji": "🚸"
+  },
+  {
+   "id": "get-lost",
+   "word": "get lost",
+   "pos": "phrase",
+   "en": "We [got lost] in the old town.",
+   "def": "not know where you are",
+   "th": "หลงทาง",
+   "col": [
+    "get completely lost",
+    "lost my way"
+   ],
+   "you": "Where did you last get lost?",
+   "jp": "迷子 地図",
+   "emoji": "🗺️"
+  },
+  {
+   "id": "walk",
+   "word": "walk",
+   "pos": "noun",
+   "en": "It's a ten-minute [walk] from here.",
+   "def": "a trip on foot",
+   "th": "การเดิน (ระยะทางเดิน)",
+   "col": [
+    "a short walk",
+    "within walking distance"
+   ],
+   "you": "What's a ten-minute walk from your home?",
+   "jp": "歩く 人",
+   "emoji": "🚶"
+  },
+  {
+   "id": "rush-hour",
+   "word": "rush hour",
+   "pos": "noun",
+   "en": "Avoid the train during [rush hour].",
+   "def": "the busiest time for travel",
+   "th": "ชั่วโมงเร่งด่วน",
+   "col": [
+    "morning rush hour",
+    "rush-hour traffic"
+   ],
+   "you": "When is rush hour in your city?",
+   "jp": "ラッシュアワー",
+   "emoji": "⏱️"
+  },
+  {
+   "id": "fare",
+   "word": "fare",
+   "pos": "noun",
+   "en": "How much is the [fare] to the airport?",
+   "def": "the price of a trip",
+   "th": "ค่าโดยสาร",
+   "col": [
+    "bus fare",
+    "taxi fare"
+   ],
+   "you": "What's the fare from your home to work?",
+   "jp": "運賃 切符",
+   "emoji": "💳"
+  },
+  {
+   "id": "flat-tire",
+   "word": "flat tire",
+   "pos": "noun",
+   "en": "We got a [flat tire] on the highway.",
+   "def": "a tyre with no air in it",
+   "th": "ยางแบน",
+   "col": [
+    "get a flat",
+    "change a tire"
+   ],
+   "you": "Have you ever had a flat tire?",
+   "jp": "パンク タイヤ",
+   "emoji": "🛞"
+  },
+  {
+   "id": "detour",
+   "word": "detour",
+   "pos": "noun",
+   "en": "There's a [detour] because of roadwork.",
+   "def": "a different, longer way around",
+   "th": "ทางเลี่ยง",
+   "col": [
+    "take a detour",
+    "roadwork"
+   ],
+   "you": "What do you do when there's a detour?",
+   "jp": "迂回 工事",
+   "emoji": "🚧"
+  }
+ ]
+}

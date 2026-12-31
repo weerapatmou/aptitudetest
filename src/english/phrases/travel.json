@@ -1,0 +1,132 @@
+{
+  "id": "travel",
+  "title": "Travel",
+  "th": "เดินทาง สนามบิน โรงแรม",
+  "situations": [
+    {
+      "id": "check-in",
+      "title": "Check-in and security",
+      "th": "เช็คอินที่เคาน์เตอร์ โหลดกระเป๋า ผ่านจุดตรวจ",
+      "place": "travel",
+      "cast": { "Agent": "f2", "You": "m2" },
+      "moods": ["happy", "neutral", "neutral", "curious", "neutral", "happy"],
+      "scene": [
+        { "who": "Agent", "en": "Good morning. Where are you flying to today?", "th": "สวัสดีค่ะ วันนี้บินไปไหนคะ" },
+        { "who": "You", "en": "Sydney. Here's my passport.", "th": "ซิดนีย์ครับ นี่พาสปอร์ตครับ" },
+        { "who": "Agent", "en": "Thank you. Are you checking any bags?", "th": "ขอบคุณค่ะ มีกระเป๋าโหลดไหมคะ" },
+        { "who": "You", "en": "Just this one. Can I take this backpack as carry-on?", "th": "ใบนี้ใบเดียวครับ เป้ใบนี้ถือขึ้นเครื่องได้ไหม" },
+        { "who": "Agent", "en": "Yes, that's fine. Window or aisle?", "th": "ได้ค่ะ ริมหน้าต่างหรือริมทางเดินคะ" },
+        { "who": "You", "en": "I'd like a window seat, if possible.", "th": "ขอริมหน้าต่างถ้าเป็นไปได้ครับ" }
+      ],
+      "chunks": [
+        { "en": "Are you [checking any bags]?", "th": "มีกระเป๋าโหลดไหม", "use": "check a bag = โหลดกระเป๋าใต้เครื่อง", "useEn": "\"Check a bag\" = put it in the hold.", "hear": true, "back": "Just this one." },
+        { "en": "Can I take this [as carry-on]?", "th": "ใบนี้ถือขึ้นเครื่องได้ไหม", "use": "carry-on = กระเป๋าถือขึ้นเครื่อง อังกฤษพูด hand luggage", "useEn": "UK: hand luggage.", "alt": ["Is this okay as hand luggage?"] },
+        { "en": "I'd like [a window seat], if possible.", "th": "ขอที่นั่งริมหน้าต่างถ้าเป็นไปได้", "use": "if possible ทำให้คำขอนุ่มลง", "useEn": "\"If possible\" softens the request.", "alt": ["Could I get an aisle seat?"] },
+        { "en": "Is the flight [on time]?", "th": "เที่ยวบินตรงเวลาไหม", "use": "on time = ตรงเวลา / delayed = ล่าช้า", "useEn": "On time vs delayed." },
+        { "en": "Do I need to [take my laptop out]?", "th": "ต้องเอาโน้ตบุ๊กออกไหม", "use": "ที่จุดตรวจความปลอดภัย", "useEn": "At security.", "alt": ["Do I need to take my shoes off?"] },
+        { "en": "[Please empty your pockets].", "th": "กรุณาเอาของออกจากกระเป๋าเสื้อกางเกง", "use": "ได้ยินที่จุดตรวจ", "useEn": "What you'll hear at security.", "hear": true, "back": "Sure. Should I put my phone in the tray?" },
+        { "en": "Which [gate] is it?", "th": "เกตไหน", "use": "ถามเกตขึ้นเครื่อง", "useEn": "Ask for the boarding gate.", "alt": ["Where's gate 24?"] }
+      ]
+    },
+    {
+      "id": "flight",
+      "title": "Delays and on board",
+      "th": "เที่ยวบินล่าช้า ต่อเครื่อง ขอของบนเครื่อง",
+      "place": "travel",
+      "cast": { "You": "f3", "Staff": "m5" },
+      "moods": ["worried", "sorry", "worried", "neutral", "thinking", "happy"],
+      "scene": [
+        { "who": "You", "en": "Excuse me, has boarding started for TG 475?", "th": "ขอโทษค่ะ TG 475 เริ่มขึ้นเครื่องหรือยัง" },
+        { "who": "Staff", "en": "I'm afraid it's been delayed by about two hours.", "th": "เสียใจด้วยครับ ล่าช้าประมาณสองชั่วโมง" },
+        { "who": "You", "en": "Oh no. I have a connecting flight in Singapore. What are my options?", "th": "แย่จัง ฉันต้องต่อเครื่องที่สิงคโปร์ มีทางเลือกอะไรบ้าง" },
+        { "who": "Staff", "en": "Let me check. We can rebook you on a later flight.", "th": "ขอเช็คก่อนครับ เราเปลี่ยนเป็นเที่ยวบินถัดไปให้ได้" },
+        { "who": "You", "en": "Okay. Will my bags be transferred automatically?", "th": "โอเค กระเป๋าจะถูกส่งต่อให้เองไหม" },
+        { "who": "Staff", "en": "Yes, they'll go straight through.", "th": "ใช่ครับ ส่งต่อไปถึงปลายทางเลย" }
+      ],
+      "chunks": [
+        { "en": "Has [boarding started]?", "th": "เริ่มขึ้นเครื่องหรือยัง", "use": "ถามที่เกต", "useEn": "Ask at the gate." },
+        { "en": "My flight's [been delayed].", "th": "เที่ยวบินของฉันล่าช้า", "use": "delayed = ล่าช้า / cancelled = ยกเลิก", "useEn": "Delayed vs cancelled.", "avoid": "My flight is late time." },
+        { "en": "[What are my options]?", "th": "มีทางเลือกอะไรบ้าง", "use": "ประโยคทองเวลามีปัญหา ให้เขาเสนอทางออก", "useEn": "A golden line when something goes wrong.", "alt": ["What can I do now?"] },
+        { "en": "I have a [connecting flight].", "th": "ฉันต้องต่อเครื่อง", "use": "connecting flight / layover = แวะต่อเครื่อง", "useEn": "Also: \"I have a layover in Singapore.\"" },
+        { "en": "Could you [rebook me] on the next flight?", "th": "ช่วยเปลี่ยนเป็นเที่ยวถัดไปได้ไหม", "use": "rebook = จองใหม่", "useEn": "Rebook = book again." },
+        { "en": "Could I get [a blanket], please?", "th": "ขอผ้าห่มหน่อยได้ไหม", "use": "ขอของบนเครื่อง: some water, another pillow", "useEn": "On board: some water, another pillow." },
+        { "en": "Excuse me, [could I get past]?", "th": "ขอโทษ ขอทางหน่อย", "use": "ขอทางออกจากที่นั่งไปห้องน้ำ", "useEn": "To get out of your seat.", "alt": ["Sorry, could I squeeze past?"], "avoid": "Excuse me, open the way." }
+      ]
+    },
+    {
+      "id": "immigration",
+      "title": "Immigration",
+      "th": "ตอบคำถามเจ้าหน้าที่ตรวจคนเข้าเมือง",
+      "place": "travel",
+      "cast": { "Officer": "m4", "You": "f1" },
+      "moods": ["neutral", "neutral", "neutral", "happy", "neutral", "happy"],
+      "scene": [
+        { "who": "Officer", "en": "What's the purpose of your visit?", "th": "มาด้วยจุดประสงค์อะไร" },
+        { "who": "You", "en": "I'm here on vacation.", "th": "มาเที่ยวค่ะ" },
+        { "who": "Officer", "en": "How long are you staying?", "th": "จะอยู่นานแค่ไหน" },
+        { "who": "You", "en": "For ten days. I'm staying at a hotel in the city.", "th": "สิบวันค่ะ พักโรงแรมในเมือง" },
+        { "who": "Officer", "en": "Anything to declare?", "th": "มีของต้องสำแดงไหม" },
+        { "who": "You", "en": "No, nothing to declare.", "th": "ไม่มีค่ะ" }
+      ],
+      "chunks": [
+        { "en": "What's the [purpose of your visit]?", "th": "มาด้วยจุดประสงค์อะไร", "use": "คำถามแรกที่ตม.", "useEn": "The first question at immigration.", "hear": true, "back": "I'm here on vacation." },
+        { "en": "I'm here [on vacation].", "th": "มาเที่ยว", "use": "อังกฤษ/ออส: on holiday / ทำงาน: on business", "useEn": "UK/Australia: on holiday. Work: on business.", "alt": ["I'm here on business.", "I'm here on holiday."], "avoid": "I come for travel." },
+        { "en": "I'm staying [for ten days].", "th": "อยู่สิบวัน", "use": "for + ระยะเวลา", "useEn": "\"For\" + length of time.", "avoid": "I stay ten days." },
+        { "en": "I'm staying [at a hotel] in the city.", "th": "พักโรงแรมในเมือง", "use": "หรือ with a friend / with family", "useEn": "Or: with a friend, with family." },
+        { "en": "Anything [to declare]?", "th": "มีของต้องสำแดงไหม", "use": "ได้ยินที่ศุลกากร", "useEn": "What customs ask.", "hear": true, "back": "No, nothing to declare." },
+        { "en": "Here's my [return ticket].", "th": "นี่ตั๋วขากลับ", "use": "ถ้าถูกขอดูหลักฐานว่าจะกลับ", "useEn": "If they ask for proof you'll leave." }
+      ]
+    },
+    {
+      "id": "hotel",
+      "title": "At the hotel",
+      "th": "เช็คอิน ขอบริการ แจ้งปัญหาในห้อง",
+      "place": "travel",
+      "cast": { "You": "m3", "Reception": "f5" },
+      "moods": ["happy", "happy", "curious", "neutral", "sorry", "sorry", "happy"],
+      "scene": [
+        { "who": "You", "en": "Hi, I have a reservation under Somchai.", "th": "สวัสดีครับ จองไว้ในชื่อสมชาย" },
+        { "who": "Reception", "en": "Welcome! Could I see your ID, please?", "th": "ยินดีต้อนรับค่ะ ขอดูบัตรประชาชนหรือพาสปอร์ตด้วยค่ะ" },
+        { "who": "You", "en": "Sure. What time is checkout?", "th": "ได้ครับ เช็คเอาต์กี่โมง" },
+        { "who": "Reception", "en": "It's at eleven.", "th": "สิบเอ็ดโมงค่ะ" },
+        { "who": "You", "en": "Also, the AC in my room isn't working.", "th": "อีกอย่าง แอร์ในห้องไม่ทำงาน" },
+        { "who": "Reception", "en": "Sorry about that! I'll send someone up right away.", "th": "ขอโทษค่ะ จะส่งคนขึ้นไปดูเดี๋ยวนี้" },
+        { "who": "You", "en": "Great, thanks. Could I get a late checkout tomorrow?", "th": "ดีครับ ขอเช็คเอาต์ช้าพรุ่งนี้ได้ไหม" }
+      ],
+      "chunks": [
+        { "en": "I have a reservation [under] Somchai.", "th": "จองไว้ในชื่อสมชาย", "use": "under + ชื่อ", "useEn": "\"Under\" + name." },
+        { "en": "[What time is checkout]?", "th": "เช็คเอาต์กี่โมง", "use": "หรือ What time is breakfast?", "useEn": "Or: \"What time is breakfast?\"" },
+        { "en": "Could I get a [late checkout]?", "th": "ขอเช็คเอาต์ช้าได้ไหม", "use": "ขออยู่เกินเวลาเช็คเอาต์", "useEn": "Ask to stay past checkout time." },
+        { "en": "The AC in my room [isn't working].", "th": "แอร์ในห้องไม่ทำงาน", "use": "แจ้งปัญหา: The Wi-Fi isn't working / There's no hot water", "useEn": "Report a problem: \"The Wi-Fi isn't working.\"", "avoid": "The air is broken." },
+        { "en": "Could I [leave my bags here]?", "th": "ฝากกระเป๋าไว้ได้ไหม", "use": "หลังเช็คเอาต์หรือก่อนเช็คอิน", "useEn": "Before check-in or after checkout." },
+        { "en": "What's the [Wi-Fi password]?", "th": "รหัส Wi-Fi อะไร", "use": "อ่านว่า ไว-ฟาย", "useEn": "Said \"why-fy\"." },
+        { "en": "Could I get [some extra towels]?", "th": "ขอผ้าเช็ดตัวเพิ่มได้ไหม", "use": "ขอของเพิ่ม: another pillow, more toilet paper", "useEn": "Ask for more: another pillow, more toilet paper." }
+      ]
+    },
+    {
+      "id": "getting-around",
+      "title": "Taxis and directions",
+      "th": "นั่งแท็กซี่/Grab ถามทาง",
+      "place": "car",
+      "cast": { "Driver": "m5", "You": "f4" },
+      "moods": ["happy", "neutral", "neutral", "curious", "neutral", "happy"],
+      "scene": [
+        { "who": "Driver", "en": "Hi! Where to?", "th": "สวัสดีครับ ไปไหนครับ" },
+        { "who": "You", "en": "Could you take me to Central Station, please?", "th": "ไปสถานีกลางค่ะ" },
+        { "who": "Driver", "en": "Sure. Traffic's a bit heavy right now.", "th": "ได้ครับ ตอนนี้รถติดหน่อย" },
+        { "who": "You", "en": "How long does it take to get there?", "th": "ใช้เวลาไปถึงนานแค่ไหน" },
+        { "who": "Driver", "en": "About twenty minutes.", "th": "ประมาณยี่สิบนาที" },
+        { "who": "You", "en": "Okay. You can drop me off at the main entrance.", "th": "โอเค ส่งที่ทางเข้าหลักได้เลย" }
+      ],
+      "chunks": [
+        { "en": "[Where to]?", "th": "ไปไหน", "use": "คนขับถามสั้น ๆ แบบนี้", "useEn": "What a driver asks.", "hear": true, "back": "Central Station, please." },
+        { "en": "Could you [take me to] Central Station?", "th": "ไปสถานีกลางได้ไหม", "use": "บอกจุดหมาย", "useEn": "Say where you're going.", "avoid": "Go to Central Station." },
+        { "en": "How long does it [take to get there]?", "th": "ใช้เวลาไปถึงนานแค่ไหน", "use": "ถามเวลาเดินทาง", "useEn": "Ask about travel time." },
+        { "en": "You can [drop me off] here.", "th": "ส่งตรงนี้ได้เลย", "use": "drop off = ส่งลง / pick up = มารับ", "useEn": "Drop off vs pick up.", "alt": ["Right here is fine, thanks."], "avoid": "Stop here, please, I go down." },
+        { "en": "Is this the [right way to] the museum?", "th": "ทางนี้ไปพิพิธภัณฑ์ถูกไหม", "use": "ถามทางระหว่างเดิน", "useEn": "Check you're heading the right way." },
+        { "en": "Is it [within walking distance]?", "th": "เดินไปได้ไหม", "use": "ถามว่าใกล้พอเดินไหม", "useEn": "Ask if it's close enough to walk." },
+        { "en": "[Keep the change].", "th": "ไม่ต้องทอน", "use": "ให้ทิปด้วยเงินทอน", "useEn": "Tip with the change." }
+      ]
+    }
+  ]
+}

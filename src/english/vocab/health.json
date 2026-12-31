@@ -1,0 +1,308 @@
+{
+ "id": "health",
+ "title": "Body and health",
+ "th": "ร่างกายและสุขภาพ",
+ "emoji": "🩺",
+ "cards": [
+  {
+   "id": "sore",
+   "word": "sore",
+   "pos": "adjective",
+   "en": "My legs are [sore] from the gym.",
+   "def": "painful, often after exercise",
+   "th": "ปวดเมื่อย เจ็บ",
+   "col": [
+    "sore muscles",
+    "sore throat"
+   ],
+   "you": "When are you sore?",
+   "jp": "筋肉痛",
+   "emoji": "🦵"
+  },
+  {
+   "id": "sneeze",
+   "word": "sneeze",
+   "pos": "verb",
+   "en": "I can't stop [sneezing].",
+   "def": "air bursts out of your nose suddenly",
+   "th": "จาม",
+   "col": [
+    "sneeze loudly",
+    "bless you"
+   ],
+   "you": "What makes you sneeze?",
+   "jp": "くしゃみ",
+   "emoji": "🤧"
+  },
+  {
+   "id": "cough",
+   "word": "cough",
+   "pos": "noun",
+   "en": "He has a bad [cough].",
+   "def": "pushing air out of your throat with a noise",
+   "th": "ไอ",
+   "col": [
+    "a dry cough",
+    "cough medicine"
+   ],
+   "you": "What do you take for a cough?",
+   "jp": "咳",
+   "emoji": "😷"
+  },
+  {
+   "id": "runny-nose",
+   "word": "runny nose",
+   "pos": "noun",
+   "en": "I've got a [runny nose].",
+   "def": "liquid keeps coming out of your nose",
+   "th": "น้ำมูกไหล",
+   "col": [
+    "runny nose",
+    "blocked nose"
+   ],
+   "you": "What do you do for a runny nose?",
+   "jp": "鼻水",
+   "emoji": "👃"
+  },
+  {
+   "id": "sprain",
+   "word": "sprain",
+   "pos": "verb",
+   "en": "I [sprained] my ankle playing football.",
+   "def": "twist and hurt a joint",
+   "th": "ข้อแพลง",
+   "col": [
+    "sprain an ankle",
+    "a bad sprain"
+   ],
+   "you": "Have you ever sprained something?",
+   "jp": "捻挫",
+   "emoji": "🦶"
+  },
+  {
+   "id": "dizzy",
+   "word": "dizzy",
+   "pos": "adjective",
+   "en": "I feel a bit [dizzy].",
+   "def": "like everything is spinning",
+   "th": "เวียนหัว",
+   "col": [
+    "feel dizzy",
+    "dizzy spell"
+   ],
+   "you": "When do you feel dizzy?",
+   "jp": "めまい",
+   "emoji": "😵‍💫"
+  },
+  {
+   "id": "take-a-nap",
+   "word": "take a nap",
+   "pos": "phrase",
+   "en": "I'm going to [take a nap].",
+   "def": "sleep for a short time in the day",
+   "th": "งีบหลับ",
+   "col": [
+    "take a quick nap",
+    "power nap"
+   ],
+   "you": "Do you take naps?",
+   "jp": "昼寝",
+   "emoji": "😪"
+  },
+  {
+   "id": "work-out",
+   "word": "work out",
+   "pos": "phrasal verb",
+   "en": "I [work out] three times a week.",
+   "def": "exercise to get stronger",
+   "th": "ออกกำลังกาย",
+   "col": [
+    "work out at the gym",
+    "a workout"
+   ],
+   "you": "How often do you work out?",
+   "jp": "筋トレ",
+   "emoji": "🏋️"
+  },
+  {
+   "id": "headache",
+   "word": "headache",
+   "pos": "noun",
+   "en": "I have a terrible [headache].",
+   "def": "a pain in your head",
+   "th": "ปวดหัว",
+   "col": [
+    "a bad headache",
+    "give me a headache"
+   ],
+   "you": "What gives you a headache?",
+   "jp": "頭痛",
+   "emoji": "🤕"
+  },
+  {
+   "id": "fever",
+   "word": "fever",
+   "pos": "noun",
+   "en": "She has a high [fever].",
+   "def": "your body is too hot because you're ill",
+   "th": "ไข้",
+   "col": [
+    "high fever",
+    "run a fever"
+   ],
+   "you": "What do you do when you have a fever?",
+   "jp": "熱 体温計",
+   "emoji": "🤒"
+  },
+  {
+   "id": "stomachache",
+   "word": "stomachache",
+   "pos": "noun",
+   "en": "I have a [stomachache].",
+   "def": "a pain in your stomach",
+   "th": "ปวดท้อง",
+   "col": [
+    "a bad stomachache",
+    "upset stomach"
+   ],
+   "you": "What gives you a stomachache?",
+   "jp": "腹痛",
+   "emoji": "🫃"
+  },
+  {
+   "id": "recover",
+   "word": "recover",
+   "pos": "verb",
+   "en": "I'm still [recovering] from a cold.",
+   "def": "become healthy again",
+   "th": "ฟื้นตัว หายป่วย",
+   "col": [
+    "recover from",
+    "make a full recovery"
+   ],
+   "you": "How long do you take to recover from a cold?",
+   "jp": "回復",
+   "emoji": "🌱"
+  },
+  {
+   "id": "pill",
+   "word": "pill",
+   "pos": "noun",
+   "en": "Take one [pill] after each meal.",
+   "def": "a small piece of medicine you swallow",
+   "th": "เม็ดยา",
+   "col": [
+    "take a pill",
+    "painkiller"
+   ],
+   "you": "Is it easy for you to swallow pills?",
+   "jp": "薬 錠剤",
+   "emoji": "💊"
+  },
+  {
+   "id": "bandage",
+   "word": "bandage",
+   "pos": "noun",
+   "en": "Put a [bandage] on that cut.",
+   "def": "a strip that covers a wound",
+   "th": "ผ้าพันแผล พลาสเตอร์",
+   "col": [
+    "put on a bandage",
+    "Band-Aid"
+   ],
+   "you": "Do you keep bandages at home?",
+   "jp": "絆創膏",
+   "emoji": "🩹"
+  },
+  {
+   "id": "itchy",
+   "word": "itchy",
+   "pos": "adjective",
+   "en": "These mosquito bites are so [itchy].",
+   "def": "making you want to scratch",
+   "th": "คัน",
+   "col": [
+    "itchy skin",
+    "scratch an itch"
+   ],
+   "you": "What makes your skin itchy?",
+   "jp": "かゆい 蚊",
+   "emoji": "🦟"
+  },
+  {
+   "id": "throw-up",
+   "word": "throw up",
+   "pos": "phrasal verb",
+   "en": "I felt like I was going to [throw up].",
+   "def": "bring food back out of your mouth",
+   "th": "อาเจียน อ้วก",
+   "col": [
+    "throw up",
+    "feel sick"
+   ],
+   "you": "Do you get motion sick?",
+   "jp": "吐き気",
+   "emoji": "🤢"
+  },
+  {
+   "id": "check-up",
+   "word": "check-up",
+   "pos": "noun",
+   "en": "I have a [check-up] next week.",
+   "def": "a visit to the doctor to see if you're healthy",
+   "th": "การตรวจสุขภาพ",
+   "col": [
+    "annual check-up",
+    "medical check"
+   ],
+   "you": "When was your last check-up?",
+   "jp": "健康診断",
+   "emoji": "🩺"
+  },
+  {
+   "id": "sunburn",
+   "word": "sunburn",
+   "pos": "noun",
+   "en": "I got a bad [sunburn] at the beach.",
+   "def": "red, painful skin from the sun",
+   "th": "ผิวไหม้แดด",
+   "col": [
+    "get sunburned",
+    "sunscreen"
+   ],
+   "you": "How do you avoid sunburn?",
+   "jp": "日焼け",
+   "emoji": "🧴"
+  },
+  {
+   "id": "stay-up-late",
+   "word": "stay up late",
+   "pos": "phrase",
+   "en": "I [stayed up late] watching movies.",
+   "def": "go to bed later than usual",
+   "th": "นอนดึก",
+   "col": [
+    "stay up all night",
+    "night owl"
+   ],
+   "you": "Why did you last stay up late?",
+   "jp": "夜更かし",
+   "emoji": "🦉"
+  },
+  {
+   "id": "get-some-rest",
+   "word": "get some rest",
+   "pos": "phrase",
+   "en": "You look tired. You should [get some rest].",
+   "def": "relax or sleep",
+   "th": "พักผ่อน",
+   "col": [
+    "get some rest",
+    "rest up"
+   ],
+   "you": "How do you rest after a hard week?",
+   "jp": "休む ベッド",
+   "emoji": "🛏️"
+  }
+ ]
+}
