@@ -63,6 +63,10 @@ export const SCORE_KEYS: Record<TestId, string> = {
   'deviation-scanning': 'deviationScanning:score',
   'joystick-pro3': 'joystickPro3:score',
   'multitask-pro3': 'multitaskPro3:score',
+  'passage-recall': 'passageRecall:score',
+  'series-picture-mix': 'seriesPictureMix:score',
+  'cube-assembly-2part': 'cubeAssembly2Part:score',
+  'folding-box-net': 'foldingBoxNet:score',
 };
 
 /** Items answered today: `{ date: 'YYYY-MM-DD', count }`. Independent of score resets. */

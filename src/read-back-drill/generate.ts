@@ -7,7 +7,9 @@ import { levelFor, type Levels } from './staircase';
 export type { Levels } from './staircase';
 
 export const WORD_LIMITS: Range = { min: 3, max: 6 };
-export const NUMBER_LIMITS: Range = { min: 4, max: 10 };
+export const NUMBER_LIMITS: Range = { min: 3, max: 12 };
+/** Sequences asked at each length in ladder mode before the length goes up. */
+export const LADDER_PER_LENGTH = 2;
 
 export const WORD_ORDERS: WordOrder[] = ['forward', 'backward'];
 export const NUMBER_ORDERS: Order[] = ['forward', 'backward', 'desc', 'asc'];
@@ -22,7 +24,7 @@ export const ORDER_LABELS: Record<Order, string> = {
 export const DEFAULT_SETTINGS: Settings = {
   kind: 'mixed',
   wordRange: { ...WORD_LIMITS },
-  numberRange: { ...NUMBER_LIMITS },
+  numberRange: { min: 4, max: 10 },
   adaptive: true,
   wordOrders: { forward: true, backward: true },
   numberOrders: { forward: true, backward: true, desc: true, asc: true },
@@ -91,14 +93,24 @@ export function wordPool(settings: Pick<Settings, 'words'>): string[] {
   return Array.from(new Set(src.map((w) => w.normalize('NFC').trim()).filter(Boolean)));
 }
 
-export function makeRound(settings: Settings, levels: Levels = {}, rand: Rand = Math.random): Round {
+/** Ladder length: the range minimum for the first two rounds, then one more every two rounds, capped at the maximum. */
+export function ladderLength(range: Range, done: number): number {
+  return clamp(range.min + Math.floor(done / LADDER_PER_LENGTH), range.min, range.max);
+}
+
+/** `done` = rounds already answered this session (used by ladder mode). */
+export function makeRound(settings: Settings, levels: Levels = {}, rand: Rand = Math.random, done = 0): Round {
   const kind: DrillKind = settings.kind === 'mixed' ? (rand() < 0.5 ? 'words' : 'numbers') : settings.kind;
   const limits = kind === 'words' ? WORD_LIMITS : NUMBER_LIMITS;
   const range = normalizeRange(kind === 'words' ? settings.wordRange : settings.numberRange, limits);
   const orders = enabledOrders(settings, kind);
   const order = orders[Math.floor(rand() * orders.length)]!;
   // Adaptive: one staircase per (kind, order) — backward/sorted spans are shorter than forward.
-  const length = settings.adaptive ? levelFor(levels, kind, order, range) : randInt(rand, range.min, range.max);
+  const length = settings.ladder
+    ? ladderLength(range, done)
+    : settings.adaptive
+      ? levelFor(levels, kind, order, range)
+      : randInt(rand, range.min, range.max);
 
   let items: string[];
   if (kind === 'numbers') {

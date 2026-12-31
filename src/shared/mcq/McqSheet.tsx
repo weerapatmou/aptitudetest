@@ -18,6 +18,10 @@ export type McqItem = {
   correct: number;
   /** Shown after submit when the right option is "None" (the real answer). */
   actual?: string;
+  /** Optional picture per option (drawn in the button above its letter). */
+  art?: ReactNode[];
+  /** Extra explanation shown under the item after submit. */
+  review?: ReactNode;
 };
 
 export type McqResult = {
@@ -63,7 +67,7 @@ export function McqSheet({
   onSubmit: (r: McqResult) => void;
   onNew: () => void;
   /** Options laid out in this many columns (1 = stacked). */
-  columns?: 1 | 2 | 5;
+  columns?: 1 | 2 | 4 | 5;
 }) {
   const [answers, setAnswers] = useState<(number | null)[]>(() => items.map(() => null));
   const [result, setResult] = useState<McqResult | null>(null);
@@ -126,7 +130,7 @@ export function McqSheet({
               <div
                 className={clsx(
                   'grid gap-2',
-                  columns === 5 ? 'grid-cols-5' : columns === 2 ? 'grid-cols-2' : 'grid-cols-1',
+                  columns === 5 ? 'grid-cols-5' : columns === 4 ? 'grid-cols-2 md:grid-cols-4' : columns === 2 ? 'grid-cols-2' : 'grid-cols-1',
                 )}
               >
                 {it.options.map((o, oi) => {
@@ -151,7 +155,16 @@ export function McqSheet({
                               : 'border-border bg-bg text-text hover:bg-bg-card-hover',
                       )}
                     >
-                      {LETTERS[oi]}) {o}
+                      {it.art?.[oi] !== undefined ? (
+                        <span className="flex flex-col items-center gap-1">
+                          {it.art[oi]}
+                          <span>{LETTERS[oi]}){o ? ` ${o}` : ''}</span>
+                        </span>
+                      ) : (
+                        <>
+                          {LETTERS[oi]}) {o}
+                        </>
+                      )}
                     </button>
                   );
                 })}
@@ -159,6 +172,7 @@ export function McqSheet({
               {result && it.actual && (
                 <p className="mt-2 text-xs font-mono text-text-dim">(คำตอบจริง: {it.actual})</p>
               )}
+              {result && it.review && <div className="mt-3">{it.review}</div>}
             </section>
           );
         })}

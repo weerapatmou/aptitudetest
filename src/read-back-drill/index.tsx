@@ -290,9 +290,9 @@ export function ReadBackDrill({ onHome }: Props = {}) {
   );
 
   const nextRound = useCallback(
-    (lv: Levels) => {
+    (lv: Levels, done = 0) => {
       const s = settingsRef.current;
-      const r = makeRound(s, lv);
+      const r = makeRound(s, lv, Math.random, done);
       setRound(r);
       roundRef.current = r;
       setPending(null);
@@ -312,7 +312,7 @@ export function ReadBackDrill({ onHome }: Props = {}) {
     setLevels(lv);
     setResults([]);
     setRoundNo(0);
-    nextRound(lv);
+    nextRound(lv, 0);
   };
 
   /** Record the verdict for the current round, then advance. */
@@ -342,7 +342,7 @@ export function ReadBackDrill({ onHome }: Props = {}) {
       setPhase('summary');
       return;
     }
-    nextRound(lv);
+    nextRound(lv, all.length);
   };
 
   const stop = () => {
@@ -482,7 +482,7 @@ export function ReadBackDrill({ onHome }: Props = {}) {
                   <> · {ORDER_LABELS[round.order]}</>
                 )}
               </span>
-              {settings.adaptive && (
+              {(settings.adaptive || settings.ladder) && (
                 <span className="px-2 py-0.5 rounded-md bg-accent-warm/15 text-accent-warm">Lv {round.items.length}</span>
               )}
               <span className="ml-auto">
@@ -1115,14 +1115,20 @@ function SetupPanel({
 
           <Field label="ความยาว">
             <Segmented
-              value={settings.adaptive ? 'adaptive' : 'random'}
+              value={settings.ladder ? 'ladder' : settings.adaptive ? 'adaptive' : 'random'}
               options={[
                 { id: 'random', label: 'สุ่มในช่วง' },
                 { id: 'adaptive', label: 'ปรับตามฝีมือ (Adaptive)' },
+                { id: 'ladder', label: 'ไล่ความยาว 2 ชุด/ขั้น' },
               ]}
-              onChange={(v) => setSettings({ adaptive: v === 'adaptive' })}
+              onChange={(v) => setSettings({ adaptive: v === 'adaptive', ladder: v === 'ladder' })}
             />
-            {settings.adaptive && (
+            {settings.ladder && (
+              <p className="mt-1.5 font-mono text-[11px] text-text-dim/70">
+                เริ่มที่ค่าต่ำสุดของช่วงด้านบน · ทำครบ 2 ชุดแล้วเพิ่ม 1 ตัว ไม่ว่าถูกหรือผิด จนถึงค่าสูงสุด
+              </p>
+            )}
+            {settings.adaptive && !settings.ladder && (
               <p className="mt-1.5 font-mono text-[11px] text-text-dim/70">
                 เริ่ม 5 ตัวเลข / 4 คำ · ถูก 2 ข้อติด +1 · ผิด 1 ข้อ −1 · แยกระดับตามรูปแบบ (ตาม/ย้อน/เรียง) ·
                 อยู่ในช่วงที่ตั้งไว้ด้านบน

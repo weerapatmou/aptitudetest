@@ -29,6 +29,11 @@ describe('normalizeNumbers', () => {
 describe('normalizeWords', () => {
   it('lowercases, strips punctuation and fillers', () => {
     expect(normalizeWords('Apple, and uh Mango. Cloud!')).toEqual(['apple', 'mango', 'cloud']);
+    // A leading answer cue is dropped (Thai or English).
+    expect(normalizeWords('answer apple mango')).toEqual(['apple', 'mango']);
+    expect(normalizeWords('ตอบ apple mango')).toEqual(['apple', 'mango']);
+    expect(normalizeNumbers('ตอบ 5 4 3')).toEqual(['5', '4', '3']);
+    expect(normalizeNumbers('answer five four three')).toEqual(['5', '4', '3']);
   });
 });
 

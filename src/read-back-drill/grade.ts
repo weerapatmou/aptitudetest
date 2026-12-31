@@ -65,13 +65,17 @@ export function normWord(w: string): string {
  * symbols, never on letters or combining marks.
  */
 export function normalizeWords(text: string): string[] {
-  return text
+  const words = text
     .normalize('NFC')
     .toLowerCase()
     .replace(/['’`]/gu, '')
     .split(/[\s\p{P}\p{S}]+/u)
     .filter((w) => w && !FILLERS.has(w));
+  // A spoken answer may start with "answer" / "ตอบ" (the cue word some tests use).
+  return ANSWER_CUES.has(words[0] ?? '') ? words.slice(1) : words;
 }
+
+const ANSWER_CUES = new Set(['answer', 'ตอบ']);
 
 export function normalize(text: string, kind: DrillKind, lang: Lang): string[] {
   return kind === 'numbers' ? normalizeNumbers(text, lang) : normalizeWords(text);

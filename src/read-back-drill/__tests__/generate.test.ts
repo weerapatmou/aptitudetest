@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { DEFAULT_SETTINGS, makeRound, normalizeRange, orderItems, NUMBER_LIMITS } from '../generate';
+import { DEFAULT_SETTINGS, ladderLength, makeRound, normalizeRange, orderItems, NUMBER_LIMITS } from '../generate';
 import type { Settings } from '../types';
 
 const N = 400;
@@ -32,7 +32,7 @@ describe('makeRound — lengths', () => {
   });
 
   it('clamps out-of-range settings to limits', () => {
-    expect(normalizeRange({ min: 1, max: 99 }, NUMBER_LIMITS)).toEqual({ min: 4, max: 10 });
+    expect(normalizeRange({ min: 1, max: 99 }, NUMBER_LIMITS)).toEqual({ min: 3, max: 12 });
     expect(normalizeRange({ min: 9, max: 5 }, NUMBER_LIMITS)).toEqual({ min: 5, max: 9 });
   });
 
@@ -127,5 +127,28 @@ describe('makeRound — items', () => {
     const words = ['Alpha', 'Bravo', 'Charlie', 'Delta', 'Echo', 'Foxtrot'];
     const s = cfg({ kind: 'words', words, wordRange: { min: 4, max: 4 } });
     for (let i = 0; i < 50; i++) for (const w of makeRound(s).items) expect(words).toContain(w);
+  });
+});
+
+describe('ladder mode (two sets per length, then one longer)', () => {
+  it('steps up every two rounds from the range minimum and stops at the maximum', () => {
+    const range = { min: 3, max: 5 };
+    expect([0, 1, 2, 3, 4, 5, 6, 9].map((d) => ladderLength(range, d))).toEqual([3, 3, 4, 4, 5, 5, 5, 5]);
+  });
+
+  it('makeRound uses the ladder length, even when adaptive is also on', () => {
+    const s = cfg({ kind: 'numbers', adaptive: true, ladder: true, numberRange: { min: 3, max: 12 } });
+    expect(makeRound(s, {}, Math.random, 0).items).toHaveLength(3);
+    expect(makeRound(s, {}, Math.random, 5).items).toHaveLength(5);
+    expect(makeRound(s, {}, Math.random, 30).items).toHaveLength(12);
+  });
+
+  it('12-digit sequences still never repeat a digit back to back', () => {
+    const s = cfg({ kind: 'numbers', numberRange: { min: 12, max: 12 } });
+    for (let i = 0; i < 200; i++) {
+      const r = makeRound(s);
+      expect(r.items).toHaveLength(12);
+      r.items.forEach((d, j) => j > 0 && expect(d).not.toBe(r.items[j - 1]));
+    }
   });
 });

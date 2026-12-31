@@ -201,6 +201,10 @@ export const TEST_DOMAIN: Record<TestId, DomainId | null> = {
   'read-back': 'memory',
   udlr: 'memory',
   'grid-memory': 'memory',
+  'passage-recall': 'memory',
+  'series-picture-mix': 'reasoning',
+  'cube-assembly-2part': 'spatial-3d',
+  'folding-box-net': 'spatial-3d',
   // Instruments
   'instrument-reading': 'instruments',
   // Multitask & psychomotor

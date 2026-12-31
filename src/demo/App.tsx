@@ -47,6 +47,10 @@ import { GridMemoryTest } from '@/grid-memory';
 import { DeviationScanningTest } from '@/deviation-scanning';
 import { JoystickPro3Test } from '@/joystick-pro3';
 import { MultitaskPro3Test } from '@/multitask-pro3';
+import { PassageRecallTest } from '@/passage-recall';
+import { SeriesPictureMixTest } from '@/series-picture-mix';
+import { CubeAssembly2PartTest } from '@/cube-assembly-2part';
+import { FoldingBoxNetTest } from '@/folding-box-net';
 import { HomePage } from './home/HomePage';
 import { SiapPage } from './about/SiapPage';
 import { ProgressPage } from './progress/ProgressPage';
@@ -297,6 +301,10 @@ export function App() {
       {mode === 'deviation-scanning' && <DeviationScanningTest onHome={back} />}
       {mode === 'joystick-pro3' && <JoystickPro3Test onHome={back} />}
       {mode === 'multitask-pro3' && <MultitaskPro3Test onHome={back} />}
+      {mode === 'passage-recall' && <PassageRecallTest onHome={back} />}
+      {mode === 'series-picture-mix' && <SeriesPictureMixTest onHome={back} />}
+      {mode === 'cube-assembly-2part' && <CubeAssembly2PartTest onHome={back} />}
+      {mode === 'folding-box-net' && <FoldingBoxNetTest onHome={back} />}
     </div>
     </BackLabelContext.Provider>
   );

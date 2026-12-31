@@ -52,6 +52,10 @@ export type Mode =
   | 'deviation-scanning'
   | 'joystick-pro3'
   | 'multitask-pro3'
+  | 'passage-recall'
+  | 'series-picture-mix'
+  | 'cube-assembly-2part'
+  | 'folding-box-net'
   | 'interview'
   | 'interview-guide'
   | 'interview-mock'
@@ -355,7 +359,7 @@ export const CATEGORIES: CategoryDef[] = [
         title: 'Read Back',
         thai: 'ทวนคำ/ตัวเลข',
         tagline: 'Working Memory · Listening',
-        description: 'ฟังหรือดูคำ 3–6 คำ หรือตัวเลข 4–10 ตัว แล้วทวนตาม ย้อนกลับ หรือเรียงมาก→น้อย ตอบด้วยพิมพ์หรือพูด',
+        description: 'ฟังหรือดูคำ 3–6 คำ หรือตัวเลข 3–12 ตัว แล้วทวนตาม ย้อนกลับ หรือเรียงลำดับ ไล่ความยาวทีละ 2 ชุดได้ ตอบด้วยพิมพ์หรือพูด',
         icon: (
           <Svg>
             <path d="M -9 -4 L 9 -4 L 6 -7" />
@@ -372,8 +376,8 @@ export const CATEGORIES: CategoryDef[] = [
   {
     id: 'pro-extra',
     label: 'Pro Practice',
-    thai: 'ชุดฝึกเพิ่ม · คิดเลข หมุน จำ กวาดตา',
-    description: 'แบบฝึกที่พบในการสอบ Pro: คิดเลขในใจ หมุนเครื่องบิน จำตารางรหัส และหาตัวต่าง · ทุกข้อสร้างใหม่ กติกาและเวลาเท่าสนามจริงเท่าที่ทราบ',
+    thai: 'ชุดฝึกเพิ่ม · คิดเลข จำ กวาดตา มิติสัมพันธ์',
+    description: 'แบบฝึกที่พบในการสอบ Pro: คิดเลขในใจ หมุนเครื่องบิน จำตารางและบทความ หาตัวต่าง อนุกรมภาพ ประกอบลูกบาศก์ และกล่องไปหารูปคลี่ · ทุกข้อสร้างใหม่ กติกาและเวลาเท่าสนามจริงเท่าที่ทราบ',
     color: '#0F766E',
     tint: '#E7F5F3',
     icon: (
@@ -431,11 +435,68 @@ export const CATEGORIES: CategoryDef[] = [
         title: 'Deviation Scanning',
         thai: 'หาตัวต่าง',
         tagline: 'Perceptual Speed',
-        description: '30 ข้อ สตริงสัญลักษณ์ยาว 31 ตัวสองแถว นับว่าต่างกันกี่ตำแหน่ง 0, 1, 2, 3 หรือ 4 ขึ้นไป ถูก +1 ผิด −2',
+        description: '30 ข้อ สตริงสัญลักษณ์ยาว 31 ตัว ซ้ายกับขวา นับว่าต่างกันกี่ตำแหน่ง 0, 1, 2, 3 หรือ 4 ขึ้นไป ถูก +1 ผิด −2',
         icon: (
           <Svg>
             <path d="M -10 -4 H 10 M -10 4 H 10" opacity={0.5} />
             <circle cx={3} cy={4} r={2.6} />
+          </Svg>
+        ),
+      },
+      {
+        id: 'passage-recall',
+        source: 'EXTRA',
+        title: 'Passage Recall',
+        thai: 'ความจำบทความ (เติมคำ)',
+        tagline: 'Memory · Recall',
+        description: 'อ่านบทความเที่ยวบินภาษาอังกฤษ 3 นาที ทำเลขคั่น 3 ข้อ แล้วเขียนคำตอบจากความจำ 21 ข้อ (แบบ 1) หรือ 11 ข้อแบบหลายช่วงบินที่ต้องบวกลบเอง (แบบ 2)',
+        icon: (
+          <Svg>
+            <rect x={-8} y={-10} width={16} height={20} rx={2} />
+            <path d="M -4 -5 h 8 M -4 -1 h 8 M -4 3 h 5" opacity={0.6} />
+          </Svg>
+        ),
+      },
+      {
+        id: 'series-picture-mix',
+        source: 'EXTRA',
+        title: 'Series Picture · Mixed',
+        thai: 'อนุกรมภาพ (ผสมเมทริกซ์)',
+        tagline: 'Abstract Reasoning',
+        description: '20 ข้อ ผสมอนุกรม 5 ภาพ (ช่อง ? อยู่ตำแหน่งไหนก็ได้) กับเมทริกซ์ 3×3 ดูตำแหน่ง การหมุน รูปทรง สี จำนวน และเส้นซ้อน เลือกจาก 4 ตัวเลือก ถูก +1 ผิด −2 · ส่งแล้วมีคำอธิบายกฎ',
+        icon: (
+          <Svg>
+            <rect x={-11} y={-4} width={6} height={8} rx={1} />
+            <rect x={-3} y={-4} width={6} height={8} rx={1} opacity={0.6} />
+            <rect x={5} y={-4} width={6} height={8} rx={1} strokeDasharray="2 2" />
+          </Svg>
+        ),
+      },
+      {
+        id: 'cube-assembly-2part',
+        source: 'EXTRA',
+        title: 'Cube Assembly · 2/3 Part',
+        thai: 'ประกอบลูกบาศก์ (สีเดียว)',
+        tagline: '3D Spatial',
+        description: '10 ข้อ ลูกบาศก์ 3×3×3 สีเดียว ดูจากรูปทรงอย่างเดียว แบบ 2 ชิ้นหาชิ้นที่หายไป หรือแบบ 3 ชิ้นหาชิ้นที่สาม ถูก +1 ผิด −2',
+        icon: (
+          <Svg>
+            <path d="M 0 -10 L 9 -5 L 9 5 L 0 10 L -9 5 L -9 -5 Z" />
+            <path d="M -9 -5 L 0 0 L 9 -5 M 0 0 V 10" opacity={0.6} />
+          </Svg>
+        ),
+      },
+      {
+        id: 'folding-box-net',
+        source: 'EXTRA',
+        title: 'Folding Box · Cube → Net',
+        thai: 'กล่องไปหารูปคลี่',
+        tagline: '3D Spatial',
+        description: 'ดูลูกบาศก์ที่เห็น 3 หน้า แล้วเลือกรูปคลี่ 1 ใน 4 ที่พับได้ลูกบาศก์นี้ ลายต้องถูกหน้าและถูกทิศ 20 ข้อ ถูก +1 ผิด −2 เลือกระดับ Easy / Medium / Hard',
+        icon: (
+          <Svg>
+            <path d="M -3 -11 h 6 v 6 h 6 v 6 h -6 v 6 h -6 v -6 h -6 v -6 h 6 Z" />
+            <path d="M -3 -5 h 6 M -3 1 h 6" opacity={0.6} />
           </Svg>
         ),
       },
@@ -778,7 +839,7 @@ export const CATEGORIES: CategoryDef[] = [
         title: 'Read Back',
         thai: 'ทวนคำ/ตัวเลข',
         tagline: 'Working Memory · Listening',
-        description: 'ฟังหรือดูคำ 3–6 คำ หรือตัวเลข 4–10 ตัว แล้วทวนตาม ย้อนกลับ หรือเรียงมาก→น้อย ตอบด้วยพิมพ์หรือพูด',
+        description: 'ฟังหรือดูคำ 3–6 คำ หรือตัวเลข 3–12 ตัว แล้วทวนตาม ย้อนกลับ หรือเรียงลำดับ ไล่ความยาวทีละ 2 ชุดได้ ตอบด้วยพิมพ์หรือพูด',
         icon: (
           <Svg>
             <path d="M -9 -4 L 9 -4 L 6 -7" />

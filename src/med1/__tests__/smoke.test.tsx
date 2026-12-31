@@ -10,6 +10,7 @@ import { GridMemoryTest } from '@/grid-memory';
 import { MathProblemTest } from '@/math-problem';
 import { JoystickPro3Test } from '@/joystick-pro3';
 import { MultitaskPro3Test } from '@/multitask-pro3';
+import { PassageRecallTest } from '@/passage-recall';
 
 beforeEach(() => {
   localStorage.clear();
@@ -28,6 +29,7 @@ describe('new practice screens render', () => {
     ['Math Problem', MathProblemTest],
     ['Joystick', JoystickPro3Test],
     ['Multitasking', MultitaskPro3Test],
+    ['Passage Recall', PassageRecallTest],
   ])('%s', (name, Test) => {
     render(<Test />);
     expect(screen.getAllByText(new RegExp(name)).length).toBeGreaterThan(0);
@@ -63,5 +65,17 @@ describe('Grid Memory', () => {
     render(<GridMemoryTest />);
     fireEvent.click(screen.getByRole('button', { name: 'เริ่มจับเวลา' }));
     expect(screen.queryByRole('button', { name: 'เริ่มจับเวลา' })).toBeNull();
+  });
+});
+
+describe('Passage Recall', () => {
+  it('reads, skips ahead, does the sums, answers and grades', () => {
+    render(<PassageRecallTest />);
+    fireEvent.click(screen.getByRole('button', { name: 'เริ่มจับเวลา' }));
+    fireEvent.click(screen.getByRole('button', { name: 'อ่านเสร็จแล้ว ไปต่อ' }));
+    fireEvent.click(screen.getByRole('button', { name: 'ไปตอบคำถาม →' }));
+    fireEvent.change(screen.getByLabelText('คำตอบข้อ 1'), { target: { value: 'x' } });
+    fireEvent.click(screen.getByRole('button', { name: 'ส่งและดูเฉลย' }));
+    expect(screen.getByRole('button', { name: /บันทึกคะแนน/ })).toBeInTheDocument();
   });
 });

@@ -12,9 +12,13 @@ function toMcq(items: DevItem[]): McqItem[] {
     correct: it.correct,
     options: [...OPTIONS],
     body: (
-      <div className="font-mono text-base md:text-lg tracking-[0.12em] text-text leading-relaxed overflow-x-auto whitespace-pre">
-        <div>{it.a}</div>
-        <div>{it.b}</div>
+      // Left vs right on one line; stacks only when the card is too narrow.
+      <div className="@container">
+        <div className="flex flex-col gap-y-1 font-mono text-[min(15px,4.6cqi)] text-text leading-relaxed whitespace-pre @[460px]:flex-row @[460px]:items-center @[460px]:gap-x-[1.1em] @[460px]:text-[min(17px,2.4cqi)]">
+          <span>{it.a}</span>
+          <span aria-hidden="true" className="hidden @[460px]:block self-stretch w-px bg-border" />
+          <span>{it.b}</span>
+        </div>
       </div>
     ),
   }));
@@ -43,7 +47,7 @@ export function DeviationScanningTest({ onHome }: { onHome?: () => void }) {
           title="วิธีทำ: Deviation Scanning"
           onClose={() => setShowHelp(false)}
           steps={[
-            <>เทียบบรรทัดบนกับบรรทัดล่างทีละตำแหน่ง</>,
+            <>เทียบชุดซ้ายกับชุดขวาทีละตำแหน่ง</>,
             <>นับตำแหน่งที่อักขระต่างกัน (ความยาวเท่ากันเสมอ ไม่มีตัวหายหรือเกิน)</>,
             <>ตอบ 0, 1, 2, 3 หรือ 4+ ถ้าต่างกัน 4 จุดขึ้นไป</>,
           ]}

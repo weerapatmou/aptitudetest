@@ -17,10 +17,12 @@ export type Settings = {
   kind: KindSetting;
   /** Word count range, clamped to 3–6. */
   wordRange: Range;
-  /** Digit count range, clamped to 4–10. */
+  /** Digit count range, clamped to 3–12. */
   numberRange: Range;
   /** Staircase difficulty (per kind × order) instead of random length within the range. */
   adaptive: boolean;
+  /** Fixed ladder: two sequences at each length from the range minimum, then one longer (overrides adaptive). */
+  ladder?: boolean;
   /** Settings schema version (2 = adaptive on by default). */
   settingsVersion?: number;
   wordOrders: Record<WordOrder, boolean>;
