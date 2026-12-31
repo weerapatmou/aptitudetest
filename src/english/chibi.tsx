@@ -125,6 +125,53 @@ function Eyes({ mood }: { mood: Mood }) {
       return <>{[open(EX, 3, 4.2), open(EX2, 3, 4.2)]}</>;
   }
 }
+/** Extra faces for Picture Vocab drawings, drawn instead of the mood's eyes. */
+export type Face = 'sleep' | 'dizzy' | 'cry' | 'wink' | 'gloom';
+function FaceEyes({ face, mood }: { face: Face; mood: Mood }) {
+  switch (face) {
+    case 'sleep':
+      return <>{[EX, EX2].map((x) => <P key={x} d={`M${x - 4},${EY} Q${x},${EY + 3.5} ${x + 4},${EY}`} w={2} />)}</>;
+    case 'dizzy':
+      return (
+        <>
+          {[EX, EX2].map((x) => (
+            <P key={x} d={`M${x},${EY} m-1,0 a1,1 0 1,1 2,0 a2,2 0 1,1 -4,0 a3,3 0 1,1 6,0 a4,4 0 1,1 -8,0`} w={1.4} />
+          ))}
+        </>
+      );
+    case 'cry':
+      return (
+        <>
+          {[EX, EX2].map((x) => (
+            <g key={x}>
+              <P d={`M${x - 4},${EY + 1} Q${x},${EY - 3} ${x + 4},${EY + 1}`} w={2} />
+              <P d={`M${x - 1},${EY + 3} Q${x - 3},${EY + 10} ${x - 1},${EY + 16} Q${x + 2},${EY + 10} ${x + 1},${EY + 3} Z`} fill="#bcd9f2" stroke="#7f9fc9" w={1} />
+            </g>
+          ))}
+        </>
+      );
+    case 'wink':
+      return (
+        <>
+          <P d={`M${EX - 4},${EY + 1} Q${EX},${EY - 4} ${EX + 4},${EY + 1}`} w={2} />
+          <ellipse cx={EX2} cy={EY} rx={3} ry={4.2} fill={LINE} />
+          <circle cx={EX2 + 1.2} cy={EY - 1.6} r={1.1} fill="#fff" />
+        </>
+      );
+    case 'gloom':
+      return (
+        <>
+          <Eyes mood={mood} />
+          <g stroke="#8a9bb8" strokeWidth={1.4} strokeLinecap="round">
+            {[44, 52, 60, 68, 76].map((x) => (
+              <path key={x} d={`M${x},34 L${x},${44 - Math.abs(60 - x) / 4}`} />
+            ))}
+          </g>
+        </>
+      );
+  }
+}
+
 /** Moods drawn with closed eyes do not blink. */
 const EYES_CLOSED: Partial<Record<Mood, true>> = { happy: true, laugh: true };
 
@@ -203,7 +250,53 @@ function Extras({ mood }: { mood: Mood }) {
   return <>{out}</>;
 }
 
-function Body({ d }: { d: Design }) {
+/**
+ * Arm poses for Picture Vocab drawings. Angles turn each arm around its
+ * shoulder (0 = straight down, positive = clockwise on screen); `z` says which
+ * layer the arm sits in: 0 behind the body, 1 in front of the body, 2 in front
+ * of the face. 'down' is the scenes' original pose.
+ */
+export const ARMS = {
+  down: { l: 10, r: -10 },
+  up: { l: 155, r: -155 },
+  wave: { l: 10, r: -150 },
+  point: { l: 10, r: -95 },
+  out: { l: 35, r: -35 },
+  shrug: { l: 100, r: -100 },
+  hold: { l: -35, r: 35, lz: 1, rz: 1 },
+  holdR: { l: 10, r: 35, rz: 1 },
+  chest: { l: -70, r: 70, lz: 1, rz: 1 },
+  face: { l: 188, r: 172, lz: 2, rz: 2 },
+  phone: { l: 10, r: 165, rz: 2 },
+} as const satisfies Record<string, { l: number; r: number; lz?: 0 | 1 | 2; rz?: 0 | 1 | 2 }>;
+export type Arms = keyof typeof ARMS;
+export const SHOULDER = { l: [38, 92], r: [82, 92] } as const;
+const ARM_LEN = 27;
+/** Where a hand ends up, in the chibi's 120×160 space. */
+export function handAt(arms: Arms, side: 'l' | 'r'): [number, number] {
+  const a = (ARMS[arms][side] * Math.PI) / 180;
+  const [x, y] = SHOULDER[side];
+  return [x - ARM_LEN * Math.sin(a), y + ARM_LEN * Math.cos(a)];
+}
+
+function Arm({ side, arms, d }: { side: 'l' | 'r'; arms: Arms; d: Design }) {
+  const [x, y] = SHOULDER[side];
+  const [hx, hy] = handAt(arms, side);
+  return (
+    <g>
+      <rect x={x - 5.5} y={y - 2} width={11} height={ARM_LEN + 1} rx={5.5} fill={d.outfit} stroke={LINE} strokeWidth={1.5} transform={`rotate(${ARMS[arms][side]} ${x} ${y})`} />
+      <circle cx={hx} cy={hy} r={4.6} fill={SKIN[d.skin]} stroke={LINE} strokeWidth={1.4} />
+    </g>
+  );
+}
+const armZ = (arms: Arms, side: 'l' | 'r'): number => (ARMS[arms] as { lz?: number; rz?: number })[side === 'l' ? 'lz' : 'rz'] ?? 0;
+const ArmsAt = ({ arms, d, z }: { arms: Arms; d: Design; z: number }) => (
+  <>
+    {(['l', 'r'] as const).filter((sd) => armZ(arms, sd) === z).map((sd) => <Arm key={sd} side={sd} arms={arms} d={d} />)}
+  </>
+);
+
+function Body({ d, arms = 'down' }: { d: Design; arms?: Arms }) {
   const skin = SKIN[d.skin];
   const t = d.trim ?? 'rgba(59,50,42,0.35)';
   let detail: ReactNode = <P d="M53,87 Q60,92 67,87" w={1.3} />;
@@ -255,22 +348,95 @@ function Body({ d }: { d: Design }) {
       <rect x={63} y={126} width={10} height={20} rx={3} fill="#4a4f5c" stroke={LINE} strokeWidth={1.4} />
       <ellipse cx={51} cy={148} rx={7} ry={3.6} fill={LINE} />
       <ellipse cx={69} cy={148} rx={7} ry={3.6} fill={LINE} />
-      <g>
-        <rect x={33} y={90} width={11} height={28} rx={5.5} fill={d.outfit} stroke={LINE} strokeWidth={1.5} transform="rotate(10 38 92)" />
-        <circle cx={34} cy={119} r={4.6} fill={skin} stroke={LINE} strokeWidth={1.4} />
-      </g>
-      <g>
-        <rect x={76} y={90} width={11} height={28} rx={5.5} fill={d.outfit} stroke={LINE} strokeWidth={1.5} transform="rotate(-10 82 92)" />
-        <circle cx={86} cy={119} r={4.6} fill={skin} stroke={LINE} strokeWidth={1.4} />
-      </g>
+      {arms === 'down' ? (
+        <>
+          <g>
+            <rect x={33} y={90} width={11} height={28} rx={5.5} fill={d.outfit} stroke={LINE} strokeWidth={1.5} transform="rotate(10 38 92)" />
+            <circle cx={34} cy={119} r={4.6} fill={skin} stroke={LINE} strokeWidth={1.4} />
+          </g>
+          <g>
+            <rect x={76} y={90} width={11} height={28} rx={5.5} fill={d.outfit} stroke={LINE} strokeWidth={1.5} transform="rotate(-10 82 92)" />
+            <circle cx={86} cy={119} r={4.6} fill={skin} stroke={LINE} strokeWidth={1.4} />
+          </g>
+        </>
+      ) : (
+        <ArmsAt arms={arms} d={d} z={0} />
+      )}
       <rect x={55} y={80} width={10} height={10} fill={skin} stroke={LINE} strokeWidth={1.4} />
       <P d="M42,94 Q42,87 51,87 L69,87 Q78,87 78,94 L80,128 L40,128 Z" fill={d.outfit} />
       {detail}
+      {arms !== 'down' && <ArmsAt arms={arms} d={d} z={1} />}
     </g>
   );
 }
 
 export type Reaction = { kind: 'nod' | 'lean'; n: number };
+
+function Figure({
+  d,
+  mood,
+  facing,
+  blink = false,
+  open = 0,
+  look = 0,
+  headClass = 'chibi-head',
+  headKey = 'h',
+  arms = 'down',
+  face,
+}: {
+  d: Design;
+  mood: Mood;
+  facing: 'left' | 'right';
+  blink?: boolean;
+  open?: number;
+  look?: number;
+  headClass?: string;
+  headKey?: string;
+  arms?: Arms;
+  face?: Face;
+}) {
+  return (
+    <g transform={facing === 'left' ? 'translate(120,0) scale(-1,1)' : undefined}>
+      <g key={`b${headKey}`} className={headClass}>
+        {BACK[d.back] && <P d={BACK[d.back]} fill={HAIR[d.hair]} />}
+      </g>
+      <Body d={d} arms={arms} />
+      <g key={headKey} className={headClass}>
+        <ellipse cx={60} cy={56} rx={31} ry={29} fill={SKIN[d.skin]} stroke={LINE} strokeWidth={1.6} />
+        <g>
+          <g>
+            {(BROWS[mood] ?? BROWS.neutral).map(([a, b, c, e], i) => {
+              const x = i ? EX2 : EX;
+              return <P key={i} d={`M${x + a},${EY + b} L${x + c},${EY + e}`} w={1.8} />;
+            })}
+          </g>
+          <g className={clsx('chibi-eyes', blink && !face && !EYES_CLOSED[mood] && 'shut')} transform={look ? `translate(${look * 1.6},0)` : undefined}>
+            {face ? <FaceEyes face={face} mood={mood} /> : <Eyes mood={mood} />}
+          </g>
+          <Mouth mood={mood} open={open} />
+          {d.older && <P d="M41,66 Q44,68 47,66 M73,66 Q76,68 79,66" stroke="rgba(59,50,42,0.4)" w={1} />}
+          {d.glasses && (
+            <g fill="rgba(255,255,255,0.15)" stroke={LINE} strokeWidth={1.4}>
+              <rect x={EX - 7} y={EY - 6} width={14} height={11} rx={4} />
+              <rect x={EX2 - 7} y={EY - 6} width={14} height={11} rx={4} />
+              <path d={`M${EX + 7},${EY - 1} L${EX2 - 7},${EY - 1}`} />
+            </g>
+          )}
+        </g>
+        <g key={mood} className="chibi-extras">
+          <Extras mood={mood} />
+        </g>
+        <P d={FRONT[d.front]} fill={HAIR[d.hair]} />
+      </g>
+      {arms !== 'down' && <ArmsAt arms={arms} d={d} z={2} />}
+    </g>
+  );
+}
+
+/** A still chibi as an SVG group in its 120×160 space, for Picture Vocab drawings. */
+export function ChibiFigure({ design, mood = 'neutral', arms = 'down', face, facing = 'right' }: { design: string; mood?: Mood; arms?: Arms; face?: Face; facing?: 'left' | 'right' }) {
+  return <Figure d={DESIGNS[design as DesignId] ?? DESIGNS.f1} mood={mood} facing={facing} arms={arms} face={face} />;
+}
 
 export function Chibi({
   design,
@@ -333,39 +499,7 @@ export function Chibi({
   const headKey = reaction ? `${reaction.kind}${reaction.n}` : 'h';
   return (
     <svg viewBox="0 0 120 160" className={clsx('gg-chibi', className)} aria-hidden="true">
-      <g transform={facing === 'left' ? 'translate(120,0) scale(-1,1)' : undefined}>
-        <g key={`b${headKey}`} className={headClass}>
-          {BACK[d.back] && <P d={BACK[d.back]} fill={HAIR[d.hair]} />}
-        </g>
-        <Body d={d} />
-        <g key={headKey} className={headClass}>
-          <ellipse cx={60} cy={56} rx={31} ry={29} fill={SKIN[d.skin]} stroke={LINE} strokeWidth={1.6} />
-          <g>
-            <g>
-              {(BROWS[mood] ?? BROWS.neutral).map(([a, b, c, e], i) => {
-                const x = i ? EX2 : EX;
-                return <P key={i} d={`M${x + a},${EY + b} L${x + c},${EY + e}`} w={1.8} />;
-              })}
-            </g>
-            <g className={clsx('chibi-eyes', blink && !EYES_CLOSED[mood] && 'shut')} transform={look ? `translate(${look * 1.6},0)` : undefined}>
-              <Eyes mood={mood} />
-            </g>
-            <Mouth mood={mood} open={open} />
-            {d.older && <P d="M41,66 Q44,68 47,66 M73,66 Q76,68 79,66" stroke="rgba(59,50,42,0.4)" w={1} />}
-            {d.glasses && (
-              <g fill="rgba(255,255,255,0.15)" stroke={LINE} strokeWidth={1.4}>
-                <rect x={EX - 7} y={EY - 6} width={14} height={11} rx={4} />
-                <rect x={EX2 - 7} y={EY - 6} width={14} height={11} rx={4} />
-                <path d={`M${EX + 7},${EY - 1} L${EX2 - 7},${EY - 1}`} />
-              </g>
-            )}
-          </g>
-          <g key={mood} className="chibi-extras">
-            <Extras mood={mood} />
-          </g>
-          <P d={FRONT[d.front]} fill={HAIR[d.hair]} />
-        </g>
-      </g>
+      <Figure d={d} mood={mood} facing={facing} blink={blink} open={open} look={look} headClass={headClass} headKey={headKey} />
     </svg>
   );
 }

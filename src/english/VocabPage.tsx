@@ -13,6 +13,7 @@ import type { VocabCard, VocabPack } from './types';
 import { btnGhost, btnPrimary, btnSecondary, Card, SayButton, Steps } from './ui';
 import { useRecorder } from './useRecorder';
 import { blanked, distractors, imgUrl, loadVocab, markedForm, shuffle } from './vocab';
+import { ART, VocabArt } from './vocab/art';
 
 function useVocab(): VocabPack[] | null {
   const [packs, setPacks] = useState<VocabPack[] | null>(null);
@@ -48,13 +49,15 @@ export function VocabPage({ pack, nav }: { pack?: string; nav: EnNav }) {
   return <PackList packs={packs} all={all} book={book} nav={nav} missing={!!pack} />;
 }
 
-/** The card's picture, or its emoji until one is chosen. */
+/** The card's picture: a chosen image, else its drawing, else its emoji. */
 export function Picture({ card, className }: { card: VocabCard; className?: string }) {
   const url = imgUrl(card);
   return (
     <div className={clsx('aspect-square rounded-2xl border border-border bg-white flex items-center justify-center overflow-hidden', className)}>
       {url ? (
         <img src={url} alt="" loading="lazy" className="w-full h-full object-contain p-[6%]" />
+      ) : ART[card.id] ? (
+        <VocabArt id={card.id} className="w-full h-full" />
       ) : (
         <span aria-hidden="true" className="leading-none select-none" style={{ fontSize: 'clamp(3rem, 18vw, 7rem)' }}>
           {card.emoji}
@@ -67,9 +70,10 @@ export function Picture({ card, className }: { card: VocabCard; className?: stri
 function Credits({ cards }: { cards: VocabCard[] }) {
   const { t } = useT();
   const parts = [
+    cards.some((c) => !c.img && ART[c.id]) && t.creditDrawn,
     cards.some((c) => c.by === 'irasutoya') && t.creditIrasutoya,
     cards.some((c) => c.by === 'ai') && t.creditAi,
-    cards.some((c) => !c.img) && t.creditEmoji,
+    cards.some((c) => !c.img && !ART[c.id]) && t.creditEmoji,
   ].filter(Boolean);
   return parts.length ? <p className="mt-12 text-xs text-text-dim">{parts.join(' · ')}</p> : null;
 }
@@ -96,7 +100,7 @@ function PackList({ packs, all, book, nav, missing }: { packs: VocabPack[]; all:
       <div className="mt-8 grid gap-3 grid-cols-2 sm:grid-cols-3 lg:grid-cols-4">
         {packs.map((p) => {
           const seen = p.cards.filter((c) => book.items[c.id]).length;
-          const cover = p.cards.find((c) => c.img) ?? p.cards[0];
+          const cover = p.cards.find((c) => c.img || ART[c.id]) ?? p.cards[0];
           return (
             <button
               key={p.id}
@@ -104,7 +108,7 @@ function PackList({ packs, all, book, nav, missing }: { packs: VocabPack[]; all:
               onClick={() => nav.go(enPath.vocab(p.id))}
               className="text-left rounded-2xl border border-border bg-bg-card p-3 hover:border-border-strong hover:bg-bg-card-hover transition-colors"
             >
-              {cover?.img ? (
+              {cover && (cover.img || ART[cover.id]) ? (
                 <Picture card={cover} className="!rounded-xl" />
               ) : (
                 <div className="aspect-[4/3] rounded-xl bg-white border border-border flex items-center justify-center text-5xl" aria-hidden="true">

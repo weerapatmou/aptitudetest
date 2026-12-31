@@ -8,6 +8,9 @@ import { itemStatus, loadBook, PHRASES_KEY, review, VOCAB_KEY } from '../store';
 import { DESIGN_IDS, MOODS, PLACES } from '../types';
 import { blanked, distractors, loadVocab, markedForm, PACK_ORDER } from '../vocab';
 import { matchWords } from '../useRecorder';
+import { ART, sceneProblems, VocabArt } from '../vocab/art';
+import { createElement } from 'react';
+import { renderToStaticMarkup } from 'react-dom/server';
 
 const day = (s: string) => new Date(`${s}T10:00:00`);
 const SLUG = /^[a-z0-9-]{1,40}$/;
@@ -101,6 +104,20 @@ describe('vocab content', async () => {
       expect(c.img).toMatch(/^vocab\/[a-z0-9-]+\.(png|webp|jpg)$/);
       expect(fs.existsSync(path.join(root, 'public', c.img!)), c.img).toBe(true);
       expect(['irasutoya', 'ai']).toContain(c.by);
+    }
+  });
+
+  it('every card has a drawing in its own pack, and every drawing has a card', () => {
+    for (const p of packs) for (const c of p.cards) expect(ART[c.id]?.pack, c.id).toBe(p.id);
+    expect(Object.keys(ART).sort()).toEqual(cards.map((c) => c.id).sort());
+  });
+
+  it('every drawing uses known parts and points, and renders', () => {
+    for (const [id, a] of Object.entries(ART)) {
+      expect(sceneProblems(a.scene), id).toEqual([]);
+      const svg = renderToStaticMarkup(createElement(VocabArt, { id }));
+      expect(svg, id).toMatch(/^<svg viewBox="0 0 200 200"/);
+      expect(svg, id).not.toContain('NaN');
     }
   });
 
