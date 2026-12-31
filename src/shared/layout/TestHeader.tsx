@@ -1,6 +1,7 @@
 import clsx from 'clsx';
 import { createContext, useContext, type ReactNode } from 'react';
 import { LogoMark } from '@/shared/LogoMark';
+import { TestStatsButton } from '@/shared/progress/TestStatsButton';
 
 /**
  * Where a test page's back button goes. App sets it from the page the reader
@@ -12,7 +13,8 @@ export const useBackLabel = () => useContext(BackLabelContext);
 
 /**
  * Left end of every test header: logo, where Back goes, and the test name.
- * Disabled (no `onHome`) during a timed exam.
+ * Disabled (no `onHome`) during a timed exam. On a test page it is followed
+ * by the test's "สถิติ" button (not during a timed exam).
  */
 export function BackBrand({
   title,
@@ -28,6 +30,7 @@ export function BackBrand({
 }) {
   const label = useBackLabel();
   return (
+    <>
     <button
       onClick={onHome}
       disabled={!onHome}
@@ -44,6 +47,8 @@ export function BackBrand({
         <span className="block truncate text-sm font-medium text-text">{title}</span>
       </span>
     </button>
+    {onHome && <TestStatsButton />}
+    </>
   );
 }
 

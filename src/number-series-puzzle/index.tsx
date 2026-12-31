@@ -172,7 +172,7 @@ export function NumberSeriesPuzzle({ difficulty: difficultyProp, onHome }: Props
       'number-series',
       computed.filter((r) => r.correct).length,
       computed.length,
-      examTally ? { round: roundFromTally(examTally, el, examLimit) } : undefined,
+      examTally ? { round: roundFromTally(examTally, el, examLimit) } : { sheet: true },
     );
   }, [questions, answers, sheetSubmitted, isExam, examLimit, examTally]);
 

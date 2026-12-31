@@ -193,7 +193,7 @@ export function ApproximateCalculationPuzzle({ onHome }: Props = {}) {
       'approximate-calculation',
       computed.filter((r) => r.correct).length,
       computed.length,
-      examTally ? { round: roundFromTally(examTally, el, examLimit) } : undefined,
+      examTally ? { round: roundFromTally(examTally, el, examLimit) } : { sheet: true },
     );
   }, [questions, answers, sheetSubmitted, isExam, examLimit, examTally]);
 

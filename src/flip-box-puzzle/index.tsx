@@ -139,7 +139,7 @@ export function FlipBoxPuzzle({ onHome }: Props = {}) {
     setSubmitted(true);
     const el = Math.min(examLimit, Math.ceil((performance.now() - examStartRef.current) / 1000));
     if (isExam) setExamElapsed(el);
-    reportResult('flip-box', score, total, examTally ? { round: roundFromTally(examTally, el, examLimit) } : undefined);
+    reportResult('flip-box', score, total, examTally ? { round: roundFromTally(examTally, el, examLimit) } : { sheet: true });
   }, [submitted, score, total, isExam, examLimit, examTally]);
 
   const answeredCount = useMemo(

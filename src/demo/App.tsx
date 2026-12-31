@@ -1,4 +1,4 @@
-import { lazy, Suspense, useCallback, useEffect, useRef, useState } from 'react';
+import { lazy, Suspense, useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { RotationPuzzle } from '@/rotation-puzzle';
 import { MatchingPartsPuzzle } from '@/matching-parts-puzzle';
 import { PolygonAssemblyPuzzle } from '@/polygon-assembly-puzzle';
@@ -54,7 +54,9 @@ import { FoldingBoxNetTest } from '@/folding-box-net';
 import { HomePage } from './home/HomePage';
 import { SiapPage } from './about/SiapPage';
 import { ProgressPage } from './progress/ProgressPage';
-import { RoundConfirm } from '@/shared/progress/RoundConfirm';
+import { RoundConfirm, testName } from '@/shared/progress/RoundConfirm';
+import { TestStatsContext, type TestStatsCtx } from '@/shared/progress/statsContext';
+import { TestStatsSheet } from '@/shared/progress/TestStatsPanel';
 import { closePractice } from '@/shared/progress/sessions';
 import { InterviewHub } from '@/interview/InterviewHub';
 import { InterviewGuide } from '@/interview/InterviewGuide';
@@ -64,7 +66,7 @@ import { CaptainDrill } from '@/interview/CaptainDrill';
 import { InterviewPrep } from '@/interview/InterviewPrep';
 import { TechQA } from '@/interview/TechQA';
 import { AvMed } from '@/interview/AvMed';
-import { isMode, isTestId, type Mode } from './home/catalog';
+import { isMode, isTestId, type Mode, type TestId } from './home/catalog';
 import { hashFor, parseHash, type Route } from './route';
 import { recordVisit } from './home/store';
 import { isAnchorHash, scrollToId } from '@/shared/inPage';
@@ -216,12 +218,19 @@ export function App() {
   const enNav = useCallback((s: string) => navigate('english', s), [navigate]);
   const back = useCallback(() => navigate(returnRef.current), [navigate]);
   const progressNav = useCallback((s: string) => navigate('progress', s), [navigate]);
-  const openProgress = useCallback(() => navigate('progress'), [navigate]);
+  const openProgress = useCallback((s?: string) => navigate('progress', s ?? ''), [navigate]);
+
+  // The open test's statistics dialog (header "สถิติ" button, practice toast).
+  const [statsTest, setStatsTest] = useState<TestId | null>(null);
+  useEffect(() => setStatsTest(null), [mode]);
+  const closeStats = useCallback(() => setStatsTest(null), []);
+  const statsCtx = useMemo<TestStatsCtx | null>(() => (isTestId(mode) ? { test: mode, open: () => setStatsTest(mode) } : null), [mode]);
 
   return (
     <>
-      {renderPage()}
-      <RoundConfirm onOpenProgress={openProgress} />
+      <TestStatsContext.Provider value={statsCtx}>{renderPage()}</TestStatsContext.Provider>
+      <RoundConfirm onOpenProgress={openProgress} onOpenStats={setStatsTest} page={`${mode}/${sub}`} />
+      {statsTest && <TestStatsSheet test={statsTest} title={testName(statsTest)} onClose={closeStats} onOpenProgress={openProgress} />}
     </>
   );
 

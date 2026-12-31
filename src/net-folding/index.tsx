@@ -1,4 +1,5 @@
 import { useCallback, useMemo, useRef, useState, type ReactNode } from 'react';
+import { TestStatsButton } from '@/shared/progress/TestStatsButton';
 import clsx from 'clsx';
 import { useLocalStorage } from '@/rotation-puzzle/hooks/useLocalStorage';
 import { SeedBar, useSeed, type UseSeed } from '@/shared/seed';
@@ -79,7 +80,7 @@ export function NetFoldingPuzzle({ onHome }: { onHome?: () => void }) {
         (a, i) => a === session.items[i]!.correctIndex,
         4,
       );
-      reportScore(correct, total, mode === 'exam' ? { round: roundFromTally(tally, undefined, limit ?? undefined) } : undefined);
+      reportScore(correct, total, mode === 'exam' ? { round: roundFromTally(tally, undefined, limit ?? undefined) } : { sheet: true });
     }
     setRevealed(session.items.map(() => true));
     setSubmitted(true);
@@ -116,6 +117,7 @@ export function NetFoldingPuzzle({ onHome }: { onHome?: () => void }) {
               <div className="text-[11px] text-text-dim/70 group-hover:text-accent">← หน้าแรก</div>
             </div>
           </button>
+          <TestStatsButton />
           {session && phase !== 'setup' && (
             <div className="hidden md:flex items-center gap-2 ml-2 font-mono text-xs text-text-dim/70">
               <span>{DIFFICULTY_LABEL[session.difficulty]}</span>

@@ -101,7 +101,7 @@ export function BlockTouchingPuzzle({ onHome }: Props = {}) {
       t += r.totalBlocks;
     });
     // Free-entry counts: no guessing correction, and wrong includes left blank.
-    reportResult(TEST_ID, c, t, sheetMode === 'exam' ? { round: { right: c, wrong: t - c, total: t, limitSec: examLimit ?? undefined } } : undefined);
+    reportResult(TEST_ID, c, t, sheetMode === 'exam' ? { round: { right: c, wrong: t - c, total: t, limitSec: examLimit ?? undefined } } : { sheet: true });
   }, [submitted, results, checked, sheetMode, examLimit]);
 
   const clock = useExamClock(examLimit, running && sheetMode === 'exam', submit);

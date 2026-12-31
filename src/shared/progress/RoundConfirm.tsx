@@ -4,10 +4,13 @@ import { ALL_TESTS, type TestId } from '@/demo/home/catalog';
 import { ROUND_EVENT, pendingConfirms, resolveConfirm, setCounted, type ConfirmRequest, type RoundEventDetail } from './sessions';
 import type { Session, SkipReason } from './sessionLog';
 import { sessionScore } from './analytics';
+import { PriorLine, TestStatsPanel } from './TestStatsPanel';
 
 // "Count this round?" after a timed round, and "practice saved · don't count"
 // after a stretch of practice. Mounted once by the app, over every page, and
 // never modal: the result screen behind it stays readable and scrollable.
+// Once the user answers, the card turns into that test's statistics, with
+// links to its page on #/progress and to the overview.
 
 const REASONS: { id: SkipReason; label: string }[] = [
   { id: 'disturbed', label: 'ถูกรบกวน' },
@@ -27,16 +30,30 @@ function roundLine(s: Session): string {
   return `${parts.join(' · ')} จาก ${s.n} ข้อ`;
 }
 
-export function RoundConfirm({ onOpenProgress }: { onOpenProgress?: () => void }) {
+export function RoundConfirm({
+  onOpenProgress,
+  onOpenStats,
+  page,
+}: {
+  /** Open #/progress, or #/progress/<sub> for one test. */
+  onOpenProgress?: (sub?: string) => void;
+  /** Open one test's statistics dialog. */
+  onOpenStats?: (test: TestId) => void;
+  /** The current route: leaving the page closes the statistics card. */
+  page?: string;
+}) {
   const [queue, setQueue] = useState<ConfirmRequest[]>(() => (typeof window === 'undefined' ? [] : pendingConfirms()));
   const [toast, setToast] = useState<Session | null>(null);
   const [skipping, setSkipping] = useState(false);
+  /** The round just answered: its test's statistics stay up until closed. */
+  const [after, setAfter] = useState<{ session: Session; kept: boolean; label: string; practice?: boolean } | null>(null);
 
   useEffect(() => {
     const on = (e: Event) => {
       const d = (e as CustomEvent<RoundEventDetail>).detail;
       setQueue(pendingConfirms());
-      if (d?.kind === 'practice') setToast(d.session);
+      if (d?.kind === 'practice' && d.sheet) setAfter({ session: d.session, kept: true, label: testName(d.session.test), practice: true });
+      else if (d?.kind === 'practice') setToast(d.session);
     };
     window.addEventListener(ROUND_EVENT, on);
     return () => window.removeEventListener(ROUND_EVENT, on);
@@ -48,13 +65,19 @@ export function RoundConfirm({ onOpenProgress }: { onOpenProgress?: () => void }
     return () => window.clearTimeout(id);
   }, [toast]);
 
+  useEffect(() => setAfter(null), [page]);
+
   const current = queue[0];
   useEffect(() => setSkipping(false), [current?.id]);
 
   const answer = useCallback(
     (keep: boolean, why?: SkipReason) => {
       if (!current) return;
+      const main = current.sessions[0]!;
+      const label = current.sessions.length > 1 ? `จำลองสอบ Pro 1 · ${current.sessions.length - 1} พาร์ท` : testName(main.test);
       resolveConfirm(current.id, keep, why);
+      setAfter({ session: keep ? main : { ...main, x: 1 }, kept: keep, label });
+      setToast(null);
       setQueue(pendingConfirms());
     },
     [current],
@@ -84,6 +107,7 @@ export function RoundConfirm({ onOpenProgress }: { onOpenProgress?: () => void }
                 คะแนนรอบนี้ <span className="font-medium text-text tabular-nums">{Math.round(sessionScore(main))}</span> / 100
                 {main.k ? <span className="text-xs"> (หักคะแนนตอบผิดแบบข้อสอบจริง)</span> : null}
               </p>
+              <PriorLine test={main.test} />
             </div>
             {queue.length > 1 && <span className="shrink-0 text-xs text-text-dim tabular-nums">+{queue.length - 1} รอบ</span>}
           </div>
@@ -129,6 +153,65 @@ export function RoundConfirm({ onOpenProgress }: { onOpenProgress?: () => void }
     );
   }
 
+  if (after) {
+    const test = after.session.test;
+    const close = () => setAfter(null);
+    return (
+      <div className="fixed inset-x-0 bottom-0 z-40 px-3 pb-3 sm:pb-5 pointer-events-none">
+        <div
+          role="region"
+          aria-labelledby="round-after-title"
+          className="pointer-events-auto mx-auto max-w-lg max-h-[85vh] overflow-y-auto rounded-2xl border border-border-strong bg-bg-card p-4 sm:p-5 shadow-[0_12px_40px_rgba(11,27,63,0.18)]"
+        >
+          <div className="mb-3 flex items-start gap-3">
+            <div className="min-w-0 flex-1">
+              <div className="text-xs text-text-dim">
+                {after.kept ? (after.practice ? 'บันทึกเป็นรอบฝึกแล้ว · ' : 'บันทึกเข้าสถิติแล้ว') : 'รอบนี้ไม่นับ (นับกลับได้ในหน้าพัฒนาการ)'}
+                {after.kept && after.practice && (
+                  <button
+                    onClick={() => {
+                      setCounted(after.session.id, false, 'other');
+                      setAfter({ ...after, kept: false, session: { ...after.session, x: 1 } });
+                    }}
+                    className="text-accent hover:underline underline-offset-4"
+                  >
+                    ไม่นับรอบนี้
+                  </button>
+                )}
+              </div>
+              <h2 id="round-after-title" className="font-display text-lg font-medium text-text leading-snug">
+                สถิติ {after.label}
+              </h2>
+            </div>
+            <button onClick={close} aria-label="ปิด" className="-mr-1 rounded-md px-2 h-8 text-lg text-text-dim hover:text-text">
+              ×
+            </button>
+          </div>
+          <TestStatsPanel
+            test={test}
+            round={after.session}
+            onOpenTest={
+              onOpenProgress
+                ? () => {
+                    close();
+                    onOpenProgress(test);
+                  }
+                : undefined
+            }
+            onOpenAll={
+              onOpenProgress
+                ? () => {
+                    close();
+                    onOpenProgress();
+                  }
+                : undefined
+            }
+          />
+        </div>
+      </div>
+    );
+  }
+
   if (!toast) return null;
   return (
     <div className="fixed inset-x-0 bottom-0 z-40 px-3 pb-3 sm:pb-5 pointer-events-none">
@@ -154,15 +237,16 @@ export function RoundConfirm({ onOpenProgress }: { onOpenProgress?: () => void }
         >
           ไม่นับ
         </button>
-        {onOpenProgress && (
+        {(onOpenStats || onOpenProgress) && (
           <button
             onClick={() => {
               setToast(null);
-              onOpenProgress();
+              if (onOpenStats) onOpenStats(toast.test);
+              else onOpenProgress?.(toast.test);
             }}
             className="text-sm text-text-dim hover:text-text"
           >
-            ดูพัฒนาการ
+            ดูสถิติ
           </button>
         )}
         <button onClick={() => setToast(null)} aria-label="ปิด" className="text-text-dim hover:text-text px-1">

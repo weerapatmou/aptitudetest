@@ -304,8 +304,27 @@ export function ReadBackDrill({ onHome }: Props = {}) {
     [present],
   );
 
+  /** When the current session started (ms), for the round's time. */
+  const sessionT0 = useRef(0);
+
+  /** A finished (or stopped) session goes into the statistics as one round. */
+  const finishSession = (all: RoundResult[]) => {
+    if (!all.length) return;
+    const right = all.filter((x) => x.correct).length;
+    reportScore(right, all.length, {
+      round: {
+        right,
+        wrong: all.length - right,
+        total: all.length,
+        elapsedSec: sessionT0.current ? (Date.now() - sessionT0.current) / 1000 : undefined,
+        level: settings.ladder ? 'ladder' : settings.adaptive ? 'adaptive' : undefined,
+      },
+    });
+  };
+
   const start = () => {
     haltAll();
+    sessionT0.current = Date.now();
     speechRef.current.prime();
     // Fresh staircases each session: every (kind, order) starts at its start level.
     const lv: Levels = {};
@@ -322,7 +341,6 @@ export function ReadBackDrill({ onHome }: Props = {}) {
     const res: RoundResult = { round: r, given: pending.given, raw: pending.raw, auto: pending.auto, correct };
     const all = [...results, res];
     setResults(all);
-    reportScore(correct ? 1 : 0, 1);
     setStats((p) => {
       const k = statKey(r);
       const cur = p[k] ?? { correct: 0, total: 0 };
@@ -340,6 +358,7 @@ export function ReadBackDrill({ onHome }: Props = {}) {
     if (settings.rounds > 0 && all.length >= settings.rounds) {
       haltAll();
       setPhase('summary');
+      finishSession(all);
       return;
     }
     nextRound(lv, all.length);
@@ -348,6 +367,7 @@ export function ReadBackDrill({ onHome }: Props = {}) {
   const stop = () => {
     haltAll();
     setPhase(results.length > 0 ? 'summary' : 'setup');
+    finishSession(results);
   };
 
   const handleHome = () => {

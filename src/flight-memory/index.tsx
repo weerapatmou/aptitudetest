@@ -1,4 +1,5 @@
 import { useCallback, useRef, useState } from 'react';
+import { TestStatsButton } from '@/shared/progress/TestStatsButton';
 import { useLocalStorage } from '@/rotation-puzzle/hooks/useLocalStorage';
 import { useSeed } from '@/shared/seed';
 import { pickFreshSeed, useSignatureHistory } from '@/shared/coverage';
@@ -90,6 +91,7 @@ export function FlightMemoryTest({ onHome }: { onHome?: () => void }) {
               <div className="text-[11px] text-text-dim/70 group-hover:text-accent">← หน้าแรก</div>
             </div>
           </button>
+          <TestStatsButton />
           {session && phase !== 'setup' && (
             <div className="hidden md:flex items-center gap-2 ml-2 font-mono text-xs text-text-dim/70">
               <span>{DIFFICULTY_LABEL[session.difficulty]}</span>

@@ -49,7 +49,8 @@ type Pending = { test: TestId; r: number; n: number; t0: number; t1: number };
 
 export type ConfirmRequest = { id: string; sessions: Session[] };
 
-export type RoundEventDetail = { kind: 'confirm' } | { kind: 'practice'; session: Session };
+/** `sheet`: a whole practice sheet was just submitted (show its statistics, not a toast). */
+export type RoundEventDetail = { kind: 'confirm' } | { kind: 'practice'; session: Session; sheet?: boolean };
 
 // ---------------------------------------------------------------- storage
 
@@ -112,6 +113,12 @@ function readPending(): Pending | null {
   return { test: p.test as TestId, r: p.r ?? 0, n: p.n, t0: p.t0 ?? p.t1, t1: p.t1 };
 }
 
+/** The open (not yet saved) practice round, if it belongs to `test`. */
+export function pendingPractice(test: TestId): { r: number; n: number } | null {
+  const p = readPending();
+  return p && p.test === test ? { r: Math.min(p.r, p.n), n: p.n } : null;
+}
+
 /** Add practice items to the open practice round (closing an older one first). */
 export function addPractice(test: TestId, correct: number, total: number, now: number) {
   let p = readPending();
@@ -131,7 +138,7 @@ export function addPractice(test: TestId, correct: number, total: number, now: n
  * - `keep`: leave it open if it belongs to this test and hasn't gone idle
  *   (the page the user is on now; called on every route change and at start-up).
  */
-export function closePractice(now: number = Date.now(), opts: { test?: TestId; keep?: string } = {}): Session | null {
+export function closePractice(now: number = Date.now(), opts: { test?: TestId; keep?: string; sheet?: boolean } = {}): Session | null {
   const p = readPending();
   if (!p) return null;
   if (opts.test && opts.test !== p.test) return null;
@@ -151,7 +158,7 @@ export function closePractice(now: number = Date.now(), opts: { test?: TestId; k
     cum: 1,
   };
   appendSessions([s]);
-  emit(ROUND_EVENT, { kind: 'practice', session: s } satisfies RoundEventDetail);
+  emit(ROUND_EVENT, { kind: 'practice', session: s, ...(opts.sheet ? { sheet: true } : {}) } satisfies RoundEventDetail);
   return s;
 }
 

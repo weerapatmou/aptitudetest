@@ -151,7 +151,7 @@ export function CubeCountingPuzzle({ onHome }: Props = {}) {
     setSubmitted(true);
     const el = Math.min(examLimit, Math.ceil((performance.now() - examStartRef.current) / 1000));
     if (isExam) setExamElapsed(el);
-    reportResult('cube-counting', score, total, examTally ? { round: roundFromTally(examTally, el, examLimit) } : undefined);
+    reportResult('cube-counting', score, total, examTally ? { round: roundFromTally(examTally, el, examLimit) } : { sheet: true });
   }, [submitted, score, total, isExam, examLimit, examTally]);
 
   const answeredCount = useMemo(() => Object.keys(answers).length, [answers]);

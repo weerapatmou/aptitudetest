@@ -153,7 +153,7 @@ export function JigsawPuzzle({ onHome }: Props = {}) {
 
   const submit = useCallback(() => {
     if (submitted) return;
-    reportScore(sheetCorrect, total, examTally ? { round: roundFromTally(examTally) } : undefined);
+    reportScore(sheetCorrect, total, examTally ? { round: roundFromTally(examTally) } : { sheet: true });
     setSubmitted(true);
     if (isExam) scrollTop();
   }, [submitted, reportScore, sheetCorrect, total, isExam, examTally]);

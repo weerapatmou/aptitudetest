@@ -70,6 +70,12 @@ export type ReportOptions = {
   round?: RoundDetail;
   /** With `round` on the full simulation: each part, logged under its own test. */
   parts?: { test: TestId; round: RoundDetail }[];
+  /**
+   * Without `round`: a whole practice sheet was submitted. It is saved as a
+   * practice round now (with any practice just before it) and its statistics
+   * are shown, instead of waiting for the user to leave the test.
+   */
+  sheet?: boolean;
 };
 
 export function reportResult(testId: TestId, correct: number, total: number, opts: Date | ReportOptions = {}): void {
@@ -95,6 +101,7 @@ export function reportResult(testId: TestId, correct: number, total: number, opt
     }
   } else {
     addPractice(testId, Math.max(0, Math.min(correct, total)), Math.round(total), now.getTime());
+    if (o.sheet) closePractice(now.getTime(), { test: testId, sheet: true });
   }
   notify(testId);
 }
