@@ -53,6 +53,16 @@ export const SCORE_KEYS: Record<TestId, string> = {
   'cube-paint-assembly': 'cubePaintAssembly:score',
   'scan-matching': 'scanMatching:score',
   'captain-drill': 'captainDrill:score',
+  'med1-symbol-addition': 'med1SymbolAddition:score',
+  'med1-symbol-finding': 'med1SymbolFinding:score',
+  'med1-d2': 'med1D2:score',
+  udlr: 'udlr:score',
+  'math-problem': 'mathProblem:score',
+  'aircraft-rotation': 'aircraftRotation:score',
+  'grid-memory': 'gridMemory:score',
+  'deviation-scanning': 'deviationScanning:score',
+  'joystick-pro3': 'joystickPro3:score',
+  'multitask-pro3': 'multitaskPro3:score',
 };
 
 /** Items answered today: `{ date: 'YYYY-MM-DD', count }`. Independent of score resets. */

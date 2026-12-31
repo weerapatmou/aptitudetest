@@ -42,6 +42,16 @@ export type Mode =
   | 'mock-similarity'
   | 'cube-paint-assembly'
   | 'scan-matching'
+  | 'med1-symbol-addition'
+  | 'med1-symbol-finding'
+  | 'med1-d2'
+  | 'udlr'
+  | 'math-problem'
+  | 'aircraft-rotation'
+  | 'grid-memory'
+  | 'deviation-scanning'
+  | 'joystick-pro3'
+  | 'multitask-pro3'
   | 'interview'
   | 'interview-guide'
   | 'interview-mock'
@@ -92,7 +102,7 @@ export type TestDef = {
   description: string;
   icon: ReactNode;
   /** Where the format comes from: SIAP's published battery or the TG recruitment guide. */
-  source?: 'SIAP' | 'TG' | 'PRO1' | 'MOCK' | 'EXTRA';
+  source?: 'SIAP' | 'TG' | 'PRO1' | 'MOCK' | 'EXTRA' | 'MED1';
   /** Pro 1 / mock tests: the real item count and time, e.g. "20 ข้อ · 12 นาที". */
   pro1Line?: string;
 };
@@ -273,6 +283,159 @@ export const CATEGORIES: CategoryDef[] = [
         icon: (
           <Svg>
             <text x={-11} y={3} fontSize={7} fill="currentColor" stroke="none" fontWeight={700}>2 4 8</text>
+          </Svg>
+        ),
+      },
+    ],
+  },
+  {
+    id: 'med1',
+    label: 'Medical Class 1',
+    thai: 'Medical Class 1 · แบบทดสอบจิตวิทยา',
+    description: 'สมาธิ การกวาดตา ความจำขณะทำงาน และการฟังทวน แบบที่ใช้ตอนตรวจ Medical Class 1 · ทุกข้อสร้างใหม่ เวลาเป็นค่าประมาณสำหรับฝึก',
+    color: '#0369A1',
+    tint: '#E6F3FB',
+    icon: (
+      <Svg size={22}>
+        <rect x={-9} y={-9} width={18} height={18} rx={4} opacity={0.4} />
+        <path d="M 0 -5 V 5 M -5 0 H 5" />
+      </Svg>
+    ),
+    tests: [
+      {
+        id: 'med1-symbol-addition',
+        source: 'MED1',
+        title: 'Symbol Addition',
+        thai: 'บวกสัญลักษณ์',
+        tagline: 'Working Memory · Arithmetic',
+        description: 'สัญลักษณ์ 10 แบบแทนเลข 0–9 · 5 คอลัมน์ คอลัมน์ละ 30 วินาที บวกสะสมลงไปเรื่อย ๆ ยิ่งไปได้ลึกยิ่งได้คะแนนมาก ตารางสุ่มใหม่ทุกรอบ',
+        icon: (
+          <Svg>
+            <path d="M -9 -9 L -3 -9 L -6 -4 Z" />
+            <circle cx={5} cy={-6} r={3} />
+            <path d="M -9 4 h 6 M -6 1 v 6" opacity={0.6} />
+            <text x={2} y={8} fontSize={8} fill="currentColor" stroke="none" fontWeight={700}>=</text>
+          </Svg>
+        ),
+      },
+      {
+        id: 'med1-symbol-finding',
+        source: 'MED1',
+        title: 'Symbol Finding',
+        thai: 'หาสัญลักษณ์',
+        tagline: 'Visual Scanning',
+        description: 'แผ่นสัญลักษณ์ 1,100 ตัว สี่เหลี่ยม วงกลม สามเหลี่ยม สีดำและขาว ขีดทุกตัวที่ตรงเป้า 2 แบบภายใน 2 นาที กาผิดและข้ามหักคะแนน',
+        icon: (
+          <Svg>
+            <circle cx={-5} cy={-4} r={4} />
+            <circle cx={-5} cy={-4} r={1} fill="currentColor" />
+            <rect x={2} y={-8} width={8} height={8} opacity={0.5} />
+            <path d="M -2 5 l 4 4 M 2 9 a 4 4 0 1 1 1 -1" />
+          </Svg>
+        ),
+      },
+      {
+        id: 'med1-d2',
+        source: 'MED1',
+        title: 'D2 Attention',
+        thai: 'ขีด d สองขีด',
+        tagline: 'Concentration',
+        description: 'ตัว d 800 ตัว มีขีดเล็กบนล่าง ขีดเฉพาะตัวที่มีขีดรวม 2 ขีดภายใน 2 นาที กาผิดและข้ามหักคะแนน · ยังมีแบบ d/p แถวละ 20 วินาทีให้เลือก',
+        icon: (
+          <Svg>
+            <text x={-10} y={5} fontSize={11} fill="currentColor" stroke="none" fontWeight={600}>d</text>
+            <text x={2} y={5} fontSize={11} fill="currentColor" stroke="none" fontWeight={600} opacity={0.5}>p</text>
+            <path d="M -8 -9 v 3 M -5 -9 v 3" />
+            <path d="M -9 8 L -1 -4" opacity={0.7} />
+          </Svg>
+        ),
+      },
+      {
+        id: 'read-back',
+        title: 'Read Back',
+        thai: 'ทวนคำ/ตัวเลข',
+        tagline: 'Working Memory · Listening',
+        description: 'ฟังหรือดูคำ 3–6 คำ หรือตัวเลข 4–10 ตัว แล้วทวนตาม ย้อนกลับ หรือเรียงมาก→น้อย ตอบด้วยพิมพ์หรือพูด',
+        icon: (
+          <Svg>
+            <path d="M -9 -4 L 9 -4 L 6 -7" />
+            <path d="M 9 4 L -9 4 L -6 7" opacity={0.55} />
+            <circle cx={-5} cy={-4} r={1.6} fill="currentColor" stroke="none" />
+            <circle cx={0} cy={-4} r={1.6} fill="currentColor" stroke="none" />
+            <circle cx={0} cy={4} r={1.6} fill="currentColor" stroke="none" opacity={0.55} />
+            <circle cx={5} cy={4} r={1.6} fill="currentColor" stroke="none" opacity={0.55} />
+          </Svg>
+        ),
+      },
+    ],
+  },
+  {
+    id: 'pro-extra',
+    label: 'Pro Practice',
+    thai: 'ชุดฝึกเพิ่ม · คิดเลข หมุน จำ กวาดตา',
+    description: 'แบบฝึกที่พบในการสอบ Pro: คิดเลขในใจ หมุนเครื่องบิน จำตารางรหัส และหาตัวต่าง · ทุกข้อสร้างใหม่ กติกาและเวลาเท่าสนามจริงเท่าที่ทราบ',
+    color: '#0F766E',
+    tint: '#E7F5F3',
+    icon: (
+      <Svg size={22}>
+        <rect x={-9} y={-9} width={18} height={18} rx={4} opacity={0.4} />
+        <path d="M -4 0 L 0 -5 L 4 0 M 0 -5 V 6" />
+      </Svg>
+    ),
+    tests: [
+      {
+        id: 'math-problem',
+        source: 'EXTRA',
+        title: 'Math Problem',
+        thai: 'คิดเลขในใจ',
+        tagline: 'Mental Arithmetic',
+        description: 'คูณ 2 หลัก × 2 หลัก เลือกเพิ่ม บวก/ลบ หรือโหมด EZ (a ± b) × c พิมพ์ด้วยแป้นตัวเลข จับเวลาต่อข้อ อ่านโจทย์ออกเสียงได้',
+        icon: (
+          <Svg>
+            <text x={-11} y={4} fontSize={9} fill="currentColor" stroke="none" fontWeight={700}>47×</text>
+            <path d="M -9 8 h 18" opacity={0.5} />
+          </Svg>
+        ),
+      },
+      {
+        id: 'aircraft-rotation',
+        source: 'EXTRA',
+        title: 'Aircraft Rotation',
+        thai: 'หมุนเครื่องบิน',
+        tagline: 'Spatial · Heading',
+        description: '30 ข้อ เครื่องบินหมุนตามป้าย 5 ป้าย ทีละ 45° ขวาหรือซ้าย บอกว่าต้องหมุนเท่าไรไปทางไหนให้ถึงทิศเป้า ถูก +1 ผิด −2',
+        icon: (
+          <Svg>
+            <path d="M 0 -10 L 2 -3 L 9 1 L 9 3 L 2 1 L 1 7 L 4 9 L 4 10 L -4 10 L -4 9 L -1 7 L -2 1 L -9 3 L -9 1 L -2 -3 Z" />
+            <path d="M 8 -9 a 8 8 0 0 1 3 6" opacity={0.6} />
+          </Svg>
+        ),
+      },
+      {
+        id: 'grid-memory',
+        source: 'EXTRA',
+        title: 'Grid Memory',
+        thai: 'จำตารางรหัส',
+        tagline: 'Memory · Interference',
+        description: 'จำรหัส 28 ช่องในตาราง 4×7 ใน 3 นาที คั่นด้วยโจทย์เลข 5 ข้อ แล้วเติมตารางคืนใน 4 นาที เลือกรหัสตัวเลข ตัวอักษร หรือผสม',
+        icon: (
+          <Svg>
+            <rect x={-10} y={-7} width={20} height={14} rx={1.5} />
+            <path d="M -10 0 H 10 M -5 -7 V 7 M 0 -7 V 7 M 5 -7 V 7" opacity={0.55} />
+          </Svg>
+        ),
+      },
+      {
+        id: 'deviation-scanning',
+        source: 'EXTRA',
+        title: 'Deviation Scanning',
+        thai: 'หาตัวต่าง',
+        tagline: 'Perceptual Speed',
+        description: '30 ข้อ สตริงสัญลักษณ์ยาว 31 ตัวสองแถว นับว่าต่างกันกี่ตำแหน่ง 0, 1, 2, 3 หรือ 4 ขึ้นไป ถูก +1 ผิด −2',
+        icon: (
+          <Svg>
+            <path d="M -10 -4 H 10 M -10 4 H 10" opacity={0.5} />
+            <circle cx={3} cy={4} r={2.6} />
           </Svg>
         ),
       },
@@ -628,6 +791,22 @@ export const CATEGORIES: CategoryDef[] = [
         ),
       },
       {
+        id: 'udlr',
+        source: 'EXTRA',
+        title: 'UDLR',
+        thai: 'ขึ้น-ลง-ซ้าย-ขวา',
+        tagline: 'Spatial · Listening',
+        description: '5 ชุด ชุดละ 10 ลำดับ ฟัง UP DOWN LEFT RIGHT แล้วแตะครึ่งช่องบนตาราง 4×4 ให้ทันระหว่างที่เสียงเล่นต่อ จบชุดใส่ผลรวมเลขที่ได้ยิน ปรับความเร็วได้ทุกชุด',
+        icon: (
+          <Svg>
+            <rect x={-10} y={-10} width={20} height={20} rx={2} opacity={0.35} />
+            <path d="M 0 -7 V 7 M -7 0 H 7" opacity={0.35} />
+            <path d="M -5 5 V -4 L -7 -2 M -5 -4 L -3 -2" />
+            <path d="M 0 4 H 7 L 5 2 M 7 4 L 5 6" />
+          </Svg>
+        ),
+      },
+      {
         id: 'siap-multitask',
         source: 'SIAP',
         title: 'SIAP Multitask',
@@ -640,6 +819,36 @@ export const CATEGORIES: CategoryDef[] = [
             <rect x={1} y={-10} width={9} height={9} rx={1.5} opacity={0.6} />
             <rect x={-10} y={1} width={9} height={9} rx={1.5} opacity={0.6} />
             <circle cx={5.5} cy={5.5} r={4.5} />
+          </Svg>
+        ),
+      },
+      {
+        id: 'multitask-pro3',
+        source: 'EXTRA',
+        title: 'Multitasking · Pro 3',
+        thai: 'Multitask แบบ Pro 3',
+        tagline: 'Multitasking · Pro 3',
+        description: 'ราว 6 นาที: คุมจุดในกรอบ จำเลขบนสเกล จำพิกัดบนตาราง 12×12 และฟังคำถามบนรันเวย์ จบแล้วกรอกแผ่นคำตอบ คิดเลข 10 ข้อ ตามลำดับที่เห็น',
+        icon: (
+          <Svg>
+            <path d="M 0 -10 L 6 -4 L 0 2 L -6 -4 Z" />
+            <rect x={-10} y={4} width={9} height={6} rx={1} opacity={0.6} />
+            <path d="M 3 10 L 6 4 L 9 10" opacity={0.6} />
+          </Svg>
+        ),
+      },
+      {
+        id: 'joystick-pro3',
+        source: 'EXTRA',
+        title: 'Joystick · Pro 3',
+        thai: 'จอยสติ๊ก Pro 3',
+        tagline: 'Manual Control · Pro 3',
+        description: 'คุมวงกลมด้วยจอยสติ๊กหรือลูกศร ไปคร่อมเป้าแล้วกดยิง หลบลูกที่วิ่งชนกำแพง 5 นาที ยิงโดน +1 ถูกชน −2 ปรับความเร็วและจำนวนสิ่งกีดขวางได้',
+        icon: (
+          <Svg>
+            <circle cx={-2} cy={-2} r={6} />
+            <circle cx={-2} cy={-2} r={1.5} fill="currentColor" stroke="none" />
+            <circle cx={7} cy={7} r={3} opacity={0.6} />
           </Svg>
         ),
       },

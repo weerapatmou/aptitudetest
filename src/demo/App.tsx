@@ -37,6 +37,16 @@ import { MockJigsawTest } from '@/mock-jigsaw';
 import { MockSimilarityTest } from '@/mock-similarity';
 import { CubePaintAssemblyTest } from '@/cube-paint-assembly';
 import { ScanMatchingTest } from '@/scan-matching';
+import { Med1SymbolAdditionTest } from '@/med1-symbol-addition';
+import { Med1SymbolFindingTest } from '@/med1-symbol-finding';
+import { Med1D2Test } from '@/med1-d2';
+import { UdlrTest } from '@/udlr';
+import { MathProblemTest } from '@/math-problem';
+import { AircraftRotationTest } from '@/aircraft-rotation';
+import { GridMemoryTest } from '@/grid-memory';
+import { DeviationScanningTest } from '@/deviation-scanning';
+import { JoystickPro3Test } from '@/joystick-pro3';
+import { MultitaskPro3Test } from '@/multitask-pro3';
 import { HomePage } from './home/HomePage';
 import { SiapPage } from './about/SiapPage';
 import { ProgressPage } from './progress/ProgressPage';
@@ -277,6 +287,16 @@ export function App() {
       {mode === 'mock-similarity' && <MockSimilarityTest onHome={back} />}
       {mode === 'cube-paint-assembly' && <CubePaintAssemblyTest onHome={back} />}
       {mode === 'scan-matching' && <ScanMatchingTest onHome={back} />}
+      {mode === 'med1-symbol-addition' && <Med1SymbolAdditionTest onHome={back} />}
+      {mode === 'med1-symbol-finding' && <Med1SymbolFindingTest onHome={back} />}
+      {mode === 'med1-d2' && <Med1D2Test onHome={back} />}
+      {mode === 'udlr' && <UdlrTest onHome={back} />}
+      {mode === 'math-problem' && <MathProblemTest onHome={back} />}
+      {mode === 'aircraft-rotation' && <AircraftRotationTest onHome={back} />}
+      {mode === 'grid-memory' && <GridMemoryTest onHome={back} />}
+      {mode === 'deviation-scanning' && <DeviationScanningTest onHome={back} />}
+      {mode === 'joystick-pro3' && <JoystickPro3Test onHome={back} />}
+      {mode === 'multitask-pro3' && <MultitaskPro3Test onHome={back} />}
     </div>
     </BackLabelContext.Provider>
   );

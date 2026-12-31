@@ -523,6 +523,13 @@ function TestCard({
             >
               ข้อสอบเก่า
             </span>
+          ) : test.source === 'MED1' ? (
+            <span
+              className="rounded-full border border-accent/40 px-2 py-px text-[11px] leading-4 text-accent"
+              title="รูปแบบแบบทดสอบจิตวิทยาตอนตรวจ Medical Class 1 ทุกข้อสร้างใหม่ เวลาเป็นค่าประมาณสำหรับฝึก (ไม่ใช่ข้อมูลทางการ)"
+            >
+              MED 1
+            </span>
           ) : test.source === 'EXTRA' ? (
             <span
               className="rounded-full border border-border px-2 py-px text-[11px] leading-4 text-text-dim"

@@ -165,6 +165,7 @@ export const TEST_DOMAIN: Record<TestId, DomainId | null> = {
   'cube-paint-assembly': 'spatial-3d',
   'net-folding': 'spatial-3d',
   'pro1-cube-3d': 'spatial-3d',
+  'aircraft-rotation': 'spatial-2d',
   // 2D spatial
   rotation: 'spatial-2d',
   matching: 'spatial-2d',
@@ -181,6 +182,9 @@ export const TEST_DOMAIN: Record<TestId, DomainId | null> = {
   'scan-matching': 'perceptual',
   'perceptual-speed': 'perceptual',
   'pro1-shape-scanning': 'perceptual',
+  'med1-symbol-finding': 'perceptual',
+  'med1-d2': 'perceptual',
+  'deviation-scanning': 'perceptual',
   // Abstract reasoning
   'pro1-series-picture': 'reasoning',
   'abstract-matrices': 'reasoning',
@@ -189,16 +193,22 @@ export const TEST_DOMAIN: Record<TestId, DomainId | null> = {
   'pro1-approximation': 'numerical',
   'number-series': 'numerical',
   'approximate-calculation': 'numerical',
+  'med1-symbol-addition': 'numerical',
+  'math-problem': 'numerical',
   // Memory
   'pro1-memory-passage': 'memory',
   'flight-memory': 'memory',
   'read-back': 'memory',
+  udlr: 'memory',
+  'grid-memory': 'memory',
   // Instruments
   'instrument-reading': 'instruments',
   // Multitask & psychomotor
   'siap-multitask': 'multitask',
   'dot-walking': 'multitask',
   'target-tracking': 'multitask',
+  'joystick-pro3': 'multitask',
+  'multitask-pro3': 'multitask',
   // Captain
   'captain-drill': 'captain',
 };
